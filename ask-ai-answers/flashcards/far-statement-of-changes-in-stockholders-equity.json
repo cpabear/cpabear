@@ -6,9 +6,9 @@
       "hash": "8c63fdeb239d",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-detail.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-detail.v2",
           "preset": "card-detail",
-          "text": "A company has to explain how each part of its equity moved during the year, because the balance sheet shows only where each part ended.\n\n**Each separate component.** Equity is made of several balances with different sources:\n\n- Preferred stock, common stock, and additional paid-in capital (APIC): what owners put in\n- Retained earnings: profits kept\n- Accumulated other comprehensive income (AOCI): gains and losses that have not reached net income\n- Treasury stock: shares the company bought back\n\nIn consolidated statements, noncontrolling interest is a component too. A statement of retained earnings covers one of these and is silent about the rest. That is why it does not meet the requirement, even if every figure in it is right.\n\n**The number of shares.** Dollars alone do not show what each owner's piece is worth. Shares outstanding change with new issues, buybacks, stock dividends, and splits, and a split changes nothing in dollars at all.\n\n**When it applies.** The requirement arises when a company presents both a balance sheet and an income statement.\n\n**Where it goes.** Most companies use a separate statement, with a column for each component and a row for each kind of change. GAAP also accepts the same information in the notes. What matters is that all of it is there.\n\nThe exam's usual trap is an answer that says a statement of retained earnings is enough, or that a separate statement is always required. Both are wrong.",
+          "text": "A company has to explain how each part of its equity moved during the year, because the balance sheet shows only where each part ended.\n\n**Each separate component.** Equity is made of several balances with different sources:\n\n- Preferred stock, common stock, and additional paid-in capital (APIC): what owners put in\n- Retained earnings: profits kept\n- Accumulated other comprehensive income (AOCI): gains and losses that have not reached net income\n- Treasury stock: shares the company bought back\n\nIn consolidated statements, noncontrolling interest is a component too. A statement of retained earnings covers one of these and is silent about the rest. That is why it does not meet the requirement, even if every figure in it is right.\n\n**The number of shares.** Dollars alone do not show what each owner's piece is worth. Shares outstanding change with new issues, buybacks, stock dividends, and splits, and a split changes nothing in dollars at all.\n\n**When it applies.** The requirement arises when a company presents both a balance sheet and an income statement.\n\n**Where it goes.** Most companies use a separate statement, with a column for each component and a row for each kind of change. GAAP also accepts the same information in the notes. What matters is that all of it is there.\n\nA trap to watch for on the exam is an answer that says a statement of retained earnings is enough, or that a separate statement is always required. Both are wrong.",
           "followups": [
             "How do shares issued and shares outstanding differ?",
             "Which transactions change more than one column?",
@@ -46,7 +46,7 @@
         "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-plain": 1,
         "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-example": 2,
         "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-matters": 2,
-        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-detail": 1
+        "far-statement-of-changes-in-stockholders-equity.required-equity-disclosure.card-detail": 2
       }
     },
     {
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the new shares.** 40,000 + 5,000 = 45,000. No treasury shares exist yet, so this is both issued and outstanding.\n2. **Apply the split.** Two for one doubles every share that exists on that day: 45,000 × 2 = 90,000 for both counts.\n3. **Take the buyback off the outstanding count only.** 90,000 - 6,000 = 84,000. The issued count stays at 90,000, because the shares have not been retired.\n4. **Check.** Issued 90,000 - treasury 6,000 = outstanding 84,000.\n\nThe result is **90,000 issued and 84,000 outstanding**.\n\nThe usual mistake is to split only the original 40,000 shares: 40,000 × 2 + 5,000 = **85,000** issued. The 5,000 new shares were issued before the split, so they double as well.\n\nAnother is to subtract the treasury shares from both counts and report 84,000 issued. A third doubles the treasury shares, 90,000 - 12,000 = 78,000, which would be right only if they had been bought before the split.",
+          "text": "1. **Add the new shares.** 40,000 + 5,000 = 45,000. No treasury shares exist yet, so this is both issued and outstanding.\n2. **Apply the split.** Two for one doubles every share that exists on that day: 45,000 × 2 = 90,000 for both counts.\n3. **Take the buyback off the outstanding count only.** 90,000 - 6,000 = 84,000. The issued count stays at 90,000, because the shares have not been retired.\n4. **Check.** Issued 90,000 - treasury 6,000 = outstanding 84,000.\n\nThe result is **90,000 issued and 84,000 outstanding**.\n\nAn easy mistake is to split only the original 40,000 shares: 40,000 × 2 + 5,000 = **85,000** issued. The 5,000 new shares were issued before the split, so they double as well.\n\nAnother is to subtract the treasury shares from both counts and report 84,000 issued. A third doubles the treasury shares, 90,000 - 12,000 = 78,000, which would be right only if they had been bought before the split.",
           "followups": [
             "What if the company retired the 6,000 shares?",
             "What dollar amounts change in the split?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps": 3,
         "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters": 3,
         "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "bedf19f81001",
       "answers": [
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-detail.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-detail.v2",
           "preset": "card-detail",
-          "text": "Total equity changes only if something crosses the line between equity and the rest of the balance sheet. A preferred shareholder is already on the equity side. A bondholder is not.\n\n**Preferred stock converts.** The carrying amount, par plus any additional paid-in capital (APIC) from issuing the preferred stock, leaves the preferred columns. The same amount enters common stock and APIC. The row in the statement adds to zero.\n\n**Bonds convert on their original terms.** The company no longer owes the debt. Its carrying amount moves from liabilities into common stock and APIC, so total equity rises by that amount. Carrying amount means face value less any unamortized discount, or plus any unamortized premium. The market price of the stock is not used.\n\n**No gain or loss.** Neither conversion touches net income. The holders are using a right they had from the start, so the company has not made or lost anything.\n\n**No cash.** Both are left out of the body of the statement of cash flows. Swapping debt or preferred stock for common stock is still a real change in financing, so it is disclosed as a noncash activity.\n\n**A close relative.** Retiring treasury stock also moves amounts between equity columns and leaves the total alone.\n\nOn the exam, watch for bonds with a discount or premium. Using the face amount instead of the carrying amount is the usual wrong answer.",
+          "text": "Total equity changes only if something crosses the line between equity and the rest of the balance sheet. A preferred shareholder is already on the equity side. A bondholder is not.\n\n**Preferred stock converts.** The carrying amount, par plus any additional paid-in capital (APIC) from issuing the preferred stock, leaves the preferred columns. The same amount enters common stock and APIC. The row in the statement adds to zero.\n\n**Bonds convert on their original terms.** The company no longer owes the debt. Its carrying amount moves from liabilities into common stock and APIC, so total equity rises by that amount. Carrying amount means face value less any unamortized discount, or plus any unamortized premium. The market price of the stock is not used.\n\n**No gain or loss.** Neither conversion touches net income. The holders are using a right they had from the start, so the company has not made or lost anything.\n\n**No cash.** Both are left out of the body of the statement of cash flows. Swapping debt or preferred stock for common stock is still a real change in financing, so it is disclosed as a noncash activity.\n\n**A close relative.** Retiring treasury stock also moves amounts between equity columns and leaves the total alone.\n\nOn the exam, watch for bonds with a discount or premium. Using the face amount instead of the carrying amount is a wrong answer to watch for.",
           "followups": [
             "How does retiring treasury stock move between columns?",
             "What other noncash activities are disclosed?",
@@ -190,7 +190,7 @@
         "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-plain": 1,
         "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-example": 2,
         "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-matters": 2,
-        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-detail": 1
+        "far-statement-of-changes-in-stockholders-equity.preferred-vs-bond-conversion.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening total.** $500,000.\n2. **Add net income.** $500,000 + $80,000 = $580,000.\n3. **Subtract the OCI loss.** $580,000 - $5,000 = $575,000. It reduces equity even though it is not in net income.\n4. **Subtract the treasury stock.** $575,000 - $20,000 = $555,000.\n5. **Subtract the cash dividends.** $555,000 - $15,000 = **$540,000**.\n6. **Leave out the stock dividend.** Retained earnings falls by $30,000 and paid-in capital rises by $30,000, for a net effect of zero.\n\nThe usual mistake is to subtract the stock dividend and get **$510,000**, because the word \"dividend\" sounds like a payout. Nothing was paid out. The owners received more shares of the same company.\n\nTwo other mistakes give answers that are too high. Skipping the OCI loss gives $545,000. Treating the treasury stock as an investment, which belongs among the assets, gives $560,000.",
+          "text": "1. **Start with the opening total.** $500,000.\n2. **Add net income.** $500,000 + $80,000 = $580,000.\n3. **Subtract the OCI loss.** $580,000 - $5,000 = $575,000. It reduces equity even though it is not in net income.\n4. **Subtract the treasury stock.** $575,000 - $20,000 = $555,000.\n5. **Subtract the cash dividends.** $555,000 - $15,000 = **$540,000**.\n6. **Leave out the stock dividend.** Retained earnings falls by $30,000 and paid-in capital rises by $30,000, for a net effect of zero.\n\nAn easy mistake is to subtract the stock dividend and get **$510,000**, because the word \"dividend\" sounds like a payout. Nothing was paid out. The owners received more shares of the same company.\n\nTwo other mistakes give answers that are too high. Skipping the OCI loss gives $545,000. Treating the treasury stock as an investment, which belongs among the assets, gives $560,000.",
           "followups": [
             "What if the company also issued $40,000 of stock?",
             "Which column does each item belong in?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-steps": 3,
         "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-matters": 2,
         "far-statement-of-changes-in-stockholders-equity.ending-total-equity.card-detail": 1
       }
@@ -318,9 +318,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rule decides whether a cost shows up in a year's profit or passes quietly through equity. Managers would often prefer the second.\n\nSuppose Koala Co. set its warranty estimate too low, and in Year 3 it learns that claims will cost $400,000 more than expected. That is a change in estimate, so Year 3's income should bear it. Koala charges it to opening retained earnings instead, as if it were an old error.\n\n- **Year 3 net income** is overstated by $400,000 before tax.\n- **Total equity** is right, so the balance sheet raises no alarm.\n\nAn investor sees a clean year and buys the shares. If Koala does this every time an estimate goes bad, its income statement never shows the true cost of its warranties, and the investor keeps overpaying.\n\nThe reverse also harms readers. If a real error from Year 1 is run through Year 3's income, Year 3 looks worse than it was. And nobody is told that the Year 1 statements, which a lender may have used, were wrong.\n\nAn adjusted opening balance is a signal that something shown before has been revised. It keeps its meaning only if it is saved for errors and changes that rewrite earlier years.",
+          "text": "The rule decides whether a cost shows up in a year's profit or passes quietly through equity. Managers would often prefer the second.\n\nSuppose Koala Co. set its warranty estimate too low, and in Year 3 it learns that claims will cost $400,000 more than expected. That is a change in estimate, so Year 3's income should bear it. Koala charges it to opening retained earnings instead, as if it were an old error.\n\n- **Year 3 pretax income** is overstated by $400,000.\n- **Total equity** is right, so the balance sheet raises no alarm.\n\nAn investor sees a clean year and buys the shares. If Koala does this every time an estimate goes bad, its income statement never shows the true cost of its warranties, and the investor keeps overpaying.\n\nThe reverse also harms readers. If a real error from Year 1 is run through Year 3's income, Year 3 looks worse than it was. And nobody is told that the Year 1 statements, which a lender may have used, were wrong.\n\nAn adjusted opening balance is a signal that something shown before has been revised. It keeps its meaning only if it is saved for errors and changes that rewrite earlier years.",
           "followups": [
             "What is a change in reporting entity?",
             "Is the opening adjustment shown net of tax?",
@@ -333,7 +333,7 @@
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-plain": 2,
         "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-example": 3,
-        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters": 2,
+        "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-matters": 3,
         "far-statement-of-changes-in-stockholders-equity.what-adjusts-opening-balance.card-detail": 1
       }
     },
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps.v3",
+          "id": "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the earliest year presented.** Year 2. Errors from before it go to its opening balance.\n2. **Find the after-tax rate.** 100% - 25% = 75%.\n3. **Year 1 error.** $20,000 × 75% = **$15,000**. Reduce January 1, Year 2, retained earnings.\n4. **Year 2 error.** $8,000 × 75% = **$6,000**. Restate Year 2 net income down.\n5. **See what Year 3 starts with.** $15,000 + $6,000 = $21,000 lower than first reported. This follows from steps 3 and 4 and needs no adjustment of its own.\n\nThe usual mistake is to put both errors in the opening balance: $28,000 × 75% = **$21,000** at January 1, Year 2. That is the answer when Year 3 is presented alone, at January 1, Year 3. Here it would leave Year 2's net income $6,000 too high.\n\nAnother is to forget the tax and use $20,000 and $8,000. A third makes a further $21,000 adjustment at January 1, Year 3, which corrects everything twice.",
+          "text": "1. **Find the earliest year presented.** Year 2. Errors from before it go to its opening balance.\n2. **Find the after-tax rate.** 100% - 25% = 75%.\n3. **Year 1 error.** $20,000 × 75% = **$15,000**. Reduce January 1, Year 2, retained earnings.\n4. **Year 2 error.** $8,000 × 75% = **$6,000**. Restate Year 2 net income down.\n5. **See what Year 3 starts with.** $15,000 + $6,000 = $21,000 lower than first reported. This follows from steps 3 and 4 and needs no adjustment of its own.\n\nAn easy mistake is to put both errors in the opening balance: $28,000 × 75% = **$21,000** at January 1, Year 2. That is the answer when Year 3 is presented alone, at January 1, Year 3. Here it would leave Year 2's net income $6,000 too high.\n\nAnother is to forget the tax and use $20,000 and $8,000. A third makes a further $21,000 adjustment at January 1, Year 3, which corrects everything twice.",
           "followups": [
             "What if Year 1 were presented too?",
             "What if the expenses had been overstated?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-plain": 1,
-        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps": 3,
+        "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-steps": 4,
         "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-matters": 2,
         "far-statement-of-changes-in-stockholders-equity.comparative-error-correction.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps.v2",
+          "id": "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Share of net income.** $50,000 × 30% = $15,000, added.\n2. **Share of OCI.** $10,000 × 30% = $3,000, added.\n3. **Share of dividends.** $20,000 × 30% = $6,000, subtracted.\n4. **Roll the balance forward.** $60,000 + $15,000 + $3,000 - $6,000 = **$72,000**.\n5. **Check in one step.** The subsidiary's own equity rose by $50,000 + $10,000 - $20,000 = $40,000, and 30% of that is $12,000. $60,000 + $12,000 = $72,000.\n\nThe usual mistake is to subtract all $20,000 of dividends, which gives **$58,000**. Of that, $14,000 went to the parent and is eliminated in consolidation. Only the $6,000 paid to outside owners leaves the group.\n\nAnother is to skip the OCI, which gives $69,000. A third applies 70%, the parent's share, instead of 30%.",
+          "text": "1. **Share of net income.** $50,000 × 30% = $15,000, added.\n2. **Share of OCI.** $10,000 × 30% = $3,000, added.\n3. **Share of dividends.** $20,000 × 30% = $6,000, subtracted.\n4. **Roll the balance forward.** $60,000 + $15,000 + $3,000 - $6,000 = **$72,000**.\n5. **Check in one step.** The subsidiary's own equity rose by $50,000 + $10,000 - $20,000 = $40,000, and 30% of that is $12,000. $60,000 + $12,000 = $72,000.\n\nAn easy mistake is to subtract all $20,000 of dividends, which gives **$58,000**. Of that, $14,000 went to the parent and is eliminated in consolidation. Only the $6,000 paid to outside owners leaves the group.\n\nAnother is to skip the OCI, which gives $69,000. A third applies 70%, the parent's share, instead of 30%.",
           "followups": [
             "What if the subsidiary paid no dividends?",
             "What if the subsidiary had a $50,000 net loss?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-plain": 2,
-        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps": 2,
+        "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-steps": 3,
         "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-matters": 2,
         "far-statement-of-changes-in-stockholders-equity.noncontrolling-interest-rollforward.card-detail": 1
       }

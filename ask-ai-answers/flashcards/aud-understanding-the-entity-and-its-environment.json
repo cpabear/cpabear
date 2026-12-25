@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-matters.v2",
+          "id": "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-matters.v3",
           "preset": "card-matters",
-          "text": "Some of the largest estimates rest on a sales forecast, and a price increase is the easiest way to improve one. One changed cell lifts every later year. Elasticity gives the auditor a reason to ask what happens to the customers.\n\nSuppose Cub Co. tests a bakery plant for impairment. The plant is carried at $8.5 million. The forecast raises prices 8% with no loss of volume and shows $9 million of cash, so no loss is recorded.\n\n- Elasticity for supermarket bread is about 1.5, so units would fall about 1.5 × 8% = 12%.\n- Revenue would go to 1.08 × 0.88 = 0.95 of its old level, a drop of about 5%. It would not rise by 8%.\n- With that volume, the plant brings in $7.9 million, which is less than its carrying amount.\n\nThe plant fails the test. If it could be sold for $7 million, the missing loss is $8.5 million - $7 million = $1.5 million.\n\nAssets and income are overstated by that amount, and people buying Cub's shares pay for value that is not there.\n\nThe auditor did not need a perfect figure for elasticity. Asking \"What did you lose the last time you raised prices?\" would have opened the question.",
+          "text": "Some of the largest estimates rest on a sales forecast, and a price increase is the easiest way to improve one. One changed cell lifts every later year. Elasticity gives the auditor a reason to ask what happens to the customers.\n\nSuppose Cub Co. tests a bakery plant for impairment. The plant is carried at $8.5 million. The forecast raises prices 8% with no loss of volume and shows $9 million of cash, so no loss is recorded.\n\n- Elasticity for Cub's bread is about 1.5, so units would fall about 1.5 × 8% = 12%.\n- Revenue would go to 1.08 × 0.88 = 0.95 of its old level, a drop of about 5%. It would not rise by 8%.\n- With that volume, the plant brings in $7.9 million, which is less than its carrying amount.\n\nThe plant fails the test. If it could be sold for $7 million, the missing loss is $8.5 million - $7 million = $1.5 million.\n\nAssets and income are overstated by that amount, and people buying Cub's shares pay for value that is not there.\n\nThe auditor did not need a perfect figure for elasticity. Asking \"What did you lose the last time you raised prices?\" would have opened the question.",
           "followups": [
             "What else should the auditor ask about a sales forecast?",
             "How do falling prices affect inventory?",
@@ -141,7 +141,7 @@
       "versions": {
         "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-example": 2,
-        "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-matters": 2,
+        "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-matters": 3,
         "aud-understanding-the-entity-and-its-environment.price-elasticity-formula.card-detail": 1
       }
     },
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps.v3",
+          "id": "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the change in units.** Elasticity says how many percent quantity moves for each 1% of price. A 10% increase at an elasticity of 2 means 2 × 10% = 20% fewer units.\n2. **Turn both changes into multipliers.** The price is 1 + 0.10 = 1.10 of what it was. Units are 1 - 0.20 = 0.80 of what they were.\n3. **Multiply to get revenue.** Revenue is price times quantity, so the new level is 1.10 × 0.80 = 0.88 of the old one.\n4. **State the change.** 1 - 0.88 = 0.12, so revenue **falls 12%**.\n5. **Check the direction.** Elasticity is above 1, so a price increase should lower revenue. It does.\n\nThe mistake to avoid is adding the percentages: 10% - 20% = -10%. That answer is close, and it is usually one of the choices. It is wrong because the extra 10% is earned only on the 80% of units that are still sold, so the increase adds 8 points and not 10. The result is 8 - 20 = -12.",
+          "text": "1. **Find the change in units.** Elasticity says how many percent quantity moves for each 1% of price. A 10% increase at an elasticity of 2 means 2 × 10% = 20% fewer units.\n2. **Turn both changes into multipliers.** The price is 1 + 0.10 = 1.10 of what it was. Units are 1 - 0.20 = 0.80 of what they were.\n3. **Multiply to get revenue.** Revenue is price times quantity, so the new level is 1.10 × 0.80 = 0.88 of the old one.\n4. **State the change.** 1 - 0.88 = 0.12, so revenue **falls 12%**.\n5. **Check the direction.** Elasticity is above 1, so a price increase should lower revenue. It does.\n\nThe mistake to avoid is adding the percentages: 10% - 20% = -10%. That answer is close, and it may be one of the choices. It is wrong because the extra 10% is earned only on the 80% of units that are still sold, so the increase adds 8 points and not 10. The result is 8 - 20 = -12.",
           "followups": [
             "How does the same method work for a price cut?",
             "What if the elasticity were exactly 1?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps": 3,
+        "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-steps": 4,
         "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-matters": 2,
         "aud-understanding-the-entity-and-its-environment.price-rise-and-revenue.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "9300385b32dc",
       "answers": [
         {
-          "id": "aud-understanding-the-entity-and-its-environment.profit-maximization.card-detail.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.profit-maximization.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rule asks one question about the **next** unit: will it bring in more than it costs? If yes, make it, because it adds to profit. If no, stop, because it takes some away. Profit is highest at the point where the two are equal.\n\n**Marginal revenue** is the revenue from one more unit. If the seller has to cut its price to sell more, that is less than the price, because the lower price applies to the other units too.\n\n**Marginal cost** is the cost of one more unit. It usually rises as output grows, since the extra units need overtime, rush orders, or older machines.\n\n**Fixed costs do not matter here.** Rent is the same whether the next unit is made or not. It affects whether the company earns a profit, but not the best level of output.\n\nThree other points are often offered as wrong answers:\n\n- where **total revenue** is highest, which ignores cost;\n- where **average cost** is lowest, which ignores revenue; and\n- where total revenue equals total cost, which is the **break-even** point, with no profit at all.\n\nAn auditor uses the idea to notice output that makes no economic sense. A factory that keeps running after extra units have started to lose money needs an explanation. It might be a poor forecast, a contract, or an effort to improve this year's reported income.",
+          "text": "The rule asks one question about the **next** unit: will it bring in more than it costs? If yes, make it, because it adds to profit. If no, stop, because it takes some away. Profit is highest at the point where the two are equal.\n\n**Marginal revenue** is the revenue from one more unit. If the seller has to cut its price to sell more, that is less than the price, because the lower price applies to the other units too.\n\n**Marginal cost** is the cost of one more unit. It usually rises as output grows, since the extra units need overtime, rush orders, or older machines.\n\n**Fixed costs do not matter here.** Rent is the same whether the next unit is made or not. It affects whether the company earns a profit, but not the best level of output.\n\nThree other points may be offered as wrong answers:\n\n- where **total revenue** is highest, which ignores cost;\n- where **average cost** is lowest, which ignores revenue; and\n- where total revenue equals total cost, which is the **break-even** point, with no profit at all.\n\nAn auditor uses the idea to notice output that makes no economic sense. A factory that keeps running after extra units have started to lose money needs an explanation. It might be a poor forecast, a contract, or an effort to improve this year's reported income.",
           "followups": [
             "How does falling demand change the best output level?",
             "What happens to inventory when a company overproduces?",
@@ -286,7 +286,7 @@
         "aud-understanding-the-entity-and-its-environment.profit-maximization.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.profit-maximization.card-example": 2,
         "aud-understanding-the-entity-and-its-environment.profit-maximization.card-matters": 2,
-        "aud-understanding-the-entity-and-its-environment.profit-maximization.card-detail": 1
+        "aud-understanding-the-entity-and-its-environment.profit-maximization.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "b29c7680b1fc",
       "answers": [
         {
-          "id": "aud-understanding-the-entity-and-its-environment.classify-indicators.card-detail.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.classify-indicators.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each group is defined by **when** the measure turns, compared with the economy as a whole.\n\n**Leading: plans and expectations.** A builder gets a permit months before a house goes up, so permits point to work still to come. Investors buy and sell shares on what they expect companies to earn, so stock prices tend to turn early too.\n\n**Coincident: the activity itself.** Gross domestic product measures what the economy produces, and industrial production measures the output of factories, mines, and utilities. Both rise and fall with the economy because they are a large part of it. Personal income and payroll employment belong here too.\n\n**Lagging: slow reactions.** Employers put off layoffs until they are sure that business is bad, and they put off hiring until they are sure it is better. So the unemployment rate can keep rising after a recovery has begun.\n\nLeading does not mean certain. Stock prices sometimes fall with no recession after them, so an auditor looks at several measures together.\n\nThe usual trap is to classify by importance or by how often the figure is in the news. The unemployment rate gets a great deal of attention, and it still tells you mostly about what has already happened. A second trap is to call gross domestic product leading because it is the broadest measure. Ask only one question: does it move before, with, or after the economy?",
+          "text": "Each group is defined by **when** the measure turns, compared with the economy as a whole.\n\n**Leading: plans and expectations.** A builder gets a permit months before a house goes up, so permits point to work still to come. Investors buy and sell shares on what they expect companies to earn, so stock prices tend to turn early too.\n\n**Coincident: the activity itself.** Gross domestic product measures what the economy produces, and industrial production measures the output of factories, mines, and utilities. Both rise and fall with the economy because they are a large part of it. Personal income and payroll employment belong here too.\n\n**Lagging: slow reactions.** Employers put off layoffs until they are sure that business is bad, and they put off hiring until they are sure it is better. So the unemployment rate can keep rising after a recovery has begun.\n\nLeading does not mean certain. Stock prices sometimes fall with no recession after them, so an auditor looks at several measures together.\n\nA trap to watch for is to classify by importance or by how often the figure is in the news. The unemployment rate gets a great deal of attention, and it still tells you mostly about what has already happened. A second trap is to call gross domestic product leading because it is the broadest measure. Ask only one question: does it move before, with, or after the economy?",
           "followups": [
             "Which other indicators are leading, coincident, or lagging?",
             "How do the four phases of the business cycle work?",
@@ -430,7 +430,7 @@
         "aud-understanding-the-entity-and-its-environment.classify-indicators.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.classify-indicators.card-example": 2,
         "aud-understanding-the-entity-and-its-environment.classify-indicators.card-matters": 2,
-        "aud-understanding-the-entity-and-its-environment.classify-indicators.card-detail": 1
+        "aud-understanding-the-entity-and-its-environment.classify-indicators.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps.v3",
+          "id": "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Read the elasticity.** It is the percentage change in units for each 1% change in income. Here, 1% of income moves units by 1.5%.\n2. **Multiply by the change in income.** 1.5 × 6% = **9%**. The change in income is the cause, and the elasticity scales it.\n3. **Find the direction.** The elasticity is positive, so units move the same way as income. Income falls, so units **fall** about 9%.\n4. **Apply it to the forecast.** Units should be at about 1 - 0.09 = 0.91 of this year's level. A flat forecast assumes 1.00, so it is too high by 9 points unless something else offsets the drop.\n\nThe most common mistake is to divide: 6% ÷ 1.5 = 4%. That reverses the roles, as if 6% were the change in units. A check catches it. With an elasticity above 1, the change in units must be **larger** than the change in income, and 4% is smaller than 6%.\n\nAnother mistake is to get the size right and the direction wrong, for a 9% increase.",
+          "text": "1. **Read the elasticity.** It is the percentage change in units for each 1% change in income. Here, 1% of income moves units by 1.5%.\n2. **Multiply by the change in income.** 1.5 × 6% = **9%**. The change in income is the cause, and the elasticity scales it.\n3. **Find the direction.** The elasticity is positive, so units move the same way as income. Income falls, so units **fall** about 9%.\n4. **Apply it to the forecast.** Units should be at about 1 - 0.09 = 0.91 of this year's level. A flat forecast assumes 1.00, so it is too high by 9 points unless something else offsets the drop.\n\nAn easy mistake is to divide: 6% ÷ 1.5 = 4%. That reverses the roles, as if 6% were the change in units. A check catches it. With an elasticity above 1, the change in units must be **larger** than the change in income, and 4% is smaller than 6%.\n\nAnother mistake is to get the size right and the direction wrong, for a 9% increase.",
           "followups": [
             "What if the elasticity were negative 0.5?",
             "How would a price cut change the effect on revenue?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps": 3,
+        "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-steps": 4,
         "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-matters": 2,
         "aud-understanding-the-entity-and-its-environment.income-elasticity-computation.card-detail": 1
       }
@@ -750,9 +750,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-matters.v2",
+          "id": "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-matters.v3",
           "preset": "card-matters",
-          "text": "A client's sales can be damaged by a price that appears on none of its own documents.\n\nSuppose Grizzly Inc. makes electric heaters and holds $4,000,000 of them at year-end. In October, a rival cut its prices by 30%. No one tells the auditor. Grizzly's controller mentions only that the autumn was \"a bit slow.\"\n\n- Stores have moved to the rival's heaters.\n- To sell its stock, Grizzly will have to match the lower price. After selling costs, the heaters will bring in $3,100,000.\n- Inventory is overstated by $4,000,000 - $3,100,000 = $900,000, and so is income before tax.\n\nThe auditor counts the heaters and finds every one. It traces their cost to invoices, and every invoice agrees. Nothing in that work can reveal the problem, because the evidence is on the rival's website.\n\nGrizzly's bank lends against inventory and is relying on $900,000 that has already gone. Grizzly also pays its managers bonuses on profit that will reverse in the spring.\n\nWhen planning the audit, it helps to list two things for each main product: what competes with it, and what it is used with. Then the auditor knows whose prices to look up before year-end.",
+          "text": "A client's sales can be damaged by a price that appears on none of its own documents.\n\nSuppose Grizzly Inc. makes electric heaters and holds $4,000,000 of them at year-end. In October, a rival cut its prices by 30%. No one tells the auditor. Grizzly's controller mentions only that the autumn was \"a bit slow.\"\n\n- Stores have moved to the rival's heaters.\n- To sell its stock, Grizzly will have to match the lower price. After selling costs, the heaters will bring in $3,100,000.\n- Inventory is overstated by $4,000,000 - $3,100,000 = $900,000, and so is income before tax.\n\nThe auditor counts the heaters and finds every one. It vouches their cost to invoices, and every invoice agrees. Nothing in that work can reveal the problem, because the evidence is on the rival's website.\n\nGrizzly's bank lends against inventory and is relying on $900,000 that has already gone. Grizzly also pays its managers bonuses on profit that will reverse in the spring.\n\nWhen planning the audit, it helps to list two things for each main product: what competes with it, and what it is used with. Then the auditor knows whose prices to look up before year-end.",
           "followups": [
             "How is net realizable value determined?",
             "What procedures would reveal the price cut?",
@@ -765,7 +765,7 @@
       "versions": {
         "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-example": 2,
-        "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-matters": 2,
+        "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-matters": 3,
         "aud-understanding-the-entity-and-its-environment.substitutes-vs-complements.card-detail": 1
       }
     },
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-example.v2",
+          "id": "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company. Its audit firm has been asking hard questions about revenue. In May the CFO agrees on a lower fee with another firm and announces a change.\n\n1. **Who may decide?** Not the CFO. The audit committee appoints the auditor and approves the fee.\n2. **What does the committee do?** It meets the current firm without management in the room, and hears about the questions on revenue. It keeps the firm.\n3. **What about the other firm's agreement?** It has no effect, because the CFO had no authority to make it.\n4. **What happens next?** In June, a clerk uses the committee's confidential hotline to report that sales were recorded early. The CFO does not see the report first.\n\nThe auditor now has two reasons to raise the assessed risk for revenue: the clerk's report, and a CFO who tried to replace the firm.\n\n**Change one fact.** One committee member also earns $90,000 a year advising Polar on marketing. That member is not independent, however honest, and may not serve. The committee has to replace the member or end the consulting before the member can serve.",
+          "text": "Polar Inc. is a public company. Its audit firm has been asking hard questions about revenue. In May the CFO agrees on a lower fee with another firm and announces a change.\n\n1. **Who may decide?** Not the CFO. The audit committee appoints the auditor and approves the fee.\n2. **What does the committee do?** It meets the current firm without management in the room, and hears about the questions on revenue. It keeps the firm.\n3. **What about the other firm's agreement?** It has no effect, because the CFO had no authority to make it.\n4. **What happens next?** In June, a clerk uses the committee's confidential hotline to report that sales were recorded early. The CFO does not see the report first.\n\nThe auditor now has two reasons to raise the assessed risk for revenue: the clerk's report, and a CFO who tried to replace the firm.\n\n**Change one fact.** One committee member also earns $90,000 a year advising Polar on marketing. That member is not independent, however honest, and may not serve. Polar has to replace the member, or the consulting has to end before the member can serve.",
           "followups": [
             "Could the CEO attend the committee's meetings?",
             "How do these events affect the control environment?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-example": 2,
+        "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-example": 3,
         "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-matters": 2,
         "aud-understanding-the-entity-and-its-environment.sox-audit-committee.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "c489af883db7",
       "answers": [
         {
-          "id": "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-detail.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-detail.v2",
           "preset": "card-detail",
-          "text": "The four fall into two pairs, and the pairs work differently.\n\n**Two that set a rule.**\n\n- **301** puts independent directors in charge of the auditor's appointment, pay, and oversight, and requires a channel for complaints.\n- **402** stops a public company from lending personally to its directors and executive officers. \"Generally\" is there because of narrow exceptions, such as a bank that gives an executive an ordinary loan on the terms any customer would get.\n\n**Two that require disclosure.**\n\n- **406** asks whether there is a code of ethics for senior financial officers, such as the CFO and the controller.\n- **407** asks whether the audit committee has at least one financial expert.\n\nFor the last two, a company without one complies by saying so and explaining why.\n\n**Order can help you remember.** The 300s here concern corporate responsibility: who oversees the auditor (301) and who signs the report (302). The 400s concern disclosure and conflicts of interest: loans (402), internal control reports (404), ethics (406), and the expert (407).\n\nThe usual wrong choices swap neighbors. **302** is the officers' certification and not the committee. **404** is the report on internal control and not the code of ethics. Another common error is to say that 406 and 407 forbid a company to operate without a code or an expert.\n\nAll of these apply to public companies.",
+          "text": "The four fall into two pairs, and the pairs work differently.\n\n**Two that set a rule.**\n\n- **301** puts independent directors in charge of the auditor's appointment, pay, and oversight, and requires a channel for complaints.\n- **402** stops a public company from lending personally to its directors and executive officers. The card calls it a \"general\" ban because of narrow exceptions, such as a bank that gives an executive an ordinary loan on the terms any customer would get.\n\n**Two that require disclosure.**\n\n- **406** asks whether there is a code of ethics for senior financial officers, such as the CFO and the controller.\n- **407** asks whether the audit committee has at least one financial expert.\n\nFor the last two, a company without one complies by saying so and explaining why.\n\n**Order can help you remember.** The 300s here concern corporate responsibility: who oversees the auditor (301) and who signs the report (302). The 400s concern disclosure and conflicts of interest: loans (402), internal control reports (404), ethics (406), and the expert (407).\n\nThe wrong choices to watch for swap neighbors. **302** is the officers' certification and not the committee. **404** is the report on internal control and not the code of ethics. Another common error is to say that 406 and 407 forbid a company to operate without a code or an expert.\n\nAll of these apply to public companies.",
           "followups": [
             "What do Sections 302 and 404 require?",
             "What makes a committee member independent?",
@@ -862,7 +862,7 @@
         "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-example": 2,
         "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-matters": 2,
-        "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-detail": 1
+        "aud-understanding-the-entity-and-its-environment.sox-section-numbers.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "ad2a8e0a23b0",
       "answers": [
         {
-          "id": "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-detail.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-detail.v2",
           "preset": "card-detail",
-          "text": "Congress could have ordered every public company to have an expert and a code. It chose to make each one **tell investors** what it has, and to let publicity do the rest.\n\n**Financial expert (Section 407).** This is an audit committee member who understands GAAP, financial statements, estimates, and internal control, usually from experience as an accountant, an auditor, or a financial executive, or from supervising one. The company says whether it has at least one. If it has none, it gives the reason.\n\n**Code of ethics (Section 406).** It covers senior financial officers, such as the CFO and the controller. It deals with honest conduct, conflicts of interest, and full and fair reporting. Again the company says whether it has one, and if not, why not.\n\n**When is there a violation?** Not when the answer is \"no.\" The violation is **silence**, or a \"no\" without a reason.\n\nMost companies prefer having the thing to publishing an explanation of why they do not, so the rule works better than it may sound.\n\nAn exam question may contrast these with rules that do forbid or require something. Section 402 generally **bans** personal loans to executives. Section 301 **requires** that committee members be independent. A company cannot escape either by disclosing that it did otherwise. So first decide which kind of rule the question is about. \"Must have a financial expert\" is the most common wrong choice.",
+          "text": "Congress could have ordered every public company to have an expert and a code. It chose to make each one **tell investors** what it has, and to let publicity do the rest.\n\n**Financial expert (Section 407).** This is an audit committee member who understands GAAP, financial statements, estimates, and internal control, usually from experience as an accountant, an auditor, or a financial executive, or from supervising one. The company says whether it has at least one. If it has none, it gives the reason.\n\n**Code of ethics (Section 406).** It covers senior financial officers, such as the CFO and the controller. It deals with honest conduct, conflicts of interest, and full and fair reporting. Again the company says whether it has one, and if not, why not.\n\n**When is there a violation?** Not when the answer is \"no.\" The violation is **silence**, or a \"no\" without a reason.\n\nMost companies prefer having the thing to publishing an explanation of why they do not, so the rule works better than it may sound.\n\nAn exam question may contrast these with rules that do forbid or require something. Section 402 generally **bans** personal loans to executives. Section 301 **requires** that committee members be independent. A company cannot escape either by disclosing that it did otherwise. So first decide which kind of rule the question is about. \"Must have a financial expert\" is a wrong choice to watch for.",
           "followups": [
             "Which SOX sections set rules that disclosure cannot replace?",
             "How does a missing expert affect the auditor's risk assessment?",
@@ -1006,7 +1006,7 @@
         "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-example": 2,
         "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-matters": 2,
-        "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-detail": 1
+        "aud-understanding-the-entity-and-its-environment.sox-disclose-or-explain.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-understanding-the-entity-and-its-environment.ai-risks.card-example.v2",
+          "id": "aud-understanding-the-entity-and-its-environment.ai-risks.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co. sells furniture on credit and uses an AI model to estimate which customers will not pay. The model predicts losses of $700,000 on $20,000,000 of receivables. The auditor finds one problem of each kind.\n\n1. **Data.** It was trained on three good years. It has never seen a downturn.\n2. **Logic.** It counts a customer who pays $1 toward a late bill as \"current.\"\n3. **Controls.** A developer changed it in August, and no one tested or approved the change.\n\nAll three push the estimate down. The auditor assesses a higher risk for the allowance. Then it compares last year's predictions with what customers actually paid: the model had predicted $600,000 of losses, and they came to $1,100,000. That supports asking management for a larger allowance.\n\n**Change one fact.** Last year's losses were $610,000, the training data includes a recession, and changes are tested and approved. The auditor still has to evaluate the estimate, and AI use alone is not a finding. But the evidence now supports the model, and the assessed risk may be lower.",
+          "text": "Kodiak Co. sells furniture on credit and uses an AI model to estimate which customers will not pay. The model predicts losses of $700,000 on $20,000,000 of receivables. The auditor finds one problem of each kind.\n\n1. **Data.** It was trained on three good years. It has never seen a downturn.\n2. **Logic.** It counts a customer who pays $1 toward a late bill as \"current.\"\n3. **Controls.** A developer changed it in August, and no one tested or approved the change.\n\nThe first two push the estimate down, and no one knows what the third did to it. The auditor assesses a higher risk for the allowance. Then it compares last year's predictions with what customers actually paid: the model had predicted $600,000 of losses, and they came to $1,100,000. That supports asking management for a larger allowance.\n\n**Change one fact.** Last year's losses were $610,000, the training data includes a recession, and changes are tested and approved. The auditor still has to evaluate the estimate, and AI use alone is not a finding. But the evidence now supports the model, and the assessed risk may be lower.",
           "followups": [
             "What if management cannot explain how the model works?",
             "What could the auditor learn from the August change?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "aud-understanding-the-entity-and-its-environment.ai-risks.card-plain": 1,
-        "aud-understanding-the-entity-and-its-environment.ai-risks.card-example": 2,
+        "aud-understanding-the-entity-and-its-environment.ai-risks.card-example": 3,
         "aud-understanding-the-entity-and-its-environment.ai-risks.card-matters": 2,
         "aud-understanding-the-entity-and-its-environment.ai-risks.card-detail": 1
       }
@@ -1254,9 +1254,9 @@
       "hash": "4e2624ba69ab",
       "answers": [
         {
-          "id": "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-detail.v1",
+          "id": "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two answer different questions about the same control.\n\n**Understanding** asks: is there a control that would prevent or catch the error, and is it really in place? The first half is **design**. The second is **implementation**. Looking at one transaction from start to finish, a walkthrough, can often answer both. Asking people is not enough.\n\n**Testing operating effectiveness** asks: did it work, every time it should have, through the whole period? That needs a sample of items from across the year, or a test of an automated control together with the IT general controls.\n\n**Why understanding is always required.** The auditor needs to know how the numbers are produced to see where they could go wrong. Without that, it cannot assess risk or design suitable tests, even if it never relies on a control.\n\n**Why testing is not.** An auditor may get enough evidence by checking the amounts directly. Three cases remove that choice:\n\n- the plan is to do less substantive work **because** controls are good;\n- the transactions are so many and so electronic that checking amounts cannot be enough; or\n- the auditor must also give an opinion on internal control.\n\nThe most common wrong answer is \"The auditor will not rely on controls, so no understanding is needed.\" Another treats an implemented control as an effective one. A control can exist in March and be ignored in July.",
+          "text": "The two answer different questions about the same control.\n\n**Understanding** asks: is there a control that would prevent or catch the error, and is it really in place? The first half is **design**. The second is **implementation**. Looking at one transaction from start to finish, a walkthrough, can often answer both. Asking people is not enough.\n\n**Testing operating effectiveness** asks: did it work, every time it should have, through the whole period? That needs a sample of items from across the year, or a test of an automated control together with the IT general controls.\n\n**Why understanding is always required.** The auditor needs to know how the numbers are produced to see where they could go wrong. Without that, it cannot assess risk or design suitable tests, even if it never relies on a control.\n\n**Why testing is not.** An auditor may get enough evidence by checking the amounts directly. Three cases remove that choice:\n\n- the plan is to do less substantive work **because** controls are good;\n- the transactions are so many and so electronic that checking amounts cannot be enough; or\n- the auditor must also give an opinion on internal control.\n\nA wrong answer to watch for is \"The auditor will not rely on controls, so no understanding is needed.\" Another treats an implemented control as an effective one. A control can exist in March and be ignored in July.",
           "followups": [
             "What does the auditor do in a walkthrough?",
             "Which controls must be identified in every audit?",
@@ -1294,7 +1294,7 @@
         "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-plain": 1,
         "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-example": 2,
         "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-matters": 2,
-        "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-detail": 1
+        "aud-understanding-the-entity-and-its-environment.understand-vs-test-controls.card-detail": 2
       }
     },
     {

@@ -102,9 +102,9 @@
       "hash": "2374c17d1a50",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-detail.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-detail.v2",
           "preset": "card-detail",
-          "text": "The ISO rules reward employees who stay invested, and two clocks measure whether they did.\n\n- **More than 2 years after the grant.** This clock starts when the company grants the option, even if the employee cannot exercise it yet. It keeps an option from being a quick cash bonus under another name.\n- **More than 1 year after the exercise.** This clock starts when the employee buys the shares. It makes sure that the employee has owned the stock, with its risk, for a real period.\n\nBoth must have run out before the sale, so the later date controls. Someone who waits years to exercise passed the first clock long ago and has only the second to watch. Someone who exercises soon after the grant has to check both.\n\nThe words \"more than\" count. A sale on the exact anniversary is one day too early.\n\n**If both are met,** the sale is a qualifying disposition, and the whole gain over the exercise price is long-term capital gain. **If either is missed,** the bargain element becomes ordinary income, though never more than the actual gain, and only the rest is capital gain.\n\nMeeting the holding periods does not remove the alternative minimum tax. It still counts the bargain element in the year of exercise.\n\nOn the exam, write down both dates before reading the choices. The usual trap is a sale more than a year after exercise but less than two years after the grant.",
+          "text": "The ISO rules reward employees who stay invested, and two clocks measure whether they did.\n\n- **More than 2 years after the grant.** This clock starts when the company grants the option, even if the employee cannot exercise it yet. It keeps an option from being a quick cash bonus under another name.\n- **More than 1 year after the exercise.** This clock starts when the employee buys the shares. It makes sure that the employee has owned the stock, with its risk, for a real period.\n\nBoth must have run out before the sale, so the later date controls. Someone who waits years to exercise passed the first clock long ago and has only the second to watch. Someone who exercises soon after the grant has to check both.\n\nThe words \"more than\" count. A sale on the exact anniversary is one day too early.\n\n**If both are met,** the sale is a qualifying disposition, and the whole gain over the exercise price is long-term capital gain. **If either is missed,** the bargain element becomes ordinary income, though never more than the actual gain, and only the rest is capital gain.\n\nMeeting the holding periods does not remove the alternative minimum tax. It still counts the bargain element in the year of exercise.\n\nOn the exam, write down both dates before reading the choices. A trap to watch for is a sale more than a year after exercise but less than two years after the grant.",
           "followups": [
             "Do the same holding periods apply to ESPP shares?",
             "What if I sell in the same year I exercise?",
@@ -142,7 +142,7 @@
         "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-example": 2,
         "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-matters": 2,
-        "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-detail": 1
+        "tcp-individual-compliance-and-tax-planning.iso-holding-periods.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps.v3",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the bargain element.** 1,000 × ($45 - $30) = $15,000. This is what the shares were worth above the price on the day of exercise.\n2. **Find the total gain.** 1,000 × ($55 - $30) = $25,000. Ordinary income cannot exceed it. The bargain element is smaller, so all **$15,000** is ordinary.\n3. **Assign the rest.** $25,000 - $15,000 = **$10,000**. The shares were held less than a year, so it is short-term capital gain.\n4. **Check it through basis.** Basis is the $30,000 paid plus the $15,000 taxed, or $45,000. The sale brought $55,000, and $55,000 - $45,000 = $10,000.\n5. **Check AMT.** The sale is in the exercise year, so there is no adjustment.\n\nThe usual mistake is to report the whole $25,000 as capital gain, because that is what cost and proceeds alone would show. It leaves $15,000 of compensation off the return.",
+          "text": "1. **Find the bargain element.** 1,000 × ($45 - $30) = $15,000. This is what the shares were worth above the price on the day of exercise.\n2. **Find the total gain.** 1,000 × ($55 - $30) = $25,000. Ordinary income cannot exceed it. The bargain element is smaller, so all **$15,000** is ordinary.\n3. **Assign the rest.** $25,000 - $15,000 = **$10,000**. The shares were held less than a year, so it is short-term capital gain.\n4. **Check it through basis.** Basis is the $30,000 paid plus the $15,000 taxed, or $45,000. The sale brought $55,000, and $55,000 - $45,000 = $10,000.\n5. **Check AMT.** The sale is in the exercise year, so there is no adjustment.\n\nAn easy mistake is to report the whole $25,000 as capital gain, because that is what cost and proceeds alone would show. It leaves $15,000 of compensation off the return.",
           "followups": [
             "What if the shares sold for $38?",
             "What if the shares sold for less than $30?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-plain": 2,
-        "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps": 3,
+        "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-steps": 4,
         "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.iso-disqualifying-disposition.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "c4ea07c4f15d",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-detail.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-detail.v2",
           "preset": "card-detail",
-          "text": "The regular tax and the AMT keep separate books on the same shares, and the books disagree about cost.\n\n- **Regular basis** is what the employee paid. The regular tax counted nothing at exercise, so nothing has been added.\n- **AMT basis** is what the employee paid plus the bargain element. The AMT counted that amount as income in the year of exercise, so it is treated as already taxed.\n\nA higher basis means less gain. When the shares are sold, the AMT finds less left to tax, and the regular tax finds the whole profit. Regular taxable income is the starting point for the AMT, and it includes the larger regular gain. So the difference has to be subtracted.\n\nIn a qualifying sale, the size of that subtraction does not depend on the sale price. It is the bargain element from the day of exercise. The price changes both gains by the same amount.\n\nTwo mistakes are common:\n\n- Making the adjustment at exercise and forgetting that the sale needs one too.\n- Thinking that the negative adjustment refunds the earlier AMT. It only lowers this year's AMT income. AMT paid at exercise comes back through the minimum tax credit, a separate computation.\n\nIf the shares were sold in the year of exercise, there was never an adjustment, and the two books agree.",
+          "text": "The regular tax and the AMT keep separate books on the same shares, and the books disagree about cost.\n\n- **Regular basis** is what the employee paid. The regular tax counted nothing at exercise, so nothing has been added.\n- **AMT basis** is what the employee paid plus the bargain element. The AMT counted that amount as income in the year of exercise, so it is treated as already taxed.\n\nA higher basis means less gain. When the shares are sold, the AMT finds less left to tax, and the regular tax finds the whole profit. Regular taxable income is the starting point for the AMT, and it includes the larger regular gain. So the difference has to be subtracted.\n\nIn a qualifying sale, the size of that subtraction does not depend on the sale price. It is the bargain element from the day of exercise. The price changes both gains by the same amount.\n\nWatch for two mistakes:\n\n- Making the adjustment at exercise and forgetting that the sale needs one too.\n- Thinking that the negative adjustment refunds the earlier AMT. It only lowers this year's AMT income. AMT paid at exercise comes back through the minimum tax credit, a separate computation.\n\nIf the shares were sold in the year of exercise, there was never an adjustment, and the two books agree.",
           "followups": [
             "How does the minimum tax credit work?",
             "What other assets have a separate AMT basis?",
@@ -238,7 +238,7 @@
         "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-example": 2,
         "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-matters": 2,
-        "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-detail": 1
+        "tcp-individual-compliance-and-tax-planning.iso-amt-basis.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Exercise year.** The employee pays $10 for shares worth $30, and the AMT counts the difference: 500 × ($30 - $10) = **+$10,000**.\n2. **Set the two bases.** Regular basis is 500 × $10 = $5,000. AMT basis adds what the AMT has counted: $5,000 + $10,000 = $15,000.\n3. **Sale year, regular gain.** Proceeds are 500 × $45 = $22,500, so the gain is $22,500 - $5,000 = $17,500.\n4. **Sale year, AMT gain.** $22,500 - $15,000 = $7,500.\n5. **Adjust for the difference.** Regular income includes $17,500 and the AMT wants only $7,500, so subtract $17,500 - $7,500 = $10,000, an adjustment of **-$10,000**.\n\nThe usual mistake is to stop after step 1. Then the AMT counts $10,000 in the first year and $17,500 in the second, or $27,500 on a profit of $17,500. That is $10,000 too much.",
+          "text": "1. **Exercise year.** The employee pays $10 for shares worth $30, and the AMT counts the difference: 500 × ($30 - $10) = **+$10,000**.\n2. **Set the two bases.** Regular basis is 500 × $10 = $5,000. AMT basis adds what the AMT has counted: $5,000 + $10,000 = $15,000.\n3. **Sale year, regular gain.** Proceeds are 500 × $45 = $22,500, so the gain is $22,500 - $5,000 = $17,500.\n4. **Sale year, AMT gain.** $22,500 - $15,000 = $7,500.\n5. **Adjust for the difference.** Regular income includes $17,500 and the AMT wants only $7,500, so subtract $17,500 - $7,500 = $10,000, an adjustment of **-$10,000**.\n\nAn easy mistake is to stop after step 1. Then the AMT counts $10,000 in the first year and $17,500 in the second, or $27,500 on a profit of $17,500. That is $10,000 too much.",
           "followups": [
             "How much of the $17,500 is long-term gain?",
             "What if the shares sold at $35 instead?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-matters": 3,
         "tcp-individual-compliance-and-tax-planning.iso-amt-adjustments.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the stock at the grant date.** 5,000 × $50 = $250,000 becomes exercisable for the first time this year. That is more than $100,000, so not all of it can qualify.\n2. **Find the shares that fit.** $100,000 ÷ $50 = **2,000 shares** keep ISO treatment.\n3. **Find the rest.** 5,000 - 2,000 = 3,000 shares are under nonqualified options.\n4. **Check it.** 2,000 × $50 = $100,000, which uses the whole limit and no more.\n\nThe usual mistake is to divide by the later value: $100,000 ÷ $80 = 1,250 shares, which is 750 too few. The $80 matters only when options are exercised, for measuring the bargain element on each group. It never enters the test of the limit.",
+          "text": "1. **Value the stock at the grant date.** 5,000 × $50 = $250,000 becomes exercisable for the first time this year. That is more than $100,000, so not all of it can qualify.\n2. **Find the shares that fit.** $100,000 ÷ $50 = **2,000 shares** keep ISO treatment.\n3. **Find the rest.** 5,000 - 2,000 = 3,000 shares are under nonqualified options.\n4. **Check it.** 2,000 × $50 = $100,000, which uses the whole limit and no more.\n\nAn easy mistake is to divide by the later value: $100,000 ÷ $80 = 1,250 shares, which is 750 too few. The $80 matters only when options are exercised, for measuring the bargain element on each group. It never enters the test of the limit.",
           "followups": [
             "What is reported if all 5,000 are exercised at $80?",
             "What if half the options became exercisable next year?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-matters": 3,
         "tcp-individual-compliance-and-tax-planning.iso-100000-limit.card-detail": 1
       }
@@ -390,9 +390,9 @@
       "hash": "bc809064b008",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-detail.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "A nonqualified option produces two separate tax events, and each has its own character.\n\n**The exercise is pay.** The company lets the employee buy $20 stock for $12. The $8 difference is a reward for work, no different from a cash bonus used to buy shares. So it is wages, with withholding and FICA, and the employer deducts the same amount.\n\n**The sale is investing.** From the exercise on, the employee is simply someone who owns stock worth $20 a share. Changes after that day are capital gain or loss. The holding period starts at the exercise, because that is when the employee became an owner. Eighteen months later, the $6 rise is long-term.\n\n**Basis ties the two together.** The employee paid $12 and was taxed on $8, so $20 a share has been accounted for. That is why basis equals the value at exercise, and why the first $8 is not taxed again.\n\n**Nothing happens at grant** because the option had no readily ascertainable value then, which is the usual case for options that are not traded.\n\nThe alternative minimum tax has no adjustment here. The regular tax already counted the discount at exercise.\n\nTwo traps appear on the exam. One counts the 18 months from the grant date. The other computes the gain from the $12 price, which taxes the same $4,000 as wages and as gain.",
+          "text": "A nonqualified option produces two separate tax events, and each has its own character.\n\n**The exercise is pay.** The company lets the employee buy $20 stock for $12. The $8 difference is a reward for work, no different from a cash bonus used to buy shares. So it is wages, with withholding and FICA, and the employer deducts the same amount.\n\n**The sale is investing.** From the exercise on, the employee is simply someone who owns stock worth $20 a share. Changes after that day are capital gain or loss. The holding period starts at the exercise, because that is when the employee became an owner. Eighteen months later, the $6 rise is long-term.\n\n**Basis ties the two together.** The employee paid $12 and was taxed on $8, so $20 a share has been accounted for. That is why basis equals the value at exercise, and why the first $8 is not taxed again.\n\n**Nothing happens at grant** because the option had no readily ascertainable value then, which is the usual case for options that are not traded.\n\nThe alternative minimum tax has no adjustment here. The regular tax already counted the discount at exercise.\n\nOn the exam, watch for two traps. One counts the 18 months from the grant date. The other computes the gain from the $12 price, which taxes the same $4,000 as wages and as gain.",
           "followups": [
             "What if the stock had fallen after exercise?",
             "How would an ISO have changed these numbers?",
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-steps.v3",
+          "id": "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Wages at exercise.** 500 × ($20 - $12) = **$4,000**. The employee reports it as wages, and the employer deducts it.\n2. **Basis in the shares.** The employee paid 500 × $12 = $6,000 and was taxed on $4,000, so basis is $10,000, or $20 a share.\n3. **Gain at sale.** Proceeds are 500 × $26 = $13,000, and $13,000 - $10,000 = **$3,000**.\n4. **Character.** The holding period began at exercise, 18 months earlier, so the gain is long-term.\n5. **Check the total.** $4,000 + $3,000 = $7,000, which is the whole profit: 500 × ($26 - $12).\n\nThe common mistake is using the $6,000 paid as basis. That gives a $13,000 - $6,000 = $7,000 gain. With the $4,000 of wages, $11,000 is taxed on a $7,000 profit.",
+          "text": "1. **Wages at exercise.** 500 × ($20 - $12) = **$4,000**. The employee reports it as wages, and the employer deducts it.\n2. **Basis in the shares.** The employee paid 500 × $12 = $6,000 and was taxed on $4,000, so basis is $10,000, or $20 a share.\n3. **Gain at sale.** Proceeds are 500 × $26 = $13,000, and $13,000 - $10,000 = **$3,000**.\n4. **Character.** The holding period began at exercise, 18 months earlier, so the gain is long-term.\n5. **Check the total.** $4,000 + $3,000 = $7,000, which is the whole profit: 500 × ($26 - $12).\n\nAn easy mistake is using the $6,000 paid as basis. That gives a $13,000 - $6,000 = $7,000 gain. With the $4,000 of wages, $11,000 is taxed on a $7,000 profit.",
           "followups": [
             "What if the shares were sold right after exercise?",
             "What if the stock sold for only $15?",
@@ -428,9 +428,9 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-steps": 3,
+        "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-steps": 4,
         "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-matters": 2,
-        "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-detail": 1
+        "tcp-individual-compliance-and-tax-planning.nqso-exercise-and-sale.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-steps.v3",
           "preset": "card-steps",
-          "text": "**No election**\n\n1. Ordinary income at vesting: 1,000 × $25 = **$25,000**. This becomes the basis.\n2. Gain at sale: 1,000 × $40 = $40,000, and $40,000 - $25,000 = **$15,000**. It is long-term, because the sale came two years after vesting.\n\n**83(b) election**\n\n1. Ordinary income at grant: 1,000 × $3 = **$3,000**. This becomes the basis.\n2. At vesting: nothing is reported.\n3. Gain at sale: $40,000 - $3,000 = **$37,000**, long-term because the holding period started at grant.\n\n**Check:** $25,000 + $15,000 = $40,000, and $3,000 + $37,000 = $40,000.\n\nThe usual mistake is to use the $25 vesting value as basis after an election. That gives a gain of $15,000 and leaves $22,000 out of income altogether, since only $3,000 + $15,000 = $18,000 is ever reported.",
+          "text": "**No election**\n\n1. Ordinary income at vesting: 1,000 × $25 = **$25,000**. This becomes the basis.\n2. Gain at sale: 1,000 × $40 = $40,000, and $40,000 - $25,000 = **$15,000**. It is long-term, because the sale came two years after vesting.\n\n**83(b) election**\n\n1. Ordinary income at grant: 1,000 × $3 = **$3,000**. This becomes the basis.\n2. At vesting: nothing is reported.\n3. Gain at sale: $40,000 - $3,000 = **$37,000**, long-term because the holding period started at grant.\n\n**Check:** $25,000 + $15,000 = $40,000, and $3,000 + $37,000 = $40,000.\n\nAn easy mistake is to use the $25 vesting value as basis after an election. That gives a gain of $15,000 and leaves $22,000 out of income altogether, since only $3,000 + $15,000 = $18,000 is ever reported.",
           "followups": [
             "What if the shares were sold right at vesting?",
             "What if the employee had paid $2 a share?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.section-83b-comparison.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Actual gain.** 100 × ($60 - $34) = $2,600.\n2. **Discount at the grant date.** 100 × ($40 - $34) = $600. The value on that date is used, because this is a qualifying sale.\n3. **Ordinary income is the lesser of the two.** $600 is less than $2,600, so **$600**.\n4. **The rest is long-term capital gain.** $2,600 - $600 = **$2,000**.\n5. **Check it through basis.** Basis is $3,400 paid + $600 taxed = $4,000. The sale brought $6,000, and $6,000 - $4,000 = $2,000.\n\nThe common mistake is to use the $50 value at purchase: 100 × ($50 - $34) = $1,600 of ordinary income and only $1,000 of capital gain. That is the answer for a disqualifying sale. Here it overstates ordinary income by $1,000.",
+          "text": "1. **Actual gain.** 100 × ($60 - $34) = $2,600.\n2. **Discount at the grant date.** 100 × ($40 - $34) = $600. The value on that date is used, because this is a qualifying sale.\n3. **Ordinary income is the lesser of the two.** $600 is less than $2,600, so **$600**.\n4. **The rest is long-term capital gain.** $2,600 - $600 = **$2,000**.\n5. **Check it through basis.** Basis is $3,400 paid + $600 taxed = $4,000. The sale brought $6,000, and $6,000 - $4,000 = $2,000.\n\nAn easy mistake is to use the $50 value at purchase: 100 × ($50 - $34) = $1,600 of ordinary income and only $1,000 of capital gain. That is the answer for a disqualifying sale. Here it overstates ordinary income by $1,000.",
           "followups": [
             "What if the shares had sold for $36?",
             "What if the shares had sold for $30?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-plain": 2,
-        "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.espp-qualifying.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amt-owed.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.amt-owed.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take off the exemption.** $300,000 - $90,000 = $210,000. AMTI is below the phase-out threshold ($500,000 for a single filer in 2026), so the whole exemption counts.\n2. **Apply the rate.** 26% × $210,000 = $54,600. This is the tentative minimum tax, not yet the AMT.\n3. **Compare with the regular tax.** $54,600 - $45,000 = **$9,600** of AMT.\n4. **Find the total tax.** $45,000 + $9,600 = $54,600, which is the higher of the two computations, as it should be.\n\nThe usual mistake is to report the full $54,600 as the AMT, which adds the $45,000 of regular tax twice and gives a total of $99,600. Another is to skip the exemption: 26% × $300,000 = $78,000, for an AMT of $33,000. That is $23,400 too high, or 26% of the forgotten $90,000.",
+          "text": "1. **Take off the exemption.** $300,000 - $90,000 = $210,000. AMTI is below the phase-out threshold ($500,000 for a single filer in 2026), so the whole exemption counts.\n2. **Apply the rate.** 26% × $210,000 = $54,600. This is the tentative minimum tax, not yet the AMT.\n3. **Compare with the regular tax.** $54,600 - $45,000 = **$9,600** of AMT.\n4. **Find the total tax.** $45,000 + $9,600 = $54,600, which is the higher of the two computations, as it should be.\n\nAn easy mistake is to report the full $54,600 as the AMT, which adds the $45,000 of regular tax twice and gives a total of $99,600. Another is to skip the exemption: 26% × $300,000 = $78,000, for an AMT of $33,000. That is $23,400 too high, or 26% of the forgotten $90,000.",
           "followups": [
             "What if regular tax were $56,000?",
             "What if $100,000 of the income were long-term gain?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.amt-owed.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.amt-owed.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.amt-owed.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.amt-owed.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.amt-owed.card-detail": 1
       }
@@ -870,9 +870,9 @@
       "hash": "02dfa92f0130",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-detail.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-detail.v2",
           "preset": "card-detail",
-          "text": "The exemption is meant for people with moderate incomes, so the law takes it back as income climbs. Below the threshold, nothing is lost. Above it, every extra $2 of AMTI costs $1 of exemption.\n\nThis person is $60,000 over the line, so $30,000 is gone and $60,000 is left. With enough income, the exemption disappears. Here that would take $90,000 ÷ 50% = $180,000 above the threshold, or AMTI of $680,000.\n\nThree details matter on the exam:\n\n- **AMTI is the measure,** not regular taxable income. Items such as an ISO's bargain element push AMTI over the threshold even when the regular tax ignores them.\n- **The rate changed.** Before 2026, the exemption fell by 25 cents for each dollar. It now falls by 50 cents, and the threshold was reset to $500,000 ($1,000,000 on a joint return) for 2026. The words \"after 2025\" on the card tell you which rate to use.\n- **The rates come next.** The phase-out changes how much is taxed. The 26% and 28% rates then apply to what remains, except that long-term gains and qualified dividends keep their regular rates.\n\nA wrong answer often treats the threshold as a cliff, so that the whole exemption is lost at $500,001. It is a slope. Another applies the 50% to all of the AMTI instead of only the part above the threshold.",
+          "text": "The exemption is meant for people with moderate incomes, so the law takes it back as income climbs. Below the threshold, nothing is lost. Above it, every extra $2 of AMTI costs $1 of exemption.\n\nThis person is $60,000 over the line, so $30,000 is gone and $60,000 is left. With enough income, the exemption disappears. Here that would take $90,000 ÷ 50% = $180,000 above the threshold, or AMTI of $680,000.\n\nThree details matter on the exam:\n\n- **AMTI is the measure,** not regular taxable income. Items such as an ISO's bargain element push AMTI over the threshold even when the regular tax ignores them.\n- **The rate changed.** Before 2026, the exemption fell by 25 cents for each dollar. It now falls by 50 cents, and the threshold was reset to $500,000 ($1,000,000 on a joint return) for 2026. The words \"after 2025\" on the card tell you which rate to use.\n- **The rates come next.** The phase-out changes how much is taxed. The 26% and 28% rates then apply to what remains, except that long-term gains and qualified dividends keep their regular rates.\n\nA wrong answer may treat the threshold as a cliff, so that the whole exemption is lost at $500,001. It is a slope. Another applies the 50% to all of the AMTI instead of only the part above the threshold.",
           "followups": [
             "How does the phase-out change the effective AMT rate?",
             "What is the threshold for joint filers after 2026?",
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess over the threshold.** $560,000 - $500,000 = $60,000. Only this part reduces the exemption.\n2. **Take half of it.** 50% × $60,000 = $30,000. This is the exemption that is lost.\n3. **Subtract from the full exemption.** $90,000 - $30,000 = **$60,000** left.\n4. **Use it.** The amount subject to the AMT rates is $560,000 - $60,000 = $500,000.\n\nThe common mistake is to use 25%, the rate that applied before 2026. It gives a loss of $15,000 and leaves $75,000, which is $15,000 too much.\n\nAnother is to stop at step 2 and answer $30,000, the amount lost. Watch the coincidence in these numbers: the excess in step 1 and the exemption left in step 3 are both $60,000, but they are different things, and with any other AMTI they would not match.",
+          "text": "1. **Find the excess over the threshold.** $560,000 - $500,000 = $60,000. Only this part reduces the exemption.\n2. **Take half of it.** 50% × $60,000 = $30,000. This is the exemption that is lost.\n3. **Subtract from the full exemption.** $90,000 - $30,000 = **$60,000** left.\n4. **Use it.** The amount subject to the AMT rates is $560,000 - $60,000 = $500,000.\n\nAn easy mistake is to use 25%, the rate that applied before 2026. It gives a loss of $15,000 and leaves $75,000, which is $15,000 too much.\n\nAnother is to stop at step 2 and answer $30,000, the amount lost. Watch the coincidence in these numbers: the excess in step 1 and the exemption left in step 3 are both $60,000, but they are different things, and with any other AMTI they would not match.",
           "followups": [
             "At what AMTI is the exemption gone?",
             "What if AMTI were $490,000?",
@@ -908,9 +908,9 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-matters": 2,
-        "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-detail": 1
+        "tcp-individual-compliance-and-tax-planning.amt-exemption-phase-out.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "31271cf91d4c",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amti-computation.card-detail.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.amti-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Taxable income of $200,000 is what is left after the regular tax's breaks. AMTI rebuilds a fuller figure by undoing three of them.\n\n- **State taxes, $30,000.** The regular tax allowed the deduction, so taxable income is $30,000 lower than it would have been. The AMT does not allow it, so the amount goes back. It is added only because this taxpayer itemized.\n- **The ISO bargain element, $40,000.** The regular tax left it out at exercise. The AMT counts it now, assuming the shares were kept past year-end. When they are sold, a matching amount will be subtracted.\n- **Private activity bond interest, $5,000.** It is exempt from the regular tax but is a preference item for the AMT.\n\nAll three are pluses, though they come from different places. The first reverses a deduction. The other two bring in income that never appeared in the $200,000.\n\nAMTI is not yet the taxed amount. The exemption comes off next, then the 26% and 28% rates apply, and the result is compared with the regular tax.\n\nThe wrong answers are usually one item short. Leaving out the interest gives $270,000, because \"tax-exempt\" sounds final. Leaving out the ISO gives $235,000, because no shares were sold. Some answers subtract the state taxes, as if the AMT allowed them twice.",
+          "text": "Taxable income of $200,000 is what is left after the regular tax's breaks. AMTI rebuilds a fuller figure by undoing three of them.\n\n- **State taxes, $30,000.** The regular tax allowed the deduction, so taxable income is $30,000 lower than it would have been. The AMT does not allow it, so the amount goes back. It is added only because this taxpayer itemized.\n- **The ISO bargain element, $40,000.** The regular tax left it out at exercise. The AMT counts it now, assuming the shares were kept past year-end. When they are sold, a matching amount will be subtracted.\n- **Private activity bond interest, $5,000.** It is exempt from the regular tax but is a preference item for the AMT.\n\nAll three are pluses, though they come from different places. The first reverses a deduction. The other two bring in income that never appeared in the $200,000.\n\nAMTI is not yet the taxed amount. The exemption comes off next, then the 26% and 28% rates apply, and the result is compared with the regular tax.\n\nThe wrong answers may be one item short. Leaving out the interest gives $270,000, because \"tax-exempt\" sounds final. Leaving out the ISO gives $235,000, because no shares were sold. Some answers subtract the state taxes, as if the AMT allowed them twice.",
           "followups": [
             "What would be subtracted rather than added?",
             "What if this taxpayer took the standard deduction?",
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.amti-computation.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.amti-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from regular taxable income:** $200,000.\n2. **Add back the state taxes.** They were deducted, and the AMT does not allow them: $200,000 + $30,000 = $230,000.\n3. **Add the ISO bargain element.** The regular tax ignored it at exercise: $230,000 + $40,000 = $270,000.\n4. **Add the private activity bond interest.** It is exempt from the regular tax but is a preference item: $270,000 + $5,000 = **$275,000**.\n5. **Check what is not there.** This taxpayer itemized, so there is no standard deduction to add back.\n\nThe item most often missed is the last one, which leaves AMTI at $270,000. The other frequent mistake is to take off the exemption here. It is subtracted from AMTI in the next step of the computation, so it is not part of the $275,000.",
+          "text": "1. **Start from regular taxable income:** $200,000.\n2. **Add back the state taxes.** They were deducted, and the AMT does not allow them: $200,000 + $30,000 = $230,000.\n3. **Add the ISO bargain element.** The regular tax ignored it at exercise: $230,000 + $40,000 = $270,000.\n4. **Add the private activity bond interest.** It is exempt from the regular tax but is a preference item: $270,000 + $5,000 = **$275,000**.\n5. **Check what is not there.** This taxpayer itemized, so there is no standard deduction to add back.\n\nThe item most often missed is the last one, which leaves AMTI at $270,000. Another easy mistake is to take off the exemption here. It is subtracted from AMTI in the next step of the computation, so it is not part of the $275,000.",
           "followups": [
             "What is the tentative minimum tax on $275,000?",
             "What if the ISO shares were sold that same year?",
@@ -1004,9 +1004,9 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.amti-computation.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.amti-computation.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.amti-computation.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.amti-computation.card-matters": 3,
-        "tcp-individual-compliance-and-tax-planning.amti-computation.card-detail": 1
+        "tcp-individual-compliance-and-tax-planning.amti-computation.card-detail": 2
       }
     },
     {
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the AMT actually paid:** $12,000. It reflects every adjustment and preference, of both kinds.\n2. **Refigure the AMT with exclusion items only.** Leave out the deferral items, such as an ISO's bargain element, and keep the ones that never reverse, such as state taxes. That gives $3,000, the amount that would have been owed in any case.\n3. **Subtract.** $12,000 - $3,000 = **$9,000**, the part caused by deferral items.\n4. **Carry it forward.** The $9,000 can reduce regular tax in later years. The $3,000 cannot.\n\nThe common mistake is to carry forward the whole $12,000, which claims $3,000 too much. The other is to stop at step 2 and call the $3,000 the credit, which gives up $6,000. The second computation measures what is lost for good, so it is the amount that comes off.",
+          "text": "1. **Take the AMT actually paid:** $12,000. It reflects every adjustment and preference, of both kinds.\n2. **Refigure the AMT with exclusion items only.** Leave out the deferral items, such as an ISO's bargain element, and keep the ones that never reverse, such as state taxes. That gives $3,000, the amount that would have been owed in any case.\n3. **Subtract.** $12,000 - $3,000 = **$9,000**, the part caused by deferral items.\n4. **Carry it forward.** The $9,000 can reduce regular tax in later years. The $3,000 cannot.\n\nAn easy mistake is to carry forward the whole $12,000, which claims $3,000 too much. Another is to stop at step 2 and call the $3,000 the credit, which gives up $6,000. The second computation measures what is lost for good, so it is the amount that comes off.",
           "followups": [
             "What if all the AMT came from an ISO?",
             "What if the exclusion-only AMT were zero?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-amount.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the room.** $70,000 - $58,000 = $12,000. This is how far regular tax exceeds tentative minimum tax.\n2. **Use the smaller amount.** The carryforward is $20,000 and the room is $12,000, so the credit used is **$12,000**.\n3. **Find the tax due.** $70,000 - $12,000 = $58,000. It equals the tentative minimum tax, which confirms that the credit stopped at the floor.\n4. **Carry the rest forward.** $20,000 - $12,000 = $8,000, with no expiration date.\n\nThe usual mistake is to use the whole $20,000. That gives a tax of $70,000 - $20,000 = $50,000, which is $8,000 below the $58,000 floor. The amount by which the answer breaks the floor is exactly the amount that should have been carried forward.",
+          "text": "1. **Find the room.** $70,000 - $58,000 = $12,000. This is how far regular tax exceeds tentative minimum tax.\n2. **Use the smaller amount.** The carryforward is $20,000 and the room is $12,000, so the credit used is **$12,000**.\n3. **Find the tax due.** $70,000 - $12,000 = $58,000. It equals the tentative minimum tax, which confirms that the credit stopped at the floor.\n4. **Carry the rest forward.** $20,000 - $12,000 = $8,000, with no expiration date.\n\nAn easy mistake is to use the whole $20,000. That gives a tax of $70,000 - $20,000 = $50,000, which is $8,000 below the $58,000 floor. The amount by which the answer breaks the floor is exactly the amount that should have been carried forward.",
           "followups": [
             "What if the room had been $25,000?",
             "What if tentative minimum tax were $72,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.minimum-tax-credit-limit.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **First layer.** $1,500 is covered by the child's standard deduction, so the tax on it is $0.\n2. **Second layer.** The next $1,500 is taxed at the child's rate: 10% × $1,500 = $150.\n3. **Net unearned income.** What is left goes to the parent's rate: $8,000 - $1,500 - $1,500 = $5,000.\n4. **Tax at the parent's rate.** 35% × $5,000 = $1,750.\n5. **Add the layers.** $0 + $150 + $1,750 = **$1,900**.\n\nThe usual mistake is to take off only one layer and tax the rest at the parent's rate: 35% × ($8,000 - $1,500) = $2,275, which is $375 too high. That is the second layer taxed at 35% instead of 10%: 25% × $1,500 = $375. The other mistake is to use the child's rate throughout: 10% × $6,500 = $650, which ignores the kiddie tax.",
+          "text": "1. **First layer.** $1,500 is covered by the child's standard deduction, so the tax on it is $0.\n2. **Second layer.** The next $1,500 is taxed at the child's rate: 10% × $1,500 = $150.\n3. **Net unearned income.** What is left goes to the parent's rate: $8,000 - $1,500 - $1,500 = $5,000.\n4. **Tax at the parent's rate.** 35% × $5,000 = $1,750.\n5. **Add the layers.** $0 + $150 + $1,750 = **$1,900**.\n\nAn easy mistake is to take off only one layer and tax the rest at the parent's rate: 35% × ($8,000 - $1,500) = $2,275, which is $375 too high. That is the second layer taxed at 35% instead of 10%: 25% × $1,500 = $375. Another mistake is to use the child's rate throughout: 10% × $6,500 = $650, which ignores the kiddie tax.",
           "followups": [
             "What if the child had only $2,500 of interest?",
             "What if $3,000 of the income were wages?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-matters": 2,
         "tcp-individual-compliance-and-tax-planning.kiddie-tax-computation.card-detail": 1
       }
@@ -1326,9 +1326,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-matters.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-matters.v3",
           "preset": "card-matters",
-          "text": "The choice of investment decides whether a family keeps the benefit of a child's low rates or gives it back every year.\n\nSuppose a parent in the 35% bracket puts $200,000 into taxable bonds for a child, paying 5%, or $10,000 a year. With a $3,000 threshold, $7,000 is taxed at 35%, so $2,450 goes to the parent's rate each year. Over ten years, that is about $24,500, and the family wonders why the plan did not work.\n\nThe same money in growth stock would have produced no yearly tax, and one gain later, in a year the family chooses.\n\nNo option is free, and an adviser should say so:\n\n- **Growth stock** can fall, and it must be left alone until the child is out of reach of the tax.\n- **Tax-exempt bonds** usually pay less, so a family gives up some income for the exemption.\n- **A 529 plan** is meant for education.\n- **Any outright gift** belongs to the child, who may have other ideas for it at 18.\n\nThe costly error is choosing by yield alone. The bond that pays the most taxable interest is the one that sends the most to the parent's bracket. What counts is what is left after tax, over the years until the money is needed.",
+          "text": "The choice of investment decides whether a family keeps the benefit of a child's low rates or gives it back every year.\n\nSuppose a parent in the 35% bracket puts $200,000 into taxable bonds for a child, paying 5%, or $10,000 a year. With a $3,000 threshold, $7,000 is taxed at 35%, so the tax at the parent's rate is $2,450 each year. Over ten years, that is about $24,500, and the family wonders why the plan did not work.\n\nThe same money in growth stock would have produced no yearly tax, and one gain later, in a year the family chooses.\n\nNo option is free, and an adviser should say so:\n\n- **Growth stock** can fall, and it must be left alone until the child is out of reach of the tax.\n- **Tax-exempt bonds** usually pay less, so a family gives up some income for the exemption.\n- **A 529 plan** is meant for education.\n- **Any outright gift** belongs to the child, who may have other ideas for it at 18.\n\nThe costly error is choosing by yield alone. The bond that pays the most taxable interest is the one that sends the most to the parent's bracket. What counts is what is left after tax, over the years until the money is needed.",
           "followups": [
             "How is the tax on the bond interest computed?",
             "What if the child has already turned 24?",
@@ -1341,7 +1341,7 @@
       "versions": {
         "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-plain": 1,
         "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-example": 2,
-        "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-matters": 2,
+        "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-matters": 3,
         "tcp-individual-compliance-and-tax-planning.avoiding-the-kiddie-tax.card-detail": 1
       }
     },
@@ -1494,9 +1494,9 @@
       "hash": "a990d36ee604",
       "answers": [
         {
-          "id": "tcp-individual-compliance-and-tax-planning.feie-computation.card-detail.v1",
+          "id": "tcp-individual-compliance-and-tax-planning.feie-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two amounts escape the exclusion, and each does so for a different reason.\n\n- **$20,000 of salary** is the right kind of income, but it is above the ceiling. The maximum is a fixed, indexed amount. A higher salary does not raise it.\n- **$10,000 of interest** is the wrong kind. The exclusion is for pay from work, and interest is earned by savings.\n\nThe person was abroad all year, so the full $130,000 applies. For part of a year, the maximum would be prorated by days, and more of the salary would be taxable. \"No housing amount\" tells you that a second exclusion, for housing costs, does not apply here.\n\n**Then come the rates.** The $30,000 does not start at the bottom of the schedule. Under the stacking rule, the tax is computed as if the $130,000 were still there, with the $30,000 on top. The excluded salary is not taxed, but it uses up the low brackets.\n\nThe $30,000 is income included on the return, not the taxable income after deductions. Any deductions come next.\n\nForeign tax is still useful for this part. A credit is allowed for foreign tax on the income that stays taxable, though not for the tax on the excluded salary.\n\nThe most common wrong answer is $20,000, from forgetting the interest. Another is $160,000, from thinking that a citizen's worldwide income leaves no room for an exclusion.",
+          "text": "Two amounts escape the exclusion, and each does so for a different reason.\n\n- **$20,000 of salary** is the right kind of income, but it is above the ceiling. The maximum is a fixed, indexed amount. A higher salary does not raise it.\n- **$10,000 of interest** is the wrong kind. The exclusion is for pay from work, and interest is earned by savings.\n\nThe person was abroad all year, so the full $130,000 applies. For part of a year, the maximum would be prorated by days, and more of the salary would be taxable. \"No housing amount\" tells you that a second exclusion, for housing costs, does not apply here.\n\n**Then come the rates.** The $30,000 does not start at the bottom of the schedule. Under the stacking rule, the tax is computed as if the $130,000 were still there, with the $30,000 on top. The excluded salary is not taxed, but it uses up the low brackets.\n\nThe $30,000 is income included on the return, not the taxable income after deductions. Any deductions come next.\n\nForeign tax is still useful for this part. A credit is allowed for foreign tax on the income that stays taxable, though not for the tax on the excluded salary.\n\nA wrong answer to watch for is $20,000, from forgetting the interest. Another is $160,000, from thinking that a citizen's worldwide income leaves no room for an exclusion.",
           "followups": [
             "How would housing costs change the $30,000?",
             "How is the tax on the $30,000 figured?",
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.feie-computation.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.feie-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Exclude salary up to the maximum.** $150,000 - $130,000 = $20,000 of salary stays taxable. Working abroad all year means the maximum is not prorated.\n2. **Add income the exclusion never covers.** The $10,000 of interest is unearned, so all of it counts.\n3. **Total.** $20,000 + $10,000 = **$30,000**.\n4. **Pick the rates.** Under the stacking rule, the $30,000 is taxed as if it sat on top of the excluded $130,000, at the rates for income between $130,000 and $160,000.\n\nThe usual mistake is to apply the exclusion to all income together: $160,000 - $130,000 = $30,000. It gives the right number here only by luck. With a salary of $125,000, the same shortcut gives $135,000 - $130,000 = $5,000. The right answer is $10,000, because the unused $5,000 of the maximum cannot cover interest.",
+          "text": "1. **Exclude salary up to the maximum.** $150,000 - $130,000 = $20,000 of salary stays taxable. Working abroad all year means the maximum is not prorated.\n2. **Add income the exclusion never covers.** The $10,000 of interest is unearned, so all of it counts.\n3. **Total.** $20,000 + $10,000 = **$30,000**.\n4. **Pick the rates.** Under the stacking rule, the $30,000 is taxed as if it sat on top of the excluded $130,000, at the rates for income between $130,000 and $160,000.\n\nAn easy mistake is to apply the exclusion to all income together: $160,000 - $130,000 = $30,000. It gives the right number here only by luck. With a salary of $125,000, the same shortcut gives $135,000 - $130,000 = $5,000. The right answer is $10,000, because the unused $5,000 of the maximum cannot cover interest.",
           "followups": [
             "What if the person qualified for only half the year?",
             "What if the interest had been bonus pay instead?",
@@ -1532,9 +1532,9 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.feie-computation.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.feie-computation.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.feie-computation.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.feie-computation.card-matters": 2,
-        "tcp-individual-compliance-and-tax-planning.feie-computation.card-detail": 1
+        "tcp-individual-compliance-and-tax-planning.feie-computation.card-detail": 2
       }
     },
     {
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-steps.v2",
+          "id": "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cap on expenses.** 30% × $130,000 = $39,000.\n2. **Apply it to the actual cost.** $45,000 is more than $39,000, so only $39,000 counts.\n3. **Find the base amount.** 16% × $130,000 = $20,800. This much is treated as ordinary living cost.\n4. **Subtract the base.** $39,000 - $20,800 = **$18,200**. An employee excludes it, and a self-employed person would deduct the same amount.\n\nThe usual mistake is to take the base off first: $45,000 - $20,800 = $24,200. That is below $39,000, so it seems to pass the cap, and it overstates the exclusion by $24,200 - $18,200 = $6,000. The $6,000 is the rent above the cap, $45,000 - $39,000, which should have been dropped in step 2.",
+          "text": "1. **Find the cap on expenses.** 30% × $130,000 = $39,000.\n2. **Apply it to the actual cost.** $45,000 is more than $39,000, so only $39,000 counts.\n3. **Find the base amount.** 16% × $130,000 = $20,800. This much is treated as ordinary living cost.\n4. **Subtract the base.** $39,000 - $20,800 = **$18,200**. An employee excludes it, and a self-employed person would deduct the same amount.\n\nAn easy mistake is to take the base off first: $45,000 - $20,800 = $24,200. That is below $39,000, so it seems to pass the cap, and it overstates the exclusion by $24,200 - $18,200 = $6,000. The $6,000 is the rent above the cap, $45,000 - $39,000, which should have been dropped in step 2.",
           "followups": [
             "What if housing had cost $30,000?",
             "What if the person qualified for only half the year?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-plain": 1,
-        "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-steps": 2,
+        "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-steps": 3,
         "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-matters": 3,
         "tcp-individual-compliance-and-tax-planning.foreign-housing-exclusion.card-detail": 1
       }

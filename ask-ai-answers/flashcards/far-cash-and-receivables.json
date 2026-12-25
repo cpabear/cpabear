@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.cash-total.card-steps.v2",
+          "id": "far-cash-and-receivables.cash-total.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with cash itself.** The checking account and the petty cash can be spent today, so no test is needed: $30,000 + $200 = $30,200.\n2. **Test the commercial paper.** It is an investment, so its maturity at purchase decides. One month is within the three-month limit, so it is a cash equivalent. Add it: $30,200 + $15,000 = **$45,200**.\n3. **Test the certificate of deposit.** Its term is one year, which is more than three months. Leave the $25,000 out and report it as a short-term investment.\n4. **Check that every item has a place.** The four items come to $70,200. Of that, $45,200 is cash and cash equivalents and $25,000 is a short-term investment, so nothing has been lost.\n\nThe most common mistake is to add the certificate because the bank holds it, which gives $70,200. The opposite mistake is to count only what can be spent today and leave out the commercial paper, which gives $30,200. The word \"equivalents\" in the question tells you to look for investments like that one.",
+          "text": "1. **Start with cash itself.** The checking account and the petty cash can be spent today, so no test is needed: $30,000 + $200 = $30,200.\n2. **Test the commercial paper.** It is an investment, so its maturity at purchase decides. One month is within the three-month limit, so it is a cash equivalent. Add it: $30,200 + $15,000 = **$45,200**.\n3. **Test the certificate of deposit.** Its term is one year, which is more than three months. Leave the $25,000 out and report it as a short-term investment.\n4. **Check that every item has a place.** The four items come to $70,200. Of that, $45,200 is cash and cash equivalents and $25,000 is a short-term investment, so nothing has been lost.\n\nAn easy mistake is to add the certificate because the bank holds it, which gives $70,200. The opposite mistake is to count only what can be spent today and leave out the commercial paper, which gives $30,200. The word \"equivalents\" in the question tells you to look for investments like that one.",
           "followups": [
             "What would the total be with a 60-day certificate instead?",
             "Where would postage stamps in the cash drawer go?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.cash-total.card-plain": 1,
-        "far-cash-and-receivables.cash-total.card-steps": 2,
+        "far-cash-and-receivables.cash-total.card-steps": 3,
         "far-cash-and-receivables.cash-total.card-matters": 2,
         "far-cash-and-receivables.cash-total.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "5336d0b84e25",
       "answers": [
         {
-          "id": "far-cash-and-receivables.look-alikes-that-are-not-cash.card-detail.v1",
+          "id": "far-cash-and-receivables.look-alikes-that-are-not-cash.card-detail.v2",
           "preset": "card-detail",
-          "text": "Cash is money available for immediate use, and none of these three can be used that way today. Each fails for its own reason:\n\n- **Post-dated check.** The customer has written a future date on it, so it cannot be deposited yet. Until that date the company holds a promise to pay, and a promise from a customer is a receivable. Nothing has been collected.\n- **NSF check.** The letters stand for \"not sufficient funds\". The company deposited the check, but the customer's bank refused to pay it. The money was added to cash and has to come out again, and the amount goes back to accounts receivable because the customer still owes it.\n- **Postage stamps.** They have value, but suppliers and employees will not take them as payment. The company has paid ahead for a service it will use up, so the stamps are a prepaid expense until the letters go out.\n\nWhat they share is where they turn up: in the cash drawer, or on a list headed \"cash\". An exam question may use that. A question gives one list of items \"in the cash account\" and asks for the correct balance.\n\nContrast them with a customer's check dated on or before the balance sheet date that has not reached the bank yet. That one can be deposited, so it is cash and appears as a deposit in transit. The date on the check, and whether the bank has refused it, make the difference.",
+          "text": "Cash is money available for immediate use, and none of these three can be used that way today. Each fails for its own reason:\n\n- **Post-dated check.** The customer has written a future date on it, so it cannot be deposited yet. Until that date the company holds a promise to pay, and a promise from a customer is a receivable. Nothing has been collected.\n- **NSF check.** The letters stand for \"not sufficient funds\". The company deposited the check, but the customer's bank refused to pay it. The money was added to cash and has to come out again, and the amount goes back to accounts receivable because the customer still owes it.\n- **Postage stamps.** They have value, but suppliers and employees will not take them as payment. The company has paid ahead for a service it will use up, so the stamps are a prepaid expense until the letters go out.\n\nWhat they share is where they turn up: in the cash drawer, or on a list headed \"cash\". An exam question may use that. It may give one list of items \"in the cash account\" and ask for the correct balance.\n\nContrast them with a customer's check dated on or before the balance sheet date that has not reached the bank yet. That one can be deposited, so it is cash and appears as a deposit in transit. The date on the check, and whether the bank has refused it, make the difference.",
           "followups": [
             "What entry records a customer's check returned by the bank?",
             "Is an advance to an employee cash or a receivable?",
@@ -190,17 +190,17 @@
         "far-cash-and-receivables.look-alikes-that-are-not-cash.card-plain": 1,
         "far-cash-and-receivables.look-alikes-that-are-not-cash.card-example": 2,
         "far-cash-and-receivables.look-alikes-that-are-not-cash.card-matters": 2,
-        "far-cash-and-receivables.look-alikes-that-are-not-cash.card-detail": 1
+        "far-cash-and-receivables.look-alikes-that-are-not-cash.card-detail": 2
       }
     },
     {
       "question": "far-cash-and-receivables.restricted-cash",
-      "hash": "7c4c583a8cce",
+      "hash": "6c4fe19e17ee",
       "answers": [
         {
-          "id": "far-cash-and-receivables.restricted-cash.card-detail.v1",
+          "id": "far-cash-and-receivables.restricted-cash.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two statements treat restricted cash differently because they answer different questions.\n\n**The balance sheet asks what the company can use, and when.** Money set aside for debt service, as collateral, or for a plant expansion belongs to the company, but a contract or a stated purpose stops it from paying ordinary bills. So a material amount goes on its own line. The line is current or noncurrent according to when the cash will be used, not according to when the restriction began. Cash held for a bond payment due in six months is current. Cash held to build a plant in three years is noncurrent.\n\n**The statement of cash flows asks how the company's money changed during the year.** Moving $100,000 from the operating account to a restricted account brings nothing in and sends nothing out. So the beginning and ending balances count both kinds of cash, and the transfer between them is not a cash flow at all.\n\nA compensating balance is one common case. It is a minimum the company agrees to keep on deposit in return for a loan. When the loan agreement legally restricts it, it is restricted cash.\n\nAn exam question may test this in both directions. One wrong choice includes the restricted amount in cash on the balance sheet. The other leaves it out of the statement of cash flows, or shows the transfer into the restricted account as an investing outflow. Check which statement the question names before you decide.",
+          "text": "The two statements treat restricted cash differently because they answer different questions.\n\n**The balance sheet asks what the company can use, and when.** Money set aside for debt service, as collateral, or for a plant expansion belongs to the company, but a contract or a stated purpose stops it from paying ordinary bills. So a material amount goes on its own line. The line is current or noncurrent according to what the cash is for and when it will be used, not according to when the restriction began. Cash held for a bond payment due in six months is current. Cash held to build a plant is noncurrent, even if construction starts next month, because it will become a long-term asset.\n\n**The statement of cash flows asks how the company's money changed during the year.** Moving $100,000 from the operating account to a restricted account brings nothing in and sends nothing out. So the beginning and ending balances count both kinds of cash, and the transfer between them is not a cash flow at all.\n\nA compensating balance is one common case. It is a minimum the company agrees to keep on deposit in return for a loan. When the loan agreement legally restricts it, it is restricted cash.\n\nAn exam question may test this in both directions. One wrong choice includes the restricted amount in cash on the balance sheet. The other leaves it out of the statement of cash flows, or shows the transfer into the restricted account as an investing outflow. Check which statement the question names before you decide.",
           "followups": [
             "What if the restricted amount is too small to matter?",
             "Is a six-month certificate of deposit restricted cash?",
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.restricted-cash.card-example.v2",
+          "id": "far-cash-and-receivables.restricted-cash.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. has $400,000 in banks at the end of Year 1. During the year it moved $150,000 of that into an account that can be used only to build a plant in Year 4.\n\n1. **Balance sheet, cash.** Only the unrestricted money counts: $400,000 - $150,000 = **$250,000** of cash and cash equivalents, a current asset.\n2. **Balance sheet, restricted cash.** The $150,000 will not be used for about three years, so it is a **noncurrent asset** on its own line.\n3. **Statement of cash flows.** The ending balance is cash, cash equivalents, and restricted cash of **$400,000**. The move into the plant account is not shown as an outflow, because no money left Grizzly.\n4. **Tie the two together.** Grizzly shows that $250,000 + $150,000 = $400,000, so readers can match the statements.\n\n**Change one fact.** If the plant were to be built in Year 2, the restricted cash would be used within a year, so it would move to current assets. It would still have its own line, and the statement of cash flows would still end at $400,000.",
+          "text": "Grizzly Inc. has $400,000 in banks at the end of Year 1. During the year it moved $150,000 of that into an account that can be used only to build a plant in Year 4.\n\n1. **Balance sheet, cash.** Only the unrestricted money counts: $400,000 - $150,000 = **$250,000** of cash and cash equivalents, a current asset.\n2. **Balance sheet, restricted cash.** The $150,000 will become a plant, a long-term asset, so it is a **noncurrent asset** on its own line.\n3. **Statement of cash flows.** The ending balance is cash, cash equivalents, and restricted cash of **$400,000**. The move into the plant account is not shown as an outflow, because no money left Grizzly.\n4. **Tie the two together.** Grizzly shows that $250,000 + $150,000 = $400,000, so readers can match the statements.\n\n**Change one fact.** Suppose the account could be used only to pay a bond that matures in Year 2 and is already a current liability. The restricted cash would then be used within a year, so it would be a current asset. It would still have its own line, and the statement of cash flows would still end at $400,000.",
           "followups": [
             "When Grizzly pays the builder, is that a cash outflow?",
             "What if the $150,000 were a compensating balance?",
@@ -222,7 +222,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.restricted-cash.card-matters.v2",
+          "id": "far-cash-and-receivables.restricted-cash.card-matters.v3",
           "preset": "card-matters",
           "text": "Restricted money looks exactly like other money until someone tries to spend it. Setting it apart on the balance sheet warns readers in advance.\n\nSuppose Panda Industries has $500,000 in the bank, of which $350,000 must be kept for a bond payment due in five years. It reports the whole amount as cash. It has $300,000 of current liabilities and no other current assets.\n\n- **As reported,** the current ratio is $500,000 ÷ $300,000, about 1.67.\n- **Correctly reported,** current assets are $150,000, and the ratio is 0.5.\n\nA supplier who sees the first figure ships goods on credit. When the bills arrive, Panda can use only $150,000, and the bond agreement forbids touching the rest. Cash and current assets were **overstated** by $350,000.\n\nThe rule for the statement of cash flows prevents a second kind of confusion. If setting money aside counted as an outflow, Panda would seem to have spent $350,000 that it still owns. Then, when the bonds were paid from that account, no outflow would appear in the year the money really left. Counting both balances together puts each outflow in the year it happens.",
           "followups": [
@@ -236,9 +236,9 @@
       ],
       "versions": {
         "far-cash-and-receivables.restricted-cash.card-plain": 1,
-        "far-cash-and-receivables.restricted-cash.card-example": 2,
-        "far-cash-and-receivables.restricted-cash.card-matters": 2,
-        "far-cash-and-receivables.restricted-cash.card-detail": 1
+        "far-cash-and-receivables.restricted-cash.card-example": 3,
+        "far-cash-and-receivables.restricted-cash.card-matters": 3,
+        "far-cash-and-receivables.restricted-cash.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "f5418d873cde",
       "answers": [
         {
-          "id": "far-cash-and-receivables.petty-cash-replenishment.card-detail.v1",
+          "id": "far-cash-and-receivables.petty-cash-replenishment.card-detail.v2",
           "preset": "card-detail",
-          "text": "A petty cash fund runs on the imprest system: the currency and the receipts in the box should always add up to one fixed amount, here $300. When the custodian buys stamps, currency goes out and a receipt goes in, so the total stays the same and no entry is made. The books catch up when the fund is refilled.\n\nReplenishing does two jobs at once:\n\n- **It restores the currency.** The check depends only on what is missing from the box. With $50 left, it takes $250 to get back to $300.\n- **It records the spending.** The receipts say what was bought, so the $180 of postage and $75 of supplies become expenses now.\n\n**Why the fund is over.** The two do not match exactly. The receipts explain $255 of spending, but only $250 of currency is gone. Someone made a small mistake, such as giving too little change. It cannot be traced, so it goes to Cash over and short. An overage is a credit and is reported as revenue. A shortage is a debit and is reported as an expense.\n\n**What is not in the entry.** Petty Cash does not appear, because the fund's fixed amount is still $300. The credit goes to Cash, the checking account that pays for the refill. Crediting Petty Cash is the classic wrong choice. That account moves only when the company sets up the fund or changes its size.",
+          "text": "A petty cash fund runs on the imprest system: the currency and the receipts in the box should always add up to one fixed amount, here $300. When the custodian buys stamps, currency goes out and a receipt goes in, so the total stays the same and no entry is made. The books catch up when the fund is refilled.\n\nReplenishing does two jobs at once:\n\n- **It restores the currency.** The check depends only on what is missing from the box. With $50 left, it takes $250 to get back to $300.\n- **It records the spending.** The receipts say what was bought, so the $180 of postage and $75 of supplies become expenses now.\n\n**Why the fund is over.** The two do not match exactly. The receipts explain $255 of spending, but only $250 of currency is gone. Someone made a small mistake, such as giving too little change. It cannot be traced, so it goes to Cash over and short. An overage is a credit and is reported as revenue. A shortage is a debit and is reported as an expense.\n\n**What is not in the entry.** Petty Cash does not appear, because the fund's fixed amount is still $300. The credit goes to Cash, the checking account that pays for the refill. Crediting Petty Cash is a wrong choice to watch for. That account moves only when the company sets up the fund or changes its size.",
           "followups": [
             "What entry sets up a petty cash fund?",
             "Why is the fund also replenished at year-end?",
@@ -382,7 +382,7 @@
         "far-cash-and-receivables.petty-cash-replenishment.card-plain": 1,
         "far-cash-and-receivables.petty-cash-replenishment.card-steps": 2,
         "far-cash-and-receivables.petty-cash-replenishment.card-matters": 3,
-        "far-cash-and-receivables.petty-cash-replenishment.card-detail": 1
+        "far-cash-and-receivables.petty-cash-replenishment.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "bd0348972b10",
       "answers": [
         {
-          "id": "far-cash-and-receivables.adjusted-cash-balance.card-detail.v1",
+          "id": "far-cash-and-receivables.adjusted-cash-balance.card-detail.v2",
           "preset": "card-detail",
-          "text": "The amount to report is the balance both records would show if each knew everything the other knows. On the statement date neither one does, so neither starting number can go on the balance sheet.\n\n**What the bank is missing.** The $6,000 deposit is on its way, and the company has already recorded it. The $7,500 of checks have been written and sent, but nobody has cashed them. The bank's $48,000 is too low for the first item and too high for the second.\n\n**What the books are missing.** The bank collected a $2,300 note for the company and took a $100 fee. The company learned of both only from the statement, so its $44,300 leaves them out.\n\nOnce each side is corrected for its own gaps, both reach $46,500. That agreement is good evidence. Two separate records, corrected for different things, would rarely land on the same number by accident.\n\n**What happens next.** The company records the note and the fee, and that moves its ledger to $46,500. It does nothing about the deposit or the checks, since its ledger already includes them.\n\nOn the exam you may get only one side in full, with the other balance missing. Pick the side you can complete, and its adjusted balance is the answer. The distractors are usually the two unadjusted balances and the total you get when one item is put on the wrong side or given the wrong sign.",
+          "text": "The amount to report is the balance both records would show if each knew everything the other knows. On the statement date neither one does, so neither starting number can go on the balance sheet.\n\n**What the bank is missing.** The $6,000 deposit is on its way, and the company has already recorded it. The $7,500 of checks have been written and sent, but nobody has cashed them. The bank's $48,000 is too low for the first item and too high for the second.\n\n**What the books are missing.** The bank collected a $2,300 note for the company and took a $100 fee. The company learned of both only from the statement, so its $44,300 leaves them out.\n\nOnce each side is corrected for its own gaps, both reach $46,500. That agreement is good evidence. Two separate records, corrected for different things, would rarely land on the same number by accident.\n\n**What happens next.** The company records the note and the fee, and that moves its ledger to $46,500. It does nothing about the deposit or the checks, since its ledger already includes them.\n\nOn the exam you may get only one side in full, with the other balance missing. Pick the side you can complete, and its adjusted balance is the answer. The wrong choices may include the two unadjusted balances and the total you get when one item is put on the wrong side or given the wrong sign.",
           "followups": [
             "Which entry records the note and the fee?",
             "What if the two sides came out different?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.adjusted-cash-balance.card-steps.v2",
+          "id": "far-cash-and-receivables.adjusted-cash-balance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bring the bank's balance up to date.** The deposit in transit will raise it, and the outstanding checks will lower it: $48,000 + $6,000 - $7,500 = **$46,500**.\n2. **Bring the books up to date.** The bank already has the money from the note and has already taken its fee, but the ledger shows neither: $44,300 + $2,300 - $100 = **$46,500**.\n3. **Compare the two.** They agree, so no item is missing or misplaced, and $46,500 is the cash on the balance sheet.\n4. **Decide what to record.** The ledger must rise by $46,500 - $44,300 = $2,200, which is the $2,300 note less the $100 fee.\n\nThe most common mistake is to add the note to the bank's side because the bank collected it. The bank's $48,000 already includes that money, so adding it again gives $46,500 + $2,300 = $48,800. The question to ask is not who collected the note but who has not recorded it yet. The books side would then stop at $44,200, and the gap of $4,600, twice the note, shows what went wrong.",
+          "text": "1. **Bring the bank's balance up to date.** The deposit in transit will raise it, and the outstanding checks will lower it: $48,000 + $6,000 - $7,500 = **$46,500**.\n2. **Bring the books up to date.** The bank already has the money from the note and has already taken its fee, but the ledger shows neither: $44,300 + $2,300 - $100 = **$46,500**.\n3. **Compare the two.** They agree, so no item is missing or misplaced, and $46,500 is the cash on the balance sheet.\n4. **Decide what to record.** The ledger must rise by $46,500 - $44,300 = $2,200, which is the $2,300 note less the $100 fee.\n\nAn easy mistake is to add the note to the bank's side because the bank collected it. The bank's $48,000 already includes that money, so adding it again gives $46,500 + $2,300 = $48,800. The question to ask is not who collected the note but who has not recorded it yet. The books side would then stop at $44,200, and the gap of $4,600, twice the note, shows what went wrong.",
           "followups": [
             "What if the collected note had also earned interest?",
             "Which of these items clear without an entry?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "far-cash-and-receivables.adjusted-cash-balance.card-plain": 1,
-        "far-cash-and-receivables.adjusted-cash-balance.card-steps": 2,
+        "far-cash-and-receivables.adjusted-cash-balance.card-steps": 3,
         "far-cash-and-receivables.adjusted-cash-balance.card-matters": 3,
-        "far-cash-and-receivables.adjusted-cash-balance.card-detail": 1
+        "far-cash-and-receivables.adjusted-cash-balance.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "b2acef9b1ab2",
       "answers": [
         {
-          "id": "far-cash-and-receivables.bank-reconciliation-entries.card-detail.v1",
+          "id": "far-cash-and-receivables.bank-reconciliation-entries.card-detail.v2",
           "preset": "card-detail",
-          "text": "A journal entry can change only the company's own ledger, so entries are needed only where the ledger is wrong. Those are the book-side items: the bank did something, or found something, that the company has not recorded yet.\n\n- **Bank service charge.** Debit an expense and credit Cash.\n- **Note collected by the bank.** Debit Cash and credit Notes receivable, plus interest income if the bank collected interest too.\n- **NSF check.** Debit Accounts receivable and credit Cash. The customer's debt was never paid, so it comes back as an asset. It is not an expense and does not touch the allowance.\n- **The company's own error.** Correct Cash against whatever account the check or deposit was for, such as Accounts payable.\n\n**Why the bank side needs nothing.** The company recorded an outstanding check on the day it wrote the check, and a deposit in transit on the day it recorded the receipt. The ledger is already right about both. The bank will catch up within days. A bank error is also left alone: the company tells the bank, and the bank fixes its own records.\n\nAn exam question may give a full list of reconciling items and ask for the net adjustment to Cash, or ask which item needs an entry. Cross out the bank-side items first. A wrong answer usually nets in the outstanding checks, or debits an expense for the returned check.",
+          "text": "A journal entry can change only the company's own ledger, so entries are needed only where the ledger is wrong. Those are the book-side items: the bank did something, or found something, that the company has not recorded yet.\n\n- **Bank service charge.** Debit an expense and credit Cash.\n- **Note collected by the bank.** Debit Cash and credit Notes receivable, plus interest income if the bank collected interest too.\n- **NSF check.** Debit Accounts receivable and credit Cash. The customer's debt was never paid, so it comes back as an asset. It is not an expense and does not touch the allowance.\n- **The company's own error.** Correct Cash against whatever account the check or deposit was for, such as Accounts payable.\n\n**Why the bank side needs nothing.** The company recorded an outstanding check on the day it wrote the check, and a deposit in transit on the day it recorded the receipt. The ledger is already right about both. The bank will catch up within days. A bank error is also left alone: the company tells the bank, and the bank fixes its own records.\n\nAn exam question may give a full list of reconciling items and ask for the net adjustment to Cash, or ask which item needs an entry. Cross out the bank-side items first. A wrong answer may net in the outstanding checks, or debit an expense for the returned check.",
           "followups": [
             "When would the customer's returned check become a credit loss?",
             "How do the bank-side items clear?",
@@ -526,7 +526,7 @@
         "far-cash-and-receivables.bank-reconciliation-entries.card-plain": 1,
         "far-cash-and-receivables.bank-reconciliation-entries.card-example": 2,
         "far-cash-and-receivables.bank-reconciliation-entries.card-matters": 2,
-        "far-cash-and-receivables.bank-reconciliation-entries.card-detail": 1
+        "far-cash-and-receivables.bank-reconciliation-entries.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.check-recording-error.card-steps.v3",
+          "id": "far-cash-and-receivables.check-recording-error.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find whose record is wrong.** The check was written for $720, and the bank pays the amount on the check. Kodiak's ledger says $270, so the adjustment goes on the book side.\n2. **Find the size.** The books recorded only part of the payment: $720 - $270 = **$450** was missed.\n3. **Find the direction.** Too little was taken out of Cash, so the ledger balance is too high. **Subtract $450.**\n4. **Find the other account.** The check paid a supplier. Accounts payable was reduced by $270 and should have been reduced by $720, so debit it for the missing $450 and credit Cash for $450.\n5. **Check the result.** Total recorded for the check is now $270 + $450 = $720, which matches the bank.\n\nThe usual mistake is to get the direction wrong and add $450 because the true amount is the larger number. Cash would then be off by $900: the original $450, plus another $450 the wrong way. Ask which way the ledger's cash is wrong, not which number is bigger.",
+          "text": "1. **Find whose record is wrong.** The check was written for $720, and the bank pays the amount on the check. Kodiak's ledger says $270, so the adjustment goes on the book side.\n2. **Find the size.** The books recorded only part of the payment: $720 - $270 = **$450** was missed.\n3. **Find the direction.** Too little was taken out of Cash, so the ledger balance is too high. **Subtract $450.**\n4. **Find the other account.** The check paid a supplier. Accounts payable was reduced by $270 and should have been reduced by $720, so debit it for the missing $450 and credit Cash for $450.\n5. **Check the result.** Total recorded for the check is now $270 + $450 = $720, which matches the bank.\n\nAn easy mistake is to get the direction wrong and add $450 because the true amount is the larger number. Cash would then be off by $900: the original $450, plus another $450 the wrong way. Ask which way the ledger's cash is wrong, not which number is bigger.",
           "followups": [
             "What if a $540 check had been recorded as $450?",
             "What if a customer's deposit had been recorded incorrectly?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.check-recording-error.card-plain": 1,
-        "far-cash-and-receivables.check-recording-error.card-steps": 3,
+        "far-cash-and-receivables.check-recording-error.card-steps": 4,
         "far-cash-and-receivables.check-recording-error.card-matters": 2,
         "far-cash-and-receivables.check-recording-error.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps.v2",
+          "id": "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Clean up the bank's total.** The $79,000 of credits includes a note the bank collected, which the company never deposited: $79,000 - $2,000 = $77,000 of real deposits.\n2. **Find everything that could have reached the bank.** Last month's deposits still on the way, plus this month's: $5,000 + $80,000 = $85,000.\n3. **Subtract what arrived.** $85,000 - $77,000 = **$8,000** still in transit.\n4. **Check it forward.** The bank received $77,000. The first $5,000 of that was last month's, so $72,000 was this month's. Of the $80,000 recorded this month, $80,000 - $72,000 = $8,000 has not arrived.\n\nThe usual mistake is to subtract the full $79,000, which gives $6,000. The bank side of the reconciliation would then be $2,000 too low, exactly the amount of the note, which tells you where to look. Forgetting the $5,000 from last month is the other common slip. It gives $80,000 - $77,000 = $3,000.",
+          "text": "1. **Clean up the bank's total.** The $79,000 of credits includes a note the bank collected, which the company never deposited: $79,000 - $2,000 = $77,000 of real deposits.\n2. **Find everything that could have reached the bank.** Last month's deposits still on the way, plus this month's: $5,000 + $80,000 = $85,000.\n3. **Subtract what arrived.** $85,000 - $77,000 = **$8,000** still in transit.\n4. **Check it forward.** The bank received $77,000. The first $5,000 of that was last month's, so $72,000 was this month's. Of the $80,000 recorded this month, $80,000 - $72,000 = $8,000 has not arrived.\n\nAn easy mistake is to subtract the full $79,000, which gives $6,000. The bank side of the reconciliation would then be $2,000 too low, exactly the amount of the note, which tells you where to look. Forgetting the $5,000 from last month is another easy slip. It gives $80,000 - $77,000 = $3,000.",
           "followups": [
             "Which side of the reconciliation does the $8,000 go on?",
             "What if the credits also included $50 of interest?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.deposits-in-transit-rollforward.card-plain": 1,
-        "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps": 2,
+        "far-cash-and-receivables.deposits-in-transit-rollforward.card-steps": 3,
         "far-cash-and-receivables.deposits-in-transit-rollforward.card-matters": 3,
         "far-cash-and-receivables.deposits-in-transit-rollforward.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "266e9b1b35f0",
       "answers": [
         {
-          "id": "far-cash-and-receivables.sales-return-estimate.card-detail.v1",
+          "id": "far-cash-and-receivables.sales-return-estimate.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two different events can keep a company from collecting the full price, and each says something different about the sale.\n\n**The customer sends the goods back.** The sale is undone, so that part was never revenue. Under ASC 606 the company estimates returns at the time of sale and records less revenue. It has billed or collected money it expects to give back, so it owes that amount: a refund liability. It also records an asset for its right to recover the goods.\n\n**The customer keeps the goods and does not pay.** The sale happened and the revenue stands. The customer proved to be a bad risk, which is a cost of selling on credit. Under ASC 326 the company estimates that cost when it records the receivable. The estimate is credit loss expense, and the allowance reduces the receivable to what the company expects to collect.\n\n| | Returns | Credit losses |\n|---|---|---|\n| Income statement | Less revenue | An expense |\n| Balance sheet | Refund liability | Allowance against receivables |\n\nBoth estimates are made up front, not when the goods come back or the account goes bad. Both rest on experience.\n\nAn exam question may mix them in one question. It gives a return rate and a credit loss rate, then asks for net revenue, or for net receivables. Use only the return estimate for revenue. Use only the credit loss estimate for the allowance. Combining the two in the allowance is the standard wrong choice.",
+          "text": "Two different events can keep a company from collecting the full price, and each says something different about the sale.\n\n**The customer sends the goods back.** The sale is undone, so that part was never revenue. Under ASC 606 the company estimates returns at the time of sale and records less revenue. It has billed or collected money it expects to give back, so it owes that amount: a refund liability. It also records an asset for its right to recover the goods.\n\n**The customer keeps the goods and does not pay.** The sale happened and the revenue stands. The customer proved to be a bad risk, which is a cost of selling on credit. Under ASC 326 the company estimates that cost when it records the receivable. The estimate is credit loss expense, and the allowance reduces the receivable to what the company expects to collect.\n\n| | Returns | Credit losses |\n|---|---|---|\n| Income statement | Less revenue | An expense |\n| Balance sheet | Refund liability | Allowance against receivables |\n\nBoth estimates are made up front, not when the goods come back or the account goes bad. Both rest on experience.\n\nAn exam question may mix them. It may give a return rate and a credit loss rate, then ask for net revenue, or for net receivables. Use only the return estimate for revenue. Use only the credit loss estimate for the allowance. Combining the two in the allowance is a wrong choice to watch for.",
           "followups": [
             "Which model governs the estimate of credit losses?",
             "How are net receivables computed?",
@@ -670,7 +670,7 @@
         "far-cash-and-receivables.sales-return-estimate.card-plain": 1,
         "far-cash-and-receivables.sales-return-estimate.card-example": 2,
         "far-cash-and-receivables.sales-return-estimate.card-matters": 2,
-        "far-cash-and-receivables.sales-return-estimate.card-detail": 1
+        "far-cash-and-receivables.sales-return-estimate.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "556f87aa3690",
       "answers": [
         {
-          "id": "far-cash-and-receivables.customer-credit-balances.card-detail.v1",
+          "id": "far-cash-and-receivables.customer-credit-balances.card-detail.v2",
           "preset": "card-detail",
-          "text": "The customers who overpaid are creditors, not debtors. Their accounts happen to sit in the receivables ledger, but the company owes them money, so the $7,000 is a liability.\n\n**Why netting is wrong.** The two groups are different people. Collecting $90,000 from one group does nothing for the other, and the customers who overpaid cannot be asked to settle someone else's bill. Reporting $83,000 would describe neither what the company will collect nor what it owes.\n\n**Where credit balances come from.** Any of these can leave a customer's account in credit:\n\n- the customer paid too much, or paid the same invoice twice\n- the customer paid in advance\n- the customer returned goods after paying, and a refund is due\n\n**What the ledger shows.** The control account is the net of all the customer accounts: $90,000 - $7,000 = $83,000. That is not an error in the ledger. The split happens when the balance sheet is prepared, by reading the customer list and moving the credit balances to current liabilities.\n\n**What comes next.** The allowance for credit losses is estimated on the $90,000 that customers owe, and it is subtracted from that figure. The credit balances play no part in it.\n\nOn the exam, look for a control account balance described as \"net of\" customer credit balances. Add the credit balances back to find gross receivables. A frequent slip is to subtract them a second time, giving $76,000.",
+          "text": "The customers who overpaid are creditors, not debtors. Their accounts happen to sit in the receivables ledger, but the company owes them money, so the $7,000 is a liability.\n\n**Why netting is wrong.** The two groups are different people. Collecting $90,000 from one group does nothing for the other, and the customers who overpaid cannot be asked to settle someone else's bill. Reporting $83,000 would describe neither what the company will collect nor what it owes.\n\n**Where credit balances come from.** Any of these can leave a customer's account in credit:\n\n- the customer paid too much, or paid the same invoice twice\n- the customer paid in advance\n- the customer returned goods after paying, and a refund is due\n\n**What the ledger shows.** The control account is the net of all the customer accounts: $90,000 - $7,000 = $83,000. That is not an error in the ledger. The split happens when the balance sheet is prepared, by reading the customer list and moving the credit balances to current liabilities.\n\n**What comes next.** The allowance for credit losses is estimated on the $90,000 that customers owe, and it is subtracted from that figure. The credit balances play no part in it.\n\nOn the exam, look for a control account balance described as \"net of\" customer credit balances. Add the credit balances back to find gross receivables. An easy slip is to subtract them a second time, giving $76,000.",
           "followups": [
             "What are net receivables if the allowance is $4,000?",
             "How do nontrade receivables differ from trade receivables?",
@@ -718,7 +718,7 @@
         "far-cash-and-receivables.customer-credit-balances.card-plain": 1,
         "far-cash-and-receivables.customer-credit-balances.card-example": 2,
         "far-cash-and-receivables.customer-credit-balances.card-matters": 2,
-        "far-cash-and-receivables.customer-credit-balances.card-detail": 1
+        "far-cash-and-receivables.customer-credit-balances.card-detail": 2
       }
     },
     {
@@ -870,9 +870,9 @@
       "hash": "1dc22e390411",
       "answers": [
         {
-          "id": "far-cash-and-receivables.allowance-target-balance.card-detail.v1",
+          "id": "far-cash-and-receivables.allowance-target-balance.card-detail.v2",
           "preset": "card-detail",
-          "text": "An aging schedule answers a balance sheet question: of the amount customers owe today, how much does the company expect never to collect? That is the size the allowance must have at year-end. It is a target, not the year's expense.\n\n**How the schedule gets there.** It sorts receivables by how long they have been outstanding and applies a loss rate to each group. Older groups get higher rates, because the longer a bill goes unpaid, the less likely it is to be paid. The total of the groups is the required balance.\n\n**How the expense follows.** The allowance account already holds something: last year's balance, less write-offs, plus recoveries. Credit loss expense is the change that takes the account from there to the target.\n\n- If a **credit** balance is left, part of the target is already in place, so the expense is less than the target.\n- If a **debit** balance is left, write-offs have used up more than was set aside. The expense must cover the hole and then the target, so it is more than the target.\n\nA single loss rate applied to total receivables works the same way. It is simpler, but it also gives the required ending balance.\n\nOn the exam, underline the balance \"before adjustment\" and mark whether it is a debit or a credit. One wrong choice is always the aging total itself. Another adds a credit balance, or subtracts a debit balance, where the opposite is needed.",
+          "text": "An aging schedule answers a balance sheet question: of the amount customers owe today, how much does the company expect never to collect? That is the size the allowance must have at year-end. It is a target, not the year's expense.\n\n**How the schedule gets there.** It sorts receivables by how long they have been outstanding and applies a loss rate to each group. Older groups get higher rates, because the longer a bill goes unpaid, the less likely it is to be paid. The total of the groups is the required balance.\n\n**How the expense follows.** The allowance account already holds something: last year's balance, less write-offs, plus recoveries. Credit loss expense is the change that takes the account from there to the target.\n\n- If a **credit** balance is left, part of the target is already in place, so the expense is less than the target.\n- If a **debit** balance is left, write-offs have used up more than was set aside. The expense must cover the hole and then the target, so it is more than the target.\n\nA single loss rate applied to total receivables works the same way. It is simpler, but it also gives the required ending balance.\n\nOn the exam, underline the balance \"before adjustment\" and mark whether it is a debit or a credit. One wrong choice may be the aging total itself. Another may add a credit balance, or subtract a debit balance, where the opposite is needed.",
           "followups": [
             "What entry brings the allowance to its target?",
             "When is a customer left out of the aging groups?",
@@ -910,7 +910,7 @@
         "far-cash-and-receivables.allowance-target-balance.card-plain": 1,
         "far-cash-and-receivables.allowance-target-balance.card-example": 2,
         "far-cash-and-receivables.allowance-target-balance.card-matters": 2,
-        "far-cash-and-receivables.allowance-target-balance.card-detail": 1
+        "far-cash-and-receivables.allowance-target-balance.card-detail": 2
       }
     },
     {
@@ -918,9 +918,9 @@
       "hash": "07978a189498",
       "answers": [
         {
-          "id": "far-cash-and-receivables.aging-computation.card-detail.v1",
+          "id": "far-cash-and-receivables.aging-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The schedule measures the losses expected in today's receivables, and the expense is only the amount needed to get the allowance to that level.\n\n**Why two rates.** Most bills that are not yet due get paid, so the company expects to lose 1 dollar in 100. Once a bill is past due, the chance of loss rises, here to 10 in 100. The past due group is only a sixth of the receivables, yet it accounts for $2,000 of the $3,000 expected loss. That is the reason to sort by age: the risk sits in the old accounts.\n\n**Why the $500 matters.** The allowance is a balance sheet account, so it carries over from one year to the next. The $500 credit is what remains after this year's write-offs and recoveries. It already covers part of the $3,000, so only $2,500 is missing.\n\n**Where each number goes:**\n\n- $3,000 is the allowance on the balance sheet\n- $2,500 is the credit loss expense on the income statement\n- $120,000 - $3,000 = $117,000 is net receivables\n\nThe exam can ask for any of the three from the same facts, and the other two will be among the wrong choices. Read the last line of the question first. Also check the word after the $500. If it were a debit, the account would be starting below zero, and the expense would be $3,500.",
+          "text": "The schedule measures the losses expected in today's receivables, and the expense is only the amount needed to get the allowance to that level.\n\n**Why two rates.** Most bills that are not yet due get paid, so the company expects to lose 1 dollar in 100. Once a bill is past due, the chance of loss rises, here to 10 in 100. The past due group is only a sixth of the receivables, yet it accounts for $2,000 of the $3,000 expected loss. That is the reason to sort by age: the risk sits in the old accounts.\n\n**Why the $500 matters.** The allowance is a balance sheet account, so it carries over from one year to the next. The $500 credit is what remains after this year's write-offs and recoveries. It already covers part of the $3,000, so only $2,500 is missing.\n\n**Where each number goes:**\n\n- $3,000 is the allowance on the balance sheet\n- $2,500 is the credit loss expense on the income statement\n- $120,000 - $3,000 = $117,000 is net receivables\n\nThe exam can ask for any of the three from the same facts, and the other two may be among the wrong choices. Read the last line of the question first. Also check the word after the $500. If it were a debit, the account would be starting below zero, and the expense would be $3,500.",
           "followups": [
             "How are the loss rates for each age group chosen?",
             "What makes an allowance end up with a debit balance?",
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.aging-computation.card-steps.v2",
+          "id": "far-cash-and-receivables.aging-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Estimate the loss in each age group.** Risk differs by age, so each group gets its own rate. Current: $100,000 × 1% = $1,000. Past due: $20,000 × 10% = $2,000.\n2. **Add the groups.** $1,000 + $2,000 = **$3,000**. This is what the allowance must hold at year-end.\n3. **See what it holds now.** A $500 credit balance is in place from earlier entries.\n4. **Find the adjustment.** $3,000 - $500 = **$2,500**. Debit credit loss expense and credit the allowance.\n5. **Check the ending balance.** $500 + $2,500 = $3,000, which matches the schedule.\n\nThe most common mistake is to stop at step 2 and record $3,000 as the expense. The allowance would then end at $3,500, and both net receivables and pretax income would be $500 too low. The other slip is to add the $500 because it looks like one more cost. That gives an expense of $3,500 and an allowance of $4,000. A credit balance is part of the answer already in place, so it always comes off.",
+          "text": "1. **Estimate the loss in each age group.** Risk differs by age, so each group gets its own rate. Current: $100,000 × 1% = $1,000. Past due: $20,000 × 10% = $2,000.\n2. **Add the groups.** $1,000 + $2,000 = **$3,000**. This is what the allowance must hold at year-end.\n3. **See what it holds now.** A $500 credit balance is in place from earlier entries.\n4. **Find the adjustment.** $3,000 - $500 = **$2,500**. Debit credit loss expense and credit the allowance.\n5. **Check the ending balance.** $500 + $2,500 = $3,000, which matches the schedule.\n\nAn easy mistake is to stop at step 2 and record $3,000 as the expense. The allowance would then end at $3,500, and both net receivables and pretax income would be $500 too low. Another slip is to add the $500 because it looks like one more cost. That gives an expense of $3,500 and an allowance of $4,000. A credit balance is part of the answer already in place, so it always comes off.",
           "followups": [
             "What would the expense be if the past due rate were 15%?",
             "How would a write-off just before year-end change step 3?",
@@ -956,9 +956,9 @@
       ],
       "versions": {
         "far-cash-and-receivables.aging-computation.card-plain": 1,
-        "far-cash-and-receivables.aging-computation.card-steps": 2,
+        "far-cash-and-receivables.aging-computation.card-steps": 3,
         "far-cash-and-receivables.aging-computation.card-matters": 3,
-        "far-cash-and-receivables.aging-computation.card-detail": 1
+        "far-cash-and-receivables.aging-computation.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.credit-loss-expense.card-steps.v2",
+          "id": "far-cash-and-receivables.credit-loss-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the write-offs.** They remove specific accounts and use up the allowance: $6,000 - $7,500 = -$1,500, which is a $1,500 debit balance.\n2. **Add the recoveries.** Reinstating an account puts the amount back: -$1,500 + $500 = -$1,000, a **$1,000 debit** balance.\n3. **Find the target.** The aging requires an $8,000 credit balance.\n4. **Measure the distance.** From a $1,000 debit up to zero is $1,000, and from zero to the target is $8,000: $1,000 + $8,000 = **$9,000**.\n5. **Check it forward.** $6,000 + $9,000 - $7,500 + $500 = $8,000.\n\nThe most common mistake is the sign. Treating the $1,000 as a credit gives $8,000 - $1,000 = $7,000, and the allowance would end at only $6,000. Another slip is to leave out the recoveries. The debit balance would look like $1,500, the expense would be $9,500, and the allowance would end $500 too high. A quick check with the rollforward in step 5 catches both.",
+          "text": "1. **Take out the write-offs.** They remove specific accounts and use up the allowance: $6,000 - $7,500 = -$1,500, which is a $1,500 debit balance.\n2. **Add the recoveries.** Reinstating an account puts the amount back: -$1,500 + $500 = -$1,000, a **$1,000 debit** balance.\n3. **Find the target.** The aging requires an $8,000 credit balance.\n4. **Measure the distance.** From a $1,000 debit up to zero is $1,000, and from zero to the target is $8,000: $1,000 + $8,000 = **$9,000**.\n5. **Check it forward.** $6,000 + $9,000 - $7,500 + $500 = $8,000.\n\nAn easy mistake is the sign. Treating the $1,000 as a credit gives $8,000 - $1,000 = $7,000, and the allowance would end at only $6,000. Another slip is to leave out the recoveries. The debit balance would look like $1,500, the expense would be $9,500, and the allowance would end $500 too high. A quick check with the rollforward in step 5 catches both.",
           "followups": [
             "What would the expense be if write-offs were only $4,000?",
             "What entry records the $9,000?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.credit-loss-expense.card-plain": 1,
-        "far-cash-and-receivables.credit-loss-expense.card-steps": 2,
+        "far-cash-and-receivables.credit-loss-expense.card-steps": 3,
         "far-cash-and-receivables.credit-loss-expense.card-matters": 2,
         "far-cash-and-receivables.credit-loss-expense.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.discount-note-interest.card-steps.v2",
+          "id": "far-cash-and-receivables.discount-note-interest.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the base for the interest.** It is what the seller has tied up in the note, its carrying amount: $42,867.\n2. **Compute the first year's interest.** Use the market rate at which the note was recorded: $42,867 × 8% = **$3,429**.\n3. **Update the carrying amount.** No cash is received, so the interest is added to the note: $42,867 + $3,429 = **$46,296**.\n4. **Check with the second year.** $46,296 × 8% = $3,704, and $46,296 + $3,704 = $50,000, the face amount on the due date.\n\nThe most common mistake is to apply 8% to the $50,000 face amount. That gives $4,000, which overstates first-year interest by $571. The carrying amount would be $46,867, and if the error were repeated in the second year, the note would end at $50,867, more than the customer will ever pay. Whenever the schedule does not end at the face amount, look at the base used for the interest.",
+          "text": "1. **Find the base for the interest.** It is what the seller has tied up in the note, its carrying amount: $42,867.\n2. **Compute the first year's interest.** Use the market rate at which the note was recorded: $42,867 × 8% = **$3,429**.\n3. **Update the carrying amount.** No cash is received, so the interest is added to the note: $42,867 + $3,429 = **$46,296**.\n4. **Check with the second year.** $46,296 × 8% = $3,704, and $46,296 + $3,704 = $50,000, the face amount on the due date.\n\nAn easy mistake is to apply 8% to the $50,000 face amount. That gives $4,000, which overstates first-year interest by $571. The carrying amount would be $46,867, and if the error were repeated in the second year, the note would end at $50,867, more than the customer will ever pay. Whenever the schedule does not end at the face amount, look at the base used for the interest.",
           "followups": [
             "What is the unamortized discount after the first year?",
             "What if the note were due in three years?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.discount-note-interest.card-plain": 1,
-        "far-cash-and-receivables.discount-note-interest.card-steps": 2,
+        "far-cash-and-receivables.discount-note-interest.card-steps": 3,
         "far-cash-and-receivables.discount-note-interest.card-matters": 2,
         "far-cash-and-receivables.discount-note-interest.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.discounted-note-proceeds.card-steps.v2",
+          "id": "far-cash-and-receivables.discounted-note-proceeds.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Maturity value**, what the bank will collect: $10,000 × 12% × 6/12 = $600 of interest, so $10,600.\n2. **Bank discount**, the bank's charge for waiting. The rate applies to what it will collect, for the time left: $10,600 × 15% × 4/12 = $530.\n3. **Proceeds**, the cash received: $10,600 - $530 = **$10,070**.\n4. **Carrying amount**, what the company gives up. Two months of interest have been accrued: $10,000 + ($10,000 × 12% × 2/12) = $10,200.\n5. **Gain or loss.** $10,070 - $10,200 = a **$130 loss**.\n\nThe most common mistake is to take the bank's discount on the face amount: $10,000 × 15% × 4/12 = $500. That gives proceeds of $10,100 and a loss of only $100. The next most common is to use the two months that have passed instead of the four that remain. The discount would be $265, the proceeds $10,335, and the loss would turn into a $135 gain. The bank is paid for the time it waits, not for the time already gone.",
+          "text": "1. **Maturity value**, what the bank will collect: $10,000 × 12% × 6/12 = $600 of interest, so $10,600.\n2. **Bank discount**, the bank's charge for waiting. The rate applies to what it will collect, for the time left: $10,600 × 15% × 4/12 = $530.\n3. **Proceeds**, the cash received: $10,600 - $530 = **$10,070**.\n4. **Carrying amount**, what the company gives up. Two months of interest have been accrued: $10,000 + ($10,000 × 12% × 2/12) = $10,200.\n5. **Gain or loss.** $10,070 - $10,200 = a **$130 loss**.\n\nAn easy mistake is to take the bank's discount on the face amount: $10,000 × 15% × 4/12 = $500. That gives proceeds of $10,100 and a loss of only $100. Another is to use the two months that have passed instead of the four that remain. The discount would be $265, the proceeds $10,335, and the loss would turn into a $135 gain. The bank is paid for the time it waits, not for the time already gone.",
           "followups": [
             "What if the bank's discount rate were 9%?",
             "What if the note were discounted after four months?",
@@ -1374,9 +1374,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.discounted-note-proceeds.card-matters.v2",
+          "id": "far-cash-and-receivables.discounted-note-proceeds.card-matters.v3",
           "preset": "card-matters",
-          "text": "Turning a note into cash early has a price, and the four steps are how that price gets onto the income statement in the right amount.\n\nThe usual error is to compare the cash with the face of the note. Here $10,070 less $10,000 looks like a $70 gain, though the company lost $130. If Panda Industries sells 50 notes like this one and makes that error on each:\n\n- **Pretax income** is **overstated** by $200 × 50 = $10,000.\n- **Interest receivable** still shows $10,000 on notes that Panda no longer owns.\n\nAn auditor asks who owes the interest, and nobody does. Worse, the manager who sold the notes believes the deals made money and goes on selling them.\n\nThe true cost helps with that choice. Suppose Panda could borrow at 13%. To get $10,070 for four months, it would pay about $436 of interest, then collect the $10,600 itself. That is about $94 better for each note than giving the bank $530. A company that sees a gain where there is a loss never makes the comparison, and its owners pay the difference.",
+          "text": "Turning a note into cash early has a price, and the four steps are how that price gets onto the income statement in the right amount.\n\nAn easy error is to compare the cash with the face of the note. Here $10,070 less $10,000 looks like a $70 gain, though the company lost $130. If Panda Industries sells 50 notes like this one and makes that error on each:\n\n- **Pretax income** is **overstated** by $200 × 50 = $10,000.\n- **Interest receivable** still shows $10,000 on notes that Panda no longer owns.\n\nAn auditor asks who owes the interest, and nobody does. Worse, the manager who sold the notes believes the deals made money and goes on selling them.\n\nThe true cost helps with that choice. Suppose Panda could borrow at 13%. To get $10,070 for four months, it would pay about $436 of interest, then collect the $10,600 itself. That is about $94 better for each note than giving the bank $530. A company that sees a gain where there is a loss never makes the comparison, and its owners pay the difference.",
           "followups": [
             "Why is the discount based on the maturity value?",
             "How is discounting a note different from factoring receivables?",
@@ -1388,8 +1388,8 @@
       ],
       "versions": {
         "far-cash-and-receivables.discounted-note-proceeds.card-plain": 1,
-        "far-cash-and-receivables.discounted-note-proceeds.card-steps": 2,
-        "far-cash-and-receivables.discounted-note-proceeds.card-matters": 2,
+        "far-cash-and-receivables.discounted-note-proceeds.card-steps": 3,
+        "far-cash-and-receivables.discounted-note-proceeds.card-matters": 3,
         "far-cash-and-receivables.discounted-note-proceeds.card-detail": 1
       }
     },
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.note-at-cash-price.card-steps.v2",
+          "id": "far-cash-and-receivables.note-at-cash-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the revenue.** The goods sell for $20,000 without financing, so credit sales revenue for **$20,000**.\n2. **Set the discount.** The rest of the note pays for waiting: $24,200 - $20,000 = **$4,200**.\n3. **Find the implicit rate.** It is the rate that grows $20,000 into $24,200 in two years. $24,200 ÷ $20,000 = 1.21, and 1.10 × 1.10 = 1.21, so the rate is **10%**.\n4. **First-year interest.** Apply the rate to the carrying amount: $20,000 × 10% = **$2,000**. The note is then carried at $22,000.\n5. **Check with the second year.** $22,000 × 10% = $2,200. Interest of $2,000 + $2,200 = $4,200 uses up the whole discount.\n\nThe most common mistake is to credit sales for the full $24,200, which overstates revenue by $4,200. A later slip is to spread the discount evenly, which gives $2,100 a year. The first year would then be $100 too high, because the note has not grown yet and less interest is earned on it.",
+          "text": "1. **Set the revenue.** The goods sell for $20,000 without financing, so credit sales revenue for **$20,000**.\n2. **Set the discount.** The rest of the note pays for waiting: $24,200 - $20,000 = **$4,200**.\n3. **Find the implicit rate.** It is the rate that grows $20,000 into $24,200 in two years. $24,200 ÷ $20,000 = 1.21, and 1.10 × 1.10 = 1.21, so the rate is **10%**.\n4. **First-year interest.** Apply the rate to the carrying amount: $20,000 × 10% = **$2,000**. The note is then carried at $22,000.\n5. **Check with the second year.** $22,000 × 10% = $2,200. Interest of $2,000 + $2,200 = $4,200 uses up the whole discount.\n\nAn easy mistake is to credit sales for the full $24,200, which overstates revenue by $4,200. A later slip is to spread the discount evenly, which gives $2,100 a year. The first year would then be $100 too high, because the note has not grown yet and less interest is earned on it.",
           "followups": [
             "What is the unamortized discount after one year?",
             "What entry records the first year's interest?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.note-at-cash-price.card-plain": 1,
-        "far-cash-and-receivables.note-at-cash-price.card-steps": 2,
+        "far-cash-and-receivables.note-at-cash-price.card-steps": 3,
         "far-cash-and-receivables.note-at-cash-price.card-matters": 3,
         "far-cash-and-receivables.note-at-cash-price.card-detail": 1
       }
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.assignment-entry.card-steps.v3",
+          "id": "far-cash-and-receivables.assignment-entry.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Record the debt.** The company must repay the full loan, so credit Notes payable for **$40,000**.\n2. **Compute the fee.** It is charged on the loan: $40,000 × 1% = **$400**.\n3. **Find the cash.** The bank keeps the fee from what it lends: $40,000 - $400 = **$39,600**.\n4. **Place the fee.** Debit Discount on notes payable for $400. It reduces the note on the balance sheet and is amortized to interest expense over the loan's term.\n5. **Move the collateral.** In a separate entry, debit Accounts receivable assigned and credit Accounts receivable for $50,000.\n6. **Check the loan entry.** Debits of $39,600 + $400 equal the credit of $40,000.\n\nThe most common mistake is to work from the $50,000 of receivables, because it is the first number in the question. A 1% fee on it would be $500, giving cash of $39,500. The collateral only secures the loan. It never enters the loan entry. The other mistake is to debit the $400 to a loss on sale, when nothing has been sold.",
+          "text": "1. **Record the debt.** The company must repay the full loan, so credit Notes payable for **$40,000**.\n2. **Compute the fee.** It is charged on the loan: $40,000 × 1% = **$400**.\n3. **Find the cash.** The bank keeps the fee from what it lends: $40,000 - $400 = **$39,600**.\n4. **Place the fee.** Debit Discount on notes payable for $400. It reduces the note on the balance sheet and is amortized to interest expense over the loan's term.\n5. **Move the collateral.** In a separate entry, debit Accounts receivable assigned and credit Accounts receivable for $50,000.\n6. **Check the loan entry.** Debits of $39,600 + $400 equal the credit of $40,000.\n\nAn easy mistake is to work from the $50,000 of receivables, because it is the first number in the question. A 1% fee on it would be $500, giving cash of $39,500. The collateral only secures the loan. It never enters the loan entry. Another mistake is to debit the $400 to a loss on sale, when nothing has been sold.",
           "followups": [
             "How is the note reported on the balance sheet on day one?",
             "How would factoring treat a similar fee?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.assignment-entry.card-plain": 1,
-        "far-cash-and-receivables.assignment-entry.card-steps": 3,
+        "far-cash-and-receivables.assignment-entry.card-steps": 4,
         "far-cash-and-receivables.assignment-entry.card-matters": 2,
         "far-cash-and-receivables.assignment-entry.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.factoring-without-recourse.card-steps.v2",
+          "id": "far-cash-and-receivables.factoring-without-recourse.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Fee.** $200,000 × 3% = **$6,000**. The factor keeps it for good, so it is the loss on sale.\n2. **Holdback.** $200,000 × 10% = **$20,000**. The factor will pay it once the accounts are settled, so it is an asset, Due from factor.\n3. **Cash.** The factor pays the receivables less both amounts: $200,000 - $6,000 - $20,000 = **$174,000**.\n4. **Remove the receivables.** They now belong to the factor, so credit Accounts receivable for the full $200,000.\n5. **Check the entry.** Debits are $174,000 + $20,000 + $6,000 = $200,000, equal to the credit.\n\nThe most common mistake is to compare the cash with the receivables and call the whole difference a loss: $200,000 - $174,000 = $26,000. Only $6,000 of it is lost, because the other $20,000 is still owed to the company. Another slip is to compute the holdback after the fee, on $194,000. The percentages apply to the receivables transferred, unless the contract says something else.",
+          "text": "1. **Fee.** $200,000 × 3% = **$6,000**. The factor keeps it for good, so it is the loss on sale.\n2. **Holdback.** $200,000 × 10% = **$20,000**. The factor will pay it once the accounts are settled, so it is an asset, Due from factor.\n3. **Cash.** The factor pays the receivables less both amounts: $200,000 - $6,000 - $20,000 = **$174,000**.\n4. **Remove the receivables.** They now belong to the factor, so credit Accounts receivable for the full $200,000.\n5. **Check the entry.** Debits are $174,000 + $20,000 + $6,000 = $200,000, equal to the credit.\n\nAn easy mistake is to compare the cash with the receivables and call the whole difference a loss: $200,000 - $174,000 = $26,000. Only $6,000 of it is lost, because the other $20,000 is still owed to the company. Another slip is to compute the holdback after the fee, on $194,000. The percentages apply to the receivables transferred, unless the contract says something else.",
           "followups": [
             "What entry is made when the holdback is paid?",
             "Why is there no recourse liability in this entry?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.factoring-without-recourse.card-plain": 1,
-        "far-cash-and-receivables.factoring-without-recourse.card-steps": 2,
+        "far-cash-and-receivables.factoring-without-recourse.card-steps": 3,
         "far-cash-and-receivables.factoring-without-recourse.card-matters": 2,
         "far-cash-and-receivables.factoring-without-recourse.card-detail": 1
       }
@@ -1746,9 +1746,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-cash-and-receivables.factoring-with-recourse-entry.card-steps.v2",
+          "id": "far-cash-and-receivables.factoring-with-recourse-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Fee.** $120,000 × 2% = $2,400, kept by the factor for good.\n2. **Holdback.** $120,000 × 5% = $6,000, kept for now and owed to the seller.\n3. **Cash.** Take out both: $120,000 - $2,400 - $6,000 = **$111,600**.\n4. **Loss.** Add the fee and the new recourse liability: $2,400 + $1,500 = **$3,900**.\n5. **Record it.** Everything ties together in one entry:\n\n```journal\nDr. Cash[a] 111,600\nDr. Due from factor[a] 6,000\nDr. Loss on sale of receivables[lo] 3,900\nCr. Accounts receivable[a] 120,000\nCr. Recourse liability[l] 1,500\n```\n\n6. **Check.** Debits are $121,500, and credits are $120,000 + $1,500 = $121,500.\n\nThe most common mistake is to subtract the $1,500 from the cash as well, which gives $110,100. The factor pays the same amount whether or not it has recourse. The second is to put the holdback in the loss, which gives $9,900. If your entry does not balance, check whether the recourse liability appears on the credit side.",
+          "text": "1. **Fee.** $120,000 × 2% = $2,400, kept by the factor for good.\n2. **Holdback.** $120,000 × 5% = $6,000, kept for now and owed to the seller.\n3. **Cash.** Take out both: $120,000 - $2,400 - $6,000 = **$111,600**.\n4. **Loss.** Add the fee and the new recourse liability: $2,400 + $1,500 = **$3,900**.\n5. **Record it.** Everything ties together in one entry:\n\n```journal\nDr. Cash[a] 111,600\nDr. Due from factor[a] 6,000\nDr. Loss on sale of receivables[lo] 3,900\nCr. Accounts receivable[a] 120,000\nCr. Recourse liability[l] 1,500\n```\n\n6. **Check.** Debits are $121,500, and credits are $120,000 + $1,500 = $121,500.\n\nAn easy mistake is to subtract the $1,500 from the cash as well, which gives $110,100. The factor pays the same amount whether or not it has recourse. The second is to put the holdback in the loss, which gives $9,900. If your entry does not balance, check whether the recourse liability appears on the credit side.",
           "followups": [
             "What entry is made when the factor pays the holdback?",
             "What would the loss be without recourse?",
@@ -1772,7 +1772,7 @@
       ],
       "versions": {
         "far-cash-and-receivables.factoring-with-recourse-entry.card-plain": 1,
-        "far-cash-and-receivables.factoring-with-recourse-entry.card-steps": 2,
+        "far-cash-and-receivables.factoring-with-recourse-entry.card-steps": 3,
         "far-cash-and-receivables.factoring-with-recourse-entry.card-matters": 2,
         "far-cash-and-receivables.factoring-with-recourse-entry.card-detail": 1
       }

@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.c-corporation-double-tax.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.c-corporation-double-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Tax the corporation first.** It is its own taxpayer, and the rate is flat: 21% × $100,000 = $21,000.\n2. **Find what is left to pay out.** $100,000 - $21,000 = $79,000. The corporation cannot distribute money it has sent to the IRS.\n3. **Tax the shareholders on the dividend.** 20% × $79,000 = $15,800.\n4. **Add the two layers.** $21,000 + $15,800 = **$36,800**, which is 36.8% of the profit. The owners keep $100,000 - $36,800 = $63,200.\n\nThe most common mistake is to apply the 20% to the full $100,000. That gives $20,000 of dividend tax and a total of $41,000, which is $4,200 too high. The opposite mistake is to stop after the first step and answer $21,000, which is right only if nothing is distributed.",
+          "text": "1. **Tax the corporation first.** It is its own taxpayer, and the rate is flat: 21% × $100,000 = $21,000.\n2. **Find what is left to pay out.** $100,000 - $21,000 = $79,000. The corporation cannot distribute money it has sent to the IRS.\n3. **Tax the shareholders on the dividend.** 20% × $79,000 = $15,800.\n4. **Add the two layers.** $21,000 + $15,800 = **$36,800**, which is 36.8% of the profit. The owners keep $100,000 - $36,800 = $63,200.\n\nAn easy mistake is to apply the 20% to the full $100,000. That gives $20,000 of dividend tax and a total of $41,000, which is $4,200 too high. The opposite mistake is to stop after the first step and answer $21,000, which is right only if nothing is distributed.",
           "followups": [
             "What if the corporation paid out only half of the $79,000?",
             "What would the total be at a 23.8% dividend rate?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.c-corporation-double-tax.card-plain": 1,
-        "tcp-formation-and-liquidation.c-corporation-double-tax.card-steps": 2,
+        "tcp-formation-and-liquidation.c-corporation-double-tax.card-steps": 3,
         "tcp-formation-and-liquidation.c-corporation-double-tax.card-matters": 2,
         "tcp-formation-and-liquidation.c-corporation-double-tax.card-detail": 1
       }
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.pass-through-with-qbi.card-matters.v2",
+          "id": "tcp-formation-and-liquidation.pass-through-with-qbi.card-matters.v3",
           "preset": "card-matters",
-          "text": "This is the figure to put next to a C corporation's, and it depends on one word on the card, \"eligible.\"\n\nSuppose Lena, a consultant with a high income, forms an S corporation. The plan assumes $24,000 of tax on $100,000 of profit. But consulting is a specified service business, and Lena's income is above the level where the deduction disappears.\n\n- **Tax expected:** $24,000.\n- **Tax owed:** 30% × $100,000 = $30,000.\n\nLena is short $6,000 every year. If estimated payments were based on the plan, there is a penalty for paying too little during the year as well.\n\nThe entity may still be the right one. At a 20% dividend rate, a C corporation that pays out the same profit would cost $36,800. But the margin is $6,800 and not the $12,800 in the plan, and other costs can use that up.\n\nCash is the other surprise. The owner owes the tax even when the profit stays in the business to buy equipment. With several owners, some may need a distribution to pay their tax while others want the money kept in. That is easier to agree on before the first profitable year than in the week the tax is due.",
+          "text": "This is the figure to put next to a C corporation's, and it depends on one word on the card, \"eligible.\"\n\nSuppose Lena, a consultant with a high income, forms an S corporation. The plan assumes $24,000 of tax on $100,000 of profit. But consulting is a specified service business, and Lena's income is above the level where the deduction disappears.\n\n- **Tax expected:** $24,000.\n- **Tax owed:** 30% × $100,000 = $30,000.\n\nLena is short $6,000 every year. If estimated payments were based on the plan, there may be a penalty for paying too little during the year as well.\n\nThe entity may still be the right one. At a 20% dividend rate, a C corporation that pays out the same profit would cost $36,800. But the margin is $6,800 and not the $12,800 in the plan, and other costs can use that up.\n\nCash is the other surprise. The owner owes the tax even when the profit stays in the business to buy equipment. With several owners, some may need a distribution to pay their tax while others want the money kept in. That is easier to agree on before the first profitable year than in the week the tax is due.",
           "followups": [
             "When do W-2 wages limit the deduction?",
             "When would a C corporation cost less?",
@@ -189,7 +189,7 @@
       "versions": {
         "tcp-formation-and-liquidation.pass-through-with-qbi.card-plain": 1,
         "tcp-formation-and-liquidation.pass-through-with-qbi.card-steps": 2,
-        "tcp-formation-and-liquidation.pass-through-with-qbi.card-matters": 2,
+        "tcp-formation-and-liquidation.pass-through-with-qbi.card-matters": 3,
         "tcp-formation-and-liquidation.pass-through-with-qbi.card-detail": 1
       }
     },
@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-matters.v2",
+          "id": "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-matters.v3",
           "preset": "card-matters",
-          "text": "The savings come only from a real plan to use the money. Without one, the owner may pay a third tax on top of the two.\n\nSuppose Cub Co. earns well, needs little equipment, and has let $500,000 build up in the bank. Its owner says that paying a dividend \"would only waste money on tax.\" The IRS finds that the business reasonably needs $200,000 and that the rest is kept to avoid dividend tax.\n\n- **Accumulated earnings tax:** 20% × $300,000 = $60,000.\n- **The dividend tax is still ahead.** When the money finally comes out, the shareholder owes that too.\n\nCub had already paid 21% when it earned the money. The attempt to put off the second tax led to a third.\n\nA company in the same position with a written plan, such as board minutes approving a second location, with estimates and dates, has an answer when the question comes. A plan written after the IRS asks is much less convincing.\n\nThe other mistake is choosing the C corporation for the low rate when the owner needs the money. An owner who draws the profit out each year never gets the benefit of waiting, and pays two taxes for a delay that did not happen.",
+          "text": "The savings come only from a real plan to use the money. Without one, the owner may pay a third tax on top of the two.\n\nSuppose Cub Co. needs little equipment. It already holds $500,000 of earlier years' profits, and this year it keeps another $300,000 after tax. Its owner says that paying a dividend \"would only waste money on tax.\" The IRS finds that the $500,000 already covers what the business reasonably needs and that this year's $300,000 is kept to avoid dividend tax.\n\n- **Accumulated earnings tax:** 20% × $300,000 = $60,000.\n- **The dividend tax is still ahead.** When the money finally comes out, the shareholder owes that too.\n\nCub had already paid 21% when it earned the money. The attempt to put off the second tax led to a third.\n\nA company in the same position with a written plan, such as board minutes approving a second location, with estimates and dates, has an answer when the question comes. A plan written after the IRS asks is much less convincing.\n\nThe other mistake is choosing the C corporation for the low rate when the owner needs the money. An owner who draws the profit out each year never gets the benefit of waiting, and pays two taxes for a delay that did not happen.",
           "followups": [
             "How is the second tax computed when profits are paid out?",
             "Could Cub fix the problem with an S election?",
@@ -237,7 +237,7 @@
       "versions": {
         "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-plain": 1,
         "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-example": 2,
-        "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-matters": 2,
+        "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-matters": 3,
         "tcp-formation-and-liquidation.retained-c-corporation-earnings.card-detail": 1
       }
     },
@@ -246,9 +246,9 @@
       "hash": "33a4c576e766",
       "answers": [
         {
-          "id": "tcp-formation-and-liquidation.payroll-tax-base.card-detail.v1",
+          "id": "tcp-formation-and-liquidation.payroll-tax-base.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two entities draw the line between pay for work and profit from owning in different places. A partnership draws no line at all.\n\n**The partner.** A general partner or an active LLC member owes self-employment tax on the whole distributive share. First the share is multiplied by 92.35%. That allows for the fact that an employer's half of payroll tax is not part of an employee's wages. The rate is 15.3% up to the Social Security wage base and 2.9% above it.\n\n**The S corporation owner.** The owner is an employee. The salary is taxed at the same 15.3% in total, with 7.65% withheld and 7.65% paid by the corporation. What remains of the profit passes through with neither tax.\n\n**Why \"reasonable\" is there.** The owner sets the salary. Without a limit, the owner could choose zero and call everything a distribution. So the salary must be what the work is worth, and the IRS can treat distributions as wages when it is too low.\n\n**What does not change.** Income tax. In both entities, the owner is taxed on the whole profit. The choice affects only Social Security and Medicare tax.\n\nThe usual wrong answer applies the tax to an S corporation owner's salary plus the share of the profit. Another forgets the 92.35% for the partner.",
+          "text": "The two entities draw the line between pay for work and profit from owning in different places. A partnership draws no line at all.\n\n**The partner.** A general partner or an active LLC member owes self-employment tax on the whole distributive share. First the share is multiplied by 92.35%. That allows for the fact that an employer's half of payroll tax is not part of an employee's wages. The rate is 15.3% up to the Social Security wage base and 2.9% above it.\n\n**The S corporation owner.** The owner is an employee. The salary is taxed at the same 15.3% in total, with 7.65% withheld and 7.65% paid by the corporation. What remains of the profit passes through with neither tax.\n\n**Why \"reasonable\" is there.** The owner sets the salary. Without a limit, the owner could choose zero and call everything a distribution. So the salary must be what the work is worth, and the IRS can treat distributions as wages when it is too low.\n\n**What does not change.** Income tax. In both entities, the owner is taxed on the whole profit. The choice affects only Social Security and Medicare tax.\n\nThe wrong answer to watch for applies the tax to an S corporation owner's salary plus the share of the profit. Another forgets the 92.35% for the partner.",
           "followups": [
             "How much of these taxes can be deducted?",
             "Does an LLC with one owner follow the partner's rule?",
@@ -286,7 +286,7 @@
         "tcp-formation-and-liquidation.payroll-tax-base.card-plain": 1,
         "tcp-formation-and-liquidation.payroll-tax-base.card-example": 2,
         "tcp-formation-and-liquidation.payroll-tax-base.card-matters": 2,
-        "tcp-formation-and-liquidation.payroll-tax-base.card-detail": 1
+        "tcp-formation-and-liquidation.payroll-tax-base.card-detail": 2
       }
     },
     {
@@ -318,9 +318,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters.v3",
+          "id": "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters.v4",
           "preset": "card-matters",
-          "text": "A choice made in the first week, often for a small yearly saving, can decide the tax on the largest sale of the owner's life.\n\nSuppose Ben starts a software company and elects S status because losses in the first two years will save $15,000 of tax. Six years later, a buyer offers $5,000,000 for the stock, which has almost no basis.\n\n- **With S corporation stock:** 20% × $5,000,000 = $1,000,000 of tax.\n- **With qualifying C corporation stock:** no tax, if the gain is within the cap.\n\nBen hears about Section 1202 when the offer arrives and asks to drop the S election before signing. It is too late. The stock was issued by an S corporation, and no later event changes that.\n\nAn LLC would have kept more doors open. Its early losses would have passed through to Ben as well. Once the losses ended, it could have incorporated and issued stock that qualified, with only the value up to that day left taxable.\n\nThe rule does not make a C corporation best for everyone. A founder who will live on the profits, or whose company does not meet the other requirements, pays the second tax on dividends and never uses the exclusion. The question to ask at the start is how the owner expects to be paid: from yearly profits or from a sale.",
+          "text": "A choice made in the first week, often for a small yearly saving, can decide the tax on the largest sale of the owner's life.\n\nSuppose Ben starts a software company and elects S status because losses in the first two years will save $15,000 of tax. Six years later, a buyer offers $5,000,000 for the stock, which has almost no basis.\n\n- **With S corporation stock:** 20% × $5,000,000 = $1,000,000 of tax.\n- **With qualifying C corporation stock:** no tax, if the gain is within the cap.\n\nBen hears about Section 1202 when the offer arrives and asks to drop the S election before signing. It is too late. The stock was issued by an S corporation, and no later event changes that.\n\nAn LLC would have kept more doors open. Its early losses would have passed through to Ben as well. Once the losses ended, it could have incorporated and issued stock that qualified. If that stock was then held for 5 years, only the value up to that day would have been left taxable.\n\nThe rule does not make a C corporation best for everyone. A founder who will live on the profits, or whose company does not meet the other requirements, pays the second tax on dividends and never uses the exclusion. The question to ask at the start is how the owner expects to be paid: from yearly profits or from a sale.",
           "followups": [
             "Why do early losses favor a pass-through?",
             "How is the second tax on dividends computed?",
@@ -333,7 +333,7 @@
       "versions": {
         "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-plain": 1,
         "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-example": 2,
-        "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters": 3,
+        "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-matters": 4,
         "tcp-formation-and-liquidation.section-1202-and-entity-choice.card-detail": 1
       }
     },
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.llc-electing-s-status.card-matters.v2",
+          "id": "tcp-formation-and-liquidation.llc-electing-s-status.card-matters.v3",
           "preset": "card-matters",
-          "text": "Combining the two steps saves a form, and it also limits the damage when something goes wrong.\n\nSuppose Sam and Lena own a profitable LLC. To be careful, their preparer files Form 8832 **and** Form 2553. It later turns out that Lena was a nonresident alien, so the S election was never valid.\n\n- **Because of Form 8832,** the LLC made itself a corporation. Without S status, it is a C corporation.\n- **Its $150,000 profit** is taxed at 21%, or $31,500, for each year.\n- **Distributions** are dividends, taxed again.\n\nIf they had filed Form 2553 alone, there would have been no valid S election and generally no corporation either. The LLC would have stayed a partnership, with one tax on its owners. The extra form, filed for safety, caused the harm.\n\nThe more common loss is a late form. An LLC that forms in January and files in June is a partnership for its first year. If each owner has $80,000 of profit, both pay self-employment tax on all of it, where an S corporation would have paid payroll tax only on a reasonable salary.\n\nBefore filing, someone should check three things: the date, the owners' status, and the profit-sharing terms in the agreement.",
+          "text": "Combining the two steps saves a form, and it also limits the damage when something goes wrong.\n\nSuppose Sam and Lena own a profitable LLC. To be careful, their preparer files Form 8832 **and** Form 2553. It later turns out that Lena was a nonresident alien, so the S election was never valid.\n\n- **Because of Form 8832,** the LLC made itself a corporation. Without S status, it is a C corporation.\n- **Its $150,000 profit** is taxed at 21%, or $31,500, for each year.\n- **Distributions** are dividends, taxed again.\n\nIf they had filed Form 2553 alone, there would have been no valid S election and generally no corporation either. The LLC would have stayed a partnership, with one tax on its owners. The extra form, filed for safety, caused the harm.\n\nThe more common loss is a late form. Without relief for a late election, an LLC that forms in January and files in June is a partnership for its first year. If each owner has $80,000 of profit, both pay self-employment tax on all of it, where an S corporation would have paid payroll tax only on a reasonable salary.\n\nBefore filing, someone should check three things: the date, the owners' status, and the profit-sharing terms in the agreement.",
           "followups": [
             "How much payroll tax can S status save?",
             "How could the LLC leave C corporation status?",
@@ -573,7 +573,7 @@
       "versions": {
         "tcp-formation-and-liquidation.llc-electing-s-status.card-plain": 1,
         "tcp-formation-and-liquidation.llc-electing-s-status.card-example": 2,
-        "tcp-formation-and-liquidation.llc-electing-s-status.card-matters": 2,
+        "tcp-formation-and-liquidation.llc-electing-s-status.card-matters": 3,
         "tcp-formation-and-liquidation.llc-electing-s-status.card-detail": 1
       }
     },
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-steps.v3",
           "preset": "card-steps",
-          "text": "**If the business is a corporation**\n\n1. **Debt relief.** The corporation takes over all $80,000, and shareholders carry none of a corporation's debt.\n2. **Compare with basis.** $80,000 - $50,000 = **$30,000 of gain**.\n\n**If the business is a partnership**\n\n1. **Sam's share of the mortgage as a partner.** 50% × $80,000 = $40,000.\n2. **Net relief.** $80,000 - $40,000 = $40,000.\n3. **Compare with basis.** $40,000 is less than $50,000, so there is **no gain**. The relief lowers Sam's basis instead.\n\nThe mistake that most often gives a wrong answer is forgetting that Sam is still a partner. Using the full $80,000 shows $30,000 of gain in the partnership as well. Another is to test the debt against the land's value. That would show no gain in the corporation whenever the land is worth more than its mortgage.",
+          "text": "**If the business is a corporation**\n\n1. **Debt relief.** The corporation takes over all $80,000, and shareholders carry none of a corporation's debt.\n2. **Compare with basis.** $80,000 - $50,000 = **$30,000 of gain**.\n\n**If the business is a partnership**\n\n1. **Sam's share of the mortgage as a partner.** 50% × $80,000 = $40,000.\n2. **Net relief.** $80,000 - $40,000 = $40,000.\n3. **Compare with basis.** $40,000 is less than $50,000, so there is **no gain**. The relief lowers Sam's basis instead.\n\nAn easy mistake is forgetting that Sam is still a partner. Using the full $80,000 shows $30,000 of gain in the partnership as well. Another is to test the debt against the land's value. That would show no gain in the corporation whenever the land is worth more than its mortgage.",
           "followups": [
             "What if the mortgage were $120,000?",
             "What if Sam's share of losses were only 20%?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-plain": 1,
-        "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-steps": 2,
+        "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-steps": 3,
         "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-matters": 3,
         "tcp-formation-and-liquidation.mortgaged-property-corporation-vs-partnership.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Stock in the corporation**\n\n1. **Start with the land's basis:** $50,000.\n2. **Subtract the mortgage the corporation takes over:** $50,000 - $80,000 = -$30,000.\n3. **Add the gain Sam recognized:** -$30,000 + $30,000 = **$0**.\n\n**Interest in the partnership**\n\n1. **Start the same way:** $50,000 - $80,000 = -$30,000.\n2. **Add Sam's share of the partnership's debt:** 50% × $80,000 = $40,000.\n3. **Result:** -$30,000 + $40,000 = **$10,000**.\n\nThe most common mistake is to stop after the subtraction in the partnership and report either zero or a $30,000 gain, because Sam's $40,000 share of the debt was forgotten. In the corporation, the usual slip runs the other way: adding $40,000 of debt to the stock, for a basis of $40,000 that does not exist.",
+          "text": "**Stock in the corporation**\n\n1. **Start with the land's basis:** $50,000.\n2. **Subtract the mortgage the corporation takes over:** $50,000 - $80,000 = -$30,000.\n3. **Add the gain Sam recognized:** -$30,000 + $30,000 = **$0**.\n\n**Interest in the partnership**\n\n1. **Start the same way:** $50,000 - $80,000 = -$30,000.\n2. **Add Sam's share of the partnership's debt:** 50% × $80,000 = $40,000.\n3. **Result:** -$30,000 + $40,000 = **$10,000**.\n\nAn easy mistake is to stop after the subtraction in the partnership and report either zero or a $30,000 gain, because Sam's $40,000 share of the debt was forgotten. In the corporation, the usual slip runs the other way: adding $40,000 of debt to the stock, for a basis of $40,000 that does not exist.",
           "followups": [
             "What if Sam had also contributed $10,000 of cash?",
             "What if the partnership paid off half the mortgage?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-plain": 1,
-        "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-steps": 2,
+        "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-steps": 3,
         "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-matters": 2,
         "tcp-formation-and-liquidation.basis-after-contributing-mortgaged-property.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.separate-cost-limits.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.separate-cost-limits.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test start-up costs against $50,000.** $53,000 - $50,000 = $3,000 over.\n2. **Reduce that category's $5,000.** $5,000 - $3,000 = **$2,000** deducted now.\n3. **Test organizational costs separately.** $8,000 is below $50,000, so nothing is taken away: **$5,000** deducted now.\n4. **Set up the amortization.** Start-up: $53,000 - $2,000 = $51,000, and $51,000 ÷ 180 is about $283 a month. Organizational: $8,000 - $5,000 = $3,000, and $3,000 ÷ 180 is about $17 a month.\n\nThe mistake that gives a wrong answer is pooling the costs. $53,000 + $8,000 = $61,000 is $11,000 above the line, so the whole $5,000 disappears, and the answer comes out as zero where $7,000 is right. Another slip is to use one $5,000 for both categories together.",
+          "text": "1. **Test start-up costs against $50,000.** $53,000 - $50,000 = $3,000 over.\n2. **Reduce that category's $5,000.** $5,000 - $3,000 = **$2,000** deducted now.\n3. **Test organizational costs separately.** $8,000 is below $50,000, so nothing is taken away: **$5,000** deducted now.\n4. **Set up the amortization.** Start-up: $53,000 - $2,000 = $51,000, and $51,000 ÷ 180 is about $283 a month. Organizational: $8,000 - $5,000 = $3,000, and $3,000 ÷ 180 is about $17 a month.\n\nAn easy mistake is pooling the costs. $53,000 + $8,000 = $61,000 is $11,000 above the line, so the whole $5,000 disappears, and the answer comes out as zero where $7,000 is right. Another slip is to use one $5,000 for both categories together.",
           "followups": [
             "What if start-up costs were $56,000?",
             "What is the total first-year deduction if business begins in July?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.separate-cost-limits.card-plain": 1,
-        "tcp-formation-and-liquidation.separate-cost-limits.card-steps": 2,
+        "tcp-formation-and-liquidation.separate-cost-limits.card-steps": 3,
         "tcp-formation-and-liquidation.separate-cost-limits.card-matters": 3,
         "tcp-formation-and-liquidation.separate-cost-limits.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.first-year-organizational-deduction.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.first-year-organizational-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the $50,000 line.** $41,000 is below it, so the immediate deduction is the full $5,000.\n2. **Find what is left to amortize.** $41,000 - $5,000 = $36,000.\n3. **Compute the monthly amount.** $36,000 ÷ 180 = $200.\n4. **Count the months in the first year.** Business began July 1, so July through December, 6 months: 6 × $200 = $1,200.\n5. **Add the two parts.** $5,000 + $1,200 = **$6,200**.\n\nThe mistake that gives a wrong amount most often is dividing the full $41,000 by 180, about $228 a month, on top of the $5,000. That deducts the $5,000 twice. Another is to take 12 months of amortization, $2,400, for a total of $7,400. A third is to stop at $5,000 and forget the amortization.",
+          "text": "1. **Check the $50,000 line.** $41,000 is below it, so the immediate deduction is the full $5,000.\n2. **Find what is left to amortize.** $41,000 - $5,000 = $36,000.\n3. **Compute the monthly amount.** $36,000 ÷ 180 = $200.\n4. **Count the months in the first year.** Business began July 1, so July through December, 6 months: 6 × $200 = $1,200.\n5. **Add the two parts.** $5,000 + $1,200 = **$6,200**.\n\nAn easy mistake is dividing the full $41,000 by 180, about $228 a month, on top of the $5,000. That deducts the $5,000 twice. Another is to take 12 months of amortization, $2,400, for a total of $7,400. A third is to stop at $5,000 and forget the amortization.",
           "followups": [
             "What if the business had begun on October 15?",
             "What is the deduction in each later full year?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.first-year-organizational-deduction.card-plain": 1,
-        "tcp-formation-and-liquidation.first-year-organizational-deduction.card-steps": 2,
+        "tcp-formation-and-liquidation.first-year-organizational-deduction.card-steps": 3,
         "tcp-formation-and-liquidation.first-year-organizational-deduction.card-matters": 2,
         "tcp-formation-and-liquidation.first-year-organizational-deduction.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Corporation's gain.** It is treated as selling the land at its value: $400,000 - $300,000 = $100,000.\n2. **Corporation's tax.** 21% × $100,000 = **$21,000**, paid with the corporation's cash.\n3. **Shareholder's gain.** The land's value minus stock basis: $400,000 - $100,000 = $300,000.\n4. **Shareholder's tax.** 20% × $300,000 = **$60,000**.\n5. **Total.** $21,000 + $60,000 = **$81,000**.\n\nThe mistake that most often gives a wrong amount is taxing the shareholder on the corporation's gain: 20% × $100,000 = $20,000, for a total of $41,000. The shareholder's gain starts from the stock's basis, not the land's. Another slip is to take the $21,000 off the land's value, which gives $55,800 at the second level. Here the tax was paid from separate cash.",
+          "text": "1. **Corporation's gain.** It is treated as selling the land at its value: $400,000 - $300,000 = $100,000.\n2. **Corporation's tax.** 21% × $100,000 = **$21,000**, paid with the corporation's cash.\n3. **Shareholder's gain.** The land's value minus stock basis: $400,000 - $100,000 = $300,000.\n4. **Shareholder's tax.** 20% × $300,000 = **$60,000**.\n5. **Total.** $21,000 + $60,000 = **$81,000**.\n\nAn easy mistake is taxing the shareholder on the corporation's gain: 20% × $100,000 = $20,000, for a total of $41,000. The shareholder's gain starts from the stock's basis, not the land's. Another slip is to take the $21,000 off the land's value, which gives $55,800 at the second level. Here the tax was paid from separate cash.",
           "followups": [
             "What if the corporation had no cash for its tax?",
             "What if the shareholder's stock basis were $450,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-plain": 1,
-        "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-steps": 2,
+        "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-steps": 3,
         "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-matters": 2,
         "tcp-formation-and-liquidation.c-corporation-liquidation-tax.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-steps.v2",
+          "id": "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with outside basis.** $60,000, which already includes the $25,000 share of debt.\n2. **Subtract the debt relief.** It is treated as cash: $60,000 - $25,000 = $35,000.\n3. **Subtract the actual cash.** $35,000 - $15,000 = $20,000.\n4. **Check for gain.** Total cash is $25,000 + $15,000 = $40,000, below $60,000, so there is none.\n5. **Give the land what is left: $20,000.** The interest is gone, so the land must take all of the remaining basis, whatever its basis was inside the partnership.\n\nThe mistake that most often gives a wrong amount is leaving out the debt: $60,000 - $15,000 = $45,000, which is $25,000 too high. Another is to carry over the partnership's $50,000 basis. That is the rule for a partner who stays, and even then only up to the basis the partner has left.",
+          "text": "1. **Start with outside basis.** $60,000, which already includes the $25,000 share of debt.\n2. **Subtract the debt relief.** It is treated as cash: $60,000 - $25,000 = $35,000.\n3. **Subtract the actual cash.** $35,000 - $15,000 = $20,000.\n4. **Check for gain.** Total cash is $25,000 + $15,000 = $40,000, below $60,000, so there is none.\n5. **Give the land what is left: $20,000.** The interest is gone, so the land must take all of the remaining basis, whatever its basis was inside the partnership.\n\nAn easy mistake is leaving out the debt: $60,000 - $15,000 = $45,000, which is $25,000 too high. Another is to carry over the partnership's $50,000 basis. That is the rule for a partner who stays, and even then only up to the basis the partner has left.",
           "followups": [
             "What if the cash had been $40,000?",
             "What gain would a sale of the land for $70,000 produce?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-plain": 1,
-        "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-steps": 2,
+        "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-steps": 3,
         "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-matters": 3,
         "tcp-formation-and-liquidation.debt-relief-in-partnership-liquidation.card-detail": 1
       }

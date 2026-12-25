@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.optimal-capital-structure.card-example.v3",
+          "id": "bar-capital-structure.optimal-capital-structure.card-example.v4",
           "preset": "card-example",
-          "text": "Polar Inc. estimates its costs at three levels of debt:\n\n| Debt share | After-tax debt | Equity |\n|---:|---:|---:|\n| 0% | none | 10.0% |\n| 30% | 4.5% | 11.0% |\n| 60% | 7.5% | 16.0% |\n\n1. **At 0%,** WACC is the cost of equity, 10.00%.\n2. **At 30%,** (30% × 4.5%) + (70% × 11.0%) = 1.35% + 7.70% = 9.05%. Shareholders ask for a point more, but the cheap debt more than makes up for it.\n3. **At 60%,** (60% × 7.5%) + (40% × 16.0%) = 4.50% + 6.40% = 10.90%. Both sources have become expensive, and WACC is higher than with no debt at all.\n\nOf the three, **30% debt** is best.\n\n**Change one fact.** Polar signs long contracts that make its cash flows very steady. At 60% debt, lenders now want only 5.0% after tax and shareholders 13.0%. WACC there is (60% × 5.0%) + (40% × 13.0%) = 3.00% + 5.20% = 8.20%, below 9.05%. A safer business can carry more debt, so the best mix moves.",
+          "text": "Polar Inc. estimates its costs at three levels of debt:\n\n| Debt share | After-tax debt | Equity |\n|---:|---:|---:|\n| 0% | none | 10.0% |\n| 30% | 4.5% | 11.0% |\n| 60% | 7.5% | 16.0% |\n\n1. **At 0%,** WACC is the cost of equity, 10.00%.\n2. **At 30%,** (30% × 4.5%) + (70% × 11.0%) = 1.35% + 7.70% = 9.05%. Shareholders ask for a point more, but the cheap debt more than makes up for it.\n3. **At 60%,** (60% × 7.5%) + (40% × 16.0%) = 4.50% + 6.40% = 10.90%. Both sources have become expensive, and WACC is higher than with no debt at all.\n\nOf the three, **30% debt** is best.\n\n**Change one fact.** Polar signs long contracts that make its cash flows very steady. At 60% debt, lenders now want only 5.0% after tax and shareholders 13.0%, while the costs at 30% barely change. WACC there is (60% × 5.0%) + (40% × 13.0%) = 3.00% + 5.20% = 8.20%, below 9.05%. A safer business can carry more debt, so the best mix moves.",
           "followups": [
             "What if Polar already has a covenant that limits debt?",
             "Why does Polar's cost of equity rise with debt?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-capital-structure.optimal-capital-structure.card-plain": 1,
-        "bar-capital-structure.optimal-capital-structure.card-example": 3,
+        "bar-capital-structure.optimal-capital-structure.card-example": 4,
         "bar-capital-structure.optimal-capital-structure.card-matters": 3,
         "bar-capital-structure.optimal-capital-structure.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.after-tax-cost-of-debt.card-steps.v2",
+          "id": "bar-capital-structure.after-tax-cost-of-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the rate.** The cost of new borrowing is what lenders require today, so take the 8% yield and leave the 10% coupon alone. The coupon tells you the cash interest on the old bonds, not the price of new money.\n2. **Find the share of interest the company bears.** The deduction saves 25% of each dollar of interest, so the company bears 100% - 25% = 75%.\n3. **Multiply:** 8% × 75% = **6%**.\n4. **Check in dollars.** On $100 of new debt, interest is $8 and the tax saving is $8 × 25% = $2, so the net cost is $6, or 6%.\n\nThe mistake seen most often is starting from the coupon: 10% × 75% = **7.5%**. That is the after-tax cost of a decision made years ago. A second slip multiplies by the tax rate itself, 8% × 25% = 2%, which is the tax saved and not the cost. A third stops at 8% and leaves the deduction out.",
+          "text": "1. **Choose the rate.** The cost of new borrowing is what lenders require today, so take the 8% yield and leave the 10% coupon alone. The coupon tells you the cash interest on the old bonds, not the price of new money.\n2. **Find the share of interest the company bears.** The deduction saves 25% of each dollar of interest, so the company bears 100% - 25% = 75%.\n3. **Multiply:** 8% × 75% = **6%**.\n4. **Check in dollars.** On $100 of new debt, interest is $8 and the tax saving is $8 × 25% = $2, so the net cost is $6, or 6%.\n\nAn easy mistake is starting from the coupon: 10% × 75% = **7.5%**. That is the after-tax cost of a decision made years ago. A second slip multiplies by the tax rate itself, 8% × 25% = 2%, which is the tax saved and not the cost. A third stops at 8% and leaves the deduction out.",
           "followups": [
             "What would the answer be at a 40% tax rate?",
             "What if the bonds had been issued at par today?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-capital-structure.after-tax-cost-of-debt.card-plain": 1,
-        "bar-capital-structure.after-tax-cost-of-debt.card-steps": 2,
+        "bar-capital-structure.after-tax-cost-of-debt.card-steps": 3,
         "bar-capital-structure.after-tax-cost-of-debt.card-matters": 2,
         "bar-capital-structure.after-tax-cost-of-debt.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.capm-cost-of-equity.card-steps.v2",
+          "id": "bar-capital-structure.capm-cost-of-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the market risk premium,** which is what stocks pay above a safe investment: 9% - 4% = 5%.\n2. **Scale it to this stock.** Beta says that the stock has 1.4 times the market's systematic risk, so its holders want 1.4 times the premium: 1.4 × 5% = 7%.\n3. **Add the risk-free rate,** which every investor can earn anyway: 4% + 7% = **11%**.\n4. **Check that it makes sense.** A stock with a beta of 1.0 would cost exactly the market return: 4% + 5% = 9%. This stock is riskier than the market, so its cost should be above 9%, and 11% is.\n\nThe mistake that most often gives a wrong amount is multiplying beta by the full market return: 4% + 1.4 × 9% = 4% + 12.6% = **16.6%**. The 9% already contains the 4% risk-free rate, so this counts it again and scales it up by beta as well. Leaving out step 3 gives 7%, which is only the premium.",
+          "text": "1. **Find the market risk premium,** which is what stocks pay above a safe investment: 9% - 4% = 5%.\n2. **Scale it to this stock.** Beta says that the stock has 1.4 times the market's systematic risk, so its holders want 1.4 times the premium: 1.4 × 5% = 7%.\n3. **Add the risk-free rate,** which every investor can earn anyway: 4% + 7% = **11%**.\n4. **Check that it makes sense.** A stock with a beta of 1.0 would cost exactly the market return: 4% + 5% = 9%. This stock is riskier than the market, so its cost should be above 9%, and 11% is.\n\nAn easy mistake is multiplying beta by the full market return: 4% + 1.4 × 9% = 4% + 12.6% = **16.6%**. The 9% already contains the 4% risk-free rate, so this counts it again and scales it up by beta as well. Leaving out step 3 gives 7%, which is only the premium.",
           "followups": [
             "What if the question said the market risk premium is 9%?",
             "What would the cost be if beta fell to 0.8?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-capital-structure.capm-cost-of-equity.card-plain": 1,
-        "bar-capital-structure.capm-cost-of-equity.card-steps": 2,
+        "bar-capital-structure.capm-cost-of-equity.card-steps": 3,
         "bar-capital-structure.capm-cost-of-equity.card-matters": 3,
         "bar-capital-structure.capm-cost-of-equity.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.dividend-growth-model.card-steps.v2",
+          "id": "bar-capital-structure.dividend-growth-model.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Grow the dividend one year.** \"Just paid\" means that today's buyer has missed it, so the first dividend they receive is next year's: $2.00 × 1.05 = $2.10.\n2. **Find the dividend yield,** the cash part of the return: $2.10 ÷ $42 = 5%.\n3. **Add the growth rate,** the part that comes from rising dividends and price: 5% + 5% = **10%**.\n\nThe mistake that most often gives a wrong amount is using the $2.00 as it stands: $2.00 ÷ $42 = 4.76%, plus 5% = **9.76%**. It is close enough to 10% that nothing looks wrong, so it has to be caught in the wording, not in the answer.\n\nThe opposite slip is growing a dividend that is already next year's. If the question had said \"expected to pay $2.10\", another year of growth would give $2.205 ÷ $42 = 5.25%, and 10.25%, which is too high. A third slip is to stop after step 2 and answer 5%, which leaves out the growth.",
+          "text": "1. **Grow the dividend one year.** \"Just paid\" means that today's buyer has missed it, so the first dividend they receive is next year's: $2.00 × 1.05 = $2.10.\n2. **Find the dividend yield,** the cash part of the return: $2.10 ÷ $42 = 5%.\n3. **Add the growth rate,** the part that comes from rising dividends and price: 5% + 5% = **10%**.\n\nAn easy mistake is using the $2.00 as it stands: $2.00 ÷ $42 = 4.76%, plus 5% = **9.76%**. It is close enough to 10% that nothing looks wrong, so it has to be caught in the wording, not in the answer.\n\nThe opposite slip is growing a dividend that is already next year's. If the question had said \"expected to pay $2.10\", another year of growth would give $2.205 ÷ $42 = 5.25%, and 10.25%, which is too high. A third slip is to stop after step 2 and answer 5%, which leaves out the growth.",
           "followups": [
             "What would the cost be if the price rose to $70?",
             "What if dividends were not expected to grow at all?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-capital-structure.dividend-growth-model.card-plain": 1,
-        "bar-capital-structure.dividend-growth-model.card-steps": 2,
+        "bar-capital-structure.dividend-growth-model.card-steps": 3,
         "bar-capital-structure.dividend-growth-model.card-matters": 2,
         "bar-capital-structure.dividend-growth-model.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.cost-of-new-shares.card-steps.v2",
+          "id": "bar-capital-structure.cost-of-new-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the company receives per share.** Flotation costs come out of the price: $40 × 5% = $2, and $40 - $2 = $38.\n2. **Find the dividend yield on that amount.** The full dividend must be earned from $38: $3.80 ÷ $38 = 10%. The $3.80 is next year's dividend already, so it is not grown.\n3. **Add the growth rate:** 10% + 3% = **13%**.\n4. **Compare with retained earnings,** which have no flotation costs and use the full price: $3.80 ÷ $40 = 9.5%, and 9.5% + 3% = 12.5%. New shares cost half a point more.\n\nThe mistake that most often gives a wrong amount is adding the flotation cost to the rate: 12.5% + 5% = **17.5%**. The 5% is paid once, out of the proceeds. It is not a cost of 5% every year. Using the $40 price for new shares gives 12.5%, which is the cost of retained earnings.",
+          "text": "1. **Find what the company receives per share.** Flotation costs come out of the price: $40 × 5% = $2, and $40 - $2 = $38.\n2. **Find the dividend yield on that amount.** The full dividend must be earned from $38: $3.80 ÷ $38 = 10%. The $3.80 is next year's dividend already, so it is not grown.\n3. **Add the growth rate:** 10% + 3% = **13%**.\n4. **Compare with retained earnings,** which have no flotation costs and use the full price: $3.80 ÷ $40 = 9.5%, and 9.5% + 3% = 12.5%. New shares cost half a point more.\n\nAn easy mistake is adding the flotation cost to the rate: 12.5% + 5% = **17.5%**. The 5% is paid once, out of the proceeds. It is not a cost of 5% every year. Using the $40 price for new shares gives 12.5%, which is the cost of retained earnings.",
           "followups": [
             "What if flotation costs were 10% of the price?",
             "What if the $3.80 dividend had just been paid?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-capital-structure.cost-of-new-shares.card-plain": 1,
-        "bar-capital-structure.cost-of-new-shares.card-steps": 2,
+        "bar-capital-structure.cost-of-new-shares.card-steps": 3,
         "bar-capital-structure.cost-of-new-shares.card-matters": 2,
         "bar-capital-structure.cost-of-new-shares.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.cost-of-preferred-stock.card-steps.v2",
+          "id": "bar-capital-structure.cost-of-preferred-stock.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the net proceeds.** Only what reaches the company can be put to work: $52 - $2 = $50.\n2. **Divide the annual dividend by the net proceeds.** The dividend is fixed and has no end date, so one year is enough: $4.50 ÷ $50 = **9%**.\n3. **Leave out the tax rate.** Preferred dividends are paid from after-tax income and are not deductible, so there is no saving to subtract.\n\nThe mistake that most often gives a wrong amount is treating the dividend like interest: 9% × (1 - 25%) = **6.75%**. That would be the after-tax cost of a 9% bond.\n\nThe second mistake is dividing by the $52 price the investor paid: $4.50 ÷ $52 = 8.65%. It ignores the issuance costs, so it understates what the money costs. Adding the $2 instead of subtracting it gives $4.50 ÷ $54 = 8.33%, further off in the same direction.",
+          "text": "1. **Find the net proceeds.** Only what reaches the company can be put to work: $52 - $2 = $50.\n2. **Divide the annual dividend by the net proceeds.** The dividend is fixed and has no end date, so one year is enough: $4.50 ÷ $50 = **9%**.\n3. **Leave out the tax rate.** Preferred dividends are paid from after-tax income and are not deductible, so there is no saving to subtract.\n\nAn easy mistake is treating the dividend like interest: 9% × (1 - 25%) = **6.75%**. That would be the after-tax cost of a 9% bond.\n\nAnother mistake is dividing by the $52 price the investor paid: $4.50 ÷ $52 = 8.65%. It ignores the issuance costs, so it understates what the money costs. Adding the $2 instead of subtracting it gives $4.50 ÷ $54 = 8.33%, further off in the same direction.",
           "followups": [
             "What pretax bond rate would cost the same 9% after tax?",
             "How would higher issuance costs change the answer?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-capital-structure.cost-of-preferred-stock.card-plain": 1,
-        "bar-capital-structure.cost-of-preferred-stock.card-steps": 2,
+        "bar-capital-structure.cost-of-preferred-stock.card-steps": 3,
         "bar-capital-structure.cost-of-preferred-stock.card-matters": 2,
         "bar-capital-structure.cost-of-preferred-stock.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.wacc-computation.card-steps.v3",
+          "id": "bar-capital-structure.wacc-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the total and the weights.** $3 million + $1 million + $6 million = $10 million, so debt is 30%, preferred 10%, and common 60%. The weights must add to 100%.\n2. **Adjust the cost of debt for tax.** Interest is deductible, so the company bears 75% of it: 8% × (1 - 25%) = 6%. The other two costs are left alone.\n3. **Multiply each cost by its weight.**\n   - Debt: 30% × 6% = 1.8%\n   - Preferred: 10% × 8% = 0.8%\n   - Common: 60% × 12% = 7.2%\n4. **Add them:** 1.8% + 0.8% + 7.2% = **9.8%**.\n5. **Check the range.** An average must fall between the lowest cost (6%) and the highest (12%), and 9.8% does.\n\nThe mistake that most often gives a wrong amount is skipping step 2. Debt then adds 30% × 8% = 2.4%, and WACC comes out at **10.4%**. Adjusting the preferred stock as well gives 10% × 6% = 0.6% in place of 0.8%, and 9.6%.",
+          "text": "1. **Find the total and the weights.** $3 million + $1 million + $6 million = $10 million, so debt is 30%, preferred 10%, and common 60%. The weights must add to 100%.\n2. **Adjust the cost of debt for tax.** Interest is deductible, so the company bears 75% of it: 8% × (1 - 25%) = 6%. The other two costs are left alone.\n3. **Multiply each cost by its weight.**\n   - Debt: 30% × 6% = 1.8%\n   - Preferred: 10% × 8% = 0.8%\n   - Common: 60% × 12% = 7.2%\n4. **Add them:** 1.8% + 0.8% + 7.2% = **9.8%**.\n5. **Check the range.** An average must fall between the lowest cost (6%) and the highest (12%), and 9.8% does.\n\nAn easy mistake is skipping step 2. Debt then adds 30% × 8% = 2.4%, and WACC comes out at **10.4%**. Adjusting the preferred stock as well gives 10% × 6% = 0.6% in place of 0.8%, and 9.6%.",
           "followups": [
             "What would WACC be if the cost of common rose to 14%?",
             "What if the question told you to use book values?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-capital-structure.wacc-computation.card-plain": 1,
-        "bar-capital-structure.wacc-computation.card-steps": 3,
+        "bar-capital-structure.wacc-computation.card-steps": 4,
         "bar-capital-structure.wacc-computation.card-matters": 2,
         "bar-capital-structure.wacc-computation.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.capital-break-point.card-steps.v2",
+          "id": "bar-capital-structure.capital-break-point.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the source that runs out.** The cheaper equity is $2,400,000 of retained earnings. Debt is still available, so it sets no limit here.\n2. **Find its share of each dollar raised.** Common equity is 60% of the target mix.\n3. **Divide:** $2,400,000 ÷ 60% = **$4,000,000** of total capital.\n4. **Check the mix.** Equity is 60% × $4,000,000 = $2,400,000, exactly the retained earnings. Debt is 40% × $4,000,000 = $1,600,000. The two add to $4,000,000.\n\nThe mistake that most often gives a wrong amount is multiplying: $2,400,000 × 60% = **$1,440,000**. That cannot be right, because the total must be larger than the retained earnings when debt is raised beside them. The next is dividing by the debt weight: $2,400,000 ÷ 40% = $6,000,000, which would need $3,600,000 of equity. A third is answering $2,400,000, which forgets the debt altogether.",
+          "text": "1. **Find the source that runs out.** The cheaper equity is $2,400,000 of retained earnings. Debt is still available, so it sets no limit here.\n2. **Find its share of each dollar raised.** Common equity is 60% of the target mix.\n3. **Divide:** $2,400,000 ÷ 60% = **$4,000,000** of total capital.\n4. **Check the mix.** Equity is 60% × $4,000,000 = $2,400,000, exactly the retained earnings. Debt is 40% × $4,000,000 = $1,600,000. The two add to $4,000,000.\n\nAn easy mistake is multiplying: $2,400,000 × 60% = **$1,440,000**. That cannot be right, because the total must be larger than the retained earnings when debt is raised beside them. The next is dividing by the debt weight: $2,400,000 ÷ 40% = $6,000,000, which would need $3,600,000 of equity. A third is answering $2,400,000, which forgets the debt altogether.",
           "followups": [
             "What if the target were 50% equity?",
             "What if $600,000 of the earnings went to dividends?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-capital-structure.capital-break-point.card-plain": 1,
-        "bar-capital-structure.capital-break-point.card-steps": 2,
+        "bar-capital-structure.capital-break-point.card-steps": 3,
         "bar-capital-structure.capital-break-point.card-matters": 3,
         "bar-capital-structure.capital-break-point.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.degree-of-operating-leverage.card-steps.v2",
+          "id": "bar-capital-structure.degree-of-operating-leverage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find EBIT.** Fixed operating costs come out of contribution margin: $500,000 - $300,000 = $200,000.\n2. **Divide contribution margin by EBIT:** $500,000 ÷ $200,000 = **2.5**. This is how many times faster EBIT moves than sales.\n3. **Apply it to the change in sales:** 2.5 × 10% = **25%**.\n4. **Check it the long way.** Contribution margin moves with sales, so a 10% rise lifts it to $550,000. Fixed costs do not move. EBIT becomes $550,000 - $300,000 = $250,000, up $50,000 on a base of $200,000, which is 25%.\n\nThe mistake that most often gives a wrong amount is dividing by fixed costs instead of EBIT: $500,000 ÷ $300,000 = **1.67**, which predicts a rise of only 16.7%. Another is turning the ratio over: $200,000 ÷ $500,000 = 0.4. Any profitable company with fixed costs has a DOL above 1, so 0.4 cannot be right.",
+          "text": "1. **Find EBIT.** Fixed operating costs come out of contribution margin: $500,000 - $300,000 = $200,000.\n2. **Divide contribution margin by EBIT:** $500,000 ÷ $200,000 = **2.5**. This is how many times faster EBIT moves than sales.\n3. **Apply it to the change in sales:** 2.5 × 10% = **25%**.\n4. **Check it the long way.** Contribution margin moves with sales, so a 10% rise lifts it to $550,000. Fixed costs do not move. EBIT becomes $550,000 - $300,000 = $250,000, up $50,000 on a base of $200,000, which is 25%.\n\nAn easy mistake is dividing by fixed costs instead of EBIT: $500,000 ÷ $300,000 = **1.67**, which predicts a rise of only 16.7%. Another is turning the ratio over: $200,000 ÷ $500,000 = 0.4. Any profitable company with fixed costs has a DOL above 1, so 0.4 cannot be right.",
           "followups": [
             "What would EBIT be if sales fell 20%?",
             "What is the DOL after sales have risen 10%?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-capital-structure.degree-of-operating-leverage.card-plain": 1,
-        "bar-capital-structure.degree-of-operating-leverage.card-steps": 2,
+        "bar-capital-structure.degree-of-operating-leverage.card-steps": 3,
         "bar-capital-structure.degree-of-operating-leverage.card-matters": 2,
         "bar-capital-structure.degree-of-operating-leverage.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.financial-and-total-leverage.card-steps.v2",
+          "id": "bar-capital-structure.financial-and-total-leverage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what is left after interest.** This is the base on which EPS moves: $160,000 - $60,000 = $100,000.\n2. **Financial leverage,** from EBIT to EPS: $160,000 ÷ $100,000 = **1.6**.\n3. **Operating leverage,** from sales to EBIT: $400,000 ÷ $160,000 = 2.5.\n4. **Total leverage,** from sales to EPS: 2.5 × 1.6 = **4.0**. The direct route agrees: $400,000 ÷ $100,000 = 4.0.\n5. **Check with a 10% rise in sales.** Contribution margin becomes $440,000. Fixed operating costs stay at $240,000, so EBIT is $200,000. After $60,000 of interest, $140,000 is left, up 40% from $100,000. That is 4.0 × 10%.\n\nThe mistake that most often gives a wrong amount is adding the two degrees: 2.5 + 1.6 = **4.1**. It is close enough here to pass unnoticed. The other is dividing by interest: $160,000 ÷ $60,000 = 2.67, which is times interest earned, not financial leverage.",
+          "text": "1. **Find what is left after interest.** This is the base on which EPS moves: $160,000 - $60,000 = $100,000.\n2. **Financial leverage,** from EBIT to EPS: $160,000 ÷ $100,000 = **1.6**.\n3. **Operating leverage,** from sales to EBIT: $400,000 ÷ $160,000 = 2.5.\n4. **Total leverage,** from sales to EPS: 2.5 × 1.6 = **4.0**. The direct route agrees: $400,000 ÷ $100,000 = 4.0.\n5. **Check with a 10% rise in sales.** Contribution margin becomes $440,000. Fixed operating costs stay at $240,000, so EBIT is $200,000. After $60,000 of interest, $140,000 is left, up 40% from $100,000. That is 4.0 × 10%.\n\nAn easy mistake is adding the two degrees: 2.5 + 1.6 = **4.1**. It is close enough here to pass unnoticed. The other is dividing by interest: $160,000 ÷ $60,000 = 2.67, which is times interest earned, not financial leverage.",
           "followups": [
             "What would EPS do if sales fell 5%?",
             "What if interest doubled to $120,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-capital-structure.financial-and-total-leverage.card-plain": 1,
-        "bar-capital-structure.financial-and-total-leverage.card-steps": 2,
+        "bar-capital-structure.financial-and-total-leverage.card-steps": 3,
         "bar-capital-structure.financial-and-total-leverage.card-matters": 2,
         "bar-capital-structure.financial-and-total-leverage.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.preferred-dividends-in-leverage.card-steps.v2",
+          "id": "bar-capital-structure.preferred-dividends-in-leverage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of pretax income left after tax:** 100% - 25% = 75%. Preferred dividends have to come out of this part.\n2. **Divide the dividend by that share:** $90,000 ÷ 75% = **$120,000**. This is the pretax income needed to pay it.\n3. **Check it forward:** tax on $120,000 is $30,000, which leaves $90,000, exactly the dividend.\n4. **Use it.** With EBIT of $500,000 and no interest, the degree of financial leverage is $500,000 ÷ ($500,000 - $120,000) = $500,000 ÷ $380,000 = 1.32.\n\nThe mistake that most often gives a wrong amount is subtracting the plain **$90,000**. The denominator becomes $410,000 and the leverage 1.22, which understates the risk. The other is multiplying: $90,000 × 75% = $67,500. That is what $90,000 of deductible interest would cost after tax, which is a different question.",
+          "text": "1. **Find the share of pretax income left after tax:** 100% - 25% = 75%. Preferred dividends have to come out of this part.\n2. **Divide the dividend by that share:** $90,000 ÷ 75% = **$120,000**. This is the pretax income needed to pay it.\n3. **Check it forward:** tax on $120,000 is $30,000, which leaves $90,000, exactly the dividend.\n4. **Use it.** With EBIT of $500,000 and no interest, the degree of financial leverage is $500,000 ÷ ($500,000 - $120,000) = $500,000 ÷ $380,000 = 1.32.\n\nAn easy mistake is subtracting the plain **$90,000**. The denominator becomes $410,000 and the leverage 1.22, which understates the risk. The other is multiplying: $90,000 × 75% = $67,500. That is what $90,000 of deductible interest would cost after tax, which is a different question.",
           "followups": [
             "How would a 40% tax rate change the $120,000?",
             "What if the company also paid $50,000 of interest?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-capital-structure.preferred-dividends-in-leverage.card-plain": 1,
-        "bar-capital-structure.preferred-dividends-in-leverage.card-steps": 2,
+        "bar-capital-structure.preferred-dividends-in-leverage.card-steps": 3,
         "bar-capital-structure.preferred-dividends-in-leverage.card-matters": 3,
         "bar-capital-structure.preferred-dividends-in-leverage.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.debt-service-coverage.card-steps.v2",
+          "id": "bar-capital-structure.debt-service-coverage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash the business brings in.** Depreciation and amortization were deducted to get EBIT but used no cash, so add them back: $500,000 + $100,000 = $600,000, which is EBITDA.\n2. **Find everything due to the lender this year:** $100,000 of interest + $300,000 of principal = $400,000.\n3. **Divide:** $600,000 ÷ $400,000 = **1.5**. The company brings in $1.50 for each $1.00 it must pay.\n4. **See the cushion.** EBITDA could fall by $600,000 - $400,000 = $200,000, or a third, before the payments are no longer covered.\n\nThe mistake that most often gives a wrong amount is leaving principal out of the denominator: $600,000 ÷ $100,000 = **6.0**. It makes the company look four times as safe as it is. Forgetting to add back depreciation and amortization errs the other way: $500,000 ÷ $400,000 = 1.25.",
+          "text": "1. **Find the cash the business brings in.** Depreciation and amortization were deducted to get EBIT but used no cash, so add them back: $500,000 + $100,000 = $600,000, which is EBITDA.\n2. **Find everything due to the lender this year:** $100,000 of interest + $300,000 of principal = $400,000.\n3. **Divide:** $600,000 ÷ $400,000 = **1.5**. The company brings in $1.50 for each $1.00 it must pay.\n4. **See the cushion.** EBITDA could fall by $600,000 - $400,000 = $200,000, or a third, before the payments are no longer covered.\n\nAn easy mistake is leaving principal out of the denominator: $600,000 ÷ $100,000 = **6.0**. It makes the company look four times as safe as it is. Forgetting to add back depreciation and amortization errs the other way: $500,000 ÷ $400,000 = 1.25.",
           "followups": [
             "What if the agreement also subtracted $80,000 of taxes?",
             "How far could EBITDA fall under a 1.25 minimum?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-capital-structure.debt-service-coverage.card-plain": 1,
-        "bar-capital-structure.debt-service-coverage.card-steps": 2,
+        "bar-capital-structure.debt-service-coverage.card-steps": 3,
         "bar-capital-structure.debt-service-coverage.card-matters": 3,
         "bar-capital-structure.debt-service-coverage.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.covenant-borrowing-room.card-steps.v2",
+          "id": "bar-capital-structure.covenant-borrowing-room.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the most debt the covenant allows.** The limit is 2.0 times equity: 2.0 × $1,000,000 = $2,000,000.\n2. **Subtract the debt already owed:** $2,000,000 - $1,500,000 = **$500,000**.\n3. **Check the ratio after borrowing.** Equity has not changed, because a loan is not a contribution by owners: $2,000,000 ÷ $1,000,000 = 2.0, exactly at the limit.\n4. **Test the other covenants with the new debt included.** At 8%, for example, $500,000 adds $40,000 of interest, which lowers times interest earned.\n\nThe mistake that most often gives a wrong amount is stopping at step 1 and answering **$2,000,000**. That is the total debt allowed, not the new debt. If the company borrowed that much, debt would be $3,500,000 and the ratio 3.5. Another slip is adding the new loan to equity, as if both sides grew together.",
+          "text": "1. **Find the most debt the covenant allows.** The limit is 2.0 times equity: 2.0 × $1,000,000 = $2,000,000.\n2. **Subtract the debt already owed:** $2,000,000 - $1,500,000 = **$500,000**.\n3. **Check the ratio after borrowing.** Equity has not changed, because a loan is not a contribution by owners: $2,000,000 ÷ $1,000,000 = 2.0, exactly at the limit.\n4. **Test the other covenants with the new debt included.** At 8%, for example, $500,000 adds $40,000 of interest, which lowers times interest earned.\n\nAn easy mistake is stopping at step 1 and answering **$2,000,000**. That is the total debt allowed, not the new debt. If the company borrowed that much, debt would be $3,500,000 and the ratio 3.5. Another slip is adding the new loan to equity, as if both sides grew together.",
           "followups": [
             "What if the company first retained $100,000 of profit?",
             "What would the ratio be after borrowing $600,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-capital-structure.covenant-borrowing-room.card-plain": 1,
-        "bar-capital-structure.covenant-borrowing-room.card-steps": 2,
+        "bar-capital-structure.covenant-borrowing-room.card-steps": 3,
         "bar-capital-structure.covenant-borrowing-room.card-matters": 3,
         "bar-capital-structure.covenant-borrowing-room.card-detail": 1
       }
@@ -966,9 +966,9 @@
       "hash": "dbfb937ae794",
       "answers": [
         {
-          "id": "bar-capital-structure.technical-default.card-detail.v1",
+          "id": "bar-capital-structure.technical-default.card-detail.v2",
           "preset": "card-detail",
-          "text": "A loan agreement holds many promises, and paying on time is only one of them. When the borrower breaks another, such as a minimum current ratio or a limit on dividends, it is in default under the contract even though no money is owed. \"Technical\" separates this from a **payment default**, where interest or principal is missed.\n\nThe word makes it sound minor, but the lender gains real rights:\n\n- **Accelerate the loan.** The full balance becomes due at once. Few companies could pay a long-term loan on demand, so this is the strongest threat.\n- **Charge a penalty rate.** The loan continues, at a higher cost.\n- **Freeze credit lines.** The borrower loses the cash it was counting on for payroll or inventory.\n\nThese are things the lender **may** do. Often it does not call the loan. It negotiates instead, and it may grant a waiver, a promise not to act on the violation, in exchange for a fee or tighter terms.\n\nThe violation affects the financial statements even if the lender does nothing. If it makes the debt callable at the balance sheet date, the debt is generally classified as current, whatever its maturity date, unless a waiver or a likely cure meets the rules for an exception.\n\nTwo traps appear on the exam. One is a choice that says there is no default because payments are current. The other says that the lender **must** demand repayment. Neither is true.",
+          "text": "A loan agreement holds many promises, and paying on time is only one of them. When the borrower breaks another, such as a minimum current ratio or a limit on dividends, it is in default under the contract even though no payment is overdue. \"Technical\" separates this from a **payment default**, where interest or principal is missed.\n\nThe word makes it sound minor, but the lender gains real rights:\n\n- **Accelerate the loan.** The full balance becomes due at once. Few companies could pay a long-term loan on demand, so this is the strongest threat.\n- **Charge a penalty rate.** The loan continues, at a higher cost.\n- **Freeze credit lines.** The borrower loses the cash it was counting on for payroll or inventory.\n\nThese are things the lender **may** do. Often it does not call the loan. It negotiates instead, and it may grant a waiver, a promise not to act on the violation, in exchange for a fee or tighter terms.\n\nThe violation affects the financial statements even if the lender does nothing. If it makes the debt callable at the balance sheet date, the debt is generally classified as current, whatever its maturity date, unless a waiver or a likely cure meets the rules for an exception.\n\nOn the exam, watch for two traps. One is a choice that says there is no default because payments are current. The other says that the lender **must** demand repayment. Neither is true.",
           "followups": [
             "What must a waiver do to keep the debt noncurrent?",
             "Which covenants set ratio limits for the borrower?",
@@ -1006,7 +1006,7 @@
         "bar-capital-structure.technical-default.card-plain": 1,
         "bar-capital-structure.technical-default.card-example": 2,
         "bar-capital-structure.technical-default.card-matters": 3,
-        "bar-capital-structure.technical-default.card-detail": 1
+        "bar-capital-structure.technical-default.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.eps-debt-vs-equity.card-steps.v2",
+          "id": "bar-capital-structure.eps-debt-vs-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Borrow:**\n\n1. Interest is a fixed charge that comes out before tax: $1,000,000 × 8% = $80,000.\n2. Pretax income: $400,000 - $80,000 = $320,000.\n3. Net income, after 25% tax: $320,000 × 75% = $240,000.\n4. EPS, with no new shares: $240,000 ÷ 100,000 = **$2.40**.\n\n**Issue stock:**\n\n1. There is no interest, so pretax income equals EBIT: $400,000.\n2. Net income: $400,000 × 75% = $300,000.\n3. EPS, using every share outstanding after the issue: $300,000 ÷ 150,000 = **$2.00**.\n\nThe mistake that most often gives a wrong amount is dividing the stock plan's income by the old share count: $300,000 ÷ 100,000 = **$3.00**. That makes stock look better than debt and reverses the conclusion. Another is subtracting interest after tax instead of before: $300,000 - $80,000 = $220,000, or $2.20 a share, which loses the tax saving on the interest.",
+          "text": "**Borrow:**\n\n1. Interest is a fixed charge that comes out before tax: $1,000,000 × 8% = $80,000.\n2. Pretax income: $400,000 - $80,000 = $320,000.\n3. Net income, after 25% tax: $320,000 × 75% = $240,000.\n4. EPS, with no new shares: $240,000 ÷ 100,000 = **$2.40**.\n\n**Issue stock:**\n\n1. There is no interest, so pretax income equals EBIT: $400,000.\n2. Net income: $400,000 × 75% = $300,000.\n3. EPS, using every share outstanding after the issue: $300,000 ÷ 150,000 = **$2.00**.\n\nAn easy mistake is dividing the stock plan's income by the old share count: $300,000 ÷ 100,000 = **$3.00**. That makes stock look better than debt and reverses the conclusion. Another is subtracting interest after tax instead of before: $300,000 - $80,000 = $220,000, or $2.20 a share, which loses the tax saving on the interest.",
           "followups": [
             "What would EPS be under each plan at $200,000 of EBIT?",
             "At what price were the new shares sold?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-capital-structure.eps-debt-vs-equity.card-plain": 1,
-        "bar-capital-structure.eps-debt-vs-equity.card-steps": 2,
+        "bar-capital-structure.eps-debt-vs-equity.card-steps": 3,
         "bar-capital-structure.eps-debt-vs-equity.card-matters": 2,
         "bar-capital-structure.eps-debt-vs-equity.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.eps-indifference-point.card-steps.v2",
+          "id": "bar-capital-structure.eps-indifference-point.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write pretax earnings per share for each plan.** Borrow: (EBIT - $100,000) ÷ 400,000. Stock: EBIT ÷ 500,000. Tax would multiply both by the same fraction, so leave it out.\n2. **Set them equal and cross-multiply:** 500,000 × (EBIT - $100,000) = 400,000 × EBIT.\n3. **Simplify.** Dividing both sides by 100,000 gives 5 × EBIT - $500,000 = 4 × EBIT, so EBIT = **$500,000**.\n4. **Check both plans.** Borrow: $400,000 ÷ 400,000 = $1.00. Stock: $500,000 ÷ 500,000 = $1.00. They match.\n5. **Find which side favors debt.** Try $600,000. Borrow: $500,000 ÷ 400,000 = $1.25. Stock: $600,000 ÷ 500,000 = $1.20. Debt is ahead above the point.\n\nThe mistake that most often gives a wrong amount is mixing up the share counts, so that the loan plan gets the 500,000 shares. The equation then gives EBIT of **-$400,000**, which makes no sense. A negative answer means that the shares are on the wrong sides.",
+          "text": "1. **Write pretax earnings per share for each plan.** Borrow: (EBIT - $100,000) ÷ 400,000. Stock: EBIT ÷ 500,000. Tax would multiply both by the same fraction, so leave it out.\n2. **Set them equal and cross-multiply:** 500,000 × (EBIT - $100,000) = 400,000 × EBIT.\n3. **Simplify.** Dividing both sides by 100,000 gives 5 × EBIT - $500,000 = 4 × EBIT, so EBIT = **$500,000**.\n4. **Check both plans.** Borrow: $400,000 ÷ 400,000 = $1.00. Stock: $500,000 ÷ 500,000 = $1.00. They match.\n5. **Find which side favors debt.** Try $600,000. Borrow: $500,000 ÷ 400,000 = $1.25. Stock: $600,000 ÷ 500,000 = $1.20. Debt is ahead above the point.\n\nAn easy mistake is mixing up the share counts, so that the loan plan gets the 500,000 shares. The equation then gives EBIT of **-$400,000**, which makes no sense. A negative answer means that the shares are on the wrong sides.",
           "followups": [
             "What are the EPS figures at $400,000 of EBIT?",
             "What if the interest were $150,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-capital-structure.eps-indifference-point.card-plain": 1,
-        "bar-capital-structure.eps-indifference-point.card-steps": 2,
+        "bar-capital-structure.eps-indifference-point.card-steps": 3,
         "bar-capital-structure.eps-indifference-point.card-matters": 2,
         "bar-capital-structure.eps-indifference-point.card-detail": 1
       }
@@ -1254,9 +1254,9 @@
       "hash": "5ea9c3f8bd52",
       "answers": [
         {
-          "id": "bar-capital-structure.debt-and-roe.card-detail.v1",
+          "id": "bar-capital-structure.debt-and-roe.card-detail.v2",
           "preset": "card-detail",
-          "text": "Lenders take a fixed payment, and shareholders get whatever the borrowed money earns beyond it. If the new assets earn more than the loan costs, the difference is extra income on equity that has not grown. Return on equity (ROE) is net income ÷ equity, so it rises. If they earn less, shareholders make up the shortfall, and it falls. If the two are equal, net income does not change, and neither does ROE.\n\n**Compare like with like.** Both rates must be after tax. An 8% loan costs 6% after tax at a 25% rate, so assets that earn 7% after tax pass, though 7% is less than 8%. Comparing an after-tax return with a pretax interest rate is the usual error.\n\n**The hurdle is the cost of the debt, not the current ROE.** A company with an ROE of 12% can raise it with assets that earn only 9%, if the debt costs 6%. New **equity** is different. It adds to the bottom of the ratio, so ROE falls unless the new assets earn more than the existing ROE.\n\n**What happens either way.**\n\n- **Times interest earned** falls, unless the new EBIT grows in proportion to the interest.\n- **Net income swings more,** because interest does not shrink in a bad year.\n\nSo a higher ROE is not proof of a better business. It may come from better operations or only from more debt, and the equity multiplier, total assets ÷ total equity, helps to tell the two apart.",
+          "text": "Lenders take a fixed payment, and shareholders get whatever the borrowed money earns beyond it. If the new assets earn more than the loan costs, the difference is extra income on equity that has not grown. Return on equity (ROE) is net income ÷ equity, so it rises. If they earn less, shareholders make up the shortfall, and it falls. If the two are equal, net income does not change, and neither does ROE.\n\n**Compare like with like.** Both rates must be after tax. An 8% loan costs 6% after tax at a 25% rate, so assets that earn 7% after tax pass, though 7% is less than 8%. Comparing an after-tax return with a pretax interest rate is an error to watch for.\n\n**The hurdle is the cost of the debt, not the current ROE.** A company with an ROE of 12% can raise it with assets that earn only 9%, if the debt costs 6%. New **equity** is different. It adds to the bottom of the ratio, so ROE falls unless the new assets earn more than the existing ROE.\n\n**What happens either way.**\n\n- **Times interest earned** falls, unless the new EBIT grows in proportion to the interest.\n- **Net income swings more,** because interest does not shrink in a bad year.\n\nSo a higher ROE is not proof of a better business. It may come from better operations or only from more debt, and the equity multiplier, total assets ÷ total equity, helps to tell the two apart.",
           "followups": [
             "What does the equity multiplier show?",
             "How does debt affect EPS under the same test?",
@@ -1294,7 +1294,7 @@
         "bar-capital-structure.debt-and-roe.card-plain": 1,
         "bar-capital-structure.debt-and-roe.card-example": 3,
         "bar-capital-structure.debt-and-roe.card-matters": 2,
-        "bar-capital-structure.debt-and-roe.card-detail": 1
+        "bar-capital-structure.debt-and-roe.card-detail": 2
       }
     },
     {
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.bond-conversion-entry.card-steps.v2",
+          "id": "bar-capital-structure.bond-conversion-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the debt at its carrying amount.** The bonds are carried at $1,000,000, so debit convertible bonds payable for $1,000,000.\n2. **Record the par value of the new shares:** 40,000 × $1 = $40,000, credited to common stock.\n3. **Put the rest in additional paid-in capital.** Equity must rise by what the debt fell: $1,000,000 - $40,000 = **$960,000**.\n4. **Check the entry.** The credits are $40,000 + $960,000 = $1,000,000, equal to the debit. There is no room for a gain or loss.\n\n```journal\nDr. Convertible bonds payable[l] 1,000,000\nCr. Common stock[e] 40,000\nCr. Additional paid-in capital[e] 960,000\n```\n\nThe mistake that most often gives a wrong amount is recording the shares at market: 40,000 × $30 = $1,200,000. Additional paid-in capital would then be **$1,160,000**, and a $200,000 loss would be needed to balance the entry. Leave the $30 out, and find additional paid-in capital last, as the balancing amount.",
+          "text": "1. **Remove the debt at its carrying amount.** The bonds are carried at $1,000,000, so debit convertible bonds payable for $1,000,000.\n2. **Record the par value of the new shares:** 40,000 × $1 = $40,000, credited to common stock.\n3. **Put the rest in additional paid-in capital.** Equity must rise by what the debt fell: $1,000,000 - $40,000 = **$960,000**.\n4. **Check the entry.** The credits are $40,000 + $960,000 = $1,000,000, equal to the debit. There is no room for a gain or loss.\n\n```journal\nDr. Convertible bonds payable[l] 1,000,000\nCr. Common stock[e] 40,000\nCr. Additional paid-in capital[e] 960,000\n```\n\nAn easy mistake is recording the shares at market: 40,000 × $30 = $1,200,000. Additional paid-in capital would then be **$1,160,000**, and a $200,000 loss would be needed to balance the entry. Leave the $30 out, and find additional paid-in capital last, as the balancing amount.",
           "followups": [
             "What if the carrying amount were $980,000?",
             "What if the par value were $5 a share?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-capital-structure.bond-conversion-entry.card-plain": 1,
-        "bar-capital-structure.bond-conversion-entry.card-steps": 2,
+        "bar-capital-structure.bond-conversion-entry.card-steps": 3,
         "bar-capital-structure.bond-conversion-entry.card-matters": 3,
         "bar-capital-structure.bond-conversion-entry.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.conversion-effect-on-eps.card-steps.v2",
+          "id": "bar-capital-structure.conversion-effect-on-eps.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interest that stops:** $1,000,000 × 6% = $60,000 a year.\n2. **Take it after tax.** The deduction is lost too, so the company keeps only 75% of the saving: $60,000 × (1 - 25%) = $45,000.\n3. **Spread it over the new shares:** $45,000 ÷ 50,000 = **$0.90** for each new share.\n4. **Compare with EPS before conversion.** Above $0.90, conversion lowers EPS. Below it, conversion raises EPS.\n5. **Test it.** Take 200,000 shares and net income of $400,000, an EPS of $2.00. After conversion: $445,000 ÷ 250,000 = $1.78. EPS was above $0.90, and it fell, as expected.\n\nThe mistake that most often gives a wrong amount is skipping the tax: $60,000 ÷ 50,000 = **$1.20**. A company with EPS of $1.00 would then expect conversion to raise it, when it would really fall. Dividing by all the shares outstanding afterward, instead of only the new ones, is the other common slip.",
+          "text": "1. **Find the interest that stops:** $1,000,000 × 6% = $60,000 a year.\n2. **Take it after tax.** The deduction is lost too, so the company keeps only 75% of the saving: $60,000 × (1 - 25%) = $45,000.\n3. **Spread it over the new shares:** $45,000 ÷ 50,000 = **$0.90** for each new share.\n4. **Compare with EPS before conversion.** Above $0.90, conversion lowers EPS. Below it, conversion raises EPS.\n5. **Test it.** Take 200,000 shares and net income of $400,000, an EPS of $2.00. After conversion: $445,000 ÷ 250,000 = $1.78. EPS was above $0.90, and it fell, as expected.\n\nAn easy mistake is skipping the tax: $60,000 ÷ 50,000 = **$1.20**. A company with EPS of $1.00 would then expect conversion to raise it, when it would really fall. Dividing by all the shares outstanding afterward, instead of only the new ones, is another easy slip.",
           "followups": [
             "What happens if EPS before conversion is $0.60?",
             "What if the tax rate were 40%?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "bar-capital-structure.conversion-effect-on-eps.card-plain": 1,
-        "bar-capital-structure.conversion-effect-on-eps.card-steps": 2,
+        "bar-capital-structure.conversion-effect-on-eps.card-steps": 3,
         "bar-capital-structure.conversion-effect-on-eps.card-matters": 3,
         "bar-capital-structure.conversion-effect-on-eps.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-structure.interest-tax-shield.card-steps.v2",
+          "id": "bar-capital-structure.interest-tax-shield.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the deduction.** All $200,000 of interest comes off taxable income.\n2. **Multiply by the tax rate,** because that is the tax each deducted dollar would have borne: $200,000 × 25% = **$50,000** a year.\n3. **Check it with two tax bills.** Take EBIT of $1,000,000. With no debt, tax is $1,000,000 × 25% = $250,000. With the interest, tax is ($1,000,000 - $200,000) × 25% = $200,000. The difference is $50,000.\n4. **Find what the company still bears:** $200,000 - $50,000 = $150,000.\n\nThe mistake that most often gives a wrong amount is answering with step 4, **$150,000**, by multiplying by 75% instead of 25%. That is the after-tax cost of the interest, not the tax saved. Another is applying the 25% to the amount borrowed instead of to the interest. On a $2,500,000 loan at 8%, that would give $625,000, more than three times the interest itself.",
+          "text": "1. **Find the deduction.** All $200,000 of interest comes off taxable income.\n2. **Multiply by the tax rate,** because that is the tax each deducted dollar would have borne: $200,000 × 25% = **$50,000** a year.\n3. **Check it with two tax bills.** Take EBIT of $1,000,000. With no debt, tax is $1,000,000 × 25% = $250,000. With the interest, tax is ($1,000,000 - $200,000) × 25% = $200,000. The difference is $50,000.\n4. **Find what the company still bears:** $200,000 - $50,000 = $150,000.\n\nAn easy mistake is answering with step 4, **$150,000**, by multiplying by 75% instead of 25%. That is the after-tax cost of the interest, not the tax saved. Another is applying the 25% to the amount borrowed instead of to the interest. On a $2,500,000 loan at 8%, that would give $625,000, more than three times the interest itself.",
           "followups": [
             "What would the shield be at a 40% tax rate?",
             "How much interest would save $80,000 of tax?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "bar-capital-structure.interest-tax-shield.card-plain": 1,
-        "bar-capital-structure.interest-tax-shield.card-steps": 2,
+        "bar-capital-structure.interest-tax-shield.card-steps": 3,
         "bar-capital-structure.interest-tax-shield.card-matters": 3,
         "bar-capital-structure.interest-tax-shield.card-detail": 1
       }

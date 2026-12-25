@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps.v2",
+          "id": "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest on the notes outstanding all year.** $1,000,000 × 5% = $50,000. A full year applies, so no adjustment for time is needed.\n2. **Interest on the October notes.** They were outstanding for October, November, and December: $800,000 × 5% × 3/12 = $10,000.\n3. **Add them.** $50,000 + $10,000 = **$60,000** expected.\n4. **Compare with the books.** $90,000 - $60,000 = $30,000 more than the known debt explains.\n5. **Turn the gap into a loan size.** $30,000 ÷ 5% = **$600,000** of 5% debt for a year. This tells the auditor roughly how large a borrowing to look for.\n\nThe most common mistake is to charge the October notes for a full year: $800,000 × 5% = $40,000. The expectation then becomes $50,000 + $40,000 = $90,000. That matches the recorded amount exactly, so the test shows no difference and the auditor stops looking. Check the borrowing date before you multiply.",
+          "text": "1. **Interest on the notes outstanding all year.** $1,000,000 × 5% = $50,000. A full year applies, so no adjustment for time is needed.\n2. **Interest on the October notes.** They were outstanding for October, November, and December: $800,000 × 5% × 3/12 = $10,000.\n3. **Add them.** $50,000 + $10,000 = **$60,000** expected.\n4. **Compare with the books.** $90,000 - $60,000 = $30,000 more than the known debt explains.\n5. **Turn the gap into a loan size.** $30,000 ÷ 5% = **$600,000** of 5% debt for a year. This tells the auditor roughly how large a borrowing to look for.\n\nAn easy mistake is to charge the October notes for a full year: $800,000 × 5% = $40,000. The expectation then becomes $50,000 + $40,000 = $90,000. That matches the recorded amount exactly, so the test shows no difference and the auditor stops looking. Check the borrowing date before you multiply.",
           "followups": [
             "What if the second notes were issued on July 1?",
             "What if recorded interest were $52,000?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "aud-auditing-debt-and-equity.interest-expense-expectation.card-plain": 1,
-        "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps": 2,
+        "aud-auditing-debt-and-equity.interest-expense-expectation.card-steps": 3,
         "aud-auditing-debt-and-equity.interest-expense-expectation.card-matters": 2,
         "aud-auditing-debt-and-equity.interest-expense-expectation.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "c4375d2d93ff",
       "answers": [
         {
-          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-detail.v1",
+          "id": "aud-auditing-debt-and-equity.testing-for-ghosts.card-detail.v2",
           "preset": "card-detail",
-          "text": "A ghost employee is someone who is paid and should not be: a name that belongs to nobody, or a former employee who was never taken off the payroll. Ghosts exist in one place only, among the people being paid. So the sample has to start there.\n\n**From the payroll register to HR files** asks, \"Is everyone who was paid a real, authorized employee?\" A made-up name has no hiring record. The auditor also compares the pay rate with the approved one and looks for a termination date.\n\n**From HR files to the payroll register** asks, \"Is every employee on the payroll?\" That is a completeness test. It cannot find a ghost, because a ghost has no HR file to start from.\n\n**Analytics** cover the whole file instead of a sample, and look for the marks ghosts leave:\n\n- Two employees sharing a bank account or an address.\n- No tax withholdings, since nobody will file a return for a fake person.\n- Payments after a termination date.\n\nA match is a reason to look, not proof. Two employees who are married may share an account.\n\n**Prevention** is separation of duties. Human resources authorizes who is hired and at what rate. Payroll computes the pay. The treasurer releases it. A person who can both add a name and collect the money needs no help.",
+          "text": "A ghost employee is someone who is paid and should not be: a name that belongs to nobody, or a former employee who was never taken off the payroll. Ghosts exist in one place only, among the people being paid. So the sample has to start there.\n\n**From the payroll register to HR files** asks, \"Is everyone who was paid a real, authorized employee?\" A made-up name has no hiring record. The auditor also compares the pay rate with the approved one and looks for a termination date.\n\n**From HR files to the payroll register** asks, \"Is every employee on the payroll?\" That is a completeness test. It cannot find a made-up ghost, because that name has no HR file to start from.\n\n**Analytics** cover the whole file instead of a sample, and look for the marks ghosts leave:\n\n- Two employees sharing a bank account or an address.\n- No tax withholdings, since nobody will file a return for a fake person.\n- Payments after a termination date.\n\nA match is a reason to look, not proof. Two employees who are married may share an account.\n\n**Prevention** is separation of duties. Human resources authorizes who is hired and at what rate. Payroll computes the pay. The treasurer releases it. A person who can both add a name and collect the money needs no help.",
           "followups": [
             "What does observing a surprise payroll distribution add?",
             "Why would analytical procedures often miss one ghost?",
@@ -478,7 +478,7 @@
         "aud-auditing-debt-and-equity.testing-for-ghosts.card-plain": 1,
         "aud-auditing-debt-and-equity.testing-for-ghosts.card-example": 2,
         "aud-auditing-debt-and-equity.testing-for-ghosts.card-matters": 2,
-        "aud-auditing-debt-and-equity.testing-for-ghosts.card-detail": 1
+        "aud-auditing-debt-and-equity.testing-for-ghosts.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps.v2",
+          "id": "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the pay period between the years.** Ten working days in all, 3 of them in Year 1. The Year 1 share is 3/10.\n2. **Apply the share to the gross pay.** $150,000 × 3/10 = $45,000. These wages were earned in Year 1 and are unpaid at year-end.\n3. **Check with a daily rate.** $150,000 ÷ 10 = $15,000 a day, and 3 × $15,000 = $45,000.\n4. **Record it at the end of Year 1:**\n\n```journal\nDr. Wages expense[x] 45,000\nCr. Accrued wages payable[l] 45,000\n```\n\nThe most common mistake is to use the days that fell in Year 2: $150,000 × 7/10 = $105,000. That is the part Year 2 should bear. Read the question again to see which days it gives you, since some versions state the Year 2 days. A second slip is to accrue the whole $150,000 because it is unpaid at year-end, which charges Year 1 for work that had not been done yet.",
+          "text": "1. **Split the pay period between the years.** Ten working days in all, 3 of them in Year 1. The Year 1 share is 3/10.\n2. **Apply the share to the gross pay.** $150,000 × 3/10 = $45,000. These wages were earned in Year 1 and are unpaid at year-end.\n3. **Check with a daily rate.** $150,000 ÷ 10 = $15,000 a day, and 3 × $15,000 = $45,000.\n4. **Record it at the end of Year 1:**\n\n```journal\nDr. Wages expense[x] 45,000\nCr. Accrued wages payable[l] 45,000\n```\n\nAn easy mistake is to use the days that fell in Year 2: $150,000 × 7/10 = $105,000. That is the part Year 2 should bear. Read the question again to see which days it gives you, since some versions state the Year 2 days. A second slip is to accrue the whole $150,000 because it is unpaid at year-end, which charges Year 1 for work that had not been done yet.",
           "followups": [
             "What if one of the ten days were an unpaid holiday?",
             "What would the accrual be with 6 of 10 days in Year 1?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "aud-auditing-debt-and-equity.accrued-payroll-computation.card-plain": 1,
-        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps": 2,
+        "aud-auditing-debt-and-equity.accrued-payroll-computation.card-steps": 3,
         "aud-auditing-debt-and-equity.accrued-payroll-computation.card-matters": 2,
         "aud-auditing-debt-and-equity.accrued-payroll-computation.card-detail": 1
       }

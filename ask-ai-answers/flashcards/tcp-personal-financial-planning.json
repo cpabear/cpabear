@@ -6,9 +6,9 @@
       "hash": "9d86cf7875f9",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-detail.v1",
+          "id": "tcp-personal-financial-planning.traditional-vs-roth-ira.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both accounts let savings grow without yearly tax. What separates them is the year in which the tax is paid.\n\n**Traditional: tax later.** A contribution is often deductible, so it goes in before tax. Neither that money nor its growth has ever been taxed, so withdrawals are ordinary income. If some contributions were not deductible, that part is basis and comes back tax-free. The tax cannot be put off forever: required minimum distributions (RMDs) start by April 1 of the year after the owner reaches the applicable age, 73 or 75 depending on the year of birth.\n\n**Roth: tax now.** The contribution comes from income that has already been taxed, so there is no deduction. In return, the growth is never taxed if the withdrawal is qualified. The government has no tax waiting to be collected, so it does not force the owner to take money out.\n\n**Income works differently in each.** For a traditional IRA, high income can take away the deduction, and only if the taxpayer or spouse is covered by an employer plan. The contribution is still allowed. For a Roth IRA, high income takes away the right to contribute at all.\n\nThe combined limit is the usual trap. It is one amount for both kinds of IRA, not one amount for each, so every dollar put in one leaves a dollar less for the other.",
+          "text": "Both accounts let savings grow without yearly tax. What separates them is the year in which the tax is paid.\n\n**Traditional: tax later.** A contribution is often deductible, so it goes in before tax. Neither that money nor its growth has ever been taxed, so withdrawals are ordinary income. If some contributions were not deductible, that part is basis and comes back tax-free. The tax cannot be put off forever: required minimum distributions (RMDs) start by April 1 of the year after the owner reaches the applicable age, 73 or 75 depending on the year of birth.\n\n**Roth: tax now.** The contribution comes from income that has already been taxed, so there is no deduction. In return, the growth is never taxed if the withdrawal is qualified. The government has no tax waiting to be collected, so it does not force the owner to take money out.\n\n**Income works differently in each.** For a traditional IRA, high income can take away the deduction, and only if the taxpayer or spouse is covered by an employer plan. The contribution is still allowed. For a Roth IRA, high income takes away the right to contribute at all.\n\nThe combined limit is a trap to watch for. It is one amount for both kinds of IRA, not one amount for each, so every dollar put in one leaves a dollar less for the other.",
           "followups": [
             "When is a Roth withdrawal qualified?",
             "How do high earners get money into a Roth?",
@@ -46,7 +46,7 @@
         "tcp-personal-financial-planning.traditional-vs-roth-ira.card-plain": 2,
         "tcp-personal-financial-planning.traditional-vs-roth-ira.card-example": 3,
         "tcp-personal-financial-planning.traditional-vs-roth-ira.card-matters": 3,
-        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-detail": 1
+        "tcp-personal-financial-planning.traditional-vs-roth-ira.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-steps.v2",
+          "id": "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the income.** The IRA is all pretax, so the full **$20,000** is ordinary income. This comes first because no exception changes it.\n2. **Check the age.** The owner is 45, under 59½, so the additional tax applies unless an exception covers the money.\n3. **Measure the exception.** It covers qualified college costs paid this year for a child: $12,000.\n4. **Find the part left exposed.** $20,000 - $12,000 = $8,000.\n5. **Apply the additional tax.** 10% × $8,000 = **$800**.\n\nThe most common wrong amount is $2,000, which is 10% × $20,000. It ignores the exception altogether. Letting the exception wipe out the whole additional tax gives $0, which is wrong the other way, since $8,000 did not go to college. And reporting only $8,000 of income understates it by $12,000, because the exception never reaches the income tax.",
+          "text": "1. **Find the income.** The IRA is all pretax, so the full **$20,000** is ordinary income. This comes first because no exception changes it.\n2. **Check the age.** The owner is 45, under 59½, so the additional tax applies unless an exception covers the money.\n3. **Measure the exception.** It covers qualified college costs paid this year for a child: $12,000.\n4. **Find the part left exposed.** $20,000 - $12,000 = $8,000.\n5. **Apply the additional tax.** 10% × $8,000 = **$800**.\n\nA wrong amount to watch for is $2,000, which is 10% × $20,000. It ignores the exception altogether. Letting the exception wipe out the whole additional tax gives $0, which is wrong the other way, since $8,000 did not go to college. And reporting only $8,000 of income understates it by $12,000, because the exception never reaches the income tax.",
           "followups": [
             "What if the college costs had been $25,000?",
             "Does a scholarship reduce the qualified costs?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-plain": 1,
-        "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-steps": 2,
+        "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-steps": 3,
         "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-matters": 2,
         "tcp-personal-financial-planning.early-ira-withdrawal-exception.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.roth-withdrawal-order.card-steps.v2",
+          "id": "tcp-personal-financial-planning.roth-withdrawal-order.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take contributions out first.** The first $30,000 of the withdrawal is contributions, free of tax and penalty. That leaves $35,000 - $30,000 = $5,000 to place.\n2. **Check for conversions.** They would come next, but there are none.\n3. **Reach the earnings.** The remaining $5,000 comes out of the $12,000 of earnings. At 45 with no exception, the withdrawal is not qualified, so **$5,000** is ordinary income.\n4. **Add the additional tax.** 10% × $5,000 = **$500**.\n5. **See what is left.** $42,000 - $35,000 = $7,000, all of it earnings.\n\nThe usual mistake is to split the withdrawal in proportion to the account. Earnings are $12,000 ÷ $42,000 of it, so that method taxes $35,000 × $12,000 ÷ $42,000 = $10,000 and charges a $1,000 additional tax, twice the right amounts. That method belongs to a traditional IRA with basis, not to a Roth IRA.",
+          "text": "1. **Take contributions out first.** The first $30,000 of the withdrawal is contributions, free of tax and penalty. That leaves $35,000 - $30,000 = $5,000 to place.\n2. **Check for conversions.** They would come next, but there are none.\n3. **Reach the earnings.** The remaining $5,000 comes out of the $12,000 of earnings. At 45 with no exception, the withdrawal is not qualified, so **$5,000** is ordinary income.\n4. **Add the additional tax.** 10% × $5,000 = **$500**.\n5. **See what is left.** $42,000 - $35,000 = $7,000, all of it earnings.\n\nAn easy mistake is to split the withdrawal in proportion to the account. Earnings are $12,000 ÷ $42,000 of it, so that method taxes $35,000 × $12,000 ÷ $42,000 = $10,000 and charges a $1,000 additional tax, twice the right amounts. That method belongs to a traditional IRA with basis, not to a Roth IRA.",
           "followups": [
             "How would the next $7,000 withdrawal be taxed?",
             "What if $10,000 of the account came from a conversion?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.roth-withdrawal-order.card-plain": 1,
-        "tcp-personal-financial-planning.roth-withdrawal-order.card-steps": 2,
+        "tcp-personal-financial-planning.roth-withdrawal-order.card-steps": 3,
         "tcp-personal-financial-planning.roth-withdrawal-order.card-matters": 2,
         "tcp-personal-financial-planning.roth-withdrawal-order.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.plan-loan-limit.card-steps.v2",
+          "id": "tcp-personal-financial-planning.plan-loan-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take half the vested balance.** $70,000 ÷ 2 = $35,000. The rule starts here so that at least as much stays in the plan as leaves it.\n2. **Compare with the $10,000 floor.** Use the greater of the two. $35,000 is more than $10,000, so the floor does nothing.\n3. **Compare with the $50,000 cap.** Use the lesser of the two. $35,000 is less than $50,000, so the largest loan is **$35,000**.\n4. **Answer for the IRA.** An IRA cannot make loans at all, so the amount is **$0**, whatever its balance.\n\nThe usual mistake is to quote $50,000, as if the cap were the limit for everyone. On this balance, that would overstate the loan by $15,000. It takes a vested balance of at least $100,000 to borrow $50,000. Another slip is to use the total balance instead of the vested part, which gives too much whenever some of the employer's contributions have not vested.",
+          "text": "1. **Take half the vested balance.** $70,000 ÷ 2 = $35,000. The rule starts here so that at least as much stays in the plan as leaves it.\n2. **Compare with the $10,000 floor.** Use the greater of the two. $35,000 is more than $10,000, so the floor does nothing.\n3. **Compare with the $50,000 cap.** Use the lesser of the two. $35,000 is less than $50,000, so the largest loan is **$35,000**.\n4. **Answer for the IRA.** An IRA cannot make loans at all, so the amount is **$0**, whatever its balance.\n\nAn easy mistake is to quote $50,000, as if the cap were the limit for everyone. On this balance, that would overstate the loan by $15,000. It takes a vested balance of at least $100,000 to borrow $50,000. Another slip is to use the total balance instead of the vested part, which gives too much whenever some of the employer's contributions have not vested.",
           "followups": [
             "What is the limit for a $15,000 vested balance?",
             "What is the limit for a $140,000 vested balance?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.plan-loan-limit.card-plain": 1,
-        "tcp-personal-financial-planning.plan-loan-limit.card-steps": 2,
+        "tcp-personal-financial-planning.plan-loan-limit.card-steps": 3,
         "tcp-personal-financial-planning.plan-loan-limit.card-matters": 2,
         "tcp-personal-financial-planning.plan-loan-limit.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.indirect-rollover-withholding.card-steps.v2",
+          "id": "tcp-personal-financial-planning.indirect-rollover-withholding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the withholding.** The plan must hold back 20% × $80,000 = $16,000, so the check is $80,000 - $16,000 = $64,000.\n2. **Find the amount rolled over.** The whole check, $64,000, reaches the IRA within 60 days.\n3. **Find the taxable part.** The distribution was the full $80,000, so $80,000 - $64,000 = **$16,000** is ordinary income.\n4. **Add the additional tax.** The employee is 45 and no exception applies: 10% × $16,000 = **$1,600**.\n5. **Credit the withholding.** The $16,000 already paid counts against the year's total tax. It does not reduce the income found in step 3.\n\nThe most common wrong answer is $0, on the reasoning that the whole check was deposited. The other is to tax all $80,000, with an $8,000 additional tax, as if a partial rollover did not count. The $64,000 that was deposited in time is protected. Only the shortfall is taxed.",
+          "text": "1. **Find the withholding.** The plan must hold back 20% × $80,000 = $16,000, so the check is $80,000 - $16,000 = $64,000.\n2. **Find the amount rolled over.** The whole check, $64,000, reaches the IRA within 60 days.\n3. **Find the taxable part.** The distribution was the full $80,000, so $80,000 - $64,000 = **$16,000** is ordinary income.\n4. **Add the additional tax.** The employee is 45 and no exception applies: 10% × $16,000 = **$1,600**.\n5. **Credit the withholding.** The $16,000 already paid counts against the year's total tax. It does not reduce the income found in step 3.\n\nA wrong answer to watch for is $0, on the reasoning that the whole check was deposited. Another is to tax all $80,000, with an $8,000 additional tax, as if a partial rollover did not count. The $64,000 that was deposited in time is protected. Only the shortfall is taxed.",
           "followups": [
             "What if the employee had added $10,000 from savings?",
             "What if the employee were 60?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.indirect-rollover-withholding.card-plain": 1,
-        "tcp-personal-financial-planning.indirect-rollover-withholding.card-steps": 2,
+        "tcp-personal-financial-planning.indirect-rollover-withholding.card-steps": 3,
         "tcp-personal-financial-planning.indirect-rollover-withholding.card-matters": 2,
         "tcp-personal-financial-planning.indirect-rollover-withholding.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.annuity-exclusion-ratio.card-steps.v2",
+          "id": "tcp-personal-financial-planning.annuity-exclusion-ratio.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the exclusion ratio.** It is the share of each payment that returns the buyer's own money: $120,000 ÷ $200,000 = 60%.\n2. **Apply it to one payment.** 60% × $1,000 = $600 is tax-free.\n3. **Tax what is left.** $1,000 - $600 = **$400** is ordinary income. Over a full year, that is 12 × $400 = $4,800.\n4. **Find when the exclusion ends.** $120,000 ÷ $600 = 200 payments, a little under 17 years. From payment 201 on, all $1,000 is taxable.\n\nThe most common wrong amount is $600, which comes from applying the 60% to the taxable part instead of the tax-free part. Another mistake is to treat the first $120,000 received as tax-free, which would make the taxable part $0 for the first ten years. The cost comes back a little with each payment, not all at the start.",
+          "text": "1. **Find the exclusion ratio.** It is the share of each payment that returns the buyer's own money: $120,000 ÷ $200,000 = 60%.\n2. **Apply it to one payment.** 60% × $1,000 = $600 is tax-free.\n3. **Tax what is left.** $1,000 - $600 = **$400** is ordinary income. Over a full year, that is 12 × $400 = $4,800.\n4. **Find when the exclusion ends.** $120,000 ÷ $600 = 200 payments, a little under 17 years. From payment 201 on, all $1,000 is taxable.\n\nA wrong amount to watch for is $600, which comes from applying the 60% to the taxable part instead of the tax-free part. Another mistake is to treat the first $120,000 received as tax-free, which would make the taxable part $0 for the first ten years. The cost comes back a little with each payment, not all at the start.",
           "followups": [
             "What if the cost had been $150,000?",
             "What if the buyer dies after 100 payments?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.annuity-exclusion-ratio.card-plain": 1,
-        "tcp-personal-financial-planning.annuity-exclusion-ratio.card-steps": 2,
+        "tcp-personal-financial-planning.annuity-exclusion-ratio.card-steps": 3,
         "tcp-personal-financial-planning.annuity-exclusion-ratio.card-matters": 2,
         "tcp-personal-financial-planning.annuity-exclusion-ratio.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-steps.v2",
+          "id": "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Traditional, going in.** No tax is due now, so the full $10,000 is invested.\n2. **Traditional, coming out.** It doubles to $20,000. Tax at the later rate is 32% × $20,000 = $6,400, which leaves $20,000 - $6,400 = **$13,600**.\n3. **Roth, going in.** The salary is taxed today: 22% × $10,000 = $2,200, so $10,000 - $2,200 = $7,800 is invested.\n4. **Roth, coming out.** It doubles to $15,600. A qualified withdrawal bears no tax, so the result is **$15,600**.\n5. **Compare.** The Roth is ahead by $15,600 - $13,600 = $2,000, because the rate is lower now than later.\n\nThe usual mistake is to invest $10,000 in the Roth column, which gives $20,000 and overstates the Roth's lead by $4,400. Another is to tax only the traditional account's growth, 32% × $10,000 = $3,200, and report $16,800. The $10,000 that went in was never taxed either, so the whole withdrawal is income.",
+          "text": "1. **Traditional, going in.** No tax is due now, so the full $10,000 is invested.\n2. **Traditional, coming out.** It doubles to $20,000. Tax at the later rate is 32% × $20,000 = $6,400, which leaves $20,000 - $6,400 = **$13,600**.\n3. **Roth, going in.** The salary is taxed today: 22% × $10,000 = $2,200, so $10,000 - $2,200 = $7,800 is invested.\n4. **Roth, coming out.** It doubles to $15,600. A qualified withdrawal bears no tax, so the result is **$15,600**.\n5. **Compare.** The Roth is ahead by $15,600 - $13,600 = $2,000, because the rate is lower now than later.\n\nAn easy mistake is to invest $10,000 in the Roth column, which gives $20,000 and overstates the Roth's lead by $4,400. Another is to tax only the traditional account's growth, 32% × $10,000 = $3,200, and report $16,800. The $10,000 that went in was never taxed either, so the whole withdrawal is income.",
           "followups": [
             "What if both rates were 22%?",
             "What if the rates were 32% now and 22% later?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-plain": 1,
-        "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-steps": 2,
+        "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-steps": 3,
         "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-matters": 2,
         "tcp-personal-financial-planning.pretax-vs-roth-comparison.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.tax-equivalent-yield.card-steps.v2",
+          "id": "tcp-personal-financial-planning.tax-equivalent-yield.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of taxable interest kept.** 1 - 0.24 = 0.76. The investor keeps 76 cents of each dollar.\n2. **Convert the municipal yield.** It is already after tax, so divide to get back to a pretax figure: 3.8% ÷ 0.76 = **5.0%**.\n3. **Compare with the corporate yield.** 5.0% is more than 4.5%, so the **municipal bond** is better.\n4. **Check from the other side.** The corporate bond keeps 4.5% × 0.76 = 3.42%, less than the municipal bond's 3.8%. Both routes agree.\n\nThe common mistake is to multiply in step 2. 3.8% × 0.76 = 2.888% charges tax on interest that is exempt, and it makes the corporate bond look better. A quick test catches it: a tax-equivalent yield must be higher than the tax-exempt yield, never lower. Dividing by 0.24 instead of 0.76 fails the other way and gives an absurd 15.8%.",
+          "text": "1. **Find the share of taxable interest kept.** 1 - 0.24 = 0.76. The investor keeps 76 cents of each dollar.\n2. **Convert the municipal yield.** It is already after tax, so divide to get back to a pretax figure: 3.8% ÷ 0.76 = **5.0%**.\n3. **Compare with the corporate yield.** 5.0% is more than 4.5%, so the **municipal bond** is better.\n4. **Check from the other side.** The corporate bond keeps 4.5% × 0.76 = 3.42%, less than the municipal bond's 3.8%. Both routes agree.\n\nAn easy mistake is to multiply in step 2. 3.8% × 0.76 = 2.888% charges tax on interest that is exempt, and it makes the corporate bond look better. A quick test catches it: a tax-equivalent yield must be higher than the tax-exempt yield, never lower. Dividing by 0.24 instead of 0.76 fails the other way and gives an absurd 15.8%.",
           "followups": [
             "What if the corporate bond paid 5.2%?",
             "What if the investor were in the 35% bracket?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.tax-equivalent-yield.card-plain": 1,
-        "tcp-personal-financial-planning.tax-equivalent-yield.card-steps": 2,
+        "tcp-personal-financial-planning.tax-equivalent-yield.card-steps": 3,
         "tcp-personal-financial-planning.tax-equivalent-yield.card-matters": 2,
         "tcp-personal-financial-planning.tax-equivalent-yield.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps.v2",
+          "id": "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the two rates.** Both apply to the full interest, so 35% + 3.8% = 38.8%.\n2. **Find the share kept.** 1 - 0.388 = 0.612.\n3. **Apply it to the yield.** 5% × 0.612 = **3.06%**.\n4. **Check it in dollars.** A $10,000 bond pays $500. Tax is 38.8% × $500 = $194, which leaves $306, or 3.06% of $10,000.\n5. **Use it.** Compare 3.06% directly with a municipal bond's stated yield, which bears neither tax.\n\nThe most common wrong answer is 5% × 0.65 = 3.25%, which stops at the bracket and forgets the second tax. Another is to take the taxes one after the other: 5% × 0.65 × 0.962 is about 3.13%. That treats the 3.8% as if it applied only to what is left after income tax, but it is charged on the full interest.",
+          "text": "1. **Add the two rates.** Both apply to the full interest, so 35% + 3.8% = 38.8%.\n2. **Find the share kept.** 1 - 0.388 = 0.612.\n3. **Apply it to the yield.** 5% × 0.612 = **3.06%**.\n4. **Check it in dollars.** A $10,000 bond pays $500. Tax is 38.8% × $500 = $194, which leaves $306, or 3.06% of $10,000.\n5. **Use it.** Compare 3.06% directly with a municipal bond's stated yield, which bears neither tax.\n\nA wrong answer to watch for is 5% × 0.65 = 3.25%, which stops at the bracket and forgets the second tax. Another is to take the taxes one after the other: 5% × 0.65 × 0.962 is about 3.13%. That treats the 3.8% as if it applied only to what is left after income tax, but it is charged on the full interest.",
           "followups": [
             "What is the tax-equivalent yield of a 3.2% municipal bond?",
             "What if state tax of 5% also applied?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.after-tax-return-with-niit.card-plain": 1,
-        "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps": 2,
+        "tcp-personal-financial-planning.after-tax-return-with-niit.card-steps": 3,
         "tcp-personal-financial-planning.after-tax-return-with-niit.card-matters": 3,
         "tcp-personal-financial-planning.after-tax-return-with-niit.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.nonqualified-529-distribution.card-steps.v2",
+          "id": "tcp-personal-financial-planning.nonqualified-529-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the earnings share of the account.** $10,000 ÷ $40,000 = 25%. Every withdrawal carries this share.\n2. **Apply it to the withdrawal.** 25% × $8,000 = **$2,000** of ordinary income.\n3. **Set aside the rest.** $8,000 - $2,000 = $6,000 is a return of after-tax contributions, so it is tax-free.\n4. **Add the additional tax.** 10% × $2,000 = **$200**.\n5. **See what stays.** The account now holds $32,000, of which $10,000 - $2,000 = $8,000 is earnings. That is still 25%.\n\nThe mistake that most often gives a wrong amount is charging 10% on the whole withdrawal: 10% × $8,000 = $800, four times too much. Two others misplace the earnings. Saying that contributions come out first gives $0 of income, which is the Roth IRA's rule. Saying that earnings come out first gives $8,000 of income, which is a nonqualified annuity's rule.",
+          "text": "1. **Find the earnings share of the account.** $10,000 ÷ $40,000 = 25%. Every withdrawal carries this share.\n2. **Apply it to the withdrawal.** 25% × $8,000 = **$2,000** of ordinary income.\n3. **Set aside the rest.** $8,000 - $2,000 = $6,000 is a return of after-tax contributions, so it is tax-free.\n4. **Add the additional tax.** 10% × $2,000 = **$200**.\n5. **See what stays.** The account now holds $32,000, of which $10,000 - $2,000 = $8,000 is earnings. That is still 25%.\n\nAn easy mistake is charging 10% on the whole withdrawal: 10% × $8,000 = $800, four times too much. Two others misplace the earnings. Saying that contributions come out first gives $0 of income, which is the Roth IRA's rule. Saying that earnings come out first gives $8,000 of income, which is a nonqualified annuity's rule.",
           "followups": [
             "What if half of the $8,000 paid tuition?",
             "What if the child won a $5,000 scholarship?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.nonqualified-529-distribution.card-plain": 1,
-        "tcp-personal-financial-planning.nonqualified-529-distribution.card-steps": 2,
+        "tcp-personal-financial-planning.nonqualified-529-distribution.card-steps": 3,
         "tcp-personal-financial-planning.nonqualified-529-distribution.card-matters": 2,
         "tcp-personal-financial-planning.nonqualified-529-distribution.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.coordinate-529-aotc.card-steps.v2",
+          "id": "tcp-personal-financial-planning.coordinate-529-aotc.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the qualified expenses.** Room and board counts for a student enrolled at least half-time: $10,000 + $9,000 = $19,000.\n2. **Subtract the tax-free scholarship.** Those costs are already paid with tax-free money: $19,000 - $3,000 = $16,000.\n3. **Subtract what supports the credit.** The same $4,000 cannot also support a tax-free withdrawal: $16,000 - $4,000 = **$12,000**.\n4. **Check it by type of cost.** Tuition left is $10,000 - $3,000 - $4,000 = $3,000. Add the $9,000 of room and board, and the total is $12,000.\n\nThe most common wrong amount is $16,000, from skipping step 3. Another is $3,000, from leaving out room and board because the credit ignores it. The credit and the 529 plan define qualified expenses differently, so use the 529 plan's wider list in step 1.",
+          "text": "1. **Add up the qualified expenses.** Room and board counts for a student enrolled at least half-time: $10,000 + $9,000 = $19,000.\n2. **Subtract the tax-free scholarship.** Those costs are already paid with tax-free money: $19,000 - $3,000 = $16,000.\n3. **Subtract what supports the credit.** The same $4,000 cannot also support a tax-free withdrawal: $16,000 - $4,000 = **$12,000**.\n4. **Check it by type of cost.** Tuition left is $10,000 - $3,000 - $4,000 = $3,000. Add the $9,000 of room and board, and the total is $12,000.\n\nA wrong amount to watch for is $16,000, from skipping step 3. Another is $3,000, from leaving out room and board because the credit ignores it. The credit and the 529 plan define qualified expenses differently, so use the 529 plan's wider list in step 1.",
           "followups": [
             "How much is the credit on the $4,000?",
             "What if the family withdrew $15,000 instead?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.coordinate-529-aotc.card-plain": 1,
-        "tcp-personal-financial-planning.coordinate-529-aotc.card-steps": 2,
+        "tcp-personal-financial-planning.coordinate-529-aotc.card-steps": 3,
         "tcp-personal-financial-planning.coordinate-529-aotc.card-matters": 2,
         "tcp-personal-financial-planning.coordinate-529-aotc.card-detail": 1
       }
@@ -1395,12 +1395,12 @@
     },
     {
       "question": "tcp-personal-financial-planning.student-loan-interest",
-      "hash": "ff7513ece903",
+      "hash": "c474c47d8618",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.student-loan-interest.card-detail.v1",
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-detail.v2",
           "preset": "card-detail",
-          "text": "Personal interest, such as interest on a credit card or a car loan, usually gives no tax benefit. Interest on a qualified student loan is one of the exceptions, because it paid for education.\n\n**Above the line.** The deduction is taken in arriving at adjusted gross income (AGI). Two things follow. The taxpayer gets it with the standard deduction, with no need to itemize. And it lowers AGI, which can help with other benefits that shrink as income rises.\n\n**The limits.**\n\n- **$2,500 a year,** however much interest was paid and however many loans there are. Interest above that is not carried forward.\n- **Interest only.** Payments of principal are never deductible.\n- **Income.** The deduction phases out at higher MAGI, over a range that is indexed.\n\n**Who is shut out.** Married taxpayers who file separately get nothing, whatever their income. So does anyone who can be claimed as someone else's dependent. The word is \"can\": it does not matter whether the parent actually claims the student.\n\n**Whose loan.** The deduction goes to the person who is legally required to repay the loan. A parent who makes payments on a loan that is only in the child's name does not deduct them.\n\nA question often gives interest of more than $2,500 and an itemizing detail that does not matter. Apply the cap, then check filing status and dependency.",
+          "text": "Personal interest, such as interest on a credit card or a vacation loan, usually gives no tax benefit. Interest on a qualified student loan is one of the exceptions, because it paid for education.\n\n**Above the line.** The deduction is taken in arriving at adjusted gross income (AGI). Two things follow. The taxpayer gets it with the standard deduction, with no need to itemize. And it lowers AGI, which can help with other benefits that shrink as income rises.\n\n**The limits.**\n\n- **$2,500 a year,** however much interest was paid and however many loans there are. Interest above that is not carried forward.\n- **Interest only.** Payments of principal are never deductible.\n- **Income.** The deduction phases out at higher MAGI, over a range that is indexed.\n\n**Who is shut out.** Married taxpayers who file separately get nothing, whatever their income. So does anyone who is claimed as someone else's dependent. What matters is whether the parent actually claims the student. A student whom a parent could claim but does not may still take the deduction.\n\n**Whose loan.** The deduction goes to the person who is legally required to repay the loan. A parent who makes payments on a loan that is only in the child's name does not deduct them.\n\nA question often gives interest of more than $2,500 and an itemizing detail that does not matter. Apply the cap, then check filing status and dependency.",
           "followups": [
             "What if my employer pays the interest for me?",
             "Is the $2,500 limit per person or per return?",
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.student-loan-interest.card-example.v2",
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-example.v3",
           "preset": "card-example",
-          "text": "Three people paid interest on their own qualified student loans this year.\n\n1. **Morgan** is single, with MAGI below the phase-out range, and paid $3,200. The cap applies, so Morgan deducts **$2,500**. The other $700 is lost. At 22%, the deduction saves 22% × $2,500 = $550, even though Morgan takes the standard deduction.\n2. **Alex** paid $2,000, is married, and files separately. The deduction is **$0**.\n3. **Riley** paid $900 and can be claimed as a dependent by a parent. The deduction is **$0**.\n\n**Change one fact.** Alex and Alex's spouse file jointly, with MAGI below the joint phase-out range. The bar for separate filers is gone, so they deduct the full $2,000. At 22%, that is worth $440. The interest did not change and neither did the loan. Only the filing status did.",
+          "text": "Three people paid interest on their own qualified student loans this year.\n\n1. **Morgan** is single, with MAGI below the phase-out range, and paid $3,200. The cap applies, so Morgan deducts **$2,500**. The other $700 is lost. At 22%, the deduction saves 22% × $2,500 = $550, even though Morgan takes the standard deduction.\n2. **Alex** paid $2,000, is married, and files separately. The deduction is **$0**.\n3. **Riley** paid $900 and is claimed as a dependent on a parent's return. The deduction is **$0**.\n\n**Change one fact.** Alex and Alex's spouse file jointly, with MAGI below the joint phase-out range. The bar for separate filers is gone, so they deduct the full $2,000. At 22%, that is worth $440. The interest did not change and neither did the loan. Only the filing status did.",
           "followups": [
             "Can Riley's parent deduct the $900?",
             "What if Alex's spouse had $1,500 of interest too?",
@@ -1422,7 +1422,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.student-loan-interest.card-matters.v2",
+          "id": "tcp-personal-financial-planning.student-loan-interest.card-matters.v3",
           "preset": "card-matters",
           "text": "The deduction is small, and it is easy to lose without noticing, because a choice made for another reason can switch it off.\n\nSuppose Kai and Mira each owe student loans, and together they paid $2,500 of interest. They file separately because Kai's loan payment is based on income, and a separate return keeps Mira's salary out of the formula. That saves $300 a year on the loan.\n\n- **Lost deduction:** $2,500, worth 22% × $2,500 = $550.\n- **Net effect:** $550 - $300 = $250 worse off, before counting the other benefits that separate filers lose.\n\nNobody lied to them. The preparer filed what they asked for and did not mention the cost.\n\nThe size of the benefit matters for families planning ahead as well. \"The interest is deductible\" sounds like help with borrowing, but the most it can save someone in the 22% bracket is $550 a year. On $60,000 of loans at 7%, yearly interest is about $4,200. A family that saves earlier, in a 529 plan for example, avoids that interest rather than deducting part of it.",
           "followups": [
@@ -1436,9 +1436,9 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.student-loan-interest.card-plain": 2,
-        "tcp-personal-financial-planning.student-loan-interest.card-example": 2,
-        "tcp-personal-financial-planning.student-loan-interest.card-matters": 2,
-        "tcp-personal-financial-planning.student-loan-interest.card-detail": 1
+        "tcp-personal-financial-planning.student-loan-interest.card-example": 3,
+        "tcp-personal-financial-planning.student-loan-interest.card-matters": 3,
+        "tcp-personal-financial-planning.student-loan-interest.card-detail": 2
       }
     },
     {
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-steps.v2",
+          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Exclude the qualified part of the grant.** Tuition and books are on the list, and the student is seeking a degree, so $22,000 is tax-free.\n2. **Tax the rest of the grant.** $30,000 - $22,000 = $8,000 for room and board. Living costs are not on the list.\n3. **Add pay for required work.** The $5,000 is for teaching the student must do, so all of it is income.\n4. **Total.** $8,000 + $5,000 = **$13,000**.\n5. **Check from the other side.** The student received $30,000 + $5,000 = $35,000. Subtract the $22,000 that is tax-free, and $13,000 remains.\n\nThe usual wrong amount is $8,000, from treating the teaching money as part of the scholarship. Another is $5,000, from assuming that a grant paid by the school is tax-free whatever it covers. Both leave income off the return.",
+          "text": "1. **Exclude the qualified part of the grant.** Tuition and books are on the list, and the student is seeking a degree, so $22,000 is tax-free.\n2. **Tax the rest of the grant.** $30,000 - $22,000 = $8,000 for room and board. Living costs are not on the list.\n3. **Add pay for required work.** The $5,000 is for teaching the student must do, so all of it is income.\n4. **Total.** $8,000 + $5,000 = **$13,000**.\n5. **Check from the other side.** The student received $30,000 + $5,000 = $35,000. Subtract the $22,000 that is tax-free, and $13,000 remains.\n\nA wrong amount to watch for is $8,000, from treating the teaching money as part of the scholarship. Another is $5,000, from assuming that a grant paid by the school is tax-free whatever it covers. Both leave income off the return.",
           "followups": [
             "What if tuition and books cost only $18,000?",
             "What if the award included $1,000 for travel?",
@@ -1518,9 +1518,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-matters.v3",
+          "id": "tcp-personal-financial-planning.scholarship-taxable-part.card-matters.v4",
           "preset": "card-matters",
-          "text": "Students rarely expect to owe tax on a grant, and usually nobody warns them. Nothing is normally withheld from the room and board part, so the bill arrives after the money is gone.\n\nSuppose Riley, the student here, also earned $15,000 at a summer job. Riley reports the wages and leaves out the award, believing scholarships are tax-free.\n\n- Income is understated by $13,000.\n- At 12%, the tax missed is 12% × $13,000 = $1,560, plus interest when the IRS asks for it.\n\nFor a student, that may be a month's rent and food. Told in September, Riley could have set aside a little each month.\n\nThe parents' return can be wrong too. If they claim an education credit on the $22,000 that the grant already paid tax-free, the same costs support two benefits. The credit is taken back later, and they lose money they have probably spent.\n\nSorting the award once, by what each part paid for, fixes both returns: the student reports $13,000, and the parents count only the tuition that tax-free money did not cover.",
+          "text": "Students rarely expect to owe tax on a grant, and usually nobody warns them. Nothing is normally withheld from the room and board part, so the bill arrives after the money is gone.\n\nSuppose Riley, the student here, also earned $15,000 at a summer job. Riley reports the wages and leaves out the award, believing scholarships are tax-free.\n\n- Income is understated by $13,000.\n- After the $16,100 standard deduction for 2026, $11,900 of Riley's $28,000 is taxed at 10%, so the tax missed is $1,190, plus interest when the IRS asks for it.\n\nFor a student, that may be a month's rent and food. Told in September, Riley could have set aside a little each month.\n\nThe parents' return can be wrong too. If they claim an education credit on the $22,000 that the grant already paid tax-free, the same costs support two benefits. The credit is taken back later, and they lose money they have probably spent.\n\nSorting the award once, by what each part paid for, fixes both returns: the student reports $13,000, and the parents count only the tuition that tax-free money did not cover.",
           "followups": [
             "Can a family include a scholarship in income on purpose?",
             "Can the 529 plan pay Riley's room and board?",
@@ -1532,8 +1532,8 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.scholarship-taxable-part.card-plain": 1,
-        "tcp-personal-financial-planning.scholarship-taxable-part.card-steps": 2,
-        "tcp-personal-financial-planning.scholarship-taxable-part.card-matters": 3,
+        "tcp-personal-financial-planning.scholarship-taxable-part.card-steps": 3,
+        "tcp-personal-financial-planning.scholarship-taxable-part.card-matters": 4,
         "tcp-personal-financial-planning.scholarship-taxable-part.card-detail": 1
       }
     },
@@ -1746,9 +1746,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.transfer-for-value.card-steps.v2",
+          "id": "tcp-personal-financial-planning.transfer-for-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether the rule applies.** The policy was bought, and the buyer has no tie to the insured. No exception fits, so the usual exclusion for death benefits is limited.\n2. **Add up what the buyer may exclude.** The purchase price plus the premiums paid afterward: $40,000 + $20,000 = $60,000.\n3. **Subtract it from the death benefit.** $500,000 - $60,000 = **$440,000**.\n4. **Name the kind of income.** It is ordinary income.\n\nThe most common wrong amount is $460,000, from excluding only the $40,000 price and forgetting the later premiums. The larger mistake is $0, from remembering that death benefits are tax-free and stopping there. If a question also gives premiums the seller paid before the sale, leave them out. Adding them would exclude too much.",
+          "text": "1. **Decide whether the rule applies.** The policy was bought, and the buyer has no tie to the insured. No exception fits, so the usual exclusion for death benefits is limited.\n2. **Add up what the buyer may exclude.** The purchase price plus the premiums paid afterward: $40,000 + $20,000 = $60,000.\n3. **Subtract it from the death benefit.** $500,000 - $60,000 = **$440,000**.\n4. **Name the kind of income.** It is ordinary income.\n\nA wrong amount to watch for is $460,000, from excluding only the $40,000 price and forgetting the later premiums. The larger mistake is $0, from remembering that death benefits are tax-free and stopping there. If a question also gives premiums the seller paid before the sale, leave them out. Adding them would exclude too much.",
           "followups": [
             "What if the buyer had paid premiums for 20 more years?",
             "What if the buyer were the insured's business partner?",
@@ -1772,7 +1772,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.transfer-for-value.card-plain": 1,
-        "tcp-personal-financial-planning.transfer-for-value.card-steps": 2,
+        "tcp-personal-financial-planning.transfer-for-value.card-steps": 3,
         "tcp-personal-financial-planning.transfer-for-value.card-matters": 2,
         "tcp-personal-financial-planning.transfer-for-value.card-detail": 1
       }
@@ -1806,9 +1806,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.transfer-for-value-exceptions.card-matters.v2",
+          "id": "tcp-personal-financial-planning.transfer-for-value-exceptions.card-matters.v3",
           "preset": "card-matters",
-          "text": "These exceptions decide whether a buyout plan works, and the difference between them and the taxable case can be one word in a contract.\n\nTake two shareholders, Mira and Sam, whose corporation owns a $1,000,000 policy on each of them. After *Connelly*, their adviser suggests holding the policies personally, so the proceeds will not raise the company's value for estate tax. The advice is sound, but the way it is carried out matters:\n\n- **Each buys the policy on the other.** Mira is Sam's co-shareholder, so no exception fits. If Mira pays $90,000 in all and Sam dies, $910,000 is ordinary income.\n- **A partnership of the two shareholders buys both policies.** Each of them is a partner, so the purchase is exempt, and the full $1,000,000 is tax-free.\n\nThe first route solves an estate tax problem and creates an income tax problem. The survivor has the shares to pay for and a large tax bill in the same year.\n\nThe mistake stays hidden, too. Nothing goes on a return when the policies change hands, so nobody learns of it until one owner has died and it cannot be corrected.",
+          "text": "These exceptions decide whether a buyout plan works, and the difference between them and the taxable case can be one word in a contract.\n\nTake two shareholders, Mira and Sam, whose corporation owns a $1,000,000 policy on each of them. After *Connelly*, their adviser suggests holding the policies personally, so the proceeds will not raise the company's value for estate tax. The advice is sound, but the way it is carried out matters:\n\n- **Each buys the policy on the other.** Mira is Sam's co-shareholder, so no exception fits. If Mira pays $90,000 in all and Sam dies, $910,000 is ordinary income.\n- **A partnership of the two shareholders buys both policies.** Each of them is a partner, so the purchase is exempt, and the full $1,000,000 is tax-free.\n\nThe first route solves an estate tax problem and creates an income tax problem. The survivor has the shares to pay for and a large tax bill in the same year.\n\nThe mistake stays hidden, too. No return shows the problem when the policies change hands, so nobody learns of it until one owner has died and it cannot be corrected.",
           "followups": [
             "What did Connelly decide?",
             "Would buying new policies be simpler?",
@@ -1821,7 +1821,7 @@
       "versions": {
         "tcp-personal-financial-planning.transfer-for-value-exceptions.card-plain": 1,
         "tcp-personal-financial-planning.transfer-for-value-exceptions.card-example": 2,
-        "tcp-personal-financial-planning.transfer-for-value-exceptions.card-matters": 2,
+        "tcp-personal-financial-planning.transfer-for-value-exceptions.card-matters": 3,
         "tcp-personal-financial-planning.transfer-for-value-exceptions.card-detail": 1
       }
     },
@@ -1902,9 +1902,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.deductible-insurance-premiums.card-matters.v2",
+          "id": "tcp-personal-financial-planning.deductible-insurance-premiums.card-matters.v3",
           "preset": "card-matters",
-          "text": "All three premiums arrive on a client's list under the heading \"insurance,\" and that is how the wrong ones reach the return.\n\n**Claiming too much.** Suppose Sam itemizes, and medical costs are already above the 7.5% floor. The preparer adds $1,200 of disability premiums and $400 of umbrella premiums. Once over the floor, every extra dollar is deducted, so the return overstates the deduction by $1,600. At 24%, that is $384 of tax to pay back, with interest.\n\n**Claiming too little.** Kodiak Co.'s former manager, now self-employed, pays $3,000 a year for long-term care coverage and tells the preparer, \"I don't have enough medical bills to deduct.\" The preparer agrees and moves on. But a self-employed person needs no floor. At 24%, the missed deduction is worth $720 a year, for as long as nobody asks.\n\nThe second error costs more, and the IRS will never point it out.\n\nThere is a planning lesson in the disability premium as well. A client annoyed that it is not deductible should know what it buys: benefits that arrive free of tax, at a time when other income has stopped.",
+          "text": "All three premiums arrive on a client's list under the heading \"insurance,\" and that is how the wrong ones reach the return.\n\n**Claiming too much.** Suppose Sam itemizes, and medical costs are already above the 7.5% floor. The preparer adds $1,200 of disability premiums and $400 of umbrella premiums. Once over the floor, every extra dollar is deducted, so the return overstates the deduction by $1,600. At 24%, that is $384 of tax to pay back, with interest.\n\n**Claiming too little.** Kodiak Co.'s former manager, now self-employed, pays $3,000 a year for long-term care coverage, all within the age-based limit, and tells the preparer, \"I don't have enough medical bills to deduct.\" The preparer agrees and moves on. But a self-employed person needs no floor. At 24%, the missed deduction is worth $720 a year, for as long as nobody asks.\n\nThe second error costs more, and the IRS will never point it out.\n\nThere is a planning lesson in the disability premium as well. A client annoyed that it is not deductible should know what it buys: benefits that arrive free of tax, at a time when other income has stopped.",
           "followups": [
             "Can I deduct premiums I pay for a parent?",
             "Why are self-employed people treated differently?",
@@ -1917,7 +1917,7 @@
       "versions": {
         "tcp-personal-financial-planning.deductible-insurance-premiums.card-plain": 1,
         "tcp-personal-financial-planning.deductible-insurance-premiums.card-example": 2,
-        "tcp-personal-financial-planning.deductible-insurance-premiums.card-matters": 2,
+        "tcp-personal-financial-planning.deductible-insurance-premiums.card-matters": 3,
         "tcp-personal-financial-planning.deductible-insurance-premiums.card-detail": 1
       }
     },
@@ -1974,9 +1974,9 @@
       "hash": "71dc3daadf20",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-detail.v1",
+          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-detail.v2",
           "preset": "card-detail",
-          "text": "The tax is collected once: either on the premium or on the benefit. So the question to ask is whether the money that paid the premium was ever taxed to the employee.\n\n- **Employer pays, and the premium is excluded from the employee's income.** Nobody has paid tax, so the benefit is taxable.\n- **Employee pays from after-tax pay.** The tax is already paid, so the benefit is tax-free.\n- **Both pay.** The benefit is split in the same proportion as the premiums. Here that is 70% taxable and 30% tax-free.\n\n**The cafeteria plan point.** Money an employee puts through a cafeteria plan comes out of salary before tax. It feels like the employee's own money, but it was never taxed. The law treats it as paid by the employer, and the benefit it buys is taxable.\n\n**The same logic in reverse.** If the employer pays the premium but reports it as taxable wages, the employee has been taxed on it. It then counts as the employee's payment, and the benefit is tax-free. Some employers offer this choice.\n\nThe policy's definition of disability, the reason for the claim, and the size of the benefit have no effect on the tax.\n\nAn exam question may describe how the premium was paid in one short phrase, such as \"with pretax salary.\" That phrase usually decides the answer, so look for it before using the percentages.",
+          "text": "The tax is collected once: either on the premium or on the benefit. So the question to ask is whether the money that paid the premium was ever taxed to the employee.\n\n- **Employer pays, and the premium is excluded from the employee's income.** Nobody has paid tax, so the benefit is taxable.\n- **Employee pays from after-tax pay.** The tax is already paid, so the benefit is tax-free.\n- **Both pay.** The benefit is split in the same proportion as the premiums. Here that is 70% taxable and 30% tax-free.\n\n**The cafeteria plan point.** Money an employee puts through a cafeteria plan comes out of salary before tax. It feels like the employee's own money, but it was never taxed. The law treats it as paid by the employer, and the benefit it buys is taxable.\n\n**The same logic in reverse.** If the employer pays the premium but reports it as taxable wages, the employee has been taxed on it. It then counts as the employee's payment, and the benefit is tax-free. Some employers offer this choice.\n\nThe policy's definition of disability, the reason for the claim, and the size of the benefit have no effect on the tax.\n\nAn exam question may describe how the premium was paid in one short phrase, such as \"with pretax salary.\" That phrase can decide the answer, so look for it before using the percentages.",
           "followups": [
             "Can I deduct the premiums I pay myself?",
             "Do long-term care benefits follow the same rule?",
@@ -1986,9 +1986,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-steps.v2",
+          "id": "tcp-personal-financial-planning.disability-benefits-taxed.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the premiums by whether they were taxed.** The employer's 70% was excluded from income. The employee's 30% came from after-tax pay.\n2. **Apply the untaxed share to the benefits.** 70% × $50,000 = **$35,000** is income.\n3. **Apply the taxed share.** 30% × $50,000 = $15,000 is tax-free.\n4. **Check the total.** $35,000 + $15,000 = $50,000, so every dollar of benefit is placed.\n\nThe most common wrong amount is $15,000, from reversing the shares. It comes from thinking that the employee's own part should be the taxable part. The other mistake is to look only at who paid. If the employee's 30% had gone through a cafeteria plan with pretax salary, it would count as the employer's payment. All of the premiums would then be untaxed, and the full $50,000 would be income.",
+          "text": "1. **Sort the premiums by whether they were taxed.** The employer's 70% was excluded from income. The employee's 30% came from after-tax pay.\n2. **Apply the untaxed share to the benefits.** 70% × $50,000 = **$35,000** is income.\n3. **Apply the taxed share.** 30% × $50,000 = $15,000 is tax-free.\n4. **Check the total.** $35,000 + $15,000 = $50,000, so every dollar of benefit is placed.\n\nA wrong amount to watch for is $15,000, from reversing the shares. It comes from thinking that the employee's own part should be the taxable part. Another mistake is to look only at who paid. If the employee's 30% had gone through a cafeteria plan with pretax salary, it would count as the employer's payment. All of the premiums would then be untaxed, and the full $50,000 would be income.",
           "followups": [
             "What if the employee paid the whole premium after tax?",
             "What if the split were 40% employer and 60% employee?",
@@ -2012,9 +2012,9 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.disability-benefits-taxed.card-plain": 1,
-        "tcp-personal-financial-planning.disability-benefits-taxed.card-steps": 2,
+        "tcp-personal-financial-planning.disability-benefits-taxed.card-steps": 3,
         "tcp-personal-financial-planning.disability-benefits-taxed.card-matters": 3,
-        "tcp-personal-financial-planning.disability-benefits-taxed.card-detail": 1
+        "tcp-personal-financial-planning.disability-benefits-taxed.card-detail": 2
       }
     },
     {
@@ -2022,9 +2022,9 @@
       "hash": "bddb42568e3f",
       "answers": [
         {
-          "id": "tcp-personal-financial-planning.survivorship-vs-common.card-detail.v1",
+          "id": "tcp-personal-financial-planning.survivorship-vs-common.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two people can be equal owners of the same house and still leave it to entirely different people. The difference is whether an owner's share survives the owner.\n\n**Joint tenancy with right of survivorship.** When one owner dies, that owner's interest passes at once to the surviving owners. There is nothing left for a will to give away, and no court has to approve the transfer. The last survivor owns everything and can leave it to anyone.\n\n**Tenancy in common.** Each owner holds a separate share, and the shares need not be equal. An owner can sell or leave that share. At death it passes under the will, or under state law (intestacy) if there is no will. It goes through probate, the court process that settles an estate.\n\n**A third form for married couples.** Tenancy by the entirety works like a joint tenancy with survivorship, and it also protects the property from the creditors of only one spouse.\n\n**What the title does not do.** Avoiding probate is not avoiding estate tax. The decedent's part of a joint tenancy is still in the gross estate.\n\nOn the exam, a will that conflicts with a survivorship title is a favorite set of facts. The title wins. Watch for \"with right of survivorship\" in the description, because the word \"joint\" in ordinary speech proves nothing about how the property is titled.",
+          "text": "Two people can be equal owners of the same house and still leave it to entirely different people. The difference is whether an owner's share survives the owner.\n\n**Joint tenancy with right of survivorship.** When one owner dies, that owner's interest passes at once to the surviving owners. There is nothing left for a will to give away, and no court has to approve the transfer. The last survivor owns everything and can leave it to anyone.\n\n**Tenancy in common.** Each owner holds a separate share, and the shares need not be equal. An owner can sell or leave that share. At death it passes under the will, or under state law (intestacy) if there is no will. It goes through probate, the court process that settles an estate.\n\n**A third form for married couples.** Tenancy by the entirety works like a joint tenancy with survivorship, and it also protects the property from the creditors of only one spouse.\n\n**What the title does not do.** Avoiding probate is not avoiding estate tax. The decedent's part of a joint tenancy is still in the gross estate.\n\nOn the exam, a will that conflicts with a survivorship title is a set of facts to watch for. The title wins. Watch for \"with right of survivorship\" in the description, because the word \"joint\" in ordinary speech proves nothing about how the property is titled.",
           "followups": [
             "How much of each kind is in the gross estate?",
             "What basis does the survivor take?",
@@ -2062,7 +2062,7 @@
         "tcp-personal-financial-planning.survivorship-vs-common.card-plain": 1,
         "tcp-personal-financial-planning.survivorship-vs-common.card-example": 2,
         "tcp-personal-financial-planning.survivorship-vs-common.card-matters": 2,
-        "tcp-personal-financial-planning.survivorship-vs-common.card-detail": 1
+        "tcp-personal-financial-planning.survivorship-vs-common.card-detail": 2
       }
     },
     {
@@ -2130,9 +2130,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-personal-financial-planning.community-property-step-up.card-steps.v2",
+          "id": "tcp-personal-financial-planning.community-property-step-up.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Joint tenancy**\n\n1. **Survivor's half keeps its cost.** $200,000 ÷ 2 = $100,000.\n2. **Decedent's half takes its value at death.** $1,000,000 ÷ 2 = $500,000.\n3. **Add them.** $100,000 + $500,000 = **$600,000**.\n\n**Community property**\n\n4. **Both halves take their value at death.** $500,000 + $500,000 = **$1,000,000**.\n\n**What it means on a sale for $1,000,000:** the gain is $1,000,000 - $600,000 = $400,000 for the joint tenant, and $0 for the owner of community property.\n\nThe most common mistake is to give $600,000 for both, on the reasoning that only half of community property is in the estate, so only half can step up. The basis rule and the estate rule do not match here. Another is to step up nothing for the joint tenant and answer $200,000, which ignores the decedent's half.",
+          "text": "**Joint tenancy**\n\n1. **Survivor's half keeps its cost.** $200,000 ÷ 2 = $100,000.\n2. **Decedent's half takes its value at death.** $1,000,000 ÷ 2 = $500,000.\n3. **Add them.** $100,000 + $500,000 = **$600,000**.\n\n**Community property**\n\n4. **Both halves take their value at death.** $500,000 + $500,000 = **$1,000,000**.\n\n**What it means on a sale for $1,000,000:** the gain is $1,000,000 - $600,000 = $400,000 for the joint tenant, and $0 for the owner of community property.\n\nAn easy mistake is to give $600,000 for both, on the reasoning that only half of community property is in the estate, so only half can step up. The basis rule and the estate rule do not match here. Another is to step up nothing for the joint tenant and answer $200,000, which ignores the decedent's half.",
           "followups": [
             "What if the survivor sells for $1,100,000?",
             "What if the land were worth only $150,000 at death?",
@@ -2156,7 +2156,7 @@
       ],
       "versions": {
         "tcp-personal-financial-planning.community-property-step-up.card-plain": 1,
-        "tcp-personal-financial-planning.community-property-step-up.card-steps": 2,
+        "tcp-personal-financial-planning.community-property-step-up.card-steps": 3,
         "tcp-personal-financial-planning.community-property-step-up.card-matters": 2,
         "tcp-personal-financial-planning.community-property-step-up.card-detail": 1
       }

@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example.v2",
+          "id": "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. is private, and Polar Inc. is public. Both adopt a new FASB standard on credit losses this year, with a material effect, and describe it in Note 2.\n\n1. **Koala's report** has a separate section headed \"Emphasis of Matter\": \"As discussed in Note 2 to the financial statements, in Year 4 the Company changed its method of accounting for credit losses. Our opinion is not modified with respect to this matter.\"\n2. **Polar's report** has an explanatory paragraph with a heading such as \"Change in Accounting Principle\". It refers to Note 2 in the same way.\n\nNeither company has to show that the new method is preferable, because a standard required it. Both opinions are unmodified.\n\n**Change one fact.** The effect on Koala's statements is trivial, while the effect on Polar's is still material. Koala's report has no paragraph at all. The change happened, but it does not disturb the comparison between years. Polar's report is the same as before.",
+          "text": "Koala Co. is private, and Polar Inc. is public. Both adopt a new FASB standard on credit losses this year, with a material effect, and describe it in Note 2.\n\n1. **Koala's report** has a separate section headed \"Emphasis of Matter\": \"As discussed in Note 2 to the financial statements, in Year 4 the Company changed its method of accounting for credit losses. Our opinion is not modified with respect to this matter.\"\n2. **Polar's report** has an explanatory paragraph with a heading such as \"Change in Accounting Principle\". It refers to Note 2 in the same way.\n\nNeither company has to show that the new method is preferable, because a standard required it. Neither opinion is modified.\n\n**Change one fact.** The effect on Koala's statements is trivial, while the effect on Polar's is still material. Koala's report has no paragraph at all. The change happened, but it does not disturb the comparison between years. Polar's report is the same as before.",
           "followups": [
             "What if Koala had left out Note 2?",
             "Will next year's reports mention the change?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-plain": 1,
-        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example": 2,
+        "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-example": 3,
         "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-matters": 2,
         "aud-comparative-statements-and-consistency.consistency-paragraph-type.card-detail": 1
       }

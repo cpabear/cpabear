@@ -11,7 +11,7 @@ An audit opinion is only worth something if the person giving it is honest, comp
 
 ## How the Code Is Organized {/* #how-the-code-is-organized */}
 
-The Code is divided into three parts according to the member's role: **Part 1** for members in public practice, **Part 2** for members in business, and **Part 3** for other members (for example, retired or unemployed members). Each part contains three kinds of guidance:
+The Code is divided into three parts according to the member's role: **Part 1** for members in public practice, **Part 2** for members in business, and **Part 3** for other members (for example, retired or unemployed members). The Code uses three kinds of guidance. The principles are in a preface that applies to all members, and each part holds the rules and interpretations for its members:
 
 | Level | What it is |
 |---|---|
@@ -373,11 +373,11 @@ A **direct financial interest** in an attest client, such as stock, bonds, or a 
 
 **Example:** An audit partner on the Grizzly Industries engagement inherits 10 shares of Grizzly Industries stock. A direct interest of any size would normally impair independence. Because the shares were unsolicited (an inheritance), independence is not impaired if the partner disposes of them as soon as practicable, and no later than 30 days after learning of the shares and gaining the right to sell them. If the partner instead holds a diversified mutual fund that owns some Grizzly Industries stock, that is an indirect interest, and independence is impaired only if the partner's interest is material to the partner.
 
-**Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages and other loans obtained before the lender became an attest client may be kept ("grandfathered") if they stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and credit cards with balances paid down to \$10,000 or less by the payment due date.
+**Loans** between a covered member and an attest client also impair independence, with narrow exceptions for loans from a financial institution client made under its normal lending procedures. Home mortgages, other secured loans, student loans, and unsecured loans that are not material to the member's net worth may be kept ("grandfathered") if they were obtained before the lender became an attest client, or before the borrower became a covered member, and stay current under their original terms. A covered member may also obtain certain low-risk loans at any time, such as auto loans collateralized by the vehicle, loans secured by the cash surrender value of an insurance policy or by cash deposits, and consumer loans, such as credit cards and home improvement loans, with a combined balance of \$10,000 or less by the payment due date.
 
 <MultipleChoice id="MCQ-AUD-00014">
 
-Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior on the engagement team has the loans below from Cub Savings Bank, each made under the bank's normal lending procedures, terms, and requirements and kept current. Which loan impairs the firm's independence?
+Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior who has worked on the audit since the bank first became a client has the loans below from Cub Savings Bank, each made under the bank's normal lending procedures, terms, and requirements and kept current. Which loan impairs the firm's independence?
 
 - A car loan collateralized by the car, obtained after the bank became a client
   > An automobile loan collateralized by the vehicle is a permitted loan that a covered member may obtain from a financial institution client at any time.
@@ -386,9 +386,9 @@ Honeycomb & Hollow LLP audits Cub Savings Bank, a nonissuer. A senior on the eng
 - [o] A home mortgage obtained after the bank became an audit client
   > A new home mortgage from an attest client is neither a grandfathered loan nor one of the permitted low-risk loans, so it impairs independence.
 - A credit card on which she pays the balance down to \$4,000 by each due date
-  > Credit card balances reduced to \$10,000 or less by the payment due date are a permitted loan, so this card does not impair independence.
+  > Consumer loans, credit cards included, with a combined balance of \$10,000 or less by the payment due date are permitted, so this card does not impair independence.
 
-Loans between a covered member and an attest client generally impair independence. Two exceptions apply to loans from a financial institution client made under its normal lending procedures, terms, and requirements. Grandfathered loans, such as a home mortgage obtained before the lender became an attest client, may be kept if they stay current under their original terms. Permitted loans, such as auto loans collateralized by the vehicle and credit cards paid down to \$10,000 or less by the due date, may be obtained at any time. A home mortgage obtained after the bank became an audit client is neither, so independence is impaired.
+Loans between a covered member and an attest client generally impair independence. Two exceptions apply to loans from a financial institution client made under its normal lending procedures, terms, and requirements. Grandfathered loans, such as a home mortgage obtained before the lender became an attest client or before the borrower became a covered member, may be kept if they stay current under their original terms. Permitted loans, such as auto loans collateralized by the vehicle and consumer loans with a combined balance of \$10,000 or less by the due date, may be obtained at any time. The senior was already a covered member when she took out a home mortgage after the bank became an audit client, so that loan is neither, and independence is impaired.
 
 </MultipleChoice>
 
@@ -522,15 +522,15 @@ Under the interpretation on appraisal, valuation, and actuarial services, indepe
 
 Fees can create self-interest threats, and several rules address them.
 
-- **Unpaid fees.** Independence is impaired if fees for professional services rendered more than one year before the date of the current-year report are still unpaid when that report is issued. Long-overdue fees start to look like a loan to the client.
+- **Unpaid fees.** Long-overdue fees start to look like a loan to the client, so the firm weighs how significant they are to it and how old they are. The threat is **not at an acceptable level** if, when the current-year report is issued, unpaid fees are both significant to the firm and for services provided more than one year before the report date. Independence is then impaired unless the firm applies safeguards that bring the threat down, such as collecting enough that the rest is insignificant, agreeing with the client on a payment schedule, or having someone who has not served the client review the work. Only fees that are clearly insignificant and less than a year old are always acceptable; anything in between calls for judgment.
 - **Determining the attest fee.** Since January 1, 2025, the Code has addressed the threat that arises when the fee for an attest engagement is influenced by other services the firm provides to the client. The attest fee should be set on its own merits.
 - **Fee dependency.** When fees from one attest client are significant to the firm, the firm evaluates the resulting self-interest and undue influence threats. If the dependency continues for five years, safeguards are required.
 
-**Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. Unless Panda Records pays before the report is issued, independence is impaired.
+**Example:** Panda Records' auditor plans to issue its report on the Year 1 financial statements on March 15, Year 2. Panda Records still owes \$85,000 for tax work the firm performed in January, Year 1, more than one year before the report date. The amount is significant to the firm, so unless Panda Records pays before the report is issued, or the firm applies other safeguards that bring the threat down to an acceptable level, independence is impaired.
 
 <MultipleChoice id="MCQ-AUD-00020">
 
-Honeycomb & Hollow LLP expects to date and issue its report on the December 31, Year 2, financial statements of Ursa Security, a nonissuer, on March 10, Year 3. Ursa Security has not paid the following fees:
+Honeycomb & Hollow LLP expects to date and issue its report on the December 31, Year 2, financial statements of Ursa Security, a nonissuer, on March 10, Year 3. Ursa Security has not paid the following fees, each of which is significant to the firm:
 
 | Service | Performed | Fee |
 |---|---|---:|
@@ -539,18 +539,18 @@ Honeycomb & Hollow LLP expects to date and issue its report on the December 31, 
 | Preparation of the Year 1 tax return | April, Year 2 | 8,000 |
 | Interim audit work for Year 2 | November, Year 2 | 20,000 |
 
-What is the least amount of these fees Ursa Security must pay before the report is issued for the firm's independence not to be impaired?
+If all of these fees are still unpaid when the report is issued, what amount of them creates a threat to independence that the AICPA Code says is not at an acceptable level?
 
 - \$15,000
   > This measures one year back from the balance sheet date, December 31, Year 2, so it counts only the tax planning. The test runs from the date of the current-year report, March 10, Year 3, so the Year 1 audit work done in early Year 2 is also more than a year old.
 - [o] \$60,000
-  > The services performed more than one year before March 10, Year 3, are the tax planning (\$15,000) and the Year 1 audit (\$45,000).
+  > The fees are significant, and the services performed more than one year before March 10, Year 3, are the tax planning (\$15,000) and the Year 1 audit (\$45,000).
 - \$68,000
-  > This treats every fee except the current audit as overdue, adding the \$8,000 tax return prepared in April, Year 2. That work was done less than one year before the report date, so its fee can remain unpaid.
+  > This treats every fee except the current audit as overdue, adding the \$8,000 tax return prepared in April, Year 2. That work was done less than one year before the report date, so the one-year test does not reach its fee.
 - \$88,000
-  > This is every unpaid fee. Fees for services performed within one year of the report date, such as the April tax return and the November interim work, do not impair independence.
+  > This is every unpaid fee. The one-year test does not reach fees for services performed within one year of the report date, such as the April tax return and the November interim work. The firm uses judgment on those.
 
-Independence is impaired if, when the current-year report is issued, fees remain unpaid, billed or not, for professional services provided more than one year before the date of that report. One year before March 10, Year 3, is March 10, Year 2. The tax planning (September, Year 1) and the Year 1 audit (January and February, Year 2) both fall before that date, so Ursa Security must pay \$15,000 + \$45,000 = \$60,000 before the report is issued. The rule covers fees for all professional services, attest and nonattest alike.
+Under the interpretation on unpaid fees, a threat is not at an acceptable level if, when the current-year report is issued, unpaid fees, billed or not, are both significant to the firm and for professional services provided more than one year before the report date. One year before March 10, Year 3, is March 10, Year 2. The tax planning (September, Year 1) and the Year 1 audit (January and February, Year 2) both fall before that date: \$15,000 + \$45,000 = \$60,000. Independence is impaired unless the firm applies safeguards that bring the threat down to an acceptable level, such as collecting enough that the rest is insignificant or agreeing on a payment schedule. The rule covers fees for all professional services, attest and nonattest alike.
 
 </MultipleChoice>
 
@@ -614,7 +614,7 @@ The Integrity and Objectivity Rule also governs what a member does on discoverin
 
 Clearly inconsequential matters are excluded. The interpretations do not override the Confidential Client Information Rule, so disclosure outside the client still requires a legal basis or the client's consent.
 
-The same rule covers **conflicts of interest**, for example advising two clients on opposite sides of a transaction. The member identifies and evaluates the conflict. If the threat is significant, the member discloses it to the affected clients and obtains their consent; if safeguards cannot reduce it to an acceptable level, the member declines or ends the service.
+The same rule covers **conflicts of interest**, for example advising two clients on opposite sides of a transaction. The member identifies and evaluates the conflict, discloses it to the affected clients, and obtains their consent, even if the threat is at an acceptable level. If safeguards cannot reduce a threat to an acceptable level, the member declines or ends the service.
 
 <MultipleChoice id="MCQ-AUD-00023">
 
@@ -640,13 +640,13 @@ Honeycomb & Hollow LLP's consulting group advises Polar Inc. on its planned purc
 - Decline the Kodiak engagement, because advising both sides is prohibited
   > The rule does not ban serving clients on opposite sides of a transaction. The firm declines only if safeguards cannot reduce the threat to an acceptable level.
 - Proceed without telling either client, because the safeguards are in place
-  > Safeguards reduce the threat, but a significant conflict must still be disclosed to the affected clients, and their consent obtained.
+  > Safeguards reduce the threat, but a conflict must still be disclosed to the affected clients, and their consent obtained, even when the threat is at an acceptable level.
 - Obtain consent from Polar only, because Polar became a client first
   > Both clients are affected by the conflict, so both must be told and must consent. Which one became a client first does not matter.
 - [o] Disclose the conflict to both clients and obtain their consent
-  > When a conflict of interest creates a significant threat, the member discloses it to the affected clients and obtains their consent, in addition to applying safeguards.
+  > When a conflict of interest exists, the member discloses it to the affected clients and obtains their consent, in addition to applying any safeguards the threat calls for.
 
-The Integrity and Objectivity Rule requires a member to identify and evaluate conflicts of interest, such as advising two clients on opposite sides of a transaction. If the threat is significant, the member discloses the conflict to the affected clients and obtains their consent; if safeguards cannot reduce the threat to an acceptable level, the member declines or ends the service. Here safeguards work, so the firm may advise both Polar and Kodiak once both have been told and have consented.
+The Integrity and Objectivity Rule requires a member to identify and evaluate conflicts of interest, such as advising two clients on opposite sides of a transaction. The member discloses the conflict to the affected clients and obtains their consent, even if the threat is at an acceptable level; if safeguards cannot reduce the threat to an acceptable level, the member declines or ends the service. Here safeguards work, so the firm may advise both Polar and Kodiak once both have been told and have consented.
 
 </MultipleChoice>
 
@@ -759,7 +759,7 @@ A member in public practice may not disclose confidential client information wit
 | Close relative of a partner in the lead partner's office, or of someone who can influence the engagement | Key position impairs independence; a financial interest does only if it is both known to be material to the relative and gives the relative significant influence |
 | Former employee joins client | Amounts owed must be immaterial and fixed; no continued participation in the firm |
 | Nonattest services | Permitted if the client assumes management responsibilities and an individual with suitable skill, knowledge, or experience oversees the service |
-| Unpaid fees | Fees for services more than one year before the report date must be paid before the report is issued |
+| Unpaid fees | Significant fees for services more than one year before the report date must be paid, or dealt with by other safeguards, before the report is issued |
 | Gifts and entertainment | Gifts must be clearly insignificant; entertainment must be reasonable |
 | Loans | Generally prohibited, except grandfathered and permitted loans from financial institution clients |
 | NOCLAR | Understand, discuss, communicate to governance, then decide on further action |

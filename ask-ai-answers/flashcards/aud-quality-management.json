@@ -102,9 +102,9 @@
       "hash": "c16dc2d5c2f0",
       "answers": [
         {
-          "id": "aud-quality-management.quality-risk-assessment.card-detail.v1",
+          "id": "aud-quality-management.quality-risk-assessment.card-detail.v2",
           "preset": "card-detail",
-          "text": "The firm asks three questions in order: what do we want, what could stop us, and what will we do about it?\n\n1. **Quality objectives** state the result the firm needs in each component. An example is that teams have the knowledge their engagements require.\n2. **Quality risks** are what could prevent that result. Not every possible problem counts. A risk has to have a **reasonable possibility** of occurring, and it has to be able to **harm an objective**, alone or together with other risks. That leaves out the far-fetched and the trivial.\n3. **Responses** are the policies and procedures that deal with the risks: training, a consultation rule, a limit on workload.\n\nThe order matters. A firm that begins with responses is guessing, because it has not said what they are for.\n\nThis is the main change from the older quality control standards, which told every firm which policies to have. SQMS No. 1 has each firm manage the risks that it actually faces. A small firm that only performs compilations ends up with a much simpler system than one that audits banks.\n\nTwo traps are common. One reverses the steps or starts with monitoring. The other says that the firm may choose *all* of its responses freely. Some, called specified responses, are required of every firm.",
+          "text": "The firm asks three questions in order: what do we want, what could stop us, and what will we do about it?\n\n1. **Quality objectives** state the result the firm needs in each component. An example is that teams have the knowledge their engagements require.\n2. **Quality risks** are what could prevent that result. Not every possible problem counts. A risk has to have a **reasonable possibility** of occurring, and it has to be able to **harm an objective**, alone or together with other risks. That leaves out the far-fetched and the trivial.\n3. **Responses** are the policies and procedures that deal with the risks: training, a consultation rule, a limit on workload.\n\nThe order matters. A firm that begins with responses is guessing, because it has not said what they are for.\n\nThis is the main change from the older quality control standards, which told every firm which policies to have. SQMS No. 1 has each firm manage the risks that it actually faces. A small firm that only performs compilations ends up with a much simpler system than one that audits banks.\n\nWatch for two traps. One reverses the steps or starts with monitoring. The other says that the firm may choose *all* of its responses freely. Some, called specified responses, are required of every firm.",
           "followups": [
             "What are the specified responses every firm must have?",
             "How does the firm learn whether its responses work?",
@@ -142,7 +142,7 @@
         "aud-quality-management.quality-risk-assessment.card-plain": 1,
         "aud-quality-management.quality-risk-assessment.card-example": 2,
         "aud-quality-management.quality-risk-assessment.card-matters": 2,
-        "aud-quality-management.quality-risk-assessment.card-detail": 1
+        "aud-quality-management.quality-risk-assessment.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "f32cf0bd46b4",
       "answers": [
         {
-          "id": "aud-quality-management.reviewer-eligibility.card-detail.v1",
+          "id": "aud-quality-management.reviewer-eligibility.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each condition removes one reason why a review might be worthless. All of them have to be met.\n\n- **Not on the engagement team.** People who made the decisions cannot give them a fresh look.\n- **Competence.** The reviewer has to know the industry and the standards well enough to challenge the team.\n- **Time.** A capable person with one free hour cannot evaluate the major judgments in a complex audit.\n- **Authority.** The team has to take the reviewer's questions seriously, even when the engagement partner is more senior.\n- **Objectivity and independence.** The reviewer must follow the relevant ethical requirements, be free of ties to the client, and have no stake in the answer.\n\nThe reviewer does not have to work for the firm. Under both sets of standards, someone from outside may be appointed, which helps small firms. Under AS 1220, the reviewer is a partner or someone in an equivalent position.\n\nA former engagement partner is a special case, because reviewing one's own past decisions threatens objectivity. The PCAOB sets a fixed wait of two years. The AICPA leaves it to the firm's policies.\n\nIn a question, check each person against the whole list. The usual wrong choice is someone who is excellent on four points and fails on one, such as a highly experienced manager who worked on the engagement.",
+          "text": "Each condition removes one reason why a review might be worthless. All of them have to be met.\n\n- **Not on the engagement team.** People who made the decisions cannot give them a fresh look.\n- **Competence.** The reviewer has to know the industry and the standards well enough to challenge the team.\n- **Time.** A capable person with one free hour cannot evaluate the major judgments in a complex audit.\n- **Authority.** The team has to take the reviewer's questions seriously, even when the engagement partner is more senior.\n- **Objectivity and independence.** The reviewer must follow the relevant ethical requirements, be free of ties to the client, and have no stake in the answer.\n\nThe reviewer does not have to work for the firm. Under both sets of standards, someone from outside may be appointed, which helps small firms. Under AS 1220, the reviewer is a partner or someone in an equivalent position.\n\nA former engagement partner is a special case, because reviewing one's own past decisions threatens objectivity. The PCAOB sets a fixed wait of two years. The AICPA leaves it to the firm's policies.\n\nIn a question, check each person against the whole list. A tempting wrong choice is someone who is excellent on four points and fails on one, such as a highly experienced manager who worked on the engagement.",
           "followups": [
             "When can a former engagement partner serve as the reviewer?",
             "What does the reviewer actually look at?",
@@ -334,7 +334,7 @@
         "aud-quality-management.reviewer-eligibility.card-plain": 1,
         "aud-quality-management.reviewer-eligibility.card-example": 2,
         "aud-quality-management.reviewer-eligibility.card-matters": 2,
-        "aud-quality-management.reviewer-eligibility.card-detail": 1
+        "aud-quality-management.reviewer-eligibility.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "87a5bf043de7",
       "answers": [
         {
-          "id": "aud-quality-management.former-partner-as-reviewer.card-detail.v1",
+          "id": "aud-quality-management.former-partner-as-reviewer.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both sets of standards see the same danger. A partner who led an audit made its biggest decisions, and many of them carry forward into the next year. Reviewing next year's audit would mean judging one's own thinking, and few people are quick to say that they were wrong. This is a **threat to objectivity**.\n\nThey respond in different ways.\n\n- **PCAOB (AS 1220): a fixed rule.** Anyone who was engagement partner on **either of the two audits** before the one under review is not eligible. The firm has no judgment to make.\n- **AICPA (SQMS No. 2): a principle.** No number of years is given. The firm's policies must **address the threat**. A firm may set a cooling-off period of its own. A suitable length depends on the engagement, such as how much the significant judgments have changed since the person led it.\n\n\"No fixed period\" does not mean \"no restriction.\" A firm that lets last year's partner serve and gives no thought to the threat has not met the AICPA's standard.\n\nNor does the rule replace the other conditions. A former partner whose wait is over still needs the competence, time, authority, and independence.\n\nOn the exam, first ask whether the client is an issuer. Then watch for two traps: a two-year rule applied to a private company as if the AICPA required it, and five years, which is the rotation period for partners on issuer audits.",
+          "text": "Both sets of standards see the same danger. A partner who led an audit made its biggest decisions, and many of them carry forward into the next year. Reviewing next year's audit would mean judging one's own thinking, and few people are quick to say that they were wrong. This is a **threat to objectivity**.\n\nThey respond in different ways.\n\n- **PCAOB (AS 1220): a fixed rule.** Anyone who was engagement partner on **either of the two audits** before the one under review is not eligible. The firm has no judgment to make. (Certain small firms, with fewer than five issuer clients and fewer than ten partners, can be exempt.)\n- **AICPA (SQMS No. 2): a principle.** No number of years is given. The firm's policies must **address the threat**. A firm may set a cooling-off period of its own. A suitable length depends on the engagement, such as how much the significant judgments have changed since the person led it.\n\n\"No fixed period\" does not mean \"no restriction.\" A firm that lets last year's partner serve and gives no thought to the threat has not met the AICPA's standard.\n\nNor does the rule replace the other conditions. A former partner whose wait is over still needs the competence, time, authority, and independence.\n\nOn the exam, first ask whether the client is an issuer. Then watch for two traps: a two-year rule applied to a private company as if the AICPA required it, and five years, which is the rotation period for the lead and reviewing partners on issuer audits.",
           "followups": [
             "How do I count the two years for an issuer?",
             "What conditions must every quality reviewer meet?",
@@ -382,7 +382,7 @@
         "aud-quality-management.former-partner-as-reviewer.card-plain": 1,
         "aud-quality-management.former-partner-as-reviewer.card-example": 2,
         "aud-quality-management.former-partner-as-reviewer.card-matters": 2,
-        "aud-quality-management.former-partner-as-reviewer.card-detail": 1
+        "aud-quality-management.former-partner-as-reviewer.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "9eea31fe4806",
       "answers": [
         {
-          "id": "aud-quality-management.cooling-off-computation.card-detail.v1",
+          "id": "aud-quality-management.cooling-off-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Year 8 is the first year in which neither of the two preceding audits was led by this partner. The rule in AS 1220 looks backward from the audit **under review**, so each possible year has to be tested.\n\n| Audit under review | The two audits before it | Led either one? | May serve? |\n|---|---|---|---|\n| Year 6 | Years 4 and 5 | Yes, both | No |\n| Year 7 | Years 5 and 6 | Yes, Year 5 | No |\n| Year 8 | Years 6 and 7 | No | **Yes** |\n\nThe partner sits out two complete audits, and someone else leads both. As a shortcut, add 3 to the last year led: 5 + 3 = 8.\n\nWhy look at two audits and not one? Large judgments often last longer than a year. An estimate that the partner settled in Year 5 may still be in use in Year 7.\n\n**Year 7** is the most tempting wrong answer. \"Two years\" sounds like 5 + 2. But in Year 7, the Year 5 audit is still one of the two before it.\n\nTwo more points are worth checking in a question. How many years the partner led makes no difference, because only the last one starts the wait. And the client must be an issuer. The AICPA sets no fixed period, so for a nonissuer the firm's policies on the threat to objectivity decide.",
+          "text": "Year 8 is the first year in which neither of the two preceding audits was led by this partner. The rule in AS 1220 looks backward from the audit **under review**, so each possible year has to be tested.\n\n| Audit under review | The two audits before it | Led either one? | May serve? |\n|---|---|---|---|\n| Year 6 | Years 4 and 5 | Yes, both | No |\n| Year 7 | Years 5 and 6 | Yes, Year 5 | No |\n| Year 8 | Years 6 and 7 | No | **Yes** |\n\nThe partner sits out two complete audits, and someone else leads both. As a shortcut, add 3 to the last year led: 5 + 3 = 8.\n\nWhy look at two audits and not one? Large judgments often last longer than a year. An estimate that the partner settled in Year 5 may still be in use in Year 7.\n\n**Year 7** is a tempting wrong answer. \"Two years\" sounds like 5 + 2. But in Year 7, the Year 5 audit is still one of the two before it.\n\nTwo more points are worth checking in a question. How many years the partner led makes no difference, because only the last one starts the wait. And the client must be an issuer. The AICPA sets no fixed period, so for a nonissuer the firm's policies on the threat to objectivity decide.",
           "followups": [
             "What does the AICPA require for a former engagement partner?",
             "What other conditions must the partner meet in Year 8?",
@@ -430,7 +430,7 @@
         "aud-quality-management.cooling-off-computation.card-plain": 1,
         "aud-quality-management.cooling-off-computation.card-example": 2,
         "aud-quality-management.cooling-off-computation.card-matters": 2,
-        "aud-quality-management.cooling-off-computation.card-detail": 1
+        "aud-quality-management.cooling-off-computation.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "813bf56a4d01",
       "answers": [
         {
-          "id": "aud-quality-management.review-timing.card-detail.v1",
+          "id": "aud-quality-management.review-timing.card-detail.v2",
           "preset": "card-detail",
-          "text": "In both cases, the review has to be finished before anyone outside can rely on the report. The two standards describe the gate a little differently.\n\n- **AICPA (SQMS No. 2 and AU-C 220).** The engagement partner may not **release** the report until notified that the review is complete. The duty to wait is the partner's.\n- **PCAOB (AS 1220).** The firm may not give the client permission to **use** the report until the reviewer provides **concurring approval of issuance**. The reviewer has to say yes. That approval may be given only if the reviewer is not aware of a significant engagement deficiency.\n\nThe timing gives the reviewer real authority. Without it, a concern raised late would be answered after the fact.\n\nThe review does not have to wait until the end. A reviewer who looks at major judgments as they are made, at planning and during fieldwork, leaves time to fix problems. Only its **completion** is tied to the release of the report.\n\nSeveral dates compete in exam questions. The year-end is wrong, and so is the end of fieldwork. A date some weeks after release is a deadline for assembling the audit file, not for this review. The other trap is a review that is finished *after* release because the client had a deadline. No deadline changes the rule.",
+          "text": "In both cases, the review has to be finished before anyone outside can rely on the report. The two standards describe the gate a little differently.\n\n- **AICPA (SQMS No. 2 and AU-C 220).** The engagement partner may not **release** the report until notified that the review is complete. The duty to wait is the partner's.\n- **PCAOB (AS 1220).** The firm may not give the client permission to **use** the report until the reviewer provides **concurring approval of issuance**. The reviewer has to say yes. That approval may be given only if the reviewer is not aware of a significant engagement deficiency.\n\nThe timing gives the reviewer real authority. Without it, a concern raised late would be answered after the fact.\n\nThe review does not have to wait until the end. A reviewer who looks at major judgments as they are made, at planning and during fieldwork, leaves time to fix problems. Only its **completion** is tied to the release of the report.\n\nSeveral dates may compete in an exam question. The year-end is wrong, and so is the end of fieldwork. A date some weeks after release is a deadline for assembling the audit file, not for this review. The other trap is a review that is finished *after* release because the client had a deadline. No deadline changes the rule.",
           "followups": [
             "What is a significant engagement deficiency?",
             "What happens if the reviewer will not approve?",
@@ -526,7 +526,7 @@
         "aud-quality-management.review-timing.card-plain": 1,
         "aud-quality-management.review-timing.card-example": 2,
         "aud-quality-management.review-timing.card-matters": 2,
-        "aud-quality-management.review-timing.card-detail": 1
+        "aud-quality-management.review-timing.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "1f3c50070f47",
       "answers": [
         {
-          "id": "aud-quality-management.engagement-partner-stand-back.card-detail.v1",
+          "id": "aud-quality-management.engagement-partner-stand-back.card-detail.v2",
           "preset": "card-detail",
-          "text": "Before dating the report, the partner has to ask a question about themselves, not about the team: was I involved enough to take responsibility for this?\n\nAU-C 220 requires the determination because responsibility without involvement is empty. The staff may have done excellent work. But if the partner came to one meeting and read a summary, the partner cannot really judge whether the evidence supports the opinion.\n\nTwo words carry the test:\n\n- **Sufficient** is about how much. Was the partner there often enough, and through the whole audit?\n- **Appropriate** is about what. Did the partner take part where it counted, in the significant risks and the major judgments? Many hours spent on routine schedules would not meet it.\n\nIf the answer is no, the report is not dated yet. The partner gets involved to the extent needed and then asks again.\n\nThe card also separates two roles. The **quality reviewer** evaluates the significant judgments from outside. That does not make up for an absent partner, and it does not move responsibility from one to the other. An audit may have an excellent review and still fail this test.\n\nWrong answers put the determination after the report date, assign it to the reviewer or the firm's managing partner, or ask whether the *team's* hours met the budget.",
+          "text": "Before dating the report, the partner has to ask a question about themselves, not about the team: was I involved enough to take responsibility for this?\n\nAU-C 220 requires the determination because responsibility without involvement is empty. The staff may have done excellent work. But if the partner came to one meeting and read a summary, the partner cannot really judge whether the evidence supports the opinion.\n\nTwo words carry the test:\n\n- **Sufficient** is about how much. Was the partner there often enough, and through the whole audit?\n- **Appropriate** is about what. Did the partner take part where it counted, in the significant risks and the major judgments? Many hours spent on routine schedules would not meet it.\n\nIf the answer is no, the report is not dated yet. The partner gets involved to the extent needed and then asks again.\n\nThe card also separates two roles. The **quality reviewer** evaluates the significant judgments from outside. That does not make up for an absent partner, and it does not move responsibility from one to the other. An audit may have an excellent review and still fail this test.\n\nWrong answers may put the determination after the report date, assign it to the reviewer or the firm's managing partner, or ask whether the *team's* hours met the budget.",
           "followups": [
             "What are the engagement partner's six areas of responsibility?",
             "What else must be settled before the report is dated?",
@@ -718,7 +718,7 @@
         "aud-quality-management.engagement-partner-stand-back.card-plain": 1,
         "aud-quality-management.engagement-partner-stand-back.card-example": 2,
         "aud-quality-management.engagement-partner-stand-back.card-matters": 2,
-        "aud-quality-management.engagement-partner-stand-back.card-detail": 1
+        "aud-quality-management.engagement-partner-stand-back.card-detail": 2
       }
     },
     {
@@ -750,9 +750,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-quality-management.engagement-team-definition.card-matters.v3",
+          "id": "aud-quality-management.engagement-team-definition.card-matters.v4",
           "preset": "card-matters",
-          "text": "A group's worst problems are often far from its head office, where the auditors know the least about what was done.\n\nSuppose an engagement partner thinks of the firm that audits a foreign subsidiary of Panda Industries as \"the other auditors.\" It sends in a one-page report: no problems. The partner files it. No one asks how the $40,000,000 of sales was tested, or whether the firm is independent. In fact, one of its partners is a cousin of the subsidiary's president, and the sales tests covered only the first half of the year. In the second half, $6,000,000 of sales were invented. The group's revenue and receivables are overstated by that amount, and shareholders rely on an opinion that rested partly on nobody's work.\n\nIf the foreign auditors are part of the team, the partner has to be satisfied about their independence, tell them what the risks are, and review what they did.\n\nThe exceptions matter as well. A client's internal auditor who was treated as an ordinary team member might be given work that calls for judgment and an independent eye. Leaving them off the list is a reminder that they need different handling.",
+          "text": "A group's worst problems are often far from its head office, where the auditors know the least about what was done.\n\nSuppose an engagement partner thinks of the firm that audits a foreign subsidiary of Panda Industries as \"the other auditors.\" It sends in a one-page report: no problems. The partner files it. No one asks how the $40,000,000 of sales was tested, or whether the firm is independent. In fact, the partner who led its audit is the brother of the subsidiary's president, and the sales tests covered only the first half of the year. In the second half, $6,000,000 of sales were invented. The group's revenue and receivables are overstated by that amount, and shareholders rely on an opinion that rested partly on nobody's work.\n\nIf the foreign auditors are part of the team, the partner has to be satisfied about their independence, tell them what the risks are, and review what they did.\n\nThe exceptions matter as well. A client's internal auditor who was treated as an ordinary team member might be given work that calls for judgment and an independent eye. Leaving them off the list is a reminder that they need different handling.",
           "followups": [
             "Which standards changed the definition of the team?",
             "What are the group engagement partner's main duties?",
@@ -765,7 +765,7 @@
       "versions": {
         "aud-quality-management.engagement-team-definition.card-plain": 1,
         "aud-quality-management.engagement-team-definition.card-example": 2,
-        "aud-quality-management.engagement-team-definition.card-matters": 3,
+        "aud-quality-management.engagement-team-definition.card-matters": 4,
         "aud-quality-management.engagement-team-definition.card-detail": 1
       }
     },
@@ -774,9 +774,9 @@
       "hash": "516b6a6e1595",
       "answers": [
         {
-          "id": "aud-quality-management.information-after-acceptance.card-detail.v1",
+          "id": "aud-quality-management.information-after-acceptance.card-detail.v2",
           "preset": "card-detail",
-          "text": "The firm made the decision to accept the client, so the firm has to reconsider it when the facts turn out to be different. The engagement partner is usually the first to hear, and the partner's duty under AU-C 220 is to pass the news on **promptly**.\n\nWhat kind of news? Information that **may have caused the firm to decline** the engagement, had it known. Management gave a false reason for changing auditors, for example, or an owner is under investigation for fraud. Routine findings, such as an error in the accounts, are dealt with inside the audit.\n\nAfter that, the firm follows its policies, which may include:\n\n- consulting within the firm or with a lawyer;\n- checking whether a professional, legal, or regulatory requirement obliges it to **continue**;\n- discussing the possible action with management and those charged with governance;\n- deciding whether to continue or withdraw.\n\nIf it withdraws, it tells management and those charged with governance **both the decision and the reasons**, and considers whether a regulator has to be told.\n\nWithdrawal is one possible result, not an automatic one. That is the source of the wrong answers. In one, the partner resigns at once. In another, the partner finishes the audit and raises the matter when the client is next up for renewal. In a third, the partner decides alone that it does not matter.",
+          "text": "The firm made the decision to accept the client, so the firm has to reconsider it when the facts turn out to be different. The engagement partner is usually the first to hear, and the partner's duty under AU-C 220 is to pass the news on **promptly**.\n\nWhat kind of news? Information that **may have caused the firm to decline** the engagement, had it known. Management gave a false reason for changing auditors, for example, or an owner is under investigation for fraud. Routine findings, such as an error in the accounts, are dealt with inside the audit.\n\nAfter that, the firm follows its policies, which may include:\n\n- consulting within the firm or with a lawyer;\n- checking whether a professional, legal, or regulatory requirement obliges it to **continue**;\n- discussing the possible action with management and those charged with governance;\n- deciding whether to continue or withdraw.\n\nIf it withdraws, it tells management and those charged with governance **both the decision and the reasons**, and considers whether a regulator has to be told.\n\nWithdrawal is one possible result, not an automatic one. Wrong answers may miss that. In one, the partner resigns at once. In another, the partner finishes the audit and raises the matter when the client is next up for renewal. In a third, the partner decides alone that it does not matter.",
           "followups": [
             "Which component of the firm's system covers this?",
             "Why might a firm be obliged to continue the engagement?",
@@ -814,7 +814,7 @@
         "aud-quality-management.information-after-acceptance.card-plain": 1,
         "aud-quality-management.information-after-acceptance.card-example": 2,
         "aud-quality-management.information-after-acceptance.card-matters": 2,
-        "aud-quality-management.information-after-acceptance.card-detail": 1
+        "aud-quality-management.information-after-acceptance.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "8c64738cd594",
       "answers": [
         {
-          "id": "aud-quality-management.consultation-follow-through.card-detail.v1",
+          "id": "aud-quality-management.consultation-follow-through.card-detail.v2",
           "preset": "card-detail",
-          "text": "Asking the question is only half of a consultation. AU-C 220 has the engagement partner make sure that the answer was understood and then used.\n\n1. **Agreed with the party consulted.** Two things are checked here. The **nature and scope**: did the expert know what was being asked, and have all the facts? And the **conclusions**: does the expert confirm that this is what they said? A short call leaves room for misunderstanding, and it is easy to leave out an awkward fact or to hear only the convenient part.\n2. **Implemented.** The team did what was agreed. If the conclusion was that revenue has to be reversed, the adjustment was proposed. If it was that ten more contracts must be read, they were read.\n\nWhen does a team consult? On difficult or contentious matters, on matters that the firm's policies list, and on others where the partner judges that it is needed. The person consulted may be inside or outside the firm.\n\nThe responsibility stays with the **engagement partner**. The expert gives advice and does not take over the decision. If the team and the expert cannot agree, that is a **difference of opinion**, and the firm's policies for those apply.\n\nCommon wrong answers stop too early: the partner has only to make sure that the consultation took place, or that it was documented.",
+          "text": "Asking the question is only half of a consultation. AU-C 220 has the engagement partner make sure that the answer was understood and then used.\n\n1. **Agreed with the party consulted.** Two things are checked here. The **nature and scope**: did the expert know what was being asked, and have all the facts? And the **conclusions**: does the expert confirm that this is what they said? A short call leaves room for misunderstanding, and it is easy to leave out an awkward fact or to hear only the convenient part.\n2. **Implemented.** The team did what was agreed. If the conclusion was that revenue has to be reversed, the adjustment was proposed. If it was that ten more contracts must be read, they were read.\n\nWhen does a team consult? On difficult or contentious matters, on matters that the firm's policies list, and on others where the partner judges that it is needed. The person consulted may be inside or outside the firm.\n\nThe responsibility stays with the **engagement partner**. The expert gives advice and does not take over the decision. If the team and the expert cannot agree, that is a **difference of opinion**, and the firm's policies for those apply.\n\nWatch for wrong answers that stop too early: the partner has only to make sure that the consultation took place, or that it was documented.",
           "followups": [
             "How are differences with the expert resolved?",
             "What kinds of matters usually call for consultation?",
@@ -862,7 +862,7 @@
         "aud-quality-management.consultation-follow-through.card-plain": 1,
         "aud-quality-management.consultation-follow-through.card-example": 2,
         "aud-quality-management.consultation-follow-through.card-matters": 2,
-        "aud-quality-management.consultation-follow-through.card-detail": 1
+        "aud-quality-management.consultation-follow-through.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "8e933e1e3bcd",
       "answers": [
         {
-          "id": "aud-quality-management.remediation-steps.card-detail.v1",
+          "id": "aud-quality-management.remediation-steps.card-detail.v2",
           "preset": "card-detail",
-          "text": "Correcting one file is easy. The four steps are meant to find out why it went wrong and to keep it from happening on the next engagement.\n\n1. **Is it a deficiency?** A *finding* is what the inspectors saw. A *deficiency* is a flaw in the system. One missing signature may be a slip. The same gap in several files suggests that the system let it happen.\n2. **How severe and how pervasive?** *Severe* is how bad it is. *Pervasive* is how far it reaches, such as several components, several offices, or a large share of one type of engagement. The answers affect how urgent the fix is, and later the annual evaluation.\n3. **What is the root cause?** The first answer is usually a symptom. \"The staff forgot\" leads to another question: why did they forget? The cause may be missing training, too much work, or a confusing form.\n4. **Fix it, and check the fix.** The remedy has to match the cause. The firm then looks at later work to see whether the problem has gone.\n\nThe order matters. A firm that jumps from finding to fix usually treats the symptom.\n\nTwo mistakes are common in answer choices. One ends the process when the remedy is put in place and leaves out the check. The other corrects the inspected files and calls the system repaired.",
+          "text": "Correcting one file is easy. The four steps are meant to find out why it went wrong and to keep it from happening on the next engagement.\n\n1. **Is it a deficiency?** A *finding* is what the inspectors saw. A *deficiency* is a flaw in the system. One missing signature may be a slip. The same gap in several files suggests that the system let it happen.\n2. **How severe and how pervasive?** *Severe* is how bad it is. *Pervasive* is how far it reaches, such as several components, several offices, or a large share of one type of engagement. The answers affect how urgent the fix is, and later the annual evaluation.\n3. **What is the root cause?** The first answer is usually a symptom. \"The staff forgot\" leads to another question: why did they forget? The cause may be missing training, too much work, or a confusing form.\n4. **Fix it, and check the fix.** The remedy has to match the cause. The firm then looks at later work to see whether the problem has gone.\n\nThe order matters. A firm that jumps from finding to fix usually treats the symptom.\n\nWatch for two mistakes in answer choices. One ends the process when the remedy is put in place and leaves out the check. The other corrects the inspected files and calls the system repaired.",
           "followups": [
             "Where do the findings come from in the first place?",
             "How do these steps affect the annual evaluation?",
@@ -1006,7 +1006,7 @@
         "aud-quality-management.remediation-steps.card-plain": 2,
         "aud-quality-management.remediation-steps.card-example": 2,
         "aud-quality-management.remediation-steps.card-matters": 2,
-        "aud-quality-management.remediation-steps.card-detail": 1
+        "aud-quality-management.remediation-steps.card-detail": 2
       }
     },
     {
@@ -1062,9 +1062,9 @@
       "hash": "7faadb9f974e",
       "answers": [
         {
-          "id": "aud-quality-management.pcaob-inspection-frequency.card-detail.v1",
+          "id": "aud-quality-management.pcaob-inspection-frequency.card-detail.v2",
           "preset": "card-detail",
-          "text": "The number of issuer audits decides how often the PCAOB comes. The line is **more than 100 issuers**.\n\n- **Above the line: every year.** These firms audit many of the largest public companies, so a weakness in one of them can affect a great many investors at once.\n- **At or below it: at least once every three years.** A smaller firm still audits companies with real shareholders, so it is not left out. It is visited less often.\n\nRead three details carefully:\n\n1. **More than 100** means 101 or more. A firm with exactly 100 is in the second group.\n2. **At least** every three years sets the longest gap. The PCAOB may come sooner.\n3. Only **issuers** count. A firm with 5 public clients and 900 private ones is well below the line.\n\nAn inspection by the PCAOB is not the same as a **peer review**. Peer review is the profession's own program and covers a firm's work for nonissuers. A firm with both kinds of clients may be subject to both.\n\nNor is it the firm's **annual evaluation** of its own system, which happens every year whatever the number of clients. That is where many wrong answers come from. A question asks how often a small firm is inspected and offers \"annually,\" because something else is annual.",
+          "text": "The number of issuer audits decides how often the PCAOB comes. The line is **more than 100 issuers**.\n\n- **Above the line: every year.** These firms audit many of the largest public companies, so a weakness in one of them can affect a great many investors at once.\n- **At or below it: at least once every three years.** A smaller firm still audits companies with real shareholders, so it is not left out. It is visited less often.\n\nRead three details carefully:\n\n1. **More than 100** means 101 or more. A firm with exactly 100 is in the second group.\n2. **At least** every three years sets the longest gap. The PCAOB may come sooner.\n3. Only **issuers** count. A firm with 5 public clients and 900 private ones is well below the line.\n\nAn inspection by the PCAOB is not the same as a **peer review**. Peer review is the profession's own program and covers a firm's work for nonissuers. A firm with both kinds of clients may be subject to both.\n\nNor is it the firm's **annual evaluation** of its own system, which happens every year whatever the number of clients. The two are easy to mix up. A question may ask how often a small firm is inspected and offer \"annually,\" because something else is annual.",
           "followups": [
             "What do PCAOB inspection findings lead to in a firm?",
             "What are the two types of peer review?",
@@ -1102,7 +1102,7 @@
         "aud-quality-management.pcaob-inspection-frequency.card-plain": 1,
         "aud-quality-management.pcaob-inspection-frequency.card-example": 2,
         "aud-quality-management.pcaob-inspection-frequency.card-matters": 3,
-        "aud-quality-management.pcaob-inspection-frequency.card-detail": 1
+        "aud-quality-management.pcaob-inspection-frequency.card-detail": 2
       }
     },
     {

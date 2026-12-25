@@ -1,35 +1,35 @@
 {
   "question": "MCQ-AUD-00024",
-  "hash": "41e176f67a84",
+  "hash": "f3b431a09bcd",
   "answers": [
     {
-      "id": "MCQ-AUD-00024.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00024.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is to disclose the conflict to both clients and obtain their consent. Under the Integrity and Objectivity Rule, when a conflict of interest creates a significant threat, the member discloses it to the affected clients and obtains their consent, in addition to applying safeguards.\n\n**Decline the Kodiak engagement, because advising both sides is prohibited.** The rule does not ban serving clients on opposite sides of a transaction. A member declines or ends the service only if safeguards cannot reduce the threat to an acceptable level, and here the firm concludes that they can.\n\n**Proceed without telling either client, because the safeguards are in place.** Separate teams and information barriers reduce the threat, but they do not replace disclosure. A significant conflict must still be disclosed to the affected clients, and their consent obtained.\n\n**Obtain consent from Polar only, because Polar became a client first.** The buyer and the seller are both affected by the conflict, so both must be told and both must consent. Which one became a client first does not matter.\n\n**Disclose the conflict to both clients and obtain their consent.** This is the answer. The firm has identified and evaluated the conflict, judged it significant, and found that safeguards can reduce it to an acceptable level. What remains is to tell Polar and Kodiak and get their consent.\n\nThat neither engagement is an attest engagement takes independence out of the picture. The question is one of integrity and objectivity, which the firm owes on every engagement.",
+      "text": "The answer is to disclose the conflict to both clients and obtain their consent. Under the Integrity and Objectivity Rule, when a conflict of interest exists, the member discloses it to the affected clients and obtains their consent, even if the threat is at an acceptable level. Safeguards come on top of that, not in its place.\n\n**Decline the Kodiak engagement, because advising both sides is prohibited.** The rule does not ban serving clients on opposite sides of a transaction. A member declines or ends the service only if safeguards cannot reduce the threat to an acceptable level, and here the firm concludes that they can.\n\n**Proceed without telling either client, because the safeguards are in place.** Separate teams and information barriers reduce the threat, but they do not replace disclosure. The conflict must still be disclosed to the affected clients, and their consent obtained.\n\n**Obtain consent from Polar only, because Polar became a client first.** The buyer and the seller are both affected by the conflict, so both must be told and both must consent. Which one became a client first does not matter.\n\n**Disclose the conflict to both clients and obtain their consent.** This is the answer. The firm has identified and evaluated the conflict and found that safeguards can reduce the threat to an acceptable level. What remains is to tell Polar and Kodiak and get their consent.\n\nThat neither engagement is an attest engagement takes independence out of the picture. The question is one of integrity and objectivity, which the firm owes on every engagement.",
       "followups": [
         "What if safeguards could not reduce the threat enough?",
         "Which safeguards address a conflict between two clients?",
-        "What if the firm judged the conflict not significant?"
+        "Would a minor conflict need disclosure too?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00024.mcq-concept.v3",
+      "id": "MCQ-AUD-00024.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests how the Integrity and Objectivity Rule handles conflicts of interest. A conflict arises when serving one client could work against another, as when the firm advises both the buyer and the seller in one transaction. What is best for Polar may not be best for Kodiak, so the firm's objectivity is at risk.\n\nThe rule does not ban such work. It sets out steps:\n\n1. **Identify and evaluate** the conflict and the threat it creates.\n2. **If the threat is significant,** disclose the conflict to the affected clients, obtain their consent, and apply safeguards.\n3. **If safeguards cannot reduce the threat to an acceptable level,** decline or end the service.\n\nDisclosure and safeguards do different jobs. Safeguards reduce the threat itself; disclosure and consent let each affected client decide whether it accepts the arrangement. Neither replaces the other.\n\n| Fact at Honeycomb | What follows |\n|---|---|\n| Advising the buyer and the seller in the same deal | A conflict of interest to identify and evaluate |\n| The firm judges the conflict significant | Disclose it to both clients and obtain their consent |\n| Separate teams and information barriers reduce the threat to an acceptable level | The firm need not decline either engagement |\n\nSo the firm may advise both Polar and Kodiak, but only after both have been told and have consented. See [Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations).",
+      "text": "This question tests how the Integrity and Objectivity Rule handles conflicts of interest. A conflict arises when serving one client could work against another, as when the firm advises both the buyer and the seller in one transaction. What is best for Polar may not be best for Kodiak, so the firm's objectivity is at risk.\n\nThe rule does not ban such work. It sets out steps:\n\n1. **Identify and evaluate** the conflict and the threat it creates.\n2. **Apply safeguards** if the threat is not at an acceptable level.\n3. **Disclose** the conflict to the affected clients and **obtain their consent**, even if the threat is at an acceptable level.\n4. **Decline or end the service** if safeguards cannot reduce the threat to an acceptable level.\n\nDisclosure and safeguards do different jobs. Safeguards reduce the threat itself; disclosure and consent let each affected client decide whether it accepts the arrangement. Neither replaces the other.\n\n| Fact at Honeycomb | What follows |\n|---|---|\n| Advising the buyer and the seller in the same deal | A conflict of interest: disclose it to both clients and obtain their consent |\n| The firm judges the conflict significant | Safeguards are needed |\n| Separate teams and information barriers reduce the threat to an acceptable level | The firm need not decline either engagement |\n\nSo the firm may advise both Polar and Kodiak, but only after both have been told and have consented. See [Integrity and Objectivity: Responding to Noncompliance With Laws and Regulations](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#integrity-and-objectivity-responding-to-noncompliance-with-laws-and-regulations).",
       "followups": [
         "When must the firm decline one of the engagements?",
         "Does the same rule govern responses to NOCLAR?",
-        "Why aren't safeguards alone enough for a significant conflict?"
+        "Why aren't safeguards alone enough for a conflict?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "MCQ-AUD-00024.mcq-explain-choices": 3,
-    "MCQ-AUD-00024.mcq-concept": 3,
+    "MCQ-AUD-00024.mcq-explain-choices": 4,
+    "MCQ-AUD-00024.mcq-concept": 4,
     "MCQ-AUD-00024.mcq-remember": 1
   }
 }

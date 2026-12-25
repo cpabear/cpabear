@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-limited-liability-company.llc-debt-and-basis.card-steps.v2",
+          "id": "reg-limited-liability-company.llc-debt-and-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "**As a partnership**\n\n1. **Start with the cash contributed.** Each member put in $20,000, and that is the first part of outside basis.\n2. **Classify the debt.** Neither member guaranteed it, so it is nonrecourse to the members and is shared between them. If one member had to repay it, the whole amount would go to that member instead.\n3. **Find each member's share.** The members are equal: $50,000 ÷ 2 = $25,000.\n4. **Add the two.** $20,000 + $25,000 = **$45,000** of outside basis each.\n\nAs a check, the two members' bases total $90,000. That equals the $40,000 contributed plus the $50,000 borrowed, so all of the debt has been given to someone.\n\n**As an S corporation**\n\n1. **Start with the cash contributed.** $20,000.\n2. **Add a share of the company's debt.** Nothing, because the debt belongs to the corporation: $0.\n3. **Stock basis** is **$20,000** each.\n\nThe most common mistake is to see \"LLC\" and use the partnership rule in both cases, which gives $45,000 for the S corporation's members, $25,000 too much. The next is to forget the debt under the partnership rule and stop at $20,000, which would deny a member losses that the member may have basis to deduct.",
+          "text": "**As a partnership**\n\n1. **Start with the cash contributed.** Each member put in $20,000, and that is the first part of outside basis.\n2. **Classify the debt.** Neither member guaranteed it, so it is nonrecourse to the members and is shared between them. If one member had to repay it, the whole amount would go to that member instead.\n3. **Find each member's share.** The members are equal: $50,000 ÷ 2 = $25,000.\n4. **Add the two.** $20,000 + $25,000 = **$45,000** of outside basis each.\n\nAs a check, the two members' bases total $90,000. That equals the $40,000 contributed plus the $50,000 borrowed, so all of the debt has been given to someone.\n\n**As an S corporation**\n\n1. **Start with the cash contributed.** $20,000.\n2. **Add a share of the company's debt.** Nothing, because the debt belongs to the corporation: $0.\n3. **Stock basis** is **$20,000** each.\n\nAn easy mistake is to see \"LLC\" and use the partnership rule in both cases, which gives $45,000 for the S corporation's members, $25,000 too much. The next is to forget the debt under the partnership rule and stop at $20,000, which would deny a member losses that the member may have basis to deduct.",
           "followups": [
             "What if one member guaranteed the whole loan?",
             "What if a member lent the LLC $10,000 directly?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "reg-limited-liability-company.llc-debt-and-basis.card-plain": 1,
-        "reg-limited-liability-company.llc-debt-and-basis.card-steps": 2,
+        "reg-limited-liability-company.llc-debt-and-basis.card-steps": 3,
         "reg-limited-liability-company.llc-debt-and-basis.card-matters": 2,
         "reg-limited-liability-company.llc-debt-and-basis.card-detail": 1
       }

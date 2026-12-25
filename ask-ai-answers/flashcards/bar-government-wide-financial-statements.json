@@ -6,9 +6,9 @@
       "hash": "94f0ebe6a835",
       "answers": [
         {
-          "id": "bar-government-wide-financial-statements.government-wide-columns.card-detail.v1",
+          "id": "bar-government-wide-financial-statements.government-wide-columns.card-detail.v2",
           "preset": "card-detail",
-          "text": "The columns sort a government's activities by who pays for them. Governmental activities are financed mainly by taxes, grants from other governments, and similar revenues. Business-type activities are financed mainly by fees charged to outside customers.\n\n- **Enterprise funds** charge the public, as a water utility or an airport does. That is the definition of a business-type activity.\n- **Internal service funds** sell only to the government's own departments, as a motor pool or a print shop does. They have no outside customers, so they follow the activity they mainly serve. That is usually governmental activities, and it is why a proprietary fund can end up in the governmental column.\n- **Fiduciary funds** hold money for others, such as employees' pensions or taxes collected for a school district. The government cannot use it for its own programs, so adding it would overstate what the government has. These funds appear only in the fiduciary fund statements.\n\nThe general, special revenue, debt service, capital projects, and permanent funds all go in the governmental activities column. A total column for the primary government is required. Legally separate component units that are discretely presented get columns of their own, outside that total.\n\nTwo traps come up often. One is to sort by fund type and put every proprietary fund in the business-type column. The other is to include a pension trust fund because it is large and covers the government's own employees.",
+          "text": "The columns sort a government's activities by who pays for them. Governmental activities are financed mainly by taxes, grants from other governments, and similar revenues. Business-type activities are financed mainly by fees charged to outside customers.\n\n- **Enterprise funds** charge the public, as a water utility or an airport does. That is the definition of a business-type activity.\n- **Internal service funds** sell only to the government's own departments, as a motor pool or a print shop does. They have no outside customers, so they follow the activity they mainly serve. That is usually governmental activities, and it is why a proprietary fund can end up in the governmental column.\n- **Fiduciary funds** hold money for others, such as employees' pensions or taxes collected for a school district. The government cannot use it for its own programs, so adding it would overstate what the government has. These funds appear only in the fiduciary fund statements.\n\nThe general, special revenue, debt service, capital projects, and permanent funds all go in the governmental activities column. A total column for the primary government is required. Legally separate component units that are discretely presented get columns of their own, outside that total.\n\nWatch for two traps. One is to sort by fund type and put every proprietary fund in the business-type column. The other is to include a pension trust fund because it is large and covers the government's own employees.",
           "followups": [
             "What if the city owes money to its pension fund?",
             "Is a total for the entire reporting entity required?",
@@ -46,7 +46,7 @@
         "bar-government-wide-financial-statements.government-wide-columns.card-plain": 1,
         "bar-government-wide-financial-statements.government-wide-columns.card-example": 2,
         "bar-government-wide-financial-statements.government-wide-columns.card-matters": 3,
-        "bar-government-wide-financial-statements.government-wide-columns.card-detail": 1
+        "bar-government-wide-financial-statements.government-wide-columns.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-government-wide-financial-statements.internal-balances.card-steps.v2",
+          "id": "bar-government-wide-financial-statements.internal-balances.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the funds by activity type.** The general and special revenue funds are governmental activities. The water fund is an enterprise fund, so it is business-type.\n2. **Find what governmental activities owe the other side.** The general fund's debt to the water fund: $90,000.\n3. **Find what governmental activities are owed.** The water fund's debt to the special revenue fund: $40,000.\n4. **Net the two.** Only the net amount between activity types is reported: $90,000 - $40,000 = $50,000 owed by governmental activities.\n5. **Fill in the columns.** The side that owes is negative: **($50,000)** for governmental activities and **$50,000** for business-type activities.\n6. **Add across.** The two offset, so the total column shows **$0**.\n\nThe most common mistake is to stop at the general fund's debt and report ($90,000) and $90,000. That treats the special revenue fund's $40,000 as a separate matter, although it sits on the same side. Adding the two debts instead of netting them gives $130,000, which is also wrong.",
+          "text": "1. **Sort the funds by activity type.** The general and special revenue funds are governmental activities. The water fund is an enterprise fund, so it is business-type.\n2. **Find what governmental activities owe the other side.** The general fund's debt to the water fund: $90,000.\n3. **Find what governmental activities are owed.** The water fund's debt to the special revenue fund: $40,000.\n4. **Net the two.** Only the net amount between activity types is reported: $90,000 - $40,000 = $50,000 owed by governmental activities.\n5. **Fill in the columns.** The side that owes is negative: **($50,000)** for governmental activities and **$50,000** for business-type activities.\n6. **Add across.** The two offset, so the total column shows **$0**.\n\nAn easy mistake is to stop at the general fund's debt and report ($90,000) and $90,000. That treats the special revenue fund's $40,000 as a separate matter, although it sits on the same side. Adding the two debts instead of netting them gives $130,000, which is also wrong.",
           "followups": [
             "What if both of the funds were enterprise funds?",
             "What if the general fund owed the pension trust fund?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-government-wide-financial-statements.internal-balances.card-plain": 1,
-        "bar-government-wide-financial-statements.internal-balances.card-steps": 2,
+        "bar-government-wide-financial-statements.internal-balances.card-steps": 3,
         "bar-government-wide-financial-statements.internal-balances.card-matters": 2,
         "bar-government-wide-financial-statements.internal-balances.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-government-wide-financial-statements.net-expense-computation.card-steps.v2",
+          "id": "bar-government-wide-financial-statements.net-expense-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick out the program revenues.** The charges come from the function itself, and both grants are restricted to it: $400,000 + $700,000 + $500,000 = $1,600,000.\n2. **Set the gas tax aside.** All taxes are general revenues, so the $600,000 goes below the functions, whatever it is dedicated to.\n3. **Subtract the expenses.** The statement shows what the program revenues do not cover: $1,600,000 - $3,000,000 = **($1,400,000)**.\n4. **Read the sign.** The parentheses mean a net expense. Taxes and other general revenues must cover $1,400,000 of public works.\n\nThe most common mistake is to count the gas tax as program revenue. That gives $2,200,000 of program revenues and a net expense of ($800,000), which is $600,000 too small. Another is to leave out the capital grant because it paid for a building. That gives $1,100,000 of program revenues and ($1,900,000). It is still program revenue, in a column of its own.",
+          "text": "1. **Pick out the program revenues.** The charges come from the function itself, and both grants are restricted to it: $400,000 + $700,000 + $500,000 = $1,600,000.\n2. **Set the gas tax aside.** All taxes are general revenues, so the $600,000 goes below the functions, whatever it is dedicated to.\n3. **Subtract the expenses.** The statement shows what the program revenues do not cover: $1,600,000 - $3,000,000 = **($1,400,000)**.\n4. **Read the sign.** The parentheses mean a net expense. Taxes and other general revenues must cover $1,400,000 of public works.\n\nAn easy mistake is to count the gas tax as program revenue. That gives $2,200,000 of program revenues and a net expense of ($800,000), which is $600,000 too small. Another is to leave out the capital grant because it paid for a building. That gives $1,100,000 of program revenues and ($1,900,000). It is still program revenue, in a column of its own.",
           "followups": [
             "How do I get from here to the change in net position?",
             "What does a positive net revenue mean?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-government-wide-financial-statements.net-expense-computation.card-plain": 1,
-        "bar-government-wide-financial-statements.net-expense-computation.card-steps": 2,
+        "bar-government-wide-financial-statements.net-expense-computation.card-steps": 3,
         "bar-government-wide-financial-statements.net-expense-computation.card-matters": 2,
         "bar-government-wide-financial-statements.net-expense-computation.card-detail": 1
       }

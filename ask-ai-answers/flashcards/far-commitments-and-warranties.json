@@ -54,9 +54,9 @@
       "hash": "27a57699dbeb",
       "answers": [
         {
-          "id": "far-commitments-and-warranties.capital-commitment.card-detail.v1",
+          "id": "far-commitments-and-warranties.capital-commitment.card-detail.v2",
           "preset": "card-detail",
-          "text": "Only the deposit has happened. The rest of the contract is still two unkept promises: the seller will deliver the equipment, and the company will pay the other $1,200,000.\n\n**The deposit, $300,000.** Cash has been paid toward equipment the company does not have yet. That gives it a claim, so the $300,000 is an asset. It is not an expense, because nothing has been used up. It is not equipment in use either, so it is not depreciated.\n\n**The remaining $1,200,000.** It is not a liability, because the seller has not performed. It is a contract to acquire plant and equipment, one of the significant commitments that the notes must describe.\n\n**Why the note gives the remainder.** Readers want to know how much more cash will leave. The $300,000 is already out of the cash balance. Disclosing $1,500,000 would make them count it a second time.\n\n**What changes the answer:**\n\n- **Delivery before year-end.** The equipment would be recorded at $1,500,000, with a $1,200,000 payable.\n- **Another payment before year-end.** The asset grows, and the note shrinks by the same amount.\n\nAn exam question may mix the two halves. Common wrong choices record a $1,500,000 asset with a $1,200,000 liability, or record the deposit correctly but disclose the full contract price. Handle the paid part and the unpaid part separately, and check that they add up to the contract.",
+          "text": "Only the deposit has happened. The rest of the contract is still two unkept promises: the seller will deliver the equipment, and the company will pay the other $1,200,000.\n\n**The deposit, $300,000.** Cash has been paid toward equipment the company does not have yet. That gives it a claim, so the $300,000 is an asset. It is not an expense, because nothing has been used up. It is not equipment in use either, so it is not depreciated.\n\n**The remaining $1,200,000.** It is not a liability, because the seller has not performed. It is a contract to acquire plant and equipment, one of the significant commitments that the notes must describe.\n\n**Why the note gives the remainder.** Readers want to know how much more cash will leave. The $300,000 is already out of the cash balance. Disclosing $1,500,000 would make them count it a second time.\n\n**What changes the answer:**\n\n- **Delivery before year-end.** The equipment would be recorded at $1,500,000, with a $1,200,000 payable.\n- **Another payment before year-end.** The asset grows, and the note shrinks by the same amount.\n\nAn exam question may mix the two halves. Wrong choices may record a $1,500,000 asset with a $1,200,000 liability, or record the deposit correctly but disclose the full contract price. Handle the paid part and the unpaid part separately, and check that they add up to the contract.",
           "followups": [
             "What happens to the deposit when the equipment is delivered?",
             "Is a contract for goods used in operations disclosed too?",
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.capital-commitment.card-steps.v2",
+          "id": "far-commitments-and-warranties.capital-commitment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record what has been paid.** The company handed over $300,000 for equipment still to come, so it is an asset, not an expense.\n2. **Find what is left to pay.** $1,500,000 - $300,000 = **$1,200,000**.\n3. **Decide whether that is a liability.** The seller has delivered nothing by year-end, so the company does not owe it yet. Record nothing.\n4. **Disclose it.** The note reports a remaining commitment of $1,200,000 to acquire equipment.\n5. **Check the pieces.** The recorded $300,000 and the disclosed $1,200,000 add up to the $1,500,000 contract, so nothing is missing or counted twice.\n\nThe most common mistake is to disclose the full $1,500,000. The deposit has already left cash and is on the balance sheet, so the note would overstate the payments still to come by $300,000. The other mistake is to record a $1,200,000 payable, which reports a debt before the seller has earned the money.",
+          "text": "1. **Record what has been paid.** The company handed over $300,000 for equipment still to come, so it is an asset, not an expense.\n2. **Find what is left to pay.** $1,500,000 - $300,000 = **$1,200,000**.\n3. **Decide whether that is a liability.** The seller has delivered nothing by year-end, so the company does not owe it yet. Record nothing.\n4. **Disclose it.** The note reports a remaining commitment of $1,200,000 to acquire equipment.\n5. **Check the pieces.** The recorded $300,000 and the disclosed $1,200,000 add up to the $1,500,000 contract, so nothing is missing or counted twice.\n\nAn easy mistake is to disclose the full $1,500,000. The deposit has already left cash and is on the balance sheet, so the note would overstate the payments still to come by $300,000. Another mistake is to record a $1,200,000 payable, which reports a debt before the seller has earned the money.",
           "followups": [
             "What entry records the deposit?",
             "What would the note say if another $200,000 were paid?",
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "far-commitments-and-warranties.capital-commitment.card-plain": 1,
-        "far-commitments-and-warranties.capital-commitment.card-steps": 2,
+        "far-commitments-and-warranties.capital-commitment.card-steps": 3,
         "far-commitments-and-warranties.capital-commitment.card-matters": 2,
-        "far-commitments-and-warranties.capital-commitment.card-detail": 1
+        "far-commitments-and-warranties.capital-commitment.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.purchase-obligation-amounts.card-steps.v2",
+          "id": "far-commitments-and-warranties.purchase-obligation-amounts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the minimum for one year.** This is what the company must pay even if it takes nothing: 10,000 units × $30 = **$300,000**.\n2. **Count the years still to come.** The contract covers Years 1 through 4. At the end of Year 1, three remain: Years 2, 3, and 4.\n3. **Find the total.** 3 × $300,000 = **$900,000**.\n4. **Lay it out by year.** The note shows $300,000 for each of Years 2, 3, and 4, then the $900,000 total, so readers can see when the cash is due.\n5. **Add the history.** Report Year 1's purchases as a separate figure. If the company took just the minimum, that is $300,000.\n\nThe most common mistake is to count all four years: 4 × $300,000 = $1,200,000. That is the original size of the contract, not what remains. It overstates the coming payments by the $300,000 that belongs to the year just ended.",
+          "text": "1. **Find the minimum for one year.** This is what the company must pay even if it takes nothing: 10,000 units × $30 = **$300,000**.\n2. **Count the years still to come.** The contract covers Years 1 through 4. At the end of Year 1, three remain: Years 2, 3, and 4.\n3. **Find the total.** 3 × $300,000 = **$900,000**.\n4. **Lay it out by year.** The note shows $300,000 for each of Years 2, 3, and 4, then the $900,000 total, so readers can see when the cash is due.\n5. **Add the history.** Report Year 1's purchases as a separate figure. If the company took just the minimum, that is $300,000.\n\nAn easy mistake is to count all four years: 4 × $300,000 = $1,200,000. That is the original size of the contract, not what remains. It overstates the coming payments by the $300,000 that belongs to the year just ended.",
           "followups": [
             "What if the company bought 12,000 units in Year 1?",
             "How would a contract with seven years left be shown?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.purchase-obligation-amounts.card-plain": 1,
-        "far-commitments-and-warranties.purchase-obligation-amounts.card-steps": 2,
+        "far-commitments-and-warranties.purchase-obligation-amounts.card-steps": 3,
         "far-commitments-and-warranties.purchase-obligation-amounts.card-matters": 2,
         "far-commitments-and-warranties.purchase-obligation-amounts.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.partly-protected-purchase-commitment.card-steps.v2",
+          "id": "far-commitments-and-warranties.partly-protected-purchase-commitment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the units at risk.** Firm sales contracts recover the cost of 2,000 units, so only the rest are exposed: 5,000 - 2,000 = 3,000.\n2. **Find the loss on each unit.** The company must pay $20 for something worth $17: $20 - $17 = $3.\n3. **Compute the loss.** 3,000 × $3 = **$9,000**.\n4. **Record it this period.** Debit Estimated loss on purchase commitment and credit Estimated liability on purchase commitment for $9,000. The price fell before the balance sheet date, so the loss does not wait for delivery.\n\nThe most common mistake is to take the loss on every unit: 5,000 × $3 = $15,000. That overstates the loss by $6,000, because customers have already agreed to cover the cost of the other 2,000 units. A second mistake is to record the full 3,000 × $20 = $60,000 as a liability. Most of that payment will buy goods of equal value, so only the excess over market is a loss.",
+          "text": "1. **Find the units at risk.** Firm sales contracts recover the cost of 2,000 units, so only the rest are exposed: 5,000 - 2,000 = 3,000.\n2. **Find the loss on each unit.** The company must pay $20 for something worth $17: $20 - $17 = $3.\n3. **Compute the loss.** 3,000 × $3 = **$9,000**.\n4. **Record it this period.** Debit Estimated loss on purchase commitment and credit Estimated liability on purchase commitment for $9,000. The price fell before the balance sheet date, so the loss does not wait for delivery.\n\nAn easy mistake is to take the loss on every unit: 5,000 × $3 = $15,000. That overstates the loss by $6,000, because customers have already agreed to cover the cost of the other 2,000 units. A second mistake is to record the full 3,000 × $20 = $60,000 as a liability. Most of that payment will buy goods of equal value, so only the excess over market is a loss.",
           "followups": [
             "What if the sales contracts covered all 5,000 units?",
             "What if the market price were $15?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.partly-protected-purchase-commitment.card-plain": 1,
-        "far-commitments-and-warranties.partly-protected-purchase-commitment.card-steps": 2,
+        "far-commitments-and-warranties.partly-protected-purchase-commitment.card-steps": 3,
         "far-commitments-and-warranties.partly-protected-purchase-commitment.card-matters": 2,
         "far-commitments-and-warranties.partly-protected-purchase-commitment.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-steps.v2",
+          "id": "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash paid.** The contract fixes the price, whatever the market does: 10,000 × $12 = **$120,000**.\n2. **Find the cost of the inventory.** Use the market price behind the year-end loss: 10,000 × $9 = **$90,000**.\n3. **Find the liability to clear.** The company accrued the difference at year-end: 10,000 × ($12 - $9) = **$30,000**. Debit it, because paying the contract price settles it.\n4. **Check the entry.** Debits of $90,000 + $30,000 equal the $120,000 credit to Cash, so no loss is left to record.\n\nThe most common mistake is to debit Inventory for the full $120,000. That puts the cameras on the books at $12 each and leaves the $30,000 liability standing, though nobody is owed that money. The entry still balances, so nothing in it warns you. The way to catch it is to ask what happened to the liability recorded last year. If the delivery entry does not clear it, the entry is wrong.",
+          "text": "1. **Find the cash paid.** The contract fixes the price, whatever the market does: 10,000 × $12 = **$120,000**.\n2. **Find the cost of the inventory.** Use the market price behind the year-end loss: 10,000 × $9 = **$90,000**.\n3. **Find the liability to clear.** The company accrued the difference at year-end: 10,000 × ($12 - $9) = **$30,000**. Debit it, because paying the contract price settles it.\n4. **Check the entry.** Debits of $90,000 + $30,000 equal the $120,000 credit to Cash, so no loss is left to record.\n\nAn easy mistake is to debit Inventory for the full $120,000. That puts the cameras on the books at $12 each and leaves the $30,000 liability standing, though nobody is owed that money. The entry still balances, so nothing in it warns you. The way to catch it is to ask what happened to the liability recorded last year. If the delivery entry does not clear it, the entry is wrong.",
           "followups": [
             "What gross profit results if the cameras sell for $13?",
             "What if only 4,000 cameras are delivered now?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-plain": 1,
-        "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-steps": 2,
+        "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-steps": 3,
         "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-matters": 2,
         "far-commitments-and-warranties.delivery-under-a-loss-commitment.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "34ea61797c71",
       "answers": [
         {
-          "id": "far-commitments-and-warranties.warranty-claim-entry.card-detail.v1",
+          "id": "far-commitments-and-warranties.warranty-claim-entry.card-detail.v2",
           "preset": "card-detail",
-          "text": "The repairs settle a debt the company already recorded, so they reduce a liability and do not create an expense.\n\n**The debit.** In Year 1, when the units were sold, the company debited Warranty expense and credited Warranty liability for the cost it expected. This $2,400 is part of that expected cost arriving. Debiting the liability shows that the company now owes its customers that much less repair work.\n\n**The credits.** They show what the company used. It took $1,600 of parts from its own stock, so Parts inventory goes down. Its workers earned $800 that has not been paid, so Wages payable goes up. If the company had paid an outside shop, the credit would be to Cash. The credits depend on how the repair was done, and the debit does not.\n\n**When an expense does appear.** Two cases:\n\n- The remaining liability turns out to be too small or too large for the old units. The adjustment goes to warranty expense in the year the company finds out.\n- The warranty is a service-type plan. No cost was accrued at the sale, so its repairs are expensed as they happen.\n\nThe first thing to check in an exam question is which kind of warranty it is. \"Assurance\" or \"accrued at the sale\" points to the liability. \"Extended\" or \"sold separately\" points to expense. The usual wrong choice debits Warranty expense for the $2,400, counting the same repair twice.",
+          "text": "The repairs settle a debt the company already recorded, so they reduce a liability and do not create an expense.\n\n**The debit.** In Year 1, when the units were sold, the company debited Warranty expense and credited Warranty liability for the cost it expected. This $2,400 is part of that expected cost arriving. Debiting the liability shows that the company now owes its customers that much less repair work.\n\n**The credits.** They show what the company used. It took $1,600 of parts from its own stock, so Parts inventory goes down. Its workers earned $800 that has not been paid, so Wages payable goes up. If the company had paid an outside shop, the credit would be to Cash. The credits depend on how the repair was done, and the debit does not.\n\n**When an expense does appear.** Two cases:\n\n- The remaining liability turns out to be too small or too large for the old units. The adjustment goes to warranty expense in the year the company finds out.\n- The warranty is a service-type plan. No cost was accrued at the sale, so its repairs are expensed as they happen.\n\nThe first thing to check in an exam question is which kind of warranty it is. \"Assurance\" or \"accrued at the sale\" points to the liability. \"Extended\" or \"sold separately\" points to expense. One wrong choice debits Warranty expense for the $2,400, counting the same repair twice.",
           "followups": [
             "What entry was made in Year 1 for these units?",
             "What if the repairs cost more than the liability holds?",
@@ -526,7 +526,7 @@
         "far-commitments-and-warranties.warranty-claim-entry.card-plain": 1,
         "far-commitments-and-warranties.warranty-claim-entry.card-example": 2,
         "far-commitments-and-warranties.warranty-claim-entry.card-matters": 2,
-        "far-commitments-and-warranties.warranty-claim-entry.card-detail": 1
+        "far-commitments-and-warranties.warranty-claim-entry.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.warranty-two-year-liability.card-steps.v2",
+          "id": "far-commitments-and-warranties.warranty-two-year-liability.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the full expected rate.** Add the rates for every year of coverage, because all of them come from this year's sales: 2% + 4% = **6%**.\n2. **Compute the expense.** $1,000,000 × 6% = **$60,000**, all in the year of sale.\n3. **Subtract what has been spent.** Claims paid reduce the liability: $60,000 - $15,000 = **$45,000**.\n4. **Check that it makes sense.** The $45,000 covers next year's expected $40,000 plus the $5,000 of this year's claims that have not come in yet.\n\nThe most common mistake is to expense only the 2% expected this year. That gives $20,000 of expense and a liability of $20,000 - $15,000 = $5,000. It leaves out $40,000 of repairs on goods that customers already own. Another slip is to give the $60,000 as the liability, which forgets that part of it has been paid. Read which figure the question wants, the expense or the liability, before you choose.",
+          "text": "1. **Find the full expected rate.** Add the rates for every year of coverage, because all of them come from this year's sales: 2% + 4% = **6%**.\n2. **Compute the expense.** $1,000,000 × 6% = **$60,000**, all in the year of sale.\n3. **Subtract what has been spent.** Claims paid reduce the liability: $60,000 - $15,000 = **$45,000**.\n4. **Check that it makes sense.** The $45,000 covers next year's expected $40,000 plus the $5,000 of this year's claims that have not come in yet.\n\nAn easy mistake is to expense only the 2% expected this year. That gives $20,000 of expense and a liability of $20,000 - $15,000 = $5,000. It leaves out $40,000 of repairs on goods that customers already own. Another slip is to give the $60,000 as the liability, which forgets that part of it has been paid. Read which figure the question wants, the expense or the liability, before you choose.",
           "followups": [
             "What if $25,000 had been spent by year-end?",
             "What if the opening liability had been $12,000?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.warranty-two-year-liability.card-plain": 1,
-        "far-commitments-and-warranties.warranty-two-year-liability.card-steps": 2,
+        "far-commitments-and-warranties.warranty-two-year-liability.card-steps": 3,
         "far-commitments-and-warranties.warranty-two-year-liability.card-matters": 2,
         "far-commitments-and-warranties.warranty-two-year-liability.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.warranty-rollforward.card-steps.v2",
+          "id": "far-commitments-and-warranties.warranty-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening liability.** Repairs owed on earlier sales: $30,000.\n2. **Add the accrual for this year's sales.** $30,000 + $50,000 = $80,000. This accrual is the year's warranty **expense, $50,000**.\n3. **Subtract the claims paid.** Doing the repairs reduces what is owed: $80,000 - $42,000 = **$38,000**.\n4. **Check the direction.** The company accrued $8,000 more than it paid, so the liability should rise by $8,000, from $30,000 to $38,000. It does.\n\nThe most common mistake is to treat the claims as an expense. Adding them gives $50,000 + $42,000 = $92,000, which counts one set of repairs twice. Using the claims alone gives $42,000, which reports the repairs of earlier sales instead of the cost of this year's. If you are not sure whether a number belongs in expense, ask when the units were sold, not when the money was spent.",
+          "text": "1. **Start with the opening liability.** Repairs owed on earlier sales: $30,000.\n2. **Add the accrual for this year's sales.** $30,000 + $50,000 = $80,000. This accrual is the year's warranty **expense, $50,000**.\n3. **Subtract the claims paid.** Doing the repairs reduces what is owed: $80,000 - $42,000 = **$38,000**.\n4. **Check the direction.** The company accrued $8,000 more than it paid, so the liability should rise by $8,000, from $30,000 to $38,000. It does.\n\nAn easy mistake is to treat the claims as an expense. Adding them gives $50,000 + $42,000 = $92,000, which counts one set of repairs twice. Using the claims alone gives $42,000, which reports the repairs of earlier sales instead of the cost of this year's. If you are not sure whether a number belongs in expense, ask when the units were sold, not when the money was spent.",
           "followups": [
             "How do I find the accrual if it is the missing amount?",
             "What if the estimate for old units rose by $4,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.warranty-rollforward.card-plain": 1,
-        "far-commitments-and-warranties.warranty-rollforward.card-steps": 2,
+        "far-commitments-and-warranties.warranty-rollforward.card-steps": 3,
         "far-commitments-and-warranties.warranty-rollforward.card-matters": 3,
         "far-commitments-and-warranties.warranty-rollforward.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.extended-warranty-revenue.card-steps.v2",
+          "id": "far-commitments-and-warranties.extended-warranty-revenue.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Defer the full price at the sale.** No coverage has been provided on January 1, so the $900 of cash is matched by a $900 liability.\n2. **Find one year's share.** The plan runs for three years and is recognized evenly: $900 ÷ 3 = **$300**.\n3. **Recognize it at the end of Year 1.** A full year has passed:\n\n```journal\nDr. Unearned warranty revenue[l] 300\nCr. Warranty revenue[r] 300\n```\n\n4. **Check what is left.** $900 - $300 = **$600**, which is $300 for each of Years 2 and 3.\n5. **Handle repairs separately.** If the company spends $120 on repairs in Year 1, it records $120 of expense then. The plan's Year 1 profit is $300 - $120 = $180.\n\nThe most common mistake is to record $900 of revenue at the sale because the cash is in hand. That overstates Year 1 revenue by $600. Collecting money and earning it are different events, and the last of the $900 is not earned until the end of Year 3.",
+          "text": "1. **Defer the full price at the sale.** No coverage has been provided on January 1, so the $900 of cash is matched by a $900 liability.\n2. **Find one year's share.** The plan runs for three years and is recognized evenly: $900 ÷ 3 = **$300**.\n3. **Recognize it at the end of Year 1.** A full year has passed:\n\n```journal\nDr. Unearned warranty revenue[l] 300\nCr. Warranty revenue[r] 300\n```\n\n4. **Check what is left.** $900 - $300 = **$600**, which is $300 for each of Years 2 and 3.\n5. **Handle repairs separately.** If the company spends $120 on repairs in Year 1, it records $120 of expense then. The plan's Year 1 profit is $300 - $120 = $180.\n\nAn easy mistake is to record $900 of revenue at the sale because the cash is in hand. That overstates Year 1 revenue by $600. Collecting money and earning it are different events, and the last of the $900 is not earned until the end of Year 3.",
           "followups": [
             "What are the balances at the end of Year 2?",
             "What if the plan were sold on October 1?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.extended-warranty-revenue.card-plain": 1,
-        "far-commitments-and-warranties.extended-warranty-revenue.card-steps": 2,
+        "far-commitments-and-warranties.extended-warranty-revenue.card-steps": 3,
         "far-commitments-and-warranties.extended-warranty-revenue.card-matters": 2,
         "far-commitments-and-warranties.extended-warranty-revenue.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.warranty-change-in-estimate.card-steps.v2",
+          "id": "far-commitments-and-warranties.warranty-change-in-estimate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with this year's sales.** The expected repairs on Year 2 units are **$60,000**, accrued as warranty expense.\n2. **Measure the shortfall on old units.** Year 1 units will need $5,000 more than the liability still holds. The liability must rise by **$5,000**.\n3. **Decide where the $5,000 goes.** It comes from new claims information, so it is a change in estimate. It goes into this year's expense.\n4. **Add the two.** $60,000 + $5,000 = **$65,000**.\n5. **Leave Year 1 alone.** Its expense and its statements stay as reported.\n\nThe most common mistake is to report $60,000 and send the $5,000 back to Year 1, by restating it or by adjusting retained earnings. That treatment is only for errors. A second mistake is to add the claims paid on Year 1 units to the expense. Those were already covered by the liability. Only the amount beyond the liability is new. If a question gives the total still needed on old units, subtract what is left in the liability before you add anything.",
+          "text": "1. **Start with this year's sales.** The expected repairs on Year 2 units are **$60,000**, accrued as warranty expense.\n2. **Measure the shortfall on old units.** Year 1 units will need $5,000 more than the liability still holds. The liability must rise by **$5,000**.\n3. **Decide where the $5,000 goes.** It comes from new claims information, so it is a change in estimate. It goes into this year's expense.\n4. **Add the two.** $60,000 + $5,000 = **$65,000**.\n5. **Leave Year 1 alone.** Its expense and its statements stay as reported.\n\nAn easy mistake is to report $60,000 and send the $5,000 back to Year 1, by restating it or by adjusting retained earnings. That treatment is only for errors. A second mistake is to add the claims paid on Year 1 units to the expense. Those were already covered by the liability. Only the amount beyond the liability is new. If a question gives the total still needed on old units, subtract what is left in the liability before you add anything.",
           "followups": [
             "What if Year 1 units needed $5,000 less?",
             "What if the liability had $10,000 left and $18,000 were needed?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.warranty-change-in-estimate.card-plain": 1,
-        "far-commitments-and-warranties.warranty-change-in-estimate.card-steps": 2,
+        "far-commitments-and-warranties.warranty-change-in-estimate.card-steps": 3,
         "far-commitments-and-warranties.warranty-change-in-estimate.card-matters": 2,
         "far-commitments-and-warranties.warranty-change-in-estimate.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "7d163a79618f",
       "answers": [
         {
-          "id": "far-commitments-and-warranties.service-coverage-in-price.card-detail.v1",
+          "id": "far-commitments-and-warranties.service-coverage-in-price.card-detail.v2",
           "preset": "card-detail",
-          "text": "The customer paid one price and bought two things: a machine now, and two years of maintenance later. Revenue is split between them, because they are delivered at different times.\n\n**Why maintenance is separate.** A promise that the machine works as specified is assurance, a cost of the sale. Scheduled maintenance goes beyond that. It is a service the customer would otherwise pay for, so it is a separate performance obligation. Calling it \"free\" does not change that. Its price is inside the $5,400.\n\n**How the price is split.** Bought separately, the two would cost $6,000. The package gives a $600 discount, and there is no reason to say it came from one item alone. So each item takes a share of the $5,400 in proportion to its standalone selling price: five-sixths to the machine and one-sixth to the maintenance.\n\n**When each part is earned.** The machine's $4,500 is revenue when control passes at delivery. The $900 is a contract liability at first, and becomes revenue over the two years.\n\n**If the machine also carries a defect warranty.** That part is an assurance warranty. It gets no share of the price, and its expected cost is accrued at the sale.\n\n**If the parts cannot be separated reasonably,** the company treats the whole warranty as one service and defers part of the price for it.\n\nThe exam's wrong choices are $5,400 (no deferral), $5,000 (the machine at its separate price), and $4,400 (taking the full $1,000 out for maintenance).",
+          "text": "The customer paid one price and bought two things: a machine now, and two years of maintenance later. Revenue is split between them, because they are delivered at different times.\n\n**Why maintenance is separate.** A promise that the machine works as specified is assurance, a cost of the sale. Scheduled maintenance goes beyond that. It is a service the customer would otherwise pay for, so it is a separate performance obligation. Calling it \"free\" does not change that. Its price is inside the $5,400.\n\n**How the price is split.** Bought separately, the two would cost $6,000. The package gives a $600 discount, and there is no reason to say it came from one item alone. So each item takes a share of the $5,400 in proportion to its standalone selling price: five-sixths to the machine and one-sixth to the maintenance.\n\n**When each part is earned.** The machine's $4,500 is revenue when control passes at delivery. The $900 is a contract liability at first, and becomes revenue over the two years.\n\n**If the machine also carries a defect warranty.** That part is an assurance warranty. It gets no share of the price, and its expected cost is accrued at the sale.\n\n**If the parts cannot be separated reasonably,** the company treats the whole warranty as one service and defers part of the price for it.\n\nWrong choices to expect are $5,400 (no deferral), $5,000 (the machine at its separate price), and $4,400 (taking the full $1,000 out for maintenance).",
           "followups": [
             "How much maintenance revenue is recognized each year?",
             "What is the difference between assurance and service coverage?",
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.service-coverage-in-price.card-steps.v2",
+          "id": "far-commitments-and-warranties.service-coverage-in-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the standalone prices.** They show how much of the package each part is worth: $5,000 + $1,000 = $6,000.\n2. **Allocate to the machine.** $5,400 × 5,000/6,000 = **$4,500**, recognized as revenue at delivery.\n3. **Allocate to the maintenance.** $5,400 × 1,000/6,000 = **$900**, deferred, because the visits are still to come.\n4. **Record the sale:**\n\n```journal\nDr. Cash[a] 5,400\nCr. Sales revenue[r] 4,500\nCr. Unearned service revenue[l] 900\n```\n\n5. **Recognize the service.** $900 ÷ 2 = $450 a year, if the maintenance is provided evenly.\n6. **Check the split.** $4,500 + $900 = $5,400, the price the customer paid.\n\nThe most common mistake is to give the machine its full separate price of $5,000 and leave $400 for the maintenance. That puts the whole $600 discount on one item and recognizes $500 too much at delivery. The discount belongs to both, so each part is reduced by the same 10%.",
+          "text": "1. **Add the standalone prices.** They show how much of the package each part is worth: $5,000 + $1,000 = $6,000.\n2. **Allocate to the machine.** $5,400 × 5,000/6,000 = **$4,500**, recognized as revenue at delivery.\n3. **Allocate to the maintenance.** $5,400 × 1,000/6,000 = **$900**, deferred, because the visits are still to come.\n4. **Record the sale:**\n\n```journal\nDr. Cash[a] 5,400\nCr. Sales revenue[r] 4,500\nCr. Unearned service revenue[l] 900\n```\n\n5. **Recognize the service.** $900 ÷ 2 = $450 a year, if the maintenance is provided evenly.\n6. **Check the split.** $4,500 + $900 = $5,400, the price the customer paid.\n\nAn easy mistake is to give the machine its full separate price of $5,000 and leave $400 for the maintenance. That puts the whole $600 discount on one item and recognizes $500 too much at delivery. The discount belongs to both, so each part is reduced by the same 10%.",
           "followups": [
             "What if the maintenance alone would sell for $2,000?",
             "What if the package price were the full $6,000?",
@@ -764,9 +764,9 @@
       ],
       "versions": {
         "far-commitments-and-warranties.service-coverage-in-price.card-plain": 1,
-        "far-commitments-and-warranties.service-coverage-in-price.card-steps": 2,
+        "far-commitments-and-warranties.service-coverage-in-price.card-steps": 3,
         "far-commitments-and-warranties.service-coverage-in-price.card-matters": 2,
-        "far-commitments-and-warranties.service-coverage-in-price.card-detail": 1
+        "far-commitments-and-warranties.service-coverage-in-price.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.premium-offer-liability.card-steps.v2",
+          "id": "far-commitments-and-warranties.premium-offer-liability.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the box tops expected back.** Not every customer takes part: 50,000 × 40% = 20,000.\n2. **Convert them to toys.** Ten box tops earn one toy: 20,000 ÷ 10 = 2,000 toys.\n3. **Find the expense for the year.** Every one of those toys comes from this year's sales: 2,000 × $3 = **$6,000**.\n4. **Find the toys still owed.** 2,000 - 1,200 sent = 800 toys.\n5. **Find the liability.** 800 × $3 = **$2,400**.\n6. **Check.** The toys sent cost 1,200 × $3 = $3,600, and $3,600 + $2,400 = $6,000.\n\nThe most common mistake is to skip step 2 and multiply box tops by the cost of a toy: 20,000 × $3 = $60,000, ten times too much. The other is to report only the $3,600 of toys sent as the expense, which leaves out toys that customers will still claim for this year's boxes.",
+          "text": "1. **Find the box tops expected back.** Not every customer takes part: 50,000 × 40% = 20,000.\n2. **Convert them to toys.** Ten box tops earn one toy: 20,000 ÷ 10 = 2,000 toys.\n3. **Find the expense for the year.** Every one of those toys comes from this year's sales: 2,000 × $3 = **$6,000**.\n4. **Find the toys still owed.** 2,000 - 1,200 sent = 800 toys.\n5. **Find the liability.** 800 × $3 = **$2,400**.\n6. **Check.** The toys sent cost 1,200 × $3 = $3,600, and $3,600 + $2,400 = $6,000.\n\nAn easy mistake is to skip step 2 and multiply box tops by the cost of a toy: 20,000 × $3 = $60,000, ten times too much. Another is to report only the $3,600 of toys sent as the expense, which leaves out toys that customers will still claim for this year's boxes.",
           "followups": [
             "What if 50% of the box tops were expected back?",
             "What if the company bought 2,500 toys?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.premium-offer-liability.card-plain": 1,
-        "far-commitments-and-warranties.premium-offer-liability.card-steps": 2,
+        "far-commitments-and-warranties.premium-offer-liability.card-steps": 3,
         "far-commitments-and-warranties.premium-offer-liability.card-matters": 2,
         "far-commitments-and-warranties.premium-offer-liability.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "697bfef4a8c5",
       "answers": [
         {
-          "id": "far-commitments-and-warranties.premium-net-cost.card-detail.v1",
+          "id": "far-commitments-and-warranties.premium-net-cost.card-detail.v2",
           "preset": "card-detail",
-          "text": "What the promise costs the company is what it pays out less what the customer sends in. Each coupon brings $1 and takes out a $4 mug, so the company is $3 worse off.\n\n**Why net and not gross.** The dollar is not optional and does not come from a separate sale. A customer cannot get the mug without sending it, so it arrives with every redemption. The offer was priced that way from the start, with the customer's dollar covering part of the cost. The liability measures the sacrifice the company expects to make, and that is $3.\n\n**Where the $3 is used.** In both places, for every mug the company expects to send:\n\n- **Premium expense** in the period of the sales, for all expected redemptions.\n- **Premium liability** at year-end, for those not yet redeemed.\n\n**What counts as an offset.** Any cash the customer must send to get the premium, whatever it is called. A dollar labeled \"for shipping\" reduces the cost in the same way. If the company also pays for shipping, that is part of the gross cost. A $4 mug with $2 of postage and $1 from the customer has a net cost of $5.\n\n**Nothing goes to revenue.** The company sells its product, not mugs, and the $1 only makes the promotion cheaper.\n\nThe net cost is usually one step in a longer question. Find the number of premiums first, then multiply by the net cost.",
+          "text": "What the promise costs the company is what it pays out less what the customer sends in. Each coupon brings $1 and takes out a $4 mug, so the company is $3 worse off.\n\n**Why net and not gross.** The dollar is not optional and does not come from a separate sale. A customer cannot get the mug without sending it, so it arrives with every redemption. The offer was priced that way from the start, with the customer's dollar covering part of the cost. The liability measures the sacrifice the company expects to make, and that is $3.\n\n**Where the $3 is used.** In both places, for every mug the company expects to send:\n\n- **Premium expense** in the period of the sales, for all expected redemptions.\n- **Premium liability** at year-end, for those not yet redeemed.\n\n**What counts as an offset.** Any cash the customer must send to get the premium, whatever it is called. A dollar labeled \"for shipping\" reduces the cost in the same way. If the company also pays for shipping, that is part of the gross cost. A $4 mug with $2 of postage and $1 from the customer has a net cost of $5.\n\n**Nothing goes to revenue.** The company sells its product, not mugs, and the $1 only makes the promotion cheaper.\n\nThe net cost may be one step in a longer question. Find the number of premiums first, then multiply by the net cost.",
           "followups": [
             "How do I find the number of premiums expected?",
             "What entry is made when a customer redeems a coupon?",
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.premium-net-cost.card-steps.v2",
+          "id": "far-commitments-and-warranties.premium-net-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the gross cost.** Each mug costs the company **$4**.\n2. **Subtract what the customer sends.** $1 comes in with every coupon: $4 - $1 = **$3** net cost for each mug.\n3. **Multiply by the mugs expected.** Suppose sales this year should lead to 1,000 redemptions. Premium expense is 1,000 × $3 = $3,000.\n4. **Find the year-end liability the same way.** If 600 mugs have gone out, 400 are left: 400 × $3 = $1,200.\n5. **Check with the cash.** The 600 mugs sent cost $2,400 and brought in $600, a net $1,800. Adding the $1,200 liability gives $3,000, the expense.\n\nThe most common mistake is to use $4 in step 3 and leave the customers' dollars out, or call them revenue. The expense would then be $4,000 and the liability $1,600, each a third too high. Another slip is to net the cash in the expense but not in the liability. The same $3 applies to both.",
+          "text": "1. **Start with the gross cost.** Each mug costs the company **$4**.\n2. **Subtract what the customer sends.** $1 comes in with every coupon: $4 - $1 = **$3** net cost for each mug.\n3. **Multiply by the mugs expected.** Suppose sales this year should lead to 1,000 redemptions. Premium expense is 1,000 × $3 = $3,000.\n4. **Find the year-end liability the same way.** If 600 mugs have gone out, 400 are left: 400 × $3 = $1,200.\n5. **Check with the cash.** The 600 mugs sent cost $2,400 and brought in $600, a net $1,800. Adding the $1,200 liability gives $3,000, the expense.\n\nAn easy mistake is to use $4 in step 3 and leave the customers' dollars out, or call them revenue. The expense would then be $4,000 and the liability $1,600, each a third too high. Another slip is to net the cash in the expense but not in the liability. The same $3 applies to both.",
           "followups": [
             "What if the company also pays $2 to mail each mug?",
             "What if three coupons were needed for each mug?",
@@ -860,9 +860,9 @@
       ],
       "versions": {
         "far-commitments-and-warranties.premium-net-cost.card-plain": 1,
-        "far-commitments-and-warranties.premium-net-cost.card-steps": 2,
+        "far-commitments-and-warranties.premium-net-cost.card-steps": 3,
         "far-commitments-and-warranties.premium-net-cost.card-matters": 2,
-        "far-commitments-and-warranties.premium-net-cost.card-detail": 1
+        "far-commitments-and-warranties.premium-net-cost.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-commitments-and-warranties.cash-rebate.card-steps.v2",
+          "id": "far-commitments-and-warranties.cash-rebate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash collected.** Every buyer pays full price at the store: 10,000 × $50 = **$500,000**.\n2. **Estimate how many will claim.** 10,000 × 30% = 3,000 buyers.\n3. **Find the expected rebates.** 3,000 × $10 = **$30,000**. The company expects to pay this back, so it is a refund liability.\n4. **Find the revenue.** $500,000 - $30,000 = **$470,000**, the amount it expects to keep.\n5. **Check with the average price.** $470,000 ÷ 10,000 = $47 a heater, which is $50 less 30% of $10.\n\nThe most common mistake is to record $500,000 of revenue and a separate $30,000 expense. Income is right, but revenue is $30,000 too high. Another is to assume that every buyer will claim, which gives a liability of 10,000 × $10 = $100,000 and revenue of only $400,000. Many buyers never send in the form, and the estimate has to reflect that.",
+          "text": "1. **Find the cash collected.** Every buyer pays full price at the store: 10,000 × $50 = **$500,000**.\n2. **Estimate how many will claim.** 10,000 × 30% = 3,000 buyers.\n3. **Find the expected rebates.** 3,000 × $10 = **$30,000**. The company expects to pay this back, so it is a refund liability.\n4. **Find the revenue.** $500,000 - $30,000 = **$470,000**, the amount it expects to keep.\n5. **Check with the average price.** $470,000 ÷ 10,000 = $47 a heater, which is $50 less 30% of $10.\n\nAn easy mistake is to record $500,000 of revenue and a separate $30,000 expense. Income is right, but revenue is $30,000 too high. Another is to assume that every buyer will claim, which gives a liability of 10,000 × $10 = $100,000 and revenue of only $400,000. Many buyers never send in the form, and the estimate has to reflect that.",
           "followups": [
             "What is the liability after 2,000 rebates are paid?",
             "What if expected claims rise to 40% next quarter?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "far-commitments-and-warranties.cash-rebate.card-plain": 1,
-        "far-commitments-and-warranties.cash-rebate.card-steps": 2,
+        "far-commitments-and-warranties.cash-rebate.card-steps": 3,
         "far-commitments-and-warranties.cash-rebate.card-matters": 2,
         "far-commitments-and-warranties.cash-rebate.card-detail": 1
       }
@@ -966,9 +966,9 @@
       "hash": "de04a738a0b9",
       "answers": [
         {
-          "id": "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-detail.v1",
+          "id": "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-detail.v2",
           "preset": "card-detail",
-          "text": "The answer turns on what the lawyer did not say. \"Unable to evaluate\" leaves every possibility open, and each treatment needs something specific.\n\n**Why not accrue.** A loss is accrued only when it is probable and the amount can be reasonably estimated. The lawyer has said neither. Recording an amount would mean inventing both a likelihood and a number.\n\n**Why not stay silent.** Silence is for a loss whose chance is remote. A lawyer who thought so would normally say it. Nothing here supports remote, so a claim that someone is pressing has at least a reasonable possibility of loss, and it must be disclosed.\n\n**What the note says.** The nature of the matter, and a statement that an estimate of the loss cannot be made. The note may also give the amount claimed.\n\n**Where it fits:**\n\n| Lawyer's view | Accrue? | Disclose? |\n|---|---|---|\n| Probable and estimable | Yes | Yes |\n| Reasonably possible | No | Yes |\n| Unable to evaluate | No | Yes |\n| Remote | No | Generally no |\n\nTwo misreadings appear on the exam. Managers treat the letter as good news, because the word \"probable\" is missing. Cautious candidates treat it as bad news and accrue the amount claimed. The claim is what the other side wants, not an estimate of what the company will lose.\n\nFor the auditor, a lawyer who cannot evaluate an outcome points to an uncertainty in the matter itself, not to a limit on the audit's scope.",
+          "text": "The answer turns on what the lawyer did not say. \"Unable to evaluate\" leaves every possibility open, and each treatment needs something specific.\n\n**Why not accrue.** A loss is accrued only when it is probable and the amount can be reasonably estimated. The lawyer has said neither. Recording an amount would mean inventing both a likelihood and a number.\n\n**Why not stay silent.** Silence is for a loss whose chance is remote. A lawyer who thought so would normally say it. Nothing here supports remote, so a claim that someone is pressing has at least a reasonable possibility of loss, and it must be disclosed.\n\n**What the note says.** The nature of the matter, and a statement that an estimate of the loss cannot be made. The note may also give the amount claimed.\n\n**Where it fits:**\n\n| Lawyer's view | Accrue? | Disclose? |\n|---|---|---|\n| Probable and estimable | Yes | Yes |\n| Reasonably possible | No | Yes |\n| Unable to evaluate | No | Yes |\n| Remote | No | Generally no |\n\nThere are two ways to misread the letter. One treats it as good news, because the word \"probable\" is missing. The other treats it as bad news and accrues the amount claimed. The claim is what the other side wants, not an estimate of what the company will lose.\n\nFor the auditor, a lawyer who cannot evaluate an outcome points to an uncertainty in the matter itself, not to a limit on the audit's scope.",
           "followups": [
             "How is a range of probable loss accrued?",
             "What other matters can a lawyer's letter reveal?",
@@ -1006,7 +1006,7 @@
         "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-plain": 1,
         "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-example": 2,
         "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-matters": 2,
-        "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-detail": 1
+        "far-commitments-and-warranties.lawyer-unable-to-evaluate.card-detail": 2
       }
     }
   ]

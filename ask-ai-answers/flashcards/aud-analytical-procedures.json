@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-analytical-procedures.days-sales-computation.card-steps.v2",
+          "id": "aud-analytical-procedures.days-sales-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find average daily credit sales.** The balance is measured in days, so start with what the company sells on credit in one day: $3,650,000 ÷ 365 = $10,000.\n2. **See how many of those days the balance holds.** Divide year-end receivables by one day's credit sales: $400,000 ÷ $10,000 = **40 days**.\n3. **Check that the answer makes sense.** Forty days of selling at $10,000 a day is 40 × $10,000 = $400,000, which is the balance you started with.\n4. **Read it.** Customers take about 40 days to pay. Compare that with the credit terms and with last year before deciding whether anything is wrong.\n\nThe most common mistake is to divide credit sales by receivables: $3,650,000 ÷ $400,000 = 9.125. That is receivables turnover, the number of times the balance is collected in a year. It is not 9 days. If you do get the turnover first, one more step brings you back: 365 ÷ 9.125 = 40 days.\n\nLook at the units to catch the slip. Dollars divided by dollars per day leaves days.",
+          "text": "1. **Find average daily credit sales.** The balance is measured in days, so start with what the company sells on credit in one day: $3,650,000 ÷ 365 = $10,000.\n2. **See how many of those days the balance holds.** Divide year-end receivables by one day's credit sales: $400,000 ÷ $10,000 = **40 days**.\n3. **Check that the answer makes sense.** Forty days of selling at $10,000 a day is 40 × $10,000 = $400,000, which is the balance you started with.\n4. **Read it.** Customers take about 40 days to pay. Compare that with the credit terms and with last year before deciding whether anything is wrong.\n\nA mistake to avoid is to divide credit sales by receivables: $3,650,000 ÷ $400,000 = 9.125. That is receivables turnover, the number of times the balance is collected in a year. It is not 9 days. If you do get the turnover first, one more step brings you back: 365 ÷ 9.125 = 40 days.\n\nLook at the units to catch the slip. Dollars divided by dollars per day leaves days.",
           "followups": [
             "What would the ratio be with $500,000 of receivables?",
             "Which assertions does a rising ratio call into question?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "aud-analytical-procedures.days-sales-computation.card-plain": 1,
-        "aud-analytical-procedures.days-sales-computation.card-steps": 2,
+        "aud-analytical-procedures.days-sales-computation.card-steps": 3,
         "aud-analytical-procedures.days-sales-computation.card-matters": 2,
         "aud-analytical-procedures.days-sales-computation.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "0b360824ec43",
       "answers": [
         {
-          "id": "aud-analytical-procedures.inventory-turnover-falls.card-detail.v1",
+          "id": "aud-analytical-procedures.inventory-turnover-falls.card-detail.v2",
           "preset": "card-detail",
-          "text": "Turnover compares what was sold, at cost, with what was kept on hand. If inventory grows while cost of goods sold does not, the fraction gets smaller. Two different problems do that.\n\n- **Obsolete goods.** They were bought and are really there, but nobody is buying them. They should have been written down. The concern is **valuation**.\n- **Overcounted goods.** The count or the records include items that are not there. No sale will ever come from them. The concern is **existence**.\n\nAn overcount can affect both parts of the ratio. When a company computes cost of goods sold from its ending count, extra units in inventory also make cost of goods sold too low. Then the bottom rises and the top falls, and turnover drops further.\n\nThe ratio cannot say which problem it is. For valuation, the auditor looks at old stock and recent selling prices. For existence, the auditor observes the count and makes test counts.\n\nThere are innocent reasons too. A company may build up stock before a big order or a new store. That should be checked against the order or the plan, and not only accepted.\n\nOn the exam, keep the direction straight: a problem with too much recorded inventory means **lower** turnover. Compare the receivables signal, where days' sales **rises**. The arrows differ because one ratio counts turns and the other counts days.",
+          "text": "Turnover compares what was sold, at cost, with what was kept on hand. If inventory grows while cost of goods sold does not, the fraction gets smaller. Two different problems do that.\n\n- **Obsolete goods.** They were bought and are really there, but nobody is buying them. They should have been written down. The concern is **valuation**.\n- **Overcounted goods.** The count or the records include items that are not there. No sale will ever come from them. The concern is **existence**.\n\nAn overcount can affect both parts of the ratio. When a company computes cost of goods sold from its ending count, extra units in inventory also make cost of goods sold too low. Then the bottom rises and the top falls, and turnover drops further.\n\nThe ratio cannot say which problem it is. For valuation, the auditor looks at old stock and recent selling prices. For existence, the auditor observes the count and makes test counts.\n\nThere are innocent reasons too. A company may build up stock before a big order or a new store. That should be checked against the order or the plan, and not only accepted.\n\nOn the exam, keep the direction straight: a problem with too much recorded inventory means **lower** turnover. Compare the receivables signal, where days' sales **rises**. The directions differ because one ratio counts turns and the other counts days.",
           "followups": [
             "What does a rise in days' sales suggest?",
             "How would the auditor corroborate a planned stock buildup?",
@@ -238,7 +238,7 @@
         "aud-analytical-procedures.inventory-turnover-falls.card-plain": 1,
         "aud-analytical-procedures.inventory-turnover-falls.card-example": 2,
         "aud-analytical-procedures.inventory-turnover-falls.card-matters": 2,
-        "aud-analytical-procedures.inventory-turnover-falls.card-detail": 1
+        "aud-analytical-procedures.inventory-turnover-falls.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "96e39eac8d62",
       "answers": [
         {
-          "id": "aud-analytical-procedures.required-vs-optional-uses.card-detail.v1",
+          "id": "aud-analytical-procedures.required-vs-optional-uses.card-detail.v2",
           "preset": "card-detail",
-          "text": "The start and the end of an audit need a view of the whole, and only analytical procedures give one. In between, the auditor needs evidence about each assertion, and there is more than one way to get it.\n\n- **Risk assessment: required.** The auditor cannot aim the work without first seeing what looks unusual. The data is high level, and the result is a list of risks, not evidence that an amount is right.\n- **Substantive testing: optional.** The auditor chooses between analytical procedures, tests of details, or both, depending on the assertion and the risk. An auditor who does choose an analytic must do it properly, with reliable data, an expectation, a threshold, and follow-up.\n- **Overall review: required.** Each account may pass its own test while the whole does not make sense. This last look asks whether the statements fit what the auditor now knows about the entity.\n\nOptional has one limit. When the auditor responds to a significant risk only with substantive procedures, those must include tests of details. An analytic by itself will not do.\n\nAICPA and PCAOB standards agree on which uses are required. They sit in different sections, but the answer does not depend on whether the client is an issuer.\n\nMany questions on this topic turn on the word *required*. The odd one out is always the substantive use. A small client, a low risk, or a clean history does not remove either of the other two.",
+          "text": "The start and the end of an audit need a view of the whole, and only analytical procedures give one. In between, the auditor needs evidence about each assertion, and there is more than one way to get it.\n\n- **Risk assessment: required.** The auditor cannot aim the work without first seeing what looks unusual. The data is high level, and the result is a list of risks, not evidence that an amount is right.\n- **Substantive testing: optional.** The auditor chooses between analytical procedures, tests of details, or both, depending on the assertion and the risk. An auditor who does choose an analytic must do it properly, with reliable data, an expectation, a threshold, and follow-up.\n- **Overall review: required.** Each account may pass its own test while the whole does not make sense. This last look asks whether the statements fit what the auditor now knows about the entity.\n\nOptional has one limit. When the auditor responds to a significant risk only with substantive procedures, those must include tests of details. An analytic by itself will not do.\n\nAICPA and PCAOB standards agree on which uses are required. They sit in different sections, but the answer does not depend on whether the client is an issuer.\n\nA question on this topic may turn on the word *required*. The odd one out is always the substantive use. A small client, a low risk, or a clean history does not remove either of the other two.",
           "followups": [
             "What data does the auditor use at the planning stage?",
             "What does the auditor do if the final review reveals a risk?",
@@ -286,7 +286,7 @@
         "aud-analytical-procedures.required-vs-optional-uses.card-plain": 1,
         "aud-analytical-procedures.required-vs-optional-uses.card-example": 2,
         "aud-analytical-procedures.required-vs-optional-uses.card-matters": 2,
-        "aud-analytical-procedures.required-vs-optional-uses.card-detail": 1
+        "aud-analytical-procedures.required-vs-optional-uses.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "902e62a55d8e",
       "answers": [
         {
-          "id": "aud-analytical-procedures.revenue-planning-analytics.card-detail.v1",
+          "id": "aud-analytical-procedures.revenue-planning-analytics.card-detail.v2",
           "preset": "card-detail",
-          "text": "Revenue is where a company under pressure is most likely to cheat. It is the first line readers see, bonuses and share prices follow it, and one false entry raises sales and profit together. So the auditor presumes a fraud risk in revenue recognition, and the first look at the numbers may not leave revenue out.\n\nThree comparisons are especially useful:\n\n- **By month and product line, against prior periods.** A buildup at year-end shows in the months but disappears in the annual total.\n- **Units sold against production capacity.** A company cannot sell more than it could make, buy, or take from stock.\n- **Returns by month around year-end.** Heavy January returns after a strong December may mean that customers were promised they could send goods back, so the December sales may not be revenue at all.\n\n**What the auditor does with a result.** The auditor evaluates whether an unusual or unexpected relationship points to a risk of material misstatement *due to fraud*, and if it does, plans a response. The pattern is a sign, not proof.\n\nTwo details get tested. The requirement is about **planning**, and applies even if the auditor expects to test revenue only by tests of details later. And it covers revenue specifically: an auditor who runs planning analytics on every expense but not on revenue has not met it, for issuers and nonissuers alike.",
+          "text": "Revenue is where a company under pressure is most likely to cheat. It is the first line readers see, bonuses and share prices follow it, and one false entry raises sales and profit together. So the auditor presumes a fraud risk in revenue recognition, and the first look at the numbers may not leave revenue out.\n\nThree comparisons are especially useful:\n\n- **By month and product line, against prior periods.** A buildup at year-end shows in the months but disappears in the annual total.\n- **Units sold against production capacity.** A company cannot sell more than it could make, buy, or take from stock.\n- **Returns by month around year-end.** Heavy January returns after a strong December may mean that customers were promised they could send goods back, so the December sales may not be revenue at all.\n\n**What the auditor does with a result.** The auditor evaluates whether an unusual or unexpected relationship points to a risk of material misstatement *due to fraud*, and if it does, plans a response. The pattern is a sign, not proof.\n\nTwo details to remember. The requirement is about **planning**, and applies even if the auditor expects to test revenue only by tests of details later. And it covers revenue specifically: an auditor who runs planning analytics on every expense but not on revenue has not met it, for issuers and nonissuers alike.",
           "followups": [
             "What response fits sales that exceed production capacity?",
             "Does the auditor consider fraud again at the final review?",
@@ -382,7 +382,7 @@
         "aud-analytical-procedures.revenue-planning-analytics.card-plain": 1,
         "aud-analytical-procedures.revenue-planning-analytics.card-example": 2,
         "aud-analytical-procedures.revenue-planning-analytics.card-matters": 3,
-        "aud-analytical-procedures.revenue-planning-analytics.card-detail": 1
+        "aud-analytical-procedures.revenue-planning-analytics.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-analytical-procedures.sales-above-capacity.card-steps.v3",
+          "id": "aud-analytical-procedures.sales-above-capacity.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the most units Grizzly could have sold.** Supply is what it made, plus what it bought, plus any drop in inventory: 50,000 + 0 + 0 = 50,000 units.\n2. **Compare with the units revenue implies.** 60,000 - 50,000 = **10,000 units** more than it could have had to sell.\n3. **Put the gap in proportion.** 10,000 ÷ 60,000 is about 17% of the units recorded as sold. That is far too much to be rounding or a small error in the average price.\n4. **Name the risk.** Sales with no goods behind them suggest fictitious sales, so the **occurrence** of revenue is treated as a fraud risk.\n\nThe usual mistake is to count opening inventory as extra supply. Suppose that Grizzly began the year with 8,000 units. Adding them seems to give 50,000 + 8,000 = 58,000 units to sell and an excess of only 2,000. But inventory was flat, so Grizzly also ended with about 8,000 units, and the plant had to replace every unit taken from stock. Only a net drop in inventory adds to supply. The excess is still 10,000.",
+          "text": "1. **Find the most units Grizzly could have sold.** Supply is what it made, plus what it bought, plus any drop in inventory: 50,000 + 0 + 0 = 50,000 units.\n2. **Compare with the units revenue implies.** 60,000 - 50,000 = **10,000 units** more than it could have had to sell.\n3. **Put the gap in proportion.** 10,000 ÷ 60,000 is about 17% of the units recorded as sold. That is far too much to be rounding or a small error in the average price.\n4. **Name the risk.** Sales with no goods behind them suggest fictitious sales, so the **occurrence** of revenue is treated as a fraud risk.\n\nA mistake to avoid is to count opening inventory as extra supply. Suppose that Grizzly began the year with 8,000 units. Adding them seems to give 50,000 + 8,000 = 58,000 units to sell and an excess of only 2,000. But inventory was flat, so Grizzly also ended with about 8,000 units, and the plant had to replace every unit taken from stock. Only a net drop in inventory adds to supply. The excess is still 10,000.",
           "followups": [
             "What would a 6,000-unit drop in inventory change?",
             "How would the auditor respond to this risk?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "aud-analytical-procedures.sales-above-capacity.card-plain": 2,
-        "aud-analytical-procedures.sales-above-capacity.card-steps": 3,
+        "aud-analytical-procedures.sales-above-capacity.card-steps": 4,
         "aud-analytical-procedures.sales-above-capacity.card-matters": 3,
         "aud-analytical-procedures.sales-above-capacity.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "b0410eaa92f0",
       "answers": [
         {
-          "id": "aud-analytical-procedures.substantive-analytic-steps.card-detail.v1",
+          "id": "aud-analytical-procedures.substantive-analytic-steps.card-detail.v2",
           "preset": "card-detail",
-          "text": "The order protects the auditor from the books. Every judgment that could be influenced by the recorded amount is made before the comparison.\n\n1. **Suitability.** Can this account be predicted, and is the risk one that an analytic can address? Large volumes with a stable relationship work well. For a significant risk, an analytic alone is not enough.\n2. **Data.** An expectation is only as good as what goes into it. Consider the source, how comparable the data is, what it was prepared for, and the controls over it.\n3. **Expectation.** Compute the amount independently. The more detail and the more stable the relationship, the more precise it is.\n4. **Threshold, then compare.** Decide how large a difference can be left alone, based on materiality and the assurance needed. Only then look at the recorded amount.\n5. **Investigate.** For a difference above the threshold, ask management, corroborate the answer, and do more if it cannot be corroborated.\n\nTwo orders get tested. The threshold comes **before** the comparison, so that it cannot be stretched to fit the gap. And data reliability comes **before** the expectation, because an estimate built on untested data proves nothing.\n\nThe auditor documents the expectation and the factors behind it, the results of the comparison, and any further work on significant differences. Documentation is required, but it is not one of the five steps.\n\nThese steps are for the substantive use. Planning analytics are looser, because their result is a list of risks and not evidence.",
+          "text": "The order protects the auditor from the books. Every judgment that could be influenced by the recorded amount is made before the comparison.\n\n1. **Suitability.** Can this account be predicted, and is the risk one that an analytic can address? Large volumes with a stable relationship work well. For a significant risk, an analytic alone is not enough.\n2. **Data.** An expectation is only as good as what goes into it. Consider the source, how comparable the data is, what it was prepared for, and the controls over it.\n3. **Expectation.** Compute the amount independently. The more detail and the more stable the relationship, the more precise it is.\n4. **Threshold, then compare.** Decide how large a difference can be left alone, based on materiality and the assurance needed. Only then look at the recorded amount.\n5. **Investigate.** For a difference above the threshold, ask management, corroborate the answer, and do more if it cannot be corroborated.\n\nWatch the order in two places. The threshold comes **before** the comparison, so that it cannot be stretched to fit the gap. And data reliability comes **before** the expectation, because an estimate built on untested data proves nothing.\n\nThe auditor documents the expectation and the factors behind it, the results of the comparison, and any further work on significant differences. Documentation is required, but it is not one of the five steps.\n\nThese steps are for the substantive use. Planning analytics are looser, because their result is a list of risks and not evidence.",
           "followups": [
             "What makes a relationship plausible and predictable?",
             "How does higher assessed risk change the threshold?",
@@ -478,7 +478,7 @@
         "aud-analytical-procedures.substantive-analytic-steps.card-plain": 2,
         "aud-analytical-procedures.substantive-analytic-steps.card-example": 3,
         "aud-analytical-procedures.substantive-analytic-steps.card-matters": 2,
-        "aud-analytical-procedures.substantive-analytic-steps.card-detail": 1
+        "aud-analytical-procedures.substantive-analytic-steps.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "c890314aa773",
       "answers": [
         {
-          "id": "aud-analytical-procedures.reliability-factors.card-detail.v1",
+          "id": "aud-analytical-procedures.reliability-factors.card-detail.v2",
           "preset": "card-detail",
-          "text": "An expectation looks like arithmetic, but it can be no better than the numbers that go into it. Each factor asks a different question about them.\n\n1. **Source.** Who produced the data? A signed lease or a published index is harder for the client to influence than an internal report. External is generally better, but not always: a trade magazine's rough survey may be worse than a well-controlled internal record.\n2. **Comparability.** Does the data describe a business like this one? An industry margin built from furniture sellers says little about a company that also earns a lot from repairs.\n3. **Nature and relevance.** What was the data prepared for? A budget that people expect to meet can predict results. A stretch goal set to motivate the sales team cannot.\n4. **Controls.** Was the data prepared under controls that work, or has it been audited or tested? Internal data can become reliable enough this way, even though it comes from the client.\n\nThe factors are weighed together. A source can be strong on one and useless on another, as with an independent industry average that does not fit.\n\n**If the data falls short,** the auditor tests it, finds better data, or uses a different procedure. Going ahead and widening the threshold to allow for bad data does not fix the problem.\n\nThe usual wrong answer is that internal data can never be used. It can, once the auditor has evidence that it is reliable.",
+          "text": "An expectation looks like arithmetic, but it can be no better than the numbers that go into it. Each factor asks a different question about them.\n\n1. **Source.** Who produced the data? A signed lease or a published index is harder for the client to influence than an internal report. External is generally better, but not always: a trade magazine's rough survey may be worse than a well-controlled internal record.\n2. **Comparability.** Does the data describe a business like this one? An industry margin built from furniture sellers says little about a company that also earns a lot from repairs.\n3. **Nature and relevance.** What was the data prepared for? A budget that people expect to meet can predict results. A stretch goal set to motivate the sales team cannot.\n4. **Controls.** Was the data prepared under controls that work, or has it been audited or tested? Internal data can become reliable enough this way, even though it comes from the client.\n\nThe factors are weighed together. A source can be strong on one and useless on another, as with an independent industry average that does not fit.\n\n**If the data falls short,** the auditor tests it, finds better data, or uses a different procedure. Going ahead and widening the threshold to allow for bad data does not fix the problem.\n\nOne wrong answer is that internal data can never be used. It can, once the auditor has evidence that it is reliable.",
           "followups": [
             "How does data reliability affect precision?",
             "Which step comes right after evaluating the data?",
@@ -574,7 +574,7 @@
         "aud-analytical-procedures.reliability-factors.card-plain": 1,
         "aud-analytical-procedures.reliability-factors.card-example": 2,
         "aud-analytical-procedures.reliability-factors.card-matters": 2,
-        "aud-analytical-procedures.reliability-factors.card-detail": 1
+        "aud-analytical-procedures.reliability-factors.card-detail": 2
       }
     },
     {
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-analytical-procedures.annual-vs-monthly-expectation.card-matters.v2",
+          "id": "aud-analytical-procedures.annual-vs-monthly-expectation.card-matters.v3",
           "preset": "card-matters",
-          "text": "A year's total is where a misstatement is easiest to hide, and detail costs little now that sales data comes in a file.\n\nSuppose that Panda Industries' managers move $800,000 of January sales into December to reach a target. The auditor expects annual revenue of $41,000,000 and finds $41,500,000. The difference is about 1%, below the threshold, and the file says that revenue is reasonable.\n\nBy month, December would have come out $800,000 above expectation, in a month that normally brings in $3,500,000. That is a jump of more than 20%, and nobody could have missed it.\n\nRevenue, receivables, and income are overstated by $800,000, less the cost of the goods in the case of income. A lender who set a covenant on yearly profit believes that Panda met it, when Panda did not. The loan stays in place on terms that should have been renegotiated.\n\nThe auditor did perform a test, and that is the worst part. The comparison was built so that it could not have caught the most common way of misstating revenue, but it reads like support for the opinion.",
+          "text": "A year's total is where a misstatement is easiest to hide, and detail costs little now that sales data comes in a file.\n\nSuppose that Panda Industries' managers move $800,000 of January sales into December to reach a target. The auditor expects annual revenue of $41,000,000 and finds $41,500,000. The difference is about 1%, below the threshold, and the file says that revenue is reasonable.\n\nBy month, December would have come out $800,000 above expectation, in a month that normally brings in $3,500,000. That is a jump of more than 20%, and nobody could have missed it.\n\nRevenue, receivables, and income are overstated by $800,000, less the cost of the goods in the case of income. A lender who set a covenant on yearly profit believes that Panda met it, when Panda did not. The loan stays in place on terms that should have been renegotiated.\n\nThe auditor did perform a test, and that is the worst part. The comparison was built so that it could not have caught a common way of misstating revenue, but it reads like support for the opinion.",
           "followups": [
             "How does higher risk change the acceptable difference?",
             "Why does revenue need special attention in planning?",
@@ -621,7 +621,7 @@
       "versions": {
         "aud-analytical-procedures.annual-vs-monthly-expectation.card-plain": 1,
         "aud-analytical-procedures.annual-vs-monthly-expectation.card-example": 2,
-        "aud-analytical-procedures.annual-vs-monthly-expectation.card-matters": 2,
+        "aud-analytical-procedures.annual-vs-monthly-expectation.card-matters": 3,
         "aud-analytical-procedures.annual-vs-monthly-expectation.card-detail": 1
       }
     },
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-analytical-procedures.rent-expectation-vs-recorded.card-steps.v2",
+          "id": "aud-analytical-procedures.rent-expectation-vs-recorded.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Build the expectation.** Rent for the year depends on apartments, monthly rent, and months rented: 50 × $1,000 × 12 = $600,000. This comes from leases and occupancy, not from the ledger.\n2. **Find the difference.** Recorded less expected: $640,000 - $600,000 = **$40,000**. The books show more rent than a full building should earn.\n3. **Compare it with the threshold.** $40,000 is more than $25,000, so the auditor **investigates**.\n4. **Follow up.** Ask management for the reason and check it. Suppose that signed agreements support $20,000 of parking fees. Then $40,000 - $20,000 = $20,000 remains, which is within the threshold, and the auditor can stop.\n\nThe usual mistake is to subtract the threshold and look into only $40,000 - $25,000 = $15,000. The threshold decides whether to investigate, not how much. Once the difference crosses the line, the whole $40,000 needs an explanation, or enough of it that what remains is $25,000 or less. Explaining $15,000 of it would happen to get there, but the auditor would not be looking for a $15,000 item.",
+          "text": "1. **Build the expectation.** Rent for the year depends on apartments, monthly rent, and months rented: 50 × $1,000 × 12 = $600,000. This comes from leases and occupancy, not from the ledger.\n2. **Find the difference.** Recorded less expected: $640,000 - $600,000 = **$40,000**. The books show more rent than a full building should earn.\n3. **Compare it with the threshold.** $40,000 is more than $25,000, so the auditor **investigates**.\n4. **Follow up.** Ask management for the reason and check it. Suppose that signed agreements support $20,000 of parking fees. Then $40,000 - $20,000 = $20,000 remains, which is within the threshold, and the auditor can stop.\n\nA mistake to avoid is to subtract the threshold and look into only $40,000 - $25,000 = $15,000. The threshold decides whether to investigate, not how much. Once the difference crosses the line, the whole $40,000 needs an explanation, or enough of it that what remains is $25,000 or less. Explaining $15,000 of it would happen to get there, but the auditor would not be looking for a $15,000 item.",
           "followups": [
             "How would higher assessed risk change the $25,000?",
             "What if some apartments had been empty for months?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "aud-analytical-procedures.rent-expectation-vs-recorded.card-plain": 1,
-        "aud-analytical-procedures.rent-expectation-vs-recorded.card-steps": 2,
+        "aud-analytical-procedures.rent-expectation-vs-recorded.card-steps": 3,
         "aud-analytical-procedures.rent-expectation-vs-recorded.card-matters": 2,
         "aud-analytical-procedures.rent-expectation-vs-recorded.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "4b04e4131964",
       "answers": [
         {
-          "id": "aud-analytical-procedures.investigating-differences.card-detail.v1",
+          "id": "aud-analytical-procedures.investigating-differences.card-detail.v2",
           "preset": "card-detail",
-          "text": "The first person asked about a difference is usually someone whose numbers are in question. So the answer starts the work and does not finish it.\n\n1. **Inquire.** Management knows the business and can often explain a change quickly. The auditor asks for something specific: what happened, when, and how much it added.\n2. **Corroborate.** The auditor looks for evidence that would exist if the explanation were true, such as a contract, a price notice, or invoices. The evidence should support the **amount** as well as the story. A real event that explains only half of the difference leaves the other half open.\n3. **Perform other procedures.** If the explanation cannot be corroborated, or management has none, the auditor tests the account another way, usually with tests of details.\n\n**When can the auditor stop?** Once enough of the difference is supported that the remainder is within the threshold. Often the auditor refines the expectation with the confirmed fact and compares again.\n\n**What if nothing explains it?** The procedure has not provided the planned assurance. The difference is treated as a potential misstatement.\n\nTwo wrong choices are common. One stops after a \"reasonable\" explanation. The other corroborates it by asking a second manager, which is only more inquiry. Another is to raise the threshold until the difference fits.\n\nThe auditor also documents the additional procedures performed on significant differences and their results.",
+          "text": "The first person asked about a difference is usually someone whose numbers are in question. So the answer starts the work and does not finish it.\n\n1. **Inquire.** Management knows the business and can often explain a change quickly. The auditor asks for something specific: what happened, when, and how much it added.\n2. **Corroborate.** The auditor looks for evidence that would exist if the explanation were true, such as a contract, a price notice, or invoices. The evidence should support the **amount** as well as the story. A real event that explains only half of the difference leaves the other half open.\n3. **Perform other procedures.** If the explanation cannot be corroborated, or management has none, the auditor tests the account another way, usually with tests of details.\n\n**When can the auditor stop?** Once enough of the difference is supported that the remainder is within the threshold. Often the auditor refines the expectation with the confirmed fact and compares again.\n\n**What if nothing explains it?** The procedure has not provided the planned assurance. The difference is treated as a potential misstatement.\n\nWatch for three wrong choices. One stops after a \"reasonable\" explanation. Another corroborates it by asking a second manager, which is only more inquiry. A third raises the threshold until the difference fits.\n\nThe auditor also documents the additional procedures performed on significant differences and their results.",
           "followups": [
             "When does a small difference still need investigation?",
             "What does refining the expectation look like?",
@@ -814,7 +814,7 @@
         "aud-analytical-procedures.investigating-differences.card-plain": 2,
         "aud-analytical-procedures.investigating-differences.card-example": 2,
         "aud-analytical-procedures.investigating-differences.card-matters": 3,
-        "aud-analytical-procedures.investigating-differences.card-detail": 1
+        "aud-analytical-procedures.investigating-differences.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "0a5b60ef542a",
       "answers": [
         {
-          "id": "aud-analytical-procedures.unexplained-difference.card-detail.v1",
+          "id": "aud-analytical-procedures.unexplained-difference.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test was supposed to support the account, and it has raised a doubt instead. The auditor cannot say that the books are wrong, because the expectation may be off. But the auditor cannot say that they are right either.\n\nSo two things follow.\n\n**The difference goes on the list.** The auditor treats it as a *potential* misstatement and evaluates it with the others found in the audit. A single amount may be small, but it is weighed as part of the total.\n\n**The missing evidence has to come from somewhere.** The auditor had counted on this procedure for some assurance and has not received it. Tests of details on the account usually fill the gap. They may show an actual misstatement, or show that the books were right and the expectation was poor.\n\nHow this differs from what is close to it:\n\n- **An explained difference** has been corroborated and needs no further work once the remainder is within the threshold.\n- **A known misstatement** is an error the auditor has identified, such as an invoice recorded twice. An unexplained difference is not there yet, so the auditor does not simply ask the client to record it.\n\nThe wrong choices on the exam are to accept the balance because no error was proved, to put the gap down to estimation and drop it, or to propose an adjustment for the exact difference without testing. The first two ignore the doubt. The third assumes an answer.",
+          "text": "The test was supposed to support the account, and it has raised a doubt instead. The auditor cannot say that the books are wrong, because the expectation may be off. But the auditor cannot say that they are right either.\n\nSo two things follow.\n\n**The difference goes on the list.** The auditor treats it as a *potential* misstatement and evaluates it with the others found in the audit. A single amount may be small, but it is weighed as part of the total.\n\n**The missing evidence has to come from somewhere.** The auditor had counted on this procedure for some assurance and has not received it. Tests of details on the account usually fill the gap. They may show an actual misstatement, or show that the books were right and the expectation was poor.\n\nHow this differs from what is close to it:\n\n- **An explained difference** has been corroborated and needs no further work once the remainder is within the threshold.\n- **A known misstatement** is an error the auditor has identified, such as an invoice recorded twice. An unexplained difference is not there yet, so the auditor does not simply ask the client to record it.\n\nWrong choices to expect are to accept the balance because no error was proved, to put the gap down to estimation and drop it, or to propose an adjustment for the exact difference without testing. The first two ignore the doubt. The third assumes an answer.",
           "followups": [
             "What three steps come before a difference is called unexplained?",
             "Could the auditor refine the expectation instead?",
@@ -862,7 +862,7 @@
         "aud-analytical-procedures.unexplained-difference.card-plain": 1,
         "aud-analytical-procedures.unexplained-difference.card-example": 2,
         "aud-analytical-procedures.unexplained-difference.card-matters": 2,
-        "aud-analytical-procedures.unexplained-difference.card-detail": 1
+        "aud-analytical-procedures.unexplained-difference.card-detail": 2
       }
     },
     {

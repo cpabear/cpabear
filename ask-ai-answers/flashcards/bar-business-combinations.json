@@ -54,9 +54,9 @@
       "hash": "74d9befcae15",
       "answers": [
         {
-          "id": "bar-business-combinations.screen-test.card-detail.v1",
+          "id": "bar-business-combinations.screen-test.card-detail.v2",
           "preset": "card-detail",
-          "text": "The screen asks what the buyer really paid for. If nearly all of the value sits in one asset, the buyer bought that asset, whatever else came along with it.\n\n**Gross assets.** The test looks at the assets alone, before any liabilities. A building with a large mortgage is still nearly all of the value.\n\n**One asset, or one group of similar ones.** Ten nearly identical rental houses can count as a single group, and so can a portfolio of similar leases. A building and a brand cannot, because they are different kinds of assets with different risks.\n\n**Substantially all.** The rule gives no fixed percentage. Exam questions may make it plain, with nearly everything in one asset or with value spread widely.\n\n**The screen settles only one answer.**\n\n- **Concentrated:** the set is not a business. Stop there. The deal is an asset acquisition.\n- **Not concentrated:** nothing has been decided. Go on to ask whether the set includes an input and a substantive process.\n\nThat second line is the usual trap. A choice will say that a set is a business **because** the screen was not met. The screen can rule a business out, but it cannot rule one in.\n\nThe screen comes first because it is quick. It needs only fair values, while the question about processes takes judgment. It is also required, so a buyer cannot skip it and go straight to the other analysis.",
+          "text": "The screen asks what the buyer really paid for. If nearly all of the value sits in one asset, the buyer bought that asset, whatever else came along with it.\n\n**Gross assets.** The test looks at the assets alone, before any liabilities. A building with a large mortgage is still nearly all of the value.\n\n**One asset, or one group of similar ones.** Ten nearly identical rental houses can count as a single group, and so can a portfolio of similar leases. A building and a brand cannot, because they are different kinds of assets with different risks.\n\n**Substantially all.** The rule gives no fixed percentage. Exam questions may make it plain, with nearly everything in one asset or with value spread widely.\n\n**The screen settles only one answer.**\n\n- **Concentrated:** the set is not a business. Stop there. The deal is an asset acquisition.\n- **Not concentrated:** nothing has been decided. Go on to ask whether the set includes an input and a substantive process.\n\nThat second line is a trap to watch for. A choice will say that a set is a business **because** the screen was not met. The screen can rule a business out, but it cannot rule one in.\n\nThe screen comes first because it is quick. It needs only fair values, while the question about processes takes judgment. It is also required, so a buyer cannot skip it and go straight to the other analysis.",
           "followups": [
             "What makes a process substantive?",
             "What changes in the entry for an asset acquisition?",
@@ -94,7 +94,7 @@
         "bar-business-combinations.screen-test.card-plain": 1,
         "bar-business-combinations.screen-test.card-example": 2,
         "bar-business-combinations.screen-test.card-matters": 2,
-        "bar-business-combinations.screen-test.card-detail": 1
+        "bar-business-combinations.screen-test.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.asset-acquisition-allocation.card-steps.v2",
+          "id": "bar-business-combinations.asset-acquisition-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total cost.** Legal fees are part of the cost of assets: $880,000 + $20,000 = $900,000.\n2. **Find the combined fair value.** $400,000 + $600,000 = $1,000,000.\n3. **Find cost as a share of value.** $900,000 ÷ $1,000,000 = 90%.\n4. **Apply it to each asset.** Land: 90% × $400,000 = **$360,000**. Equipment: 90% × $600,000 = **$540,000**.\n5. **Check that the whole cost is used.** $360,000 + $540,000 = $900,000.\n\nThe most common mistake is to expense the fees and spread only $880,000. That gives land of $352,000 and equipment of $528,000, which are $8,000 and $12,000 too low. The other is to record both assets at fair value and report a gain of $1,000,000 - $880,000 = $120,000. That is the treatment for a business, and this set has no substantive process.",
+          "text": "1. **Find the total cost.** Legal fees are part of the cost of assets: $880,000 + $20,000 = $900,000.\n2. **Find the combined fair value.** $400,000 + $600,000 = $1,000,000.\n3. **Find cost as a share of value.** $900,000 ÷ $1,000,000 = 90%.\n4. **Apply it to each asset.** Land: 90% × $400,000 = **$360,000**. Equipment: 90% × $600,000 = **$540,000**.\n5. **Check that the whole cost is used.** $360,000 + $540,000 = $900,000.\n\nAn easy mistake is to expense the fees and spread only $880,000. That gives land of $352,000 and equipment of $528,000, which are $8,000 and $12,000 too low. Another is to record both assets at fair value and report a gain of $1,000,000 - $880,000 = $120,000. That is the treatment for a business, and this set has no substantive process.",
           "followups": [
             "What would the journal entry look like?",
             "What if the cost were $1,100,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-business-combinations.asset-acquisition-allocation.card-plain": 1,
-        "bar-business-combinations.asset-acquisition-allocation.card-steps": 2,
+        "bar-business-combinations.asset-acquisition-allocation.card-steps": 3,
         "bar-business-combinations.asset-acquisition-allocation.card-matters": 2,
         "bar-business-combinations.asset-acquisition-allocation.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.separate-intangible-criteria.card-example.v2",
+          "id": "bar-business-combinations.separate-intangible-criteria.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. buys Koala Co., a restaurant chain, and finds three things that Koala never recorded.\n\n1. **A franchise agreement** that cannot be transferred on its own, worth $200,000. It is a contract, so it meets the contractual-legal test. Bear Co. recognizes it separately.\n2. **A secret recipe** with no patent, worth $90,000. No law protects it, but Koala could license it to another chain. It is separable, so it is recognized too.\n3. **A reputation for friendly service.** No contract creates it, and nobody could buy it without the restaurants. It meets neither test and stays in goodwill.\n\nTogether, the first two add $290,000 to identifiable net assets, so they take $290,000 out of goodwill.\n\n**Change one fact.** Bear Co. decides to retire the recipe and use its own. The recipe is still recognized at $90,000. Its fair value depends on how market participants would use it, and a rival chain would pay for it. Bear Co. then amortizes it over the period in which keeping it from rivals helps its cash flows.",
+          "text": "Bear Co. buys Koala Co., a restaurant chain, and finds three things that Koala never recorded.\n\n1. **A franchise agreement** that cannot be transferred on its own, worth $200,000. It is a contract, so it meets the contractual-legal test. Bear Co. recognizes it separately.\n2. **A secret recipe** with no patent, worth $90,000. Even if no law protects it as a trade secret, Koala could license it to another chain. It is separable, so it is recognized too.\n3. **A reputation for friendly service.** No contract creates it, and nobody could buy it without the restaurants. It meets neither test and stays in goodwill.\n\nTogether, the first two add $290,000 to identifiable net assets, so they take $290,000 out of goodwill.\n\n**Change one fact.** Bear Co. decides to retire the recipe and use its own. The recipe is still recognized at $90,000. Its fair value depends on how market participants would use it, and a rival chain would pay for it. Bear Co. then amortizes it over the period in which keeping it from rivals helps its cash flows.",
           "followups": [
             "What if Bear Co. itself had granted the franchise?",
             "Would a trained kitchen staff be recognized separately?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-business-combinations.separate-intangible-criteria.card-plain": 1,
-        "bar-business-combinations.separate-intangible-criteria.card-example": 2,
+        "bar-business-combinations.separate-intangible-criteria.card-example": 3,
         "bar-business-combinations.separate-intangible-criteria.card-matters": 2,
         "bar-business-combinations.separate-intangible-criteria.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "9cb71948e49c",
       "answers": [
         {
-          "id": "bar-business-combinations.indemnification-asset.card-detail.v1",
+          "id": "bar-business-combinations.indemnification-asset.card-detail.v2",
           "preset": "card-detail",
-          "text": "The seller's promise to pay for a particular problem is an asset, and it mirrors the problem it covers.\n\n**Same time.** The asset appears when the liability appears. If the lawsuit is not recorded at the acquisition date, the promise is not recorded either, though the contract is signed. Otherwise the books would show a claim for a loss that is not there.\n\n**Same basis.** If the liability is at fair value, the asset is at fair value. If the liability is at a probable and estimable amount, the asset uses that amount too. Measuring them differently would create a gain or a loss from the mismatch.\n\n**Two limits can make the asset smaller:**\n\n- **The contract.** A cap, or a deductible the buyer must bear first, limits the asset.\n- **Collectibility.** If the asset is **not** at fair value, reduce it by what the seller may be unable to pay. If it is at fair value, that risk is already in the number, so do not subtract it again.\n\n**Effect on goodwill.** When the promise covers the whole liability, the two offset in identifiable net assets, and goodwill does not change. Any part not covered raises goodwill.\n\nShow the two separately. The buyer owes the claimant whatever the seller does, so the liability is not reduced on the balance sheet.\n\nOn the exam, look for a cap, a weak seller, or a liability that was never recognized. Each one changes the asset, and the usual wrong answer is the full amount the seller promised.",
+          "text": "The seller's promise to pay for a particular problem is an asset, and it mirrors the problem it covers.\n\n**Same time.** The asset appears when the liability appears. If the lawsuit is not recorded at the acquisition date, the promise is not recorded either, though the contract is signed. Otherwise the books would show a claim for a loss that is not there.\n\n**Same basis.** If the liability is at fair value, the asset is at fair value. If the liability is at a probable and estimable amount, the asset uses that amount too. Measuring them differently would create a gain or a loss from the mismatch.\n\n**Two limits can make the asset smaller:**\n\n- **The contract.** A cap, or a deductible the buyer must bear first, limits the asset.\n- **Collectibility.** If the asset is **not** at fair value, reduce it by what the seller may be unable to pay. If it is at fair value, that risk is already in the number, so do not subtract it again.\n\n**Effect on goodwill.** When the promise covers the whole liability, the two offset in identifiable net assets, and goodwill does not change. Any part not covered raises goodwill.\n\nShow the two separately. The buyer owes the claimant whatever the seller does, so the liability is not reduced on the balance sheet.\n\nOn the exam, look for a cap, a weak seller, or a liability that was never recognized. Each one changes the asset, and a wrong answer to watch for is the full amount the seller promised.",
           "followups": [
             "When is the underlying liability recorded?",
             "Why is collectibility ignored when the asset is at fair value?",
@@ -670,7 +670,7 @@
         "bar-business-combinations.indemnification-asset.card-plain": 1,
         "bar-business-combinations.indemnification-asset.card-example": 2,
         "bar-business-combinations.indemnification-asset.card-matters": 2,
-        "bar-business-combinations.indemnification-asset.card-detail": 1
+        "bar-business-combinations.indemnification-asset.card-detail": 2
       }
     },
     {
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.deferred-tax-and-goodwill.card-steps.v2",
+          "id": "bar-business-combinations.deferred-tax-and-goodwill.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the difference between book and tax.** $1,500,000 - $1,100,000 = $400,000. The books carry more than the tax return can deduct.\n2. **Tax it at the enacted rate.** 25% × $400,000 = $100,000, a deferred tax liability.\n3. **Include it in the net assets.** It is a liability assumed in the deal: $1,500,000 - $100,000 = $1,400,000.\n4. **Find goodwill.** $2,000,000 - $1,400,000 = **$600,000**.\n\nThe most common mistake is to skip the tax and answer $2,000,000 - $1,500,000 = $500,000, which is $100,000 too low. Another is to subtract the tax in the wrong direction, treating it as an asset: net assets of $1,600,000 and goodwill of $400,000. A third is to use the tax bases as the net assets, which gives $2,000,000 - $1,100,000 = $900,000. The tax bases are used only to measure the difference.",
+          "text": "1. **Find the difference between book and tax.** $1,500,000 - $1,100,000 = $400,000. The books carry more than the tax return can deduct.\n2. **Tax it at the enacted rate.** 25% × $400,000 = $100,000, a deferred tax liability.\n3. **Include it in the net assets.** It is a liability assumed in the deal: $1,500,000 - $100,000 = $1,400,000.\n4. **Find goodwill.** $2,000,000 - $1,400,000 = **$600,000**.\n\nAn easy mistake is to skip the tax and answer $2,000,000 - $1,500,000 = $500,000, which is $100,000 too low. Another is to subtract the tax in the wrong direction, treating it as an asset: net assets of $1,600,000 and goodwill of $400,000. A third is to use the tax bases as the net assets, which gives $2,000,000 - $1,100,000 = $900,000. The tax bases are used only to measure the difference.",
           "followups": [
             "What is the entry for this acquisition?",
             "What if the tax bases were $1,700,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-business-combinations.deferred-tax-and-goodwill.card-plain": 1,
-        "bar-business-combinations.deferred-tax-and-goodwill.card-steps": 2,
+        "bar-business-combinations.deferred-tax-and-goodwill.card-steps": 3,
         "bar-business-combinations.deferred-tax-and-goodwill.card-matters": 2,
         "bar-business-combinations.deferred-tax-and-goodwill.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "f4c6a4d8c242",
       "answers": [
         {
-          "id": "bar-business-combinations.deal-cost-treatment.card-detail.v1",
+          "id": "bar-business-combinations.deal-cost-treatment.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each cost is treated according to what it bought, and none of them bought the business.\n\n**Advisory, legal, valuation, and due diligence fees.** They bought services. The services are used up in making the deal, so the fees are expensed as they are incurred. That may be before the closing date, and it holds even if the deal falls through.\n\n**Costs to issue shares.** They are part of raising money from owners. If shares are issued for $900,000 and it costs $15,000 to issue them, the company has really raised $885,000. So the cost lowers additional paid-in capital, and income is not affected.\n\n**Costs to issue debt.** They work the same way with lenders. The debt is reported net of the cost. The cost then goes to interest expense over the life of the debt, because it is part of what borrowing costs.\n\n**Why none of them is consideration.** Consideration is what the sellers receive, and these payments went to bankers, lawyers, and printers. Goodwill is the same whether the fees were large or small.\n\n**Do not carry the rule over to asset acquisitions.** There, transaction costs are capitalized as part of the cost of the assets. A question may describe a set with no substantive process to test this.\n\nOn the exam, a list may give one total for \"costs of the deal\" and then split it. Go through the parts one at a time. The usual wrong answers expense all of it, or add all of it to goodwill.",
+          "text": "Each cost is treated according to what it bought, and none of them bought the business.\n\n**Advisory, legal, valuation, and due diligence fees.** They bought services. The services are used up in making the deal, so the fees are expensed as they are incurred. That may be before the closing date, and it holds even if the deal falls through.\n\n**Costs to issue shares.** They are part of raising money from owners. If shares are issued for $900,000 and it costs $15,000 to issue them, the company has really raised $885,000. So the cost lowers additional paid-in capital, and income is not affected.\n\n**Costs to issue debt.** They work the same way with lenders. The debt is reported net of the cost. The cost then goes to interest expense over the life of the debt, because it is part of what borrowing costs.\n\n**Why none of them is consideration.** Consideration is what the sellers receive, and these payments went to bankers, lawyers, and printers. Goodwill is the same whether the fees were large or small.\n\n**Do not carry the rule over to asset acquisitions.** There, transaction costs are capitalized as part of the cost of the assets. A question may describe a set with no substantive process to test this.\n\nOn the exam, a list may give one total for \"costs of the deal\" and then split it. Go through the parts one at a time. The wrong answers to watch for expense all of it, or add all of it to goodwill.",
           "followups": [
             "What does count as consideration transferred?",
             "How are shares issued in the deal measured?",
@@ -814,7 +814,7 @@
         "bar-business-combinations.deal-cost-treatment.card-plain": 1,
         "bar-business-combinations.deal-cost-treatment.card-example": 2,
         "bar-business-combinations.deal-cost-treatment.card-matters": 3,
-        "bar-business-combinations.deal-cost-treatment.card-detail": 1
+        "bar-business-combinations.deal-cost-treatment.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.replacement-awards.card-steps.v2",
+          "id": "bar-business-combinations.replacement-awards.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total service.** 2 years before the deal + 1 year after = 3 years.\n2. **Choose the denominator.** The original service period is also 3 years, so the greater of the two is 3.\n3. **Find the share earned before the deal.** 2 ÷ 3, or two thirds.\n4. **Apply it to the acquiree's award.** $120,000 × 2/3 = **$80,000** of consideration.\n5. **Assign the rest.** $120,000 - $80,000 = $40,000, recorded as compensation cost over the year still to be worked.\n\nThe most common mistake is to include the whole $120,000 because the buyer was obligated to replace the award. That puts consideration, and goodwill, $40,000 too high. The obligation is what lets any of it count, and the service already done decides how much. The opposite mistake is to use the one year still to come: $120,000 × 1/3 = $40,000. That reverses the two parts.",
+          "text": "1. **Find total service.** 2 years before the deal + 1 year after = 3 years.\n2. **Choose the denominator.** The original service period is also 3 years, so the greater of the two is 3.\n3. **Find the share earned before the deal.** 2 ÷ 3, or two thirds.\n4. **Apply it to the acquiree's award.** $120,000 × 2/3 = **$80,000** of consideration.\n5. **Assign the rest.** $120,000 - $80,000 = $40,000, recorded as compensation cost over the year still to be worked.\n\nAn easy mistake is to include the whole $120,000 because the buyer was obligated to replace the award. That puts consideration, and goodwill, $40,000 too high. The obligation is what lets any of it count, and the service already done decides how much. The opposite mistake is to use the one year still to come: $120,000 × 1/3 = $40,000. That reverses the two parts.",
           "followups": [
             "What if the replacement award were worth $150,000?",
             "What if no further service were required?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-business-combinations.replacement-awards.card-plain": 1,
-        "bar-business-combinations.replacement-awards.card-steps": 2,
+        "bar-business-combinations.replacement-awards.card-steps": 3,
         "bar-business-combinations.replacement-awards.card-matters": 2,
         "bar-business-combinations.replacement-awards.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.goodwill-from-fair-values.card-steps.v2",
+          "id": "bar-business-combinations.goodwill-from-fair-values.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value what is on the books.** Use the $700,000 fair value. The $560,000 book value tells you nothing about what the buyer got.\n2. **Add what is not on the books.** The customer list could be sold separately, so it is an identifiable intangible: $700,000 + $75,000 = $775,000.\n3. **Subtract from the price.** $900,000 - $775,000 = **$125,000** of goodwill.\n4. **Check that the price is explained.** $700,000 + $75,000 + $125,000 = $900,000.\n\nThe most common mistake is to stop at fair value and forget the unrecorded list: $900,000 - $700,000 = $200,000, which is $75,000 too high. Using book value is worse: $900,000 - $560,000 = $340,000. A third mistake adds the list to book value: $900,000 - $635,000 = $265,000. Every asset you miss or undervalue makes goodwill too high by the same amount.",
+          "text": "1. **Value what is on the books.** Use the $700,000 fair value. The $560,000 book value tells you nothing about what the buyer got.\n2. **Add what is not on the books.** The customer list could be sold separately, so it is an identifiable intangible: $700,000 + $75,000 = $775,000.\n3. **Subtract from the price.** $900,000 - $775,000 = **$125,000** of goodwill.\n4. **Check that the price is explained.** $700,000 + $75,000 + $125,000 = $900,000.\n\nAn easy mistake is to stop at fair value and forget the unrecorded list: $900,000 - $700,000 = $200,000, which is $75,000 too high. Using book value is worse: $900,000 - $560,000 = $340,000. A third mistake adds the list to book value: $900,000 - $635,000 = $265,000. Every asset you miss or undervalue makes goodwill too high by the same amount.",
           "followups": [
             "What would the full acquisition entry look like?",
             "How would deferred taxes change this answer?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-business-combinations.goodwill-from-fair-values.card-plain": 1,
-        "bar-business-combinations.goodwill-from-fair-values.card-steps": 2,
+        "bar-business-combinations.goodwill-from-fair-values.card-steps": 3,
         "bar-business-combinations.goodwill-from-fair-values.card-matters": 2,
         "bar-business-combinations.goodwill-from-fair-values.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.acquisition-entry-with-shares.card-steps.v2",
+          "id": "bar-business-combinations.acquisition-entry-with-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the shares.** 10,000 × $30 = $300,000. Common stock takes the par, 10,000 × $1 = $10,000. Additional paid-in capital takes $300,000 - $10,000 = $290,000.\n2. **Total the consideration.** $500,000 + $300,000 + $50,000 = $850,000.\n3. **Find identifiable net assets.** $1,000,000 - $200,000 = $800,000.\n4. **Find goodwill.** $850,000 - $800,000 = **$50,000**.\n5. **Check the entry.** Debits: $1,000,000 + $50,000 = $1,050,000. Credits: $200,000 + $500,000 + $10,000 + $290,000 + $50,000 = $1,050,000.\n\nThe most common mistake is to leave out the earn-out because nothing has been paid yet. Consideration drops to $800,000, goodwill comes out at zero, and a real liability is missing. The entry still balances, so step 5 does not catch it. Look for a promise of future payment before you start adding.",
+          "text": "1. **Value the shares.** 10,000 × $30 = $300,000. Common stock takes the par, 10,000 × $1 = $10,000. Additional paid-in capital takes $300,000 - $10,000 = $290,000.\n2. **Total the consideration.** $500,000 + $300,000 + $50,000 = $850,000.\n3. **Find identifiable net assets.** $1,000,000 - $200,000 = $800,000.\n4. **Find goodwill.** $850,000 - $800,000 = **$50,000**.\n5. **Check the entry.** Debits: $1,000,000 + $50,000 = $1,050,000. Credits: $200,000 + $500,000 + $10,000 + $290,000 + $50,000 = $1,050,000.\n\nAn easy mistake is to leave out the earn-out because nothing has been paid yet. Consideration drops to $800,000, goodwill comes out at zero, and a real liability is missing. The entry still balances, so step 5 does not catch it. Look for a promise of future payment before you start adding.",
           "followups": [
             "What if the net assets were worth $900,000?",
             "What if the shares were worth $36 each?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-business-combinations.acquisition-entry-with-shares.card-plain": 1,
-        "bar-business-combinations.acquisition-entry-with-shares.card-steps": 2,
+        "bar-business-combinations.acquisition-entry-with-shares.card-steps": 3,
         "bar-business-combinations.acquisition-entry-with-shares.card-matters": 2,
         "bar-business-combinations.acquisition-entry-with-shares.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.bargain-purchase-entry.card-steps.v2",
+          "id": "bar-business-combinations.bargain-purchase-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find identifiable net assets.** $500,000 - $90,000 = $410,000.\n2. **Compare with the price.** $410,000 - $340,000 = $70,000. The buyer paid less than fair value, so there is no goodwill.\n3. **Reassess.** Kodiak checks that it found every asset and liability and reviews how it measured them. Suppose the figures hold.\n4. **Record what remains.** Debit the assets for $500,000. Credit the liabilities for $90,000, cash for $340,000, and a **gain of $70,000**.\n5. **Check the entry.** $90,000 + $340,000 + $70,000 = $500,000.\n\nThe most common mistake is to compare the price with the assets alone: $500,000 - $340,000 = $160,000. That forgets the $90,000 of debts Kodiak took on. Another is to scale the assets down until the gain disappears, which records them at $430,000. That is how an asset acquisition works.",
+          "text": "1. **Find identifiable net assets.** $500,000 - $90,000 = $410,000.\n2. **Compare with the price.** $410,000 - $340,000 = $70,000. The buyer paid less than fair value, so there is no goodwill.\n3. **Reassess.** Kodiak checks that it found every asset and liability and reviews how it measured them. Suppose the figures hold.\n4. **Record what remains.** Debit the assets for $500,000. Credit the liabilities for $90,000, cash for $340,000, and a **gain of $70,000**.\n5. **Check the entry.** $90,000 + $340,000 + $70,000 = $500,000.\n\nAn easy mistake is to compare the price with the assets alone: $500,000 - $340,000 = $160,000. That forgets the $90,000 of debts Kodiak took on. Another is to scale the assets down until the gain disappears, which records them at $430,000. That is how an asset acquisition works.",
           "followups": [
             "What if Kodiak had bought only 80%?",
             "How would Kodiak's legal fees be recorded?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-business-combinations.bargain-purchase-entry.card-plain": 1,
-        "bar-business-combinations.bargain-purchase-entry.card-steps": 2,
+        "bar-business-combinations.bargain-purchase-entry.card-steps": 3,
         "bar-business-combinations.bargain-purchase-entry.card-matters": 2,
         "bar-business-combinations.bargain-purchase-entry.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.acquisition-entry-with-nci.card-steps.v2",
+          "id": "bar-business-combinations.acquisition-entry-with-nci.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find net assets, all of them.** $900,000 - $150,000 = $750,000. Kodiak controls 100%, so it records 100%.\n2. **Value the whole company.** Add what Kodiak paid to what the outsiders kept: $630,000 + $250,000 = $880,000.\n3. **Find goodwill.** $880,000 - $750,000 = **$130,000**.\n4. **Check the entry.** Debits: $900,000 + $130,000 = $1,030,000. Credits: $150,000 + $630,000 + $250,000 = $1,030,000.\n\nThe most common mistake is to compare Kodiak's price with its share of net assets: $630,000 - 70% × $750,000 = $105,000. That is only the parent's part of goodwill. It leaves out the outsiders' $25,000. Measuring the NCI at 30% × $750,000 = $225,000 leads to the same $105,000, because it assumes that the outsiders have no goodwill.",
+          "text": "1. **Find net assets, all of them.** $900,000 - $150,000 = $750,000. Kodiak controls 100%, so it records 100%.\n2. **Value the whole company.** Add what Kodiak paid to what the outsiders kept: $630,000 + $250,000 = $880,000.\n3. **Find goodwill.** $880,000 - $750,000 = **$130,000**.\n4. **Check the entry.** Debits: $900,000 + $130,000 = $1,030,000. Credits: $150,000 + $630,000 + $250,000 = $1,030,000.\n\nAn easy mistake is to compare Kodiak's price with its share of net assets: $630,000 - 70% × $750,000 = $105,000. That is only the parent's part of goodwill. It leaves out the outsiders' $25,000. Measuring the NCI at 30% × $750,000 = $225,000 leads to the same $105,000, because it assumes that the outsiders have no goodwill.",
           "followups": [
             "What if the NCI's fair value were $200,000?",
             "How would shares in the price change the entry?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-business-combinations.acquisition-entry-with-nci.card-plain": 1,
-        "bar-business-combinations.acquisition-entry-with-nci.card-steps": 2,
+        "bar-business-combinations.acquisition-entry-with-nci.card-steps": 3,
         "bar-business-combinations.acquisition-entry-with-nci.card-matters": 2,
         "bar-business-combinations.acquisition-entry-with-nci.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.goodwill-parent-and-nci.card-steps.v2",
+          "id": "bar-business-combinations.goodwill-parent-and-nci.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the parent's portion.** Its share of net assets is 80% × $400,000 = $320,000. It paid $360,000, so $360,000 - $320,000 = **$40,000**.\n2. **Find the NCI's portion.** Its share is 20% × $400,000 = $80,000. Its stake is worth $85,000, so $85,000 - $80,000 = **$5,000**.\n3. **Check against the total.** $360,000 + $85,000 - $400,000 = $45,000, and $40,000 + $5,000 = $45,000.\n\nThe most common mistake is to find the $45,000 and split it by ownership: 80% × $45,000 = $36,000 and 20% × $45,000 = $9,000. That moves $4,000 of the parent's goodwill to the outsiders. It treats the control premium as if everyone had paid it. The other mistake is to stop at $40,000 and call it total goodwill, which is the result under the IFRS choice.",
+          "text": "1. **Find the parent's portion.** Its share of net assets is 80% × $400,000 = $320,000. It paid $360,000, so $360,000 - $320,000 = **$40,000**.\n2. **Find the NCI's portion.** Its share is 20% × $400,000 = $80,000. Its stake is worth $85,000, so $85,000 - $80,000 = **$5,000**.\n3. **Check against the total.** $360,000 + $85,000 - $400,000 = $45,000, and $40,000 + $5,000 = $45,000.\n\nAn easy mistake is to find the $45,000 and split it by ownership: 80% × $45,000 = $36,000 and 20% × $45,000 = $9,000. That moves $4,000 of the parent's goodwill to the outsiders. It treats the control premium as if everyone had paid it. Another mistake is to stop at $40,000 and call it total goodwill, which is the result under the IFRS choice.",
           "followups": [
             "What if the NCI's fair value were $80,000?",
             "What if the parent had paid $330,000?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-business-combinations.goodwill-parent-and-nci.card-plain": 1,
-        "bar-business-combinations.goodwill-parent-and-nci.card-steps": 2,
+        "bar-business-combinations.goodwill-parent-and-nci.card-steps": 3,
         "bar-business-combinations.goodwill-parent-and-nci.card-matters": 2,
         "bar-business-combinations.goodwill-parent-and-nci.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.step-acquisition.card-steps.v2",
+          "id": "bar-business-combinations.step-acquisition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bring the old stake to fair value.** $200,000 - $150,000 = **$50,000 gain**, in earnings. Do this first, because step 2 needs the new amount.\n2. **Add the three stakes.** $400,000 for the new 45%, $240,000 for the outsiders' 30%, and $200,000 for the old 25%: $400,000 + $240,000 + $200,000 = $840,000.\n3. **Check the percentages.** 45% + 30% + 25% = 100%, so no owner is missing.\n4. **Subtract the net assets.** $840,000 - $750,000 = **$90,000 of goodwill**.\n\nThe most common mistake is to use the $150,000 carrying amount in step 2. The stakes then total $790,000, and goodwill comes out at $40,000, which is $50,000 too low. Leaving the old stake out altogether is worse: $400,000 + $240,000 = $640,000 is below $750,000 and looks like a bargain of $110,000.",
+          "text": "1. **Bring the old stake to fair value.** $200,000 - $150,000 = **$50,000 gain**, in earnings. Do this first, because step 2 needs the new amount.\n2. **Add the three stakes.** $400,000 for the new 45%, $240,000 for the outsiders' 30%, and $200,000 for the old 25%: $400,000 + $240,000 + $200,000 = $840,000.\n3. **Check the percentages.** 45% + 30% + 25% = 100%, so no owner is missing.\n4. **Subtract the net assets.** $840,000 - $750,000 = **$90,000 of goodwill**.\n\nAn easy mistake is to use the $150,000 carrying amount in step 2. The stakes then total $790,000, and goodwill comes out at $40,000, which is $50,000 too low. Leaving the old stake out altogether is worse: $400,000 + $240,000 = $640,000 is below $750,000 and looks like a bargain of $110,000.",
           "followups": [
             "What are the journal entries for both steps?",
             "What if the old stake were worth $130,000?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-business-combinations.step-acquisition.card-plain": 1,
-        "bar-business-combinations.step-acquisition.card-steps": 2,
+        "bar-business-combinations.step-acquisition.card-steps": 3,
         "bar-business-combinations.step-acquisition.card-matters": 2,
         "bar-business-combinations.step-acquisition.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.earn-out-remeasurement.card-steps.v2",
+          "id": "bar-business-combinations.earn-out-remeasurement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that it is remeasured.** The earn-out is payable in cash, so it is a liability and is measured at fair value at year-end.\n2. **Find the change.** $40,000 - $28,000 = $12,000. The liability has become smaller.\n3. **Decide the direction.** To reduce a liability, debit it for $12,000. Owing less is good for Polar, so the credit is a **$12,000 gain** in earnings.\n4. **Leave goodwill alone.** The target became less likely after the acquisition date, so this is not a measurement period adjustment.\n\nThe most common mistake is to credit goodwill for the $12,000, on the reasoning that the business turned out to cost less. Goodwill would be $12,000 too low, and income would be too low by the same amount. Another is to record $28,000 as the gain. The $28,000 is what remains of the liability, and only the change is a gain.",
+          "text": "1. **Confirm that it is remeasured.** The earn-out is payable in cash, so it is a liability and is measured at fair value at year-end.\n2. **Find the change.** $40,000 - $28,000 = $12,000. The liability has become smaller.\n3. **Decide the direction.** To reduce a liability, debit it for $12,000. Owing less is good for Polar, so the credit is a **$12,000 gain** in earnings.\n4. **Leave goodwill alone.** The target became less likely after the acquisition date, so this is not a measurement period adjustment.\n\nAn easy mistake is to credit goodwill for the $12,000, on the reasoning that the business turned out to cost less. Goodwill would be $12,000 too low, and income would be too low by the same amount. Another is to record $28,000 as the gain. The $28,000 is what remains of the liability, and only the change is a gain.",
           "followups": [
             "What if the next year-end value were $35,000?",
             "What if new facts about closing day caused the change?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "bar-business-combinations.earn-out-remeasurement.card-plain": 1,
-        "bar-business-combinations.earn-out-remeasurement.card-steps": 2,
+        "bar-business-combinations.earn-out-remeasurement.card-steps": 3,
         "bar-business-combinations.earn-out-remeasurement.card-matters": 2,
         "bar-business-combinations.earn-out-remeasurement.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.earn-out-settlement-entry.card-steps.v2",
+          "id": "bar-business-combinations.earn-out-settlement-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the liability.** Debit it for its carrying amount, $60,000. The obligation is settled, so nothing may be left on the books.\n2. **Record the payment.** Credit cash for $75,000, the amount due now that the target is met.\n3. **Explain the difference.** $75,000 - $60,000 = **$15,000**. The buyer paid more than it had recorded, so this is a loss in earnings.\n4. **Check the entry.** Debits of $60,000 + $15,000 = $75,000, equal to the credit.\n\nThe most common mistake is to debit goodwill for the $15,000 because the business ended up costing more. Goodwill and income would both be $15,000 too high. Another is to debit the liability for the full $75,000. That leaves it with a $15,000 debit balance, as if the sellers owed the buyer money.",
+          "text": "1. **Remove the liability.** Debit it for its carrying amount, $60,000. The obligation is settled, so nothing may be left on the books.\n2. **Record the payment.** Credit cash for $75,000, the amount due now that the target is met.\n3. **Explain the difference.** $75,000 - $60,000 = **$15,000**. The buyer paid more than it had recorded, so this is a loss in earnings.\n4. **Check the entry.** Debits of $60,000 + $15,000 = $75,000, equal to the credit.\n\nAn easy mistake is to debit goodwill for the $15,000 because the business ended up costing more. Goodwill and income would both be $15,000 too high. Another is to debit the liability for the full $75,000. That leaves it with a $15,000 debit balance, as if the sellers owed the buyer money.",
           "followups": [
             "What if the liability had been $75,000 at year-end?",
             "What if only $50,000 had to be paid?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-business-combinations.earn-out-settlement-entry.card-plain": 1,
-        "bar-business-combinations.earn-out-settlement-entry.card-steps": 2,
+        "bar-business-combinations.earn-out-settlement-entry.card-steps": 3,
         "bar-business-combinations.earn-out-settlement-entry.card-matters": 2,
         "bar-business-combinations.earn-out-settlement-entry.card-detail": 1
       }
@@ -1614,9 +1614,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-business-combinations.measurement-period-entry.card-matters.v2",
+          "id": "bar-business-combinations.measurement-period-entry.card-matters.v3",
           "preset": "card-matters",
-          "text": "The first figures in an acquisition are often estimates, and the buyer has to correct them without shaking readers' trust in reports it has already issued.\n\nSuppose Grizzly Inc. gets a late appraisal showing that acquired equipment was worth $600,000 less than its provisional amount. The equipment has five years left. The controller puts the letter in a file and records nothing.\n\n- **Equipment** stays $600,000 too high, and **goodwill** stays $600,000 too low.\n- **Depreciation** is $600,000 ÷ 5 = $120,000 too high every year.\n- **The acquired division** looks less profitable than it is. Its manager may lose a bonus, or the board may sell a good business.\n\nAnother controller might record the $600,000 as a loss. Shareholders would then think that something had gone wrong after the deal, when only an estimate had changed.\n\nCorrecting in the current period has a side effect that readers should know about. This period's depreciation looks low, because it also makes up for the earlier months. The disclosure of how much relates to earlier periods lets an analyst separate that catch-up from the normal charge. Without it, the analyst would expect the low figure to continue.",
+          "text": "The first figures in an acquisition are often estimates, and the buyer has to correct them without shaking readers' trust in reports it has already issued.\n\nSuppose Grizzly Inc. gets an appraisal, eight months after closing, showing that acquired equipment was worth $600,000 less than its provisional amount at closing. The equipment has five years left. The controller puts the letter in a file and records nothing.\n\n- **Equipment** stays $600,000 too high, and **goodwill** stays $600,000 too low.\n- **Depreciation** is $600,000 ÷ 5 = $120,000 too high every year.\n- **The acquired division** looks less profitable than it is. Its manager may lose a bonus, or the board may sell a good business.\n\nAnother controller might record the $600,000 as a loss. Shareholders would then think that something had gone wrong after the deal, when only an estimate had changed.\n\nCorrecting in the current period has a side effect that readers should know about. This period's depreciation looks low, because it also makes up for the earlier months. The disclosure of how much relates to earlier periods lets an analyst separate that catch-up from the normal charge. Without it, the analyst would expect the low figure to continue.",
           "followups": [
             "Why aren't prior periods restated?",
             "Which later events would go to earnings instead?",
@@ -1629,7 +1629,7 @@
       "versions": {
         "bar-business-combinations.measurement-period-entry.card-plain": 1,
         "bar-business-combinations.measurement-period-entry.card-example": 2,
-        "bar-business-combinations.measurement-period-entry.card-matters": 2,
+        "bar-business-combinations.measurement-period-entry.card-matters": 3,
         "bar-business-combinations.measurement-period-entry.card-detail": 1
       }
     },

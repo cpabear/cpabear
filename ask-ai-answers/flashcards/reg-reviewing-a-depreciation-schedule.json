@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-matters.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-matters.v3",
           "preset": "card-matters",
-          "text": "A single large building can hide the problem the test is meant to find. Suppose Grizzly Inc. buys a $1,000,000 store in April, finishes a $50,000 build-out in May, and buys a $40,000 truck in November. It elected out of bonus depreciation.\n\n- **Counting everything:** $40,000 ÷ $1,090,000 = 3.7%. The reviewer sees no issue and keeps the half-year convention.\n- **Counting what belongs:** $40,000 ÷ $90,000 = 44.4%. The mid-quarter convention applies.\n\nThe truck is 5-year property. Under the half-year convention, its first-year depreciation is $40,000 × 20% = $8,000. Under mid-quarter, it gets 1.5 months: $40,000 × 40% × 1.5/12 = $2,000. The deduction is overstated by $6,000, four times what the truck is allowed.\n\nThe build-out was placed in service in the second quarter, so it moves the other way and gets a little more than half a year.\n\nThe wrong convention also stays with the assets. The later years' rates come from the same table, so each year's depreciation is wrong until someone corrects it. Leaving out the build-out is the opposite error. Then the truck would look like 100% of the additions, and on other numbers that would impose mid-quarter where it does not apply.",
+          "text": "A single large building can hide the problem the test is meant to find. Suppose Grizzly Inc. buys a $1,000,000 store in April, finishes a $50,000 build-out in May, and buys a $40,000 truck in November. It elected out of bonus depreciation.\n\n- **Counting everything:** $40,000 ÷ $1,090,000 = 3.7%. The reviewer sees no issue and keeps the half-year convention.\n- **Counting what belongs:** $40,000 ÷ $90,000 = 44.4%. The mid-quarter convention applies.\n\nThe truck is 5-year property. Under the half-year convention, its first-year depreciation is $40,000 × 20% = $8,000. Under mid-quarter, it gets 1.5 months: $40,000 × 40% × 1.5/12 = $2,000. The deduction is four times what the truck is allowed, an overstatement of $6,000.\n\nThe build-out was placed in service in the second quarter, so it moves the other way and gets a little more than half a year.\n\nThe wrong convention also stays with the assets. The later years' rates come from the same table, so each year's depreciation is wrong until someone corrects it. Leaving out the build-out is the opposite error. Then the truck would look like 100% of the additions, and on other numbers that would impose mid-quarter where it does not apply.",
           "followups": [
             "What makes a build-out qualified improvement property?",
             "Does the convention matter when bonus is 100%?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-plain": 1,
         "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-example": 2,
-        "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-matters": 2,
+        "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-matters": 3,
         "reg-reviewing-a-depreciation-schedule.assets-in-the-forty-percent-test.card-detail": 1
       }
     },
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-steps.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take Section 179 off the November purchase.** $150,000 - $90,000 = $60,000. Expensed cost is not depreciable.\n2. **Total the year's remaining basis.** $100,000 + $60,000 = $160,000.\n3. **Find the fourth quarter's share.** $60,000 ÷ $160,000 = **37.5%**.\n4. **Compare with 40%.** It is not more than 40%, so the **half-year convention** applies to both purchases.\n5. **Leave bonus out of the test.** If the remaining basis also gets bonus depreciation, the percentages above do not change.\n\nThe most common mistake is to skip step 1. That gives $150,000 ÷ $250,000 = **60%** and the mid-quarter convention, which is wrong. A smaller slip is to subtract the $90,000 from the quarter but not from the year: $60,000 ÷ $250,000 = 24%. The conclusion happens to be right here. If only $80,000 had been expensed, though, the true share would be $70,000 ÷ $170,000 = 41.2%, and this slip would show 28% and pick the wrong convention.",
+          "text": "1. **Take Section 179 off the November purchase.** $150,000 - $90,000 = $60,000. Expensed cost is not depreciable.\n2. **Total the year's remaining basis.** $100,000 + $60,000 = $160,000.\n3. **Find the fourth quarter's share.** $60,000 ÷ $160,000 = **37.5%**.\n4. **Compare with 40%.** It is not more than 40%, so the **half-year convention** applies to both purchases.\n5. **Leave bonus out of the test.** If the remaining basis also gets bonus depreciation, the percentages above do not change.\n\nAn easy mistake is to skip step 1. That gives $150,000 ÷ $250,000 = **60%** and the mid-quarter convention, which is wrong. A smaller slip is to subtract the $90,000 from the quarter but not from the year: $60,000 ÷ $250,000 = 24%. The conclusion happens to be right here. If only $80,000 had been expensed, though, the true share would be $70,000 ÷ $170,000 = 41.2%, and this slip would show 28% and pick the wrong convention.",
           "followups": [
             "What if exactly 40% fell in the fourth quarter?",
             "What if the election were on the May equipment?",
@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-matters.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-matters.v3",
           "preset": "card-matters",
-          "text": "The convention sets the first-year deduction for every piece of equipment bought in the year, so one wrong percentage reaches assets that have nothing to do with the election.\n\nSuppose the card's equipment belongs to Panda Industries. It is 7-year property, and Panda elected out of bonus depreciation. The remaining basis is $160,000.\n\n- **Half-year, correct:** $160,000 × 2/7 × 6/12 = $22,857.\n- **Mid-quarter, from testing full cost:** May gets 7.5 months, $100,000 × 2/7 × 7.5/12 = $17,857. November gets 1.5 months, $60,000 × 2/7 × 1.5/12 = $2,143. Together that is $20,000.\n\nA reviewer who tests full cost \"corrects\" a schedule that was right, and Panda loses $2,857 of deduction this year. The money comes back in later years, but the schedule is now on the wrong table for all of them.\n\nThe danger can also run the other way. Suppose the business income limit or a late change reduces the Section 179 election on the November equipment to $50,000. Then $100,000 ÷ $200,000 = 50%, and mid-quarter applies after all. So any change in the amount elected means running the test again before the schedule is signed off.",
+          "text": "The convention sets the first-year deduction for every piece of equipment bought in the year, so one wrong percentage reaches assets that have nothing to do with the election.\n\nSuppose the card's equipment belongs to Panda Industries. It is 7-year property, and Panda elected out of bonus depreciation. The remaining basis is $160,000.\n\n- **Half-year, correct:** $160,000 × 2/7 × 6/12 = $22,857.\n- **Mid-quarter, from testing full cost:** May gets 7.5 months, $100,000 × 2/7 × 7.5/12 = $17,857. November gets 1.5 months, $60,000 × 2/7 × 1.5/12 = $2,143. Together that is $20,000.\n\nA reviewer who tests full cost \"corrects\" a schedule that was right, and Panda loses $2,857 of deduction this year. The money comes back in later years, but the schedule is now on the wrong table for all of them.\n\nThe danger can also run the other way. Suppose Panda makes a late change and elects only $50,000 of Section 179 on the November equipment. Then $100,000 ÷ $200,000 = 50%, and mid-quarter applies after all. So any change in the amount elected means running the test again before the schedule is signed off.",
           "followups": [
             "Why is mid-quarter usually worse for the taxpayer?",
             "When in the review should Section 179 be settled?",
@@ -92,8 +92,8 @@
       ],
       "versions": {
         "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-plain": 1,
-        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-steps": 2,
-        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-matters": 2,
+        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-steps": 3,
+        "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-matters": 3,
         "reg-reviewing-a-depreciation-schedule.forty-percent-test-after-section-179.card-detail": 1
       }
     },
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check business use.** 80% is more than 50%, so bonus depreciation is allowed.\n2. **Check the weight.** Over 6,000 pounds means that the SUV is not a passenger automobile, so there is **no annual cap**.\n3. **Find the business portion.** $70,000 × 80% = **$56,000**. Personal use is never deducted.\n4. **Apply the bonus rate.** 100% × $56,000 = **$56,000**.\n5. **See what is left.** $56,000 - $56,000 = $0, so there is no regular MACRS in any year.\n\nTwo mistakes are common. The first is to hold bonus depreciation to the heavy-SUV limit, which is **$32,000** for 2026. That limit is for a Section 179 election only. The second is to apply the passenger automobile cap. With the 2026 cap of $20,300, that gives $20,300 × 80% = **$16,240**. Deducting the full $70,000 is wrong as well, because it ignores the 20% of personal use.",
+          "text": "1. **Check business use.** 80% is more than 50%, so bonus depreciation is allowed.\n2. **Check the weight.** Over 6,000 pounds means that the SUV is not a passenger automobile, so there is **no annual cap**.\n3. **Find the business portion.** $70,000 × 80% = **$56,000**. Personal use is never deducted.\n4. **Apply the bonus rate.** 100% × $56,000 = **$56,000**.\n5. **See what is left.** $56,000 - $56,000 = $0, so there is no regular MACRS in any year.\n\nWatch for two mistakes. The first is to hold bonus depreciation to the heavy-SUV limit, which is **$32,000** for 2026. That limit is for a Section 179 election only. The second is to apply the passenger automobile cap. With the 2026 cap of $20,300, that gives $20,300 × 80% = **$16,240**. Deducting the full $70,000 is wrong as well, because it ignores the 20% of personal use.",
           "followups": [
             "What if the SUV were rated at 5,900 pounds?",
             "What if the owner elected out of bonus?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-plain": 1,
-        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps": 2,
+        "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-steps": 3,
         "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-matters": 3,
         "reg-reviewing-a-depreciation-schedule.heavy-suv-first-year.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-steps.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find a full third year.** $50,000 × 19.20% = **$9,600**. The table rate is applied to the original basis.\n2. **Take half for the year of sale.** $9,600 × ½ = **$4,800**. The half-year convention puts the sale at midyear.\n3. **Add up the depreciation.** Year 1 was $50,000 × 20% = $10,000, and Year 2 was $50,000 × 32% = $16,000. With Year 3, the total is $30,800.\n4. **Find adjusted basis at the sale.** $50,000 - $30,800 = **$19,200**. Compare it with the sale price to get the gain or loss.\n\nThe most common mistake is to leave the full **$9,600** on the schedule because nobody marked the computers as sold. Another is to count months. For a September 30 sale, 9/12 × $9,600 gives **$7,200**, which looks careful but is wrong. A third is to take no depreciation at all in the year of sale, which overstates adjusted basis by $4,800.",
+          "text": "1. **Find a full third year.** $50,000 × 19.20% = **$9,600**. The table rate is applied to the original basis.\n2. **Take half for the year of sale.** $9,600 × ½ = **$4,800**. The half-year convention puts the sale at midyear.\n3. **Add up the depreciation.** Year 1 was $50,000 × 20% = $10,000, and Year 2 was $50,000 × 32% = $16,000. With Year 3, the total is $30,800.\n4. **Find adjusted basis at the sale.** $50,000 - $30,800 = **$19,200**. Compare it with the sale price to get the gain or loss.\n\nAn easy mistake is to leave the full **$9,600** on the schedule because nobody marked the computers as sold. Another is to count months. For a September 30 sale, 9/12 × $9,600 gives **$7,200**, which looks careful but is wrong. A third is to take no depreciation at all in the year of sale, which overstates adjusted basis by $4,800.",
           "followups": [
             "What gain results from a $22,000 sale?",
             "What would Year 4 have been without a sale?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-plain": 1,
-        "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-steps": 2,
+        "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-steps": 3,
         "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-matters": 2,
         "reg-reviewing-a-depreciation-schedule.half-year-disposition.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-steps.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the acquisition date.** The purchase closed on July 10. The letter of intent and the deposit did not transfer the list.\n2. **Find the monthly amount.** $90,000 ÷ 180 = **$500**. Section 197 always uses 180 months.\n3. **Count the months.** July counts in full, so July through December is **6**.\n4. **Multiply.** 6 × $500 = **$3,000**.\n5. **Check the second year.** A full year is 12 × $500 = $6,000, so the first year should be half of it. It is.\n\nThe most common mistake is to start with the first paper in the file. A March start gives 10 months, or **$5,000**, and an April start gives 9 months, or **$4,500**. Starting in August because the closing was not on the first of the month gives 5 months, or **$2,500**. Using a full year gives **$6,000**. Each is a real entry that software would accept.",
+          "text": "1. **Find the acquisition date.** The purchase closed on July 10. The letter of intent and the deposit did not transfer the list.\n2. **Find the monthly amount.** $90,000 ÷ 180 = **$500**. Section 197 always uses 180 months.\n3. **Count the months.** July counts in full, so July through December is **6**.\n4. **Multiply.** 6 × $500 = **$3,000**.\n5. **Check the second year.** A full year is 12 × $500 = $6,000, so the first year should be half of it. It is.\n\nAn easy mistake is to start with the first paper in the file. A March start gives 10 months, or **$5,000**, and an April start gives 9 months, or **$4,500**. Starting in August because the closing was not on the first of the month gives 5 months, or **$2,500**. Using a full year gives **$6,000**. Each is a real entry that software would accept.",
           "followups": [
             "What if goodwill were bought at the same closing?",
             "When would the last month of amortization be?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-plain": 1,
-        "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-steps": 2,
+        "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-steps": 3,
         "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-matters": 2,
         "reg-reviewing-a-depreciation-schedule.customer-list-start-date.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "c1da41feb2a3",
       "answers": [
         {
-          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-detail.v1",
+          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "Section 179 may reduce a corporation's income to zero but may not create a loss. So the limit has to be measured after everything else has been deducted. Section 179 takes what is left.\n\n**What comes off before the limit.** All other ordinary deductions, including regular depreciation, bonus depreciation, and amortization. Here that is $260,000 + $10,000 = $270,000.\n\n**What does not come off.** Three items are left out of the measurement: the Section 179 deduction itself, the net operating loss deduction, and special deductions such as the one for dividends received.\n\n**What happens to the excess.** The corporation deducts $230,000 and carries $70,000 forward, with no time limit, to a year with enough income. Even so, the asset's basis is reduced now by the full $300,000 elected, because the $70,000 is waiting to be deducted as Section 179.\n\nThere is a separate dollar limit on the election, $2,560,000 for 2026. It is tested first, and it is far away here.\n\nBonus depreciation is different. It has no income limit and *can* create a loss. That is why the order matters: bonus reduces the room available for Section 179, never the reverse.\n\nThe common trap is to use $500,000, the income before *all* depreciation. In a review question, settle this item last. Every other correction to depreciation or amortization changes the limit.",
+          "text": "Section 179 may reduce a corporation's income to zero but may not create a loss. So the limit has to be measured after everything else has been deducted. Section 179 takes what is left.\n\n**What comes off before the limit.** All other ordinary deductions, including regular depreciation, bonus depreciation, and amortization. Here that is $260,000 + $10,000 = $270,000.\n\n**What does not come off.** Three items are left out of the measurement: the Section 179 deduction itself, the net operating loss deduction, and special deductions such as the one for dividends received.\n\n**What happens to the excess.** The corporation deducts $230,000 and carries $70,000 forward, with no time limit, to a year with enough income. Even so, the asset's basis is reduced now by the full $300,000 elected, because the $70,000 is waiting to be deducted as Section 179.\n\nThere is a separate dollar limit on the election, $2,560,000 for 2026. It is tested first, and it is far away here.\n\nBonus depreciation is different. It has no income limit and *can* create a loss. That is why the order matters: bonus reduces the room available for Section 179, never the reverse.\n\nA trap to watch for is to use $500,000, the income before *all* depreciation. In a review question, settle this item last. Every other correction to depreciation or amortization changes the limit.",
           "followups": [
             "What if the election exceeded the dollar limit?",
             "What if other depreciation turned out to be lower?",
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps.v2",
+          "id": "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with income before these deductions:** $500,000.\n2. **Subtract all other depreciation, bonus included.** $500,000 - $260,000 = $240,000.\n3. **Subtract amortization.** $240,000 - $10,000 = **$230,000**. This is the business income limit.\n4. **Deduct the smaller of the election and the limit.** $230,000 is less than $300,000, so the deduction is **$230,000**.\n5. **Carry the rest forward.** $300,000 - $230,000 = **$70,000**.\n6. **Check taxable income.** $230,000 - $230,000 = $0. When the limit binds, the result is exactly zero.\n\nThe most common mistake is to use the $500,000 as the limit. All **$300,000** is then deducted, and the return shows a $70,000 loss. A loss with a Section 179 deduction on the same return is the signal to go back to step 1. Forgetting only the amortization is a quieter error: the limit becomes $240,000, and the loss is $10,000.",
+          "text": "1. **Start with income before these deductions:** $500,000.\n2. **Subtract all other depreciation, bonus included.** $500,000 - $260,000 = $240,000.\n3. **Subtract amortization.** $240,000 - $10,000 = **$230,000**. This is the business income limit.\n4. **Deduct the smaller of the election and the limit.** $230,000 is less than $300,000, so the deduction is **$230,000**.\n5. **Carry the rest forward.** $300,000 - $230,000 = **$70,000**.\n6. **Check taxable income.** $230,000 - $230,000 = $0. When the limit binds, the result is exactly zero.\n\nAn easy mistake is to use the $500,000 as the limit. All **$300,000** is then deducted, and the return shows a $70,000 loss. A loss with a Section 179 deduction on the same return is the signal to go back to step 1. Forgetting only the amortization is a quieter error: the limit becomes $240,000, and the loss is $10,000.",
           "followups": [
             "What if amortization were corrected to $4,000?",
             "Does the carryover reduce the asset's basis now?",
@@ -332,9 +332,9 @@
       ],
       "versions": {
         "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-plain": 1,
-        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps": 2,
+        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-steps": 3,
         "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-matters": 3,
-        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-detail": 1
+        "reg-reviewing-a-depreciation-schedule.corporate-business-income-limit.card-detail": 2
       }
     }
   ]

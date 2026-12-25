@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-matters.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-matters.v3",
           "preset": "card-matters",
-          "text": "When a currency has been falling, the average rate makes old purchases look cheap to use up. A company that applies it to cost of goods sold may think that it is making money on goods it sells at a loss.\n\nSuppose Sloth Bear Co.'s subsidiary, whose functional currency is the dollar, bought 10,000 units for LCU 100 each when the LCU was worth $0.50. It sells them for LCU 120 each, when the LCU averages $0.40.\n\n| Per unit | Wrong rate | Right rate |\n| --- | ---: | ---: |\n| Sales price, LCU 120 × $0.40 | $48 | $48 |\n| Cost, LCU 100 | $40 | $50 |\n| Profit (loss) | $8 | ($2) |\n\nOn 10,000 units, the wrong rate shows a profit of $80,000. In dollars, the subsidiary lost $20,000.\n\nThe remeasurement gain or loss takes up the other side of the error, so total net income may still come out right. That makes it harder to notice. The manager who sets prices looks at the margin, sees $8 a unit, and keeps the price at LCU 120.\n\nEach sale then costs the parent $2. It finds out when it has to send more dollars than expected to restock the shelves. With the right rate, the margin itself would have told the manager to raise the price.",
+          "text": "When a currency has been falling, the average rate makes old purchases look cheap to use up. A company that applies it to cost of goods sold may think that it is making money on goods it sells at a loss.\n\nSuppose Sloth Bear Co.'s subsidiary, whose functional currency is the dollar, bought 10,000 units for LCU 100 each when the LCU was worth $0.50. It sells them for LCU 120 each, when the LCU averages $0.40.\n\n| Per unit | Wrong rate | Right rate |\n| --- | ---: | ---: |\n| Sales price, LCU 120 × $0.40 | $48 | $48 |\n| Cost, LCU 100 | $40 | $50 |\n| Profit (loss) | $8 | ($2) |\n\nOn 10,000 units, the wrong rate shows a profit of $80,000. In dollars, the subsidiary lost $20,000.\n\nThe remeasurement gain or loss takes up the other side of the error, so total net income may still come out right. That makes it harder to notice. The manager who sets prices looks at the margin, sees $8 a unit, and keeps the price at LCU 120.\n\nEach sale then costs the parent $2. If new units still cost $50, the money from each sale no longer pays to restock the shelf. With the right rate, the margin itself would have told the manager to raise the price.",
           "followups": [
             "Which rate applies to the ending inventory?",
             "When are all expenses at the average rate?",
@@ -141,7 +141,7 @@
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-plain": 1,
         "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-example": 2,
-        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-matters": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-matters": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.temporal-method-expense-rates.card-detail": 1
       }
     },
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remeasure beginning inventory.** These goods were bought before the year began, so they keep their own rate: 10,000 × $0.50 = $5,000.\n2. **Remeasure purchases.** Use the rate when they were made: 40,000 × $0.48 = $19,200.\n3. **Add them.** This is the dollar cost of everything that could have been sold: $5,000 + $19,200 = $24,200.\n4. **Remeasure ending inventory.** These goods are still on the shelf, and they keep the rate when they were bought: 8,000 × $0.45 = $3,600. The same amount goes on the balance sheet.\n5. **Subtract.** What is not on the shelf was sold: $24,200 - $3,600 = **$20,600**.\n\nThe most common mistake is to find cost of goods sold in local currency first and use one rate: 10,000 + 40,000 - 8,000 = 42,000, and 42,000 × $0.48 = $20,160. That is $440 too low. It treats the older goods, bought at $0.50, and the goods still on hand, bought at $0.45, as if they had all been bought at $0.48.",
+          "text": "1. **Remeasure beginning inventory.** These goods were bought before the year began, so they keep their own rate: 10,000 × $0.50 = $5,000.\n2. **Remeasure purchases.** Use the rate when they were made: 40,000 × $0.48 = $19,200.\n3. **Add them.** This is the dollar cost of everything that could have been sold: $5,000 + $19,200 = $24,200.\n4. **Remeasure ending inventory.** These goods are still on the shelf, and they keep the rate when they were bought: 8,000 × $0.45 = $3,600. The same amount goes on the balance sheet.\n5. **Subtract.** What is not on the shelf was sold: $24,200 - $3,600 = **$20,600**.\n\nAn easy mistake is to find cost of goods sold in local currency first and use one rate: 10,000 + 40,000 - 8,000 = 42,000, and 42,000 × $0.48 = $20,160. That is $440 too low. It treats the older goods, bought at $0.50, and the goods still on hand, bought at $0.45, as if they had all been bought at $0.48.",
           "followups": [
             "Where does the $440 difference end up?",
             "What if purchases were bunched in one month?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-matters": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasured-cost-of-goods-sold.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up equity before the currency effect.** Use everything that is already known: $200,000 of stock + $240,000 of beginning retained earnings + $75,000 of income = $515,000.\n2. **Compare it with net assets.** The two must agree in the end: $515,000 - $500,000 = $15,000. Equity is too high, so the missing item is a **loss** of $15,000.\n3. **Put the loss in net income.** Under the temporal method it belongs there: $75,000 - $15,000 = **$60,000**.\n4. **Check.** Ending retained earnings are $240,000 + $60,000 = $300,000. With $200,000 of stock, equity is $500,000, which equals net assets.\n\nThe most common mistake is to get the direction wrong and add the $15,000, which gives $90,000. Another is to leave net income at $75,000 and send the loss to OCI, as translation would. Step 4 catches the first one: $240,000 + $90,000 + $200,000 = $530,000, which is not $500,000.",
+          "text": "1. **Add up equity before the currency effect.** Use everything that is already known: $200,000 of stock + $240,000 of beginning retained earnings + $75,000 of income = $515,000.\n2. **Compare it with net assets.** The two must agree in the end: $515,000 - $500,000 = $15,000. Equity is too high, so the missing item is a **loss** of $15,000.\n3. **Put the loss in net income.** Under the temporal method it belongs there: $75,000 - $15,000 = **$60,000**.\n4. **Check.** Ending retained earnings are $240,000 + $60,000 = $300,000. With $200,000 of stock, equity is $500,000, which equals net assets.\n\nAn easy mistake is to get the direction wrong and add the $15,000, which gives $90,000. Another is to leave net income at $75,000 and send the loss to OCI, as translation would. Step 4 catches the first one: $240,000 + $90,000 + $200,000 = $530,000, which is not $500,000.",
           "followups": [
             "How would a $20,000 dividend change this?",
             "What if net assets had been $530,000?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-matters": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-plug.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps.v3",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Take the opening position for the whole year.** The subsidiary owed the pesos from January 1, so use the full change in the rate: MXN 1,000,000 × ($0.060 - $0.050) = $10,000. It owed a currency that fell, so this is a gain.\n2. **Take the collections from the day they came in.** They were exposed only from $0.056 on: MXN 400,000 × ($0.056 - $0.050) = $2,400. It held a currency that fell, so this is a loss.\n3. **Net the two.** $10,000 - $2,400 = **$7,600 gain**, in net income.\n\nThe most common mistake is to net the pesos first: MXN 1,000,000 - MXN 400,000 = MXN 600,000 owed, and 600,000 × $0.010 = $6,000. That is $1,600 too low, because it treats the pesos collected as if they had been there since January 1. They missed the first $0.004 of the fall, and 400,000 × $0.004 = $1,600.",
+          "text": "1. **Take the opening position for the whole year.** The subsidiary owed the pesos from January 1, so use the full change in the rate: MXN 1,000,000 × ($0.060 - $0.050) = $10,000. It owed a currency that fell, so this is a gain.\n2. **Take the collections from the day they came in.** They were exposed only from $0.056 on: MXN 400,000 × ($0.056 - $0.050) = $2,400. It held a currency that fell, so this is a loss.\n3. **Net the two.** $10,000 - $2,400 = **$7,600 gain**, in net income.\n\nAn easy mistake is to net the pesos first: MXN 1,000,000 - MXN 400,000 = MXN 600,000 owed, and 600,000 × $0.010 = $6,000. That is $1,600 too low, because it treats the pesos collected as if they had been there since January 1. They missed the first $0.004 of the fall, and 400,000 × $0.004 = $1,600.",
           "followups": [
             "What if the subsidiary had spent the pesos on equipment?",
             "What if the peso had risen to $0.065 by year-end?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps": 3,
+        "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-steps": 4,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-matters": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.remeasurement-direct-computation.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Put cost in dollars.** The goods were paid for in the past, so use the historical rate: LCU 100,000 × $0.50 = $50,000.\n2. **Put net realizable value in dollars.** This is a price of today, so use the current rate: LCU 110,000 × $0.42 = $46,200.\n3. **Compare the two.** Inventory is carried at the lower amount. NRV is lower than cost, so a write-down is needed.\n4. **Compute it.** $50,000 - $46,200 = **$3,800**, charged to net income. The inventory is then carried at $46,200.\n\nThe most common mistake is to test in local currency, where 110,000 is more than 100,000, and report a write-down of $0. A second one converts the cost at today's rate as well: 100,000 × $0.42 = $42,000, which is less than $46,200, so again no write-down appears. In both, the fall in the currency since the purchase has dropped out of the comparison.",
+          "text": "1. **Put cost in dollars.** The goods were paid for in the past, so use the historical rate: LCU 100,000 × $0.50 = $50,000.\n2. **Put net realizable value in dollars.** This is a price of today, so use the current rate: LCU 110,000 × $0.42 = $46,200.\n3. **Compare the two.** Inventory is carried at the lower amount. NRV is lower than cost, so a write-down is needed.\n4. **Compute it.** $50,000 - $46,200 = **$3,800**, charged to net income. The inventory is then carried at $46,200.\n\nAn easy mistake is to test in local currency, where 110,000 is more than 100,000, and report a write-down of $0. A second one converts the cost at today's rate as well: 100,000 × $0.42 = $42,000, which is less than $46,200, so again no write-down appears. In both, the fall in the currency since the purchase has dropped out of the comparison.",
           "followups": [
             "At what exchange rate would no write-down be needed?",
             "What if NRV were LCU 125,000?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-matters": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.nrv-test-in-dollars.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn each rate into a growth factor.** A factor keeps the starting price in the count: 25% becomes 1.25, and 30% becomes 1.30.\n2. **Multiply the first two.** Prices after two years: 1.25 × 1.30 = 1.625.\n3. **Multiply by the third.** Prices after three years: 1.625 × 1.25 = 2.03, so they are about 2.03 times the starting level.\n4. **Take off the starting 1.** Only the increase counts as inflation: 2.03 - 1 = 1.03, or **103%**.\n5. **Compare with the guide.** It is above approximately 100% over three years, so the economy is **highly inflationary**.\n\nThe most common mistake is to add the rates: 25% + 30% + 25% = 80%. That looks safely below the guide and leads to the wrong method. A second slip is to forget step 4 and report 203%, which gives the right conclusion here but would make an economy with calm prices look highly inflationary.",
+          "text": "1. **Turn each rate into a growth factor.** A factor keeps the starting price in the count: 25% becomes 1.25, and 30% becomes 1.30.\n2. **Multiply the first two.** Prices after two years: 1.25 × 1.30 = 1.625.\n3. **Multiply by the third.** Prices after three years: 1.625 × 1.25 = 2.03, so they are about 2.03 times the starting level.\n4. **Take off the starting 1.** Only the increase counts as inflation: 2.03 - 1 = 1.03, or **103%**.\n5. **Compare with the guide.** It is above approximately 100% over three years, so the economy is **highly inflationary**.\n\nAn easy mistake is to add the rates: 25% + 30% + 25% = 80%. That looks safely below the guide and leads to the wrong method. A second slip is to forget step 4 and report 203%, which gives the right conclusion here but would make an economy with calm prices look highly inflationary.",
           "followups": [
             "What if the third year were only 20%?",
             "What would three years of 20% give?",
@@ -620,17 +620,17 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-matters": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-compounding.card-detail": 1
       }
     },
     {
       "question": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method",
-      "hash": "f10d0cf1cdfd",
+      "hash": "18a8a1d0f363",
       "answers": [
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-detail.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-detail.v2",
           "preset": "card-detail",
           "text": "In a highly inflationary economy, the local currency is set aside as a measure, and the subsidiary's books are redone in the parent's reporting currency. The subsidiary may sell only to local customers and borrow only from local banks. The rule applies anyway.\n\n**Why translation fails.** A warehouse bought for 4,000,000 local units stays on the local books at 4,000,000, however little those units come to be worth. Converting that old price at each new rate makes the warehouse shrink toward zero, although it is still standing. This is called the disappearing plant problem.\n\n**What remeasurement does instead:**\n\n- Fixed assets, inventory, and other items at past cost keep historical rates, so the warehouse stays at the dollars it cost, less depreciation at the same rate.\n- Cash, receivables, payables, and debt take the current rate.\n- The gain or loss goes to net income. Holding cash that loses value quickly is a real cost of doing business there, so it is shown as one.\n\n**It is an override, not a new functional currency.** The indicators may still point to the local currency, and they could matter again. If the economy settles down, the subsidiary goes back to translation. Its nonmonetary items are converted back into local currency at the rate on the date of the change.\n\nOn the exam, a question may describe a subsidiary with every sign of an independent local business and mention the inflation rate in passing. The inflation rate wins.",
           "followups": [
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-example.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s subsidiary works in an economy that has been highly inflationary for years. It bought land for LCU 4,000,000 when the LCU was worth $0.20. It also owes LCU 1,000,000. This year the LCU falls from $0.08 to $0.05.\n\n1. **Method.** The customers are all local, but the economy is highly inflationary, so Grizzly remeasures.\n2. **Land.** It keeps its historical rate: 4,000,000 × $0.20 = **$800,000**. At the current rate it would show as 4,000,000 × $0.05 = $200,000.\n3. **Debt.** It takes the current rate, and the subsidiary owes a currency that fell: 1,000,000 × ($0.08 - $0.05) = **$30,000 gain**, in net income.\n\n**Change one fact.** Suppose the subsidiary held LCU 1,000,000 of cash instead of owing it. The same fall in the rate would cost $30,000, and the loss would go to net income. The land would still be $800,000. Whether the year brings a gain or a loss depends on the money held and owed, never on the land.",
+          "text": "Grizzly Inc.'s subsidiary works in an economy that has been highly inflationary for years. During that time, it bought land for LCU 4,000,000 when the LCU was worth $0.20. It also owes LCU 1,000,000. This year the LCU falls from $0.08 to $0.05.\n\n1. **Method.** The customers are all local, but the economy is highly inflationary, so Grizzly remeasures.\n2. **Land.** It keeps its historical rate: 4,000,000 × $0.20 = **$800,000**. At the current rate it would show as 4,000,000 × $0.05 = $200,000.\n3. **Debt.** It takes the current rate, and the subsidiary owes a currency that fell: 1,000,000 × ($0.08 - $0.05) = **$30,000 gain**, in net income.\n\n**Change one fact.** Suppose the subsidiary held LCU 1,000,000 of cash instead of owing it. The same fall in the rate would cost $30,000, and the loss would go to net income. The land would still be $800,000. Whether the year brings a gain or a loss depends on the money held and owed, never on the land.",
           "followups": [
             "What if the economy had only just become highly inflationary?",
             "Where would these effects go under translation?",
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-matters.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-matters.v3",
           "preset": "card-matters",
-          "text": "Statements prepared at current rates in such an economy tell two false stories at once: that the assets are nearly worthless, and that the business is very profitable.\n\nSuppose Panda Industries' subsidiary owns a plant that cost $2,000,000 when the LCU was worth $0.40, or LCU 5,000,000. Depreciation is LCU 500,000 a year. The LCU is now worth $0.04.\n\n| | Translated | Remeasured |\n| --- | ---: | ---: |\n| Cost of the plant | $200,000 | $2,000,000 |\n| Depreciation, at $0.04 | $20,000 | |\n| Depreciation, at $0.40 | | $200,000 |\n\nTranslation leaves $180,000 of yearly cost out of income. An owner who sees a plant at $200,000 and handsome profits may sell the plant for a fraction of its worth. Or the owner may put more money into a business that is really losing it.\n\nRemeasurement also brings the cost of holding local cash into net income. When prices double in three years, that cost can be larger than the profit from operations. If it sat in OCI, few would see it.\n\nShareholders need both corrections. With the plant at its real cost and the loss on cash in earnings, they can judge whether the subsidiary is worth keeping, and managers have a reason to hold as little local money as possible.",
+          "text": "Statements prepared at current rates in such an economy tell two false stories at once: that the assets are nearly worthless, and that the business is very profitable.\n\nSuppose Panda Industries' subsidiary bought a plant after its economy became highly inflationary. It cost $2,000,000 when the LCU was worth $0.40, or LCU 5,000,000. Depreciation is LCU 500,000 a year. The LCU is now worth $0.04.\n\n| | Translated | Remeasured |\n| --- | ---: | ---: |\n| Cost of the plant | $200,000 | $2,000,000 |\n| Depreciation, at $0.04 | $20,000 | |\n| Depreciation, at $0.40 | | $200,000 |\n\nTranslation leaves $180,000 of yearly cost out of income. An owner who sees a plant at $200,000 and handsome profits may sell the plant for a fraction of its worth. Or the owner may put more money into a business that is really losing it.\n\nRemeasurement also brings the cost of holding local cash into net income. When prices double in three years, that cost can be larger than the profit from operations. If it sat in OCI, few would see it.\n\nShareholders need both corrections. With the plant at its real cost and the loss on cash in earnings, they can judge whether the subsidiary is worth keeping, and managers have a reason to hold as little local money as possible.",
           "followups": [
             "How do I test an economy for high inflation?",
             "Which assets would remeasurement still convert at the current rate?",
@@ -668,9 +668,9 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-example": 2,
-        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-matters": 2,
-        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-detail": 1
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-example": 3,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-matters": 3,
+        "bar-foreign-currency-remeasurement-and-consolidation.highly-inflationary-method.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "9e9c87f30999",
       "answers": [
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-detail.v1",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-detail.v2",
           "preset": "card-detail",
-          "text": "Amounts can be added only when they are of the same kind. Each step removes one difference, so that the next step can work.\n\n1. **Conform to U.S. GAAP.** The subsidiary's statements may follow other rules. Correct them in the subsidiary's own currency, and include the acquisition-date fair value adjustments and goodwill, which belong to the subsidiary.\n2. **Remeasure, if the books are not in the functional currency.** The gain or loss goes to net income. Many subsidiaries skip this step.\n3. **Translate, if the functional currency is not the reporting currency.** The adjustment goes to OCI.\n4. **Combine and eliminate in dollars.** Now both sets of statements use the same rules and the same money. Cancel intercompany balances, sales, and profits, and the parent's investment against the subsidiary's equity.\n5. **Attribute.** Divide net income and OCI between the parent and the noncontrolling interest. This comes last, because there must be a final result before it can be shared. Outside owners take a share of the translation adjustment as well as of income.\n\n**What an exam question may test.** The most common question puts two steps in the wrong order, such as eliminating before translating. Another asks what happens to the translation adjustment in step 4. The subsidiary's own AOCI is eliminated with its equity, and the parent's share survives once, through the parent's own AOCI.\n\nA subsidiary whose functional currency is the dollar stops after step 2. It has nothing to translate.",
+          "text": "Amounts can be added only when they are of the same kind. Each step removes one difference, so that the next step can work.\n\n1. **Conform to U.S. GAAP.** The subsidiary's statements may follow other rules. Correct them in the subsidiary's own currency, and include the acquisition-date fair value adjustments and goodwill, which belong to the subsidiary.\n2. **Remeasure, if the books are not in the functional currency.** The gain or loss goes to net income. Many subsidiaries skip this step.\n3. **Translate, if the functional currency is not the reporting currency.** The adjustment goes to OCI.\n4. **Combine and eliminate in dollars.** Now both sets of statements use the same rules and the same money. Cancel intercompany balances, sales, and profits, and the parent's investment against the subsidiary's equity.\n5. **Attribute.** Divide net income and OCI between the parent and the noncontrolling interest. This comes last, because there must be a final result before it can be shared. Outside owners take a share of the translation adjustment as well as of income.\n\n**What an exam question may test.** One question puts two steps in the wrong order, such as eliminating before translating. Another asks what happens to the translation adjustment in step 4. The subsidiary's own AOCI is eliminated with its equity, and the parent's share survives once, through the parent's own AOCI.\n\nA subsidiary whose functional currency is the dollar skips step 3. It has nothing to translate.",
           "followups": [
             "Which exchange rate measures an intercompany profit?",
             "Why is an intercompany exchange gain not eliminated?",
@@ -814,7 +814,7 @@
         "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-plain": 1,
         "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-example": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-matters": 2,
-        "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-detail": 1
+        "bar-foreign-currency-remeasurement-and-consolidation.consolidation-order.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what was first reported.** Goodwill was recorded in dollars at the rate on the purchase date: €200,000 × $1.30 = $260,000.\n2. **Find what is reported now.** The subsidiary is translated, and its goodwill is one of its assets, so it takes the current rate: €200,000 × $1.20 = **$240,000**.\n3. **Find the decline.** $260,000 - $240,000 = **$20,000**.\n4. **Classify it.** In euros, the goodwill did not change, so all of the $20,000 comes from the rate. It goes to OCI as part of the translation adjustment, spread over the years in which the euro fell.\n5. **Check with the change in the rate.** €200,000 × ($1.30 - $1.20) = $20,000.\n\nThe most common mistake is to leave the goodwill at $260,000, which overstates assets by $20,000. Another is to have the right $240,000 but to charge the $20,000 to net income as an impairment loss.",
+          "text": "1. **Find what was first reported.** Goodwill was recorded in dollars at the rate on the purchase date: €200,000 × $1.30 = $260,000.\n2. **Find what is reported now.** The subsidiary is translated, and its goodwill is one of its assets, so it takes the current rate: €200,000 × $1.20 = **$240,000**.\n3. **Find the decline.** $260,000 - $240,000 = **$20,000**.\n4. **Classify it.** In euros, the goodwill did not change, so all of the $20,000 comes from the rate. It goes to OCI as part of the translation adjustment, spread over the years in which the euro fell.\n5. **Check with the change in the rate.** €200,000 × ($1.30 - $1.20) = $20,000.\n\nAn easy mistake is to leave the goodwill at $260,000, which overstates assets by $20,000. Another is to have the right $240,000 but to charge the $20,000 to net income as an impairment loss.",
           "followups": [
             "What if the euro had risen to $1.40?",
             "What if €50,000 of the goodwill were impaired first?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-matters": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.foreign-goodwill.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the profit still in inventory.** None of the goods has been sold to outsiders, so it is the full €15,000.\n2. **Choose the rate.** Use the rate on the date of the sale, $1.20. That is when the profit became part of the parent's dollar cost.\n3. **Multiply.** €15,000 × $1.20 = **$18,000**.\n4. **Remove it from both places.** Debit cost of goods sold and credit inventory for $18,000. Consolidated income and inventory both fall by that amount.\n\nThe most common mistake is to use the year-end rate, because the goods are on the year-end balance sheet: €15,000 × $1.10 = $16,500. That leaves $18,000 - $16,500 = $1,500 of the group's own profit in inventory and in income. The parent recorded the goods in dollars on the sale date, and the later rate did not change that cost.",
+          "text": "1. **Find the profit still in inventory.** None of the goods has been sold to outsiders, so it is the full €15,000.\n2. **Choose the rate.** Use the rate on the date of the sale, $1.20. That is when the profit became part of the parent's dollar cost.\n3. **Multiply.** €15,000 × $1.20 = **$18,000**.\n4. **Remove it from both places.** Debit cost of goods sold and credit inventory for $18,000. Consolidated income and inventory both fall by that amount.\n\nAn easy mistake is to use the year-end rate, because the goods are on the year-end balance sheet: €15,000 × $1.10 = $16,500. That leaves $18,000 - $16,500 = $1,500 of the group's own profit in inventory and in income. The parent recorded the goods in dollars on the sale date, and the later rate did not change that cost.",
           "followups": [
             "What if a third of the goods had been resold?",
             "What rate applies if sales are spread evenly over the year?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-matters": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.intercompany-profit-rate.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-steps.v2",
+          "id": "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the net assets acquired.** The group has owned them since October 1, so use the change in the rate from then: €500,000 × ($1.20 - $1.15) = $25,000 loss.\n2. **Take the income since then.** It entered at its own average rate, so use the change from that rate: €20,000 × ($1.18 - $1.15) = $600 loss.\n3. **Add them.** $25,000 + $600 = **$25,600 loss** in OCI.\n4. **Check with the totals.** The acquired net assets came in at $600,000 and the income at €20,000 × $1.18 = $23,600, together $623,600. Year-end net assets are €520,000 × $1.15 = $598,000. The difference is $623,600 - $598,000 = $25,600.\n\nThe most common mistake is to treat all €520,000 as if it had been there on October 1: 520,000 × $0.05 = $26,000. That overstates the loss by $400, because the income came in later, at $1.18, after part of the fall had already happened.",
+          "text": "1. **Take the net assets acquired.** The group has owned them since October 1, so use the change in the rate from then: €500,000 × ($1.20 - $1.15) = $25,000 loss.\n2. **Take the income since then.** It entered at its own average rate, so use the change from that rate: €20,000 × ($1.18 - $1.15) = $600 loss.\n3. **Add them.** $25,000 + $600 = **$25,600 loss** in OCI.\n4. **Check with the totals.** The acquired net assets came in at $600,000 and the income at €20,000 × $1.18 = $23,600, together $623,600. Year-end net assets are €520,000 × $1.15 = $598,000. The difference is $623,600 - $598,000 = $25,600.\n\nAn easy mistake is to treat all €520,000 as if it had been there on October 1: 520,000 × $0.05 = $26,000. That overstates the loss by $400, because the income came in later, at $1.18, after part of the fall had already happened.",
           "followups": [
             "What does the group report as net income from this subsidiary?",
             "What if the euro had risen to $1.25 by year-end?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-plain": 1,
-        "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-steps": 2,
+        "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-steps": 3,
         "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-matters": 2,
         "bar-foreign-currency-remeasurement-and-consolidation.foreign-subsidiary-bought-midyear.card-detail": 1
       }

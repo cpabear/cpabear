@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps.v3",
+          "id": "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the cash borrowed.** Discount the face for two years at 10%: $121,000 ÷ 1.21 = $100,000. This is what the lender hands over, and it is the debt's first carrying amount.\n2. **Find the total interest.** $121,000 - $100,000 = $21,000, recorded as a discount.\n3. **Year 1 interest.** Carrying amount times the market rate: $100,000 × 10% = **$10,000**. It is debited to interest expense and credited to the discount.\n4. **Update the carrying amount.** $100,000 + $10,000 = $110,000.\n5. **Check with Year 2.** $110,000 × 10% = $11,000. The two years add up to $10,000 + $11,000 = $21,000, which uses up the discount exactly.\n\nThe most common slip is to apply the rate to the face: $121,000 × 10% = $12,100. The borrower never had the use of $121,000. Another is to spread the discount evenly, which gives $10,500 a year and ignores the fact that the debt grows. The check in step 5 would not catch that one, since the total is the same.",
+          "text": "1. **Find the cash borrowed.** Discount the face for two years at 10%: $121,000 ÷ 1.21 = $100,000. This is what the lender hands over, and it is the debt's first carrying amount.\n2. **Find the total interest.** $121,000 - $100,000 = $21,000, recorded as a discount.\n3. **Year 1 interest.** Carrying amount times the market rate: $100,000 × 10% = **$10,000**. It is debited to interest expense and credited to the discount.\n4. **Update the carrying amount.** $100,000 + $10,000 = $110,000.\n5. **Check with Year 2.** $110,000 × 10% = $11,000. The two years add up to $10,000 + $11,000 = $21,000, which uses up the discount exactly.\n\nAn easy slip is to apply the rate to the face: $121,000 × 10% = $12,100. The borrower never had the use of $121,000. Another is to spread the discount evenly, which gives $10,500 a year and ignores the fact that the debt grows. The check in step 5 would not catch that one, since the total is the same.",
           "followups": [
             "Why is no cash paid for interest each year?",
             "How would a three-year note change the discount?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps": 3,
+        "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-steps": 4,
         "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-matters": 2,
         "far-long-term-liabilities-and-bonds.noninterest-bearing-note.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-steps.v2",
+          "id": "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interest in the next installment.** The balance stays at $200,000 for the coming year, so interest is $200,000 × 8% = $16,000.\n2. **Take it out of the payment.** What is left repays principal: $50,000 - $16,000 = **$34,000**. This is the current liability.\n3. **Put the rest in noncurrent.** $200,000 - $34,000 = $166,000.\n4. **Check.** $34,000 + $166,000 = $200,000, the balance on the books today. The $166,000 is also what the note will stand at after the next payment.\n\nThe usual slip is to call the whole $50,000 current. The noncurrent part drops to $150,000, which is $16,000 too low, because the note will still stand at $166,000 after the payment. The two parts still total $200,000, so adding them up does not reveal the mistake. Another slip is to use this year's interest, which was based on a larger balance, instead of next year's.",
+          "text": "1. **Find the interest in the next installment.** The balance stays at $200,000 for the coming year, so interest is $200,000 × 8% = $16,000.\n2. **Take it out of the payment.** What is left repays principal: $50,000 - $16,000 = **$34,000**. This is the current liability.\n3. **Put the rest in noncurrent.** $200,000 - $34,000 = $166,000.\n4. **Check.** $34,000 + $166,000 = $200,000, the balance on the books today. The $166,000 is also what the note will stand at after the next payment.\n\nAn easy slip is to call the whole $50,000 current. The noncurrent part drops to $150,000, which is $16,000 too low, because the note will still stand at $166,000 after the payment. The two parts still total $200,000, so adding them up does not reveal the mistake. Another slip is to use this year's interest, which was based on a larger balance, instead of next year's.",
           "followups": [
             "What entry records the next payment?",
             "Would accrued interest at year-end change this?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-steps": 2,
+        "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-steps": 3,
         "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-matters": 2,
         "far-long-term-liabilities-and-bonds.installment-note-current-portion.card-detail": 1
       }
@@ -102,9 +102,9 @@
       "hash": "95285ea7ca02",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.bond-types.card-detail.v1",
+          "id": "far-long-term-liabilities-and-bonds.bond-types.card-detail.v2",
           "preset": "card-detail",
-          "text": "A bond is a loan cut into small pieces and sold to many lenders. The four names describe extra terms, and each term shifts a risk or a choice to one side or the other.\n\n- **Debenture.** Nothing is pledged. If the issuer fails, lenders with collateral are paid from it first, and debenture holders share in what is left. A **secured** bond is the opposite.\n- **Callable.** The choice belongs to the **issuer**. It will want to retire the bonds early if market rates fall, because it can borrow again for less. The call price is usually a little above face, to make up for ending the investment early.\n- **Convertible.** The choice belongs to the **holder**, who can trade the bond for shares if the stock does well. In return, holders accept a lower interest rate.\n- **Zero-coupon.** There are no interest checks. The holder pays far less than face and earns the difference by waiting. The issuer still has interest expense every year. It is added to the debt instead of being paid.\n\nThe labels are not alternatives to one another. One issue can be unsecured, callable, and convertible at the same time.\n\nAn exam question may test the first pair by asking who benefits from a feature, and the last by asking about expense. A bond with no interest payments is not a bond with no interest cost. The deep discount is the interest, and it is amortized over the bond's life.",
+          "text": "A bond is a loan cut into small pieces and sold to many lenders. The four names describe extra terms, and each term shifts a risk or a choice to one side or the other.\n\n- **Debenture.** Nothing is pledged. If the issuer fails, lenders with collateral are paid from it first, and debenture holders share in what is left. A **secured** bond is the opposite.\n- **Callable.** The choice belongs to the **issuer**. It will want to retire the bonds early if market rates fall, because it can borrow again for less. The call price is usually a little above face, to make up for ending the investment early.\n- **Convertible.** The choice belongs to the **holder**, who can trade the bond for shares if the stock does well. In return, holders accept a lower interest rate.\n- **Zero-coupon.** There are no interest checks. The holder pays far less than face and earns the difference by waiting. The issuer still has interest expense every year. It is added to the debt instead of being paid.\n\nThe labels are not alternatives to one another. One issue can be unsecured, callable, and convertible at the same time.\n\nAn exam question may test the middle two by asking who benefits from each feature, and the last by asking about expense. A bond with no interest payments is not a bond with no interest cost. The deep discount is the interest, and it is amortized over the bond's life.",
           "followups": [
             "How is a zero-coupon bond priced?",
             "Are convertible bonds split between debt and equity?",
@@ -142,7 +142,7 @@
         "far-long-term-liabilities-and-bonds.bond-types.card-plain": 1,
         "far-long-term-liabilities-and-bonds.bond-types.card-example": 2,
         "far-long-term-liabilities-and-bonds.bond-types.card-matters": 2,
-        "far-long-term-liabilities-and-bonds.bond-types.card-detail": 1
+        "far-long-term-liabilities-and-bonds.bond-types.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-steps.v2",
+          "id": "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest payment.** Use the stated rate, for half a year: $1,000,000 × 6% ÷ 2 = **$30,000**.\n2. **Periods.** Count payments, not years: 10 × 2 = **20**.\n3. **Discount rate.** Use the market rate for half a year: 8% ÷ 2 = **4%**.\n4. **Put them to work.** The factors for 20 periods at 4% are 0.456387 for a single sum and 13.590326 for an annuity:\n   - Face: $1,000,000 × 0.456387 = $456,387\n   - Interest: $30,000 × 13.590326 = $407,710\n5. **Add.** $456,387 + $407,710 = $864,097, below face as expected.\n\nThe common slip is to halve one input and forget another. Pairing the $30,000 payment with 10 periods at 8%, for example, counts only 10 of the 20 checks, and the price comes out far too low. A slip that hides itself is discounting at the stated 3%. The price is then exactly $1,000,000, a tidy number that looks right and cannot be, because the two rates differ.",
+          "text": "1. **Interest payment.** Use the stated rate, for half a year: $1,000,000 × 6% ÷ 2 = **$30,000**.\n2. **Periods.** Count payments, not years: 10 × 2 = **20**.\n3. **Discount rate.** Use the market rate for half a year: 8% ÷ 2 = **4%**.\n4. **Put them to work.** The factors for 20 periods at 4% are 0.456387 for a single sum and 13.590326 for an annuity:\n   - Face: $1,000,000 × 0.456387 = $456,387\n   - Interest: $30,000 × 13.590326 = $407,710\n5. **Add.** $456,387 + $407,710 = $864,097, below face as expected.\n\nAn easy slip is to halve one input and forget another. Pairing the $30,000 payment with 10 periods at 8%, for example, counts only 10 of the 20 checks, and the price comes out far too low. A slip that hides itself is discounting at the stated 3%. The price is then exactly $1,000,000, a tidy number that looks right and cannot be, because the two rates differ.",
           "followups": [
             "What is interest expense for the first six months?",
             "How would a 5% market rate change the price?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-steps": 2,
+        "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-steps": 3,
         "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-matters": 2,
         "far-long-term-liabilities-and-bonds.bond-pricing-inputs.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "2f6f4cb52770",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.debt-issue-costs.card-detail.v1",
+          "id": "far-long-term-liabilities-and-bonds.debt-issue-costs.card-detail.v2",
           "preset": "card-detail",
-          "text": "The company will repay $1,000,000 but ends up with only $950,000 to use. The fees buy nothing that lasts. They just make the borrowing cost more, so they are treated like a discount.\n\n**Two things reduce the starting amount.** Issuing at 97 takes off $30,000, and the fees take off $20,000. Both are subtracted from the $1,000,000 face, and both return to it over the life of the bonds.\n\n**Why the fees are not an asset.** An asset has a future benefit of its own. Legal and underwriting fees cannot be sold, used, or collected. Their only effect is on the cost of this debt, so that is where they are shown.\n\n**What happens next.** The $50,000 of total difference is amortized to interest expense by the effective interest method. The rate that discounts the bond's payments to $950,000 is higher than the one that gives $970,000. So the effective rate goes up, and interest expense with it.\n\n**What counts as an issue cost.** Legal, accounting, and underwriting fees paid to get the debt issued. The interest itself is not one, and neither is a manager's salary.\n\n**If the debt ends early,** any unamortized issue costs leave with it and add to the loss, or reduce the gain.\n\nOlder textbooks and old exam questions show these costs as a deferred charge among the assets. That treatment is gone, but it still turns up as a wrong choice.",
+          "text": "The company will repay $1,000,000 but ends up with only $950,000 to use. The fees buy nothing that lasts. They just make the borrowing cost more, so they are treated like a discount.\n\n**Two things reduce the starting amount.** Issuing at 97 takes off $30,000, and the fees take off $20,000. Both are subtracted from the $1,000,000 face, and both return to it over the life of the bonds.\n\n**Why the fees are not an asset.** An asset has a future benefit of its own. Legal and underwriting fees cannot be sold, used, or collected. Their only effect is on the cost of this debt, so that is where they are shown.\n\n**What happens next.** The $50,000 of total difference is amortized to interest expense by the effective interest method. The rate that discounts the bond's payments to $950,000 is higher than the one that gives $970,000. So the effective rate goes up, and interest expense with it.\n\n**What counts as an issue cost.** Legal, accounting, and underwriting fees paid to get the debt issued. The interest itself is not one, and neither is a manager's salary.\n\n**If the debt ends early,** any unamortized issue costs leave with it and add to the loss, or reduce the gain.\n\nOlder textbooks and old exam questions show these costs as a deferred charge among the assets. That treatment is gone, but an exam question may still offer it as a wrong choice.",
           "followups": [
             "What entry records the issue costs?",
             "What if the bonds were issued at a premium?",
@@ -382,7 +382,7 @@
         "far-long-term-liabilities-and-bonds.debt-issue-costs.card-plain": 2,
         "far-long-term-liabilities-and-bonds.debt-issue-costs.card-steps": 2,
         "far-long-term-liabilities-and-bonds.debt-issue-costs.card-matters": 2,
-        "far-long-term-liabilities-and-bonds.debt-issue-costs.card-detail": 1
+        "far-long-term-liabilities-and-bonds.debt-issue-costs.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-steps.v2",
+          "id": "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest expense.** Carrying amount times the market rate at issuance: $520,000 × 7% = **$36,400**.\n2. **Cash paid.** Face times the stated rate: $500,000 × 8% = $40,000.\n3. **Premium amortized.** The cash is larger this time: $40,000 - $36,400 = $3,600.\n4. **New carrying amount.** Paying more than the interest reduces the debt: $520,000 - $3,600 = **$516,400**.\n5. **Check with Year 2.** Interest is $516,400 × 7% = $36,148, a little lower than in Year 1, as it should be for a premium.\n\nThe usual slip is to add the $3,600, as you would for a discount. That gives $523,600 and moves the balance away from the $500,000 face. Another is to report the $40,000 check as the expense, which overstates interest by $3,600. A third is to cross the rates: $520,000 × 8% = $41,600 is more than either correct number.",
+          "text": "1. **Interest expense.** Carrying amount times the market rate at issuance: $520,000 × 7% = **$36,400**.\n2. **Cash paid.** Face times the stated rate: $500,000 × 8% = $40,000.\n3. **Premium amortized.** The cash is larger this time: $40,000 - $36,400 = $3,600.\n4. **New carrying amount.** Paying more than the interest reduces the debt: $520,000 - $3,600 = **$516,400**.\n5. **Check with Year 2.** Interest is $516,400 × 7% = $36,148, a little lower than in Year 1, as it should be for a premium.\n\nAn easy slip is to add the $3,600, as you would for a discount. That gives $523,600 and moves the balance away from the $500,000 face. Another is to report the $40,000 check as the expense, which overstates interest by $3,600. A third is to cross the rates: $520,000 × 8% = $41,600 is more than either correct number.",
           "followups": [
             "How much premium remains after Year 1?",
             "What would straight-line amortization look like?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-steps": 2,
+        "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-steps": 3,
         "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-matters": 2,
         "far-long-term-liabilities-and-bonds.premium-bond-first-year.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "e0ac7bf89d15",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-detail.v1",
+          "id": "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-detail.v2",
           "preset": "card-detail",
-          "text": "On July 1 the company will send every bondholder a check for a full six months, no matter when they bought. A buyer who arrives on April 1 will have earned only three months of it.\n\nRather than work out partial checks, the company collects the unearned three months up front and hands them back inside the July check. The $6,000 works like a deposit: it comes in on April 1 and goes out on July 1.\n\n**Why it is a liability.** The company has not earned it and must pay it back within three months. It is not part of the price of the bonds, not a premium, and not revenue.\n\n**What July 1 looks like.** The full payment has two parts:\n\n```journal\nDr. Interest payable[l] 6,000\nDr. Interest expense[x] 6,000\nCr. Cash[a] 12,000\n```\n\nOnly April through June is an expense, because the company had the money only from April 1.\n\n**How the price fits in.** \"At par\" describes the bonds alone. If they had been sold at 98, the buyer would pay 98% of face plus the same accrued interest. The two amounts are computed separately. Accrued interest always uses face and the stated rate, whatever the market rate is.\n\nQuestions often say \"issued at par plus accrued interest\" and ask for the cash received, the expense for the year, or the entry. Start by drawing the interest dates and marking the issue date between them.",
+          "text": "On July 1 the company will send every bondholder a check for a full six months, no matter when they bought. A buyer who arrives on April 1 will have earned only three months of it.\n\nRather than work out partial checks, the company collects the unearned three months up front and hands them back inside the July check. The $6,000 works like a deposit: it comes in on April 1 and goes out on July 1.\n\n**Why it is a liability.** The company has not earned it and must pay it back within three months. It is not part of the price of the bonds, not a premium, and not revenue.\n\n**What July 1 looks like.** The full payment has two parts:\n\n```journal\nDr. Interest payable[l] 6,000\nDr. Interest expense[x] 6,000\nCr. Cash[a] 12,000\n```\n\nOnly April through June is an expense, because the company had the money only from April 1.\n\n**How the price fits in.** \"At par\" describes the bonds alone. If they had been sold at 98, the buyer would pay 98% of face plus the same accrued interest. The two amounts are computed separately. Accrued interest always uses face and the stated rate, whatever the market rate is.\n\nA question may say \"issued at par plus accrued interest\" and ask for the cash received, the expense for the year, or the entry. Start by drawing the interest dates and marking the issue date between them.",
           "followups": [
             "What if the bonds were also sold at a discount?",
             "What interest is accrued at December 31?",
@@ -814,7 +814,7 @@
         "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-plain": 1,
         "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-steps": 2,
         "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-matters": 2,
-        "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-detail": 1
+        "far-long-term-liabilities-and-bonds.bonds-between-interest-dates.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-steps.v2",
+          "id": "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bring the land to fair value.** $320,000 - $250,000 = **$70,000** gain on disposition. This is what selling it would have earned.\n2. **Compare the debt with what was given up.** $400,000 - $320,000 = **$80,000** gain on restructuring. This is what the lender forgave.\n3. **Check the total.** $70,000 + $80,000 = $150,000, which equals the $400,000 debt less the $250,000 book value.\n4. **Write the entry.** Remove the note at $400,000 and the land at its $250,000 book value, then credit the two gains.\n\nThe usual slip is to report the full $150,000 as a restructuring gain. The total is right, but it credits the lender with $70,000 that came from the land. The other slip is to compare the debt with fair value and stop. That finds the $80,000, and the entry is then $70,000 out of balance unless the land is wrongly removed at $320,000, more than the books ever showed for it.",
+          "text": "1. **Bring the land to fair value.** $320,000 - $250,000 = **$70,000** gain on disposition. This is what selling it would have earned.\n2. **Compare the debt with what was given up.** $400,000 - $320,000 = **$80,000** gain on restructuring. This is what the lender forgave.\n3. **Check the total.** $70,000 + $80,000 = $150,000, which equals the $400,000 debt less the $250,000 book value.\n4. **Write the entry.** Remove the note at $400,000 and the land at its $250,000 book value, then credit the two gains.\n\nAn easy slip is to report the full $150,000 as a restructuring gain. The total is right, but it credits the lender with $70,000 that came from the land. Another slip is to compare the debt with fair value and stop. That finds the $80,000, and the entry is then $70,000 out of balance unless the land is wrongly removed at $320,000, more than the books ever showed for it.",
           "followups": [
             "What if fair value were $230,000?",
             "How would $10,000 of accrued interest change this?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-steps": 2,
+        "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-steps": 3,
         "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-matters": 2,
         "far-long-term-liabilities-and-bonds.tdr-asset-transfer.card-detail": 1
       }
@@ -1374,9 +1374,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters.v3",
+          "id": "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters.v4",
           "preset": "card-matters",
-          "text": "Keeping small changes out of income stops a company from turning a phone call to its bank into a profit.\n\nSuppose Bear Co. is $60,000 short of its earnings target in December. It asks its bank for slightly better terms on this note, records the $70,000 as a gain, and meets the target.\n\n- **This year's pretax income** is overstated by $70,000.\n- **The liability** is reported at $930,000 instead of $1,000,000, although no payment was made and the lender still has the same loan.\n- **Later years** carry more interest expense, because the smaller balance has to grow back to what Bear will really pay.\n\nAn investor sees a target met and the debt reduced, and neither happened through anything Bear earned or paid. Bonuses based on the target go out in January. Next year the interest catches up, and somebody has to explain why borrowing costs rose after the terms got better.\n\nRecorded as a modification, the benefit shows up as it is received: a lower charge each year on the same balance. That tells an investor the right thing, that Bear's borrowing has become a little cheaper from now on, not that it had a good December.",
+          "text": "Keeping small changes out of income stops a company from turning a phone call to its bank into a profit.\n\nSuppose Bear Co. is $60,000 short of its earnings target in December. It asks its bank for slightly better terms on this note, records the $70,000 as a gain, and meets the target.\n\n- **This year's pretax income** is overstated by $70,000.\n- **The liability** is reported at $930,000 instead of $1,000,000, although no payment was made and the lender still has the same loan.\n- **Later years** carry more interest expense, because the smaller balance has to grow back to what Bear will really pay.\n\nAn investor sees a target met and the debt reduced, and neither happened through anything Bear earned or paid. Bonuses based on the target go out in January. Next year the interest catches up, and somebody has to explain why the better terms lowered the borrowing cost so little.\n\nRecorded as a modification, the benefit shows up as it is received: a lower charge each year on the same balance. That tells an investor the right thing, that Bear's borrowing has become a little cheaper from now on, not that it had a good December.",
           "followups": [
             "How are legal fees treated in this modification?",
             "When does a debt change create a gain?",
@@ -1389,7 +1389,7 @@
       "versions": {
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-plain": 1,
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-steps": 3,
-        "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters": 3,
+        "far-long-term-liabilities-and-bonds.ten-percent-computation.card-matters": 4,
         "far-long-term-liabilities-and-bonds.ten-percent-computation.card-detail": 1
       }
     },
@@ -1398,9 +1398,9 @@
       "hash": "d1140335760e",
       "answers": [
         {
-          "id": "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-detail.v1",
+          "id": "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-detail.v2",
           "preset": "card-detail",
-          "text": "The company is paying off a debt early, and it costs more than the books say it owes. The books show $386,000, and the check is for $404,000. The $18,000 difference is a loss.\n\n**Three pieces make up the loss:**\n\n- **$4,000 of call premium.** The call price is 1% above face, the price of ending the loan early.\n- **$10,000 of discount.** This is interest that was waiting to be charged to future years.\n- **$4,000 of issue costs.** These too were waiting to become interest expense.\n\nThe last two were deferred because the debt was going to last. Once the bonds are gone, no future year will have the use of the money, so nothing is left to charge them to. They all count on the day the bonds are retired.\n\n**Why every account has to be cleared.** The discount and the issue costs are deductions from this debt. When the debt goes, they go with it. The entry credits both, because both have debit balances.\n\n**The formula.** Net carrying amount less the reacquisition price. A negative answer is a loss. With an unamortized premium, the carrying amount would be above face, and a gain would be more likely.\n\n**Where it is reported.** In income from continuing operations. Extraordinary items no longer exist, although old exam questions and some answer choices still mention them.\n\nIf the bonds are called between interest dates, bring the interest and the amortization up to date first. Accrued interest paid to the holders is not part of the $404,000.",
+          "text": "The company is paying off a debt early, and it costs more than the books say it owes. The books show $386,000, and the check is for $404,000. The $18,000 difference is a loss.\n\n**Three pieces make up the loss:**\n\n- **$4,000 of call premium.** The call price is 1% above face, the price of ending the loan early.\n- **$10,000 of discount.** This is interest that was waiting to be charged to future years.\n- **$4,000 of issue costs.** These too were waiting to become interest expense.\n\nThe last two were deferred because the debt was going to last. Once the bonds are gone, no future year will have the use of the money, so nothing is left to charge them to. They all count on the day the bonds are retired.\n\n**Why every account has to be cleared.** The discount and the issue costs are deductions from this debt. When the debt goes, they go with it. The entry credits both, because both have debit balances.\n\n**The formula.** Net carrying amount less the reacquisition price. A negative answer is a loss. With an unamortized premium, the carrying amount would be above face, and a gain would be more likely.\n\n**Where it is reported.** In income from continuing operations. Extraordinary items no longer exist, although older exam questions mention them and a wrong choice may too.\n\nIf the bonds are called between interest dates, bring the interest and the amortization up to date first. Accrued interest paid to the holders is not part of the $404,000.",
           "followups": [
             "What if the bonds had a premium instead?",
             "When does an early retirement produce a gain?",
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-steps.v2",
+          "id": "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Reacquisition price.** A call at 101 means 101% of face: $400,000 × 101% = $404,000.\n2. **Net carrying amount.** Take off everything unamortized: $400,000 - $10,000 - $4,000 = $386,000. This is what the books say is owed.\n3. **Compare.** $404,000 - $386,000 = **$18,000 loss**, because the company pays more than the books show.\n4. **Build the entry.** Remove the bonds at face, remove the discount and the issue costs, credit the cash, and let the loss balance it. Debits of $400,000 + $18,000 equal credits of $10,000 + $4,000 + $404,000.\n\nThe most common slip is forgetting the issue costs. That gives a $404,000 - $390,000 = $14,000 loss and leaves $4,000 on the books attached to debt that no longer exists. Comparing the price with face value alone gives a loss of only $4,000. A third slip is to add the discount to face, as if it were a premium, which gives a carrying amount that is too high and hides the loss completely.",
+          "text": "1. **Reacquisition price.** A call at 101 means 101% of face: $400,000 × 101% = $404,000.\n2. **Net carrying amount.** Take off everything unamortized: $400,000 - $10,000 - $4,000 = $386,000. This is what the books say is owed.\n3. **Compare.** $404,000 - $386,000 = **$18,000 loss**, because the company pays more than the books show.\n4. **Build the entry.** Remove the bonds at face, remove the discount and the issue costs, credit the cash, and let the loss balance it. Debits of $400,000 + $18,000 equal credits of $10,000 + $4,000 + $404,000.\n\nAn easy slip is forgetting the issue costs. That gives a $404,000 - $390,000 = $14,000 loss and leaves $4,000 on the books attached to debt that no longer exists. Comparing the price with face value alone gives a loss of only $4,000. A third slip is to add the discount to face, as if it were a premium, which gives a carrying amount that is too high and hides the loss completely.",
           "followups": [
             "What if the bonds were called at 98?",
             "How is accrued interest on that day treated?",
@@ -1436,9 +1436,9 @@
       ],
       "versions": {
         "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-plain": 1,
-        "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-steps": 2,
+        "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-steps": 3,
         "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-matters": 2,
-        "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-detail": 1
+        "far-long-term-liabilities-and-bonds.early-extinguishment-loss.card-detail": 2
       }
     },
     {

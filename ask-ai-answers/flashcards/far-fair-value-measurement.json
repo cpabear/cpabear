@@ -54,9 +54,9 @@
       "hash": "f0fc67cf04b9",
       "answers": [
         {
-          "id": "far-fair-value-measurement.market-participant-assumptions.card-detail.v1",
+          "id": "far-fair-value-measurement.market-participant-assumptions.card-detail.v2",
           "preset": "card-detail",
-          "text": "Fair value comes from the market, so the views that count are those of the people who would make the deal. The owner is only the one who happens to hold the asset today.\n\n**Who they are.** Market participants meet four tests:\n\n- **independent** of the company, so a parent or a sister company does not set the price,\n- **knowledgeable** about the asset,\n- **able** to do the deal,\n- **willing** to do it, not forced.\n\nThey are the buyers and sellers in the principal market, or in the most advantageous one if there is no principal market. The company does not have to name a particular buyer. It asks how such people would think.\n\n**What they would consider.** Everything that would affect their price: how the asset could be used, what cash it should bring in, and how much extra return they would want for the risk.\n\n**What drops out.** The company's plan to keep, hide, or scrap the asset. So does its private opinion of the risk, however confident it is.\n\n**Even Level 3 follows this rule.** When there is no market data, the company uses its own assumptions, but they are assumptions about what market participants would think. Internal forecasts are a starting point, and the company changes them wherever outsiders would see things differently.\n\nOn the exam, a phrase such as \"management intends to\" is nearly always there to distract you.",
+          "text": "Fair value comes from the market, so the views that count are those of the people who would make the deal. The owner is only the one who happens to hold the asset today.\n\n**Who they are.** Market participants meet four tests:\n\n- **independent** of the company, so a parent or a sister company does not set the price,\n- **knowledgeable** about the asset,\n- **able** to do the deal,\n- **willing** to do it, not forced.\n\nThey are the buyers and sellers in the principal market, or in the most advantageous one if there is no principal market. The company does not have to name a particular buyer. It asks how such people would think.\n\n**What they would consider.** Everything that would affect their price: how the asset could be used, what cash it should bring in, and how much extra return they would want for the risk.\n\n**What drops out.** The company's plan to keep, hide, or scrap the asset. So does its private opinion of the risk, however confident it is.\n\n**Even Level 3 follows this rule.** When there is no market data, the company uses its own assumptions, but they are assumptions about what market participants would think. Internal forecasts are a starting point, and the company changes them wherever outsiders would see things differently.\n\nOn the exam, a phrase such as \"management intends to\" may be there to distract you.",
           "followups": [
             "What is an orderly transaction?",
             "How does the owner's use of land affect fair value?",
@@ -94,7 +94,7 @@
         "far-fair-value-measurement.market-participant-assumptions.card-plain": 1,
         "far-fair-value-measurement.market-participant-assumptions.card-example": 2,
         "far-fair-value-measurement.market-participant-assumptions.card-matters": 2,
-        "far-fair-value-measurement.market-participant-assumptions.card-detail": 1
+        "far-fair-value-measurement.market-participant-assumptions.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.liability-fair-value.card-steps.v2",
+          "id": "far-fair-value-measurement.liability-fair-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Ask the right question.** What would it cost to transfer the debt? Not what it would cost to pay it off.\n2. **Look for the item held as an asset.** Investors hold the identical bonds and trade them actively at 96, so that quote measures the liability too.\n3. **Turn the quote into dollars.** Bond prices are percentages of face value: $1,000,000 × 96% = **$960,000**.\n4. **Classify it.** Identical item, active market, no adjustment: Level 1.\n\nThe mistake that most often gives a wrong amount is using the call price: $1,000,000 × 103% = $1,030,000. It overstates the liability by $70,000, because it is what the company would pay bondholders to end the debt early.\n\nAnother slip leaves the bonds at $1,000,000, the amount due at maturity, which is $40,000 too high. A third reads 96 as a price of $96 for each $1,000 bond. The quote means 96% of face, or $960 for each $1,000.",
+          "text": "1. **Ask the right question.** What would it cost to transfer the debt? Not what it would cost to pay it off.\n2. **Look for the item held as an asset.** Investors hold the identical bonds and trade them actively at 96, so that quote measures the liability too.\n3. **Turn the quote into dollars.** Bond prices are percentages of face value: $1,000,000 × 96% = **$960,000**.\n4. **Classify it.** Identical item, active market, no adjustment: Level 1.\n\nAn easy mistake is using the call price: $1,000,000 × 103% = $1,030,000. It overstates the liability by $70,000, because it is what the company would pay bondholders to end the debt early.\n\nAnother slip leaves the bonds at $1,000,000, the amount due at maturity, which is $40,000 too high. A third reads 96 as a price of $96 for each $1,000 bond. The quote means 96% of face, or $960 for each $1,000.",
           "followups": [
             "What if the bonds were quoted at 101?",
             "What if the bonds traded only a few times a year?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-fair-value-measurement.liability-fair-value.card-plain": 1,
-        "far-fair-value-measurement.liability-fair-value.card-steps": 2,
+        "far-fair-value-measurement.liability-fair-value.card-steps": 3,
         "far-fair-value-measurement.liability-fair-value.card-matters": 2,
         "far-fair-value-measurement.liability-fair-value.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.principal-market-computation.card-steps.v2",
+          "id": "far-fair-value-measurement.principal-market-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the market.** The principal market's price is $50. Its existence ends the search, so set the $58 aside.\n2. **Sort the costs.** Transport of $2 brings the asset to the market. The commission of $3 pays for the sale.\n3. **Deduct transport only.** $50 - $2 = **$48**.\n4. **Check against proceeds.** The owner would pocket $50 - $2 - $3 = $45. Fair value should be higher than that by exactly the commission, and it is: $45 + $3 = $48.\n\nThe mistake that most often gives a wrong amount is deducting both costs, for $45. Those are the net proceeds, which are used only to **choose** a market when none is principal.\n\nTwo others: stopping at $50 forgets that the asset still has to be moved, and overstates it by $2. Using the smaller market gives $58 before costs, at least $8 above the principal market's price, for a market where the asset is seldom traded.",
+          "text": "1. **Pick the market.** The principal market's price is $50. Its existence ends the search, so set the $58 aside.\n2. **Sort the costs.** Transport of $2 brings the asset to the market. The commission of $3 pays for the sale.\n3. **Deduct transport only.** $50 - $2 = **$48**.\n4. **Check against proceeds.** The owner would pocket $50 - $2 - $3 = $45. Fair value should be higher than that by exactly the commission, and it is: $45 + $3 = $48.\n\nAn easy mistake is deducting both costs, for $45. Those are the net proceeds, which are used only to **choose** a market when none is principal.\n\nTwo others: stopping at $50 forgets that the asset still has to be moved, and overstates it by $2. Using the smaller market gives $58 before costs, $8 above the principal market's price, from a market with less trading.",
           "followups": [
             "What if the smaller market had no costs at all?",
             "What if the commission rose to $5?",
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.principal-market-computation.card-matters.v2",
+          "id": "far-fair-value-measurement.principal-market-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Small errors per unit become large ones on a full warehouse, and here each wrong choice sends the number in a different direction.\n\nSuppose Koala Co. holds 50,000 of these units, correctly worth 50,000 × $48 = $2,400,000.\n\n| Mistake | Reported | Error |\n|---|---:|---:|\n| Deduct the commission | $2,250,000 | $150,000 too low |\n| Skip the transport | $2,500,000 | $100,000 too high |\n\nThe first makes Koala report a loss of $150,000 when it has only bought goods and stored them. Its borrowing limit, if it is based on these goods, shrinks for no reason.\n\nThe second is worse for a lender. If Koala fails and the lender takes the goods, it has to pay $100,000 to haul them before anyone will buy. The statements gave no hint of that.\n\nThe $58 is the most tempting mistake, because it is a real quote. But the smaller market handles few trades. An investor who sees goods valued there would believe in a gain that could not be collected on 50,000 units. The rule asks for the price where most of the business is done, because that is the price a reader can rely on.",
+          "text": "Small errors per unit become large ones on a full warehouse, and here each wrong choice sends the number in a different direction.\n\nSuppose Koala Co. holds 50,000 of these units, correctly worth 50,000 × $48 = $2,400,000.\n\n| Mistake | Reported | Error |\n|---|---:|---:|\n| Deduct the commission | $2,250,000 | $150,000 too low |\n| Skip the transport | $2,500,000 | $100,000 too high |\n\nThe first makes Koala report a loss of $150,000 when it has only bought goods and stored them. Its borrowing limit, if it is based on these goods, shrinks for no reason.\n\nThe second is worse for a lender. If Koala fails and the lender takes the goods, it has to pay $100,000 to haul them before anyone will buy. The statements gave no hint of that.\n\nThe $58 is a tempting mistake, because it is a real quote. But the smaller market handles few trades. An investor who sees goods valued there would believe in a gain that could not be collected on 50,000 units. The rule asks for the price where most of the business is done, because that is the price a reader can rely on.",
           "followups": [
             "Would a discount for the large quantity be allowed?",
             "When are net proceeds the right figure to use?",
@@ -284,8 +284,8 @@
       ],
       "versions": {
         "far-fair-value-measurement.principal-market-computation.card-plain": 1,
-        "far-fair-value-measurement.principal-market-computation.card-steps": 2,
-        "far-fair-value-measurement.principal-market-computation.card-matters": 2,
+        "far-fair-value-measurement.principal-market-computation.card-steps": 3,
+        "far-fair-value-measurement.principal-market-computation.card-matters": 3,
         "far-fair-value-measurement.principal-market-computation.card-detail": 1
       }
     },
@@ -294,9 +294,9 @@
       "hash": "23211f82b6f7",
       "answers": [
         {
-          "id": "far-fair-value-measurement.transaction-vs-transport-costs.card-detail.v1",
+          "id": "far-fair-value-measurement.transaction-vs-transport-costs.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each cost is tested by one question: does it tell you something about the **asset**, or about the **sale**?\n\n**Transport costs** tell you about the asset. Location is one of its characteristics, like its age or condition. Goods that sit far from the market are worth less to buyers there, by the cost of moving them. So transport is deducted.\n\n**Transaction costs** tell you about the sale. A commission depends on how the owner chooses to sell and whom it hires. The asset is the same whether the fee is 1% or 5%. So these costs are not deducted from fair value. They are accounted for under other standards.\n\n| | Choosing the most advantageous market | Measuring fair value |\n|---|---|---|\n| Transport costs | Deduct | Deduct |\n| Transaction costs | Deduct | Do not deduct |\n\n**Why the left column differs.** Picking a market means asking where a sensible seller would go. That seller looks at the money left over, and both costs reduce it. Once the market is chosen, the question changes to what the asset is worth there.\n\nIf there is a principal market, the left column is not needed at all.\n\nA tempting wrong answer on the exam is the net proceeds, with both costs taken off. It is always among the choices, since it is a real figure from the calculation. The usual second one deducts nothing. Fair value lies between them.",
+          "text": "Each cost is tested by one question: does it tell you something about the **asset**, or about the **sale**?\n\n**Transport costs** tell you about the asset. Location is one of its characteristics, like its age or condition. Goods that sit far from the market are worth less to buyers there, by the cost of moving them. So transport is deducted.\n\n**Transaction costs** tell you about the sale. A commission depends on how the owner chooses to sell and whom it hires. The asset is the same whether the fee is 1% or 5%. So these costs are not deducted from fair value. They are accounted for under other standards.\n\n| | Choosing the most advantageous market | Measuring fair value |\n|---|---|---|\n| Transport costs | Deduct | Deduct |\n| Transaction costs | Deduct | Do not deduct |\n\n**Why the left column differs.** Picking a market means asking where a sensible seller would go. That seller looks at the money left over, and both costs reduce it. Once the market is chosen, the question changes to what the asset is worth there.\n\nIf there is a principal market, the left column is not needed at all.\n\nA tempting wrong answer on the exam is the net proceeds, with both costs taken off. It looks right, since it is a real figure from the calculation. A second one deducts nothing. Fair value lies between them.",
           "followups": [
             "What is the most advantageous market?",
             "Can a price paid include transaction costs?",
@@ -334,7 +334,7 @@
         "far-fair-value-measurement.transaction-vs-transport-costs.card-plain": 1,
         "far-fair-value-measurement.transaction-vs-transport-costs.card-example": 2,
         "far-fair-value-measurement.transaction-vs-transport-costs.card-matters": 2,
-        "far-fair-value-measurement.transaction-vs-transport-costs.card-detail": 1
+        "far-fair-value-measurement.transaction-vs-transport-costs.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.most-advantageous-computation.card-steps.v2",
+          "id": "far-fair-value-measurement.most-advantageous-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that there is no principal market.** The question says so, so you must compare.\n2. **Net proceeds in A.** $80 - $6 - $2 = $72\n3. **Net proceeds in B.** $77 - $1 - $1 = $75\n4. **Choose.** $75 is greater than $72, so B is the most advantageous market.\n5. **Measure fair value in B.** Start again from the price, and deduct transport only: $77 - $1 = **$76**.\n\nThe mistake that most often gives a wrong amount is reporting the $75 from step 3. That figure has done its work once the market is chosen. Using it understates the asset by the $1 commission.\n\nThe second is choosing A because $80 is the higher price, which gives $80 - $2 = $78. The third is choosing A or B on price less transport alone. A would win that test, $78 to $76, because it leaves out the $6 commission that makes A a poor place to sell.",
+          "text": "1. **Confirm that there is no principal market.** The question says so, so you must compare.\n2. **Net proceeds in A.** $80 - $6 - $2 = $72\n3. **Net proceeds in B.** $77 - $1 - $1 = $75\n4. **Choose.** $75 is greater than $72, so B is the most advantageous market.\n5. **Measure fair value in B.** Start again from the price, and deduct transport only: $77 - $1 = **$76**.\n\nAn easy mistake is reporting the $75 from step 3. That figure has done its work once the market is chosen. Using it understates the asset by the $1 commission.\n\nThe second is choosing A because $80 is the higher price, which gives $80 - $2 = $78. The third is choosing A or B on price less transport alone. A would win that test, $78 to $76, because it leaves out the $6 commission that makes A a poor place to sell.",
           "followups": [
             "What if A's commission fell to $2?",
             "What if B's transport costs rose to $5?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-fair-value-measurement.most-advantageous-computation.card-plain": 1,
-        "far-fair-value-measurement.most-advantageous-computation.card-steps": 2,
+        "far-fair-value-measurement.most-advantageous-computation.card-steps": 3,
         "far-fair-value-measurement.most-advantageous-computation.card-matters": 2,
         "far-fair-value-measurement.most-advantageous-computation.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.blockage-factor.card-steps.v2",
+          "id": "far-fair-value-measurement.blockage-factor.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the unit of account.** The stock is listed and actively traded, so measure one share, not the block.\n2. **Take its price.** The closing price is $30.\n3. **Multiply by the number of shares.** 200,000 × $30 = **$6,000,000**.\n4. **Set aside the 5%.** A drop caused by selling everything at once is a result of the size of the holding, so it never enters the calculation.\n5. **Check.** Divide back: $6,000,000 ÷ 200,000 = $30. The value per share matches the price that anyone can look up.\n\nThe mistake that most often gives a wrong amount is taking off the discount: $6,000,000 × 95% = $5,700,000. That is a fair guess at the cash from a rushed sale, but it understates fair value by $300,000, and it implies $28.50 a share on a day when the market says $30.\n\nA smaller slip averages the two figures to get $5,850,000, as a compromise. The rule allows no part of the discount.",
+          "text": "1. **Set the unit of account.** The stock is listed and actively traded, so measure one share, not the block.\n2. **Take its price.** The closing price is $30.\n3. **Multiply by the number of shares.** 200,000 × $30 = **$6,000,000**.\n4. **Set aside the 5%.** A drop caused by selling everything at once is a result of the size of the holding, so it never enters the calculation.\n5. **Check.** Divide back: $6,000,000 ÷ 200,000 = $30. The value per share matches the price that anyone can look up.\n\nAn easy mistake is taking off the discount: $6,000,000 × 95% = $5,700,000. That is a fair guess at the cash from a rushed sale, but it understates fair value by $300,000, and it implies $28.50 a share on a day when the market says $30.\n\nA smaller slip averages the two figures to get $5,850,000, as a compromise. The rule allows no part of the discount.",
           "followups": [
             "What if the price fell to $29 the next day?",
             "What if the holder had promised not to sell for months?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-fair-value-measurement.blockage-factor.card-plain": 1,
-        "far-fair-value-measurement.blockage-factor.card-steps": 2,
+        "far-fair-value-measurement.blockage-factor.card-steps": 3,
         "far-fair-value-measurement.blockage-factor.card-matters": 3,
         "far-fair-value-measurement.blockage-factor.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.cost-approach-computation.card-steps.v2",
+          "id": "far-fair-value-measurement.cost-approach-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the current replacement cost.** A new equivalent costs $200,000 today.\n2. **Find the share of life used up.** 100% - 40% = 60%.\n3. **Compute physical deterioration.** $200,000 × 60% = $120,000.\n4. **Add other obsolescence.** None, functional or economic: $0.\n5. **Subtract.** $200,000 - $120,000 - $0 = **$80,000**.\n6. **Check with the short way.** $200,000 × 40% = $80,000.\n\nThe mistake that most often gives a wrong amount is reporting the $120,000 from step 3. That is the value already lost, not the value left.\n\nAnother slip starts from the wrong cost. If the machine had originally cost $150,000, then $150,000 × 40% = $60,000 would be its book value under straight-line depreciation with no salvage value. It is not fair value, because the price of a new machine has risen since then. A third slip deducts for functional or economic obsolescence, although the question says that there is none.",
+          "text": "1. **Find the current replacement cost.** A new equivalent costs $200,000 today.\n2. **Find the share of life used up.** 100% - 40% = 60%.\n3. **Compute physical deterioration.** $200,000 × 60% = $120,000.\n4. **Add other obsolescence.** None, functional or economic: $0.\n5. **Subtract.** $200,000 - $120,000 - $0 = **$80,000**.\n6. **Check with the short way.** $200,000 × 40% = $80,000.\n\nAn easy mistake is reporting the $120,000 from step 3. That is the value already lost, not the value left.\n\nAnother slip starts from the wrong cost. If the machine had originally cost $150,000, then $150,000 × 40% = $60,000 would be its book value under straight-line depreciation with no salvage value. It is not fair value, because the price of a new machine has risen since then. A third slip deducts for functional or economic obsolescence, although the question says that there is none.",
           "followups": [
             "What if functional obsolescence were $10,000?",
             "What if replacement cost rose to $220,000 next year?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-fair-value-measurement.cost-approach-computation.card-plain": 1,
-        "far-fair-value-measurement.cost-approach-computation.card-steps": 2,
+        "far-fair-value-measurement.cost-approach-computation.card-steps": 3,
         "far-fair-value-measurement.cost-approach-computation.card-matters": 3,
         "far-fair-value-measurement.cost-approach-computation.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "8f683fc0d416",
       "answers": [
         {
-          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-detail.v1",
+          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-detail.v2",
           "preset": "card-detail",
-          "text": "A patent is worth the cash it will bring, and cash that comes later is worth less today. The annuity factor does the conversion for all five payments at once.\n\n**The value.** $50,000 at the end of each of five years is an ordinary annuity. At 8%, one dollar a year is worth $3.99271 now, so $50,000 a year is worth $199,636. The payments add up to $250,000, and the $50,364 difference is the cost of waiting and of the risk.\n\n**Why the income approach.** The value comes from the asset's own future cash. No one else's sale is involved, and neither is a replacement.\n\n**Why Level 3.** The level goes by the inputs, not by the method. There are two here:\n\n- the **8%**, which may well come from market data,\n- the **$50,000 a year**, which is the owner's forecast. No outsider can look it up.\n\nA measurement takes the level of the lowest input that is significant to it. The forecast drives the whole amount, so the measurement is Level 3 however solid the rate is.\n\n**What would change the level.** If the cash flows were fixed by a contract and the rate came from the market, every significant input could be observable, and the same arithmetic would give a Level 2 measurement.\n\nThe exam may ask for both parts at once. A choice with the right dollar amount and \"Level 2\" beside it is the common trap.",
+          "text": "A patent is worth the cash it will bring, and cash that comes later is worth less today. The annuity factor does the conversion for all five payments at once.\n\n**The value.** $50,000 at the end of each of five years is an ordinary annuity. At 8%, one dollar a year is worth $3.99271 now, so $50,000 a year is worth $199,636. The payments add up to $250,000, and the $50,364 difference is the cost of waiting and of the risk.\n\n**Why the income approach.** The value comes from the asset's own future cash. No one else's sale is involved, and neither is a replacement.\n\n**Why Level 3.** The level goes by the inputs, not by the method. There are two here:\n\n- the **8%**, which may well come from market data,\n- the **$50,000 a year**, which is the owner's forecast. No outsider can look it up.\n\nA measurement takes the level of the lowest input that is significant to it. The forecast drives the whole amount, so the measurement is Level 3 however solid the rate is.\n\n**What would change the level.** If the cash flows were fixed by a contract and the rate came from the market, every significant input could be observable, and the same arithmetic would give a Level 2 measurement.\n\nThe exam may ask for both parts at once. A choice with the right dollar amount and \"Level 2\" beside it is a trap.",
           "followups": [
             "What does the 8% rate include?",
             "Whose view should the forecast reflect?",
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-steps.v2",
+          "id": "far-fair-value-measurement.discounted-cash-flow-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Identify the pattern.** Five equal amounts at each **year-end**: an ordinary annuity.\n2. **Apply the factor.** $50,000 × 3.99271 = $199,635.50, or **$199,636**.\n3. **Check that it makes sense.** The value must be less than the total of 5 × $50,000 = $250,000, because of discounting. It is.\n4. **List the inputs.** The cash flows are the owner's forecast (unobservable). The rate may be observable.\n5. **Classify by the lowest significant input.** The forecast decides the amount, so the measurement is **Level 3**.\n\nThe mistake that most often gives a wrong amount is skipping the discounting and reporting $250,000, which overstates the patent by $50,364.\n\nAnother slip uses the factor for one payment. At 8% for five years, that is 0.680583, and $250,000 × 0.680583 = $170,146 would be right only if all the cash came at the end of Year 5. The payments start in Year 1, so they are worth more than that.",
+          "text": "1. **Identify the pattern.** Five equal amounts at each **year-end**: an ordinary annuity.\n2. **Apply the factor.** $50,000 × 3.99271 = $199,635.50, or **$199,636**.\n3. **Check that it makes sense.** The value must be less than the total of 5 × $50,000 = $250,000, because of discounting. It is.\n4. **List the inputs.** The cash flows are the owner's forecast (unobservable). The rate may be observable.\n5. **Classify by the lowest significant input.** The forecast decides the amount, so the measurement is **Level 3**.\n\nAn easy mistake is skipping the discounting and reporting $250,000, which overstates the patent by $50,364.\n\nAnother slip uses the factor for one payment. At 8% for five years, that is 0.680583, and $250,000 × 0.680583 = $170,146 would be right only if all the cash came at the end of Year 5. The payments start in Year 1, so they are worth more than that.",
           "followups": [
             "What if the patent brought in cash for only four years?",
             "What if the payments came at the start of each year?",
@@ -764,9 +764,9 @@
       ],
       "versions": {
         "far-fair-value-measurement.discounted-cash-flow-value.card-plain": 1,
-        "far-fair-value-measurement.discounted-cash-flow-value.card-steps": 2,
+        "far-fair-value-measurement.discounted-cash-flow-value.card-steps": 3,
         "far-fair-value-measurement.discounted-cash-flow-value.card-matters": 2,
-        "far-fair-value-measurement.discounted-cash-flow-value.card-detail": 1
+        "far-fair-value-measurement.discounted-cash-flow-value.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.expected-cash-flow.card-steps.v2",
+          "id": "far-fair-value-measurement.expected-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Multiply each amount by its probability.**\n\n| Outcome | Probability | Weighted |\n|---:|---:|---:|\n| $10,000 | 30% | $3,000 |\n| $30,000 | 50% | $15,000 |\n| $50,000 | 20% | $10,000 |\n\n2. **Add the last column.** $3,000 + $15,000 + $10,000 = **$28,000**.\n3. **Check the inputs.** The probabilities add up to 100%, and $28,000 lies between the lowest and highest outcomes.\n4. **Use it as the amount to discount.** Suppose the risk-free rate plus a risk premium is 5%. Fair value would be $28,000 ÷ 1.05 = $26,667.\n\nThe mistake that most often gives a wrong amount is discounting the most likely outcome, $30,000. It is $2,000 too high, because it ignores the other half of the possibilities.\n\nA simple average gives the same wrong figure: ($10,000 + $30,000 + $50,000) ÷ 3 = $30,000. It treats all three outcomes as equally likely, and they are not.",
+          "text": "1. **Multiply each amount by its probability.**\n\n| Outcome | Probability | Weighted |\n|---:|---:|---:|\n| $10,000 | 30% | $3,000 |\n| $30,000 | 50% | $15,000 |\n| $50,000 | 20% | $10,000 |\n\n2. **Add the last column.** $3,000 + $15,000 + $10,000 = **$28,000**.\n3. **Check the inputs.** The probabilities add up to 100%, and $28,000 lies between the lowest and highest outcomes.\n4. **Use it as the amount to discount.** Suppose the risk-free rate plus a risk premium is 5%. Fair value would be $28,000 ÷ 1.05 = $26,667.\n\nAn easy mistake is discounting the most likely outcome, $30,000. It is $2,000 too high, because it ignores the other half of the possibilities.\n\nA simple average gives the same wrong figure: ($10,000 + $30,000 + $50,000) ÷ 3 = $30,000. It treats all three outcomes as equally likely, and they are not.",
           "followups": [
             "What if the risk adjustment were taken off the cash flow?",
             "What if the chances were 20%, 50%, and 30%?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-fair-value-measurement.expected-cash-flow.card-plain": 1,
-        "far-fair-value-measurement.expected-cash-flow.card-steps": 2,
+        "far-fair-value-measurement.expected-cash-flow.card-steps": 3,
         "far-fair-value-measurement.expected-cash-flow.card-matters": 2,
         "far-fair-value-measurement.expected-cash-flow.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "ef9dcf70ecc8",
       "answers": [
         {
-          "id": "far-fair-value-measurement.change-in-technique.card-detail.v1",
+          "id": "far-fair-value-measurement.change-in-technique.card-detail.v2",
           "preset": "card-detail",
-          "text": "A company should use the same technique year after year, unless a change gives a better answer or one just as good. \"Better\" means closer to what the market would pay, not higher.\n\n**Reasons that can justify a change:**\n\n- a new market develops,\n- new information becomes available,\n- information used before is no longer available,\n- valuation techniques improve,\n- market conditions change.\n\nA change in how a technique is applied counts as well, such as giving new weights to two techniques used together.\n\n**Why it is a change in estimate.** Fair value is always an estimate. The old technique was a reasonable way to make it with what was known then. A new one updates the estimate, as a new useful life does for a machine. So the effect goes into the current period and later ones, and earlier years stay as they were.\n\n**It is not an error.** Correcting an error means restating earlier years, because they were wrong when they were issued. These were not.\n\n**Disclosure has a twist.** The usual disclosures for a change in estimate are **not** required. But the fair value notes for Level 2 and Level 3 measurements must describe the change in technique and the reason for it.\n\nOn the exam, \"change in accounting principle, applied retrospectively\" is the usual wrong answer. The words \"technique\" and \"method\" sound like principle, so watch for them.",
+          "text": "A company should use the same technique year after year, unless a change gives a better answer or one just as good. \"Better\" means closer to what the market would pay, not higher.\n\n**Reasons that can justify a change:**\n\n- a new market develops,\n- new information becomes available,\n- information used before is no longer available,\n- valuation techniques improve,\n- market conditions change.\n\nA change in how a technique is applied counts as well, such as giving new weights to two techniques used together.\n\n**Why it is a change in estimate.** Fair value is always an estimate. The old technique was a reasonable way to make it with what was known then. A new one updates the estimate, as a new useful life does for a machine. So the effect goes into the current period and later ones, and earlier years stay as they were.\n\n**It is not an error.** Correcting an error means restating earlier years, because they were wrong when they were issued. These were not.\n\n**Disclosure has a twist.** The usual disclosures for a change in estimate are **not** required. But the fair value notes for Level 2 and Level 3 measurements must describe the change in technique and the reason for it.\n\nOn the exam, \"change in accounting principle, applied retrospectively\" is a wrong answer. The words \"technique\" and \"method\" sound like principle, so watch for them.",
           "followups": [
             "How is a value chosen from several techniques?",
             "What if the old technique was applied incorrectly?",
@@ -862,7 +862,7 @@
         "far-fair-value-measurement.change-in-technique.card-plain": 1,
         "far-fair-value-measurement.change-in-technique.card-example": 2,
         "far-fair-value-measurement.change-in-technique.card-matters": 2,
-        "far-fair-value-measurement.change-in-technique.card-detail": 1
+        "far-fair-value-measurement.change-in-technique.card-detail": 2
       }
     },
     {
@@ -894,9 +894,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-fair-value-measurement.hierarchy-levels.card-matters.v2",
+          "id": "far-fair-value-measurement.hierarchy-levels.card-matters.v3",
           "preset": "card-matters",
-          "text": "The balance sheet shows one total. The hierarchy shows how much of it is a fact and how much is an opinion.\n\nSuppose two lenders' borrowers each report $10,000,000 of investments at fair value.\n\n| | Bear Co. | Grizzly Inc. |\n|---|---:|---:|\n| Level 1 | $9,000,000 | $1,000,000 |\n| Level 3 | $1,000,000 | $9,000,000 |\n\nSay that every Level 3 value turns out to be 20% too high. Bear loses $200,000, and Grizzly loses $1,800,000. If each has equity of $3,000,000, Bear is hardly scratched, while Grizzly has lost 60% of its equity. Without the table, a lender would have offered both the same loan on the same terms.\n\nPutting an item in the wrong level hides exactly this. If Grizzly reported its $9,000,000 as Level 2, no one would look for the unobservable inputs, and it would leave out the numbers about them that Level 3 requires.\n\nThe levels also discipline the company itself. Because Level 3 brings more disclosure and more questions, managers have a reason to use market evidence wherever they can find it.",
+          "text": "The balance sheet shows one total. The hierarchy shows how much of it is a fact and how much is an opinion.\n\nSuppose two lenders' borrowers each report $10,000,000 of investments at fair value.\n\n| | Bear Co. | Grizzly Inc. |\n|---|---:|---:|\n| Level 1 | $9,000,000 | $1,000,000 |\n| Level 3 | $1,000,000 | $9,000,000 |\n\nSay that every Level 3 value has to be written down by 20%. Bear loses $200,000, and Grizzly loses $1,800,000. If each has equity of $3,000,000, Bear is hardly scratched, while Grizzly has lost 60% of its equity. Without the table, a lender would have offered both the same loan on the same terms.\n\nPutting an item in the wrong level hides exactly this. If Grizzly reported its $9,000,000 as Level 2, no one would look for the unobservable inputs, and it would leave out the numbers about them that Level 3 requires.\n\nThe levels also discipline the company itself. Because Level 3 brings more disclosure and more questions, managers have a reason to use market evidence wherever they can find it.",
           "followups": [
             "What does Level 3 disclosure add?",
             "Which investments are left out of the hierarchy?",
@@ -909,7 +909,7 @@
       "versions": {
         "far-fair-value-measurement.hierarchy-levels.card-plain": 1,
         "far-fair-value-measurement.hierarchy-levels.card-example": 2,
-        "far-fair-value-measurement.hierarchy-levels.card-matters": 2,
+        "far-fair-value-measurement.hierarchy-levels.card-matters": 3,
         "far-fair-value-measurement.hierarchy-levels.card-detail": 1
       }
     },
@@ -918,9 +918,9 @@
       "hash": "dd641b26e2b9",
       "answers": [
         {
-          "id": "far-fair-value-measurement.level-2-inputs.card-detail.v1",
+          "id": "far-fair-value-measurement.level-2-inputs.card-detail.v2",
           "preset": "card-detail",
-          "text": "Level 2 is the middle ground: real market evidence, but not a ready price for this exact item. Each of the three inputs fails one of the Level 1 conditions.\n\n- **Prices of similar items** fail the word \"identical.\" Another company's bond may have the same rating and maturity, but it is a different promise from a different borrower.\n- **Prices from inactive markets** fail the word \"active.\" The item may be the same one, but if it seldom trades, the last price may be old or may reflect one unusual deal.\n- **Yield curves,** like interest rates and credit spreads, are not prices of anything the company holds. They are used to work out a price.\n\n**Why they are not Level 3.** All three are **observable**: an outsider can find the same data and check them. Level 3 begins where that stops being possible.\n\n**Adjustments can lower the level.** To use a similar item's price, a company often has to adjust for the differences. If the adjustment rests on market data, the measurement stays in Level 2. If it rests on the company's own judgment and is significant, the whole measurement falls to Level 3.\n\nOn the exam, read the two adjectives before anything else. \"Identical\" and \"active\" together give Level 1. \"Similar\" with \"active,\" or \"identical\" with \"inactive,\" gives Level 2. Many candidates see \"quoted price\" and stop at Level 1.",
+          "text": "Level 2 is the middle ground: real market evidence, but not a ready price for this exact item. Each of the three inputs fails one of the Level 1 conditions.\n\n- **Prices of similar items** fail the word \"identical.\" Another company's bond may have the same rating and maturity, but it is a different promise from a different borrower.\n- **Prices from inactive markets** fail the word \"active.\" The item may be the same one, but if it seldom trades, the last price may be old or may reflect one unusual deal.\n- **Yield curves,** like interest rates and credit spreads, are not prices of anything the company holds. They are used to work out a price.\n\n**Why they are not Level 3.** All three are **observable**: an outsider can find the same data and check them. Level 3 begins where that stops being possible.\n\n**Adjustments can lower the level.** To use a similar item's price, a company often has to adjust for the differences. If the adjustment rests on market data, the measurement stays in Level 2. If it rests on the company's own judgment and is significant, the whole measurement falls to Level 3.\n\nOn the exam, read the two adjectives before anything else. \"Identical\" and \"active\" together give Level 1. \"Similar\" with \"active,\" or \"identical\" with \"inactive,\" gives Level 2. Do not see \"quoted price\" and stop at Level 1.",
           "followups": [
             "Which inputs count as unobservable?",
             "Is a building valued from comparable sales Level 2?",
@@ -958,7 +958,7 @@
         "far-fair-value-measurement.level-2-inputs.card-plain": 1,
         "far-fair-value-measurement.level-2-inputs.card-example": 2,
         "far-fair-value-measurement.level-2-inputs.card-matters": 3,
-        "far-fair-value-measurement.level-2-inputs.card-detail": 1
+        "far-fair-value-measurement.level-2-inputs.card-detail": 2
       }
     },
     {
@@ -1014,9 +1014,9 @@
       "hash": "ee743e1450c4",
       "answers": [
         {
-          "id": "far-fair-value-measurement.lowest-significant-input.card-detail.v1",
+          "id": "far-fair-value-measurement.lowest-significant-input.card-detail.v2",
           "preset": "card-detail",
-          "text": "The whole measurement is Level 3 because its answer can be no more reliable than the weakest input that really shapes it.\n\n**\"In its entirety.\"** You do not split the amount. A $1,000,000 measurement is not $800,000 of Level 2 and $200,000 of Level 3. It gets one level, and all of it goes there.\n\n**\"Lowest level.\"** Lowest means least reliable: Level 3 is below Level 2, and Level 2 is below Level 1. The number goes up as the quality goes down, and that is easy to reverse under pressure.\n\n**\"Significant.\"** An unobservable input counts only if it matters to the measurement as a whole. A good way to test it is to change the input within a reasonable range and watch the answer. If fair value moves a lot, the input is significant. If it hardly moves, the input does not decide the level. This takes judgment, and there is no fixed percentage to memorize.\n\n**Counting inputs does not work.** Nine observable inputs and one decisive guess still give Level 3. It is not a vote.\n\n**The same rule works higher up.** A Level 1 price that needs a significant adjustment is no longer Level 1. The adjustment pulls the measurement to its own level.\n\nOn the exam, look for the word \"significant\" beside the unobservable input. If it is there, the answer is Level 3. If the question says that the input is insignificant, ignore it and classify by the rest.",
+          "text": "The whole measurement is Level 3 because its answer can be no more reliable than the weakest input that really shapes it.\n\n**\"In its entirety.\"** You do not split the amount. A $1,000,000 measurement is not $800,000 of Level 2 and $200,000 of Level 3. It gets one level, and all of it goes there.\n\n**\"Lowest level.\"** Lowest means least reliable: Level 3 is below Level 2, and Level 2 is below Level 1. The number goes up as the quality goes down, and that is easy to reverse under pressure.\n\n**\"Significant.\"** An unobservable input counts only if it matters to the measurement as a whole. A good way to test it is to change the input within a reasonable range and watch the answer. If fair value moves a lot, the input is significant. If it hardly moves, the input does not decide the level. This takes judgment, and there is no fixed percentage to memorize.\n\n**Counting inputs does not work.** Nine observable inputs and one decisive guess still give Level 3. It is not a vote.\n\n**The same rule works higher up.** A Level 1 price that has to be adjusted is no longer Level 1. The adjustment pulls the measurement to its own level.\n\nOn the exam, look for the word \"significant\" beside the unobservable input. If it is there, the answer is Level 3. If the question says that the input is insignificant, ignore it and classify by the rest.",
           "followups": [
             "What makes an input unobservable?",
             "Does a present value model always include a Level 3 input?",
@@ -1054,7 +1054,7 @@
         "far-fair-value-measurement.lowest-significant-input.card-plain": 1,
         "far-fair-value-measurement.lowest-significant-input.card-example": 2,
         "far-fair-value-measurement.lowest-significant-input.card-matters": 2,
-        "far-fair-value-measurement.lowest-significant-input.card-detail": 1
+        "far-fair-value-measurement.lowest-significant-input.card-detail": 2
       }
     },
     {
@@ -1206,9 +1206,9 @@
       "hash": "428daf7c3116",
       "answers": [
         {
-          "id": "far-fair-value-measurement.fair-value-option.card-detail.v1",
+          "id": "far-fair-value-measurement.fair-value-option.card-detail.v2",
           "preset": "card-detail",
-          "text": "The fair value option lets a company carry a financial item at fair value when the rules would otherwise use another basis, such as amortized cost. Three limits keep it from being abused.\n\n**Instrument by instrument.** Each loan, bond, or note gets its own decision. The company does not have to treat similar items alike, even when they arise on the same day.\n\n**At the start.** The choice is generally made when the item is first recognized. A few other events also open the door, such as an investment's first becoming subject to the equity method.\n\n**Irrevocable.** Once elected, fair value stays until the item is gone. The company cannot go back to cost when the market turns.\n\n**Where the changes go.** To **earnings**, as they happen, gains and losses alike. There is one exception: for a **liability**, the part of the change caused by the company's own credit risk goes to other comprehensive income.\n\n**What is eligible.** Most financial assets and financial liabilities, and equity method investments. Not a subsidiary that must be consolidated, pension obligations, items recognized under leases, a bank's deposit liabilities, or the company's own equity. Inventory and equipment are not financial items, so they never qualify.\n\nAn exam question may change one limit at a time: \"for all similar instruments,\" \"may be revoked with justification,\" or \"changes reported in OCI.\" The last describes only the slice of a liability's change that comes from own credit.",
+          "text": "The fair value option lets a company carry a financial item at fair value when the rules would otherwise use another basis, such as amortized cost. Three limits keep it from being abused.\n\n**Instrument by instrument.** Each loan, bond, or note gets its own decision. The company does not have to treat similar items alike, even when they arise on the same day.\n\n**At the start.** The choice is generally made when the item is first recognized. A few other events also open the door, such as an investment's first becoming subject to the equity method.\n\n**Irrevocable.** Once elected, fair value stays until the item is gone. The company cannot go back to cost when the market turns.\n\n**Where the changes go.** To **earnings**, as they happen, gains and losses alike. There is one exception: for a **liability**, the part of the change caused by the company's own credit risk goes to other comprehensive income.\n\n**What is eligible.** Most financial assets and financial liabilities, and equity method investments. Not a subsidiary that must be consolidated, pension obligations, items recognized under leases, a bank's demand deposits, or the company's own equity. Inventory and equipment are not financial items, so they never qualify.\n\nAn exam question may change one limit at a time: \"for all similar instruments,\" \"may be revoked with justification,\" or \"changes reported in OCI.\" The last describes only the slice of a liability's change that comes from own credit.",
           "followups": [
             "When exactly can the option be elected?",
             "Why is own credit risk treated differently?",
@@ -1246,7 +1246,7 @@
         "far-fair-value-measurement.fair-value-option.card-plain": 1,
         "far-fair-value-measurement.fair-value-option.card-example": 2,
         "far-fair-value-measurement.fair-value-option.card-matters": 2,
-        "far-fair-value-measurement.fair-value-option.card-detail": 1
+        "far-fair-value-measurement.fair-value-option.card-detail": 2
       }
     },
     {
@@ -1254,9 +1254,9 @@
       "hash": "8a58ecf9b496",
       "answers": [
         {
-          "id": "far-fair-value-measurement.own-credit-risk.card-detail.v1",
+          "id": "far-fair-value-measurement.own-credit-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "The liability falls by the full $30,000, and the credit is split by **cause**. What happened to the market goes to earnings, and what happened to the company goes to OCI.\n\n**The $20,000 from market rates.** When rates rise, every borrower's existing debt is worth less. The company now owes money on terms that would cost more today, which is a real advantage. It goes to net income, like other changes under the fair value option.\n\n**The $10,000 from weaker credit.** Investors pay less for the note because they doubt that they will be paid. This is **instrument-specific credit risk**. The company has not become better off. It still owes every dollar it promised.\n\n**Why the liability includes it at all.** Fair value reflects nonperformance risk, so the note really is worth less to investors. The rule does not change the measurement. It only changes where the credit goes.\n\n**It works in both directions.** If the company recovers, investors pay more for the note, the liability rises, and the loss from that part goes to OCI.\n\n**It applies only to liabilities under the option.** When a company holds someone else's note, a drop caused by the borrower's credit is a real loss, and it goes to earnings.\n\nOn the exam, the total tells you the debit and the cause tells you the credits. The usual wrong answer puts all $30,000 in net income. Another leaves the $10,000 out and reduces the liability by only $20,000.",
+          "text": "The liability falls by the full $30,000, and the credit is split by **cause**. What happened to the market goes to earnings, and what happened to the company goes to OCI.\n\n**The $20,000 from market rates.** When rates rise, every borrower's existing debt is worth less. The company now owes money on terms that would cost more today, which is a real advantage. It goes to net income, like other changes under the fair value option.\n\n**The $10,000 from weaker credit.** Investors pay less for the note because they doubt that they will be paid. This is **instrument-specific credit risk**. The company has not become better off. It still owes every dollar it promised.\n\n**Why the liability includes it at all.** Fair value reflects nonperformance risk, so the note really is worth less to investors. The rule does not change the measurement. It only changes where the credit goes.\n\n**It works in both directions.** If the company recovers, investors pay more for the note, the liability rises, and the loss from that part goes to OCI.\n\n**It applies only to liabilities under the option.** When a company holds someone else's note, a drop caused by the borrower's credit is a real loss, and it goes to earnings.\n\nOn the exam, the total tells you the debit and the cause tells you the credits. One wrong answer puts all $30,000 in net income. Another leaves the $10,000 out and reduces the liability by only $20,000.",
           "followups": [
             "What if the whole change came from market rates?",
             "How is the fair value of a note payable measured?",
@@ -1294,7 +1294,7 @@
         "far-fair-value-measurement.own-credit-risk.card-plain": 1,
         "far-fair-value-measurement.own-credit-risk.card-example": 2,
         "far-fair-value-measurement.own-credit-risk.card-matters": 2,
-        "far-fair-value-measurement.own-credit-risk.card-detail": 1
+        "far-fair-value-measurement.own-credit-risk.card-detail": 2
       }
     },
     {

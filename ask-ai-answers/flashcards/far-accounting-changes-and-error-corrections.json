@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.classify-the-change.card-matters.v2",
+          "id": "far-accounting-changes-and-error-corrections.classify-the-change.card-matters.v3",
           "preset": "card-matters",
-          "text": "A misplaced change moves cost or profit into years where it does not belong. The depreciation method is the one that is most often misplaced.\n\nTake Bear Co., which bought an $80,000 machine with an 8-year life and no salvage value. It charged $10,000 a year for two years, then switched to double-declining balance.\n\n- **Handled correctly,** the $60,000 book value is depreciated under the new method over the 6 years left. Retained earnings does not move.\n- **Handled as a normal change in principle,** Bear recomputes the first two years at 25%: $20,000 + $15,000 = $35,000. That is $15,000 more than it recorded, so it cuts opening retained earnings by $15,000, before tax.\n\nThe second version tells readers that two years of honest results were too high. Equity falls overnight, and a lender may think that a loan covenant has been broken when nothing has happened.\n\nThe inventory mistake runs the other way. If a company uses weighted average only from today, last year stays on FIFO. A buyer who compares gross margins then sees a rise or fall that came from the switch, and may pay for an improvement that is not there.",
+          "text": "A misplaced change moves cost or profit into years where it does not belong. The depreciation method is easy to misplace.\n\nTake Bear Co., which bought an $80,000 machine with an 8-year life and no salvage value. It charged $10,000 a year for two years, then switched to double-declining balance.\n\n- **Handled correctly,** the $60,000 book value is depreciated under the new method over the 6 years left. Retained earnings does not move.\n- **Handled as a normal change in principle,** Bear recomputes the first two years at 25%: $20,000 + $15,000 = $35,000. That is $15,000 more than it recorded, so it cuts opening retained earnings by $15,000, before tax.\n\nThe second version tells readers that two years of honest results were too high. Equity falls overnight, and a lender may think that a loan covenant has been broken when nothing has happened.\n\nThe inventory mistake runs the other way. If a company uses weighted average only from today, last year stays on FIFO. A buyer who compares gross margins then sees a rise or fall that came from the switch, and may pay for an improvement that is not there.",
           "followups": [
             "What must the notes say about a depreciation method change?",
             "Which adjustments go to opening retained earnings?",
@@ -93,7 +93,7 @@
       "versions": {
         "far-accounting-changes-and-error-corrections.classify-the-change.card-plain": 1,
         "far-accounting-changes-and-error-corrections.classify-the-change.card-example": 2,
-        "far-accounting-changes-and-error-corrections.classify-the-change.card-matters": 2,
+        "far-accounting-changes-and-error-corrections.classify-the-change.card-matters": 3,
         "far-accounting-changes-and-error-corrections.classify-the-change.card-detail": 1
       }
     },
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the old yearly depreciation.** It shows what has been charged so far. $90,000 ÷ 9 = $10,000.\n2. **Find accumulated depreciation at the date of the change.** Three full years have passed: $10,000 × 3 = $30,000.\n3. **Find book value.** This is the cost not yet charged to any year, and it is all that the new estimate can affect. $90,000 - $30,000 = $60,000.\n4. **Find the remaining life.** The new total is 7 years, and 3 are used up: 7 - 3 = 4 years.\n5. **Spread the book value over the remaining life.** $60,000 ÷ 4 = **$15,000** for Year 4, and for each year after it.\n\nThere is no salvage value, so nothing is subtracted before dividing.\n\nCheck the result by following the balance: after Years 4 to 7, book value is $60,000 - (4 × $15,000) = $0, just as the equipment retires.\n\nThe most common mistake is to divide by the new total life: $60,000 ÷ 7 = $8,571. That would be right only if the question said that 7 years **remain**. Here it leaves about $25,700 on the books when the equipment is worn out.",
+          "text": "1. **Find the old yearly depreciation.** It shows what has been charged so far. $90,000 ÷ 9 = $10,000.\n2. **Find accumulated depreciation at the date of the change.** Three full years have passed: $10,000 × 3 = $30,000.\n3. **Find book value.** This is the cost not yet charged to any year, and it is all that the new estimate can affect. $90,000 - $30,000 = $60,000.\n4. **Find the remaining life.** The new total is 7 years, and 3 are used up: 7 - 3 = 4 years.\n5. **Spread the book value over the remaining life.** $60,000 ÷ 4 = **$15,000** for Year 4, and for each year after it.\n\nThere is no salvage value, so nothing is subtracted before dividing.\n\nCheck the result by following the balance: after Years 4 to 7, book value is $60,000 - (4 × $15,000) = $0, just as the equipment retires.\n\nAn easy mistake is to divide by the new total life: $60,000 ÷ 7 = $8,571. That would be right only if the question said that 7 years **remain**. Here it leaves about $25,700 on the books when the equipment is worn out.",
           "followups": [
             "What is the Year 4 journal entry?",
             "What if the question said 7 years remain?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.useful-life-change.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.useful-life-change.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.useful-life-change.card-steps": 3,
         "far-accounting-changes-and-error-corrections.useful-life-change.card-matters": 3,
         "far-accounting-changes-and-error-corrections.useful-life-change.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the old yearly depreciation.** There was no salvage value at first, so the full cost was spread: $100,000 ÷ 10 = $10,000.\n2. **Find book value after 4 years.** The past charges stand. $100,000 - (4 × $10,000) = $60,000.\n3. **Subtract the new salvage value.** The company expects to recover this part by selling the machine, so only the rest is an expense: $60,000 - $20,000 = $40,000.\n4. **Spread it over the remaining life.** The card says that 5 years remain, so use 5: $40,000 ÷ 5 = **$8,000**.\n5. **Check the ending balance.** After 5 more years, book value is $60,000 - (5 × $8,000) = $20,000, which is the salvage value.\n\nTwo slips are common:\n\n- Leaving out the salvage value gives $60,000 ÷ 5 = $12,000. This is the most frequent wrong answer.\n- Subtracting it from the original cost gives ($100,000 - $20,000) ÷ 5 = $16,000. That charges the first four years' depreciation a second time.",
+          "text": "1. **Find the old yearly depreciation.** There was no salvage value at first, so the full cost was spread: $100,000 ÷ 10 = $10,000.\n2. **Find book value after 4 years.** The past charges stand. $100,000 - (4 × $10,000) = $60,000.\n3. **Subtract the new salvage value.** The company expects to recover this part by selling the machine, so only the rest is an expense: $60,000 - $20,000 = $40,000.\n4. **Spread it over the remaining life.** The card says that 5 years remain, so use 5: $40,000 ÷ 5 = **$8,000**.\n5. **Check the ending balance.** After 5 more years, book value is $60,000 - (5 × $8,000) = $20,000, which is the salvage value.\n\nTwo slips to avoid:\n\n- Leaving out the salvage value gives $60,000 ÷ 5 = $12,000, which is $4,000 too high.\n- Subtracting it from the original cost gives ($100,000 - $20,000) ÷ 5 = $16,000. That charges the first four years' depreciation a second time.",
           "followups": [
             "What if 9 years were given as the new total life?",
             "What is the Year 5 journal entry?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-steps": 3,
         "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-matters": 2,
         "far-accounting-changes-and-error-corrections.life-and-salvage-change.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.method-change-computation.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.method-change-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1 depreciation.** The rate applies to the full book value, which is still the cost: $50,000 × 40% = $20,000. Book value falls to $30,000.\n2. **Year 2 depreciation.** The rate applies to what is left, not to the cost: $30,000 × 40% = $12,000. Book value falls to $18,000.\n3. **Remaining life.** The new method covers only the years still to come: 5 - 2 = 3 years.\n4. **Year 3 depreciation.** There is no salvage value, so spread the whole book value evenly: $18,000 ÷ 3 = **$6,000**.\n5. **Check.** Three years at $6,000 use up the $18,000 exactly, so the machine reaches zero at the end of Year 5.\n\nThe most common wrong answer is $50,000 ÷ 5 = $10,000. It restarts straight-line from the original cost, as if two years of depreciation had not been recorded.\n\nAnother slip comes earlier. Taking 40% of the cost again in Year 2 gives $20,000, leaves a book value of $10,000, and makes Year 3 come out at $3,333.",
+          "text": "1. **Year 1 depreciation.** The rate applies to the full book value, which is still the cost: $50,000 × 40% = $20,000. Book value falls to $30,000.\n2. **Year 2 depreciation.** The rate applies to what is left, not to the cost: $30,000 × 40% = $12,000. Book value falls to $18,000.\n3. **Remaining life.** The new method covers only the years still to come: 5 - 2 = 3 years.\n4. **Year 3 depreciation.** There is no salvage value, so spread the whole book value evenly: $18,000 ÷ 3 = **$6,000**.\n5. **Check.** Three years at $6,000 use up the $18,000 exactly, so the machine reaches zero at the end of Year 5.\n\nA wrong answer to watch for is $50,000 ÷ 5 = $10,000. It restarts straight-line from the original cost, as if two years of depreciation had not been recorded.\n\nAnother slip comes earlier. Taking 40% of the cost again in Year 2 gives $20,000, leaves a book value of $10,000, and makes Year 3 come out at $3,333.",
           "followups": [
             "What is the journal entry for Year 3?",
             "What if 4 years remained instead of 3?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.method-change-computation.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.method-change-computation.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.method-change-computation.card-steps": 3,
         "far-accounting-changes-and-error-corrections.method-change-computation.card-matters": 2,
         "far-accounting-changes-and-error-corrections.method-change-computation.card-detail": 1
       }
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.retrospective-application.card-matters.v2",
+          "id": "far-accounting-changes-and-error-corrections.retrospective-application.card-matters.v3",
           "preset": "card-matters",
-          "text": "A change of method creates a jump that has nothing to do with the business. Retrospective application takes the jump out of the trend and out of this year's profit.\n\nSuppose Grizzly Inc. earns about $100,000 every year. In Year 5 it changes a method, and the effect on all earlier years is a $60,000 increase after tax. If it ran that through Year 5 income:\n\n- **Year 5** would report $160,000, a 60% jump.\n- **Year 6** would fall back to about $100,000, and look like a collapse.\n\nAn investor who bought shares on the Year 5 number paid for five years of old effects as if one good year had produced them. When Year 6 comes in, the share price drops, and the investor bears the loss.\n\nLeaving the old columns alone would be a quieter version of the same problem. Year 4 would be measured one way and Year 5 another, so the growth rate between them would mean nothing.\n\nRedoing the earlier years takes work, and cost alone is no excuse for skipping it. In return, each column answers the same question in the same way, and what is left in the trend is the business.",
+          "text": "A change of method creates a jump that has nothing to do with the business. Retrospective application takes the jump out of the trend and out of this year's profit.\n\nSuppose Grizzly Inc. earns about $100,000 every year. In Year 5 it changes a method, and the effect on all earlier years is a $60,000 increase after tax. If it ran that through Year 5 income:\n\n- **Year 5** would report $160,000, a 60% jump.\n- **Year 6** would fall back to about $100,000, and look like a collapse.\n\nAn investor who bought shares on the Year 5 number paid for several years of old effects as if one good year had produced them. When Year 6 comes in, the share price drops, and the investor bears the loss.\n\nLeaving the old columns alone would be a quieter version of the same problem. Year 4 would be measured one way and Year 5 another, so the growth rate between them would mean nothing.\n\nRedoing the earlier years takes work, and cost alone is no excuse for skipping it. In return, each column answers the same question in the same way, and what is left in the trend is the business.",
           "followups": [
             "When is retrospective application considered impracticable?",
             "Why must the new principle be preferable?",
@@ -477,7 +477,7 @@
       "versions": {
         "far-accounting-changes-and-error-corrections.retrospective-application.card-plain": 1,
         "far-accounting-changes-and-error-corrections.retrospective-application.card-example": 2,
-        "far-accounting-changes-and-error-corrections.retrospective-application.card-matters": 2,
+        "far-accounting-changes-and-error-corrections.retrospective-application.card-matters": 3,
         "far-accounting-changes-and-error-corrections.retrospective-application.card-detail": 1
       }
     },
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the effect before tax.** Inventory is $20,000 lower under weighted average, so past cost of goods sold was too low by $20,000, and past income before tax was too high by the same amount.\n2. **Find the tax on that amount.** Lower past income would have been taxed less: $20,000 × 25% = $5,000.\n3. **Find the effect after tax.** This is the part that belongs in retained earnings: $20,000 - $5,000 = **$15,000**. The shortcut is $20,000 × 75%.\n4. **Set the direction.** Inventory went down, so past profit went down. The adjustment is a decrease.\n5. **Place it.** Only Year 3 is presented, so the earliest period shown begins on January 1, Year 3. The $15,000 reduces retained earnings at that date.\n\nThe most common mistake is to stop at step 1 and adjust retained earnings by $20,000. That is $5,000 too much, because it ignores the tax.\n\nThe other is to get $15,000 and then charge it to Year 3 income. The amount is right, but the place is wrong: the cost belongs to goods sold before Year 3 began.",
+          "text": "1. **Find the effect before tax.** Inventory is $20,000 lower under weighted average, so past cost of goods sold was too low by $20,000, and past income before tax was too high by the same amount.\n2. **Find the tax on that amount.** Lower past income would have been taxed less: $20,000 × 25% = $5,000.\n3. **Find the effect after tax.** This is the part that belongs in retained earnings: $20,000 - $5,000 = **$15,000**. The shortcut is $20,000 × 75%.\n4. **Set the direction.** Inventory went down, so past profit went down. The adjustment is a decrease.\n5. **Place it.** Only Year 3 is presented, so the earliest period shown begins on January 1, Year 3. The $15,000 reduces retained earnings at that date.\n\nAn easy mistake is to stop at step 1 and adjust retained earnings by $20,000. That is $5,000 too much, because it ignores the tax.\n\nAnother is to get $15,000 and then charge it to Year 3 income. The amount is right, but the place is wrong: the cost belongs to goods sold before Year 3 began.",
           "followups": [
             "What would the effect be at a 30% tax rate?",
             "Is Year 3 cost of goods sold affected at all?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-steps": 3,
         "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-matters": 2,
         "far-accounting-changes-and-error-corrections.principle-change-with-tax.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.change-to-lifo.card-example.v2",
+          "id": "far-accounting-changes-and-error-corrections.change-to-lifo.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. switches from FIFO to LIFO on January 1, Year 4. It has 1,000 units on hand with a FIFO cost of $50,000, or $50 each. That becomes the first LIFO layer. No entry is made to retained earnings, and Year 3 stays on FIFO.\n\nDuring Year 4, Grizzly buys 5,000 units at $60 and sells 4,500. LIFO charges the latest purchases first, so all 4,500 come from this year's units:\n\n- **Cost of goods sold:** 4,500 × $60 = $270,000.\n- **Ending inventory:** $50,000 + (500 × $60) = **$80,000**, in two layers.\n\n**Change one fact.** Grizzly sells 5,400 units instead. This year's 5,000 units are not enough, so 400 come out of the first layer:\n\n- **Cost of goods sold:** (5,000 × $60) + (400 × $50) = $320,000.\n- **Ending inventory:** 600 × $50 = $30,000.\n\nThe first layer stays in the accounts only while Grizzly buys at least as many units as it sells. Its cost was fixed on the day of the switch.",
+          "text": "Grizzly Inc. switches from FIFO to LIFO on January 1, Year 4. It has 1,000 units on hand with a FIFO cost of $50,000, or $50 each. That becomes the first LIFO layer. No entry is made to retained earnings, and Year 3 stays on FIFO.\n\nDuring Year 4, Grizzly buys 5,000 units at $60 and sells 4,500. LIFO charges the latest purchases first, so all 4,500 come from this year's units:\n\n- **Cost of goods sold:** 4,500 × $60 = $270,000.\n- **Ending inventory:** $50,000 + (500 × $60) = **$80,000**, in two layers.\n\n**Change one fact.** Grizzly sells 5,400 units instead. This year's 5,000 units are not enough, so 400 come out of the first layer:\n\n- **Cost of goods sold:** (5,000 × $60) + (400 × $50) = $320,000.\n- **Ending inventory:** 600 × $50 = $30,000.\n\nThe first layer stays whole as long as Grizzly ends each year with at least 1,000 units. Its cost was fixed on the day of the switch.",
           "followups": [
             "Can readers compare Year 3 with Year 4?",
             "What does Grizzly say in its notes?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.change-to-lifo.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.change-to-lifo.card-example": 2,
+        "far-accounting-changes-and-error-corrections.change-to-lifo.card-example": 3,
         "far-accounting-changes-and-error-corrections.change-to-lifo.card-matters": 2,
         "far-accounting-changes-and-error-corrections.change-to-lifo.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "760e2ab6f6f0",
       "answers": [
         {
-          "id": "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-detail.v1",
+          "id": "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both events happen on a certain day, and the accounting starts on that day. Before it, the company did not control the acquiree or have influence over the investee, so there is nothing to put into earlier years.\n\n**Acquisition.** Under the acquisition method, the buyer includes the acquiree's assets and liabilities from the acquisition date and its revenues and expenses only after it. Profit earned before the deal belonged to the former owners. The buyer paid for the business, but it did not earn those results.\n\n**Move to the equity method.** Suppose a company raises its stake and gains significant influence. From the date the investment qualifies, it records its share of the investee's income. It does not go back and restate the periods in which it held the smaller stake.\n\n**How a real entity change differs.** There, the same companies were under the same control all along, and only the presentation changed, for example from individual to consolidated statements. No event separates the years, so they can be redone as one group.\n\nThe wording on the exam can blur this. \"The consolidated statements now include Kodiak\" fits either case. Look for the reason: if Kodiak was just bought, nothing is restated. If Kodiak had been owned for years and is newly included, every period presented is restated.\n\nA partial first year is the usual trap in a computation. Count only the months after the acquisition date.",
+          "text": "Both events happen on a certain day, and the accounting starts on that day. Before it, the company did not control the acquiree or have influence over the investee, so there is nothing to put into earlier years.\n\n**Acquisition.** Under the acquisition method, the buyer includes the acquiree's assets and liabilities from the acquisition date and its revenues and expenses only after it. Profit earned before the deal belonged to the former owners. The buyer paid for the business, but it did not earn those results.\n\n**Move to the equity method.** Suppose a company raises its stake and gains significant influence. From the date the investment qualifies, it records its share of the investee's income. It does not go back and restate the periods in which it held the smaller stake.\n\n**How a real entity change differs.** There, the same companies were under the same control all along, and only the presentation changed, for example from individual to consolidated statements. No event separates the years, so they can be redone as one group.\n\nThe wording on the exam can blur this. \"The consolidated statements now include Kodiak\" fits either case. Look for the reason: if Kodiak was just bought, nothing is restated. If Kodiak had been owned for years and is newly included, every period presented is restated.\n\nA partial first year is a trap in a computation. Count only the months after the acquisition date.",
           "followups": [
             "What must be disclosed about a true entity change?",
             "How do these events differ from an error correction?",
@@ -814,7 +814,7 @@
         "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-plain": 1,
         "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-example": 2,
         "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-matters": 2,
-        "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-detail": 1
+        "far-accounting-changes-and-error-corrections.not-reporting-entity-changes.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Fix the asset.** The $20,000 of depreciation should have been recorded in Year 1, so credit accumulated depreciation **$20,000**.\n2. **Find the tax effect.** Depreciation reduces taxable profit, so the amount is $20,000 × 25% = $5,000.\n3. **Choose the tax account.** The return already took the deduction, so no tax is owed or refundable. Only the books were off, and they carried $5,000 too much deferred tax. Debit the deferred tax liability **$5,000**.\n4. **Find the effect on past profit.** $20,000 - $5,000 = **$15,000**. Year 1 is closed, so debit retained earnings.\n5. **Check that the entry balances.** Debits: $15,000 + $5,000 = $20,000. Credit: $20,000.\n\nThe most common mistake is to debit retained earnings for the full $20,000. The entry still balances, so nothing warns you, but retained earnings ends up $5,000 too low and the deferred tax liability stays $5,000 too high.\n\nAnother is to debit Year 3 depreciation expense. That puts a Year 1 cost into Year 3 income.",
+          "text": "1. **Fix the asset.** The $20,000 of depreciation should have been recorded in Year 1, so credit accumulated depreciation **$20,000**.\n2. **Find the tax effect.** Depreciation reduces taxable profit, so the amount is $20,000 × 25% = $5,000.\n3. **Choose the tax account.** The return already took the deduction, so no tax is owed or refundable. Only the books were off, and they carried $5,000 too much deferred tax. Debit the deferred tax liability **$5,000**.\n4. **Find the effect on past profit.** $20,000 - $5,000 = **$15,000**. Year 1 is closed, so debit retained earnings.\n5. **Check that the entry balances.** Debits: $15,000 + $5,000 = $20,000. Credit: $20,000.\n\nAn easy mistake is to debit retained earnings for the full $20,000. The entry still balances, so nothing warns you, but retained earnings ends up $5,000 too low and the deferred tax liability stays $5,000 too high.\n\nAnother is to debit Year 3 depreciation expense. That puts a Year 1 cost into Year 3 income.",
           "followups": [
             "What would the entry be at a 21% tax rate?",
             "What if the return had omitted the deduction too?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-steps": 3,
         "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-matters": 2,
         "far-accounting-changes-and-error-corrections.error-entry-with-tax.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Tax effect of the missing expense.** A larger expense would have meant less tax: $40,000 × 25% = $10,000.\n2. **Adjustment, net of tax.** $40,000 - $10,000 = $30,000. This is how much past net income was misstated.\n3. **Direction.** The expense was omitted, so past income was too high, and so is retained earnings. Subtract.\n4. **Restated balance.** $500,000 - $30,000 = **$470,000**.\n\n| Line | Amount |\n|---|---:|\n| Beginning balance, as previously reported | $500,000 |\n| Prior period adjustment, net of tax | (30,000) |\n| **Beginning balance, as restated** | **$470,000** |\n\nStep 3 deserves a pause, because the arithmetic works in both directions and only one is right.\n\nThe most common wrong answer is $460,000, which subtracts the full $40,000 and forgets the tax. Adding the adjustment gives $530,000, which would be right only if past income had been too low.",
+          "text": "1. **Tax effect of the missing expense.** A larger expense would have meant less tax: $40,000 × 25% = $10,000.\n2. **Adjustment, net of tax.** $40,000 - $10,000 = $30,000. This is how much past net income was misstated.\n3. **Direction.** The expense was omitted, so past income was too high, and so is retained earnings. Subtract.\n4. **Restated balance.** $500,000 - $30,000 = **$470,000**.\n\n| Line | Amount |\n|---|---:|\n| Beginning balance, as previously reported | $500,000 |\n| Prior period adjustment, net of tax | (30,000) |\n| **Beginning balance, as restated** | **$470,000** |\n\nStep 3 deserves a pause, because the arithmetic works in both directions and only one is right.\n\nA wrong answer to watch for is $460,000, which subtracts the full $40,000 and forgets the tax. Adding the adjustment gives $530,000, which would be right only if past income had been too low.",
           "followups": [
             "What if the omitted item were $40,000 of revenue?",
             "What would the balance be at a 21% tax rate?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-steps": 3,
         "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-matters": 2,
         "far-accounting-changes-and-error-corrections.retained-earnings-statement.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "f883d100c1e9",
       "answers": [
         {
-          "id": "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-detail.v1",
+          "id": "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-detail.v2",
           "preset": "card-detail",
-          "text": "Expense belongs to the year in which the work was done, not the year in which it is paid. Employees earned the $9,000 in Year 1, so Year 1 should have carried it, with a liability for the unpaid amount.\n\n**What was missing at the end of Year 1.** This entry:\n\n```journal\nDr. Wages expense[x] 9,000\nCr. Wages payable[l] 9,000\n```\n\nWithout it, expense is too low by $9,000, net income and retained earnings are too high by $9,000, and liabilities are too low by $9,000. Assets are right, because no cash has moved.\n\n**What happened in Year 2.** The payment should have settled a liability. Since none was on the books, the company debited wages expense instead. Year 2 now carries its own wages plus $9,000 from the year before.\n\n**Why it cancels.** The full $9,000 was expensed once, only in the wrong year. When Year 2 closes, retained earnings has absorbed the cost, the liability has been paid, and every balance is right.\n\nTwo relatives behave the same way. Leaving out accrued revenue reverses the signs: Year 1 is too low and Year 2 too high. Expensing a prepaid item at once also makes Year 1 too low and Year 2 too high, if the item is used up in Year 2.\n\nThe usual slip is the direction. Start with the expense: a missing expense makes that year's income too high.",
+          "text": "Expense belongs to the year in which the work was done, not the year in which it is paid. Employees earned the $9,000 in Year 1, so Year 1 should have carried it, with a liability for the unpaid amount.\n\n**What was missing at the end of Year 1.** This entry:\n\n```journal\nDr. Wages expense[x] 9,000\nCr. Wages payable[l] 9,000\n```\n\nWithout it, expense is too low by $9,000, net income and retained earnings are too high by $9,000, and liabilities are too low by $9,000. Assets are right, because no cash has moved.\n\n**What happened in Year 2.** The payment should have settled a liability. Since none was on the books, the company debited wages expense instead. Year 2 now carries its own wages plus $9,000 from the year before.\n\n**Why it cancels.** The full $9,000 was expensed once, only in the wrong year. When Year 2 closes, retained earnings has absorbed the cost, the liability has been paid, and every balance is right.\n\nTwo relatives behave the same way. Leaving out accrued revenue reverses the signs: Year 1 is too low and Year 2 too high. Expensing a prepaid item at once also makes Year 1 too low and Year 2 too high, if the item is used up in Year 2.\n\nAn easy slip is the direction. Start with the expense: a missing expense makes that year's income too high.",
           "followups": [
             "What entry corrects this during Year 2?",
             "Are the two years restated if presented?",
@@ -1150,7 +1150,7 @@
         "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-plain": 1,
         "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-example": 2,
         "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-matters": 2,
-        "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-detail": 1
+        "far-accounting-changes-and-error-corrections.unrecorded-accrued-expense.card-detail": 2
       }
     },
     {
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.two-inventory-errors.card-steps.v2",
+          "id": "far-accounting-changes-and-error-corrections.two-inventory-errors.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Carry the Year 1 count forward.** Year 1's ending inventory is Year 2's beginning inventory, so Year 2 begins $10,000 too low.\n2. **Effect of the beginning balance.** It is added in cost of goods sold, so cost of goods sold is $10,000 too low.\n3. **Effect of the ending balance.** Year 2's ending inventory is $4,000 too high. It is subtracted, so cost of goods sold is another $4,000 too low.\n4. **Combine.** Both effects lower cost of goods sold: $10,000 + $4,000 = $14,000 understated.\n5. **Turn it into income.** Less cost means more profit, so net income is **overstated by $14,000**.\n\nTo check with made-up numbers, take true amounts of $50,000 at the start, $100,000 of purchases, and $30,000 at the end. True cost of goods sold is $120,000. As recorded, it is $40,000 + $100,000 - $34,000 = $106,000, which is $14,000 lower.\n\nThe most common mistake is to net the two: $10,000 - $4,000 = $6,000. One count is low and the other is high, which makes netting look natural, but they enter the formula with opposite signs.",
+          "text": "1. **Carry the Year 1 count forward.** Year 1's ending inventory is Year 2's beginning inventory, so Year 2 begins $10,000 too low.\n2. **Effect of the beginning balance.** It is added in cost of goods sold, so cost of goods sold is $10,000 too low.\n3. **Effect of the ending balance.** Year 2's ending inventory is $4,000 too high. It is subtracted, so cost of goods sold is another $4,000 too low.\n4. **Combine.** Both effects lower cost of goods sold: $10,000 + $4,000 = $14,000 understated.\n5. **Turn it into income.** Less cost means more profit, so net income is **overstated by $14,000**.\n\nTo check with made-up numbers, take true amounts of $50,000 at the start, $100,000 of purchases, and $30,000 at the end. True cost of goods sold is $120,000. As recorded, it is $40,000 + $100,000 - $34,000 = $106,000, which is $14,000 lower.\n\nAn easy mistake is to net the two: $10,000 - $4,000 = $6,000. One count is low and the other is high, which makes netting look natural, but they enter the formula with opposite signs.",
           "followups": [
             "What is Year 1's net income error?",
             "What if Year 2's ending inventory were understated by $4,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.two-inventory-errors.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.two-inventory-errors.card-steps": 2,
+        "far-accounting-changes-and-error-corrections.two-inventory-errors.card-steps": 3,
         "far-accounting-changes-and-error-corrections.two-inventory-errors.card-matters": 2,
         "far-accounting-changes-and-error-corrections.two-inventory-errors.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps.v3",
+          "id": "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **What was recorded.** $50,000 of expense in Year 1 and nothing in Year 2: $50,000 in all.\n2. **What should have been recorded.** One year of depreciation is $50,000 ÷ 5 = $10,000. Two years have passed, so $20,000.\n3. **Restore the asset.** Debit the machine for its full cost of **$50,000**, so that cost and depreciation can be seen separately.\n4. **Record the depreciation it missed.** Credit accumulated depreciation **$20,000**. Book value is now $30,000.\n5. **Correct past profit.** Too much was charged by $50,000 - $20,000 = **$30,000**. Years 1 and 2 are closed, so credit retained earnings.\n6. **Check.** Debit $50,000 = credits of $20,000 + $30,000.\n\nThe most common mistake is to count three years of depreciation because the error is found in Year 3. That gives $30,000 of accumulated depreciation and only $20,000 of retained earnings. The entry is dated January 1, Year 3, so Year 3's $10,000 is still to come and belongs in Year 3 expense.",
+          "text": "1. **What was recorded.** $50,000 of expense in Year 1 and nothing in Year 2: $50,000 in all.\n2. **What should have been recorded.** One year of depreciation is $50,000 ÷ 5 = $10,000. Two years have passed, so $20,000.\n3. **Restore the asset.** Debit the machine for its full cost of **$50,000**, so that cost and depreciation can be seen separately.\n4. **Record the depreciation it missed.** Credit accumulated depreciation **$20,000**. Book value is now $30,000.\n5. **Correct past profit.** Too much was charged by $50,000 - $20,000 = **$30,000**. Years 1 and 2 are closed, so credit retained earnings.\n6. **Check.** Debit $50,000 = credits of $20,000 + $30,000.\n\nAn easy mistake is to count three years of depreciation because the error is found in Year 3. That gives $30,000 of accumulated depreciation and only $20,000 of retained earnings. The entry is dated January 1, Year 3, so Year 3's $10,000 is still to come and belongs in Year 3 expense.",
           "followups": [
             "What if the machine had a $5,000 salvage value?",
             "What is the Year 3 depreciation entry?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-plain": 1,
-        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps": 3,
+        "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-steps": 4,
         "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-matters": 2,
         "far-accounting-changes-and-error-corrections.asset-charged-to-expense.card-detail": 1
       }

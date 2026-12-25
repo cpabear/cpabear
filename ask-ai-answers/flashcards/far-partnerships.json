@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.capital-account-rollforward.card-steps.v2",
+          "id": "far-partnerships.capital-account-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** Bear's stake at the beginning of the year is $90,000.\n2. **Add what Bear put in.** $90,000 + $10,000 = $100,000.\n3. **Add Bear's share of income.** The business earned this for Bear, whether or not it was paid out: $100,000 + $40,000 = $140,000.\n4. **Subtract what Bear took out.** $140,000 - $25,000 = **$115,000**.\n5. **Check with the net change.** $10,000 + $40,000 - $25,000 = $25,000, and $90,000 + $25,000 = $115,000.\n\nThe most common mistake is to stop at step 3, which gives **$140,000**. Withdrawals sit in a separate drawing account during the year, so they are easy to forget. That account is closed to Bear's capital at year-end:\n\n```journal\nDr. Bear, Capital[e] 25,000\nCr. Bear, Drawing[ce] 25,000\n```\n\nAnother mistake is to leave out the $10,000 contribution because it was not earned. That gives $105,000.",
+          "text": "1. **Start with the opening balance.** Bear's stake at the beginning of the year is $90,000.\n2. **Add what Bear put in.** $90,000 + $10,000 = $100,000.\n3. **Add Bear's share of income.** The business earned this for Bear, whether or not it was paid out: $100,000 + $40,000 = $140,000.\n4. **Subtract what Bear took out.** $140,000 - $25,000 = **$115,000**.\n5. **Check with the net change.** $10,000 + $40,000 - $25,000 = $25,000, and $90,000 + $25,000 = $115,000.\n\nAn easy mistake is to stop at step 3, which gives **$140,000**. Withdrawals sit in a separate drawing account during the year, so they are easy to forget. That account is closed to Bear's capital at year-end:\n\n```journal\nDr. Bear, Capital[e] 25,000\nCr. Bear, Drawing[ce] 25,000\n```\n\nAnother mistake is to leave out the $10,000 contribution because it was not earned. That gives $105,000.",
           "followups": [
             "What entry closes the year's income to capital?",
             "What if the partnership had lost money instead?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "far-partnerships.capital-account-rollforward.card-plain": 1,
-        "far-partnerships.capital-account-rollforward.card-steps": 2,
+        "far-partnerships.capital-account-rollforward.card-steps": 3,
         "far-partnerships.capital-account-rollforward.card-matters": 2,
         "far-partnerships.capital-account-rollforward.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.contributed-asset-with-mortgage.card-steps.v2",
+          "id": "far-partnerships.contributed-asset-with-mortgage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the building.** Use its fair value on the date of contribution, **$150,000**. That is what the partnership receives.\n2. **Record the debt the partnership takes on.** It now owes the mortgage: **$40,000**.\n3. **Credit Panda with the difference.** $150,000 - $40,000 = **$110,000**. That is the net value Panda added.\n4. **Check that the entry balances.** Debit of $150,000. Credits of $40,000 + $110,000 = $150,000.\n\nThe most common mistake is to use Panda's cost: $90,000 - $40,000 = **$50,000**. That leaves Panda's capital $60,000 too low, which is exactly the rise in value ($150,000 - $90,000) that took place while Panda owned the building.\n\nThe other mistake is to credit Panda with the full **$150,000** and leave the mortgage out of the entry. The entry would still balance, so nothing would look wrong, but Panda would get credit for value that the partnership has to pay for.",
+          "text": "1. **Value the building.** Use its fair value on the date of contribution, **$150,000**. That is what the partnership receives.\n2. **Record the debt the partnership takes on.** It now owes the mortgage: **$40,000**.\n3. **Credit Panda with the difference.** $150,000 - $40,000 = **$110,000**. That is the net value Panda added.\n4. **Check that the entry balances.** Debit of $150,000. Credits of $40,000 + $110,000 = $150,000.\n\nAn easy mistake is to use Panda's cost: $90,000 - $40,000 = **$50,000**. That leaves Panda's capital $60,000 too low, which is exactly the rise in value ($150,000 - $90,000) that took place while Panda owned the building.\n\nAnother mistake is to credit Panda with the full **$150,000** and leave the mortgage out of the entry. The entry would still balance, so nothing would look wrong, but Panda would get credit for value that the partnership has to pay for.",
           "followups": [
             "What is total capital if Bear adds $90,000 of cash?",
             "What if the building were worth less than its cost?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-partnerships.contributed-asset-with-mortgage.card-plain": 1,
-        "far-partnerships.contributed-asset-with-mortgage.card-steps": 2,
+        "far-partnerships.contributed-asset-with-mortgage.card-steps": 3,
         "far-partnerships.contributed-asset-with-mortgage.card-matters": 3,
         "far-partnerships.contributed-asset-with-mortgage.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-at-formation.card-steps.v2",
+          "id": "far-partnerships.bonus-at-formation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up what can be recorded.** $100,000 of cash + $40,000 of equipment at fair value = **$140,000** of total capital.\n2. **Apply the agreed shares.** Equal interests mean $140,000 × 50% = **$70,000 each**.\n3. **Find the bonus.** Koala gives up $100,000 - $70,000 = $30,000. Kodiak gains $70,000 - $40,000 = $30,000. The two must match, since total capital did not change.\n4. **Record it in one entry:**\n\n```journal\nDr. Cash[a] 100,000\nDr. Equipment[a] 40,000\nCr. Koala, Capital[e] 70,000\nCr. Kodiak, Capital[e] 70,000\n```\n\nThe most common mistake is to credit each partner with what each put in, **$100,000 and $40,000**. That ignores the agreement to hold equal interests. Another is to credit Kodiak with $100,000 to match Koala, which would need another $60,000 of assets. That is the goodwill approach, not the bonus method.",
+          "text": "1. **Add up what can be recorded.** $100,000 of cash + $40,000 of equipment at fair value = **$140,000** of total capital.\n2. **Apply the agreed shares.** Equal interests mean $140,000 × 50% = **$70,000 each**.\n3. **Find the bonus.** Koala gives up $100,000 - $70,000 = $30,000. Kodiak gains $70,000 - $40,000 = $30,000. The two must match, since total capital did not change.\n4. **Record it in one entry:**\n\n```journal\nDr. Cash[a] 100,000\nDr. Equipment[a] 40,000\nCr. Koala, Capital[e] 70,000\nCr. Kodiak, Capital[e] 70,000\n```\n\nAn easy mistake is to credit each partner with what each put in, **$100,000 and $40,000**. That ignores the agreement to hold equal interests. Another is to credit Kodiak with $100,000 to match Koala, which would need another $60,000 of assets. That is the goodwill approach, not the bonus method.",
           "followups": [
             "What if they had agreed on 60:40?",
             "Is Koala's $30,000 bonus an expense?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-partnerships.bonus-at-formation.card-plain": 1,
-        "far-partnerships.bonus-at-formation.card-steps": 2,
+        "far-partnerships.bonus-at-formation.card-steps": 3,
         "far-partnerships.bonus-at-formation.card-matters": 2,
         "far-partnerships.bonus-at-formation.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.allowances-not-expenses.card-steps.v2",
+          "id": "far-partnerships.allowances-not-expenses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the operating expenses.** $300,000 - $200,000 = **$100,000**. This is net income, and it answers the question.\n2. **Leave the allowances out.** The $60,000 does not appear on the income statement, because it is a way of sharing profit among owners.\n3. **Use the allowances afterward, to divide the income.** $60,000 goes to the partners named in the agreement.\n4. **Find what is left to share.** $100,000 - $60,000 = $40,000, divided in the residual ratio.\n5. **Check.** $60,000 + $40,000 = $100,000, so all of the net income has been handed out, and none twice.\n\nThe most common mistake is to deduct the allowances as if they were wages: $300,000 - $200,000 - $60,000 = **$40,000**. That number has a meaning, but it is the remainder to be shared, not the partnership's net income. If the $200,000 of operating expenses already included the $60,000, you would have to add it back.",
+          "text": "1. **Subtract the operating expenses.** $300,000 - $200,000 = **$100,000**. This is net income, and it answers the question.\n2. **Leave the allowances out.** The $60,000 does not appear on the income statement, because it is a way of sharing profit among owners.\n3. **Use the allowances afterward, to divide the income.** $60,000 goes to the partners named in the agreement.\n4. **Find what is left to share.** $100,000 - $60,000 = $40,000, divided in the residual ratio.\n5. **Check.** $60,000 + $40,000 = $100,000, so all of the net income has been handed out, and none twice.\n\nAn easy mistake is to deduct the allowances as if they were wages: $300,000 - $200,000 - $60,000 = **$40,000**. That number has a meaning, but it is the remainder to be shared, not the partnership's net income. If the $200,000 of operating expenses already included the $60,000, you would have to add it back.",
           "followups": [
             "What entry records the division of income?",
             "What if net income were only $50,000?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-partnerships.allowances-not-expenses.card-plain": 1,
-        "far-partnerships.allowances-not-expenses.card-steps": 2,
+        "far-partnerships.allowances-not-expenses.card-steps": 3,
         "far-partnerships.allowances-not-expenses.card-matters": 2,
         "far-partnerships.allowances-not-expenses.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "9ac4e486c0f4",
       "answers": [
         {
-          "id": "far-partnerships.allowances-exceed-income.card-detail.v1",
+          "id": "far-partnerships.allowances-exceed-income.card-detail.v2",
           "preset": "card-detail",
-          "text": "The agreement promises $80,000 of salaries, but the business earned only $70,000. The rule keeps the promise in full on paper and then takes back what was never earned.\n\n**Allowances come first, always in full.** Salary allowances, and interest on capital if there is any, are credited as agreed. They are not cut down to fit the income.\n\n**The remainder can be negative.** $70,000 - $80,000 leaves a shortfall of $10,000. It is shared in the residual ratio, just as a positive remainder would be. So a poor year does not cancel the salary step. It turns the last step from a gain into a loss.\n\n**The same method works for a net loss.** If the business had lost $20,000, the salaries would still be credited, and the remainder would be a $100,000 loss to share. One partner's share could then come out negative while another's is positive.\n\n**When the rule gives way.** The partners can agree to something else, such as allowances only up to the income available. Without such a term, use the steps above.\n\nTwo shortcuts tempt people because each gives shares that add to $70,000. One divides the income in proportion to the salaries. The other skips the salaries and uses the residual ratio on everything. Adding to the right total does not prove that the shares are right. Work through the steps in order, and let the last one be negative.",
+          "text": "The agreement promises $80,000 of salaries, but the business earned only $70,000. The rule keeps the promise in full on paper and then takes back what was never earned.\n\n**Allowances come first, always in full.** Salary allowances, and interest on capital if there is any, are credited as agreed. They are not cut down to fit the income.\n\n**The remainder can be negative.** $70,000 - $80,000 leaves a shortfall of $10,000. It is shared in the residual ratio, just as a positive remainder would be. So a poor year does not cancel the salary step. It turns the last step from a gain into a loss.\n\n**The same method works for a net loss.** If the business had lost $20,000, the salaries would still be credited, and the remainder would be a $100,000 loss to share. Bear's share would be $50,000 - $60,000, and Polar's $30,000 - $40,000, so each partner's capital would fall by $10,000.\n\n**When the rule gives way.** The partners can agree to something else, such as allowances only up to the income available. Without such a term, use the steps above.\n\nTwo shortcuts tempt people because each gives shares that add to $70,000. One divides the income in proportion to the salaries. The other skips the salaries and uses the residual ratio on everything. Adding to the right total does not prove that the shares are right. Work through the steps in order, and let the last one be negative.",
           "followups": [
             "What if the agreement gave no residual ratio?",
             "What would the shares be with a $20,000 net loss?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.allowances-exceed-income.card-steps.v2",
+          "id": "far-partnerships.allowances-exceed-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Allocate the salaries in full.** Bear gets $50,000 and Polar $30,000, a total of $80,000. The agreement grants them whatever the income is.\n2. **Find the remainder.** $70,000 - $80,000 = a **$10,000 shortfall**. More has been handed out than was earned.\n3. **Share the shortfall 60:40.** Bear: $10,000 × 60% = $6,000. Polar: $10,000 × 40% = $4,000.\n4. **Subtract it from the salaries.** Bear: $50,000 - $6,000 = **$44,000**. Polar: $30,000 - $4,000 = **$26,000**.\n5. **Check the total.** $44,000 + $26,000 = $70,000, the net income.\n\nThe most common mistake is to divide the $70,000 in proportion to the salaries, 50:30. That gives Bear **$43,750** and Polar $26,250, as though the salaries were the profit ratio. The other is to skip the salaries because there is not enough income to cover them and split the $70,000 60:40. That gives $42,000 and $28,000. Both add to $70,000, so the check in step 5 will not catch either one.",
+          "text": "1. **Allocate the salaries in full.** Bear gets $50,000 and Polar $30,000, a total of $80,000. The agreement grants them whatever the income is.\n2. **Find the remainder.** $70,000 - $80,000 = a **$10,000 shortfall**. More has been handed out than was earned.\n3. **Share the shortfall 60:40.** Bear: $10,000 × 60% = $6,000. Polar: $10,000 × 40% = $4,000.\n4. **Subtract it from the salaries.** Bear: $50,000 - $6,000 = **$44,000**. Polar: $30,000 - $4,000 = **$26,000**.\n5. **Check the total.** $44,000 + $26,000 = $70,000, the net income.\n\nAn easy mistake is to divide the $70,000 in proportion to the salaries, 50:30. That gives Bear **$43,750** and Polar $26,250, as though the salaries were the profit ratio. Another is to skip the salaries because there is not enough income to cover them and split the $70,000 60:40. That gives $42,000 and $28,000. Both add to $70,000, so the check in step 5 will not catch either one.",
           "followups": [
             "What if net income had been $100,000?",
             "What entry records these shares?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "far-partnerships.allowances-exceed-income.card-plain": 1,
-        "far-partnerships.allowances-exceed-income.card-steps": 2,
+        "far-partnerships.allowances-exceed-income.card-steps": 3,
         "far-partnerships.allowances-exceed-income.card-matters": 2,
-        "far-partnerships.allowances-exceed-income.card-detail": 1
+        "far-partnerships.allowances-exceed-income.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.weighted-average-capital.card-steps.v2",
+          "id": "far-partnerships.weighted-average-capital.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List each balance and how long it lasted.** $100,000 from January through June, 6 months. $140,000 from July through December, 6 months.\n2. **Weight each one by its share of the year.** $100,000 × 6/12 = $50,000. $140,000 × 6/12 = $70,000.\n3. **Add them.** $50,000 + $70,000 = **$120,000** of weighted-average capital.\n4. **Apply the rate.** $120,000 × 10% = **$12,000**.\n5. **Check it another way.** The $100,000 was there all year, and the extra $40,000 for half of it: $100,000 + ($40,000 × 6/12) = $120,000.\n\nThe most common mistake is to weight the $40,000 addition as if it were the second balance: $50,000 + $20,000 = $70,000, for an allowance of only **$7,000**. After July 1 the balance is the whole $140,000. Two others skip the weighting altogether. Beginning capital gives $10,000, and ending capital gives $14,000.",
+          "text": "1. **List each balance and how long it lasted.** $100,000 from January through June, 6 months. $140,000 from July through December, 6 months.\n2. **Weight each one by its share of the year.** $100,000 × 6/12 = $50,000. $140,000 × 6/12 = $70,000.\n3. **Add them.** $50,000 + $70,000 = **$120,000** of weighted-average capital.\n4. **Apply the rate.** $120,000 × 10% = **$12,000**.\n5. **Check it another way.** The $100,000 was there all year, and the extra $40,000 for half of it: $100,000 + ($40,000 × 6/12) = $120,000.\n\nAn easy mistake is to weight the $40,000 addition as if it were the second balance: $50,000 + $20,000 = $70,000, for an allowance of only **$7,000**. After July 1 the balance is the whole $140,000. Two others skip the weighting altogether. Beginning capital gives $10,000, and ending capital gives $14,000.",
           "followups": [
             "What if Polar had added the money on October 1?",
             "What if a $20,000 withdrawal followed on October 1?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-partnerships.weighted-average-capital.card-plain": 1,
-        "far-partnerships.weighted-average-capital.card-steps": 2,
+        "far-partnerships.weighted-average-capital.card-steps": 3,
         "far-partnerships.weighted-average-capital.card-matters": 2,
         "far-partnerships.weighted-average-capital.card-detail": 1
       }
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.buying-partners-interest.card-matters.v2",
+          "id": "far-partnerships.buying-partners-interest.card-matters.v3",
           "preset": "card-matters",
-          "text": "The partnership's books should show what the partnership has. A deal between two people, however large, does not add to it.\n\nSuppose the bookkeeper hears that Cub paid $50,000 and debits cash for it. The balance sheet now shows $50,000 that is not in the bank. A supplier who checks the statements ships goods on credit, counting on cash that is sitting in Grizzly's own account. The partnership then cannot pay.\n\nCrediting Cub with $50,000 rather than $35,000 is a quieter mistake. The extra $15,000 has to come from somewhere. Either the partnership invents an asset, or it takes the amount from the other partners, who were not part of the deal. If it comes from them, two people who did nothing have lost $15,000 of capital.\n\nThe rule carries a warning for Cub as well. The high price bought a claim of $35,000. If the partnership were liquidated soon and its assets brought their book values, Cub would receive $35,000 and be out $15,000. The bet pays off only if the business is worth more than its books say. A buyer who understands the entry knows that before paying, not after.",
+          "text": "The partnership's books should show what the partnership has. A deal between two people, however large, does not add to it.\n\nSuppose the bookkeeper hears that Cub paid $50,000 and debits cash for it. The balance sheet now shows $50,000 that is not in the bank. A supplier who checks the statements ships goods on credit, counting on cash that is sitting in Grizzly's own account. The partnership then cannot pay.\n\nCrediting Cub with $50,000 rather than $35,000 is a quieter mistake. The extra $15,000 has to come from somewhere. Either the partnership invents an asset, or it takes the amount from the other partners, who were not part of the deal. If it comes from them, partners who did nothing have lost $15,000 of capital.\n\nThe rule carries a warning for Cub as well. The high price bought a claim of $35,000. If the partnership were liquidated soon and its assets brought their book values, Cub would receive $35,000 and be out $15,000. The bet pays off only if the business is worth more than its books say. A buyer who understands the entry knows that before paying, not after.",
           "followups": [
             "How are partners paid in a liquidation?",
             "What happens when assets are worth more than book value?",
@@ -477,7 +477,7 @@
       "versions": {
         "far-partnerships.buying-partners-interest.card-plain": 1,
         "far-partnerships.buying-partners-interest.card-example": 2,
-        "far-partnerships.buying-partners-interest.card-matters": 2,
+        "far-partnerships.buying-partners-interest.card-matters": 3,
         "far-partnerships.buying-partners-interest.card-detail": 1
       }
     },
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.bonus-method-computation.card-steps.v2",
+          "id": "far-partnerships.bonus-method-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total capital after the contribution.** $150,000 + $90,000 = $240,000. Cub's own money counts, because Cub now owns part of it.\n2. **Find Cub's share.** $240,000 × 25% = **$60,000**. This is the credit to Cub's capital.\n3. **Find the bonus.** $90,000 paid - $60,000 received = $30,000. Cub paid more, so it goes to the old partners.\n4. **Share it in the old partners' profit-and-loss ratio.** They share equally: $30,000 ÷ 2 = **$15,000 each**.\n5. **Check.** Bear and Polar now have $150,000 + $30,000 = $180,000, and $180,000 + $60,000 = $240,000.\n\nThe most common mistake is to take 25% of the old $150,000, which gives Cub only **$37,500** and a bonus of $52,500. The entry still balances, so check that the new partner's capital really is 25% of the new total: $37,500 ÷ $240,000 is less than 16%.",
+          "text": "1. **Find total capital after the contribution.** $150,000 + $90,000 = $240,000. Cub's own money counts, because Cub now owns part of it.\n2. **Find Cub's share.** $240,000 × 25% = **$60,000**. This is the credit to Cub's capital.\n3. **Find the bonus.** $90,000 paid - $60,000 received = $30,000. Cub paid more, so it goes to the old partners.\n4. **Share it in the old partners' profit-and-loss ratio.** They share equally: $30,000 ÷ 2 = **$15,000 each**.\n5. **Check.** Bear and Polar now have $150,000 + $30,000 = $180,000, and $180,000 + $60,000 = $240,000.\n\nAn easy mistake is to take 25% of the old $150,000, which gives Cub only **$37,500** and a bonus of $52,500. The entry still balances, so check that the new partner's capital really is 25% of the new total: $37,500 ÷ $240,000 is less than 16%.",
           "followups": [
             "How would the goodwill method treat these facts?",
             "What if Cub had contributed only $30,000?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-partnerships.bonus-method-computation.card-plain": 1,
-        "far-partnerships.bonus-method-computation.card-steps": 2,
+        "far-partnerships.bonus-method-computation.card-steps": 3,
         "far-partnerships.bonus-method-computation.card-matters": 3,
         "far-partnerships.bonus-method-computation.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.goodwill-to-existing-partners.card-steps.v2",
+          "id": "far-partnerships.goodwill-to-existing-partners.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the implied value of the whole.** Panda's $100,000 buys 20%, so $100,000 ÷ 20% = $500,000.\n2. **Find the capital on the books with Panda's money in it.** $300,000 + $100,000 = $400,000.\n3. **Find the gap.** $500,000 - $400,000 = **$100,000** of goodwill.\n4. **Decide who gets it.** The book value of Panda's share is $400,000 × 20% = $80,000. Panda paid more, so the **existing partners** are credited, in their profit-and-loss ratio.\n5. **Check.** The old partners now have $300,000 + $100,000 = $400,000, and Panda has $100,000. Panda's share is $100,000 ÷ $500,000 = 20%, as agreed.\n\nThe most common mistake is to compare the implied value with the old capital: $500,000 - $300,000 = **$200,000**. That counts Panda's cash as goodwill. The check catches it, since total capital would then be $600,000 and Panda's $100,000 would be less than 17% of it.",
+          "text": "1. **Find the implied value of the whole.** Panda's $100,000 buys 20%, so $100,000 ÷ 20% = $500,000.\n2. **Find the capital on the books with Panda's money in it.** $300,000 + $100,000 = $400,000.\n3. **Find the gap.** $500,000 - $400,000 = **$100,000** of goodwill.\n4. **Decide who gets it.** The book value of Panda's share is $400,000 × 20% = $80,000. Panda paid more, so the **existing partners** are credited, in their profit-and-loss ratio.\n5. **Check.** The old partners now have $300,000 + $100,000 = $400,000, and Panda has $100,000. Panda's share is $100,000 ÷ $500,000 = 20%, as agreed.\n\nAn easy mistake is to compare the implied value with the old capital: $500,000 - $300,000 = **$200,000**. That counts Panda's cash as goodwill. The check catches it, since total capital would then be $600,000 and Panda's $100,000 would be less than 17% of it.",
           "followups": [
             "What are the two journal entries?",
             "What if Panda had paid only $60,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-partnerships.goodwill-to-existing-partners.card-plain": 1,
-        "far-partnerships.goodwill-to-existing-partners.card-steps": 2,
+        "far-partnerships.goodwill-to-existing-partners.card-steps": 3,
         "far-partnerships.goodwill-to-existing-partners.card-matters": 3,
         "far-partnerships.goodwill-to-existing-partners.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.withdrawal-bonus-method.card-steps.v2",
+          "id": "far-partnerships.withdrawal-bonus-method.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess.** Grizzly is paid more than the balance in the account: $72,000 - $60,000 = **$12,000**.\n2. **Set the ratio among those who stay.** Without Grizzly, 2:1:1 becomes 2:1, which is three parts in all.\n3. **Share the excess.** Bear: $12,000 × 2/3 = **$8,000**. Polar: $12,000 × 1/3 = **$4,000**.\n4. **Close Grizzly's account.** Debit Grizzly's capital for the full $60,000, so that it ends at zero.\n5. **Check the entry.** Debits of $60,000 + $8,000 + $4,000 = $72,000, the cash paid.\n\nThe most common mistake is to keep Grizzly in the ratio and use four parts: Bear $12,000 × 2/4 = **$6,000** and Polar $12,000 × 1/4 = **$3,000**. That charges only $9,000, leaves $3,000 with nobody to bear it, and the entry does not balance. Another is to split the $12,000 equally, $6,000 each, which does balance and is still wrong.",
+          "text": "1. **Find the excess.** Grizzly is paid more than the balance in the account: $72,000 - $60,000 = **$12,000**.\n2. **Set the ratio among those who stay.** Without Grizzly, 2:1:1 becomes 2:1, which is three parts in all.\n3. **Share the excess.** Bear: $12,000 × 2/3 = **$8,000**. Polar: $12,000 × 1/3 = **$4,000**.\n4. **Close Grizzly's account.** Debit Grizzly's capital for the full $60,000, so that it ends at zero.\n5. **Check the entry.** Debits of $60,000 + $8,000 + $4,000 = $72,000, the cash paid.\n\nAn easy mistake is to keep Grizzly in the ratio and use four parts: Bear $12,000 × 2/4 = **$6,000** and Polar $12,000 × 1/4 = **$3,000**. That charges only $9,000, leaves $3,000 with nobody to bear it, and the entry does not balance. Another is to split the $12,000 equally, $6,000 each, which does balance and is still wrong.",
           "followups": [
             "What if Grizzly had accepted $50,000?",
             "How would the goodwill method compute this?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-partnerships.withdrawal-bonus-method.card-plain": 1,
-        "far-partnerships.withdrawal-bonus-method.card-steps": 2,
+        "far-partnerships.withdrawal-bonus-method.card-steps": 3,
         "far-partnerships.withdrawal-bonus-method.card-matters": 2,
         "far-partnerships.withdrawal-bonus-method.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "91271e867177",
       "answers": [
         {
-          "id": "far-partnerships.liquidation-distribution.card-detail.v1",
+          "id": "far-partnerships.liquidation-distribution.card-detail.v2",
           "preset": "card-detail",
-          "text": "Before the sale, the business owes Bear $80,000 and Polar $70,000. The assets then sell for $50,000 less than the books said, and the partners have to bear that. By agreement, 60% of it is Bear's and 40% is Polar's.\n\n**The ratio does one job.** It divides the loss: $30,000 and $20,000. After that, both balances happen to be $50,000. The equal amounts are a coincidence of these numbers. They are not a rule.\n\n**The balances do the other job.** Once the loss has been charged, each capital account says what that partner is still owed. The cash left after the creditors equals the total of the two accounts, so paying each partner the account balance uses up the cash exactly.\n\n**Why not 60:40 again?** Bear has already carried 60% of the loss. Giving Bear 60% of the cash as well would mix up two different things: how results are shared, and how much each partner has in the business.\n\n**The liabilities seem to be missing from the question.** They were paid in full, so they affect neither the loss nor the balances. Creditors are paid from cash, and the amount left matches total capital.\n\nOn the exam, a choice with $60,000 and $40,000 will almost always be offered. It has the right total, which makes it look safe. Work out each partner's ending capital instead, and check that each payment brings that account to zero.",
+          "text": "Before the sale, the business owes Bear $80,000 and Polar $70,000. The assets then sell for $50,000 less than the books said, and the partners have to bear that. By agreement, 60% of it is Bear's and 40% is Polar's.\n\n**The ratio does one job.** It divides the loss: $30,000 and $20,000. After that, both balances happen to be $50,000. The equal amounts are a coincidence of these numbers. They are not a rule.\n\n**The balances do the other job.** Once the loss has been charged, each capital account says what that partner is still owed. The cash left after the creditors equals the total of the two accounts, so paying each partner the account balance uses up the cash exactly.\n\n**Why not 60:40 again?** Bear has already carried 60% of the loss. Giving Bear 60% of the cash as well would mix up two different things: how results are shared, and how much each partner has in the business.\n\n**The liabilities seem to be missing from the question.** They were paid in full, so they affect neither the loss nor the balances. Creditors are paid from cash, and the amount left matches total capital.\n\nOn the exam, a choice with $60,000 and $40,000 may be offered. It has the right total, which makes it look safe. Work out each partner's ending capital instead, and check that each payment brings that account to zero.",
           "followups": [
             "What if the assets had sold for $230,000?",
             "What if the loss had been $150,000?",
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.liquidation-distribution.card-steps.v2",
+          "id": "far-partnerships.liquidation-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss on the sale.** $200,000 book value - $150,000 received = **$50,000**.\n2. **Share it 60:40.** Bear: $50,000 × 60% = $30,000. Polar: $50,000 × 40% = $20,000.\n3. **Update the capital balances.** Bear: $80,000 - $30,000 = **$50,000**. Polar: $70,000 - $20,000 = **$50,000**.\n4. **Find the cash that is left.** After the creditors are paid, cash must equal total capital: $80,000 + $70,000 - $50,000 = $100,000.\n5. **Pay the balances.** $50,000 to Bear and $50,000 to Polar, which uses all $100,000 and brings both accounts to zero.\n\nThe most common mistake is to divide the $100,000 by the profit ratio: **$60,000** to Bear and **$40,000** to Polar. Bear's account would then end $10,000 below zero, and Polar's would still show $10,000 owed. The ratio divides gains and losses. The balances divide the cash.",
+          "text": "1. **Find the loss on the sale.** $200,000 book value - $150,000 received = **$50,000**.\n2. **Share it 60:40.** Bear: $50,000 × 60% = $30,000. Polar: $50,000 × 40% = $20,000.\n3. **Update the capital balances.** Bear: $80,000 - $30,000 = **$50,000**. Polar: $70,000 - $20,000 = **$50,000**.\n4. **Find the cash that is left.** After the creditors are paid, cash must equal total capital: $80,000 + $70,000 - $50,000 = $100,000.\n5. **Pay the balances.** $50,000 to Bear and $50,000 to Polar, which uses all $100,000 and brings both accounts to zero.\n\nAn easy mistake is to divide the $100,000 by the profit ratio: **$60,000** to Bear and **$40,000** to Polar. Bear's account would then end $10,000 below zero, and Polar's would still show $10,000 owed. The ratio divides gains and losses. The balances divide the cash.",
           "followups": [
             "What entry records the sale of the assets?",
             "What entry records the final payment?",
@@ -764,9 +764,9 @@
       ],
       "versions": {
         "far-partnerships.liquidation-distribution.card-plain": 1,
-        "far-partnerships.liquidation-distribution.card-steps": 2,
+        "far-partnerships.liquidation-distribution.card-steps": 3,
         "far-partnerships.liquidation-distribution.card-matters": 2,
-        "far-partnerships.liquidation-distribution.card-detail": 1
+        "far-partnerships.liquidation-distribution.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-partnerships.capital-deficiency.card-steps.v2",
+          "id": "far-partnerships.capital-deficiency.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the ratios of the partners who can pay.** Bear 50 and Polar 30, a total of 80 parts. Panda's 20 drops out.\n2. **Turn them into fractions.** Bear: 50/80 = 5/8. Polar: 30/80 = 3/8. They add to one, so the whole deficiency will be covered.\n3. **Share the deficiency.** Bear: $8,000 × 5/8 = **$5,000**. Polar: $8,000 × 3/8 = **$3,000**.\n4. **Record it,** which brings Panda's account to zero:\n\n```journal\nDr. Bear, Capital[e] 5,000\nDr. Polar, Capital[e] 3,000\nCr. Panda, Capital[e] 8,000\n```\n\n5. **Check.** $5,000 + $3,000 = $8,000. The cash left now equals the other two balances.\n\nThe most common mistake is to apply the original percentages: 50% and 30% of $8,000 are **$4,000 and $2,400**. That covers only $6,400 and leaves $1,600 with nobody. Splitting it equally, $4,000 each, covers the amount but ignores the agreed ratio.",
+          "text": "1. **Take the ratios of the partners who can pay.** Bear 50 and Polar 30, a total of 80 parts. Panda's 20 drops out.\n2. **Turn them into fractions.** Bear: 50/80 = 5/8. Polar: 30/80 = 3/8. They add to one, so the whole deficiency will be covered.\n3. **Share the deficiency.** Bear: $8,000 × 5/8 = **$5,000**. Polar: $8,000 × 3/8 = **$3,000**.\n4. **Record it,** which brings Panda's account to zero:\n\n```journal\nDr. Bear, Capital[e] 5,000\nDr. Polar, Capital[e] 3,000\nCr. Panda, Capital[e] 8,000\n```\n\n5. **Check.** $5,000 + $3,000 = $8,000. The cash left now equals the other two balances.\n\nAn easy mistake is to apply the original percentages: 50% and 30% of $8,000 are **$4,000 and $2,400**. That covers only $6,400 and leaves $1,600 with nobody. Splitting it equally, $4,000 each, covers the amount but ignores the agreed ratio.",
           "followups": [
             "What happens to the final cash distribution?",
             "How did Panda's balance become negative?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-partnerships.capital-deficiency.card-plain": 1,
-        "far-partnerships.capital-deficiency.card-steps": 2,
+        "far-partnerships.capital-deficiency.card-steps": 3,
         "far-partnerships.capital-deficiency.card-matters": 2,
         "far-partnerships.capital-deficiency.card-detail": 1
       }

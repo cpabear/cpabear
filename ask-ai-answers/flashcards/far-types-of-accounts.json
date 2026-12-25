@@ -54,9 +54,9 @@
       "hash": "9c9315425364",
       "answers": [
         {
-          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-detail.v1",
+          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-detail.v2",
           "preset": "card-detail",
-          "text": "A contra account pulls its related account down, and a premium pushes the liability up. That is why the answer is no, even though premium and discount appear in the same place on the balance sheet.\n\n**Where a premium comes from.** A company sells bonds for more than their face value, usually because they pay more interest than investors could get elsewhere. Buyers hand over the face value plus something extra. The books start the debt at the full amount received, so the extra sits beside Bonds Payable and is added to it.\n\n**How the balance settles it.** Compare each account with Bonds Payable, which has a credit balance:\n\n- **Premium on Bonds Payable** has a credit balance, the same side. It adds, so the carrying amount is above face value. \"Adjunct\" means joined to something as an addition.\n- **Discount on Bonds Payable** has a debit balance, the opposite side. It subtracts, so the carrying amount is below face value. This is the usual contra-liability, and a discount on a note payable works the same way.\n\nThe test works for any account. If its balance is on the same side as the account it goes with, it adds. If it is on the opposite side, it is a contra account.\n\nOn the exam, the trap is the pairing. \"Premium and discount\" sound like two versions of one thing, so a wrong choice often labels both as contra-liabilities, or gives the premium a debit balance.",
+          "text": "A contra account pulls its related account down, and a premium pushes the liability up. That is why the answer is no, even though premium and discount appear in the same place on the balance sheet.\n\n**Where a premium comes from.** A company sells bonds for more than their face value, usually because they pay more interest than investors could get elsewhere. Buyers hand over the face value plus something extra. The books start the debt at the full amount received, so the extra sits beside Bonds Payable and is added to it.\n\n**How the balance settles it.** Compare each account with Bonds Payable, which has a credit balance:\n\n- **Premium on Bonds Payable** has a credit balance, the same side. It adds, so the carrying amount is above face value. \"Adjunct\" means joined to something as an addition.\n- **Discount on Bonds Payable** has a debit balance, the opposite side. It subtracts, so the carrying amount is below face value. This is the usual contra-liability, and a discount on a note payable works the same way.\n\nThe test works for any account. If its balance is on the same side as the account it goes with, it adds. If it is on the opposite side, it is a contra account.\n\nOn the exam, the trap is the pairing. \"Premium and discount\" sound like two versions of one thing, so a wrong choice may label both as contra-liabilities, or give the premium a debit balance.",
           "followups": [
             "Are contra-liability accounts permanent or temporary?",
             "Which other contra accounts have debit balances?",
@@ -94,7 +94,7 @@
         "far-types-of-accounts.bond-premium-is-adjunct.card-plain": 1,
         "far-types-of-accounts.bond-premium-is-adjunct.card-example": 2,
         "far-types-of-accounts.bond-premium-is-adjunct.card-matters": 3,
-        "far-types-of-accounts.bond-premium-is-adjunct.card-detail": 1
+        "far-types-of-accounts.bond-premium-is-adjunct.card-detail": 2
       }
     },
     {
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-types-of-accounts.net-income-from-change-in-equity.card-steps.v2",
+          "id": "far-types-of-accounts.net-income-from-change-in-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the change in equity.** Equity is what is left of assets after liabilities, so its change is $120,000 - $50,000 = $70,000. This is the total that owners and income together must explain.\n2. **Take out what the owners put in.** The $40,000 raised equity but was not earned: $70,000 - $40,000 = $30,000.\n3. **Add back what the owners took out.** The $25,000 lowered equity but was not an expense, so the business must have earned it first: $30,000 + $25,000 = **$55,000**.\n4. **Check by going forward.** Start with contributions, add income, and subtract withdrawals: $40,000 + $55,000 - $25,000 = $70,000. That matches step 1, so the signs are right.\n\nThe most common mistake is swapping the signs in steps 2 and 3, because contributions feel like an addition. That gives $70,000 + $40,000 - $25,000 = $85,000. Run it forward and it fails: $40,000 + $85,000 - $25,000 = $100,000, not $70,000.\n\nStopping after step 2 is the next most common. It gives $30,000, as if the withdrawals were a cost of running the business.",
+          "text": "1. **Find the change in equity.** Equity is what is left of assets after liabilities, so its change is $120,000 - $50,000 = $70,000. This is the total that owners and income together must explain.\n2. **Take out what the owners put in.** The $40,000 raised equity but was not earned: $70,000 - $40,000 = $30,000.\n3. **Add back what the owners took out.** The $25,000 lowered equity but was not an expense, so the business must have earned it first: $30,000 + $25,000 = **$55,000**.\n4. **Check by going forward.** Start with contributions, add income, and subtract withdrawals: $40,000 + $55,000 - $25,000 = $70,000. That matches step 1, so the signs are right.\n\nAn easy mistake is swapping the signs in steps 2 and 3, because contributions feel like an addition. That gives $70,000 + $40,000 - $25,000 = $85,000. Run it forward and it fails: $40,000 + $85,000 - $25,000 = $100,000, not $70,000.\n\nStopping after step 2 is another. It gives $30,000, as if the withdrawals were a cost of running the business.",
           "followups": [
             "What if liabilities rose by more than assets?",
             "How would dividends of a corporation fit into this?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-types-of-accounts.net-income-from-change-in-equity.card-plain": 1,
-        "far-types-of-accounts.net-income-from-change-in-equity.card-steps": 2,
+        "far-types-of-accounts.net-income-from-change-in-equity.card-steps": 3,
         "far-types-of-accounts.net-income-from-change-in-equity.card-matters": 2,
         "far-types-of-accounts.net-income-from-change-in-equity.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "cf6641f32001",
       "answers": [
         {
-          "id": "far-types-of-accounts.contra-revenue-list.card-detail.v1",
+          "id": "far-types-of-accounts.contra-revenue-list.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both accounts record money the company billed but will not keep. Each covers a different reason for the reduction:\n\n- **Sales Returns and Allowances.** A return means the customer sent the goods back. An allowance means the customer kept damaged or wrong goods in exchange for a lower price.\n- **Sales Discounts.** The customer paid early and earned a small reduction in the price.\n\n**Why the balance is a debit.** Revenue has a credit balance. A reduction has to build up on the opposite side, so debits increase these accounts.\n\n**Where they appear.** They are income statement accounts. Gross sales less returns, allowances, and discounts equals net sales, and net sales is the figure the income statement reports. Because they measure one year, they are closed at year-end along with revenue.\n\n**What does not belong.** The test is whether the item lowers the price the customer pays. Freight to deliver goods (freight-out) and sales commissions do not. The customer pays the same amount either way, and the company pays someone else to help make the sale. Those are expenses, reported below net sales.\n\nThis is the distinction to know best for the exam. A question lists gross sales, returns, discounts, freight-out, and commissions, then asks for net sales. The last two are there to be left out. Another trap is calling these accounts expenses because they have debit balances. They share the balance, but not the place on the income statement.",
+          "text": "Both accounts record money the company billed but will not keep. Each covers a different reason for the reduction:\n\n- **Sales Returns and Allowances.** A return means the customer sent the goods back. An allowance means the customer kept damaged or wrong goods in exchange for a lower price.\n- **Sales Discounts.** The customer paid early and earned a small reduction in the price.\n\n**Why the balance is a debit.** Revenue has a credit balance. A reduction has to build up on the opposite side, so debits increase these accounts.\n\n**Where they appear.** They are income statement accounts. Gross sales less returns, allowances, and discounts equals net sales, and net sales is the figure the income statement reports. Because they measure one year, they are closed at year-end along with revenue.\n\n**What does not belong.** The test is whether the item lowers the price the customer pays. Freight to deliver goods (freight-out) and sales commissions do not. The customer pays the same amount either way, and the company pays someone else to help make the sale. Those are expenses, reported below net sales.\n\nThis is the distinction to know best for the exam. A question may list gross sales, returns, discounts, freight-out, and commissions, then ask for net sales. Leave out the last two. Another trap is calling these accounts expenses because they have debit balances. They share the balance, but not the place on the income statement.",
           "followups": [
             "What entry records an allowance for damaged goods?",
             "Which side of a contra-revenue account is used to close it?",
@@ -190,7 +190,7 @@
         "far-types-of-accounts.contra-revenue-list.card-plain": 1,
         "far-types-of-accounts.contra-revenue-list.card-example": 2,
         "far-types-of-accounts.contra-revenue-list.card-matters": 2,
-        "far-types-of-accounts.contra-revenue-list.card-detail": 1
+        "far-types-of-accounts.contra-revenue-list.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "989aca821ff3",
       "answers": [
         {
-          "id": "far-types-of-accounts.closing-entry-directions.card-detail.v1",
+          "id": "far-types-of-accounts.closing-entry-directions.card-detail.v2",
           "preset": "card-detail",
-          "text": "To empty an account, record its balance on the opposite side. Everything on the card follows from that one idea, so you only need each account's normal balance.\n\n- **Revenues and gains** have credit balances. A debit brings them to zero.\n- **Expenses and losses** have debit balances. A credit brings them to zero.\n- **Contra-revenue accounts,** such as Sales Returns and Allowances, have debit balances, so they are credited. They are the ones most often put on the wrong side, because their names contain the word \"sales.\"\n\n**Where the difference goes.** If the debits to revenues and gains are larger, the year made a profit, and the entry needs a credit to balance. That credit goes to retained earnings and raises it. In a loss year the balancing amount is a debit, and retained earnings falls.\n\n**What Income Summary does.** Many companies close everything to this clearing account first. After those entries its balance equals net income, or a net loss. One more entry moves that balance to retained earnings and leaves Income Summary at zero. The result is the same with or without it.\n\n**Dividends are separate.** They have a debit balance, so they are credited too, but the debit goes straight to retained earnings. They never pass through Income Summary, because a payout to owners is not part of income.\n\nA debit to revenue here does not cancel any sales. It moves the year's result to where past profits are kept.",
+          "text": "To empty an account, record its balance on the opposite side. Everything on the card follows from that one idea, so you only need each account's normal balance.\n\n- **Revenues and gains** have credit balances. A debit brings them to zero.\n- **Expenses and losses** have debit balances. A credit brings them to zero.\n- **Contra-revenue accounts,** such as Sales Returns and Allowances, have debit balances, so they are credited. They are easy to put on the wrong side, because their names contain the word \"sales.\"\n\n**Where the difference goes.** If the debits to revenues and gains are larger, the year made a profit, and the entry needs a credit to balance. That credit goes to retained earnings and raises it. In a loss year the balancing amount is a debit, and retained earnings falls.\n\n**What Income Summary does.** Many companies close everything to this clearing account first. After those entries its balance equals net income, or a net loss. One more entry moves that balance to retained earnings and leaves Income Summary at zero. The result is the same with or without it.\n\n**Dividends are separate.** They have a debit balance, so they are credited too, but the debit goes straight to retained earnings. They never pass through Income Summary, because a payout to owners is not part of income.\n\nA debit to revenue here does not cancel any sales. It moves the year's result to where past profits are kept.",
           "followups": [
             "Which accounts are left open after closing?",
             "How does a partnership close its drawings accounts?",
@@ -334,7 +334,7 @@
         "far-types-of-accounts.closing-entry-directions.card-plain": 1,
         "far-types-of-accounts.closing-entry-directions.card-example": 2,
         "far-types-of-accounts.closing-entry-directions.card-matters": 2,
-        "far-types-of-accounts.closing-entry-directions.card-detail": 1
+        "far-types-of-accounts.closing-entry-directions.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-types-of-accounts.retained-earnings-after-closing.card-steps.v2",
+          "id": "far-types-of-accounts.retained-earnings-after-closing.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find net income.** Revenues and gains add, and expenses subtract: $400,000 - $330,000 + $5,000 = $75,000. This is the amount that closing the income accounts moves into retained earnings.\n2. **Add it to the beginning balance.** The $90,000 is what the company kept from earlier years, and a permanent account carries forward: $90,000 + $75,000 = $165,000.\n3. **Subtract dividends.** They are closed directly to retained earnings, because they go to owners and are not a cost: $165,000 - $30,000 = **$135,000**.\n4. **Check the change.** Retained earnings rose by $135,000 - $90,000 = $45,000, which equals net income of $75,000 less dividends of $30,000.\n\nThe most common wrong amount is **$130,000**, from leaving out the gain because it is not revenue: $90,000 + $400,000 - $330,000 - $30,000. Gains are part of net income, so the $5,000 belongs.\n\nA second mistake is harder to see. Treating dividends as an expense still ends at $135,000, but it makes net income $45,000. If the question goes on to ask for net income, that answer is wrong.",
+          "text": "1. **Find net income.** Revenues and gains add, and expenses subtract: $400,000 - $330,000 + $5,000 = $75,000. This is the amount that closing the income accounts moves into retained earnings.\n2. **Add it to the beginning balance.** The $90,000 is what the company kept from earlier years, and a permanent account carries forward: $90,000 + $75,000 = $165,000.\n3. **Subtract dividends.** They are closed directly to retained earnings, because they go to owners and are not a cost: $165,000 - $30,000 = **$135,000**.\n4. **Check the change.** Retained earnings rose by $135,000 - $90,000 = $45,000, which equals net income of $75,000 less dividends of $30,000.\n\nOne wrong amount to watch for is **$130,000**, from leaving out the gain because it is not revenue: $90,000 + $400,000 - $330,000 - $30,000. Gains are part of net income, so the $5,000 belongs.\n\nA second mistake is harder to see. Treating dividends as an expense still ends at $135,000, but it makes net income $45,000. If the question goes on to ask for net income, that answer is wrong.",
           "followups": [
             "What if the $5,000 were a loss instead?",
             "What closing entries lead to this balance?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-types-of-accounts.retained-earnings-after-closing.card-plain": 1,
-        "far-types-of-accounts.retained-earnings-after-closing.card-steps": 2,
+        "far-types-of-accounts.retained-earnings-after-closing.card-steps": 3,
         "far-types-of-accounts.retained-earnings-after-closing.card-matters": 2,
         "far-types-of-accounts.retained-earnings-after-closing.card-detail": 1
       }

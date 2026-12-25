@@ -54,9 +54,9 @@
       "hash": "83de6e8cabf7",
       "answers": [
         {
-          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-detail.v1",
+          "id": "bar-fund-balances-and-components.nonspendable-amounts.card-detail.v2",
           "preset": "card-detail",
-          "text": "Nonspendable covers two different situations: resources that cannot be handed over as payment, and money that somebody has said must never be used up.\n\n**Not in spendable form.** The value is real, but it is not cash, and it cannot pay a bill now.\n\n- Inventory, such as road salt or office supplies.\n- Prepaid items, such as next year's insurance.\n- Long-term receivables and property held for resale. These may turn into cash later, but not soon.\n\n**Required to be kept intact.** Here the resource may well be cash or investments. A donor's terms or a law says that the principal must last forever. The main case is a permanent fund. Its **earnings** are usually spendable, so they are not in this category.\n\n**An exception to know.** Look ahead to the money that a long-term receivable, or property held for resale, will bring in. If that money is already restricted, committed, or assigned, the amount goes in that classification and not in nonspendable.\n\n**The label can end.** When the salt is spread on the roads or the insurance period passes, that part of the balance is gone. The principal of a permanent fund keeps its label.\n\nOn the exam, take the nonspendable amounts out first, before you look at any constraint. The common error is to leave inventory in unassigned because \"the city can use it.\" It can use the supplies, but it cannot pay anyone with them.",
+          "text": "Nonspendable covers two different situations: resources that cannot be handed over as payment, and money that somebody has said must never be used up.\n\n**Not in spendable form.** The value is real, but it is not cash, and it cannot pay a bill now.\n\n- Inventory, such as road salt or office supplies.\n- Prepaid items, such as next year's insurance.\n- Long-term receivables and property held for resale. These may turn into cash later, but not soon.\n\n**Required to be kept intact.** Here the resource may well be cash or investments. A donor's terms or a law says that the principal must last forever. The main case is a permanent fund. Its **earnings** are usually spendable, so they are not in this category.\n\n**An exception to know.** Look ahead to the money that a long-term receivable, or property held for resale, will bring in. If that money is already restricted, committed, or assigned, the amount goes in that classification and not in nonspendable.\n\n**The label can end.** When the salt is spread on the roads or the insurance period passes, that part of the balance is gone. The principal of a permanent fund keeps its label.\n\nOn the exam, take the nonspendable amounts out first, before you look at any constraint. An easy error is to leave inventory in unassigned because \"the city can use it.\" It can use the supplies, but it cannot pay anyone with them.",
           "followups": [
             "How are a permanent fund's earnings classified?",
             "What entry records year-end inventory in fund balance?",
@@ -94,7 +94,7 @@
         "bar-fund-balances-and-components.nonspendable-amounts.card-plain": 1,
         "bar-fund-balances-and-components.nonspendable-amounts.card-example": 2,
         "bar-fund-balances-and-components.nonspendable-amounts.card-matters": 3,
-        "bar-fund-balances-and-components.nonspendable-amounts.card-detail": 1
+        "bar-fund-balances-and-components.nonspendable-amounts.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-fund-balances-and-components.spending-order-computation.card-steps.v2",
+          "id": "bar-fund-balances-and-components.spending-order-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Use the restricted money.** The policy says that it goes first. All $30,000 is used, and $100,000 - $30,000 = $70,000 is still to be paid.\n2. **Use the committed money.** It is first in GASB 54's default order for unrestricted amounts. All $50,000 is used, and $70,000 - $50,000 = $20,000 is left to pay.\n3. **Take the rest from assigned.** Only **$20,000** of the $60,000 is needed, so $60,000 - $20,000 = $40,000 remains.\n4. **Check.** $30,000 + $50,000 + $20,000 = $100,000.\n\nThe most common mistake is to run the default order backward and take assigned before committed. After the $30,000, that would use all $60,000 of assigned and only $10,000 of committed. The total still comes to $100,000, so the check in step 4 does not catch it. Remember the direction instead: the harder the money is to release, the sooner it is used.",
+          "text": "1. **Use the restricted money.** The policy says that it goes first. All $30,000 is used, and $100,000 - $30,000 = $70,000 is still to be paid.\n2. **Use the committed money.** It is first in GASB 54's default order for unrestricted amounts. All $50,000 is used, and $70,000 - $50,000 = $20,000 is left to pay.\n3. **Take the rest from assigned.** Only **$20,000** of the $60,000 is needed, so $60,000 - $20,000 = $40,000 remains.\n4. **Check.** $30,000 + $50,000 + $20,000 = $100,000.\n\nAn easy mistake is to run the default order backward and take assigned before committed. After the $30,000, that would use all $60,000 of assigned and only $10,000 of committed. The total still comes to $100,000, so the check in step 4 does not catch it. Remember the direction instead: the harder the money is to release, the sooner it is used.",
           "followups": [
             "What if the bill were only $25,000?",
             "What if the bill were $160,000?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-fund-balances-and-components.spending-order-computation.card-plain": 1,
-        "bar-fund-balances-and-components.spending-order-computation.card-steps": 2,
+        "bar-fund-balances-and-components.spending-order-computation.card-steps": 3,
         "bar-fund-balances-and-components.spending-order-computation.card-matters": 3,
         "bar-fund-balances-and-components.spending-order-computation.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-fund-balances-and-components.year-end-reclassification.card-steps.v2",
+          "id": "bar-fund-balances-and-components.year-end-reclassification.card-steps.v3",
           "preset": "card-steps",
-          "text": "Fund balance accounts have credit balances, so an increase is a credit and a decrease is a debit.\n\n1. **Lower committed.** The $80,000 has been spent and is no longer set aside: debit $80,000.\n2. **Raise nonspendable.** Supplies grew by $15,000, and they are not in spendable form: credit $15,000.\n3. **Send the difference to unassigned.** The debits are larger, so the balance is a credit: $80,000 - $15,000 = **$65,000**.\n\n```journal\nDr. Fund Balance (Committed)[e] 80,000\nCr. Fund Balance (Nonspendable)[e] 15,000\nCr. Fund Balance (Unassigned)[e] 65,000\n```\n\n4. **Check.** Credits of $15,000 + $65,000 = $80,000 equal the debit, so the total does not change.\n\nThe most common mistake is to add the two changes and credit unassigned for $95,000. The entry would then be out of balance by $30,000. Another is to post the ending balances in place of the changes, although each account already holds last year's amount.",
+          "text": "Fund balance accounts have credit balances, so an increase is a credit and a decrease is a debit.\n\n1. **Lower committed.** The $80,000 has been spent and is no longer set aside: debit $80,000.\n2. **Raise nonspendable.** Supplies grew by $15,000, and they are not in spendable form: credit $15,000.\n3. **Send the difference to unassigned.** The debits are larger, so the balance is a credit: $80,000 - $15,000 = **$65,000**.\n\n```journal\nDr. Fund Balance (Committed)[e] 80,000\nCr. Fund Balance (Nonspendable)[e] 15,000\nCr. Fund Balance (Unassigned)[e] 65,000\n```\n\n4. **Check.** Credits of $15,000 + $65,000 = $80,000 equal the debit, so the total does not change.\n\nAn easy mistake is to add the two changes and credit unassigned for $95,000. The entry would then be out of balance by $30,000. Another is to post the ending balances in place of the changes, although each account already holds last year's amount.",
           "followups": [
             "What if nonspendable had to fall by $15,000?",
             "Why is activity closed to unassigned first?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-fund-balances-and-components.year-end-reclassification.card-plain": 1,
-        "bar-fund-balances-and-components.year-end-reclassification.card-steps": 2,
+        "bar-fund-balances-and-components.year-end-reclassification.card-steps": 3,
         "bar-fund-balances-and-components.year-end-reclassification.card-matters": 2,
         "bar-fund-balances-and-components.year-end-reclassification.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-fund-balances-and-components.classifying-a-general-fund.card-steps.v2",
+          "id": "bar-fund-balances-and-components.classifying-a-general-fund.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out nonspendable.** The inventory cannot be used to pay anyone: $1,000,000 - $30,000 = $970,000.\n2. **Take out restricted.** The state controls the use of the $150,000 grant: $970,000 - $150,000 = $820,000.\n3. **Take out committed.** The $300,000 was set by ordinance, the council's formal action: $820,000 - $300,000 = $520,000.\n4. **Take out assigned.** The $70,000 already has a purpose: $520,000 - $70,000 = **$450,000 unassigned**.\n5. **Check.** $30,000 + $150,000 + $300,000 + $70,000 + $450,000 = $1,000,000.\n\nThe most common mistake is to leave the inventory in, which gives $480,000. Supplies feel like something that the city can use, and it can, but it cannot spend them. A second one is to leave out the ordinance because \"the council can change its mind,\" which gives $750,000. Until it does, the amount is committed.",
+          "text": "1. **Take out nonspendable.** The inventory cannot be used to pay anyone: $1,000,000 - $30,000 = $970,000.\n2. **Take out restricted.** The state controls the use of the $150,000 grant: $970,000 - $150,000 = $820,000.\n3. **Take out committed.** The $300,000 was set by ordinance, the council's formal action: $820,000 - $300,000 = $520,000.\n4. **Take out assigned.** The $70,000 already has a purpose: $520,000 - $70,000 = **$450,000 unassigned**.\n5. **Check.** $30,000 + $150,000 + $300,000 + $70,000 + $450,000 = $1,000,000.\n\nAn easy mistake is to leave the inventory in, which gives $480,000. Supplies feel like something that the city can use, and it can, but it cannot spend them. A second one is to leave out the ordinance because \"the council can change its mind,\" which gives $750,000. Until it does, the amount is committed.",
           "followups": [
             "What if an informal rainy day amount were listed?",
             "What if the council repealed the ordinance before year-end?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-fund-balances-and-components.classifying-a-general-fund.card-plain": 1,
-        "bar-fund-balances-and-components.classifying-a-general-fund.card-steps": 2,
+        "bar-fund-balances-and-components.classifying-a-general-fund.card-steps": 3,
         "bar-fund-balances-and-components.classifying-a-general-fund.card-matters": 2,
         "bar-fund-balances-and-components.classifying-a-general-fund.card-detail": 1
       }

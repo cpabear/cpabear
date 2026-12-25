@@ -438,9 +438,9 @@
       "hash": "3e34aa2e2534",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-detail.v1",
+          "id": "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two facts make the payment stand out, and neither of them proves that anything illegal happened.\n\n- **The size.** 12% ÷ 4% = 3 times the usual rate. A commission that is excessive compared with what the entity ordinarily pays is a listed indicator.\n- **The description.** Nobody has said what the agent did. Payment for unspecified services is another.\n\nThe setting adds weight. When the customer is a foreign government, part of a commission can be passed to an official to win the deal. That would violate anti-corruption law such as the FCPA.\n\n**What the auditor does next.** It starts with an understanding of the payment: who the agent is, what the contract says, what work was done, who approved the rate, and why it was higher. Then it obtains the information it needs to evaluate the possible effect on the statements, such as fines, the loss of the contract, or a required disclosure.\n\n**What comes later.** Discussing the matter with a suitable level of management, telling those charged with governance unless it is clearly inconsequential, and considering what it means for the rest of the audit.\n\nThe FCPA has no direct effect on amounts in the statements. That does not let the auditor pass over the payment. The limited duty for such laws concerns searching for violations. Once a sign has been found, it has to be followed up.\n\nThe exam's wrong choices jump ahead: withdraw at once, report to a regulator, or modify the opinion.",
+          "text": "Two facts make the payment stand out, and neither of them proves that anything illegal happened.\n\n- **The size.** 12% ÷ 4% = 3 times the usual rate. A commission that is excessive compared with what the entity ordinarily pays is a listed indicator.\n- **The description.** Nobody has said what the agent did. Payment for unspecified services is another.\n\nThe setting adds weight. When the customer is a foreign government, part of a commission can be passed to an official to win the deal. That would violate anti-corruption law such as the FCPA.\n\n**What the auditor does next.** It starts with an understanding of the payment: who the agent is, what the contract says, what work was done, who approved the rate, and why it was higher. Then it obtains the information it needs to evaluate the possible effect on the statements, such as fines, the loss of the contract, or a required disclosure.\n\n**What comes later.** Discussing the matter with a suitable level of management, telling those charged with governance unless it is clearly inconsequential, and considering what it means for the rest of the audit.\n\nThe FCPA has no direct effect on amounts in the statements. That does not let the auditor pass over the payment. The limited duty for such laws concerns searching for violations. Once a sign has been found, it has to be followed up.\n\nOn the exam, a wrong choice may jump ahead: withdraw at once, report to a regulator, or modify the opinion.",
           "followups": [
             "When would the auditor consider withdrawing?",
             "May the auditor report the payment to outsiders?",
@@ -478,7 +478,7 @@
         "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-plain": 2,
         "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-example": 2,
         "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-matters": 2,
-        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-detail": 1
+        "aud-compliance-with-laws-and-regulations.indicators-of-noncompliance.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "3e36deb5b53b",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-detail.v1",
+          "id": "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-detail.v2",
           "preset": "card-detail",
-          "text": "The company gets the first chance to tell the SEC, and the auditor is the backup. Both have very little time.\n\n**The board's day.** Once it receives the auditor's report, the board has one business day to notify the SEC. In that same period, it must give the auditor a copy of the notice. The copy is the proof. A phone call that says \"we are taking care of it\" is not.\n\n**The auditor's day.** If no copy arrives by the end of that business day, the auditor furnishes its own report to the SEC, within one business day after the failure. It does not wait for the next board meeting or send a reminder first.\n\n**Resignation.** The auditor may resign, but that does not end the duty. The report must still go to the SEC within the same time. Otherwise an auditor could leave quietly, and investors would never learn the reason.\n\nThis is one of the few exceptions to client confidentiality, and it applies only to issuers.\n\nTwo details matter on the exam. The period is counted in *business* days, so a weekend or a federal holiday does not count. And the first duty to notify belongs to the board, not to the auditor or the audit committee. Wrong choices often have the auditor go to the SEC as soon as it finds the act, or give the board a longer period, such as 30 or 60 days.",
+          "text": "The company gets the first chance to tell the SEC, and the auditor is the backup. Both have very little time.\n\n**The board's day.** Once it receives the auditor's report, the board has one business day to notify the SEC. In that same period, it must give the auditor a copy of the notice. The copy is the proof. A phone call that says \"we are taking care of it\" is not.\n\n**The auditor's day.** If no copy arrives by the end of that business day, the auditor furnishes its own report to the SEC, within one business day after the failure. It does not wait for the next board meeting or send a reminder first.\n\n**Resignation.** The auditor may resign, but that does not end the duty. The report must still go to the SEC within the same time. Otherwise an auditor could leave quietly, and investors would never learn the reason.\n\nThis is one of the few exceptions to client confidentiality, and it applies only to issuers.\n\nTwo details matter on the exam. The period is counted in *business* days, so a weekend or a federal holiday does not count. And the first duty to notify belongs to the board, not to the auditor or the audit committee. A wrong choice may have the auditor go to the SEC as soon as it finds the act, or give the board a longer period, such as 30 or 60 days.",
           "followups": [
             "What three conditions lead to the report to the board?",
             "Who hears about the illegal act first?",
@@ -862,7 +862,7 @@
         "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-plain": 1,
         "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-example": 2,
         "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-matters": 2,
-        "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-detail": 1
+        "aud-compliance-with-laws-and-regulations.section-10a-deadline.card-detail": 2
       }
     },
     {
@@ -1014,9 +1014,9 @@
       "hash": "c4b4d29cea5b",
       "answers": [
         {
-          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-detail.v1",
+          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-detail.v2",
           "preset": "card-detail",
-          "text": "A probable fine is already a cost of what has happened, so the statements have to show it now, even though the exact bill is unknown. The question is how much of it to record and how much to describe.\n\n**Why the minimum.** When one amount in a range is the best estimate, the entity accrues that amount. When no amount is better than another, ASC 450 calls for the low end. Kodiak will pay at least $200,000 on any outcome in the range. Anything above that is uncertain, so it goes into the notes and not into the liability.\n\n**Why there is still a misstatement.** Kodiak did accrue something, but $50,000 is below even the lowest possible outcome. It is not an acceptable estimate at all. The auditor compares what was recorded with what ASC 450 requires, and the difference is the misstatement.\n\n**The disclosure is a separate requirement.** Readers need to know that the loss could be up to $500,000 above the accrual. If Kodiak fixes the amount but leaves out the note, a misstatement remains.\n\nIf the errors are material and management will not correct them, the opinion is qualified or adverse.\n\nTwo traps come up on the exam. One is to accrue the midpoint, which ASC 450 does not use. The other is to accrue nothing because the amount is \"only a range\". A range is enough to make a loss reasonably estimable.",
+          "text": "A probable fine is already a cost of what has happened, so the statements have to show it now, even though the exact bill is unknown. The question is how much of it to record and how much to describe.\n\n**Why the minimum.** When one amount in a range is the best estimate, the entity accrues that amount. When no amount is better than another, ASC 450 calls for the low end. Kodiak will pay at least $200,000 on any outcome in the range. Anything above that is uncertain, so it goes into the notes and not into the liability.\n\n**Why there is still a misstatement.** Kodiak did accrue something, but $50,000 is below even the lowest possible outcome. It is not an acceptable estimate at all. The auditor compares what was recorded with what ASC 450 requires, and the difference is the misstatement.\n\n**The disclosure is a separate requirement.** Readers need to know that the loss could be up to $500,000 above the accrual. If Kodiak fixes the amount but leaves out the note, a misstatement remains.\n\nIf the errors are material and management will not correct them, the opinion is qualified or adverse.\n\nOn the exam, watch for two traps. One is to accrue the midpoint, which ASC 450 does not use. The other is to accrue nothing because the amount is \"only a range\". A range is enough to make a loss reasonably estimable.",
           "followups": [
             "What if Kodiak could not estimate even a range?",
             "What if the fine were only reasonably possible?",
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps.v3",
+          "id": "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Decide whether to accrue.** The fine is probable, and a range of $200,000 to $700,000 can be estimated. Both conditions are met, so Kodiak needs a liability.\n2. **Pick the amount.** No figure in the range is more likely than another, so the accrual is the minimum, $200,000.\n3. **Compare it with the books.** $200,000 required - $50,000 recorded = **$150,000**. The liability and the expense are both understated, so income before tax is overstated by $150,000.\n4. **Work out the disclosure.** Kodiak also has to describe the loss that could come on top of the accrual: $700,000 - $200,000 = up to **$500,000** more. Measure it from the $200,000 that should be accrued, not from the $50,000 on the books.\n\nThe most common mistake is to accrue the midpoint of the range. That gives ($200,000 + $700,000) ÷ 2 = $450,000, and a misstatement of $450,000 - $50,000 = $400,000, which is $250,000 too much. A midpoint counts only if it is the best estimate, and the card says that no amount is.",
+          "text": "1. **Decide whether to accrue.** The fine is probable, and a range of $200,000 to $700,000 can be estimated. Both conditions are met, so Kodiak needs a liability.\n2. **Pick the amount.** No figure in the range is more likely than another, so the accrual is the minimum, $200,000.\n3. **Compare it with the books.** $200,000 required - $50,000 recorded = **$150,000**. The liability and the expense are both understated, so income before tax is overstated by $150,000.\n4. **Work out the disclosure.** Kodiak also has to describe the loss that could come on top of the accrual: $700,000 - $200,000 = up to **$500,000** more. Measure it from the $200,000 that should be accrued, not from the $50,000 on the books.\n\nA mistake to avoid is accruing the midpoint of the range. That gives ($200,000 + $700,000) ÷ 2 = $450,000, and a misstatement of $450,000 - $50,000 = $400,000, which is $250,000 too much. A midpoint counts only if it is the best estimate, and the card says that no amount is.",
           "followups": [
             "What entry would correct Kodiak's books?",
             "Is a missing disclosure a misstatement too?",
@@ -1052,9 +1052,9 @@
       ],
       "versions": {
         "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-plain": 1,
-        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps": 3,
+        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-steps": 4,
         "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-matters": 2,
-        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-detail": 1
+        "aud-compliance-with-laws-and-regulations.accruing-a-fine.card-detail": 2
       }
     },
     {

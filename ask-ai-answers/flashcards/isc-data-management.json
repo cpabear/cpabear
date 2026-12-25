@@ -534,9 +534,9 @@
       "hash": "cb8b16abdc93",
       "answers": [
         {
-          "id": "isc-data-management.fact-vs-dimension-table.card-detail.v1",
+          "id": "isc-data-management.fact-vs-dimension-table.card-detail.v2",
           "preset": "card-detail",
-          "text": "Take the sentence \"On May 3, the Boise store sold 4 tents to Ana Ruiz for $800.\" The numbers, 4 and $800, are the facts. When, where, what, and who are the dimensions.\n\n**Fact table.** It holds the measurements, one row for each event or summary, plus an ID code for each dimension. Rows are short, and there can be millions. A row that says \"date 503, product 17, store 4, quantity 6, $240\" means little without its companions.\n\n**Dimension tables.** Each explains one kind of ID. The product table says that 17 is a bamboo planter in the Garden category. These tables have far fewer rows and more descriptive columns.\n\nThe two work together in nearly every report. You **sum** columns from the fact table, and you **filter or group by** columns from the dimensions: \"total sales (fact) by region and month (dimensions).\" The ID codes are the link, and they work like foreign keys in any relational database.\n\nA quick test for any column is to ask whether adding it up over many rows makes sense. Adding sales amounts does. Adding ZIP codes or product IDs does not, so those belong with descriptions, even though they are made of digits.\n\nThat test answers many questions. The usual trap is a number that is really a label, such as a store number or a year. It is a dimension or a key, not a fact.",
+          "text": "Take the sentence \"On May 3, the Boise store sold 4 tents to Ana Ruiz for $800.\" The numbers, 4 and $800, are the facts. When, where, what, and who are the dimensions.\n\n**Fact table.** It holds the measurements, one row for each event or summary, plus an ID code for each dimension. Rows are short, and there can be millions. A row that says \"date 503, product 17, store 4, quantity 6, $240\" means little without its companions.\n\n**Dimension tables.** Each explains one kind of ID. The product table says that 17 is a bamboo planter in the Garden category. These tables have far fewer rows and more descriptive columns.\n\nThe two work together in nearly every report. You **sum** columns from the fact table, and you **filter or group by** columns from the dimensions: \"total sales (fact) by region and month (dimensions).\" The ID codes are the link, and they work like foreign keys in any relational database.\n\nA quick test for any column is to ask whether adding it up over many rows makes sense. Adding sales amounts does. Adding ZIP codes or product IDs does not, so those belong with descriptions, even though they are made of digits.\n\nThat test answers many questions. A trap to watch for is a number that is really a label, such as a store number or a year. It is a dimension or a key, not a fact.",
           "followups": [
             "What is a star schema?",
             "What does the grain of a fact table mean?",
@@ -574,7 +574,7 @@
         "isc-data-management.fact-vs-dimension-table.card-plain": 2,
         "isc-data-management.fact-vs-dimension-table.card-example": 2,
         "isc-data-management.fact-vs-dimension-table.card-matters": 3,
-        "isc-data-management.fact-vs-dimension-table.card-detail": 1
+        "isc-data-management.fact-vs-dimension-table.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "7eed9b9685d6",
       "answers": [
         {
-          "id": "isc-data-management.fact-table-grain.card-detail.v1",
+          "id": "isc-data-management.fact-table-grain.card-detail.v2",
           "preset": "card-detail",
-          "text": "The grain answers one question: what does a single row stand for? One line on one receipt is a fine grain. One store's sales for a whole day is a coarse one.\n\nIt works in one direction only.\n\n- **Summing up is always possible.** Sale lines add up to receipts, receipts to daily store totals, and days to months.\n- **Breaking down is never possible.** Once a day's sales are added into one number, the customers and products behind it are no longer in the table. No query can bring them back, however clever.\n\nA photograph works the same way. A picture taken from across the street shows the whole building, and enlarging it will not let you read the name on a doorbell.\n\nTo find a table's grain, look at the ID columns in each row. A row with a date and a store stands for a store's day. If there is no customer ID, the table cannot join to a customer dimension, so no report by customer is possible.\n\nA finer grain answers more questions and costs more storage. A coarser one is smaller and faster. Many companies keep the detail in the warehouse and coarser summaries in data marts.\n\nOn the exam, compare the question with the row. A wrong choice often suggests a new query, a faster server, or a different schema for a table that lacks the detail. None of these adds what was never stored. The answer is a table with a finer grain.",
+          "text": "The grain answers one question: what does a single row stand for? One line on one receipt is a fine grain. One store's sales for a whole day is a coarse one.\n\nIt works in one direction only.\n\n- **Summing up is always possible.** Sale lines add up to receipts, receipts to daily store totals, and days to months.\n- **Breaking down is never possible.** Once a day's sales are added into one number, the customers and products behind it are no longer in the table. No query can bring them back, however clever.\n\nA photograph works the same way. A picture taken from across the street shows the whole building, and enlarging it will not let you read the name on a doorbell.\n\nTo find a table's grain, look at the ID columns in each row. A row with a date and a store stands for a store's day. If there is no customer ID, the table cannot join to a customer dimension, so no report by customer is possible.\n\nA finer grain answers more questions and costs more storage. A coarser one is smaller and faster. Many companies keep the detail in the warehouse and coarser summaries in data marts.\n\nOn the exam, compare the question with the row. A wrong choice may suggest a new query, a faster server, or a different schema for a table that lacks the detail. None of these adds what was never stored. The answer is a table with a finer grain.",
           "followups": [
             "How does GROUP BY use the grain?",
             "What links a fact table to its dimensions?",
@@ -670,7 +670,7 @@
         "isc-data-management.fact-table-grain.card-plain": 1,
         "isc-data-management.fact-table-grain.card-example": 2,
         "isc-data-management.fact-table-grain.card-matters": 2,
-        "isc-data-management.fact-table-grain.card-detail": 1
+        "isc-data-management.fact-table-grain.card-detail": 2
       }
     },
     {
@@ -918,9 +918,9 @@
       "hash": "1f16e753d3cb",
       "answers": [
         {
-          "id": "isc-data-management.archive-vs-backup.card-detail.v1",
+          "id": "isc-data-management.archive-vs-backup.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both are copies kept somewhere else, and that is where the likeness ends. They exist for different days.\n\n**A backup is for the day the system fails.** It is a copy of current data, taken often, so that work can start again after a crash, a mistake, or an attack. Only the recent copies matter. Older ones are overwritten on a rotation, often within weeks.\n\n**An archive is for the day someone asks for an old record.** It holds the records themselves, moved out of active use and kept for the whole retention period. Two features make it usable:\n\n- **An index,** so that one invoice from six years ago can be found.\n- **Protection from change,** so that a court, tax authority, or auditor can trust that it is the original.\n\nNeither can do the other's job. A backup is a poor archive because it is overwritten, and because finding one old record means restoring a whole system. An archive is a poor backup because it holds closed records, not this morning's orders.\n\nMoving records to an archive also removes them from the live system, which keeps that system smaller and faster. A backup removes nothing.\n\nOn the exam, a company may say that it meets a seven-year retention rule because it backs up every night. Look for how long each backup is kept. If the copies are recycled after 60 days, the company has 60 days of history, however many backups it takes. The number of copies is not the same as the length of time.",
+          "text": "Both are kept apart from the live data, and that is where the likeness ends. They exist for different days.\n\n**A backup is for the day the system fails.** It is a copy of current data, taken often, so that work can start again after a crash, a mistake, or an attack. Only the recent copies matter. Older ones are overwritten on a rotation, often within weeks.\n\n**An archive is for the day someone asks for an old record.** It holds the records themselves, moved out of active use and kept for the whole retention period. Two features make it usable:\n\n- **An index,** so that one invoice from six years ago can be found.\n- **Protection from change,** so that a court, tax authority, or auditor can trust that it is the original.\n\nNeither can do the other's job. A backup is a poor archive because it is overwritten, and because finding one old record means restoring a whole system. An archive is a poor backup because it holds closed records, not this morning's orders.\n\nMoving records to an archive also removes them from the live system, which keeps that system smaller and faster. A backup removes nothing.\n\nOn the exam, a company may say that it meets a seven-year retention rule because it backs up every night. Look for how long each backup is kept. If the copies are recycled after 60 days, the company has 60 days of history, however many backups it takes. The number of copies is not the same as the length of time.",
           "followups": [
             "Which life cycle stage does an archive belong to?",
             "How does a legal hold affect rotating backups?",
@@ -958,7 +958,7 @@
         "isc-data-management.archive-vs-backup.card-plain": 1,
         "isc-data-management.archive-vs-backup.card-example": 2,
         "isc-data-management.archive-vs-backup.card-matters": 2,
-        "isc-data-management.archive-vs-backup.card-detail": 1
+        "isc-data-management.archive-vs-backup.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "a230ce960fd0",
       "answers": [
         {
-          "id": "isc-data-management.legal-hold.card-detail.v1",
+          "id": "isc-data-management.legal-hold.card-detail.v2",
           "preset": "card-detail",
-          "text": "Most companies destroy records on a timetable, and that is good practice. A legal hold is an exception to the timetable for records that may be evidence.\n\n**When it starts.** The duty begins when a dispute is reasonably anticipated, not when court papers arrive. A letter from a lawyer that threatens to sue is usually enough. Waiting for the lawsuit is the most common mistake, because scheduled deletion may remove the evidence in between.\n\n**What it covers.** Only data relevant to the matter. The hold notice names the data and the people who have it. Everything else goes on being destroyed on schedule. Freezing everything would be simpler, but it keeps sensitive data that should be gone.\n\n**Who does what.** The legal function issues the notice. IT suspends automatic deletion for the data it names. The people named keep what they have.\n\n**When it ends.** The hold lasts until the legal function releases it. The data then goes back to its normal schedule, and if its retention period has run out, it is destroyed.\n\nFollowing the schedule is no defense. The schedule was written for ordinary times, and a court can punish the loss of evidence even when the deletion was routine. An overdue record under a hold is not a control failure.\n\nOn the exam, check three things: was a dispute expected, was the record relevant, and had the hold been released? The usual wrong answer says that the schedule must always be followed, or that no hold is needed until a suit is filed.",
+          "text": "Most companies destroy records on a timetable, and that is good practice. A legal hold is an exception to the timetable for records that may be evidence.\n\n**When it starts.** The duty begins when a dispute is reasonably anticipated, not when court papers arrive. A letter from a lawyer that threatens to sue is usually enough. Waiting for the lawsuit is a mistake to watch for, because scheduled deletion may remove the evidence in between.\n\n**What it covers.** Only data relevant to the matter. The hold notice names the data and the people who have it. Everything else goes on being destroyed on schedule. Freezing everything would be simpler, but it keeps sensitive data that should be gone.\n\n**Who does what.** The legal function issues the notice. IT suspends automatic deletion for the data it names. The people named keep what they have.\n\n**When it ends.** The hold lasts until the legal function releases it. The data then goes back to its normal schedule, and if its retention period has run out, it is destroyed.\n\nFollowing the schedule is no defense. The schedule was written for ordinary times, and a court can punish the loss of evidence even when the deletion was routine. An overdue record under a hold is not a control failure.\n\nOn the exam, check three things: was a dispute expected, was the record relevant, and had the hold been released? A wrong answer to watch for says that the schedule must always be followed, or that no hold is needed until a suit is filed.",
           "followups": [
             "What is a retention schedule?",
             "How is a hold different from an archive?",
@@ -990,9 +990,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-data-management.legal-hold.card-matters.v2",
+          "id": "isc-data-management.legal-hold.card-matters.v3",
           "preset": "card-matters",
-          "text": "Deletion today is mostly automatic, so nobody has to decide to destroy evidence. A scheduled job does it at 2 a.m. while the lawyers are still reading the complaint.\n\nSuppose Bear Co. expects a claim from a supplier over $600,000 of rejected goods. Bear's inspection photos and emails show that the goods were defective. The general counsel mentions the dispute in a meeting but sends no notice. Six weeks later, the monthly job deletes the project folder.\n\n- **Bear's defense** is gone. It may have to pay for goods that it was right to reject.\n- **The court** may assume that the missing records would have hurt Bear, or impose a penalty, although nobody meant any harm.\n- **The financial statements** had described the claim as unlikely to succeed. That judgment rested on evidence that no longer exists, so a liability may now be needed.\n\nThe opposite failure is common too. A company that places a hold and never releases it keeps old data for years, and a breach then exposes records that should have been destroyed.\n\nAn auditor can test the link. Pick a matter from the legal department's list and ask IT to show that deletion was switched off for those records, and on what date. The gap between the two dates is the risk.",
+          "text": "Deletion today is mostly automatic, so nobody has to decide to destroy evidence. A scheduled job does it at 2 a.m. while the lawyers are still reading the complaint.\n\nSuppose Bear Co. expects a claim from a supplier over $600,000 of rejected goods. Bear's inspection photos and emails show that the goods were defective. The general counsel mentions the dispute in a meeting but sends no notice. Six weeks later, the monthly job deletes the project folder.\n\n- **Bear's defense** is gone. It may have to pay for goods that it was right to reject.\n- **The court** may order steps to make up for the supplier's loss of the evidence, although nobody meant any harm. If it finds that Bear destroyed the records to keep them from the supplier, it may also assume that they would have hurt Bear.\n- **The financial statements** had described the claim as unlikely to succeed. That judgment rested on evidence that no longer exists, so a liability may now be needed.\n\nThe opposite failure is common too. A company that places a hold and never releases it keeps old data for years, and a breach then exposes records that should have been destroyed.\n\nAn auditor can test the link. Pick a matter from the legal department's list and ask IT to show that deletion was switched off for those records, and on what date. The gap between the two dates is the risk.",
           "followups": [
             "Does a hold stop all scheduled deletion?",
             "Who should tell IT when a hold is lifted?",
@@ -1005,8 +1005,8 @@
       "versions": {
         "isc-data-management.legal-hold.card-plain": 1,
         "isc-data-management.legal-hold.card-example": 2,
-        "isc-data-management.legal-hold.card-matters": 2,
-        "isc-data-management.legal-hold.card-detail": 1
+        "isc-data-management.legal-hold.card-matters": 3,
+        "isc-data-management.legal-hold.card-detail": 2
       }
     },
     {

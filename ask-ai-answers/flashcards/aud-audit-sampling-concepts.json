@@ -102,9 +102,9 @@
       "hash": "738000bad059",
       "answers": [
         {
-          "id": "aud-audit-sampling-concepts.attribute-vs-variables.card-detail.v1",
+          "id": "aud-audit-sampling-concepts.attribute-vs-variables.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two methods answer different questions, so the objective of the procedure decides which one fits.\n\n**Attribute sampling asks \"how often?\"** An attribute is a yes-or-no characteristic. The purchase order was approved, or it was not. The auditor counts the failures and divides by the number of items tested to get a deviation rate. That suits a test of controls, because the auditor wants to know whether the control works often enough to rely on. The dollar amount of the item does not matter: a missing approval on a $50 order and one on a $50,000 order each count as one deviation.\n\n**Variables sampling asks \"how much?\"** An account balance can be wrong by $5 or by $50,000, and the size is the whole point. The auditor measures each misstatement in dollars and projects the total to the account. Classical variables sampling and probability-proportional-to-size (PPS) sampling both do this.\n\nA deviation and a misstatement are not the same thing. An invoice can lack approval and still be recorded correctly. It can also be approved and still be wrong.\n\nOne sample can serve both purposes, which is called a dual-purpose test. The auditor still evaluates the two results separately.\n\nTwo traps come up on the exam. PPS sampling uses a method related to attribute sampling, but it reaches a dollar conclusion, so it belongs with tests of details. And neither method is automatically statistical. Either one can be statistical or nonstatistical.",
+          "text": "The two methods answer different questions, so the objective of the procedure decides which one fits.\n\n**Attribute sampling asks \"how often?\"** An attribute is a yes-or-no characteristic. The purchase order was approved, or it was not. The auditor counts the failures and divides by the number of items tested to get a deviation rate. That suits a test of controls, because the auditor wants to know whether the control works often enough to rely on. The dollar amount of the item does not matter: a missing approval on a $50 order and one on a $50,000 order each count as one deviation.\n\n**Variables sampling asks \"how much?\"** An account balance can be wrong by $5 or by $50,000, and the size is the whole point. The auditor measures each misstatement in dollars and projects the total to the account. Classical variables sampling and probability-proportional-to-size (PPS) sampling both do this.\n\nA deviation and a misstatement are not the same thing. An invoice can lack approval and still be recorded correctly. It can also be approved and still be wrong.\n\nOne sample can serve both purposes, which is called a dual-purpose test. The auditor still evaluates the two results separately.\n\nOn the exam, watch for two traps. PPS sampling uses a method related to attribute sampling, but it reaches a dollar conclusion, so it belongs with tests of details. And neither method is automatically statistical. Either one can be statistical or nonstatistical.",
           "followups": [
             "What does the auditor compare a deviation rate with?",
             "What are the two main kinds of variables sampling?",
@@ -142,7 +142,7 @@
         "aud-audit-sampling-concepts.attribute-vs-variables.card-plain": 1,
         "aud-audit-sampling-concepts.attribute-vs-variables.card-example": 2,
         "aud-audit-sampling-concepts.attribute-vs-variables.card-matters": 2,
-        "aud-audit-sampling-concepts.attribute-vs-variables.card-detail": 1
+        "aud-audit-sampling-concepts.attribute-vs-variables.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "bde9ccda30d0",
       "answers": [
         {
-          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-detail.v1",
+          "id": "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-detail.v2",
           "preset": "card-detail",
-          "text": "A misposted payment puts a correct amount in the wrong customer's account. One balance is too high, another is too low by the same amount, and the total is right. The existence test asks whether the receivables on the balance sheet are real, and the misposting leaves that amount untouched.\n\nThe auditor fixes this definition **before** testing, by asking what each possible finding does to the assertion being tested. For the existence of receivables:\n\n| Finding | Misstatement? | Why |\n|---|---|---|\n| Payment posted to the wrong customer | No | The total is unchanged |\n| Payment mailed before year-end, received after | No | The receivable still existed at year-end |\n| Customer billed for goods never shipped | Yes | There is no real receivable |\n\nThe second row trips people up. The customer's reply disagrees with the records, but Bear had not been paid by December 31, so the difference is only timing.\n\n\"Not a misstatement for this test\" does not mean \"ignore it.\" The aging may now show one customer as overdue and another as current, which affects the allowance for credit losses. A misposting can also hide stolen cash, so the auditor finds out how it happened.\n\nOn the exam, name the assertion first. Then ask whether the finding changes that answer. A reply that disagrees with the records is an exception to investigate, not automatically a misstatement to project.",
+          "text": "A misposted payment puts a correct amount in the wrong customer's account. One balance is too high, another is too low by the same amount, and the total is right. The existence test asks whether the receivables on the balance sheet are real, and the misposting leaves that amount untouched.\n\nThe auditor fixes this definition **before** testing, by asking what each possible finding does to the assertion being tested. For the existence of receivables:\n\n| Finding | Misstatement? | Why |\n|---|---|---|\n| Payment posted to the wrong customer | No | The total is unchanged |\n| Payment mailed before year-end, received after | No | The receivable still existed at year-end |\n| Customer billed for goods never shipped | Yes | There is no real receivable |\n\nThe second row trips people up. The customer's reply disagrees with the records, but the company had not been paid by December 31, so the difference is only timing.\n\n\"Not a misstatement for this test\" does not mean \"ignore it.\" The aging may now show one customer as overdue and another as current, which affects the allowance for credit losses. A misposting can also hide stolen cash, so the auditor finds out how it happened.\n\nOn the exam, name the assertion first. Then ask whether the finding changes that answer. A reply that disagrees with the records is an exception to investigate, not automatically a misstatement to project.",
           "followups": [
             "How does a test of controls define a deviation?",
             "What if a customer never replies to the confirmation?",
@@ -286,7 +286,7 @@
         "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-plain": 2,
         "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-example": 2,
         "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-matters": 2,
-        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-detail": 1
+        "aud-audit-sampling-concepts.misstatement-depends-on-objective.card-detail": 2
       }
     },
     {
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-sampling-concepts.systematic-selection.card-matters.v3",
+          "id": "aud-audit-sampling-concepts.systematic-selection.card-matters.v4",
           "preset": "card-matters",
-          "text": "Systematic selection is quick, so auditors use it often. When a condition fails, the sample looks random and is not, and nothing in the results shows it.\n\nSuppose Koala Co.'s payroll lists each supervisor followed by a team of 19. The auditor takes every 20th name and happens to start on a supervisor. All 60 paychecks selected are supervisors', and all 60 people exist. The auditor concludes that payroll is sound and does little more.\n\nFurther down the teams, a manager has added 8 employees who do not exist, each paid $3,000 a month. Over a year, that is 8 × $3,000 × 12 = $288,000.\n\n- **Wages expense** includes $288,000 for work nobody did.\n- **Koala's owners** lose the cash, and the theft continues next year.\n- **The auditor** reports a sampling risk of 5% that means nothing, because fake employees never had a chance to be selected.\n\nThe random start guards against a different danger. If the auditor always begins with item 1, a payroll clerk can work out every item that will be picked and keep trouble away from them. Both checks take a few minutes, before any item is selected.",
+          "text": "Systematic selection is quick, so auditors use it often. When a condition fails, the sample looks random and is not, and nothing in the results shows it.\n\nSuppose Koala Co.'s payroll lists each supervisor followed by a team of 19. The auditor takes every 20th name and happens to start on a supervisor. All 60 paychecks selected are supervisors', and all 60 people exist. The auditor concludes that payroll is sound and does little more.\n\nFurther down the teams, a manager has added 8 employees who do not exist, each paid $3,000 a month. Over a year, that is 8 × $3,000 × 12 = $288,000.\n\n- **Wages expense** includes $288,000 for work nobody did.\n- **Koala's owners** lose the cash, and the theft continues next year.\n- **The auditor** reports a sampling risk of 5% that means nothing, because once the start fell on a supervisor, no fake employee could be selected.\n\nThe random start guards against a different danger. If the auditor always begins with item 1, a payroll clerk can work out every item that will be picked and keep trouble away from them. Both checks take a few minutes, before any item is selected.",
           "followups": [
             "What should the auditor do on finding a pattern?",
             "Which other methods support a statistical sample?",
@@ -477,7 +477,7 @@
       "versions": {
         "aud-audit-sampling-concepts.systematic-selection.card-plain": 1,
         "aud-audit-sampling-concepts.systematic-selection.card-example": 2,
-        "aud-audit-sampling-concepts.systematic-selection.card-matters": 3,
+        "aud-audit-sampling-concepts.systematic-selection.card-matters": 4,
         "aud-audit-sampling-concepts.systematic-selection.card-detail": 1
       }
     },
@@ -822,9 +822,9 @@
       "hash": "ba56280db44c",
       "answers": [
         {
-          "id": "aud-audit-sampling-concepts.name-the-sampling-risk.card-detail.v1",
+          "id": "aud-audit-sampling-concepts.name-the-sampling-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "The name answers two questions. What does the sample tell the auditor to do with the balance? Reject it, because it looks misstated. Is that right? No, because the sample is wrong. Hence **incorrect rejection**.\n\nThe word \"misstatement\" also places the test. Misstatements are measured in dollars in tests of details. A test of controls finds deviations, so the two control risks do not fit.\n\nThis happens when the sample catches more than its share of the few errors in the account. The balance may contain some small errors and still be fairly stated, because their total is below what the auditor can tolerate. When the unlucky sample is projected, the total looks much larger than it is.\n\nThe cost falls on efficiency because a bad result is not the end of the work. The auditor investigates, tests more items, or asks management to look into the account. The larger body of evidence usually shows that the balance is fine.\n\nTwo traps are common:\n\n- **\"The auditor issues a modified opinion.\"** That would be the result only if the auditor stopped at the first sample. The expected result is extra work.\n- **\"Incorrect acceptance.\"** Here the sample makes the balance look worse than it is. Incorrect acceptance is the reverse: the sample makes a materially misstated balance look fine, and that one does threaten the opinion.",
+          "text": "The name answers two questions. What does the sample tell the auditor to do with the balance? Reject it, because it looks misstated. Is that right? No, because the sample is wrong. Hence **incorrect rejection**.\n\nThe word \"misstatement\" also places the test. Misstatements are measured in dollars in tests of details. A test of controls finds deviations, so the two control risks do not fit.\n\nThis happens when the sample catches more than its share of the few errors in the account. The balance may contain some small errors and still be fairly stated, because their total is below what the auditor can tolerate. When the unlucky sample is projected, the total looks much larger than it is.\n\nThe cost falls on efficiency because a bad result is not the end of the work. The auditor investigates, tests more items, or asks management to look into the account. The larger body of evidence usually shows that the balance is fine.\n\nWatch for two traps:\n\n- **\"The auditor issues a modified opinion.\"** That would be the result only if the auditor stopped at the first sample. The expected result is extra work.\n- **\"Incorrect acceptance.\"** Here the sample makes the balance look worse than it is. Incorrect acceptance is the reverse: the sample makes a materially misstated balance look fine, and that one does threaten the opinion.",
           "followups": [
             "What is the matching risk in a test of controls?",
             "How does the auditor project errors from a sample?",
@@ -862,7 +862,7 @@
         "aud-audit-sampling-concepts.name-the-sampling-risk.card-plain": 1,
         "aud-audit-sampling-concepts.name-the-sampling-risk.card-example": 2,
         "aud-audit-sampling-concepts.name-the-sampling-risk.card-matters": 2,
-        "aud-audit-sampling-concepts.name-the-sampling-risk.card-detail": 1
+        "aud-audit-sampling-concepts.name-the-sampling-risk.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-sampling-concepts.confidence-level.card-steps.v2",
+          "id": "aud-audit-sampling-concepts.confidence-level.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the confidence level now.** Confidence and the acceptable risk always add up to 100%, so 100% - 10% = **90%**. The auditor accepts a 10% chance of approving a balance that is materially misstated.\n2. **Find the confidence level after the change.** The same equation gives 100% - 5% = **95%**.\n3. **See how much the demand rose.** The acceptable risk fell by 10% - 5% = 5 percentage points. That is half of what it was, so the auditor now wants to be fooled only half as often.\n4. **Work out what that does to the sample.** Fewer unlucky results take more evidence, so the sample must be **larger**. With no population or tolerable amount given, you can state the direction but not the number of items.\n\nThe most common mistake is to see 10% become 5% and shrink the sample with it, as if half the risk meant half the items. Risk and sample size move in opposite directions. The other slip is to report the risk itself as the confidence level, which gives 10% in place of 90%.",
+          "text": "1. **Find the confidence level now.** Confidence and the acceptable risk always add up to 100%, so 100% - 10% = **90%**. The auditor accepts a 10% chance of approving a balance that is materially misstated.\n2. **Find the confidence level after the change.** The same equation gives 100% - 5% = **95%**.\n3. **See how much the demand rose.** The acceptable risk fell by 10% - 5% = 5 percentage points. That is half of what it was, so the auditor now wants to be fooled only half as often.\n4. **Work out what that does to the sample.** Fewer unlucky results take more evidence, so the sample must be **larger**. With no population or tolerable amount given, you can state the direction but not the number of items.\n\nAn easy mistake is to see 10% become 5% and shrink the sample with it, as if half the risk meant half the items. Risk and sample size move in opposite directions. Another slip is to report the risk itself as the confidence level, which gives 10% in place of 90%.",
           "followups": [
             "What else besides the acceptable risk affects sample size?",
             "What would a 1% risk do to confidence and sample size?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "aud-audit-sampling-concepts.confidence-level.card-plain": 1,
-        "aud-audit-sampling-concepts.confidence-level.card-steps": 2,
+        "aud-audit-sampling-concepts.confidence-level.card-steps": 3,
         "aud-audit-sampling-concepts.confidence-level.card-matters": 2,
         "aud-audit-sampling-concepts.confidence-level.card-detail": 1
       }

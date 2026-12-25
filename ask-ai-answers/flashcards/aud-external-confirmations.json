@@ -6,9 +6,9 @@
       "hash": "304fe9071401",
       "answers": [
         {
-          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-detail.v1",
+          "id": "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-detail.v2",
           "preset": "card-detail",
-          "text": "The difference is between a stated requirement and a common practice. In both kinds of audit the auditor needs good evidence that the cash exists, and the bank is the best source of it.\n\n**Issuers.** Under AS 2310, the auditor must get evidence about cash and cash equivalents held by third parties in one of two ways:\n\n- **Confirmation:** the bank answers the auditor's request in writing.\n- **Direct access:** the auditor, not the company, retrieves the bank's own records through an arrangement that the auditor controls.\n\nBoth keep management out of the middle. A bank statement that the client hands over is neither, even if it is genuine.\n\n**Nonissuers.** Current AICPA standards contain no explicit requirement to confirm cash. The explicit presumption covers accounts receivable. The auditor still has to obtain sufficient appropriate evidence about cash, and a bank's reply also covers loans, credit lines, and collateral that may be missing from the records. That is why most auditors send one.\n\nThis will change. SAS 150 adds a cash confirmation requirement for nonissuers, but only for periods ending on or after December 15, 2028. An exam question may test the current rules until then.\n\nThe trap on the exam is to assume that the two sets of standards match, or that cash and receivables are treated alike. For a nonissuer, receivables are presumed to be confirmed and cash is not. For an issuer, both call for confirmation or direct access.",
+          "text": "The difference is between a stated requirement and a common practice. In both kinds of audit the auditor needs good evidence that the cash exists, and the bank is the best source of it.\n\n**Issuers.** Under AS 2310, the auditor must get evidence about cash and cash equivalents held by third parties in one of two ways:\n\n- **Confirmation:** the bank answers the auditor's request in writing.\n- **Direct access:** the auditor, not the company, retrieves the bank's own records through an arrangement that the auditor controls.\n\nBoth keep management out of the middle. A bank statement that the client hands over is neither, even if it is genuine.\n\n**Nonissuers.** Current AICPA standards contain no explicit requirement to confirm cash. The explicit presumption covers accounts receivable. The auditor still has to obtain sufficient appropriate evidence about cash, and a bank's reply also covers loans, credit lines, and collateral that may be missing from the records. That is why most auditors send one.\n\nThis will change. SAS 150 adds a cash confirmation requirement for nonissuers, but only for periods ending on or after December 15, 2028. The exam tests the current rules until then.\n\nThe trap on the exam is to assume that the two sets of standards match, or that cash and receivables are treated alike. For a nonissuer, receivables are presumed to be confirmed and cash is not. For an issuer, both call for confirmation or direct access.",
           "followups": [
             "What does a bank confirmation ask about besides the balance?",
             "What else will SAS 150 change?",
@@ -46,7 +46,7 @@
         "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-plain": 1,
         "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-example": 2,
         "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-matters": 2,
-        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-detail": 1
+        "aud-external-confirmations.cash-confirmation-issuer-vs-nonissuer.card-detail": 2
       }
     },
     {

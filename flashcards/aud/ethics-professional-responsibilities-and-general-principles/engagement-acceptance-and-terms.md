@@ -43,7 +43,7 @@ Management limits the scope and a disclaimer is expected: accept the audit?
 
 ???
 
-**No.** The auditor should decline when a limitation imposed by management is so severe that the auditor expects to **disclaim an opinion**.
+**No.** The auditor should decline when a limitation imposed by management is so severe that the auditor expects to **disclaim an opinion**, unless law or regulation requires the audit.
 
 ## special-purpose-framework-acceptable
 title: Special purpose framework

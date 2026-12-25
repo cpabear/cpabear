@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps.v2",
+          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the last payday.** It was Friday of the week before, so the count starts on Monday.\n2. **Count the days worked through December 31.** Monday, Tuesday, and Wednesday: 3 of the 5 days.\n3. **Take that share of the weekly payroll.** $10,000 × 3/5 = **$6,000**.\n4. **Record it.** Debit wages expense, because the labor was used this year. Credit wages payable, because nobody has been paid.\n5. **Check with the other days.** Thursday and Friday cost $10,000 × 2/5 = $4,000, and $6,000 + $4,000 = $10,000.\n\nThe most common mistake is to accrue $4,000, the days still to be worked. The company owes nothing for them on December 31.\n\nAnother is to leave out Wednesday, because it is the last day of the year. That gives $10,000 × 2/5 = $4,000 as well. The staff worked that day, so it counts. Accruing the full $10,000 charges the old year for two days that belong to the new one.",
+          "text": "1. **Find the last payday.** It was Friday of the week before, so the count starts on Monday.\n2. **Count the days worked through December 31.** Monday, Tuesday, and Wednesday: 3 of the 5 days.\n3. **Take that share of the weekly payroll.** $10,000 × 3/5 = **$6,000**.\n4. **Record it.** Debit wages expense, because the labor was used this year. Credit wages payable, because nobody has been paid.\n5. **Check with the other days.** Thursday and Friday cost $10,000 × 2/5 = $4,000, and $6,000 + $4,000 = $10,000.\n\nAn easy mistake is to accrue $4,000, the days still to be worked. The company owes nothing for them on December 31.\n\nAnother is to leave out Wednesday, because it is the last day of the year. That gives $10,000 × 2/5 = $4,000 as well. The staff worked that day, so it counts. Accruing the full $10,000 charges the old year for two days that belong to the new one.",
           "followups": [
             "What if the company had a six-day workweek?",
             "What is the entry on Friday?",
@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters.v2",
+          "id": "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters.v3",
           "preset": "card-matters",
-          "text": "Payroll is often a company's largest cost, and a year almost never ends exactly on a payday. So the missing days are a mistake that can repeat every year.\n\nSuppose Panda Industries earns $80,000 before tax each year and pays its manager a bonus of 10% of pretax income. In Year 1, it forgets the $6,000.\n\n- **Year 1 income** is reported as $86,000, and the bonus is $600 too high.\n- **The balance sheet** leaves out $6,000 owed to the staff. If current liabilities should be $30,000, they show as $24,000. A supplier who compares them with $36,000 of current assets sees a ratio of 1.5 instead of 1.2.\n- **Year 2** pays for three days of Year 1's work. Its income is reported as $74,000, and the manager's bonus is $600 too low, if Year 2's own accrual is made correctly.\n\nThe two bonuses add up to the right total. But if the manager leaves after Year 1, a new manager takes the cut for someone else's mistake. The employees are the only people who are sure that the $6,000 was owed, and they are the ones least likely to read the balance sheet.",
+          "text": "Payroll is often a company's largest cost, and most years do not end exactly on a payday. So the missing days are a mistake that can repeat every year.\n\nSuppose Panda Industries earns $80,000 before tax each year and pays its manager a bonus of 10% of pretax income. In Year 1, it forgets the $6,000.\n\n- **Year 1 income** is reported as $86,000, and the bonus is $600 too high.\n- **The balance sheet** leaves out $6,000 owed to the staff. If current liabilities should be $30,000, they show as $24,000. A supplier who compares them with $36,000 of current assets sees a ratio of 1.5 instead of 1.2.\n- **Year 2** pays for three days of Year 1's work. Its income is reported as $74,000, and the manager's bonus is $600 too low, if Year 2's own accrual is made correctly.\n\nThe two bonuses add up to the right total. But if the manager leaves after Year 1, a new manager takes the cut for someone else's mistake. The employees are the only people who are sure that the $6,000 was owed, and they are the ones least likely to read the balance sheet.",
           "followups": [
             "Why does this error cancel after two years?",
             "How is the error corrected if found in Year 2?",
@@ -140,8 +140,8 @@
       ],
       "versions": {
         "far-adjusting-journal-entries.accrued-wages-partial-week.card-plain": 1,
-        "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps": 2,
-        "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters": 2,
+        "far-adjusting-journal-entries.accrued-wages-partial-week.card-steps": 3,
+        "far-adjusting-journal-entries.accrued-wages-partial-week.card-matters": 3,
         "far-adjusting-journal-entries.accrued-wages-partial-week.card-detail": 1
       }
     },
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-steps.v2",
+          "id": "far-adjusting-journal-entries.deferred-revenue-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly amount.** $24,000 ÷ 12 months = $2,000.\n2. **Count the months provided by December 31.** September, October, November, and December: 4.\n3. **Compute the revenue earned.** 4 × $2,000 = **$8,000**.\n4. **Record it.** Debit unearned revenue, since less is owed to the customer. Credit subscription revenue.\n5. **Check the liability.** $24,000 - $8,000 = $16,000. The 8 months still to come are worth 8 × $2,000 = $16,000, so it agrees.\n\nThe most common mistake is to post $16,000, the part that has **not** been earned. That reports eight months of revenue after only four months of service, and it leaves $8,000 in a liability that should be $16,000.\n\nCounting from September to December as three months gives $6,000. List the months instead of subtracting, and the slip disappears.\n\nA third mistake is to credit cash or debit it again. The cash moved once, on September 1.",
+          "text": "1. **Find the monthly amount.** $24,000 ÷ 12 months = $2,000.\n2. **Count the months provided by December 31.** September, October, November, and December: 4.\n3. **Compute the revenue earned.** 4 × $2,000 = **$8,000**.\n4. **Record it.** Debit unearned revenue, since less is owed to the customer. Credit subscription revenue.\n5. **Check the liability.** $24,000 - $8,000 = $16,000. The 8 months still to come are worth 8 × $2,000 = $16,000, so it agrees.\n\nAn easy mistake is to post $16,000, the part that has **not** been earned. That reports eight months of revenue after only four months of service, and it leaves $8,000 in a liability that should be $16,000.\n\nCounting from September to December as three months gives $6,000. List the months instead of subtracting, and the slip disappears.\n\nA third mistake is to credit cash or debit it again. The cash moved once, on September 1.",
           "followups": [
             "What if the subscription started on November 1?",
             "What if the plan ran for 24 months?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-adjusting-journal-entries.deferred-revenue-entry.card-plain": 1,
-        "far-adjusting-journal-entries.deferred-revenue-entry.card-steps": 2,
+        "far-adjusting-journal-entries.deferred-revenue-entry.card-steps": 3,
         "far-adjusting-journal-entries.deferred-revenue-entry.card-matters": 2,
         "far-adjusting-journal-entries.deferred-revenue-entry.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-steps.v2",
+          "id": "far-adjusting-journal-entries.deferred-expense-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List the months covered this year.** May, June, July, August, September, October, November, and December: 8.\n2. **Take that share of the cost.** $6,000 × 8/12 = **$4,000**. This is the expense.\n3. **Record it.** Debit insurance expense, because the coverage has been used. Credit prepaid insurance, because less of it is left.\n4. **Work out what should remain.** January through April is 4 months: $6,000 × 4/12 = $2,000.\n5. **Check.** $6,000 - $4,000 = $2,000, so the asset ends at the right amount.\n\nThe most common mistake is to expense the $2,000 that is **left**. The asset would then show $4,000, which is eight months of coverage at a date when only four remain.\n\nSubtracting 5 from 12 gives 7 months and $3,500. May counts in full, because the policy began on May 1.",
+          "text": "1. **List the months covered this year.** May, June, July, August, September, October, November, and December: 8.\n2. **Take that share of the cost.** $6,000 × 8/12 = **$4,000**. This is the expense.\n3. **Record it.** Debit insurance expense, because the coverage has been used. Credit prepaid insurance, because less of it is left.\n4. **Work out what should remain.** January through April is 4 months: $6,000 × 4/12 = $2,000.\n5. **Check.** $6,000 - $4,000 = $2,000, so the asset ends at the right amount.\n\nAn easy mistake is to expense the $2,000 that is **left**. The asset would then show $4,000, which is eight months of coverage at a date when only four remain.\n\nSubtracting 5 from 12 gives 7 months and $3,500. May counts in full, because the policy began on May 1.",
           "followups": [
             "What if the policy ran for three years?",
             "What is the insurance expense in the next year?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-adjusting-journal-entries.deferred-expense-entry.card-plain": 1,
-        "far-adjusting-journal-entries.deferred-expense-entry.card-steps": 2,
+        "far-adjusting-journal-entries.deferred-expense-entry.card-steps": 3,
         "far-adjusting-journal-entries.deferred-expense-entry.card-matters": 2,
         "far-adjusting-journal-entries.deferred-expense-entry.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "474420e70e2b",
       "answers": [
         {
-          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-detail.v1",
+          "id": "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-detail.v2",
           "preset": "card-detail",
-          "text": "The missing entry was a debit to unearned revenue and a credit to revenue, for $7,000. Each half leaves its own mark.\n\n- **The debit would have lowered the liability.** Without it, unearned revenue is $7,000 too high.\n- **The credit would have raised revenue.** Without it, revenue is $7,000 too low, and so is pretax income.\n\nRetained earnings is also too low, by $7,000 before tax. A liability that is too high and equity that is too low offset each other, so the balance sheet balances.\n\n**What is right.** Cash and total assets are not affected. The cash was recorded when the customer paid.\n\n**Why the company looks worse.** Most missed adjustments leave out an expense or a debt and flatter the company. Here a finished job still shows as a debt.\n\n**What happens next year.** When the contract ends, the $7,000 is usually moved to revenue with the rest. Next year's income is then $7,000 too high, and retained earnings is right again at the end of that year.\n\n**The condition behind the answer.** The card says that the amount was **left in unearned revenue**, so the cash was first credited to the liability. If the advance had been credited to revenue instead, a missed adjustment would leave the **unearned** part in revenue. Liabilities would then be too low, and income too high.\n\nRead how the cash was first recorded before you choose a direction.",
+          "text": "The missing entry was a debit to unearned revenue and a credit to revenue, for $7,000. Each half leaves its own mark.\n\n- **The debit would have lowered the liability.** Without it, unearned revenue is $7,000 too high.\n- **The credit would have raised revenue.** Without it, revenue is $7,000 too low, and so is pretax income.\n\nRetained earnings is also too low, by $7,000 before tax. A liability that is too high and equity that is too low offset each other, so the balance sheet balances.\n\n**What is right.** Cash and total assets are not affected. The cash was recorded when the customer paid.\n\n**Why the company looks worse.** A missed expense, accrued or prepaid, flatters the company. Here a finished job still shows as a debt, and its revenue is missing.\n\n**What happens next year.** When the contract ends, the $7,000 is usually moved to revenue with the rest. Next year's income is then $7,000 too high, and retained earnings is right again at the end of that year.\n\n**The condition behind the answer.** The card says that the amount was **left in unearned revenue**, so the cash was first credited to the liability. If the advance had been credited to revenue instead, a missed adjustment would leave the **unearned** part in revenue. Liabilities would then be too low, and income too high.\n\nRead how the cash was first recorded before you choose a direction.",
           "followups": [
             "How is the error corrected in the next year?",
             "Which other missed adjustments understate income?",
@@ -334,7 +334,7 @@
         "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-plain": 1,
         "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-example": 2,
         "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-matters": 2,
-        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-detail": 1
+        "far-adjusting-journal-entries.missed-unearned-revenue-adjustment.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps.v2",
+          "id": "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly cost.** $12,000 ÷ 12 = $1,000.\n2. **Count the months still to come.** The policy covers November through October. Two months are gone, so 10 are left.\n3. **Compute the unused part.** 10 × $1,000 = **$10,000**. This has to appear as an asset.\n4. **Look at the asset account.** It is empty, because the payment went to expense. So the entry has to supply the full $10,000: debit prepaid insurance, credit insurance expense.\n5. **Check the expense.** $12,000 - $10,000 = $2,000, which is 2 months at $1,000.\n\nThe most common mistake is to use the usual entry: debit insurance expense $2,000, credit prepaid insurance $2,000. That leaves expense at $14,000, more than the policy cost, and gives the asset a **negative** balance of $2,000.\n\nThe other is the right direction with the wrong part. Moving $2,000 to the asset leaves $10,000 in expense, exactly the reverse of what it should be.",
+          "text": "1. **Find the monthly cost.** $12,000 ÷ 12 = $1,000.\n2. **Count the months still to come.** The policy covers November through October. Two months are gone, so 10 are left.\n3. **Compute the unused part.** 10 × $1,000 = **$10,000**. This has to appear as an asset.\n4. **Look at the asset account.** It is empty, because the payment went to expense. So the entry has to supply the full $10,000: debit prepaid insurance, credit insurance expense.\n5. **Check the expense.** $12,000 - $10,000 = $2,000, which is 2 months at $1,000.\n\nAn easy mistake is to use the usual entry: debit insurance expense $2,000, credit prepaid insurance $2,000. That leaves expense at $14,000, more than the policy cost, and gives the asset a **negative** balance of $2,000.\n\nThe other is the right direction with the wrong part. Moving $2,000 to the asset leaves $10,000 in expense, exactly the reverse of what it should be.",
           "followups": [
             "What if the policy had started on December 1?",
             "What if the payment had gone to an asset?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-plain": 1,
-        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps": 2,
+        "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-steps": 3,
         "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-matters": 2,
         "far-adjusting-journal-entries.prepayment-recorded-as-expense.card-detail": 1
       }

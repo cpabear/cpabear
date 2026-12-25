@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-example.v2",
+          "id": "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co., a corporation taxed at 25%, buys a $50,000 truck on January 1 of Year 1 and expects to use it for five years. The truck qualifies for immediate expensing on the tax return. Customers owe $300,000, and Kodiak expects not to collect $9,000 of it, though no one has defaulted yet.\n\n| Year 1 | Tax basis | GAAP |\n|---|---:|---:|\n| Depreciation | $50,000 | $10,000 |\n| Bad debt expense | $0 | $9,000 |\n| Total | $50,000 | $19,000 |\n\n1. **Depreciation.** GAAP spreads the cost: $50,000 ÷ 5 = $10,000.\n2. **Bad debts.** GAAP records the $9,000 it expects to lose. The tax basis waits.\n3. **Deferred taxes.** Under GAAP, the truck's book amount exceeds its tax basis by $40,000, so there is a deferred tax liability of $40,000 × 25% = $10,000. The tax basis records none.\n\n**Change one fact.** A customer owing $4,000 goes bankrupt during the year and the account is written off. The tax basis now has $4,000 of bad debt expense, for a total of $54,000. Under GAAP, a loss already covered by the allowance adds no new expense.",
+          "text": "Kodiak Co., a corporation taxed at 25%, buys a $50,000 truck on January 1 of Year 1 and expects to use it for five years. The truck qualifies for immediate expensing on the tax return. Customers owe $300,000, and Kodiak, which had no allowance before, expects not to collect $9,000 of it, though no one has defaulted yet.\n\n| Year 1 | Tax basis | GAAP |\n|---|---:|---:|\n| Depreciation | $50,000 | $10,000 |\n| Bad debt expense | $0 | $9,000 |\n| Total | $50,000 | $19,000 |\n\n1. **Depreciation.** GAAP spreads the cost: $50,000 ÷ 5 = $10,000.\n2. **Bad debts.** GAAP records the $9,000 it expects to lose. The tax basis waits.\n3. **Deferred taxes.** Under GAAP, the truck's book amount exceeds its tax basis by $40,000, so there is a deferred tax liability of $40,000 × 25% = $10,000. The tax basis records none.\n\n**Change one fact.** A customer owing $4,000 goes bankrupt during the year and the account is written off. The tax basis now has $4,000 of bad debt expense, for a total of $54,000. Under GAAP, a loss already covered by the allowance adds no new expense.",
           "followups": [
             "Would the auditor propose adjusting the tax-basis figures?",
             "What does Note 1 have to say about these differences?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-plain": 1,
-        "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-example": 2,
+        "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-example": 3,
         "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-matters": 2,
         "aud-special-purpose-frameworks.tax-basis-vs-gaap.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "db6a10ec8955",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.statement-titles.card-detail.v1",
+          "id": "aud-special-purpose-frameworks.statement-titles.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"Balance sheet\" and \"income statement\" are GAAP's own names, so a reader who sees them expects GAAP content: everything the company owns and owes, and revenue when it is earned. Pure cash-basis statements have no receivables, payables, accruals, or deferrals. The title promises more than the page contains.\n\nSuitable titles say what is on the page. \"Assets and liabilities arising from cash transactions\" tells readers that items without a cash transaction behind them are missing. \"Revenues collected and expenses paid\" tells them that timing follows the cash. The same idea applies to the other special-purpose frameworks. Tax-basis statements, for example, add \"Income Tax Basis\" to a title such as \"Statement of Revenues and Expenses.\"\n\nTitles are one of three things the auditor evaluates in forming an opinion on special-purpose statements:\n\n- whether the statements are **suitably titled**;\n- whether the notes include a **summary of significant accounting policies** that describes the framework and how it differs from GAAP; and\n- whether there are **informative disclosures** similar to GAAP's for items that are the same or similar.\n\nSo a title is not decoration. It is part of fair presentation, and the statements belong to management, so management must make the change.\n\nOn the exam, the figures in such a question may be correct. The numbers follow the cash basis perfectly, and the only thing wrong is what the page is called.",
+          "text": "\"Balance sheet\" and \"income statement\" are GAAP's own names, so a reader who sees them expects GAAP content: everything the company owns and owes, and revenue when it is earned. Pure cash-basis statements have no receivables, payables, accruals, or deferrals. The title promises more than the page contains.\n\nSuitable titles say what is on the page. \"Assets and liabilities arising from cash transactions\" tells readers that items without a cash transaction behind them are missing. \"Revenues collected and expenses paid\" tells them that timing follows the cash. The same idea applies to the other special-purpose frameworks. Tax-basis statements, for example, add \"Income Tax Basis\" to a title such as \"Statement of Revenues and Expenses.\"\n\nTitles are one of three things the auditor evaluates in forming an opinion on special-purpose statements:\n\n- whether the statements are **suitably titled**;\n- whether the notes include a **summary of significant accounting policies** that describes the framework and how it differs from GAAP; and\n- whether there are **informative disclosures** similar to GAAP's for items that are the same or similar.\n\nSo a title is not decoration. It is part of fair presentation, and the statements belong to management, so management must make the change.\n\nOn the exam, the figures in such a question may be correct. The numbers can follow the cash basis perfectly, and the only thing wrong can be what the page is called.",
           "followups": [
             "Must the note give dollar amounts for the GAAP differences?",
             "Which framework may use the title \"balance sheet\"?",
@@ -238,7 +238,7 @@
         "aud-special-purpose-frameworks.statement-titles.card-plain": 2,
         "aud-special-purpose-frameworks.statement-titles.card-example": 2,
         "aud-special-purpose-frameworks.statement-titles.card-matters": 2,
-        "aud-special-purpose-frameworks.statement-titles.card-detail": 1
+        "aud-special-purpose-frameworks.statement-titles.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "7f4a95669678",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.describing-gaap-differences.card-detail.v1",
+          "id": "aud-special-purpose-frameworks.describing-gaap-differences.card-detail.v2",
           "preset": "card-detail",
-          "text": "The requirement is for words, not numbers. A reader needs to know what the framework leaves out or measures differently, and in which direction. \"Revenue is recorded when customers pay, rather than when it is earned\" does that. A dollar amount is not needed.\n\nThe reason is cost. To state the effect in dollars, the entity would have to work out what GAAP would have shown, item by item. That is close to keeping a second set of books, which is the expense the entity chose a simpler framework to avoid.\n\nWhat \"adequately describes\" asks for:\n\n- **The framework itself.** Naming it is not enough. The note says how the main items are recorded.\n- **How it differs from GAAP.** The note covers the differences that matter for this entity, such as depreciation methods or a missing allowance.\n\nThis description is separate from two other requirements. The statements also need informative disclosures similar to GAAP's for items they have in common with GAAP statements, such as long-term debt. And for a contractual basis, they describe any significant interpretations of the contract that management made.\n\nThe trap is a true half-statement. One choice says that the notes must quantify the differences, which goes too far. Another says that the notes only need to name the basis, which does not go far enough. The right answer sits between them: describe, but do not measure.",
+          "text": "The requirement is for words, not numbers. A reader needs to know what the framework leaves out or measures differently, and in which direction. \"Revenue is recorded when customers pay, rather than when it is earned\" does that. A dollar amount is not needed.\n\nThe reason is cost. To state the effect in dollars, the entity would have to work out what GAAP would have shown, item by item. That is close to keeping a second set of books, which is the expense the entity chose a simpler framework to avoid.\n\nWhat \"adequately describes\" asks for:\n\n- **The framework itself.** Naming it is not enough. The note says how the main items are recorded.\n- **How it differs from GAAP.** The note covers the differences that matter for this entity, such as depreciation methods or a missing allowance.\n\nThis description is separate from two other requirements. The statements also need informative disclosures similar to GAAP's for items they have in common with GAAP statements, such as long-term debt. And for a contractual basis, they describe any significant interpretations of the contract that management made.\n\nThe trap is a half-true statement. One choice says that the notes must quantify the differences, which goes too far. Another says that the notes only need to name the basis, which does not go far enough. The right answer sits between them: describe, but do not measure.",
           "followups": [
             "Does the audit report also mention that the basis is not GAAP?",
             "What happens if management leaves out the description?",
@@ -286,7 +286,7 @@
         "aud-special-purpose-frameworks.describing-gaap-differences.card-plain": 1,
         "aud-special-purpose-frameworks.describing-gaap-differences.card-example": 2,
         "aud-special-purpose-frameworks.describing-gaap-differences.card-matters": 2,
-        "aud-special-purpose-frameworks.describing-gaap-differences.card-detail": 1
+        "aud-special-purpose-frameworks.describing-gaap-differences.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "701466cd372c",
       "answers": [
         {
-          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-detail.v1",
+          "id": "aud-special-purpose-frameworks.restricted-use-alert.card-detail.v2",
           "preset": "card-detail",
-          "text": "The question behind the rule is whether an outsider could be misled by reading the statements. When the framework was written for a few parties, the answer is yes, and the report has to say who it is for.\n\n- **Contractual basis.** The two sides negotiated the provisions, and the statements mean little to anyone who did not. There is no general-use version, so there is no exception.\n- **Regulatory basis.** The rules serve one agency. If the statements go only to that agency, the alert applies. If they are meant for the public, an alert would contradict that, so the auditor drops it and reports in a different way.\n- **Cash, tax, and other bases.** These follow rules that any reader can learn, and the notes describe them. No alert is required.\n\nThe alert says that the report is intended solely for the information and use of the specified parties, and is not intended to be and should not be used by anyone else. For a loan agreement, the parties would be the company's board and management and the bank.\n\nTwo traps are common. First, the alert is an other-matter paragraph, not an emphasis-of-matter paragraph, and it does not modify the opinion. Second, the auditor is not responsible for controlling who receives the report. The alert tells an unintended reader not to rely on it. It does not make the auditor collect stray copies.",
+          "text": "The question behind the rule is whether an outsider could be misled by reading the statements. When the framework was written for a few parties, the answer is yes, and the report has to say who it is for.\n\n- **Contractual basis.** The two sides negotiated the provisions, and the statements mean little to anyone who did not. There is no general-use version, so there is no exception.\n- **Regulatory basis.** The rules serve one agency. If the statements go only to that agency, the alert applies. If they are meant for the public, an alert would contradict that, so the auditor drops it and reports in a different way.\n- **Cash, tax, and other bases.** These follow rules that any reader can learn, and the notes describe them. No alert is required.\n\nThe alert says that the report is intended solely for the information and use of the specified parties, and is not intended to be and should not be used by anyone else. For a loan agreement, the parties would be the company's board and management and the bank.\n\nWatch for two traps. First, the alert is an other-matter paragraph, not an emphasis-of-matter paragraph, and it does not modify the opinion. Second, the auditor is not responsible for controlling who receives the report. The alert tells an unintended reader not to rely on it. It does not make the auditor collect stray copies.",
           "followups": [
             "How does the report change when regulatory statements go public?",
             "Which paragraph says that the basis is not GAAP?",
@@ -430,7 +430,7 @@
         "aud-special-purpose-frameworks.restricted-use-alert.card-plain": 2,
         "aud-special-purpose-frameworks.restricted-use-alert.card-example": 2,
         "aud-special-purpose-frameworks.restricted-use-alert.card-matters": 2,
-        "aud-special-purpose-frameworks.restricted-use-alert.card-detail": 1
+        "aud-special-purpose-frameworks.restricted-use-alert.card-detail": 2
       }
     },
     {

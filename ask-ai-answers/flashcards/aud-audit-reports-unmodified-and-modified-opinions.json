@@ -54,9 +54,9 @@
       "hash": "96d611f937f4",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-detail.v2",
           "preset": "card-detail",
-          "text": "The order follows the questions a reader would ask, starting with the answer.\n\n1. **Opinion: what is the answer?** It names the company, each statement audited, and the dates, then gives the opinion and the framework.\n2. **Basis for Opinion: why should I believe it?** The audit followed GAAS, the auditor must be independent, and the evidence is believed to be sufficient and appropriate.\n3. **Management's responsibilities: whose statements are these?** Management prepares them, keeps up the internal control behind them, and evaluates going concern when the framework requires it.\n4. **Auditor's responsibilities: what did the auditor do?** It obtained reasonable assurance, used judgment and skepticism, and considered internal control without giving an opinion on it.\n\n**Around the four.** The title comes first, with the word \"independent\" in it, and then the addressee. The signature, the city and state, and the date come last.\n\n**When something extra applies.** Going concern and key audit matters go between sections 2 and 3. Supplementary information and other information go after section 4.\n\n**How to keep it straight on the exam.** Opinion before basis, and management before auditor. Wrong choices usually put management's responsibilities at the top, or place the opinion at the end, \"after the reasoning\". An issuer's report also opens with the opinion, but it has no separate section for management's responsibilities.",
+          "text": "The order follows the questions a reader would ask, starting with the answer.\n\n1. **Opinion: what is the answer?** It names the company, each statement audited, and the dates, then gives the opinion and the framework.\n2. **Basis for Opinion: why should I believe it?** The audit followed GAAS, the auditor must be independent, and the evidence is believed to be sufficient and appropriate.\n3. **Management's responsibilities: whose statements are these?** Management prepares them, keeps up the internal control behind them, and evaluates going concern when the framework requires it.\n4. **Auditor's responsibilities: what did the auditor do?** It obtained reasonable assurance, used judgment and skepticism, and considered internal control without giving an opinion on it.\n\n**Around the four.** The title comes first, with the word \"independent\" in it, and then the addressee. The signature, the city and state, and the date come last.\n\n**When something extra applies.** Going concern and key audit matters go between sections 2 and 3. Supplementary information and other information go after section 4.\n\n**How to keep it straight on the exam.** Opinion before basis, and management before auditor. Wrong choices may put management's responsibilities at the top, or place the opinion at the end, \"after the reasoning\". An issuer's report also opens with the opinion, but it has no separate section for management's responsibilities.",
           "followups": [
             "How is an issuer's report arranged?",
             "What does the management section say about internal control?",
@@ -94,7 +94,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-report-order.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "00487ed8ab8e",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-detail.v2",
           "preset": "card-detail",
-          "text": "A careful reader who has just seen the opinion will ask, \"On what grounds?\" The four statements answer.\n\n1. **GAAS: which rules were followed.** The AICPA's auditing standards, not the PCAOB's. GAAS is about how the *audit* was done. GAAP is about how the *statements* were prepared, and it is named in the Opinion section.\n2. **A pointer to the auditor's responsibilities.** The details of what an audit involves come later in the report, so this section only says where.\n3. **Independence and other ethical responsibilities.** An opinion from someone with a stake in the company is worth little. The sentence covers both: independence *and* the other ethical requirements.\n4. **The evidence.** The auditor believes that it is sufficient (enough) and appropriate (relevant and reliable) to provide a basis for the opinion.\n\n**What is not here.** Management's responsibilities have their own section in a nonissuer's report. An issuer's report puts them in Basis for Opinion, along with PCAOB registration and a brief description of the procedures. An exam question may mix the two reports on purpose.\n\n**When the opinion is modified,** the heading changes, for example to \"Basis for Qualified Opinion\", and the section also explains the reason. In a disclaimer, the fourth statement is left out, because the auditor did *not* get enough evidence.",
+          "text": "A careful reader who has just seen the opinion will ask, \"On what grounds?\" The four statements answer.\n\n1. **GAAS: which rules were followed.** The AICPA's auditing standards, not the PCAOB's. GAAS is about how the *audit* was done. GAAP is about how the *statements* were prepared, and it is named in the Opinion section.\n2. **A pointer to the auditor's responsibilities.** The details of what an audit involves come later in the report, so this section only says where.\n3. **Independence and other ethical responsibilities.** An opinion from someone with a stake in the company is worth little. The sentence covers both: independence *and* the other ethical requirements.\n4. **The evidence.** The auditor believes that it is sufficient (enough) and appropriate (relevant and reliable) to provide a basis for the opinion.\n\n**What is not here.** Management's responsibilities have their own section in a nonissuer's report. An issuer's report puts them in Basis for Opinion, along with PCAOB registration and a brief description of the procedures. An exam question may mix the two reports on purpose.\n\n**When the opinion is modified,** the heading changes, for example to \"Basis for Qualified Opinion\", and the section also explains the reason. In a disclaimer, GAAS and independence move to the section on the auditor's responsibilities, and the fourth statement is left out, because the auditor did *not* get enough evidence.",
           "followups": [
             "Where are the auditor's responsibilities described?",
             "What does \"sufficient and appropriate\" mean?",
@@ -190,7 +190,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.nonissuer-basis-section.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "e467d5ceee9b",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-detail.v2",
           "preset": "card-detail",
-          "text": "The date on the report means \"by this day, we had what we needed\". On February 20 that was true. It was not true on February 19, so no earlier date will do.\n\n**What has to be complete by then.** More than the tests. Under AICPA standards, the evidence includes evidence that:\n\n- the audit documentation has been **reviewed**;\n- all the statements, **including the notes**, have been prepared;\n- **management has taken responsibility** for them.\n\nIf a question says that testing ended on one day and one of these came later, the later day is the answer.\n\n**Why the delivery date does not count.** Handing over a finished report adds no evidence. The report may be delivered days or weeks after its date.\n\n**\"No earlier than\" is a floor.** A later date is not forbidden, but it has a cost. The date marks the end of the auditor's search for later events. A report dated March 2 claims that the search went on until March 2.\n\n**News in between.** If something happens after February 20 that needs disclosure, and the report has not been released, the auditor may use two dates: the original for the report, and a later one for the new note alone.\n\nThe usual wrong answers are the balance sheet date, the last day of testing, and the date of delivery.",
+          "text": "The date on the report means \"by this day, we had what we needed\". On February 20 that was true. It was not true on February 19, so no earlier date will do.\n\n**What has to be complete by then.** More than the tests. Under AICPA standards, the evidence includes evidence that:\n\n- the audit documentation has been **reviewed**;\n- all the statements, **including the notes**, have been prepared;\n- **management has taken responsibility** for them.\n\nIf a question says that testing ended on one day and one of these came later, the later day is the answer.\n\n**Why the delivery date does not count.** Handing over a finished report adds no evidence. The report may be delivered days or weeks after its date.\n\n**\"No earlier than\" is a floor.** A later date is not forbidden, but it has a cost. The date marks the end of the auditor's search for later events. A report dated March 2 claims that the search went on until March 2.\n\n**News in between.** If something happens after February 20 that needs disclosure, and the report has not been released, the auditor may use two dates: the original for the report, and a later one for the new note alone.\n\nThe wrong answers to watch for are the balance sheet date, the last day of testing, and the date of delivery.",
           "followups": [
             "What is a dual-dated report?",
             "When is the representation letter dated?",
@@ -382,7 +382,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.earliest-report-date.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "e07249da60d5",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-detail.v2",
           "preset": "card-detail",
-          "text": "CAMs are meant for people who invest in established public companies. The four exemptions cover cases where the rule asks for less, though the audits still follow PCAOB standards.\n\n1. **Emerging growth companies.** Newer public companies, which get lighter rules in several areas. The exemption ends when the status does.\n2. **Brokers and dealers.**\n3. **Investment companies,** such as mutual funds, *other than* business development companies.\n4. **Employee stock purchase, savings, and similar plans.** The plan has a report of its own, separate from the employer's.\n\n**The exception inside the exception.** A business development company is a kind of investment company, but it is carved out. Its auditor *must* report CAMs. This is the detail that questions use most.\n\n**The exemption belongs to the audit, not to the sponsor.** A large company's savings plan is exempt, while the audit of the company itself is not.\n\n**Exempt means \"not required\".** The auditor may include CAMs voluntarily. If it does, they should say what any CAM has to say.\n\n**Exempt is different from \"none\".** A covered auditor that finds no CAMs has to *state* that there are none. An exempt report may simply say nothing.\n\nNonissuers are not on this list, because the CAM rules never reached them. They have key audit matters, which are optional from the start.",
+          "text": "CAMs are meant for people who invest in established public companies. The four exemptions cover cases where the rule asks for less, though the audits still follow PCAOB standards.\n\n1. **Emerging growth companies.** Newer public companies, which get lighter rules in several areas. The exemption ends when the status does.\n2. **Brokers and dealers.**\n3. **Investment companies,** such as mutual funds, *other than* business development companies.\n4. **Employee stock purchase, savings, and similar plans.** The plan has a report of its own, separate from the employer's.\n\n**The exception inside the exception.** A business development company is a kind of investment company, but it is carved out. Its auditor *must* report CAMs. This is the detail that questions use most.\n\n**The exemption belongs to the audit, not to the sponsor.** A large company's savings plan is exempt, while the audit of the company itself is not.\n\n**Exempt means \"not required\".** The auditor may include CAMs voluntarily. If it does, they should say what any CAM has to say.\n\n**Exempt is different from \"none\".** A covered auditor that finds no CAMs has to *state* that there are none. An exempt report may simply say nothing.\n\nAudits under AICPA standards are not on this list, because the CAM rules never reached them. They have key audit matters, which are optional from the start.",
           "followups": [
             "What does the report say if there are no CAMs?",
             "What must be said about each CAM?",
@@ -478,7 +478,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-exempt-audits.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example.v3",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example.v4",
           "preset": "card-example",
-          "text": "Polar Inc.'s first draft says: \"Warranty liability is a complex estimate. See Note 7.\" Check it against the four requirements.\n\n1. **Identified?** Yes, the warranty liability.\n2. **Why it was a CAM?** Hardly. \"Complex\" is a label, not a reason.\n3. **How it was addressed?** Missing.\n4. **Reference?** Yes, Note 7.\n\nThe revision adds the two that count.\n\n- **Why:** a new heat pump has only eight months of claims behind it, so the expected failure rate rests on management's judgment. A small change in the rate moves the liability by millions.\n- **How:** the auditor tested the claims data, compared the failure rates of older pumps at the same age, and developed its own range for the liability.\n\n**Change one fact.** The auditor concludes that the liability is $4,000,000 too low, and Polar refuses to correct it. If that is material, a CAM is no longer the place for it. The matter goes into the basis section of a modified opinion.",
+          "text": "Polar Inc.'s first draft says: \"Warranty liability is a complex estimate. See Note 7.\" Check it against the four requirements.\n\n1. **Identified?** Yes, the warranty liability.\n2. **Why it was a CAM?** Hardly. \"Complex\" is a label, not a reason.\n3. **How it was addressed?** Missing.\n4. **Reference?** Yes, Note 7.\n\nThe revision adds the two that count.\n\n- **Why:** a new heat pump has only eight months of claims behind it, so the expected failure rate rests on management's judgment. A small change in the rate moves the liability by millions.\n- **How:** the auditor tested the claims data, compared the failure rates of older pumps at the same age, and developed its own range for the liability.\n\n**Change one fact.** The auditor concludes that the liability is $4,000,000 too low, and Polar refuses to correct it. If that is material, a CAM is no longer the place for it. The opinion is modified, and a paragraph right after it explains the matter.",
           "followups": [
             "Can the report reveal facts Polar has not disclosed?",
             "Who at Polar hears about the matter first?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-example": 4,
         "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-matters": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.cam-report-content.card-detail": 1
       }
@@ -582,9 +582,9 @@
       "hash": "6711ce46dfc0",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-detail.v2",
           "preset": "card-detail",
-          "text": "The section stays while most of the statements can still be relied on, and goes when they cannot.\n\n**Qualified: it stays.** \"Except for\" one matter, the statements are fair. Readers still use the rest, so a guide to the hard judgments still helps them.\n\n**Adverse: it goes.** The message is \"do not rely on these statements\". A page on how carefully goodwill was tested would pull the other way.\n\n**Disclaimer: it goes.** The auditor could not get enough evidence. Describing work on single matters might suggest that it had more than it did.\n\n**CAMs and KAMs are worded differently.** For CAMs, the *requirements do not apply* to an adverse opinion or a disclaimer. For KAMs, the auditor *does not report them* unless law or regulation requires it.\n\n**Where the problem itself goes.** The matter that causes the qualification is explained in the basis section, such as \"Basis for Qualified Opinion\". The key audit matters section refers to it and does not describe it again. A CAM is never a gentler place to put a known misstatement.\n\n**The two traps.** One choice says that any modified opinion removes the section. That is wrong for a qualified opinion. Another says that a CAM can take the place of a qualification. It cannot: a CAM leaves the opinion as it was.",
+          "text": "The section stays while most of the statements can still be relied on, and goes when they cannot.\n\n**Qualified: it stays.** \"Except for\" one matter, the statements are fair. Readers still use the rest, so a guide to the hard judgments still helps them.\n\n**Adverse: it goes.** The message is \"do not rely on these statements\". A page on how carefully goodwill was tested would pull the other way.\n\n**Disclaimer: it goes.** The auditor could not get enough evidence. Describing work on single matters might suggest that it had more than it did.\n\n**CAMs and KAMs are worded differently.** For CAMs, the *requirements do not apply* to an adverse opinion or a disclaimer. For KAMs, the auditor *does not report them* unless law or regulation requires it.\n\n**Where the problem itself goes.** A nonissuer's report explains the matter that causes the qualification in \"Basis for Qualified Opinion\", and an issuer's explains it right after the opinion. The key audit matters section refers to it and does not describe it again. A CAM is never a gentler place to put a known misstatement.\n\n**The two traps.** One choice says that any modified opinion removes the section. That is wrong for a qualified opinion. Another says that a CAM can take the place of a qualification. It cannot: a CAM leaves the opinion as it was.",
           "followups": [
             "Why might a law require KAMs?",
             "What replaces the section in an adverse report?",
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example.v3",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example.v4",
           "preset": "card-example",
-          "text": "Polar Inc. is a public company. Its auditor plans to report one CAM, on goodwill of $300 million. Then other problems turn up.\n\n1. **A missing lease liability.** Polar leaves out one $20 million lease and will not correct it. The error is material but confined. The opinion is **qualified**. \"Basis for Qualified Opinion\" describes the lease, and the goodwill CAM stays in the report.\n2. **Pervasive errors.** Suppose instead that Polar leaves out two large subsidiaries and records sales that never happened. The opinion is **adverse**. The CAM requirements no longer apply, and the report does not have to include goodwill.\n3. **Destroyed records.** If most of Polar's records are gone, the auditor **disclaims** an opinion, and again the CAM requirements do not apply.\n\n**Change one fact.** Polar is private, and its auditor was engaged to report *key* audit matters. The pattern is the same: the goodwill KAM stays in case 1 and is left out in cases 2 and 3, unless law or regulation requires it.",
+          "text": "Polar Inc. is a public company. Its auditor plans to report one CAM, on goodwill of $300 million. Then other problems turn up.\n\n1. **A missing lease liability.** Polar leaves out one $20 million lease and will not correct it. The error is material but confined. The opinion is **qualified**. A paragraph right after the opinion describes the lease, and the goodwill CAM stays in the report.\n2. **Pervasive errors.** Suppose instead that Polar leaves out two large subsidiaries and records sales that never happened. The opinion is **adverse**. The CAM requirements no longer apply, and the report does not have to include goodwill.\n3. **Destroyed records.** If most of Polar's records are gone, the auditor **disclaims** an opinion, and again the CAM requirements do not apply.\n\n**Change one fact.** Polar is private, and its auditor was engaged to report *key* audit matters. The pattern is the same: the goodwill KAM stays in case 1 and is left out in cases 2 and 3, unless law or regulation requires it.",
           "followups": [
             "Could the lease itself be described as a CAM?",
             "What does the KAM section say about the qualification?",
@@ -620,9 +620,9 @@
       ],
       "versions": {
         "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-plain": 1,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example": 3,
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-example": 4,
         "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.cams-kams-modified-opinions.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "39e4d3985338",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"Pervasive\" means that a warning about one item would not be enough. There are three ways to get there.\n\n1. **It has spread.** The problem touches many accounts, so no single line can be fenced off. A company that uses the wrong basis of accounting throughout is an example.\n2. **It is in one place, but the place is most of the statements.** An error in a single account is pervasive if that account *is* the company, such as the one building of a company that owns nothing else.\n3. **It is a disclosure that readers cannot do without.** There is no amount to measure. Ask whether someone could still understand the statements if they did not know this.\n\n**Material is not the same as pervasive.** Material means big enough to matter. Pervasive is a step beyond. Every pervasive problem is material, but most material problems are not pervasive.\n\n**What it decides.** Material only leads to a qualified opinion. Material *and* pervasive leads to an adverse opinion or a disclaimer, depending on whether the statements are known to be wrong.\n\n**The usual mistake** is to think that \"one account\" always means \"not pervasive\". That forgets the second meaning. The opposite mistake is to call a problem pervasive because the amount is large. A large error in one account out of many is still confined.",
+          "text": "\"Pervasive\" means that a warning about one item would not be enough. There are three ways to get there.\n\n1. **It has spread.** The problem touches many accounts, so no single line can be fenced off. A company that uses the wrong basis of accounting throughout is an example.\n2. **It is in one place, but the place is most of the statements.** An error in a single account is pervasive if that account *is* the company, such as the one building of a company that owns nothing else.\n3. **It is a disclosure that readers cannot do without.** There is no amount to measure. Ask whether someone could still understand the statements if they did not know this.\n\n**Material is not the same as pervasive.** Material means big enough to matter. Pervasive is a step beyond. Every pervasive problem is material, but most material problems are not pervasive.\n\n**What it decides.** Material only leads to a qualified opinion. Material *and* pervasive leads to an adverse opinion or a disclaimer, depending on whether the statements are known to be wrong.\n\n**An easy mistake** is to think that \"one account\" always means \"not pervasive\". That forgets the second meaning. The opposite mistake is to call a problem pervasive because the amount is large. A large error in one account out of many is still confined.",
           "followups": [
             "Is there a percentage that makes an item substantial?",
             "Who decides whether an effect is pervasive?",
@@ -718,7 +718,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-example": 2,
         "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.pervasive-definition.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "38ecaafd0cd9",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask two questions of each case: is something *known* to be wrong, or could it just not be checked? And can it be fenced off?\n\n**Leases wrongly expensed.** The company left out right-of-use assets and lease liabilities. That is a known departure from GAAP. The accounts affected can be named: the assets, the liabilities, and the lease expense. Known and confined: **qualified**.\n\n**Inventory alone cannot be verified.** Nobody knows whether it is wrong. Everything else has been tested. Unknown and confined: **qualified**.\n\n**Most balances cannot be verified.** Nobody knows whether they are wrong, and there is too little left to have an opinion about. Unknown and pervasive: **disclaimer**.\n\n**Same word, different reason.** The first two reports both say \"except for\". The lease report describes *the effects* of an error and gives the amounts if practicable. The inventory report speaks of the *possible* effects and explains why evidence was missing.\n\n**Where is the adverse opinion?** None of the three. It would need a *known* misstatement that is pervasive, such as leaving out major subsidiaries. Seeing \"most balances\" and choosing adverse is the most common slip. The third case is about missing evidence, however large the gap.\n\nBefore settling on the second or third result, assume that the auditor tried other procedures and that they failed.",
+          "text": "Ask two questions of each case: is something *known* to be wrong, or could it just not be checked? And can it be fenced off?\n\n**Leases wrongly expensed.** The company left out right-of-use assets and lease liabilities. That is a known departure from GAAP. The accounts affected can be named: the assets, the liabilities, and the lease expense. Known and confined: **qualified**.\n\n**Inventory alone cannot be verified.** Nobody knows whether it is wrong. Everything else has been tested. Unknown and confined: **qualified**.\n\n**Most balances cannot be verified.** Nobody knows whether they are wrong, and there is too little left to have an opinion about. Unknown and pervasive: **disclaimer**.\n\n**Same word, different reason.** The first two reports both say \"except for\". The lease report describes *the effects* of an error and gives the amounts if practicable. The inventory report speaks of the *possible* effects and explains why evidence was missing.\n\n**Where is the adverse opinion?** None of the three. It would need a *known* misstatement that is pervasive, such as leaving out major subsidiaries. Seeing \"most balances\" and choosing adverse is a slip to watch for. The third case is about missing evidence, however large the gap.\n\nBefore settling on the second or third result, assume that the auditor tried other procedures and that they failed.",
           "followups": [
             "What alternative procedures could rescue the inventory case?",
             "What makes an effect pervasive?",
@@ -766,7 +766,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-example": 3,
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-by-scenario.card-detail": 2
       }
     },
     {
@@ -870,9 +870,9 @@
       "hash": "83b1aef9be34",
       "answers": [
         {
-          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-detail.v1",
+          "id": "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each opinion has a phrase that a reader can recognize at once.\n\n- **\"Except for\" = qualified.** The statements are fair apart from one matter. For missing evidence, the phrase is \"except for the *possible* effects\", because the auditor does not know whether there are any.\n- **\"Do not present fairly\" = adverse.** The statements as a whole cannot be relied on. Note where the \"not\" is. The *statements* fail.\n- **\"Do not express an opinion\" = disclaimer.** Here the \"not\" belongs to the *auditor*. It has nothing to say about whether the statements are right.\n\n**The headings change to match.** \"Qualified Opinion\", \"Adverse Opinion\", or \"Disclaimer of Opinion\", each followed by its own basis section that gives the reason.\n\n**A disclaimer changes more.** It says \"We were *engaged to audit*\", not \"We have audited\", because the audit could not be completed. It leaves out the statement that the evidence is sufficient and appropriate, and it revises the section on the auditor's responsibilities.\n\n**Phrases that are not allowed to do this job.** \"Subject to\" is not the wording of a qualified opinion. Neither is \"with the foregoing explanation\".\n\nOn the exam, a quoted sentence may be the whole question. Find the phrase first. Then check that the basis section named with it matches.",
+          "text": "Each opinion has a phrase that a reader can recognize at once.\n\n- **\"Except for\" = qualified.** The statements are fair apart from one matter. For missing evidence, the phrase is \"except for the *possible* effects\", because the auditor does not know whether there are any.\n- **\"Do not present fairly\" = adverse.** The statements as a whole cannot be relied on. Note where the \"not\" is. The *statements* fail.\n- **\"Do not express an opinion\" = disclaimer.** Here the \"not\" belongs to the *auditor*. It has nothing to say about whether the statements are right.\n\n**In a nonissuer's report, the headings change to match.** \"Qualified Opinion\", \"Adverse Opinion\", or \"Disclaimer of Opinion\", each followed by its own basis section that gives the reason.\n\n**A disclaimer changes more.** It says \"We were *engaged to audit*\", not \"We have audited\", because the audit could not be completed. It leaves out the statement that the evidence is sufficient and appropriate, and it revises the section on the auditor's responsibilities.\n\n**Phrases that are not allowed to do this job.** \"Subject to\" is not the wording of a qualified opinion. Neither is \"with the foregoing explanation\".\n\nOn the exam, a quoted sentence may be the whole question. Find the phrase first. Then check that the basis section named with it matches.",
           "followups": [
             "What must the basis section include?",
             "Does an unmodified opinion have a set phrase too?",
@@ -910,7 +910,7 @@
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-plain": 1,
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-example": 3,
         "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-matters": 2,
-        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-detail": 1
+        "aud-audit-reports-unmodified-and-modified-opinions.opinion-wording.card-detail": 2
       }
     },
     {

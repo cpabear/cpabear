@@ -6,9 +6,9 @@
       "hash": "70284e95cfb5",
       "answers": [
         {
-          "id": "isc-evaluating-the-system-description.comparison-first-step.card-detail.v1",
+          "id": "isc-evaluating-the-system-description.comparison-first-step.card-detail.v2",
           "preset": "card-detail",
-          "text": "Order matters because of how omissions hide. A false sentence is on the page, where the auditor can check it. A missing vendor leaves nothing to check. The only way to notice it is to know, before reading, that it ought to be there.\n\n**Where expectations come from.** The auditor uses its own understanding of the system, built from interviews, contracts, walkthroughs, invoices, and logs. For each description criterion that calls for facts about this system, it writes down what a complete description would have to say:\n\n- **DC7:** which outside companies perform work that the controls depend on.\n- **DC4:** which outages or breaches were serious enough to disclose.\n- **DC9:** what changed significantly during the period.\n\n**What follows.** The auditor then maps the draft to each criterion, corroborates each statement of fact, looks for omissions against the expectations, looks for overstatements, and concludes on each row of the worksheet. A criterion with no matching passage is a finding at once.\n\n**Why reading first is risky.** A well-written draft tells a story that seems complete. An auditor who starts there tends to verify sentence after sentence and sign off, because each of them is true.\n\nOn the exam, answers that begin with checking the draft's facts or testing the controls are real steps out of order. Setting expectations comes first, in a SOC 1® comparison as well, where the expectations concern services, control objectives, and vendors.",
+          "text": "Order matters because of how omissions hide. A false sentence is on the page, where the auditor can check it. A missing vendor leaves nothing to check. The only way to notice it is to know, before reading, that it ought to be there.\n\n**Where expectations come from.** The auditor uses its own understanding of the system, built from interviews, contracts, walkthroughs, invoices, and logs. For each description criterion that calls for facts about this system, it writes down what a complete description would have to say:\n\n- **DC7:** which outside companies perform work that the controls depend on.\n- **DC4:** which outages or breaches were serious enough to disclose.\n- **DC9:** what changed significantly during the period.\n\n**What follows.** The auditor then maps the draft to each criterion, corroborates each statement of fact, looks for omissions against the expectations, looks for overstatements, and concludes on each criterion. A criterion with no matching passage is a finding at once.\n\n**Why reading first is risky.** A well-written draft tells a story that seems complete. An auditor who starts there tends to verify sentence after sentence and sign off, because each of them is true.\n\nOn the exam, answers that begin with checking the draft's facts or testing the controls are real steps out of order. Setting expectations comes first, in a SOC 1® comparison as well, where the expectations concern services, control objectives, and vendors.",
           "followups": [
             "How does the auditor corroborate a statement of fact?",
             "What counts as an overstatement in a draft?",
@@ -46,7 +46,7 @@
         "isc-evaluating-the-system-description.comparison-first-step.card-plain": 1,
         "isc-evaluating-the-system-description.comparison-first-step.card-example": 2,
         "isc-evaluating-the-system-description.comparison-first-step.card-matters": 2,
-        "isc-evaluating-the-system-description.comparison-first-step.card-detail": 1
+        "isc-evaluating-the-system-description.comparison-first-step.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-evaluating-the-system-description.availability-computation.card-steps.v3",
+          "id": "isc-evaluating-the-system-description.availability-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the hours the system was up.** Take the downtime from the month: 720 - 18 = 702 hours.\n2. **Compute actual availability.** Divide the hours up by the hours in the month: 702 ÷ 720 = 0.975, or **97.5%**. This is below the 99.5% commitment, so the commitment was missed.\n3. **Turn the commitment into hours of downtime.** The system may be down for 100% - 99.5% = 0.5% of the month: 0.005 × 720 = **3.6 hours**.\n4. **Compare downtime with downtime.** 18 ÷ 3.6 = 5, so the system was down for 5 times as long as the commitment allows. This shows how serious the miss was, and points to disclosure under DC4.\n\nThe most common mistake is to write 0.5% as 0.05. That gives 0.05 × 720 = 36 hours allowed, and 18 hours of downtime would look like an easy pass. Check the size first: 1% of 720 is 7.2 hours, so half a percent must be 3.6.",
+          "text": "1. **Find the hours the system was up.** Take the downtime from the month: 720 - 18 = 702 hours.\n2. **Compute actual availability.** Divide the hours up by the hours in the month: 702 ÷ 720 = 0.975, or **97.5%**. This is below the 99.5% commitment, so the commitment was missed.\n3. **Turn the commitment into hours of downtime.** The system may be down for 100% - 99.5% = 0.5% of the month: 0.005 × 720 = **3.6 hours**.\n4. **Compare downtime with downtime.** 18 ÷ 3.6 = 5, so the system was down for 5 times as long as the commitment allows. This shows how serious the miss was, and points to disclosure under DC4.\n\nAn easy mistake is to write 0.5% as 0.05. That gives 0.05 × 720 = 36 hours allowed, and 18 hours of downtime would look like an easy pass. Check the size first: 1% of 720 is 7.2 hours, so half a percent must be 3.6.",
           "followups": [
             "How much downtime would 99.9% allow in this month?",
             "Would 3 hours of downtime have met the commitment?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "isc-evaluating-the-system-description.availability-computation.card-plain": 1,
-        "isc-evaluating-the-system-description.availability-computation.card-steps": 3,
+        "isc-evaluating-the-system-description.availability-computation.card-steps": 4,
         "isc-evaluating-the-system-description.availability-computation.card-matters": 2,
         "isc-evaluating-the-system-description.availability-computation.card-detail": 1
       }

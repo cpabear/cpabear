@@ -198,9 +198,9 @@
       "hash": "ead902875ffe",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.preparation-legend-missing.card-detail.v1",
+          "id": "aud-accounting-and-review-services.preparation-legend-missing.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each of the three choices reaches the same goal: no reader should be left thinking that a CPA stands behind the numbers.\n\n1. **Issue a disclaimer.** The warning moves from the pages to a separate document that goes with the statements. It must make clear that no assurance is provided. The engagement is still a preparation.\n2. **Perform a compilation.** This changes the service. The accountant now has to understand the framework and the company's accounting policies, read the statements for obvious material misstatement, and issue a compilation report. That report says that no assurance is given. If the accountant is not independent, the report must say that too.\n3. **Withdraw.** If the client accepts neither of the first two, the accountant does not deliver the statements.\n\nWhat the choices have in common is that words from the accountant reach the reader, or no statements do. That is why \"deliver the statements with no notice\" is always wrong, whatever the reason: software with a fixed layout, a client in a hurry, or a promise that only one person will see them.\n\nA review does not belong on the list. It would give limited assurance, but it is a much larger engagement and requires independence. The exam may offer it, or \"explain the limits to the client by phone\", as a tempting fourth choice. An oral explanation never reaches the landlord or the banker.",
+          "text": "Each of the three choices reaches the same goal: no reader should be left thinking that a CPA stands behind the numbers.\n\n1. **Issue a disclaimer.** The warning moves from the pages to a separate document that goes with the statements. It must make clear that no assurance is provided. The engagement is still a preparation.\n2. **Perform a compilation.** This changes the service. The accountant now has to read the statements for obvious material misstatement and issue a compilation report. That report says that no assurance is given. If the accountant is not independent, the report must say that too.\n3. **Withdraw.** If the client accepts neither of the first two, the accountant does not deliver the statements.\n\nWhat the choices have in common is that words from the accountant reach the reader, or no statements do. That is why \"deliver the statements with no notice\" is always wrong, whatever the reason: software with a fixed layout, a client in a hurry, or a promise that only one person will see them.\n\nA review does not belong on the list. It would give limited assurance, but it is a much larger engagement and requires independence. The exam may offer it, or \"explain the limits to the client by phone\", as a tempting fourth choice. An oral explanation never reaches the landlord or the banker.",
           "followups": [
             "What does the usual legend say on each page?",
             "What must a compilation report say was not done?",
@@ -238,7 +238,7 @@
         "aud-accounting-and-review-services.preparation-legend-missing.card-plain": 2,
         "aud-accounting-and-review-services.preparation-legend-missing.card-example": 2,
         "aud-accounting-and-review-services.preparation-legend-missing.card-matters": 2,
-        "aud-accounting-and-review-services.preparation-legend-missing.card-detail": 1
+        "aud-accounting-and-review-services.preparation-legend-missing.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "b59b9e14cee7",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.review-vs-compilation-requirements.card-detail.v1",
+          "id": "aud-accounting-and-review-services.review-vs-compilation-requirements.card-detail.v2",
           "preset": "card-detail",
-          "text": "A review gives limited assurance and a compilation gives none, and each added requirement is there to make that assurance worth something.\n\n1. **Independence.** A conclusion needs a neutral author. In a compilation, a lack of independence is disclosed and the work goes on. In a review, it ends the engagement.\n2. **Procedures and evidence.** The accountant needs a basis for saying \"we are not aware of any material modifications\". That basis is inquiry of management and analytical procedures, aimed at the areas where misstatements are most likely. The accountant also sets materiality and checks that the statements agree or reconcile with the records.\n3. **Representation letter.** Much of the evidence is what management said out loud. The letter puts it in writing, covers every period in the report, and carries the same date as the report.\n\nAll three must be present. Without independence, the accountant must decline or withdraw. Without enough procedures or without the letter, the review is incomplete, and no review report is issued.\n\n**What is not on the list.** An engagement letter is not an addition, because all SSARS services require one. A report is not an addition either, since a compilation has one. Understanding internal control, assessing fraud risk, confirming balances, and observing inventory belong to an audit.\n\nThe usual trap works both ways: a choice gives a compilation one of these three requirements, or gives a review an audit procedure.",
+          "text": "A review gives limited assurance and a compilation gives none, and each added requirement is there to make that assurance worth something.\n\n1. **Independence.** A conclusion needs a neutral author. In a compilation, a lack of independence is disclosed and the work goes on. In a review, it ends the engagement.\n2. **Procedures and evidence.** The accountant needs a basis for saying \"we are not aware of any material modifications\". That basis is inquiry of management and analytical procedures, aimed at the areas where misstatements are most likely. The accountant also sets materiality and checks that the statements agree or reconcile with the records.\n3. **Representation letter.** Much of the evidence is what management said out loud. The letter puts it in writing, covers every period in the report, and carries the same date as the report.\n\nAll three must be present. Without independence, the accountant must decline or withdraw. Without enough procedures or without the letter, the review is incomplete, and no review report is issued.\n\n**What is not on the list.** An engagement letter is not an addition, because all SSARS services require one. A report is not an addition either, since a compilation has one. Understanding internal control, assessing fraud risk, confirming balances, and observing inventory belong to an audit.\n\nThe trap to watch for works both ways: a choice gives a compilation one of these three requirements, or gives a review an audit procedure.",
           "followups": [
             "What topics do the accountant's inquiries cover?",
             "How does the title of a review report differ?",
@@ -478,7 +478,7 @@
         "aud-accounting-and-review-services.review-vs-compilation-requirements.card-plain": 1,
         "aud-accounting-and-review-services.review-vs-compilation-requirements.card-example": 2,
         "aud-accounting-and-review-services.review-vs-compilation-requirements.card-matters": 2,
-        "aud-accounting-and-review-services.review-vs-compilation-requirements.card-detail": 1
+        "aud-accounting-and-review-services.review-vs-compilation-requirements.card-detail": 2
       }
     },
     {
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-accounting-and-review-services.review-materiality.card-matters.v2",
+          "id": "aud-accounting-and-review-services.review-materiality.card-matters.v3",
           "preset": "card-matters",
-          "text": "An accountant who has not decided in advance what matters will spend time on the wrong accounts and then have no answer when an error turns up.\n\nSuppose that the accountant reviewing Grizzly Inc. sets no amount. The questions go wherever the statements look interesting: travel, telephone, and office supplies. Nobody asks about inventory, the largest asset, which rose by $180,000 while sales fell. Much of it is obsolete, so assets and income are overstated.\n\nThe trouble continues at the end. The accountant happens to find a $60,000 error in accrued wages, and the owner says, \"That's nothing for a company our size.\" With no figure on file, the accountant has only an opinion to set against the owner's. It is tempting to settle on a limit just above the error.\n\nThe bank reads \"not aware of any material modifications\" and assumes that somebody worked out what would matter to a lender. It renews the loan on income that is overstated twice. Setting the amount early makes the promise in the report mean something, and it keeps the client from deciding afterward what is too small to count.",
+          "text": "An accountant who has not decided in advance what matters will spend time on the wrong accounts and then have no answer when an error turns up.\n\nSuppose that the accountant reviewing Grizzly Inc. sets no amount. The questions go wherever the statements look interesting: travel, telephone, and office supplies. Nobody asks about inventory, the largest asset, which rose by $180,000 while sales fell. Much of it is obsolete, so assets and income are overstated.\n\nThe trouble continues at the end. The accountant happens to find that accrued wages are $60,000 too low, and the owner says, \"That's nothing for a company our size.\" With no figure on file, the accountant has only an opinion to set against the owner's. It is tempting to settle on a limit just above the error.\n\nThe bank reads \"not aware of any material modifications\" and assumes that somebody worked out what would matter to a lender. It renews the loan on income that is overstated twice. Setting the amount early makes the promise in the report mean something, and it keeps the client from deciding afterward what is too small to count.",
           "followups": [
             "How does the accountant follow up an unexpected change?",
             "Does a review include assessing fraud risk?",
@@ -573,7 +573,7 @@
       "versions": {
         "aud-accounting-and-review-services.review-materiality.card-plain": 1,
         "aud-accounting-and-review-services.review-materiality.card-example": 2,
-        "aud-accounting-and-review-services.review-materiality.card-matters": 2,
+        "aud-accounting-and-review-services.review-materiality.card-matters": 3,
         "aud-accounting-and-review-services.review-materiality.card-detail": 1
       }
     },
@@ -630,9 +630,9 @@
       "hash": "1e3a1cae96db",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.review-going-concern-doubt.card-detail.v1",
+          "id": "aud-accounting-and-review-services.review-going-concern-doubt.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two questions are separate here. Are the statements prepared properly? And can the company survive the coming year? The conclusion answers only the first.\n\nWhen substantial doubt remains and the notes disclose it adequately, the statements tell the truth about a company in trouble. Nothing in them needs changing, so the conclusion stays unmodified. The news is still too important to leave in the notes, so the report gives it a section of its own. The section refers to the note and says that the conclusion is not modified. It must say that substantial doubt exists. Conditional wording, such as \"there may be doubt\", is not allowed.\n\nThe result turns on two facts: whether doubt remains, and whether the disclosure is adequate.\n\n- **Doubt remains, disclosed:** unmodified, with the separate section.\n- **Doubt alleviated by management's plans, disclosed:** unmodified, and an emphasis-of-matter paragraph is optional.\n- **Disclosure inadequate, with or without remaining doubt:** a qualified or adverse conclusion, because now the statements themselves depart from the framework.\n\nA review is not designed to look for these conditions. But when the framework requires management to evaluate going concern, as GAAP does, the accountant performs review procedures on management's evaluation, its plans, and the disclosures.\n\nThe common mistake is to qualify the conclusion because the company is weak. A business problem is not an accounting error.",
+          "text": "Two questions are separate here. Are the statements prepared properly? And can the company survive the coming year? The conclusion answers only the first.\n\nWhen substantial doubt remains and the notes disclose it adequately, the statements tell the truth about a company in trouble. Nothing in them needs changing, so the conclusion stays unmodified. The news is still too important to leave in the notes, so the report gives it a section of its own. The section refers to the note and says that the conclusion is not modified. It must say that substantial doubt exists. Conditional wording, such as \"there may be doubt\", is not allowed.\n\nThe result turns on two facts: whether doubt remains, and whether the disclosure is adequate.\n\n- **Doubt remains, disclosed:** unmodified, with the separate section.\n- **Doubt alleviated by management's plans, disclosed:** unmodified, and an emphasis-of-matter paragraph is optional.\n- **Disclosure inadequate, with or without remaining doubt:** a qualified or adverse conclusion, because now the statements themselves depart from the framework.\n\nA review is not designed to look for these conditions. But when the framework requires management to evaluate going concern, as GAAP does, the accountant performs review procedures on management's evaluation, its plans, and the disclosures.\n\nAn easy mistake is to qualify the conclusion because the company is weak. A business problem is not an accounting error.",
           "followups": [
             "Which period does management's evaluation cover under GAAP?",
             "What does the representation letter say about going concern?",
@@ -670,7 +670,7 @@
         "aud-accounting-and-review-services.review-going-concern-doubt.card-plain": 1,
         "aud-accounting-and-review-services.review-going-concern-doubt.card-example": 3,
         "aud-accounting-and-review-services.review-going-concern-doubt.card-matters": 3,
-        "aud-accounting-and-review-services.review-going-concern-doubt.card-detail": 1
+        "aud-accounting-and-review-services.review-going-concern-doubt.card-detail": 2
       }
     },
     {
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-accounting-and-review-services.uncorrected-departure.card-matters.v3",
+          "id": "aud-accounting-and-review-services.uncorrected-departure.card-matters.v4",
           "preset": "card-matters",
-          "text": "Once the accountant knows about an error, silence would make the firm's report part of the problem. The rule applies even where the service promises nothing.\n\nThe usual slip is to think that a compilation has no duty here, because it gives no assurance. \"We did not check anything\" is true, but it does not cover something the accountant did notice.\n\nSuppose that Bear Co. records a $400,000 customer deposit as revenue, although it has not delivered the goods. The accountant sees it, asks for a correction, and is refused. The compilation report goes out with no mention of it. Revenue and income are overstated by $400,000, and liabilities are understated by the same amount.\n\nA lender sees a profitable year and advances $250,000. In fact, Bear owes the goods or the money to its customer. When the customer cancels, Bear cannot repay both. The lender then learns that the accountant knew all along, and the report's lack of assurance looks like a cover-up.\n\nOne paragraph would have given the lender the same facts the accountant had, and the choice of what to do with them.",
+          "text": "Once the accountant knows about an error, silence would make the firm's report part of the problem. The rule applies even where the service promises nothing.\n\nAn easy slip is to think that a compilation has no duty here, because it gives no assurance. \"We did not check anything\" is true, but it does not cover something the accountant did notice.\n\nSuppose that Bear Co. records a $400,000 customer deposit as revenue, although it has not delivered the goods. The accountant sees it, asks for a correction, and is refused. The compilation report goes out with no mention of it. Revenue and income are overstated by $400,000, and liabilities are understated by the same amount.\n\nA lender sees a profitable year and advances $250,000. In fact, Bear owes the goods or the money to its customer. When the customer cancels, Bear cannot repay both. The lender then learns that the accountant knew all along, and the report's lack of assurance looks like a cover-up.\n\nOne paragraph would have given the lender the same facts the accountant had, and the choice of what to do with them.",
           "followups": [
             "What would a review conclusion look like for this error?",
             "When should the accountant withdraw instead of modifying?",
@@ -717,7 +717,7 @@
       "versions": {
         "aud-accounting-and-review-services.uncorrected-departure.card-plain": 2,
         "aud-accounting-and-review-services.uncorrected-departure.card-example": 2,
-        "aud-accounting-and-review-services.uncorrected-departure.card-matters": 3,
+        "aud-accounting-and-review-services.uncorrected-departure.card-matters": 4,
         "aud-accounting-and-review-services.uncorrected-departure.card-detail": 1
       }
     },
@@ -774,9 +774,9 @@
       "hash": "d9502d0974d7",
       "answers": [
         {
-          "id": "aud-accounting-and-review-services.subsequent-discovery-first-step.card-detail.v1",
+          "id": "aud-accounting-and-review-services.subsequent-discovery-first-step.card-detail.v2",
           "preset": "card-detail",
-          "text": "The accountant starts with management because the statements belong to management, and because the new information may be wrong. Management can confirm it, explain it, or show that it was already considered.\n\nThe steps go in order:\n\n1. **Discuss** the matter with management and, if appropriate, those charged with governance.\n2. **Decide whether the statements need revision.**\n3. **If they do, look at what management does.** Is it taking appropriate action to tell the people likely to rely on the statements?\n4. **If management does not act,** notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider legal advice.\n\n**Which facts count.** The fact must have existed at the report date and be one that might have changed the report. A fire or a new lawsuit after that date is a later event, not a fact that was missed, so these steps do not apply to it.\n\n**Which services.** Both reviews and compilations. A compilation gives no assurance, but its report still accompanies the statements, so the duty is the same.\n\nThe accountant does not have to keep looking for such facts after the report date. The duty starts when something comes to the accountant's attention.\n\nWrong answers usually get the order wrong. Calling the bank, reissuing the report, or phoning a lawyer may come later, but none of them comes first.",
+          "text": "The accountant starts with management because the statements belong to management, and because the new information may be wrong. Management can confirm it, explain it, or show that it was already considered.\n\nThe steps go in order:\n\n1. **Discuss** the matter with management and, if appropriate, those charged with governance.\n2. **Decide whether the statements need revision.**\n3. **If they do, look at what management does.** Is it taking appropriate action to tell the people likely to rely on the statements?\n4. **If management does not act,** notify management and those charged with governance that the accountant will seek to prevent further use of the report, and consider legal advice.\n\n**Which facts count.** The fact must have existed at the report date and be one that might have changed the report. A fire or a new lawsuit after that date is a later event, not a fact that was missed, so these steps do not apply to it.\n\n**Which services.** Both reviews and compilations. A compilation gives no assurance, but its report still accompanies the statements, so the duty is the same.\n\nThe accountant does not have to keep looking for such facts after the report date. The duty starts when something comes to the accountant's attention.\n\nWrong answers may get the order wrong. Calling the bank, reissuing the report, or phoning a lawyer may come later, but none of them comes first.",
           "followups": [
             "Which inquiries cover events after year-end?",
             "How is a known misstatement reported before the report date?",
@@ -814,7 +814,7 @@
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-plain": 2,
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-example": 2,
         "aud-accounting-and-review-services.subsequent-discovery-first-step.card-matters": 3,
-        "aud-accounting-and-review-services.subsequent-discovery-first-step.card-detail": 1
+        "aud-accounting-and-review-services.subsequent-discovery-first-step.card-detail": 2
       }
     }
   ]

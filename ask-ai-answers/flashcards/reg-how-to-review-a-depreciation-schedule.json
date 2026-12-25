@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps.v2",
+          "id": "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List both depreciation amounts.** Claimed: $18,000. Allowable: $30,000.\n2. **Pick the larger.** $30,000 reduces basis, although $12,000 of it never reached a return.\n3. **Find the adjusted basis:** $50,000 - $30,000 = $20,000.\n4. **Compare it with the sale price:** $26,000 - $20,000 = **$6,000 gain**.\n\n**Check it.** Had Bear claimed everything it was entitled to, its basis would also be $20,000 and its gain would also be $6,000. Forgetting the deduction does not change the sale at all. That is the point of the rule.\n\nThe usual mistake is to use the $18,000 that was claimed. Basis would then be $50,000 - $18,000 = $32,000, and the sale would show $32,000 - $26,000 = $6,000 *loss*. The number looks familiar, which makes the error easy to miss, but the direction is reversed. Income would be too low by $6,000 + $6,000 = $12,000.",
+          "text": "1. **List both depreciation amounts.** Claimed: $18,000. Allowable: $30,000.\n2. **Pick the larger.** $30,000 reduces basis, although $12,000 of it never reached a return.\n3. **Find the adjusted basis:** $50,000 - $30,000 = $20,000.\n4. **Compare it with the sale price:** $26,000 - $20,000 = **$6,000 gain**.\n\n**Check it.** Had Bear claimed everything it was entitled to, its basis would also be $20,000 and its gain would also be $6,000. Forgetting the deduction does not change the sale at all. That is the point of the rule.\n\nAn easy mistake is to use the $18,000 that was claimed. Basis would then be $50,000 - $18,000 = $32,000, and the sale would show $32,000 - $26,000 = $6,000 *loss*. The number looks familiar, which makes the error easy to miss, but the direction is reversed. Income would be too low by $6,000 + $6,000 = $12,000.",
           "followups": [
             "What if Bear had claimed $35,000?",
             "What if Bear had claimed no depreciation at all?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-plain": 1,
-        "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps": 2,
+        "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-steps": 3,
         "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-matters": 2,
         "reg-how-to-review-a-depreciation-schedule.allowed-or-allowable.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "1255b09af9fe",
       "answers": [
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-detail.v1",
+          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-detail.v2",
           "preset": "card-detail",
-          "text": "The lot gets bonus depreciation but not Section 179, because the two deductions ask different questions.\n\n**Bonus depreciation asks how long the recovery period is.** Property with a period of 20 years or less qualifies. A parking lot is a **land improvement**, which is 15-year property, so it passes.\n\n**Section 179 asks what kind of property it is.** It covers equipment, off-the-shelf software, and certain improvements to nonresidential buildings, such as roofs, heating and cooling units, and alarm systems. Paving, fences, and sidewalks are not on the list. A short recovery period does not help.\n\n**The reverse case is a new roof** on an office building. It is 39-year property, so there is no bonus, but Section 179 covers it. Learn the two as a pair:\n\n| | Bonus | Section 179 |\n|---|---|---|\n| Parking lot | Yes | No |\n| Roof on an office building | No | Yes |\n| Equipment | Yes | Yes |\n| The building itself | No | No |\n\n**Land is separate.** The ground under the lot is not depreciable at all, so a price for a paved site has to be split.\n\n**Without bonus,** the lot is depreciated over 15 years with the 150% declining balance method and the half-year or mid-quarter convention.\n\nOn the exam, \"both\" is the popular wrong answer, because equipment has trained candidates to expect the two deductions together.",
+          "text": "The lot gets bonus depreciation but not Section 179, because the two deductions ask different questions.\n\n**Bonus depreciation asks how long the recovery period is.** Property with a period of 20 years or less qualifies. A parking lot is a **land improvement**, which is 15-year property, so it passes.\n\n**Section 179 asks what kind of property it is.** It covers equipment, off-the-shelf software, and certain improvements to nonresidential buildings, such as roofs, heating and cooling units, and alarm systems. Paving, fences, and sidewalks are not on the list. A short recovery period does not help.\n\n**The reverse case is a new roof** on an office building. It is 39-year property, so there is no bonus, but Section 179 covers it. Learn the two as a pair:\n\n| | Bonus | Section 179 |\n|---|---|---|\n| Parking lot | Yes | No |\n| Roof on an office building | No | Yes |\n| Equipment | Yes | Yes |\n| The building itself | No | No |\n\n**Land is separate.** The ground under the lot is not depreciable at all, so a price for a paved site has to be split.\n\n**Without bonus,** the lot is depreciated over 15 years with the 150% declining balance method and the half-year or mid-quarter convention.\n\nOn the exam, \"both\" is a wrong answer to watch for, because equipment has trained candidates to expect the two deductions together.",
           "followups": [
             "How does qualified improvement property fit in this table?",
             "Does paving count in the 40% test?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example.v2",
+          "id": "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries fits out a new site and makes three purchases.\n\n| Purchase | Bonus? | Section 179? |\n|---|---|---|\n| Fence, $40,000 | Yes | No |\n| Forklift, $30,000 | Yes | Yes |\n| Rooftop cooling unit on an office building, $50,000 | No | Yes |\n\n1. **Fence.** Like a parking lot, it is a 15-year land improvement. Panda deducts it through bonus depreciation.\n2. **Forklift.** It is equipment, so either route works.\n3. **Cooling unit.** It is outside the building and has a 39-year life, so bonus is not available. Panda needs a Section 179 election to deduct it now.\n\nWith all three handled this way, Panda deducts $120,000 in the first year.\n\n**Change one fact.** The $50,000 goes for new ductwork *inside* an existing office building. That is qualified improvement property, with a 15-year life. It now gets bonus depreciation as well as Section 179, so Panda no longer needs the election. The purpose is the same, cooling the building, but the location changed the answer.",
+          "text": "Panda Industries improves a site it has used for years and makes three purchases.\n\n| Purchase | Bonus? | Section 179? |\n|---|---|---|\n| Fence, $40,000 | Yes | No |\n| Forklift, $30,000 | Yes | Yes |\n| Rooftop cooling unit on an office building, $50,000 | No | Yes |\n\n1. **Fence.** Like a parking lot, it is a 15-year land improvement. Panda deducts it through bonus depreciation.\n2. **Forklift.** It is equipment, so either route works.\n3. **Cooling unit.** It is outside the building and has a 39-year life, so bonus is not available. Panda needs a Section 179 election to deduct it now.\n\nWith all three handled this way, Panda deducts $120,000 in the first year.\n\n**Change one fact.** The $50,000 goes for new ductwork *inside* an existing office building. That is qualified improvement property, with a 15-year life. It now gets bonus depreciation as well as Section 179, so Panda no longer needs the election. The purpose is the same, cooling the building, but the location changed the answer.",
           "followups": [
             "What if Panda elected out of bonus for the fence?",
             "What would the cooling unit's yearly depreciation be?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-plain": 1,
-        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example": 2,
+        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-example": 3,
         "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-matters": 3,
-        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-detail": 1
+        "reg-how-to-review-a-depreciation-schedule.parking-lot-eligibility.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "f9823e623250",
       "answers": [
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.qip-definition.card-detail.v1",
+          "id": "reg-how-to-review-a-depreciation-schedule.qip-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "Qualified improvement property (QIP) is work done inside a commercial building that was already open for use. The tax law treats it as separate from the building, with a life of 15 years in place of 39.\n\n**Each part of the definition does some work:**\n\n- **Interior.** New walls, lighting, ceilings, and indoor ductwork qualify. A roof or a rooftop unit is outside, so it does not.\n- **Nonresidential.** Offices, stores, and factories qualify. Remodeling an apartment building does not.\n- **After the building was first placed in service, by anyone.** It does not matter who opened it. A buyer who remodels an old store the week after buying it meets this test. Finishing a brand-new building does not.\n\n**The three exclusions** change the building itself and not just its inside. An enlargement makes it bigger. An elevator or escalator is named in the law. The internal structural framework is what holds the building up.\n\n**What the label brings.** Straight-line depreciation over 15 years, with the half-year or mid-quarter convention. Because 15 is under the 20-year limit, QIP also gets bonus depreciation. Section 179 is available too.\n\nOn the exam, a remodeling job may come as one total with a list of parts. Test each part by itself. An elevator is the favorite trap, because it is inside the building and still fails.",
+          "text": "Qualified improvement property (QIP) is work done inside a commercial building that was already open for use. The tax law treats it as separate from the building, with a life of 15 years in place of 39.\n\n**Each part of the definition does some work:**\n\n- **Interior.** New walls, lighting, ceilings, and indoor ductwork qualify. A roof or a rooftop unit is outside, so it does not.\n- **Nonresidential.** Offices, stores, and factories qualify. Remodeling an apartment building does not.\n- **After the building was first placed in service, by anyone.** It does not matter who opened it. A buyer who remodels an old store the week after buying it meets this test. Finishing a brand-new building does not.\n\n**The three exclusions** change the building itself and not just its inside. An enlargement makes it bigger. An elevator or escalator is named in the law. The internal structural framework is what holds the building up.\n\n**What the label brings.** Straight-line depreciation over 15 years, with the half-year or mid-quarter convention. Because 15 is under the 20-year limit, QIP also gets bonus depreciation. Section 179 is available too.\n\nOn the exam, a remodeling job may come as one total with a list of parts. Test each part by itself. An elevator is a trap to watch for, because it is inside the building and still fails.",
           "followups": [
             "How are the excluded items depreciated?",
             "Why is QIP counted in the 40% test?",
@@ -526,7 +526,7 @@
         "reg-how-to-review-a-depreciation-schedule.qip-definition.card-plain": 1,
         "reg-how-to-review-a-depreciation-schedule.qip-definition.card-example": 2,
         "reg-how-to-review-a-depreciation-schedule.qip-definition.card-matters": 2,
-        "reg-how-to-review-a-depreciation-schedule.qip-definition.card-detail": 1
+        "reg-how-to-review-a-depreciation-schedule.qip-definition.card-detail": 2
       }
     },
     {
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-matters.v2",
+          "id": "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-matters.v3",
           "preset": "card-matters",
-          "text": "The deduction is a reward for new investment. When a machine moves from one member of a family or a group to another, the business as a whole has invested nothing new, even if a price was paid.\n\nPeople who have no such plan are often caught by it. Suppose Alex has run a workshop alone and decides to form a corporation. Alex puts in $60,000 of used equipment in a tax-free exchange for stock. The corporation's schedule shows \"Equipment, $60,000, this year,\" and the preparer expenses it.\n\n- The equipment was contributed, with a carryover basis. It was not purchased.\n- The $60,000 deduction is disallowed, and so is bonus depreciation, for the same reason.\n- The corporation owes $12,600 of tax at 21%, plus interest, in its first year.\n- If Alex had already depreciated the equipment, the basis that carries over is well below $60,000, so the cost on the schedule is wrong as well.\n\nNothing on the schedule gives this away. It lists a cost and a date, as it would for a purchase from a dealer. For every used asset, and for every asset in a new company, the reviewer has to ask one more question: who had it before?",
+          "text": "The deduction is a reward for new investment. When a machine moves from one member of a family or a group to another, the business as a whole has invested nothing new, even if a price was paid.\n\nPeople who have no such plan are often caught by it. Suppose Alex has run a workshop alone and decides to form a corporation. Alex puts in $60,000 of used equipment in a tax-free exchange for stock. The corporation's schedule shows \"Equipment, $60,000, this year,\" and the preparer expenses it.\n\n- The equipment was contributed, with a carryover basis. It was not purchased.\n- The $60,000 deduction is disallowed, and so is bonus depreciation, for the same reason.\n- The corporation owes up to $12,600 of tax at 21%, plus interest, for its first year. Only regular MACRS depreciation is left to reduce it.\n- If Alex had already depreciated the equipment, the basis that carries over is well below $60,000, so the cost on the schedule is wrong as well.\n\nNothing on the schedule gives this away. It lists a cost and a date, as it would for a purchase from a dealer. For every used asset, and for every asset in a new company, the reviewer has to ask one more question: who had it before?",
           "followups": [
             "What if the corporation had bought the equipment from Alex?",
             "Which other step of the review checks source documents?",
@@ -573,7 +573,7 @@
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-plain": 1,
         "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-example": 2,
-        "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-matters": 2,
+        "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-matters": 3,
         "reg-how-to-review-a-depreciation-schedule.section-179-purchase-requirement.card-detail": 1
       }
     },
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-steps.v2",
+          "id": "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly amount.** $7,200 ÷ 36 = $200.\n2. **Count the months in the first year,** including the month the software was placed in service: September, October, November, December. That is 4.\n3. **Multiply:** $200 × 4 = **$800**.\n\n**Check it over the whole life.** Year 1 gets $800, Years 2 and 3 get $2,400 each, and Year 4 gets the last 8 months, $1,600. The total is $800 + $2,400 + $2,400 + $1,600 = $7,200, the full cost.\n\nThe most common mistake is to treat the software like the computer it runs on. As 5-year property at the 20% first-year rate, it would give $7,200 × 20% = **$1,440**, which is $640 too much. Treating it as a 15-year intangible errs the other way: $7,200 ÷ 180 = $40 a month, or $160 for four months. A third slip is to leave out September, because it was not a full year or a full month. That gives $600.",
+          "text": "1. **Find the monthly amount.** $7,200 ÷ 36 = $200.\n2. **Count the months in the first year,** including the month the software was placed in service: September, October, November, December. That is 4.\n3. **Multiply:** $200 × 4 = **$800**.\n\n**Check it over the whole life.** Year 1 gets $800, Years 2 and 3 get $2,400 each, and Year 4 gets the last 8 months, $1,600. The total is $800 + $2,400 + $2,400 + $1,600 = $7,200, the full cost.\n\nAn easy mistake is to treat the software like the computer it runs on. As 5-year property at the 20% first-year rate, it would give $7,200 × 20% = **$1,440**, which is $640 too much. Treating it as a 15-year intangible errs the other way: $7,200 ÷ 180 = $40 a month, or $160 for four months. A third slip is to leave out September, because it was not a full year or a full month. That gives $600.",
           "followups": [
             "What if the software had been ready in January?",
             "What if Section 179 were elected on it?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-plain": 1,
-        "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-steps": 2,
+        "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-steps": 3,
         "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-matters": 2,
         "reg-how-to-review-a-depreciation-schedule.off-the-shelf-software.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-steps.v2",
+          "id": "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the two dates.** Bought in March and sold in October of the same year, so no MACRS and no bonus depreciation.\n2. **Find the basis.** Nothing was depreciated, so it is the full cost: $45,000.\n3. **Compute the result:** $45,000 - $41,000 = **$4,000 loss**.\n4. **Remove the equipment from the 40% test** before choosing a convention for the year's other additions.\n\nThe usual mistake is to depreciate the equipment because it was used for seven months. Say it were 7-year property under the half-year convention. The first-year rate of 14.29% would give $6,431 of depreciation. Basis would fall to $45,000 - $6,431 = $38,569, and the sale would show $41,000 - $38,569 = $2,431 of *gain*.\n\nThe net effect is still $4,000, since $6,431 - $2,431 = $4,000. But both reported amounts are wrong, and a question that asks for either one will have the wrong figure waiting among its choices.",
+          "text": "1. **Compare the two dates.** Bought in March and sold in October of the same year, so no MACRS and no bonus depreciation.\n2. **Find the basis.** Nothing was depreciated, so it is the full cost: $45,000.\n3. **Compute the result:** $45,000 - $41,000 = **$4,000 loss**.\n4. **Remove the equipment from the 40% test** before choosing a convention for the year's other additions.\n\nAn easy mistake is to depreciate the equipment because it was used for seven months. Say it were 7-year property under the half-year convention. The first-year rate of 14.29% would give $6,431 of depreciation. Basis would fall to $45,000 - $6,431 = $38,569, and the sale would show $41,000 - $38,569 = $2,431 of *gain*.\n\nThe net effect is still $4,000, since $6,431 - $2,431 = $4,000. But both reported amounts are wrong, and a question that asks for either one will have the wrong figure waiting among its choices.",
           "followups": [
             "What if the sale price had been $47,000?",
             "What depreciation would apply to equipment bought last year?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-plain": 1,
-        "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-steps": 2,
+        "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-steps": 3,
         "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-matters": 2,
         "reg-how-to-review-a-depreciation-schedule.same-year-purchase-and-sale.card-detail": 1
       }

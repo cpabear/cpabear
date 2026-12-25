@@ -150,9 +150,9 @@
       "hash": "8d30b67632e0",
       "answers": [
         {
-          "id": "far-revenue-recognition.failed-contract-cash.card-detail.v1",
+          "id": "far-revenue-recognition.failed-contract-cash.card-detail.v2",
           "preset": "card-detail",
-          "text": "The cash is a liability because the seller may still have to do something for it: hand over goods, or give the money back. Until that is settled, nothing has been earned.\n\nThere are two ways out.\n\n**The criteria are later met.** Perhaps the customer's finances improve and collecting the rest becomes probable. From then on there is a contract, and the normal five steps apply. The cash received earlier is treated like any other advance payment.\n\n**The cash is nonrefundable and the seller's obligations have ended.** Both parts are needed. The obligations end in one of two situations:\n\n- The contract has been terminated, so there is nothing left to deliver.\n- The seller has transferred everything it promised and has collected substantially all of the consideration.\n\n\"Nonrefundable\" by itself proves little. It means that the customer cannot ask for the money back. It does not mean that the seller is free of its promise to deliver.\n\nDo not confuse this with an ordinary customer prepayment. That is a liability too, but there is a valid contract behind it, so it becomes revenue as soon as the seller performs. Here, performing is not enough. A seller that ships to a customer who probably cannot pay the balance still records no revenue, because step 1 has not been passed. An exam question may give a nonrefundable deposit and a doubtful customer in the same facts to see whether you book income too soon.",
+          "text": "The cash is a liability because the seller may still have to do something for it: hand over goods, or give the money back. Until that is settled, nothing has been earned.\n\nThere are two ways out.\n\n**The criteria are later met.** Perhaps the customer's finances improve and collecting the rest becomes probable. From then on there is a contract, and the normal five steps apply. The cash received earlier is treated like any other advance payment.\n\n**The cash is nonrefundable and the seller's obligations have ended.** Both parts are needed. The two usual situations are:\n\n- The contract has been terminated, so there is nothing left to deliver.\n- The seller has transferred everything it promised and has collected substantially all of the consideration.\n\n\"Nonrefundable\" by itself proves little. It means that the customer cannot ask for the money back. It does not mean that the seller is free of its promise to deliver.\n\nDo not confuse this with an ordinary customer prepayment. That is a liability too, but there is a valid contract behind it, so it becomes revenue as soon as the seller performs. Here, performing is not enough. A seller that ships to a customer who probably cannot pay the balance still records no revenue, because step 1 has not been passed. An exam question may give a nonrefundable deposit and a doubtful customer in the same facts to see whether you book income too soon.",
           "followups": [
             "Which five criteria does the contract have to meet?",
             "What price is used when testing whether collection is probable?",
@@ -190,7 +190,7 @@
         "far-revenue-recognition.failed-contract-cash.card-plain": 1,
         "far-revenue-recognition.failed-contract-cash.card-example": 2,
         "far-revenue-recognition.failed-contract-cash.card-matters": 3,
-        "far-revenue-recognition.failed-contract-cash.card-detail": 1
+        "far-revenue-recognition.failed-contract-cash.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.modification-prospective.card-steps.v2",
+          "id": "far-revenue-recognition.modification-prospective.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what is left of the original order.** 120 - 60 = 60 units at $100 each: 60 × $100 = $6,000. This is the consideration not yet recognized.\n2. **Find what the change adds.** 30 × $70 = $2,100. Because $70 is below the standalone price, these units join the old ones instead of standing alone.\n3. **Pool the money.** $6,000 + $2,100 = $8,100.\n4. **Count the units it covers.** 60 + 30 = 90. The 60 units already delivered stay out, since their revenue is finished.\n5. **Divide.** $8,100 ÷ 90 = **$90 per unit**.\n6. **Check the total.** 60 × $100 + 90 × $90 = $14,100, which equals what the customer pays: 120 × $100 + 30 × $70 = $14,100.\n\nThe most common mistake is to average the whole order: $14,100 ÷ 150 = **$94**. That spreads the discount over units the customer already owns. The other is to keep $100 for the old units and $70 for the new ones, as if there were two contracts.",
+          "text": "1. **Find what is left of the original order.** 120 - 60 = 60 units at $100 each: 60 × $100 = $6,000. This is the consideration not yet recognized.\n2. **Find what the change adds.** 30 × $70 = $2,100. Because $70 is below the standalone price, these units join the old ones instead of standing alone.\n3. **Pool the money.** $6,000 + $2,100 = $8,100.\n4. **Count the units it covers.** 60 + 30 = 90. The 60 units already delivered stay out, since their revenue is finished.\n5. **Divide.** $8,100 ÷ 90 = **$90 per unit**.\n6. **Check the total.** 60 × $100 + 90 × $90 = $14,100, which equals what the customer pays: 120 × $100 + 30 × $70 = $14,100.\n\nAn easy mistake is to average the whole order: $14,100 ÷ 150 = **$94**. That spreads the discount over units the customer already owns. Another is to keep $100 for the old units and $70 for the new ones, as if there were two contracts.",
           "followups": [
             "What if only 20 units had been delivered before the change?",
             "What if the added units were priced at $100 standalone?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-revenue-recognition.modification-prospective.card-plain": 1,
-        "far-revenue-recognition.modification-prospective.card-steps": 2,
+        "far-revenue-recognition.modification-prospective.card-steps": 3,
         "far-revenue-recognition.modification-prospective.card-matters": 3,
         "far-revenue-recognition.modification-prospective.card-detail": 1
       }
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.constraint.card-matters.v3",
+          "id": "far-revenue-recognition.constraint.card-matters.v4",
           "preset": "card-matters",
-          "text": "Uncertain amounts are where optimism does its work, because a manager who wants a good quarter can always find reasons to expect the bonus. The constraint makes the company show that the revenue will hold before it is reported.\n\nSuppose Sloth Bear Co. manages a fund for a $500,000 base fee and a possible $1,000,000 performance fee, which depends on where the stock market stands in December. In June the market is up, and Sloth Bear records $500,000 of the performance fee.\n\n- **June.** Revenue and contract assets are overstated by $500,000.\n- **October.** The market falls, the fee is lost, and the company reverses $500,000 of revenue. The quarter shows almost no income, though the work was the same as ever.\n\nInvestors who bought shares after the June report paid for revenue that never existed, and they take the loss when the price falls in October. Those who sold in October may have sold a sound business because of a reversal that said nothing about its operations.\n\nWith the constraint, June would have shown the base fee alone, and a note could have told readers that a performance fee was possible. If the fee had been earned, it would have been added in December as good news that was certain.",
+          "text": "Uncertain amounts are where optimism does its work, because a manager who wants a good quarter can always find reasons to expect the bonus. The constraint makes the company show that the revenue will hold before it is reported.\n\nSuppose Sloth Bear Co. manages a fund for a $500,000 base fee and a possible $1,000,000 performance fee, which depends on where the stock market stands in December. In June the market is up, and Sloth Bear records $500,000 of the performance fee.\n\n- **June.** Revenue and contract assets are overstated by $500,000.\n- **October.** The market falls, the fee is lost, and the company reverses $500,000 of revenue. On this contract, the quarter shows negative revenue, though the work was the same as ever.\n\nInvestors who bought shares after the June report paid for revenue that never existed, and they take the loss when the price falls in October. Those who sold in October may have sold a sound business because of a reversal that said nothing about its operations.\n\nWith the constraint, June would have shown the base fee alone, and a note could have told readers that a performance fee was possible. If the fee had been earned, it would have been added in December as good news that was certain.",
           "followups": [
             "Which contract terms are variable consideration?",
             "How does the constraint work for a completion bonus?",
@@ -621,7 +621,7 @@
       "versions": {
         "far-revenue-recognition.constraint.card-plain": 1,
         "far-revenue-recognition.constraint.card-example": 2,
-        "far-revenue-recognition.constraint.card-matters": 3,
+        "far-revenue-recognition.constraint.card-matters": 4,
         "far-revenue-recognition.constraint.card-detail": 1
       }
     },
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.bonus-most-likely-amount.card-steps.v2",
+          "id": "far-revenue-recognition.bonus-most-likely-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List the possible outcomes.** With the bonus: $200,000 + $50,000 = $250,000. Without it: $200,000. There is no third amount.\n2. **Choose the method.** With only two outcomes, use the most likely amount.\n3. **Find the likelier outcome.** The bonus has an 80% chance, against 100% - 80% = 20% for no bonus, so the estimate is the full $50,000.\n4. **Apply the constraint.** A significant reversal is not expected, so all $50,000 may be included. If it were expected, the bonus would be left out at this step.\n5. **Add it up.** $200,000 + $50,000 = **$250,000**. This is the price to allocate and then recognize as the work is performed.\n\nThe usual mistake is to weight the bonus: 80% × $50,000 = $40,000, for a price of $240,000. That is the expected value method, which suits many similar contracts. A second mistake is to leave the bonus out until it is paid, which gives $200,000 and ignores consideration the seller expects to receive.",
+          "text": "1. **List the possible outcomes.** With the bonus: $200,000 + $50,000 = $250,000. Without it: $200,000. There is no third amount.\n2. **Choose the method.** With only two outcomes, use the most likely amount.\n3. **Find the likelier outcome.** The bonus has an 80% chance, against 100% - 80% = 20% for no bonus, so the estimate is the full $50,000.\n4. **Apply the constraint.** A significant reversal is not expected, so all $50,000 may be included. If it were expected, the bonus would be left out at this step.\n5. **Add it up.** $200,000 + $50,000 = **$250,000**. This is the price to allocate and then recognize as the work is performed.\n\nAn easy mistake is to weight the bonus: 80% × $50,000 = $40,000, for a price of $240,000. That is the expected value method, which suits many similar contracts. A second mistake is to leave the bonus out until it is paid, which gives $200,000 and ignores consideration the seller expects to receive.",
           "followups": [
             "What would the price be at a 45% chance?",
             "What if the bonus could take five different amounts?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-revenue-recognition.bonus-most-likely-amount.card-plain": 1,
-        "far-revenue-recognition.bonus-most-likely-amount.card-steps": 2,
+        "far-revenue-recognition.bonus-most-likely-amount.card-steps": 3,
         "far-revenue-recognition.bonus-most-likely-amount.card-matters": 2,
         "far-revenue-recognition.bonus-most-likely-amount.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.volume-discount.card-steps.v2",
+          "id": "far-revenue-recognition.volume-discount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Settle the expected price.** The customer should pass 1,000 units, and the discount reaches back to every unit, so the price is $90 from the first sale.\n2. **Compute revenue.** 300 × $90 = **$27,000**.\n3. **Compute what was billed.** 300 × $100 = $30,000. The customer owes this for now, because the discount has not been earned yet.\n4. **Record the difference as owed back.** $30,000 - $27,000 = $3,000.\n\n```journal\nDr. Accounts receivable[a] 30,000\nCr. Sales revenue[r] 27,000\nCr. Refund liability[l] 3,000\n```\n\n5. **Repeat with each sale.** If 200 more units are sold in April, revenue is 200 × $90 = $18,000, and the refund liability grows by 200 × $10 = $2,000 to $5,000.\n\nThe usual mistake is to book **$30,000** in March and wait for the customer to pass 1,000 units before recording any discount. That overstates March revenue by $3,000 and leaves out a refund the seller already expects to give.",
+          "text": "1. **Settle the expected price.** The customer should pass 1,000 units, and the discount reaches back to every unit, so the price is $90 from the first sale.\n2. **Compute revenue.** 300 × $90 = **$27,000**.\n3. **Compute what was billed.** 300 × $100 = $30,000. The customer owes this for now, because the discount has not been earned yet.\n4. **Record the difference as owed back.** $30,000 - $27,000 = $3,000.\n\n```journal\nDr. Accounts receivable[a] 30,000\nCr. Sales revenue[r] 27,000\nCr. Refund liability[l] 3,000\n```\n\n5. **Repeat with each sale.** If 200 more units are sold in April, revenue is 200 × $90 = $18,000, and the refund liability grows by 200 × $10 = $2,000 to $5,000.\n\nAn easy mistake is to book **$30,000** in March and wait for the customer to pass 1,000 units before recording any discount. That overstates March revenue by $3,000 and leaves out a refund the seller already expects to give.",
           "followups": [
             "What entry is made when the discount is paid?",
             "What if the customer never reaches 1,000 units?",
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.volume-discount.card-matters.v2",
+          "id": "far-revenue-recognition.volume-discount.card-matters.v3",
           "preset": "card-matters",
-          "text": "A discount that is already expected is part of the price, and waiting until it is earned pushes the bad news into the wrong month.\n\nSuppose Grizzly Inc. sells evenly through the year and ignores the discount. By the end of September, the customer has bought 990 units, all booked at $100, for $99,000 of revenue. In October, it passes 1,000 units. Grizzly must now take back $10 on each earlier unit, 990 × $10 = $9,900, in one month.\n\n- **March through September** each show revenue about 11% too high.\n- **The September balance sheet** leaves out $9,900 that Grizzly expects to give back.\n- **October** looks poor, though it is the month the customer became one of Grizzly's best.\n\nA lender testing a loan condition on September's figures sees stronger profit and lower liabilities than Grizzly really has. A sales manager looking at October might cut back on the customer who caused the drop.\n\nWith many customers on the same terms, the error grows. Every quarter before the discount level is reached looks good, and every fourth quarter disappoints. An investor could mistake that for a seasonal business. Recording $90 from the start gives the same revenue per unit all year, which is what the customer is actually paying.",
+          "text": "A discount that is already expected is part of the price, and waiting until it is earned pushes the bad news into the wrong month.\n\nSuppose Grizzly Inc. sells evenly through the year and ignores the discount. By the end of September, the customer has bought 990 units, all booked at $100, for $99,000 of revenue. In October, it passes 1,000 units. Grizzly must now take back $10 on each earlier unit, 990 × $10 = $9,900, in one month.\n\n- **January through September** each show revenue about 11% too high.\n- **The September balance sheet** leaves out $9,900 that Grizzly expects to give back.\n- **October** looks poor, though it is the month the customer became one of Grizzly's best.\n\nA lender testing a loan condition on September's figures sees stronger profit and lower liabilities than Grizzly really has. A sales manager looking at October might cut back on the customer who caused the drop.\n\nWith many customers on the same terms, the error grows. Every quarter before the discount level is reached looks good, and every fourth quarter disappoints. An investor could mistake that for a seasonal business. Recording $90 from the start gives the same revenue per unit all year, which is what the customer is actually paying.",
           "followups": [
             "Which other price terms are variable consideration?",
             "How is a right of return recorded at the sale?",
@@ -716,8 +716,8 @@
       ],
       "versions": {
         "far-revenue-recognition.volume-discount.card-plain": 1,
-        "far-revenue-recognition.volume-discount.card-steps": 2,
-        "far-revenue-recognition.volume-discount.card-matters": 2,
+        "far-revenue-recognition.volume-discount.card-steps": 3,
+        "far-revenue-recognition.volume-discount.card-matters": 3,
         "far-revenue-recognition.volume-discount.card-detail": 1
       }
     },
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.noncash-consideration.card-steps.v2",
+          "id": "far-revenue-recognition.noncash-consideration.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the date.** Noncash payment is measured at contract inception, so use the $15 share price. The $18 at completion does not enter the computation.\n2. **Multiply.** 2,000 shares × $15 = **$30,000**. This is the transaction price.\n3. **Recognize it with the work.** If half the service is done by year-end, revenue so far is $30,000 × 50% = $15,000.\n4. **Leave the rise out.** 2,000 × ($18 - $15) = $6,000 comes only from the share price, so it does not touch revenue. Once the seller's right to the shares is unconditional, it accounts for them as an investment.\n5. **Check with a cash contract.** Had the customer agreed to pay $30,000 in cash at the start, revenue would be the same $30,000.\n\nThe usual mistake is to value the shares on the day the work is finished: 2,000 × $18 = **$36,000**. Averaging the two prices is no better: 2,000 × $16.50 = $33,000 is not a price that anyone agreed to.",
+          "text": "1. **Pick the date.** Noncash payment is measured at contract inception, so use the $15 share price. The $18 at completion does not enter the computation.\n2. **Multiply.** 2,000 shares × $15 = **$30,000**. This is the transaction price.\n3. **Recognize it with the work.** If half the service is done by year-end, revenue so far is $30,000 × 50% = $15,000.\n4. **Leave the rise out.** 2,000 × ($18 - $15) = $6,000 comes only from the share price, so it does not touch revenue. Once the seller's right to the shares is unconditional, it accounts for them as an investment.\n5. **Check with a cash contract.** Had the customer agreed to pay $30,000 in cash at the start, revenue would be the same $30,000.\n\nAn easy mistake is to value the shares on the day the work is finished: 2,000 × $18 = **$36,000**. Averaging the two prices is no better: 2,000 × $16.50 = $33,000 is not a price that anyone agreed to.",
           "followups": [
             "What if the share price had fallen to $11?",
             "What if the customer paid with equipment instead?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-revenue-recognition.noncash-consideration.card-plain": 1,
-        "far-revenue-recognition.noncash-consideration.card-steps": 2,
+        "far-revenue-recognition.noncash-consideration.card-steps": 3,
         "far-revenue-recognition.noncash-consideration.card-matters": 3,
         "far-revenue-recognition.noncash-consideration.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.payable-to-customer.card-steps.v2",
+          "id": "far-revenue-recognition.payable-to-customer.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Ask what Polar received.** Advertising is a distinct service, so the payment is not automatically a price cut.\n2. **Check that its fair value is known.** It is $22,000. If it could not be reasonably estimated, you would stop here and take the full $30,000 off revenue.\n3. **Compare the payment with the fair value.** $30,000 - $22,000 = **$8,000** above what the service is worth. That part reduces revenue.\n4. **Record the rest as a purchase.** The $22,000 is advertising expense.\n\n```journal\nDr. Advertising expense[x] 22,000\nDr. Revenue (contra)[cr] 8,000\nCr. Cash[a] 30,000\n```\n\n5. **Check.** $22,000 + $8,000 = $30,000, the cash paid.\n\nThe usual mistake is to expense all **$30,000**, for a revenue reduction of $0. Net income comes out the same, but revenue is $8,000 too high. The opposite mistake takes the full $30,000 off revenue and forgets that Polar bought something real.",
+          "text": "1. **Ask what Polar received.** Advertising is a distinct service, so the payment is not automatically a price cut.\n2. **Check that its fair value is known.** It is $22,000. If it could not be reasonably estimated, you would stop here and take the full $30,000 off revenue.\n3. **Compare the payment with the fair value.** $30,000 - $22,000 = **$8,000** above what the service is worth. That part reduces revenue.\n4. **Record the rest as a purchase.** The $22,000 is advertising expense.\n\n```journal\nDr. Advertising expense[x] 22,000\nDr. Revenue (contra)[cr] 8,000\nCr. Cash[a] 30,000\n```\n\n5. **Check.** $22,000 + $8,000 = $30,000, the cash paid.\n\nAn easy mistake is to expense all **$30,000**, for a revenue reduction of $0. Net income comes out the same, but revenue is $8,000 too high. The opposite mistake takes the full $30,000 off revenue and forgets that Polar bought something real.",
           "followups": [
             "What if Polar had paid only $20,000?",
             "What if the payment were for shelf space?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-revenue-recognition.payable-to-customer.card-plain": 1,
-        "far-revenue-recognition.payable-to-customer.card-steps": 2,
+        "far-revenue-recognition.payable-to-customer.card-steps": 3,
         "far-revenue-recognition.payable-to-customer.card-matters": 2,
         "far-revenue-recognition.payable-to-customer.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.price-concession-vs-credit-loss.card-steps.v2",
+          "id": "far-revenue-recognition.price-concession-vs-credit-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the price Panda really set.** It would accept $260,000 from the start, so the implicit price concession is $300,000 - $260,000 = $40,000.\n2. **Recognize revenue.** $300,000 - $40,000 = **$260,000** when control transfers.\n3. **Measure the later shortfall from that price.** $260,000 - $200,000 = **$60,000**. The cause is the customer's inability to pay, so it is credit loss expense:\n\n```journal\nDr. Credit loss expense[x] 60,000\nCr. Allowance for credit losses[ca] 60,000\n```\n\n4. **Check.** $40,000 + $60,000 + $200,000 = $300,000. The stated price is fully explained: conceded, lost, and still expected.\n\nThere are two common mistakes. One measures the credit loss from the stated price, $300,000 - $200,000 = **$100,000**, which counts the concession as a bad debt. The other cuts revenue to $200,000, which treats a customer's money trouble as a lower price.",
+          "text": "1. **Find the price Panda really set.** It would accept $260,000 from the start, so the implicit price concession is $300,000 - $260,000 = $40,000.\n2. **Recognize revenue.** $300,000 - $40,000 = **$260,000** when control transfers.\n3. **Measure the later shortfall from that price.** $260,000 - $200,000 = **$60,000**. The cause is the customer's inability to pay, so it is credit loss expense:\n\n```journal\nDr. Credit loss expense[x] 60,000\nCr. Allowance for credit losses[ca] 60,000\n```\n\n4. **Check.** $40,000 + $60,000 + $200,000 = $300,000. The stated price is fully explained: conceded, lost, and still expected.\n\nWatch for two mistakes. One measures the credit loss from the stated price, $300,000 - $200,000 = **$100,000**, which counts the concession as a bad debt. The other cuts revenue to $200,000, which treats a customer's money trouble as a lower price.",
           "followups": [
             "What if Panda had expected only $200,000 at the start?",
             "What if the customer ends up paying $230,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-revenue-recognition.price-concession-vs-credit-loss.card-plain": 1,
-        "far-revenue-recognition.price-concession-vs-credit-loss.card-steps": 2,
+        "far-revenue-recognition.price-concession-vs-credit-loss.card-steps": 3,
         "far-revenue-recognition.price-concession-vs-credit-loss.card-matters": 2,
         "far-revenue-recognition.price-concession-vs-credit-loss.card-detail": 1
       }
@@ -942,9 +942,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.ssp-estimates.card-matters.v3",
+          "id": "far-revenue-recognition.ssp-estimates.card-matters.v4",
           "preset": "card-matters",
-          "text": "These estimates decide how much revenue is reported on delivery and how much waits, so a small shift in judgment can move a lot of income.\n\nSuppose Grizzly Inc. sells a machine with five years of monitoring for $400,000. The machine is regularly sold for $320,000, and the monitoring is always bundled. A careful cost-plus estimate puts the monitoring at $180,000, for a total of $500,000.\n\n- **Machine:** $400,000 × ($320,000 ÷ $500,000) = $256,000 on delivery.\n- **Monitoring:** $144,000 over five years.\n\nThe sales manager wants a better quarter and uses the residual approach instead: $400,000 - $320,000 = $80,000 for the monitoring. The machine then brings in $320,000 on delivery. This quarter's revenue is $64,000 too high, and the contract liability is $64,000 too low.\n\nAn investor sees a strong quarter and pays for it. For the next five years, monitoring earns $16,000 a year instead of $28,800, and if it costs about $25,000 a year to provide, it appears to lose money. Grizzly may then drop a service that its customers value.\n\nThe ranking of methods exists to limit this room for choice. A price that customers have paid is hard to argue with, and the residual approach needs proof that no settled price exists.",
+          "text": "These estimates decide how much revenue is reported on delivery and how much waits, so a small shift in judgment can move a lot of income.\n\nSuppose Grizzly Inc. sells a machine with five years of monitoring for $400,000. The machine is regularly sold for $320,000. The monitoring is always bundled, but Grizzly has set a price for it, so its price is not uncertain. A careful cost-plus estimate puts the monitoring at $180,000, for a total of $500,000.\n\n- **Machine:** $400,000 × ($320,000 ÷ $500,000) = $256,000 on delivery.\n- **Monitoring:** $144,000 over five years.\n\nThe sales manager wants a better quarter and uses the residual approach instead: $400,000 - $320,000 = $80,000 for the monitoring. The machine then brings in $320,000 on delivery. This quarter's revenue is $64,000 too high, and the contract liability is $64,000 too low.\n\nAn investor sees a strong quarter and pays for it. For the next five years, monitoring earns $16,000 a year instead of $28,800, and if it costs about $25,000 a year to provide, it appears to lose money. Grizzly may then drop a service that its customers value.\n\nThe ranking of methods exists to limit this room for choice. A price that customers have paid is hard to argue with, and the residual approach needs proof that no settled price exists.",
           "followups": [
             "What evidence lets a discount go to one item?",
             "How does the allocation change if the price changes later?",
@@ -957,7 +957,7 @@
       "versions": {
         "far-revenue-recognition.ssp-estimates.card-plain": 1,
         "far-revenue-recognition.ssp-estimates.card-example": 2,
-        "far-revenue-recognition.ssp-estimates.card-matters": 3,
+        "far-revenue-recognition.ssp-estimates.card-matters": 4,
         "far-revenue-recognition.ssp-estimates.card-detail": 1
       }
     },
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.allocate-by-ssp.card-steps.v2",
+          "id": "far-revenue-recognition.allocate-by-ssp.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the standalone prices.** $60,000 + $20,000 = $80,000. This is the base for the percentages, not the price charged.\n2. **Find each share.** Machine: $60,000 ÷ $80,000 = 75%. Service plan: $20,000 ÷ $80,000 = 25%.\n3. **Apply the shares to the price charged.** $72,000 × 75% = **$54,000** for the machine. $72,000 × 25% = **$18,000** for the service plan.\n4. **Check the total.** $54,000 + $18,000 = $72,000. If the parts do not add up to the price, a percentage is wrong.\n5. **Check the discount.** The machine gives up $60,000 - $54,000 = $6,000 and the plan $20,000 - $18,000 = $2,000, for the full $8,000.\n\nThe usual mistake is to give the machine its full $60,000 and leave the plan $72,000 - $60,000 = **$12,000**. That puts the whole discount on the service. It needs observable evidence that the discount belongs there, and the question gives none.",
+          "text": "1. **Add the standalone prices.** $60,000 + $20,000 = $80,000. This is the base for the percentages, not the price charged.\n2. **Find each share.** Machine: $60,000 ÷ $80,000 = 75%. Service plan: $20,000 ÷ $80,000 = 25%.\n3. **Apply the shares to the price charged.** $72,000 × 75% = **$54,000** for the machine. $72,000 × 25% = **$18,000** for the service plan.\n4. **Check the total.** $54,000 + $18,000 = $72,000. If the parts do not add up to the price, a percentage is wrong.\n5. **Check the discount.** The machine gives up $60,000 - $54,000 = $6,000 and the plan $20,000 - $18,000 = $2,000, for the full $8,000.\n\nAn easy mistake is to give the machine its full $60,000 and leave the plan $72,000 - $60,000 = **$12,000**. That puts the whole discount on the service. It needs observable evidence that the discount belongs there, and the question gives none.",
           "followups": [
             "What if the plan were never sold separately?",
             "What entry records the sale if the customer pays cash?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-revenue-recognition.allocate-by-ssp.card-plain": 1,
-        "far-revenue-recognition.allocate-by-ssp.card-steps": 2,
+        "far-revenue-recognition.allocate-by-ssp.card-steps": 3,
         "far-revenue-recognition.allocate-by-ssp.card-matters": 2,
         "far-revenue-recognition.allocate-by-ssp.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.transaction-price-change.card-steps.v2",
+          "id": "far-revenue-recognition.transaction-price-change.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the bonus on the original basis.** Machine: $8,000 × 75% = $6,000. Training: $8,000 × 25% = $2,000. The percentages come from contract inception, whatever the price lists say now.\n2. **Match each share to its obligation.** The machine is delivered, so that obligation is satisfied. The training has not begun.\n3. **Recognize the satisfied share.** **$6,000 is revenue now**, in the period the price changed.\n4. **Hold the rest.** **$2,000 is recognized as the training is delivered**. If the training takes four equal sessions, each adds $2,000 ÷ 4 = $500.\n5. **Check.** $6,000 + $2,000 = $8,000.\n\nThere are two common mistakes. One books all **$8,000** now because the bonus has been earned, though $2,000 of it is for training nobody has received. The other spreads the full $8,000 over the training because that is the work left to do, which leaves **$0** now and delays $6,000 for a machine the customer already has.",
+          "text": "1. **Split the bonus on the original basis.** Machine: $8,000 × 75% = $6,000. Training: $8,000 × 25% = $2,000. The percentages come from contract inception, whatever the price lists say now.\n2. **Match each share to its obligation.** The machine is delivered, so that obligation is satisfied. The training has not begun.\n3. **Recognize the satisfied share.** **$6,000 is revenue now**, in the period the price changed.\n4. **Hold the rest.** **$2,000 is recognized as the training is delivered**. If the training takes four equal sessions, each adds $2,000 ÷ 4 = $500.\n5. **Check.** $6,000 + $2,000 = $8,000.\n\nWatch for two mistakes. One books all **$8,000** now because the bonus has been earned, though $2,000 of it is for training nobody has received. The other spreads the full $8,000 over the training because that is the work left to do, which leaves **$0** now and delays $6,000 for a machine the customer already has.",
           "followups": [
             "What if the training were already half finished?",
             "What if the bonus related only to the training?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-revenue-recognition.transaction-price-change.card-plain": 1,
-        "far-revenue-recognition.transaction-price-change.card-steps": 2,
+        "far-revenue-recognition.transaction-price-change.card-steps": 3,
         "far-revenue-recognition.transaction-price-change.card-matters": 2,
         "far-revenue-recognition.transaction-price-change.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.cost-to-cost-later-year.card-steps.v2",
+          "id": "far-revenue-recognition.cost-to-cost-later-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Work out Year 1 with the old estimate.** $200,000 ÷ $800,000 = 25%, and $1,000,000 × 25% = $250,000. This is already in last year's income.\n2. **Work out the total to date with the new estimate.** $540,000 ÷ $900,000 = 60%, and $1,000,000 × 60% = $600,000.\n3. **Subtract.** $600,000 - $250,000 = **$350,000**.\n4. **Find Year 2's costs.** The $540,000 is a running total, so $540,000 - $200,000 = $340,000.\n5. **Find Year 2's gross profit.** $350,000 - $340,000 = $10,000.\n6. **Check it.** Cumulative profit should be 60% × ($1,000,000 - $900,000) = $60,000. Year 1 reported $250,000 - $200,000 = $50,000, and $50,000 + $10,000 = $60,000.\n\nThe usual mistake is to use Year 2's costs alone: $340,000 ÷ $900,000 = 37.8%, or about **$377,800** of revenue. Another is to stop at the cumulative $600,000 and forget what Year 1 already recorded.",
+          "text": "1. **Work out Year 1 with the old estimate.** $200,000 ÷ $800,000 = 25%, and $1,000,000 × 25% = $250,000. This is already in last year's income.\n2. **Work out the total to date with the new estimate.** $540,000 ÷ $900,000 = 60%, and $1,000,000 × 60% = $600,000.\n3. **Subtract.** $600,000 - $250,000 = **$350,000**.\n4. **Find Year 2's costs.** The $540,000 is a running total, so $540,000 - $200,000 = $340,000.\n5. **Find Year 2's gross profit.** $350,000 - $340,000 = $10,000.\n6. **Check it.** Cumulative profit should be 60% × ($1,000,000 - $900,000) = $60,000. Year 1 reported $250,000 - $200,000 = $50,000, and $50,000 + $10,000 = $60,000.\n\nAn easy mistake is to use Year 2's costs alone: $340,000 ÷ $900,000 = 37.8%, or about **$377,800** of revenue. Another is to stop at the cumulative $600,000 and forget what Year 1 already recorded.",
           "followups": [
             "What would Year 3 show if the job finishes at $900,000?",
             "What if total costs were now $1,100,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-revenue-recognition.cost-to-cost-later-year.card-plain": 1,
-        "far-revenue-recognition.cost-to-cost-later-year.card-steps": 2,
+        "far-revenue-recognition.cost-to-cost-later-year.card-steps": 3,
         "far-revenue-recognition.cost-to-cost-later-year.card-matters": 2,
         "far-revenue-recognition.cost-to-cost-later-year.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.loss-contract.card-steps.v2",
+          "id": "far-revenue-recognition.loss-contract.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the result of the whole contract.** $500,000 - $530,000 = a $30,000 loss. Because it is a loss, the percentage complete no longer matters.\n2. **Set the running total.** By the end of Year 2, the books must show the full $30,000 loss.\n3. **Look up what is already recorded.** Year 1 recognized a $40,000 profit.\n4. **Find the change.** Going from a $40,000 profit to a $30,000 loss takes $40,000 + $30,000 = **a $70,000 loss in Year 2**.\n5. **Check.** $40,000 profit - $70,000 loss = a $30,000 cumulative loss, the same as step 1.\n\nThe usual mistake is to report only the **$30,000** loss in Year 2. That leaves a cumulative profit of $40,000 - $30,000 = $10,000 on a contract expected to lose money.\n\nA second mistake is to scale the loss by progress. If the job were 60% done, someone might record 60% × $30,000 = $18,000 and leave the rest for later. Losses are not spread that way.",
+          "text": "1. **Find the result of the whole contract.** $500,000 - $530,000 = a $30,000 loss. Because it is a loss, the percentage complete no longer matters.\n2. **Set the running total.** By the end of Year 2, the books must show the full $30,000 loss.\n3. **Look up what is already recorded.** Year 1 recognized a $40,000 profit.\n4. **Find the change.** Going from a $40,000 profit to a $30,000 loss takes $40,000 + $30,000 = **a $70,000 loss in Year 2**.\n5. **Check.** $40,000 profit - $70,000 loss = a $30,000 cumulative loss, the same as step 1.\n\nAn easy mistake is to report only the **$30,000** loss in Year 2. That leaves a cumulative profit of $40,000 - $30,000 = $10,000 on a contract expected to lose money.\n\nA second mistake is to scale the loss by progress. If the job were 60% done, someone might record 60% × $30,000 = $18,000 and leave the rest for later. Losses are not spread that way.",
           "followups": [
             "What if the revised costs were $490,000 instead?",
             "What gross profit does the final year show?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "far-revenue-recognition.loss-contract.card-plain": 1,
-        "far-revenue-recognition.loss-contract.card-steps": 2,
+        "far-revenue-recognition.loss-contract.card-steps": 3,
         "far-revenue-recognition.loss-contract.card-matters": 2,
         "far-revenue-recognition.loss-contract.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.cost-to-cost-first-year.card-steps.v2",
+          "id": "far-revenue-recognition.cost-to-cost-first-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total estimated cost.** $600,000 spent + $900,000 to come = $1,500,000. The words \"to complete\" tell you to add.\n2. **Find the progress.** $600,000 ÷ $1,500,000 = 40%.\n3. **Find the revenue.** $2,000,000 × 40% = **$800,000**.\n4. **Find the gross profit.** $800,000 - $600,000 = **$200,000**.\n5. **Check it another way.** The whole contract should earn $2,000,000 - $1,500,000 = $500,000, and 40% of that is $200,000.\n\nThe usual mistake is to divide by the costs to complete: $600,000 ÷ $900,000 = 66.7%, which gives about **$1,333,300** of revenue. The check in step 5 catches it, because the profit would then be about $733,300, more than the whole contract can earn.\n\nAnother mistake is to treat $900,000 as the total cost of the job, which would put the contract's profit at $1,100,000.",
+          "text": "1. **Find the total estimated cost.** $600,000 spent + $900,000 to come = $1,500,000. The words \"to complete\" tell you to add.\n2. **Find the progress.** $600,000 ÷ $1,500,000 = 40%.\n3. **Find the revenue.** $2,000,000 × 40% = **$800,000**.\n4. **Find the gross profit.** $800,000 - $600,000 = **$200,000**.\n5. **Check it another way.** The whole contract should earn $2,000,000 - $1,500,000 = $500,000, and 40% of that is $200,000.\n\nAn easy mistake is to divide by the costs to complete: $600,000 ÷ $900,000 = 66.7%, which gives about **$1,333,300** of revenue. The check in step 5 catches it, because the profit would then be about $733,300, more than the whole contract can earn.\n\nAnother mistake is to treat $900,000 as the total cost of the job, which would put the contract's profit at $1,100,000.",
           "followups": [
             "What if billings so far were $650,000?",
             "What if costs to complete rose to $1,500,000?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "far-revenue-recognition.cost-to-cost-first-year.card-plain": 1,
-        "far-revenue-recognition.cost-to-cost-first-year.card-steps": 2,
+        "far-revenue-recognition.cost-to-cost-first-year.card-steps": 3,
         "far-revenue-recognition.cost-to-cost-first-year.card-matters": 2,
         "far-revenue-recognition.cost-to-cost-first-year.card-detail": 1
       }
@@ -1446,9 +1446,9 @@
       "hash": "785a2ca2cbcb",
       "answers": [
         {
-          "id": "far-revenue-recognition.contract-asset-vs-receivable.card-detail.v1",
+          "id": "far-revenue-recognition.contract-asset-vs-receivable.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three balances come from two questions: who has performed first, and what still has to happen before money is owed.\n\n**Contract asset.** The seller has delivered something and recorded the revenue, but it cannot demand payment yet. It must first do something more, such as deliver a second item or reach a billing milestone. The claim carries two risks: the customer may not pay, and the seller may not finish.\n\n**Receivable.** The seller has done everything needed to be paid. Only the calendar stands between it and the money. An invoice due in 60 days is a receivable, because waiting is not a condition. The only risk left is the customer's credit.\n\n**Contract liability.** The customer has gone first. It has paid, or its payment is already due, and the seller still owes goods or services. The balance becomes revenue as the seller performs.\n\nOne deal can pass through more than one of these. A contract asset turns into a receivable when the remaining condition is met. A contract liability never turns into an asset. It shrinks as work is done.\n\nWithin a single contract, the contract asset or contract liability is shown net, so one contract does not report both at the same date. Receivables are shown separately.\n\nThe exam trap is the word \"billed.\" An invoice does not create a receivable by itself, and a right to payment can exist before the invoice is sent. Ask whether anything other than time still has to happen.",
+          "text": "The three balances come from two questions: who has performed first, and what still has to happen before money is owed.\n\n**Contract asset.** The seller has delivered something and recorded the revenue, but it cannot demand payment yet. It must first do something more, such as deliver a second item or reach a billing milestone. The claim carries two risks: the customer may not pay, and the seller may not finish.\n\n**Receivable.** The seller has done everything needed to be paid. Only the calendar stands between it and the money. An invoice due in 60 days is a receivable, because waiting is not a condition. The only risk left is the customer's credit.\n\n**Contract liability.** The customer has gone first. It has paid, or its payment is already due, and the seller still owes goods or services. The balance becomes revenue as the seller performs.\n\nOne deal can pass through more than one of these. A contract asset turns into a receivable when the remaining condition is met. A contract liability shrinks as work is done, and the balance becomes revenue.\n\nWithin a single contract, the contract asset or contract liability is shown net, so one contract does not report both at the same date. Receivables are shown separately.\n\nThe exam trap is the word \"billed.\" An invoice does not create a receivable by itself, and a right to payment can exist before the invoice is sent. Ask whether anything other than time still has to happen.",
           "followups": [
             "How are these balances computed on a construction contract?",
             "Is a refund liability a contract liability?",
@@ -1486,7 +1486,7 @@
         "far-revenue-recognition.contract-asset-vs-receivable.card-plain": 1,
         "far-revenue-recognition.contract-asset-vs-receivable.card-example": 2,
         "far-revenue-recognition.contract-asset-vs-receivable.card-matters": 2,
-        "far-revenue-recognition.contract-asset-vs-receivable.card-detail": 1
+        "far-revenue-recognition.contract-asset-vs-receivable.card-detail": 2
       }
     },
     {
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.long-term-contract-balances.card-steps.v2",
+          "id": "far-revenue-recognition.long-term-contract-balances.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare revenue with billings.** $700,000 - $550,000 = **$150,000**. More has been earned than billed, so this is a contract asset.\n2. **Compare billings with collections.** $550,000 - $480,000 = **$70,000**. The customer has been billed and has not paid, so this is a receivable.\n3. **Check the total.** $150,000 + $70,000 = $220,000, which equals revenue less cash received: $700,000 - $480,000.\n4. **Test the direction.** If billings had been $760,000, step 1 would give $760,000 - $700,000 = $60,000 the other way, a contract liability. Step 2 would give a receivable of $760,000 - $480,000 = $280,000.\n\nThe usual mistake is to stop at **$220,000** and call it all a receivable. The customer has been asked for only $70,000 of it. The other $150,000 cannot be collected until the contract lets the company bill.\n\nA second mistake compares revenue with collections to find the contract asset, which gives the same $220,000 and leaves the receivable out.",
+          "text": "1. **Compare revenue with billings.** $700,000 - $550,000 = **$150,000**. More has been earned than billed, so this is a contract asset.\n2. **Compare billings with collections.** $550,000 - $480,000 = **$70,000**. The customer has been billed and has not paid, so this is a receivable.\n3. **Check the total.** $150,000 + $70,000 = $220,000, which equals revenue less cash received: $700,000 - $480,000.\n4. **Test the direction.** If billings had been $760,000, step 1 would give $760,000 - $700,000 = $60,000 the other way, a contract liability. Step 2 would give a receivable of $760,000 - $480,000 = $280,000.\n\nAn easy mistake is to stop at **$220,000** and call it all a receivable. The customer has been asked for only $70,000 of it. The other $150,000 cannot be collected until the contract lets the company bill.\n\nA second mistake compares revenue with collections to find the contract asset, which gives the same $220,000 and leaves the receivable out.",
           "followups": [
             "What happens to the balances when $100,000 more is billed?",
             "What entry records the next collection?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "far-revenue-recognition.long-term-contract-balances.card-plain": 1,
-        "far-revenue-recognition.long-term-contract-balances.card-steps": 2,
+        "far-revenue-recognition.long-term-contract-balances.card-steps": 3,
         "far-revenue-recognition.long-term-contract-balances.card-matters": 3,
         "far-revenue-recognition.long-term-contract-balances.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.commission-amortization.card-steps.v2",
+          "id": "far-revenue-recognition.commission-amortization.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that it is an asset.** The commission was paid only because the contract was won, so it is incremental and is capitalized at $15,000.\n2. **Find how long the benefit lasts.** The contract runs 3 years, a 2-year renewal is expected, and it carries no commission of its own: 3 + 2 = 5 years.\n3. **Divide.** With the service provided evenly, $15,000 ÷ 5 = **$3,000 a year**.\n\n```journal\nDr. Commission expense[x] 3,000\nCr. Contract acquisition costs[a] 3,000\n```\n\n4. **Find the asset at each year-end.** After Year 1 it is $15,000 - $3,000 = $12,000. After Year 3, when the original contract ends, it is $15,000 - $9,000 = $6,000, which waits for the renewal years.\n\nThe usual mistake is to stop at the signed contract: $15,000 ÷ 3 = **$5,000**. That overstates expense by $2,000 in each of the first three years and leaves the two renewal years with none of the cost of winning the customer.",
+          "text": "1. **Check that it is an asset.** The commission was paid only because the contract was won, so it is incremental and is capitalized at $15,000.\n2. **Find how long the benefit lasts.** The contract runs 3 years, a 2-year renewal is expected, and it carries no commission of its own: 3 + 2 = 5 years.\n3. **Divide.** With the service provided evenly, $15,000 ÷ 5 = **$3,000 a year**.\n\n```journal\nDr. Commission expense[x] 3,000\nCr. Contract acquisition costs[a] 3,000\n```\n\n4. **Find the asset at each year-end.** After Year 1 it is $15,000 - $3,000 = $12,000. After Year 3, when the original contract ends, it is $15,000 - $9,000 = $6,000, which waits for the renewal years.\n\nAn easy mistake is to stop at the signed contract: $15,000 ÷ 3 = **$5,000**. That overstates expense by $2,000 in each of the first three years and leaves the two renewal years with none of the cost of winning the customer.",
           "followups": [
             "What if the renewal carried its own $10,000 commission?",
             "What if the customer does not renew after Year 3?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "far-revenue-recognition.commission-amortization.card-plain": 1,
-        "far-revenue-recognition.commission-amortization.card-steps": 2,
+        "far-revenue-recognition.commission-amortization.card-steps": 3,
         "far-revenue-recognition.commission-amortization.card-matters": 2,
         "far-revenue-recognition.commission-amortization.card-detail": 1
       }
@@ -1842,9 +1842,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.agent-revenue.card-steps.v2",
+          "id": "far-revenue-recognition.agent-revenue.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide the role.** The site never controls the ticket, so it is an agent and reports only its fee.\n2. **Compute the fee.** $200 × 15% = **$30**.\n3. **Compute what belongs to the owner.** $200 - $30 = $170.\n4. **Record the sale.** If the site collects the full price:\n\n```journal\nDr. Cash[a] 200\nCr. Due to ticket owner[l] 170\nCr. Commission revenue[r] 30\n```\n\n5. **Pay the owner.** The liability is cleared, and nothing touches income:\n\n```journal\nDr. Due to ticket owner[l] 170\nCr. Cash[a] 170\n```\n\n6. **Check.** Cash kept is $200 - $170 = $30, which equals the revenue.\n\nThe usual mistake is to report **$200** of revenue and $170 of cost. Profit is still $30, but revenue is more than six times too high. Another is to record $170, the owner's share, as the site's revenue. That is the one amount in the transaction that the site has to give away.",
+          "text": "1. **Decide the role.** The site never controls the ticket, so it is an agent and reports only its fee.\n2. **Compute the fee.** $200 × 15% = **$30**.\n3. **Compute what belongs to the owner.** $200 - $30 = $170.\n4. **Record the sale.** If the site collects the full price:\n\n```journal\nDr. Cash[a] 200\nCr. Due to ticket owner[l] 170\nCr. Commission revenue[r] 30\n```\n\n5. **Pay the owner.** The liability is cleared, and nothing touches income:\n\n```journal\nDr. Due to ticket owner[l] 170\nCr. Cash[a] 170\n```\n\n6. **Check.** Cash kept is $200 - $170 = $30, which equals the revenue.\n\nAn easy mistake is to report **$200** of revenue and $170 of cost. Profit is still $30, but revenue is more than six times too high. Another is to record $170, the owner's share, as the site's revenue. That is the one amount in the transaction that the site has to give away.",
           "followups": [
             "What if the site bought the ticket for $170 first?",
             "What if the ticket sells but the event is cancelled?",
@@ -1868,7 +1868,7 @@
       ],
       "versions": {
         "far-revenue-recognition.agent-revenue.card-plain": 1,
-        "far-revenue-recognition.agent-revenue.card-steps": 2,
+        "far-revenue-recognition.agent-revenue.card-steps": 3,
         "far-revenue-recognition.agent-revenue.card-matters": 3,
         "far-revenue-recognition.agent-revenue.card-detail": 1
       }
@@ -2082,9 +2082,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.right-of-return.card-steps.v2",
+          "id": "far-revenue-recognition.right-of-return.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Estimate the returns at selling price.** $200,000 × 10% = $20,000. This is the refund liability.\n2. **Find revenue.** $200,000 - $20,000 = **$180,000**, the sales expected to last.\n3. **Find the cost of everything shipped.** $200,000 × 70% = $140,000. All of it leaves inventory, because the customers now have the goods.\n4. **Find the cost of the goods coming back.** $20,000 × 70% = **$14,000**, the right of return asset.\n5. **Find cost of goods sold.** $140,000 - $14,000 = **$126,000**.\n6. **Check the margin.** Gross profit is $180,000 - $126,000 = $54,000, or 30% of $180,000. That matches a cost of 70%.\n\nThe usual mistake is to record the return asset at the selling price, **$20,000**. Cost of goods sold would then be $140,000 - $20,000 = $120,000, and gross profit $60,000, the profit on all $200,000 of goods. The seller would be claiming a profit on goods it expects to get back.",
+          "text": "1. **Estimate the returns at selling price.** $200,000 × 10% = $20,000. This is the refund liability.\n2. **Find revenue.** $200,000 - $20,000 = **$180,000**, the sales expected to last.\n3. **Find the cost of everything shipped.** $200,000 × 70% = $140,000. All of it leaves inventory, because the customers now have the goods.\n4. **Find the cost of the goods coming back.** $20,000 × 70% = **$14,000**, the right of return asset.\n5. **Find cost of goods sold.** $140,000 - $14,000 = **$126,000**.\n6. **Check the margin.** Gross profit is $180,000 - $126,000 = $54,000, or 30% of $180,000. That matches a cost of 70%.\n\nAn easy mistake is to record the return asset at the selling price, **$20,000**. Cost of goods sold would then be $140,000 - $20,000 = $120,000, and gross profit $60,000, the profit on all $200,000 of goods. The seller would be claiming a profit on goods it expects to get back.",
           "followups": [
             "What if the return rate were 5% instead?",
             "What if customers pay cash at the sale?",
@@ -2108,7 +2108,7 @@
       ],
       "versions": {
         "far-revenue-recognition.right-of-return.card-plain": 1,
-        "far-revenue-recognition.right-of-return.card-steps": 2,
+        "far-revenue-recognition.right-of-return.card-steps": 3,
         "far-revenue-recognition.right-of-return.card-matters": 2,
         "far-revenue-recognition.right-of-return.card-detail": 1
       }
@@ -2130,9 +2130,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.material-right.card-steps.v2",
+          "id": "far-revenue-recognition.material-right.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the standalone prices.** $20,000 of goods + $5,000 of points = $25,000.\n2. **Find the goods' share.** $20,000 ÷ $25,000 = 80%, and $20,000 × 80% = **$16,000** of revenue now.\n3. **Find the points' share.** $5,000 ÷ $25,000 = 20%, and $20,000 × 20% = $4,000, a contract liability.\n4. **Check.** $16,000 + $4,000 = $20,000, the price the customers paid.\n5. **Record the sale:**\n\n```journal\nDr. Cash[a] 20,000\nCr. Sales revenue[r] 16,000\nCr. Contract liability[l] 4,000\n```\n\nThe two $20,000 figures play different roles. One is the price paid, which is being shared. The other is the goods' standalone price, which sets the share.\n\nThe usual mistake is to set aside the points' full $5,000 and report **$15,000**. That gives the goods the whole discount. The other common mistake reports the full **$20,000** and treats the points as a cost to deal with later.",
+          "text": "1. **Add the standalone prices.** $20,000 of goods + $5,000 of points = $25,000.\n2. **Find the goods' share.** $20,000 ÷ $25,000 = 80%, and $20,000 × 80% = **$16,000** of revenue now.\n3. **Find the points' share.** $5,000 ÷ $25,000 = 20%, and $20,000 × 20% = $4,000, a contract liability.\n4. **Check.** $16,000 + $4,000 = $20,000, the price the customers paid.\n5. **Record the sale:**\n\n```journal\nDr. Cash[a] 20,000\nCr. Sales revenue[r] 16,000\nCr. Contract liability[l] 4,000\n```\n\nThe two $20,000 figures play different roles. One is the price paid, which is being shared. The other is the goods' standalone price, which sets the share.\n\nAn easy mistake is to set aside the points' full $5,000 and report **$15,000**. That gives the goods the whole discount. The other common mistake reports the full **$20,000** and treats the points as a cost to deal with later.",
           "followups": [
             "What happens when a quarter of the points are redeemed?",
             "What if the points expire unused?",
@@ -2156,7 +2156,7 @@
       ],
       "versions": {
         "far-revenue-recognition.material-right.card-plain": 1,
-        "far-revenue-recognition.material-right.card-steps": 2,
+        "far-revenue-recognition.material-right.card-steps": 3,
         "far-revenue-recognition.material-right.card-matters": 2,
         "far-revenue-recognition.material-right.card-detail": 1
       }
@@ -2178,9 +2178,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.gift-card-breakage.card-steps.v2",
+          "id": "far-revenue-recognition.gift-card-breakage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Estimate the breakage.** $50,000 × 10% = $5,000.\n2. **Find the expected redemptions.** $50,000 - $5,000 = $45,000.\n3. **Find the share redeemed so far.** $18,000 ÷ $45,000 = 40%.\n4. **Take the same share of the breakage.** $5,000 × 40% = $2,000.\n5. **Add.** $18,000 + $2,000 = **$20,000**.\n\n```journal\nDr. Contract liability[l] 20,000\nCr. Revenue[r] 20,000\n```\n\n6. **Check what is left.** The contract liability is $50,000 - $20,000 = $30,000. It covers $27,000 of redemptions still expected and $3,000 of breakage.\n\nThe usual mistake is to divide by all the cards sold: $18,000 ÷ $50,000 = 36%, which gives $1,800 of breakage and **$19,800** of revenue. At that rate, breakage would never be fully recognized, because redemptions stop at 90% of the cards. Another mistake adds the whole $5,000 in Year 1, for $23,000.",
+          "text": "1. **Estimate the breakage.** $50,000 × 10% = $5,000.\n2. **Find the expected redemptions.** $50,000 - $5,000 = $45,000.\n3. **Find the share redeemed so far.** $18,000 ÷ $45,000 = 40%.\n4. **Take the same share of the breakage.** $5,000 × 40% = $2,000.\n5. **Add.** $18,000 + $2,000 = **$20,000**.\n\n```journal\nDr. Contract liability[l] 20,000\nCr. Revenue[r] 20,000\n```\n\n6. **Check what is left.** The contract liability is $50,000 - $20,000 = $30,000. It covers $27,000 of redemptions still expected and $3,000 of breakage.\n\nAn easy mistake is to divide by all the cards sold: $18,000 ÷ $50,000 = 36%, which gives $1,800 of breakage and **$19,800** of revenue. At that rate, breakage would never be fully recognized, because redemptions stop at 90% of the cards. Another mistake adds the whole $5,000 in Year 1, for $23,000.",
           "followups": [
             "What would Year 2 show if $27,000 is redeemed?",
             "What if Cub did not expect to keep any breakage?",
@@ -2204,7 +2204,7 @@
       ],
       "versions": {
         "far-revenue-recognition.gift-card-breakage.card-plain": 1,
-        "far-revenue-recognition.gift-card-breakage.card-steps": 2,
+        "far-revenue-recognition.gift-card-breakage.card-steps": 3,
         "far-revenue-recognition.gift-card-breakage.card-matters": 2,
         "far-revenue-recognition.gift-card-breakage.card-detail": 1
       }
@@ -2238,9 +2238,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.license-timing.card-matters.v2",
+          "id": "far-revenue-recognition.license-timing.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two kinds of license place very different duties on the licensor, and the timing shows readers which duties remain.\n\nSuppose Kodiak Co. grants 20 franchises in Year 1, each a ten-year right to its brand for $500,000 up front. It records all $10,000,000 at signing. The brand is symbolic, so only $1,000,000 a year is earned.\n\n- **Year 1 revenue** is overstated by up to $9,000,000.\n- **The contract liability** for nine more years of supporting the brand is missing.\n- **Years 2 to 10** carry the cost of advertising and quality checks with no fee revenue.\n\nInvestors see enormous growth and pay for it. When Kodiak runs out of new franchisees, revenue drops almost to nothing. To save money, it cuts the advertising, and the 20 franchise owners, who paid for a living brand, watch their sales fall. A $9,000,000 liability on the balance sheet would have reminded everyone that the fee came with a duty.\n\nSpreading a functional license misleads in the other direction. A company that has delivered a patent and owes nothing more would show a liability that does not exist, and a lender might refuse a loan it could safely make.",
+          "text": "The two kinds of license place very different duties on the licensor, and the timing shows readers which duties remain.\n\nSuppose Kodiak Co. grants 20 franchises in Year 1, each a ten-year right to its brand for $500,000 up front. It records all $10,000,000 at signing. The brand is symbolic, so only $1,000,000 a year is earned.\n\n- **Year 1 revenue** is overstated by at least $9,000,000.\n- **The contract liability** for nine more years of supporting the brand is missing.\n- **Years 2 to 10** carry the cost of advertising and quality checks with no fee revenue.\n\nInvestors see enormous growth and pay for it. When Kodiak runs out of new franchisees, revenue drops almost to nothing. To save money, it cuts the advertising, and the 20 franchise owners, who paid for a living brand, watch their sales fall. A $9,000,000 liability on the balance sheet would have reminded everyone that the fee came with a duty.\n\nSpreading a functional license misleads in the other direction. A company that has delivered a patent and owes nothing more would show a liability that does not exist, and a lender might refuse a loan it could safely make.",
           "followups": [
             "Is a drug formula functional or symbolic?",
             "Why does keeping up a brand count as performance?",
@@ -2253,7 +2253,7 @@
       "versions": {
         "far-revenue-recognition.license-timing.card-plain": 1,
         "far-revenue-recognition.license-timing.card-example": 2,
-        "far-revenue-recognition.license-timing.card-matters": 2,
+        "far-revenue-recognition.license-timing.card-matters": 3,
         "far-revenue-recognition.license-timing.card-detail": 1
       }
     },
@@ -2310,9 +2310,9 @@
       "hash": "4df17584a29e",
       "answers": [
         {
-          "id": "far-revenue-recognition.logo-license.card-detail.v1",
+          "id": "far-revenue-recognition.logo-license.card-detail.v2",
           "preset": "card-detail",
-          "text": "Year 1 revenue has two parts because the contract pays for the logo in two ways, and each way has its own rule.\n\n**The fixed fee: $20,000.** A logo is symbolic property. It is worth something to the clothing maker only while its owner keeps up the brand's reputation. So the owner performs throughout the five years, and the $100,000 is earned at $20,000 a year. Receiving all the cash on day one does not matter. The unearned part is a contract liability.\n\n**The royalty: $20,000.** This depends on the licensee's sales, so it is recognized as those sales occur: 5% of $400,000. The owner does not estimate the royalties for all five years in advance.\n\nThe two amounts happen to be equal here, but nothing links them. The fee will be $20,000 every year, and the royalty will move with sales.\n\n**What functional property would change.** Software works without further help from its owner, so the whole $100,000 would be revenue when the license began and the customer could use it. A royalty on it would still wait for the sales. Year 1 would then be $100,000 + $20,000 = $120,000. So the kind of property decides the timing of the fixed fee only.\n\nAn exam question may add a wrinkle, such as a license that starts on April 1. The fee is then prorated for the months of the year covered, while the royalty needs no proration, because it follows actual sales.",
+          "text": "Year 1 revenue has two parts because the contract pays for the logo in two ways, and each way has its own rule.\n\n**The fixed fee: $20,000.** A logo is symbolic property. It is worth something to the licensee only while its owner keeps up the brand's reputation. So the owner performs throughout the five years, and the $100,000 is earned at $20,000 a year. Receiving all the cash on day one does not matter. The unearned part is a contract liability.\n\n**The royalty: $20,000.** This depends on the licensee's sales, so it is recognized as those sales occur: 5% of $400,000. The owner does not estimate the royalties for all five years in advance.\n\nThe two amounts happen to be equal here, but nothing links them. The fee will be $20,000 every year, and the royalty will move with sales.\n\n**What functional property would change.** Software works without further help from its owner, so the whole $100,000 would be revenue when the license began and the customer could use it. A royalty on it would still wait for the sales. Year 1 would then be $100,000 + $20,000 = $120,000. So the kind of property decides the timing of the fixed fee only.\n\nAn exam question may add a wrinkle, such as a license that starts on April 1. The fee is then prorated for the months of the year covered, while the royalty needs no proration, because it follows actual sales.",
           "followups": [
             "Why are royalties not estimated in advance?",
             "Which other property is symbolic?",
@@ -2322,9 +2322,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-revenue-recognition.logo-license.card-steps.v2",
+          "id": "far-revenue-recognition.logo-license.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the property.** A logo is symbolic, so the fixed fee is earned over the license period.\n2. **Find Year 1's share of the fee.** $100,000 ÷ 5 = $20,000.\n3. **Compute the royalty on sales that happened.** 5% × $400,000 = $20,000.\n4. **Add.** $20,000 + $20,000 = **$40,000**.\n5. **Find what is left to earn.** $100,000 - $20,000 = $80,000 of the fee is still a contract liability at the end of Year 1.\n\nIf sales reach $600,000 in Year 2, the fee part stays at $20,000 and the royalty becomes 5% × $600,000 = $30,000, for $50,000 in all.\n\nThe usual mistake is to recognize the whole fee because the cash is in hand: $100,000 + $20,000 = **$120,000**. That is the answer for functional property, not for a logo. Another is to spread the royalty as well, or to estimate it for five years at the start. Royalties follow the licensee's actual sales.",
+          "text": "1. **Classify the property.** A logo is symbolic, so the fixed fee is earned over the license period.\n2. **Find Year 1's share of the fee.** $100,000 ÷ 5 = $20,000.\n3. **Compute the royalty on sales that happened.** 5% × $400,000 = $20,000.\n4. **Add.** $20,000 + $20,000 = **$40,000**.\n5. **Find what is left to earn.** $100,000 - $20,000 = $80,000 of the fee is still a contract liability at the end of Year 1.\n\nIf sales reach $600,000 in Year 2, the fee part stays at $20,000 and the royalty becomes 5% × $600,000 = $30,000, for $50,000 in all.\n\nAn easy mistake is to recognize the whole fee because the cash is in hand: $100,000 + $20,000 = **$120,000**. That is the answer for functional property, not for a logo. Another is to spread the royalty as well, or to estimate it for five years at the start. Royalties follow the licensee's actual sales.",
           "followups": [
             "What if the license started on July 1?",
             "What entry is made when the $100,000 is received?",
@@ -2348,9 +2348,9 @@
       ],
       "versions": {
         "far-revenue-recognition.logo-license.card-plain": 1,
-        "far-revenue-recognition.logo-license.card-steps": 2,
+        "far-revenue-recognition.logo-license.card-steps": 3,
         "far-revenue-recognition.logo-license.card-matters": 3,
-        "far-revenue-recognition.logo-license.card-detail": 1
+        "far-revenue-recognition.logo-license.card-detail": 2
       }
     },
     {

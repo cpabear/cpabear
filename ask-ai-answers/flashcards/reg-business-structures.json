@@ -54,9 +54,9 @@
       "hash": "abeb6b337b5c",
       "answers": [
         {
-          "id": "reg-business-structures.sole-proprietorship.card-detail.v1",
+          "id": "reg-business-structures.sole-proprietorship.card-detail.v2",
           "preset": "card-detail",
-          "text": "In law, a sole proprietor and the business are the same person. No separate company exists to own property or owe money, and both halves of the answer follow from that.\n\n**No filing.** There is no entity to create, so nothing has to be filed to create one. The business starts when the owner starts it, and ends when the owner stops or dies. An assumed name (\"doing business as\") may have to be registered if the shop does not use the owner's own name. That registration tells the public who is behind the sign, and nothing more. A local license or a business bank account does not create an entity either.\n\n**Unlimited liability.** A creditor of the business is a creditor of the owner. Once the business account is empty, the creditor can look to the owner's savings and other property. This covers every kind of business debt: contracts, loans, and claims for injuries, including those an employee causes on the job.\n\n**The same idea drives control and tax.** The owner makes every decision and keeps all the profit. The profit goes on Schedule C of the owner's Form 1040, and self-employment tax applies to it.\n\nThe common trap is a stem in which the owner registered a trade name. It sounds official, but it does not limit liability. The other is a second owner: once two people run the business as co-owners for profit, it is a general partnership.",
+          "text": "In law, a sole proprietor and the business are the same person. No separate company exists to own property or owe money, and both halves of the answer follow from that.\n\n**No filing.** There is no entity to create, so nothing has to be filed to create one. The business starts when the owner starts it, and ends when the owner stops or dies. An assumed name (\"doing business as\") may have to be registered if the shop does not use the owner's own name. That registration tells the public who is behind the sign, and nothing more. A local license or a business bank account does not create an entity either.\n\n**Unlimited liability.** A creditor of the business is a creditor of the owner. Once the business account is empty, the creditor can look to the owner's savings and other property. This covers every kind of business debt: contracts, loans, and claims for injuries, including those an employee causes on the job.\n\n**The same idea drives control and tax.** The owner makes every decision and keeps all the profit. The profit goes on Schedule C of the owner's Form 1040, and self-employment tax applies to it.\n\nA trap to watch for is a stem in which the owner registered a trade name. It sounds official, but it does not limit liability. The other is a second owner: once two people run the business as co-owners for profit, it is a general partnership.",
           "followups": [
             "Would a single-member LLC change how the profit is taxed?",
             "Can a sole proprietor protect personal assets by incorporating?",
@@ -94,7 +94,7 @@
         "reg-business-structures.sole-proprietorship.card-plain": 1,
         "reg-business-structures.sole-proprietorship.card-example": 2,
         "reg-business-structures.sole-proprietorship.card-matters": 2,
-        "reg-business-structures.sole-proprietorship.card-detail": 1
+        "reg-business-structures.sole-proprietorship.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "11be7f80b4b2",
       "answers": [
         {
-          "id": "reg-business-structures.partner-voting.card-detail.v1",
+          "id": "reg-business-structures.partner-voting.card-detail.v2",
           "preset": "card-detail",
-          "text": "The size of the decision sets the vote. Running the business day to day would be impossible if everyone had to agree on everything, so a majority is enough for ordinary matters. A decision that changes what the partners signed up for needs every one of them.\n\n**Majority: ordinary matters.** Examples are choosing a supplier, setting prices, hiring a clerk, and replacing worn equipment.\n\n**Unanimous: two kinds of decision.**\n\n- **Matters outside the ordinary course.** Selling the building the business operates from, guaranteeing someone else's debt, and starting a different line of business are examples.\n- **Amendments to the partnership agreement,** such as a new profit ratio. No one can be moved into a different deal without agreeing to it. Admitting a new partner also takes everyone's consent.\n\n**Votes are counted by person.** A partner who supplied most of the capital has one vote, the same as a partner who supplied none. This is the usual trap: a stem gives very unequal contributions and then asks whether the largest investor can block an ordinary purchase. The answer is no, unless the agreement says so.\n\nAll of this is a default. The agreement may give votes by capital, or let a majority approve larger deals.\n\nA vote is a rule among the partners. It is a separate question whether an outsider can hold the partnership to a contract one partner signed without the vote. That turns on whether the act looked like ordinary business and what the outsider knew.",
+          "text": "The size of the decision sets the vote. Running the business day to day would be impossible if everyone had to agree on everything, so a majority is enough for ordinary matters. A decision that changes what the partners signed up for needs every one of them.\n\n**Majority: ordinary matters.** Examples are choosing a supplier, setting prices, hiring a clerk, and replacing worn equipment.\n\n**Unanimous: two kinds of decision.**\n\n- **Matters outside the ordinary course.** Selling the building the business operates from, guaranteeing someone else's debt, and starting a different line of business are examples.\n- **Amendments to the partnership agreement,** such as a new profit ratio. No one can be moved into a different deal without agreeing to it. Admitting a new partner also takes everyone's consent.\n\n**Votes are counted by person.** A partner who supplied most of the capital has one vote, the same as a partner who supplied none. This is a trap to watch for: a stem gives very unequal contributions and then asks whether the largest investor can block an ordinary purchase. The answer is no, unless the agreement says so.\n\nAll of this is a default. The agreement may give votes by capital, or let a majority approve larger deals.\n\nA vote is a rule among the partners. It is a separate question whether an outsider can hold the partnership to a contract one partner signed without the vote. That turns on whether the act looked like ordinary business and what the outsider knew.",
           "followups": [
             "Can one partner bind the partnership without a vote?",
             "Are partners personally liable for deals they voted against?",
@@ -286,7 +286,7 @@
         "reg-business-structures.partner-voting.card-plain": 1,
         "reg-business-structures.partner-voting.card-example": 2,
         "reg-business-structures.partner-voting.card-matters": 2,
-        "reg-business-structures.partner-voting.card-detail": 1
+        "reg-business-structures.partner-voting.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "29690bf85186",
       "answers": [
         {
-          "id": "reg-business-structures.incoming-partner-liability.card-detail.v1",
+          "id": "reg-business-structures.incoming-partner-liability.card-detail.v2",
           "preset": "card-detail",
-          "text": "The date the partnership took on each debt decides how far the new partner is exposed.\n\n**Debts from before joining.** The lenders who dealt with the old partnership relied on the partners it had then. The new partner did nothing to create those debts and gets no personal liability for them. The contribution is different. Once paid in, it is partnership property, and creditors can reach partnership property whether their claims are old or new. So the most a new partner can lose to old debts is the amount put in.\n\n**Debts from after joining.** The new partner stands where every other partner does:\n\n- **Unlimited:** personal savings are exposed, not only the contribution.\n- **Joint and several:** a creditor may collect the whole debt from any one partner, who must then look to the others for their shares.\n- **After the partnership:** under RUPA, a creditor generally must go after the partnership's assets before any partner's own.\n\nTwo wrong answers are common. One says that the new partner takes on every existing debt by joining. The other says that the new partner loses nothing to old debts, which forgets the contribution.\n\nCompare the partner who leaves. The rule there is the mirror image: a departing partner generally stays liable for debts from before leaving, and not for those that come later. In both cases, liability follows the time when the person was a partner.",
+          "text": "The date the partnership took on each debt decides how far the new partner is exposed.\n\n**Debts from before joining.** The lenders who dealt with the old partnership relied on the partners it had then. The new partner did nothing to create those debts and gets no personal liability for them. The contribution is different. Once paid in, it is partnership property, and creditors can reach partnership property whether their claims are old or new. So the most a new partner can lose to old debts is the amount put in.\n\n**Debts from after joining.** The new partner stands where every other partner does:\n\n- **Unlimited:** personal savings are exposed, not only the contribution.\n- **Joint and several:** a creditor may collect the whole debt from any one partner, who must then look to the others for their shares.\n- **After the partnership:** under RUPA, a creditor generally must go after the partnership's assets before any partner's own.\n\nWatch for two wrong answers. One says that the new partner takes on every existing debt by joining. The other says that the new partner loses nothing to old debts, which forgets the contribution.\n\nCompare the partner who leaves. The rule there is the mirror image: a departing partner generally stays liable for debts from before leaving, and not for those that come later. In both cases, liability follows the time when the person was a partner.",
           "followups": [
             "When can later creditors still reach a partner who left?",
             "How would an LLP change the exposure to new debts?",
@@ -430,7 +430,7 @@
         "reg-business-structures.incoming-partner-liability.card-plain": 1,
         "reg-business-structures.incoming-partner-liability.card-example": 2,
         "reg-business-structures.incoming-partner-liability.card-matters": 3,
-        "reg-business-structures.incoming-partner-liability.card-detail": 1
+        "reg-business-structures.incoming-partner-liability.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "5b19827a1f00",
       "answers": [
         {
-          "id": "reg-business-structures.dissociation-vs-dissolution.card-detail.v1",
+          "id": "reg-business-structures.dissociation-vs-dissolution.card-detail.v2",
           "preset": "card-detail",
-          "text": "Dissociation is about a person, and dissolution is about the business. A partner can leave without ending the partnership, much as a band can lose its drummer and keep playing.\n\n**Dissociation.** Someone stops being a partner by withdrawing, dying, being expelled, or going bankrupt. In many cases the partnership simply buys out that partner's interest and goes on. The departed partner does not escape everything, though. Personal liability for debts incurred before leaving usually continues.\n\n**Dissolution.** The partnership begins to close. RUPA's causes include:\n\n- A partner in an **at-will** partnership gives notice of withdrawal.\n- The agreed term or purpose ends.\n- All the partners agree.\n- The business becomes illegal.\n- A court orders it.\n\nDissolution is a start, not a finish. It leads to **winding up**, when the partners complete existing work, sell the assets, pay creditors, and pay whatever remains to the partners.\n\n**Where the two meet.** A withdrawal is always a dissociation. It also causes dissolution when the partnership is at will, meaning that it has no agreed term or project. A partner's death does not have that automatic effect.\n\nSo on the exam, look for two facts: how the partner left, and whether the partnership had a term. Older law treated almost any departure as the end of the partnership, and wrong choices often still say so.",
+          "text": "Dissociation is about a person, and dissolution is about the business. A partner can leave without ending the partnership, much as a band can lose its drummer and keep playing.\n\n**Dissociation.** Someone stops being a partner by withdrawing, dying, being expelled, or going bankrupt. In many cases the partnership simply buys out that partner's interest and goes on. The departed partner does not escape everything, though. Personal liability for debts incurred before leaving usually continues.\n\n**Dissolution.** The partnership begins to close. RUPA's causes include:\n\n- A partner in an **at-will** partnership gives notice of withdrawal.\n- The agreed term or purpose ends.\n- All the partners agree.\n- The business becomes illegal.\n- A court orders it.\n\nDissolution is a start, not a finish. It leads to **winding up**, when the partners complete existing work, sell the assets, pay creditors, and pay whatever remains to the partners.\n\n**Where the two meet.** A withdrawal is always a dissociation. It also causes dissolution when the partnership is at will, meaning that it has no agreed term or project. A partner's death does not have that automatic effect.\n\nSo on the exam, look for two facts: how the partner left, and whether the partnership had a term. Older law treated almost any departure as the end of the partnership, and wrong choices may still say so.",
           "followups": [
             "Who is paid first during winding up?",
             "How long can new creditors reach a departed partner?",
@@ -478,7 +478,7 @@
         "reg-business-structures.dissociation-vs-dissolution.card-plain": 1,
         "reg-business-structures.dissociation-vs-dissolution.card-example": 2,
         "reg-business-structures.dissociation-vs-dissolution.card-matters": 2,
-        "reg-business-structures.dissociation-vs-dissolution.card-detail": 1
+        "reg-business-structures.dissociation-vs-dissolution.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-business-structures.winding-up-distribution.card-steps.v2",
+          "id": "reg-business-structures.winding-up-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the loss.** The $60,000 loss must reach the partners' accounts before anyone is paid. They share losses equally, so each bears $60,000 ÷ 2 = $30,000.\n2. **Update Ava's account.** $80,000 - $30,000 = $50,000. The balance is positive, so Ava **receives $50,000**.\n3. **Update Ben's account.** The $30,000 share of the loss is larger than Ben's $20,000 of capital: $30,000 - $20,000 = $10,000 deficit. Ben **contributes $10,000**.\n4. **Check the cash.** With creditors paid, the cash equals the capital that is left: $80,000 + $20,000 - $60,000 = $40,000. Ben's payment brings it to $40,000 + $10,000 = $50,000, exactly what Ava is owed.\n\nThe most common mistake is to divide the $40,000 by the capital ratio of 80:20. That gives Ava 80% × $40,000 = $32,000 and Ben $8,000. It charges Ava with $48,000 of the loss, though the partners agreed to share losses equally. Splitting the cash equally, $20,000 each, is wrong for the same reason: it leaves Ava with $60,000 of the loss and Ben with none.",
+          "text": "1. **Split the loss.** The $60,000 loss must reach the partners' accounts before anyone is paid. They share losses equally, so each bears $60,000 ÷ 2 = $30,000.\n2. **Update Ava's account.** $80,000 - $30,000 = $50,000. The balance is positive, so Ava **receives $50,000**.\n3. **Update Ben's account.** The $30,000 share of the loss is larger than Ben's $20,000 of capital: $30,000 - $20,000 = $10,000 deficit. Ben **contributes $10,000**.\n4. **Check the cash.** With creditors paid, the cash equals the capital that is left: $80,000 + $20,000 - $60,000 = $40,000. Ben's payment brings it to $40,000 + $10,000 = $50,000, exactly what Ava is owed.\n\nAn easy mistake is to divide the $40,000 by the capital ratio of 80:20. That gives Ava 80% × $40,000 = $32,000 and Ben $8,000. It charges Ava with $48,000 of the loss, though the partners agreed to share losses equally. Splitting the cash equally, $20,000 each, is wrong for the same reason: it leaves Ava with $60,000 of the loss and Ben with none.",
           "followups": [
             "What if they had shared losses 80:20?",
             "What if a creditor were still unpaid?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "reg-business-structures.winding-up-distribution.card-plain": 1,
-        "reg-business-structures.winding-up-distribution.card-steps": 2,
+        "reg-business-structures.winding-up-distribution.card-steps": 3,
         "reg-business-structures.winding-up-distribution.card-matters": 2,
         "reg-business-structures.winding-up-distribution.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "53ac76064117",
       "answers": [
         {
-          "id": "reg-business-structures.llp-shield.card-detail.v1",
+          "id": "reg-business-structures.llp-shield.card-detail.v2",
           "preset": "card-detail",
-          "text": "An LLP partner answers for what that partner did, not for what a colleague did. In an ordinary general partnership, one partner's malpractice can reach every partner's savings. Registering with the state as an LLP removes that shared exposure.\n\nThree pockets have to be kept apart:\n\n- **The firm's assets.** These are always exposed. The malpractice was committed in the firm's work, so the firm owes for it.\n- **The negligent partner's personal assets.** The shield never covers a partner's own negligence.\n- **The other partners' personal assets.** These are protected. The others can lose the value of their interest in the firm, but no more.\n\n**Supervision counts as your own act.** A partner who should have reviewed a junior's work and did not has been careless too. Many state statutes also make a partner liable for misconduct by anyone under that partner's direct supervision and control. On the exam, look for a sentence that puts a second partner in charge of the work.\n\n**The shield is wider than malpractice.** Under RUPA, and in most states, it covers all partnership obligations, including contract debts such as the firm's lease.\n\nThe usual wrong answers take one of two extremes: that all partners are liable, which describes a general partnership, or that only the firm is liable, which forgets the partner who made the mistake.",
+          "text": "An LLP partner answers for what that partner did, not for what a colleague did. In an ordinary general partnership, one partner's malpractice can reach every partner's savings. Registering with the state as an LLP removes that shared exposure.\n\nThree pockets have to be kept apart:\n\n- **The firm's assets.** These are always exposed. The malpractice was committed in the firm's work, so the firm owes for it.\n- **The negligent partner's personal assets.** The shield never covers a partner's own negligence.\n- **The other partners' personal assets.** These are protected. The others can lose the value of their interest in the firm, but no more.\n\n**Supervision counts as your own act.** A partner who should have reviewed a junior's work and did not has been careless too. Many state statutes also make a partner liable for misconduct by anyone under that partner's direct supervision and control. On the exam, look for a sentence that puts a second partner in charge of the work.\n\n**The shield is wider than malpractice.** Under RUPA, and in most states, it covers all partnership obligations, including contract debts such as the firm's lease.\n\nThe wrong answers to watch for take one of two extremes: that all partners are liable, which describes a general partnership, or that only the firm is liable, which forgets the partner who made the mistake.",
           "followups": [
             "How does a partnership become an LLP?",
             "Who manages an LLP?",
@@ -862,7 +862,7 @@
         "reg-business-structures.llp-shield.card-plain": 1,
         "reg-business-structures.llp-shield.card-example": 2,
         "reg-business-structures.llp-shield.card-matters": 2,
-        "reg-business-structures.llp-shield.card-detail": 1
+        "reg-business-structures.llp-shield.card-detail": 2
       }
     },
     {
@@ -918,9 +918,9 @@
       "hash": "6732d369904f",
       "answers": [
         {
-          "id": "reg-business-structures.promoter-contracts.card-detail.v1",
+          "id": "reg-business-structures.promoter-contracts.card-detail.v2",
           "preset": "card-detail",
-          "text": "Before a corporation exists, there is nobody to make a promise except the person signing. A **promoter**, someone who organizes the business before it is incorporated, is therefore personally bound by the contracts the promoter signs for it. Signing in the future company's name does not change that by itself.\n\nThree events are easy to confuse:\n\n1. **Incorporation.** Filing the articles creates the corporation. It does not make the corporation liable on earlier contracts, and it does not release the promoter.\n2. **Adoption.** The corporation accepts the contract after it is formed. It can do so by a board vote, or by knowingly taking the benefits, such as moving into the leased space and paying rent. Now the corporation is liable too.\n3. **Novation.** The landlord agrees with the promoter and the corporation to take the corporation **in place of** the promoter. Only this step releases the promoter.\n\nAdoption adds a debtor, and novation swaps one for another. The reason is consent. The landlord made a deal with the promoter, perhaps because of the promoter's credit, so only the landlord can give it up.\n\nA corporation is free to refuse. If it never adopts the contract, the promoter alone is liable.\n\nThe favorite wrong answer says that adoption releases the promoter. Look for words showing that the landlord agreed to look only to the corporation.",
+          "text": "Before a corporation exists, there is nobody to make a promise except the person signing. A **promoter**, someone who organizes the business before it is incorporated, is therefore personally bound by the contracts the promoter signs for it. Signing in the future company's name does not change that by itself.\n\nThree events are easy to confuse:\n\n1. **Incorporation.** Filing the articles creates the corporation. It does not make the corporation liable on earlier contracts, and it does not release the promoter.\n2. **Adoption.** The corporation accepts the contract after it is formed. It can do so by a board vote, or by knowingly taking the benefits, such as moving into the leased space and paying rent. Now the corporation is liable too.\n3. **Novation.** The landlord agrees with the promoter and the corporation to take the corporation **in place of** the promoter. Only this step releases the promoter.\n\nAdoption adds a debtor, and novation swaps one for another. The reason is consent. The landlord made a deal with the promoter, perhaps because of the promoter's credit, so only the landlord can give it up.\n\nA corporation is free to refuse. If it never adopts the contract, the promoter alone is liable.\n\nA wrong answer to watch for says that adoption releases the promoter. Look for words showing that the landlord agreed to look only to the corporation.",
           "followups": [
             "When does the corporation begin to exist?",
             "Would forming an LLC first have protected the promoter?",
@@ -958,7 +958,7 @@
         "reg-business-structures.promoter-contracts.card-plain": 1,
         "reg-business-structures.promoter-contracts.card-example": 2,
         "reg-business-structures.promoter-contracts.card-matters": 2,
-        "reg-business-structures.promoter-contracts.card-detail": 1
+        "reg-business-structures.promoter-contracts.card-detail": 2
       }
     },
     {
@@ -1110,9 +1110,9 @@
       "hash": "968d408c2af6",
       "answers": [
         {
-          "id": "reg-business-structures.derivative-suit-procedure.card-detail.v1",
+          "id": "reg-business-structures.derivative-suit-procedure.card-detail.v2",
           "preset": "card-detail",
-          "text": "The claim belongs to the corporation, so each rule gives the corporation the first chance to act, or makes sure the person suing for it has a real stake.\n\n- **Ownership when the wrong occurred.** Without this rule, someone could buy a few shares after a scandal just to start a lawsuit.\n- **Written demand.** The shareholder tells the corporation what went wrong and asks for suitable action. A complaint made aloud at a meeting is not enough. The board may decide to sue, settle, or fix the problem itself.\n- **90 days.** The board gets time to look into it. The wait ends early in two cases: the corporation **rejects the demand**, so there is nothing left to wait for, or waiting would cause **irreparable injury** to the corporation, such as money about to be moved out of reach.\n\n**Who gets the money.** The corporation does. It suffered the loss, and the shareholder only stood in its place. The shareholder gains indirectly, as the shares recover some of their value.\n\n**Who pays the lawyer.** If the suit substantially benefits the corporation, the court may order it to pay the shareholder's reasonable expenses, including attorney's fees. Without that, few people would sue for someone else's benefit.\n\nTypical wrong answers pay the recovery to the shareholder who sued, split it among all the shareholders, or excuse the demand because the directors are the wrongdoers. Under the RMBCA, the demand comes first even then.",
+          "text": "The claim belongs to the corporation, so each rule gives the corporation the first chance to act, or makes sure the person suing for it has a real stake.\n\n- **Ownership when the wrong occurred.** Without this rule, someone could buy a few shares after a scandal just to start a lawsuit.\n- **Written demand.** The shareholder tells the corporation what went wrong and asks for suitable action. A complaint made aloud at a meeting is not enough. The board may decide to sue, settle, or fix the problem itself.\n- **90 days.** The board gets time to look into it. The wait ends early in two cases: the corporation **rejects the demand**, so there is nothing left to wait for, or waiting would cause **irreparable injury** to the corporation, such as money about to be moved out of reach.\n\n**Who gets the money.** The corporation does. It suffered the loss, and the shareholder only stood in its place. The shareholder gains indirectly, as the shares recover some of their value.\n\n**Who pays the lawyer.** If the suit substantially benefits the corporation, the court may order it to pay the shareholder's reasonable expenses, including attorney's fees. Without that, few people would sue for someone else's benefit.\n\nWrong answers may pay the recovery to the shareholder who sued, split it among all the shareholders, or excuse the demand because the directors are the wrongdoers. Under the RMBCA, the demand comes first even then.",
           "followups": [
             "What makes a claim derivative rather than direct?",
             "Which duties do these suits usually enforce?",
@@ -1150,7 +1150,7 @@
         "reg-business-structures.derivative-suit-procedure.card-plain": 1,
         "reg-business-structures.derivative-suit-procedure.card-example": 2,
         "reg-business-structures.derivative-suit-procedure.card-matters": 2,
-        "reg-business-structures.derivative-suit-procedure.card-detail": 1
+        "reg-business-structures.derivative-suit-procedure.card-detail": 2
       }
     },
     {

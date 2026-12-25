@@ -6,9 +6,9 @@
       "hash": "ff6f2572c3a6",
       "answers": [
         {
-          "id": "aud-soc-reports.four-parties.card-detail.v1",
+          "id": "aud-soc-reports.four-parties.card-detail.v2",
           "preset": "card-detail",
-          "text": "The names follow the service. Whoever buys it is the **user**, and whoever sells it is the **service** side. Each auditor takes the name of the business that it examines or audits.\n\n- **User entity.** The company that hands off part of its work and whose financial statements are being audited. It stays responsible for those statements.\n- **Service organization.** The outside provider whose work ends up in the company's numbers, such as a payroll processor, a custodian, or a cloud accounting platform.\n- **User auditor.** The CPA who audits the company's statements. This is usually \"you\" in an exam question. The responsibilities are in AU-C 402 for nonissuers and AS 2601 for issuers.\n- **Service auditor.** The CPA hired by the provider to report on its controls. A SOC 1 report follows AT-C 320.\n\n**What passes between them.** The provider hires the service auditor once and shares the report with its customers and their auditors. The user auditor reads it as evidence. The two CPAs do not work for the same client, and the user auditor alone is responsible for the opinion on the company's statements.\n\n**The trap.** \"Service auditor\" sounds like an auditor who provides a service, and every auditor does. Tie the word to **service organization** instead. When a question says \"the auditor of Bear Co.\", ask whether Bear buys the service or sells it before you give that auditor a name.",
+          "text": "The names follow the service. Whoever buys it is the **user**, and whoever sells it is the **service** side. Each auditor takes the name of the business that it examines or audits.\n\n- **User entity.** The company that hands off part of its work and whose financial statements are being audited. It stays responsible for those statements.\n- **Service organization.** The outside provider whose work ends up in the company's numbers, such as a payroll processor, a custodian, or a cloud accounting platform.\n- **User auditor.** The CPA who audits the company's statements. In an exam question, this may be \"you\". The responsibilities are in AU-C 402 for nonissuers and AS 2601 for issuers.\n- **Service auditor.** The CPA hired by the provider to report on its controls. A SOC 1 report follows AT-C 320.\n\n**What passes between them.** The provider hires the service auditor once and shares the report with its customers and their auditors. The user auditor reads it as evidence. The two CPAs do not work for the same client, and the user auditor alone is responsible for the opinion on the company's statements.\n\n**The trap.** \"Service auditor\" sounds like an auditor who provides a service, and every auditor does. Tie the word to **service organization** instead. When a question says \"the auditor of Bear Co.\", ask whether Bear buys the service or sells it before you give that auditor a name.",
           "followups": [
             "What does the service auditor give an opinion on?",
             "Who writes the description of the provider's system?",
@@ -46,7 +46,7 @@
         "aud-soc-reports.four-parties.card-plain": 1,
         "aud-soc-reports.four-parties.card-example": 2,
         "aud-soc-reports.four-parties.card-matters": 3,
-        "aud-soc-reports.four-parties.card-detail": 1
+        "aud-soc-reports.four-parties.card-detail": 2
       }
     },
     {
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-soc-reports.using-soc-1-steps.card-matters.v3",
+          "id": "aud-soc-reports.using-soc-1-steps.card-matters.v4",
           "preset": "card-matters",
-          "text": "The usual mistake is to stop too soon. The opinion is near the front of the report, it says that controls worked, and the report goes into the file.\n\nSuppose the auditor of Koala Co. does this with a report on its warehouse company, which keeps records of $7,000,000 of inventory. The opinion is unmodified. Three facts are further inside. The period ended on May 31. The tests covered the eastern warehouse, while Koala's goods are in the western one. And the company assumes that customers count their goods twice a year, which Koala has never done.\n\nThe western warehouse lost track of $600,000 of goods in the fall. Koala's inventory and income are overstated by $600,000. Each of the three facts was a warning, and a reader who worked through the six steps would have met all of them.\n\nA lender that relied on the inventory as security takes the loss and turns to the firm that signed the opinion on Koala. That firm cannot answer that the service auditor's opinion was clean, because it was clean, for another warehouse and other months.\n\nThe steps take a few hours. They turn \"we have a SOC report\" into \"we have evidence about this client's inventory, for this year\", which is what the opinion needs.",
+          "text": "An easy mistake is to stop too soon. The opinion is near the front of the report, it says that controls worked, and the report goes into the file.\n\nSuppose the auditor of Koala Co. does this with a report on its warehouse company, which keeps records of $7,000,000 of inventory. The opinion is unmodified. Three facts are further inside. The period ended on May 31. The tests covered the eastern warehouse, while Koala's goods are in the western one. And the company assumes that customers count their goods twice a year, which Koala has never done.\n\nThe western warehouse lost track of $600,000 of goods in the fall. Koala's inventory and income are overstated by $600,000. Each of the three facts was a warning, and a reader who worked through the six steps would have met all of them.\n\nA lender that relied on the inventory as security takes the loss and turns to the firm that signed the opinion on Koala. That firm cannot answer that the service auditor's opinion was clean, because it was clean, for another warehouse and other months.\n\nThe steps take a few hours. They turn \"we have a SOC report\" into \"we have evidence about this client's inventory, for this year\", which is what the opinion needs.",
           "followups": [
             "Which step would have found the wrong warehouse?",
             "What are complementary user entity controls?",
@@ -525,7 +525,7 @@
       "versions": {
         "aud-soc-reports.using-soc-1-steps.card-plain": 1,
         "aud-soc-reports.using-soc-1-steps.card-example": 2,
-        "aud-soc-reports.using-soc-1-steps.card-matters": 3,
+        "aud-soc-reports.using-soc-1-steps.card-matters": 4,
         "aud-soc-reports.using-soc-1-steps.card-detail": 1
       }
     },
@@ -534,9 +534,9 @@
       "hash": "908a97039727",
       "answers": [
         {
-          "id": "aud-soc-reports.evaluating-service-auditor.card-detail.v1",
+          "id": "aud-soc-reports.evaluating-service-auditor.card-detail.v2",
           "preset": "card-detail",
-          "text": "The user auditor did not do this work or supervise it, so before using the report it needs reasons to trust the people who did.\n\n1. **Competence.** Does the service auditor have the knowledge and standing for this kind of examination? The user auditor might check its license, its professional reputation, and its experience with such reports.\n2. **Independence from the service organization.** The provider chose the firm and pays it. If the firm also has a financial interest in the provider or runs part of its operations, its opinion has little value.\n3. **Standards.** The report should have been issued under adequate standards. In the United States, that is AT-C 320 for a SOC 1 report. For a report from another country, the user auditor considers whether the standards used there are adequate.\n\n**Independence from whom?** This is the point that questions test. The requirement is independence from the **service organization**, the entity whose controls it examined. The service auditor's relationships with one of the many user entities are not the concern here.\n\n**If a check fails,** the user auditor does not rely on the report. It looks for evidence elsewhere, for example through procedures at the provider or more substantive work.\n\n**If all three pass,** the report is usable, but the user auditor still has to decide whether the controls, the period, and the results fit its own client.",
+          "text": "The user auditor did not do this work or supervise it, so before using the report it needs reasons to trust the people who did.\n\n1. **Competence.** Does the service auditor have the knowledge and standing for this kind of examination? The user auditor might check its license, its professional reputation, and its experience with such reports.\n2. **Independence from the service organization.** The provider chose the firm and pays it. If the firm also has a financial interest in the provider or runs part of its operations, its opinion has little value.\n3. **Standards.** The report should have been issued under adequate standards. In the United States, that is AT-C 320 for a SOC 1 report. For a report from another country, the user auditor considers whether the standards used there are adequate.\n\n**Independence from whom?** This is the point to read closely in a question. The requirement is independence from the **service organization**, the entity whose controls it examined. The service auditor's relationships with one of the many user entities are not the concern here.\n\n**If a check fails,** the user auditor does not rely on the report. It looks for evidence elsewhere, for example through procedures at the provider or more substantive work.\n\n**If all three pass,** the report is usable, but the user auditor still has to decide whether the controls, the period, and the results fit its own client.",
           "followups": [
             "What are the other steps in using a SOC 1 report?",
             "Who hires and pays the service auditor?",
@@ -574,7 +574,7 @@
         "aud-soc-reports.evaluating-service-auditor.card-plain": 2,
         "aud-soc-reports.evaluating-service-auditor.card-example": 2,
         "aud-soc-reports.evaluating-service-auditor.card-matters": 2,
-        "aud-soc-reports.evaluating-service-auditor.card-detail": 1
+        "aud-soc-reports.evaluating-service-auditor.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "28ef46b95a6c",
       "answers": [
         {
-          "id": "aud-soc-reports.bridge-letter.card-detail.v1",
+          "id": "aud-soc-reports.bridge-letter.card-detail.v2",
           "preset": "card-detail",
-          "text": "A bridge letter, also called a gap letter, covers the time between the end of the SOC report and the client's year-end. It says whether the system or its controls have changed significantly, and whether management knows of any deficiencies.\n\n**Who writes it.** The **service organization's management**. The service auditor does not sign it, and has done no work on those months.\n\n**What it is worth.** It is a statement by the people who run the controls about their own controls. They know the operation well, so it is useful. But no one independent has examined it, and it carries no opinion. The user auditor gives it the weight of an answer to an inquiry.\n\n**What else is needed.** The auditor considers:\n\n- the length of the gap,\n- the significance of the risks,\n- how much it relies on the controls, and\n- the client's own controls over the outsourced work.\n\nFor a short gap and modest reliance, the letter and the client's own monitoring may do. For a long gap or heavy reliance, the auditor tests the client's controls or performs more substantive procedures for those months.\n\n**What questions test.** Wrong answers say that the letter is issued by the service auditor, that it extends the opinion to year-end, or that it is enough on its own for any gap. Another says that a missing letter always leads to a qualified opinion, which skips the other evidence that the auditor could obtain.",
+          "text": "A bridge letter, also called a gap letter, covers the time between the end of the SOC report and the client's year-end. It says whether the system or its controls have changed significantly, and whether management knows of any deficiencies.\n\n**Who writes it.** The **service organization's management**. The service auditor does not sign it, and has done no work on those months.\n\n**What it is worth.** It is a statement by the people who run the controls about their own controls. They know the operation well, so it is useful. But no one independent has examined it, and it carries no opinion. The user auditor gives it the weight of an answer to an inquiry.\n\n**What else is needed.** The auditor considers:\n\n- the length of the gap,\n- the significance of the risks,\n- how much it relies on the controls, and\n- the client's own controls over the outsourced work.\n\nFor a short gap and modest reliance, the letter and the client's own monitoring may do. For a long gap or heavy reliance, the auditor tests the client's controls or performs more substantive procedures for those months.\n\n**What questions may test.** A wrong answer may say that the letter is issued by the service auditor, that it extends the opinion to year-end, or that it is enough on its own for any gap. Another says that a missing letter always leads to a qualified opinion, which skips the other evidence that the auditor could obtain.",
           "followups": [
             "What does a Type 2 report give that the letter does not?",
             "What if the letter reports a deficiency?",
@@ -862,7 +862,7 @@
         "aud-soc-reports.bridge-letter.card-plain": 1,
         "aud-soc-reports.bridge-letter.card-example": 2,
         "aud-soc-reports.bridge-letter.card-matters": 2,
-        "aud-soc-reports.bridge-letter.card-detail": 1
+        "aud-soc-reports.bridge-letter.card-detail": 2
       }
     },
     {
@@ -1014,9 +1014,9 @@
       "hash": "2e669da1cb7a",
       "answers": [
         {
-          "id": "aud-soc-reports.cuec-not-performed.card-detail.v1",
+          "id": "aud-soc-reports.cuec-not-performed.card-detail.v2",
           "preset": "card-detail",
-          "text": "The report makes a conditional statement: the objectives are achieved **if** customers perform the controls assumed of them. When a customer does not, the condition fails for that customer.\n\n**What stays true.** The service auditor's opinion does not change, and neither does its value for other customers who did their part. The provider has done nothing wrong.\n\n**What changes for this client.** An error that the customer was supposed to catch may have gone through. The user auditor cannot rely on the related controls on the strength of the report alone.\n\n**What the auditor does:**\n\n- Identifies which objectives depend on the missing control. Others may be unaffected.\n- Looks for another control at the client that covers the same risk, and tests it.\n- Otherwise performs more substantive procedures on the affected balances.\n- Considers whether the missing control is a deficiency in the client's internal control that should be communicated.\n\n**What it does not mean.** There may be no misstatement at all. The audit opinion is not modified just because a control was skipped. Sufficient evidence from other work can still support an unmodified opinion.\n\nA common wrong answer says that the auditor may rely on the unmodified SOC report anyway, because the service auditor has tested the controls. The service auditor tested only the provider's side. Another wrong answer blames the provider and asks it to correct the report.",
+          "text": "The report makes a conditional statement: the objectives are achieved **if** customers perform the controls assumed of them. When a customer does not, the condition fails for that customer.\n\n**What stays true.** The service auditor's opinion does not change, and neither does its value for other customers who did their part. The provider has done nothing wrong.\n\n**What changes for this client.** An error that the customer was supposed to catch may have gone through. The user auditor cannot rely on the related controls on the strength of the report alone.\n\n**What the auditor does:**\n\n- Identifies which objectives depend on the missing control. Others may be unaffected.\n- Looks for another control at the client that covers the same risk, and tests it.\n- Otherwise performs more substantive procedures on the affected balances.\n- Considers whether the missing control is a deficiency in the client's internal control that should be communicated.\n\n**What it does not mean.** There may be no misstatement at all. The audit opinion is not modified just because a control was skipped. Sufficient evidence from other work can still support an unmodified opinion.\n\nOne wrong answer says that the auditor may rely on the unmodified SOC report anyway, because the service auditor has tested the controls. The service auditor tested only the provider's side. Another wrong answer blames the provider and asks it to correct the report.",
           "followups": [
             "Where are the assumed controls listed?",
             "Could the client start the control late in the year?",
@@ -1054,15 +1054,15 @@
         "aud-soc-reports.cuec-not-performed.card-plain": 1,
         "aud-soc-reports.cuec-not-performed.card-example": 2,
         "aud-soc-reports.cuec-not-performed.card-matters": 2,
-        "aud-soc-reports.cuec-not-performed.card-detail": 1
+        "aud-soc-reports.cuec-not-performed.card-detail": 2
       }
     },
     {
       "question": "aud-soc-reports.inclusive-vs-carve-out",
-      "hash": "73b5c12b4c3c",
+      "hash": "d4dc84f5fa13",
       "answers": [
         {
-          "id": "aud-soc-reports.inclusive-vs-carve-out.card-detail.v1",
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-detail.v2",
           "preset": "card-detail",
           "text": "A provider often hands part of its work to another company, called a **subservice organization**. A payroll processor may rent space in a data center, for example. The two methods are the two ways to deal with that company in the provider's SOC report.\n\n**Inclusive method.** The description covers the subservice organization's relevant controls, and the service auditor tests them. One report gives evidence about both companies. It takes cooperation, because the subservice organization has to let the service auditor in.\n\n**Carve-out method.** The description says what the subservice organization does, but its controls are left out, and nobody tests them for this report. The description also identifies **complementary subservice organization controls**, which are the controls that the provider assumes the other company performs.\n\n**Both are acceptable.** Carving out does not lead to a modified opinion and is not a criticism. The opinion is simply on less.\n\n**What it means for the user auditor.** With an inclusive report, no separate evidence about the subservice organization may be needed. With a carve-out, the auditor asks whether the excluded part matters to the client's statements. If it does, evidence has to come from somewhere else, often that company's own SOC 1 report.\n\nRemember it by the words: **included** in the testing, or **carved out** of it. In both methods, the subservice organization is mentioned.",
           "followups": [
@@ -1074,7 +1074,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-soc-reports.inclusive-vs-carve-out.card-example.v2",
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-example.v3",
           "preset": "card-example",
           "text": "Two benefit administrators use the same company to store and process claims data.\n\n1. **Koala Co.'s administrator.** Its SOC 1 Type 2 report describes the data company's access and backup controls and shows the service auditor's tests of them. This is the **inclusive** method. Koala's auditor has evidence about both companies in one report.\n2. **Panda Industries' administrator.** Its report names the data company, says what it does, and states that its controls are excluded. This is the **carve-out** method. Panda's auditor has evidence about the administrator alone.\n3. **What Panda's auditor does.** Claims expense is significant to Panda and depends on the data company, so the auditor asks for that company's own SOC 1 Type 2 report.\n\nBoth administrators can have an unmodified opinion.\n\n**Change one fact.** The excluded company only prints and mails letters to Panda's employees. Its work does not affect the amount of any claim. The auditor concludes that these controls are not relevant to Panda's financial statements, and no further evidence about them is needed.",
           "followups": [
@@ -1086,7 +1086,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-soc-reports.inclusive-vs-carve-out.card-matters.v3",
+          "id": "aud-soc-reports.inclusive-vs-carve-out.card-matters.v4",
           "preset": "card-matters",
           "text": "The method tells you where the evidence stops. Someone who does not notice it believes that a whole chain was tested when part of it was not.\n\nSuppose Grizzly Inc.'s payroll processor runs its program at a hosting company. The processor's SOC 1 report uses the carve-out method and has an unmodified opinion. Grizzly's auditor relies on it for $14,000,000 of wages and does not mention the hosting company in the file.\n\nAt the hosting company, too many people can change files. In May, one of them alters the pay table for a group of employees, among them a relative. The processor's own controls work: it approves rate changes properly, and this change never went through it. By December, Grizzly has overpaid $90,000. Wages expense includes the $90,000, and Grizzly has lost the cash.\n\nThe report had said, in a paragraph near the front, that the hosting company was excluded. The processor's description even listed \"restricts access to files\" as something that it assumed the host would do.\n\nWith an inclusive report, the service auditor would have tested that control. With the carve-out noticed, the user auditor would have asked for the host's own report. Either way, someone would have looked. When the method is overlooked, everyone in the chain assumes that someone else did.",
           "followups": [
@@ -1100,9 +1100,9 @@
       ],
       "versions": {
         "aud-soc-reports.inclusive-vs-carve-out.card-plain": 1,
-        "aud-soc-reports.inclusive-vs-carve-out.card-example": 2,
-        "aud-soc-reports.inclusive-vs-carve-out.card-matters": 3,
-        "aud-soc-reports.inclusive-vs-carve-out.card-detail": 1
+        "aud-soc-reports.inclusive-vs-carve-out.card-example": 3,
+        "aud-soc-reports.inclusive-vs-carve-out.card-matters": 4,
+        "aud-soc-reports.inclusive-vs-carve-out.card-detail": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
       "hash": "4ced504a8564",
       "answers": [
         {
-          "id": "aud-soc-reports.who-prepares-description.card-detail.v1",
+          "id": "aud-soc-reports.who-prepares-description.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each party answers for what it runs or what it checks, and the two are kept apart.\n\n**Service organization management.** It runs the system, so it writes the description. It also identifies the control objectives, the controls expected of customers, and any subservice organizations, and it provides a **written assertion**. The assertion says that the description is fairly presented, that the controls are suitably designed, and, for a Type 2, that they operated effectively.\n\n**Service auditor.** It examines the description and controls and gives an **opinion** on them. For a Type 2, it also performs tests and describes the results. If it had written the description, it would be examining its own work.\n\n**User entity management.** It performs the complementary user entity controls and monitors the provider. Outsourcing the work does not outsource the responsibility for the company's statements.\n\n**User auditor.** It evaluates the report, tests the customer's controls that it relies on, deals with any gap period, and decides on the effect on the audit.\n\n**The usual swaps in questions:**\n\n- The service auditor \"prepares the description\". No, management does.\n- The service auditor \"tests the CUECs\". No, the user auditor does, at its own client.\n- The user auditor \"performs the CUECs\". No, its client does. An auditor who performed them would be part of the client's control system.",
+          "text": "Each party answers for what it runs or what it checks, and the two are kept apart.\n\n**Service organization management.** It runs the system, so it writes the description. It also identifies the control objectives, the controls expected of customers, and any subservice organizations, and it provides a **written assertion**. The assertion says that the description is fairly presented, that the controls are suitably designed, and, for a Type 2, that they operated effectively.\n\n**Service auditor.** It examines the description and controls and gives an **opinion** on them. For a Type 2, it also performs tests and describes the results. If it had written the description, it would be examining its own work.\n\n**User entity management.** It performs the complementary user entity controls and monitors the provider. Outsourcing the work does not outsource the responsibility for the company's statements.\n\n**User auditor.** It evaluates the report, tests the customer's controls that it relies on, deals with any gap period, and decides on the effect on the audit.\n\n**Swaps to watch for in questions:**\n\n- The service auditor \"prepares the description\". No, management does.\n- The service auditor \"tests the CUECs\". No, the user auditor does, at its own client.\n- The user auditor \"performs the CUECs\". No, its client does. An auditor who performed them would be part of the client's control system.",
           "followups": [
             "What are complementary user entity controls?",
             "What if the description is not fairly presented?",
@@ -1198,7 +1198,7 @@
         "aud-soc-reports.who-prepares-description.card-plain": 1,
         "aud-soc-reports.who-prepares-description.card-example": 2,
         "aud-soc-reports.who-prepares-description.card-matters": 2,
-        "aud-soc-reports.who-prepares-description.card-detail": 1
+        "aud-soc-reports.who-prepares-description.card-detail": 2
       }
     },
     {
@@ -1206,9 +1206,9 @@
       "hash": "d2df7d172c7a",
       "answers": [
         {
-          "id": "aud-soc-reports.no-evidence-opinion.card-detail.v1",
+          "id": "aud-soc-reports.no-evidence-opinion.card-detail.v2",
           "preset": "card-detail",
-          "text": "The auditor has not found an error. It has been unable to look, and the report has to say so. That is a **scope limitation**.\n\n**Before reaching it,** the auditor tries the other sources: a visit to the provider, work by another auditor, the client's own records and controls. The opinion changes only if none of them gives sufficient appropriate evidence.\n\n**Then two questions about the possible effects:**\n\n- **Material, but limited to one area?** A **qualified opinion**. The statements are fairly presented except for the possible effects of the matter.\n- **Material and pervasive?** A **disclaimer of opinion**. So much is unknown that the auditor cannot express an opinion. An example is a provider that handles sales, purchases, and payroll. A nonissuer's auditor may instead **withdraw**, when practicable.\n\n**Why not an adverse opinion?** It says that the statements **are** materially and pervasively misstated. The auditor would need evidence of a misstatement, and the problem here is the lack of evidence.\n\n**Why the word \"possible\" matters.** The auditor judges what the undetected misstatements could be, since it does not know whether there are any.\n\nThe most common trap is an answer with an adverse opinion. Another is an unmodified opinion with an added paragraph that mentions the missing report. Extra wording does not make up for missing evidence.",
+          "text": "The auditor has not found an error. It has been unable to look, and the report has to say so. That is a **scope limitation**.\n\n**Before reaching it,** the auditor tries the other sources: a visit to the provider, work by another auditor, the client's own records and controls. The opinion changes only if none of them gives sufficient appropriate evidence.\n\n**Then two questions about the possible effects:**\n\n- **Material, but limited to one area?** A **qualified opinion**. The statements are fairly presented except for the possible effects of the matter.\n- **Material and pervasive?** A **disclaimer of opinion**. So much is unknown that the auditor cannot express an opinion. An example is a provider that handles sales, purchases, and payroll. A nonissuer's auditor may instead **withdraw**, when practicable.\n\n**Why not an adverse opinion?** It says that the statements **are** materially and pervasively misstated. The auditor would need evidence of a misstatement, and the problem here is the lack of evidence.\n\n**Why the word \"possible\" matters.** The auditor judges what the undetected misstatements could be, since it does not know whether there are any.\n\nOne trap is an answer with an adverse opinion. Another is an unmodified opinion with an added paragraph that mentions the missing report. Extra wording does not make up for missing evidence.",
           "followups": [
             "What other sources of evidence should the auditor try first?",
             "What makes possible effects pervasive?",
@@ -1246,7 +1246,7 @@
         "aud-soc-reports.no-evidence-opinion.card-plain": 1,
         "aud-soc-reports.no-evidence-opinion.card-example": 2,
         "aud-soc-reports.no-evidence-opinion.card-matters": 2,
-        "aud-soc-reports.no-evidence-opinion.card-detail": 1
+        "aud-soc-reports.no-evidence-opinion.card-detail": 2
       }
     },
     {

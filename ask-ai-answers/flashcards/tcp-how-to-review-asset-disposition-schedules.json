@@ -6,9 +6,9 @@
       "hash": "2a196b985bf9",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-detail.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-detail.v2",
           "preset": "card-detail",
-          "text": "A foreclosure is a sale to the lender, even though no buyer paid anything. What the owner is treated as receiving depends on what giving up the land settles.\n\n- **Nonrecourse debt.** The lender can look only to the land. Handing it over ends the whole debt, so the whole debt is the price. No debt is left over to forgive, which is why there is no cancellation of debt income. The land's value does not enter the computation.\n- **Recourse debt.** The owner is personally liable, so the law sees two events. The land is sold for what it is worth. Then the lender lets the owner off the balance, and being released from a debt is income. \"Nothing more owed\" on the card tells you that the lender forgave that balance. If the lender still pursued it, there would be no income until it was forgiven.\n\nThe two kinds of income are taxed differently. The gain on the land takes the character of the property and is reported on Form 4797. Cancellation of debt income is ordinary, is reported somewhere else, and is the only piece that an exclusion such as insolvency can remove.\n\nThe same rules cover a deed in lieu of foreclosure and repossessed equipment.\n\nOn the exam, find the word \"recourse\" or \"nonrecourse\" before touching the numbers. The tempting wrong answers use the value of the land for nonrecourse debt, or report the entire recourse result as gain on the property.",
+          "text": "A foreclosure is a sale to the lender, even though no buyer paid anything. What the owner is treated as receiving depends on what giving up the land settles.\n\n- **Nonrecourse debt.** The lender can look only to the land. Handing it over ends the whole debt, so the whole debt is the price. No debt is left over to forgive, which is why there is no cancellation of debt income. The land's value does not enter the computation.\n- **Recourse debt.** The owner is personally liable, so the law sees two events. The land is sold for what it is worth. Then the lender lets the owner off the balance, and being released from a debt is income. \"Nothing more owed\" on the card tells you that the lender forgave that balance. If the lender still pursued it, there would be no income until it was forgiven.\n\nThe two kinds of income are taxed differently. The gain on the land takes the character of the property and, for business land, is reported on Form 4797. Cancellation of debt income is ordinary, is reported somewhere else, and is the only piece that an exclusion such as insolvency can remove.\n\nThe same rules cover a deed in lieu of foreclosure and repossessed equipment.\n\nOn the exam, find the word \"recourse\" or \"nonrecourse\" before touching the numbers. The tempting wrong answers use the value of the land for nonrecourse debt, or report the entire recourse result as gain on the property.",
           "followups": [
             "Which form from the lender shows a foreclosure happened?",
             "What if the land were worth less than its basis?",
@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Nonrecourse**\n\n1. **Amount realized.** The debt is settled by the land alone, so the owner receives relief from all of it: $310,000.\n2. **Gain.** Subtract basis: $310,000 - $200,000 = **$110,000**. The $240,000 value is not used.\n\n**Recourse**\n\n1. **Sale of the land.** Use its value as the price: $240,000 - $200,000 = **$40,000** gain.\n2. **Debt forgiven.** Nothing more is owed, so the lender gave up the amount above the value: $310,000 - $240,000 = **$70,000** of ordinary cancellation of debt income.\n3. **Check the total.** $40,000 + $70,000 = $110,000, the same as the nonrecourse gain. If the two totals differ, one of the pieces is wrong.\n\nThe most common mistake is to use the land's value in the nonrecourse case. That gives a gain of $240,000 - $200,000 = $40,000 and leaves $70,000 off the return entirely. In the recourse case, the matching mistake is to stop after step 1 and forget the forgiven debt.",
+          "text": "**Nonrecourse**\n\n1. **Amount realized.** The debt is settled by the land alone, so the owner receives relief from all of it: $310,000.\n2. **Gain.** Subtract basis: $310,000 - $200,000 = **$110,000**. The $240,000 value is not used.\n\n**Recourse**\n\n1. **Sale of the land.** Use its value as the price: $240,000 - $200,000 = **$40,000** gain.\n2. **Debt forgiven.** Nothing more is owed, so the lender gave up the amount above the value: $310,000 - $240,000 = **$70,000** of ordinary cancellation of debt income.\n3. **Check the total.** $40,000 + $70,000 = $110,000, the same as the nonrecourse gain. If the two totals differ, one of the pieces is wrong.\n\nAn easy mistake is to use the land's value in the nonrecourse case. That gives a gain of $240,000 - $200,000 = $40,000 and leaves $70,000 off the return entirely. In the recourse case, the matching mistake is to stop after step 1 and forget the forgiven debt.",
           "followups": [
             "What if the lender did not forgive the $70,000?",
             "How is the $40,000 gain characterized?",
@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters.v3",
           "preset": "card-matters",
-          "text": "Someone who has just lost property rarely expects a tax bill. No cash came in, the fixed-asset records may show nothing, and the client may mention it only as \"we gave the land back.\" The lender's Form 1099-A or Form 1099-C is often the only sign. If nobody follows it up, $110,000 of income is missing from the return.\n\nReading the loan agreement matters as much as finding the form. Suppose the owner is an individual who held the land for years in a business, with a 15% rate on long-term gain and a 32% rate on ordinary income.\n\n- **Nonrecourse:** $110,000 × 15% = $16,500 of tax.\n- **Recourse:** $40,000 × 15% = $6,000, plus $70,000 × 32% = $22,400, for $28,400 in all.\n\nA preparer who assumes the debt was nonrecourse understates the tax by $28,400 - $16,500 = $11,900, and the client later owes it with interest. The opposite error can overcharge the client. It can also hide a way out, because an insolvent client with recourse debt may be able to exclude the $70,000. Nobody looks for that exclusion if the whole amount was reported as gain on a sale.",
+          "text": "Someone who has just lost property rarely expects a tax bill. No cash came in, the fixed-asset records may show nothing, and the client may mention it only as \"we gave the land back.\" The lender's Form 1099-A or Form 1099-C is often the only sign. If nobody follows it up, $110,000 of income is missing from the return.\n\nReading the loan agreement matters as much as finding the form. Suppose the owner is an individual who held the land for years in a business, with a 15% rate on long-term gain and a 32% rate on ordinary income.\n\n- **Nonrecourse:** $110,000 × 15% = $16,500 of tax.\n- **Recourse:** $40,000 × 15% = $6,000, plus $70,000 × 32% = $22,400, for $28,400 in all.\n\nA preparer who assumes the debt was nonrecourse understates the tax by $28,400 - $16,500 = $11,900, and the client later owes it with interest. The opposite error can overcharge the client. The first error can also hide a way out, because an insolvent client with recourse debt may be able to exclude the $70,000. Nobody looks for that exclusion if the whole amount was reported as gain on a sale.",
           "followups": [
             "How do I tell recourse debt from nonrecourse debt?",
             "Does a deed in lieu of foreclosure count too?",
@@ -44,9 +44,9 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-plain": 2,
-        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps": 2,
-        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters": 2,
-        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-detail": 1
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-steps": 3,
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-matters": 3,
+        "tcp-how-to-review-asset-disposition-schedules.foreclosure-recourse-vs-nonrecourse.card-detail": 2
       }
     },
     {
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the depreciation figure.** Compare what was claimed ($36,000) with what was allowable ($48,000). The client claimed too little, so the allowable amount controls.\n2. **Reduce the cost.** $80,000 - $48,000 = **$32,000** adjusted basis.\n3. **Find the deduction that was missed.** $48,000 - $36,000 = $12,000. It does not change the basis, but the reviewer should ask whether it can still be recovered.\n4. **See what the basis does to a sale.** If the machine sells for $50,000, the gain is $50,000 - $32,000 = $18,000.\n\nThe usual mistake is to rely on the filed returns: $80,000 - $36,000 = $44,000. A $50,000 sale would then show a gain of only $50,000 - $44,000 = $6,000. That is $12,000 too low, exactly the missed deduction, so a gain that is off by the size of the gap is a clue to what happened.",
+          "text": "1. **Choose the depreciation figure.** Compare what was claimed ($36,000) with what was allowable ($48,000). The client claimed too little, so the allowable amount controls.\n2. **Reduce the cost.** $80,000 - $48,000 = **$32,000** adjusted basis.\n3. **Find the deduction that was missed.** $48,000 - $36,000 = $12,000. It does not change the basis, but the reviewer should ask whether it can still be recovered.\n4. **See what the basis does to a sale.** If the machine sells for $50,000, the gain is $50,000 - $32,000 = $18,000.\n\nAn easy mistake is to rely on the filed returns: $80,000 - $36,000 = $44,000. A $50,000 sale would then show a gain of only $50,000 - $44,000 = $6,000. That is $12,000 too low, exactly the missed deduction, so a gain that is off by the size of the gap is a clue to what happened.",
           "followups": [
             "How can the client recover the missed $12,000?",
             "What character does the $18,000 gain have?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-steps": 3,
         "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-matters": 2,
         "tcp-how-to-review-asset-disposition-schedules.allowed-or-allowable.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "193eca0d08b1",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-detail.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-detail.v2",
           "preset": "card-detail",
-          "text": "The half-year convention treats every sale as if it happened in the middle of the year. A machine sold in February and one sold in November both get half of the year's amount. The law accepts a little inaccuracy so that no one has to track the exact day every desk and forklift is sold.\n\nThree conditions stand behind the $5,000:\n\n- **The convention was set at the start.** It is the one that applied when the equipment was placed in service. The date of sale does not change it.\n- **The equipment was placed in service in an earlier year.** Property bought and sold within the same year gets nothing, not even a half-year.\n- **There was depreciation left to take.** The $10,000 is what a full year would have given. Equipment that was already written off in full has nothing left to deduct in the year of sale.\n\nThe depreciation comes first and the gain second. The $5,000 lowers basis, and the sale is measured against the lower figure. Leaving it out does not help, because basis falls by depreciation allowable whether or not it is claimed.\n\nThe usual confusion is with two other conventions. Mid-quarter looks at the quarter of the sale and gives 12.5%, 37.5%, 62.5%, or 87.5% of a full year. Mid-month counts months and is only for buildings. If a question names the half-year convention, the month of sale is there to distract you.",
+          "text": "The half-year convention treats every sale as if it happened in the middle of the year. A machine sold in February and one sold in November both get half of the year's amount. The law accepts a little inaccuracy so that no one has to track the exact day every desk and forklift is sold.\n\nThree conditions stand behind the $5,000:\n\n- **The convention was set at the start.** It is the one that applied when the equipment was placed in service. The date of sale does not change it.\n- **The equipment was placed in service in an earlier year.** Property bought and sold within the same year gets nothing, not even a half-year.\n- **There was depreciation left to take.** The $10,000 is what a full year would have given. Equipment that was already written off in full has nothing left to deduct in the year of sale.\n\nThe depreciation comes first and the gain second. The $5,000 lowers basis, and the sale is measured against the lower figure. Leaving it out does not help, because basis falls by depreciation allowable whether or not it is claimed.\n\nA confusion to watch for is with two other conventions. Mid-quarter looks at the quarter of the sale and gives 12.5%, 37.5%, 62.5%, or 87.5% of a full year. Mid-month counts months and is only for buildings. If a question names the half-year convention, the month of sale is there to distract you.",
           "followups": [
             "What would mid-quarter give for a February sale?",
             "How does the $5,000 affect Section 1245 recapture?",
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm the convention.** The convention used when the equipment was placed in service also applies in the year of sale. Here it is half-year.\n2. **Confirm the asset gets depreciation at all.** It was placed in service three years ago, not this year, so it does.\n3. **Take half of the full-year amount:** $10,000 × ½ = **$5,000**. The month of sale plays no part.\n4. **Reduce the basis, then compute the gain.** Suppose the basis at the start of the year was $30,000 and the equipment sold for $40,000. Basis becomes $30,000 - $5,000 = $25,000, and the gain is $40,000 - $25,000 = $15,000.\n\nThe common mistake is to prorate by month. Counting to the middle of February gives $10,000 × 1.5 ÷ 12 = $1,250, which is $3,750 too little. The other one is leaving the full $10,000 in place because nobody recorded the disposal, which is $5,000 too much.",
+          "text": "1. **Confirm the convention.** The convention used when the equipment was placed in service also applies in the year of sale. Here it is half-year.\n2. **Confirm the asset gets depreciation at all.** It was placed in service three years ago, not this year, so it does.\n3. **Take half of the full-year amount:** $10,000 × ½ = **$5,000**. The month of sale plays no part.\n4. **Reduce the basis, then compute the gain.** Suppose the basis at the start of the year was $30,000 and the equipment sold for $40,000. Basis becomes $30,000 - $5,000 = $25,000, and the gain is $40,000 - $25,000 = $15,000.\n\nAn easy mistake is to prorate by month. Counting to the middle of February gives $10,000 × 1.5 ÷ 12 = $1,250, which is $3,750 too little. The other one is leaving the full $10,000 in place because nobody recorded the disposal, which is $5,000 too much.",
           "followups": [
             "What if the equipment had been bought this same year?",
             "Would a November sale give a different amount?",
@@ -188,9 +188,9 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-steps": 3,
         "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-matters": 2,
-        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-detail": 1
+        "tcp-how-to-review-asset-disposition-schedules.half-year-convention-sale-year.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly amount.** The annual figure covers 12 months: $24,000 ÷ 12 = $2,000.\n2. **Count the full months before the month of sale.** January through August is 8 months.\n3. **Add half of the month of sale.** The building is treated as sold in the middle of September: 8 + 0.5 = 8.5 months.\n4. **Multiply.** 8.5 × $2,000 = **$17,000**.\n5. **Reduce the building's basis by $17,000** before computing the gain. The deduction and the gain have to use the same figure.\n\nThe usual mistake is to count September as a full month: 9 × $2,000 = $18,000, which is $1,000 too much. A larger one is to use the half-year convention, which gives $24,000 × ½ = $12,000 and is $5,000 too little. That rule is for equipment, and buildings never use it.",
+          "text": "1. **Find the monthly amount.** The annual figure covers 12 months: $24,000 ÷ 12 = $2,000.\n2. **Count the full months before the month of sale.** January through August is 8 months.\n3. **Add half of the month of sale.** The building is treated as sold in the middle of September: 8 + 0.5 = 8.5 months.\n4. **Multiply.** 8.5 × $2,000 = **$17,000**.\n5. **Reduce the building's basis by $17,000** before computing the gain. The deduction and the gain have to use the same figure.\n\nAn easy mistake is to count September as a full month: 9 × $2,000 = $18,000, which is $1,000 too much. A larger one is to use the half-year convention, which gives $24,000 × ½ = $12,000 and is $5,000 too little. That rule is for equipment, and buildings never use it.",
           "followups": [
             "What if the building were sold in December?",
             "What if the building was also bought this year?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-steps": 3,
         "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-matters": 3,
         "tcp-how-to-review-asset-disposition-schedules.mid-month-convention-sale-year.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "eac64fd84b55",
       "answers": [
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-detail.v1",
+          "id": "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "For tax purposes, the owner sold two assets that happen to share an engine: 75% of a pickup that worked for the business, and 25% of a pickup that was personal property.\n\nThey are kept apart because the law treats them differently. Business use earns income, so its cost is deductible and its results count. Personal use is living expense, so the wear on that part is simply the cost of driving it.\n\n- **Price and cost** are split by the business-use percentage. Both have to be split, or the two halves are not comparable.\n- **Depreciation** belongs entirely to the business part. The personal part was never depreciated, so its basis is still its share of the original cost.\n- **The business result** is a gain, and on a pickup it is ordinary income up to the depreciation taken.\n- **The personal result** is a loss that is never deductible. If the personal part had been sold at a gain, that gain would have been taxable, as a capital gain. The rule works in one direction only.\n\nThis is why netting is wrong. Combining the halves on one line quietly lets the personal loss offset business income, which is a deduction by another name.\n\nAn exam question may offer the netted figure as a choice. It also offers one that takes the $24,000 of depreciation from the whole cost, or from the personal part. Split first, then compute each half on its own.",
+          "text": "For tax purposes, the owner sold two assets that happen to share an engine: 75% of a pickup that worked for the business, and 25% of a pickup that was personal property.\n\nThey are kept apart because the law treats them differently. Business use earns income, so its cost is deductible and its results count. Personal use is living expense, so the wear on that part is simply the cost of driving it.\n\n- **Price and cost** are split by the business-use percentage. Both have to be split, or the two halves are not comparable.\n- **Depreciation** belongs entirely to the business part. The personal part was never depreciated, so its basis is still its share of the original cost.\n- **The business result** is a gain, and on a pickup it is ordinary income up to the depreciation taken.\n- **The personal result** is a loss that is never deductible. If the personal part had been sold at a gain, that gain would have been taxable, as a capital gain. The rule works in one direction only.\n\nThis is why netting is wrong. Combining the halves on one line quietly lets the personal loss offset business income, which is a deduction by another name.\n\nAn exam question may offer the netted figure as a choice. It may also offer one that takes the $24,000 of depreciation from the whole cost, or from the personal part. Split first, then compute each half on its own.",
           "followups": [
             "What if the pickup were used only for business?",
             "Which part of Form 4797 takes the business gain?",
@@ -286,7 +286,7 @@
         "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-plain": 1,
         "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-steps": 2,
         "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-matters": 2,
-        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-detail": 1
+        "tcp-how-to-review-asset-disposition-schedules.mixed-use-asset-sale.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the basis for a loss.** Take the lesser of value ($260,000) and adjusted basis ($300,000) at conversion, then subtract the rental depreciation: $260,000 - $20,000 = $240,000.\n2. **Find the basis for a gain.** Start from the ordinary basis: $300,000 - $20,000 = $280,000.\n3. **Compare the price with both.** $230,000 is below $240,000, so this is a loss. A price above $280,000 would be a gain, and one in between would be neither.\n4. **Measure the loss from the loss basis.** $240,000 - $230,000 = **$10,000 loss**.\n\nThe usual mistake is to use the original cost: $280,000 - $230,000 = $50,000. That is $40,000 too much, exactly the $300,000 - $260,000 the house lost while it was a home. A second mistake is to forget the depreciation and compare $260,000 with $230,000, which gives a $30,000 loss and deducts the same $20,000 twice.",
+          "text": "1. **Find the basis for a loss.** Take the lesser of value ($260,000) and adjusted basis ($300,000) at conversion, then subtract the rental depreciation: $260,000 - $20,000 = $240,000.\n2. **Find the basis for a gain.** Start from the ordinary basis: $300,000 - $20,000 = $280,000.\n3. **Compare the price with both.** $230,000 is below $240,000, so this is a loss. A price above $280,000 would be a gain, and one in between would be neither.\n4. **Measure the loss from the loss basis.** $240,000 - $230,000 = **$10,000 loss**.\n\nAn easy mistake is to use the original cost: $280,000 - $230,000 = $50,000. That is $40,000 too much, exactly the $300,000 - $260,000 the house lost while it was a home. A second mistake is to forget the depreciation and compare $260,000 with $230,000, which gives a $30,000 loss and deducts the same $20,000 twice.",
           "followups": [
             "What if the house sold for $290,000?",
             "Which starting basis is used for yearly depreciation?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-steps": 3,
         "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-matters": 3,
         "tcp-how-to-review-asset-disposition-schedules.converted-home-dual-basis.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share that is not profit.** 100% - 60% = 40%. This is the part of every principal dollar that returns the seller's basis.\n2. **Find the note's basis.** 40% × $100,000 = $40,000. Use the unpaid balance, since earlier payments have already been taxed.\n3. **Find the gain.** $92,000 - $40,000 = **$52,000**.\n4. **Check it.** Collecting the note in full would have brought 60% × $100,000 = $60,000 of gain. The bank paid $100,000 - $92,000 = $8,000 less than the balance, and $60,000 - $8,000 = $52,000.\n\nThe usual mistake is to multiply the bank's price by the percentage: 60% × $92,000 = $55,200, which is $3,200 too high. The percentage applies to payments of principal from the buyer. A sale of the note is measured the way any sale is, by price less basis.",
+          "text": "1. **Find the share that is not profit.** 100% - 60% = 40%. This is the part of every principal dollar that returns the seller's basis.\n2. **Find the note's basis.** 40% × $100,000 = $40,000. Use the unpaid balance, since earlier payments have already been taxed.\n3. **Find the gain.** $92,000 - $40,000 = **$52,000**.\n4. **Check it.** Collecting the note in full would have brought 60% × $100,000 = $60,000 of gain. The bank paid $100,000 - $92,000 = $8,000 less than the balance, and $60,000 - $8,000 = $52,000.\n\nAn easy mistake is to multiply the bank's price by the percentage: 60% × $92,000 = $55,200, which is $3,200 too high. The percentage applies to payments of principal from the buyer. A sale of the note is measured the way any sale is, by price less basis.",
           "followups": [
             "What character does the $52,000 have?",
             "What if payments had already reduced the balance?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-steps": 3,
         "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-matters": 2,
         "tcp-how-to-review-asset-disposition-schedules.installment-note-sale-gain.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps.v2",
+          "id": "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the drop in value.** $200,000 - $140,000 = $60,000. This is what the storm took.\n2. **Compare it with basis.** The building was damaged, not destroyed, so use the lesser of $60,000 and the $90,000 adjusted basis: $60,000.\n3. **Subtract the insurance.** $60,000 - $45,000 = **$15,000**. Bear deducts only what it was not paid back.\n\nThe usual mistake is to start from basis every time: $90,000 - $45,000 = $45,000, three times the right amount. That would be correct only if the storm had destroyed the building and left no salvage value.\n\nWatch for the reverse when the basis is small. If the adjusted basis were $50,000, step 2 would use $50,000, not the $60,000 drop, and the loss would be $50,000 - $45,000 = $5,000.",
+          "text": "1. **Find the drop in value.** $200,000 - $140,000 = $60,000. This is what the storm took.\n2. **Compare it with basis.** The building was damaged, not destroyed, so use the lesser of $60,000 and the $90,000 adjusted basis: $60,000.\n3. **Subtract the insurance.** $60,000 - $45,000 = **$15,000**. Bear deducts only what it was not paid back.\n\nAn easy mistake is to start from basis every time: $90,000 - $45,000 = $45,000, three times the right amount. That would be correct only if the storm had destroyed the building and left no salvage value.\n\nWatch for the reverse when the basis is small. If the adjusted basis were $50,000, step 2 would use $50,000, not the $60,000 drop, and the loss would be $50,000 - $45,000 = $5,000.",
           "followups": [
             "What if the building were destroyed, with some salvage value?",
             "What if insurance had paid $70,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-plain": 1,
-        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps": 2,
+        "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-steps": 3,
         "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-matters": 2,
         "tcp-how-to-review-asset-disposition-schedules.business-casualty-loss.card-detail": 1
       }

@@ -54,9 +54,9 @@
       "hash": "cc45b2513c3e",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.educator-expenses.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.educator-expenses.card-detail.v2",
           "preset": "card-detail",
-          "text": "The same classroom costs can fall into two layers, and each layer helps a different group of teachers.\n\n**First layer: the adjustment.** An eligible educator deducts unreimbursed costs up to an indexed cap ($350 for 2026). It comes off before AGI, so it does not matter whether the teacher itemizes. To qualify, a person must be a K-12 teacher, instructor, counselor, principal, or aide who works at least 900 hours during the school year. The cap is per educator, so two eligible spouses each have their own.\n\n**Second layer: the itemized deduction.** Starting in 2026, unreimbursed costs above the cap go on Schedule A. There is no dollar cap and no 2%-of-AGI floor. This layer is wider in one way: it also covers interscholastic sports coaches and administrators, who cannot use the adjustment. It is narrower in another: it is worth nothing to a teacher who takes the standard deduction.\n\n**What counts.** Books, supplies, computer equipment, and supplementary classroom materials that the educator paid for and the school did not repay.\n\nThe second layer is an exception to a broad rule. Other employees cannot deduct their unreimbursed job costs at all.\n\nOn the exam, check the 900 hours first and any reimbursement second. Then split the amount at the cap, and ask whether the teacher itemizes before counting the second part.",
+          "text": "The same classroom costs can fall into two layers, and each layer helps a different group of teachers.\n\n**First layer: the adjustment.** An eligible educator deducts unreimbursed costs up to an indexed cap ($350 for 2026). It comes off before AGI, so it does not matter whether the teacher itemizes. To qualify, a person must be a K-12 teacher, instructor, counselor, principal, or aide who works at least 900 hours during the school year. The cap is per educator, so two eligible spouses each have their own.\n\n**Second layer: the itemized deduction.** Starting in 2026, unreimbursed costs above the cap go on Schedule A. There is no dollar cap and no 2%-of-AGI floor. This layer is wider in one way: it also covers interscholastic sports coaches and administrators, who cannot use the adjustment. It is narrower in another: it is worth nothing to a teacher who takes the standard deduction.\n\n**What counts.** Books, supplies, computer equipment, and supplementary classroom materials that the educator paid for and the school did not repay.\n\nThe second layer is an exception to a broad rule. Most other employees cannot deduct their unreimbursed job costs at all.\n\nOn the exam, check the 900 hours first and any reimbursement second. Then split the amount at the cap, and ask whether the teacher itemizes before counting the second part.",
           "followups": [
             "Why can't other employees deduct their job costs?",
             "How does a teacher decide whether to itemize?",
@@ -94,17 +94,17 @@
         "reg-adjustments-and-deductions.educator-expenses.card-plain": 1,
         "reg-adjustments-and-deductions.educator-expenses.card-example": 2,
         "reg-adjustments-and-deductions.educator-expenses.card-matters": 2,
-        "reg-adjustments-and-deductions.educator-expenses.card-detail": 1
+        "reg-adjustments-and-deductions.educator-expenses.card-detail": 2
       }
     },
     {
       "question": "reg-adjustments-and-deductions.student-loan-interest-cap",
-      "hash": "ca1d5abcd1c3",
+      "hash": "a8f78f37827e",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-detail.v2",
           "preset": "card-detail",
-          "text": "The $2,500 is a ceiling on interest actually paid, not a flat amount that every borrower gets. Someone who paid $900 deducts $900, and someone who paid $4,000 deducts $2,500.\n\n**Why it is an exception.** Interest on personal debt is normally not deductible. Congress makes an exception for a qualified education loan, meaning one taken out solely to pay qualified higher education expenses. A loan used partly for a car does not fit.\n\n**Where it goes.** It is an adjustment to income, so it reduces AGI and does not require itemizing.\n\n**Income limit.** The deduction phases out over a range of modified AGI (MAGI). The range is indexed each year. The $2,500 is not, because it is written into the statute.\n\n**Who is shut out completely:**\n\n- **Married filing separately.** A married couple has to file jointly to claim it, whatever their incomes.\n- **A person who can be claimed as someone else's dependent.** The word is *can*. It makes no difference whether the parent actually claims the person.\n\nThe $2,500 is per return, so a married couple with two borrowers shares one ceiling.\n\nAn exam question may test this rule because its number does not change. Common wrong choices are the full interest paid, zero because the taxpayer \"does not itemize,\" and $5,000 for a couple with two loans.",
+          "text": "The $2,500 is a ceiling on interest actually paid, not a flat amount that every borrower gets. Someone who paid $900 deducts $900, and someone who paid $4,000 deducts $2,500.\n\n**Why it is an exception.** Interest on personal debt is normally not deductible. Congress makes an exception for a qualified education loan, meaning one taken out solely to pay qualified higher education expenses. A loan used partly for a car does not fit.\n\n**Where it goes.** It is an adjustment to income, so it reduces AGI and does not require itemizing.\n\n**Income limit.** The deduction phases out over a range of modified AGI (MAGI). The range is indexed each year. The $2,500 is not, because it is written into the statute.\n\n**Who is shut out completely:**\n\n- **Married filing separately.** A married couple has to file jointly to claim it, whatever their incomes.\n- **A person who is claimed as someone else's dependent.** What counts is whether another taxpayer, such as a parent, actually claims the person for the year.\n\nThe $2,500 is per return, so a married couple with two borrowers shares one ceiling.\n\nAn exam question may test this rule because its number does not change. Common wrong choices are the full interest paid, zero because the taxpayer \"does not itemize,\" and $5,000 for a couple with two loans.",
           "followups": [
             "What happens to interest above $2,500?",
             "Which other interest can an individual deduct?",
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-example.v2",
+          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-example.v3",
           "preset": "card-example",
-          "text": "Jordan and Alex are married. This year Jordan paid $1,300 of interest on student loans, and Alex paid $900. Their income is below the phase-out range.\n\n1. **Joint return.** Add the interest: $1,300 + $900 = $2,200.\n2. **Compare with the ceiling.** $2,200 is less than $2,500, so all **$2,200** is an adjustment to income, even if they take the standard deduction.\n3. **Separate returns.** Neither may deduct anything, because married taxpayers who file separately are shut out.\n\n**Change one fact.** Alex paid $1,700. The total is $1,300 + $1,700 = $3,000, and the joint return deducts only $2,500. The ceiling belongs to the return, not to each spouse, so $500 of interest gives no benefit.\n\nJordan's younger brother paid $400 of interest on his own loan. He can be claimed as a dependent by their parents, so he deducts nothing, although $400 is far below the limit.",
+          "text": "Jordan and Alex are married. This year Jordan paid $1,300 of interest on student loans, and Alex paid $900. Their income is below the phase-out range.\n\n1. **Joint return.** Add the interest: $1,300 + $900 = $2,200.\n2. **Compare with the ceiling.** $2,200 is less than $2,500, so all **$2,200** is an adjustment to income, even if they take the standard deduction.\n3. **Separate returns.** Neither may deduct anything, because married taxpayers who file separately are shut out.\n\n**Change one fact.** Alex paid $1,700. The total is $1,300 + $1,700 = $3,000, and the joint return deducts only $2,500. The ceiling belongs to the return, not to each spouse, so $500 of interest gives no benefit.\n\nJordan's younger brother paid $400 of interest on his own loan. Their parents claim him as a dependent, so he deducts nothing, although $400 is far below the limit.",
           "followups": [
             "What if the couple's income were inside the phase-out range?",
             "What makes a loan a qualified education loan?",
@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-matters.v2",
+          "id": "reg-adjustments-and-deductions.student-loan-interest-cap.card-matters.v3",
           "preset": "card-matters",
-          "text": "The deduction eases the cost of borrowing for school, and it repeats every year the loan is being paid. In a 22% bracket, the full $2,500 saves 22% × $2,500 = $550 a year, or $5,500 over ten years.\n\nPeople lose it in two ways. The first is not claiming it. Kai pays $2,500 of interest, takes the standard deduction, and has heard that \"interest is only for people who itemize.\" That is true of mortgage interest and wrong here. Kai overpays $550, and no one will write to say so.\n\nThe second is claiming it when it is not allowed. A graduate who is in school until May may still be someone a parent can claim for that year. The graduate files early and deducts $600 of interest. If the parent *could* claim the graduate, the deduction is denied, and the graduate has to correct the return.\n\nIt should also enter a couple's decision about filing status. Two spouses who file separately, perhaps to keep a loan payment low, give up the deduction completely. That can cost $550 of tax a year, which belongs on the same page as whatever they save on the loan.",
+          "text": "The deduction eases the cost of borrowing for school, and it repeats every year the loan is being paid. In a 22% bracket, the full $2,500 saves 22% × $2,500 = $550 a year, or $5,500 over ten years.\n\nPeople lose it in two ways. The first is not claiming it. Kai pays $2,500 of interest, takes the standard deduction, and has heard that \"interest is only for people who itemize.\" That is true of mortgage interest and wrong here. Kai overpays $550, and no one will write to say so.\n\nThe second is claiming it when it is not allowed. A graduate who is in school until May may still be someone a parent can claim for that year. The graduate files early and deducts $600 of interest. If the parent then claims the graduate, the deduction is denied, and the graduate has to correct the return.\n\nIt should also enter a couple's decision about filing status. Two spouses who file separately, perhaps to keep a loan payment low, give up the deduction completely. That can cost $550 of tax a year, which belongs on the same page as whatever they save on the loan.",
           "followups": [
             "Which other benefits are lost by filing separately?",
             "Does this deduction lower AGI?",
@@ -140,9 +140,9 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.student-loan-interest-cap.card-plain": 1,
-        "reg-adjustments-and-deductions.student-loan-interest-cap.card-example": 2,
-        "reg-adjustments-and-deductions.student-loan-interest-cap.card-matters": 2,
-        "reg-adjustments-and-deductions.student-loan-interest-cap.card-detail": 1
+        "reg-adjustments-and-deductions.student-loan-interest-cap.card-example": 3,
+        "reg-adjustments-and-deductions.student-loan-interest-cap.card-matters": 3,
+        "reg-adjustments-and-deductions.student-loan-interest-cap.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.child-support-in-alimony.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the date of the decree.** It is from 2015, before January 1, 2019, so real alimony is deductible by Boris.\n2. **Find the drop tied to the child.** The payment falls when the child turns 18: $2,500 - $1,700 = $800. That amount is treated as child support.\n3. **Take it out of every payment.** $2,500 - $800 = **$1,700** a month is alimony. This applies now, not only after the birthday.\n4. **Work out the year.** Before the drop, Boris deducts 12 × $1,700 = $20,400 as an adjustment, and the former spouse reports $20,400 of income. The other 12 × $800 = $9,600 appears on neither return.\n\nAfter the birthday, the payment is $1,700 and all of it is alimony, so the monthly deduction does not change.\n\nThe most common mistake is to deduct the full $2,500 until the child turns 18, or 12 × $2,500 = $30,000 a year. That overstates the deduction by $9,600.",
+          "text": "1. **Check the date of the decree.** It is from 2015, before January 1, 2019, so real alimony is deductible by Boris.\n2. **Find the drop tied to the child.** The payment falls when the child turns 18: $2,500 - $1,700 = $800. That amount is treated as child support.\n3. **Take it out of every payment.** $2,500 - $800 = **$1,700** a month is alimony. This applies now, not only after the birthday.\n4. **Work out the year.** Before the drop, Boris deducts 12 × $1,700 = $20,400 as an adjustment, and the former spouse reports $20,400 of income. The other 12 × $800 = $9,600 appears on neither return.\n\nAfter the birthday, the payment is $1,700 and all of it is alimony, so the monthly deduction does not change.\n\nAn easy mistake is to deduct the full $2,500 until the child turns 18, or 12 × $2,500 = $30,000 a year. That overstates the deduction by $9,600.",
           "followups": [
             "What if the decree had been entered in 2020?",
             "What if the payment never dropped at all?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.child-support-in-alimony.card-plain": 1,
-        "reg-adjustments-and-deductions.child-support-in-alimony.card-steps": 2,
+        "reg-adjustments-and-deductions.child-support-in-alimony.card-steps": 3,
         "reg-adjustments-and-deductions.child-support-in-alimony.card-matters": 3,
         "reg-adjustments-and-deductions.child-support-in-alimony.card-detail": 1
       }
@@ -390,9 +390,9 @@
       "hash": "534917d0b57b",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.ira-types.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.ira-types.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each dollar in an IRA should be taxed once, and the three kinds differ in when that happens.\n\n**Traditional, deductible.** The contribution reduces income in the year it is made, so none of the money has been taxed. Everything that comes out is ordinary income, both the contributions and the earnings.\n\n**Traditional, nondeductible.** The person has contributed money that was already taxed. That amount is **basis**, and it comes back tax free. Only the earnings are taxed. With a partial withdrawal, each dollar is part basis and part earnings, so the person cannot take out all the basis first.\n\n**Roth.** The contribution is never deductible. In exchange, a **qualified** distribution is entirely tax free, earnings included. The word \"qualified\" matters, because the law sets conditions that a withdrawal must meet.\n\nA person may have more than one kind. The annual limit is shared by all of them, and traditional contributions count against it first.\n\nTwo traps are common. One is to tax a distribution from a nondeductible IRA in full, forgetting the basis, or to call it tax free because \"it was not deducted.\" It is neither. The other is to think that growth inside a traditional IRA keeps its character. Stock may have earned long-term gains inside the account, but the distribution is still ordinary income.",
+          "text": "Each dollar in an IRA should be taxed once, and the three kinds differ in when that happens.\n\n**Traditional, deductible.** The contribution reduces income in the year it is made, so none of the money has been taxed. Everything that comes out is ordinary income, both the contributions and the earnings.\n\n**Traditional, nondeductible.** The person has contributed money that was already taxed. That amount is **basis**, and it comes back tax free. Only the earnings are taxed. With a partial withdrawal, each dollar is part basis and part earnings, so the person cannot take out all the basis first.\n\n**Roth.** The contribution is never deductible. In exchange, a **qualified** distribution is entirely tax free, earnings included. The word \"qualified\" matters, because the law sets conditions that a withdrawal must meet.\n\nA person may have more than one kind. The annual limit is shared by all of them, and traditional contributions count against it first.\n\nWatch for two traps. One is to tax a distribution from a nondeductible IRA in full, forgetting the basis, or to call it tax free because \"it was not deducted.\" It is neither. The other is to think that growth inside a traditional IRA keeps its character. Stock may have earned long-term gains inside the account, but the distribution is still ordinary income.",
           "followups": [
             "When is a traditional contribution deductible?",
             "Can high earners contribute to a Roth IRA?",
@@ -430,7 +430,7 @@
         "reg-adjustments-and-deductions.ira-types.card-plain": 1,
         "reg-adjustments-and-deductions.ira-types.card-example": 2,
         "reg-adjustments-and-deductions.ira-types.card-matters": 2,
-        "reg-adjustments-and-deductions.ira-types.card-detail": 1
+        "reg-adjustments-and-deductions.ira-types.card-detail": 2
       }
     },
     {
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.dependent-standard-deduction.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.dependent-standard-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the earned income.** Only the $4,000 of wages counts. The $2,000 of interest is investment income.\n2. **Add the add-on:** $4,000 + $450 = $4,450.\n3. **Compare with the floor.** $4,450 is more than $1,350, so $4,450 stands. The floor would be used only if earned income were below $900.\n4. **Compare with the ceiling.** The regular standard deduction for a single filer is far higher ($16,100 in 2026), so it does not cut the amount. The answer is **$4,450**.\n5. **See what is taxed.** Gross income is $4,000 + $2,000 = $6,000, and $6,000 - $4,450 = $1,550 is taxable.\n\nThe most common mistake is to include the interest at step 1: $6,000 + $450 = $6,450. That is more than all of the income, so the dependent would seem to owe nothing.",
+          "text": "1. **Find the earned income.** Only the $4,000 of wages counts. The $2,000 of interest is investment income.\n2. **Add the add-on:** $4,000 + $450 = $4,450.\n3. **Compare with the floor.** $4,450 is more than $1,350, so $4,450 stands. The floor would be used only if earned income were below $900.\n4. **Compare with the ceiling.** The regular standard deduction for a single filer is far higher ($16,100 in 2026), so it does not cut the amount. The answer is **$4,450**.\n5. **See what is taxed.** Gross income is $4,000 + $2,000 = $6,000, and $6,000 - $4,450 = $1,550 is taxable.\n\nAn easy mistake is to include the interest at step 1: $6,000 + $450 = $6,450. That is more than all of the income, so the dependent would seem to owe nothing.",
           "followups": [
             "What if the wages were only $500?",
             "What if the wages were $17,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.dependent-standard-deduction.card-plain": 1,
-        "reg-adjustments-and-deductions.dependent-standard-deduction.card-steps": 2,
+        "reg-adjustments-and-deductions.dependent-standard-deduction.card-steps": 3,
         "reg-adjustments-and-deductions.dependent-standard-deduction.card-matters": 2,
         "reg-adjustments-and-deductions.dependent-standard-deduction.card-detail": 1
       }
@@ -846,9 +846,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-matters.v2",
+          "id": "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-matters.v3",
           "preset": "card-matters",
-          "text": "Because the tax law gives nothing back, the only place to recover a job cost is the employer.\n\nSuppose Sam works for Grizzly Inc. and pays $4,000 a year of travel personally. Sam expects 22% × $4,000 = $880 back in the spring and gets $0. The full $4,000 is Sam's.\n\nThe way Grizzly fixes it also matters. If Grizzly raises Sam's pay by $4,000, the raise is wages. In a 22% bracket, with 7.65% of payroll tax, Sam keeps only $4,000 - $880 - $306 = $2,814 and still has $4,000 of travel to pay for. If Grizzly instead reimburses the documented travel, Sam gets the whole $4,000 back with no tax, and Grizzly deducts the travel either way.\n\nA preparer can add to the harm. An older client brings a folder of union dues and adviser's fees, as in past years, and the preparer enters them somewhere that \"works.\" The deduction is denied, and the client pays the tax plus interest. It is better to say plainly that the rule is gone and that the folder should go to the client's employer.",
+          "text": "Because the tax law gives nothing back, the only place to recover a job cost is the employer.\n\nSuppose Sam works for Grizzly Inc. and pays $4,000 a year of travel personally. Sam expects 22% × $4,000 = $880 back in the spring and gets $0. The full $4,000 is Sam's.\n\nThe way Grizzly fixes it also matters. If Grizzly raises Sam's pay by $4,000, the raise is wages. In a 22% bracket, with 7.65% of payroll tax, Sam keeps only $4,000 - $880 - $306 = $2,814 and still has $4,000 of travel to pay for. If Grizzly instead reimburses the documented travel, Sam gets the whole $4,000 back with no tax, and Grizzly deducts the travel either way.\n\nA preparer can add to the harm. An older client brings a folder of union dues and adviser's fees, as in past years, and the preparer enters them somewhere that \"works.\" The deduction is denied, and the client pays the tax plus interest. It is better to say plainly that the rule is gone.",
           "followups": [
             "Why can a self-employed person deduct the same travel?",
             "What moving costs can an employee deduct?",
@@ -861,7 +861,7 @@
       "versions": {
         "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-plain": 1,
         "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-example": 2,
-        "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-matters": 2,
+        "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-matters": 3,
         "reg-adjustments-and-deductions.eliminated-itemized-deductions.card-detail": 1
       }
     },
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.medical-expense-floor.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.medical-expense-floor.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up what was paid in Year 2.** All $7,000 was, including the $2,000 for Year 1 care. The date of the care does not matter, only the date of payment.\n2. **Take out any reimbursement.** None is mentioned, so the total stays at $7,000.\n3. **Compute the floor:** $60,000 × 7.5% = $4,500. It uses AGI, not taxable income.\n4. **Subtract it once:** $7,000 - $4,500 = **$2,500**, reported on Schedule A.\n\nThe most common mistake is to leave out the Year 1 care. That gives $5,000 - $4,500 = $500, which is $2,000 too low, and the $2,000 would never be deducted, because the Year 1 return cannot include a bill that was not paid that year.\n\nA second slip is to deduct the floor itself. $4,500 is the part that does *not* count.",
+          "text": "1. **Add up what was paid in Year 2.** All $7,000 was, including the $2,000 for Year 1 care. The date of the care does not matter, only the date of payment.\n2. **Take out any reimbursement.** None is mentioned, so the total stays at $7,000.\n3. **Compute the floor:** $60,000 × 7.5% = $4,500. It uses AGI, not taxable income.\n4. **Subtract it once:** $7,000 - $4,500 = **$2,500**, reported on Schedule A.\n\nAn easy mistake is to leave out the Year 1 care. That gives $5,000 - $4,500 = $500, which is $2,000 too low, and the $2,000 would never be deducted, because the Year 1 return cannot include a bill that was not paid that year.\n\nA second slip is to deduct the floor itself. $4,500 is the part that does *not* count.",
           "followups": [
             "What if insurance repaid $1,000 of the bills?",
             "What if AGI were $100,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.medical-expense-floor.card-plain": 1,
-        "reg-adjustments-and-deductions.medical-expense-floor.card-steps": 2,
+        "reg-adjustments-and-deductions.medical-expense-floor.card-steps": 3,
         "reg-adjustments-and-deductions.medical-expense-floor.card-matters": 2,
         "reg-adjustments-and-deductions.medical-expense-floor.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.medical-home-improvement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the purpose.** The elevator was installed for a heart condition, so it is mainly for medical care and can qualify.\n2. **Find what the home gained:** $5,000. That part was not lost, so it is not a medical cost.\n3. **Subtract it from the cost:** $12,000 - $5,000 = **$7,000** of medical expense.\n4. **Apply the floor to the year's total.** Suppose AGI is $60,000 and there are no other bills. The floor is $60,000 × 7.5% = $4,500, so $7,000 - $4,500 = $2,500 would reach the return.\n\nThe most common mistake is to stop at the full $12,000, which overstates the expense by $5,000. The opposite one is to use the $5,000 increase as the expense. Another is to enter the $7,000 as the deduction, without step 4. The card asks for the *expense*, so its answer comes before the floor.",
+          "text": "1. **Check the purpose.** The elevator was installed for a heart condition, so it is mainly for medical care and can qualify.\n2. **Find what the home gained:** $5,000. That part was not lost, so it is not a medical cost.\n3. **Subtract it from the cost:** $12,000 - $5,000 = **$7,000** of medical expense.\n4. **Apply the floor to the year's total.** Suppose AGI is $60,000 and there are no other bills. The floor is $60,000 × 7.5% = $4,500, so $7,000 - $4,500 = $2,500 would reach the return.\n\nAn easy mistake is to stop at the full $12,000, which overstates the expense by $5,000. The opposite one is to use the $5,000 increase as the expense. Another is to enter the $7,000 as the deduction, without step 4. The card asks for the *expense*, so its answer comes before the floor.",
           "followups": [
             "What if the elevator added $12,000 of value?",
             "What if the improvement were a wheelchair ramp?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.medical-home-improvement.card-plain": 1,
-        "reg-adjustments-and-deductions.medical-home-improvement.card-steps": 2,
+        "reg-adjustments-and-deductions.medical-home-improvement.card-steps": 3,
         "reg-adjustments-and-deductions.medical-home-improvement.card-matters": 3,
         "reg-adjustments-and-deductions.medical-home-improvement.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "7504deacd24a",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.salt-cap-reach.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.salt-cap-reach.card-detail.v2",
           "preset": "card-detail",
-          "text": "The cap limits one line of Schedule A: the total of a person's own state and local income (or sales), real property, and personal property taxes. Taxes that never pass through that line are not limited.\n\n**The amount.** $40,400 for 2026, or $20,200 for married filing separately. It is written into the statute and rises 1% a year through 2029. In 2030 it drops back to $10,000. At high incomes it shrinks, down to $10,000.\n\n**What escapes it, and why:**\n\n- **Business and rental taxes.** Property tax on a rental house or a shop is a cost of earning that income. It is deducted on Schedule C, E, or F, where there is no cap.\n- **Pass-through entity tax.** Many states let a partnership or S corporation pay the state income tax on its own income. The entity deducts it, and the owner simply receives a smaller share of income. The tax never reaches the owner's Schedule A. The IRS has approved this, and the 2025 law did not limit it.\n\n**What does not escape.** Property tax on a second home, state tax withheld from wages, and tax the owner pays *personally* on pass-through income all count.\n\nIn an exam question, sort the taxes first and apply the cap second. The usual mistake is to add every tax in the question and compare the total with the cap.",
+          "text": "The cap limits one line of Schedule A: the total of a person's own state and local income (or sales), real property, and personal property taxes. Taxes that never pass through that line are not limited.\n\n**The amount.** $40,400 for 2026, or $20,200 for married filing separately. It is written into the statute and rises 1% a year through 2029. In 2030 it drops back to $10,000. At high incomes it shrinks, down to $10,000.\n\n**What escapes it, and why:**\n\n- **Business and rental taxes.** Property tax on a rental house or a shop is a cost of earning that income. It is deducted on Schedule C, E, or F, where there is no cap.\n- **Pass-through entity tax.** Many states let a partnership or S corporation pay the state income tax on its own income. The entity deducts it, and the owner simply receives a smaller share of income. The tax never reaches the owner's Schedule A. The IRS has approved this, and the 2025 law did not limit it.\n\n**What does not escape.** Property tax on a second home, state tax withheld from wages, and tax the owner pays *personally* on pass-through income all count.\n\nIn an exam question, sort the taxes first and apply the cap second. An easy mistake is to add every tax in the question and compare the total with the cap.",
           "followups": [
             "At what income does the cap start to fall?",
             "Which taxes count toward the cap?",
@@ -1102,7 +1102,7 @@
         "reg-adjustments-and-deductions.salt-cap-reach.card-plain": 1,
         "reg-adjustments-and-deductions.salt-cap-reach.card-example": 2,
         "reg-adjustments-and-deductions.salt-cap-reach.card-matters": 2,
-        "reg-adjustments-and-deductions.salt-cap-reach.card-detail": 1
+        "reg-adjustments-and-deductions.salt-cap-reach.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.salt-cap-phase-down.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.salt-cap-phase-down.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the MAGI above the threshold:** $535,000 - $505,000 = $30,000.\n2. **Take 30% of it:** 30% × $30,000 = $9,000. This is how far the cap falls.\n3. **Reduce the cap:** $40,400 - $9,000 = $31,400.\n4. **Check the minimum.** $31,400 is above $10,000, so it stands.\n5. **Compare with the taxes paid.** They paid $48,000, which is more, so the deduction is **$31,400**. The other $16,600 is lost.\n\nThe most common mistake is to take the $9,000 off the taxes paid. $48,000 - $9,000 = $39,000 is under $40,400, so it looks right, but it is $7,600 too much. The reduction always comes off the cap.\n\nAnother slip is to take 30% of the whole MAGI, or 30% × $535,000 = $160,500, which would push the cap straight to the $10,000 minimum.",
+          "text": "1. **Find the MAGI above the threshold:** $535,000 - $505,000 = $30,000.\n2. **Take 30% of it:** 30% × $30,000 = $9,000. This is how far the cap falls.\n3. **Reduce the cap:** $40,400 - $9,000 = $31,400.\n4. **Check the minimum.** $31,400 is above $10,000, so it stands.\n5. **Compare with the taxes paid.** They paid $48,000, which is more, so the deduction is **$31,400**. The other $16,600 is lost.\n\nAn easy mistake is to take the $9,000 off the taxes paid. $48,000 - $9,000 = $39,000 is under $40,400, so it looks right, but it is $7,600 too much. The reduction always comes off the cap.\n\nAnother slip is to take 30% of the whole MAGI, or 30% × $535,000 = $160,500, which would push the cap straight to the $10,000 minimum.",
           "followups": [
             "What if the couple had paid only $25,000?",
             "What if their MAGI were $700,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.salt-cap-phase-down.card-plain": 1,
-        "reg-adjustments-and-deductions.salt-cap-phase-down.card-steps": 2,
+        "reg-adjustments-and-deductions.salt-cap-phase-down.card-steps": 3,
         "reg-adjustments-and-deductions.salt-cap-phase-down.card-matters": 2,
         "reg-adjustments-and-deductions.salt-cap-phase-down.card-detail": 1
       }
@@ -1206,9 +1206,9 @@
       "hash": "a7668e997afa",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.property-tax-year-of-sale.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.property-tax-year-of-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "Property tax follows ownership, day by day. Each person deducts the tax for the days they owned the home, and it does not matter who sent the check.\n\n**The split.** The seller has the days *before* the date of sale. The buyer has the date of sale and every day after it.\n\n**When the buyer pays the seller's share and is not repaid.** The buyer has paid something that belonged to the seller. For tax, that is simply part of the price of the home:\n\n- The **buyer** adds it to basis. It is not deductible by the buyer.\n- The **seller** adds it to the amount realized, as if the buyer had handed over more cash. The seller also deducts it as property tax.\n\nSo the seller gets a deduction for a bill never seen, and the sale price goes up by the same amount.\n\n**When the seller repays the buyer at closing.** Each one has then paid their own share. The deductions are the same, and there is nothing to add to basis or to the amount realized.\n\nEach person's share is an itemized deduction and counts toward that person's own SALT cap.\n\nAn exam question may ask one of four things: the seller's deduction, the buyer's deduction, the buyer's basis, or the seller's amount realized. The usual wrong choice gives the buyer the full year's tax, because the question says the buyer \"paid\" it.",
+          "text": "Property tax follows ownership, day by day. Each person deducts the tax for the days they owned the home, and it does not matter who sent the check.\n\n**The split.** The seller has the days *before* the date of sale. The buyer has the date of sale and every day after it.\n\n**When the buyer pays the seller's share and is not repaid.** The buyer has paid something that belonged to the seller. For tax, that is simply part of the price of the home:\n\n- The **buyer** adds it to basis. It is not deductible by the buyer.\n- The **seller** adds it to the amount realized, as if the buyer had handed over more cash. The seller also deducts it as property tax.\n\nSo the seller gets a deduction for a bill never seen, and the sale price goes up by the same amount.\n\n**When the seller repays the buyer at closing.** Each one has then paid their own share. The deductions are the same, and there is nothing to add to basis or to the amount realized.\n\nEach person's share is an itemized deduction and counts toward that person's own SALT cap.\n\nAn exam question may ask one of four things: the seller's deduction, the buyer's deduction, the buyer's basis, or the seller's amount realized. A wrong choice to watch for gives the buyer the full year's tax, because the question says the buyer \"paid\" it.",
           "followups": [
             "How does the SALT cap limit each share?",
             "When are other taxes deducted by year?",
@@ -1246,7 +1246,7 @@
         "reg-adjustments-and-deductions.property-tax-year-of-sale.card-plain": 1,
         "reg-adjustments-and-deductions.property-tax-year-of-sale.card-example": 2,
         "reg-adjustments-and-deductions.property-tax-year-of-sale.card-matters": 2,
-        "reg-adjustments-and-deductions.property-tax-year-of-sale.card-detail": 1
+        "reg-adjustments-and-deductions.property-tax-year-of-sale.card-detail": 2
       }
     },
     {
@@ -1278,9 +1278,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.charity-public-limits.card-matters.v3",
+          "id": "reg-adjustments-and-deductions.charity-public-limits.card-matters.v4",
           "preset": "card-matters",
-          "text": "The rules reward donors who choose *what* to give and *when*, and the charity gets the same value either way.\n\nSuppose Ava holds stock that cost $5,000 and is worth $50,000, and has AGI of $200,000. If Ava gives it after eleven months, it counts at its basis, $5,000. If Ava waits until it has been held for more than a year, it counts at $50,000, which is within 30% × $200,000 = $60,000. In a 32% bracket, the $45,000 difference is worth $14,400.\n\nA business owner meets the other side. Panda Outfitters, a sole proprietorship, gives a shelter coats with price tags of $14,000 that cost $10,000. The owner deducts $14,000, the number on the tags. Inventory counts at the lesser of basis or value, so $10,000 is right. The return overstates the deduction by $4,000, and in a 24% bracket the owner owes $960 plus interest.\n\nThe limits matter most for very large gifts. A donor who gives stock worth 80% of a year's income can use only 30% of AGI this year. The rest has five years to be used, and then it is gone.",
+          "text": "The rules reward donors who choose *what* to give and *when*, and the charity gets the same value either way.\n\nSuppose Ava holds stock that cost $5,000 and is worth $50,000, and has AGI of $200,000. If Ava gives it after eleven months, it counts at its basis, $5,000. If Ava waits until it has been held for more than a year, it counts at $50,000, which is within 30% × $200,000 = $60,000. In a 24% bracket, the $45,000 difference is worth $10,800.\n\nA business owner meets the other side. Panda Outfitters, a sole proprietorship, gives a shelter coats with price tags of $14,000 that cost $10,000. The owner deducts $14,000, the number on the tags. Inventory counts at the lesser of basis or value, so $10,000 is right. The return overstates the deduction by $4,000, and in a 24% bracket the owner owes $960 plus interest.\n\nThe limits matter most for very large gifts. A donor who gives stock worth 80% of a year's income can use only 30% of AGI this year. The rest has five years to be used, and then it is gone.",
           "followups": [
             "How are several kinds of gifts combined in one year?",
             "When does a gift need an appraisal?",
@@ -1293,7 +1293,7 @@
       "versions": {
         "reg-adjustments-and-deductions.charity-public-limits.card-plain": 1,
         "reg-adjustments-and-deductions.charity-public-limits.card-example": 2,
-        "reg-adjustments-and-deductions.charity-public-limits.card-matters": 3,
+        "reg-adjustments-and-deductions.charity-public-limits.card-matters": 4,
         "reg-adjustments-and-deductions.charity-public-limits.card-detail": 1
       }
     },
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.stock-gift-computation.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.stock-gift-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the gift.** Held 3 years and worth more than it cost, so it is long-term capital gain property.\n2. **Find the amount.** It counts at its value, $30,000. The $10,000 basis is not used.\n3. **Find the limit:** 30% × $80,000 = $24,000.\n4. **Take the smaller number.** $24,000 is less than $30,000, so **$24,000** is this year's deduction, before the floor.\n5. **Carry the rest forward:** $30,000 - $24,000 = $6,000, for up to 5 years.\n\nThe most common mistake is the 60% limit, which belongs to cash. It gives 60% × $80,000 = $48,000, and the whole $30,000 would seem to be deductible now. That is $6,000 too much.\n\nA second slip is to use the basis and answer $10,000. That would be right only if the stock had been held for a year or less.",
+          "text": "1. **Classify the gift.** Held 3 years and worth more than it cost, so it is long-term capital gain property.\n2. **Find the amount.** It counts at its value, $30,000. The $10,000 basis is not used.\n3. **Find the limit:** 30% × $80,000 = $24,000.\n4. **Take the smaller number.** $24,000 is less than $30,000, so **$24,000** is this year's deduction, before the floor.\n5. **Carry the rest forward:** $30,000 - $24,000 = $6,000, for up to 5 years.\n\nAn easy mistake is the 60% limit, which belongs to cash. It gives 60% × $80,000 = $48,000, and the whole $30,000 would seem to be deductible now. That is $6,000 too much.\n\nA second slip is to use the basis and answer $10,000. That would be right only if the stock had been held for a year or less.",
           "followups": [
             "What if AGI were $120,000?",
             "What if the gift had been $30,000 of cash?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.stock-gift-computation.card-plain": 1,
-        "reg-adjustments-and-deductions.stock-gift-computation.card-steps": 2,
+        "reg-adjustments-and-deductions.stock-gift-computation.card-steps": 3,
         "reg-adjustments-and-deductions.stock-gift-computation.card-matters": 2,
         "reg-adjustments-and-deductions.stock-gift-computation.card-detail": 1
       }
@@ -1374,9 +1374,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-matters.v2",
+          "id": "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-matters.v3",
           "preset": "card-matters",
-          "text": "The floor and the new deduction reach different people, and each group can lose money by not knowing its own rule.\n\nSuppose Ben and Ava have AGI of $400,000, itemize, and give $2,000 every year. Their floor is 0.5% × $400,000 = $2,000, so each year's deduction is exactly $0. If they gave $4,000 every second year, $4,000 - $2,000 = $2,000 would be deductible in that year. In a 32% bracket, that saves $640, and the charity receives the same money. A preparer who forgets the floor deducts $2,000 every year, and all of it can be denied.\n\nAt the other end is Riley, who takes the standard deduction and puts $20 in the church collection each week, about $1,040 a year. For years, there was no reason to keep track, because gifts gave a non-itemizer nothing. Now $1,000 of it is deductible. In a 12% bracket, that is $120 a year. But Riley gives in cash and has no record, and every gift needs one. Paying by check or online, and keeping the yearly statement, is all it would take.",
+          "text": "The floor and the new deduction reach different people, and each group can lose money by not knowing its own rule.\n\nSuppose Ben and Ava have AGI of $400,000, itemize, and give $2,000 every year. Their floor is 0.5% × $400,000 = $2,000, so each year's deduction is exactly $0. If they gave $4,000 every second year, $4,000 - $2,000 = $2,000 would be deductible in that year. In a 24% bracket, that saves $480, and the charity receives the same money. A preparer who forgets the floor deducts $2,000 every year, and all of it can be denied.\n\nAt the other end is Riley, who takes the standard deduction and puts $20 in the church collection each week, about $1,040 a year. For years, there was no reason to keep track, because gifts gave a non-itemizer nothing. Now $1,000 of it is deductible. In a 12% bracket, that is $120 a year. But Riley gives in cash and has no record, and every gift needs one. Paying by check or online, and keeping the yearly statement, is all it would take.",
           "followups": [
             "Which cash gifts don't qualify for a non-itemizer?",
             "Do the AGI percentage limits still apply?",
@@ -1389,7 +1389,7 @@
       "versions": {
         "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-plain": 1,
         "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-example": 2,
-        "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-matters": 2,
+        "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-matters": 3,
         "reg-adjustments-and-deductions.charity-floor-and-non-itemizers.card-detail": 1
       }
     },
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.benefits-received-and-services.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the payment.** $300 went to the charity.\n2. **Subtract the value of what came back.** The meal is worth $80: $300 - $80 = $220.\n3. **Value the design work: $0.** Services are never deductible, so the 10 hours and the $1,000 are ignored.\n4. **Look for costs paid while volunteering.** None are mentioned. If the volunteer had spent $40 on printing and was not repaid, the $40 would be added.\n5. **Total:** $220 + $0 = **$220**, before any limits or floor.\n\nThe most common mistake is to add the services: $220 + $1,000 = $1,220, which is $1,000 too much. The second is to forget the meal and use $300, because that is the amount on the card statement. Someone who makes both mistakes arrives at $1,300.",
+          "text": "1. **Start with the payment.** $300 went to the charity.\n2. **Subtract the value of what came back.** The meal is worth $80: $300 - $80 = $220.\n3. **Value the design work: $0.** Services are never deductible, so the 10 hours and the $1,000 are ignored.\n4. **Look for costs paid while volunteering.** None are mentioned. If the volunteer had spent $40 on printing and was not repaid, the $40 would be added.\n5. **Total:** $220 + $0 = **$220**, before any limits or floor.\n\nAn easy mistake is to add the services: $220 + $1,000 = $1,220, which is $1,000 too much. The second is to forget the meal and use $300, because that is the amount on the card statement. Someone who makes both mistakes arrives at $1,300.",
           "followups": [
             "What if the meal were worth $300?",
             "What if the volunteer drove 100 miles?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.benefits-received-and-services.card-plain": 1,
-        "reg-adjustments-and-deductions.benefits-received-and-services.card-steps": 2,
+        "reg-adjustments-and-deductions.benefits-received-and-services.card-steps": 3,
         "reg-adjustments-and-deductions.benefits-received-and-services.card-matters": 3,
         "reg-adjustments-and-deductions.benefits-received-and-services.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check what the loan was for.** It bought the main home, so it is acquisition debt.\n2. **Choose the limit.** The loan is from 2024, after December 15, 2017, and the return is joint: $750,000.\n3. **Find the share of the debt within the limit:** $750,000 ÷ $1,000,000 = 75%.\n4. **Apply it to the interest:** $60,000 × 75% = **$45,000**.\n5. **Check it another way.** The rate on the loan is $60,000 ÷ $1,000,000 = 6%, and 6% × $750,000 = $45,000.\n\nThe most common mistake is to use the older $1,000,000 limit. The balance would then seem to be fully covered, and all $60,000 would be deducted, which is $15,000 too much. That limit is only for debt from December 15, 2017 or before.",
+          "text": "1. **Check what the loan was for.** It bought the main home, so it is acquisition debt.\n2. **Choose the limit.** The loan is from 2024, after December 15, 2017, and the return is joint: $750,000.\n3. **Find the share of the debt within the limit:** $750,000 ÷ $1,000,000 = 75%.\n4. **Apply it to the interest:** $60,000 × 75% = **$45,000**.\n5. **Check it another way.** The rate on the loan is $60,000 ÷ $1,000,000 = 6%, and 6% × $750,000 = $45,000.\n\nAn easy mistake is to use the older $1,000,000 limit. The balance would then seem to be fully covered, and all $60,000 would be deducted, which is $15,000 too much. That limit is only for debt from December 15, 2017 or before.",
           "followups": [
             "What if the loan were from 2016?",
             "What if the couple filed separately?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-plain": 1,
-        "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-steps": 2,
+        "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-steps": 3,
         "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-matters": 2,
         "reg-adjustments-and-deductions.mortgage-interest-debt-limit.card-detail": 1
       }
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.casualty-loss-computation.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.casualty-loss-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the lesser of the decline or the basis.** $24,000 is less than $30,000, so the loss starts at $24,000.\n2. **Subtract the insurance:** $24,000 - $10,000 = $14,000. This is what the family really lost.\n3. **Subtract $100 for the event:** $14,000 - $100 = $13,900.\n4. **Compute the AGI floor:** 10% × $60,000 = $6,000.\n5. **Subtract it:** $13,900 - $6,000 = **$7,900**, an itemized deduction.\n\nThe most common mistake is to start with the $30,000 basis: $30,000 - $10,000 - $100 - $6,000 = $13,900, which is $6,000 too much. The other is to stop at step 3 and forget the AGI floor. By coincidence, that also gives $13,900, so a wrong choice of that amount can catch two different errors.",
+          "text": "1. **Take the lesser of the decline or the basis.** $24,000 is less than $30,000, so the loss starts at $24,000.\n2. **Subtract the insurance:** $24,000 - $10,000 = $14,000. This is what the family really lost.\n3. **Subtract $100 for the event:** $14,000 - $100 = $13,900.\n4. **Compute the AGI floor:** 10% × $60,000 = $6,000.\n5. **Subtract it:** $13,900 - $6,000 = **$7,900**, an itemized deduction.\n\nAn easy mistake is to start with the $30,000 basis: $30,000 - $10,000 - $100 - $6,000 = $13,900, which is $6,000 too much. Another is to stop at step 3 and forget the AGI floor. By coincidence, that also gives $13,900, so a wrong choice of that amount can catch two different errors.",
           "followups": [
             "What if the basis had been $20,000?",
             "What if there were two disasters in one year?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.casualty-loss-computation.card-plain": 1,
-        "reg-adjustments-and-deductions.casualty-loss-computation.card-steps": 2,
+        "reg-adjustments-and-deductions.casualty-loss-computation.card-steps": 3,
         "reg-adjustments-and-deductions.casualty-loss-computation.card-matters": 2,
         "reg-adjustments-and-deductions.casualty-loss-computation.card-detail": 1
       }
@@ -1782,9 +1782,9 @@
       "hash": "f5016451feb2",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.disaster-loss-prior-year.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.disaster-loss-prior-year.card-detail.v2",
           "preset": "card-detail",
-          "text": "The election treats a loss as if it had happened a year earlier than it did. The family gets its tax savings while it is still rebuilding, and not after next year's return.\n\n**How it works.** For a disaster in Year 2, the taxpayer deducts the loss on the Year 1 return. If that return has already been filed, it is amended, and the IRS sends a refund.\n\n**What else changes: the AGI floor.** The 10% floor uses the AGI of the year in which the loss is deducted. That can help or hurt:\n\n- Earlier year's AGI **lower**: a smaller floor, so a larger deduction, and sooner.\n- Earlier year's AGI **higher**: a larger floor, so a smaller deduction, but still sooner.\n\n**What does not change.** The loss itself, the insurance, and the $100 floor are the same in either year. The loss is deducted once, on one return, and not on both.\n\n**The deadline.** Six months after the *original* due date of the disaster year's return. Extending that return does not move the date. For a calendar-year individual, that is October 15 of the year after the disaster.\n\nAn exam question may give both years' AGI and ask for the deduction with the election. The usual wrong choice uses the disaster year's AGI. Another wrong choice counts the six months from the date of the disaster.",
+          "text": "The election treats a loss as if it had happened a year earlier than it did. The family gets its tax savings while it is still rebuilding, and not after next year's return.\n\n**How it works.** For a disaster in Year 2, the taxpayer deducts the loss on the Year 1 return. If that return has already been filed, it is amended, and the IRS sends a refund.\n\n**What else changes: the AGI floor.** The 10% floor uses the AGI of the year in which the loss is deducted. That can help or hurt:\n\n- Earlier year's AGI **lower**: a smaller floor, so a larger deduction, and sooner.\n- Earlier year's AGI **higher**: a larger floor, so a smaller deduction, but still sooner.\n\n**What does not change.** The loss itself, the insurance, and the $100 floor are the same in either year. The loss is deducted once, on one return, and not on both.\n\n**The deadline.** Six months after the *original* due date of the disaster year's return. Extending that return does not move the date. For a calendar-year individual, that is October 15 of the year after the disaster.\n\nAn exam question may give both years' AGI and ask for the deduction with the election. A wrong choice to watch for uses the disaster year's AGI. Another wrong choice counts the six months from the date of the disaster.",
           "followups": [
             "How is the casualty loss itself computed?",
             "What is special about a qualified disaster loss?",
@@ -1822,7 +1822,7 @@
         "reg-adjustments-and-deductions.disaster-loss-prior-year.card-plain": 1,
         "reg-adjustments-and-deductions.disaster-loss-prior-year.card-example": 2,
         "reg-adjustments-and-deductions.disaster-loss-prior-year.card-matters": 2,
-        "reg-adjustments-and-deductions.disaster-loss-prior-year.card-detail": 1
+        "reg-adjustments-and-deductions.disaster-loss-prior-year.card-detail": 2
       }
     },
     {
@@ -1842,9 +1842,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.gambling-loss-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Report the winnings.** All **$30,000** goes into gross income. Do not subtract the losses here.\n2. **Take 90% of the losses:** 90% × $20,000 = $18,000.\n3. **Compare with the winnings.** $18,000 is less than $30,000, so the cap does not bind.\n4. **Deduct the smaller amount.** The itemized deduction is **$18,000**.\n5. **See the effect.** $30,000 - $18,000 = $12,000 is added to taxable income, although the gambler came out only $30,000 - $20,000 = $10,000 ahead.\n\nThe most common mistake is to report the net $10,000 as income and no deduction. That makes gross income and AGI $20,000 too low, and it skips the 90% limit as well. The other is to deduct the full $20,000, the answer under the rule before 2026, which is $2,000 too much.",
+          "text": "1. **Report the winnings.** All **$30,000** goes into gross income. Do not subtract the losses here.\n2. **Take 90% of the losses:** 90% × $20,000 = $18,000.\n3. **Compare with the winnings.** $18,000 is less than $30,000, so the cap does not bind.\n4. **Deduct the smaller amount.** The itemized deduction is **$18,000**.\n5. **See the effect.** $30,000 - $18,000 = $12,000 is added to taxable income, although the gambler came out only $30,000 - $20,000 = $10,000 ahead.\n\nAn easy mistake is to report the net $10,000 as income and no deduction. That makes gross income and AGI $20,000 too low, and it skips the 90% limit as well. Another is to deduct the full $20,000, the answer under the rule before 2026, which is $2,000 too much.",
           "followups": [
             "What if the losses had been $40,000?",
             "What if the gambler had won only $15,000?",
@@ -1868,7 +1868,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.gambling-loss-limit.card-plain": 1,
-        "reg-adjustments-and-deductions.gambling-loss-limit.card-steps": 2,
+        "reg-adjustments-and-deductions.gambling-loss-limit.card-steps": 3,
         "reg-adjustments-and-deductions.gambling-loss-limit.card-matters": 3,
         "reg-adjustments-and-deductions.gambling-loss-limit.card-detail": 1
       }
@@ -1926,9 +1926,9 @@
       "hash": "78f51f2e2041",
       "answers": [
         {
-          "id": "reg-adjustments-and-deductions.qbi-exclusions.card-detail.v1",
+          "id": "reg-adjustments-and-deductions.qbi-exclusions.card-detail.v2",
           "preset": "card-detail",
-          "text": "QBI is the profit of running a business. Each of the five items is something else: a return on savings, pay for work, or income that already has its own deduction.\n\n**1. Investment items.** Capital gains, dividends, and interest come from owning assets. Interest is left out only when it is *not allocable* to the business. Interest that customers pay on overdue accounts, for example, belongs to the business and stays in.\n\n**2. Wages as an employee.** Working for a business is not running one.\n\n**3. Reasonable compensation of an S corporation owner.** The owner is paid a salary like any employee. Only the profit that passes through can be QBI.\n\n**4. Guaranteed payments to a partner.** They are the partner's version of a salary, fixed without regard to profit. The partner's share of ordinary income still counts.\n\n**5. Qualified tips deducted under the tips deduction.** A tip that has already been deducted cannot earn a second deduction.\n\nQBI also has to come from a business conducted in the United States.\n\nOn the exam, a question lists everything an owner received and asks for the deduction. The usual wrong choice takes 20% of the total. Cross out the five kinds first. For an S corporation owner, the word *salary* marks the amount to cross out. For a partner, look for *guaranteed*.",
+          "text": "QBI is the profit of running a business. Each of the five items is something else: a return on savings, pay for work, or income that already has its own deduction.\n\n**1. Investment items.** Capital gains, dividends, and interest come from owning assets. Interest is left out only when it is *not allocable* to the business. Interest that customers pay on overdue accounts, for example, belongs to the business and stays in.\n\n**2. Wages as an employee.** Working for a business is not running one.\n\n**3. Reasonable compensation of an S corporation owner.** The owner is paid a salary like any employee. Only the profit that passes through can be QBI.\n\n**4. Guaranteed payments to a partner.** They are the partner's version of a salary, fixed without regard to profit. The partner's share of ordinary income still counts.\n\n**5. Qualified tips deducted under the tips deduction.** A tip that has already been deducted cannot earn a second deduction.\n\nQBI also has to come from a business conducted in the United States.\n\nOn the exam, a question lists everything an owner received and asks for the deduction. The wrong choice to watch for takes 20% of the total. Cross out the five kinds first. For an S corporation owner, the word *salary* marks the amount to cross out. For a partner, look for *guaranteed*.",
           "followups": [
             "How is the 20% deduction limited?",
             "What happens when a business has a loss?",
@@ -1966,7 +1966,7 @@
         "reg-adjustments-and-deductions.qbi-exclusions.card-plain": 1,
         "reg-adjustments-and-deductions.qbi-exclusions.card-example": 2,
         "reg-adjustments-and-deductions.qbi-exclusions.card-matters": 2,
-        "reg-adjustments-and-deductions.qbi-exclusions.card-detail": 1
+        "reg-adjustments-and-deductions.qbi-exclusions.card-detail": 2
       }
     },
     {
@@ -1986,9 +1986,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take 20% of QBI:** 20% × $100,000 = $20,000.\n2. **Remove net capital gain from taxable income:** $110,000 - $20,000 = $90,000. Use taxable income *before* the QBI deduction.\n3. **Take 20% of the rest:** 20% × $90,000 = $18,000.\n4. **Use the smaller amount.** $18,000 is less than $20,000, so the deduction is **$18,000**.\n5. **Stop there.** Income is below the threshold, so there is no wage and property limit to test.\n\nThe most common mistake is to skip step 2. The ceiling would then be 20% × $110,000 = $22,000, it would not bind, and the answer would come out as $20,000. That is $2,000 too much. Another is to take the gain out of QBI, which was never in it: 20% × $80,000 = $16,000, which is too low.",
+          "text": "1. **Take 20% of QBI:** 20% × $100,000 = $20,000.\n2. **Remove net capital gain from taxable income:** $110,000 - $20,000 = $90,000. Use taxable income *before* the QBI deduction.\n3. **Take 20% of the rest:** 20% × $90,000 = $18,000.\n4. **Use the smaller amount.** $18,000 is less than $20,000, so the deduction is **$18,000**.\n5. **Stop there.** Income is below the threshold, so there is no wage and property limit to test.\n\nAn easy mistake is to skip step 2. The ceiling would then be 20% × $110,000 = $22,000, it would not bind, and the answer would come out as $20,000. That is $2,000 too much. Another is to take the gain out of QBI, which was never in it: 20% × $80,000 = $16,000, which is too low.",
           "followups": [
             "What if QBI were only $80,000?",
             "What if there were no capital gain?",
@@ -2012,7 +2012,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-plain": 1,
-        "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-steps": 2,
+        "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-steps": 3,
         "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-matters": 2,
         "reg-adjustments-and-deductions.qbi-taxable-income-limit.card-detail": 1
       }
@@ -2082,9 +2082,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Wages only:** 50% × $120,000 = $60,000.\n2. **Wages plus property:**\n   - 25% × $120,000 = $30,000\n   - 2.5% × $1,600,000 = $40,000\n   - Total: $70,000\n3. **Take the greater amount: $70,000.**\n4. **Use it as a ceiling.** It still has to be compared with 20% of QBI. If QBI were $300,000, 20% would be $60,000, and the $70,000 limit would not bind.\n\nThe most common mistake is to choose the lesser amount, $60,000, because so many other limits work that way. A second is to add the property piece to the first formula: $60,000 + $40,000 = $100,000. The property goes only with the 25% of wages, never with the 50%.",
+          "text": "1. **Wages only:** 50% × $120,000 = $60,000.\n2. **Wages plus property:**\n   - 25% × $120,000 = $30,000\n   - 2.5% × $1,600,000 = $40,000\n   - Total: $70,000\n3. **Take the greater amount: $70,000.**\n4. **Use it as a ceiling.** It still has to be compared with 20% of QBI. If QBI were $300,000, 20% would be $60,000, and the $70,000 limit would not bind.\n\nAn easy mistake is to choose the lesser amount, $60,000, because so many other limits work that way. A second is to add the property piece to the first formula: $60,000 + $40,000 = $100,000. The property goes only with the 25% of wages, never with the 50%.",
           "followups": [
             "What if the business owned no property?",
             "What if wages were $200,000?",
@@ -2108,7 +2108,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.qbi-wage-property-limit.card-plain": 1,
-        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps": 2,
+        "reg-adjustments-and-deductions.qbi-wage-property-limit.card-steps": 3,
         "reg-adjustments-and-deductions.qbi-wage-property-limit.card-matters": 3,
         "reg-adjustments-and-deductions.qbi-wage-property-limit.card-detail": 1
       }
@@ -2130,9 +2130,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the type of business.** It is not an SSTB, so a deduction is possible above the range.\n2. **Take 20% of QBI:** 20% × $500,000 = $100,000.\n3. **Apply the wage and property limit in full.** $70,000 is less than $100,000, so use $70,000.\n4. **Check the overall limit:** 20% × $900,000 = $180,000, assuming no net capital gain. It does not bind.\n5. **Result: $70,000.** The other $30,000 is lost and does not carry forward.\n\nThe most common mistake is to answer $100,000, because \"20% of QBI\" is the part of the rule everyone remembers. It is $30,000 too much. A second is to phase in the limit and take away only part of the $30,000. That is for an owner whose income is still inside the range.",
+          "text": "1. **Check the type of business.** It is not an SSTB, so a deduction is possible above the range.\n2. **Take 20% of QBI:** 20% × $500,000 = $100,000.\n3. **Apply the wage and property limit in full.** $70,000 is less than $100,000, so use $70,000.\n4. **Check the overall limit:** 20% × $900,000 = $180,000, assuming no net capital gain. It does not bind.\n5. **Result: $70,000.** The other $30,000 is lost and does not carry forward.\n\nAn easy mistake is to answer $100,000, because \"20% of QBI\" is the part of the rule everyone remembers. It is $30,000 too much. A second is to phase in the limit and take away only part of the $30,000. That is for an owner whose income is still inside the range.",
           "followups": [
             "What if the limit had been $120,000?",
             "What if the owner's income were below the threshold?",
@@ -2156,7 +2156,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-plain": 1,
-        "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-steps": 2,
+        "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-steps": 3,
         "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-matters": 2,
         "reg-adjustments-and-deductions.qbi-above-phase-in-range.card-detail": 1
       }
@@ -2178,9 +2178,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.qbi-inside-phase-in.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.qbi-inside-phase-in.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the shortfall:** $40,000 - $24,000 = $16,000. This is the most the limit could take.\n2. **Take the owner's share of it.** At 25% through the range: 25% × $16,000 = $4,000.\n3. **Subtract it from 20% of QBI:** $40,000 - $4,000 = **$36,000**.\n4. **Check the overall limit.** The result still cannot exceed 20% of taxable income, less net capital gain. Income in this range is high enough that $36,000 should pass.\n5. **Check that it makes sense.** $36,000 lies between $24,000 and $40,000, nearer the top, as it should early in the range.\n\nThe most common mistake is to apply the percentage to the wrong number. 25% of the $40,000 is $10,000, and taking that away gives $30,000, which is $6,000 too low. Only the $16,000 gap is phased in.",
+          "text": "1. **Find the shortfall:** $40,000 - $24,000 = $16,000. This is the most the limit could take.\n2. **Take the owner's share of it.** At 25% through the range: 25% × $16,000 = $4,000.\n3. **Subtract it from 20% of QBI:** $40,000 - $4,000 = **$36,000**.\n4. **Check the overall limit.** The result still cannot exceed 20% of taxable income, less net capital gain. Income in this range is high enough that $36,000 should pass.\n5. **Check that it makes sense.** $36,000 lies between $24,000 and $40,000, nearer the top, as it should early in the range.\n\nAn easy mistake is to apply the percentage to the wrong number. 25% of the $40,000 is $10,000, and taking that away gives $30,000, which is $6,000 too low. Only the $16,000 gap is phased in.",
           "followups": [
             "What if the owner were 80% through the range?",
             "What if the limit were $45,000?",
@@ -2204,7 +2204,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.qbi-inside-phase-in.card-plain": 1,
-        "reg-adjustments-and-deductions.qbi-inside-phase-in.card-steps": 2,
+        "reg-adjustments-and-deductions.qbi-inside-phase-in.card-steps": 3,
         "reg-adjustments-and-deductions.qbi-inside-phase-in.card-matters": 2,
         "reg-adjustments-and-deductions.qbi-inside-phase-in.card-detail": 1
       }
@@ -2274,9 +2274,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm the age.** At 68, the taxpayer qualifies for $6,000.\n2. **Find the line.** For a single filer, it is $75,000 of MAGI.\n3. **Measure the excess:** $125,000 - $75,000 = $50,000.\n4. **Take 6% of the excess:** 6% × $50,000 = $3,000.\n5. **Subtract:** $6,000 - $3,000 = **$3,000**.\n\nThe most common mistake is to use the joint line of $150,000. At $125,000, there would seem to be no excess, and the full $6,000 would be claimed, which is twice the right amount. Another is to take 6% of the deduction and not of the excess income: $6,000 - (6% × $6,000) = $5,640. The rate always applies to the income above the line.",
+          "text": "1. **Confirm the age.** At 68, the taxpayer qualifies for $6,000.\n2. **Find the line.** For a single filer, it is $75,000 of MAGI.\n3. **Measure the excess:** $125,000 - $75,000 = $50,000.\n4. **Take 6% of the excess:** 6% × $50,000 = $3,000.\n5. **Subtract:** $6,000 - $3,000 = **$3,000**.\n\nAn easy mistake is to use the joint line of $150,000. At $125,000, there would seem to be no excess, and the full $6,000 would be claimed, which is twice the right amount. Another is to take 6% of the deduction and not of the excess income: $6,000 - (6% × $6,000) = $5,640. The rate always applies to the income above the line.",
           "followups": [
             "What if MAGI were $180,000?",
             "What if the taxpayer turned 65 in December?",
@@ -2300,7 +2300,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.senior-deduction-phase-out.card-plain": 1,
-        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps": 2,
+        "reg-adjustments-and-deductions.senior-deduction-phase-out.card-steps": 3,
         "reg-adjustments-and-deductions.senior-deduction-phase-out.card-matters": 3,
         "reg-adjustments-and-deductions.senior-deduction-phase-out.card-detail": 1
       }
@@ -2322,9 +2322,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps.v2",
+          "id": "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the premium per hour:** $36 - $24 = $12.\n2. **Multiply by the overtime hours:** 100 × $12 = **$1,200**.\n3. **Check the maximum.** $1,200 is far below $12,500.\n4. **Check the phase-out.** MAGI is below it, so nothing is taken away.\n5. **See what is still taxed.** Overtime pay is 100 × $36 = $3,600. All of it enters gross income, and $3,600 - $1,200 = $2,400 is left after the deduction.\n\nThe most common mistake is to deduct the full $3,600, because \"overtime is not taxed.\" That is three times the right amount. Another is to take half of the overtime pay, or $1,800. The premium is half of the *regular* rate, which is one third of the overtime rate.",
+          "text": "1. **Find the premium per hour:** $36 - $24 = $12.\n2. **Multiply by the overtime hours:** 100 × $12 = **$1,200**.\n3. **Check the maximum.** $1,200 is far below $12,500.\n4. **Check the phase-out.** MAGI is below it, so nothing is taken away.\n5. **See what is still taxed.** Overtime pay is 100 × $36 = $3,600. All of it enters gross income, and $3,600 - $1,200 = $2,400 is left after the deduction.\n\nAn easy mistake is to deduct the full $3,600, because \"overtime is not taxed.\" That is three times the right amount. Another is to take half of the overtime pay, or $1,800. The premium is half of the *regular* rate, which is one third of the overtime rate.",
           "followups": [
             "What if the employer paid double time?",
             "What if MAGI were $160,000?",
@@ -2348,7 +2348,7 @@
       ],
       "versions": {
         "reg-adjustments-and-deductions.qualified-overtime-premium.card-plain": 1,
-        "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps": 2,
+        "reg-adjustments-and-deductions.qualified-overtime-premium.card-steps": 3,
         "reg-adjustments-and-deductions.qualified-overtime-premium.card-matters": 3,
         "reg-adjustments-and-deductions.qualified-overtime-premium.card-detail": 1
       }

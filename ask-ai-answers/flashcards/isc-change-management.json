@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-change-management.four-levels-of-testing.card-example.v2",
+          "id": "isc-change-management.four-levels-of-testing.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. adds sales tax to its invoices. Follow the change through the levels.\n\n1. **Unit.** One part looks up the tax rate, and another prints the invoice. Each works alone. Both pass.\n2. **Integration.** Connected, they fail. The first part sends a 7% rate as 7, and the second expects 0.07. On a $100 sale, the invoice shows $100 × 7 = $700 of tax instead of $7. Each part was right by its own understanding.\n3. **System.** After the fix, the complete system is compared with its specifications. Every requirement on the list is met.\n4. **Acceptance.** The billing staff try it and point out that exempt customers need their certificate number printed. No one had written that down, so system testing could not have missed it: it was not in the specifications.\n\n**Change one fact.** Grizzly stops after the unit tests, since both parts passed. The first sign of trouble is then a customer who bought $100 of goods and received an invoice for $800. \"It was tested\" would have been true, and it would have said nothing about the two parts together.",
+          "text": "Grizzly Inc. adds sales tax to its invoices. Follow the change through the levels.\n\n1. **Unit.** One part looks up the tax rate, and another prints the invoice. Each works alone. Both pass.\n2. **Integration.** Connected, they fail. The first part sends a 7% rate as 7, and the second expects 0.07. On a $100 sale, the invoice shows $100 × 7 = $700 of tax instead of $7. Each part was right by its own understanding.\n3. **System.** After the fix, the complete system is compared with its specifications. Every requirement on the list is met.\n4. **Acceptance.** The billing staff try it and point out that exempt customers need their certificate number printed. No one had written that down, so system testing could not have caught it: it was not in the specifications.\n\n**Change one fact.** Grizzly stops after the unit tests, since both parts passed. The first sign of trouble is then a customer who bought $100 of goods and received an invoice for $800. \"It was tested\" would have been true, and it would have said nothing about the two parts together.",
           "followups": [
             "Which tests should be rerun after the fix?",
             "Who signs off when the billing staff are satisfied?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "isc-change-management.four-levels-of-testing.card-plain": 1,
-        "isc-change-management.four-levels-of-testing.card-example": 2,
+        "isc-change-management.four-levels-of-testing.card-example": 3,
         "isc-change-management.four-levels-of-testing.card-matters": 3,
         "isc-change-management.four-levels-of-testing.card-detail": 1
       }
@@ -1470,9 +1470,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-change-management.ci-vs-cd.card-matters.v2",
+          "id": "isc-change-management.ci-vs-cd.card-matters.v3",
           "preset": "card-matters",
-          "text": "The difference tells you whether a person still stands between finished code and the customers. A control placed at a step that no longer exists protects nothing.\n\nSuppose Koala Co. moves from CI to CD in March. Its policy still says that the release manager approves each release. There are no releases to approve any more, since the pipeline does it, so the manager stops doing anything. No one updates the policy.\n\nIn June a developer changes the rule for free delivery from orders above $100 to orders above $10. It was a typing mistake. All tests pass, because none covers that amount. Within minutes it is live. Over a weekend, 9,000 orders between $10 and $100 ship free instead of at the usual $6 charge: 9,000 × $6 = $54,000 that customers would normally have paid. Delivery revenue is lower by that amount, and Koala cannot bill it afterward.\n\nUnder the old arrangement, the release manager would have read the list on Thursday and might have asked about \"10.\" Under a sound CD arrangement, a colleague would have read it before the merge.\n\nThe auditor, meanwhile, reads the policy and looks for release approvals. There are none after March. That gap is a deficiency even for the changes that were perfectly correct.",
+          "text": "The difference tells you whether a person still stands between finished code and the customers. A control placed at a step that no longer exists protects nothing.\n\nSuppose Koala Co. moves from CI to CD in March. Its policy still says that the release manager approves each release. There are no releases to approve any more, since the pipeline does it, so the manager stops doing anything. No one updates the policy.\n\nIn June a developer changes the rule for free delivery from orders above $100 to orders above $10. It was a typing mistake. All tests pass, because none covers that amount. Within minutes it is live. Over a weekend, 9,000 orders between $10 and $100 ship free instead of at the usual $6 charge: 9,000 × $6 = $54,000 that customers would normally have paid. Delivery revenue is lower by that amount, and Koala cannot bill it afterward.\n\nUnder the old arrangement, the release manager would have read the list of changes before the release and might have asked about \"10.\" Under a sound CD arrangement, a colleague would have read it before the merge.\n\nThe auditor, meanwhile, reads the policy and looks for release approvals. There are none after March. That gap is a deficiency even for the changes that were perfectly correct.",
           "followups": [
             "What does an automated test gate do?",
             "Can continuous deployment have good controls?",
@@ -1485,7 +1485,7 @@
       "versions": {
         "isc-change-management.ci-vs-cd.card-plain": 1,
         "isc-change-management.ci-vs-cd.card-example": 2,
-        "isc-change-management.ci-vs-cd.card-matters": 2,
+        "isc-change-management.ci-vs-cd.card-matters": 3,
         "isc-change-management.ci-vs-cd.card-detail": 1
       }
     },

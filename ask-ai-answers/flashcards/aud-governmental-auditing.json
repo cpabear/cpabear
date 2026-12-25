@@ -102,9 +102,9 @@
       "hash": "491df64bbaaa",
       "answers": [
         {
-          "id": "aud-governmental-auditing.gagas-cpe-hours.card-detail.v1",
+          "id": "aud-governmental-auditing.gagas-cpe-hours.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three numbers do different jobs, and an auditor must meet all of them.\n\n- **80 hours in two years** keeps professional skills current.\n- **20 hours in each year** stops an auditor from leaving everything to the end. Someone with 70 hours in Year 1 and 10 in Year 2 has the total but fails this rule.\n- **24 hours on government** makes sure that the auditor knows the field: how grants work, how fund accounting works, or the special setting of the audited entity.\n\nThe 24 are **part of** the 80, not added to it. The other 56 may cover any subject that directly enhances the auditor's professional expertise.\n\nThe rule applies to auditors who plan, direct, perform, or report on GAGAS engagements. Two exemptions exist:\n\n- An auditor who charges **less than 20%** of the year's time to GAGAS engagements, and only performs procedures, may be excused from the **56 hours**, but never from the 24.\n- A **nonsupervisory** auditor who charges **less than 40 hours** a year to GAGAS engagements may be excused from all of it.\n\nAn auditor who starts partway through a period may prorate the hours. For that shorter period, the 20-hour yearly minimum does not apply.\n\nAn exam question may test one failure at a time. A table shows someone with more than 80 hours in total who missed either the yearly minimum or the government hours. Check all three before you answer.",
+          "text": "The three numbers do different jobs, and an auditor must meet all of them.\n\n- **80 hours in two years** keeps professional skills current.\n- **20 hours in each year** stops an auditor from leaving everything to the end. Someone with 70 hours in Year 1 and 10 in Year 2 has the total but fails this rule.\n- **24 hours on government** makes sure that the auditor knows the field: how grants work, how fund accounting works, or the special setting of the audited entity.\n\nThe 24 are **part of** the 80, not added to it. The other 56 may cover any subject that directly enhances the auditor's professional expertise.\n\nThe rule applies to auditors who plan, direct, perform, or report on GAGAS engagements. Two exemptions exist:\n\n- An auditor who charges **less than 20%** of the year's time to GAGAS engagements, and only performs procedures, may be excused from the **56 hours**, but not from the 24.\n- A **nonsupervisory** auditor who charges **less than 40 hours** a year to GAGAS engagements may be excused from all of it.\n\nAn auditor who starts partway through a period may prorate the hours. For that shorter period, the 20-hour yearly minimum does not apply.\n\nAn exam question may test one failure at a time. A table may show someone with more than 80 hours in total who missed either the yearly minimum or the government hours. Check all three before you answer.",
           "followups": [
             "How do you prorate the hours for a new auditor?",
             "Does a partner who reviews one county audit need the hours?",
@@ -142,7 +142,7 @@
         "aud-governmental-auditing.gagas-cpe-hours.card-plain": 2,
         "aud-governmental-auditing.gagas-cpe-hours.card-example": 2,
         "aud-governmental-auditing.gagas-cpe-hours.card-matters": 2,
-        "aud-governmental-auditing.gagas-cpe-hours.card-detail": 1
+        "aud-governmental-auditing.gagas-cpe-hours.card-detail": 2
       }
     },
     {

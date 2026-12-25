@@ -6,9 +6,9 @@
       "hash": "dcae00c82d1c",
       "answers": [
         {
-          "id": "far-investments.debt-security-categories.card-detail.v1",
+          "id": "far-investments.debt-security-categories.card-detail.v2",
           "preset": "card-detail",
-          "text": "The category records what management plans to do with the bond, because the plan decides which information about it is useful.\n\n**Trading.** The company buys and sells actively to profit from short-term price changes. Today's price is what matters to it.\n\n**Held-to-maturity (HTM).** The company will collect the interest and the face amount, and does not expect to sell. Two things must both be true:\n\n- **Positive intent.** \"We have no plans to sell right now\" is not enough. A company that would sell if interest rates moved, or if it needed cash, does not have the intent.\n- **Ability.** The company must have the resources to wait. One that will need the money before the bond matures cannot use this category, however firm its wish.\n\n**Available-for-sale (AFS).** Everything else. The company is holding the bond for now and may sell it. This is where a bond goes when it fails the other two tests.\n\nThe choice is made when the bond is acquired, before anyone knows whether its price will rise or fall. A later change in intent can lead to a transfer, but the rules for transfers are strict.\n\nThese categories are for debt securities only, such as bonds and commercial paper. Stock has no maturity date and no available-for-sale category. The usual trap describes a company that wants to hold to maturity and adds a fact that shows it cannot.",
+          "text": "The category records what management plans to do with the bond, because the plan decides which information about it is useful.\n\n**Trading.** The company buys and sells actively to profit from short-term price changes. Today's price is what matters to it.\n\n**Held-to-maturity (HTM).** The company will collect the interest and the face amount, and does not expect to sell. Two things must both be true:\n\n- **Positive intent.** \"We have no plans to sell right now\" is not enough. A company that would sell if interest rates moved, or if it needed cash, does not have the intent.\n- **Ability.** The company must have the resources to wait. One that will need the money before the bond matures cannot use this category, however firm its wish.\n\n**Available-for-sale (AFS).** Everything else. The company is holding the bond for now and may sell it. This is where a bond goes when it fails the other two tests.\n\nThe choice is made when the bond is acquired, before anyone knows whether its price will rise or fall. A later change in intent can lead to a transfer, but the rules for transfers are strict.\n\nThese categories are for debt securities only, such as bonds and commercial paper. Stock has no maturity date and no available-for-sale category. The trap to watch for describes a company that wants to hold to maturity and adds a fact that shows it cannot.",
           "followups": [
             "How is each category measured on the balance sheet?",
             "What happens when a bond moves to another category?",
@@ -46,7 +46,7 @@
         "far-investments.debt-security-categories.card-plain": 1,
         "far-investments.debt-security-categories.card-example": 2,
         "far-investments.debt-security-categories.card-matters": 3,
-        "far-investments.debt-security-categories.card-detail": 1
+        "far-investments.debt-security-categories.card-detail": 2
       }
     },
     {
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.trading-year-end-entry.card-steps.v2",
+          "id": "far-investments.trading-year-end-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the books show now.** The bonds were recorded at cost, $50,000.\n2. **Find what they should show.** Trading securities are reported at fair value, $53,000.\n3. **Take the difference.** $53,000 - $50,000 = **$3,000**. Fair value is higher, so it is a gain, and the investment is debited.\n4. **Choose where the credit goes.** Trading means net income, so credit an unrealized holding gain for $3,000.\n5. **Check the balance.** $50,000 + $3,000 = $53,000, which agrees with fair value.\n\nThe most common mistake is to credit OCI, which reports a gain of **$0** in net income. That is the entry for AFS bonds.\n\nA second mistake shows up a year later, when the next change is measured from the original cost. Suppose fair value is $51,000 at the end of Year 2. The right entry is a loss of $53,000 - $51,000 = $2,000. Going back to $50,000 gives a gain of $1,000, and counts part of this year's $3,000 twice.",
+          "text": "1. **Find what the books show now.** The bonds were recorded at cost, $50,000.\n2. **Find what they should show.** Trading securities are reported at fair value, $53,000.\n3. **Take the difference.** $53,000 - $50,000 = **$3,000**. Fair value is higher, so it is a gain, and the investment is debited.\n4. **Choose where the credit goes.** Trading means net income, so credit an unrealized holding gain for $3,000.\n5. **Check the balance.** $50,000 + $3,000 = $53,000, which agrees with fair value.\n\nAn easy mistake is to credit OCI, which reports a gain of **$0** in net income. That is the entry for AFS bonds.\n\nA second mistake shows up a year later, when the next change is measured from the original cost. Suppose fair value is $51,000 at the end of Year 2. The right entry is a loss of $53,000 - $51,000 = $2,000. Going back to $50,000 gives a gain of $1,000, and counts part of this year's $3,000 twice.",
           "followups": [
             "What gain is recorded if the bonds sell for $54,000?",
             "How would the entry change for AFS bonds?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-investments.trading-year-end-entry.card-plain": 1,
-        "far-investments.trading-year-end-entry.card-steps": 2,
+        "far-investments.trading-year-end-entry.card-steps": 3,
         "far-investments.trading-year-end-entry.card-matters": 2,
         "far-investments.trading-year-end-entry.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.afs-year-end-entry.card-steps.v3",
+          "id": "far-investments.afs-year-end-entry.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find amortized cost.** The bonds were bought at par, so there is no discount or premium to amortize, and it is $100,000.\n2. **Compare it with fair value.** $94,000 - $100,000 = -$6,000, an unrealized loss.\n3. **Check for a credit loss.** The decline comes from higher rates, and no credit loss exists, so there is no allowance.\n4. **Check for a planned or forced sale.** Neither applies, so none of the loss goes to net income.\n5. **Record it.** Debit OCI and credit the investment for **$6,000**.\n6. **Check the balance.** $100,000 - $6,000 = $94,000, which is fair value.\n\nThe most common mistake is to charge the $6,000 to net income, as for trading bonds. Net income is then **$6,000** too low, though the balance sheet still shows $94,000. The other is to credit an allowance. That treats a change in market rates as money the borrower will not pay.",
+          "text": "1. **Find amortized cost.** The bonds were bought at par, so there is no discount or premium to amortize, and it is $100,000.\n2. **Compare it with fair value.** $94,000 - $100,000 = -$6,000, an unrealized loss.\n3. **Check for a credit loss.** The decline comes from higher rates, and no credit loss exists, so there is no allowance.\n4. **Check for a planned or forced sale.** Neither applies, so none of the loss goes to net income.\n5. **Record it.** Debit OCI and credit the investment for **$6,000**.\n6. **Check the balance.** $100,000 - $6,000 = $94,000, which is fair value.\n\nAn easy mistake is to charge the $6,000 to net income, as for trading bonds. Net income is then **$6,000** too low, though the balance sheet still shows $94,000. Another is to credit an allowance. That treats a change in market rates as money the borrower will not pay.",
           "followups": [
             "What if $2,000 of the decline were a credit loss?",
             "What if fair value is $97,000 next year?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-investments.afs-year-end-entry.card-plain": 1,
-        "far-investments.afs-year-end-entry.card-steps": 3,
+        "far-investments.afs-year-end-entry.card-steps": 4,
         "far-investments.afs-year-end-entry.card-matters": 2,
         "far-investments.afs-year-end-entry.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.afs-decline-split.card-steps.v2",
+          "id": "far-investments.afs-decline-split.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the whole decline.** $80,000 - $71,000 = $9,000. This is the most that can be recorded in any form.\n2. **Check whether it can be split.** The investor does not intend to sell and will not have to, so it can.\n3. **Test the credit loss against the limit.** $6,000 is less than $9,000, so the full **$6,000** goes to net income through the allowance.\n4. **Send the rest to OCI.** $9,000 - $6,000 = **$3,000**. It is credited to the investment itself, not to the allowance.\n5. **Check the balance sheet.** $80,000 - $6,000 - $3,000 = $71,000, which is fair value.\n\nThe most common mistake is to put the whole **$9,000** in OCI, because the bonds are AFS. Net income is then $6,000 too high. The opposite mistake, $9,000 in net income, is right only when the investor intends to sell or will probably have to.",
+          "text": "1. **Find the whole decline.** $80,000 - $71,000 = $9,000. This is the most that can be recorded in any form.\n2. **Check whether it can be split.** The investor does not intend to sell and will not have to, so it can.\n3. **Test the credit loss against the limit.** $6,000 is less than $9,000, so the full **$6,000** goes to net income through the allowance.\n4. **Send the rest to OCI.** $9,000 - $6,000 = **$3,000**. It is credited to the investment itself, not to the allowance.\n5. **Check the balance sheet.** $80,000 - $6,000 - $3,000 = $71,000, which is fair value.\n\nAn easy mistake is to put the whole **$9,000** in OCI, because the bonds are AFS. Net income is then $6,000 too high. The opposite mistake, $9,000 in net income, is right only when the investor intends to sell or will probably have to.",
           "followups": [
             "What if expected credit losses later fall to $4,000?",
             "What if the investor planned to sell these bonds?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-investments.afs-decline-split.card-plain": 1,
-        "far-investments.afs-decline-split.card-steps": 2,
+        "far-investments.afs-decline-split.card-steps": 3,
         "far-investments.afs-decline-split.card-matters": 2,
         "far-investments.afs-decline-split.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.afs-allowance-limit.card-steps.v2",
+          "id": "far-investments.afs-allowance-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the limit.** Amortized cost less fair value: $50,000 - $46,000 = $4,000. This is what the investor would lose by selling today.\n2. **Compare it with expected credit losses.** They are $7,000, which is more than the limit.\n3. **Take the smaller amount.** The allowance is **$4,000**, charged to net income:\n\n```journal\nDr. Credit loss expense[x] 4,000\nCr. Allowance for credit losses (AFS)[ca] 4,000\n```\n\n4. **See what is left for OCI.** The decline is $4,000, and the allowance used all of it, so OCI gets nothing.\n5. **Check the balance sheet.** $50,000 - $4,000 = $46,000, which is fair value.\n\nThe most common mistake is to record the full **$7,000**. That puts the bond at $43,000, which is $3,000 less than the market would pay. The other is to record $4,000 in the allowance and $3,000 in OCI, which also leads to $43,000. If your balance is below fair value, look again at the limit.",
+          "text": "1. **Find the limit.** Amortized cost less fair value: $50,000 - $46,000 = $4,000. This is what the investor would lose by selling today.\n2. **Compare it with expected credit losses.** They are $7,000, which is more than the limit.\n3. **Take the smaller amount.** The allowance is **$4,000**, charged to net income:\n\n```journal\nDr. Credit loss expense[x] 4,000\nCr. Allowance for credit losses (AFS)[ca] 4,000\n```\n\n4. **See what is left for OCI.** The decline is $4,000, and the allowance used all of it, so OCI gets nothing.\n5. **Check the balance sheet.** $50,000 - $4,000 = $46,000, which is fair value.\n\nAn easy mistake is to record the full **$7,000**. That puts the bond at $43,000, which is $3,000 less than the market would pay. Another is to record $4,000 in the allowance and $3,000 in OCI, which also leads to $43,000. If your balance is below fair value, look again at the limit.",
           "followups": [
             "What if expected credit losses were only $3,000?",
             "How would an HTM bond with these numbers be reported?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-investments.afs-allowance-limit.card-plain": 1,
-        "far-investments.afs-allowance-limit.card-steps": 2,
+        "far-investments.afs-allowance-limit.card-steps": 3,
         "far-investments.afs-allowance-limit.card-matters": 2,
         "far-investments.afs-allowance-limit.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.afs-sale-reclassification.card-steps.v2",
+          "id": "far-investments.afs-sale-reclassification.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain for net income.** Proceeds less amortized cost: $58,000 - $50,000 = **$8,000**. No part of it has been in net income before.\n2. **Find what is waiting in AOCI.** Carrying amount less amortized cost: $56,000 - $50,000 = $6,000.\n3. **Remove it.** Reclassify the **$6,000**, so that AOCI for this bond is zero:\n\n```journal\nDr. Cash[a] 58,000\nDr. Reclassification adjustment (OCI)[oci] 6,000\nCr. Investment in AFS securities[a] 56,000\nCr. Gain on sale of investments[g] 8,000\n```\n\n4. **Check comprehensive income.** $8,000 of net income - $6,000 of OCI = $2,000, which is the rise from $56,000 to $58,000 this period.\n\nThe most common mistake is to subtract the carrying amount: $58,000 - $56,000 = **$2,000**. That is the gain for a trading security, whose earlier $6,000 was already in net income.",
+          "text": "1. **Find the gain for net income.** Proceeds less amortized cost: $58,000 - $50,000 = **$8,000**. No part of it has been in net income before.\n2. **Find what is waiting in AOCI.** Carrying amount less amortized cost: $56,000 - $50,000 = $6,000.\n3. **Remove it.** Reclassify the **$6,000**, so that AOCI for this bond is zero:\n\n```journal\nDr. Cash[a] 58,000\nDr. Reclassification adjustment (OCI)[oci] 6,000\nCr. Investment in AFS securities[a] 56,000\nCr. Gain on sale of investments[g] 8,000\n```\n\n4. **Check comprehensive income.** $8,000 of net income - $6,000 of OCI = $2,000, which is the rise from $56,000 to $58,000 this period.\n\nAn easy mistake is to subtract the carrying amount: $58,000 - $56,000 = **$2,000**. That is the gain for a trading security, whose earlier $6,000 was already in net income.",
           "followups": [
             "What if the carrying amount had been $48,000?",
             "What if this had been a trading security?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-investments.afs-sale-reclassification.card-plain": 1,
-        "far-investments.afs-sale-reclassification.card-steps": 2,
+        "far-investments.afs-sale-reclassification.card-steps": 3,
         "far-investments.afs-sale-reclassification.card-matters": 2,
         "far-investments.afs-sale-reclassification.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.htm-interest-income.card-steps.v2",
+          "id": "far-investments.htm-interest-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find interest income.** Carrying amount times the market rate: $96,000 × 6% = **$5,760**. This is the return on what was invested.\n2. **Find the cash received.** Face amount times the stated rate: $100,000 × 5% = $5,000. This is what the bond promises to pay.\n3. **Find the discount amortized.** Income earned but not received in cash: $5,760 - $5,000 = $760.\n4. **Update the carrying amount.** $96,000 + $760 = **$96,760**. The investment grows by what is still owed to the investor.\n5. **Check the direction.** The bond was bought below face, so the carrying amount should rise toward $100,000, and it did.\n\nThe most common mistake is to cross the pairs. The market rate on face gives $100,000 × 6% = **$6,000** of income, and the stated rate on the carrying amount gives $96,000 × 5% = $4,800 of cash. Keep the market rate with the carrying amount and the stated rate with face.",
+          "text": "1. **Find interest income.** Carrying amount times the market rate: $96,000 × 6% = **$5,760**. This is the return on what was invested.\n2. **Find the cash received.** Face amount times the stated rate: $100,000 × 5% = $5,000. This is what the bond promises to pay.\n3. **Find the discount amortized.** Income earned but not received in cash: $5,760 - $5,000 = $760.\n4. **Update the carrying amount.** $96,000 + $760 = **$96,760**. The investment grows by what is still owed to the investor.\n5. **Check the direction.** The bond was bought below face, so the carrying amount should rise toward $100,000, and it did.\n\nAn easy mistake is to cross the pairs. The market rate on face gives $100,000 × 6% = **$6,000** of income, and the stated rate on the carrying amount gives $96,000 × 5% = $4,800 of cash. Keep the market rate with the carrying amount and the stated rate with face.",
           "followups": [
             "What is the second year's discount amortization?",
             "How would the entry change if this bond were AFS?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-investments.htm-interest-income.card-plain": 1,
-        "far-investments.htm-interest-income.card-steps": 2,
+        "far-investments.htm-interest-income.card-steps": 3,
         "far-investments.htm-interest-income.card-matters": 2,
         "far-investments.htm-interest-income.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.htm-premium-bond.card-steps.v2",
+          "id": "far-investments.htm-premium-bond.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find interest income.** Carrying amount times the market rate: $104,000 × 7% = **$7,280**. This is the return on the amount invested.\n2. **Find the cash received.** Face amount times the stated rate: $100,000 × 8% = $8,000.\n3. **Find the premium amortized.** Cash above income: $8,000 - $7,280 = $720. This part of the check is a return of the price paid.\n4. **Update the carrying amount.** $104,000 - $720 = **$103,280**.\n5. **Record it.**\n\n```journal\nDr. Cash[a] 8,000\nCr. Interest income[r] 7,280\nCr. Investment in HTM securities[a] 720\n```\n\n6. **Check the direction.** The bond was bought above face, so the balance should fall toward $100,000, and it did.\n\nThe most common mistake is to add the $720, which gives **$104,720** and moves the bond away from face. Another is to report the $8,000 of cash as income, which leaves the investment at $104,000.",
+          "text": "1. **Find interest income.** Carrying amount times the market rate: $104,000 × 7% = **$7,280**. This is the return on the amount invested.\n2. **Find the cash received.** Face amount times the stated rate: $100,000 × 8% = $8,000.\n3. **Find the premium amortized.** Cash above income: $8,000 - $7,280 = $720. This part of the check is a return of the price paid.\n4. **Update the carrying amount.** $104,000 - $720 = **$103,280**.\n5. **Record it.**\n\n```journal\nDr. Cash[a] 8,000\nCr. Interest income[r] 7,280\nCr. Investment in HTM securities[a] 720\n```\n\n6. **Check the direction.** The bond was bought above face, so the balance should fall toward $100,000, and it did.\n\nAn easy mistake is to add the $720, which gives **$104,720** and moves the bond away from face. Another is to report the $8,000 of cash as income, which leaves the investment at $104,000.",
           "followups": [
             "What is the second year's premium amortization?",
             "What if the bond had been bought at face?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-investments.htm-premium-bond.card-plain": 1,
-        "far-investments.htm-premium-bond.card-steps": 2,
+        "far-investments.htm-premium-bond.card-steps": 3,
         "far-investments.htm-premium-bond.card-matters": 2,
         "far-investments.htm-premium-bond.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.htm-credit-loss-entry.card-steps.v2",
+          "id": "far-investments.htm-credit-loss-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with amortized cost: $96,600.** This is the basis for every HTM bond, after any discount or premium has been amortized to date.\n2. **Find the allowance needed: $1,200.** It equals the credit losses expected over the bond's life.\n3. **Compare it with the allowance already there.** The question mentions none, so the entry is for the full **$1,200**, charged to credit loss expense.\n4. **Subtract it.** $96,600 - $1,200 = **$95,400**, the amount reported.\n5. **Set fair value aside.** The $93,000 is only disclosed in the notes.\n\nThe most common mistake is to write the bond down to **$93,000**, as if it were AFS. A close second is to measure the allowance as the drop in fair value: $96,600 - $93,000 = $3,600, which overstates the expense by $2,400. For HTM, the allowance comes from expected payments, never from the market price.",
+          "text": "1. **Start with amortized cost: $96,600.** This is the basis for every HTM bond, after any discount or premium has been amortized to date.\n2. **Find the allowance needed: $1,200.** It equals the credit losses expected over the bond's life.\n3. **Compare it with the allowance already there.** The question mentions none, so the entry is for the full **$1,200**, charged to credit loss expense.\n4. **Subtract it.** $96,600 - $1,200 = **$95,400**, the amount reported.\n5. **Set fair value aside.** The $93,000 is only disclosed in the notes.\n\nAn easy mistake is to write the bond down to **$93,000**, as if it were AFS. A close second is to measure the allowance as the drop in fair value: $96,600 - $93,000 = $3,600, which overstates the expense by $2,400. For HTM, the allowance comes from expected payments, never from the market price.",
           "followups": [
             "What if an $800 allowance already existed?",
             "What if expected losses fall to $900 next year?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-investments.htm-credit-loss-entry.card-plain": 1,
-        "far-investments.htm-credit-loss-entry.card-steps": 2,
+        "far-investments.htm-credit-loss-entry.card-steps": 3,
         "far-investments.htm-credit-loss-entry.card-matters": 2,
         "far-investments.htm-credit-loss-entry.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.afs-discount-bond.card-steps.v2",
+          "id": "far-investments.afs-discount-bond.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Update amortized cost first.** The bond was bought for $90,000, and $1,500 of discount was amortized with interest income: $90,000 + $1,500 = $91,500.\n2. **Compare fair value with that amount.** $95,000 - $91,500 = **$3,500**. This is what the market added beyond the normal climb toward face.\n3. **Record it in OCI.**\n\n```journal\nDr. Investment in AFS securities[a] 3,500\nCr. Unrealized gain on AFS (OCI)[oci] 3,500\n```\n\n4. **Check the balance.** $91,500 + $3,500 = $95,000, which is fair value.\n5. **Check the total rise.** $95,000 - $90,000 = $5,000, made up of $1,500 of interest income and $3,500 of OCI.\n\nThe most common mistake is to subtract the purchase price: $95,000 - $90,000 = **$5,000**. The $1,500 is then counted twice, once as interest and once in OCI, and the bond ends up at $96,500, above fair value.",
+          "text": "1. **Update amortized cost first.** The bond was bought for $90,000, and $1,500 of discount was amortized with interest income: $90,000 + $1,500 = $91,500.\n2. **Compare fair value with that amount.** $95,000 - $91,500 = **$3,500**. This is what the market added beyond the normal climb toward face.\n3. **Record it in OCI.**\n\n```journal\nDr. Investment in AFS securities[a] 3,500\nCr. Unrealized gain on AFS (OCI)[oci] 3,500\n```\n\n4. **Check the balance.** $91,500 + $3,500 = $95,000, which is fair value.\n5. **Check the total rise.** $95,000 - $90,000 = $5,000, made up of $1,500 of interest income and $3,500 of OCI.\n\nAn easy mistake is to subtract the purchase price: $95,000 - $90,000 = **$5,000**. The $1,500 is then counted twice, once as interest and once in OCI, and the bond ends up at $96,500, above fair value.",
           "followups": [
             "What if fair value were only $91,000?",
             "What if this were the bond's second year?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-investments.afs-discount-bond.card-plain": 1,
-        "far-investments.afs-discount-bond.card-steps": 2,
+        "far-investments.afs-discount-bond.card-steps": 3,
         "far-investments.afs-discount-bond.card-matters": 2,
         "far-investments.afs-discount-bond.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-security-sale-gain.card-steps.v2",
+          "id": "far-investments.equity-security-sale-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what Year 1 recorded.** Fair value less cost: $26,000 - $20,000 = $6,000, reported in Year 1 net income.\n2. **Find the carrying amount going into Year 2.** The adjustment raised the investment to $26,000. This is the base for the sale.\n3. **Find the Year 2 gain.** Proceeds less carrying amount: $29,000 - $26,000 = **$3,000**.\n4. **Record the sale.**\n\n```journal\nDr. Cash[a] 29,000\nCr. Investment in equity securities[a] 26,000\nCr. Gain on sale of investments[g] 3,000\n```\n\n5. **Check the total.** $6,000 + $3,000 = $9,000, which equals $29,000 - $20,000, the whole gain over both years.\n\nThe most common mistake is to go back to the original cost: $29,000 - $20,000 = **$9,000**. That counts the $6,000 in both years. It would be the answer for AFS debt, whose Year 1 gain waited in OCI.",
+          "text": "1. **Find what Year 1 recorded.** Fair value less cost: $26,000 - $20,000 = $6,000, reported in Year 1 net income.\n2. **Find the carrying amount going into Year 2.** The adjustment raised the investment to $26,000. This is the base for the sale.\n3. **Find the Year 2 gain.** Proceeds less carrying amount: $29,000 - $26,000 = **$3,000**.\n4. **Record the sale.**\n\n```journal\nDr. Cash[a] 29,000\nCr. Investment in equity securities[a] 26,000\nCr. Gain on sale of investments[g] 3,000\n```\n\n5. **Check the total.** $6,000 + $3,000 = $9,000, which equals $29,000 - $20,000, the whole gain over both years.\n\nAn easy mistake is to go back to the original cost: $29,000 - $20,000 = **$9,000**. That counts the $6,000 in both years. It would be the answer for AFS debt, whose Year 1 gain waited in OCI.",
           "followups": [
             "What if fair value had fallen to $18,000 in Year 1?",
             "What if only half of the shares were sold?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-investments.equity-security-sale-gain.card-plain": 1,
-        "far-investments.equity-security-sale-gain.card-steps": 2,
+        "far-investments.equity-security-sale-gain.card-steps": 3,
         "far-investments.equity-security-sale-gain.card-matters": 2,
         "far-investments.equity-security-sale-gain.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "29d8f5bf7504",
       "answers": [
         {
-          "id": "far-investments.significant-influence.card-detail.v1",
+          "id": "far-investments.significant-influence.card-detail.v2",
           "preset": "card-detail",
-          "text": "There are three positions a stockholder can be in, and each has its own accounting.\n\n- **Little or no say.** The shares are carried at fair value through net income.\n- **Significant influence.** The investor cannot give orders, but its views affect decisions about products, budgets, and dividends. It uses the equity method.\n- **Control,** usually more than 50% of the votes. The investor consolidates the investee.\n\n**What the 20% to 50% range does.** It sets the starting assumption. Owning that much of the *voting* stock normally gives an investor a voice, so influence is presumed. Nonvoting shares do not count toward it.\n\n**What \"rebuttable\" means.** Facts can defeat the presumption. Examples are an investee that successfully resists the investor's influence, or a small group of majority owners that runs the company without regard for its views.\n\n**Below 20%.** Influence is not presumed, but it can be shown, through board seats, for example, or a close business relationship.\n\nSo the percentage tells you who has to be convinced. Within the range, you need evidence *against* influence. Below it, you need evidence *for* it.\n\nAn investor that qualifies for the equity method may elect fair value instead, when it first qualifies.\n\nAn exam question may not stop at the percentage. It gives a number on one side of 20% and a fact that points to the other. When the two disagree, the fact wins.",
+          "text": "There are three positions a stockholder can be in, and each has its own accounting.\n\n- **Little or no say.** The shares are carried at fair value through net income.\n- **Significant influence.** The investor cannot give orders, but its views affect decisions about products, budgets, and dividends. It uses the equity method.\n- **Control,** usually more than 50% of the votes. The investor consolidates the investee.\n\n**What the 20% to 50% range does.** It sets the starting assumption. Owning that much of the *voting* stock normally gives an investor a voice, so influence is presumed. Nonvoting shares do not count toward it.\n\n**What \"rebuttable\" means.** Facts can defeat the presumption. Examples are an investee that successfully resists the investor's influence, or a small group of majority owners that runs the company without regard for its views.\n\n**Below 20%.** Influence is not presumed, but it can be shown, through board seats, for example, or a close business relationship.\n\nSo the percentage tells you who has to be convinced. Within the range, you need evidence *against* influence. Below it, you need evidence *for* it.\n\nAn investor that qualifies for the equity method may elect fair value instead, when it first qualifies.\n\nAn exam question may give a number on one side of 20% and a fact that points to the other. When the two disagree, the fact wins.",
           "followups": [
             "Which facts indicate significant influence?",
             "What does the equity method record as income?",
@@ -958,7 +958,7 @@
         "far-investments.significant-influence.card-plain": 1,
         "far-investments.significant-influence.card-example": 2,
         "far-investments.significant-influence.card-matters": 2,
-        "far-investments.significant-influence.card-detail": 1
+        "far-investments.significant-influence.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-method-carrying-amount.card-steps.v2",
+          "id": "far-investments.equity-method-carrying-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of income.** 25% × $120,000 = **$30,000**. This is the investor's income for the year, and it adds to the investment.\n2. **Find the share of dividends.** 25% × $40,000 = $10,000. This is cash received, and it reduces the investment.\n3. **Roll the investment forward.** $400,000 + $30,000 - $10,000 = **$420,000**.\n4. **Check it another way.** The investee kept $120,000 - $40,000 = $80,000. The investor's share is 25% × $80,000 = $20,000, which is how much the investment rose.\n\nThe most common mistake is to report **$40,000** of income by adding the $10,000 of dividends. Those dividends were paid out of earnings that the investor has already counted. The matching mistake on the balance sheet is to leave the investment at **$430,000** by forgetting to subtract them. If you make one, you usually make both, so check both answers.",
+          "text": "1. **Find the share of income.** 25% × $120,000 = **$30,000**. This is the investor's income for the year, and it adds to the investment.\n2. **Find the share of dividends.** 25% × $40,000 = $10,000. This is cash received, and it reduces the investment.\n3. **Roll the investment forward.** $400,000 + $30,000 - $10,000 = **$420,000**.\n4. **Check it another way.** The investee kept $120,000 - $40,000 = $80,000. The investor's share is 25% × $80,000 = $20,000, which is how much the investment rose.\n\nAn easy mistake is to report **$40,000** of income by adding the $10,000 of dividends. Those dividends were paid out of earnings that the investor has already counted. The matching mistake on the balance sheet is to leave the investment at **$430,000** by forgetting to subtract them. If you make one, you usually make both, so check both answers.",
           "followups": [
             "What if the price paid included an excess for equipment?",
             "What if the dividends were larger than the income?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-investments.equity-method-carrying-amount.card-plain": 1,
-        "far-investments.equity-method-carrying-amount.card-steps": 2,
+        "far-investments.equity-method-carrying-amount.card-steps": 3,
         "far-investments.equity-method-carrying-amount.card-matters": 2,
         "far-investments.equity-method-carrying-amount.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-method-suspended-losses.card-steps.v2",
+          "id": "far-investments.equity-method-suspended-losses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the losses on hold: $25,000.** This is the investor's share of losses after the investment reached zero. It is kept outside the accounts.\n2. **Find this year's share of income: $40,000.** It is already the investor's share, so do not multiply it by the ownership percentage again.\n3. **Set one against the other.** $40,000 - $25,000 = **$15,000**.\n4. **Record what is left.**\n\n```journal\nDr. Investment in investee[a] 15,000\nCr. Equity in earnings of investee[r] 15,000\n```\n\n5. **Update both balances.** The investment is $0 + $15,000 = $15,000, and the losses on hold are zero. Next year's share will be recorded in full.\n\nThe most common mistake is to recognize the full **$40,000**, which overstates income and the investment by $25,000. Another is to record the $25,000 as a loss and the $40,000 as income in separate entries. The net amount is right, but the losses on hold are never recorded at all.",
+          "text": "1. **Find the losses on hold: $25,000.** This is the investor's share of losses after the investment reached zero. It is kept outside the accounts.\n2. **Find this year's share of income: $40,000.** It is already the investor's share, so do not multiply it by the ownership percentage again.\n3. **Set one against the other.** $40,000 - $25,000 = **$15,000**.\n4. **Record what is left.**\n\n```journal\nDr. Investment in investee[a] 15,000\nCr. Equity in earnings of investee[r] 15,000\n```\n\n5. **Update both balances.** The investment is $0 + $15,000 = $15,000, and the losses on hold are zero. Next year's share will be recorded in full.\n\nAn easy mistake is to recognize the full **$40,000**, which overstates income and the investment by $25,000. Another is to record the $25,000 as a loss and the $40,000 as income in separate entries. The net amount is right, but the losses on hold are never recorded at all.",
           "followups": [
             "What if the share of income were exactly $25,000?",
             "What if the share of income were $10,000 for three years?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "far-investments.equity-method-suspended-losses.card-plain": 1,
-        "far-investments.equity-method-suspended-losses.card-steps": 2,
+        "far-investments.equity-method-suspended-losses.card-steps": 3,
         "far-investments.equity-method-suspended-losses.card-matters": 2,
         "far-investments.equity-method-suspended-losses.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-method-entries.card-steps.v2",
+          "id": "far-investments.equity-method-entries.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of earnings.** 30% × $200,000 = **$60,000**.\n2. **Record it.** Debit the investment, because the stake has grown, and credit equity in earnings for $60,000.\n3. **Find the share of dividends.** 30% × $50,000 = **$15,000**.\n4. **Record it.** Debit cash, and credit the investment, because the payout makes the stake smaller.\n5. **Find the net change in the investment.** $60,000 - $15,000 = $45,000.\n6. **Check it.** The investee kept $200,000 - $50,000 = $150,000, and 30% × $150,000 = $45,000.\n\nThe most common mistake is to credit the $15,000 to dividend income. Income then becomes $60,000 + $15,000 = **$75,000**, and the investment ends up $15,000 too high. The other is to use only the dividends and report $15,000 of income, which would be right for a small stake at fair value.",
+          "text": "1. **Find the share of earnings.** 30% × $200,000 = **$60,000**.\n2. **Record it.** Debit the investment, because the stake has grown, and credit equity in earnings for $60,000.\n3. **Find the share of dividends.** 30% × $50,000 = **$15,000**.\n4. **Record it.** Debit cash, and credit the investment, because the payout makes the stake smaller.\n5. **Find the net change in the investment.** $60,000 - $15,000 = $45,000.\n6. **Check it.** The investee kept $200,000 - $50,000 = $150,000, and 30% × $150,000 = $45,000.\n\nAn easy mistake is to credit the $15,000 to dividend income. Income then becomes $60,000 + $15,000 = **$75,000**, and the investment ends up $15,000 too high. Another is to use only the dividends and report $15,000 of income, which would be right for a small stake at fair value.",
           "followups": [
             "What is the ending balance if the stake cost $600,000?",
             "What if the investee earned $200,000 but paid nothing?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "far-investments.equity-method-entries.card-plain": 1,
-        "far-investments.equity-method-entries.card-steps": 2,
+        "far-investments.equity-method-entries.card-steps": 3,
         "far-investments.equity-method-entries.card-matters": 2,
         "far-investments.equity-method-entries.card-detail": 1
       }
@@ -1230,9 +1230,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.investee-oci.card-matters.v3",
+          "id": "far-investments.investee-oci.card-matters.v4",
           "preset": "card-matters",
-          "text": "OCI keeps gains that may reverse apart from what a business has earned. If an investor moved its share into net income, that protection would be lost one step up.\n\nSuppose Bear Co. owns 30% of an insurance company. The insurer earns $1,000,000, and falling interest rates give it a $2,000,000 unrealized gain on its bonds, in OCI. Bear's shares are $300,000 and $600,000.\n\n- **If Bear puts both in equity in earnings,** it reports $900,000 from an investee whose own profit supports $300,000. Net income is overstated by $600,000.\n- **Next year** rates rise and the gain disappears. Bear's income falls sharply, although the insurer sold just as many policies.\n\nInvestors who paid for the $900,000 lose when the shares adjust. A lender whose terms depend on net income was satisfied for the wrong reason.\n\nLeaving the $600,000 out completely is a mistake too. The investment and Bear's equity are understated by that amount, and the investment no longer follows Bear's share of the insurer's net assets. If Bear sells the stake later, it reports a gain that is too large, because it is measured from a carrying amount that was too small.",
+          "text": "OCI keeps gains that may reverse apart from what a business has earned. If an investor moved its share into net income, that protection would be lost one step up.\n\nSuppose Bear Co. owns 30% of an insurance company. The insurer earns $1,000,000, and falling interest rates give it a $2,000,000 unrealized gain on its bonds, in OCI. Bear's shares are $300,000 and $600,000.\n\n- **If Bear puts both in equity in earnings,** it reports $900,000 from an investee whose own profit supports $300,000. Net income is overstated by $600,000.\n- **Next year** rates rise and the gain disappears. Bear's income falls sharply, although the insurer sold just as many policies.\n\nInvestors who paid for the $900,000 lose when the shares adjust. A lender whose terms depend on net income was satisfied for the wrong reason.\n\nLeaving the $600,000 out completely is a mistake too. The investment and Bear's equity are understated by that amount, and the investment no longer follows Bear's share of the insurer's net assets. If Bear sells the stake later, the $600,000 reaches comprehensive income in the year of the sale and not in the year it arose.",
           "followups": [
             "Does Bear's statement of comprehensive income show the $600,000?",
             "What would Bear record for the insurer's dividends?",
@@ -1245,7 +1245,7 @@
       "versions": {
         "far-investments.investee-oci.card-plain": 1,
         "far-investments.investee-oci.card-example": 2,
-        "far-investments.investee-oci.card-matters": 3,
+        "far-investments.investee-oci.card-matters": 4,
         "far-investments.investee-oci.card-detail": 1
       }
     },
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-method-goodwill-computation.card-steps.v2",
+          "id": "far-investments.equity-method-goodwill-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of book value.** 25% × $1,600,000 = $400,000. This is what the stake would cost if the books showed true values.\n2. **Find the total excess.** $500,000 - $400,000 = $100,000.\n3. **Assign it to identifiable assets first.** The equipment is worth $80,000 more, and the investor's share is 25% × $80,000 = $20,000.\n4. **Call the rest goodwill.** $100,000 - $20,000 = **$80,000**.\n5. **Amortize the equipment part.** $20,000 ÷ 10 years = **$2,000 a year**. The goodwill has no amortization.\n6. **Check that the parts add up to the price.** $400,000 + $20,000 + $80,000 = $500,000.\n\nThe most common mistake is to use the full $80,000 equipment difference in step 3. That leaves goodwill of **$20,000** and amortization of **$8,000** a year, both wrong. The other is to amortize the whole excess, $100,000 ÷ 10 = $10,000 a year, as if goodwill wore out with the equipment.",
+          "text": "1. **Find the share of book value.** 25% × $1,600,000 = $400,000. This is what the stake would cost if the books showed true values.\n2. **Find the total excess.** $500,000 - $400,000 = $100,000.\n3. **Assign it to identifiable assets first.** The equipment is worth $80,000 more, and the investor's share is 25% × $80,000 = $20,000.\n4. **Call the rest goodwill.** $100,000 - $20,000 = **$80,000**.\n5. **Amortize the equipment part.** $20,000 ÷ 10 years = **$2,000 a year**. The goodwill has no amortization.\n6. **Check that the parts add up to the price.** $400,000 + $20,000 + $80,000 = $500,000.\n\nAn easy mistake is to use the full $80,000 equipment difference in step 3. That leaves goodwill of **$20,000** and amortization of **$8,000** a year, both wrong. Another is to amortize the whole excess, $100,000 ÷ 10 = $10,000 a year, as if goodwill wore out with the equipment.",
           "followups": [
             "What entry records the $2,000?",
             "What if the equipment had 5 years left?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "far-investments.equity-method-goodwill-computation.card-plain": 1,
-        "far-investments.equity-method-goodwill-computation.card-steps": 2,
+        "far-investments.equity-method-goodwill-computation.card-steps": 3,
         "far-investments.equity-method-goodwill-computation.card-matters": 2,
         "far-investments.equity-method-goodwill-computation.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-method-income-with-excess.card-steps.v2",
+          "id": "far-investments.equity-method-income-with-excess.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of net income.** 30% × $200,000 = $60,000. Dividends, if there were any, would not enter here.\n2. **Find the yearly cost of the building excess.** $60,000 ÷ 10 years = $6,000. The investee's own depreciation leaves this out. The $60,000 is already the investor's share, so do not multiply it by 30% again.\n3. **Decide about goodwill.** It is not amortized, so the $90,000 takes nothing away.\n4. **Subtract.** $60,000 - $6,000 = **$54,000**.\n5. **Record both parts.**\n\n```journal\nDr. Investment in investee[a] 60,000\nCr. Equity in earnings of investee[r] 60,000\n```\n\n```journal\nDr. Equity in earnings of investee[r] 6,000\nCr. Investment in investee[a] 6,000\n```\n\nThe most common mistake is to amortize the goodwill too. Another $90,000 ÷ 10 = $9,000 comes off, which gives **$45,000**. The other is to stop after step 1 and report $60,000, which ignores the price paid for the building.",
+          "text": "1. **Find the share of net income.** 30% × $200,000 = $60,000. Dividends, if there were any, would not enter here.\n2. **Find the yearly cost of the building excess.** $60,000 ÷ 10 years = $6,000. The investee's own depreciation leaves this out. The $60,000 is already the investor's share, so do not multiply it by 30% again.\n3. **Decide about goodwill.** It is not amortized, so the $90,000 takes nothing away.\n4. **Subtract.** $60,000 - $6,000 = **$54,000**.\n5. **Record both parts.**\n\n```journal\nDr. Investment in investee[a] 60,000\nCr. Equity in earnings of investee[r] 60,000\n```\n\n```journal\nDr. Equity in earnings of investee[r] 6,000\nCr. Investment in investee[a] 6,000\n```\n\nAn easy mistake is to amortize the goodwill too. Another $90,000 ÷ 10 = $9,000 comes off, which gives **$45,000**. Another is to stop after step 1 and report $60,000, which ignores the price paid for the building.",
           "followups": [
             "What if the investee paid $50,000 of dividends?",
             "What if part of the excess were for inventory?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "far-investments.equity-method-income-with-excess.card-plain": 1,
-        "far-investments.equity-method-income-with-excess.card-steps": 2,
+        "far-investments.equity-method-income-with-excess.card-steps": 3,
         "far-investments.equity-method-income-with-excess.card-matters": 2,
         "far-investments.equity-method-income-with-excess.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.equity-method-intra-entity-profit.card-steps.v2",
+          "id": "far-investments.equity-method-intra-entity-profit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with profit, not price.** The question gives $50,000 of profit. If it gave a price and a cost, you would subtract first.\n2. **Keep the part on goods still unsold.** $50,000 × 50% = $25,000. The other half has reached outside customers.\n3. **Take the investor's share.** $25,000 × 40% = **$10,000**.\n4. **Eliminate it.**\n\n```journal\nDr. Equity in earnings of investee[r] 10,000\nCr. Investment in investee[a] 10,000\n```\n\n5. **Next year, reverse the entry** when the goods are resold: debit the investment and credit equity in earnings for $10,000.\n\nThe most common mistake is to eliminate the whole **$25,000**, as if Koala owned all of the investee. The next is to take 40% of the full $50,000, which gives **$20,000** and holds back profit on goods that customers have already bought.",
+          "text": "1. **Start with profit, not price.** The question gives $50,000 of profit. If it gave a price and a cost, you would subtract first.\n2. **Keep the part on goods still unsold.** $50,000 × 50% = $25,000. The other half has reached outside customers.\n3. **Take the investor's share.** $25,000 × 40% = **$10,000**.\n4. **Eliminate it.**\n\n```journal\nDr. Equity in earnings of investee[r] 10,000\nCr. Investment in investee[a] 10,000\n```\n\n5. **Next year, reverse the entry** when the goods are resold: debit the investment and credit equity in earnings for $10,000.\n\nAn easy mistake is to eliminate the whole **$25,000**, as if Koala owned all of the investee. The next is to take 40% of the full $50,000, which gives **$20,000** and holds back profit on goods that customers have already bought.",
           "followups": [
             "What if a quarter of the goods were unsold?",
             "What if the investee sold the goods to Koala?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "far-investments.equity-method-intra-entity-profit.card-plain": 1,
-        "far-investments.equity-method-intra-entity-profit.card-steps": 2,
+        "far-investments.equity-method-intra-entity-profit.card-steps": 3,
         "far-investments.equity-method-intra-entity-profit.card-matters": 2,
         "far-investments.equity-method-intra-entity-profit.card-detail": 1
       }
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.selling-equity-method-shares.card-steps.v2",
+          "id": "far-investments.selling-equity-method-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bring the investment up to the sale date.** $300,000 + $20,000 = $320,000. The $20,000 is credited to equity in earnings.\n2. **Find the carrying amount of the shares sold.** Half were sold, so half of the account goes: $320,000 × 50% = $160,000.\n3. **Find the gain.** $175,000 - $160,000 = **$15,000**.\n4. **Record the sale.**\n\n```journal\nDr. Cash[a] 175,000\nCr. Investment in investee[a] 160,000\nCr. Gain on sale of investments[g] 15,000\n```\n\n5. **Check the balance left.** $320,000 - $160,000 = $160,000 for the half that was kept.\n\nThe most common mistake is to skip step 1. Half of $300,000 is $150,000, which gives a gain of $175,000 - $150,000 = **$25,000**. The extra $10,000 is the sold half's share of three months' earnings, and it belongs in equity in earnings.",
+          "text": "1. **Bring the investment up to the sale date.** $300,000 + $20,000 = $320,000. The $20,000 is credited to equity in earnings.\n2. **Find the carrying amount of the shares sold.** Half were sold, so half of the account goes: $320,000 × 50% = $160,000.\n3. **Find the gain.** $175,000 - $160,000 = **$15,000**.\n4. **Record the sale.**\n\n```journal\nDr. Cash[a] 175,000\nCr. Investment in investee[a] 160,000\nCr. Gain on sale of investments[g] 15,000\n```\n\n5. **Check the balance left.** $320,000 - $160,000 = $160,000 for the half that was kept.\n\nAn easy mistake is to skip step 1. Half of $300,000 is $150,000, which gives a gain of $175,000 - $150,000 = **$25,000**. The extra $10,000 is the sold half's share of three months' earnings, and it belongs in equity in earnings.",
           "followups": [
             "What if the investor sold a quarter of its shares?",
             "What if the sale price were $150,000?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "far-investments.selling-equity-method-shares.card-plain": 1,
-        "far-investments.selling-equity-method-shares.card-steps": 2,
+        "far-investments.selling-equity-method-shares.card-steps": 3,
         "far-investments.selling-equity-method-shares.card-matters": 2,
         "far-investments.selling-equity-method-shares.card-detail": 1
       }
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-investments.same-facts-two-methods.card-steps.v2",
+          "id": "far-investments.same-facts-two-methods.card-steps.v3",
           "preset": "card-steps",
-          "text": "**10% stake, fair value through net income**\n\n1. Dividends: 10% × $40,000 = $4,000. They are income, because no share of the earnings was recorded.\n2. Unrealized gain: $9,000, as given for the investor's stake.\n3. Income: $4,000 + $9,000 = **$13,000**. The investee's $100,000 is not used.\n\n**30% stake, equity method**\n\n1. Share of net income: 30% × $100,000 = **$30,000**. This is all of the income.\n2. Dividends: 30% × $40,000 = $12,000. They reduce the investment.\n3. The $9,000 rise in value is not recorded.\n\nThe most common mistakes borrow a piece from the other method. For the 30% owner, adding the dividends gives **$42,000**, and adding the rise in value gives **$39,000**. For the 10% owner, using a share of net income gives **$10,000**. Choose the method first, and then cross out the facts it does not use.",
+          "text": "**10% stake, fair value through net income**\n\n1. Dividends: 10% × $40,000 = $4,000. They are income, because no share of the earnings was recorded.\n2. Unrealized gain: $9,000, as given for the investor's stake.\n3. Income: $4,000 + $9,000 = **$13,000**. The investee's $100,000 is not used.\n\n**30% stake, equity method**\n\n1. Share of net income: 30% × $100,000 = **$30,000**. This is all of the income.\n2. Dividends: 30% × $40,000 = $12,000. They reduce the investment.\n3. The $9,000 rise in value is not recorded.\n\nThe mistakes to watch for borrow a piece from the other method. For the 30% owner, adding the dividends gives **$42,000**, and adding the rise in value gives **$39,000**. For the 10% owner, using a share of net income gives **$10,000**. Choose the method first, and then cross out the facts it does not use.",
           "followups": [
             "What are the entries for each owner?",
             "What if the stake's value had fallen by $9,000?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "far-investments.same-facts-two-methods.card-plain": 1,
-        "far-investments.same-facts-two-methods.card-steps": 2,
+        "far-investments.same-facts-two-methods.card-steps": 3,
         "far-investments.same-facts-two-methods.card-matters": 2,
         "far-investments.same-facts-two-methods.card-detail": 1
       }

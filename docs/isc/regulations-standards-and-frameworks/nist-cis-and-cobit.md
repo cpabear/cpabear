@@ -259,7 +259,7 @@ The CSF states outcomes, and NIST supplements it with online resources. Informat
 
 ## NIST Privacy Framework {/* #nist-privacy-framework */}
 
-The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0, issued in January 2020, is the current final version; a draft version 1.1 released for comment in April 2025 is not final.
+The **NIST Privacy Framework** is a voluntary tool for managing privacy risk as part of enterprise risk management. Version 1.0 was issued in January 2020. NIST released version 1.1 in final form on December 8, 2026; it keeps the five Core Functions and calls the other two parts Organizational Profiles and Tiers, as the CSF does. The 2027 Blueprint uses version 1.0's names, so study those.
 
 The framework's starting point is the overlap between privacy and cybersecurity. Cybersecurity risk comes from threats to the confidentiality, integrity, or availability of systems and data. Privacy risk comes from **data processing** that causes problems for individuals, such as surveillance, discrimination, or loss of trust. The two overlap in **cybersecurity-related privacy events**, such as a breach exposing personal data. But privacy risk can arise without any security failure: data processed exactly as designed can still harm the people it describes.
 

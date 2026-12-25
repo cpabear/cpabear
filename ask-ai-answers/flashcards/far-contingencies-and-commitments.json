@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.likelihood-categories.card-matters.v2",
+          "id": "far-contingencies-and-commitments.likelihood-categories.card-matters.v3",
           "preset": "card-matters",
-          "text": "The category decides where a reader meets the bad news: in the numbers, in a note, or nowhere. A one-step mistake can therefore remove a large loss from sight.\n\nSuppose Grizzly Inc. faces a $600,000 claim, and its lawyer says that a loss is probable.\n\n- **Grizzly calls it reasonably possible.** Income is overstated and liabilities are understated by $600,000. A careful reader can still find the matter in the notes.\n- **Grizzly calls it remote.** The numbers are wrong by the same amount, and now there is no note either. A lender learns about the claim when the check is written.\n\nThe pressure is always toward a lower category, since it makes this year look better. Because ASC 450 gives no percentage, a manager can say that the words are open to opinion. That is why the company should be able to show what its judgment rests on, usually its lawyer's assessment, and why auditors ask counsel directly.\n\nMoving a claim up too far does harm as well. If every reasonably possible claim were accrued, income would carry losses that will mostly never be paid, and investors might sell a sound company's shares. The middle category exists so that a real but unlikely loss can be reported in words without distorting the figures.",
+          "text": "The category decides where a reader meets the bad news: in the numbers, in a note, or nowhere. A one-step mistake can therefore remove a large loss from sight.\n\nSuppose Grizzly Inc. faces a $600,000 claim, and its lawyer says that a loss is probable.\n\n- **Grizzly calls it reasonably possible.** Income is overstated and liabilities are understated by $600,000. A careful reader can still find the matter in the notes.\n- **Grizzly calls it remote.** The numbers are wrong by the same amount, and now there is no note either. A lender learns about the claim when the check is written.\n\nThe pressure is often toward a lower category, since it makes this year look better. Because ASC 450 gives no percentage, a manager can say that the words are open to opinion. That is why the company should be able to show what its judgment rests on, usually its lawyer's assessment, and why auditors ask counsel directly.\n\nMoving a claim up too far does harm as well. If every reasonably possible claim were accrued, income would carry losses that will mostly never be paid, and investors might sell a sound company's shares. The middle category exists so that a real but unlikely loss can be reported in words without distorting the figures.",
           "followups": [
             "How does \"reasonably certain\" differ from probable?",
             "What must the note about a reasonably possible loss include?",
@@ -141,7 +141,7 @@
       "versions": {
         "far-contingencies-and-commitments.likelihood-categories.card-plain": 1,
         "far-contingencies-and-commitments.likelihood-categories.card-example": 3,
-        "far-contingencies-and-commitments.likelihood-categories.card-matters": 2,
+        "far-contingencies-and-commitments.likelihood-categories.card-matters": 3,
         "far-contingencies-and-commitments.likelihood-categories.card-detail": 1
       }
     },
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.range-no-best-estimate.card-steps.v2",
+          "id": "far-contingencies-and-commitments.range-no-best-estimate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the likelihood.** The loss is probable, and a range counts as a reasonable estimate. Both conditions are met, so something must be accrued.\n2. **Look for a best estimate.** There is none. No amount in the range is better than another, so the fallback rule applies.\n3. **Accrue the minimum.** That is **$300,000**, debited to Litigation loss and credited to Litigation liability. Income falls by $300,000.\n4. **Find the exposure above the accrual.** $700,000 - $300,000 = **$400,000**. The note reports it as a reasonably possible additional loss.\n5. **Check the total.** $300,000 accrued + $400,000 disclosed = $700,000, the top of the range. Nothing is counted twice or left out.\n\nThe mistake that most often gives a wrong amount is the midpoint: ($300,000 + $700,000) ÷ 2 = $500,000. That overstates the loss and the liability by $200,000.\n\nA second slip is in the note. Disclosing $700,000 as the additional loss counts the first $300,000 twice, because it is already in the accrual, and suggests a worst case of $1,000,000.",
+          "text": "1. **Check the likelihood.** The loss is probable, and a range counts as a reasonable estimate. Both conditions are met, so something must be accrued.\n2. **Look for a best estimate.** There is none. No amount in the range is better than another, so the fallback rule applies.\n3. **Accrue the minimum.** That is **$300,000**, debited to Litigation loss and credited to Litigation liability. Income falls by $300,000.\n4. **Find the exposure above the accrual.** $700,000 - $300,000 = **$400,000**. The note reports it as a reasonably possible additional loss.\n5. **Check the total.** $300,000 accrued + $400,000 disclosed = $700,000, the top of the range. Nothing is counted twice or left out.\n\nAn easy mistake is the midpoint: ($300,000 + $700,000) ÷ 2 = $500,000. That overstates the loss and the liability by $200,000.\n\nA second slip is in the note. Disclosing $700,000 as the additional loss counts the first $300,000 twice, because it is already in the accrual, and suggests a worst case of $1,000,000.",
           "followups": [
             "What if the case settles for $450,000 before issuance?",
             "What if counsel names $600,000 as most likely?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.range-no-best-estimate.card-plain": 1,
-        "far-contingencies-and-commitments.range-no-best-estimate.card-steps": 2,
+        "far-contingencies-and-commitments.range-no-best-estimate.card-steps": 3,
         "far-contingencies-and-commitments.range-no-best-estimate.card-matters": 2,
         "far-contingencies-and-commitments.range-no-best-estimate.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.range-with-best-estimate.card-steps.v2",
+          "id": "far-contingencies-and-commitments.range-with-best-estimate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that an accrual is needed.** The loss is probable, and counsel can estimate it. Both conditions are met.\n2. **Look for a best estimate.** Counsel names $250,000 as most likely, so accrue **$250,000**:\n\n```journal\nDr. Litigation loss[lo] 250,000\nCr. Litigation liability[l] 250,000\n```\n\n3. **Measure the exposure above the accrual.** Go from the accrual to the top of the range: $400,000 - $250,000 = **$150,000**. The note reports it as a reasonably possible additional loss.\n4. **Check the total.** $250,000 accrued + $150,000 disclosed = $400,000, the most counsel expects the case to cost.\n\nThe $100,000 minimum plays no part in either answer.\n\nThe mistake that most often gives a wrong amount is accruing it anyway, because \"accrue the minimum\" is the rule people remember. That gives a $100,000 loss, which is $150,000 too low, and a disclosure of $400,000 - $100,000 = $300,000, which is $150,000 too high. The minimum applies only when no amount in the range is a better estimate than another.",
+          "text": "1. **Confirm that an accrual is needed.** The loss is probable, and counsel can estimate it. Both conditions are met.\n2. **Look for a best estimate.** Counsel names $250,000 as most likely, so accrue **$250,000**:\n\n```journal\nDr. Litigation loss[lo] 250,000\nCr. Litigation liability[l] 250,000\n```\n\n3. **Measure the exposure above the accrual.** Go from the accrual to the top of the range: $400,000 - $250,000 = **$150,000**. The note reports it as a reasonably possible additional loss.\n4. **Check the total.** $250,000 accrued + $150,000 disclosed = $400,000, the most counsel expects the case to cost.\n\nThe $100,000 minimum plays no part in either answer.\n\nAn easy mistake is accruing it anyway, because \"accrue the minimum\" is the rule people remember. That gives a $100,000 loss, which is $150,000 too low, and a disclosure of $400,000 - $100,000 = $300,000, which is $150,000 too high. The minimum applies only when no amount in the range is a better estimate than another.",
           "followups": [
             "What if the case settles for $200,000 next year?",
             "What if no amount were most likely?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.range-with-best-estimate.card-plain": 1,
-        "far-contingencies-and-commitments.range-with-best-estimate.card-steps": 2,
+        "far-contingencies-and-commitments.range-with-best-estimate.card-steps": 3,
         "far-contingencies-and-commitments.range-with-best-estimate.card-matters": 2,
         "far-contingencies-and-commitments.range-with-best-estimate.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-steps.v2",
+          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Place the event in time.** The heaters were sold before year-end, so the condition existed on the balance sheet date.\n2. **Ask whether claims will be made.** That is probable, so the matter goes on to the usual test. If the answer were no, the work would stop here at $0.\n3. **Ask whether a loss is probable and estimable.** It is, at $125 a heater.\n4. **Compute the loss.** 400 heaters × $125 = **$50,000**.\n5. **Record it at year-end:**\n\n```journal\nDr. Product defect loss[lo] 50,000\nCr. Estimated product defect liability[l] 50,000\n```\n\nIncome falls by $50,000 this year, and next year's repairs reduce the liability rather than next year's income.\n\nThe mistake that most often gives a wrong amount is counting complaints instead of heaters. None have come in, so 0 × $125 = $0, and income is overstated by $50,000. What enters the computation is the number of repairs the company expects to pay for, whether or not anyone has asked yet. If it expected to repair only 300 heaters, the accrual would be 300 × $125 = $37,500.",
+          "text": "1. **Place the event in time.** The heaters were sold before year-end, so the condition existed on the balance sheet date.\n2. **Ask whether claims will be made.** That is probable, so the matter goes on to the usual test. If the answer were no, the work would stop here at $0.\n3. **Ask whether a loss is probable and estimable.** It is, at $125 a heater.\n4. **Compute the loss.** 400 heaters × $125 = **$50,000**.\n5. **Record it at year-end:**\n\n```journal\nDr. Product defect loss[lo] 50,000\nCr. Estimated product defect liability[l] 50,000\n```\n\nIncome falls by $50,000 this year, and next year's repairs reduce the liability rather than next year's income.\n\nAn easy mistake is counting complaints instead of heaters. None have come in, so 0 × $125 = $0, and income is overstated by $50,000. What enters the computation is the number of repairs the company expects to pay for, whether or not anyone has asked yet. If it expected to repair only 300 heaters, the accrual would be 300 × $125 = $37,500.",
           "followups": [
             "What if repairs cost $100 to $150 each?",
             "What if the parts supplier will reimburse the company?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.unasserted-defect-claims.card-plain": 1,
-        "far-contingencies-and-commitments.unasserted-defect-claims.card-steps": 2,
+        "far-contingencies-and-commitments.unasserted-defect-claims.card-steps": 3,
         "far-contingencies-and-commitments.unasserted-defect-claims.card-matters": 3,
         "far-contingencies-and-commitments.unasserted-defect-claims.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-recovery-gross.card-steps.v2",
+          "id": "far-contingencies-and-commitments.insurance-recovery-gross.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record the loss as if there were no insurance.** It is probable and estimated at $500,000.\n\n```journal\nDr. Litigation loss[lo] 500,000\nCr. Litigation liability[l] 500,000\n```\n\n2. **Measure the recovery.** The policy pays above the deductible: $500,000 - $100,000 = **$400,000**.\n3. **Test the recovery.** The insurer accepted the claim, so it is probable, and $400,000 is not more than the $500,000 loss. Record all of it as an asset.\n\n```journal\nDr. Insurance receivable[a] 400,000\nCr. Litigation loss[lo] 400,000\n```\n\n4. **Find the net expense.** $500,000 - $400,000 = $100,000, which equals the deductible.\n5. **Read the balance sheet.** A **$500,000** liability and a **$400,000** receivable, on separate lines.\n\nThe mistake that most often gives a wrong amount is netting the two into a single $100,000 liability. The income statement still shows the right $100,000, so the slip is easy to miss. But assets and liabilities are each $400,000 too low. Subtract the recovery from the loss, never from the liability.",
+          "text": "1. **Record the loss as if there were no insurance.** It is probable and estimated at $500,000.\n\n```journal\nDr. Litigation loss[lo] 500,000\nCr. Litigation liability[l] 500,000\n```\n\n2. **Measure the recovery.** The policy pays above the deductible: $500,000 - $100,000 = **$400,000**.\n3. **Test the recovery.** The insurer accepted the claim, so it is probable, and $400,000 is not more than the $500,000 loss. Record all of it as an asset.\n\n```journal\nDr. Insurance receivable[a] 400,000\nCr. Litigation loss[lo] 400,000\n```\n\n4. **Find the net expense.** $500,000 - $400,000 = $100,000, which equals the deductible.\n5. **Read the balance sheet.** A **$500,000** liability and a **$400,000** receivable, on separate lines.\n\nAn easy mistake is netting the two into a single $100,000 liability. The income statement still shows the right $100,000, so the slip is easy to miss. But assets and liabilities are each $400,000 too low. Subtract the recovery from the loss, never from the liability.",
           "followups": [
             "What if the final judgment is $450,000?",
             "What entry records the insurer's payment?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.insurance-recovery-gross.card-plain": 1,
-        "far-contingencies-and-commitments.insurance-recovery-gross.card-steps": 2,
+        "far-contingencies-and-commitments.insurance-recovery-gross.card-steps": 3,
         "far-contingencies-and-commitments.insurance-recovery-gross.card-matters": 2,
         "far-contingencies-and-commitments.insurance-recovery-gross.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.settlement-after-issuance.card-steps.v2",
+          "id": "far-contingencies-and-commitments.settlement-after-issuance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the liability.** The obligation recorded in Year 1 is being settled, so debit Litigation liability for its full balance, $150,000.\n2. **Record the payment.** Credit Cash for what was paid, $190,000.\n3. **Find the amount never accrued.** $190,000 - $150,000 = **$40,000**.\n4. **Place it.** The new information came after issuance, so the $40,000 is a change in estimate, debited to Litigation loss in Year 2.\n5. **Check both ways.** Debits of $150,000 + $40,000 equal the $190,000 credit. Over the two years, the losses are $150,000 + $40,000 = $190,000, exactly what the case cost.\n\nThe mistake that most often gives a wrong amount is charging the whole $190,000 to Year 2. That counts the first $150,000 twice, for a two-year loss of $340,000, and leaves a $150,000 liability on the books for a case that is over.\n\nThe other slip is to restate Year 1 for the $40,000. The amount is right but the year is wrong, since nothing available when the statements were prepared pointed to $190,000.",
+          "text": "1. **Remove the liability.** The obligation recorded in Year 1 is being settled, so debit Litigation liability for its full balance, $150,000.\n2. **Record the payment.** Credit Cash for what was paid, $190,000.\n3. **Find the amount never accrued.** $190,000 - $150,000 = **$40,000**.\n4. **Place it.** The new information came after issuance, so the $40,000 is a change in estimate, debited to Litigation loss in Year 2.\n5. **Check both ways.** Debits of $150,000 + $40,000 equal the $190,000 credit. Over the two years, the losses are $150,000 + $40,000 = $190,000, exactly what the case cost.\n\nAn easy mistake is charging the whole $190,000 to Year 2. That counts the first $150,000 twice, for a two-year loss of $340,000, and leaves a $150,000 liability on the books for a case that is over.\n\nAnother slip is to restate Year 1 for the $40,000. The amount is right but the year is wrong, since nothing available when the statements were prepared pointed to $190,000.",
           "followups": [
             "What would the entry be for a $120,000 settlement?",
             "What if the settlement were agreed but not yet paid?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.settlement-after-issuance.card-plain": 1,
-        "far-contingencies-and-commitments.settlement-after-issuance.card-steps": 2,
+        "far-contingencies-and-commitments.settlement-after-issuance.card-steps": 3,
         "far-contingencies-and-commitments.settlement-after-issuance.card-matters": 2,
         "far-contingencies-and-commitments.settlement-after-issuance.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-example.v2",
+          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. opens a landfill on January 1, Year 1. The law requires it to cap the site when it closes in 20 years.\n\n**At opening.** The duty comes from normal use, so it is an asset retirement obligation. Its fair value is $700,000:\n\n```journal\nDr. Landfill[a] 700,000\nCr. Asset retirement obligation[l] 700,000\n```\n\nNo expense yet. Depreciation then adds $700,000 ÷ 20 = $35,000 to each year's expense, and accretion on the liability adds a little more.\n\n**In Year 6.** A crew tears the liner, and waste reaches a stream. Cleanup will probably cost $300,000. That is improper operation, so it is a remediation liability:\n\n```journal\nDr. Environmental remediation expense[x] 300,000\nCr. Environmental remediation liability[l] 300,000\n```\n\nThe whole $300,000 hits Year 6, and the landfill's cost does not change.\n\n**Change one fact.** The liner never tears, but in Year 6 the state tightens its rules so that every landfill must have a thicker cap at closing. No one did anything wrong. The extra cost still comes from retiring the asset in the ordinary way, so it adds to the asset retirement obligation and to the landfill's cost, not to expense.",
+          "text": "Grizzly Inc. opens a landfill on January 1, Year 1. The law requires it to cap the site when it closes in 20 years.\n\n**At opening.** The duty comes from normal use, so it is an asset retirement obligation. Its fair value is $700,000:\n\n```journal\nDr. Landfill[a] 700,000\nCr. Asset retirement obligation[l] 700,000\n```\n\nNo expense yet. Depreciation then adds $700,000 ÷ 20 = $35,000 to each year's expense, and accretion on the liability is a further expense.\n\n**In Year 6.** A crew tears the liner, and waste reaches a stream. Cleanup will probably cost $300,000. That is improper operation, so it is a remediation liability:\n\n```journal\nDr. Environmental remediation expense[x] 300,000\nCr. Environmental remediation liability[l] 300,000\n```\n\nThe whole $300,000 hits Year 6, and the landfill's cost does not change.\n\n**Change one fact.** The liner never tears, but in Year 6 the state tightens its rules so that every landfill must have a thicker cap at closing. No one did anything wrong. The extra cost still comes from retiring the asset in the ordinary way, so it adds to the asset retirement obligation and to the landfill's cost, not to expense.",
           "followups": [
             "What if insurance covers the torn liner?",
             "What if the cap ends up costing more than expected?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.remediation-vs-aro.card-plain": 2,
-        "far-contingencies-and-commitments.remediation-vs-aro.card-example": 2,
+        "far-contingencies-and-commitments.remediation-vs-aro.card-example": 3,
         "far-contingencies-and-commitments.remediation-vs-aro.card-matters": 3,
         "far-contingencies-and-commitments.remediation-vs-aro.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-fee.card-steps.v2",
+          "id": "far-contingencies-and-commitments.guarantee-fee.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record the promise at fair value.** In an arm's-length deal, the fee is the fair value, so the liability starts at $40,000. Debit Cash and credit Guarantee liability.\n2. **Find one year's share.** Bear is released from risk evenly over four years: $40,000 ÷ 4 = $10,000.\n3. **Record Year 1's release from risk:**\n\n```journal\nDr. Guarantee liability[l] 10,000\nCr. Guarantee fee income[r] 10,000\n```\n\n4. **Find the ending liability.** $40,000 - $10,000 = **$30,000**.\n5. **Check it from the other end.** Three years of standing ready are left: 3 × $10,000 = $30,000.\n\nThe same pattern gives $20,000 after Year 2, $10,000 after Year 3, and $0 when the loan matures.\n\nThe mistake that most often gives a wrong amount is treating the fee as earned when it is collected. That puts $40,000 in Year 1 income, $30,000 too much, and leaves a $0 liability with three years of risk still to run. Leaving the liability at $40,000 until the loan is repaid is wrong too, because Bear has already carried a year of the risk.",
+          "text": "1. **Record the promise at fair value.** In an arm's-length deal, the fee is the fair value, so the liability starts at $40,000. Debit Cash and credit Guarantee liability.\n2. **Find one year's share.** Bear is released from risk evenly over four years: $40,000 ÷ 4 = $10,000.\n3. **Record Year 1's release from risk:**\n\n```journal\nDr. Guarantee liability[l] 10,000\nCr. Guarantee fee income[r] 10,000\n```\n\n4. **Find the ending liability.** $40,000 - $10,000 = **$30,000**.\n5. **Check it from the other end.** Three years of standing ready are left: 3 × $10,000 = $30,000.\n\nThe same pattern gives $20,000 after Year 2, $10,000 after Year 3, and $0 when the loan matures.\n\nAn easy mistake is treating the fee as earned when it is collected. That puts $40,000 in Year 1 income, $30,000 too much, and leaves a $0 liability with three years of risk still to run. Leaving the liability at $40,000 until the loan is repaid is wrong too, because Bear has already carried a year of the risk.",
           "followups": [
             "How would a mid-year start change Year 1 income?",
             "What if the fee were collected in yearly installments?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.guarantee-fee.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-fee.card-steps": 2,
+        "far-contingencies-and-commitments.guarantee-fee.card-steps": 3,
         "far-contingencies-and-commitments.guarantee-fee.card-matters": 2,
         "far-contingencies-and-commitments.guarantee-fee.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "90c8b736c6ce",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-detail.v1",
+          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "The buyer paid $800,000 for two things: the division and the seller's promise to back its bank loan. The seller has delivered the first and still owes the second, so the proceeds have to be split.\n\n**The guarantee comes first, at fair value.** $25,000 is what a similar standalone guarantee would cost in an arm's-length deal. It is credited to a liability, because the seller must stand ready to pay for as long as the loan runs.\n\n**The rest is the price of the division.** $800,000 - $25,000 = $775,000 is compared with the $600,000 carrying amount, for a gain of $175,000.\n\nThe credit is always to the guarantee liability. What changes from case to case is the debit:\n\n- Standalone for a fee: cash or a receivable.\n- Part of a sale: some of the sale proceeds, which reduces the gain.\n- Standalone for nothing, to an unrelated party: expense.\n\nSo there is no expense here. The seller was paid for the promise, only not in a separate check.\n\nThe $25,000 is not lost to income. It is credited to income over time, as the seller is released from risk. The seller also discloses the guarantee, with the maximum potential payment.\n\nAn exam question may add the buyer's loan amount. It does not enter the entry. It is the figure for the note, and using it in place of the $25,000 fair value is a favorite wrong answer.",
+          "text": "The buyer paid $800,000 for two things: the division and the seller's promise to back its bank loan. The seller has delivered the first and still owes the second, so the proceeds have to be split.\n\n**The guarantee comes first, at fair value.** $25,000 is what a similar standalone guarantee would cost in an arm's-length deal. It is credited to a liability, because the seller must stand ready to pay for as long as the loan runs.\n\n**The rest is the price of the division.** $800,000 - $25,000 = $775,000 is compared with the $600,000 carrying amount, for a gain of $175,000.\n\nThe credit is always to the guarantee liability. What changes from case to case is the debit:\n\n- Standalone for a fee: cash or a receivable.\n- Part of a sale: some of the sale proceeds, which reduces the gain.\n- Standalone for nothing, to an unrelated party: expense.\n\nSo there is no expense here. The seller was paid for the promise, only not in a separate check.\n\nThe $25,000 is not lost to income. It is credited to income over time, as the seller is released from risk. The seller also discloses the guarantee, with the maximum potential payment.\n\nAn exam question may add the buyer's loan amount. It does not enter the entry. It is the figure for the note, and using it in place of the $25,000 fair value is a wrong answer to watch for.",
           "followups": [
             "When is the guarantee liability fully removed?",
             "How does a seller estimate the guarantee's fair value?",
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-steps.v2",
+          "id": "far-contingencies-and-commitments.guarantee-in-a-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with what came in.** Debit Cash for $800,000.\n2. **Take out the promise.** The guarantee's fair value, $25,000, is a liability. That leaves $800,000 - $25,000 = $775,000 for the division.\n3. **Remove the division.** Credit its net assets at their carrying amount, $600,000.\n4. **Compute the gain.** $775,000 - $600,000 = **$175,000**.\n5. **Check the entry.** Credits of $600,000 + $25,000 + $175,000 = $800,000, equal to the debit.\n\nThe mistake that most often gives a wrong amount is comparing the full cash price with the carrying amount: $800,000 - $600,000 = $200,000. That treats the promise as free and overstates the gain by $25,000.\n\nA second slip starts from the right idea and puts the $25,000 in the wrong place. Debiting an expense for it and still showing a $200,000 gain gives the same net income, but it reports a cost the seller never had. The promise was paid for out of the sale price, so it belongs in the measurement of the gain.",
+          "text": "1. **Start with what came in.** Debit Cash for $800,000.\n2. **Take out the promise.** The guarantee's fair value, $25,000, is a liability. That leaves $800,000 - $25,000 = $775,000 for the division.\n3. **Remove the division.** Credit its net assets at their carrying amount, $600,000.\n4. **Compute the gain.** $775,000 - $600,000 = **$175,000**.\n5. **Check the entry.** Credits of $600,000 + $25,000 + $175,000 = $800,000, equal to the debit.\n\nAn easy mistake is comparing the full cash price with the carrying amount: $800,000 - $600,000 = $200,000. That treats the promise as free and overstates the gain by $25,000.\n\nA second slip starts from the right idea and puts the $25,000 in the wrong place. Debiting an expense for it and still showing a $200,000 gain gives the same net income, but it reports a cost the seller never had. The promise was paid for out of the sale price, so it belongs in the measurement of the gain.",
           "followups": [
             "What entry reduces the liability later?",
             "What if the division had been carried at $790,000?",
@@ -1148,9 +1148,9 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.guarantee-in-a-sale.card-plain": 1,
-        "far-contingencies-and-commitments.guarantee-in-a-sale.card-steps": 2,
+        "far-contingencies-and-commitments.guarantee-in-a-sale.card-steps": 3,
         "far-contingencies-and-commitments.guarantee-in-a-sale.card-matters": 2,
-        "far-contingencies-and-commitments.guarantee-in-a-sale.card-detail": 1
+        "far-contingencies-and-commitments.guarantee-in-a-sale.card-detail": 2
       }
     },
     {
@@ -1254,9 +1254,9 @@
       "hash": "a9ac3f8bdb6b",
       "answers": [
         {
-          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-detail.v1",
+          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-detail.v2",
           "preset": "card-detail",
-          "text": "The expected $520,000 is really two amounts with different rules.\n\n**The first $300,000 is a recovery.** The company wrote off a building with a $300,000 carrying amount, so it has recorded a loss. The insurer has accepted the claim, which makes payment probable. A probable recovery is recognized as an asset, up to the loss recognized. The loss and the recovery cancel, and the fire has no effect on this year's income.\n\n**The other $220,000 is a gain contingency.** It would leave the company better off on its books than before the fire. A gain waits until it is realized, typically when the company and the insurer settle the claim. Accepting a claim means that the insurer agrees it must pay. It does not fix how much.\n\nThe gap exists because the two figures measure different things. Carrying amount is old cost less depreciation. Replacement cost coverage pays what a new building costs today. The older the building, the wider the gap.\n\nDestruction by fire is an involuntary conversion, which is treated like a sale. The gain or loss is recognized even if every dollar goes into a new building, so rebuilding does not make the gain disappear or reduce the new building's cost.\n\nOn the exam, a claim that settles after year-end but before issuance is a favorite. The $220,000 still belongs to the new year, because the settlement resolves a gain contingency.",
+          "text": "The expected $520,000 is really two amounts with different rules.\n\n**The first $300,000 is a recovery.** The company wrote off a building with a $300,000 carrying amount, so it has recorded a loss. The insurer has accepted the claim, which makes payment probable. A probable recovery is recognized as an asset, up to the loss recognized. The loss and the recovery cancel, and the fire has no effect on this year's income.\n\n**The other $220,000 is a gain contingency.** It would leave the company better off on its books than before the fire. A gain waits until it is realized, typically when the company and the insurer settle the claim. Accepting a claim means that the insurer agrees it must pay. It does not fix how much.\n\nThe gap exists because the two figures measure different things. Carrying amount is old cost less depreciation. Replacement cost coverage pays what a new building costs today. The older the building, the wider the gap.\n\nDestruction by fire is an involuntary conversion, which is treated like a sale. The gain or loss is recognized even if every dollar goes into a new building, so rebuilding does not make the gain disappear or reduce the new building's cost.\n\nOn the exam, a claim that settles after year-end but before issuance is a fact to watch for. The $220,000 still belongs to the new year, because the settlement resolves a gain contingency.",
           "followups": [
             "What if the insurer were still disputing the claim?",
             "What if the expected payment were less than $300,000?",
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps.v3",
+          "id": "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Write off the building.** It is gone, so its $300,000 carrying amount is a loss.\n2. **Measure the recovery that can be recognized.** Payment is probable, but the asset is capped at the loss recognized. The smaller of $520,000 and $300,000 is **$300,000**.\n3. **Find the effect on this year's income.** $300,000 - $300,000 = $0.\n4. **Hold back the rest.** $520,000 - $300,000 = **$220,000** is a gain contingency.\n5. **Finish when the claim settles.** If it settles next year for $520,000:\n\n```journal\nDr. Cash[a] 520,000\nCr. Insurance receivable[a] 300,000\nCr. Gain on involuntary conversion[g] 220,000\n```\n\nThe mistake that most often gives a wrong amount is a $520,000 receivable with a $220,000 gain at year-end, on the reasoning that the insurer has accepted the claim. Acceptance makes recovery probable. It does not realize a gain.\n\nThe opposite slip records no receivable and shows a $300,000 loss. That would be right only if the recovery were not yet probable.",
+          "text": "1. **Write off the building.** It is gone, so its $300,000 carrying amount is a loss.\n2. **Measure the recovery that can be recognized.** Payment is probable, but the asset is capped at the loss recognized. The smaller of $520,000 and $300,000 is **$300,000**.\n3. **Find the effect on this year's income.** $300,000 - $300,000 = $0.\n4. **Hold back the rest.** $520,000 - $300,000 = **$220,000** is a gain contingency.\n5. **Finish when the claim settles.** If it settles next year for $520,000:\n\n```journal\nDr. Cash[a] 520,000\nCr. Insurance receivable[a] 300,000\nCr. Gain on involuntary conversion[g] 220,000\n```\n\nAn easy mistake is a $520,000 receivable with a $220,000 gain at year-end, on the reasoning that the insurer has accepted the claim. Acceptance makes recovery probable. It does not realize a gain.\n\nThe opposite slip records no receivable and shows a $300,000 loss. That would be right only if the recovery were not yet probable.",
           "followups": [
             "What if the claim settles for $450,000?",
             "What if it settles before the statements are issued?",
@@ -1292,9 +1292,9 @@
       ],
       "versions": {
         "far-contingencies-and-commitments.insurance-above-carrying-amount.card-plain": 1,
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps": 3,
+        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-steps": 4,
         "far-contingencies-and-commitments.insurance-above-carrying-amount.card-matters": 2,
-        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-detail": 1
+        "far-contingencies-and-commitments.insurance-above-carrying-amount.card-detail": 2
       }
     },
     {

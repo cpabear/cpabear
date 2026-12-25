@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-sample-financial-statements.current-portion-two-loans.card-steps.v2",
+          "id": "far-sample-financial-statements.current-portion-two-loans.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Loan.** Look for payments due from January 1 through next December 31. There is one, on the last day: $60,000.\n2. **Note.** Look through the same twelve months. There is one, on July 1: $15,000.\n3. **Current portion.** $60,000 + $15,000 = **$75,000**.\n4. **Total debt.** $600,000 + $150,000 = $750,000.\n5. **Long-term part.** $750,000 - $75,000 = **$675,000**.\n6. **Check it by loan.** The loan leaves $600,000 - $60,000 = $540,000, and the note leaves $150,000 - $15,000 = $135,000. Together, $540,000 + $135,000 = $675,000.\n\nThe most common mistake is to leave out the loan's payment because it is a full twelve months away. That gives a current portion of **$15,000**. The payment is due within one year, so it belongs in current liabilities.\n\nAnother is to count half of the July payment, since July is midyear: $60,000 + $7,500 = $67,500. All $15,000 is due that day.",
+          "text": "1. **Loan.** Look for payments due from January 1 through next December 31. There is one, on the last day: $60,000.\n2. **Note.** Look through the same twelve months. There is one, on July 1: $15,000.\n3. **Current portion.** $60,000 + $15,000 = **$75,000**.\n4. **Total debt.** $600,000 + $150,000 = $750,000.\n5. **Long-term part.** $750,000 - $75,000 = **$675,000**.\n6. **Check it by loan.** The loan leaves $600,000 - $60,000 = $540,000, and the note leaves $150,000 - $15,000 = $135,000. Together, $540,000 + $135,000 = $675,000.\n\nAn easy mistake is to leave out the loan's payment because it is a full twelve months away. That gives a current portion of **$15,000**. The payment is due within one year, so it belongs in current liabilities.\n\nAnother is to count half of the July payment, since July is midyear: $60,000 + $7,500 = $67,500. All $15,000 is due that day.",
           "followups": [
             "What entry moves the current portion each year?",
             "What if the note's payments included interest?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "far-sample-financial-statements.current-portion-two-loans.card-plain": 1,
-        "far-sample-financial-statements.current-portion-two-loans.card-steps": 2,
+        "far-sample-financial-statements.current-portion-two-loans.card-steps": 3,
         "far-sample-financial-statements.current-portion-two-loans.card-matters": 2,
         "far-sample-financial-statements.current-portion-two-loans.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps.v3",
+          "id": "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Start with the change in the liability.** It grew by $12,000 in all. This is the amount to explain.\n2. **Take out the part that belongs to OCI.** The tax on unrealized available-for-sale gains is $2,000.\n3. **The rest is expense.** $12,000 - $2,000 = **$10,000** of deferred tax expense.\n4. **Record it.**\n\n```journal\nDr. Deferred tax expense[x] 10,000\nDr. Other comprehensive income[oci] 2,000\nCr. Deferred tax liability[l] 12,000\n```\n\n5. **Use the right figure in the statement of cash flows.** Under the indirect method, add back $10,000. The $2,000 never reduced net income, so there is nothing to add back for it.\n\nThe usual mistake is to treat the whole change as expense, **$12,000**. Net income would then be $2,000 too low, and OCI $2,000 too high.\n\nA second mistake adds the two, $12,000 + $2,000 = $14,000. The $2,000 is already part of the $12,000, as the word \"including\" says.",
+          "text": "1. **Start with the change in the liability.** It grew by $12,000 in all. This is the amount to explain.\n2. **Take out the part that belongs to OCI.** The tax on unrealized available-for-sale gains is $2,000.\n3. **The rest is expense.** $12,000 - $2,000 = **$10,000** of deferred tax expense.\n4. **Record it.**\n\n```journal\nDr. Deferred tax expense[x] 10,000\nDr. Other comprehensive income[oci] 2,000\nCr. Deferred tax liability[l] 12,000\n```\n\n5. **Use the right figure in the statement of cash flows.** Under the indirect method, add back $10,000. The $2,000 never reduced net income, so there is nothing to add back for it.\n\nAn easy mistake is to treat the whole change as expense, **$12,000**. Net income would then be $2,000 too low, and OCI $2,000 too high.\n\nA second mistake adds the two, $12,000 + $2,000 = $14,000. The $2,000 is already part of the $12,000, as the word \"including\" says.",
           "followups": [
             "What if the securities had lost value?",
             "How would I find the tax on $8,000 of gains?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-plain": 1,
-        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps": 3,
+        "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-steps": 4,
         "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-matters": 2,
         "far-sample-financial-statements.deferred-tax-expense-vs-oci.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-sample-financial-statements.equipment-purchases-rollforward.card-steps.v2",
+          "id": "far-sample-financial-statements.equipment-purchases-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write the account as an equation.** Beginning cost + cash purchases + purchases with a note - cost of equipment sold = ending cost.\n2. **Fill in what is known.** $800,000 + cash purchases + $50,000 - $100,000 = $900,000.\n3. **Combine the known amounts on the left.** $800,000 + $50,000 - $100,000 = $750,000.\n4. **Solve.** $900,000 - $750,000 = **$150,000**.\n5. **Prove it.** $800,000 + $150,000 + $50,000 - $100,000 = $900,000.\n\nTwo mistakes are common. Forgetting the sale gives $900,000 - $800,000 - $50,000 = **$50,000**. Forgetting that the note used no cash gives **$200,000**, all of the equipment added.\n\nA third uses the wrong figure for the sale. If the equipment sold had a book value of $30,000, taking that out instead of its $100,000 cost would give $80,000 of purchases. The account holds cost, so cost is what leaves it.",
+          "text": "1. **Write the account as an equation.** Beginning cost + cash purchases + purchases with a note - cost of equipment sold = ending cost.\n2. **Fill in what is known.** $800,000 + cash purchases + $50,000 - $100,000 = $900,000.\n3. **Combine the known amounts on the left.** $800,000 + $50,000 - $100,000 = $750,000.\n4. **Solve.** $900,000 - $750,000 = **$150,000**.\n5. **Prove it.** $800,000 + $150,000 + $50,000 - $100,000 = $900,000.\n\nWatch for two mistakes. Forgetting the sale gives $900,000 - $800,000 - $50,000 = **$50,000**. Forgetting that the note used no cash gives **$200,000**, all of the equipment added.\n\nA third uses the wrong figure for the sale. If the equipment sold had a book value of $30,000, taking that out instead of its $100,000 cost would give $80,000 of purchases. The account holds cost, so cost is what leaves it.",
           "followups": [
             "What if no equipment had been sold?",
             "What if you were given the sale's book value?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-sample-financial-statements.equipment-purchases-rollforward.card-plain": 1,
-        "far-sample-financial-statements.equipment-purchases-rollforward.card-steps": 2,
+        "far-sample-financial-statements.equipment-purchases-rollforward.card-steps": 3,
         "far-sample-financial-statements.equipment-purchases-rollforward.card-matters": 2,
         "far-sample-financial-statements.equipment-purchases-rollforward.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-sample-financial-statements.depreciation-rollforward.card-steps.v2",
+          "id": "far-sample-financial-statements.depreciation-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write the account as an equation.** Beginning balance + depreciation expense - amount removed on sales = ending balance.\n2. **Fill in what is known.** $300,000 + depreciation - $60,000 = $340,000.\n3. **Combine the known amounts.** $300,000 - $60,000 = $240,000. This is what the balance would have been with no depreciation this year.\n4. **Solve.** $340,000 - $240,000 = **$100,000**.\n5. **Prove it.** $300,000 + $100,000 - $60,000 = $340,000.\n\nThe usual mistake is to stop at the change in the balance, $340,000 - $300,000 = **$40,000**. That is the expense less what the sale removed, so it is $60,000 too low.\n\nA sign error on the sale gives $340,000 - $300,000 - $60,000, which is negative $20,000. Depreciation expense cannot be negative here, so a result like that means you should go back to step 1 and ask which way a sale moves the account.",
+          "text": "1. **Write the account as an equation.** Beginning balance + depreciation expense - amount removed on sales = ending balance.\n2. **Fill in what is known.** $300,000 + depreciation - $60,000 = $340,000.\n3. **Combine the known amounts.** $300,000 - $60,000 = $240,000. This is what the balance would have been with no depreciation this year.\n4. **Solve.** $340,000 - $240,000 = **$100,000**.\n5. **Prove it.** $300,000 + $100,000 - $60,000 = $340,000.\n\nAn easy mistake is to stop at the change in the balance, $340,000 - $300,000 = **$40,000**. That is the expense less what the sale removed, so it is $60,000 too low.\n\nA sign error on the sale gives $340,000 - $300,000 - $60,000, which is negative $20,000. Depreciation expense cannot be negative here, so a result like that means you should go back to step 1 and ask which way a sale moves the account.",
           "followups": [
             "What if nothing had been sold during the year?",
             "What if the equipment sold was fully depreciated?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-sample-financial-statements.depreciation-rollforward.card-plain": 1,
-        "far-sample-financial-statements.depreciation-rollforward.card-steps": 2,
+        "far-sample-financial-statements.depreciation-rollforward.card-steps": 3,
         "far-sample-financial-statements.depreciation-rollforward.card-matters": 2,
         "far-sample-financial-statements.depreciation-rollforward.card-detail": 1
       }

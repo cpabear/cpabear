@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-it-infrastructure.dbms-administrator-bypass.card-matters.v2",
+          "id": "isc-it-infrastructure.dbms-administrator-bypass.card-matters.v3",
           "preset": "card-matters",
-          "text": "A false balance made in this way looks exactly like a true one. The reports agree, the approvals are complete, and nothing points to a problem.\n\nSuppose the database administrator at Cub Co. has a friend who owes the company $65,000. One evening they open the database, set the balance to zero, and lower the ledger's total to match. The accounting program never asks for the write-off approval that its rules require, because it was never involved.\n\nAt year-end, the auditor tests 40 write-offs. All 40 were approved. This one is not among them, since no write-off was ever recorded. The friend gets no more statements, and Cub never collects the money. The next year the administrator does the same for two other people. When cash runs short, the owners look at prices and sales, because the books give them no reason to look anywhere else.\n\nA test of the program's controls can be perfect and still not touch this. What finds it is a list of the people with direct access, and a log of what they did that somebody else reads. An auditor who asks for both before testing write-offs knows how far those tests can be trusted.",
+          "text": "A false balance made in this way looks exactly like a true one. The reports agree, the approvals are complete, and nothing points to a problem.\n\nSuppose the database administrator at Cub Co. has a friend who owes the company $65,000. One evening they open the database, set the balance to zero, lower the ledger's receivables to match, and add $65,000 to a large expense account so that the books still balance. The accounting program never asks for the write-off approval that its rules require, because it was never involved.\n\nAt year-end, the auditor tests 40 write-offs. All 40 were approved. This one is not among them, since no write-off was ever recorded. The friend gets no more statements, and Cub never collects the money. The next year the administrator does the same for two other people. When cash runs short, the owners look at prices and sales, because the books give them no reason to look anywhere else.\n\nA test of the program's controls can be perfect and still not touch this. What finds it is a list of the people with direct access, and a log of what they did that somebody else reads. An auditor who asks for both before testing write-offs knows how far those tests can be trusted.",
           "followups": [
             "Could a reconciliation have caught the change?",
             "How would confirming balances with customers help?",
@@ -429,7 +429,7 @@
       "versions": {
         "isc-it-infrastructure.dbms-administrator-bypass.card-plain": 1,
         "isc-it-infrastructure.dbms-administrator-bypass.card-example": 2,
-        "isc-it-infrastructure.dbms-administrator-bypass.card-matters": 2,
+        "isc-it-infrastructure.dbms-administrator-bypass.card-matters": 3,
         "isc-it-infrastructure.dbms-administrator-bypass.card-detail": 1
       }
     },
@@ -438,9 +438,9 @@
       "hash": "71be811b46d2",
       "answers": [
         {
-          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-detail.v1",
+          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-detail.v2",
           "preset": "card-detail",
-          "text": "NIST's five characteristics separate cloud computing from simply renting someone else's computers.\n\n- **On-demand self-service.** The customer sets up what it needs without asking a person at the provider.\n- **Broad network access.** The service is reached over a network from many kinds of devices.\n- **Resource pooling.** Many customers draw on one shared pool, and the provider assigns and reassigns it as demand changes.\n- **Rapid elasticity.** Capacity grows and shrinks quickly, often automatically.\n- **Measured service.** Use is metered, so it can be monitored, controlled, reported, and billed.\n\n**Two pairs that are easy to confuse:**\n\n- **Self-service and elasticity.** Self-service is about *who acts*: the customer, with nobody's help. Elasticity is about *how capacity moves*: up and down, fast.\n- **Pooling and broad access.** Pooling is about sharing the provider's *equipment*. Broad access is about how users *reach* it.\n\n**How they fit together.** Pooling makes elasticity possible, because capacity that one customer gives up can go to another. Metering makes it fair, because each pays for its own use.\n\nThese describe what *makes* something cloud computing. They do not say which model it is. IaaS, PaaS, and SaaS are service models, and public and private are deployment models. An exam question may put one of those terms among five choices that are supposed to be characteristics.",
+          "text": "NIST's five characteristics separate cloud computing from simply renting someone else's computers.\n\n- **On-demand self-service.** The customer sets up what it needs without asking a person at the provider.\n- **Broad network access.** The service is reached over a network from many kinds of devices.\n- **Resource pooling.** Many customers draw on one shared pool, and the provider assigns and reassigns it as demand changes.\n- **Rapid elasticity.** Capacity grows and shrinks quickly, often automatically.\n- **Measured service.** Use is metered, so it can be monitored, controlled, reported, and billed.\n\n**Two pairs that are easy to confuse:**\n\n- **Self-service and elasticity.** Self-service is about *who acts*: the customer, with nobody's help. Elasticity is about *how capacity moves*: up and down, fast.\n- **Pooling and broad access.** Pooling is about sharing the provider's *equipment*. Broad access is about how users *reach* it.\n\n**How they fit together.** Pooling makes elasticity possible, because capacity that one customer gives up can go to another. Metering makes it fair, because each pays for its own use.\n\nThese describe what *makes* something cloud computing. They do not say which model it is. IaaS, PaaS, and SaaS are service models, and public and private are deployment models. An exam question may put one of those terms among choices that are supposed to be characteristics.",
           "followups": [
             "How does a private cloud pool its resources?",
             "What are the three cloud service models?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-example.v2",
+          "id": "isc-it-infrastructure.nist-cloud-characteristics.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. uses a cloud service for its tax season. Name the characteristic behind each fact.\n\n1. **In January, an employee sets up ten servers from a web page in five minutes.** Nobody at the provider was involved: **on-demand self-service**.\n2. **In the first week of April, the number rises to 45 by itself and falls back afterward.** **Rapid elasticity**.\n3. **Staff work on it from laptops, tablets, and phones.** **Broad network access**.\n4. **The April bill lists the hours each server ran.** **Measured service**.\n5. **The capacity that Bear gives up on April 16 goes to a retailer's sale.** **Resource pooling**.\n\nAll five are present, so this is cloud computing in NIST's sense.\n\n**Change one fact.** The provider installs 45 servers for Bear alone under a one-year contract at a fixed monthly price, and any change takes a signed order and two weeks. Self-service, elasticity, and measured service are gone. It may be a good arrangement, but it is ordinary hosting.",
+          "text": "Bear Co. uses a cloud service for its tax season. Name the characteristic behind each fact.\n\n1. **In January, an employee sets up ten servers from a web page in five minutes.** Nobody at the provider was involved: **on-demand self-service**.\n2. **In the first week of April, the number rises to 45 by itself and falls back afterward.** **Rapid elasticity**.\n3. **Staff work on it from laptops, tablets, and phones.** **Broad network access**.\n4. **The April bill lists the hours each server ran.** **Measured service**.\n5. **The capacity that Bear gives up on April 16 goes to a retailer's sale.** **Resource pooling**.\n\nAll five are present, so this is cloud computing in NIST's sense.\n\n**Change one fact.** The provider installs 45 servers for Bear alone under a one-year contract at a fixed monthly price, and any change takes a signed order and two weeks. Self-service, resource pooling, elasticity, and measured service are gone. It may be a good arrangement, but it is ordinary hosting.",
           "followups": [
             "Which service model is Bear using in the first case?",
             "Could the automatic rise to 45 servers cause a problem?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "isc-it-infrastructure.nist-cloud-characteristics.card-plain": 2,
-        "isc-it-infrastructure.nist-cloud-characteristics.card-example": 2,
+        "isc-it-infrastructure.nist-cloud-characteristics.card-example": 3,
         "isc-it-infrastructure.nist-cloud-characteristics.card-matters": 2,
-        "isc-it-infrastructure.nist-cloud-characteristics.card-detail": 1
+        "isc-it-infrastructure.nist-cloud-characteristics.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "241e3f9245a3",
       "answers": [
         {
-          "id": "isc-it-infrastructure.responsibility-shifts-by-model.card-detail.v1",
+          "id": "isc-it-infrastructure.responsibility-shifts-by-model.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two duties move at different points because the two layers are supplied at different points. The provider becomes responsible for a layer when it starts to supply it.\n\n| Duty | IaaS | PaaS | SaaS |\n|---|---|---|---|\n| Operating system patching | Customer | **Provider** | Provider |\n| Application security | Customer | Customer | **Provider** |\n\n**Operating system patching.** Under IaaS, the customer installs and runs its own operating system on a rented virtual server. Under PaaS, the operating system is part of what the customer pays for, so the provider keeps it up to date.\n\n**Application security.** Under PaaS, the application is still the customer's own code. The provider did not write it and cannot be expected to find its mistakes. Under SaaS, the application itself is the product, and its security comes with it.\n\n**What does not move.** Data protection and user access stay with the customer throughout. Physical security is the provider's in all three.\n\n**The line for middleware.** It moves at the same point as the operating system. Under PaaS, the provider runs the database software and patches it.\n\n**On the exam, watch PaaS,** because there the two duties are split. A typical wrong answer says that the provider secures the application because it runs the platform. Running the platform makes it responsible for the platform and not for what customers build on it.",
+          "text": "The two duties move at different points because the two layers are supplied at different points. The provider becomes responsible for a layer when it starts to supply it.\n\n| Duty | IaaS | PaaS | SaaS |\n|---|---|---|---|\n| Operating system patching | Customer | **Provider** | Provider |\n| Application security | Customer | Customer | **Provider** |\n\n**Operating system patching.** Under IaaS, the customer installs and runs its own operating system on a rented virtual server. Under PaaS, the operating system is part of what the customer pays for, so the provider keeps it up to date.\n\n**Application security.** Under PaaS, the application is still the customer's own code. The provider did not write it and cannot be expected to find its mistakes. Under SaaS, the application itself is the product, and its security comes with it.\n\n**What does not move.** Data protection and user access stay with the customer throughout. Physical security is the provider's in all three.\n\n**The line for middleware.** It moves at the same point as the operating system. Under PaaS, the provider runs the database software and patches it.\n\n**On the exam, watch PaaS,** because there the two duties are split. One wrong answer says that the provider secures the application because it runs the platform. Running the platform makes it responsible for the platform and not for what customers build on it.",
           "followups": [
             "Who configures access to the application under SaaS?",
             "How do the duties look when everything is on premises?",
@@ -814,7 +814,7 @@
         "isc-it-infrastructure.responsibility-shifts-by-model.card-plain": 1,
         "isc-it-infrastructure.responsibility-shifts-by-model.card-example": 2,
         "isc-it-infrastructure.responsibility-shifts-by-model.card-matters": 2,
-        "isc-it-infrastructure.responsibility-shifts-by-model.card-detail": 1
+        "isc-it-infrastructure.responsibility-shifts-by-model.card-detail": 2
       }
     },
     {
@@ -1014,9 +1014,9 @@
       "hash": "935ea1f27275",
       "answers": [
         {
-          "id": "isc-it-infrastructure.coso-cloud-accountability.card-detail.v1",
+          "id": "isc-it-infrastructure.coso-cloud-accountability.card-detail.v2",
           "preset": "card-detail",
-          "text": "A contract can move work to a provider. It cannot move the duty to answer for the result to customers, owners, and regulators. That stays with the people who run the entity.\n\n**What COSO's guidance is.** *Enterprise Risk Management for Cloud Computing* (2021) takes COSO's 2017 enterprise risk management (ERM) framework and applies it to the cloud, both to the decision to adopt it and to oversight afterward.\n\n**What accountability means under each component:**\n\n- **Governance and culture:** the board oversees cloud use.\n- **Strategy and objective-setting:** cloud plans fit the strategy and the risk appetite.\n- **Performance:** cloud risks are identified, assessed, and responded to.\n- **Review and revision:** changes in the business and the provider are watched.\n- **Information, communication, and reporting:** decision makers are kept informed.\n\n**How it fits with shared responsibility.** That model divides the *operation of controls* between provider and customer. Accountability is not divided. The provider may patch the servers, and the board still answers for having chosen a provider that does so.\n\n**Board and management differ.** The board oversees and sets the appetite for risk. Management runs the program and reports to the board.\n\nOn the exam, \"the provider,\" \"the IT department,\" and \"the service auditor\" are the usual wrong answers. Each has a role, and none of them is accountable for the entity's use of the cloud.",
+          "text": "A contract can move work to a provider. It cannot move the duty to answer for the result to customers, owners, and regulators. That stays with the people who run the entity.\n\n**What COSO's guidance is.** *Enterprise Risk Management for Cloud Computing* (2021) takes COSO's 2017 enterprise risk management (ERM) framework and applies it to the cloud, both to the decision to adopt it and to oversight afterward.\n\n**What accountability means under each component:**\n\n- **Governance and culture:** the board oversees cloud use.\n- **Strategy and objective-setting:** cloud plans fit the strategy and the risk appetite.\n- **Performance:** cloud risks are identified, assessed, and responded to.\n- **Review and revision:** changes in the business and the provider are watched.\n- **Information, communication, and reporting:** decision makers are kept informed.\n\n**How it fits with shared responsibility.** That model divides the *operation of controls* between provider and customer. Accountability is not divided. The provider may patch the servers, and the board still answers for having chosen a provider that does so.\n\n**Board and management differ.** The board oversees and sets the appetite for risk. Management runs the program and reports to the board.\n\nOn the exam, \"the provider,\" \"the IT department,\" and \"the service auditor\" are wrong answers to watch for. Each has a role, and none of them is accountable for the entity's use of the cloud.",
           "followups": [
             "How do SOC reports support the board's oversight?",
             "What does risk appetite mean for cloud decisions?",
@@ -1054,7 +1054,7 @@
         "isc-it-infrastructure.coso-cloud-accountability.card-plain": 1,
         "isc-it-infrastructure.coso-cloud-accountability.card-example": 2,
         "isc-it-infrastructure.coso-cloud-accountability.card-matters": 2,
-        "isc-it-infrastructure.coso-cloud-accountability.card-detail": 1
+        "isc-it-infrastructure.coso-cloud-accountability.card-detail": 2
       }
     },
     {

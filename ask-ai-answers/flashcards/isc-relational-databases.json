@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-steps.v2",
+          "id": "isc-relational-databases.gaps-in-assigned-numbers.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the numbers in the range.** Both ends were used, so add one to the difference: 3250 - 3001 + 1 = 250 numbers.\n2. **Find how many have no row.** The table holds 241 invoices: 250 - 241 = 9 missing. This is the size of the question, not the answer to it.\n3. **Match the missing numbers to evidence.** The error log shows 6 inserts that failed, and each used up a number. Those 6 are explained.\n4. **Subtract what is explained.** 9 - 6 = **3 unexplained**.\n5. **Follow up on those 3.** Identify the exact numbers, then look for a reason for each: a server restart, a deletion, or a voided invoice that should have stayed in the table.\n\nThe usual slip is to subtract the ends without adding one. That gives 249 numbers, 249 - 241 = 8 missing, and 8 - 6 = 2 unexplained. One missing invoice would never be looked into. A quick check on a short range shows why the one is needed: numbers 1 to 3 are three numbers, although 3 - 1 = 2.",
+          "text": "1. **Count the numbers in the range.** Both ends were used, so add one to the difference: 3250 - 3001 + 1 = 250 numbers.\n2. **Find how many have no row.** The table holds 241 invoices: 250 - 241 = 9 missing. This is the size of the question, not the answer to it.\n3. **Match the missing numbers to evidence.** The error log shows 6 inserts that failed, and each used up a number. Those 6 are explained.\n4. **Subtract what is explained.** 9 - 6 = **3 unexplained**.\n5. **Follow up on those 3.** Identify the exact numbers, then look for a reason for each: a server restart, a deletion, or a voided invoice that should have stayed in the table.\n\nAn easy slip is to subtract the ends without adding one. That gives 249 numbers, 249 - 241 = 8 missing, and 8 - 6 = 2 unexplained. One missing invoice would never be looked into. A quick check on a short range shows why the one is needed: numbers 1 to 3 are three numbers, although 3 - 1 = 2.",
           "followups": [
             "What if the table held more than 250 rows?",
             "How would I find which three numbers are missing?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "isc-relational-databases.gaps-in-assigned-numbers.card-plain": 2,
-        "isc-relational-databases.gaps-in-assigned-numbers.card-steps": 2,
+        "isc-relational-databases.gaps-in-assigned-numbers.card-steps": 3,
         "isc-relational-databases.gaps-in-assigned-numbers.card-matters": 2,
         "isc-relational-databases.gaps-in-assigned-numbers.card-detail": 1
       }
@@ -1014,9 +1014,9 @@
       "hash": "11b1375d43c7",
       "answers": [
         {
-          "id": "isc-relational-databases.primary-key-vs-unique.card-detail.v1",
+          "id": "isc-relational-databases.primary-key-vs-unique.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both refuse a repeated value. They differ in how many a table may have and in how they treat missing values.\n\n**How many.** A primary key is the table's one official identifier, so there can be only one, though it may use several fields. A `UNIQUE` constraint protects some other fact that should not repeat, such as a tax ID, an email address, or a serial number. A table may have as many as it needs.\n\n**Missing values.** A primary key can never be NULL, because a record without an identifier cannot be referred to. A `UNIQUE` field can be. NULL means unknown, and the database does not treat two unknowns as equal, so in most databases any number of rows may be empty. A few products, such as SQL Server, allow only one.\n\n**Putting it together.** If an alternate key must be present as well as unique, it needs `NOT NULL UNIQUE`. The two words close two different gaps: one stops repeats, and the other stops blanks.\n\n**How each fits the integrity rules.** The primary key applies entity integrity. `UNIQUE` protects an alternate key, which is a candidate key that was not chosen as the primary key.\n\nOn the exam, a schema line such as `TaxID CHAR(10) UNIQUE` often comes with a question about what is still possible. Two vendors with the same number are not. Two vendors with no number are. The words \"unique\" and \"required\" are separate promises.",
+          "text": "Both refuse a repeated value. They differ in how many a table may have and in how they treat missing values.\n\n**How many.** A primary key is the table's one official identifier, so there can be only one, though it may use several fields. A `UNIQUE` constraint protects some other fact that should not repeat, such as a tax ID, an email address, or a serial number. A table may have as many as it needs.\n\n**Missing values.** A primary key can never be NULL, because a record without an identifier cannot be referred to. A `UNIQUE` field can be. NULL means unknown, and the database does not treat two unknowns as equal, so in most databases any number of rows may be empty. A few products, such as SQL Server, allow only one.\n\n**Putting it together.** If an alternate key must be present as well as unique, it needs `NOT NULL UNIQUE`. The two words close two different gaps: one stops repeats, and the other stops blanks.\n\n**How each fits the integrity rules.** The primary key applies entity integrity. `UNIQUE` protects an alternate key, which is a candidate key that was not chosen as the primary key.\n\nOn the exam, a schema line such as `TaxID CHAR(10) UNIQUE` may come with a question about what is still possible. Two vendors with the same number are not. Two vendors with no number are. The words \"unique\" and \"required\" are separate promises.",
           "followups": [
             "What is a composite primary key?",
             "Does a UNIQUE index behave like a UNIQUE constraint?",
@@ -1054,7 +1054,7 @@
         "isc-relational-databases.primary-key-vs-unique.card-plain": 1,
         "isc-relational-databases.primary-key-vs-unique.card-example": 2,
         "isc-relational-databases.primary-key-vs-unique.card-matters": 2,
-        "isc-relational-databases.primary-key-vs-unique.card-detail": 1
+        "isc-relational-databases.primary-key-vs-unique.card-detail": 2
       }
     },
     {
@@ -1110,9 +1110,9 @@
       "hash": "cb8b85442dea",
       "answers": [
         {
-          "id": "isc-relational-databases.declared-vs-enforced.card-detail.v1",
+          "id": "isc-relational-databases.declared-vs-enforced.card-detail.v2",
           "preset": "card-detail",
-          "text": "A constraint in a table definition is a statement of intent. Whether it was applied to a particular row depends on what was switched on when that row was saved.\n\n**Ways a declared rule fails.**\n\n1. **It was disabled.** Administrators turn off foreign keys and checks to speed up a bulk load or a migration, and may forget to turn them on again.\n2. **It was added late, without checking old rows.** Some databases allow this. New rows obey the rule, and the old ones may not.\n3. **The database does not enforce it by default.** SQLite ignores foreign keys unless each connection turns enforcement on.\n\n**Rules that live only in a program.** An entry screen may check that a customer exists. Imports, interfaces, and an administrator's direct `INSERT` never pass through that screen. Such a rule protects one door of a building with several.\n\n**What proves enforcement?** The data does. If a query for orphans returns a row, the rule was not applied when that row was saved, whatever the design says. If it returns nothing, there are no exceptions now. That supports the design without showing that the rule was on all year, so an examiner also looks at who can disable constraints and whether that is logged.\n\nAn exam choice that says \"the schema shows a foreign key, so there can be no orphans\" is the trap. Design and data are two tests, and each can fail while the other passes.",
+          "text": "A constraint in a table definition is a statement of intent. Whether it was applied to a particular row depends on what was switched on when that row was saved.\n\n**Ways a declared rule fails.**\n\n1. **It was disabled.** Administrators turn off foreign keys and checks to speed up a bulk load or a migration, and may forget to turn them on again.\n2. **It was added late, without checking old rows.** Some databases allow this. New rows obey the rule, and the old ones may not.\n3. **The database does not enforce it by default.** SQLite ignores foreign keys unless each connection turns enforcement on.\n\n**Rules that live only in a program.** An entry screen may check that a customer exists. Imports, interfaces, and an administrator's direct `INSERT` never pass through that screen. Such a rule protects one door of a building with several.\n\n**What proves enforcement?** The data does. If a query for orphans returns a row, the rule was not applied when that row was saved or when its parent was deleted, whatever the design says. If it returns nothing, there are no exceptions now. That supports the design without showing that the rule was on all year, so an examiner also looks at who can disable constraints and whether that is logged.\n\nAn exam choice that says \"the schema shows a foreign key, so there can be no orphans\" is the trap. Design and data are two tests, and each can fail while the other passes.",
           "followups": [
             "What query finds orphan records?",
             "Who should approve switching a constraint off?",
@@ -1150,7 +1150,7 @@
         "isc-relational-databases.declared-vs-enforced.card-plain": 2,
         "isc-relational-databases.declared-vs-enforced.card-example": 2,
         "isc-relational-databases.declared-vs-enforced.card-matters": 2,
-        "isc-relational-databases.declared-vs-enforced.card-detail": 1
+        "isc-relational-databases.declared-vs-enforced.card-detail": 2
       }
     },
     {

@@ -6,9 +6,9 @@
       "hash": "7a12dcf9d9bf",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three types differ in how the auditor knows that something is wrong, and so in how sure the amount is.\n\n- **Factual.** The right answer is not open to debate. An invoice was booked twice, or a cost was recorded in the wrong year. The amount is known, and management can usually fix it with one entry.\n- **Judgmental.** The dispute is about a judgment that management made. Either an estimate falls outside what the evidence supports, or an accounting policy does not suit the transaction. The auditor often develops a range of reasonable amounts for an estimate. A figure inside the range is not treated as misstated. A figure outside it is misstated by the distance to the **nearest end** of the range, because any amount within the range would be reasonable.\n- **Projected.** The auditor tested a sample, found errors, and used them to estimate the error in the whole population. The estimate carries sampling risk, so the true amount could be larger.\n\nAll three go on the auditor's summary and count toward the total. The type does not decide whether a misstatement is material. It tells the auditor how much confidence to place in the amount, and what kind of conversation to have with management.\n\nTwo traps are common. One is measuring a judgmental misstatement to the midpoint or the far end of the range. The other is recording only the errors found in the sample and leaving out the projection.",
+          "text": "The three types differ in how the auditor knows that something is wrong, and so in how sure the amount is.\n\n- **Factual.** The right answer is not open to debate. An invoice was booked twice, or a cost was recorded in the wrong year. The amount is known, and management can usually fix it with one entry.\n- **Judgmental.** The dispute is about a judgment that management made. Either an estimate falls outside what the evidence supports, or an accounting policy does not suit the transaction. The auditor often develops a range of reasonable amounts for an estimate. A figure inside the range is not treated as misstated. A figure outside it is misstated by the distance to the **nearest end** of the range, because any amount within the range would be reasonable.\n- **Projected.** The auditor tested a sample, found errors, and used them to estimate the error in the whole population. The estimate carries sampling risk, so the true amount could be larger.\n\nAll three go on the auditor's summary and count toward the total. The type does not decide whether a misstatement is material. It tells the auditor how much confidence to place in the amount, and what kind of conversation to have with management.\n\nWatch for two traps. One is measuring a judgmental misstatement to the midpoint or the far end of the range. The other is recording only the errors found in the sample and leaving out the projection.",
           "followups": [
             "What if management's estimate falls inside the auditor's range?",
             "How does management correct a projected misstatement?",
@@ -46,7 +46,7 @@
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-plain": 2,
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-matters": 3,
-        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.three-types-of-misstatements.card-detail": 2
       }
     },
     {
@@ -54,9 +54,9 @@
       "hash": "2bb4aa70957a",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-detail.v2",
           "preset": "card-detail",
-          "text": "A dispute over an accounting policy is a dispute over a choice that management made, and choices are judgments. That is why it is not factual, even when the auditor is quite sure that the policy is wrong.\n\nIt helps to ask what the two sides disagree about. The asset's cost is not in question, and neither is the date it was bought. What they dispute is how to spread that cost over the years: the method, or how the policy sets the life. Management has reasons, even if they are weak ones, and the auditor's view is that the choice does not suit the asset or the framework.\n\nThe judgmental type therefore has two halves:\n\n- **Estimates** that the auditor considers unreasonable, such as a warranty liability far below what the claims support.\n- **Policies** that the auditor considers inappropriate, such as a depreciation method that does not match how an asset is used up.\n\n\"Factual\" is for errors that nobody could defend: an amount typed wrong, an invoice booked twice, a purchase recorded in the wrong year. If the policy is fine but someone applied it with bad arithmetic, that error is factual too.\n\nThe usual trap is to reason that a policy either complies with GAAP or does not, so a wrong one must be a fact. The other is to link \"judgmental\" with estimates alone and forget the second half.",
+          "text": "A dispute over an accounting policy is a dispute over a choice that management made, and choices are judgments. That is why it is not factual, even when the auditor is quite sure that the policy is wrong.\n\nIt helps to ask what the two sides disagree about. The asset's cost is not in question, and neither is the date it was bought. What they dispute is how to spread that cost over the years: the method, or how the policy sets the life. Management has reasons, even if they are weak ones, and the auditor's view is that the choice does not suit the asset or the framework.\n\nThe judgmental type therefore has two halves:\n\n- **Estimates** that the auditor considers unreasonable, such as a warranty liability far below what the claims support.\n- **Policies** that the auditor considers inappropriate, such as a depreciation method that does not match how an asset is used up.\n\n\"Factual\" is for errors that nobody could defend: an amount typed wrong, an invoice booked twice, a purchase recorded in the wrong year. If the policy is fine but someone applied it with bad arithmetic, that error is factual too.\n\nA trap to watch for is to reason that a policy either complies with GAAP or does not, so a wrong one must be a fact. The other is to link \"judgmental\" with estimates alone and forget the second half.",
           "followups": [
             "How does the auditor measure the amount of a judgmental misstatement?",
             "What if management refuses to change the policy?",
@@ -94,7 +94,7 @@
         "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-plain": 1,
         "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-matters": 2,
-        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.disputed-accounting-policy.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "3c40ebc08b63",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-detail.v2",
           "preset": "card-detail",
-          "text": "Management's review can correct a lot of errors at once, but it does not give the auditor evidence that none are left. For that, the auditor has to do some testing of its own.\n\nThe sequence usually runs like this:\n\n1. The errors found suggest a wider problem, such as sample errors that project to a large amount.\n2. The auditor asks management to examine the whole class of transactions, balance, or disclosure, find the cause, work out the actual misstatement, and correct it.\n3. Management does so and reports the result.\n4. The auditor **performs additional procedures** to see whether misstatements remain.\n\nThe last step is required for two reasons. The people who did the review work for the entity whose records were wrong, and may be the same people who made the errors. And the auditor's evidence was about the old population. After the corrections the population is different, and nobody independent has looked at it.\n\nThe additional work does not mean repeating the whole examination. The auditor might test a selection of the reworked items, compare them with outside documents, and look at how management found and explained the errors. If the tests turn up more errors, the matter is still open.\n\nWrong answers usually accept management's total, or accept a written representation that the area is now correct.",
+          "text": "Management's review can correct a lot of errors at once, but it does not give the auditor evidence that none are left. For that, the auditor has to do some testing of its own.\n\nThe sequence usually runs like this:\n\n1. The errors found suggest a wider problem, such as sample errors that project to a large amount.\n2. The auditor asks management to examine the whole class of transactions, balance, or disclosure, find the cause, work out the actual misstatement, and correct it.\n3. Management does so and reports the result.\n4. The auditor **performs additional procedures** to see whether misstatements remain.\n\nThe last step is required for two reasons. The people who did the review work for the entity whose records were wrong, and may be the same people who made the errors. And the auditor's evidence was about the old population. After the corrections the population is different, and nobody independent has looked at it.\n\nThe additional work does not mean repeating the whole examination. The auditor might test a selection of the reworked items, compare them with outside documents, and look at how management found and explained the errors. If the tests turn up more errors, the matter is still open.\n\nWrong answers may accept management's total, or accept a written representation that the area is now correct.",
           "followups": [
             "What kind of finding leads the auditor to ask for this?",
             "What if management declines to examine the area?",
@@ -286,7 +286,7 @@
         "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-plain": 1,
         "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-example": 3,
         "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-matters": 2,
-        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.after-management-examines-area.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps.v3",
+          "id": "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Inventory.** Ending inventory is subtracted in computing cost of goods sold. Overstating it by $60,000 makes cost of goods sold $60,000 too low, so pretax income is **$60,000 too high**.\n2. **Wages.** The $25,000 was earned by employees this year but never recorded. Expense is $25,000 too low, so pretax income is **$25,000 too high**.\n3. **Classification.** The $90,000 was deducted once, as it should be, but in cost of sales. Moving it lowers one expense line and raises another: -$90,000 + $90,000 = **$0** effect on pretax income.\n4. **Total.** Both effects go the same way, so add them: $60,000 + $25,000 = **$85,000 overstated**.\n5. **Set the $90,000 aside, not away.** Gross profit is reported $90,000 too low, so evaluate that error against gross profit and the two expense lines.\n\nThe mistake that most often gives a wrong amount is adding all three: $60,000 + $25,000 + $90,000 = $175,000. Another is netting the wages against the inventory, $60,000 - $25,000 = $35,000, as if a missing expense made income too low.",
+          "text": "1. **Inventory.** Ending inventory is subtracted in computing cost of goods sold. Overstating it by $60,000 makes cost of goods sold $60,000 too low, so pretax income is **$60,000 too high**.\n2. **Wages.** The $25,000 was earned by employees this year but never recorded. Expense is $25,000 too low, so pretax income is **$25,000 too high**.\n3. **Classification.** The $90,000 was deducted once, as it should be, but in cost of sales. Moving it lowers one expense line and raises another: -$90,000 + $90,000 = **$0** effect on pretax income.\n4. **Total.** Both effects go the same way, so add them: $60,000 + $25,000 = **$85,000 overstated**.\n5. **Set the $90,000 aside, not away.** Gross profit is reported $90,000 too low, so evaluate that error against gross profit and the two expense lines.\n\nAn easy mistake is adding all three: $60,000 + $25,000 + $90,000 = $175,000. Another is netting the wages against the inventory, $60,000 - $25,000 = $35,000, as if a missing expense made income too low.",
           "followups": [
             "What if beginning inventory had been overstated instead?",
             "Which columns does the auditor's summary usually have?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps": 3,
+        "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-steps": 4,
         "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-matters": 2,
         "aud-misstatements-and-internal-control-deficiencies.summary-income-effect.card-detail": 1
       }
@@ -582,9 +582,9 @@
       "hash": "bdbba0074c76",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-detail.v2",
           "preset": "card-detail",
-          "text": "A classification misstatement puts an amount on the wrong line without changing the total that the two lines share. Overall materiality is usually built from a total such as pretax income, so comparing the two sizes does not say much. What matters is whether anyone relies on the lines, subtotals, or ratios that the error moves.\n\nThe auditor looks at three things:\n\n- **Contracts.** Does the error affect a debt covenant or another requirement? Debt due within a year shown as long-term is the classic case, because it raises the current ratio.\n- **Lines and subtotals.** Is the amount large next to the lines it left and entered? Does it change gross profit, operating income, or total current liabilities?\n- **Key ratios.** Would a reader's view of liquidity or profitability change?\n\nThe judgment can go either way. A misclassification larger than materiality may be immaterial if it moves between two large, similar lines and changes no subtotal, income figure, or key ratio. One smaller than materiality is material if it hides a breach of a loan agreement.\n\nA classification misstatement still goes on the auditor's summary, but it is not added to the misstatements that change income.\n\nTwo wrong answers come up. One says that such an error is never material because net income is right. The other says that it is material whenever it exceeds the materiality amount.",
+          "text": "A classification misstatement puts an amount on the wrong line without changing the total that the two lines share. Overall materiality is usually built from a total such as pretax income, so comparing the two sizes does not say much. What matters is whether anyone relies on the lines, subtotals, or ratios that the error moves.\n\nThe auditor looks at three things:\n\n- **Contracts.** Does the error affect a debt covenant or another requirement? Debt due within a year shown as long-term is the classic case, because it raises the current ratio.\n- **Lines and subtotals.** Is the amount large next to the lines it left and entered? Does it change gross profit, operating income, or total current liabilities?\n- **Key ratios.** Would a reader's view of liquidity or profitability change?\n\nThe judgment can go either way. A misclassification larger than materiality may be immaterial if it moves between two large, similar lines and changes no subtotal, income figure, or key ratio. One smaller than materiality is material if it hides a breach of a loan agreement.\n\nA classification misstatement still goes on the auditor's summary, but it is not added to the misstatements that change income.\n\nWatch for two wrong answers. One says that such an error is never material because net income is right. The other says that it is material whenever it exceeds the materiality amount.",
           "followups": [
             "What are some examples of classification misstatements?",
             "Does management have to be asked to correct an immaterial one?",
@@ -622,7 +622,7 @@
         "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-plain": 1,
         "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-matters": 2,
-        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.judging-classification-misstatements.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "9533b353dbfb",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-detail.v2",
           "preset": "card-detail",
-          "text": "The error is material because it changes the answer to the one question the lender asked: does the company keep at least $2.00 of current assets for each $1.00 of current liabilities? As reported, it does. With the $60,000 of debt where it belongs, it does not.\n\nThe amounts explain why such a small error has so much effect. A 2.0 ratio with $900,000 of current assets allows current liabilities of $900,000 ÷ 2.0 = $450,000. The company reports $440,000, so it has only $10,000 of room. Any misclassified debt above $10,000 would hide a violation, and this one is six times that.\n\nThree points about the evaluation:\n\n- **Size does not decide it.** The $60,000 is below materiality of $100,000, but a classification error is judged by its effect on contracts, lines, and ratios, not by that comparison alone.\n- **Net income is right.** The debt was recorded, only in the wrong section. Total liabilities are right too. Neither fact makes the error harmless.\n- **The violation has consequences.** A lender may gain the right to demand payment, and a reader would want to know that.\n\nThe usual wrong answers say that the error is immaterial because it is below $100,000, or because it does not affect income. A question of this kind gives a covenant for a reason, so compute the ratio both ways before choosing.",
+          "text": "The error is material because it changes the answer to the one question the lender asked: does the company keep at least $2.00 of current assets for each $1.00 of current liabilities? As reported, it does. With the $60,000 of debt where it belongs, it does not.\n\nThe amounts explain why such a small error has so much effect. A 2.0 ratio with $900,000 of current assets allows current liabilities of $900,000 ÷ 2.0 = $450,000. The company reports $440,000, so it has only $10,000 of room. Any misclassified debt above $10,000 would hide a violation, and this one is six times that.\n\nThree points about the evaluation:\n\n- **Size does not decide it.** The $60,000 is below materiality of $100,000, but a classification error is judged by its effect on contracts, lines, and ratios, not by that comparison alone.\n- **Net income is right.** The debt was recorded, only in the wrong section. Total liabilities are right too. Neither fact makes the error harmless.\n- **The violation has consequences.** A lender may gain the right to demand payment, and a reader would want to know that.\n\nThe wrong answers to watch for say that the error is immaterial because it is below $100,000, or because it does not affect income. A question of this kind gives a covenant for a reason, so compute the ratio both ways before choosing.",
           "followups": [
             "What if the covenant required a current ratio of only 1.5?",
             "What other contracts might depend on classification?",
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps.v3",
+          "id": "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Ratio as reported.** The covenant is tested on current assets ÷ current liabilities: $900,000 ÷ $440,000 = 2.045, or about **2.05**. That is above 2.0, so the company appears to comply.\n2. **Correct current liabilities.** The $60,000 is due within a year, so it belongs in current liabilities: $440,000 + $60,000 = **$500,000**.\n3. **Check current assets.** Moving debt between two liability sections does not change any asset, so they stay at $900,000.\n4. **Ratio as corrected.** $900,000 ÷ $500,000 = **1.8**, below the required 2.0. The covenant is violated.\n5. **Judge the misstatement.** It turns a violation into apparent compliance, so it is **material**, even though $60,000 is less than the $100,000 materiality.\n\nThe most common mistake is to stop after comparing $60,000 with $100,000 and never compute a ratio. Among those who do compute one, the usual slip is to subtract the debt instead of adding it: $440,000 - $60,000 = $380,000, and $900,000 ÷ $380,000 is about 2.37, which seems to show no problem at all.",
+          "text": "1. **Ratio as reported.** The covenant is tested on current assets ÷ current liabilities: $900,000 ÷ $440,000 = 2.045, or about **2.05**. That is above 2.0, so the company appears to comply.\n2. **Correct current liabilities.** The $60,000 is due within a year, so it belongs in current liabilities: $440,000 + $60,000 = **$500,000**.\n3. **Check current assets.** Moving debt between two liability sections does not change any asset, so they stay at $900,000.\n4. **Ratio as corrected.** $900,000 ÷ $500,000 = **1.8**, below the required 2.0. The covenant is violated.\n5. **Judge the misstatement.** It turns a violation into apparent compliance, so it is **material**, even though $60,000 is less than the $100,000 materiality.\n\nAn easy mistake is to stop after comparing $60,000 with $100,000 and never compute a ratio. Among those who do compute one, an easy slip is to subtract the debt instead of adding it: $440,000 - $60,000 = $380,000, and $900,000 ÷ $380,000 is about 2.37, which seems to show no problem at all.",
           "followups": [
             "How large an error would just break this covenant?",
             "What if a current asset had been misclassified as well?",
@@ -668,9 +668,9 @@
       ],
       "versions": {
         "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-plain": 1,
-        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps": 3,
+        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-steps": 4,
         "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-matters": 2,
-        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.classification-covenant-test.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "026794ab9778",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-detail.v2",
           "preset": "card-detail",
-          "text": "Severity is measured by two questions about a control that does not work: how likely is it to let a misstatement through, and how large could that misstatement be?\n\n- **Likelihood.** \"Reasonable possibility\" means more than remote. It does not mean probable, so a chance well short of likely can be enough.\n- **Size.** The potential misstatement has to be material. The auditor thinks about the amounts and the volume of transactions that pass through the control, not only about errors already found.\n\nA **material weakness** needs both. If one is missing, the auditor asks a third question: is the matter important enough to deserve the attention of those charged with governance? If so, it is a **significant deficiency**. If not, it is a deficiency and no more. There is no formula for that line.\n\nThree things affect the answer:\n\n- **Compensating controls.** Another control that would catch the error can lower the severity.\n- **Combinations.** Deficiencies that affect the same account or assertion may be a material weakness together, though none is alone.\n- **What could happen, not what did.** A year without errors does not show that the control works.\n\nMixing up the terms is the usual trap. Watch for a choice that requires an actual misstatement, or one that says \"probable\" where the definition says \"reasonable possibility.\" Another trap is to treat a significant deficiency as a smaller amount, when it is really a judgment about importance.",
+          "text": "Severity is measured by two questions about a control that does not work: how likely is it to let a misstatement through, and how large could that misstatement be?\n\n- **Likelihood.** \"Reasonable possibility\" means more than remote. It does not mean probable, so a chance well short of likely can be enough.\n- **Size.** The potential misstatement has to be material. The auditor thinks about the amounts and the volume of transactions that pass through the control, not only about errors already found.\n\nA **material weakness** needs both. If one is missing, the auditor asks a third question: is the matter important enough to deserve the attention of those charged with governance? If so, it is a **significant deficiency**. If not, it is a deficiency and no more. There is no formula for that line.\n\nThree things affect the answer:\n\n- **Compensating controls.** Another control that would catch the error can lower the severity.\n- **Combinations.** Deficiencies that affect the same account or assertion may be a material weakness together, though none is alone.\n- **What could happen, not what did.** A year without errors does not show that the control works.\n\nMixing up the terms is a trap to watch for. Watch for a choice that requires an actual misstatement, or one that says \"probable\" where the definition says \"reasonable possibility.\" Another trap is to treat a significant deficiency as a smaller amount, when it is really a judgment about importance.",
           "followups": [
             "What findings are indicators of a material weakness?",
             "Which of these must be communicated in writing?",
@@ -718,7 +718,7 @@
         "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-plain": 1,
         "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-matters": 3,
-        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.material-weakness-vs-significant-deficiency.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "7d26bdc1ed36",
       "answers": [
         {
-          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-detail.v1",
+          "id": "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-detail.v2",
           "preset": "card-detail",
-          "text": "A journal entry can change any balance in the books, and it does not need an invoice, a shipment, or a payment behind it. That is why companies have a second person review them. Without the review, the controller can override every other control by posting an entry.\n\nWhen a control does not work, the auditor changes the nature, timing, and extent of its own work. For journal entries, each change answers a particular risk:\n\n- **More entries (extent).** The auditor cannot count on anyone at the company having caught an error, so it needs more evidence of its own.\n- **Throughout the year (timing).** Year-end is where auditors are expected to look. An unreviewed entry could be posted in any month.\n- **Nonstandard entries by the controller (selection).** Routine entries, such as the monthly depreciation, carry little risk. Unusual ones deserve attention: round amounts, odd pairs of accounts, entries with little explanation, or entries posted at strange hours.\n\nJournal entries are tested in every audit, because override of controls is always a risk. The weakness does not create the step. It makes the step larger and more pointed.\n\nTwo wrong answers come up. One has the auditor test more year-end entries only, which leaves the other months open. The other has the auditor report the weakness and leave the tests as planned. Reporting is required if the weakness is severe enough, but it does not replace the extra work.",
+          "text": "A journal entry can change any balance in the books, and it does not need an invoice, a shipment, or a payment behind it. That is why companies have a second person review them. Without the review, the controller can override every other control by posting an entry.\n\nWhen a control does not work, the auditor changes the nature, timing, and extent of its own work. For journal entries, each change answers a particular risk:\n\n- **More entries (extent).** The auditor cannot count on anyone at the company having caught an error, so it needs more evidence of its own.\n- **Throughout the year (timing).** Year-end is where auditors are expected to look. An unreviewed entry could be posted in any month.\n- **Nonstandard entries by the controller (selection).** Routine entries, such as the monthly depreciation, carry little risk. Unusual ones deserve attention: round amounts, odd pairs of accounts, entries with little explanation, or entries posted at strange hours.\n\nJournal entries are tested in every audit, because override of controls is always a risk. The weakness does not create the step. It makes the step larger and more pointed.\n\nWatch for two wrong answers. One has the auditor test more year-end entries only, which leaves the other months open. The other has the auditor report the weakness and leave the tests as planned. Reporting is required if the weakness is severe enough, but it does not replace the extra work.",
           "followups": [
             "How would the auditor judge the severity of this weakness?",
             "What other substantive work changes when a control fails?",
@@ -814,7 +814,7 @@
         "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-plain": 1,
         "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-example": 2,
         "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-matters": 2,
-        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-detail": 1
+        "aud-misstatements-and-internal-control-deficiencies.unreviewed-controller-entries.card-detail": 2
       }
     }
   ]

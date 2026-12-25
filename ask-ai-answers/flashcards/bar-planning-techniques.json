@@ -6,9 +6,9 @@
       "hash": "31984c0a061f",
       "answers": [
         {
-          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-detail.v1",
+          "id": "bar-planning-techniques.nominal-vs-real-discounting.card-detail.v2",
           "preset": "card-detail",
-          "text": "The cash flows and the discount rate must treat inflation the same way, and here they do not. That leaves inflation in one half of the calculation and out of the other.\n\n**What the rate holds.** Investors want two things: a real gain, and enough extra to make up for rising prices. A nominal rate contains both. A company's required return is almost always nominal, because it comes from what investors expect to earn in actual dollars.\n\n**What the cash flows hold.** Real cash flows are stated at today's prices. Nominal cash flows are the dollars the company expects to receive after prices have risen. Savings of $100,000 at today's wages become $103,000 after a year in which wages rise 3%.\n\n**The two correct pairs.**\n\n- Nominal cash flows at the nominal rate.\n- Real cash flows at the real rate, where (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\nWhen every cash flow rises at the inflation rate used, both pairs give the same net present value, because inflation enters both halves or neither.\n\n**The direction of the error.** Real savings with a nominal rate are discounted for inflation they were never given, so net present value comes out too low. The opposite mix, nominal savings with a real rate, comes out too high.\n\nOn the exam, two phrases give the mismatch away: \"at today's prices\" or \"in current dollars\" for the savings, and a required return that includes expected inflation. Do not find the real rate by simple subtraction, which gives only an approximation.",
+          "text": "The cash flows and the discount rate must treat inflation the same way, and here they do not. That leaves inflation in one half of the calculation and out of the other.\n\n**What the rate holds.** Investors want two things: a real gain, and enough extra to make up for rising prices. A nominal rate contains both. A company's required return is almost always nominal, because it comes from what investors expect to earn in actual dollars.\n\n**What the cash flows hold.** Real cash flows are stated at today's prices. Nominal cash flows are the dollars the company expects to receive after prices have risen. Savings of $100,000 at today's wages become $103,000 after a year in which wages rise 3%.\n\n**The two correct pairs.**\n\n- Nominal cash flows at the nominal rate.\n- Real cash flows at the real rate, where (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\nWhen every cash flow rises at the inflation rate used, both pairs give the same net present value, because inflation enters both halves or neither.\n\n**The direction of the error.** Real savings with a nominal rate are discounted for inflation they were never given, so net present value comes out too low. The opposite mix, nominal savings with a real rate, comes out too high.\n\nOn the exam, two phrases give the mismatch away: \"at today's prices\" or \"in constant dollars\" for the savings, and a required return that includes expected inflation. Do not find the real rate by simple subtraction, which gives only an approximation.",
           "followups": [
             "How do I calculate the real rate from 10% and 3%?",
             "Does every cash flow in a project rise with inflation?",
@@ -46,7 +46,7 @@
         "bar-planning-techniques.nominal-vs-real-discounting.card-plain": 1,
         "bar-planning-techniques.nominal-vs-real-discounting.card-example": 2,
         "bar-planning-techniques.nominal-vs-real-discounting.card-matters": 3,
-        "bar-planning-techniques.nominal-vs-real-discounting.card-detail": 1
+        "bar-planning-techniques.nominal-vs-real-discounting.card-detail": 2
       }
     },
     {
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.intangible-benefit-threshold.card-steps.v2",
+          "id": "bar-planning-techniques.intangible-benefit-threshold.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Size the gap.** A net present value of -$39,927 means the project needs another $39,927 of present value to reach zero.\n2. **Find what $1 a year is worth.** Over five years at 8%, the annuity factor is 3.992710, so $1 a year is worth about $3.99 today.\n3. **Divide the gap by the factor:** $39,927 ÷ 3.992710 = **$10,000 a year**. The net present value was after tax, so this is an after-tax amount.\n4. **Check by going forward:** $10,000 × 3.992710 = $39,927, and -$39,927 + $39,927 = $0.\n\nThe most common mistake is to spread the gap evenly over the years: $39,927 ÷ 5 = $7,985. That ignores the time value of money. Benefits of $7,985 a year are worth only $7,985 × 3.992710 = $31,882 today, which leaves the project $39,927 - $31,882 = $8,045 short. Multiplying by the factor instead of dividing gives $159,417, which is larger than the whole gap and cannot be a yearly amount.",
+          "text": "1. **Size the gap.** A net present value of -$39,927 means the project needs another $39,927 of present value to reach zero.\n2. **Find what $1 a year is worth.** Over five years at 8%, the annuity factor is 3.992710, so $1 a year is worth about $3.99 today.\n3. **Divide the gap by the factor:** $39,927 ÷ 3.992710 = **$10,000 a year**. The net present value was after tax, so this is an after-tax amount.\n4. **Check by going forward:** $10,000 × 3.992710 = $39,927, and -$39,927 + $39,927 = $0.\n\nAn easy mistake is to spread the gap evenly over the years: $39,927 ÷ 5 = $7,985. That ignores the time value of money. Benefits of $7,985 a year are worth only $7,985 × 3.992710 = $31,882 today, which leaves the project $39,927 - $31,882 = $8,045 short. Multiplying by the factor instead of dividing gives $159,417, which is larger than the whole gap and cannot be a yearly amount.",
           "followups": [
             "What is the threshold before tax at a 30% rate?",
             "How would a higher discount rate change the threshold?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-planning-techniques.intangible-benefit-threshold.card-plain": 1,
-        "bar-planning-techniques.intangible-benefit-threshold.card-steps": 2,
+        "bar-planning-techniques.intangible-benefit-threshold.card-steps": 3,
         "bar-planning-techniques.intangible-benefit-threshold.card-matters": 3,
         "bar-planning-techniques.intangible-benefit-threshold.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.composite-unit-breakeven.card-steps.v2",
+          "id": "bar-planning-techniques.composite-unit-breakeven.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Build one bundle.** The mix is two A's for every B, so a bundle earns (2 × $20) + (1 × $50) = $90 of contribution margin. This turns two products into one.\n2. **Find the bundles that cover fixed costs:** $270,000 ÷ $90 = 3,000 bundles.\n3. **Open the bundles,** because the question asks for units of each product. A: 3,000 × 2 = **6,000 units**. B: 3,000 × 1 = **3,000 units**.\n4. **Check that contribution margin equals fixed costs:** (6,000 × $20) + (3,000 × $50) = $120,000 + $150,000 = $270,000.\n\nThe usual mistake is to stop at step 2 and answer 3,000 units, which is the number of bundles. If the company sold 3,000 units in total at this mix, it would earn only 1,000 × $90 = $90,000 and miss its fixed costs by $180,000.\n\nAveraging the margins without the mix goes wrong too: ($20 + $50) ÷ 2 = $35, and $270,000 ÷ $35 = 7,714 units instead of 9,000. That average gives B as much weight as A, though A sells twice as many units.",
+          "text": "1. **Build one bundle.** The mix is two A's for every B, so a bundle earns (2 × $20) + (1 × $50) = $90 of contribution margin. This turns two products into one.\n2. **Find the bundles that cover fixed costs:** $270,000 ÷ $90 = 3,000 bundles.\n3. **Open the bundles,** because the question asks for units of each product. A: 3,000 × 2 = **6,000 units**. B: 3,000 × 1 = **3,000 units**.\n4. **Check that contribution margin equals fixed costs:** (6,000 × $20) + (3,000 × $50) = $120,000 + $150,000 = $270,000.\n\nAn easy mistake is to stop at step 2 and answer 3,000 units, which is the number of bundles. If the company sold 3,000 units in total at this mix, it would earn only 1,000 × $90 = $90,000 and miss its fixed costs by $180,000.\n\nAveraging the margins without the mix goes wrong too: ($20 + $50) ÷ 2 = $35, and $270,000 ÷ $35 = 7,714 units instead of 9,000. That average gives B as much weight as A, though A sells twice as many units.",
           "followups": [
             "What would a 1-to-1 mix need to break even?",
             "How would a $30,000 rise in fixed costs change this?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-planning-techniques.composite-unit-breakeven.card-plain": 1,
-        "bar-planning-techniques.composite-unit-breakeven.card-steps": 2,
+        "bar-planning-techniques.composite-unit-breakeven.card-steps": 3,
         "bar-planning-techniques.composite-unit-breakeven.card-matters": 2,
         "bar-planning-techniques.composite-unit-breakeven.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.breakeven-sales-dollars-mix.card-steps.v2",
+          "id": "bar-planning-techniques.breakeven-sales-dollars-mix.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find each product's contribution margin,** because ratios cannot be averaged directly. X: $100,000 × 20% = $20,000. Y: $300,000 × 40% = $120,000.\n2. **Find the weighted ratio.** Total margin over total sales: $140,000 ÷ $400,000 = 35%. Each sales dollar leaves 35 cents for fixed costs.\n3. **Divide fixed costs by the ratio:** $105,000 ÷ 35% = **$300,000**.\n4. **Check at the same mix.** One quarter is X, $75,000, and three quarters is Y, $225,000. Their margin is ($75,000 × 20%) + ($225,000 × 40%) = $15,000 + $90,000 = $105,000, which equals fixed costs.\n\nThe common mistake is to average the two ratios: (20% + 40%) ÷ 2 = 30%, and $105,000 ÷ 30% = $350,000. That overstates breakeven by $50,000, because it gives X half the weight when it brings in only a quarter of the sales.",
+          "text": "1. **Find each product's contribution margin,** because ratios cannot be averaged directly. X: $100,000 × 20% = $20,000. Y: $300,000 × 40% = $120,000.\n2. **Find the weighted ratio.** Total margin over total sales: $140,000 ÷ $400,000 = 35%. Each sales dollar leaves 35 cents for fixed costs.\n3. **Divide fixed costs by the ratio:** $105,000 ÷ 35% = **$300,000**.\n4. **Check at the same mix.** One quarter is X, $75,000, and three quarters is Y, $225,000. Their margin is ($75,000 × 20%) + ($225,000 × 40%) = $15,000 + $90,000 = $105,000, which equals fixed costs.\n\nAn easy mistake is to average the two ratios: (20% + 40%) ÷ 2 = 30%, and $105,000 ÷ 30% = $350,000. That overstates breakeven by $50,000, because it gives X half the weight when it brings in only a quarter of the sales.",
           "followups": [
             "How much sales would X alone need to break even?",
             "How would a $35,000 rise in fixed costs change this?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-planning-techniques.breakeven-sales-dollars-mix.card-plain": 1,
-        "bar-planning-techniques.breakeven-sales-dollars-mix.card-steps": 2,
+        "bar-planning-techniques.breakeven-sales-dollars-mix.card-steps": 3,
         "bar-planning-techniques.breakeven-sales-dollars-mix.card-matters": 2,
         "bar-planning-techniques.breakeven-sales-dollars-mix.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.after-tax-target-profit.card-steps.v2",
+          "id": "bar-planning-techniques.after-tax-target-profit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Gross up the target,** because the formula uses pretax income. The company keeps 100% - 25% = 75%, so pretax income must be $150,000 ÷ 75% = $200,000.\n2. **Add fixed costs** to find the total contribution margin needed: $300,000 + $200,000 = $500,000.\n3. **Divide by the margin per unit:** $500,000 ÷ $50 = **10,000 units**.\n4. **Check by working down.** 10,000 × $50 = $500,000. Less fixed costs of $300,000, that leaves $200,000. Less tax of $50,000, net income is $150,000.\n\nThe usual mistake is to skip step 1. Then ($300,000 + $150,000) ÷ $50 = 9,000 units, which is 1,000 too few.\n\nA subtler one is to multiply by 1.25 instead of dividing by 75%: $150,000 × 1.25 = $187,500, and ($300,000 + $187,500) ÷ $50 = 9,750 units. That adds 25% of the net amount, but the tax is 25% of the larger, pretax amount.",
+          "text": "1. **Gross up the target,** because the formula uses pretax income. The company keeps 100% - 25% = 75%, so pretax income must be $150,000 ÷ 75% = $200,000.\n2. **Add fixed costs** to find the total contribution margin needed: $300,000 + $200,000 = $500,000.\n3. **Divide by the margin per unit:** $500,000 ÷ $50 = **10,000 units**.\n4. **Check by working down.** 10,000 × $50 = $500,000. Less fixed costs of $300,000, that leaves $200,000. Less tax of $50,000, net income is $150,000.\n\nAn easy mistake is to skip step 1. Then ($300,000 + $150,000) ÷ $50 = 9,000 units, which is 1,000 too few.\n\nA subtler one is to multiply by 1.25 instead of dividing by 75%: $150,000 × 1.25 = $187,500, and ($300,000 + $187,500) ÷ $50 = 9,750 units. That adds 25% of the net amount, but the tax is 25% of the larger, pretax amount.",
           "followups": [
             "How many units would a 30% tax rate require?",
             "How many units if the $150,000 were a pretax target?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-planning-techniques.after-tax-target-profit.card-plain": 1,
-        "bar-planning-techniques.after-tax-target-profit.card-steps": 2,
+        "bar-planning-techniques.after-tax-target-profit.card-steps": 3,
         "bar-planning-techniques.after-tax-target-profit.card-matters": 2,
         "bar-planning-techniques.after-tax-target-profit.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.target-percentage-of-sales.card-steps.v2",
+          "id": "bar-planning-techniques.target-percentage-of-sales.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the target into dollars per unit,** since each sale must earn its own share: 10% × $50 = $5.\n2. **Take it out of the contribution margin** to see what is left for fixed costs: $20 - $5 = $15.\n3. **Divide fixed costs by what is left:** $150,000 ÷ $15 = **10,000 units**.\n4. **Check the percentage.** Sales are 10,000 × $50 = $500,000. Contribution margin is $200,000, and operating income is $200,000 - $150,000 = $50,000, which is 10% of sales.\n\nThe usual mistake is to take 10% of some other sales figure and add it to fixed costs. Breakeven is $150,000 ÷ $20 = 7,500 units, or $375,000 of sales, and 10% of that is $37,500. Then ($150,000 + $37,500) ÷ $20 = 9,375 units. At that volume sales are $468,750, so $37,500 is only 8% of sales. The target moved while the calculation stood still.",
+          "text": "1. **Turn the target into dollars per unit,** since each sale must earn its own share: 10% × $50 = $5.\n2. **Take it out of the contribution margin** to see what is left for fixed costs: $20 - $5 = $15.\n3. **Divide fixed costs by what is left:** $150,000 ÷ $15 = **10,000 units**.\n4. **Check the percentage.** Sales are 10,000 × $50 = $500,000. Contribution margin is $200,000, and operating income is $200,000 - $150,000 = $50,000, which is 10% of sales.\n\nAn easy mistake is to take 10% of some other sales figure and add it to fixed costs. Breakeven is $150,000 ÷ $20 = 7,500 units, or $375,000 of sales, and 10% of that is $37,500. Then ($150,000 + $37,500) ÷ $20 = 9,375 units. At that volume sales are $468,750, so $37,500 is only 8% of sales. The target moved while the calculation stood still.",
           "followups": [
             "How many units for a target of 20% of sales?",
             "How would a $55 price change the answer?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-planning-techniques.target-percentage-of-sales.card-plain": 1,
-        "bar-planning-techniques.target-percentage-of-sales.card-steps": 2,
+        "bar-planning-techniques.target-percentage-of-sales.card-steps": 3,
         "bar-planning-techniques.target-percentage-of-sales.card-matters": 3,
         "bar-planning-techniques.target-percentage-of-sales.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.margin-of-safety-and-dol.card-steps.v2",
+          "id": "bar-planning-techniques.margin-of-safety-and-dol.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the room in units:** 10,000 - 8,000 = 2,000. These are the units the company can lose before it reaches breakeven.\n2. **State it as a share of budgeted sales:** 2,000 ÷ 10,000 = **20%**.\n3. **Turn it into leverage:** 1 ÷ 0.20 = **5.0**.\n4. **Check with any margin per unit,** because the ratio does not depend on it. At $10 a unit, contribution margin is 10,000 × $10 = $100,000, and fixed costs are 8,000 × $10 = $80,000. Operating income is $100,000 - $80,000 = $20,000, and $100,000 ÷ $20,000 = 5.0.\n\nThe usual mistake is to divide the 2,000 units by breakeven instead of budgeted sales: 2,000 ÷ 8,000 = 25%, which leads to a leverage of 1 ÷ 0.25 = 4.0. That understates the risk. It would predict that a 10% fall in sales costs 40% of operating income, when the true loss is 50%.",
+          "text": "1. **Find the room in units:** 10,000 - 8,000 = 2,000. These are the units the company can lose before it reaches breakeven.\n2. **State it as a share of budgeted sales:** 2,000 ÷ 10,000 = **20%**.\n3. **Turn it into leverage:** 1 ÷ 0.20 = **5.0**.\n4. **Check with any margin per unit,** because the ratio does not depend on it. At $10 a unit, contribution margin is 10,000 × $10 = $100,000, and fixed costs are 8,000 × $10 = $80,000. Operating income is $100,000 - $80,000 = $20,000, and $100,000 ÷ $20,000 = 5.0.\n\nAn easy mistake is to divide the 2,000 units by breakeven instead of budgeted sales: 2,000 ÷ 8,000 = 25%, which leads to a leverage of 1 ÷ 0.25 = 4.0. That understates the risk. It would predict that a 10% fall in sales costs 40% of operating income, when the true loss is 50%.",
           "followups": [
             "What is the leverage if budgeted sales are 16,000 units?",
             "What would operating income be at 9,000 units?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-planning-techniques.margin-of-safety-and-dol.card-plain": 1,
-        "bar-planning-techniques.margin-of-safety-and-dol.card-steps": 2,
+        "bar-planning-techniques.margin-of-safety-and-dol.card-steps": 3,
         "bar-planning-techniques.margin-of-safety-and-dol.card-matters": 2,
         "bar-planning-techniques.margin-of-safety-and-dol.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.cost-structure-indifference-point.card-steps.v3",
+          "id": "bar-planning-techniques.cost-structure-indifference-point.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the extra fixed cost of automating:** $180,000 - $100,000 = $80,000. This is what the automated line has to earn back.\n2. **Find what it saves on each unit:** $12 - $8 = $4. The price is the same for both lines, so this is also the difference in contribution margin.\n3. **Divide to find the volume that recovers the extra cost:** $80,000 ÷ $4 = **20,000 units**.\n4. **Check the total costs there.** Manual: $100,000 + (20,000 × $12) = $340,000. Automated: $180,000 + (20,000 × $8) = $340,000.\n5. **Test a volume above it,** such as 25,000. Manual: $100,000 + $300,000 = $400,000. Automated: $180,000 + $200,000 = $380,000. The **automated** line is $20,000 cheaper.\n\nThe usual mistake is to divide the automated line's whole fixed cost by the saving: $180,000 ÷ $4 = 45,000 units. That ignores the $100,000 the manual line costs anyway. Only the **difference** in fixed costs has to be earned back.",
+          "text": "1. **Find the extra fixed cost of automating:** $180,000 - $100,000 = $80,000. This is what the automated line has to earn back.\n2. **Find what it saves on each unit:** $12 - $8 = $4. The price is the same for both lines, so this is also the difference in contribution margin.\n3. **Divide to find the volume that recovers the extra cost:** $80,000 ÷ $4 = **20,000 units**.\n4. **Check the total costs there.** Manual: $100,000 + (20,000 × $12) = $340,000. Automated: $180,000 + (20,000 × $8) = $340,000.\n5. **Test a volume above it,** such as 25,000. Manual: $100,000 + $300,000 = $400,000. Automated: $180,000 + $200,000 = $380,000. The **automated** line is $20,000 cheaper.\n\nAn easy mistake is to divide the automated line's whole fixed cost by the saving: $180,000 ÷ $4 = 45,000 units. That ignores the $100,000 the manual line costs anyway. Only the **difference** in fixed costs has to be earned back.",
           "followups": [
             "How do the two lines compare at 15,000 units?",
             "What if the automated line's variable cost were $10?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-planning-techniques.cost-structure-indifference-point.card-plain": 1,
-        "bar-planning-techniques.cost-structure-indifference-point.card-steps": 3,
+        "bar-planning-techniques.cost-structure-indifference-point.card-steps": 4,
         "bar-planning-techniques.cost-structure-indifference-point.card-matters": 3,
         "bar-planning-techniques.cost-structure-indifference-point.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.price-cut-volume.card-steps.v2",
+          "id": "bar-planning-techniques.price-cut-volume.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the margin per unit now:** $50 - $30 = $20.\n2. **Find the total margin to protect:** 6,000 × $20 = $120,000. Fixed costs do not change, so holding this total holds operating income.\n3. **Find the margin per unit after the cut:** $45 - $30 = $15. Variable cost stays at $30, so the whole $5 comes out of the margin.\n4. **Divide to find the volume that brings in the same total:** $120,000 ÷ $15 = **8,000 units**.\n5. **State the increase:** 8,000 - 6,000 = 2,000 units, and 2,000 ÷ 6,000 is a third.\n\nThe usual mistake is to hold revenue steady instead of contribution margin: 6,000 × $50 = $300,000, and $300,000 ÷ $45 = 6,667 units. Sales dollars stay level, but the 667 extra units cost $30 each to make. Contribution margin is 6,667 × $15 = about $100,000, so operating income falls by about $20,000.",
+          "text": "1. **Find the margin per unit now:** $50 - $30 = $20.\n2. **Find the total margin to protect:** 6,000 × $20 = $120,000. Fixed costs do not change, so holding this total holds operating income.\n3. **Find the margin per unit after the cut:** $45 - $30 = $15. Variable cost stays at $30, so the whole $5 comes out of the margin.\n4. **Divide to find the volume that brings in the same total:** $120,000 ÷ $15 = **8,000 units**.\n5. **State the increase:** 8,000 - 6,000 = 2,000 units, and 2,000 ÷ 6,000 is a third.\n\nAn easy mistake is to hold revenue steady instead of contribution margin: 6,000 × $50 = $300,000, and $300,000 ÷ $45 = 6,667 units. Sales dollars stay level, but the 667 extra units cost $30 each to make. Contribution margin is 6,667 × $15 = about $100,000, so operating income falls by about $20,000.",
           "followups": [
             "What if fixed costs also rose by $15,000?",
             "How many units would raise income by $30,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-planning-techniques.price-cut-volume.card-plain": 1,
-        "bar-planning-techniques.price-cut-volume.card-steps": 2,
+        "bar-planning-techniques.price-cut-volume.card-steps": 3,
         "bar-planning-techniques.price-cut-volume.card-matters": 2,
         "bar-planning-techniques.price-cut-volume.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-planning-techniques.cash-breakeven-point.card-steps.v2",
+          "id": "bar-planning-techniques.cash-breakeven-point.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the noncash cost** to find the fixed costs that must be paid: $400,000 - $100,000 = $300,000.\n2. **Divide by the margin per unit** for the cash breakeven: $300,000 ÷ $25 = **12,000 units**.\n3. **Find the accounting breakeven for comparison,** using all fixed costs: $400,000 ÷ $25 = 16,000 units.\n4. **Test a volume in between,** such as 14,000 units. Contribution margin is 14,000 × $25 = $350,000. The operating result is $400,000 - $350,000 = a $50,000 **loss**. In cash, $350,000 - $300,000 = $50,000 comes **in**.\n\nThe usual mistake is to add depreciation to fixed costs: ($400,000 + $100,000) ÷ $25 = 20,000 units. That borrows a step from the cash flow statement, where depreciation is added back to **income**. Here the starting point is costs, so removing the noncash part means subtracting it. A cash breakeven can never be higher than the accounting one.",
+          "text": "1. **Take out the noncash cost** to find the fixed costs that must be paid: $400,000 - $100,000 = $300,000.\n2. **Divide by the margin per unit** for the cash breakeven: $300,000 ÷ $25 = **12,000 units**.\n3. **Find the accounting breakeven for comparison,** using all fixed costs: $400,000 ÷ $25 = 16,000 units.\n4. **Test a volume in between,** such as 14,000 units. Contribution margin is 14,000 × $25 = $350,000. The operating result is $400,000 - $350,000 = a $50,000 **loss**. In cash, $350,000 - $300,000 = $50,000 comes **in**.\n\nAn easy mistake is to add depreciation to fixed costs: ($400,000 + $100,000) ÷ $25 = 20,000 units. That borrows a step from the cash flow statement, where depreciation is added back to **income**. Here the starting point is costs, so removing the noncash part means subtracting it. A cash breakeven can never be higher than the accounting one.",
           "followups": [
             "What is the cash result at 10,000 units?",
             "What if amortization added another $25,000 of fixed costs?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-planning-techniques.cash-breakeven-point.card-plain": 1,
-        "bar-planning-techniques.cash-breakeven-point.card-steps": 2,
+        "bar-planning-techniques.cash-breakeven-point.card-steps": 3,
         "bar-planning-techniques.cash-breakeven-point.card-matters": 3,
         "bar-planning-techniques.cash-breakeven-point.card-detail": 1
       }

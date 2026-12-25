@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-joins-and-query-review.join-that-repeats-rows.card-steps.v2",
+          "id": "isc-sql-joins-and-query-review.join-that-repeats-rows.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the matches for one invoice.** The customer has 2 contact rows, and each carries the same CustomerID as the invoice. So one invoice makes 2 pairs.\n2. **Count the rows.** 3 invoices × 2 contacts = **6 rows**.\n3. **Count how often each amount appears.** Each invoice's amount is on both of its rows, so every dollar is counted twice.\n4. **Find the total.** $25,000 × 2 = **$50,000**.\n5. **Compare with the source.** The Invoices table has 3 rows and $25,000. The result is $50,000 - $25,000 = $25,000 too high, and the count is 6 - 3 = 3 rows too many. Either check shows the problem.\n\nThe common mistake is to add the rows and expect 3 + 2 = 5. A join matches rows with one another. It does not stack one table under the other.\n\nAnother is to assume that the total stays at $25,000 because no invoice was added. The amounts are the same invoices, repeated, and `SUM` adds whatever rows it is given.",
+          "text": "1. **Count the matches for one invoice.** The customer has 2 contact rows, and each carries the same CustomerID as the invoice. So one invoice makes 2 pairs.\n2. **Count the rows.** 3 invoices × 2 contacts = **6 rows**.\n3. **Count how often each amount appears.** Each invoice's amount is on both of its rows, so every dollar is counted twice.\n4. **Find the total.** $25,000 × 2 = **$50,000**.\n5. **Compare with the source.** The Invoices table has 3 rows and $25,000. The result is $50,000 - $25,000 = $25,000 too high, and the count is 6 - 3 = 3 rows too many. Either check shows the problem.\n\nAn easy mistake is to add the rows and expect 3 + 2 = 5. A join matches rows with one another. It does not stack one table under the other.\n\nAnother is to assume that the total stays at $25,000 because no invoice was added. The amounts are the same invoices, repeated, and `SUM` adds whatever rows it is given.",
           "followups": [
             "What would the total be with three contacts?",
             "What if the customer had no contact rows at all?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.join-that-repeats-rows.card-plain": 1,
-        "isc-sql-joins-and-query-review.join-that-repeats-rows.card-steps": 2,
+        "isc-sql-joins-and-query-review.join-that-repeats-rows.card-steps": 3,
         "isc-sql-joins-and-query-review.join-that-repeats-rows.card-matters": 2,
         "isc-sql-joins-and-query-review.join-that-repeats-rows.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-joins-and-query-review.cartesian-product.card-steps.v3",
+          "id": "isc-sql-joins-and-query-review.cartesian-product.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Count the pairs for one invoice.** With no join condition, one invoice pairs with all 4 customers.\n2. **Count the rows.** 10 invoices × 4 customers = **40 rows**.\n3. **Count how often each amount appears.** Each invoice is on 4 rows, so `SUM` adds its amount 4 times.\n4. **Find the total.** $80,000 × 4 = **$320,000**.\n5. **Name the result.** Every row of one table paired with every row of the other is a **Cartesian product**.\n6. **Check against the source.** Invoices has 10 rows and $80,000. The result is $320,000 - $80,000 = $240,000 too high, and it is exactly 4 times the true total. Four is the number of customers, which points to the cause.\n\nThe usual mistake is to add the tables and expect 10 + 4 = 14 rows. Rows add when results are stacked with `UNION ALL`. In a join, they multiply.\n\nAnother is to multiply by the wrong count and get $80,000 × 10 = $800,000. Each invoice is repeated once for each *customer*, so the customer count is the multiplier.",
+          "text": "1. **Count the pairs for one invoice.** With no join condition, one invoice pairs with all 4 customers.\n2. **Count the rows.** 10 invoices × 4 customers = **40 rows**.\n3. **Count how often each amount appears.** Each invoice is on 4 rows, so `SUM` adds its amount 4 times.\n4. **Find the total.** $80,000 × 4 = **$320,000**.\n5. **Name the result.** Every row of one table paired with every row of the other is a **Cartesian product**.\n6. **Check against the source.** Invoices has 10 rows and $80,000. The result is $320,000 - $80,000 = $240,000 too high, and it is exactly 4 times the true total. Four is the number of customers, which points to the cause.\n\nAn easy mistake is to add the tables and expect 10 + 4 = 14 rows. Rows add when results are stacked with `UNION ALL`. In a join, they multiply.\n\nAnother is to multiply by the wrong count and get $80,000 × 10 = $800,000. Each invoice is repeated once for each *customer*, so the customer count is the multiplier.",
           "followups": [
             "What would happen if a third table had 5 rows?",
             "What if the query kept only open invoices?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "isc-sql-joins-and-query-review.cartesian-product.card-plain": 1,
-        "isc-sql-joins-and-query-review.cartesian-product.card-steps": 3,
+        "isc-sql-joins-and-query-review.cartesian-product.card-steps": 4,
         "isc-sql-joins-and-query-review.cartesian-product.card-matters": 2,
         "isc-sql-joins-and-query-review.cartesian-product.card-detail": 1
       }

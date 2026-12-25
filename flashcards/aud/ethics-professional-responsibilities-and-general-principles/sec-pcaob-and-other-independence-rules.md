@@ -320,7 +320,7 @@ PCAOB EI 1000
 
 ???
 
-The PCAOB's standard on **integrity and objectivity**. Firm personnel avoid conflicts of interest and neither knowingly misrepresent facts nor subordinate their judgment to others.
+The PCAOB's standard on **integrity and objectivity**. Firm personnel avoid conflicts of interest and neither misrepresent facts, knowingly or recklessly, nor subordinate their judgment to others.
 
 It replaces ET 102.
 
@@ -438,7 +438,7 @@ DOL vs. AICPA independence: three ways DOL is stricter
 ???
 
 1. They apply **during the period covered by the financial statements**, as well as during the engagement and at the opinion date.
-2. They reach the **plan sponsor** as well as the plan.
+2. They reach **every partner in the firm**, wherever the partner works, for ties to the plan or its sponsor.
 3. They prohibit **bookkeeping** outright.
 
 ## dol-allowed-services

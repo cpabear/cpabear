@@ -150,9 +150,9 @@
       "hash": "307a6a90b795",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-detail.v1",
+          "id": "bar-notes-to-financial-statements.debt-service-to-maturity.card-detail.v2",
           "preset": "card-detail",
-          "text": "The schedule shows each of the next five years on its own line, then groups the later years five at a time until the debt is repaid. Principal and interest are in separate columns.\n\n**Why the first five are separate.** Those are the budgets that people are planning now. A council needs to know what is due in each of them.\n\n**Why the rest are grouped.** Bonds often run for 20 or 30 years. Listing every one would take a page and add little, since nobody is budgeting for Year 24. A block still shows whether a heavy period lies ahead.\n\n**Why interest is included.** Future interest has not accrued, so it is not a liability and is on no balance sheet. The government will still have to pay it. This is the only place where readers see the full cost of the borrowing.\n\n**Checks between notes.** Total principal should equal the ending balance of the same debt in the liability rollforward. The first year's principal should equal the amount due within one year.\n\n**Variable-rate debt.** Future rates are unknown, so interest is computed at the rate **in effect at the statement date**. It is not a forecast, and it is not the year's average. The notes also describe the terms by which the rate changes.\n\nWrong choices usually change the pattern: ten single years, one total for everything after five years, or principal without interest. Remember it as five ones and then fives.",
+          "text": "The schedule shows each of the next five years on its own line, then groups the later years five at a time until the debt is repaid. Principal and interest are in separate columns.\n\n**Why the first five are separate.** Those are the budgets that people are planning now. A council needs to know what is due in each of them.\n\n**Why the rest are grouped.** Bonds often run for 20 or 30 years. Listing every one would take a page and add little, since nobody is budgeting for Year 24. A block still shows whether a heavy period lies ahead.\n\n**Why interest is included.** Future interest has not accrued, so it is not a liability and is on no balance sheet. The government will still have to pay it. This is the only place where readers see the full cost of the borrowing.\n\n**Checks between notes.** Total principal should equal the ending balance of the same debt in the liability rollforward. The first year's principal should equal the amount due within one year.\n\n**Variable-rate debt.** Future rates are unknown, so interest is computed at the rate **in effect at the statement date**. It is not a forecast, and it is not the year's average. The notes also describe the terms by which the rate changes.\n\nWrong choices may change the pattern: ten single years, one total for everything after five years, or principal without interest. Remember it as five ones and then fives.",
           "followups": [
             "What other terms of the debt are disclosed?",
             "How are direct placements presented?",
@@ -190,7 +190,7 @@
         "bar-notes-to-financial-statements.debt-service-to-maturity.card-plain": 1,
         "bar-notes-to-financial-statements.debt-service-to-maturity.card-example": 2,
         "bar-notes-to-financial-statements.debt-service-to-maturity.card-matters": 2,
-        "bar-notes-to-financial-statements.debt-service-to-maturity.card-detail": 1
+        "bar-notes-to-financial-statements.debt-service-to-maturity.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "2075ddd4db07",
       "answers": [
         {
-          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-detail.v1",
+          "id": "bar-notes-to-financial-statements.conduit-debt-liability.card-detail.v2",
           "preset": "card-detail",
-          "text": "The issuer reports a liability only when it is more likely than not that it will have to help pay the debt. Until then, the debt belongs to someone else, although the government's name is on it.\n\n**Who is who.** A city issues bonds for a private hospital. The hospital receives the money and is primarily liable for repaying it. The city is a pass-through that helps the hospital to borrow tax-exempt.\n\n**Two kinds of commitment.**\n\n- **Limited.** The city promises, for example, to keep the bonds tax-exempt. It never pays debt service. Most issuers do no more than this.\n- **Additional.** The city promises support if the hospital cannot pay, such as a moral obligation pledge.\n\n**Why a promise is not enough.** An additional commitment creates the possibility of paying, not the probability. The city looks at **qualitative factors**, such as whether the hospital has missed payments or is in bankruptcy. If they show that support for one or more payments is more likely than not, it records a liability.\n\n**What the notes always show.** A general description of the conduit debt and the commitments, and the aggregate outstanding principal for each type of commitment. An additional commitment brings more, such as its legal authority and how long it lasts.\n\nThe usual wrong choices report a liability because the city's name is on the bonds, or as soon as it makes a pledge, or leave the debt out of the notes because there is no liability. GASB 91 rejects all three.",
+          "text": "The issuer reports a liability only when it is more likely than not that it will have to help pay the debt. Until then, the debt belongs to someone else, although the government's name is on it.\n\n**Who is who.** A city issues bonds for a private hospital. The hospital receives the money and is primarily liable for repaying it. The city is a pass-through that helps the hospital to borrow tax-exempt.\n\n**Two kinds of commitment.**\n\n- **Limited.** The city promises, for example, to keep the bonds tax-exempt. It never pays debt service. Most issuers do no more than this.\n- **Additional.** The city promises support if the hospital cannot pay, such as a moral obligation pledge.\n\n**Why a promise is not enough.** An additional commitment creates the possibility of paying, not the probability. The city looks at **qualitative factors**, such as whether the hospital has missed payments or is in bankruptcy. If they show that support for one or more payments is more likely than not, it records a liability.\n\n**What the notes always show.** A general description of the conduit debt and the commitments, and the aggregate outstanding principal for each type of commitment. An additional commitment brings more, such as its legal authority and how long it lasts.\n\nThe wrong choices to watch for report a liability because the city's name is on the bonds, or as soon as it makes a pledge, or leave the debt out of the notes because there is no liability. GASB 91 rejects all three.",
           "followups": [
             "Why would a business borrow through a city?",
             "Does the issuer ever recover payments it makes?",
@@ -286,7 +286,7 @@
         "bar-notes-to-financial-statements.conduit-debt-liability.card-plain": 2,
         "bar-notes-to-financial-statements.conduit-debt-liability.card-example": 2,
         "bar-notes-to-financial-statements.conduit-debt-liability.card-matters": 2,
-        "bar-notes-to-financial-statements.conduit-debt-liability.card-detail": 1
+        "bar-notes-to-financial-statements.conduit-debt-liability.card-detail": 2
       }
     }
   ]

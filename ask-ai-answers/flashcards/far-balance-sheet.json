@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.total-current-assets.card-steps.v2",
+          "id": "far-balance-sheet.total-current-assets.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test each item.** Will it become cash, be sold, or be used up within a year?\n2. **Keep the four that pass.** Cash $50,000, net receivables $80,000, inventory $120,000, and prepaids $10,000.\n3. **Leave out the two that fail.** The sinking fund ($40,000) is reserved for long-term debt. The deferred tax asset ($15,000) is noncurrent by rule.\n4. **Add.** $50,000 + $80,000 = $130,000. Add $120,000 to get $250,000, and $10,000 to get **$260,000**.\n5. **Check from the other side.** The whole list adds up to $315,000. Less $55,000 for the two noncurrent items, it is $260,000.\n\nThe most common mistake is to include the sinking fund, because it holds cash. That gives $300,000.\n\nIncluding the deferred tax asset gives $275,000, and including both gives $315,000. Leaving out the prepaids, because they will not become cash, gives $250,000. All four wrong totals are likely to appear among the choices.",
+          "text": "1. **Test each item.** Will it become cash, be sold, or be used up within a year?\n2. **Keep the four that pass.** Cash $50,000, net receivables $80,000, inventory $120,000, and prepaids $10,000.\n3. **Leave out the two that fail.** The sinking fund ($40,000) is reserved for long-term debt. The deferred tax asset ($15,000) is noncurrent by rule.\n4. **Add.** $50,000 + $80,000 = $130,000. Add $120,000 to get $250,000, and $10,000 to get **$260,000**.\n5. **Check from the other side.** The whole list adds up to $315,000. Less $55,000 for the two noncurrent items, it is $260,000.\n\nAn easy mistake is to include the sinking fund, because it holds cash. That gives $300,000.\n\nIncluding the deferred tax asset gives $275,000, and including both gives $315,000. Leaving out the prepaids, because they will not become cash, gives $250,000. Any of these wrong totals may appear among the choices.",
           "followups": [
             "What if $4,000 of the prepaids covered later years?",
             "What if the receivables were shown before the allowance?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-balance-sheet.total-current-assets.card-plain": 1,
-        "far-balance-sheet.total-current-assets.card-steps": 2,
+        "far-balance-sheet.total-current-assets.card-steps": 3,
         "far-balance-sheet.total-current-assets.card-matters": 2,
         "far-balance-sheet.total-current-assets.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.multiyear-prepayment.card-steps.v2",
+          "id": "far-balance-sheet.multiyear-prepayment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check how much has been used.** The policy starts on January 1, Year 2, so none of it. The asset is still $40,000.\n2. **Find the cost of a year.** $40,000 ÷ 4 = $10,000.\n3. **Find what will be used within one year of the balance sheet date.** All of Year 2's coverage: **$10,000**, current.\n4. **Put the rest in the noncurrent group.** Years 3, 4, and 5: 3 × $10,000 = **$30,000**.\n5. **Check.** $10,000 + $30,000 = $40,000, the amount paid.\n\nThe most common mistake is to report all $40,000 as current, because prepaid expenses are normally in that group. That overstates current assets by $30,000.\n\nAnother is to treat Year 1 as the first year of coverage. This gives $10,000 of expense that belongs to Year 2, and only $20,000 in the noncurrent group. The payment was made on December 31, but the protection had not begun.",
+          "text": "1. **Check how much has been used.** The policy starts on January 1, Year 2, so none of it. The asset is still $40,000.\n2. **Find the cost of a year.** $40,000 ÷ 4 = $10,000.\n3. **Find what will be used within one year of the balance sheet date.** All of Year 2's coverage: **$10,000**, current.\n4. **Put the rest in the noncurrent group.** Years 3, 4, and 5: 3 × $10,000 = **$30,000**.\n5. **Check.** $10,000 + $30,000 = $40,000, the amount paid.\n\nAn easy mistake is to report all $40,000 as current, because prepaid expenses are normally in that group. That overstates current assets by $30,000.\n\nAnother is to treat Year 1 as the first year of coverage. This gives $10,000 of expense that belongs to Year 2, and only $20,000 in the noncurrent group. The payment was made on December 31, but the protection had not begun.",
           "followups": [
             "What is reported on December 31, Year 2?",
             "What if the company had a two-year operating cycle?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-balance-sheet.multiyear-prepayment.card-plain": 1,
-        "far-balance-sheet.multiyear-prepayment.card-steps": 2,
+        "far-balance-sheet.multiyear-prepayment.card-steps": 3,
         "far-balance-sheet.multiyear-prepayment.card-matters": 2,
         "far-balance-sheet.multiyear-prepayment.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.current-portion-of-debt.card-steps.v2",
+          "id": "far-balance-sheet.current-portion-of-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the principal in each payment.** $600,000 ÷ 6 = $100,000.\n2. **Place the payments on a timeline.** The first is due in 8 months, the second in 20, the third in 32, and so on.\n3. **Count those within 12 months.** One.\n4. **Classify.** 1 × $100,000 = **$100,000 current**, and 5 × $100,000 = **$500,000 noncurrent**.\n5. **Check.** The two parts add up to $600,000, the balance of the note.\n\nThe most common mistake is to report the full $600,000 as noncurrent, because the note is a \"long-term\" loan. Current liabilities are then $100,000 too low.\n\nThe opposite mistake is to report all $600,000 as current, because a payment is due within the year. That would be right only if the lender could demand the whole balance.\n\nIf payments were due every six months instead, with the first in four months, two would fall inside the year, and $200,000 would be current.",
+          "text": "1. **Find the principal in each payment.** $600,000 ÷ 6 = $100,000.\n2. **Place the payments on a timeline.** The first is due in 8 months, the second in 20, the third in 32, and so on.\n3. **Count those within 12 months.** One.\n4. **Classify.** 1 × $100,000 = **$100,000 current**, and 5 × $100,000 = **$500,000 noncurrent**.\n5. **Check.** The two parts add up to $600,000, the balance of the note.\n\nAn easy mistake is to report the full $600,000 as noncurrent, because the note is a \"long-term\" loan. Current liabilities are then $100,000 too low.\n\nThe opposite mistake is to report all $600,000 as current, because a payment is due within the year. That would be right only if the lender could demand the whole balance.\n\nIf payments were due every six months instead, with the first in four months, two would fall inside the year, and $200,000 would be current.",
           "followups": [
             "What is current one year from now?",
             "What if the first payment were due in 14 months?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-balance-sheet.current-portion-of-debt.card-plain": 1,
-        "far-balance-sheet.current-portion-of-debt.card-steps": 2,
+        "far-balance-sheet.current-portion-of-debt.card-steps": 3,
         "far-balance-sheet.current-portion-of-debt.card-matters": 2,
         "far-balance-sheet.current-portion-of-debt.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-steps.v2",
+          "id": "far-balance-sheet.debt-paid-from-sinking-fund.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the due date.** Eight months is within a year, so the bonds would normally be current. Go on to the source of payment.\n2. **Find what the noncurrent fund will pay.** $350,000. Paying it uses no current assets.\n3. **Find what general cash will pay.** $500,000 - $350,000 = $150,000. This does use current assets.\n4. **Classify each part.** **$150,000 current** and **$350,000 noncurrent**.\n5. **Check.** The parts add up to $500,000. The noncurrent part equals the noncurrent fund.\n\nThe most common mistake is to stop after step 1 and report $500,000 as current. Current liabilities are then $350,000 too high.\n\nThe other is to report the full $500,000 as noncurrent, because \"there is a sinking fund.\" The fund does not cover all of it. The last $150,000 comes out of everyday cash within eight months, and readers need to know that.",
+          "text": "1. **Check the due date.** Eight months is within a year, so the bonds would normally be current. Go on to the source of payment.\n2. **Find what the noncurrent fund will pay.** $350,000. Paying it uses no current assets.\n3. **Find what general cash will pay.** $500,000 - $350,000 = $150,000. This does use current assets.\n4. **Classify each part.** **$150,000 current** and **$350,000 noncurrent**.\n5. **Check.** The parts add up to $500,000. The noncurrent part equals the noncurrent fund.\n\nAn easy mistake is to stop after step 1 and report $500,000 as current. Current liabilities are then $350,000 too high.\n\nAnother is to report the full $500,000 as noncurrent, because \"there is a sinking fund.\" The fund does not cover all of it. The last $150,000 comes out of everyday cash within eight months, and readers need to know that.",
           "followups": [
             "What if the fund held $500,000?",
             "What if the bonds were due in 18 months?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-balance-sheet.debt-paid-from-sinking-fund.card-plain": 1,
-        "far-balance-sheet.debt-paid-from-sinking-fund.card-steps": 2,
+        "far-balance-sheet.debt-paid-from-sinking-fund.card-steps": 3,
         "far-balance-sheet.debt-paid-from-sinking-fund.card-matters": 2,
         "far-balance-sheet.debt-paid-from-sinking-fund.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.total-equity-computation.card-steps.v2",
+          "id": "far-balance-sheet.total-equity-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the paid-in amounts.** $30,000 + $220,000 = $250,000.\n2. **Add retained earnings.** $250,000 + $150,000 = $400,000.\n3. **Read the sign of AOCI.** It is a loss, so subtract it: $400,000 - $10,000 = $390,000.\n4. **Subtract treasury stock.** $390,000 - $40,000 = **$350,000**.\n5. **Check with debits and credits.** The credits are $30,000 + $220,000 + $150,000 = $400,000. The debits are $10,000 + $40,000 = $50,000. Equity is a credit balance of $350,000.\n\nThe most common mistake is to add everything in the list, which gives $450,000. It is $100,000 too high, twice the $50,000 that should have been subtracted.\n\nGetting only one sign wrong gives $370,000 (AOCI added) or $430,000 (treasury stock added). Stopping after step 3, because treasury stock looks like an investment, gives $390,000.",
+          "text": "1. **Add the paid-in amounts.** $30,000 + $220,000 = $250,000.\n2. **Add retained earnings.** $250,000 + $150,000 = $400,000.\n3. **Read the sign of AOCI.** It is a loss, so subtract it: $400,000 - $10,000 = $390,000.\n4. **Subtract treasury stock.** $390,000 - $40,000 = **$350,000**.\n5. **Check with debits and credits.** The credits are $30,000 + $220,000 + $150,000 = $400,000. The debits are $10,000 + $40,000 = $50,000. Equity is a credit balance of $350,000.\n\nAn easy mistake is to add everything in the list, which gives $450,000. It is $100,000 too high, twice the $50,000 that should have been subtracted.\n\nGetting only one sign wrong gives $370,000 (AOCI added) or $430,000 (treasury stock added). Stopping after step 3, because treasury stock looks like an investment, gives $390,000.",
           "followups": [
             "What if there were also $25,000 of preferred stock?",
             "What if the treasury stock were sold for $45,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-balance-sheet.total-equity-computation.card-plain": 1,
-        "far-balance-sheet.total-equity-computation.card-steps": 2,
+        "far-balance-sheet.total-equity-computation.card-steps": 3,
         "far-balance-sheet.total-equity-computation.card-matters": 3,
         "far-balance-sheet.total-equity-computation.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "ef20654803dd",
       "answers": [
         {
-          "id": "far-balance-sheet.reclassified-debt-effect.card-detail.v1",
+          "id": "far-balance-sheet.reclassified-debt-effect.card-detail.v2",
           "preset": "card-detail",
-          "text": "Moving the loan adds $100,000 to current liabilities and leaves current assets alone. So working capital falls by the full $100,000, and the ratio falls because the same assets now cover more debt.\n\n**What changes:**\n\n| | Before | After |\n|---|--:|--:|\n| Current assets | $600,000 | $600,000 |\n| Current liabilities | $300,000 | $400,000 |\n| Working capital | $300,000 | $200,000 |\n| Current ratio | 2.0 | 1.5 |\n\n**What does not change.** Total liabilities, total assets, equity, income, and cash are the same. Noncurrent liabilities go down by what current liabilities gain, so debt-to-equity is not affected.\n\n**What can cause such a move:**\n\n- The due date comes within a year.\n- A covenant violation makes the loan callable, and the lender does not waive its right for more than a year.\n- The loan is, or will soon be, payable on demand.\n- A plan to refinance falls through before the statements are issued.\n\n**The direction is always the same.** A liability that moves to current lowers both measures, whatever the starting ratio was. This is different from **paying** a current liability, which raises a ratio above 1.0 and lowers one below it.\n\nIn a question that gives an incorrect balance sheet, look for this move first. It is one of the most common errors in the simulations, and the effect on the two measures is often the thing asked for.",
+          "text": "Moving the loan adds $100,000 to current liabilities and leaves current assets alone. So working capital falls by the full $100,000, and the ratio falls because the same assets now cover more debt.\n\n**What changes:**\n\n| | Before | After |\n|---|--:|--:|\n| Current assets | $600,000 | $600,000 |\n| Current liabilities | $300,000 | $400,000 |\n| Working capital | $300,000 | $200,000 |\n| Current ratio | 2.0 | 1.5 |\n\n**What does not change.** Total liabilities, total assets, equity, income, and cash are the same. Noncurrent liabilities go down by what current liabilities gain, so debt-to-equity is not affected.\n\n**What can cause such a move:**\n\n- The due date comes within a year.\n- A covenant violation makes the loan callable, and the lender does not waive its right for more than a year.\n- The loan is, or will soon be, payable on demand.\n- A plan to refinance falls through before the statements are issued.\n\n**The direction is always the same.** A liability that moves to current lowers both measures, whatever the starting ratio was. This is different from **paying** a current liability, which raises a ratio above 1.0 and lowers one below it.\n\nIn a question that gives an incorrect balance sheet, look for this move first. It is an easy error to make, and a question may ask for its effect on the two measures.",
           "followups": [
             "When may a loan due soon stay noncurrent?",
             "What if the loan is then paid in cash?",
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-balance-sheet.reclassified-debt-effect.card-steps.v2",
+          "id": "far-balance-sheet.reclassified-debt-effect.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Leave current assets alone.** Reclassifying a debt uses no cash: $600,000.\n2. **Add the loan to current liabilities.** $300,000 + $100,000 = $400,000.\n3. **Subtract for working capital.** $600,000 - $400,000 = **$200,000**.\n4. **Divide for the current ratio.** $600,000 ÷ $400,000 = **1.5**.\n5. **Check the direction.** Both figures should be lower than before: $300,000 and 2.0. They are.\n\nThe most common mistake is to treat the move as a payment and take $100,000 off current assets. With current liabilities left at $300,000, that gives working capital of $200,000, which happens to be right, but a ratio of $500,000 ÷ $300,000, or about 1.67.\n\nSubtracting the loan from current liabilities is the other one. It gives $400,000 and a ratio of 3.0, so the company looks safer when it should look weaker.",
+          "text": "1. **Leave current assets alone.** Reclassifying a debt uses no cash: $600,000.\n2. **Add the loan to current liabilities.** $300,000 + $100,000 = $400,000.\n3. **Subtract for working capital.** $600,000 - $400,000 = **$200,000**.\n4. **Divide for the current ratio.** $600,000 ÷ $400,000 = **1.5**.\n5. **Check the direction.** Both figures should be lower than before: $300,000 and 2.0. They are.\n\nAn easy mistake is to treat the move as a payment and take $100,000 off current assets. With current liabilities left at $300,000, that gives working capital of $200,000, which happens to be right, but a ratio of $500,000 ÷ $300,000, or about 1.67.\n\nSubtracting the loan from current liabilities is another. It gives $400,000 and a ratio of 3.0, so the company looks safer when it should look weaker.",
           "followups": [
             "How much more debt would bring the ratio to 1.0?",
             "What if current assets had been $300,000?",
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "far-balance-sheet.reclassified-debt-effect.card-plain": 1,
-        "far-balance-sheet.reclassified-debt-effect.card-steps": 2,
+        "far-balance-sheet.reclassified-debt-effect.card-steps": 3,
         "far-balance-sheet.reclassified-debt-effect.card-matters": 3,
-        "far-balance-sheet.reclassified-debt-effect.card-detail": 1
+        "far-balance-sheet.reclassified-debt-effect.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "4e6f5651f281",
       "answers": [
         {
-          "id": "far-balance-sheet.setoff-without-intent.card-detail.v1",
+          "id": "far-balance-sheet.setoff-without-intent.card-detail.v2",
           "preset": "card-detail",
-          "text": "Bear meets three of the four conditions and misses the one about intent, so it reports both amounts in full.\n\n**Going through the four:**\n\n- **Two parties with determinable amounts.** Yes. Polar owes $60,000, and Bear owes $25,000.\n- **The right to set off.** Yes. The card says that Bear can.\n- **Enforceable at law.** Assume so. It does not rescue the answer.\n- **Intent to set off.** **No.** Bear plans to settle separately.\n\n**Why intent matters.** A balance sheet should tell readers which payments to expect. Bear will receive $60,000 and pay $25,000. These are two events, perhaps weeks apart. A single $35,000 receivable would describe a settlement that is not going to happen.\n\n**Why gross is the starting point.** Netting is an exception that has to be earned. When any condition is missing, there is no \"partly net\" answer.\n\n**What the choice changes.** Total assets and total liabilities are both $25,000 higher than they would be if netted. Equity is the same. Working capital is the same too, at $35,000 for these two items, but the current ratio is lower.\n\n**If the plan changes.** When Bear decides to settle the net amount, all four conditions are met, and it may report $35,000 from then on.\n\nOn the exam, intent may be hidden in a phrase such as \"expects to collect and pay separately.\" The question describes the contract at length and mentions the plan only once.",
+          "text": "Bear meets three of the four conditions and misses the one about intent, so it reports both amounts in full.\n\n**Going through the four:**\n\n- **Two parties with determinable amounts.** Yes. Polar owes $60,000, and Bear owes $25,000.\n- **The right to set off.** Yes. The card says that Bear can.\n- **Enforceable at law.** Assume so. It does not rescue the answer.\n- **Intent to set off.** **No.** Bear plans to settle separately.\n\n**Why intent matters.** A balance sheet should tell readers which payments to expect. Bear will receive $60,000 and pay $25,000. These are two events, perhaps weeks apart. A single $35,000 receivable would describe a settlement that is not going to happen.\n\n**Why gross is the starting point.** Netting is an exception that has to be earned. When any condition is missing, there is no \"partly net\" answer.\n\n**What the choice changes.** Total assets and total liabilities are both $25,000 higher than they would be if netted. Equity is the same. Working capital is the same too, at $35,000 for these two items, but the current ratio is different (lower, if it is above 1.0).\n\n**If the plan changes.** When Bear decides to settle the net amount, all four conditions are met, and it may report $35,000 from then on.\n\nOn the exam, intent may be hidden in a phrase such as \"expects to collect and pay separately.\" The question may describe the contract at length and mention the plan only once.",
           "followups": [
             "Must Polar report the same way as Bear?",
             "What if the right were not legally enforceable?",
@@ -814,7 +814,7 @@
         "far-balance-sheet.setoff-without-intent.card-plain": 1,
         "far-balance-sheet.setoff-without-intent.card-example": 2,
         "far-balance-sheet.setoff-without-intent.card-matters": 2,
-        "far-balance-sheet.setoff-without-intent.card-detail": 1
+        "far-balance-sheet.setoff-without-intent.card-detail": 2
       }
     }
   ]

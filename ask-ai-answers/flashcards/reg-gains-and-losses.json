@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.amount-realized-with-debt.card-steps.v2",
+          "id": "reg-gains-and-losses.amount-realized-with-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the cash.** The seller received $150,000.\n2. **Add the seller's debt that the buyer takes over.** $150,000 + $60,000 = $210,000. Relief from a debt is part of what the seller got.\n3. **Subtract the selling expenses.** $210,000 - $10,000 = $200,000. This is the **amount realized**.\n4. **Subtract the adjusted basis.** $200,000 - $120,000 = **$80,000 gain**.\n\nCheck it another way. The seller has $150,000 - $10,000 = $140,000 of cash left after the commission and no longer owes $60,000. That is $200,000 of value for land with a $120,000 basis.\n\nThe most common mistake is to skip step 2, because no money changes hands for the mortgage. That gives $150,000 - $10,000 - $120,000 = **$20,000**, which is $60,000 too low. The other common mistake is to subtract the mortgage, as if paying it off were a cost of the sale. That gives an amount realized of $150,000 - $60,000 - $10,000 = $80,000, and a $40,000 loss that never happened.",
+          "text": "1. **Start with the cash.** The seller received $150,000.\n2. **Add the seller's debt that the buyer takes over.** $150,000 + $60,000 = $210,000. Relief from a debt is part of what the seller got.\n3. **Subtract the selling expenses.** $210,000 - $10,000 = $200,000. This is the **amount realized**.\n4. **Subtract the adjusted basis.** $200,000 - $120,000 = **$80,000 gain**.\n\nCheck it another way. The seller has $150,000 - $10,000 = $140,000 of cash left after the commission and no longer owes $60,000. That is $200,000 of value for land with a $120,000 basis.\n\nAn easy mistake is to skip step 2, because no money changes hands for the mortgage. That gives $150,000 - $10,000 - $120,000 = **$20,000**, which is $60,000 too low. Another easy mistake is to subtract the mortgage, as if paying it off were a cost of the sale. That gives an amount realized of $150,000 - $60,000 - $10,000 = $80,000, and a $40,000 loss that never happened.",
           "followups": [
             "What if the seller had improved the land for $15,000?",
             "What if the mortgage were larger than the basis?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "reg-gains-and-losses.amount-realized-with-debt.card-plain": 1,
-        "reg-gains-and-losses.amount-realized-with-debt.card-steps": 2,
+        "reg-gains-and-losses.amount-realized-with-debt.card-steps": 3,
         "reg-gains-and-losses.amount-realized-with-debt.card-matters": 3,
         "reg-gains-and-losses.amount-realized-with-debt.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "4ce05bcd2951",
       "answers": [
         {
-          "id": "reg-gains-and-losses.section-1231-character.card-detail.v1",
+          "id": "reg-gains-and-losses.section-1231-character.card-detail.v2",
           "preset": "card-detail",
-          "text": "The owner gets the better treatment whichever way the year turns out: long-term capital gain rates on a net gain, and a full ordinary deduction for a net loss.\n\nThe rule works on the **year's total**, not on each sale. Combine all the gains and losses on Section 1231 property first. Then look at the sign:\n\n- **Net gain.** It joins the year's long-term capital gains. For an individual, that means the lower rates. It also means that capital losses can offset it.\n- **Net loss.** It is ordinary, so it reduces wages, interest, or business income without the $3,000 limit on capital losses.\n\nCompare the other categories. An investor gets low rates on gains but a tight limit on losses. A store gets a full deduction for losses on inventory but pays ordinary rates on the profit. Business property gets the good half of each.\n\nSome of the gain may not reach this rule. When depreciated equipment is sold at a gain, the part that comes from depreciation is generally ordinary income under recapture rules, which TCP tests. Only what is left goes into the netting. Net Section 1231 losses from the previous five years can also turn a gain ordinary.\n\nThe usual error is to classify sale by sale, calling each gain long-term and each loss ordinary. That takes both benefits in the same year, and the law allows only one, based on the net result.",
+          "text": "The owner gets the better treatment whichever way the year turns out: long-term capital gain rates on a net gain, and a full ordinary deduction for a net loss.\n\nThe rule works on the **year's total**, not on each sale. Combine all the gains and losses on Section 1231 property first. Then look at the sign:\n\n- **Net gain.** It joins the year's long-term capital gains. For an individual, that means the lower rates. It also means that capital losses can offset it.\n- **Net loss.** It is ordinary, so it reduces wages, interest, or business income without the $3,000 limit on capital losses.\n\nCompare the other categories. An investor gets low rates on gains but a tight limit on losses. A store gets a full deduction for losses on inventory but pays ordinary rates on the profit. Business property gets the good half of each.\n\nSome of the gain may not reach this rule. When depreciated equipment is sold at a gain, the part that comes from depreciation is generally ordinary income under recapture rules, which TCP tests. Only what is left goes into the netting. Net Section 1231 losses from the previous five years can also turn a gain ordinary.\n\nAn easy error is to classify sale by sale, calling each gain long-term and each loss ordinary. That takes both benefits in the same year, and the law allows only one, based on the net result.",
           "followups": [
             "Which property goes into this netting?",
             "Does a corporation benefit from the capital gain treatment?",
@@ -190,7 +190,7 @@
         "reg-gains-and-losses.section-1231-character.card-plain": 1,
         "reg-gains-and-losses.section-1231-character.card-example": 2,
         "reg-gains-and-losses.section-1231-character.card-matters": 2,
-        "reg-gains-and-losses.section-1231-character.card-detail": 1
+        "reg-gains-and-losses.section-1231-character.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.spending-a-digital-asset.card-steps.v2",
+          "id": "reg-gains-and-losses.spending-a-digital-asset.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the amount realized.** The buyer received a laptop worth $4,200, so that is the amount. No cash is needed.\n2. **Find the basis of the crypto given up.** It is what the buyer paid: $3,000.\n3. **Subtract.** $4,200 - $3,000 = **$1,200 gain**.\n4. **Decide capital or ordinary.** The crypto was held as an investment, so it is a capital asset, and the gain is capital.\n5. **Decide short-term or long-term.** Two years is more than one year, so the gain is **long-term**.\n\nIf the buyer had spent only part of a holding, step 2 would use only the basis of the units spent. With 3 units bought for $9,000, spending 1 unit uses $9,000 ÷ 3 = $3,000 of basis.\n\nThe most common mistake is to report **$0**, because the transaction looks like a purchase. The opposite one is to report the whole **$4,200** as income. That taxes $3,000 of the buyer's own money, which was already taxed before it went into the crypto.",
+          "text": "1. **Find the amount realized.** The buyer received a laptop worth $4,200, so that is the amount. No cash is needed.\n2. **Find the basis of the crypto given up.** It is what the buyer paid: $3,000.\n3. **Subtract.** $4,200 - $3,000 = **$1,200 gain**.\n4. **Decide capital or ordinary.** The crypto was held as an investment, so it is a capital asset, and the gain is capital.\n5. **Decide short-term or long-term.** Two years is more than one year, so the gain is **long-term**.\n\nIf the buyer had spent only part of a holding, step 2 would use only the basis of the units spent. With 3 units bought for $9,000, spending 1 unit uses $9,000 ÷ 3 = $3,000 of basis.\n\nAn easy mistake is to report **$0**, because the transaction looks like a purchase. The opposite one is to report the whole **$4,200** as income. That taxes $3,000 of the buyer's own money, which was already taxed before it went into the crypto.",
           "followups": [
             "What if the crypto had been held for ten months?",
             "What if the crypto were worth only $2,500 when spent?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "reg-gains-and-losses.spending-a-digital-asset.card-plain": 1,
-        "reg-gains-and-losses.spending-a-digital-asset.card-steps": 2,
+        "reg-gains-and-losses.spending-a-digital-asset.card-steps": 3,
         "reg-gains-and-losses.spending-a-digital-asset.card-matters": 2,
         "reg-gains-and-losses.spending-a-digital-asset.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.netting-computation.card-steps.v2",
+          "id": "reg-gains-and-losses.netting-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the items into groups.** The $30,000 loss is short-term. Antiques are collectibles, so the $18,000 gain is in the 28% group. The $20,000 stock gain is in the 0/15/20% group.\n2. **Net within each group.** There is one item in each, so nothing changes.\n3. **Apply the short-term loss to the 28% group.** It absorbs all $18,000, and $30,000 - $18,000 = $12,000 of loss is left.\n4. **Move to the 25% group.** It is empty, so the $12,000 passes through.\n5. **Apply the rest to the 0/15/20% group.** $20,000 - $12,000 = **$8,000 net long-term gain**, taxed at 0%, 15%, or 20%.\n\nCheck the total: $18,000 + $20,000 - $30,000 = $8,000.\n\nThe most common mistake is to apply the loss to the stock gain first. That uses $20,000 of it, leaves $10,000 for the antiques, and ends with $18,000 - $10,000 = $8,000 of **antiques** gain, taxed at up to 28%. The amount matches, so the check above does not catch the error. Only the order does.",
+          "text": "1. **Sort the items into groups.** The $30,000 loss is short-term. Antiques are collectibles, so the $18,000 gain is in the 28% group. The $20,000 stock gain is in the 0/15/20% group.\n2. **Net within each group.** There is one item in each, so nothing changes.\n3. **Apply the short-term loss to the 28% group.** It absorbs all $18,000, and $30,000 - $18,000 = $12,000 of loss is left.\n4. **Move to the 25% group.** It is empty, so the $12,000 passes through.\n5. **Apply the rest to the 0/15/20% group.** $20,000 - $12,000 = **$8,000 net long-term gain**, taxed at 0%, 15%, or 20%.\n\nCheck the total: $18,000 + $20,000 - $30,000 = $8,000.\n\nAn easy mistake is to apply the loss to the stock gain first. That uses $20,000 of it, leaves $10,000 for the antiques, and ends with $18,000 - $10,000 = $8,000 of **antiques** gain, taxed at up to 28%. The amount matches, so the check above does not catch the error. Only the order does.",
           "followups": [
             "What if there were also $5,000 of depreciation gain on real estate?",
             "What if the $30,000 loss were long-term instead?",
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.netting-computation.card-matters.v2",
+          "id": "reg-gains-and-losses.netting-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The order exists so that a loss reduces the tax it is most useful against. Getting it wrong costs the taxpayer money without leaving a trace in the totals.\n\nFollow both orders for a taxpayer whose usual long-term rate is 15% and whose collectibles are taxed at 28%:\n\n- **Correct order:** the $8,000 left is stock gain, and the tax is $8,000 × 15% = $1,200.\n- **Wrong order:** the $8,000 left is antiques gain, and the tax is $8,000 × 28% = $2,240.\n\nThe difference is $1,040. The net gain is $8,000 on both versions of the return, so a reviewer who checks only the total sees nothing wrong. The IRS is unlikely to write to someone who paid too much.\n\nThe order also affects plans made before year-end. An investor with a large gain on a coin collection can sell losing stocks in December and know that the losses will go to the 28% gain first. The same losses would save about half as much against stock gains. An investor who does not know the order may decide that selling the losers is not worth the trouble, and pay tax on the coins that could have been avoided.",
+          "text": "The order exists so that a loss reduces the tax it is most useful against. Getting it wrong costs the taxpayer money without leaving a trace in the totals.\n\nFollow both orders for a taxpayer whose usual long-term rate is 15% and whose collectibles are taxed at 28%:\n\n- **Correct order:** the $8,000 left is stock gain, and the tax is $8,000 × 15% = $1,200.\n- **Wrong order:** the $8,000 left is antiques gain, and the tax is $8,000 × 28% = $2,240.\n\nThe difference is $1,040. The net gain is $8,000 on both versions of the return, so a reviewer who checks only the total sees nothing wrong. The IRS is unlikely to write to someone who paid too much.\n\nThe order also affects plans made before year-end. An investor with a large gain on a coin collection and no gains on stock can sell losing stocks in December and know that the losses will go to the 28% gain first. The same losses would save about half as much against stock gains. An investor who does not know the order may decide that selling the losers is not worth the trouble, and pay tax on the coins that could have been avoided.",
           "followups": [
             "Which loss does the $3,000 deduction use up first?",
             "Which gains belong in the 25% group?",
@@ -524,8 +524,8 @@
       ],
       "versions": {
         "reg-gains-and-losses.netting-computation.card-plain": 1,
-        "reg-gains-and-losses.netting-computation.card-steps": 2,
-        "reg-gains-and-losses.netting-computation.card-matters": 2,
+        "reg-gains-and-losses.netting-computation.card-steps": 3,
+        "reg-gains-and-losses.netting-computation.card-matters": 3,
         "reg-gains-and-losses.netting-computation.card-detail": 1
       }
     },
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.section-1244-computation.card-steps.v2",
+          "id": "reg-gains-and-losses.section-1244-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that the stock qualifies.** The couple bought it directly from the corporation, and it is Section 1244 stock, so the exception applies.\n2. **Find the total loss.** It is $130,000.\n3. **Find the yearly limit.** On a joint return it is $100,000.\n4. **Take the ordinary part.** Use the smaller of the loss and the limit: **$100,000 ordinary loss**.\n5. **Find the capital part.** $130,000 - $100,000 = **$30,000 capital loss**.\n6. **Use each part.** The $100,000 comes off wages and other income this year. The $30,000 offsets capital gains. With no gains, $3,000 is deductible this year and $27,000 carries forward.\n\nThe couple's deduction this year is therefore at least $100,000 + $3,000 = $103,000.\n\nThe most common mistake is to use the $50,000 limit, which belongs to other returns, such as a single filer's. That would show $50,000 ordinary and **$80,000** capital, and it would push $50,000 of deductions into later years.",
+          "text": "1. **Check that the stock qualifies.** The couple bought it directly from the corporation, and it is Section 1244 stock, so the exception applies.\n2. **Find the total loss.** It is $130,000.\n3. **Find the yearly limit.** On a joint return it is $100,000.\n4. **Take the ordinary part.** Use the smaller of the loss and the limit: **$100,000 ordinary loss**.\n5. **Find the capital part.** $130,000 - $100,000 = **$30,000 capital loss**.\n6. **Use each part.** The $100,000 comes off wages and other income this year. The $30,000 offsets capital gains. With no gains, $3,000 is deductible this year and $27,000 carries forward.\n\nThe couple's deduction this year is therefore at least $100,000 + $3,000 = $103,000.\n\nAn easy mistake is to use the $50,000 limit, which belongs to other returns, such as a single filer's. That would show $50,000 ordinary and **$80,000** capital, and it would push $50,000 of deductions into later years.",
           "followups": [
             "What if their total loss were only $70,000?",
             "What if they had sold half the shares next year?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-gains-and-losses.section-1244-computation.card-plain": 2,
-        "reg-gains-and-losses.section-1244-computation.card-steps": 2,
+        "reg-gains-and-losses.section-1244-computation.card-steps": 3,
         "reg-gains-and-losses.section-1244-computation.card-matters": 2,
         "reg-gains-and-losses.section-1244-computation.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-steps.v2",
+          "id": "reg-gains-and-losses.partial-home-sale-exclusion.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that the normal exclusion fails.** The owner has 12 months of ownership and use, and 24 are required.\n2. **Confirm that a partial exclusion is available.** The sale is because of a new job, a change in place of employment, which is an accepted reason.\n3. **Find the fraction.** 12 ÷ 24 = 50%.\n4. **Apply it to the maximum.** A single taxpayer's maximum is $250,000, so 50% × $250,000 = $125,000. This is the limit for this sale.\n5. **Compare it with the gain.** $90,000 is less than $125,000, so **all $90,000 is excluded** and no gain is taxed.\n\nThe most common mistake is to apply the fraction to the gain in step 4: 50% × $90,000 = $45,000 excluded and **$45,000** taxed. The fraction reduces the limit. It has nothing to do with the profit.\n\nThe gain would have to be above $125,000 before the short stay cost this owner anything. At $160,000, for example, $35,000 would be taxed.",
+          "text": "1. **Confirm that the normal exclusion fails.** The owner has 12 months of ownership and use, and 24 are required.\n2. **Confirm that a partial exclusion is available.** The sale is because of a new job, a change in place of employment, which is an accepted reason.\n3. **Find the fraction.** 12 ÷ 24 = 50%.\n4. **Apply it to the maximum.** A single taxpayer's maximum is $250,000, so 50% × $250,000 = $125,000. This is the limit for this sale.\n5. **Compare it with the gain.** $90,000 is less than $125,000, so **all $90,000 is excluded** and no gain is taxed.\n\nAn easy mistake is to apply the fraction to the gain in step 4: 50% × $90,000 = $45,000 excluded and **$45,000** taxed. The fraction reduces the limit. It has nothing to do with the profit.\n\nThe gain would have to be above $125,000 before the short stay cost this owner anything. At $160,000, for example, $35,000 would be taxed.",
           "followups": [
             "What if the owner had lived there for 18 months?",
             "What if a married couple sold under the same facts?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "reg-gains-and-losses.partial-home-sale-exclusion.card-plain": 1,
-        "reg-gains-and-losses.partial-home-sale-exclusion.card-steps": 2,
+        "reg-gains-and-losses.partial-home-sale-exclusion.card-steps": 3,
         "reg-gains-and-losses.partial-home-sale-exclusion.card-matters": 3,
         "reg-gains-and-losses.partial-home-sale-exclusion.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gains-and-losses.related-party-later-sale.card-steps.v2",
+          "id": "reg-gains-and-losses.related-party-later-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the father's loss.** $70,000 - $50,000 = $20,000. The buyer is his daughter, so it is disallowed, and he deducts nothing.\n2. **Find the daughter's basis.** She bought the land, so her basis is her cost, $50,000.\n3. **Find her realized gain.** $62,000 - $50,000 = $12,000.\n4. **Apply the father's disallowed loss, but not below zero.** She can use $12,000 of the $20,000. Her recognized gain is $12,000 - $12,000 = **$0**.\n5. **See what is left.** $20,000 - $12,000 = **$8,000**, which nobody can ever deduct.\n\nThe most common mistake is to subtract the full $20,000 in step 4 and report an **$8,000 loss**. The offset can only shrink a gain. Using the father's $70,000 basis for her gives the same wrong amount: $70,000 - $62,000 = $8,000 loss.\n\nTry a higher price to see the full offset work. If she sold for $95,000, her gain would be $45,000, and all $20,000 could be used, leaving $25,000.",
+          "text": "1. **Find the father's loss.** $70,000 - $50,000 = $20,000. The buyer is his daughter, so it is disallowed, and he deducts nothing.\n2. **Find the daughter's basis.** She bought the land, so her basis is her cost, $50,000.\n3. **Find her realized gain.** $62,000 - $50,000 = $12,000.\n4. **Apply the father's disallowed loss, but not below zero.** She can use $12,000 of the $20,000. Her recognized gain is $12,000 - $12,000 = **$0**.\n5. **See what is left.** $20,000 - $12,000 = **$8,000**, which nobody can ever deduct.\n\nAn easy mistake is to subtract the full $20,000 in step 4 and report an **$8,000 loss**. The offset can only shrink a gain. Using the father's $70,000 basis for her gives the same wrong amount: $70,000 - $62,000 = $8,000 loss.\n\nTry a higher price to see the full offset work. If she sold for $95,000, her gain would be $45,000, and all $20,000 could be used, leaving $25,000.",
           "followups": [
             "What if she sold for $45,000?",
             "What if the father had sold to a cousin instead?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "reg-gains-and-losses.related-party-later-sale.card-plain": 1,
-        "reg-gains-and-losses.related-party-later-sale.card-steps": 2,
+        "reg-gains-and-losses.related-party-later-sale.card-steps": 3,
         "reg-gains-and-losses.related-party-later-sale.card-matters": 2,
         "reg-gains-and-losses.related-party-later-sale.card-detail": 1
       }

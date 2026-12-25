@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.economic-nexus-income-tax.card-matters.v2",
+          "id": "reg-state-and-local-taxation.economic-nexus-income-tax.card-matters.v3",
           "preset": "card-matters",
-          "text": "Work and sales no longer need a building, so a rule based only on buildings would miss much of today's business. The cost of that change is that a company can enter a new state's tax system without noticing.\n\nThe decisions are often made far from the tax department. Suppose a manager at Panda Industries lets a designer move to State X and keep working from home. In the same year, an online sale goes unusually well in State Y and passes the threshold there. No one tells the accountant.\n\n- Panda now owes returns in two states where it has never filed.\n- Its return at home still taxes the income as though those states had no claim, so some of it may be taxed twice until the returns are corrected.\n- After three years, it owes back tax with interest and penalties, and the time to claim a refund at home may be running out.\n\nTwo questions each December would prevent it: where does every employee work, and how much did we sell into each state? The payroll and sales records already contain both answers.",
+          "text": "Work and sales no longer need a building, so a rule based only on buildings would miss much of today's business. The cost of that change is that a company can enter a new state's tax system without noticing.\n\nThe decisions are often made far from the tax department. Suppose a manager at Panda Industries lets a designer move to State X and keep working from home. In the same year, its online design courses sell unusually well in State Y and pass the threshold there. No one tells the accountant.\n\n- Panda now owes returns in two states where it has never filed.\n- Its return at home still taxes the income as though those states had no claim, so some of it may be taxed twice until the returns are corrected.\n- After three years, it owes back tax with interest and penalties, and the time to claim a refund at home may be running out.\n\nTwo questions each December would prevent it: where does every employee work, and how much did we sell into each state? The payroll and sales records already contain both answers.",
           "followups": [
             "How does a remote employee affect the payroll factor?",
             "What happens to sales into a state without nexus?",
@@ -93,7 +93,7 @@
       "versions": {
         "reg-state-and-local-taxation.economic-nexus-income-tax.card-plain": 1,
         "reg-state-and-local-taxation.economic-nexus-income-tax.card-example": 2,
-        "reg-state-and-local-taxation.economic-nexus-income-tax.card-matters": 2,
+        "reg-state-and-local-taxation.economic-nexus-income-tax.card-matters": 3,
         "reg-state-and-local-taxation.economic-nexus-income-tax.card-detail": 1
       }
     },
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-example.v2",
+          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. sells laboratory scales to customers in State B. Its representatives only solicit orders, which are approved and shipped from State A. Its sales into State B are $900,000 a year.\n\n1. **Net income tax.** Grizzly sells goods and only solicits, so State B **cannot** impose it.\n2. **Sales tax.** The law does not apply. If the sales pass State B's threshold, Grizzly must collect the tax from its customers, unless a sale is exempt.\n3. **Gross receipts tax.** The law does not apply here either. Grizzly pays it if it passes the state's threshold for that tax.\n\n**Change one fact.** Grizzly begins to charge for calibrating scales at customers' labs in State B. That is a service performed in the state. The protection is gone, so State B can now impose its **net income tax** too, on its share of the income from the scales as well as the service.",
+          "text": "Grizzly Inc. sells laboratory scales to customers in State B. Its representatives only solicit orders, which are approved and shipped from State A. Its sales into State B are $900,000 a year.\n\n1. **Net income tax.** Grizzly sells goods and only solicits, so State B **cannot** impose it.\n2. **Sales tax.** The law does not apply. With representatives working in State B, Grizzly must collect the tax from its customers there, unless a sale is exempt.\n3. **Gross receipts tax.** The law does not apply here either. Grizzly pays it if it passes the state's threshold for that tax.\n\n**Change one fact.** Grizzly begins to charge for calibrating scales at customers' labs in State B. That is a service performed in the state. The protection is gone, so State B can now impose its **net income tax** too, on its share of the income from the scales as well as the service.",
           "followups": [
             "Could State A tax the protected sales?",
             "What if Grizzly licensed software with the scales?",
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-matters.v2",
+          "id": "reg-state-and-local-taxation.pl-86-272-limits.card-matters.v3",
           "preset": "card-matters",
-          "text": "The law was written for one situation, a traveling salesperson with physical goods, and Congress did not extend it to everything. Companies often hear \"we are protected in that state\" and stop thinking about the rest.\n\nSales tax is where that usually hurts. Suppose Cub Co. makes $400,000 of taxable sales into a state with a 6% rate and a $100,000 threshold. It collects nothing, because it believes that the law protects it.\n\n- It should have collected 6% × $400,000 = $24,000.\n- The customers are gone, and few will pay now, so the state takes the money from Cub.\n- If Cub's profit on those sales was 5%, or $20,000, the tax is more than everything it earned there.\n\nService firms make a more basic mistake. An online tutoring company that relies on this law has relied on something that never applied to it. When its receipts pass a state's economic nexus threshold, it owes an income tax return.\n\nA useful habit is to note, for each state, the answer for each tax separately, and never just \"protected\" or \"not protected.\"",
+          "text": "The law was written for one situation, a traveling salesperson with physical goods, and Congress did not extend it to everything. Companies often hear \"we are protected in that state\" and stop thinking about the rest.\n\nSales tax is where that usually hurts. Suppose Cub Co. makes $400,000 of taxable sales into a state with a 6% rate and a $100,000 threshold, which it had already passed the year before. It collects nothing, because it believes that the law protects it.\n\n- It should have collected 6% × $400,000 = $24,000.\n- The customers are gone, and few will pay now, so the state takes the money from Cub.\n- If Cub's profit on those sales was 5%, or $20,000, the tax is more than everything it earned there.\n\nService firms make a more basic mistake. An online tutoring company that relies on this law has relied on something that never applied to it. When its receipts pass a state's economic nexus threshold, it owes an income tax return.\n\nA useful habit is to note, for each state, the answer for each tax separately, and never just \"protected\" or \"not protected.\"",
           "followups": [
             "What is a common economic threshold for sales tax?",
             "Are goods sold for resale taxed?",
@@ -188,8 +188,8 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.pl-86-272-limits.card-plain": 1,
-        "reg-state-and-local-taxation.pl-86-272-limits.card-example": 2,
-        "reg-state-and-local-taxation.pl-86-272-limits.card-matters": 2,
+        "reg-state-and-local-taxation.pl-86-272-limits.card-example": 3,
+        "reg-state-and-local-taxation.pl-86-272-limits.card-matters": 3,
         "reg-state-and-local-taxation.pl-86-272-limits.card-detail": 1
       }
     },
@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.remote-seller-sales-tax.card-matters.v2",
+          "id": "reg-state-and-local-taxation.remote-seller-sales-tax.card-matters.v3",
           "preset": "card-matters",
-          "text": "Under the old rule, a local shop had to add tax to every price while a distant website did not. Customers would look at a product in the shop and order it online for less. States lost revenue, and local sellers lost sales. The new rule asks both to collect.\n\nThe burden falls on growing online sellers, who may cross a threshold without noticing. Suppose Cub Co. makes $300,000 of sales into State B, where the rate is 7%, and never registers.\n\n- The tax it should have collected on those sales is 7% × $300,000 = $21,000.\n- State B asks Cub for it. It will not chase hundreds of customers.\n- Cub cannot realistically go back to those customers, so the $21,000 comes out of its profit, with interest and penalties.\n\nCollected on time, the same tax would have cost Cub almost nothing, because the customers would have paid it.\n\nThat is why a seller should track its sales by state every month, not once a year. The day it nears a threshold is the day to register, not the day an auditor writes.",
+          "text": "Under the old rule, a local shop had to add tax to every price while a distant website did not. Customers would look at a product in the shop and order it online for less. States lost revenue, and local sellers lost sales. The new rule asks both to collect.\n\nThe burden falls on growing online sellers, who may cross a threshold without noticing. Suppose Cub Co. passed State B's threshold last year and never registered. This year it makes $300,000 of sales there, where the rate is 7%.\n\n- The tax it should have collected on those sales is 7% × $300,000 = $21,000.\n- State B asks Cub for it. It will not chase hundreds of customers.\n- Cub cannot realistically go back to those customers, so the $21,000 comes out of its profit, with interest and penalties.\n\nCollected on time, the same tax would have cost Cub almost nothing, because the customers would have paid it.\n\nThat is why a seller should track its sales by state every month, not once a year. The day it nears a threshold is the day to register, not the day an auditor writes.",
           "followups": [
             "Who owes the tax when the seller does not collect?",
             "What did the Supreme Court require before 2018?",
@@ -237,7 +237,7 @@
       "versions": {
         "reg-state-and-local-taxation.remote-seller-sales-tax.card-plain": 1,
         "reg-state-and-local-taxation.remote-seller-sales-tax.card-example": 2,
-        "reg-state-and-local-taxation.remote-seller-sales-tax.card-matters": 2,
+        "reg-state-and-local-taxation.remote-seller-sales-tax.card-matters": 3,
         "reg-state-and-local-taxation.remote-seller-sales-tax.card-detail": 1
       }
     },
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.use-tax-computation.card-steps.v2",
+          "id": "reg-state-and-local-taxation.use-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Separate the purchases by purpose.** The $50,000 is for resale, and the $10,000 is for the buyer's own use.\n2. **Leave out the goods for resale.** They are exempt, because sales tax will be collected when they are sold at retail.\n3. **Check whether tax was paid on the rest.** The desks were bought untaxed, so nothing has been paid.\n4. **Apply the rate to what the buyer uses.** 7% × $10,000 = **$700**.\n\nThe most common mistake is to tax everything the company bought: 7% × ($50,000 + $10,000) = $4,200. That charges $3,500 on inventory that will be taxed at the register. The other mistake is to answer $0, because the seller was out of state and charged nothing. That is the very situation use tax was written for.",
+          "text": "1. **Separate the purchases by purpose.** The $50,000 is for resale, and the $10,000 is for the buyer's own use.\n2. **Leave out the goods for resale.** They are exempt, because sales tax will be collected when they are sold at retail.\n3. **Check whether tax was paid on the rest.** The desks were bought untaxed, so nothing has been paid.\n4. **Apply the rate to what the buyer uses.** 7% × $10,000 = **$700**.\n\nAn easy mistake is to tax everything the company bought: 7% × ($50,000 + $10,000) = $4,200. That charges $3,500 on inventory that will be taxed at the register. Another mistake is to answer $0, because the seller was out of state and charged nothing. That is the very situation use tax was written for.",
           "followups": [
             "What if the seller had charged 7% on the desks?",
             "What if a $2,000 item for resale is kept for the office?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.use-tax-computation.card-plain": 1,
-        "reg-state-and-local-taxation.use-tax-computation.card-steps": 2,
+        "reg-state-and-local-taxation.use-tax-computation.card-steps": 3,
         "reg-state-and-local-taxation.use-tax-computation.card-matters": 2,
         "reg-state-and-local-taxation.use-tax-computation.card-detail": 1
       }
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.nonbusiness-income-states.card-matters.v2",
+          "id": "reg-state-and-local-taxation.nonbusiness-income-states.card-matters.v3",
           "preset": "card-matters",
-          "text": "Clear rules on where this income goes keep states from competing for the same dollar. A rule is needed most for interest and dividends, since several states could say that they have some tie to them.\n\nThe common mistake is to think that \"home\" means the state of incorporation. Suppose Cub Co. is incorporated in State D, where the tax rate is 8%, and is run from State H, where it is 6%. It reports $500,000 of nonbusiness interest to State D.\n\n- It pays State D 8% × $500,000 = $40,000 that it did not owe.\n- State H still wants 6% × $500,000 = $30,000, and it will add interest and perhaps penalties.\n- Cub must ask State D for a refund before the time limit ends. If it is late, it has paid $70,000 on income that should have cost $30,000.\n\nThe rule also explains some behavior. A company run from a state with no income tax may pay no state tax at all on its nonbusiness interest. Other states where it operates then have a reason to argue that the interest is really business income.",
+          "text": "Clear rules on where this income goes keep states from competing for the same dollar. A rule is needed most for interest and dividends, since several states could say that they have some tie to them.\n\nAn easy mistake is to think that \"home\" means the state of incorporation. Suppose Cub Co. is incorporated in State D, where the tax rate is 8%, and is run from State H, where it is 6%. It reports $500,000 of nonbusiness interest to State D.\n\n- It pays State D 8% × $500,000 = $40,000 that it did not owe.\n- State H still wants 6% × $500,000 = $30,000, and it will add interest and perhaps penalties.\n- Cub must ask State D for a refund before the time limit ends. If it is late, it has paid $70,000 on income that should have cost $30,000.\n\nThe rule also explains some behavior. A company run from a state with no income tax may pay no state tax at all on its nonbusiness interest. Other states where it operates then have a reason to argue that the interest is really business income.",
           "followups": [
             "What makes a place the commercial domicile?",
             "Are royalties on real property treated like rent?",
@@ -381,7 +381,7 @@
       "versions": {
         "reg-state-and-local-taxation.nonbusiness-income-states.card-plain": 1,
         "reg-state-and-local-taxation.nonbusiness-income-states.card-example": 2,
-        "reg-state-and-local-taxation.nonbusiness-income-states.card-matters": 2,
+        "reg-state-and-local-taxation.nonbusiness-income-states.card-matters": 3,
         "reg-state-and-local-taxation.nonbusiness-income-states.card-detail": 1
       }
     },
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.property-factor-values.card-steps.v2",
+          "id": "reg-state-and-local-taxation.property-factor-values.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the owned equipment.** Use original cost, and do not subtract depreciation: $600,000.\n2. **Value the rented warehouse.** Multiply a year's rent by 8, to stand in for a purchase price: 8 × $50,000 = $400,000.\n3. **Add them.** $600,000 + $400,000 = **$1,000,000**. This is the state's numerator.\n4. **Remember the other half.** Value all property everywhere in the same way, and divide. If the total were $5,000,000, the factor would be $1,000,000 ÷ $5,000,000 = 20%.\n\nThe most common mistake is to count the rent once: $600,000 + $50,000 = $650,000. Leaving out the warehouse because the company does not own it gives $600,000, which is wrong for the same reason: the factor measures the property a company **uses**, whether or not it owns it.",
+          "text": "1. **Value the owned equipment.** Use original cost, and do not subtract depreciation: $600,000.\n2. **Value the rented warehouse.** Multiply a year's rent by 8, to stand in for a purchase price: 8 × $50,000 = $400,000.\n3. **Add them.** $600,000 + $400,000 = **$1,000,000**. This is the state's numerator.\n4. **Remember the other half.** Value all property everywhere in the same way, and divide. If the total were $5,000,000, the factor would be $1,000,000 ÷ $5,000,000 = 20%.\n\nAn easy mistake is to count the rent once: $600,000 + $50,000 = $650,000. Leaving out the warehouse because the company does not own it gives $600,000, which is wrong for the same reason: the factor measures the property a company **uses**, whether or not it owns it.",
           "followups": [
             "What if the equipment had $200,000 of accumulated depreciation?",
             "What if the company bought more equipment during the year?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.property-factor-values.card-plain": 1,
-        "reg-state-and-local-taxation.property-factor-values.card-steps": 2,
+        "reg-state-and-local-taxation.property-factor-values.card-steps": 3,
         "reg-state-and-local-taxation.property-factor-values.card-matters": 2,
         "reg-state-and-local-taxation.property-factor-values.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "40525184acc8",
       "answers": [
         {
-          "id": "reg-state-and-local-taxation.three-factor-computation.card-detail.v1",
+          "id": "reg-state-and-local-taxation.three-factor-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Nobody can say exactly where a multistate company earned its profit. The formula estimates it from three signs of activity: where the property is, where the people work, and where the customers are.\n\n**What each ratio means.** Each one is the amount in this state divided by the amount everywhere. This state has 20% of the company's property, 30% of its payroll, and 40% of its sales.\n\n**Why they are averaged.** Any one of them alone could mislead. A company may make its goods in one state and sell them in another, and both states helped it earn the profit. Equal weights treat production and customers as parts of the same whole.\n\n**What the 30% is applied to.** It is applied to **all** of the company's business income, not to the profit earned on sales in the state. The state does not try to trace profit. It takes its share of the total.\n\n**What stays outside.** Nonbusiness income is removed first and allocated to one state. If the facts mention unrelated rent or interest, it must not be in the $1,000,000.\n\nNot every state uses this formula. Many count sales twice, and many use sales alone. So look for the words that name the formula: \"equally weighted,\" \"double-weighted,\" or \"single sales factor.\" Each gives a different answer from the same three ratios, and the wrong ones are usually among the choices.",
+          "text": "Nobody can say exactly where a multistate company earned its profit. The formula estimates it from three signs of activity: where the property is, where the people work, and where the customers are.\n\n**What each ratio means.** Each one is the amount in this state divided by the amount everywhere. This state has 20% of the company's property, 30% of its payroll, and 40% of its sales.\n\n**Why they are averaged.** Any one of them alone could mislead. A company may make its goods in one state and sell them in another, and both states helped it earn the profit. Equal weights treat production and customers as parts of the same whole.\n\n**What the 30% is applied to.** It is applied to **all** of the company's business income, not to the profit earned on sales in the state. The state does not try to trace profit. It takes its share of the total.\n\n**What stays outside.** Nonbusiness income is removed first and allocated to one state. If the facts mention unrelated rent or interest, it must not be in the $1,000,000.\n\nNot every state uses this formula. Many count sales twice, and many use sales alone. So look for the words that name the formula: \"equally weighted,\" \"double-weighted,\" or \"single sales factor.\" Each gives a different answer from the same three ratios, and the wrong ones may be among the choices.",
           "followups": [
             "What would double-weighted sales give here?",
             "How is rented property valued in the property factor?",
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.three-factor-computation.card-steps.v2",
+          "id": "reg-state-and-local-taxation.three-factor-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the formula.** \"Three equal factors\" means a simple average.\n2. **Add the three ratios.** 20% + 30% + 40% = 90%.\n3. **Divide by three,** because there are three factors with one weight each: 90% ÷ 3 = 30%.\n4. **Apply the result to business income.** 30% × $1,000,000 = **$300,000**.\n5. **Look for nonbusiness income.** There is none here. If there were, it would be added only if it is allocated to this state.\n\nThe most common mistake is to use the sales ratio alone: 40% × $1,000,000 = $400,000. That is the answer under a single sales factor. Counting sales twice would give 130% ÷ 4 = 32.5%, or $325,000, which is right only for a double-weighted formula.",
+          "text": "1. **Check the formula.** \"Three equal factors\" means a simple average.\n2. **Add the three ratios.** 20% + 30% + 40% = 90%.\n3. **Divide by three,** because there are three factors with one weight each: 90% ÷ 3 = 30%.\n4. **Apply the result to business income.** 30% × $1,000,000 = **$300,000**.\n5. **Look for nonbusiness income.** There is none here. If there were, it would be added only if it is allocated to this state.\n\nAn easy mistake is to use the sales ratio alone: 40% × $1,000,000 = $400,000. That is the answer under a single sales factor. Counting sales twice would give 130% ÷ 4 = 32.5%, or $325,000, which is right only for a double-weighted formula.",
           "followups": [
             "What if property were 50% instead of 20%?",
             "What if the state had a throwback rule?",
@@ -524,9 +524,9 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.three-factor-computation.card-plain": 1,
-        "reg-state-and-local-taxation.three-factor-computation.card-steps": 2,
+        "reg-state-and-local-taxation.three-factor-computation.card-steps": 3,
         "reg-state-and-local-taxation.three-factor-computation.card-matters": 2,
-        "reg-state-and-local-taxation.three-factor-computation.card-detail": 1
+        "reg-state-and-local-taxation.three-factor-computation.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.throwback-computation.card-steps.v2",
+          "id": "reg-state-and-local-taxation.throwback-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total sales, the denominator.** $2,000,000 + $5,000,000 + $1,000,000 = $8,000,000.\n2. **Start the numerator with State A deliveries.** That is $2,000,000.\n3. **Test each other state.** The company is taxable in B, so the $5,000,000 stays out. It is not taxable in C, so the $1,000,000 is thrown back.\n4. **Add the thrown-back sales.** $2,000,000 + $1,000,000 = $3,000,000.\n5. **Divide.** $3,000,000 ÷ $8,000,000 = **37.5%**.\n\nThe most common mistake is to forget the rule, which gives 25%. Another is to add the thrown-back sales to the denominator a second time: $3,000,000 ÷ $9,000,000 = 33.3%. Throwing back the State B sales as well would give 100%, a sign that something has gone wrong, since State B taxes its share.",
+          "text": "1. **Find total sales, the denominator.** $2,000,000 + $5,000,000 + $1,000,000 = $8,000,000.\n2. **Start the numerator with State A deliveries.** That is $2,000,000.\n3. **Test each other state.** The company is taxable in B, so the $5,000,000 stays out. It is not taxable in C, so the $1,000,000 is thrown back.\n4. **Add the thrown-back sales.** $2,000,000 + $1,000,000 = $3,000,000.\n5. **Divide.** $3,000,000 ÷ $8,000,000 = **37.5%**.\n\nAn easy mistake is to forget the rule, which gives 25%. Another is to add the thrown-back sales to the denominator a second time: $3,000,000 ÷ $9,000,000 = 33.3%. Throwing back the State B sales as well would give 100%, a sign that something has gone wrong, since State B taxes its share.",
           "followups": [
             "What if $500,000 of the State B sales were to the government?",
             "What if the State C goods were shipped from State B?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.throwback-computation.card-plain": 1,
-        "reg-state-and-local-taxation.throwback-computation.card-steps": 2,
+        "reg-state-and-local-taxation.throwback-computation.card-steps": 3,
         "reg-state-and-local-taxation.throwback-computation.card-matters": 2,
         "reg-state-and-local-taxation.throwback-computation.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.double-weighted-sales.card-steps.v2",
+          "id": "reg-state-and-local-taxation.double-weighted-sales.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List the factors, with sales twice.** Property 20%, payroll 20%, sales 60%, sales 60%.\n2. **Add them.** 20% + 20% + 60% + 60% = 160%.\n3. **Divide by the number of weights,** which is now four: 160% ÷ 4 = **40%**.\n4. **Check that it is sensible.** The result has to lie between the lowest ratio, 20%, and the highest, 60%. Halfway between is right, since sales carry half of the weight.\n\nThe most common mistake is to count sales twice and still divide by three, which gives 160% ÷ 3 = 53.3%. The other is to forget the double weight, which gives 100% ÷ 3 = 33.3%, the answer for three equal factors. Both are likely to be among the choices.",
+          "text": "1. **List the factors, with sales twice.** Property 20%, payroll 20%, sales 60%, sales 60%.\n2. **Add them.** 20% + 20% + 60% + 60% = 160%.\n3. **Divide by the number of weights,** which is now four: 160% ÷ 4 = **40%**.\n4. **Check that it is sensible.** The result has to lie between the lowest ratio, 20%, and the highest, 60%. Halfway between is right, since sales carry half of the weight.\n\nAn easy mistake is to count sales twice and still divide by three, which gives 160% ÷ 3 = 53.3%. Another is to forget the double weight, which gives 100% ÷ 3 = 33.3%, the answer for three equal factors. Both are likely to be among the choices.",
           "followups": [
             "What if property were 60% and sales 20%?",
             "How much of $1,000,000 of income would be taxed?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.double-weighted-sales.card-plain": 1,
-        "reg-state-and-local-taxation.double-weighted-sales.card-steps": 2,
+        "reg-state-and-local-taxation.double-weighted-sales.card-steps": 3,
         "reg-state-and-local-taxation.double-weighted-sales.card-matters": 2,
         "reg-state-and-local-taxation.double-weighted-sales.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.state-taxable-income-computation.card-steps.v2",
+          "id": "reg-state-and-local-taxation.state-taxable-income-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the nonbusiness income.** The formula applies only to business income: $900,000 - $100,000 = $800,000.\n2. **Apportion what is left.** $800,000 × 25% = $200,000.\n3. **Decide where the interest goes.** Nonbusiness interest is allocated to the commercial domicile, and State A is the domicile.\n4. **Add it in full.** $200,000 + $100,000 = **$300,000**.\n\nThe most common mistake is to apportion everything: $900,000 × 25% = $225,000. That gives State A only a quarter of interest that belongs to it entirely. Another is to take the interest out in step 1 and never bring it back, which leaves $200,000. That would be right for a state that is not the domicile.",
+          "text": "1. **Remove the nonbusiness income.** The formula applies only to business income: $900,000 - $100,000 = $800,000.\n2. **Apportion what is left.** $800,000 × 25% = $200,000.\n3. **Decide where the interest goes.** Nonbusiness interest is allocated to the commercial domicile, and State A is the domicile.\n4. **Add it in full.** $200,000 + $100,000 = **$300,000**.\n\nAn easy mistake is to apportion everything: $900,000 × 25% = $225,000. That gives State A only a quarter of interest that belongs to it entirely. Another is to take the interest out in step 1 and never bring it back, which leaves $200,000. That would be right for a state that is not the domicile.",
           "followups": [
             "What if the $100,000 were rent from a State B building?",
             "What would State B tax with a 10% percentage?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.state-taxable-income-computation.card-plain": 1,
-        "reg-state-and-local-taxation.state-taxable-income-computation.card-steps": 2,
+        "reg-state-and-local-taxation.state-taxable-income-computation.card-steps": 3,
         "reg-state-and-local-taxation.state-taxable-income-computation.card-matters": 2,
         "reg-state-and-local-taxation.state-taxable-income-computation.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-steps.v2",
+          "id": "reg-state-and-local-taxation.pass-through-entity-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Deduct the tax at the partnership.** It is the partnership's own expense: $800,000 - $40,000 = $760,000 of ordinary business income.\n2. **Divide by the partners.** They share equally: $760,000 ÷ 4 = **$190,000** on each K-1.\n3. **Compare with no election.** Each K-1 would show $800,000 ÷ 4 = $200,000, and each partner would pay state tax personally, under the cap.\n4. **State the benefit.** Each partner has $200,000 - $190,000 = $10,000 of tax that is deducted in full, whatever else counts against the cap.\n\nThe most common mistake is to leave each K-1 at $200,000 and report the $10,000 as a separate item. That would put the tax back under each partner's own cap, which is what the election is meant to avoid.",
+          "text": "1. **Deduct the tax at the partnership.** It is the partnership's own expense: $800,000 - $40,000 = $760,000 of ordinary business income.\n2. **Divide by the partners.** They share equally: $760,000 ÷ 4 = **$190,000** on each K-1.\n3. **Compare with no election.** Each K-1 would show $800,000 ÷ 4 = $200,000, and each partner would pay state tax personally, under the cap.\n4. **State the benefit.** Each partner has $200,000 - $190,000 = $10,000 of tax that is deducted in full, whatever else counts against the cap.\n\nAn easy mistake is to leave each K-1 at $200,000 and report the $10,000 as a separate item. That would put the tax back under each partner's own cap, which is what the election is meant to avoid.",
           "followups": [
             "What if the partners shared income unequally?",
             "What does each partner get on the state return?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-state-and-local-taxation.pass-through-entity-tax.card-plain": 1,
-        "reg-state-and-local-taxation.pass-through-entity-tax.card-steps": 2,
+        "reg-state-and-local-taxation.pass-through-entity-tax.card-steps": 3,
         "reg-state-and-local-taxation.pass-through-entity-tax.card-matters": 3,
         "reg-state-and-local-taxation.pass-through-entity-tax.card-detail": 1
       }

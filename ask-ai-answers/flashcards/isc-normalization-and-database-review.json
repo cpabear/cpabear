@@ -150,9 +150,9 @@
       "hash": "edc2f223ba01",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.first-normal-form.card-detail.v1",
+          "id": "isc-normalization-and-database-review.first-normal-form.card-detail.v2",
           "preset": "card-detail",
-          "text": "First normal form asks for a plain grid: one value in each box, one kind of value in each column, and a way to identify each row. Queries work on whole fields and whole rows, so the data has to be laid out that way.\n\n1. **Atomic values.** A field that says \"Trail Tent, 20; Camp Stove, 50\" is one piece of text to the database. It cannot add up the 50 stoves or join them to a product.\n2. **No repeating groups.** Splitting the list into Product1, Qty1, Product2, Qty2 is the same fault in another shape. A third product has nowhere to go, and every search has to read each numbered column.\n3. **A key.** After the split, several rows share an invoice number, so that number no longer identifies one row. The key becomes the pair (InvoiceID, ProductID).\n\nThe fix adds rows, never columns. An invoice for three products takes three rows.\n\nFirst normal form does not remove redundancy, and wrong answer choices often say that it does. The customer's name and credit limit now repeat on every line of the invoice, so there may be more repetition than before. What you gain is a table that can be queried and that is ready for the next two tests. Second and third normal form then move the repeated facts out.",
+          "text": "First normal form asks for a plain grid: one value in each box, one kind of value in each column, and a way to identify each row. Queries work on whole fields and whole rows, so the data has to be laid out that way.\n\n1. **Atomic values.** A field that says \"Trail Tent, 20; Camp Stove, 50\" is one piece of text to the database. It cannot add up the 50 stoves or join them to a product.\n2. **No repeating groups.** Splitting the list into Product1, Qty1, Product2, Qty2 is the same fault in another shape. A third product has nowhere to go, and every search has to read each numbered column.\n3. **A key.** After the split, several rows share an invoice number, so that number no longer identifies one row. The key becomes the pair (InvoiceID, ProductID).\n\nThe fix adds rows, never columns. An invoice for three products takes three rows.\n\nFirst normal form does not remove redundancy, and wrong answer choices may say that it does. The customer's name and credit limit now repeat on every line of the invoice, so there may be more repetition than before. What you gain is a table that can be queried and that is ready for the next two tests. Second and third normal form then move the repeated facts out.",
           "followups": [
             "Which fields break second normal form after this split?",
             "How does third normal form finish the job?",
@@ -190,7 +190,7 @@
         "isc-normalization-and-database-review.first-normal-form.card-plain": 1,
         "isc-normalization-and-database-review.first-normal-form.card-example": 2,
         "isc-normalization-and-database-review.first-normal-form.card-matters": 2,
-        "isc-normalization-and-database-review.first-normal-form.card-detail": 1
+        "isc-normalization-and-database-review.first-normal-form.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "8bb1b1b1c62b",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.single-field-key.card-detail.v1",
+          "id": "isc-normalization-and-database-review.single-field-key.card-detail.v2",
           "preset": "card-detail",
-          "text": "A partial dependency means that a field depends on only part of the key. If the only key is a single field, it has no parts, so the fault cannot occur. Once such a table is in first normal form, it is in second normal form automatically.\n\nThat does not make the design sound. A field can still be in the wrong table by depending on an ordinary field. In an Orders table keyed by OrderID, CustomerCity follows CustomerID. The key has one field, so the fault has another name: a transitive dependency, which breaks third normal form.\n\nA quick way to sort them:\n\n1. **Look at the key.** If it is composite, test each field against its parts. If it is one field, skip that step.\n2. **Look at the non-key fields.** Ask whether any of them determines another. If so, the table breaks third normal form.\n\nThe word \"only\" on the front matters. The test applies to every candidate key, meaning every combination of fields that identifies a row, not just the one declared primary. If a table is keyed by a system-assigned LineID, but InvoiceID and ProductID together also identify each row, that pair is still a key, and ProductName still depends on part of it. A question that says a composite key was \"replaced by a single number\" is testing this point.",
+          "text": "A partial dependency means that a field depends on only part of the key. If the only key is a single field, it has no parts, so the fault cannot occur. Once such a table is in first normal form, it is in second normal form automatically.\n\nThat does not make the design sound. A field can still be in the wrong table by depending on an ordinary field. In an Orders table keyed by OrderID, CustomerCity follows CustomerID. The key has one field, so the fault has another name: a transitive dependency, which breaks third normal form.\n\nA quick way to sort them:\n\n1. **Look at the key.** If it is composite, test each field against its parts. If it is one field, skip that step.\n2. **Look at the non-key fields.** Ask whether any of them determines another. If so, the table breaks third normal form.\n\nThe word \"only\" on the front matters. The test applies to every candidate key, meaning every smallest set of fields that identifies a row, not just the one declared primary. If a table is keyed by a system-assigned LineID, but InvoiceID and ProductID together also identify each row, that pair is still a key, and ProductName still depends on part of it. A question that says a composite key was \"replaced by a single number\" is testing this point.",
           "followups": [
             "Must a table with one key field still pass 1NF?",
             "How would I fix CustomerCity in the Orders table?",
@@ -286,7 +286,7 @@
         "isc-normalization-and-database-review.single-field-key.card-plain": 1,
         "isc-normalization-and-database-review.single-field-key.card-example": 2,
         "isc-normalization-and-database-review.single-field-key.card-matters": 2,
-        "isc-normalization-and-database-review.single-field-key.card-detail": 1
+        "isc-normalization-and-database-review.single-field-key.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "762ded06f803",
       "answers": [
         {
-          "id": "isc-normalization-and-database-review.lossless-split.card-detail.v1",
+          "id": "isc-normalization-and-database-review.lossless-split.card-detail.v2",
           "preset": "card-detail",
-          "text": "Normalization cuts one table into several, so there has to be proof that nothing was lost in the cutting. The proof is to join the pieces on their keys and compare the result with the original. It must have every original row, and no others.\n\nBoth halves of that test matter:\n\n- **No missing rows.** If a row does not come back, a fact has gone. This can happen when a row in one new table has no partner in the other, such as an invoice whose customer was never loaded.\n- **No extra rows.** This one is less obvious. A bad split can produce combinations that never happened. They look like real rows, so the true ones can no longer be told apart. More rows means less information.\n\nWhat prevents extra rows is the field the two tables share. It should be the key of at least one of them, so that each row on the other side finds exactly one partner. Splitting customer details into a table keyed by CustomerID meets this condition. Two tables that share a field which repeats in both do not.\n\nThis is why each normal form moves a field to a table keyed by whatever determines it, and leaves that key behind. Do the step properly, and the split is lossless.\n\nLossless does not mean that the data was right. A conversion can faithfully carry over an error. Bear Co. still had to decide which of two credit limits was correct.",
+          "text": "Normalization cuts one table into several, so there has to be proof that nothing was lost in the cutting. The proof is to join the pieces on their keys and compare the result with the original. It must have every original row, and no others.\n\nBoth halves of that test matter:\n\n- **No missing rows.** If a row does not come back, a fact has gone. This can happen when a row in one new table has no partner in the other, such as an invoice whose customer was never loaded.\n- **No extra rows.** This one is less obvious. A bad split can produce combinations that never happened. They look like real rows, so the true ones can no longer be told apart. More rows means less information.\n\nWhat prevents extra rows is the field the two tables share. It should be the key of at least one of them, so that each row on the other side finds exactly one partner. Splitting customer details into a table keyed by CustomerID meets this condition. Two tables that share a field which repeats in both do not.\n\nThis is why each normal form moves a field to a table keyed by whatever determines it, and leaves that key behind. Do the step properly, and the split is lossless.\n\nLossless does not mean that the data was right. A conversion can faithfully carry over an error. If a customer had two different credit limits before the split, someone still has to decide which one is correct.",
           "followups": [
             "How would I test a split with a query?",
             "Why did Bear have to pick one credit limit?",
@@ -574,7 +574,7 @@
         "isc-normalization-and-database-review.lossless-split.card-plain": 2,
         "isc-normalization-and-database-review.lossless-split.card-example": 3,
         "isc-normalization-and-database-review.lossless-split.card-matters": 2,
-        "isc-normalization-and-database-review.lossless-split.card-detail": 1
+        "isc-normalization-and-database-review.lossless-split.card-detail": 2
       }
     },
     {
@@ -798,9 +798,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.dependency-from-rows.card-matters.v3",
+          "id": "isc-normalization-and-database-review.dependency-from-rows.card-matters.v4",
           "preset": "card-matters",
-          "text": "Two different mistakes come from reading these rows carelessly, and each one damages a different table.\n\n**Ignoring the conflict.** Someone assumes that each item has one warehouse and builds an Items table with a Warehouse field. A10 can now be listed in East or in West, but not both. If West holds 200 lanterns at $25, then 200 × $25 = $5,000 of inventory has no place in the system, and the balance reported from it is too low.\n\n**Trusting the pattern.** Someone sees Lantern twice and builds an Items table with one description for each code, without asking. Later, it turns out that West uses A10 for a larger lantern that sells for more. The table can hold one description, so orders for the large lantern are filled with the small one. Customers return them, and Bear Co. refunds the sales.\n\nThe first mistake could have been avoided by reading the rows. The second could not, because nothing in them was wrong. Only the person responsible for item codes knew that the two warehouses used the code differently.\n\nThat is why an examiner uses both sources, and uses each for the question it can answer.",
+          "text": "Two different mistakes come from reading these rows carelessly, and each one damages a different table.\n\n**Ignoring the conflict.** Someone assumes that each item has one warehouse and builds an Items table with a Warehouse field. A10 can now be listed in East or in West, but not both. If West holds 200 lanterns at $25, then 200 × $25 = $5,000 of inventory has no place in the system, and the balance reported from it is too low.\n\n**Trusting the pattern.** Someone sees Lantern twice and builds an Items table with one description for each code, without asking. Later, it turns out that West uses A10 for a larger lantern that sells for more. The table can hold one description, so orders for the large lantern are filled with the small one. Customers return them, and the company refunds the sales.\n\nThe first mistake could have been avoided by reading the rows. The second could not, because nothing in them was wrong. Only the person responsible for item codes knew that the two warehouses used the code differently.\n\nThat is why an examiner uses both sources, and uses each for the question it can answer.",
           "followups": [
             "How would I store an item held in two warehouses?",
             "Should two different lanterns ever share a code?",
@@ -813,7 +813,7 @@
       "versions": {
         "isc-normalization-and-database-review.dependency-from-rows.card-plain": 2,
         "isc-normalization-and-database-review.dependency-from-rows.card-example": 2,
-        "isc-normalization-and-database-review.dependency-from-rows.card-matters": 3,
+        "isc-normalization-and-database-review.dependency-from-rows.card-matters": 4,
         "isc-normalization-and-database-review.dependency-from-rows.card-detail": 1
       }
     },
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.examining-a-database.card-example.v2",
+          "id": "isc-normalization-and-database-review.examining-a-database.card-example.v3",
           "preset": "card-example",
-          "text": "An examiner works through Panda Industries' equipment rental database:\n\n1. **Entity integrity.** Every table has a primary key, and no key repeats. Pass.\n2. **Referential integrity.** Rentals point to Machines through an enforced foreign key, and a search finds no orphans. Pass.\n3. **Domain integrity.** The Status field accepts any text, and \"Retruned\" appears 9 times. **Fail.** Those nine machines still look as if they are out on rental, though they are back in the yard.\n4. **Data dictionary.** It exists but does not mention the LateFee field. **Fail.** Nobody can say how the fee should be calculated.\n5. **Normalization.** The customer's phone number is stored on every rental, with no reason given. **Fail.** It describes the customer, not the rental.\n\nTwo passes at the top do not carry the rest. Each check looks where the others do not.\n\n**Change one fact.** The search in check 2 finds four rentals of machines that are not on file, although the foreign key is declared. The check now fails. Enforcement must have been off when those rows were saved, so the declaration alone was no evidence.",
+          "text": "An examiner works through Panda Industries' equipment rental database:\n\n1. **Entity integrity.** Every table has a primary key, and no key repeats. Pass.\n2. **Referential integrity.** Rentals point to Machines through an enforced foreign key, and a search finds no orphans. Pass.\n3. **Domain integrity.** The Status field accepts any text, and \"Retruned\" appears 9 times. **Fail.** Those nine machines still look as if they are out on rental, though they are back in the yard.\n4. **Data dictionary.** It exists but does not mention the LateFee field. **Fail.** Nobody can say how the fee should be calculated.\n5. **Normalization.** The customer's phone number is stored on every rental, with no reason given. **Fail.** It describes the customer, not the rental.\n\nTwo passes at the top do not carry the rest. Each check looks where the others do not.\n\n**Change one fact.** The search in check 2 finds four rentals of machines that are not on file, although the foreign key is declared. The check now fails. Enforcement must have been off when those rows were saved or when the machines were deleted, so the declaration alone was no evidence.",
           "followups": [
             "How would Panda limit Status to a list of values?",
             "Which normal form does the phone number break?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "isc-normalization-and-database-review.examining-a-database.card-plain": 1,
-        "isc-normalization-and-database-review.examining-a-database.card-example": 2,
+        "isc-normalization-and-database-review.examining-a-database.card-example": 3,
         "isc-normalization-and-database-review.examining-a-database.card-matters": 2,
         "isc-normalization-and-database-review.examining-a-database.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps.v3",
+          "id": "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Start with the true total.** Each line is stored once, so the PO lines add up to the right amount: $50,000. Every adjustment starts from here.\n2. **Remove the orphan.** The report joins orders to vendors with an inner join, which keeps only orders that find a vendor. The PO with a nonexistent vendor finds none, so its lines disappear: $50,000 - $8,000 = $42,000.\n3. **Add the duplicate's second copy.** The PO listed twice matches its lines twice, so they appear twice. The first $1,500 is already in the $42,000. Add one more: $42,000 + $1,500 = **$43,500**.\n4. **Prove it with the gap.** The report is short by $50,000 - $43,500 = $6,500. That equals the $8,000 omitted less the $1,500 counted again, so both errors are explained.\n\nThe most common mistake is to add $3,000 in step 3, on the reasoning that the PO \"counts twice\". That gives $42,000 + $3,000 = $45,000, which counts the PO three times. Only the extra copy is added.",
+          "text": "1. **Start with the true total.** Each line is stored once, so the PO lines add up to the right amount: $50,000. Every adjustment starts from here.\n2. **Remove the orphan.** The report joins orders to vendors with an inner join, which keeps only orders that find a vendor. The PO with a nonexistent vendor finds none, so its lines disappear: $50,000 - $8,000 = $42,000.\n3. **Add the duplicate's second copy.** The PO listed twice matches its lines twice, so they appear twice. The first $1,500 is already in the $42,000. Add one more: $42,000 + $1,500 = **$43,500**.\n4. **Prove it with the gap.** The report is short by $50,000 - $43,500 = $6,500. That equals the $8,000 omitted less the $1,500 counted again, so both errors are explained.\n\nAn easy mistake is to add $3,000 in step 3, on the reasoning that the PO \"counts twice\". That gives $42,000 + $3,000 = $45,000, which counts the PO three times. Only the extra copy is added.",
           "followups": [
             "What if that PO were listed three times?",
             "What would the total be with a left join to vendors?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-plain": 1,
-        "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 3,
+        "isc-normalization-and-database-review.orders-by-vendor-gap.card-steps": 4,
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-matters": 3,
         "isc-normalization-and-database-review.orders-by-vendor-gap.card-detail": 1
       }

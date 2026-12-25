@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps.v2",
+          "id": "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Explain the gap.** $150,000 - $90,000 = **$60,000**, the guaranteed payments for services.\n2. **Correct Schedule E.** $90,000 + $60,000 = **$150,000**. Income rises by $60,000.\n3. **Correct Schedule SE.** Its base also becomes **$150,000**.\n4. **Refigure half of self-employment tax.** Assume no wages and earnings under the wage base. Half of $150,000 × 92.35% × 15.3% is $10,597. Half of $90,000 × 92.35% × 15.3% is $6,358. The deduction rises by $10,597 - $6,358 = **$4,239**.\n5. **Find the change in AGI.** $60,000 - $4,239 = an increase of **$55,761**.\n\nThe most common mistake is to fix Schedule SE alone, since that is the line in the message. Then the only change to AGI is the larger deduction, so AGI *falls* by **$4,239** when it should rise by $55,761. The message goes away, and $60,000 is still missing from income.",
+          "text": "1. **Explain the gap.** $150,000 - $90,000 = **$60,000**, the guaranteed payments for services.\n2. **Correct Schedule E.** $90,000 + $60,000 = **$150,000**. Income rises by $60,000.\n3. **Correct Schedule SE.** Its base also becomes **$150,000**.\n4. **Refigure half of self-employment tax.** Assume no wages and earnings under the wage base. Half of $150,000 × 92.35% × 15.3% is $10,597. Half of $90,000 × 92.35% × 15.3% is $6,358. The deduction rises by $10,597 - $6,358 = **$4,239**.\n5. **Find the change in AGI.** $60,000 - $4,239 = an increase of **$55,761**.\n\nAn easy mistake is to fix Schedule SE alone, since that is the line in the message. Then the only change to AGI is the larger deduction, so AGI *falls* by **$4,239** when it should rise by $55,761. The message goes away, and $60,000 is still missing from income.",
           "followups": [
             "How do W-2 wages change step 4?",
             "What if the payments were for the use of capital?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "reg-reviewing-form-1040.guaranteed-payments-left-out.card-plain": 1,
-        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps": 2,
+        "reg-reviewing-form-1040.guaranteed-payments-left-out.card-steps": 3,
         "reg-reviewing-form-1040.guaranteed-payments-left-out.card-matters": 3,
         "reg-reviewing-form-1040.guaranteed-payments-left-out.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-steps.v2",
+          "id": "reg-reviewing-form-1040.hsa-double-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with all contributions.** Form 5498-SA shows **$5,000**.\n2. **Find the part already excluded from wages.** W-2 box 12, code W shows **$3,000**. It was never in box 1.\n3. **Subtract.** $5,000 - $3,000 = **$2,000**, paid with money that had been taxed.\n4. **Test the limit with the total.** All $5,000 counts toward the yearly limit, and the facts say it is within it.\n5. **Report the result.** The $2,000 goes on Form 8889 and then on Schedule 1 as an adjustment to income.\n\nThe most common mistake is to copy the **$5,000** from Form 5498-SA to the deduction line, which counts $3,000 twice and lowers AGI by too much. The opposite mistake is to deduct **$0** because \"the W-2 already took care of it.\" That is true of the $3,000 only, and it costs the taxpayer a $2,000 deduction.",
+          "text": "1. **Start with all contributions.** Form 5498-SA shows **$5,000**.\n2. **Find the part already excluded from wages.** W-2 box 12, code W shows **$3,000**. It was never in box 1.\n3. **Subtract.** $5,000 - $3,000 = **$2,000**, paid with money that had been taxed.\n4. **Test the limit with the total.** All $5,000 counts toward the yearly limit, and the facts say it is within it.\n5. **Report the result.** The $2,000 goes on Form 8889 and then on Schedule 1 as an adjustment to income.\n\nAn easy mistake is to copy the **$5,000** from Form 5498-SA to the deduction line, which counts $3,000 twice and lowers AGI by too much. The opposite mistake is to deduct **$0** because \"the W-2 already took care of it.\" That is true of the $3,000 only, and it costs the taxpayer a $2,000 deduction.",
           "followups": [
             "What if total contributions were over the limit?",
             "Must the taxpayer itemize to deduct the $2,000?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-reviewing-form-1040.hsa-double-deduction.card-plain": 1,
-        "reg-reviewing-form-1040.hsa-double-deduction.card-steps": 2,
+        "reg-reviewing-form-1040.hsa-double-deduction.card-steps": 3,
         "reg-reviewing-form-1040.hsa-double-deduction.card-matters": 2,
         "reg-reviewing-form-1040.hsa-double-deduction.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-form-1040.offsetting-errors.card-steps.v2",
+          "id": "reg-reviewing-form-1040.offsetting-errors.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove what does not belong.** Lump-sum life insurance is excluded, so the draft is too high by **$80,000**.\n2. **Add what is missing.** Guaranteed payments are taxable, so the draft is too low by **$75,000**.\n3. **Net the two.** $80,000 - $75,000 = income overstated by **$5,000**.\n4. **Measure the entries that were wrong.** $80,000 + $75,000 = **$155,000**. That is the size of the problem on the return, though the total shows only $5,000.\n5. **Correct each line separately.** Take $80,000 off other income on Schedule 1, and add $75,000 to Schedule E. If the payments are for services, add them to Schedule SE as well.\n\nThe most common mistake is to add the two instead of netting them and report a misstatement of income of **$155,000**. Another is to get the direction backwards and call income understated by $5,000. A third is to \"fix\" the return with one $5,000 entry, which makes the total right and leaves both lines wrong.",
+          "text": "1. **Remove what does not belong.** Lump-sum life insurance is excluded, so the draft is too high by **$80,000**.\n2. **Add what is missing.** Guaranteed payments are taxable, so the draft is too low by **$75,000**.\n3. **Net the two.** $80,000 - $75,000 = income overstated by **$5,000**.\n4. **Measure the entries that were wrong.** $80,000 + $75,000 = **$155,000**. That is the size of the problem on the return, though the total shows only $5,000.\n5. **Correct each line separately.** Take $80,000 off other income on Schedule 1, and add $75,000 to Schedule E. If the payments are for services, add them to Schedule SE as well.\n\nAn easy mistake is to add the two instead of netting them and report a misstatement of income of **$155,000**. Another is to get the direction backwards and call income understated by $5,000. A third is to \"fix\" the return with one $5,000 entry, which makes the total right and leaves both lines wrong.",
           "followups": [
             "How much does self-employment tax change here?",
             "Which line does each correction go on?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-reviewing-form-1040.offsetting-errors.card-plain": 1,
-        "reg-reviewing-form-1040.offsetting-errors.card-steps": 2,
+        "reg-reviewing-form-1040.offsetting-errors.card-steps": 3,
         "reg-reviewing-form-1040.offsetting-errors.card-matters": 2,
         "reg-reviewing-form-1040.offsetting-errors.card-detail": 1
       }

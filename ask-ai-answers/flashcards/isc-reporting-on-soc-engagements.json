@@ -150,9 +150,9 @@
       "hash": "9d41661270a2",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-detail.v1",
+          "id": "isc-reporting-on-soc-engagements.four-soc-opinions.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two questions sort the four. Does the service auditor have the evidence? And how far does the problem reach?\n\n**With enough evidence:**\n\n- No material problem gives an **unmodified** opinion. Small exceptions may still be listed in the results.\n- A material problem that stays in one part gives a **qualified** opinion: the criteria are met \"except for\" that matter. A reader can still use the rest.\n- A material problem that is pervasive gives an **adverse** opinion: the description or the controls as a whole fail to meet the criteria.\n\n**Without enough evidence,** the reach is again what matters. If the possible effects are confined, the opinion is qualified. If they are pervasive, the service auditor gives a **disclaimer**, which means no opinion at all.\n\n**What \"pervasive\" means.** The effects spread through the description or the controls as a whole, so there is no healthy part that a reader could separate from the rest. Several failures in one narrow area may be confined, and one failure at the center of everything may not be.\n\n**What the opinion covers.** It speaks to the description, the suitability of design, and, in a Type 2 report, operating effectiveness. A problem may affect only one of these.\n\nTwo mistakes are common. One is treating a disclaimer as the worst grade, when it is the absence of a grade. The other is thinking that any exception makes the opinion qualified.",
+          "text": "Two questions sort the four. Does the service auditor have the evidence? And how far does the problem reach?\n\n**With enough evidence:**\n\n- No material problem gives an **unmodified** opinion. Small exceptions may still be listed in the results.\n- A material problem that stays in one part gives a **qualified** opinion: the criteria are met \"except for\" that matter. A reader can still use the rest.\n- A material problem that is pervasive gives an **adverse** opinion: the description or the controls as a whole fail to meet the criteria.\n\n**Without enough evidence,** the reach is again what matters. If the possible effects are confined, the opinion is qualified. If they are pervasive, the service auditor gives a **disclaimer**, which means no opinion at all.\n\n**What \"pervasive\" means.** The effects spread through the description or the controls as a whole, so there is no healthy part that a reader could separate from the rest. Several failures in one narrow area may be confined, and one failure at the center of everything may not be.\n\n**What the opinion covers.** It speaks to the description, the suitability of design, and, in a Type 2 report, operating effectiveness. A problem may affect only one of these.\n\nWatch for two mistakes. One is treating a disclaimer as the worst grade, when it is the absence of a grade. The other is thinking that any exception makes the opinion qualified.",
           "followups": [
             "When does missing evidence lead only to a qualified opinion?",
             "How is a qualified opinion worded?",
@@ -190,7 +190,7 @@
         "isc-reporting-on-soc-engagements.four-soc-opinions.card-plain": 1,
         "isc-reporting-on-soc-engagements.four-soc-opinions.card-example": 2,
         "isc-reporting-on-soc-engagements.four-soc-opinions.card-matters": 2,
-        "isc-reporting-on-soc-engagements.four-soc-opinions.card-detail": 1
+        "isc-reporting-on-soc-engagements.four-soc-opinions.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "11051a726b1f",
       "answers": [
         {
-          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-detail.v1",
+          "id": "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-detail.v2",
           "preset": "card-detail",
-          "text": "An opinion can be aimed at one of two targets: the thing itself or management's statement about it. When the description or the controls are materially wrong, the auditor has to aim at the thing itself.\n\n**The problem it prevents.** Suppose management's assertion says, \"Our controls were effective, except that backups failed.\" The statement is true. An opinion that \"management's assertion is fairly stated\" would be clean, and a reader could miss the failure completely.\n\n**What the standard requires.** Under AT-C section 205, a qualified or adverse opinion caused by a misstatement is expressed directly on the subject matter, even if management revises its assertion to admit the problem.\n\n**What the subject matter is.** In a SOC report, it is the description, the suitability of design, and, in a Type 2 report, operating effectiveness.\n\n**What the reader sees.** First comes a paragraph that describes all the reasons for the modification. The opinion follows, with wording such as \"except for the effects of the matter ... described in the preceding paragraph\".\n\n**What the admission does change.** It keeps the assertion honest, so management's section and the auditor's agree with each other. It does not change the kind of opinion. That still depends on whether the failure is confined (qualified) or pervasive (adverse). A choice that says \"unmodified, because the assertion disclosed the matter\" is the usual trap.",
+          "text": "An opinion can be aimed at one of two targets: the thing itself or management's statement about it. When the description or the controls are materially wrong, the auditor has to aim at the thing itself.\n\n**The problem it prevents.** Suppose management's assertion says, \"Our controls were effective, except that backups failed.\" The statement is true. An opinion that \"management's assertion is fairly stated\" would be clean, and a reader could miss the failure completely.\n\n**What the standard requires.** Under AT-C section 205, a qualified or adverse opinion caused by a misstatement is expressed directly on the subject matter, even if management revises its assertion to admit the problem.\n\n**What the subject matter is.** In a SOC report, it is the description, the suitability of design, and, in a Type 2 report, operating effectiveness.\n\n**What the reader sees.** First comes a paragraph that describes all the reasons for the modification. The opinion follows, with wording such as \"except for the effects of the matter ... described in the preceding paragraph\".\n\n**What the admission does change.** It keeps the assertion honest, so management's section and the auditor's agree with each other. It does not change the kind of opinion. That still depends on whether the failure is confined (qualified) or pervasive (adverse). A choice that says \"unmodified, because the assertion disclosed the matter\" is the trap to watch for.",
           "followups": [
             "What does management's assertion normally state?",
             "Does a disclaimer follow the same pattern?",
@@ -382,7 +382,7 @@
         "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-plain": 1,
         "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-example": 2,
         "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-matters": 2,
-        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-detail": 1
+        "isc-reporting-on-soc-engagements.opinion-on-subject-matter.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example.v2",
+          "id": "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries' SOC 2® Type 2 period is the year ended December 31. The service auditor tests 50 departed employees and finds that 14 kept access for more than a week. No other control addressed the risk, and the criterion is not met.\n\n1. **January 20:** Panda installs a tool that removes access within the hour and shows the auditor that it works.\n2. **February 10:** the report is issued. The opinion is **qualified**, because the 14 employees had access during the year and the tool did not exist then.\n3. **In the results:** the auditor reports the 14 of 50 and says nothing of the tool.\n4. **In Section V:** Panda describes the tool in its own words. The opinion does not extend to it.\n\n**Change one fact.** A nightly check that closed any account of a departed employee had been running since the previous year. It was in the description, and the auditor tested it without exceptions. Then the 14 late tickets did little harm, and the criterion could have been met all along. The opinion could be **unmodified**, with the 14 still reported.",
+          "text": "Panda Industries' SOC 2® Type 2 period is the year ended December 31. The service auditor tests 50 departed employees and finds that 14 kept access for more than a week. No other control addressed the risk, and the criterion is not met.\n\n1. **January 20:** Panda installs a tool that removes access within the hour and shows the auditor that it works.\n2. **February 10:** the report is issued. The opinion is **qualified**, because the 14 employees had access during the year and the tool did not exist then.\n3. **In the results:** the auditor reports the 14 of 50 and says nothing of the tool.\n4. **In Section V:** Panda describes the tool in its own words. The opinion does not extend to it.\n\n**Change one fact.** A nightly check that closed any account of a departed employee had been running since the previous year. It was in the description, and the auditor tested it without exceptions. Then no account stayed open past the next check, although the 14 tickets were late, and the criterion could have been met all along. The opinion could be **unmodified**, with the 14 still reported.",
           "followups": [
             "What will next year's report say about the tool?",
             "Could 14 of 50 lead to an adverse opinion?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "isc-reporting-on-soc-engagements.process-fixed-afterward.card-plain": 1,
-        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example": 2,
+        "isc-reporting-on-soc-engagements.process-fixed-afterward.card-example": 3,
         "isc-reporting-on-soc-engagements.process-fixed-afterward.card-matters": 2,
         "isc-reporting-on-soc-engagements.process-fixed-afterward.card-detail": 1
       }

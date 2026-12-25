@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-consolidated-returns.combined-member-ownership.card-steps.v3",
+          "id": "tcp-consolidated-returns.combined-member-ownership.card-steps.v4",
           "preset": "card-steps",
-          "text": "Assume that each percentage covers both votes and value.\n\n1. **Test the parent's direct holding.** Polar owns 90% of Cub Supply, and 90% is at least 80%. Polar is the common parent, and **Cub Supply is a member**.\n2. **List the members so far.** Polar and Cub Supply. Only stock held by these two can count toward the next company.\n3. **Add their holdings in Honey Supply.** 30% + 55% = 85%. That is at least 80%, so **Honey Supply is a member** too.\n4. **Repeat if needed.** Honey Supply's own holdings, if it had any, could now be counted for a company further down.\n\nThe mistake that gives a wrong answer is multiplying down the chain, as you might to find Polar's economic share: 90% × 55% = 49.5%, and 30% + 49.5% = 79.5%. That would leave Honey Supply out by half a point. The tax test adds what the members own directly and does not multiply.",
+          "text": "Assume that each percentage covers both votes and value.\n\n1. **Test the parent's direct holding.** Polar owns 90% of Cub Supply, and 90% is at least 80%. Polar is the common parent, and **Cub Supply is a member**.\n2. **List the members so far.** Polar and Cub Supply. Only stock held by these two can count toward the next company.\n3. **Add their holdings in Honey Supply.** 30% + 55% = 85%. That is at least 80%, so **Honey Supply is a member** too.\n4. **Repeat if needed.** Honey Supply's own holdings, if it had any, could now be counted for a company further down.\n\nAn easy mistake is multiplying down the chain, as you might to find Polar's economic share: 90% × 55% = 49.5%, and 30% + 49.5% = 79.5%. That would leave Honey Supply out by half a point. The tax test adds what the members own directly and does not multiply.",
           "followups": [
             "What if Cub Supply sold a tenth of the Honey Supply stock?",
             "What if Polar owned only 75% of Cub Supply?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-consolidated-returns.combined-member-ownership.card-plain": 1,
-        "tcp-consolidated-returns.combined-member-ownership.card-steps": 3,
+        "tcp-consolidated-returns.combined-member-ownership.card-steps": 4,
         "tcp-consolidated-returns.combined-member-ownership.card-matters": 3,
         "tcp-consolidated-returns.combined-member-ownership.card-detail": 1
       }
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-consolidated-returns.nonincludible-corporations.card-matters.v2",
+          "id": "tcp-consolidated-returns.nonincludible-corporations.card-matters.v3",
           "preset": "card-matters",
-          "text": "The list keeps income and losses from slipping between two tax systems. If a foreign company could join, its losses would cut U.S. tax, while its profits might never be taxed here in the same way.\n\nThe usual mistake runs in the taxpayer's favor. Suppose Kodiak Co. earns $1,000,000 and owns all of a German company that loses $250,000 in its first year. The consolidated **financial statements** combine the two, and someone copies that figure to the tax return.\n\n- **Reported:** $750,000 of income, for $157,500 of tax.\n- **Correct:** $1,000,000 of income, for $210,000 of tax.\n\nKodiak has underpaid by $52,500, and the group owes it with interest.\n\nThe error is easy to make because two sets of rules use the same word. Consolidation for financial reporting asks who controls the company and includes foreign subsidiaries. Consolidation for tax asks what type of corporation it is and whether members own 80%.\n\nThe list also matters when a new business is being planned. A venture that is expected to lose money at first helps the group's tax only if it sits in an includible corporation. Once the German company exists, its early losses cannot be moved onto the return.",
+          "text": "The list keeps income and losses from slipping between two tax systems. If a foreign company could join, its losses would cut U.S. tax, while its profits might never be taxed here in the same way.\n\nAn easy mistake runs in the taxpayer's favor. Suppose Kodiak Co. earns $1,000,000 and owns all of a German company that loses $250,000 in its first year. The consolidated **financial statements** combine the two, and someone copies that figure to the tax return.\n\n- **Reported:** $750,000 of income, for $157,500 of tax.\n- **Correct:** $1,000,000 of income, for $210,000 of tax.\n\nKodiak has underpaid by $52,500, and the group owes it with interest.\n\nThe error is easy to make because two sets of rules use the same word. Consolidation for financial reporting asks who controls the company and includes foreign subsidiaries. Consolidation for tax asks what type of corporation it is and whether members own 80%.\n\nThe list also matters when a new business is being planned. A venture that is expected to lose money at first helps the group's tax only if it sits in an includible corporation. Once the German company exists, its early losses cannot be moved onto the return.",
           "followups": [
             "What other differences separate tax and book consolidation?",
             "Can the group elect to include any corporation on the list?",
@@ -189,7 +189,7 @@
       "versions": {
         "tcp-consolidated-returns.nonincludible-corporations.card-plain": 1,
         "tcp-consolidated-returns.nonincludible-corporations.card-example": 2,
-        "tcp-consolidated-returns.nonincludible-corporations.card-matters": 2,
+        "tcp-consolidated-returns.nonincludible-corporations.card-matters": 3,
         "tcp-consolidated-returns.nonincludible-corporations.card-detail": 1
       }
     },
@@ -342,9 +342,9 @@
       "hash": "6577139439f6",
       "answers": [
         {
-          "id": "tcp-consolidated-returns.several-liability.card-detail.v1",
+          "id": "tcp-consolidated-returns.several-liability.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two months of membership carry the same liability as twelve. A consolidated group owes one tax for the year, and the IRS may collect all of it from any corporation that was a member during any part of that year.\n\n**What \"severally liable\" means.** Each member owes the full amount by itself. The IRS does not have to divide the bill, start with the parent, or work out who earned what. It cannot collect the tax twice, but it can choose whom to ask.\n\n**Why the rule is so strict.** The group computes one tax on one return and can move assets and income among its members. If each member owed only its own part, a group could leave the tax in a company with no money.\n\n**What an agreement can do.** Members often sign a tax-sharing agreement that says how much each one pays. It is binding among them. A member that pays too much may claim repayment from the others. It does not bind the IRS, which never signed it.\n\n**How far it reaches.** The liability goes year by year. A corporation is liable for the years in which it was a member, including tax that an audit finds much later. It is not liable for the group's years before it joined or after the year it left.\n\nA choice that prorates the tax, such as two-twelfths, is the usual trap.",
+          "text": "Two months of membership carry the same liability as twelve. A consolidated group owes one tax for the year, and the IRS may collect all of it from any corporation that was a member during any part of that year.\n\n**What \"severally liable\" means.** Each member owes the full amount by itself. The IRS does not have to divide the bill, start with the parent, or work out who earned what. It cannot collect the tax twice, but it can choose whom to ask.\n\n**Why the rule is so strict.** The group computes one tax on one return and can move assets and income among its members. If each member owed only its own part, a group could leave the tax in a company with no money.\n\n**What an agreement can do.** Members often sign a tax-sharing agreement that says how much each one pays. It is binding among them. A member that pays too much may claim repayment from the others. It does not bind the IRS, which never signed it.\n\n**How far it reaches.** The liability goes year by year. A corporation is liable for the years in which it was a member, including tax that an audit finds much later. It is not liable for the group's years before it joined or after the year it left.\n\nA choice that prorates the tax, such as two-twelfths, is the trap to watch for.",
           "followups": [
             "Who represents the members before the IRS?",
             "On which return does a member report income after leaving?",
@@ -382,7 +382,7 @@
         "tcp-consolidated-returns.several-liability.card-plain": 1,
         "tcp-consolidated-returns.several-liability.card-example": 2,
         "tcp-consolidated-returns.several-liability.card-matters": 2,
-        "tcp-consolidated-returns.several-liability.card-detail": 1
+        "tcp-consolidated-returns.several-liability.card-detail": 2
       }
     },
     {
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-consolidated-returns.group-capital-netting.card-steps.v3",
+          "id": "tcp-consolidated-returns.group-capital-netting.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Net the group's Section 1231 items.** Pool every member's: $60,000 - $10,000 = $50,000 of net gain.\n2. **Decide its character.** A net gain is long-term capital gain, except for any part recaptured because of Section 1231 losses in the past 5 years. There were none, so all $50,000 is capital.\n3. **Bring in the capital items.** Bear Co.'s $40,000 capital loss can offset capital gain anywhere in the group: $50,000 - $40,000 = **$10,000**.\n4. **Use the result.** The $10,000 is added to consolidated taxable income and taxed at the regular 21%, for $2,100.\n\nThe mistake that gives a wrong amount is working company by company. Bear Co.'s loss would then be stuck on its own books, and the group would report the full $50,000. Another slip is to leave the $10,000 property loss out of the first netting: $60,000 - $40,000 = $20,000 of capital gain, with $10,000 wrongly deducted as an ordinary loss.",
+          "text": "1. **Net the group's Section 1231 items.** Pool every member's: $60,000 - $10,000 = $50,000 of net gain.\n2. **Decide its character.** A net gain is long-term capital gain, except for any part recaptured because of Section 1231 losses in the past 5 years. There were none, so all $50,000 is capital.\n3. **Bring in the capital items.** Bear Co.'s $40,000 capital loss can offset capital gain anywhere in the group: $50,000 - $40,000 = **$10,000**.\n4. **Use the result.** The $10,000 is added to consolidated taxable income and taxed at the regular 21%, for $2,100.\n\nAn easy mistake is working company by company. Bear Co.'s loss would then be stuck on its own books, and the group would report the full $50,000. Another slip is to leave the $10,000 property loss out of the first netting: $60,000 - $40,000 = $20,000 of capital gain, with $10,000 wrongly deducted as an ordinary loss.",
           "followups": [
             "What if Bear Co.'s capital loss were $70,000?",
             "What if the group had $20,000 of Section 1231 losses two years ago?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-consolidated-returns.group-capital-netting.card-plain": 1,
-        "tcp-consolidated-returns.group-capital-netting.card-steps": 3,
+        "tcp-consolidated-returns.group-capital-netting.card-steps": 4,
         "tcp-consolidated-returns.group-capital-netting.card-matters": 2,
         "tcp-consolidated-returns.group-capital-netting.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-consolidated-returns.group-charitable-deduction.card-steps.v2",
+          "id": "tcp-consolidated-returns.group-charitable-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pool the gifts.** The group is one taxpayer: $40,000 + $20,000 = $60,000.\n2. **Compute the cap.** 10% × $1,000,000 = $100,000. The gifts are below it, so all $60,000 is still in play.\n3. **Compute the floor.** 1% × $1,000,000 = $10,000. Gifts up to this amount are not deductible.\n4. **Subtract the floor once.** $60,000 - $10,000 = **$50,000**.\n5. **Check for a carryforward.** The gifts do not exceed the cap, so nothing carries forward, not even the $10,000 below the floor.\n\nThe mistake that gives a wrong amount most often is subtracting the floor from each giver: ($40,000 - $10,000) + ($20,000 - $10,000) = $40,000, which is $10,000 too low. The other is forgetting the floor and deducting all $60,000, which was right only for tax years beginning before 2026.",
+          "text": "1. **Pool the gifts.** The group is one taxpayer: $40,000 + $20,000 = $60,000.\n2. **Compute the cap.** 10% × $1,000,000 = $100,000. The gifts are below it, so all $60,000 is still in play.\n3. **Compute the floor.** 1% × $1,000,000 = $10,000. Gifts up to this amount are not deductible.\n4. **Subtract the floor once.** $60,000 - $10,000 = **$50,000**.\n5. **Check for a carryforward.** The gifts do not exceed the cap, so nothing carries forward, not even the $10,000 below the floor.\n\nAn easy mistake is subtracting the floor from each giver: ($40,000 - $10,000) + ($20,000 - $10,000) = $40,000, which is $10,000 too low. The other is forgetting the floor and deducting all $60,000, which was right only for tax years beginning before 2026.",
           "followups": [
             "What would the deduction be on $120,000 of gifts?",
             "What if adjusted CTI were only $400,000?",
@@ -750,9 +750,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-consolidated-returns.group-charitable-deduction.card-matters.v2",
+          "id": "tcp-consolidated-returns.group-charitable-deduction.card-matters.v3",
           "preset": "card-matters",
-          "text": "The floor means that small, routine giving no longer lowers a corporation's tax. A group that budgets for gifts \"after tax\" needs to know how much of each dollar really earns a deduction.\n\nSuppose the Polar group has adjusted CTI of $1,000,000 and gives $50,000 to a local hospital each year.\n\n- **What the budget assumed:** a $50,000 deduction, saving $10,500 a year.\n- **What the law allows:** $50,000 - $10,000 = $40,000, saving $8,400.\n\nThe $2,100 difference is lost every year, because gifts below the cap leave nothing to carry forward.\n\nTiming can win part of it back. If Polar gave $100,000 in one year and nothing the next, it would lose the floor once: $100,000 - $10,000 = $90,000 deducted over the two years, where two yearly gifts give $80,000. The hospital receives the same total.\n\nThe return can go wrong in the other direction as well. A preparer who lets each of four members apply its own floor denies the group three floors' worth of deductions. One who lets a member with low income apply its own 10% cap may push part of a gift into later years when the group's cap had plenty of room.\n\nBoth errors come from forgetting that there is only one taxpayer.",
+          "text": "The floor means that small, routine giving no longer lowers a corporation's tax. A group that budgets for gifts \"after tax\" needs to know how much of each dollar really earns a deduction.\n\nSuppose the Polar group has adjusted CTI of $1,000,000 and gives $50,000 to a local hospital each year.\n\n- **What the budget assumed:** a $50,000 deduction, saving $10,500 a year.\n- **What the law allows:** $50,000 - $10,000 = $40,000, saving $8,400.\n\nThe $2,100 difference is lost every year, because gifts below the cap leave nothing to carry forward.\n\nTiming can win part of it back. If Polar gave $100,000 in one year and nothing the next, it would lose the floor once: $100,000 - $10,000 = $90,000 deducted over the two years, where two yearly gifts give $80,000. The hospital receives the same total.\n\nThe return can go wrong in the other direction as well. A preparer who subtracts the full $10,000 floor from each of four members' gifts denies the group $30,000 of deductions. One who lets a member with low income apply its own 10% cap may push part of a gift into later years when the group's cap had plenty of room.\n\nBoth errors come from forgetting that there is only one taxpayer.",
           "followups": [
             "How long do gifts above the cap carry forward?",
             "Why does the group's income, not the giver's, set the cap?",
@@ -764,8 +764,8 @@
       ],
       "versions": {
         "tcp-consolidated-returns.group-charitable-deduction.card-plain": 1,
-        "tcp-consolidated-returns.group-charitable-deduction.card-steps": 2,
-        "tcp-consolidated-returns.group-charitable-deduction.card-matters": 2,
+        "tcp-consolidated-returns.group-charitable-deduction.card-steps": 3,
+        "tcp-consolidated-returns.group-charitable-deduction.card-matters": 3,
         "tcp-consolidated-returns.group-charitable-deduction.card-detail": 1
       }
     },
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-consolidated-returns.cnol-deduction-computation.card-steps.v2",
+          "id": "tcp-consolidated-returns.cnol-deduction-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the ceiling.** The loss is from 2024, so it can cover at most 80% of income before the deduction: 80% × $450,000 = $360,000.\n2. **Compare it with the loss.** The group has $500,000, which is more, so the deduction is $360,000.\n3. **Compute taxable income.** $450,000 - $360,000 = **$90,000**.\n4. **Compute the tax.** 21% × $90,000 = **$18,900**.\n5. **Carry the rest forward.** $500,000 - $360,000 = **$140,000**, with no expiration.\n\nThe usual mistake is taking 80% of the loss instead of the income: 80% × $500,000 = $400,000. That leaves taxable income of only $50,000 and a tax of $10,500, which is $8,400 too low. Another slip is to deduct the loss until income reaches zero, using $450,000 and carrying forward $50,000.",
+          "text": "1. **Compute the ceiling.** The loss is from 2024, so it can cover at most 80% of income before the deduction: 80% × $450,000 = $360,000.\n2. **Compare it with the loss.** The group has $500,000, which is more, so the deduction is $360,000.\n3. **Compute taxable income.** $450,000 - $360,000 = **$90,000**.\n4. **Compute the tax.** 21% × $90,000 = **$18,900**.\n5. **Carry the rest forward.** $500,000 - $360,000 = **$140,000**, with no expiration.\n\nAn easy mistake is taking 80% of the loss instead of the income: 80% × $500,000 = $400,000. That leaves taxable income of only $50,000 and a tax of $10,500, which is $8,400 too low. Another slip is to deduct the loss until income reaches zero, using $450,000 and carrying forward $50,000.",
           "followups": [
             "What if income in 2027 is $100,000?",
             "What if the group's 2024 loss had been $300,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-consolidated-returns.cnol-deduction-computation.card-plain": 1,
-        "tcp-consolidated-returns.cnol-deduction-computation.card-steps": 2,
+        "tcp-consolidated-returns.cnol-deduction-computation.card-steps": 3,
         "tcp-consolidated-returns.cnol-deduction-computation.card-matters": 2,
         "tcp-consolidated-returns.cnol-deduction-computation.card-detail": 1
       }

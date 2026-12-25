@@ -6,9 +6,9 @@
       "hash": "d07594c0c35f",
       "answers": [
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-detail.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-detail.v2",
           "preset": "card-detail",
-          "text": "Shrinkage means goods that are truly missing: stolen, broken and thrown away, or lost. A count that comes in below the records does not prove that yet. Two other explanations have to be removed first.\n\n**The count measured the building, not ownership.** The count team tags what it can see. It misses goods the company owns but does not have on hand, and it includes goods that sit in the warehouse and belong to someone else.\n\n- Add purchases in transit that shipped FOB shipping point.\n- Add goods out on consignment, which stay the company's until the consignee sells them.\n- Remove goods held on consignment for others.\n\n**The records may be wrong too.** A purchase recorded before the goods were owned makes them too high. A delivery that was received but never entered makes them too low.\n\n**Which corrections need an entry.** Adjusting the count needs none, because the count is a worksheet. Correcting the ledger's own errors does. Those entries usually go to payables, not to cost of goods sold, because the errors were in recording purchases.\n\nOnly what remains is charged to cost of goods sold as shrinkage. Even then, it should be traced to particular items first, in case the count itself was wrong.\n\nAn exam question may give a count, a book balance, and a list of facts. For each fact, decide whether it corrects the count or the records. Mixing the two sides is how most wrong answers arise.",
+          "text": "Shrinkage means goods that are truly missing: stolen, broken and thrown away, or lost. A count that comes in below the records does not prove that yet. Two other explanations have to be removed first.\n\n**The count measured the building, not ownership.** The count team tags what it can see. It misses goods the company owns but does not have on hand, and it includes goods that sit in the warehouse and belong to someone else.\n\n- Add purchases in transit that shipped FOB shipping point.\n- Add goods out on consignment, which stay the company's until the consignee sells them.\n- Remove goods held on consignment for others.\n\n**The records may be wrong too.** A purchase recorded before the goods were owned makes them too high. A delivery that was received but never entered makes them too low.\n\n**Which corrections need an entry.** Adjusting the count needs none, because the count is a worksheet. Correcting the ledger's own errors does. Those entries usually go to payables, not to cost of goods sold, because the errors were in recording purchases.\n\nOnly what remains is charged to cost of goods sold as shrinkage. Even then, it should be traced to particular items first, in case the count itself was wrong.\n\nAn exam question may give a count, a book balance, and a list of facts. For each fact, decide whether it corrects the count or the records. Mixing the two sides is an easy way to get a wrong answer.",
           "followups": [
             "How do goods sold but still in transit affect the count?",
             "What entry records the shrinkage at the end?",
@@ -46,7 +46,7 @@
         "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-example": 2,
         "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-matters": 2,
-        "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-detail": 1
+        "far-reconciling-inventory-ppe-and-payables.shrinkage-is-the-residual.card-detail": 2
       }
     },
     {
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the count.** $120,000 is what was in the building.\n2. **Take out goods owned by others.** The company holds $5,000 on consignment, and that belongs to the consignor: $120,000 - $5,000 = $115,000.\n3. **Add purchases already owned but still on the way.** Title passed when the seller shipped them: $115,000 + $8,000 = $123,000.\n4. **Add the company's own goods at a consignee.** They are its inventory until sold: $123,000 + $6,000 = **$129,000**.\n\nAs a check, the net adjustment is $8,000 + $6,000 - $5,000 = $9,000, so the answer has to be $9,000 above the count.\n\nThe usual mistake is to reverse the two consignment items, adding the $5,000 and subtracting the $6,000. That gives $120,000 + $5,000 + $8,000 - $6,000 = $127,000. Ask who owns the goods, not where they are, and the signs come out right.",
+          "text": "1. **Start with the count.** $120,000 is what was in the building.\n2. **Take out goods owned by others.** The company holds $5,000 on consignment, and that belongs to the consignor: $120,000 - $5,000 = $115,000.\n3. **Add purchases already owned but still on the way.** Title passed when the seller shipped them: $115,000 + $8,000 = $123,000.\n4. **Add the company's own goods at a consignee.** They are its inventory until sold: $123,000 + $6,000 = **$129,000**.\n\nAs a check, the net adjustment is $8,000 + $6,000 - $5,000 = $9,000, so the answer has to be $9,000 above the count.\n\nAn easy mistake is to reverse the two consignment items, adding the $5,000 and subtracting the $6,000. That gives $120,000 + $5,000 + $8,000 - $6,000 = $127,000. Ask who owns the goods, not where they are, and the signs come out right.",
           "followups": [
             "What if goods sold FOB destination were also in transit?",
             "How much is shrinkage if the corrected records show $131,000?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.count-to-owned-goods.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "68c009602d18",
       "answers": [
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-detail.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every known cause has been removed from both figures, so the $1,500 between them can only be goods that should be there and are not.\n\n**Why the records come down.** The count shows what exists. An asset the company does not have cannot stay on the balance sheet, so inventory is credited to bring the books to $82,500.\n\n**Why the debit goes to cost of goods sold.** Losing some stock is a normal cost of holding and selling goods. The goods are gone, as sold goods are, though nobody paid for them. Because it is part of cost of goods sold, shrinkage lowers gross profit. In the inventory rollforward it is shown on a line of its own, so that a reader of the schedule can see it.\n\n**Why trace it to items first.** The $1,500 is a total. Behind it are differences for single items, some short and perhaps some over. A shortage of 10 units of one product and a surplus of 10 of a similar one may be a picking or tagging mistake. Tracing shows whether the count was wrong, whether the loss is concentrated in one place, and what kind of control failed.\n\n**What it is not.** It is not a write-down. Damaged goods that are still on the shelf were counted, so they are inside the $82,500. If they are worth less than cost, that is a separate loss.\n\nThe words \"after all corrections\" in the question tell you that no further adjustment is needed.",
+          "text": "Every known cause has been removed from both figures, so the $1,500 between them is taken to be goods that should be there and are not.\n\n**Why the records come down.** The count shows what exists. An asset the company does not have cannot stay on the balance sheet, so inventory is credited to bring the books to $82,500.\n\n**Why the debit goes to cost of goods sold.** Losing some stock is a normal cost of holding and selling goods. The goods are gone, as sold goods are, though nobody paid for them. Because it is part of cost of goods sold, shrinkage lowers gross profit. In the inventory rollforward it is shown on a line of its own, so that a reader of the schedule can see it.\n\n**Why trace it to items first.** The $1,500 is a total. Behind it are differences for single items, some short and perhaps some over. A shortage of 10 units of one product and a surplus of 10 of a similar one may be a picking or tagging mistake. Tracing shows whether the count was wrong, whether the loss is concentrated in one place, and what kind of control failed.\n\n**What it is not.** It is not a write-down. Damaged goods that are still on the shelf were counted, so they are inside the $82,500. If they are worth less than cost, that is a separate loss.\n\nThe words \"after all corrections\" in the question tell you that no further adjustment is needed.",
           "followups": [
             "How is shrinkage handled in a periodic system?",
             "What if the count had been higher than the records?",
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that both figures are corrected.** The records have been cleared of errors ($84,000), and the count has been adjusted to goods owned ($82,500). Only then can they be compared.\n2. **Find the residual.** $84,000 - $82,500 = **$1,500**.\n3. **Decide which side moves.** The goods are not there, so the records come down. Credit inventory $1,500.\n4. **Choose the debit.** Shrinkage is a cost of the goods business, so debit cost of goods sold $1,500.\n5. **Check the result.** $84,000 - $1,500 = $82,500, the goods the company owns.\n\nThe usual mistake is to skip step 1 and use the count as tagged. Suppose the tags had totaled $80,000, with $2,500 of owned goods still on a truck. The residual would come out at $84,000 - $80,000 = $4,000 instead of $1,500, and $2,500 of goods that are perfectly safe would be charged to expense.",
+          "text": "1. **Confirm that both figures are corrected.** The records have been cleared of errors ($84,000), and the count has been adjusted to goods owned ($82,500). Only then can they be compared.\n2. **Find the residual.** $84,000 - $82,500 = **$1,500**.\n3. **Decide which side moves.** The goods are not there, so the records come down. Credit inventory $1,500.\n4. **Choose the debit.** Shrinkage is a cost of the goods business, so debit cost of goods sold $1,500.\n5. **Check the result.** $84,000 - $1,500 = $82,500, the goods the company owns.\n\nAn easy mistake is to skip step 1 and use the count as tagged. Suppose the tags had totaled $80,000, with $2,500 of owned goods still on a truck. The residual would come out at $84,000 - $80,000 = $4,000 instead of $1,500, and $2,500 of goods that are perfectly safe would be charged to expense.",
           "followups": [
             "How does the $1,500 appear in the rollforward?",
             "What if $500 of it proved to be a counting error?",
@@ -236,9 +236,9 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-matters": 3,
-        "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-detail": 1
+        "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the gross profit rate into a cost rate.** 100% - 30% = 70%.\n2. **Estimate cost of goods sold.** $400,000 × 70% = $280,000.\n3. **Estimate what should be on hand.** Goods available less that cost: $340,000 - $280,000 = $60,000.\n4. **Compare with the count.** $60,000 - $52,000 = **$8,000**, the likely shrinkage.\n5. **Find where it is already recorded.** Reported cost of goods sold is $340,000 - $52,000 = $288,000. That is $8,000 more than the $280,000 estimate, so the loss is in there.\n\nThe usual mistake is to use 30% as the cost rate: $400,000 × 30% = $120,000, which would leave $220,000 of inventory and an absurd shortage. The second mistake comes at the end, debiting cost of goods sold for the $8,000. That would raise it to $296,000 and count the loss twice.",
+          "text": "1. **Turn the gross profit rate into a cost rate.** 100% - 30% = 70%.\n2. **Estimate cost of goods sold.** $400,000 × 70% = $280,000.\n3. **Estimate what should be on hand.** Goods available less that cost: $340,000 - $280,000 = $60,000.\n4. **Compare with the count.** $60,000 - $52,000 = **$8,000**, the likely shrinkage.\n5. **Find where it is already recorded.** Reported cost of goods sold is $340,000 - $52,000 = $288,000. That is $8,000 more than the $280,000 estimate, so the loss is in there.\n\nAn easy mistake is to use 30% as the cost rate: $400,000 × 30% = $120,000, which would leave $220,000 of inventory and an absurd shortage. The second mistake comes at the end, debiting cost of goods sold for the $8,000. That would raise it to $296,000 and count the loss twice.",
           "followups": [
             "What gross profit rate do the reported figures show?",
             "What if the count were $62,000?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.periodic-shrinkage-estimate.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "6f0e6bef3c10",
       "answers": [
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-detail.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-detail.v2",
           "preset": "card-detail",
-          "text": "Inventory on FIFO is carried at the lower of its cost and its net realizable value. An asset should not be shown at more than it will bring in.\n\n**Finding net realizable value.** Start with the price the company expects to get in the ordinary course of business, $80. Then subtract what it must still spend to complete and sell the unit. The $15 repair is such a cost, so each unit will leave the company with $65.\n\n**Measuring the loss.** The unit is on the books at $100 and will bring in $65. The $35 is a loss now, in the period the damage happened. It does not wait for the sale.\n\n**What happens afterward.** The $65 becomes the units' new cost. When one is repaired and sold for $80, the $80 covers the $65 and the $15 of repair, with no profit and no loss. If prices later recover, the units are not written back up above the new cost.\n\n**Which inventory methods this covers.** FIFO and average cost. Inventory on LIFO or the retail method is compared with market instead, which has a ceiling and a floor.\n\n**How it relates to the count.** The 20 units are there, so this is not shrinkage. Count them first at $100 each, find any missing units, and only then write the damaged ones down.\n\nThe number most often left out is the repair cost. A question that gives a selling price and a cost to get there wants the difference.",
+          "text": "Inventory on FIFO is carried at the lower of its cost and its net realizable value. An asset should not be shown at more than it will bring in.\n\n**Finding net realizable value.** Start with the price the company expects to get in the ordinary course of business, $80. Then subtract what it must still spend to complete and sell the unit. The $15 repair is such a cost, so each unit will leave the company with $65.\n\n**Measuring the loss.** The unit is on the books at $100 and will bring in $65. The $35 is a loss now, in the period the damage happened. It does not wait for the sale.\n\n**What happens afterward.** The $65 becomes the units' new cost. When one is repaired and sold for $80, the $80 covers the $65 and the $15 of repair, with no profit and no loss. If prices later recover, the units are not written back up above the new cost.\n\n**Which inventory methods this covers.** FIFO and average cost. Inventory on LIFO or the retail method is compared with market instead, which has a ceiling and a floor.\n\n**How it relates to the count.** The 20 units are there, so this is not shrinkage. Count them first at $100 each, find any missing units, and only then write the damaged ones down.\n\nThe number that is easy to leave out is the repair cost. A question that gives a selling price and a cost to get there wants the difference.",
           "followups": [
             "What if there were also a $5 selling commission?",
             "How is market defined for LIFO inventory?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find net realizable value per unit.** Expected price less the cost still to be spent: $80 - $15 = $65.\n2. **Compare it with cost.** FIFO inventory is carried at the lower of the two. $65 is below $100, so a write-down is needed.\n3. **Find the loss per unit.** $100 - $65 = $35.\n4. **Multiply by the damaged units.** $35 × 20 = **$700**.\n5. **Record it.** Debit loss on inventory write-down $700, credit inventory $700.\n6. **Check what is left.** 20 × $65 = $1,300, the amount the units will bring after repair. That is their new cost.\n\nThe usual mistake is to leave out the repair and compare cost with the selling price: ($100 - $80) × 20 = $400. The $15 has not been spent yet, but no unit can be sold for $80 without it. That leaves $300 of the loss for next year.",
+          "text": "1. **Find net realizable value per unit.** Expected price less the cost still to be spent: $80 - $15 = $65.\n2. **Compare it with cost.** FIFO inventory is carried at the lower of the two. $65 is below $100, so a write-down is needed.\n3. **Find the loss per unit.** $100 - $65 = $35.\n4. **Multiply by the damaged units.** $35 × 20 = **$700**.\n5. **Record it.** Debit loss on inventory write-down $700, credit inventory $700.\n6. **Check what is left.** 20 × $65 = $1,300, the amount the units will bring after repair. That is their new cost.\n\nAn easy mistake is to leave out the repair and compare cost with the selling price: ($100 - $80) × 20 = $400. The $15 has not been spent yet, but no unit can be sold for $80 without it. That leaves $300 of the loss for next year.",
           "followups": [
             "What if the repair cost $25 a unit?",
             "What is the profit when a repaired unit is sold?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-matters": 2,
-        "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-detail": 1
+        "far-reconciling-inventory-ppe-and-payables.damaged-goods-write-down.card-detail": 2
       }
     },
     {
@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-matters.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-matters.v3",
           "preset": "card-matters",
-          "text": "A comparison that cannot fail is worse than none, because people rely on it. Here is what a clean net comparison can hide.\n\nSuppose Grizzly Inc. has scrapped or sold machines over the years that cost $60,000 and were fully depreciated, and none was removed from the ledger. Net book value is right, and so is income. But in the notes, cost and accumulated depreciation are each **overstated** by $60,000.\n\nAn analyst divides accumulated depreciation by cost to judge how worn out the plant is. With true figures of $140,000 and $200,000, the answer is 70%. With the reported $200,000 and $260,000, it is about 77%. The analyst concludes that Grizzly will soon need expensive new equipment, and lowers the price they would pay for its shares.\n\nThe more serious risk is theft. One of those machines may have been sold for cash that an employee kept. The missing paperwork is the only trace. A net comparison says \"no difference\", and the file is closed.\n\nA comparison of cost with cost shows $60,000 of machines in the ledger that the register does not have. Somebody then has to ask where they went, and that question is what protects the company.",
+          "text": "A comparison that cannot fail is worse than none, because people rely on it. Here is what a clean net comparison can hide.\n\nSuppose Grizzly Inc. has scrapped machines over the years that cost $60,000 and were fully depreciated, and none was removed from the ledger. Net book value is right, and so is income. But in the notes, cost and accumulated depreciation are each **overstated** by $60,000.\n\nAn analyst divides accumulated depreciation by cost to judge how worn out the plant is. With true figures of $140,000 and $200,000, the answer is 70%. With the reported $200,000 and $260,000, it is about 77%. The analyst concludes that Grizzly will soon need expensive new equipment, and lowers the price they would pay for its shares.\n\nThe more serious risk is theft. One of those machines may have been sold for cash that an employee kept. The missing paperwork is the only trace. A net comparison says \"no difference\", and the file is closed.\n\nA comparison of cost with cost shows $60,000 of machines in the ledger that the register does not have. Somebody then has to ask where they went, and that question is what protects the company.",
           "followups": [
             "What documents should support a retirement?",
             "Why reconcile land and buildings separately?",
@@ -429,7 +429,7 @@
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-example": 2,
-        "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-matters": 2,
+        "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-matters": 3,
         "far-reconciling-inventory-ppe-and-payables.reconcile-ppe-gross.card-detail": 1
       }
     },
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide which record is wrong.** The ledger has the $48,000 cost, so it is right about the asset. The register is missing it.\n2. **See what the error fed.** Depreciation is computed in the register and posted to the ledger, so none was recorded for this machine.\n3. **Compute a full year.** No salvage value: $48,000 ÷ 8 = $6,000.\n4. **Count the months in service.** July 1 to December 31 is 6 months: $6,000 × 6/12 = **$3,000**.\n5. **Record it in the ledger.** Debit depreciation expense, credit accumulated depreciation, $3,000.\n6. **Correct the register.** Add the machine, with its cost and the $3,000. Book value is then $48,000 - $3,000 = $45,000 in both records.\n\nThe usual mistake is to debit equipment for $48,000 as well. The ledger already has the cost, so that would double it to $96,000. The other is to take a full year and record $6,000, which charges for six months when the machine was not yet in use.",
+          "text": "1. **Decide which record is wrong.** The ledger has the $48,000 cost, so it is right about the asset. The register is missing it.\n2. **See what the error fed.** Depreciation is computed in the register and posted to the ledger, so none was recorded for this machine.\n3. **Compute a full year.** No salvage value: $48,000 ÷ 8 = $6,000.\n4. **Count the months in service.** July 1 to December 31 is 6 months: $6,000 × 6/12 = **$3,000**.\n5. **Record it in the ledger.** Debit depreciation expense, credit accumulated depreciation, $3,000.\n6. **Correct the register.** Add the machine, with its cost and the $3,000. Book value is then $48,000 - $3,000 = $45,000 in both records.\n\nAn easy mistake is to debit equipment for $48,000 as well. The ledger already has the cost, so that would double it to $96,000. Another is to take a full year and record $6,000, which charges for six months when the machine was not yet in use.",
           "followups": [
             "What if the machine had gone into service on April 1?",
             "What if it had a $4,000 salvage value?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-matters": 3,
         "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Beginning balance.** $300,000.\n2. **Add depreciation for the year.** $300,000 + $50,000 = $350,000.\n3. **Add the impairment.** It is recorded in this account: $350,000 + $10,000 = $360,000.\n4. **Work out what the sold asset carried.** Cost less book value: $40,000 - $15,000 = $25,000.\n5. **Subtract it.** $360,000 - $25,000 = **$335,000**.\n\nThe usual mistake is in step 4, taking a number straight from the question.\n\n- Subtracting the $40,000 cost gives $320,000. That removes more than was ever charged on the asset.\n- Subtracting the $15,000 book value gives $345,000. Book value is the part that was **not** depreciated.\n\nNeither figure belongs to this account. Only the depreciation already taken on that asset does. Leaving out the impairment gives $325,000.",
+          "text": "1. **Beginning balance.** $300,000.\n2. **Add depreciation for the year.** $300,000 + $50,000 = $350,000.\n3. **Add the impairment.** It is recorded in this account: $350,000 + $10,000 = $360,000.\n4. **Work out what the sold asset carried.** Cost less book value: $40,000 - $15,000 = $25,000.\n5. **Subtract it.** $360,000 - $25,000 = **$335,000**.\n\nAn easy mistake is in step 4, taking a number straight from the question.\n\n- Subtracting the $40,000 cost gives $320,000. That removes more than was ever charged on the asset.\n- Subtracting the $15,000 book value gives $345,000. Book value is the part that was **not** depreciated.\n\nNeither figure belongs to this account. Only the depreciation already taken on that asset does. Leaving out the impairment gives $325,000.",
           "followups": [
             "What if a fully depreciated $12,000 asset was also scrapped?",
             "What if the ending balance were given as $340,000?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.accumulated-depreciation-rollforward.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps.v3",
+          "id": "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Move the cost to expense.** Debit repairs and maintenance expense, credit equipment, $10,000. Income falls by $10,000.\n2. **Find a full year of the depreciation taken.** $10,000 ÷ 5 = $2,000.\n3. **Count the months.** April 1 to December 31 is 9 months: $2,000 × 9/12 = $1,500.\n4. **Reverse it.** Debit accumulated depreciation, credit depreciation expense, $1,500. Income rises by $1,500.\n5. **Net the two.** $10,000 - $1,500 = an **$8,500 decrease**.\n\nAnother way to see it: the books charged $1,500 this year and should have charged $10,000. The shortfall is $8,500.\n\nThe usual mistake is to stop after step 1 and answer $10,000. That leaves the books depreciating an asset that has been removed. Adding the $1,500 instead of subtracting it gives $11,500, as if the depreciation had not been charged yet.",
+          "text": "1. **Move the cost to expense.** Debit repairs and maintenance expense, credit equipment, $10,000. Income falls by $10,000.\n2. **Find a full year of the depreciation taken.** $10,000 ÷ 5 = $2,000.\n3. **Count the months.** April 1 to December 31 is 9 months: $2,000 × 9/12 = $1,500.\n4. **Reverse it.** Debit accumulated depreciation, credit depreciation expense, $1,500. Income rises by $1,500.\n5. **Net the two.** $10,000 - $1,500 = an **$8,500 decrease**.\n\nAnother way to see it: the books charged $1,500 this year and should have charged $10,000. The shortfall is $8,500.\n\nAn easy mistake is to stop after step 1 and answer $10,000. That leaves the books depreciating an asset that has been removed. Adding the $1,500 instead of subtracting it gives $11,500, as if the depreciation had not been charged yet.",
           "followups": [
             "What if the life used had been 10 years?",
             "What if the cost were a new motor that adds capacity?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-plain": 2,
-        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps": 3,
+        "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-steps": 4,
         "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-matters": 3,
         "far-reconciling-inventory-ppe-and-payables.repair-capitalized-in-error.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find a full year.** No salvage value: $120,000 ÷ 10 = $12,000.\n2. **Count the months in service.** September 1 to December 31 covers September, October, November, and December: 4 months.\n3. **Take that share.** $12,000 × 4/12 = **$4,000**.\n4. **Record it.** Debit depreciation expense, credit accumulated depreciation, $4,000. The line's book value is then $120,000 - $4,000 = $116,000.\n\nA quick check: the line lasts 120 months and costs $120,000, so it uses up $1,000 a month, and four months make $4,000.\n\nThe usual mistake is to subtract the month numbers, 12 - 9 = 3, and answer $3,000. That drops September, which counts because the line ran all month. The other is to answer $0, on the reasoning that assets in construction in progress are not depreciated. That is true only of assets that are not yet in use.",
+          "text": "1. **Find a full year.** No salvage value: $120,000 ÷ 10 = $12,000.\n2. **Count the months in service.** September 1 to December 31 covers September, October, November, and December: 4 months.\n3. **Take that share.** $12,000 × 4/12 = **$4,000**.\n4. **Record it.** Debit depreciation expense, credit accumulated depreciation, $4,000. The line's book value is then $120,000 - $4,000 = $116,000.\n\nA quick check: the line lasts 120 months and costs $120,000, so it uses up $1,000 a month, and four months make $4,000.\n\nAn easy mistake is to subtract the month numbers, 12 - 9 = 3, and answer $3,000. That drops September, which counts because the line ran all month. Another is to answer $0, on the reasoning that assets in construction in progress are not depreciated. That is true only of assets that are not yet in use.",
           "followups": [
             "What if the line had a $12,000 salvage value?",
             "What if it had gone into service on November 1?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.depreciation-from-placed-in-service.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "4f5e457ad37a",
       "answers": [
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-detail.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rollforward records equipment when the company gets it. The statement of cash flows records it when the company pays. The two adjustments cover the two ways those can differ.\n\n**Equipment acquired without cash: subtract $80,000.** The seller took a note instead of money. The machine is an addition, but no cash left. The same goes for equipment acquired by issuing stock or trading other assets. These are disclosed as noncash investing and financing activities. When the company later pays principal on the seller's note, that is a financing outflow, not an investing one.\n\n**Equipment bought on account: look at the payables for it.** They fell from $30,000 to $10,000. The company paid for everything it bought on ordinary terms this year, and $20,000 of last year's bills as well. So $20,000 is added. If these payables had risen, part of this year's purchases would be unpaid, and the increase would be subtracted.\n\n**Which payables count.** Only those for property, plant, and equipment. Changes in payables to suppliers of goods belong in operating activities.\n\n**What stays out.** Proceeds from selling equipment. They are an investing inflow, reported on their own line and not netted against this amount.\n\nThe direction of the payables adjustment is where most points are lost. A liability that went down was paid down, and paying takes cash.",
+          "text": "The rollforward records equipment when the company gets it. The statement of cash flows records it when the company pays. The two adjustments cover the two ways those can differ.\n\n**Equipment acquired without cash: subtract $80,000.** The seller took a note instead of money. The machine is an addition, but no cash left. The same goes for equipment acquired by issuing stock or trading other assets. These are disclosed as noncash investing and financing activities. When the company later pays principal on the seller's note, that is a financing outflow, not an investing one.\n\n**Equipment bought on account: look at the payables for it.** They fell from $30,000 to $10,000. The company paid for everything it bought on ordinary terms this year, and $20,000 of last year's bills as well. So $20,000 is added. If these payables had risen, part of this year's purchases would be unpaid, and the increase would be subtracted.\n\n**Which payables count.** Only those for property, plant, and equipment. Changes in payables to suppliers of goods belong in operating activities.\n\n**What stays out.** Proceeds from selling equipment. They are an investing inflow, reported on their own line and not netted against this amount.\n\nThe direction of the payables adjustment is easy to get wrong. A liability that went down was paid down, and paying takes cash.",
           "followups": [
             "Where is the $80,000 noncash purchase disclosed?",
             "What if payables for equipment had risen instead?",
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with additions.** The rollforward shows $500,000.\n2. **Take out what involved no cash.** The seller's note: $500,000 - $80,000 = $420,000. This is what was bought on ordinary terms.\n3. **Adjust for payables on equipment.** They fell by $30,000 - $10,000 = $20,000, so more was paid than was bought: $420,000 + $20,000 = **$440,000**.\n4. **Check it by following the bills.** Owed at the start, plus new bills, less still owed: $30,000 + $420,000 - $10,000 = $440,000.\n\nThe usual mistake is to subtract the $20,000, which gives $420,000 - $20,000 = $400,000. A decrease in the payable looks like something to take away, but it is a payment. Step 4 settles the sign every time.\n\nLeaving the note in gives $500,000 + $20,000 = $520,000. That reports $80,000 of cash that the company never had to find this year.",
+          "text": "1. **Start with additions.** The rollforward shows $500,000.\n2. **Take out what involved no cash.** The seller's note: $500,000 - $80,000 = $420,000. This is what was bought on ordinary terms.\n3. **Adjust for payables on equipment.** They fell by $30,000 - $10,000 = $20,000, so more was paid than was bought: $420,000 + $20,000 = **$440,000**.\n4. **Check it by following the bills.** Owed at the start, plus new bills, less still owed: $30,000 + $420,000 - $10,000 = $440,000.\n\nAn easy mistake is to subtract the $20,000, which gives $420,000 - $20,000 = $400,000. A decrease in the payable looks like something to take away, but it is a payment. Step 4 settles the sign every time.\n\nLeaving the note in gives $500,000 + $20,000 = $520,000. That reports $80,000 of cash that the company never had to find this year.",
           "followups": [
             "What if payables had gone from $10,000 to $30,000?",
             "What if another $50,000 was acquired by issuing stock?",
@@ -812,9 +812,9 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-matters": 2,
-        "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-detail": 1
+        "far-reconciling-inventory-ppe-and-payables.cash-paid-for-ppe.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find book value at the sale.** $70,000 - $45,000 = $25,000.\n2. **Adjust for the loss.** The price was below book value: $25,000 - $6,000 = **$19,000**.\n3. **Check it with the entry.** Debits of $19,000 + $45,000 + $6,000 equal the $70,000 credit to equipment:\n\n```journal\nDr. Cash[a] 19,000\nDr. Accumulated depreciation[ca] 45,000\nDr. Loss on sale of equipment[lo] 6,000\nCr. Equipment[a] 70,000\n```\n\n4. **Place it.** $19,000 is an investing inflow, on its own line.\n\nThe usual mistake is to add the loss: $25,000 + $6,000 = $31,000. That is the answer for a $6,000 gain. Put it into the entry, and the debits come to $82,000 against a $70,000 credit, so it cannot be right. Reporting the $25,000 book value is the other slip, which ignores the loss altogether.",
+          "text": "1. **Find book value at the sale.** $70,000 - $45,000 = $25,000.\n2. **Adjust for the loss.** The price was below book value: $25,000 - $6,000 = **$19,000**.\n3. **Check it with the entry.** Debits of $19,000 + $45,000 + $6,000 equal the $70,000 credit to equipment:\n\n```journal\nDr. Cash[a] 19,000\nDr. Accumulated depreciation[ca] 45,000\nDr. Loss on sale of equipment[lo] 6,000\nCr. Equipment[a] 70,000\n```\n\n4. **Place it.** $19,000 is an investing inflow, on its own line.\n\nAn easy mistake is to add the loss: $25,000 + $6,000 = $31,000. That is the answer for a $6,000 gain. Put it into the entry, and the debits come to $82,000 against a $70,000 credit, so it cannot be right. Reporting the $25,000 book value is another slip, which ignores the loss altogether.",
           "followups": [
             "What if the proceeds were $28,000? Is there a gain?",
             "What if $5,000 of the price was a note?",
@@ -860,17 +860,17 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.disposal-proceeds-from-rollforward.card-detail": 1
       }
     },
     {
       "question": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences",
-      "hash": "650a3924a7b4",
+      "hash": "c72e645fa9bc",
       "answers": [
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-detail.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-detail.v2",
           "preset": "card-detail",
           "text": "An entry is needed only when the company's own ledger is missing something that happened. Take each item and ask who has not recorded it yet.\n\n**The mailed check.** The company recorded the payment when it sent the check. The vendor will record it when it arrives. The books are right, and the vendor's statement catches up on its own. Confirm it by seeing that the check clears early in January. A check that was written but still sits in a drawer is different: it has paid nothing, and it goes back into cash and payables.\n\n**The return.** The company sent the goods back and recorded a debit memo. The vendor has not issued its credit. Reversing the debit memo would put back a debt for goods the company no longer has. Ask for the credit memo instead.\n\n**The unrecorded invoice.** The goods shipped FOB shipping point before year-end, so the company owned them and owed for them. Nothing is in its books. It debits inventory and credits accounts payable, and adds the goods to its year-end inventory as goods in transit.\n\n**Before calling an invoice unrecorded,** search for it. It may have been posted to another vendor's account, or it may be in the list of goods received but not invoiced. Recording it again would count the debt twice and could lead to a second payment.\n\nIf the shipping terms were FOB destination and the goods arrived in January, even the invoice would need no entry at year-end.",
           "followups": [
@@ -882,7 +882,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-example.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-example.v3",
           "preset": "card-example",
           "text": "A vendor's statement says that Cub Co. owes $20,000. Cub's books say $11,500. Cub finds three items:\n\n- a $5,000 check it mailed on December 30\n- $1,500 of goods it returned on December 22, under a debit memo\n- a $2,000 invoice it never recorded, for goods shipped FOB shipping point on December 29\n\n1. **Correct the vendor's side.** $20,000 - $5,000 - $1,500 = **$13,500**.\n2. **Correct Cub's side.** $11,500 + $2,000 = **$13,500**. The two agree.\n3. **Make the one entry:**\n\n```journal\nDr. Inventory[a] 2,000\nCr. Accounts payable[l] 2,000\n```\n\n4. **Follow up.** Ask the vendor for a credit memo for the $1,500.\n\n**Change one fact.** The $2,000 of goods shipped FOB destination and arrived on January 3. Cub owed nothing for them at year-end, so the item moves to the vendor's side: $20,000 - $5,000 - $1,500 - $2,000 = $11,500. Cub's books were right all along, and there is no entry at all.",
           "followups": [
@@ -894,7 +894,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-matters.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-matters.v3",
           "preset": "card-matters",
           "text": "A vendor statement comes from outside the company, so it can show a bill that the company's own records never could. It is not automatically right, though, and copying it does as much harm as ignoring it.\n\nSuppose Sloth Bear Co.'s books show $30,000 owed to a supplier, and the statement shows $41,000. The gap is a $6,000 check in the mail, a $2,000 return, and a $3,000 invoice that was never recorded. The right balance is $33,000.\n\n**If the accountant raises the books to $41,000,** payables are **overstated** by $8,000. The clerk who pays from that balance sends another $6,000 for a bill already paid and $2,000 for goods sent back. The supplier may return the money, but only if someone notices and asks.\n\n**If the accountant ignores the statement,** payables and inventory are **understated** by $3,000. A bank that tests Sloth Bear's debt sees less than there is. The supplier waits for its money and may stop shipping.\n\nOne of the three items needed action in the books. Finding out which one took a look at a check register, a debit memo, and a shipping date.",
           "followups": [
@@ -908,9 +908,9 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-example": 2,
-        "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-matters": 2,
-        "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-detail": 1
+        "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-example": 3,
+        "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-matters": 3,
+        "far-reconciling-inventory-ppe-and-payables.vendor-statement-differences.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Goods received December 29, $2,000.** The company had them by year-end and nothing was recorded. Accrue: debit inventory.\n2. **December legal fees, $6,000.** The service was received in December, whatever the date on the bill. Accrue: debit legal fees expense.\n3. **Goods shipped January 3 FOB shipping point, $9,000.** Title passed at shipment, which was in January. Do not accrue.\n4. **Add the ones that qualify.** $2,000 + $6,000 = **$8,000**.\n5. **Work out the effect on income.** Only the legal fees are an expense, so income falls by $6,000. The goods are still in inventory.\n\nThe usual mistake is to accrue all three, $2,000 + $6,000 + $9,000 = $17,000. \"FOB shipping point\" makes the goods sound like the company's, but only from the shipping date onward. The opposite slip is to leave out the legal fees because the bill came in January, which gives $2,000.",
+          "text": "1. **Goods received December 29, $2,000.** The company had them by year-end and nothing was recorded. Accrue: debit inventory.\n2. **December legal fees, $6,000.** The service was received in December, whatever the date on the bill. Accrue: debit legal fees expense.\n3. **Goods shipped January 3 FOB shipping point, $9,000.** Title passed at shipment, which was in January. Do not accrue.\n4. **Add the ones that qualify.** $2,000 + $6,000 = **$8,000**.\n5. **Work out the effect on income.** Only the legal fees are an expense, so income falls by $6,000. The goods are still in inventory.\n\nAn easy mistake is to accrue all three, $2,000 + $6,000 + $9,000 = $17,000. \"FOB shipping point\" makes the goods sound like the company's, but only from the shipping date onward. The opposite slip is to leave out the legal fees because the bill came in January, which gives $2,000.",
           "followups": [
             "What if the $9,000 had shipped on December 31?",
             "What if the $2,000 of goods had been sold by year-end?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-matters": 3,
         "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split one payment.** Of the $5,000, $1,500 came out of employees' pay. The company's own share is $5,000 - $1,500 = $3,500.\n2. **See what went wrong each month.** The $1,500 should have reduced the liability. It was debited to expense instead.\n3. **Extend it over the year.** $1,500 × 12 = **$18,000**, too much in the expense and too much in the liability.\n4. **Reclassify it.** Debit health insurance premiums withheld, credit employee benefits expense, $18,000.\n5. **Check both accounts.** The liability falls from $18,000 to $0. The expense falls from $60,000 to $42,000, which is $3,500 × 12.\n\nThe usual mistake is to reclassify the whole $60,000, on the idea that all the payments were posted wrongly. That would leave the liability with a $42,000 debit balance and no benefits expense, though the company really does pay $3,500 a month. Another is to credit cash, but the insurer has already been paid.",
+          "text": "1. **Split one payment.** Of the $5,000, $1,500 came out of employees' pay. The company's own share is $5,000 - $1,500 = $3,500.\n2. **See what went wrong each month.** The $1,500 should have reduced the liability. It was debited to expense instead.\n3. **Extend it over the year.** $1,500 × 12 = **$18,000**, too much in the expense and too much in the liability.\n4. **Reclassify it.** Debit health insurance premiums withheld, credit employee benefits expense, $18,000.\n5. **Check both accounts.** The liability falls from $18,000 to $0. The expense falls from $60,000 to $42,000, which is $3,500 × 12.\n\nAn easy mistake is to reclassify the whole $60,000, on the idea that all the payments were posted wrongly. That would leave the liability with a $42,000 debit balance and no benefits expense, though the company really does pay $3,500 a month. Another is to credit cash, but the insurer has already been paid.",
           "followups": [
             "What if the error had started in July?",
             "What if one month of withholding were still unpaid?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.withholding-balance-that-grows.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-steps.v2",
+          "id": "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write how the liability moves.** Beginning + expense - vacation paid = ending.\n2. **Put in the known amounts.** $20,000 + expense - $35,000 = $26,000.\n3. **Solve.** Expense = $26,000 + $35,000 - $20,000 = **$41,000**.\n4. **Check it another way.** The liability rose by $26,000 - $20,000 = $6,000. Expense is what was paid plus that increase: $35,000 + $6,000 = $41,000.\n\nThe usual mistakes are:\n\n- **$35,000,** the amount paid. That is the cash basis, and it ignores the $6,000 that employees earned beyond what they took.\n- **$29,000,** which is $35,000 - $6,000. When a liability grows, more was earned than paid, so expense must be above the payment.\n- **$26,000,** the ending liability. That is what is owed on one day, not what the year's vacation cost.",
+          "text": "1. **Write how the liability moves.** Beginning + expense - vacation paid = ending.\n2. **Put in the known amounts.** $20,000 + expense - $35,000 = $26,000.\n3. **Solve.** Expense = $26,000 + $35,000 - $20,000 = **$41,000**.\n4. **Check it another way.** The liability rose by $26,000 - $20,000 = $6,000. Expense is what was paid plus that increase: $35,000 + $6,000 = $41,000.\n\nThe mistakes to watch for are:\n\n- **$35,000,** the amount paid. That is the cash basis, and it ignores the $6,000 that employees earned beyond what they took.\n- **$29,000,** which is $35,000 - $6,000. When a liability grows, more was earned than paid, so expense must be above the payment.\n- **$26,000,** the ending liability. That is what is owed on one day, not what the year's vacation cost.",
           "followups": [
             "What entries record the expense and the payments?",
             "What if the ending liability were $17,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-plain": 1,
-        "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-steps": 2,
+        "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-steps": 3,
         "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-matters": 2,
         "far-reconciling-inventory-ppe-and-payables.vacation-expense.card-detail": 1
       }

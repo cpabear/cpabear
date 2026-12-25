@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps.v2",
+          "id": "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from reported equity:** $600,000.\n2. **Remove what is not at risk.** The entity itself financed $150,000 of it, so that part absorbs no losses: $600,000 - $150,000 = $450,000.\n3. **Compare with total assets:** $450,000 ÷ $5,000,000 = **9%**.\n4. **Apply the presumption.** 9% is less than 10%, so equity at risk is presumed **insufficient**. The entity is a VIE unless it can show otherwise.\n5. **See how close it is.** The 10% line is 10% × $5,000,000 = $500,000, and $500,000 - $450,000 = $50,000 short.\n\nThe mistake that most often gives a wrong answer is using reported equity: $600,000 ÷ $5,000,000 = **12%**, which seems to pass. Another is taking the loan off total assets as well, $450,000 ÷ $4,850,000 = 9.3%. The conclusion happens to be the same here, but the test uses total assets as they stand.",
+          "text": "1. **Start from reported equity:** $600,000.\n2. **Remove what is not at risk.** The entity itself financed $150,000 of it, so that part absorbs no losses: $600,000 - $150,000 = $450,000.\n3. **Compare with total assets:** $450,000 ÷ $5,000,000 = **9%**.\n4. **Apply the presumption.** 9% is less than 10%, so equity at risk is presumed **insufficient**. The entity is a VIE unless it can show otherwise.\n5. **See how close it is.** The 10% line is 10% × $5,000,000 = $500,000, and $500,000 - $450,000 = $50,000 short.\n\nAn easy mistake is using reported equity: $600,000 ÷ $5,000,000 = **12%**, which seems to pass. Another is taking the loan off total assets as well, $450,000 ÷ $4,850,000 = 9.3%. The conclusion happens to be the same here, but the test uses total assets as they stand.",
           "followups": [
             "What if the investor had borrowed from an unrelated bank?",
             "What if the entity had also paid investors a $50,000 fee?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.equity-at-risk-computation.card-plain": 1,
-        "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps": 2,
+        "bar-consolidated-financial-statements.equity-at-risk-computation.card-steps": 3,
         "bar-consolidated-financial-statements.equity-at-risk-computation.card-matters": 3,
         "bar-consolidated-financial-statements.equity-at-risk-computation.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-consolidated-financial-statements.attributing-net-income.card-steps.v2",
+          "id": "bar-consolidated-financial-statements.attributing-net-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add all of both companies' income.** Consolidation brings in 100% of a controlled subsidiary: $400,000 + $150,000 = **$550,000** of consolidated net income.\n2. **Find the outside owners' percentage:** 100% - 70% = 30%.\n3. **Find their share.** They own part of the subsidiary only, so use its income: 30% × $150,000 = $45,000.\n4. **Subtract it:** $550,000 - $45,000 = **$505,000** attributable to the parent.\n5. **Check from the other side.** The parent keeps all of its own income and 70% of the subsidiary's: $400,000 + (70% × $150,000) = $400,000 + $105,000 = $505,000.\n\nThe mistake that most often gives a wrong amount is taking 30% of the whole $550,000. That gives $165,000 for the outside owners and **$385,000** for the parent, less than the parent earned by itself. Another is reporting $505,000 as consolidated net income, which leaves the outside owners' share out of the total.",
+          "text": "1. **Add all of both companies' income.** Consolidation brings in 100% of a controlled subsidiary: $400,000 + $150,000 = **$550,000** of consolidated net income.\n2. **Find the outside owners' percentage:** 100% - 70% = 30%.\n3. **Find their share.** They own part of the subsidiary only, so use its income: 30% × $150,000 = $45,000.\n4. **Subtract it:** $550,000 - $45,000 = **$505,000** attributable to the parent.\n5. **Check from the other side.** The parent keeps all of its own income and 70% of the subsidiary's: $400,000 + (70% × $150,000) = $400,000 + $105,000 = $505,000.\n\nAn easy mistake is taking 30% of the whole $550,000. That gives $165,000 for the outside owners and **$385,000** for the parent, less than the parent earned by itself. Another is reporting $505,000 as consolidated net income, which leaves the outside owners' share out of the total.",
           "followups": [
             "What if the $400,000 included $35,000 of subsidiary dividends?",
             "What would the split be at 100% ownership?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.attributing-net-income.card-plain": 1,
-        "bar-consolidated-financial-statements.attributing-net-income.card-steps": 2,
+        "bar-consolidated-financial-statements.attributing-net-income.card-steps": 3,
         "bar-consolidated-financial-statements.attributing-net-income.card-matters": 2,
         "bar-consolidated-financial-statements.attributing-net-income.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-consolidated-financial-statements.selling-shares-keeping-control.card-steps.v2",
+          "id": "bar-consolidated-financial-statements.selling-shares-keeping-control.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check control.** The parent keeps 90% - 15% = 75%. It still controls the subsidiary, so this is a transaction between owners.\n2. **Find the carrying amount of the share sold:** 15% × $2,000,000 = $300,000. The noncontrolling interest rises by this amount.\n3. **Compare it with the price:** $350,000 - $300,000 = **$50,000**. Credit it to additional paid-in capital, because no income arises from dealings with owners.\n4. **Check the entry.** Credits of $300,000 + $50,000 = $350,000, equal to the cash received.\n5. **Check the balance.** The noncontrolling interest goes from 10% × $2,000,000 = $200,000 to $500,000, which is 25% × $2,000,000.\n\nThe mistake that most often gives a wrong result is reporting the **$50,000 as a gain** in net income. That would be right in kind only if control were lost, and then the amount would be different too, because the shares kept would be remeasured. Crediting the whole $350,000 to the noncontrolling interest is the other slip.",
+          "text": "1. **Check control.** The parent keeps 90% - 15% = 75%. It still controls the subsidiary, so this is a transaction between owners.\n2. **Find the carrying amount of the share sold:** 15% × $2,000,000 = $300,000. The noncontrolling interest rises by this amount.\n3. **Compare it with the price:** $350,000 - $300,000 = **$50,000**. Credit it to additional paid-in capital, because no income arises from dealings with owners.\n4. **Check the entry.** Credits of $300,000 + $50,000 = $350,000, equal to the cash received.\n5. **Check the balance.** The noncontrolling interest goes from 10% × $2,000,000 = $200,000 to $500,000, which is 25% × $2,000,000.\n\nAn easy mistake is reporting the **$50,000 as a gain** in net income. That would be right in kind only if control were lost, and then the amount would be different too, because the shares kept would be remeasured. Crediting the whole $350,000 to the noncontrolling interest is another slip.",
           "followups": [
             "What entry would a price of $280,000 give?",
             "What if the parent had sold 45% instead?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.selling-shares-keeping-control.card-plain": 1,
-        "bar-consolidated-financial-statements.selling-shares-keeping-control.card-steps": 2,
+        "bar-consolidated-financial-statements.selling-shares-keeping-control.card-steps": 3,
         "bar-consolidated-financial-statements.selling-shares-keeping-control.card-matters": 2,
         "bar-consolidated-financial-statements.selling-shares-keeping-control.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-consolidated-financial-statements.buying-shares-from-nci.card-steps.v2",
+          "id": "bar-consolidated-financial-statements.buying-shares-from-nci.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check control.** The parent goes from 75% to 85%. It had control before and still has it, so this is an equity transaction.\n2. **Find the carrying amount of the shares bought:** 10% × $800,000 = $80,000. Debit the noncontrolling interest, because the outside owners' stake shrinks by this amount.\n3. **Compare it with the price:** $95,000 - $80,000 = **$15,000**. Debit additional paid-in capital, since the parent gave the other owners more than their carrying amount.\n4. **Check the entry.** Debits of $80,000 + $15,000 = $95,000, equal to the cash paid.\n5. **Check the balance.** The noncontrolling interest goes from 25% × $800,000 = $200,000 to $120,000, which is 15% × $800,000.\n\nThe mistake that most often gives a wrong result is debiting **goodwill for $15,000**, as if this were a new acquisition. Another is debiting the noncontrolling interest for the whole **$95,000**, which would leave it at $105,000 when 15% of net assets is $120,000.",
+          "text": "1. **Check control.** The parent goes from 75% to 85%. It had control before and still has it, so this is an equity transaction.\n2. **Find the carrying amount of the shares bought:** 10% × $800,000 = $80,000. Debit the noncontrolling interest, because the outside owners' stake shrinks by this amount.\n3. **Compare it with the price:** $95,000 - $80,000 = **$15,000**. Debit additional paid-in capital, since the parent gave the other owners more than their carrying amount.\n4. **Check the entry.** Debits of $80,000 + $15,000 = $95,000, equal to the cash paid.\n5. **Check the balance.** The noncontrolling interest goes from 25% × $800,000 = $200,000 to $120,000, which is 15% × $800,000.\n\nAn easy mistake is debiting **goodwill for $15,000**, as if this were a new acquisition. Another is debiting the noncontrolling interest for the whole **$95,000**, which would leave it at $105,000 when 15% of net assets is $120,000.",
           "followups": [
             "What entry would a price of $70,000 give?",
             "What if the parent bought all of the remaining 25%?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.buying-shares-from-nci.card-plain": 1,
-        "bar-consolidated-financial-statements.buying-shares-from-nci.card-steps": 2,
+        "bar-consolidated-financial-statements.buying-shares-from-nci.card-steps": 3,
         "bar-consolidated-financial-statements.buying-shares-from-nci.card-matters": 2,
         "bar-consolidated-financial-statements.buying-shares-from-nci.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-consolidated-financial-statements.subsidiary-issues-shares.card-steps.v2",
+          "id": "bar-consolidated-financial-statements.subsidiary-issues-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **New ownership.** Shares outstanding are 80,000 + 20,000 = 100,000. The parent holds 60,000 ÷ 100,000 = 60%, so outsiders hold 40%.\n2. **New net assets.** The cash goes into the subsidiary: $800,000 + $300,000 = $1,100,000.\n3. **New noncontrolling interest:** 40% × $1,100,000 = **$440,000**.\n4. **Its increase:** $440,000 - $200,000 = $240,000.\n5. **The rest of the cash:** $300,000 - $240,000 = **$60,000**, credited to additional paid-in capital, because the parent keeps control.\n6. **Check from the parent's side.** Its part went from 75% × $800,000 = $600,000 to 60% × $1,100,000 = $660,000, up $60,000.\n\nThe mistake that most often gives a wrong amount is crediting all $300,000 to the noncontrolling interest, for a balance of **$500,000**. Another is applying the new 40% to the old net assets: 40% × $800,000 = $320,000, which leaves out the cash that came in.",
+          "text": "1. **New ownership.** Shares outstanding are 80,000 + 20,000 = 100,000. The parent holds 60,000 ÷ 100,000 = 60%, so outsiders hold 40%.\n2. **New net assets.** The cash goes into the subsidiary: $800,000 + $300,000 = $1,100,000.\n3. **New noncontrolling interest:** 40% × $1,100,000 = **$440,000**.\n4. **Its increase:** $440,000 - $200,000 = $240,000.\n5. **The rest of the cash:** $300,000 - $240,000 = **$60,000**, credited to additional paid-in capital, because the parent keeps control.\n6. **Check from the parent's side.** Its part went from 75% × $800,000 = $600,000 to 60% × $1,100,000 = $660,000, up $60,000.\n\nAn easy mistake is crediting all $300,000 to the noncontrolling interest, for a balance of **$500,000**. Another is applying the new 40% to the old net assets: 40% × $800,000 = $320,000, which leaves out the cash that came in.",
           "followups": [
             "What if the new shares had brought in only $160,000?",
             "What if outsiders had bought 60,000 new shares?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.subsidiary-issues-shares.card-plain": 1,
-        "bar-consolidated-financial-statements.subsidiary-issues-shares.card-steps": 2,
+        "bar-consolidated-financial-statements.subsidiary-issues-shares.card-steps": 3,
         "bar-consolidated-financial-statements.subsidiary-issues-shares.card-matters": 2,
         "bar-consolidated-financial-statements.subsidiary-issues-shares.card-detail": 1
       }
@@ -1206,9 +1206,9 @@
       "hash": "d83714287d5c",
       "answers": [
         {
-          "id": "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-detail.v1",
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-detail.v2",
           "preset": "card-detail",
-          "text": "When control is lost, the subsidiary's assets and liabilities leave the consolidated balance sheet. The gain or loss compares what takes their place with what left.\n\n**Add three amounts:**\n\n1. **Fair value of what was received,** usually cash.\n2. **Fair value of any shares kept.** The parent has stopped being a controlling owner and become an ordinary investor. The rule treats it as if it had sold everything and bought this part back at today's price. That amount is also the starting balance of the new investment.\n3. **Carrying amount of the noncontrolling interest.** All of the net assets are being removed, including the outside owners' part. Their claim has to be removed with them. It is added at its **carrying amount**, not at fair value.\n\n**Subtract the carrying amount of the subsidiary's net assets,** all 100%, including goodwill.\n\n**Then bring in AOCI.** Amounts held there for the subsidiary, such as a cumulative translation adjustment, were waiting for this event. An accumulated gain raises the result, and an accumulated loss lowers it.\n\nThe whole amount goes to **net income**. That is the contrast with a sale that keeps control, where the difference goes to additional paid-in capital.\n\nThe formula is the same however control was lost: a sale, a bankruptcy, or an agreement that gives others participating rights. With no sale, the first amount is zero.\n\nThe second item is the one to know best for the exam. Leaving out the shares kept, or using their old carrying amount, are the usual wrong answers.",
+          "text": "When control is lost, the subsidiary's assets and liabilities leave the consolidated balance sheet. The gain or loss compares what takes their place with what left.\n\n**Add three amounts:**\n\n1. **Fair value of what was received,** usually cash.\n2. **Fair value of any shares kept.** The parent has stopped being a controlling owner and become an ordinary investor. The rule treats it as if it had sold everything and bought this part back at today's price. That amount is also the starting balance of the new investment.\n3. **Carrying amount of the noncontrolling interest.** All of the net assets are being removed, including the outside owners' part. Their claim has to be removed with them. It is added at its **carrying amount**, not at fair value.\n\n**Subtract the carrying amount of the subsidiary's net assets,** all 100%, including goodwill.\n\n**Then bring in AOCI.** Amounts held there for the subsidiary, such as a cumulative translation adjustment, were waiting for this event. An accumulated gain raises the result, and an accumulated loss lowers it.\n\nThe whole amount goes to **net income**. That is the contrast with a sale that keeps control, where the difference goes to additional paid-in capital.\n\nThe formula is the same however control was lost: a sale, a bankruptcy, or an agreement that gives others participating rights. With no sale, the first amount is zero.\n\nThe second item is the one to know best for the exam. Leaving out the shares kept, or using their old carrying amount, are wrong answers to watch for.",
           "followups": [
             "How is the retained investment accounted for afterward?",
             "What entry removes the subsidiary's net assets?",
@@ -1246,7 +1246,7 @@
         "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-plain": 1,
         "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-example": 2,
         "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-matters": 2,
-        "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-detail": 1
+        "bar-consolidated-financial-statements.deconsolidation-gain-formula.card-detail": 2
       }
     },
     {
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps.v2",
+          "id": "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check control.** The parent keeps 75% - 45% = 30%. Control is lost, so the subsidiary comes off the books and a gain or loss goes to net income.\n2. **Add what takes its place:** $450,000 cash + $290,000 retained shares at fair value + $200,000 noncontrolling interest = $940,000.\n3. **Subtract all of the net assets:** $940,000 - $800,000 = **$140,000** gain.\n4. **Check by parts.** Shares sold: $450,000 - 45% × $800,000 = $90,000. Shares kept: $290,000 - 30% × $800,000 = $50,000. Together, $140,000.\n5. **Check the entry.** Debits of $940,000 equal credits of $800,000 + $140,000.\n\nThe mistake that most often gives a wrong amount is stopping at the shares sold and answering **$90,000**. That leaves the other 30% at its old $240,000, when the rule requires fair value. Another is leaving out the noncontrolling interest: $800,000 - $740,000 = $60,000 loss, which turns a gain into a loss.",
+          "text": "1. **Check control.** The parent keeps 75% - 45% = 30%. Control is lost, so the subsidiary comes off the books and a gain or loss goes to net income.\n2. **Add what takes its place:** $450,000 cash + $290,000 retained shares at fair value + $200,000 noncontrolling interest = $940,000.\n3. **Subtract all of the net assets:** $940,000 - $800,000 = **$140,000** gain.\n4. **Check by parts.** Shares sold: $450,000 - 45% × $800,000 = $90,000. Shares kept: $290,000 - 30% × $800,000 = $50,000. Together, $140,000.\n5. **Check the entry.** Debits of $940,000 equal credits of $800,000 + $140,000.\n\nAn easy mistake is stopping at the shares sold and answering **$90,000**. That leaves the other 30% at its old $240,000, when the rule requires fair value. Another is leaving out the noncontrolling interest: $800,000 - $740,000 = $60,000 loss, which turns a gain into a loss.",
           "followups": [
             "What if the parent had sold only 20%?",
             "What if AOCI held a $30,000 translation gain?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-plain": 1,
-        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps": 2,
+        "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-steps": 3,
         "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-matters": 3,
         "bar-consolidated-financial-statements.deconsolidation-gain-computation.card-detail": 1
       }

@@ -6,9 +6,9 @@
       "hash": "731825de3bda",
       "answers": [
         {
-          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-detail.v1",
+          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both schedules do the same job: they explain why taxable income is not the same as book income. The larger corporation has to explain it in more detail.\n\n**The measure is total assets.** It is not revenue, profit, or the size of the differences. A corporation with little income but many buildings can be over the line. The amount comes from Schedule L, the balance sheet in the return.\n\n**The date is the last day of the tax year.** The average for the year and the highest balance during it do not count.\n\n**The line is $10 million.** The rule says $10 million *or more*, so exactly $10 million means Schedule M-3.\n\n**What each schedule shows:**\n\n- **Schedule M-1** lists adjustments in a few broad groups, without saying which are permanent.\n- **Schedule M-3** goes through income and expense items line by line, and splits each difference into a temporary and a permanent part. That lets the IRS see quickly where a large or unusual gap comes from.\n\nTwo smaller rules can appear on the exam. A corporation below the line may choose Schedule M-3, and choosing it one year does not commit it to the next. At the other end, a corporation with both total receipts and total assets under $250,000 does not have to complete Schedule M-1 at all.\n\nThe usual trap is a question that gives a large revenue figure beside a small asset figure. Use the assets.",
+          "text": "Both schedules do the same job: they explain why taxable income is not the same as book income. The larger corporation has to explain it in more detail.\n\n**The measure is total assets.** It is not revenue, profit, or the size of the differences. A corporation with little income but many buildings can be over the line. The amount comes from Schedule L, the balance sheet in the return.\n\n**The date is the last day of the tax year.** The average for the year and the highest balance during it do not count.\n\n**The line is $10 million.** The rule says $10 million *or more*, so exactly $10 million means Schedule M-3.\n\n**What each schedule shows:**\n\n- **Schedule M-1** lists adjustments in a few broad groups, without saying which are permanent.\n- **Schedule M-3** goes through income and expense items line by line, and splits each difference into a temporary and a permanent part. That lets the IRS see quickly where a large or unusual gap comes from.\n\nTwo smaller rules can appear on the exam. A corporation below the line may choose Schedule M-3, and choosing it one year does not commit it to the next. At the other end, a corporation with both total receipts and total assets under $250,000 does not have to complete Schedule M-1 at all.\n\nA trap to watch for is a question that gives a large revenue figure beside a small asset figure. Use the assets.",
           "followups": [
             "How do the four columns of Schedule M-3 work?",
             "What makes a difference permanent instead of temporary?",
@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-matters.v2",
+          "id": "reg-book-tax-differences.m-1-vs-m-3-threshold.card-matters.v3",
           "preset": "card-matters",
-          "text": "The IRS cannot examine every return closely, so it asks the largest corporations for a more detailed map. When each line shows a temporary and a permanent part, an examiner can go straight to an odd number instead of asking what is inside one lump sum.\n\nFor the corporation, crossing the line changes the work during the year, not only at filing time. Suppose Panda Industries grows from $8 million to $12 million of total assets. Its preparer files Schedule M-1 as usual, with one line that says, \"Expenses not deductible: $640,000.\"\n\nThat return is incomplete. Schedule M-3 would have shown how much of the $640,000 was warranty accruals that will be deducted later and how much was fines and lobbying that never will. The IRS writes to ask for the missing schedule. Panda's staff then has to rebuild the split from old records, and Panda pays for the extra work.\n\nThe split helps Panda too. Its accountants need the same information to record deferred taxes, because only the temporary part creates them. A company that tracks both parts account by account all year has the return and the financial statements ready from the same records.",
+          "text": "The IRS cannot examine every return closely, so it asks the largest corporations for a more detailed map. When each line shows a temporary and a permanent part, an examiner can go straight to an odd number instead of asking what is inside one lump sum.\n\nFor the corporation, crossing the line changes the work during the year, not only at filing time. Suppose Panda Industries grows from $8 million to $60 million of total assets in a merger. Its preparer files Schedule M-1 as usual, with one line that says, \"Expenses not deductible: $640,000.\"\n\nThat return is incomplete. Schedule M-3 would have shown how much of the $640,000 was warranty accruals that will be deducted later and how much was fines and lobbying that never will. The IRS writes to ask for the missing schedule. Panda's staff then has to rebuild the split from old records, and Panda pays for the extra work.\n\nThe split helps Panda too. Its accountants need the same information to record deferred taxes, because only the temporary part creates them. A company that tracks both parts account by account all year has the return and the financial statements ready from the same records.",
           "followups": [
             "Why does only the temporary part create deferred tax?",
             "How would a fine be shown on Schedule M-3?",
@@ -45,8 +45,8 @@
       "versions": {
         "reg-book-tax-differences.m-1-vs-m-3-threshold.card-plain": 1,
         "reg-book-tax-differences.m-1-vs-m-3-threshold.card-example": 2,
-        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-matters": 2,
-        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-detail": 1
+        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-matters": 3,
+        "reg-book-tax-differences.m-1-vs-m-3-threshold.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-steps.v2",
+          "id": "reg-book-tax-differences.meals-and-entertainment-addback.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Separate the two costs.** They follow different rules, so do not start from a combined total: $18,000 of meals and $6,000 of entertainment.\n2. **Meals.** The return allows 50%, so the part to put back is the other half: 50% × $18,000 = $9,000.\n3. **Entertainment.** None of it is deductible, so the whole amount goes back: 100% × $6,000 = $6,000.\n4. **Add the two.** $9,000 + $6,000 = **$15,000**.\n5. **Check it from the other side.** The books deducted $18,000 + $6,000 = $24,000, and the return deducts only $9,000. The gap is $24,000 - $9,000 = $15,000.\n\nThe most common mistake is to apply 50% to everything: 50% × $24,000 = $12,000. That gives the client a $3,000 deduction for entertainment that the law does not allow. Another is to add back only the $6,000 of entertainment and forget that half of the meals is also disallowed.",
+          "text": "1. **Separate the two costs.** They follow different rules, so do not start from a combined total: $18,000 of meals and $6,000 of entertainment.\n2. **Meals.** The return allows 50%, so the part to put back is the other half: 50% × $18,000 = $9,000.\n3. **Entertainment.** None of it is deductible, so the whole amount goes back: 100% × $6,000 = $6,000.\n4. **Add the two.** $9,000 + $6,000 = **$15,000**.\n5. **Check it from the other side.** The books deducted $18,000 + $6,000 = $24,000, and the return deducts only $9,000. The gap is $24,000 - $9,000 = $15,000.\n\nAn easy mistake is to apply 50% to everything: 50% × $24,000 = $12,000. That gives the client a $3,000 deduction for entertainment that the law does not allow. Another is to add back only the $6,000 of entertainment and forget that half of the meals is also disallowed.",
           "followups": [
             "What if $4,000 of the meals were in a company cafeteria?",
             "Which columns of Schedule M-3 would show the $15,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.meals-and-entertainment-addback.card-plain": 1,
-        "reg-book-tax-differences.meals-and-entertainment-addback.card-steps": 2,
+        "reg-book-tax-differences.meals-and-entertainment-addback.card-steps": 3,
         "reg-book-tax-differences.meals-and-entertainment-addback.card-matters": 3,
         "reg-book-tax-differences.meals-and-entertainment-addback.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.tax-exempt-bond-interest.card-steps.v2",
+          "id": "reg-book-tax-differences.tax-exempt-bond-interest.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the books recorded.** Income of $12,000 and expense of $5,000, so the bonds and the loan added $12,000 - $5,000 = $7,000 to book income.\n2. **Take out the tax-free income.** The return excludes municipal bond interest: **subtract $12,000**.\n3. **Put back the loan interest.** The loan bought tax-exempt bonds, so the $5,000 is not deductible: **add $5,000**.\n4. **Net the two.** -$12,000 + $5,000 = **-$7,000**, a net subtraction.\n5. **Check it.** The return should show nothing from this investment, neither income nor expense. Taking the $7,000 out of book income leaves exactly nothing.\n\nThe most common mistake is to stop after step 2 and subtract $12,000. That leaves a nondeductible $5,000 expense inside taxable income, which understates it by $5,000. Another is to subtract both amounts, for $17,000, which treats the disallowed interest as if it were an extra deduction.",
+          "text": "1. **Find what the books recorded.** Income of $12,000 and expense of $5,000, so the bonds and the loan added $12,000 - $5,000 = $7,000 to book income.\n2. **Take out the tax-free income.** The return excludes municipal bond interest: **subtract $12,000**.\n3. **Put back the loan interest.** The loan bought tax-exempt bonds, so the $5,000 is not deductible: **add $5,000**.\n4. **Net the two.** -$12,000 + $5,000 = **-$7,000**, a net subtraction.\n5. **Check it.** The return should show nothing from this investment, neither income nor expense. Taking the $7,000 out of book income leaves exactly nothing.\n\nAn easy mistake is to stop after step 2 and subtract $12,000. That leaves a nondeductible $5,000 expense inside taxable income, which understates it by $5,000. Another is to subtract both amounts, for $17,000, which treats the disallowed interest as if it were an extra deduction.",
           "followups": [
             "What if the loan had bought equipment instead?",
             "Is either of these differences temporary?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.tax-exempt-bond-interest.card-plain": 1,
-        "reg-book-tax-differences.tax-exempt-bond-interest.card-steps": 2,
+        "reg-book-tax-differences.tax-exempt-bond-interest.card-steps": 3,
         "reg-book-tax-differences.tax-exempt-bond-interest.card-matters": 2,
         "reg-book-tax-differences.tax-exempt-bond-interest.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "9a22867e8678",
       "answers": [
         {
-          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-detail.v1",
+          "id": "reg-book-tax-differences.dividends-deduction-and-m-1.card-detail.v2",
           "preset": "card-detail",
-          "text": "Schedule M-1 stops one step before the deduction is taken. It reconciles book income to taxable income **before** the net operating loss deduction and special deductions. The dividends-received deduction (DRD) is a special deduction, so it comes off further down the return.\n\n**What the deduction is.** A corporation that receives dividends from another domestic corporation may deduct part of them. Without it, the same profit would be taxed when the payer earned it, again when the receiving corporation got it, and again when that corporation's shareholders were paid.\n\n**Why it is still a permanent difference.** The books record the dividend as income and never record a matching deduction. No later year evens this out. So the DRD lowers the effective tax rate and creates no deferred tax, even though Schedule M-1 does not show it.\n\n**What Schedule M-1 does show.** That depends on how the books treated the dividend. If the books counted it as income, the return does too, and there is nothing to reconcile. If the investor uses the equity method, the dividend was not book income, so it is added on Schedule M-1. The DRD on it still comes later.\n\nAn exam question may use this in two ways. It lists the DRD among possible Schedule M-1 items, where it is a wrong choice. Or it asks which items are permanent differences, where it is a right one. Being permanent and being on Schedule M-1 are separate questions.",
+          "text": "Schedule M-1 stops one step before the deduction is taken. It reconciles book income to taxable income **before** the net operating loss deduction and special deductions. The dividends-received deduction (DRD) is a special deduction, so it comes off further down the return.\n\n**What the deduction is.** A corporation that receives dividends from another domestic corporation may deduct part of them. Without it, the same profit would be taxed when the payer earned it, again when the receiving corporation got it, and again when that corporation's shareholders were paid.\n\n**Why it is still a permanent difference.** The books record the dividend as income and never record a matching deduction. No later year evens this out. So the DRD lowers the effective tax rate and creates no deferred tax, even though Schedule M-1 does not show it.\n\n**What Schedule M-1 does show.** That depends on how the books treated the dividend. If the books counted it as income, the return does too, and there is nothing to reconcile. If the investor uses the equity method, the dividend was not book income, so it is added on Schedule M-1. The DRD on it still comes later.\n\nAn exam question may use this in two ways. It may list the DRD among possible Schedule M-1 items, where it is a wrong choice. Or it may ask which items are permanent differences, where it is a right one. Being permanent and being on Schedule M-1 are separate questions.",
           "followups": [
             "What percentage applies at 25% ownership?",
             "How does an NOL carryforward create a difference?",
@@ -382,7 +382,7 @@
         "reg-book-tax-differences.dividends-deduction-and-m-1.card-plain": 1,
         "reg-book-tax-differences.dividends-deduction-and-m-1.card-example": 2,
         "reg-book-tax-differences.dividends-deduction-and-m-1.card-matters": 3,
-        "reg-book-tax-differences.dividends-deduction-and-m-1.card-detail": 1
+        "reg-book-tax-differences.dividends-deduction-and-m-1.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "d8bbfecf8516",
       "answers": [
         {
-          "id": "reg-book-tax-differences.depreciation-difference.card-detail.v1",
+          "id": "reg-book-tax-differences.depreciation-difference.card-detail.v2",
           "preset": "card-detail",
-          "text": "The books and the return will both deduct the full $80,000. They disagree only about speed, so the difference is temporary.\n\n**Tax.** Bonus depreciation at 100% deducts the whole cost in the first year. Congress allows it to encourage companies to buy equipment.\n\n**Books.** GAAP spreads the cost over the years the equipment is used. At $8,000 a year, the books will take 10 years.\n\n**Schedule M-1.** Book income has already been reduced by $8,000. The return deducts $72,000 more, and that extra deduction is on the return but not on the books, so it is **subtracted**.\n\n**Deferred tax.** Taxable income is lower now. In Years 2 through 10 the books keep deducting $8,000 while the return has nothing left, so taxable income will be higher then. Tax put off is a **deferred tax liability**.\n\nThe company has not saved tax overall. Over 10 years the total deduction is $80,000 either way. What it gains is the use of the money in the meantime.\n\nTwo traps come up on the exam. The first is the direction of the deferred tax: a bigger deduction now feels like a benefit, so candidates pick an asset. The benefit has already been used, and the bill is still to come. The second is calling the difference permanent because the amount is large. Size has nothing to do with it. The test is whether later years even it out, and here they do.",
+          "text": "The books and the return will both deduct the full $80,000. They disagree only about speed, so the difference is temporary.\n\n**Tax.** Bonus depreciation at 100% deducts the whole cost in the first year. Congress allows it to encourage companies to buy equipment.\n\n**Books.** GAAP spreads the cost over the years the equipment is used. At $8,000 a year, the books will take 10 years.\n\n**Schedule M-1.** Book income has already been reduced by $8,000. The return deducts $72,000 more, and that extra deduction is on the return but not on the books, so it is **subtracted**.\n\n**Deferred tax.** Taxable income is lower now. In Years 2 through 10 the books keep deducting $8,000 while the return has nothing left, so taxable income will be higher then. Tax put off is a **deferred tax liability**.\n\nThe company has not saved tax overall. Over 10 years the total deduction is $80,000 either way. What it gains is the use of the money in the meantime.\n\nOn the exam, watch for two traps. The first is the direction of the deferred tax: a bigger deduction now feels like a benefit, so candidates pick an asset. The benefit has already been used, and the bill is still to come. The second is calling the difference permanent because the amount is large. Size has nothing to do with it. The test is whether later years even it out, and here they do.",
           "followups": [
             "What does Schedule M-1 show in Year 2?",
             "Would Section 179 create the same kind of difference?",
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.depreciation-difference.card-steps.v2",
+          "id": "reg-book-tax-differences.depreciation-difference.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Tax depreciation.** 100% bonus deducts the whole cost now: 100% × $80,000 = $80,000.\n2. **Book depreciation.** The income statement already shows $8,000, so book income has already been reduced by that much.\n3. **The gap.** The return's extra deduction is $80,000 - $8,000 = $72,000.\n4. **The direction.** The extra amount is deducted on the return but not on the books, so Schedule M-1 **subtracts $72,000**.\n5. **The deferred tax.** Taxable income is lower now and will be higher later, so the company records a **deferred tax liability**. At a 21% rate, it is 21% × $72,000 = $15,120.\n6. **Check that it reverses.** The books have $72,000 left to deduct, at $8,000 a year for nine years: 9 × $8,000 = $72,000.\n\nThe most common mistake is to subtract the full $80,000. Book income already reflects $8,000 of depreciation, so that deducts $8,000 twice and makes taxable income $8,000 too low.",
+          "text": "1. **Tax depreciation.** 100% bonus deducts the whole cost now: 100% × $80,000 = $80,000.\n2. **Book depreciation.** The income statement already shows $8,000, so book income has already been reduced by that much.\n3. **The gap.** The return's extra deduction is $80,000 - $8,000 = $72,000.\n4. **The direction.** The extra amount is deducted on the return but not on the books, so Schedule M-1 **subtracts $72,000**.\n5. **The deferred tax.** Taxable income is lower now and will be higher later, so the company records a **deferred tax liability**. At a 21% rate, it is 21% × $72,000 = $15,120.\n6. **Check that it reverses.** The books have $72,000 left to deduct, at $8,000 a year for nine years: 9 × $8,000 = $72,000.\n\nAn easy mistake is to subtract the full $80,000. Book income already reflects $8,000 of depreciation, so that deducts $8,000 twice and makes taxable income $8,000 too low.",
           "followups": [
             "How much does the liability shrink each later year?",
             "Where does this difference go on Schedule M-3?",
@@ -524,9 +524,9 @@
       ],
       "versions": {
         "reg-book-tax-differences.depreciation-difference.card-plain": 1,
-        "reg-book-tax-differences.depreciation-difference.card-steps": 2,
+        "reg-book-tax-differences.depreciation-difference.card-steps": 3,
         "reg-book-tax-differences.depreciation-difference.card-matters": 2,
-        "reg-book-tax-differences.depreciation-difference.card-detail": 1
+        "reg-book-tax-differences.depreciation-difference.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.warranty-adjustment.card-steps.v2",
+          "id": "reg-book-tax-differences.warranty-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **What the books deducted.** The accrued expense: $50,000.\n2. **What the return allows.** Only the warranty costs paid this year: $32,000. It does not matter which year's sales the repairs relate to.\n3. **The gap.** $50,000 - $32,000 = $18,000.\n4. **The direction.** The books deducted more than the return allows, so taxable income must go up: **add back $18,000**.\n5. **The type and the deferred tax.** The $18,000 will be deducted when it is paid, so the difference is temporary and creates a **deferred tax asset**. At a 21% rate, it is 21% × $18,000 = $3,780.\n6. **Check with the liability.** It rose by the $50,000 accrued and fell by the $32,000 paid, a net $18,000. The add-back equals its growth.\n\nThe most common mistake is to add back the whole $50,000, as if none of it were deductible. That overstates taxable income by the $32,000 that the company did pay. Another is to subtract the $18,000 instead of adding it, which leaves taxable income 2 × $18,000 = $36,000 too low.",
+          "text": "1. **What the books deducted.** The accrued expense: $50,000.\n2. **What the return allows.** Only the warranty costs paid this year: $32,000. It does not matter which year's sales the repairs relate to.\n3. **The gap.** $50,000 - $32,000 = $18,000.\n4. **The direction.** The books deducted more than the return allows, so taxable income must go up: **add back $18,000**.\n5. **The type and the deferred tax.** The $18,000 will be deducted when it is paid, so the difference is temporary and creates a **deferred tax asset**. At a 21% rate, it is 21% × $18,000 = $3,780.\n6. **Check with the liability.** It rose by the $50,000 accrued and fell by the $32,000 paid, a net $18,000. The add-back equals its growth.\n\nAn easy mistake is to add back the whole $50,000, as if none of it were deductible. That overstates taxable income by the $32,000 that the company did pay. Another is to subtract the $18,000 instead of adding it, which leaves taxable income 2 × $18,000 = $36,000 too low.",
           "followups": [
             "What if the company had paid $60,000 this year?",
             "When does the deferred tax asset disappear?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.warranty-adjustment.card-plain": 1,
-        "reg-book-tax-differences.warranty-adjustment.card-steps": 2,
+        "reg-book-tax-differences.warranty-adjustment.card-steps": 3,
         "reg-book-tax-differences.warranty-adjustment.card-matters": 3,
         "reg-book-tax-differences.warranty-adjustment.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.advance-payment-deferral-method.card-steps.v2",
+          "id": "reg-book-tax-differences.advance-payment-deferral-method.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1.** Under the deferral method, the return includes what the books recognize in the year of receipt: **$6,000**.\n2. **Year 2.** All the rest is taxed, whatever the books do: $36,000 - $6,000 = **$30,000**.\n3. **Later years.** Nothing is left to tax. The books still have $36,000 - $6,000 - $12,000 = $18,000 to recognize.\n4. **Schedule M-1.** Year 1 needs no adjustment, since both show $6,000. Year 2 adds $30,000 - $12,000 = $18,000. Later years subtract the same $18,000 in total.\n5. **Check the totals.** Tax: $6,000 + $30,000 = $36,000. Books: $6,000 + $12,000 + $18,000 = $36,000.\n\nThe most common mistake is to follow the books again in Year 2 and tax $12,000. That leaves $18,000 of income off the Year 2 return. Another is to split the payment evenly, $36,000 ÷ 3 = $12,000 a year, which matches neither the books nor the tax rule.",
+          "text": "1. **Year 1.** Under the deferral method, the return includes what the books recognize in the year of receipt: **$6,000**.\n2. **Year 2.** All the rest is taxed, whatever the books do: $36,000 - $6,000 = **$30,000**.\n3. **Later years.** Nothing is left to tax. The books still have $36,000 - $6,000 - $12,000 = $18,000 to recognize.\n4. **Schedule M-1.** Year 1 needs no adjustment, since both show $6,000. Year 2 adds $30,000 - $12,000 = $18,000. Later years subtract the same $18,000 in total.\n5. **Check the totals.** Tax: $6,000 + $30,000 = $36,000. Books: $6,000 + $12,000 + $18,000 = $36,000.\n\nAn easy mistake is to follow the books again in Year 2 and tax $12,000. That leaves $18,000 of income off the Year 2 return. Another is to split the payment evenly, $36,000 ÷ 3 = $12,000 a year, which matches neither the books nor the tax rule.",
           "followups": [
             "What if the $36,000 had been advance rent?",
             "What if the books recognized nothing in Year 1?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.advance-payment-deferral-method.card-plain": 1,
-        "reg-book-tax-differences.advance-payment-deferral-method.card-steps": 2,
+        "reg-book-tax-differences.advance-payment-deferral-method.card-steps": 3,
         "reg-book-tax-differences.advance-payment-deferral-method.card-matters": 2,
         "reg-book-tax-differences.advance-payment-deferral-method.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "bcfe60c4fc39",
       "answers": [
         {
-          "id": "reg-book-tax-differences.advance-rent.card-detail.v1",
+          "id": "reg-book-tax-differences.advance-rent.card-detail.v2",
           "preset": "card-detail",
-          "text": "Advance rent is income in the year the landlord receives it, whatever period it covers and whatever accounting method the landlord uses.\n\n**On the books.** The tenant has not used the space yet, so the landlord has not earned the rent. The $24,000 is a liability, unearned rent, until next year.\n\n**On the return.** The landlord has the cash and may use it freely. The tax law treats that as income now, all of it.\n\n**No election.** A company paid in advance for goods or services can use the deferral method and push part of the income into the next year. Rent is left out of that relief, so there is nothing to choose.\n\n**Schedule M-1.** This year the return has $24,000 that the books do not, so it is **added**. Next year the books recognize the rent and the return has nothing, so it is **subtracted**. The difference is temporary. Because tax is paid early, it creates a deferred tax asset for one year.\n\nThe usual trap is the accrual method. Candidates reason that an accrual-method taxpayer reports income when it is earned, and so moves the rent to next year. That reasoning is right for most income and wrong here.\n\nA second trap is a mixed set of facts, with a service contract and a lease paid on the same day. Apply the one-year deferral to the service contract only.",
+          "text": "Advance rent is income in the year the landlord receives it, whatever period it covers and whatever accounting method the landlord uses.\n\n**On the books.** The tenant has not used the space yet, so the landlord has not earned the rent. The $24,000 is a liability, unearned rent, until next year.\n\n**On the return.** The landlord has the cash and may use it freely. The tax law treats that as income now, all of it.\n\n**No election.** A company paid in advance for goods or services can use the deferral method and push part of the income into the next year. Rent is left out of that relief, so there is nothing to choose.\n\n**Schedule M-1.** This year the return has $24,000 that the books do not, so it is **added**. Next year the books recognize the rent and the return has nothing, so it is **subtracted**. The difference is temporary. Because tax is paid early, it creates a deferred tax asset for one year.\n\nA trap to watch for is the accrual method. Candidates reason that an accrual-method taxpayer reports income when it is earned, and so moves the rent to next year. That reasoning is right for most income and wrong here.\n\nA second trap is a mixed set of facts, with a service contract and a lease paid on the same day. Apply the one-year deferral to the service contract only.",
           "followups": [
             "How are advance payments for services taxed?",
             "Which other differences create a deferred tax asset?",
@@ -814,7 +814,7 @@
         "reg-book-tax-differences.advance-rent.card-plain": 1,
         "reg-book-tax-differences.advance-rent.card-example": 2,
         "reg-book-tax-differences.advance-rent.card-matters": 3,
-        "reg-book-tax-differences.advance-rent.card-detail": 1
+        "reg-book-tax-differences.advance-rent.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-steps.v2",
+          "id": "reg-book-tax-differences.unrealized-gain-reversal.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1, books.** The stock is remeasured from cost to fair value: $95,000 - $80,000 = $15,000 of income.\n2. **Year 1, return.** Nothing was sold, so the taxable gain is $0. Schedule M-1 **subtracts $15,000**.\n3. **Year 2, books.** The sale is measured from the last carrying amount: $90,000 - $95,000 = -$5,000, a loss.\n4. **Year 2, return.** The sale is measured from cost: $90,000 - $80,000 = $10,000, a gain.\n5. **Year 2 adjustment.** Go from the book figure to the tax figure: $10,000 - (-$5,000) = $15,000. Schedule M-1 **adds $15,000**.\n6. **Check.** The Year 1 subtraction and the Year 2 addition are equal, and each side shows $10,000 in total over the two years.\n\nThe most common mistake is to add only $10,000 in Year 2, the taxable gain. That leaves the $5,000 book loss in taxable income, so the return ends up with $5,000 of gain and not $10,000. Another is to add $5,000, which removes the loss and never reports the gain.",
+          "text": "1. **Year 1, books.** The stock is remeasured from cost to fair value: $95,000 - $80,000 = $15,000 of income.\n2. **Year 1, return.** Nothing was sold, so the taxable gain is $0. Schedule M-1 **subtracts $15,000**.\n3. **Year 2, books.** The sale is measured from the last carrying amount: $90,000 - $95,000 = -$5,000, a loss.\n4. **Year 2, return.** The sale is measured from cost: $90,000 - $80,000 = $10,000, a gain.\n5. **Year 2 adjustment.** Go from the book figure to the tax figure: $10,000 - (-$5,000) = $15,000. Schedule M-1 **adds $15,000**.\n6. **Check.** The Year 1 subtraction and the Year 2 addition are equal, and each side shows $10,000 in total over the two years.\n\nAn easy mistake is to add only $10,000 in Year 2, the taxable gain. That leaves the $5,000 book loss in taxable income, so the return ends up with $5,000 of gain and not $10,000. Another is to add $5,000, which removes the loss and never reports the gain.",
           "followups": [
             "What if the stock had been worth $70,000 at year end?",
             "What if it had sold for $100,000 in Year 2?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.unrealized-gain-reversal.card-plain": 1,
-        "reg-book-tax-differences.unrealized-gain-reversal.card-steps": 2,
+        "reg-book-tax-differences.unrealized-gain-reversal.card-steps": 3,
         "reg-book-tax-differences.unrealized-gain-reversal.card-matters": 3,
         "reg-book-tax-differences.unrealized-gain-reversal.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.equity-method-adjustment.card-steps.v2",
+          "id": "reg-book-tax-differences.equity-method-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Share of earnings.** The books include 25% × $400,000 = $100,000 as income. The return does not tax it, so **subtract $100,000**.\n2. **Share of dividends.** Grizzly received 25% × $80,000 = $20,000. The return taxes it, but the books only reduced the investment account, so **add $20,000**.\n3. **Net effect.** -$100,000 + $20,000 = -$80,000.\n4. **Check it.** Polar kept $400,000 - $80,000 = $320,000 of its earnings, and 25% × $320,000 = $80,000. The net adjustment is Grizzly's share of what was not paid out.\n5. **After Schedule M-1.** If the dividends qualify, Grizzly deducts 65% × $20,000 = $13,000 as a dividends-received deduction further down the return.\n\nThe most common mistake is to subtract the $100,000 and stop, because the dividend does not appear anywhere in the income statement. That leaves $20,000 of taxable dividends off the return. Another is to use Polar's full amounts, $400,000 and $80,000, and forget the 25%.",
+          "text": "1. **Share of earnings.** The books include 25% × $400,000 = $100,000 as income. The return does not tax it, so **subtract $100,000**.\n2. **Share of dividends.** Grizzly received 25% × $80,000 = $20,000. The return taxes it, but the books only reduced the investment account, so **add $20,000**.\n3. **Net effect.** -$100,000 + $20,000 = -$80,000.\n4. **Check it.** Polar kept $400,000 - $80,000 = $320,000 of its earnings, and 25% × $320,000 = $80,000. The net adjustment is Grizzly's share of what was not paid out.\n5. **After Schedule M-1.** If the dividends qualify, Grizzly deducts 65% × $20,000 = $13,000 as a dividends-received deduction further down the return.\n\nAn easy mistake is to subtract the $100,000 and stop, because the dividend does not appear anywhere in the income statement. That leaves $20,000 of taxable dividends off the return. Another is to use Polar's full amounts, $400,000 and $80,000, and forget the 25%.",
           "followups": [
             "What if Polar had paid no dividends?",
             "Why do dividends reduce the investment account?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.equity-method-adjustment.card-plain": 1,
-        "reg-book-tax-differences.equity-method-adjustment.card-steps": 2,
+        "reg-book-tax-differences.equity-method-adjustment.card-steps": 3,
         "reg-book-tax-differences.equity-method-adjustment.card-matters": 3,
         "reg-book-tax-differences.equity-method-adjustment.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.goodwill-difference.card-steps.v3",
+          "id": "reg-book-tax-differences.goodwill-difference.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Tax amortization.** The return spreads the cost over 15 years: $450,000 ÷ 15 = $30,000. The purchase was in January, so Year 1 gets a full 12 months.\n2. **Book amortization.** A public company records none, so the return's deduction is not on the books: **subtract $30,000**.\n3. **Impairment.** The books deducted $50,000 in December. The return does not deduct a drop in value: **add back $50,000**.\n4. **Net effect.** $50,000 - $30,000 = $20,000, so taxable income is $20,000 above book income.\n5. **Check with the balances.** The books carry the goodwill at $450,000 - $50,000 = $400,000, and its tax basis is $450,000 - $30,000 = $420,000. The two differ by the same $20,000.\n\nThe most common mistake is to combine the two and amortize the impaired amount, $400,000 ÷ 15 = $26,667. The impairment does not change the tax cost. Another is to skip the $30,000 because no account in the ledger shows it, which leaves taxable income $30,000 too high.",
+          "text": "1. **Tax amortization.** The return spreads the cost over 15 years: $450,000 ÷ 15 = $30,000. The purchase was in January, so Year 1 gets a full 12 months.\n2. **Book amortization.** A public company records none, so the return's deduction is not on the books: **subtract $30,000**.\n3. **Impairment.** The books deducted $50,000 in December. The return does not deduct a drop in value: **add back $50,000**.\n4. **Net effect.** $50,000 - $30,000 = $20,000, so taxable income is $20,000 above book income.\n5. **Check with the balances.** The books carry the goodwill at $450,000 - $50,000 = $400,000, and its tax basis is $450,000 - $30,000 = $420,000. The two differ by the same $20,000.\n\nAn easy mistake is to combine the two and amortize the impaired amount, $400,000 ÷ 15 = $26,667. The impairment does not change the tax cost. Another is to skip the $30,000 because no account in the ledger shows it, which leaves taxable income $30,000 too high.",
           "followups": [
             "What if the purchase had been in July?",
             "What would Schedule M-1 show in Year 2 with no impairment?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.goodwill-difference.card-plain": 1,
-        "reg-book-tax-differences.goodwill-difference.card-steps": 3,
+        "reg-book-tax-differences.goodwill-difference.card-steps": 4,
         "reg-book-tax-differences.goodwill-difference.card-matters": 2,
         "reg-book-tax-differences.goodwill-difference.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.taxable-to-book-income.card-steps.v2",
+          "id": "reg-book-tax-differences.taxable-to-book-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with taxable income:** $400,000. No net operating loss or special deduction is mentioned, so this is where Schedule M-1 ended.\n2. **Take off the federal income tax.** The books recorded it as an expense and the return did not: $400,000 - $70,000 = $330,000.\n3. **Put in the tax-exempt interest.** The books counted it as income and the return did not: $330,000 + $10,000 = **$340,000**.\n4. **Check it forward.** Use the normal signs: $340,000 + $70,000 - $10,000 = $400,000, the figure given.\n\nThe most common mistake is to use the forward signs on the backward problem: $400,000 + $70,000 - $10,000 = $460,000. The check exposes it, since $460,000 + $70,000 - $10,000 = $520,000, not $400,000.\n\nAnother mistake is to stop at $330,000, forgetting that tax-free interest is still income to the company. A third is to give income *before* tax, $330,000 + $10,000 + $70,000 = $410,000, when the question asks for net income.",
+          "text": "1. **Start with taxable income:** $400,000. No net operating loss or special deduction is mentioned, so this is where Schedule M-1 ended.\n2. **Take off the federal income tax.** The books recorded it as an expense and the return did not: $400,000 - $70,000 = $330,000.\n3. **Put in the tax-exempt interest.** The books counted it as income and the return did not: $330,000 + $10,000 = **$340,000**.\n4. **Check it forward.** Use the normal signs: $340,000 + $70,000 - $10,000 = $400,000, the figure given.\n\nAn easy mistake is to use the forward signs on the backward problem: $400,000 + $70,000 - $10,000 = $460,000. The check exposes it, since $460,000 + $70,000 - $10,000 = $520,000, not $400,000.\n\nAnother mistake is to stop at $330,000, forgetting that tax-free interest is still income to the company. A third is to give income *before* tax, $330,000 + $10,000 + $70,000 = $410,000, when the question asks for net income.",
           "followups": [
             "What if there were also $5,000 of fines?",
             "What if tax depreciation exceeded book by $30,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.taxable-to-book-income.card-plain": 1,
-        "reg-book-tax-differences.taxable-to-book-income.card-steps": 2,
+        "reg-book-tax-differences.taxable-to-book-income.card-steps": 3,
         "reg-book-tax-differences.taxable-to-book-income.card-matters": 2,
         "reg-book-tax-differences.taxable-to-book-income.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.temporary-difference-accounts.card-example.v2",
+          "id": "reg-book-tax-differences.temporary-difference-accounts.card-example.v3",
           "preset": "card-example",
-          "text": "You are reviewing Panda Industries' trial balance and see three things: deferred revenue of $40,000 for service contracts paid in advance, a warranty liability that rose from $10,000 to $16,000, and rent expense of $60,000, all paid and used this year.\n\n1. **Deferred revenue.** Built on a schedule, so look closer. The contracts were signed and paid for this year, and Panda did not elect to defer, so the $40,000 was taxable when received: **add $40,000**.\n2. **Warranty liability.** Built on an estimate. It grew by $16,000 - $10,000 = $6,000, so accruals ran ahead of payments: **add $6,000**.\n3. **Rent expense.** Paid and used in the same year. Books and return deduct the same $60,000: no adjustment.\n\nTaxable income is $46,000 above book income, and at 21% the deferred tax asset is $9,660.\n\n**Change one fact.** The warranty liability fell from $16,000 to $10,000. Payments ran ahead of accruals, so the return deducts $6,000 more than the books, and the adjustment is a **subtraction** of $6,000.",
+          "text": "You are reviewing Panda Industries' trial balance and see three things: deferred revenue of $40,000 for service contracts paid in advance, a warranty liability that rose from $10,000 to $16,000, and rent expense of $60,000, all paid and used this year.\n\n1. **Deferred revenue.** Built on a schedule, so look closer. The contracts were signed and paid for this year, and Panda did not elect to defer, so the $40,000 was taxable when received: **add $40,000**.\n2. **Warranty liability.** Built on an estimate. It grew by $16,000 - $10,000 = $6,000, so accruals ran ahead of payments: **add $6,000**.\n3. **Rent expense.** Paid and used in the same year. Books and return deduct the same $60,000: no adjustment.\n\nTaxable income is $46,000 above book income, and at 21% the deferred tax asset grows by $9,660.\n\n**Change one fact.** The warranty liability fell from $16,000 to $10,000. Payments ran ahead of accruals, so the return deducts $6,000 more than the books, and the adjustment is a **subtraction** of $6,000.",
           "followups": [
             "When would the $40,000 be taxed under the deferral method?",
             "What should I check for accumulated depreciation?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.temporary-difference-accounts.card-plain": 1,
-        "reg-book-tax-differences.temporary-difference-accounts.card-example": 2,
+        "reg-book-tax-differences.temporary-difference-accounts.card-example": 3,
         "reg-book-tax-differences.temporary-difference-accounts.card-matters": 2,
         "reg-book-tax-differences.temporary-difference-accounts.card-detail": 1
       }
@@ -1302,9 +1302,9 @@
       "hash": "4ba37a43bc52",
       "answers": [
         {
-          "id": "reg-book-tax-differences.interest-expense-review.card-detail.v1",
+          "id": "reg-book-tax-differences.interest-expense-review.card-detail.v2",
           "preset": "card-detail",
-          "text": "Interest expense needs two questions, because two separate rules can take away the deduction, with different results.\n\n**What did the loan pay for?** Interest on debt used to buy or carry tax-exempt bonds is never deductible. The bond income is tax-free, and the law will not also let the company deduct the cost of earning it. This part is **permanent**: add it back and record no deferred tax. There is nothing to track afterward.\n\n**How much business interest is there?** Section 163(j) limits the business interest a corporation can deduct in a year. Interest over the limit is disallowed now and carried forward with no time limit, to be used in a year with room. This part is **temporary**: add it back, record a deferred tax asset, and keep track of it.\n\n**The order.** Take out the bond-related interest first, because it is not deductible whatever the limit is. Then compare the remaining business interest with the limit.\n\nWhen a later year has room, the carryforward is deducted on the return but not on the books, so Schedule M-1 shows a **subtraction** in that year.\n\nAn exam question may give a single interest expense figure and a short description of each loan. The descriptions matter more than the total. A choice that treats all disallowed interest alike, as all temporary or all permanent, is the usual trap. Any interest that passes both tests is deductible and needs no adjustment.",
+          "text": "Interest expense needs two questions, because two separate rules can take away the deduction, with different results.\n\n**What did the loan pay for?** Interest on debt used to buy or carry tax-exempt bonds is never deductible. The bond income is tax-free, and the law will not also let the company deduct the cost of earning it. This part is **permanent**: add it back and record no deferred tax. There is nothing to track afterward.\n\n**How much business interest is there?** Section 163(j) limits the business interest a corporation can deduct in a year. Interest over the limit is disallowed now and carried forward with no time limit, to be used in a year with room. This part is **temporary**: add it back, record a deferred tax asset, and keep track of it.\n\n**The order.** Take out the bond-related interest first, because it is not deductible whatever the limit is. Then compare the remaining business interest with the limit.\n\nWhen a later year has room, the carryforward is deducted on the return but not on the books, so Schedule M-1 shows a **subtraction** in that year.\n\nAn exam question may give a single interest expense figure and a short description of each loan. The descriptions matter more than the total. A choice that treats all disallowed interest alike, as all temporary or all permanent, is the trap to watch for. Any interest that passes both tests is deductible and needs no adjustment.",
           "followups": [
             "How is the interest earned on the bonds treated?",
             "What other disallowed items carry forward?",
@@ -1342,7 +1342,7 @@
         "reg-book-tax-differences.interest-expense-review.card-plain": 1,
         "reg-book-tax-differences.interest-expense-review.card-example": 2,
         "reg-book-tax-differences.interest-expense-review.card-matters": 3,
-        "reg-book-tax-differences.interest-expense-review.card-detail": 1
+        "reg-book-tax-differences.interest-expense-review.card-detail": 2
       }
     },
     {
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-book-tax-differences.bad-debt-adjustment.card-steps.v2",
+          "id": "reg-book-tax-differences.bad-debt-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Growth in the allowance.** $42,000 - $30,000 = $12,000.\n2. **Book expense.** Write-offs took $9,000 out of the allowance, and it still rose by $12,000, so the books must have added both amounts: $12,000 + $9,000 = $21,000.\n3. **Tax deduction.** Only the specific accounts written off: $9,000.\n4. **Adjustment.** $21,000 - $9,000 = **$12,000**. The books deducted more, so it is **added back**.\n5. **Check.** Step 4 equals step 1. With no recoveries, the add-back is always the growth in the allowance.\n\nThe most common mistake is to treat the $12,000 increase as the book expense and add back $12,000 - $9,000 = $3,000. The increase is what remained *after* the write-offs, so the expense was larger. Another is to add back all $21,000, as if the return allowed no bad debts at all. That makes taxable income $9,000 too high.",
+          "text": "1. **Growth in the allowance.** $42,000 - $30,000 = $12,000.\n2. **Book expense.** Write-offs took $9,000 out of the allowance, and it still rose by $12,000, so the books must have added both amounts: $12,000 + $9,000 = $21,000.\n3. **Tax deduction.** Only the specific accounts written off: $9,000.\n4. **Adjustment.** $21,000 - $9,000 = **$12,000**. The books deducted more, so it is **added back**.\n5. **Check.** Step 4 equals step 1. With no recoveries, the add-back is always the growth in the allowance.\n\nAn easy mistake is to treat the $12,000 increase as the book expense and add back $12,000 - $9,000 = $3,000. The increase is what remained *after* the write-offs, so the expense was larger. Another is to add back all $21,000, as if the return allowed no bad debts at all. That makes taxable income $9,000 too high.",
           "followups": [
             "What if the allowance had fallen to $25,000?",
             "What if the company had written off nothing?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "reg-book-tax-differences.bad-debt-adjustment.card-plain": 1,
-        "reg-book-tax-differences.bad-debt-adjustment.card-steps": 2,
+        "reg-book-tax-differences.bad-debt-adjustment.card-steps": 3,
         "reg-book-tax-differences.bad-debt-adjustment.card-matters": 2,
         "reg-book-tax-differences.bad-debt-adjustment.card-detail": 1
       }

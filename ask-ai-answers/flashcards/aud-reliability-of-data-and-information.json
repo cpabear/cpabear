@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-matters.v2",
+          "id": "aud-reliability-of-data-and-information.validating-query-criteria.card-matters.v3",
           "preset": "card-matters",
-          "text": "Nobody needs to delete an entry to hide it. Handing the auditor a query that does not reach it works just as well, and it can look like an honest slip.\n\nSuppose Bear Co.'s auditor asks for every journal entry over $50,000. The query covers only the \"Operating\" ledger. The controller has recorded a $1,200,000 entry in the \"Adjusting\" ledger that moves next year's revenue into this year.\n\n- The auditor tests every entry in the file with care and finds nothing unusual.\n- The $1,200,000 entry is not in the file, so it is never questioned.\n- Revenue is overstated by $1,200,000, and the audit file says that all large entries were reviewed.\n\nNo amount of care with the results could have fixed this, because the trouble came before the test began. Investors buy shares on earnings that belong to another year, and the price falls when the next year comes up short.\n\nA few minutes with the filter settings would have shown that two ledgers were skipped. That is why the criteria are validated first, before any time is spent on the extract.",
+          "text": "Nobody needs to delete an entry to hide it. Handing the auditor a query that does not reach it works just as well, and it can look like an honest slip.\n\nSuppose Bear Co.'s auditor asks for every journal entry over $50,000. The query covers only the \"Operating\" ledger. The controller has recorded a $1,200,000 entry in the \"Adjusting\" ledger that moves next year's revenue into this year.\n\n- The auditor tests every entry in the file with care and finds nothing unusual.\n- The $1,200,000 entry is not in the file, so it is never questioned.\n- Revenue is overstated by $1,200,000, and the audit file says that all large entries were reviewed.\n\nNo amount of care with the results could have fixed this, because the trouble came before the test began. Investors buy shares on earnings that belong to another year, and the price falls when the next year comes up short.\n\nA few minutes with the filter settings would have shown that the \"Adjusting\" ledger was skipped. That is why the criteria are validated first, before any time is spent on the extract.",
           "followups": [
             "Which of the four steps would reveal the skipped ledger?",
             "Can a record count show that a ledger is missing?",
@@ -237,7 +237,7 @@
       "versions": {
         "aud-reliability-of-data-and-information.validating-query-criteria.card-plain": 2,
         "aud-reliability-of-data-and-information.validating-query-criteria.card-example": 2,
-        "aud-reliability-of-data-and-information.validating-query-criteria.card-matters": 2,
+        "aud-reliability-of-data-and-information.validating-query-criteria.card-matters": 3,
         "aud-reliability-of-data-and-information.validating-query-criteria.card-detail": 1
       }
     },
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-reliability-of-data-and-information.hash-total.card-example.v2",
+          "id": "aud-reliability-of-data-and-information.hash-total.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s payables system and the auditor's extract each show three payments.\n\n| Payment | System vendor | Extract vendor | Amount |\n|---|---:|---:|---:|\n| 1 | 2041 | 2041 | $10,000 |\n| 2 | 3310 | 3870 | $25,000 |\n| 3 | 1125 | 1125 | $15,000 |\n\n1. **Record count:** 3 and 3. It agrees.\n2. **Dollar total:** $50,000 and $50,000. It agrees.\n3. **Hash total:** the system gives 2041 + 3310 + 1125 = 6476, and the extract gives 2041 + 3870 + 1125 = 7036. They differ by 560.\n\nThe first two checks pass a file that has been changed. The third sends the auditor to compare the records, and payment 2 turns out to carry a different vendor. The auditor finds out why before using the file.\n\n**Change one fact.** Suppose payment 3 in the extract also shows vendor 565 rather than 1125, which is 560 lower. The extract's sum is 2041 + 3870 + 565 = 6476, and the hash totals agree. Two changes have offset exactly, the one case this check misses.",
+          "text": "Grizzly Inc.'s payables system and the auditor's extract each show three payments.\n\n| Payment | System vendor | Extract vendor | Amount |\n|---|---:|---:|---:|\n| 1 | 2041 | 2041 | $10,000 |\n| 2 | 3310 | 3870 | $25,000 |\n| 3 | 1125 | 1125 | $15,000 |\n\n1. **Record count:** 3 and 3. It agrees.\n2. **Dollar total:** $50,000 and $50,000. It agrees.\n3. **Hash total:** the system gives 2041 + 3310 + 1125 = 6476, and the extract gives 2041 + 3870 + 1125 = 7036. They differ by 560.\n\nThe first two checks pass a file that has been changed. The third sends the auditor to compare the records, and payment 2 turns out to carry a different vendor. The auditor finds out why before using the file.\n\n**Change one fact.** Suppose payment 3 in the extract also shows vendor 565 rather than 1125, which is 560 lower. The extract's sum is 2041 + 3870 + 565 = 6476, and the hash totals agree. Two changes have offset exactly, a case this check misses.",
           "followups": [
             "What test would catch two changes that offset?",
             "Would agreeing payment 2 to its invoice reveal the change?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "aud-reliability-of-data-and-information.hash-total.card-plain": 1,
-        "aud-reliability-of-data-and-information.hash-total.card-example": 2,
+        "aud-reliability-of-data-and-information.hash-total.card-example": 3,
         "aud-reliability-of-data-and-information.hash-total.card-matters": 2,
         "aud-reliability-of-data-and-information.hash-total.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-reliability-of-data-and-information.sequence-gap-count.card-steps.v2",
+          "id": "aud-reliability-of-data-and-information.sequence-gap-count.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count how many invoices the range should hold.** Both end numbers were issued, so subtract and add 1: 3350 - 3001 + 1 = 350. The + 1 is needed because 3350 - 3001 = 349 leaves out the first invoice.\n2. **Compare with what the extract holds.** 350 - 346 = 4, so **4 invoices are missing**.\n3. **Check that no number appears twice.** The subtraction assumes that all 346 records have different numbers. If one invoice were in the file twice, only 345 different numbers would be present, and 350 - 345 = 5 would be missing. A count alone would hide that, so the auditor looks for duplicates along with gaps.\n4. **List the absent numbers and follow each one up.** The count says how many to look for, and the list says which.\n\nThe usual mistake is to leave out the + 1. That gives 349 expected and 349 - 346 = 3 missing, so the auditor would stop one invoice too soon, and that one might be the sale nobody recorded.",
+          "text": "1. **Count how many invoices the range should hold.** Both end numbers were issued, so subtract and add 1: 3350 - 3001 + 1 = 350. The + 1 is needed because 3350 - 3001 = 349 leaves out the first invoice.\n2. **Compare with what the extract holds.** 350 - 346 = 4, so **4 invoices are missing**.\n3. **Check that no number appears twice.** The subtraction assumes that all 346 records have different numbers. If one invoice were in the file twice, only 345 different numbers would be present, and 350 - 345 = 5 would be missing. A count alone would hide that, so the auditor looks for duplicates along with gaps.\n4. **List the absent numbers and follow each one up.** The count says how many to look for, and the list says which.\n\nA mistake to avoid is to leave out the + 1. That gives 349 expected and 349 - 346 = 3 missing, so the auditor would stop one invoice too soon, and that one might be the sale nobody recorded.",
           "followups": [
             "What are the possible reasons for a missing number?",
             "How would I count two separate ranges of invoices?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "aud-reliability-of-data-and-information.sequence-gap-count.card-plain": 1,
-        "aud-reliability-of-data-and-information.sequence-gap-count.card-steps": 2,
+        "aud-reliability-of-data-and-information.sequence-gap-count.card-steps": 3,
         "aud-reliability-of-data-and-information.sequence-gap-count.card-matters": 2,
         "aud-reliability-of-data-and-information.sequence-gap-count.card-detail": 1
       }
@@ -534,9 +534,9 @@
       "hash": "ab10741f525b",
       "answers": [
         {
-          "id": "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-detail.v1",
+          "id": "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-detail.v2",
           "preset": "card-detail",
-          "text": "Agreement is evidence only when the two figures come from different places. Here they often do not. An accountant prepares the spreadsheet, takes its total, and records it. The ledger then matches because it was copied from the spreadsheet, and if the spreadsheet is wrong, both are wrong by the same amount.\n\nSo the auditor goes behind the total to what produced it:\n\n- **Agree the inputs to their sources.** Rates, balances, hours, and terms go back to contracts, studies, or tested reports. This finds inputs that are wrong or out of date.\n- **Test the key formulas, or recompute the result independently.** This finds sums that stop short and references to the wrong cell.\n- **Look for typed-in values.** A number sitting where a formula belongs will not change when the inputs do.\n\nThe comparison with the ledger is still worth making, for a different purpose. It shows that the schedule being tested is the one that supports the recorded balance. Without it, the auditor might carefully test a version that management never used.\n\nContrast this with an extract from a subledger. There, agreeing the total to the general ledger is useful evidence that nothing was dropped in the export, because the ledger balance was built up from recorded transactions and not from the auditor's file. The exam's trap is to carry that reasoning over to a spreadsheet that is itself the source of the entry.",
+          "text": "Agreement is evidence only when the two figures come from different places. Here they often do not. An accountant prepares the spreadsheet, takes its total, and records it. The ledger then matches because it was copied from the spreadsheet, and if the spreadsheet is wrong, both are wrong by the same amount.\n\nSo the auditor goes behind the total to what produced it:\n\n- **Agree the inputs to their sources.** Rates, balances, hours, and terms go back to contracts, studies, or tested reports. This finds inputs that are wrong or out of date.\n- **Test the key formulas, or recompute the result independently.** This finds sums that stop short and references to the wrong cell.\n- **Look for typed-in values.** A number sitting where a formula belongs will not change when the inputs do.\n\nThe comparison with the ledger is still worth making, for a different purpose. It shows that the schedule being tested is the one that supports the recorded balance. Without it, the auditor might carefully test a version that management never used.\n\nContrast this with an extract from a subledger. There, agreeing the total to the general ledger is useful evidence that nothing was dropped in the export, because the ledger balance was built up from recorded transactions and not from the auditor's file. A trap to watch for is carrying that reasoning over to a spreadsheet that is itself the source of the entry.",
           "followups": [
             "What common errors do client spreadsheets have?",
             "What affects how much spreadsheet testing is needed?",
@@ -574,7 +574,7 @@
         "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-plain": 1,
         "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-example": 2,
         "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-matters": 2,
-        "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-detail": 1
+        "aud-reliability-of-data-and-information.spreadsheet-agrees-to-ledger.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "461664b977b8",
       "answers": [
         {
-          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-detail.v1",
+          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-detail.v2",
           "preset": "card-detail",
-          "text": "A tolerance tells the tool to ignore any difference below a set size. That saves time, because nobody wants to chase a $0.40 rounding difference. The cost is that the report lists only what the tool could not match, so whatever it chose to ignore never reaches a person.\n\nTwo things decide whether the ignored differences matter:\n\n- **How many there are.** Each one is under $25, but the tool sets no limit on their number. Thousands of small differences make a large one.\n- **Which way they run.** Random errors fall on both sides and largely cancel. When every difference falls on the same side, nothing cancels, and something is probably causing it: a fee nobody recorded, a pricing error, or theft kept under the limit.\n\nThe auditor therefore looks at the rules and not only the results:\n\n1. Read the matching rules, the tolerance, and any automatic write-off limit.\n2. Ask who can change them. A person who can raise the tolerance can make a difference disappear.\n3. Obtain the total of what the tool cleared or wrote off, and its direction.\n\nThe matching rules are half of the work. The auditor also agrees the two balances being reconciled to reliable sources, such as a bank statement obtained directly, because perfect matching between wrong balances proves nothing.\n\nThe exam's trap is the choice that says each difference is immaterial, so no work is needed.",
+          "text": "A tolerance tells the tool to ignore any difference below a set size. That saves time, because nobody wants to chase a $0.40 rounding difference. The cost is that the report lists only what the tool could not match, so whatever it chose to ignore never reaches a person.\n\nTwo things decide whether the ignored differences matter:\n\n- **How many there are.** Each one is under $25, but the tool sets no limit on their number. Thousands of small differences make a large one.\n- **Which way they run.** Random errors fall on both sides and largely cancel. When every difference falls on the same side, nothing cancels, and something is probably causing it: a fee nobody recorded, a pricing error, or theft kept under the limit.\n\nThe auditor therefore looks at the rules and not only the results:\n\n1. Read the matching rules, the tolerance, and any automatic write-off limit.\n2. Ask who can change them. A person who can raise the tolerance can make a difference disappear.\n3. Obtain the total of what the tool cleared or wrote off, and its direction.\n\nThe matching rules are half of the work. The auditor also agrees the two balances being reconciled to reliable sources, such as a bank statement obtained directly, because perfect matching between wrong balances proves nothing.\n\nA trap to watch for is the choice that says each difference is immaterial, so no work is needed.",
           "followups": [
             "What should the auditor examine in the remaining reconciling items?",
             "Which controls protect the tool's matching rules?",
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-steps.v2",
+          "id": "aud-reliability-of-data-and-information.automated-matching-tolerance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total the tool passed over.** Multiply the number of differences by their average size: 2,000 × $20 = **$40,000** for the month. The reconciliation report will not show this figure, because the tool treated each item as matched.\n2. **Decide whether the differences offset.** If half ran each way, they would cancel: (1,000 × $20) - (1,000 × $20) = $0 net. Here all of them run in one direction, so the full $40,000 stands as a possible misstatement.\n3. **Think about the whole year.** If every month looked like this one, the total would be 12 × $40,000 = $480,000. The auditor would confirm that with the actual monthly totals, not assume it.\n4. **Compare the total, not the item, with materiality.** One question is whether $40,000, or the year's figure, matters to the statements. The other is what causes a one-way pattern.\n\nThe usual mistake is to stop at the size of one difference: $20 is trivial, so no work is done. That understates the possible error by a factor of 2,000.",
+          "text": "1. **Find the total the tool passed over.** Multiply the number of differences by their average size: 2,000 × $20 = **$40,000** for the month. The reconciliation report will not show this figure, because the tool treated each item as matched.\n2. **Decide whether the differences offset.** If half ran each way, they would cancel: (1,000 × $20) - (1,000 × $20) = $0 net. Here all of them run in one direction, so the full $40,000 stands as a possible misstatement.\n3. **Think about the whole year.** If every month looked like this one, the total would be 12 × $40,000 = $480,000. The auditor would confirm that with the actual monthly totals, not assume it.\n4. **Compare the total, not the item, with materiality.** One question is whether $40,000, or the year's figure, matters to the statements. The other is what causes a one-way pattern.\n\nA mistake to avoid is to stop at the size of one difference: $20 is trivial, so no work is done. That understates the possible error by a factor of 2,000.",
           "followups": [
             "What could cause differences in only one direction?",
             "How does the auditor obtain the total cleared?",
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "aud-reliability-of-data-and-information.automated-matching-tolerance.card-plain": 1,
-        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-steps": 2,
+        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-steps": 3,
         "aud-reliability-of-data-and-information.automated-matching-tolerance.card-matters": 2,
-        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-detail": 1
+        "aud-reliability-of-data-and-information.automated-matching-tolerance.card-detail": 2
       }
     }
   ]

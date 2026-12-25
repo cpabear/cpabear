@@ -275,7 +275,7 @@ Vendor statement, needs an entry: mailed check, return, or unrecorded invoice?
 
 ???
 
-**Only the unrecorded invoice.** The company owned the goods, and owed for them, once they shipped.
+**Only the unrecorded invoice.** Goods sent FOB shipping point belong to the company, and it owes for them, once they ship.
 
 The check is a timing difference. The return is the vendor's to record, so ask for its credit memo.
 

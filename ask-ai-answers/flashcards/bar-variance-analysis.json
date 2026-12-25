@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.flexible-budget-computation.card-steps.v2",
+          "id": "bar-variance-analysis.flexible-budget-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the budgeted variable cost per unit.** $60,000 ÷ 10,000 units = $6. The rate stays the same when volume changes, so it is what you carry forward.\n2. **Apply it to the actual volume.** 12,000 × $6 = $72,000.\n3. **Add budgeted fixed costs.** They stay at $40,000, because output within the relevant range does not change them.\n4. **Find the total.** $72,000 + $40,000 = **$112,000**.\n\nAs a check, the budget should rise by the extra units times the variable rate: 2,000 × $6 = $12,000, and $100,000 + $12,000 = $112,000.\n\nThe usual mistake is to scale the whole budget by the 20% increase in output: $100,000 × 120% = $120,000. That assumes that rent and salaries grew with volume. It allows the plant $8,000 too much, which is exactly 20% of the $40,000 of fixed costs. Always split the costs first, then restate only the variable part.",
+          "text": "1. **Find the budgeted variable cost per unit.** $60,000 ÷ 10,000 units = $6. The rate stays the same when volume changes, so it is what you carry forward.\n2. **Apply it to the actual volume.** 12,000 × $6 = $72,000.\n3. **Add budgeted fixed costs.** They stay at $40,000, because output within the relevant range does not change them.\n4. **Find the total.** $72,000 + $40,000 = **$112,000**.\n\nAs a check, the budget should rise by the extra units times the variable rate: 2,000 × $6 = $12,000, and $100,000 + $12,000 = $112,000.\n\nAn easy mistake is to scale the whole budget by the 20% increase in output: $100,000 × 120% = $120,000. That assumes that rent and salaries grew with volume. It allows the plant $8,000 too much, which is exactly 20% of the $40,000 of fixed costs. Always split the costs first, then restate only the variable part.",
           "followups": [
             "What if a second supervisor were needed above 11,000 units?",
             "How is the $112,000 used once actual costs are known?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-variance-analysis.flexible-budget-computation.card-plain": 1,
-        "bar-variance-analysis.flexible-budget-computation.card-steps": 2,
+        "bar-variance-analysis.flexible-budget-computation.card-steps": 3,
         "bar-variance-analysis.flexible-budget-computation.card-matters": 2,
         "bar-variance-analysis.flexible-budget-computation.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.operating-income-variances.card-steps.v2",
+          "id": "bar-variance-analysis.operating-income-variances.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find static budget income.** Planned units, budgeted figures: 5,000 × $20 - $60,000 = $40,000.\n2. **Find flexible budget income.** Actual units, with the margin and fixed costs still as budgeted: 6,000 × $20 - $60,000 = $60,000.\n3. **Find the sales volume variance.** $60,000 - $40,000 = **$20,000 F**. It also equals the 1,000 extra units × $20.\n4. **Find the flexible budget variance.** Actual income is below what 6,000 units should have earned: $60,000 - $52,000 = **$8,000 U**.\n5. **Check the total.** $20,000 F less $8,000 U is $12,000 F, and $52,000 - $40,000 = $12,000.\n\nThe usual mistake is to scale income by the 20% increase in units: $40,000 × 120% = $48,000. That raises fixed costs along with volume. The volume variance would then look like $8,000 F, and the flexible budget variance would be $52,000 - $48,000 = $4,000 F. An $8,000 problem would turn into good news.",
+          "text": "1. **Find static budget income.** Planned units, budgeted figures: 5,000 × $20 - $60,000 = $40,000.\n2. **Find flexible budget income.** Actual units, with the margin and fixed costs still as budgeted: 6,000 × $20 - $60,000 = $60,000.\n3. **Find the sales volume variance.** $60,000 - $40,000 = **$20,000 F**. It also equals the 1,000 extra units × $20.\n4. **Find the flexible budget variance.** Actual income is below what 6,000 units should have earned: $60,000 - $52,000 = **$8,000 U**.\n5. **Check the total.** $20,000 F less $8,000 U is $12,000 F, and $52,000 - $40,000 = $12,000.\n\nAn easy mistake is to scale income by the 20% increase in units: $40,000 × 120% = $48,000. That raises fixed costs along with volume. The volume variance would then look like $8,000 F, and the flexible budget variance would be $52,000 - $48,000 = $4,000 F. An $8,000 problem would turn into good news.",
           "followups": [
             "What if actual fixed costs were $65,000?",
             "How is the $8,000 divided between price and cost?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-variance-analysis.operating-income-variances.card-plain": 1,
-        "bar-variance-analysis.operating-income-variances.card-steps": 2,
+        "bar-variance-analysis.operating-income-variances.card-steps": 3,
         "bar-variance-analysis.operating-income-variances.card-matters": 2,
         "bar-variance-analysis.operating-income-variances.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.step-cost-flexible-budget.card-steps.v2",
+          "id": "bar-variance-analysis.step-cost-flexible-budget.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the step for the actual volume.** 5,000 units is above 4,000, so budgeted supervision is $16,000.\n2. **Restate the variable cost.** 5,000 × $5 = $25,000.\n3. **Add them for the flexible budget.** $25,000 + $16,000 = $41,000. This is what the plan says 5,000 units should cost.\n4. **Compare with actual cost.** $42,000 - $41,000 = **$1,000 U**.\n\nThe step comes first because the wrong one spoils everything after it.\n\nThe usual mistake is to keep the lower step: $25,000 + $10,000 = $35,000. The variance would then be $42,000 - $35,000 = $7,000 U. The extra $6,000 is the second supervisor, whom the plan itself requires above 4,000 units, so the manager would be blamed for following the plan. Treating supervision as variable is also wrong. At $10,000 ÷ 4,000 = $2.50 a unit, it would give 5,000 × $2.50 = $12,500, an amount the plan never calls for.",
+          "text": "1. **Pick the step for the actual volume.** 5,000 units is above 4,000, so budgeted supervision is $16,000.\n2. **Restate the variable cost.** 5,000 × $5 = $25,000.\n3. **Add them for the flexible budget.** $25,000 + $16,000 = $41,000. This is what the plan says 5,000 units should cost.\n4. **Compare with actual cost.** $42,000 - $41,000 = **$1,000 U**.\n\nThe step comes first because the wrong one spoils everything after it.\n\nAn easy mistake is to keep the lower step: $25,000 + $10,000 = $35,000. The variance would then be $42,000 - $35,000 = $7,000 U. The extra $6,000 is the second supervisor, whom the plan itself requires above 4,000 units, so the manager would be blamed for following the plan. Treating supervision as variable is also wrong. At $10,000 ÷ 4,000 = $2.50 a unit, it would give 5,000 × $2.50 = $12,500, an amount the plan never calls for.",
           "followups": [
             "What if output had been exactly 4,000 units?",
             "Where does the $6,000 of added supervision show up?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-variance-analysis.step-cost-flexible-budget.card-plain": 1,
-        "bar-variance-analysis.step-cost-flexible-budget.card-steps": 2,
+        "bar-variance-analysis.step-cost-flexible-budget.card-steps": 3,
         "bar-variance-analysis.step-cost-flexible-budget.card-matters": 3,
         "bar-variance-analysis.step-cost-flexible-budget.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.flexible-budget-variance-parts.card-steps.v2",
+          "id": "bar-variance-analysis.flexible-budget-variance-parts.card-steps.v3",
           "preset": "card-steps",
-          "text": "Use the actual 5,400 units throughout, because the flexible budget is set at that volume.\n\n1. **Sales price.** 5,400 × ($80 - $78) = $10,800 U. Less came in than planned.\n2. **Variable cost.** 5,400 × ($51 - $50) = $5,400 U. More went out.\n3. **Fixed cost.** $100,000 - $98,000 = $2,000 F. Less went out.\n4. **Combine them.** $10,800 + $5,400 - $2,000 = **$14,200 U**.\n5. **Check with total income.** Flexible budget income is 5,400 × $30 - $100,000 = $62,000. Actual income is 5,400 × $27 - $98,000 = $47,800. The gap is $62,000 - $47,800 = $14,200.\n\nThe usual mistake is a sign. Someone who adds all three gets $10,800 + $5,400 + $2,000 = $18,200, which treats spending less on fixed costs as bad news. The check in step 5 catches this at once, and it takes only two lines.",
+          "text": "Use the actual 5,400 units throughout, because the flexible budget is set at that volume.\n\n1. **Sales price.** 5,400 × ($80 - $78) = $10,800 U. Less came in than planned.\n2. **Variable cost.** 5,400 × ($51 - $50) = $5,400 U. More went out.\n3. **Fixed cost.** $100,000 - $98,000 = $2,000 F. Less went out.\n4. **Combine them.** $10,800 + $5,400 - $2,000 = **$14,200 U**.\n5. **Check with total income.** Flexible budget income is 5,400 × $30 - $100,000 = $62,000. Actual income is 5,400 × $27 - $98,000 = $47,800. The gap is $62,000 - $47,800 = $14,200.\n\nAn easy mistake is a sign. Someone who adds all three gets $10,800 + $5,400 + $2,000 = $18,200, which treats spending less on fixed costs as bad news. The check in step 5 catches this at once, and it takes only two lines.",
           "followups": [
             "What would you need for the sales volume variance?",
             "How would the parts change at a price of $81?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-variance-analysis.flexible-budget-variance-parts.card-plain": 1,
-        "bar-variance-analysis.flexible-budget-variance-parts.card-steps": 2,
+        "bar-variance-analysis.flexible-budget-variance-parts.card-steps": 3,
         "bar-variance-analysis.flexible-budget-variance-parts.card-matters": 2,
         "bar-variance-analysis.flexible-budget-variance-parts.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.standard-quantity-allowed.card-steps.v2",
+          "id": "bar-variance-analysis.standard-quantity-allowed.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the units actually made.** That is 2,200. The planned 2,500 describe what the plant hoped to do, not what the material was used for.\n2. **Multiply by the standard for each unit.** 2,200 × 4 pounds = **8,800 pounds** allowed.\n3. **Use it in the variance.** If the plant used 9,000 pounds, it used 9,000 - 8,800 = 200 pounds too many. At a standard price of $5, for example, the quantity variance would be 200 × $5 = $1,000 U.\n\nThe usual mistake is to use the plan: 2,500 × 4 = 10,000 pounds. The same 9,000 pounds would then look like a saving of 1,000 pounds, or 1,000 × $5 = $5,000 F. The error is 300 missing units × 4 pounds = 1,200 pounds, and it changes an unfavorable result into a favorable one. The shorter the plant falls of its plan, the better its material usage would seem.",
+          "text": "1. **Take the units actually made.** That is 2,200. The planned 2,500 describe what the plant hoped to do, not what the material was used for.\n2. **Multiply by the standard for each unit.** 2,200 × 4 pounds = **8,800 pounds** allowed.\n3. **Use it in the variance.** If the plant used 9,000 pounds, it used 9,000 - 8,800 = 200 pounds too many. At a standard price of $5, for example, the quantity variance would be 200 × $5 = $1,000 U.\n\nAn easy mistake is to use the plan: 2,500 × 4 = 10,000 pounds. The same 9,000 pounds would then look like a saving of 1,000 pounds, or 1,000 × $5 = $5,000 F. The error is 300 missing units × 4 pounds = 1,200 pounds, and it changes an unfavorable result into a favorable one. The shorter the plant falls of its plan, the better its material usage would seem.",
           "followups": [
             "What if the plant had made 2,700 units?",
             "What if some units were only half finished?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-variance-analysis.standard-quantity-allowed.card-plain": 1,
-        "bar-variance-analysis.standard-quantity-allowed.card-steps": 2,
+        "bar-variance-analysis.standard-quantity-allowed.card-steps": 3,
         "bar-variance-analysis.standard-quantity-allowed.card-matters": 2,
         "bar-variance-analysis.standard-quantity-allowed.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.materials-purchase-entry.card-steps.v2",
+          "id": "bar-variance-analysis.materials-purchase-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record the inventory at standard.** 5,000 × $2.00 = $10,000, a debit to Raw Materials.\n2. **Record the liability at the actual price.** 5,000 × $1.90 = $9,500, a credit to Accounts Payable.\n3. **Find the variance.** 5,000 × ($1.90 - $2.00) = -$500. The price paid is below standard, so it is favorable, a credit.\n\n```journal\nDr. Raw Materials[a] 10,000\nCr. Accounts Payable[l] 9,500\nCr. Materials Price Variance[var] 500\n```\n\n4. **Check the balance.** $9,500 + $500 = $10,000.\n\nThe usual mistake is to debit Raw Materials for the $9,500 paid. The entry would balance without a variance, so nothing looks wrong. But when production draws the pounds at $2.00, the account is credited for $10,000 against a debit of $9,500, which leaves a credit balance of $500 in an empty storeroom. The variance has to come out at purchase.",
+          "text": "1. **Record the inventory at standard.** 5,000 × $2.00 = $10,000, a debit to Raw Materials.\n2. **Record the liability at the actual price.** 5,000 × $1.90 = $9,500, a credit to Accounts Payable.\n3. **Find the variance.** 5,000 × ($1.90 - $2.00) = -$500. The price paid is below standard, so it is favorable, a credit.\n\n```journal\nDr. Raw Materials[a] 10,000\nCr. Accounts Payable[l] 9,500\nCr. Materials Price Variance[var] 500\n```\n\n4. **Check the balance.** $9,500 + $500 = $10,000.\n\nAn easy mistake is to debit Raw Materials for the $9,500 paid. The entry would balance without a variance, so nothing looks wrong. But when production draws the pounds at $2.00, the account is credited for $10,000 against a debit of $9,500, which leaves a credit balance of $500 in an empty storeroom. The variance has to come out at purchase.",
           "followups": [
             "What would the entry be at $2.15 a pound?",
             "What if only 4,000 of the pounds are used?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-variance-analysis.materials-purchase-entry.card-plain": 1,
-        "bar-variance-analysis.materials-purchase-entry.card-steps": 2,
+        "bar-variance-analysis.materials-purchase-entry.card-steps": 3,
         "bar-variance-analysis.materials-purchase-entry.card-matters": 2,
         "bar-variance-analysis.materials-purchase-entry.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.labor-variances.card-steps.v2",
+          "id": "bar-variance-analysis.labor-variances.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the rate variance on the hours worked.** 2,100 × ($19 - $20) = -$2,100, or **$2,100 F**. The lower rate was paid for every hour.\n2. **Find the extra hours.** 2,100 worked - 2,000 allowed = 100 hours.\n3. **Value them at the standard rate.** 100 × $20 = **$2,000 U**.\n4. **Check the total.** Actual payroll is 2,100 × $19 = $39,900. Standard cost is 2,000 × $20 = $40,000. Payroll is $100 lower, and $2,100 F less $2,000 U is $100 F.\n\nThe usual mistakes swap the pairs. Using the 2,000 hours allowed for the rate variance gives 2,000 × $1 = $2,000 F. Pricing the extra hours at the actual $19 gives 100 × $19 = $1,900 U. Either one alone makes the check in step 4 fail by $100, and both may be among the exam's answer choices.",
+          "text": "1. **Find the rate variance on the hours worked.** 2,100 × ($19 - $20) = -$2,100, or **$2,100 F**. The lower rate was paid for every hour.\n2. **Find the extra hours.** 2,100 worked - 2,000 allowed = 100 hours.\n3. **Value them at the standard rate.** 100 × $20 = **$2,000 U**.\n4. **Check the total.** Actual payroll is 2,100 × $19 = $39,900. Standard cost is 2,000 × $20 = $40,000. Payroll is $100 lower, and $2,100 F less $2,000 U is $100 F.\n\nThe mistakes to watch for swap the pairs. Using the 2,000 hours allowed for the rate variance gives 2,000 × $1 = $2,000 F. Pricing the extra hours at the actual $19 gives 100 × $19 = $1,900 U. Either one alone makes the check in step 4 fail by $100, and both may be among the exam's answer choices.",
           "followups": [
             "What if the crew had taken 1,950 hours?",
             "What if overtime had raised the actual rate to $21?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-variance-analysis.labor-variances.card-plain": 1,
-        "bar-variance-analysis.labor-variances.card-steps": 2,
+        "bar-variance-analysis.labor-variances.card-steps": 3,
         "bar-variance-analysis.labor-variances.card-matters": 2,
         "bar-variance-analysis.labor-variances.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.solving-for-actual-hours.card-steps.v2",
+          "id": "bar-variance-analysis.solving-for-actual-hours.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the variance into hours.** It is priced at the standard rate: $1,500 ÷ $15 = 100 hours.\n2. **Use the direction.** Favorable means that the crew took less time than allowed, so subtract: 3,000 - 100 = **2,900 hours**.\n3. **Check by running the formula forward.** (2,900 - 3,000) × $15 = -$1,500. A negative cost variance is favorable, which matches.\n\nYou can also set it up as an equation, with AH for actual hours: (AH - 3,000) × $15 = -$1,500. Entering the favorable variance as a negative number makes the direction take care of itself, and AH comes out at 2,900.\n\nThe usual mistake is to add the 100 hours, because \"favorable\" sounds like more. That gives 3,100 hours, which would be a variance of 100 × $15 = $1,500 **unfavorable**. For anything the company pays for, favorable means that it used less.",
+          "text": "1. **Turn the variance into hours.** It is priced at the standard rate: $1,500 ÷ $15 = 100 hours.\n2. **Use the direction.** Favorable means that the crew took less time than allowed, so subtract: 3,000 - 100 = **2,900 hours**.\n3. **Check by running the formula forward.** (2,900 - 3,000) × $15 = -$1,500. A negative cost variance is favorable, which matches.\n\nYou can also set it up as an equation, with AH for actual hours: (AH - 3,000) × $15 = -$1,500. Entering the favorable variance as a negative number makes the direction take care of itself, and AH comes out at 2,900.\n\nAn easy mistake is to add the 100 hours, because \"favorable\" sounds like more. That gives 3,100 hours, which would be a variance of 100 × $15 = $1,500 **unfavorable**. For anything the company pays for, favorable means that it used less.",
           "followups": [
             "What if the variance were $1,500 unfavorable?",
             "What if the standard rate were $20?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-variance-analysis.solving-for-actual-hours.card-plain": 1,
-        "bar-variance-analysis.solving-for-actual-hours.card-steps": 2,
+        "bar-variance-analysis.solving-for-actual-hours.card-steps": 3,
         "bar-variance-analysis.solving-for-actual-hours.card-matters": 2,
         "bar-variance-analysis.solving-for-actual-hours.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.labor-entry.card-steps.v2",
+          "id": "bar-variance-analysis.labor-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Charge Work in Process at standard.** 1,000 hours allowed × $20 = $20,000, a debit.\n2. **Record the payroll at actual.** 950 × $22 = $20,900, a credit to Wages Payable.\n3. **Find the rate variance.** 950 × ($22 - $20) = $1,900 U, a debit.\n4. **Find the efficiency variance.** (950 - 1,000) × $20 = -$1,000, or $1,000 F, a credit.\n\n```journal\nDr. Work in Process[a] 20,000\nDr. Labor Rate Variance[var] 1,900\nCr. Labor Efficiency Variance[var] 1,000\nCr. Wages Payable[l] 20,900\n```\n\n5. **Check the balance.** Debits are $20,000 + $1,900 = $21,900. Credits are $1,000 + $20,900 = $21,900.\n\nThe usual mistake is to charge Work in Process for the 950 hours worked: 950 × $20 = $19,000. The entry still balances if the efficiency variance is left out, so the error is easy to miss. The product would then carry less labor just because this crew was quick.",
+          "text": "1. **Charge Work in Process at standard.** 1,000 hours allowed × $20 = $20,000, a debit.\n2. **Record the payroll at actual.** 950 × $22 = $20,900, a credit to Wages Payable.\n3. **Find the rate variance.** 950 × ($22 - $20) = $1,900 U, a debit.\n4. **Find the efficiency variance.** (950 - 1,000) × $20 = -$1,000, or $1,000 F, a credit.\n\n```journal\nDr. Work in Process[a] 20,000\nDr. Labor Rate Variance[var] 1,900\nCr. Labor Efficiency Variance[var] 1,000\nCr. Wages Payable[l] 20,900\n```\n\n5. **Check the balance.** Debits are $20,000 + $1,900 = $21,900. Credits are $1,000 + $20,900 = $21,900.\n\nAn easy mistake is to charge Work in Process for the 950 hours worked: 950 × $20 = $19,000. The entry still balances if the efficiency variance is left out, so the error is easy to miss. The product would then carry less labor just because this crew was quick.",
           "followups": [
             "What if the crew had taken 1,050 hours?",
             "What if the actual rate had been $19?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-variance-analysis.labor-entry.card-plain": 1,
-        "bar-variance-analysis.labor-entry.card-steps": 2,
+        "bar-variance-analysis.labor-entry.card-steps": 3,
         "bar-variance-analysis.labor-entry.card-matters": 2,
         "bar-variance-analysis.labor-entry.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.variable-overhead-variances.card-steps.v2",
+          "id": "bar-variance-analysis.variable-overhead-variances.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the hours worked should have cost.** 2,000 × $5 = $10,000. This figure separates the two variances.\n2. **Find the spending variance.** $10,400 - $10,000 = **$400 U**. More was spent than 2,000 hours justify.\n3. **Find the efficiency variance.** (2,000 - 1,900) × $5 = **$500 U**. The work took 100 hours too many.\n4. **Check the total.** The output allowed 1,900 × $5 = $9,500, and $10,400 - $9,500 = $900, which is $400 + $500.\n\nThe usual mistake is to compare actual overhead with the hours allowed in step 2: $10,400 - $9,500 = $900. That reports the whole difference as spending and then counts the 100 extra hours again in step 3, for a total of $1,400. Spending is judged against the hours **worked**. Only the efficiency variance uses the hours **allowed**.",
+          "text": "1. **Find what the hours worked should have cost.** 2,000 × $5 = $10,000. This figure separates the two variances.\n2. **Find the spending variance.** $10,400 - $10,000 = **$400 U**. More was spent than 2,000 hours justify.\n3. **Find the efficiency variance.** (2,000 - 1,900) × $5 = **$500 U**. The work took 100 hours too many.\n4. **Check the total.** The output allowed 1,900 × $5 = $9,500, and $10,400 - $9,500 = $900, which is $400 + $500.\n\nAn easy mistake is to compare actual overhead with the hours allowed in step 2: $10,400 - $9,500 = $900. That reports the whole difference as spending and then counts the 100 extra hours again in step 3, for a total of $1,400. Spending is judged against the hours **worked**. Only the efficiency variance uses the hours **allowed**.",
           "followups": [
             "What if actual overhead had been $9,800?",
             "What if the crew had worked 1,850 hours?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-variance-analysis.variable-overhead-variances.card-plain": 1,
-        "bar-variance-analysis.variable-overhead-variances.card-steps": 2,
+        "bar-variance-analysis.variable-overhead-variances.card-steps": 3,
         "bar-variance-analysis.variable-overhead-variances.card-matters": 2,
         "bar-variance-analysis.variable-overhead-variances.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.fixed-overhead-variances.card-steps.v2",
+          "id": "bar-variance-analysis.fixed-overhead-variances.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the fixed overhead rate.** Budget ÷ denominator hours: $48,000 ÷ 4,000 = $12 an hour.\n2. **Find the spending variance.** $47,000 - $48,000 = -$1,000, or **$1,000 F**. Less was spent than budgeted.\n3. **Find the overhead applied.** Use the hours allowed for actual output: 3,500 × $12 = $42,000.\n4. **Find the volume variance.** Budget less applied: $48,000 - $42,000 = **$6,000 U**. The short way gives the same: (4,000 - 3,500) × $12.\n5. **Check the total.** Underapplied overhead is actual less applied: $47,000 - $42,000 = $5,000, which is $6,000 U less $1,000 F.\n\nThe usual mistake is to use actual overhead in step 4: $47,000 - $42,000 = $5,000. That is the total underapplied amount, not the volume variance. The $1,000 saving has slipped into it. If you see both $5,000 and $6,000 among the choices, this is the reason.",
+          "text": "1. **Set the fixed overhead rate.** Budget ÷ denominator hours: $48,000 ÷ 4,000 = $12 an hour.\n2. **Find the spending variance.** $47,000 - $48,000 = -$1,000, or **$1,000 F**. Less was spent than budgeted.\n3. **Find the overhead applied.** Use the hours allowed for actual output: 3,500 × $12 = $42,000.\n4. **Find the volume variance.** Budget less applied: $48,000 - $42,000 = **$6,000 U**. The short way gives the same: (4,000 - 3,500) × $12.\n5. **Check the total.** Underapplied overhead is actual less applied: $47,000 - $42,000 = $5,000, which is $6,000 U less $1,000 F.\n\nAn easy mistake is to use actual overhead in step 4: $47,000 - $42,000 = $5,000. That is the total underapplied amount, not the volume variance. The $1,000 saving has slipped into it. If you see both $5,000 and $6,000 among the choices, this is the reason.",
           "followups": [
             "What if output had allowed 4,200 hours?",
             "What if the denominator had been 4,800 hours?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-variance-analysis.fixed-overhead-variances.card-plain": 1,
-        "bar-variance-analysis.fixed-overhead-variances.card-steps": 2,
+        "bar-variance-analysis.fixed-overhead-variances.card-steps": 3,
         "bar-variance-analysis.fixed-overhead-variances.card-matters": 2,
         "bar-variance-analysis.fixed-overhead-variances.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.two-way-budget-variance.card-steps.v2",
+          "id": "bar-variance-analysis.two-way-budget-variance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find variable overhead for the hours allowed.** 4,500 × $4 = $18,000. Allowed hours are used because this variance must include any inefficiency.\n2. **Add budgeted fixed overhead.** $30,000 + $18,000 = $48,000. This is the flexible budget for the actual output.\n3. **Compare with actual overhead.** $50,000 - $48,000 = **$2,000 U**.\n4. **Check against the three-way parts.** Spending is $50,000 - ($30,000 + 4,700 × $4) = $1,200 U. Efficiency is (4,700 - 4,500) × $4 = $800 U. Together they are $2,000.\n\nThe usual mistake is to use the 4,700 hours worked and stop at $1,200. That is the correct **three-way** spending variance, so the arithmetic looks fine, but it leaves out the $800 for the 200 extra hours. When a question gives both sets of hours, the word \"two-way\" or \"controllable\" tells you to use the hours allowed.",
+          "text": "1. **Find variable overhead for the hours allowed.** 4,500 × $4 = $18,000. Allowed hours are used because this variance must include any inefficiency.\n2. **Add budgeted fixed overhead.** $30,000 + $18,000 = $48,000. This is the flexible budget for the actual output.\n3. **Compare with actual overhead.** $50,000 - $48,000 = **$2,000 U**.\n4. **Check against the three-way parts.** Spending is $50,000 - ($30,000 + 4,700 × $4) = $1,200 U. Efficiency is (4,700 - 4,500) × $4 = $800 U. Together they are $2,000.\n\nAn easy mistake is to use the 4,700 hours worked and stop at $1,200. That is the correct **three-way** spending variance, so the arithmetic looks fine, but it leaves out the $800 for the 200 extra hours. When a question gives both sets of hours, the word \"two-way\" or \"controllable\" tells you to use the hours allowed.",
           "followups": [
             "What if only 4,400 hours had been worked?",
             "What if actual overhead had been $47,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-variance-analysis.two-way-budget-variance.card-plain": 1,
-        "bar-variance-analysis.two-way-budget-variance.card-steps": 2,
+        "bar-variance-analysis.two-way-budget-variance.card-steps": 3,
         "bar-variance-analysis.two-way-budget-variance.card-matters": 2,
         "bar-variance-analysis.two-way-budget-variance.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.prorated-variance-income-effect.card-steps.v2",
+          "id": "bar-variance-analysis.prorated-variance-income-effect.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide the treatment.** The variance is material, so it is prorated by the standard labor cost in each account.\n2. **Find the share for units sold.** 70% × $50,000 = **$35,000**. It increases cost of goods sold and reduces income.\n3. **Find what stays in inventory.** Work in process gets 10% × $50,000 = $5,000. Finished goods gets 20% × $50,000 = $10,000. Together they hold $15,000.\n4. **Check the total.** $35,000 + $5,000 + $10,000 = $50,000.\n\nThe usual mistake is to answer $50,000. That is the effect if the variance is **immaterial** and closed entirely to cost of goods sold. Another is to leave out work in process because its units are not finished: $50,000 × 70/90 = about $38,889. Unfinished units used some of the extra hours too, so they take their share.",
+          "text": "1. **Decide the treatment.** The variance is material, so it is prorated by the standard labor cost in each account.\n2. **Find the share for units sold.** 70% × $50,000 = **$35,000**. It increases cost of goods sold and reduces income.\n3. **Find what stays in inventory.** Work in process gets 10% × $50,000 = $5,000. Finished goods gets 20% × $50,000 = $10,000. Together they hold $15,000.\n4. **Check the total.** $35,000 + $5,000 + $10,000 = $50,000.\n\nAn easy mistake is to answer $50,000. That is the effect if the variance is **immaterial** and closed entirely to cost of goods sold. Another is to leave out work in process because its units are not finished: $50,000 × 70/90 = about $38,889. Unfinished units used some of the extra hours too, so they take their share.",
           "followups": [
             "What if the variance were $50,000 favorable?",
             "What if 90% of the labor were in cost of goods sold?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-variance-analysis.prorated-variance-income-effect.card-plain": 1,
-        "bar-variance-analysis.prorated-variance-income-effect.card-steps": 2,
+        "bar-variance-analysis.prorated-variance-income-effect.card-steps": 3,
         "bar-variance-analysis.prorated-variance-income-effect.card-matters": 2,
         "bar-variance-analysis.prorated-variance-income-effect.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.rate-variance-from-payroll.card-steps.v2",
+          "id": "bar-variance-analysis.rate-variance-from-payroll.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Cost the actual hours at the standard rate.** 3,900 × $20 = $78,000. This is what the hours worked should have cost.\n2. **Subtract it from actual payroll.** $79,950 - $78,000 = **$1,950 U**. More was paid, so it is unfavorable.\n3. **Check with the actual rate.** $79,950 ÷ 3,900 = $20.50, which is $0.50 above standard, and 3,900 × $0.50 = $1,950.\n\nThe usual mistake is to use the 4,000 hours allowed: 4,000 × $20 = $80,000, and $79,950 - $80,000 = -$50. That looks like $50 F, the opposite direction. It is the **total** labor variance, in which $1,950 U for the rate is hidden by $2,000 F for finishing 100 hours early. The rate variance always uses the hours worked, because those are the hours that were paid.",
+          "text": "1. **Cost the actual hours at the standard rate.** 3,900 × $20 = $78,000. This is what the hours worked should have cost.\n2. **Subtract it from actual payroll.** $79,950 - $78,000 = **$1,950 U**. More was paid, so it is unfavorable.\n3. **Check with the actual rate.** $79,950 ÷ 3,900 = $20.50, which is $0.50 above standard, and 3,900 × $0.50 = $1,950.\n\nAn easy mistake is to use the 4,000 hours allowed: 4,000 × $20 = $80,000, and $79,950 - $80,000 = -$50. That looks like $50 F, the opposite direction. It is the **total** labor variance, in which $1,950 U for the rate is hidden by $2,000 F for finishing 100 hours early. The rate variance always uses the hours worked, because those are the hours that were paid.",
           "followups": [
             "What if payroll had been $77,000 for the same hours?",
             "What if 4,050 hours had been worked for this payroll?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-variance-analysis.rate-variance-from-payroll.card-plain": 1,
-        "bar-variance-analysis.rate-variance-from-payroll.card-steps": 2,
+        "bar-variance-analysis.rate-variance-from-payroll.card-steps": 3,
         "bar-variance-analysis.rate-variance-from-payroll.card-matters": 2,
         "bar-variance-analysis.rate-variance-from-payroll.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-variance-analysis.underapplied-fixed-overhead.card-steps.v2",
+          "id": "bar-variance-analysis.underapplied-fixed-overhead.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the rate.** Budget ÷ denominator hours: $60,000 ÷ 12,000 = $5 an hour.\n2. **Find the amount applied.** Hours allowed × rate: 11,000 × $5 = $55,000. The output earns this amount however many hours the crew really worked.\n3. **Find the shortfall.** $61,200 - $55,000 = **$6,200 underapplied**.\n4. **Explain the part from spending.** $61,200 - $60,000 = $1,200 U.\n5. **Explain the part from volume.** (12,000 - 11,000) × $5 = $5,000 U.\n6. **Check.** $1,200 + $5,000 = $6,200.\n\nThe usual mistake is to set the rate with actual cost: $61,200 ÷ 12,000 = $5.10. That applies 11,000 × $5.10 = $56,100 and shows a shortfall of only $5,100. The spending variance has disappeared into the rate. The rate is fixed before the period begins, so it can only use budgeted figures.",
+          "text": "1. **Set the rate.** Budget ÷ denominator hours: $60,000 ÷ 12,000 = $5 an hour.\n2. **Find the amount applied.** Hours allowed × rate: 11,000 × $5 = $55,000. The output earns this amount however many hours the crew really worked.\n3. **Find the shortfall.** $61,200 - $55,000 = **$6,200 underapplied**.\n4. **Explain the part from spending.** $61,200 - $60,000 = $1,200 U.\n5. **Explain the part from volume.** (12,000 - 11,000) × $5 = $5,000 U.\n6. **Check.** $1,200 + $5,000 = $6,200.\n\nAn easy mistake is to set the rate with actual cost: $61,200 ÷ 12,000 = $5.10. That applies 11,000 × $5.10 = $56,100 and shows a shortfall of only $5,100. The spending variance has disappeared into the rate. The rate is fixed before the period begins, so it can only use budgeted figures.",
           "followups": [
             "What if spending had been $1,200 under budget?",
             "What if the output had allowed 13,000 hours?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-variance-analysis.underapplied-fixed-overhead.card-plain": 1,
-        "bar-variance-analysis.underapplied-fixed-overhead.card-steps": 2,
+        "bar-variance-analysis.underapplied-fixed-overhead.card-steps": 3,
         "bar-variance-analysis.underapplied-fixed-overhead.card-matters": 2,
         "bar-variance-analysis.underapplied-fixed-overhead.card-detail": 1
       }

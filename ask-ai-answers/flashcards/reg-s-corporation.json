@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.counting-shareholders.card-steps.v2",
+          "id": "reg-s-corporation.counting-shareholders.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the individuals.** The 70 are unrelated, so no family rule combines any of them. That is **70**.\n2. **Count the QSST.** The law treats its one income beneficiary as the shareholder, so the trust adds **1**.\n3. **Look inside the ESBT.** Each person who could receive a distribution now counts, whether or not the trustee ever pays that person. There are five, so it adds **5**. This assumes that they are not members of one family.\n4. **Add the parts.** 70 + 1 + 5 = **76**.\n5. **Compare with the limit.** 100 - 76 = 24, so there is room for 24 more shareholders.\n\nThe usual mistake is to count the ESBT as one shareholder because the trust itself pays the tax. That gives 70 + 1 + 1 = 72. The answer here would still be under the limit, but the same mistake in a corporation with 98 other owners would hide a lost election.",
+          "text": "1. **Count the individuals.** The 70 are unrelated, so no family rule combines any of them. That is **70**.\n2. **Count the QSST.** The law treats its one income beneficiary as the shareholder, so the trust adds **1**.\n3. **Look inside the ESBT.** Each person who could receive a distribution now counts, whether or not the trustee ever pays that person. There are five, so it adds **5**. This assumes that they are not members of one family.\n4. **Add the parts.** 70 + 1 + 5 = **76**.\n5. **Compare with the limit.** 100 - 76 = 24, so there is room for 24 more shareholders.\n\nAn easy mistake is to count the ESBT as one shareholder because the trust itself pays the tax. That gives 70 + 1 + 1 = 72. The answer here would still be under the limit, but the same mistake in a corporation with 98 other owners would hide a lost election.",
           "followups": [
             "What if three of the five beneficiaries were siblings?",
             "What if two of the 70 individuals were married?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-s-corporation.counting-shareholders.card-plain": 1,
-        "reg-s-corporation.counting-shareholders.card-steps": 2,
+        "reg-s-corporation.counting-shareholders.card-steps": 3,
         "reg-s-corporation.counting-shareholders.card-matters": 3,
         "reg-s-corporation.counting-shareholders.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.s-corporation-ordinary-income.card-steps.v2",
+          "id": "reg-s-corporation.s-corporation-ordinary-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the items.** Sales, cost of goods sold, and wages have the same effect for every shareholder, so they belong in the computation. The dividends and the donation do not.\n2. **Find gross profit.** $600,000 - $250,000 = $350,000.\n3. **Subtract the wages.** Pay to employees, including shareholders who work there, is an ordinary cost of the business: $350,000 - $150,000 = **$200,000**.\n4. **Report the other two separately.** The $8,000 of dividends and the $5,000 donation go on their own lines of Schedule K-1. The dividends may be taxed at a lower rate, and the donation is subject to each shareholder's own limit.\n\nThe most common mistake is to put everything into one figure: $200,000 + $8,000 - $5,000 = $203,000. That is close to the corporation's total result for the year, but it is not ordinary business income. A second trap is to deduct only the donation, because a business paid it, which gives $195,000.",
+          "text": "1. **Sort the items.** Sales, cost of goods sold, and wages have the same effect for every shareholder, so they belong in the computation. The dividends and the donation do not.\n2. **Find gross profit.** $600,000 - $250,000 = $350,000.\n3. **Subtract the wages.** Pay to employees, including shareholders who work there, is an ordinary cost of the business: $350,000 - $150,000 = **$200,000**.\n4. **Report the other two separately.** The $8,000 of dividends and the $5,000 donation go on their own lines of Schedule K-1. The dividends may be taxed at a lower rate, and the donation is subject to each shareholder's own limit.\n\nAn easy mistake is to put everything into one figure: $200,000 + $8,000 - $5,000 = $203,000. That is close to the corporation's total result for the year, but it is not ordinary business income. A second trap is to deduct only the donation, because a business paid it, which gives $195,000.",
           "followups": [
             "How would two equal shareholders report these amounts?",
             "Where would a long-term capital gain go?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "reg-s-corporation.s-corporation-ordinary-income.card-plain": 1,
-        "reg-s-corporation.s-corporation-ordinary-income.card-steps": 2,
+        "reg-s-corporation.s-corporation-ordinary-income.card-steps": 3,
         "reg-s-corporation.s-corporation-ordinary-income.card-matters": 2,
         "reg-s-corporation.s-corporation-ordinary-income.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.aaa-computation.card-steps.v2",
+          "id": "reg-s-corporation.aaa-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** $20,000 of taxed profit was still in the company.\n2. **Add the income taxed to the shareholders this year.** $20,000 + $50,000 = $70,000.\n3. **Skip the exempt interest.** The $4,000 was never taxed to the shareholders, so it has no place in this account.\n4. **Subtract the fine.** It is not deductible, but the money has left: $70,000 - $3,000 = $67,000.\n5. **Subtract the distribution.** The year is profitable, so the distribution is measured after the income is added. AAA of $67,000 covers all $40,000: $67,000 - $40,000 = **$27,000**.\n\nThe most common mistake is to add the $4,000 of exempt interest, which gives $31,000. That treatment is right for stock basis, not for AAA. The next most common is to leave out the fine because it is not deductible, which gives $30,000. An expense does not have to be deductible to reduce the account.",
+          "text": "1. **Start with the opening balance.** $20,000 of taxed profit was still in the company.\n2. **Add the income taxed to the shareholders this year.** $20,000 + $50,000 = $70,000.\n3. **Skip the exempt interest.** The $4,000 was never taxed to the shareholders, so it has no place in this account.\n4. **Subtract the fine.** It is not deductible, but the money has left: $70,000 - $3,000 = $67,000.\n5. **Subtract the distribution.** The year is profitable, so the distribution is measured after the income is added. AAA of $67,000 covers all $40,000: $67,000 - $40,000 = **$27,000**.\n\nAn easy mistake is to add the $4,000 of exempt interest, which gives $31,000. That treatment is right for stock basis, not for AAA. Another is to leave out the fine because it is not deductible, which gives $30,000. An expense does not have to be deductible to reduce the account.",
           "followups": [
             "How much would stock basis change from the same items?",
             "What if the distribution had been $80,000?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "reg-s-corporation.aaa-computation.card-plain": 1,
-        "reg-s-corporation.aaa-computation.card-steps": 2,
+        "reg-s-corporation.aaa-computation.card-steps": 3,
         "reg-s-corporation.aaa-computation.card-matters": 3,
         "reg-s-corporation.aaa-computation.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.aaa-in-a-loss-year.card-steps.v2",
+          "id": "reg-s-corporation.aaa-in-a-loss-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether the year has a net negative adjustment.** The loss is $45,000, and there is no income to offset it, so the adjustment is $45,000. That means the distribution goes first.\n2. **Measure the distribution against AAA before the loss.** $30,000 of AAA covers all **$25,000**: $30,000 - $25,000 = $5,000.\n3. **Subtract the loss.** $5,000 - $45,000 = **($40,000)**. Losses may take the account below zero.\n\nThe most common mistake is to take the loss first: $30,000 - $45,000 = ($15,000). AAA then seems to have nothing left, so none of the $25,000 appears to come from it, and ending AAA is reported as ($15,000) instead of ($40,000). If the corporation has old E&P of at least $25,000, that would wrongly turn the whole distribution into a dividend.",
+          "text": "1. **Decide whether the year has a net negative adjustment.** The loss is $45,000, and there is no income to offset it, so the adjustment is $45,000. That means the distribution goes first.\n2. **Measure the distribution against AAA before the loss.** $30,000 of AAA covers all **$25,000**: $30,000 - $25,000 = $5,000.\n3. **Subtract the loss.** $5,000 - $45,000 = **($40,000)**. Losses may take the account below zero.\n\nAn easy mistake is to take the loss first: $30,000 - $45,000 = ($15,000). AAA then seems to have nothing left, so none of the $25,000 appears to come from it, and ending AAA is reported as ($15,000) instead of ($40,000). If the corporation has old E&P of at least $25,000, that would wrongly turn the whole distribution into a dividend.",
           "followups": [
             "What if the distribution had been $35,000?",
             "What if the year also had $20,000 of income?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "reg-s-corporation.aaa-in-a-loss-year.card-plain": 1,
-        "reg-s-corporation.aaa-in-a-loss-year.card-steps": 2,
+        "reg-s-corporation.aaa-in-a-loss-year.card-steps": 3,
         "reg-s-corporation.aaa-in-a-loss-year.card-matters": 2,
         "reg-s-corporation.aaa-in-a-loss-year.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.distribution-without-ep.card-steps.v2",
+          "id": "reg-s-corporation.distribution-without-ep.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check for accumulated E&P.** There is none, so no part of the payment can be a dividend, and AAA can be ignored. Stock basis is the only figure needed.\n2. **Apply the distribution to stock basis.** Basis covers the first **$35,000**, which is a tax-free return of the owner's investment.\n3. **Update basis.** $35,000 - $35,000 = $0. Basis stops there.\n4. **Tax the rest.** $50,000 - $35,000 = **$15,000 of capital gain**.\n5. **Check the total.** $35,000 + $15,000 = $50,000, so the whole payment is accounted for.\n\nThe most common mistake is to let basis go negative, to ($15,000), and report no gain at all. Stock basis never falls below zero, so whatever does not fit is taxed in the year of the distribution. A second mistake is to call all $50,000 a dividend, as it might be in a C corporation with enough E&P.",
+          "text": "1. **Check for accumulated E&P.** There is none, so no part of the payment can be a dividend, and AAA can be ignored. Stock basis is the only figure needed.\n2. **Apply the distribution to stock basis.** Basis covers the first **$35,000**, which is a tax-free return of the owner's investment.\n3. **Update basis.** $35,000 - $35,000 = $0. Basis stops there.\n4. **Tax the rest.** $50,000 - $35,000 = **$15,000 of capital gain**.\n5. **Check the total.** $35,000 + $15,000 = $50,000, so the whole payment is accounted for.\n\nAn easy mistake is to let basis go negative, to ($15,000), and report no gain at all. Stock basis never falls below zero, so whatever does not fit is taxed in the year of the distribution. A second mistake is to call all $50,000 a dividend, as it might be in a C corporation with enough E&P.",
           "followups": [
             "What if the corporation also earned $20,000 this year?",
             "What if the corporation had $10,000 of E&P?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-s-corporation.distribution-without-ep.card-plain": 1,
-        "reg-s-corporation.distribution-without-ep.card-steps": 2,
+        "reg-s-corporation.distribution-without-ep.card-steps": 3,
         "reg-s-corporation.distribution-without-ep.card-matters": 2,
         "reg-s-corporation.distribution-without-ep.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.distribution-computation-with-ep.card-steps.v2",
+          "id": "reg-s-corporation.distribution-computation-with-ep.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **AAA, $30,000.** Tax free, and it reduces basis: $45,000 - $30,000 = $15,000. Left to place: $70,000 - $30,000 = $40,000.\n2. **E&P, $20,000.** A **dividend**. Basis stays at $15,000. Left to place: $40,000 - $20,000 = $20,000.\n3. **Remaining basis, $15,000.** A tax-free return of capital, which takes basis to $0. Left to place: $20,000 - $15,000 = $5,000.\n4. **The rest, $5,000.** Nothing is left to absorb it, so it is a **capital gain**.\n\nThe owner's income is $20,000 + $5,000 = **$25,000**, in two kinds.\n\nThe most common mistake is to reduce basis by the dividend in step 2. Basis would then be $0 before step 3, and the whole remaining $20,000 would look like a capital gain. Total income would be $40,000, which taxes the owner on $15,000 of their own investment.",
+          "text": "1. **AAA, $30,000.** Tax free, and it reduces basis: $45,000 - $30,000 = $15,000. Left to place: $70,000 - $30,000 = $40,000.\n2. **E&P, $20,000.** A **dividend**. Basis stays at $15,000. Left to place: $40,000 - $20,000 = $20,000.\n3. **Remaining basis, $15,000.** A tax-free return of capital, which takes basis to $0. Left to place: $20,000 - $15,000 = $5,000.\n4. **The rest, $5,000.** Nothing is left to absorb it, so it is a **capital gain**.\n\nThe owner's income is $20,000 + $5,000 = **$25,000**, in two kinds.\n\nAn easy mistake is to reduce basis by the dividend in step 2. Basis would then be $0 before step 3, and the whole remaining $20,000 would look like a capital gain. Total income would be $40,000, which taxes the owner on $15,000 of their own investment.",
           "followups": [
             "How much gain would a $60,000 distribution produce?",
             "Do the layers change if two shareholders share the payment?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "reg-s-corporation.distribution-computation-with-ep.card-plain": 1,
-        "reg-s-corporation.distribution-computation-with-ep.card-steps": 2,
+        "reg-s-corporation.distribution-computation-with-ep.card-steps": 3,
         "reg-s-corporation.distribution-computation-with-ep.card-matters": 3,
         "reg-s-corporation.distribution-computation-with-ep.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "5adb63250740",
       "answers": [
         {
-          "id": "reg-s-corporation.stock-basis-order.card-detail.v1",
+          "id": "reg-s-corporation.stock-basis-order.card-detail.v2",
           "preset": "card-detail",
-          "text": "Stock basis is the owner's running investment in the company, measured in dollars that have already been taxed or were exempt. The order decides who gets first claim on it when there is not enough for everything.\n\n1. **Contributions and income come first.** Ordinary income, separately stated income, and tax-exempt income all add to basis. The year's profit is therefore available to support the same year's distributions.\n2. **Distributions come next.** They are tax free as long as basis lasts. Any excess over basis is a capital gain when the corporation has no old E&P.\n3. **Nondeductible expenses follow.** Penalties and the disallowed half of meals reduce basis, although nobody deducts them.\n4. **Losses and deductions come last.** They get whatever remains, and the excess is suspended.\n\nPutting losses last is the kinder order. If a distribution finds no basis, tax is due now. If a loss finds no basis, it only waits for a later year. So the law lets the distribution use basis first.\n\nTwo traps come up often. A charitable contribution is a deduction, so it belongs in step 4 with the losses and not in step 3 with the fines. And a dividend paid from E&P of C corporation years does not reduce stock basis, so it is not part of step 2.",
+          "text": "Stock basis is the owner's running investment in the company, measured in dollars that have already been taxed or were exempt. The order decides who gets first claim on it when there is not enough for everything.\n\n1. **Contributions and income come first.** Ordinary income, separately stated income, and tax-exempt income all add to basis. The year's profit is therefore available to support the same year's distributions.\n2. **Distributions come next.** They are tax free as long as basis lasts. Any excess over basis is a capital gain when the corporation has no old E&P.\n3. **Nondeductible expenses follow.** Penalties and the disallowed half of meals reduce basis, although nobody deducts them.\n4. **Losses and deductions come last.** They get whatever remains, and the excess is suspended.\n\nPutting losses last is the kinder order. If a distribution finds no basis, tax is due now. If a loss finds no basis, it only waits for a later year. So the law lets the distribution use basis first.\n\nWatch for two traps. A charitable contribution is a deduction, so it belongs in step 4 with the losses and not in step 3 with the fines. And a dividend paid from E&P of C corporation years does not reduce stock basis, so it is not part of step 2.",
           "followups": [
             "What happens to a loss that exceeds stock basis?",
             "Does the accumulated adjustments account follow the same order?",
@@ -1102,7 +1102,7 @@
         "reg-s-corporation.stock-basis-order.card-plain": 1,
         "reg-s-corporation.stock-basis-order.card-example": 2,
         "reg-s-corporation.stock-basis-order.card-matters": 2,
-        "reg-s-corporation.stock-basis-order.card-detail": 1
+        "reg-s-corporation.stock-basis-order.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.stock-basis-computation.card-steps.v2",
+          "id": "reg-s-corporation.stock-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the income items, exempt interest included.** They come first, so that this year's profit can support this year's distribution. $30,000 + $40,000 + $3,000 = $73,000.\n2. **Subtract the distribution.** $73,000 - $20,000 = $53,000. Basis covers it in full, so it is tax free and there is no gain.\n3. **Subtract the nondeductible fine.** $53,000 - $1,000 = **$52,000**.\n4. **Look for losses and deductions.** There are none, so nothing more comes off.\n\nAs a check, net the year's changes: $40,000 + $3,000 - $20,000 - $1,000 = $22,000, and $30,000 + $22,000 = $52,000.\n\nThe most common mistake is to leave out the exempt interest because it is not taxed, which gives $49,000. That is the rule for the accumulated adjustments account, not for basis. Leaving out the fine because it is not deductible gives $53,000, which is wrong too.",
+          "text": "1. **Add the income items, exempt interest included.** They come first, so that this year's profit can support this year's distribution. $30,000 + $40,000 + $3,000 = $73,000.\n2. **Subtract the distribution.** $73,000 - $20,000 = $53,000. Basis covers it in full, so it is tax free and there is no gain.\n3. **Subtract the nondeductible fine.** $53,000 - $1,000 = **$52,000**.\n4. **Look for losses and deductions.** There are none, so nothing more comes off.\n\nAs a check, net the year's changes: $40,000 + $3,000 - $20,000 - $1,000 = $22,000, and $30,000 + $22,000 = $52,000.\n\nAn easy mistake is to leave out the exempt interest because it is not taxed, which gives $49,000. That is the rule for the accumulated adjustments account, not for basis. Leaving out the fine because it is not deductible gives $53,000, which is wrong too.",
           "followups": [
             "What if the distribution had been $80,000?",
             "How would a $60,000 loss change the answer?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "reg-s-corporation.stock-basis-computation.card-plain": 1,
-        "reg-s-corporation.stock-basis-computation.card-steps": 2,
+        "reg-s-corporation.stock-basis-computation.card-steps": 3,
         "reg-s-corporation.stock-basis-computation.card-matters": 2,
         "reg-s-corporation.stock-basis-computation.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.stock-basis-loss-computation.card-steps.v2",
+          "id": "reg-s-corporation.stock-basis-loss-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with stock basis.** It is $20,000. There is no income to add this year.\n2. **Subtract the distribution first.** $20,000 - $15,000 = $5,000. Basis covers the distribution, so it is tax free.\n3. **Apply the loss to what remains.** Only **$5,000** of the $18,000 fits. Stock basis falls to $0.\n4. **Look for debt basis.** There is none, so nothing more can be absorbed.\n5. **Suspend the rest.** $18,000 - $5,000 = **$13,000** carries forward.\n\nThe most common mistake is to apply the loss first. That would allow the full $18,000 and leave $20,000 - $18,000 = $2,000 of basis for the distribution. The other $13,000 of the $15,000 would become a gain. So the wrong order overstates the deduction by $13,000 and creates $13,000 of capital gain that does not exist.",
+          "text": "1. **Start with stock basis.** It is $20,000. There is no income to add this year.\n2. **Subtract the distribution first.** $20,000 - $15,000 = $5,000. Basis covers the distribution, so it is tax free.\n3. **Apply the loss to what remains.** Only **$5,000** of the $18,000 fits. Stock basis falls to $0.\n4. **Look for debt basis.** There is none, so nothing more can be absorbed.\n5. **Suspend the rest.** $18,000 - $5,000 = **$13,000** carries forward.\n\nAn easy mistake is to apply the loss first. That would allow the full $18,000 and leave $20,000 - $18,000 = $2,000 of basis for the distribution. The other $13,000 of the $15,000 would become a gain. So the wrong order overstates the deduction by $13,000 and creates $13,000 of capital gain that does not exist.",
           "followups": [
             "What if next year brings $10,000 of income?",
             "What if the distribution had been $25,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "reg-s-corporation.stock-basis-loss-computation.card-plain": 1,
-        "reg-s-corporation.stock-basis-loss-computation.card-steps": 2,
+        "reg-s-corporation.stock-basis-loss-computation.card-steps": 3,
         "reg-s-corporation.stock-basis-loss-computation.card-matters": 2,
         "reg-s-corporation.stock-basis-loss-computation.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.payment-on-a-guarantee.card-steps.v2",
+          "id": "reg-s-corporation.payment-on-a-guarantee.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find debt basis at signing.** The corporation owes the bank $50,000 and owes the shareholder nothing. The guarantee is only a promise, so debt basis is $0.\n2. **Find what changed at payment.** The shareholder pays the bank $5,000 of their own money and takes the bank's place for that part of the debt. The corporation now owes the shareholder $5,000.\n3. **Record the new debt basis.** $0 + $5,000 = **$5,000**.\n4. **Look at what is left.** $50,000 - $5,000 = $45,000 is still owed to the bank. It adds nothing until the shareholder pays more.\n\nThe most common mistake is to count the full $50,000 from the day the guarantee is signed, because the shareholder is \"on the hook\" for it. That overstates debt basis by $45,000. The opposite mistake is to answer $0, by remembering that guarantees never create basis and forgetting that a payment has been made.",
+          "text": "1. **Find debt basis at signing.** The corporation owes the bank $50,000 and owes the shareholder nothing. The guarantee is only a promise, so debt basis is $0.\n2. **Find what changed at payment.** The shareholder pays the bank $5,000 of their own money and takes the bank's place for that part of the debt. The corporation now owes the shareholder $5,000.\n3. **Record the new debt basis.** $0 + $5,000 = **$5,000**.\n4. **Look at what is left.** $50,000 - $5,000 = $45,000 is still owed to the bank. It adds nothing until the shareholder pays more.\n\nAn easy mistake is to count the full $50,000 from the day the guarantee is signed, because the shareholder is \"on the hook\" for it. That overstates debt basis by $45,000. The opposite mistake is to answer $0, by remembering that guarantees never create basis and forgetting that a payment has been made.",
           "followups": [
             "How much loss could this debt basis absorb?",
             "What if the shareholder paid with borrowed money?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "reg-s-corporation.payment-on-a-guarantee.card-plain": 1,
-        "reg-s-corporation.payment-on-a-guarantee.card-steps": 2,
+        "reg-s-corporation.payment-on-a-guarantee.card-steps": 3,
         "reg-s-corporation.payment-on-a-guarantee.card-matters": 3,
         "reg-s-corporation.payment-on-a-guarantee.card-detail": 1
       }
@@ -1350,9 +1350,9 @@
       "hash": "699155516470",
       "answers": [
         {
-          "id": "reg-s-corporation.debt-basis-restoration.card-detail.v1",
+          "id": "reg-s-corporation.debt-basis-restoration.card-detail.v2",
           "preset": "card-detail",
-          "text": "Think of two buckets: the owner's stock and the owner's loan to the corporation. A loss drains the stock bucket first and the loan bucket only when the stock is empty. When profit returns, the loan bucket fills first, and only the overflow goes to stock.\n\n**Why losses hit stock first.** Stock is the owner's own stake, which takes the first loss in any business. A lender is supposed to be repaid ahead of owners, so the loan is touched last.\n\n**Why income restores the loan first.** The loan is expected to be paid back in full. If its basis stayed low after the company recovered, the owner would be taxed on receiving their own money.\n\n**The limits**\n\n- Neither basis falls below zero. A loss that exceeds both is suspended.\n- Debt basis is restored only up to the amount still owed. A $10,000 loan can never have $12,000 of basis.\n- If losses never reduced the loan, there is nothing to restore, and all of the income goes to stock.\n\n\"Net income\" means what is left for the year after its losses, expenses, and distributions. A year in which everything earned was paid out does not rebuild the loan.\n\nThe order down and the order up are reversed, and an exam question may test that. A wrong choice usually refills stock first, or splits the income between the two in proportion.",
+          "text": "Think of two buckets: the owner's stock and the owner's loan to the corporation. A loss drains the stock bucket first and the loan bucket only when the stock is empty. When profit returns, the loan bucket fills first, and only the overflow goes to stock.\n\n**Why losses hit stock first.** Stock is the owner's own stake, which takes the first loss in any business. A lender is supposed to be repaid ahead of owners, so the loan is touched last.\n\n**Why income restores the loan first.** The loan is expected to be paid back in full. If its basis stayed low after the company recovered, the owner would be taxed on receiving their own money.\n\n**The limits**\n\n- Neither basis falls below zero. A loss that exceeds both is suspended.\n- Debt basis is restored only up to the amount still owed. A $10,000 loan can never have $12,000 of basis.\n- If losses never reduced the loan, there is nothing to restore, and all of the income goes to stock.\n\n\"Net income\" means what is left for the year after its losses, expenses, and distributions. A year in which everything earned was paid out does not rebuild the loan.\n\nThe order down and the order up are reversed, and an exam question may test that. A wrong choice may refill stock first, or split the income between the two in proportion.",
           "followups": [
             "What if the loan is repaid before its basis recovers?",
             "Can debt basis make a distribution tax free?",
@@ -1390,7 +1390,7 @@
         "reg-s-corporation.debt-basis-restoration.card-plain": 1,
         "reg-s-corporation.debt-basis-restoration.card-example": 2,
         "reg-s-corporation.debt-basis-restoration.card-matters": 2,
-        "reg-s-corporation.debt-basis-restoration.card-detail": 1
+        "reg-s-corporation.debt-basis-restoration.card-detail": 2
       }
     },
     {
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.debt-basis-restoration-computation.card-steps.v2",
+          "id": "reg-s-corporation.debt-basis-restoration-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find how much of the loan's basis is missing.** The corporation owes $15,000, and basis is $5,000: $15,000 - $5,000 = $10,000. This is the most that can be restored.\n2. **Restore it from this year's income.** The $18,000 is more than enough, so debt basis is $5,000 + $10,000 = **$15,000**.\n3. **Find what is left.** $18,000 - $10,000 = $8,000.\n4. **Add it to stock basis.** $0 + $8,000 = **$8,000**.\n5. **Check the total.** The two together rose from $5,000 to $15,000 + $8,000 = $23,000, an increase of $18,000, which equals the income.\n\nThe most common mistake is to add all of the income to stock, which gives stock basis of $18,000 and leaves the loan at $5,000. The total is still $23,000, so the check in step 5 will not catch it. The other mistake is to add it all to the loan, which gives debt basis of $23,000 on a $15,000 loan.",
+          "text": "1. **Find how much of the loan's basis is missing.** The corporation owes $15,000, and basis is $5,000: $15,000 - $5,000 = $10,000. This is the most that can be restored.\n2. **Restore it from this year's income.** The $18,000 is more than enough, so debt basis is $5,000 + $10,000 = **$15,000**.\n3. **Find what is left.** $18,000 - $10,000 = $8,000.\n4. **Add it to stock basis.** $0 + $8,000 = **$8,000**.\n5. **Check the total.** The two together rose from $5,000 to $15,000 + $8,000 = $23,000, an increase of $18,000, which equals the income.\n\nAn easy mistake is to add all of the income to stock, which gives stock basis of $18,000 and leaves the loan at $5,000. The total is still $23,000, so the check in step 5 will not catch it. Another mistake is to add it all to the loan, which gives debt basis of $23,000 on a $15,000 loan.",
           "followups": [
             "What if income had been only $6,000?",
             "What would a $20,000 loss next year do?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "reg-s-corporation.debt-basis-restoration-computation.card-plain": 1,
-        "reg-s-corporation.debt-basis-restoration-computation.card-steps": 2,
+        "reg-s-corporation.debt-basis-restoration-computation.card-steps": 3,
         "reg-s-corporation.debt-basis-restoration-computation.card-matters": 2,
         "reg-s-corporation.debt-basis-restoration-computation.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.prorating-losses.card-steps.v2",
+          "id": "reg-s-corporation.prorating-losses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the losses.** $45,000 + $15,000 = $60,000. This is more than basis of $40,000, so a split is needed.\n2. **Find the fraction that basis supports.** $40,000 ÷ $60,000 = two-thirds.\n3. **Apply it to each loss.** Ordinary: $45,000 × 2/3 = **$30,000**. Capital: $15,000 × 2/3 = **$10,000**.\n4. **Check the total.** $30,000 + $10,000 = $40,000, exactly the basis available.\n5. **Suspend the rest, by type.** Ordinary: $45,000 - $30,000 = $15,000. Capital: $15,000 - $10,000 = $5,000.\n\nThe most common mistake is to give the ordinary loss first call on basis. That would allow $40,000 of ordinary loss and none of the capital loss, which is $10,000 too much ordinary deduction. The reverse mistake, taking the capital loss first, would allow $15,000 of capital loss and only $25,000 of ordinary loss.",
+          "text": "1. **Add up the losses.** $45,000 + $15,000 = $60,000. This is more than basis of $40,000, so a split is needed.\n2. **Find the fraction that basis supports.** $40,000 ÷ $60,000 = two-thirds.\n3. **Apply it to each loss.** Ordinary: $45,000 × 2/3 = **$30,000**. Capital: $15,000 × 2/3 = **$10,000**.\n4. **Check the total.** $30,000 + $10,000 = $40,000, exactly the basis available.\n5. **Suspend the rest, by type.** Ordinary: $45,000 - $30,000 = $15,000. Capital: $15,000 - $10,000 = $5,000.\n\nAn easy mistake is to give the ordinary loss first call on basis. That would allow $40,000 of ordinary loss and none of the capital loss, which is $10,000 too much ordinary deduction. The reverse mistake, taking the capital loss first, would allow $15,000 of capital loss and only $25,000 of ordinary loss.",
           "followups": [
             "What if the corporation had also paid a $4,000 fine?",
             "What if there were also a $20,000 donation?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "reg-s-corporation.prorating-losses.card-plain": 1,
-        "reg-s-corporation.prorating-losses.card-steps": 2,
+        "reg-s-corporation.prorating-losses.card-steps": 3,
         "reg-s-corporation.prorating-losses.card-matters": 2,
         "reg-s-corporation.prorating-losses.card-detail": 1
       }
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-s-corporation.shareholder-loan-repayment.card-steps.v2",
+          "id": "reg-s-corporation.shareholder-loan-repayment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain built into the loan.** Face amount less debt basis: $20,000 - $8,000 = $12,000.\n2. **Turn it into a fraction of the face amount.** $12,000 ÷ $20,000 = 60%. This is the share of every repaid dollar that is gain.\n3. **Apply it to the payment.** $5,000 × 60% = **$3,000**.\n4. **Decide the kind of gain.** There is a written note, so it is a **capital gain**.\n5. **Update the loan.** The other $5,000 - $3,000 = $2,000 is a return of basis. Debt basis is $8,000 - $2,000 = $6,000, and $15,000 is still owed.\n\nThe most common mistake is to report no gain because $5,000 is less than the $8,000 of basis. That treats basis as recovered first. Another is to turn the fraction upside down and use the 40% that is basis, which gives $2,000 of gain instead of $3,000.",
+          "text": "1. **Find the gain built into the loan.** Face amount less debt basis: $20,000 - $8,000 = $12,000.\n2. **Turn it into a fraction of the face amount.** $12,000 ÷ $20,000 = 60%. This is the share of every repaid dollar that is gain.\n3. **Apply it to the payment.** $5,000 × 60% = **$3,000**.\n4. **Decide the kind of gain.** There is a written note, so it is a **capital gain**.\n5. **Update the loan.** The other $5,000 - $3,000 = $2,000 is a return of basis. Debt basis is $8,000 - $2,000 = $6,000, and $15,000 is still owed.\n\nAn easy mistake is to report no gain because $5,000 is less than the $8,000 of basis. That treats basis as recovered first. Another is to turn the fraction upside down and use the 40% that is basis, which gives $2,000 of gain instead of $3,000.",
           "followups": [
             "What would the gain be if debt basis were zero?",
             "How much of the next $5,000 repayment is gain?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "reg-s-corporation.shareholder-loan-repayment.card-plain": 1,
-        "reg-s-corporation.shareholder-loan-repayment.card-steps": 2,
+        "reg-s-corporation.shareholder-loan-repayment.card-steps": 3,
         "reg-s-corporation.shareholder-loan-repayment.card-matters": 2,
         "reg-s-corporation.shareholder-loan-repayment.card-detail": 1
       }

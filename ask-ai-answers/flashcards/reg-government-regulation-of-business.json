@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.fica-rates.card-matters.v2",
+          "id": "reg-government-regulation-of-business.fica-rates.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two rates pay for two programs that nearly everyone will use, and the employer is the collector. An error in the setup of a payroll system repeats on every payday until someone finds it.\n\nSuppose Panda Industries has 20 executives, each earning $284,500 in 2026, and its system does not stop Social Security at $184,500.\n\n- **From each executive,** it withholds 6.2% × $100,000 = $6,200 too much. They are short of cash all year.\n- **From Panda itself,** it takes another $6,200 for each, which is $124,000 in total.\n\nPanda has to correct its quarterly returns to get the money back.\n\nThe reverse error is to stop Medicare at the wage base as well. Then 1.45% × $100,000 = $1,450 is missing from each side for each executive. Across 20 people and two halves, that is $58,000 of tax that Panda did not pay over. Panda has to explain it to the IRS and pay it, with penalties and interest.\n\nBoth errors show up only for high earners and only late in the year. A review that tests an average salary in March would find nothing wrong.",
+          "text": "The two rates pay for two programs that nearly everyone will use, and the employer is the collector. An error in the setup of a payroll system repeats on every payday until someone finds it.\n\nSuppose Panda Industries has 20 executives, each earning $284,500 in 2026, and its system does not stop Social Security at $184,500.\n\n- **From each executive,** it withholds 6.2% × $100,000 = $6,200 too much. Their paychecks are too small late in the year.\n- **From Panda itself,** it takes another $6,200 for each, which is $124,000 in total.\n\nPanda has to correct its quarterly returns to get the money back.\n\nThe reverse error is to stop Medicare at the wage base as well. Then 1.45% × $100,000 = $1,450 is missing from each side for each executive. Across 20 people and two halves, that is $58,000 of tax that Panda did not pay over. Panda has to explain it to the IRS and pay it, with penalties and interest.\n\nBoth errors show up only for high earners and only late in the year. A review that tests an average salary in March would find nothing wrong.",
           "followups": [
             "Which form does Panda use to report these taxes?",
             "What is the additional Medicare tax on high earners?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-government-regulation-of-business.fica-rates.card-plain": 1,
         "reg-government-regulation-of-business.fica-rates.card-example": 2,
-        "reg-government-regulation-of-business.fica-rates.card-matters": 2,
+        "reg-government-regulation-of-business.fica-rates.card-matters": 3,
         "reg-government-regulation-of-business.fica-rates.card-detail": 1
       }
     },
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.fica-high-earner.card-steps.v3",
+          "id": "reg-government-regulation-of-business.fica-high-earner.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Social Security, each side.** It stops at the wage base: 6.2% × $200,000 = $12,400.\n2. **Medicare, each side.** It has no cap: 1.45% × $300,000 = $4,350.\n3. **The employer's total.** $12,400 + $4,350 = **$16,750**.\n4. **The additional Medicare tax.** It is the employee's alone, on wages above $200,000: 0.9% × $100,000 = $900.\n5. **The employee's withholding.** $16,750 + $900 = **$17,650**.\n\nThe most common mistake is to ignore the wage base. Then Social Security is 6.2% × $300,000 = $18,600, and the employer's total comes to **$22,950**, which is $6,200 too high. The second is to give the employer the $900 as well, which makes both answers **$17,650**. The third is to apply the 0.9% to the whole salary. That gives $2,700, not $900.",
+          "text": "1. **Social Security, each side.** It stops at the wage base: 6.2% × $200,000 = $12,400.\n2. **Medicare, each side.** It has no cap: 1.45% × $300,000 = $4,350.\n3. **The employer's total.** $12,400 + $4,350 = **$16,750**.\n4. **The additional Medicare tax.** It is the employee's alone, on wages above $200,000: 0.9% × $100,000 = $900.\n5. **The employee's withholding.** $16,750 + $900 = **$17,650**.\n\nAn easy mistake is to ignore the wage base. Then Social Security is 6.2% × $300,000 = $18,600, and the employer's total comes to **$22,950**, which is $6,200 too high. The second is to give the employer the $900 as well, which makes both answers **$17,650**. The third is to apply the 0.9% to the whole salary. That gives $2,700, not $900.",
           "followups": [
             "What if the wage base were $184,500?",
             "How much FUTA does the employer owe on this salary?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.fica-high-earner.card-plain": 1,
-        "reg-government-regulation-of-business.fica-high-earner.card-steps": 3,
+        "reg-government-regulation-of-business.fica-high-earner.card-steps": 4,
         "reg-government-regulation-of-business.fica-high-earner.card-matters": 2,
         "reg-government-regulation-of-business.fica-high-earner.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.fica-wages-deferral.card-steps.v2",
+          "id": "reg-government-regulation-of-business.fica-wages-deferral.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove what neither tax counts.** The cafeteria plan premiums: $80,000 - $4,000 = **$76,000**. This is the FICA wage.\n2. **Remove what only income tax excuses.** The 401(k) deferral: $76,000 - $8,000 = **$68,000**. This is the wage for income tax withholding.\n3. **If the question asks for tax, use the first figure.** 7.65% × $76,000 = $5,814 withheld, and the employer matches $5,814. This assumes that $76,000 is below the wage base.\n\nThe difference between the two answers should equal the deferral: $76,000 - $68,000 = $8,000.\n\nThe most common mistake is to subtract the deferral for FICA too, which gives **$68,000** and withholding of $5,202, too low by $612. The opposite mistake is to leave the premiums in FICA wages, which gives **$80,000** and withholding of $6,120, too high by $306.",
+          "text": "1. **Remove what neither tax counts.** The cafeteria plan premiums: $80,000 - $4,000 = **$76,000**. This is the FICA wage.\n2. **Remove what only income tax excuses.** The 401(k) deferral: $76,000 - $8,000 = **$68,000**. This is the wage for income tax withholding.\n3. **If the question asks for tax, use the first figure.** 7.65% × $76,000 = $5,814 withheld, and the employer matches $5,814. This assumes that $76,000 is below the wage base.\n\nThe difference between the two answers should equal the deferral: $76,000 - $68,000 = $8,000.\n\nAn easy mistake is to subtract the deferral for FICA too, which gives **$68,000** and withholding of $5,202, too low by $612. The opposite mistake is to leave the premiums in FICA wages, which gives **$80,000** and withholding of $6,120, too high by $306.",
           "followups": [
             "What if the employer also matched $3,000 in the 401(k)?",
             "What if the employee stopped the 401(k) deferral?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.fica-wages-deferral.card-plain": 1,
-        "reg-government-regulation-of-business.fica-wages-deferral.card-steps": 2,
+        "reg-government-regulation-of-business.fica-wages-deferral.card-steps": 3,
         "reg-government-regulation-of-business.fica-wages-deferral.card-matters": 2,
         "reg-government-regulation-of-business.fica-wages-deferral.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.futa-computation.card-steps.v2",
+          "id": "reg-government-regulation-of-business.futa-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Apply the cap to each employee.** Eight earned more than $7,000: 8 × $7,000 = $56,000. Two earned less: 2 × $5,000 = $10,000.\n2. **Add the taxable wages.** $56,000 + $10,000 = $66,000.\n3. **Find the net rate.** 6.0% - 5.4% = 0.6%, because Koala gets the full state credit.\n4. **Compute the tax.** $66,000 × 0.6% = **$396**.\n5. **Say who pays.** Koala, all of it. Nothing comes out of anyone's pay.\n\nA check by person: 8 × $42 = $336, plus 2 × $30 = $60, makes $396.\n\nThe most common mistake is to count $7,000 for all ten, which gives $70,000 × 0.6% = **$420**. The next is to forget the credit and use 6.0%, which gives **$3,960**, ten times too much. The last is to split the tax with the employees the way FICA is split. That gives **$198** for Koala.",
+          "text": "1. **Apply the cap to each employee.** Eight earned more than $7,000: 8 × $7,000 = $56,000. Two earned less: 2 × $5,000 = $10,000.\n2. **Add the taxable wages.** $56,000 + $10,000 = $66,000.\n3. **Find the net rate.** 6.0% - 5.4% = 0.6%, because Koala gets the full state credit.\n4. **Compute the tax.** $66,000 × 0.6% = **$396**.\n5. **Say who pays.** Koala, all of it. Nothing comes out of anyone's pay.\n\nA check by person: 8 × $42 = $336, plus 2 × $30 = $60, makes $396.\n\nAn easy mistake is to count $7,000 for all ten, which gives $70,000 × 0.6% = **$420**. The next is to forget the credit and use 6.0%, which gives **$3,960**, ten times too much. The last is to split the tax with the employees the way FICA is split. That gives **$198** for Koala.",
           "followups": [
             "What if the two at $5,000 had each earned $9,000?",
             "What if Koala got only part of the state credit?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.futa-computation.card-plain": 1,
-        "reg-government-regulation-of-business.futa-computation.card-steps": 2,
+        "reg-government-regulation-of-business.futa-computation.card-steps": 3,
         "reg-government-regulation-of-business.futa-computation.card-matters": 2,
         "reg-government-regulation-of-business.futa-computation.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-steps.v2",
+          "id": "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Mark what was withheld from pay.** Income tax of $30,000 and the employees' FICA of $12,000.\n2. **Mark what the company owes itself.** Its matching FICA of $12,000 and FUTA of $500. Set these aside.\n3. **Add the trust fund taxes.** $30,000 + $12,000 = $42,000.\n4. **Apply 100%.** $42,000 × 100% = **$42,000**.\n\nThe company still owes $42,000 + $12,500 = $54,500 in tax. The penalty is a second route to the first $42,000, through a person.\n\nThe most common mistake is to include the employer's matching share, since it is the same type of tax and the same amount. That gives **$54,000**, or **$54,500** with FUTA. Another is to count only the income tax, **$30,000**, and forget that FICA has two halves. The half that came from the employees is trust money, and the half that came from the company is not.",
+          "text": "1. **Mark what was withheld from pay.** Income tax of $30,000 and the employees' FICA of $12,000.\n2. **Mark what the company owes itself.** Its matching FICA of $12,000 and FUTA of $500. Set these aside.\n3. **Add the trust fund taxes.** $30,000 + $12,000 = $42,000.\n4. **Apply 100%.** $42,000 × 100% = **$42,000**.\n\nThe company still owes $42,000 + $12,500 = $54,500 in tax. The penalty is a second route to the first $42,000, through a person.\n\nAn easy mistake is to include the employer's matching share, since it is the same type of tax and the same amount. That gives **$54,000**, or **$54,500** with FUTA. Another is to count only the income tax, **$30,000**, and forget that FICA has two halves. The half that came from the employees is trust money, and the half that came from the company is not.",
           "followups": [
             "What if the company had paid the $12,000 of employee FICA?",
             "What if only the employer's FICA were unpaid?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-plain": 1,
-        "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-steps": 2,
+        "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-steps": 3,
         "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-matters": 2,
         "reg-government-regulation-of-business.trust-fund-recovery-penalty.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.control-test-categories.card-example.v2",
+          "id": "reg-government-regulation-of-business.control-test-categories.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries hires Dana to repaint its warehouse for a flat $12,000. Dana chooses the days, brings sprayers and ladders, hires a helper, and paints for other customers too.\n\n1. **Behavioral.** Panda said which color and by when. Dana decides the rest.\n2. **Financial.** Dana owns the equipment and pays the helper. If the job takes longer than planned, Dana loses money.\n3. **Relationship.** One project, with an end date and no benefits.\n\nAll three point to an **independent contractor**.\n\n**Change one fact.** The job goes well, and Panda keeps Dana on. Dana now works from 8 to 4, uses Panda's tools, is paid by the hour, takes each day's tasks from a supervisor, and has no end date. They sign a new \"contractor agreement.\"\n\nDana is now very likely an **employee**. The agreement and the trade are the same as before. What changed is who directs the work and who carries the risk.",
+          "text": "Panda Industries hires Dana to repaint its warehouse for a flat $12,000. Dana chooses the days, brings sprayers and ladders, hires a helper, and paints for other customers too.\n\n1. **Behavioral.** Panda said which color and by when. Dana decides the rest.\n2. **Financial.** Dana owns the equipment and pays the helper. If the job takes longer than planned, Dana loses money.\n3. **Relationship.** One project, with an end date and no benefits.\n\nAll three point to an **independent contractor**.\n\n**Change one fact.** The job goes well, and Panda keeps Dana on. Dana now works from 8 to 4, uses Panda's tools, is paid by the hour, takes each day's tasks from a supervisor, and has no end date. They sign a new \"contractor agreement.\"\n\nDana is now very likely an **employee**. The trade is the same, and so is the word \"contractor\". What changed is who directs the work and who carries the risk.",
           "followups": [
             "What if Dana kept other customers on weekends?",
             "What must Panda do once Dana is an employee?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.control-test-categories.card-plain": 1,
-        "reg-government-regulation-of-business.control-test-categories.card-example": 2,
+        "reg-government-regulation-of-business.control-test-categories.card-example": 3,
         "reg-government-regulation-of-business.control-test-categories.card-matters": 2,
         "reg-government-regulation-of-business.control-test-categories.card-detail": 1
       }
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-matters.v3",
+          "id": "reg-government-regulation-of-business.employer-mandate-trigger.card-matters.v4",
           "preset": "card-matters",
-          "text": "Congress wanted large employers either to cover their workers or to share the cost when the public covers them. Tying the payment to a credit does that, but it also makes the bill hard to predict.\n\nSuppose Kodiak Co. has 90 full-time employees and offers no plan. For two years nobody receives a credit, and the owner decides that the rule must not apply. In the third year one employee's spouse loses a job that had covered the family. The employee buys coverage on an exchange and receives a credit. If the yearly amount is $3,000, Kodiak owes (90 - 30) × $3,000 = $180,000.\n\nNothing about Kodiak changed. One family's situation did.\n\nThe bill also comes late. The credit is on the employee's tax return, and the IRS writes to the employer afterward. It has six years to assess the payment, so several years can build up before the first letter.\n\nKodiak has at least 90 days to respond, and it can win if the employee was not full-time or had been offered a proper plan. It needs records of hours and offers to show that. An employer that decides not to offer coverage should set money aside every year, whether or not a letter has come.",
+          "text": "Congress wanted large employers either to cover their workers or to share the cost when the public covers them. Tying the payment to a credit does that, but it also makes the bill hard to predict.\n\nSuppose Kodiak Co. has 90 full-time employees and offers no plan. For two years nobody receives a credit, and the owner decides that the rule must not apply. Just before the third year, one employee's spouse loses a job that had covered the family. The employee buys coverage on an exchange and receives a credit for every month of that year. If the yearly amount is $3,000, Kodiak owes (90 - 30) × $3,000 = $180,000.\n\nNothing about Kodiak changed. One family's situation did.\n\nThe bill also comes late. The credit is on the employee's tax return, and the IRS writes to the employer afterward. It has six years to assess the payment, so several years can build up before the first letter.\n\nKodiak has at least 90 days to respond, and it can win if the employee was not full-time or had been offered a proper plan. It needs records of hours and offers to show that. An employer that decides not to offer coverage should set money aside every year, whether or not a letter has come.",
           "followups": [
             "Which forms report an employer's offers of coverage?",
             "What counts as minimum value?",
@@ -621,7 +621,7 @@
       "versions": {
         "reg-government-regulation-of-business.employer-mandate-trigger.card-plain": 1,
         "reg-government-regulation-of-business.employer-mandate-trigger.card-example": 2,
-        "reg-government-regulation-of-business.employer-mandate-trigger.card-matters": 3,
+        "reg-government-regulation-of-business.employer-mandate-trigger.card-matters": 4,
         "reg-government-regulation-of-business.employer-mandate-trigger.card-detail": 1
       }
     },
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.ale-status-computation.card-steps.v2",
+          "id": "reg-government-regulation-of-business.ale-status-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the full-time employees.** 38 each month.\n2. **Total the part-time hours.** 30 × 60 = 1,800 a month. Nobody is above 120 hours, so nothing is cut off.\n3. **Convert the hours.** 1,800 ÷ 120 = 15 full-time equivalents.\n4. **Add.** 38 + 15 = **53** each month.\n5. **Average the year and compare.** All 12 months are 53, so the average is 53. That is at least 50, so the employer **is** an applicable large employer this year.\n\nThe most common mistake is to count only the full-time employees and stop at **38**, which gives the wrong conclusion. Counting heads gives 38 + 30 = **68**. The conclusion is right here, but the method would fail with fewer hours. Dividing by 130 gives about 13.8 equivalents and a total of 51.8. That is also over 50 by luck, and in a closer case it would not be.",
+          "text": "1. **Count the full-time employees.** 38 each month.\n2. **Total the part-time hours.** 30 × 60 = 1,800 a month. Nobody is above 120 hours, so nothing is cut off.\n3. **Convert the hours.** 1,800 ÷ 120 = 15 full-time equivalents.\n4. **Add.** 38 + 15 = **53** each month.\n5. **Average the year and compare.** All 12 months are 53, so the average is 53. That is at least 50, so the employer **is** an applicable large employer this year.\n\nAn easy mistake is to count only the full-time employees and stop at **38**, which gives the wrong conclusion. Counting heads gives 38 + 30 = **68**. The conclusion is right here, but the method would fail with fewer hours. Dividing by 130 gives about 13.8 equivalents and a total of 51.8. That is also over 50 by luck, and in a closer case it would not be.",
           "followups": [
             "What if each part-timer worked 45 hours a month?",
             "What if some part-timers worked 125 hours?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "reg-government-regulation-of-business.ale-status-computation.card-plain": 1,
-        "reg-government-regulation-of-business.ale-status-computation.card-steps": 2,
+        "reg-government-regulation-of-business.ale-status-computation.card-steps": 3,
         "reg-government-regulation-of-business.ale-status-computation.card-matters": 3,
         "reg-government-regulation-of-business.ale-status-computation.card-detail": 1
       }
@@ -798,9 +798,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters.v3",
+          "id": "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters.v4",
           "preset": "card-matters",
-          "text": "The advance payments make coverage affordable month by month, and the full repayment rule puts all of the risk of a wrong estimate on the household.\n\nSuppose Ben has $600 a month paid in advance for 2026, and a promotion in June raises Ben's income. At the new level, the credit for the year is $4,500.\n\n- **Ben says nothing.** $7,200 is paid. Ben repays $2,700 in April.\n- **Ben tells the exchange in June.** The payments drop to $200 a month from July. In total, $3,600 + $1,200 = $4,800 is paid, and Ben repays $300.\n\nThe credit is the same in both cases. Reporting the raise turned one large bill into slightly higher premiums that Ben could manage.\n\nThe 400% ceiling is where the worst cases are. A year-end bonus of $1,000 that takes a household just over the line can turn a $6,000 credit into nothing, and the whole $6,000 is due. An adviser who sees a client close to the ceiling in the fall may still have time to help, for example by moving income to January or making a deductible retirement contribution. In April, most of those choices are gone.",
+          "text": "The advance payments make coverage affordable month by month, and the full repayment rule puts all of the risk of a wrong estimate on the household.\n\nSuppose Ben has $600 a month paid in advance for 2026, and a promotion in June raises Ben's income. At the new level, the credit for the year is $4,500.\n\n- **Ben says nothing.** $7,200 is paid. Ben repays $2,700 in April.\n- **Ben tells the exchange in June.** The payments drop to $200 a month from July. In total, $3,600 + $1,200 = $4,800 is paid, and Ben repays $300.\n\nThe credit is the same in both cases. Reporting the raise turned most of one large bill into $400 a month more in premiums from July, when Ben had the higher pay to cover it.\n\nThe 400% ceiling is where the worst cases are. A year-end bonus of $1,000 that takes a household just over the line can turn a $6,000 credit into nothing, and the whole $6,000 is due. An adviser who sees a client close to the ceiling in the fall may still have time to help, for example by moving income to January or making a deductible retirement contribution. In April, most of those choices are gone.",
           "followups": [
             "Who had a repayment limit before 2026?",
             "Which form is used to compare the two amounts?",
@@ -813,7 +813,7 @@
       "versions": {
         "reg-government-regulation-of-business.excess-advance-premium-credit.card-plain": 1,
         "reg-government-regulation-of-business.excess-advance-premium-credit.card-example": 2,
-        "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters": 3,
+        "reg-government-regulation-of-business.excess-advance-premium-credit.card-matters": 4,
         "reg-government-regulation-of-business.excess-advance-premium-credit.card-detail": 1
       }
     },

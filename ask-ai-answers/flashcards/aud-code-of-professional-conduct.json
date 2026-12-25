@@ -6,9 +6,9 @@
       "hash": "35a9afae81a4",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three levels differ in how specific they are, and that decides how each can be used against a CPA.\n\n- **Principles** are ideals, such as serving the public interest. They set the direction, but they are too broad to say exactly what a member must do on a given day. Nobody is disciplined for missing an ideal alone.\n- **Rules** are written firmly enough to enforce. The Independence Rule, for instance, says a member must be independent when performing services that require it. Break a rule and the AICPA or a state board can act.\n- **Interpretations** take a rule and say what it means in a real situation: a gift, a loan, an unpaid bill. The Professional Ethics Executive Committee issues them.\n\nA trap to watch for is the third level. An interpretation is neither optional advice nor an absolute command. A member may depart from one, but then the burden is on the member to justify the departure. Someone who ignores it with no good reason can end up in violation of the rule it explains.\n\nThe levels also work together. A principle explains why a rule exists, the rule makes the duty binding, and the interpretation settles how it applies to the facts. The same three kinds of guidance appear in each part of the Code: Part 1 for members in public practice, Part 2 for members in business, and Part 3 for everyone else, such as retired members.",
+          "text": "The three levels differ in how specific they are, and that decides how each can be used against a CPA.\n\n- **Principles** are ideals, such as serving the public interest. They set the direction, but they are too broad to say exactly what a member must do on a given day. Nobody is disciplined for missing an ideal alone.\n- **Rules** are written firmly enough to enforce. The Independence Rule, for instance, says a member must be independent when performing services that require it. Break a rule and the AICPA or a state board can act.\n- **Interpretations** take a rule and say what it means in a real situation: a gift, a loan, an unpaid bill. The Professional Ethics Executive Committee issues them.\n\nA trap to watch for is the third level. An interpretation is neither optional advice nor an absolute command. A member may depart from one, but then the burden is on the member to justify the departure. Someone who ignores it with no good reason can end up in violation of the rule it explains.\n\nThe levels also work together. A principle explains why a rule exists, the rule makes the duty binding, and the interpretation settles how it applies to the facts. The principles sit in the Code's preface and apply to every member. The rules and interpretations are sorted by role: Part 1 for members in public practice, Part 2 for members in business, and Part 3 for everyone else, such as retired members.",
           "followups": [
             "What are the main rules in Part 1?",
             "What happens when no rule or interpretation fits the facts?",
@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.principles-rules-interpretations.card-matters.v3",
           "preset": "card-matters",
-          "text": "A code made only of ideals could never be enforced, and one made only of detailed rules would miss every case its authors did not foresee. Three levels let the Code do both jobs, provided members know which one they are reading.\n\nThe expensive mistake is to file interpretations under helpful advice. Suppose a firm lets Koala Co. owe it $30,000 for work done 16 months ago and issues this year's audit report anyway. The interpretation on fees says independence is impaired once an unpaid bill is that old.\n\n- **For the firm:** a state board asks why it departed. \"It was only an interpretation\" justifies nothing, so the firm faces discipline under the Independence Rule.\n- **For Koala:** the bank asked for an independent audit and did not get one. It may refuse the statements, and Koala pays for a second audit.\n\nThe opposite mistake costs something too. A member who treats a principle as a rule may turn down work the Code allows, because it feels wrong in some general way. The principles should prompt the question. The answer comes from the rules and interpretations.",
+          "text": "A code made only of ideals could never be enforced, and one made only of detailed rules would miss every case its authors did not foresee. Three levels let the Code do both jobs, provided members know which one they are reading.\n\nThe expensive mistake is to file interpretations under helpful advice. Suppose a firm lets Koala Co. owe it $30,000 for work done 16 months ago and issues this year's audit report anyway. The interpretation on fees says that a significant unpaid bill that old impairs independence unless safeguards deal with it, and the firm applied none.\n\n- **For the firm:** a state board asks why it departed. \"It was only an interpretation\" justifies nothing, so the firm faces discipline under the Independence Rule.\n- **For Koala:** the bank asked for an independent audit and did not get one. It may refuse the statements, and Koala pays for a second audit.\n\nThe opposite mistake costs something too. A member who treats a principle as a rule may turn down work the Code allows, because it feels wrong in some general way. The principles should prompt the question. The answer comes from the rules and interpretations.",
           "followups": [
             "How old must an unpaid fee be to impair independence?",
             "Who are the \"other members\" covered by Part 3?",
@@ -45,8 +45,8 @@
       "versions": {
         "aud-code-of-professional-conduct.principles-rules-interpretations.card-plain": 1,
         "aud-code-of-professional-conduct.principles-rules-interpretations.card-example": 2,
-        "aud-code-of-professional-conduct.principles-rules-interpretations.card-matters": 2,
-        "aud-code-of-professional-conduct.principles-rules-interpretations.card-detail": 1
+        "aud-code-of-professional-conduct.principles-rules-interpretations.card-matters": 3,
+        "aud-code-of-professional-conduct.principles-rules-interpretations.card-detail": 2
       }
     },
     {
@@ -102,9 +102,9 @@
       "hash": "05e574e22b53",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rule protects the two things that make a CPA's word useful: that it is honest, and that it is the CPA's own. The four duties cover the ways this can fail.\n\n- **Objective and honest.** Look at the facts as they are, not as someone would like them to be.\n- **No conflicts of interest.** Advising both the buyer and the seller in a sale is the standard example. A conflict is not always fatal. The member evaluates it and, if it is significant, discloses it to the clients affected and gets their consent. If safeguards cannot make it acceptable, the member declines the work.\n- **No knowing misrepresentation.** The word \"knowingly\" matters. An honest error may break another rule, such as the one on due care, but it is not a lie.\n- **No subordination of judgment.** Recording a number you believe is materially wrong because a supervisor said so breaks the rule, even though the idea was not yours.\n\nThe last duty is the one tested most for members in business, and it leaves room for ordinary disagreement. If the supervisor's view is an acceptable alternative that does not materially misrepresent the facts, the member can follow it.\n\nCoverage is the other trap. Independence is required only for services such as audits and reviews. This rule reaches every member in every job, so a controller, a tax preparer, and a consultant are all bound by it.",
+          "text": "The rule protects the two things that make a CPA's word useful: that it is honest, and that it is the CPA's own. The four duties cover the ways this can fail.\n\n- **Objective and honest.** Look at the facts as they are, not as someone would like them to be.\n- **No conflicts of interest.** Advising both the buyer and the seller in a sale is the standard example. A conflict is not always fatal. The member evaluates it, discloses it to the clients affected, and gets their consent. If safeguards cannot make it acceptable, the member declines the work.\n- **No knowing misrepresentation.** The word \"knowingly\" matters. An honest error may break another rule, such as the one on due care, but it is not a lie.\n- **No subordination of judgment.** Recording a number you believe is materially wrong because a supervisor said so breaks the rule, even though the idea was not yours.\n\nThe last duty is the one tested most for members in business, and it leaves room for ordinary disagreement. If the supervisor's view is an acceptable alternative that does not materially misrepresent the facts, the member can follow it.\n\nCoverage is the other trap. Independence is required only for services such as audits and reviews. This rule reaches every member in every job, so a controller, a tax preparer, and a consultant are all bound by it.",
           "followups": [
             "What steps does a member take when a supervisor disagrees?",
             "Which clients must consent to a conflict of interest?",
@@ -142,7 +142,7 @@
         "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-plain": 1,
         "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-example": 2,
         "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-matters": 2,
-        "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-detail": 1
+        "aud-code-of-professional-conduct.integrity-and-objectivity-rule.card-detail": 2
       }
     },
     {
@@ -291,12 +291,12 @@
     },
     {
       "question": "aud-code-of-professional-conduct.contingent-fee-on-a-refund",
-      "hash": "18ad9ca6a31b",
+      "hash": "0f02a1a0929a",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-detail.v2",
           "preset": "card-detail",
-          "text": "A tax return is supposed to show the right tax, whatever that turns out to be. Pay the preparer a slice of the refund, and every doubtful deduction becomes a raise. The Code removes that temptation completely.\n\nWhat makes this rule different is what the ban attaches to. For most work, the answer depends on **who the client is**: a contingent fee is fine for a consulting client and barred for an audit client. For returns and refund claims, it depends on **the work itself**. The firm may never have audited the client and may never plan to, and the fee is still barred.\n\nThe ban covers three things:\n\n- An **original** return\n- An **amended** return\n- A **claim for refund**\n\nA question often adds facts meant to loosen the rule: the client agreed in writing, the percentage is small, or the client has no attest services. None of them matters.\n\nThe CPA can still be paid for the work. An hourly rate or a fixed fee is fine, and so is a higher fee for a harder return, because none of these depends on the refund. The test is simple: if the refund came back larger, or were denied, would the fee change? If so, the fee is contingent.\n\nContingent fees for other work, such as finding cost savings, remain open for clients outside the attest group.",
+          "text": "A tax return is supposed to show the right tax, whatever that turns out to be. Pay the preparer a slice of the refund, and every doubtful deduction becomes a raise. The Code removes that temptation almost completely.\n\nWhat makes this rule different is what the ban attaches to. For most work, the answer depends on **who the client is**: a contingent fee is fine for a consulting client and barred for an audit client. For returns and refund claims, it depends on **the work itself**. The firm may never have audited the client and may never plan to, and the fee is still barred.\n\nThe ban covers three things:\n\n- An **original** return\n- An **amended** return\n- A **claim for refund**\n\nA question often adds facts meant to loosen the rule: the client agreed in writing, the percentage is small, or the client has no attest services. None of them matters. The Code has only narrow exceptions, such as a refund claim on an issue that another taxpayer is already testing in court, and a question would have to give those facts.\n\nThe CPA can still be paid for the work. An hourly rate or a fixed fee is fine, and so is a higher fee for a harder return, because none of these depends on the refund. The test is simple: if the refund came back larger, or were denied, would the fee change? If so, the fee is contingent.\n\nContingent fees for other work, such as finding cost savings, remain open for clients outside the attest group.",
           "followups": [
             "Which clients can never be charged a contingent fee?",
             "Are commissions allowed for a client with only tax services?",
@@ -306,7 +306,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-example.v2",
+          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-example.v3",
           "preset": "card-example",
           "text": "Panda Industries, which has no audit or review, finds that it missed an $80,000 deduction last year. Its CPA offers to amend the return for 25% of whatever refund comes back.\n\n1. **What is the work?** An amended return.\n2. **Does the fee depend on the result?** Yes. No refund, no fee.\n3. **Does it help that Panda is not an attest client?** No. The ban follows the work, not the client.\n\nThe offer is not allowed. The CPA quotes a flat $1,500 instead, which Panda owes whether the refund is large, small, or denied.\n\n**Change one fact.** Panda asks the same CPA to find savings in its freight costs for 25% of the amount saved. This is neither a return nor a refund claim, and Panda has no attest services. The contingent fee is allowed. If the savings are $36,000, the CPA earns 25% × $36,000 = $9,000.",
           "followups": [
@@ -318,7 +318,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-matters.v3",
           "preset": "card-matters",
           "text": "With a percentage fee, the preparer collects when the refund arrives, and the taxpayer carries the risk afterward. That split invites aggressive claims, and it works for almost any taxpayer, which is why the ban does not stop at attest clients.\n\nSuppose a CPA amends Koala Co.'s return for 30% of the refund. To raise the fee, the CPA adds a weak $200,000 deduction. At a 21% tax rate, the refund grows by 21% × $200,000 = $42,000, and the CPA's fee grows by 30% × $42,000 = $12,600.\n\nTwo years later the deduction is disallowed.\n\n- **Koala** repays the $42,000 with interest and perhaps a penalty, and the CPA's $12,600 is already gone.\n- **Koala's statements** may have reported a tax benefit that was never likely to hold up.\n- **Everyone else** covered the refund in the meantime, since it came from public money.\n- **The CPA** faces discipline for the fee itself, whether or not the deduction was weak.\n\nThis is an easy rule to break by accident. A CPA learns that contingent fees are a problem for audit clients, concludes that they are fine for everyone else, and signs a small refund job on a percentage.",
           "followups": [
@@ -332,9 +332,9 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-plain": 1,
-        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-example": 2,
-        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-matters": 2,
-        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-detail": 1
+        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-example": 3,
+        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-matters": 3,
+        "aud-code-of-professional-conduct.contingent-fee-on-a-refund.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "7f7b6dabbd69",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.commission-vs-referral-fee.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.commission-vs-referral-fee.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both are payments for sending business to someone. What separates them is **what was recommended**.\n\n- A **commission** is paid for recommending a product or service that someone else supplies, such as insurance or software. It also covers being paid for recommending a *client's* product or service to others.\n- A **referral fee** is paid for recommending the services of a **CPA**. It includes a payment the firm makes to obtain a client.\n\nNext, ask what kind of client it is.\n\n| | Attest client | Other client |\n|---|---|---|\n| Commission | Barred, even if disclosed | Allowed if disclosed |\n| Referral fee | Allowed if disclosed | Allowed if disclosed |\n\n\"Attest client\" here means one for whom the firm performs an audit, a review, an examination of prospective financial information, or a compilation that third parties will use without an independence disclosure. The bar runs through the engagement and the period its statements cover.\n\nWhy the difference? A firm paid by an outside seller has a money interest tied to its audit client's purchases, and telling the client does nothing for the lenders who rely on the report. Sending a client to another CPA for specialized help raises less concern, so the Code asks only that the client know about the payment.\n\nThe usual trap is disclosure. It is enough in three of the four boxes, and it never rescues the fourth.",
+          "text": "Both are payments for sending business to someone. What separates them is **what was recommended**.\n\n- A **commission** is paid for recommending a product or service that someone else supplies, such as insurance or software. It also covers being paid for recommending a *client's* product or service to others.\n- A **referral fee** is paid for recommending the services of a **CPA**. It includes a payment the firm makes to obtain a client.\n\nNext, ask what kind of client it is.\n\n| | Attest client | Other client |\n|---|---|---|\n| Commission | Barred, even if disclosed | Allowed if disclosed |\n| Referral fee | Allowed if disclosed | Allowed if disclosed |\n\n\"Attest client\" here means one for whom the firm performs an audit, a review, an examination of prospective financial information, or a compilation that third parties will use without an independence disclosure. The bar runs through the engagement and the period its statements cover.\n\nWhy the difference? A firm paid by an outside seller has a money interest tied to its audit client's purchases, and telling the client does nothing for the lenders who rely on the report. Sending a client to another CPA for specialized help raises less concern, so the Code asks only that the client know about the payment.\n\nA trap to watch for is disclosure. It is enough in three of the four boxes, and it never rescues the fourth.",
           "followups": [
             "Must a firm disclose a fee it pays to win a client?",
             "Are contingent fees barred for the same clients?",
@@ -430,7 +430,7 @@
         "aud-code-of-professional-conduct.commission-vs-referral-fee.card-plain": 1,
         "aud-code-of-professional-conduct.commission-vs-referral-fee.card-example": 2,
         "aud-code-of-professional-conduct.commission-vs-referral-fee.card-matters": 2,
-        "aud-code-of-professional-conduct.commission-vs-referral-fee.card-detail": 1
+        "aud-code-of-professional-conduct.commission-vs-referral-fee.card-detail": 2
       }
     },
     {
@@ -894,9 +894,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.self-review-vs-management-participation.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.self-review-vs-management-participation.card-matters.v3",
           "preset": "card-matters",
-          "text": "An audit is worth paying for because it is a second look. Self-review weakens that look, and management participation removes the first one as well.\n\n**Self-review.** Suppose a firm prepared Sloth Bear Co.'s depreciation schedule and gave a $600,000 machine a 20-year life. Ten years is right. The same staff member audits the schedule and sees nothing odd.\n\n- Annual expense should be $600,000 ÷ 10 = $60,000 and is $600,000 ÷ 20 = $30,000.\n- Income before tax is overstated by $30,000 every year, and nobody asks why.\n\n**Management participation.** Suppose the firm also approves Sloth Bear's payments, and one goes to a vendor that does not exist. In a healthy company, a manager approves the payment and the auditor questions the manager. Here there is no one to question. The firm would have to report its own approval as the control that failed.\n\nSloth Bear's bank believes that two independent parties have looked at the books. It has had one, looking twice.\n\nThe difference also tells a firm what to do. The first problem calls for a different pair of eyes. The second calls for giving the decisions back to the client before the firm audits anything.",
+          "text": "An audit is worth paying for because it is a second look. Self-review weakens that look, and management participation removes the first one as well.\n\n**Self-review.** Suppose a firm prepared Sloth Bear Co.'s depreciation schedule and gave a $600,000 machine a 20-year life. Ten years is right. The same staff member audits the schedule and sees nothing odd.\n\n- Annual expense should be $600,000 ÷ 10 = $60,000 and is $600,000 ÷ 20 = $30,000.\n- Income before tax is overstated by $30,000 in each of the first 10 years, and nobody asks why.\n\n**Management participation.** Suppose the firm also approves Sloth Bear's payments, and one goes to a vendor that does not exist. In a healthy company, a manager approves the payment and the auditor questions the manager. Here there is no one to question. The firm would have to report its own approval as the control that failed.\n\nSloth Bear's bank believes that two independent parties have looked at the books. It has had one, looking twice.\n\nThe difference also tells a firm what to do. The first problem calls for a different pair of eyes. The second calls for giving the decisions back to the client before the firm audits anything.",
           "followups": [
             "Can giving the decisions back restore independence for the same year?",
             "Which bookkeeping tasks can the auditor safely do?",
@@ -909,7 +909,7 @@
       "versions": {
         "aud-code-of-professional-conduct.self-review-vs-management-participation.card-plain": 1,
         "aud-code-of-professional-conduct.self-review-vs-management-participation.card-example": 2,
-        "aud-code-of-professional-conduct.self-review-vs-management-participation.card-matters": 2,
+        "aud-code-of-professional-conduct.self-review-vs-management-participation.card-matters": 3,
         "aud-code-of-professional-conduct.self-review-vs-management-participation.card-detail": 1
       }
     },
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.name-the-threat.card-example.v2",
+          "id": "aud-code-of-professional-conduct.name-the-threat.card-example.v3",
           "preset": "card-example",
-          "text": "Name the threat in three new facts from the Bear Co. audit:\n\n1. **The audit manager and Bear's controller have been close friends since school.** Nobody is pushing and nobody gains, but the manager may be too ready to believe the controller. **Familiarity.**\n2. **Bear's CFO says the fee will be cut by 30% unless the team stops asking about an old receivable.** The client is using money to get a result. **Undue influence.**\n3. **Bear pays 35% of the firm's total revenue.** Nobody has said a word, but the firm has a great deal to lose. **Self-interest.**\n\n**Change one fact.** Keep the third, and have Bear's CEO remind the partner of the 35% while discussing an adjustment. The dependence is now being used as a lever, so the firm faces undue influence as well as self-interest. Fees from one client that are significant to the firm raise both threats, and the firm evaluates them together.",
+          "text": "Name the threat in three new facts from the Bear Co. audit:\n\n1. **The audit manager and Bear's controller have been close friends since school.** Nobody is pushing and nobody gains, but the manager may be too ready to believe the controller. **Familiarity.**\n2. **Bear's CFO says the fee will be cut by 30% unless the team stops asking about an old receivable.** The client is using money to get a result. **Undue influence.**\n3. **Bear pays 35% of the firm's total revenue.** Nobody has said a word, but the firm has a great deal to lose. **Self-interest.**\n\n**Change one fact.** Keep the third, and have Bear's CEO remind the partner of the 35% while discussing an adjustment. The dependence is now being used as a lever, so the undue influence is plain to see beside the self-interest. The Code says that heavy dependence on one client creates both threats even before anyone mentions it, and the firm evaluates them together.",
           "followups": [
             "What does the Code require if the fee dependency continues?",
             "What if the friend were the manager's spouse?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.name-the-threat.card-plain": 1,
-        "aud-code-of-professional-conduct.name-the-threat.card-example": 2,
+        "aud-code-of-professional-conduct.name-the-threat.card-example": 3,
         "aud-code-of-professional-conduct.name-the-threat.card-matters": 2,
         "aud-code-of-professional-conduct.name-the-threat.card-detail": 1
       }
@@ -1251,12 +1251,12 @@
     },
     {
       "question": "aud-code-of-professional-conduct.direct-vs-indirect-interest",
-      "hash": "12dfb01086ea",
+      "hash": "1aad47ebacf8",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-detail.v2",
           "preset": "card-detail",
-          "text": "Owning a slice of the client is different from owning a basket that happens to have a crumb of it inside.\n\n**Direct.** The covered member or an immediate family member holds the stock, bond, or partnership interest itself. The owner gains when the client does well, and chose to be there. The Code sets the limit at zero, so nobody has to argue about how many shares are too many.\n\n**Indirect.** Something stands in between, such as a diversified mutual fund. Someone else picks the investments, and the client is one of hundreds. The member's wealth barely moves with it, so the interest impairs independence only if it is **material to the covered member**.\n\nTake the questions in order:\n\n1. Is the holder a covered member or immediate family? If not, other rules apply, such as those for close relatives.\n2. Is the interest direct? If so, stop. Independence is impaired, subject to the short relief for unsolicited shares.\n3. If it is indirect, is it material *to the member*?\n\nThe third question holds the usual trap. Materiality here is measured against the member's own finances, not the client's. An interest that is a rounding error to the client can still be a large part of a young auditor's savings.\n\nBonds are easy to forget. A $1,000 client bond is a direct financial interest, just as a share is.",
+          "text": "Owning a slice of the client is different from owning a basket that happens to have a crumb of it inside.\n\n**Direct.** The covered member or an immediate family member holds the stock, bond, or partnership interest itself. The owner gains when the client does well, and chose to be there. The Code sets the limit at zero, so nobody has to argue about how many shares are too many.\n\n**Indirect.** Something stands in between, such as a diversified mutual fund. Someone else picks the investments, and the client is one of hundreds. The member's wealth barely moves with it, so the interest impairs independence only if it is **material to the covered member**.\n\nTake the questions in order:\n\n1. Is the holder a covered member or immediate family? If not, other rules apply, such as those for close relatives.\n2. Is the interest direct? If so, stop. Independence is impaired, subject to the short relief for unsolicited shares.\n3. If it is indirect, is it material *to the member*?\n\nThe third question holds the trap. Materiality here is measured against the member's own finances, not the client's. An interest that is a rounding error to the client can still be a large part of a young auditor's savings.\n\nBonds are easy to forget. A $1,000 client bond is a direct financial interest, just as a share is.",
           "followups": [
             "How long does a member have to sell inherited shares?",
             "When do a parent's shares in the client matter?",
@@ -1266,7 +1266,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-example.v2",
+          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-example.v3",
           "preset": "card-example",
           "text": "A senior on the Grizzly Inc. audit has two holdings to check:\n\n1. **Her husband's two Grizzly shares, worth $90.** He is immediate family, so they are treated as hers. This is a **direct** interest, and independence is **impaired**. The amount is never considered.\n2. **Her $40,000 in a diversified mutual fund** that keeps 0.5% of its assets in Grizzly. Her share of that is $40,000 × 0.5% = $200. This is an **indirect** interest, and $200 is plainly not material to her. **No problem.**\n\nThe $90 does the damage and the $200 does not, because size matters only for the second kind.\n\n**Change one fact.** The two shares belong to her brother, who supports himself. A brother is a close relative, not immediate family, so his shares are not treated as hers. For a team member, they would matter only if she knew they were material to him, or if they gave him significant influence. Two shares do neither.",
           "followups": [
@@ -1278,7 +1278,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-matters.v3",
           "preset": "card-matters",
           "text": "\"It is only $90\" sounds like common sense, and that is why the rule for direct interests leaves no room for it. If size could be debated, every auditor would be the judge of their own stake, and readers of the report would have to take the answer on trust.\n\nThe cost of a miss is out of all proportion to the holding. Suppose Kodiak Co.'s audit is finished and a $4,000,000 loan has closed on the strength of it. Then a manager on the team finds that a spouse's brokerage account holds $90 of Kodiak stock.\n\n- **The firm** was not independent, and it has to say so.\n- **The bank** asked for audited statements as a condition of the loan and no longer has them.\n- **Kodiak** pays for a new audit and must explain the delay.\n\nSelling the shares before the engagement would have taken a minute.\n\nThe looser rule for indirect interests prevents a different harm. If a broad fund counted at any size, almost no auditor could save for retirement, since such funds own a little of nearly everything. Firms that confuse the two either ban ordinary savings or, worse, tell someone that a few shares are fine because they are \"immaterial\". That word helps only when something stands between the member and the client.",
           "followups": [
@@ -1292,9 +1292,9 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-plain": 1,
-        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-example": 2,
-        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-matters": 2,
-        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-detail": 1
+        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-example": 3,
+        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-matters": 3,
+        "aud-code-of-professional-conduct.direct-vs-indirect-interest.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "0a68368e6b1d",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-detail.v2",
           "preset": "card-detail",
-          "text": "You choose what you buy, but not what a relative leaves you. The ban on client shares would be harsh if a death in the family could break it overnight, so the Code gives a short time to get out.\n\n**What qualifies.** The interest must be *unsolicited*, as an inheritance or a gift is. Shares a member bought do not qualify, even if the purchase was an honest mistake.\n\n**When the clock starts.** Two things must both be true: the member knows about the shares, and the member has the right to sell them. An estate can take months to settle, and those months do not count if the shares cannot be sold.\n\n**How long it runs.** As soon as practicable, and no later than 30 days. There are two parts to that. Thirty days is the outer limit, not an allowance. A member who could sell on day 2 and waits until day 29 for a better price has not acted as soon as practicable.\n\n**What it does not change.** The interest is still direct, so its size is irrelevant. Ten inherited shares need to go just as surely as ten thousand.\n\nThe relief also shows what kind of rule this is. It is not a safeguard the firm designs for itself. The interpretation states its own exception, with its own conditions, and a member who misses them is simply an owner of client stock.",
+          "text": "You choose what you buy, but not what a relative leaves you. The ban on client shares would be harsh if a death in the family could break it overnight, so the Code gives a short time to get out.\n\n**What qualifies.** The interest must be *unsolicited*, as an inheritance or a gift is. Shares a member bought do not qualify, even if the purchase was an honest mistake.\n\n**When the clock starts.** Two things must both be true: the member knows about the shares, and the member has the right to sell them. An estate can take months to settle, and those months do not count if the shares cannot be sold. If the holding is material to the member, though, the member stays off the audit team while waiting.\n\n**How long it runs.** As soon as practicable, and no later than 30 days. There are two parts to that. Thirty days is the outer limit, not an allowance. A member who could sell on day 2 and waits until day 29 for a better price has not acted as soon as practicable.\n\n**What it does not change.** The interest is still direct, so its size is irrelevant. Ten inherited shares need to go just as surely as ten thousand.\n\nThe relief also shows what kind of rule this is. It is not a safeguard the firm designs for itself. The interpretation states its own exception, with its own conditions, and a member who misses them is simply an owner of client stock.",
           "followups": [
             "Why is a direct interest barred at any size?",
             "What if the member's spouse inherits the shares?",
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-example.v2",
+          "id": "aud-code-of-professional-conduct.inherited-client-stock.card-example.v3",
           "preset": "card-example",
-          "text": "A manager on the Panda Industries audit learns on May 1 that an uncle has left her 40 Panda shares. The estate still has to be settled, and she gains the right to sell on June 10.\n\n1. **Is the interest unsolicited?** Yes. She did nothing to get the shares.\n2. **When does the clock start?** June 10, the first day on which she both knows of the shares and can sell them.\n3. **When does it run out?** 30 days later, on July 10: 20 days left in June + 10 in July.\n4. **What does she do?** She tells the firm, and she places the order on June 11.\n\nIndependence is **not impaired**.\n\n**Change one fact.** She keeps the shares until August 5, hoping for a better price. That is 56 days after June 10: 20 in June + 31 in July + 5 in August. The relief is gone, and the firm has a team member with a direct interest in its client. Independence is impaired.",
+          "text": "A manager on the Panda Industries audit learns on May 1 that an uncle has left her 40 Panda shares, worth $900 in all, which is not material to her. The estate still has to be settled, and she gains the right to sell on June 10.\n\n1. **Is the interest unsolicited?** Yes. She did nothing to get the shares.\n2. **When does the clock start?** June 10, the first day on which she both knows of the shares and can sell them.\n3. **When does it run out?** 30 days later, on July 10: 20 days left in June + 10 in July.\n4. **What does she do?** She tells the firm, and she places the order on June 11.\n\nIndependence is **not impaired**.\n\n**Change one fact.** She keeps the shares until August 5, hoping for a better price. That is 56 days after June 10: 20 in June + 31 in July + 5 in August. The relief is gone, and the firm has a team member with a direct interest in its client. Independence is impaired.",
           "followups": [
             "What if she had bought the 40 shares herself?",
             "What if she sold on July 8 with no reason for waiting?",
@@ -1340,19 +1340,19 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.inherited-client-stock.card-plain": 1,
-        "aud-code-of-professional-conduct.inherited-client-stock.card-example": 2,
+        "aud-code-of-professional-conduct.inherited-client-stock.card-example": 3,
         "aud-code-of-professional-conduct.inherited-client-stock.card-matters": 2,
-        "aud-code-of-professional-conduct.inherited-client-stock.card-detail": 1
+        "aud-code-of-professional-conduct.inherited-client-stock.card-detail": 2
       }
     },
     {
       "question": "aud-code-of-professional-conduct.permitted-loans",
-      "hash": "42f7ab8cecd4",
+      "hash": "1ce99e52c36a",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.permitted-loans.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.permitted-loans.card-detail.v2",
           "preset": "card-detail",
-          "text": "Owing money to the company you audit gives it a hold over you. It could demand payment, or let a late one slide. So loans between a covered member and an attest client generally impair independence, and the exceptions are narrow.\n\nThe four on this list share a feature: the bank is hardly taking a chance on the borrower.\n\n1. **Auto loans.** If payments stop, the bank takes the vehicle.\n2. **Cash surrender value.** The insurance policy itself could pay the loan off.\n3. **Cash deposits.** The borrower's own money stands behind the debt.\n4. **Credit cards.** Nothing secures the balance, so the Code limits its size instead: $10,000 or less by the payment due date.\n\nTwo conditions apply to all of them. The client must be a **financial institution**, and the loan must be made under its **normal lending procedures**. A special rate for the auditor would be a favor, whatever the collateral.\n\nThese loans may be taken out **at any time**, even while the audit is under way. That sets them apart from a home mortgage, which may be kept only if it was obtained before the bank became an attest client.\n\nFor the card, watch the date. The balance may run above $10,000 during the month. What counts is what remains once the payment due date has passed. An unsecured personal loan is not on the list at any amount.",
+          "text": "Owing money to the company you audit gives it a hold over you. It could demand payment, or let a late one slide. So loans between a covered member and an attest client generally impair independence, and the exceptions are narrow.\n\nThe four on this list share a feature: the bank is hardly taking a chance on the borrower.\n\n1. **Auto loans.** If payments stop, the bank takes the vehicle.\n2. **Cash surrender value.** The insurance policy itself could pay the loan off.\n3. **Cash deposits.** The borrower's own money stands behind the debt.\n4. **Credit cards.** Nothing secures the balance, so the Code limits its size instead: $10,000 or less by the payment due date.\n\nTwo conditions apply to all of them. The client must be a **financial institution**, and the loan must be made under its **normal lending procedures**. A special rate for the auditor would be a favor, whatever the collateral.\n\nThese loans may be taken out **at any time**, even while the audit is under way. That sets them apart from a home mortgage, which may be kept only if it was obtained before the bank became an attest client or before the borrower became a covered member.\n\nFor the card, watch the date. The balance may run above $10,000 during the month. What counts is what remains once the payment due date has passed. The $10,000 limit covers credit cards and other consumer loans together, so a larger new personal loan impairs independence.",
           "followups": [
             "What are the conditions for keeping an existing mortgage?",
             "Do these limits apply to a covered member's spouse?",
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.permitted-loans.card-example.v2",
+          "id": "aud-code-of-professional-conduct.permitted-loans.card-example.v3",
           "preset": "card-example",
-          "text": "An audit partner's client is a bank, and the partner is offered three things there on the bank's normal terms:\n\n1. **A $30,000 car loan, with the car as collateral.** On the list. **Allowed.**\n2. **A $25,000 personal loan with no collateral.** Not on the list. It **impairs independence**, even at the bank's usual rate.\n3. **A credit card.** One month the statement shows $14,000, and the partner pays $5,000 by the due date. That leaves $14,000 - $5,000 = $9,000, which is not more than $10,000. **Allowed.**\n\n**Change one fact.** The partner pays only $3,000 by the due date, so $14,000 - $3,000 = $11,000 remains. The card is now over the limit, and the exception no longer covers it. A partner who sees this coming has to pay at least $14,000 - $10,000 = $4,000 in time.",
+          "text": "An audit partner's client is a bank, and the partner is offered three things there on the bank's normal terms:\n\n1. **A $30,000 car loan, with the car as collateral.** On the list. **Allowed.**\n2. **A $25,000 personal loan with no collateral.** Far over the $10,000 allowed for consumer loans in total. It **impairs independence**, even at the bank's usual rate.\n3. **A credit card.** One month the statement shows $14,000, and the partner pays $5,000 by the due date. That leaves $14,000 - $5,000 = $9,000, which is not more than $10,000. **Allowed.**\n\n**Change one fact.** The partner pays only $3,000 by the due date, so $14,000 - $3,000 = $11,000 remains. The card is now over the limit, and the exception no longer covers it. A partner who sees this coming has to pay at least $14,000 - $10,000 = $4,000 in time.",
           "followups": [
             "What if the partner pays the rest a week late?",
             "Could a savings deposit at the bank secure the $25,000 loan?",
@@ -1374,7 +1374,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.permitted-loans.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.permitted-loans.card-matters.v3",
           "preset": "card-matters",
           "text": "A bank's auditor has to judge whether the bank has set aside enough for loans that will go bad. That is hard to do freely when one of the loans is the auditor's own.\n\nSuppose the partner on a bank audit remodels a kitchen with a $40,000 unsecured loan from the bank and falls two payments behind. The bank's lending chief says not to worry about it. That month, the audit team finds that the bank's allowance for credit losses is $2,000,000 too small.\n\n- **The partner** owes a favor to the person whose estimate is being challenged.\n- **If the partner gives way,** the bank's net loans and income before tax are overstated by $2,000,000.\n- **Depositors and investors** believe that the bank is stronger than it is.\n- **Even if the partner stands firm,** the loan impaired independence from the start, and the bank needs a new auditor.\n\nPeople rarely lose independence here through a scheme. They lose it through a home project, or a card left at $11,000 after the holidays.\n\nThe exceptions keep the rule bearable. An auditor can finance a car or carry an ordinary card without the firm giving up every bank in town as a client. Anyone who audits banks still does best to borrow somewhere else.",
           "followups": [
@@ -1388,19 +1388,19 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.permitted-loans.card-plain": 1,
-        "aud-code-of-professional-conduct.permitted-loans.card-example": 2,
-        "aud-code-of-professional-conduct.permitted-loans.card-matters": 2,
-        "aud-code-of-professional-conduct.permitted-loans.card-detail": 1
+        "aud-code-of-professional-conduct.permitted-loans.card-example": 3,
+        "aud-code-of-professional-conduct.permitted-loans.card-matters": 3,
+        "aud-code-of-professional-conduct.permitted-loans.card-detail": 2
       }
     },
     {
       "question": "aud-code-of-professional-conduct.grandfathered-mortgage",
-      "hash": "5e11875d3890",
+      "hash": "fb35c7d2aebd",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-detail.v2",
           "preset": "card-detail",
-          "text": "A mortgage can run for 30 years, and firms win new clients all the time. It would be harsh to make people refinance their homes because their firm landed the bank as a client. \"Grandfathering\" lets the old loan stand, on two conditions that each remove a source of worry.\n\n1. **Obtained before the bank became an attest client.** The loan could not have been a favor to its auditor, since there was no auditor to please.\n2. **Current under its original terms.** As long as the borrower pays on time under the original deal, the bank has no decision to make. Once payments are late or the terms are renegotiated, its patience starts to look like a gift.\n\nBoth must hold, and the second must *keep* holding. A loan that qualified for years stops qualifying when it falls behind.\n\nThree points are often tested:\n\n- The relief is not only for homes. **Other loans** obtained before the lender became a client can be kept on the same conditions.\n- **Collateral does not help a new mortgage.** A house is excellent security, but home loans are not among the loans a covered member may take out at any time. Auto loans and loans secured by cash deposits are.\n- The date that matters is when the **bank became a client**, not when this year's engagement letter was signed.\n\nThe lender must be a financial institution that made the loan under its normal lending procedures.",
+          "text": "A mortgage can run for 30 years, and firms win new clients all the time. It would be harsh to make people refinance their homes because their firm landed the bank as a client. \"Grandfathering\" lets the old loan stand, on two conditions that each remove a source of worry.\n\n1. **Obtained before the bank became an attest client.** The loan could not have been a favor to its auditor, since there was no auditor to please.\n2. **Current under its original terms.** As long as the borrower pays on time under the original deal, the bank has no decision to make. Once payments are late or the terms are renegotiated, its patience starts to look like a gift.\n\nBoth must hold, and the second must *keep* holding. A loan that qualified for years stops qualifying when it falls behind.\n\nThree points are often tested:\n\n- The relief is not only for homes. **Other secured loans**, student loans, and unsecured loans that are not material to the borrower can be kept on the same conditions.\n- **Collateral does not help a new mortgage.** A house is excellent security, but home loans are not among the loans a covered member may take out at any time. Auto loans and loans secured by cash deposits are.\n- The date that matters is when the **bank became a client**, not when this year's engagement letter was signed. A loan taken out later still qualifies if the borrower was not yet a covered member.\n\nThe lender must be a financial institution that made the loan under its normal lending procedures.",
           "followups": [
             "Which loans from a bank client are allowed at any time?",
             "Who in the firm has to check their loans?",
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-example.v2",
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-example.v3",
           "preset": "card-example",
-          "text": "Two partners in the same office have home loans from a bank that became the firm's audit client in Year 4.\n\n1. **The first partner** borrowed $300,000 in Year 1 and has never missed a payment. The loan came before the bank was a client, and it is current. The partner may **keep it**.\n2. **The second partner** borrowed $280,000 in Year 5, on the same normal terms and with an equally good record. The bank was already a client, so the first condition fails. The loan **impairs independence** from the start.\n\nBoth partners are equally reliable, and both houses are good collateral. Only the dates differ.\n\n**Change one fact.** In Year 6, the first partner runs short of money and asks the bank to cut the monthly payment from $1,900 to $1,200 for two years. If the bank agrees, the loan is no longer on its original terms, and the protection is lost. The partner should tell the firm and look for another lender before asking.",
+          "text": "Two partners in the lead audit partner's office have home loans from a bank that became the firm's audit client in Year 4. Both have been covered members since then.\n\n1. **The first partner** borrowed $300,000 in Year 1 and has never missed a payment. The loan came before the bank was a client, and it is current. The partner may **keep it**.\n2. **The second partner** borrowed $280,000 in Year 5, on the same normal terms and with an equally good record. The bank was already a client, so the first condition fails. The loan **impairs independence** from the start.\n\nBoth partners are equally reliable, and both houses are good collateral. Only the dates differ.\n\n**Change one fact.** In Year 6, the first partner runs short of money and asks the bank to cut the monthly payment from $1,900 to $1,200 for two years. If the bank agrees, the loan is no longer on its original terms, and the protection is lost. The partner should tell the firm and look for another lender before asking.",
           "followups": [
             "Could the second partner have borrowed for a car instead?",
             "What if the first partner misses one payment?",
@@ -1422,7 +1422,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters.v3",
+          "id": "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters.v4",
           "preset": "card-matters",
           "text": "A home lender has more power over a borrower than almost anyone else. The two conditions let a firm accept a bank as a client without disrupting its people's homes, and they mark the point where the bank's power becomes a danger.\n\nSuppose a partner in the lead office has a $250,000 mortgage from the firm's bank client, taken out years before the engagement. The partner misses three payments. The bank's president offers to add them to the end of the loan and asks for nothing.\n\n- **The loan** is neither current nor on its original terms, so the protection is gone and independence is impaired.\n- **The pull is real.** The bank can now decide whether the partner keeps the house. When the audit team questions $1,500,000 of the bank's doubtful loans, the partner has every reason to calm things down.\n- **The bank's investors** would be shown income before tax that is too high by as much as $1,500,000 if the questions stopped.\n\nThe partner may never have said a word to the team. The impairment does not depend on it.\n\nKnowing the conditions gives the partner a way out. Paying on time keeps the protection. If that will not be possible, moving the loan to another lender before falling behind removes the problem altogether. Silence is what costs the client its audit.",
           "followups": [
@@ -1436,9 +1436,9 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.grandfathered-mortgage.card-plain": 1,
-        "aud-code-of-professional-conduct.grandfathered-mortgage.card-example": 2,
-        "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters": 3,
-        "aud-code-of-professional-conduct.grandfathered-mortgage.card-detail": 1
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-example": 3,
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-matters": 4,
+        "aud-code-of-professional-conduct.grandfathered-mortgage.card-detail": 2
       }
     },
     {
@@ -1971,12 +1971,12 @@
     },
     {
       "question": "aud-code-of-professional-conduct.unpaid-fees",
-      "hash": "d0d7d224f9eb",
+      "hash": "6b733c5f5598",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.unpaid-fees.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.unpaid-fees.card-detail.v2",
           "preset": "card-detail",
-          "text": "Let a bill go unpaid long enough and you have become a lender. A lender wants the borrower to look healthy and may be careful not to upset anyone until the money arrives. That is a self-interest threat, and the Code sets a fixed limit for it instead of asking the firm to weigh it.\n\nWork the dates in this order:\n\n1. **Date of the report:** April 10, Year 3.\n2. **Go back one year:** April 10, Year 2.\n3. **Which unpaid services came before that?** February, Year 2, is about 14 months old. It is over the line.\n4. **Is the bill still open when the report is issued?** If so, independence is impaired.\n\nThree details are worth marking.\n\n- The clock runs from when the **services were rendered**, not from when the bill was sent or fell due.\n- The kind of service does not matter. Tax and consulting fees count as much as audit fees.\n- Only the **old** fees must be cleared. A bill for work done six months ago may stay open, because every business waits a while to be paid.\n\nThe rule does not say that the client must be up to date all year. An old balance in January is no violation if it is paid before the report goes out in April. What the firm may not do is issue the report while the old bill is still unpaid.",
+          "text": "Let a bill go unpaid long enough and you have become a lender. A lender wants the borrower to look healthy and may be careful not to upset anyone until the money arrives. That is a self-interest threat. The Code has the firm weigh it by two things: how significant the unpaid amount is to the firm, and whether the work is more than a year old.\n\nWork the dates in this order:\n\n1. **Date of the report:** April 10, Year 3.\n2. **Go back one year:** April 10, Year 2.\n3. **Which unpaid services came before that?** February, Year 2, is about 14 months old. It is over the line.\n4. **Is a significant amount still open when the report is issued?** If so, independence is impaired unless safeguards bring the threat down to an acceptable level.\n\nThree details are worth marking.\n\n- The clock runs from when the **services were rendered**, not from when the bill was sent or fell due.\n- The kind of service does not matter. Tax and consulting fees count as much as audit fees.\n- Full payment is not the only way out. Before the report is issued, the firm may collect enough that the rest is insignificant, agree with the client on a payment schedule, or have someone who has not served the client review the work, as long as the threat ends up at an acceptable level. A large bill for work done within the year is left to the firm's judgment.\n\nThe rule does not say that the client must be up to date all year. An old balance in January is no violation if it is paid before the report goes out in April. What the firm may not do is issue the report while a significant old bill is unpaid and no safeguard has brought the threat down.",
           "followups": [
             "What if the client pays only part of the old bill?",
             "Does the size of the unpaid bill matter?",
@@ -1986,9 +1986,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.unpaid-fees.card-example.v2",
+          "id": "aud-code-of-professional-conduct.unpaid-fees.card-example.v3",
           "preset": "card-example",
-          "text": "A firm plans to date its report on Panda Industries June 1, Year 3. One year earlier is June 1, Year 2. Panda has two unpaid bills:\n\n1. **$30,000 for tax work done in March, Year 2.** That is before June 1, Year 2, so it is more than a year old. It **must be paid before the report is issued**.\n2. **$50,000 for advice given in October, Year 2.** That is about eight months old, so it **may stay open**.\n\nPanda offers $30,000 toward the newer bill, which it finds more pressing. That would not help. The total owed would fall from $80,000 to $50,000, and the old $30,000 would still be there. The payment has to go to the March work.\n\n**Change one fact.** The audit runs late, and the report will be dated November 15, Year 3. The line moves to November 15, Year 2, so the October work is now more than a year old as well. Panda must pay the full $30,000 + $50,000 = $80,000 first.",
+          "text": "A firm plans to date its report on Panda Industries June 1, Year 3. One year earlier is June 1, Year 2. Panda has two unpaid bills:\n\n1. **$30,000 for tax work done in March, Year 2.** That is before June 1, Year 2, so it is more than a year old, and the amount is significant to the firm. It **must be paid, or dealt with by other safeguards** such as an agreed payment schedule, before the report is issued.\n2. **$50,000 for advice given in October, Year 2.** That is about eight months old, so the one-year line does not catch it. It **may stay open** if the firm judges that the threat is acceptable.\n\nPanda offers $30,000 toward the newer bill, which it finds more pressing. That would not help. The total owed would fall from $80,000 to $50,000, and the old $30,000 would still be there. The payment should go to the March work.\n\n**Change one fact.** The audit runs late, and the report will be dated November 15, Year 3. The line moves to November 15, Year 2, so the October work is now more than a year old as well. The firm now has to deal with the full $30,000 + $50,000 = $80,000 first, by payment or other safeguards.",
           "followups": [
             "What if Panda disputes the March bill?",
             "What if the March work was for a lawsuit rather than taxes?",
@@ -1998,9 +1998,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.unpaid-fees.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.unpaid-fees.card-matters.v3",
           "preset": "card-matters",
-          "text": "An auditor sometimes has to say something that could sink a client. An auditor who is owed money by that client has a reason not to say it.\n\nSuppose Kodiak Co. owes its audit firm $120,000 for work done 18 months ago. During the audit, the team sees signs that Kodiak may not last another year. A warning in the report could make the bank call its loan, and then the $120,000 would never be paid.\n\n- **If the firm stays quiet,** suppliers ship goods on credit to a company about to fail.\n- **If the firm speaks up,** it has acted properly, but independence was impaired anyway, and the bank may still refuse the report.\n\nThe rule removes the dilemma by making the firm collect first.\n\nThe everyday harm is timing. The audit is done, the bank wants the report on Friday, and someone finds a forgotten invoice for last winter's tax work. The report cannot go out until the client pays, so a $4,000 bill can hold up a $2,000,000 loan. A client that is angry about the old bill may argue about it for weeks.\n\nChecking for old unpaid fees when the audit is planned, and again before the report date, keeps a small bill from becoming everyone's emergency.",
+          "text": "An auditor sometimes has to say something that could sink a client. An auditor who is owed money by that client has a reason not to say it.\n\nSuppose Kodiak Co. owes its audit firm $120,000 for work done 18 months ago. During the audit, the team sees signs that Kodiak may not last another year. A warning in the report could make the bank call its loan, and then the $120,000 would never be paid.\n\n- **If the firm stays quiet,** suppliers ship goods on credit to a company about to fail.\n- **If the firm speaks up,** it has acted properly, but unless safeguards had dealt with the old bill, independence was impaired anyway, and the bank may still refuse the report.\n\nThe rule eases the dilemma by making the firm deal with the debt first.\n\nThe everyday harm is timing. The audit is done, the bank wants the report on Friday, and someone finds a forgotten invoice for last winter's tax work. The report cannot go out until the client pays or other safeguards are in place, so a $40,000 bill can hold up a $2,000,000 loan. A client that is angry about the old bill may argue about it for weeks.\n\nChecking for old unpaid fees when the audit is planned, and again before the report date, keeps an old bill from becoming everyone's emergency.",
           "followups": [
             "Which other fee arrangements threaten independence?",
             "What if the report date slips by several months?",
@@ -2012,9 +2012,9 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.unpaid-fees.card-plain": 1,
-        "aud-code-of-professional-conduct.unpaid-fees.card-example": 2,
-        "aud-code-of-professional-conduct.unpaid-fees.card-matters": 2,
-        "aud-code-of-professional-conduct.unpaid-fees.card-detail": 1
+        "aud-code-of-professional-conduct.unpaid-fees.card-example": 3,
+        "aud-code-of-professional-conduct.unpaid-fees.card-matters": 3,
+        "aud-code-of-professional-conduct.unpaid-fees.card-detail": 2
       }
     },
     {
@@ -2022,9 +2022,9 @@
       "hash": "bc1065732957",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.fee-dependency.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.fee-dependency.card-detail.v2",
           "preset": "card-detail",
-          "text": "When one customer pays a third of your bills, you think twice before giving that customer bad news. The Code names two threats, because the pressure can come from either side.\n\n- **Self-interest** is the firm's own fear of losing the money. It exists even if the client never mentions fees.\n- **Undue influence** is the client using that fear to push for a result.\n\nThe response has two stages.\n\n1. **As soon as the fees are significant,** the firm *evaluates* the threats, as it would under the conceptual framework. It judges whether a reasonable and informed third party would still trust its work, and it applies safeguards if they are needed.\n2. **Once the dependency has continued for five years,** safeguards are *required*. The firm can no longer conclude that everything is fine without doing anything.\n\nRead the first stage with care. Dependence does not impair independence by itself, and a large client is not a prohibited one. Nor do the first four years free the firm from acting. If the threats are too high in Year 2, it needs safeguards in Year 2.\n\nWhat would help? A review of the audit by someone outside the engagement is a common choice, and so is bringing in other clients until the share falls. If nothing brings the threats to an acceptable level, the firm gives up the audit.",
+          "text": "When one customer pays a third of your bills, you think twice before giving that customer bad news. The Code names two threats, because the pressure can come from either side.\n\n- **Self-interest** is the firm's own fear of losing the money. It exists even if the client never mentions fees.\n- **Undue influence** is the client using that fear to push for a result.\n\nThe response has two stages.\n\n1. **As soon as the fees are significant,** the firm *evaluates* the threats, as it would under the conceptual framework. It judges whether a reasonable and informed third party would still trust its work, and it applies safeguards if they are needed.\n2. **Once the dependency has continued for five years,** safeguards are *required*. The firm can no longer conclude that everything is fine without doing anything.\n\nRead the first stage with care. Dependence does not impair independence by itself, and a large client is not a prohibited one. Nor do the first four years free the firm from acting. If the threats are too high in Year 2, it needs safeguards in Year 2.\n\nWhat would help? Early on, a review by someone outside the engagement, or bringing in other clients until the share falls. At five years the Code names the safeguard: a reviewer from outside the **firm** reviews the fifth year's audit work, before that report is issued or before the next one is. If nothing brings the threats to an acceptable level, the firm gives up the audit.",
           "followups": [
             "Do fees for tax and consulting work count toward the total?",
             "How is a fee cut used as pressure different from dependency?",
@@ -2062,7 +2062,7 @@
         "aud-code-of-professional-conduct.fee-dependency.card-plain": 1,
         "aud-code-of-professional-conduct.fee-dependency.card-example": 2,
         "aud-code-of-professional-conduct.fee-dependency.card-matters": 2,
-        "aud-code-of-professional-conduct.fee-dependency.card-detail": 1
+        "aud-code-of-professional-conduct.fee-dependency.card-detail": 2
       }
     },
     {
@@ -2163,12 +2163,12 @@
     },
     {
       "question": "aud-code-of-professional-conduct.conflict-of-interest",
-      "hash": "0fa3cb836140",
+      "hash": "2a9fa4b58847",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two clients want opposite things from you. A better deal for one is a worse deal for the other, and you know things about both. The Code has the member answer two separate questions.\n\n1. **Do the clients mind?** When the threat is significant, the member discloses the conflict to the clients affected and obtains their consent. Each of them has a right to know and to walk away.\n2. **Can the member serve them properly?** Consent does not answer this one. The threat must still be brought to an acceptable level, for instance with separate teams that share no files. If it cannot be, the member declines or ends the service, even if both clients are willing.\n\nBefore either question, the member *identifies and evaluates* the conflict. An insignificant one does not need disclosure and consent.\n\nThe rule at work is **Integrity and Objectivity**, not Independence, and that has consequences:\n\n- It covers every service, such as advice or tax work, and not only audits.\n- Disclosure and consent can help here. They never cure impaired independence, because independence protects outside readers who have not agreed to anything.\n\nThe usual trap is an answer that stops at step 1: \"The member may proceed because both clients consented.\" The opposite trap says that a conflict always ends the service. It ends the service only when no safeguard is enough.",
+          "text": "Two clients want opposite things from you. A better deal for one is a worse deal for the other, and you know things about both. The Code has the member answer two separate questions.\n\n1. **Do the clients mind?** Whenever a conflict exists, the member discloses it to the clients affected and obtains their consent, even if the threat is small. Each of them has a right to know and to walk away.\n2. **Can the member serve them properly?** Consent does not answer this one. The threat must still be brought to an acceptable level, for instance with separate teams that share no files. If it cannot be, the member declines or ends the service, even if both clients are willing.\n\nBefore either question, the member *identifies and evaluates* the conflict. If the threat is already at an acceptable level, no safeguard is needed, but disclosure and consent still are. For a routine conflict, a general disclosure in the engagement terms may be enough.\n\nThe rule at work is **Integrity and Objectivity**, not Independence, and that has consequences:\n\n- It covers every service, such as advice or tax work, and not only audits.\n- Disclosure and consent can help here. They never cure impaired independence, because independence protects outside readers who have not agreed to anything.\n\nA trap to watch for is an answer that stops at step 1: \"The member may proceed because both clients consented.\" The opposite trap says that a conflict always ends the service. It ends the service only when no safeguard is enough.",
           "followups": [
             "What if only one of the two clients consents?",
             "What may the member tell one client about the other?",
@@ -2178,7 +2178,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-example.v2",
+          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-example.v3",
           "preset": "card-example",
           "text": "A CPA firm advises Polar Inc., which wants to buy Cub Co. Cub's owner is also a client and asks the firm for help in getting the best price.\n\n1. **Evaluate.** Every dollar on the price helps one client and costs the other. The conflict is significant.\n2. **Disclose and get consent.** The firm tells both, and both agree in writing.\n3. **Apply safeguards.** Two teams work apart. They do not share files or discuss the deal, and a partner outside both oversees them.\n4. **Judge the result.** The firm concludes that the threat is now at an acceptable level, so it goes ahead.\n\n**Change one fact.** The firm has one partner, who would advise both sides on price. Separate teams are impossible, and no one can argue against themselves. The threat cannot be reduced, so the firm declines at least one of the two, although both clients said yes.",
           "followups": [
@@ -2190,7 +2190,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-matters.v2",
+          "id": "aud-code-of-professional-conduct.conflict-of-interest.card-matters.v3",
           "preset": "card-matters",
           "text": "A client pays an adviser to be on its side. When the adviser is also on the other side, the client gets half of what it paid for and may never find out.\n\nSuppose a CPA helps the owner of Sloth Bear Co. sell the business and says nothing about also advising the buyer. The business is worth about $1,500,000. The buyer's first offer is $1,300,000, and the CPA tells the owner that it is \"in the right range\".\n\n- **The seller** gives up $1,500,000 - $1,300,000 = $200,000.\n- **The buyer** is not safe either. The CPA knew that the seller would take less and did not say so, or said so and broke the seller's confidence.\n- **The CPA** has broken the Integrity and Objectivity Rule and faces a complaint from whichever client learns first.\n\nTwo shortcuts lead here. One is silence, because raising the conflict might lose a client. The other is treating a signed consent as the end of the matter. Had the seller consented, one CPA would still have been setting the price for both sides, and the advice would have been no better.\n\nTelling both clients on the first day costs, at worst, one engagement. It lets the seller hire an adviser who will say, \"Ask for more.\"",
           "followups": [
@@ -2204,9 +2204,9 @@
       ],
       "versions": {
         "aud-code-of-professional-conduct.conflict-of-interest.card-plain": 1,
-        "aud-code-of-professional-conduct.conflict-of-interest.card-example": 2,
-        "aud-code-of-professional-conduct.conflict-of-interest.card-matters": 2,
-        "aud-code-of-professional-conduct.conflict-of-interest.card-detail": 1
+        "aud-code-of-professional-conduct.conflict-of-interest.card-example": 3,
+        "aud-code-of-professional-conduct.conflict-of-interest.card-matters": 3,
+        "aud-code-of-professional-conduct.conflict-of-interest.card-detail": 2
       }
     },
     {
@@ -2262,9 +2262,9 @@
       "hash": "f9c473eaa97a",
       "answers": [
         {
-          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-detail.v1",
+          "id": "aud-code-of-professional-conduct.subordination-of-judgment.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"My boss decided it\" does not excuse a member for recording something materially misleading. Professional judgment cannot be handed over. The steps give a member something to do between obeying and walking out.\n\n**Before step 1, check whether there is a problem.** If the supervisor's position is an acceptable alternative that does not materially misrepresent the facts, nothing further is required. Two methods can both be right, and following the boss's choice between them is ordinary work. The steps begin only when the member concludes that the result would be a *material misrepresentation*.\n\n1. **The supervisor first.** There may be facts the member has missed. Going over someone's head without this step is a tempting wrong answer on the exam.\n2. **Then upward.** The supervisor's superior, senior management, and those charged with governance.\n3. **Then consider.** Documenting the matter, leaving the employer, whether there is any duty to tell regulators or the external accountant, and consulting legal counsel.\n\nThe verb in step 3 matters. The member *considers* these. The Code does not say that the member must resign or must call a regulator. A choice that says \"immediately report to the SEC\" or \"resign at once\" has skipped steps 1 and 2 and turned a consideration into a command.\n\nThe guidance is written for members in business, such as controllers and staff accountants.",
+          "text": "\"My boss decided it\" does not excuse a member for recording something materially misleading. Professional judgment cannot be handed over. The steps give a member something to do between obeying and walking out.\n\n**Before step 1, check whether there is a problem.** If the supervisor's position is an acceptable alternative that does not materially misrepresent the facts, nothing further is required. Two methods can both be right, and following the boss's choice between them is ordinary work. The steps begin only when the member concludes that the result would be a *material misrepresentation*.\n\n1. **The supervisor first.** There may be facts the member has missed. Going over someone's head without this step is a tempting wrong answer on the exam.\n2. **Then upward.** The supervisor's superior, senior management, and those charged with governance.\n3. **Then consider.** Documenting the matter, leaving the employer, whether there is any duty to tell regulators or the external accountant, and consulting legal counsel.\n\nThe verb in step 3 matters. The member *considers* these. The Code does not say that the member must resign or must call a regulator. A choice that says \"immediately report to the SEC\" or \"resign at once\" has skipped steps 1 and 2 and turned a consideration into a command.\n\nThese steps are set out for members in business, such as controllers and staff accountants. The Code has a matching interpretation for members in public practice.",
           "followups": [
             "What does the Integrity and Objectivity Rule forbid in general?",
             "When is a supervisor's position an acceptable alternative?",
@@ -2302,7 +2302,7 @@
         "aud-code-of-professional-conduct.subordination-of-judgment.card-plain": 2,
         "aud-code-of-professional-conduct.subordination-of-judgment.card-example": 2,
         "aud-code-of-professional-conduct.subordination-of-judgment.card-matters": 2,
-        "aud-code-of-professional-conduct.subordination-of-judgment.card-detail": 1
+        "aud-code-of-professional-conduct.subordination-of-judgment.card-detail": 2
       }
     },
     {

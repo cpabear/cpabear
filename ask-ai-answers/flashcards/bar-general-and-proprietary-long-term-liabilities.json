@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest expense.** The cost of borrowing is the market rate at issuance times the carrying amount at the start of the year: $1,050,000 × 4% = **$42,000**.\n2. **Cash paid.** The bond contract sets it at the stated rate times the face amount: $1,000,000 × 5% = $50,000.\n3. **Premium amortization.** The city paid more than the interest cost, and the excess repays part of the premium: $50,000 - $42,000 = $8,000.\n4. **Ending carrying amount.** The amortization lowers what the city owes: $1,050,000 - $8,000 = **$1,042,000**.\n\nCheck the direction before you move on. With a premium, expense must be less than the cash paid, and the carrying amount must fall without going below the $1,000,000 face amount.\n\nThe most common mistake is to cross the pairs. Applying the 4% market rate to the face amount gives $1,000,000 × 4% = $40,000 of expense, which makes the amortization $10,000 and the ending balance $1,040,000. The market rate always goes with the carrying amount, and the stated rate with the face.",
+          "text": "1. **Interest expense.** The cost of borrowing is the market rate at issuance times the carrying amount at the start of the year: $1,050,000 × 4% = **$42,000**.\n2. **Cash paid.** The bond contract sets it at the stated rate times the face amount: $1,000,000 × 5% = $50,000.\n3. **Premium amortization.** The city paid more than the interest cost, and the excess repays part of the premium: $50,000 - $42,000 = $8,000.\n4. **Ending carrying amount.** The amortization lowers what the city owes: $1,050,000 - $8,000 = **$1,042,000**.\n\nCheck the direction before you move on. With a premium, expense must be less than the cash paid, and the carrying amount must fall without going below the $1,000,000 face amount.\n\nAn easy mistake is to cross the pairs. Applying the 4% market rate to the face amount gives $1,000,000 × 4% = $40,000 of expense, which makes the amortization $10,000 and the ending balance $1,040,000. The market rate always goes with the carrying amount, and the stated rate with the face.",
           "followups": [
             "Why does the amortization grow each year?",
             "What does the debt service fund record for this payment?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps": 2,
+        "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-steps": 3,
         "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-matters": 3,
         "bar-general-and-proprietary-long-term-liabilities.effective-interest-premium.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash.** A price of 103 means 103% of face: $1,000,000 × 1.03 = $1,030,000. Both entries debit cash for this amount.\n2. **Find the premium.** It is the cash above face value: $1,030,000 - $1,000,000 = $30,000. Both entries show it on its own line.\n3. **Write the capital projects fund's credits.** The fund has new money to spend and no debt due now, so it credits other financing sources for $1,000,000 of proceeds and $30,000 of premium. Fund balance rises by $1,030,000.\n4. **Write the government-wide credits.** The money is owed to investors, so credit bonds payable for $1,000,000 and the premium for $30,000. The new liability equals the new cash, so net position does not change.\n5. **Check.** Debits equal credits in each entry: $1,000,000 + $30,000 = $1,030,000.\n\nThe most common mistake is to treat the premium as revenue. Government-wide, that overstates net position by $30,000 and puts the debt at $1,000,000, when its carrying amount is $1,030,000.",
+          "text": "1. **Find the cash.** A price of 103 means 103% of face: $1,000,000 × 1.03 = $1,030,000. Both entries debit cash for this amount.\n2. **Find the premium.** It is the cash above face value: $1,030,000 - $1,000,000 = $30,000. Both entries show it on its own line.\n3. **Write the capital projects fund's credits.** The fund has new money to spend and no debt due now, so it credits other financing sources for $1,000,000 of proceeds and $30,000 of premium. Fund balance rises by $1,030,000.\n4. **Write the government-wide credits.** The money is owed to investors, so credit bonds payable for $1,000,000 and the premium for $30,000. The new liability equals the new cash, so net position does not change.\n5. **Check.** Debits equal credits in each entry: $1,000,000 + $30,000 = $1,030,000.\n\nAn easy mistake is to treat the premium as revenue. Government-wide, that overstates net position by $30,000 and puts the debt at $1,000,000, when its carrying amount is $1,030,000.",
           "followups": [
             "What are the entries for the first interest payment?",
             "What would the entries be if the bonds sold at 98?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps": 2,
+        "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-steps": 3,
         "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-matters": 2,
         "bar-general-and-proprietary-long-term-liabilities.bond-issue-both-levels.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bonds still outstanding.** Repaid principal is no longer owed: $4,000,000 - $800,000 = $3,200,000.\n2. **Original premium.** A price of 102 is 2% above face: $4,000,000 × 2% = $80,000.\n3. **Amortization each period.** Straight-line spreads the premium evenly over the 20 semiannual periods: $80,000 ÷ 20 = $4,000.\n4. **Amortization so far.** Two years hold four semiannual periods: 4 × $4,000 = $16,000.\n5. **Premium left.** Only the unamortized part is still in the carrying amount: $80,000 - $16,000 = $64,000.\n6. **Net general long-term debt.** Add what is left of each: $3,200,000 + $64,000 = **$3,264,000**.\n\nThe most common mistake is to count two periods, one for each year. That amortizes only $8,000, leaves $72,000 of premium, and gives $3,200,000 + $72,000 = $3,272,000. The question states the life in half-years, so count the elapsed time in half-years too. The other slip is to subtract the premium, which gives $3,136,000, the answer for a discount.",
+          "text": "1. **Bonds still outstanding.** Repaid principal is no longer owed: $4,000,000 - $800,000 = $3,200,000.\n2. **Original premium.** A price of 102 is 2% above face: $4,000,000 × 2% = $80,000.\n3. **Amortization each period.** Straight-line spreads the premium evenly over the 20 semiannual periods: $80,000 ÷ 20 = $4,000.\n4. **Amortization so far.** Two years hold four semiannual periods: 4 × $4,000 = $16,000.\n5. **Premium left.** Only the unamortized part is still in the carrying amount: $80,000 - $16,000 = $64,000.\n6. **Net general long-term debt.** Add what is left of each: $3,200,000 + $64,000 = **$3,264,000**.\n\nAn easy mistake is to count two periods, one for each year. That amortizes only $8,000, leaves $72,000 of premium, and gives $3,200,000 + $72,000 = $3,272,000. The question states the life in half-years, so count the elapsed time in half-years too. Another slip is to subtract the premium, which gives $3,136,000, the answer for a discount.",
           "followups": [
             "How do I treat a discount in this computation?",
             "What would the balance be six months later, with no repayment?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps": 2,
+        "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-steps": 3,
         "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-matters": 3,
         "bar-general-and-proprietary-long-term-liabilities.net-general-long-term-debt.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **General obligation bonds.** Use the carrying amount. The city received less than face, so subtract the unamortized discount: $10,000,000 - $100,000 = $9,900,000.\n2. **Revenue bonds.** They belong to business-type activities, which the government-wide total includes. Add the unamortized premium: $4,000,000 + $50,000 = $4,050,000.\n3. **Net pension liability.** It is a long-term liability like the bonds, and it is already net of plan assets: $3,000,000.\n4. **Total.** $9,900,000 + $4,050,000 + $3,000,000 = **$16,950,000**.\n\nThe most common mistake is to use face amounts. That gives $10,000,000 + $4,000,000 + $3,000,000 = $17,000,000, which is $50,000 too high here because the discount is larger than the premium. Reversing the signs is worse: $10,100,000 + $3,950,000 + $3,000,000 = $17,050,000. Leaving out the pension because nobody lent the money gives $13,950,000.",
+          "text": "1. **General obligation bonds.** Use the carrying amount. The city received less than face, so subtract the unamortized discount: $10,000,000 - $100,000 = $9,900,000.\n2. **Revenue bonds.** They belong to business-type activities, which the government-wide total includes. Add the unamortized premium: $4,000,000 + $50,000 = $4,050,000.\n3. **Net pension liability.** It is a long-term liability like the bonds, and it is already net of plan assets: $3,000,000.\n4. **Total.** $9,900,000 + $4,050,000 + $3,000,000 = **$16,950,000**.\n\nAn easy mistake is to use face amounts. That gives $10,000,000 + $4,000,000 + $3,000,000 = $17,000,000, which is $50,000 too high here because the discount is larger than the premium. Reversing the signs is worse: $10,100,000 + $3,950,000 + $3,000,000 = $17,050,000. Leaving out the pension because nobody lent the money gives $13,950,000.",
           "followups": [
             "What would the total for governmental activities alone include?",
             "How would leases and unused leave enter the total?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps": 2,
+        "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-steps": 3,
         "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-matters": 2,
         "bar-general-and-proprietary-long-term-liabilities.total-indebtedness.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **What raised the promise.** Another year of work and another year of interest increase the total pension liability: $400,000 + $900,000 = $1,300,000.\n2. **What drained the plan's savings without paying a benefit.** Administrative expense lowers net position and leaves the promise alone, so it widens the gap: $1,300,000 + $20,000 = $1,320,000 of increases.\n3. **What built the savings.** Contributions and actual earnings narrow the gap: $800,000 + $700,000 = $1,500,000 of decreases.\n4. **Benefits paid.** The $1,000,000 lowers both balances, so its effect on the gap is zero.\n5. **Ending liability.** $5,000,000 + $1,320,000 - $1,500,000 = **$4,820,000**.\n\nThe most common mistake is to subtract the benefits as well, which gives $3,820,000. That counts the drop in the promise and forgets the equal drop in the plan's assets. Another slip is to treat administrative expense as a decrease because it is a payment, which gives $4,780,000.",
+          "text": "1. **What raised the promise.** Another year of work and another year of interest increase the total pension liability: $400,000 + $900,000 = $1,300,000.\n2. **What drained the plan's savings without paying a benefit.** Administrative expense lowers net position and leaves the promise alone, so it widens the gap: $1,300,000 + $20,000 = $1,320,000 of increases.\n3. **What built the savings.** Contributions and actual earnings narrow the gap: $800,000 + $700,000 = $1,500,000 of decreases.\n4. **Benefits paid.** The $1,000,000 lowers both balances, so its effect on the gap is zero.\n5. **Ending liability.** $5,000,000 + $1,320,000 - $1,500,000 = **$4,820,000**.\n\nAn easy mistake is to subtract the benefits as well, which gives $3,820,000. That counts the drop in the promise and forgets the equal drop in the plan's assets. Another slip is to treat administrative expense as a decrease because it is a payment, which gives $4,780,000.",
           "followups": [
             "What if investments had lost money?",
             "What contribution would have kept the liability level?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps": 2,
+        "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-steps": 3,
         "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-matters": 2,
         "bar-general-and-proprietary-long-term-liabilities.change-in-net-pension-liability.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps.v2",
+          "id": "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the hours.** Only leave that is more likely than not to be used or paid is a liability: 10,000 hours. The other 4,000 are left out.\n2. **Price them.** Use the pay rate at the statement date: 10,000 × $30 = $300,000.\n3. **Add the payroll taxes.** The city will owe them because it pays the leave, so they are part of the cost: $300,000 × 8% = $24,000.\n4. **Total.** $300,000 + $24,000 = **$324,000**. In one step, that is 10,000 × $30 × 1.08.\n\nThe most common mistake is to use every hour in the bank: 14,000 × $30 × 1.08 = $453,600. That records a liability for leave the city does not expect to pay. Stopping after step 2 is the other slip. It gives $300,000 and leaves out the $24,000 of taxes that come with the pay.",
+          "text": "1. **Choose the hours.** Only leave that is more likely than not to be used or paid is a liability: 10,000 hours. The other 4,000 are left out.\n2. **Price them.** Use the pay rate at the statement date: 10,000 × $30 = $300,000.\n3. **Add the payroll taxes.** The city will owe them because it pays the leave, so they are part of the cost: $300,000 × 8% = $24,000.\n4. **Total.** $300,000 + $24,000 = **$324,000**. In one step, that is 10,000 × $30 × 1.08.\n\nAn easy mistake is to use every hour in the bank: 14,000 × $30 × 1.08 = $453,600. That records a liability for leave the city does not expect to pay. Stopping after step 2 is another slip. It gives $300,000 and leaves out the $24,000 of taxes that come with the pay.",
           "followups": [
             "What if pay rates rise next year?",
             "How would vacation hours be added in?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-plain": 1,
-        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps": 2,
+        "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-steps": 3,
         "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-matters": 2,
         "bar-general-and-proprietary-long-term-liabilities.compensated-absences-measurement.card-detail": 1
       }

@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.cost-basis-computation.card-steps.v2",
+          "id": "reg-determination-of-basis.cost-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the cash price:** $40,000.\n2. **Add the loan the buyer assumes.** The buyer will pay it in place of the seller, so it is part of the price: $40,000 + $25,000 = $65,000.\n3. **Add the sales tax.** It is a cost of the purchase, not a separate tax deduction: $65,000 + $3,000 = $68,000.\n4. **Add the installation.** The machine cannot be used until it is installed: $68,000 + $2,000 = **$70,000**.\n\nThe most common mistake is to count only the cash paid out: $40,000 + $3,000 + $2,000 = $45,000. That leaves out the loan. A second mistake is to stop at $65,000 and deduct the $5,000 of tax and installation as expenses of the year. They are recovered through depreciation, with the rest of the cost.",
+          "text": "1. **Start with the cash price:** $40,000.\n2. **Add the loan the buyer assumes.** The buyer will pay it in place of the seller, so it is part of the price: $40,000 + $25,000 = $65,000.\n3. **Add the sales tax.** It is a cost of the purchase, not a separate tax deduction: $65,000 + $3,000 = $68,000.\n4. **Add the installation.** The machine cannot be used until it is installed: $68,000 + $2,000 = **$70,000**.\n\nAn easy mistake is to count only the cash paid out: $40,000 + $3,000 + $2,000 = $45,000. That leaves out the loan. A second mistake is to stop at $65,000 and deduct the $5,000 of tax and installation as expenses of the year. They are recovered through depreciation, with the rest of the cost.",
           "followups": [
             "What if the buyer also paid freight on the machine?",
             "What if land came with the machine for one price?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.cost-basis-computation.card-plain": 2,
-        "reg-determination-of-basis.cost-basis-computation.card-steps": 2,
+        "reg-determination-of-basis.cost-basis-computation.card-steps": 3,
         "reg-determination-of-basis.cost-basis-computation.card-matters": 3,
         "reg-determination-of-basis.cost-basis-computation.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.land-and-building-allocation.card-steps.v2",
+          "id": "reg-determination-of-basis.land-and-building-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the two fair market values.** They are needed only to measure shares: $160,000 + $480,000 = $640,000.\n2. **Find the building's share of the value:** $480,000 ÷ $640,000 = 75%.\n3. **Apply the share to the cost.** Basis starts from what was paid: $600,000 × 75% = **$450,000**.\n4. **Check with the land.** Its share is 25%, and $600,000 × 25% = $150,000. The two add up to the price: $450,000 + $150,000 = $600,000.\n\nThe most common mistake is to use the building's value, $480,000, as its basis. The two bases would then come to $640,000, more than the buyer paid. Another is to take the land's $160,000 off the price, which leaves $440,000 and gives the whole discount to the building.",
+          "text": "1. **Add the two fair market values.** They are needed only to measure shares: $160,000 + $480,000 = $640,000.\n2. **Find the building's share of the value:** $480,000 ÷ $640,000 = 75%.\n3. **Apply the share to the cost.** Basis starts from what was paid: $600,000 × 75% = **$450,000**.\n4. **Check with the land.** Its share is 25%, and $600,000 × 25% = $150,000. The two add up to the price: $450,000 + $150,000 = $600,000.\n\nAn easy mistake is to use the building's value, $480,000, as its basis. The two bases would then come to $640,000, more than the buyer paid. Another is to take the land's $160,000 off the price, which leaves $440,000 and gives the whole discount to the building.",
           "followups": [
             "What if $20,000 of legal fees were paid too?",
             "What if the price had been more than $640,000?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.land-and-building-allocation.card-plain": 1,
-        "reg-determination-of-basis.land-and-building-allocation.card-steps": 2,
+        "reg-determination-of-basis.land-and-building-allocation.card-steps": 3,
         "reg-determination-of-basis.land-and-building-allocation.card-matters": 2,
         "reg-determination-of-basis.land-and-building-allocation.card-detail": 1
       }
@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.adjusted-basis.card-matters.v3",
+          "id": "reg-determination-of-basis.adjusted-basis.card-matters.v4",
           "preset": "card-matters",
-          "text": "An owner who remembers only what they paid will get the result of a sale wrong, sometimes by the whole cost of the asset.\n\nSuppose Koala Co. bought equipment for $80,000 and expensed all of it under Section 179 in the first year. Four years later, it sells the equipment for $30,000. The new bookkeeper finds the invoice and reports a loss of $80,000 - $30,000 = $50,000.\n\n- **The basis is really $0.** The $80,000 has already been deducted.\n- **The true result is a $30,000 gain.** Taxable income is understated by $30,000 + $50,000 = $80,000.\n- **At a 21% rate,** Koala underpays $16,800, and interest runs until it is found.\n\nIn effect, the return deducts the same $80,000 a second time.\n\nMistakes also run against the owner. Someone who sells a house used as a rental and forgets a $40,000 addition made ten years earlier pays tax on $40,000 of their own money. The addition raised basis on the day it was finished, but only the invoice can show it. Without it, the increase may be disallowed. A running record for each asset, updated every year, prevents both errors.",
+          "text": "An owner who remembers only what they paid will get the result of a sale wrong, sometimes by the whole cost of the asset.\n\nSuppose Koala Co. bought equipment for $80,000 and expensed all of it under Section 179 in the first year. Four years later, it sells the equipment for $30,000. The new bookkeeper finds the invoice and reports a loss of $80,000 - $30,000 = $50,000.\n\n- **The basis is really $0.** The $80,000 has already been deducted.\n- **The true result is a $30,000 gain.** Taxable income is understated by $30,000 + $50,000 = $80,000.\n- **At a 21% rate,** Koala underpays $16,800, and interest runs until it is found.\n\nIn effect, the return deducts the same $80,000 a second time.\n\nMistakes also run against the owner. Someone who sells a vacation home and forgets a $40,000 addition made ten years earlier pays tax on $40,000 of their own money. The addition raised basis on the day it was finished, but only the invoice can show it. Without it, the increase may be disallowed. A running record for each asset, updated every year, prevents both errors.",
           "followups": [
             "What kinds of costs count as capital improvements?",
             "How does a casualty loss affect basis?",
@@ -141,7 +141,7 @@
       "versions": {
         "reg-determination-of-basis.adjusted-basis.card-plain": 1,
         "reg-determination-of-basis.adjusted-basis.card-example": 2,
-        "reg-determination-of-basis.adjusted-basis.card-matters": 3,
+        "reg-determination-of-basis.adjusted-basis.card-matters": 4,
         "reg-determination-of-basis.adjusted-basis.card-detail": 1
       }
     },
@@ -150,9 +150,9 @@
       "hash": "aacac2f4678e",
       "answers": [
         {
-          "id": "reg-determination-of-basis.digital-asset-as-income.card-detail.v1",
+          "id": "reg-determination-of-basis.digital-asset-as-income.card-detail.v2",
           "preset": "card-detail",
-          "text": "For tax purposes, a digital asset is property, not money. Being paid in property is taxed like being paid in cash: the income is what the property is worth on the day the person receives it.\n\nThe rule has two parts.\n\n1. **Income on receipt.** The market value in dollars is ordinary income. That covers a fee for work and a staking reward, which is what a network pays for helping to run it. The income counts even if the person sells nothing and never touches a dollar.\n2. **Basis in the asset.** It equals the amount included in income. The person has already been taxed on that value, so it must not be taxed again.\n\n**The later sale is a separate event.** Only the change after the day of receipt is left. For an investor, that is usually a capital gain or loss, and the holding period starts the day after receipt.\n\n**Compare a purchase.** Someone who buys the asset with dollars has no income on that day. Their basis is the cost plus any fees and commissions.\n\nThe usual trap gives three values: when the work was agreed, when the asset was received, and at year-end. Use the value at **receipt** for both income and basis. A fall by year-end does not reduce the income, and no loss counts until the asset is sold.",
+          "text": "For tax purposes, a digital asset is property, not money. Being paid in property is taxed like being paid in cash: the income is what the property is worth on the day the person receives it.\n\nThe rule has two parts.\n\n1. **Income on receipt.** The market value in dollars is ordinary income. That covers a fee for work and a staking reward, which is what a network pays for helping to run it. The income counts even if the person sells nothing and never touches a dollar.\n2. **Basis in the asset.** It equals the amount included in income. The person has already been taxed on that value, so it must not be taxed again.\n\n**The later sale is a separate event.** Only the change after the day of receipt is left. For an investor, that is usually a capital gain or loss, and the holding period starts the day after receipt.\n\n**Compare a purchase.** Someone who buys the asset with dollars has no income on that day. Their basis is the cost plus any fees and commissions.\n\nThe trap to watch for gives three values: when the work was agreed, when the asset was received, and at year-end. Use the value at **receipt** for both income and basis. A fall by year-end does not reduce the income, and no loss counts until the asset is sold.",
           "followups": [
             "Which units are treated as sold first?",
             "How long must I hold for a long-term gain?",
@@ -190,7 +190,7 @@
         "reg-determination-of-basis.digital-asset-as-income.card-plain": 1,
         "reg-determination-of-basis.digital-asset-as-income.card-example": 2,
         "reg-determination-of-basis.digital-asset-as-income.card-matters": 2,
-        "reg-determination-of-basis.digital-asset-as-income.card-detail": 1
+        "reg-determination-of-basis.digital-asset-as-income.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.stock-dividend-same-class.card-steps.v2",
+          "id": "reg-determination-of-basis.stock-dividend-same-class.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the number of new shares.** The 25% applies to shares, not to dollars: 400 × 25% = 100.\n2. **Find the total number of shares:** 400 + 100 = 500.\n3. **Keep the total basis.** The shareholder paid nothing, and a nontaxable dividend is not income, so it is still $10,000.\n4. **Divide:** $10,000 ÷ 500 = **$20** a share, for old and new shares alike.\n\nCheck the result: 500 × $20 = $10,000, the amount first invested.\n\nThe most common mistake is to leave the old shares at $10,000 ÷ 400 = $25 and give the new ones a basis of $0. Another is to divide $10,000 by 125% and stop. That gives $8,000, which is the basis of 400 shares, not of one.",
+          "text": "1. **Find the number of new shares.** The 25% applies to shares, not to dollars: 400 × 25% = 100.\n2. **Find the total number of shares:** 400 + 100 = 500.\n3. **Keep the total basis.** The shareholder paid nothing, and a nontaxable dividend is not income, so it is still $10,000.\n4. **Divide:** $10,000 ÷ 500 = **$20** a share, for old and new shares alike.\n\nCheck the result: 500 × $20 = $10,000, the amount first invested.\n\nAn easy mistake is to leave the old shares at $10,000 ÷ 400 = $25 and give the new ones a basis of $0. Another is to divide $10,000 by 125% and stop. That gives $8,000, which is the basis of 400 shares, not of one.",
           "followups": [
             "What if the company had declared a 2-for-1 split?",
             "What if the new shares were preferred stock?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.stock-dividend-same-class.card-plain": 1,
-        "reg-determination-of-basis.stock-dividend-same-class.card-steps": 2,
+        "reg-determination-of-basis.stock-dividend-same-class.card-steps": 3,
         "reg-determination-of-basis.stock-dividend-same-class.card-matters": 3,
         "reg-determination-of-basis.stock-dividend-same-class.card-detail": 1
       }
@@ -318,9 +318,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-matters.v3",
+          "id": "reg-determination-of-basis.capitalize-or-expense-calls.card-matters.v4",
           "preset": "card-matters",
-          "text": "The total deduction is the same in the end. What changes is the year, and on a building the difference can be almost 40 years.\n\nSuppose Panda Industries replaces the roof of its factory for $78,000 and the controller deducts it all as \"roof repairs.\"\n\n- **What Panda deducted:** $78,000.\n- **What a full year of depreciation allows:** $78,000 ÷ 39 = $2,000.\n- **Result:** income is too low by $76,000 for the year. At a 21% rate, that is $15,960 of tax underpaid, plus interest when it is found.\n\nThe opposite mistake is quieter. Suppose the controller adds $7,800 of ordinary patching to the building's basis. Panda deducts $200 a year instead of $7,800 now. Nobody will complain, because Panda is the one who loses.\n\nThe words on an invoice cause many of these errors. A contractor may write \"repair\" for a full replacement, or put an improvement and some routine work on one bill. A bill that lists each job separately lets the owner deduct the routine part and defend the rest.",
+          "text": "The total deduction is the same in the end. What changes is the year, and on a building the difference can be almost 40 years.\n\nSuppose Panda Industries replaces the roof of its factory for $78,000 and the controller deducts it all as \"roof repairs.\"\n\n- **What Panda deducted:** $78,000.\n- **What a full year of depreciation allows, with no Section 179 election:** $78,000 ÷ 39 = $2,000.\n- **Result:** income is too low by $76,000 for the year. At a 21% rate, that is $15,960 of tax underpaid, plus interest when it is found.\n\nThe opposite mistake is quieter. Suppose the controller adds $7,800 of ordinary patching to the building's basis. Panda deducts $200 a year instead of $7,800 now. Nobody will complain, because Panda is the one who loses.\n\nThe words on an invoice cause many of these errors. A contractor may write \"repair\" for a full replacement, or put an improvement and some routine work on one bill. A bill that lists each job separately lets the owner deduct the routine part and defend the rest.",
           "followups": [
             "Can an owner deduct small equipment purchases at once?",
             "What makes work an adaptation to a new use?",
@@ -333,7 +333,7 @@
       "versions": {
         "reg-determination-of-basis.capitalize-or-expense-calls.card-plain": 2,
         "reg-determination-of-basis.capitalize-or-expense-calls.card-example": 2,
-        "reg-determination-of-basis.capitalize-or-expense-calls.card-matters": 3,
+        "reg-determination-of-basis.capitalize-or-expense-calls.card-matters": 4,
         "reg-determination-of-basis.capitalize-or-expense-calls.card-detail": 1
       }
     },
@@ -342,9 +342,9 @@
       "hash": "f07ba6b590b6",
       "answers": [
         {
-          "id": "reg-determination-of-basis.de-minimis-safe-harbor.card-detail.v1",
+          "id": "reg-determination-of-basis.de-minimis-safe-harbor.card-detail.v2",
           "preset": "card-detail",
-          "text": "Depreciating every desk and tablet would cost more in bookkeeping than it is worth. The safe harbor lets a business deduct such items at once, if it follows the conditions exactly.\n\n- **A price limit for each item or invoice.** It is $5,000 with an applicable financial statement and $2,500 without one. The total spent does not matter, so 100 items at $2,400 each could all qualify.\n- **An annual election.** The business makes it on the tax return each year. It is not automatic.\n- **The same treatment on the books.** An item deducted on the return must be expensed in the accounts too.\n- **A written policy,** for a business with an applicable financial statement. It must be in place at the start of the year.\n\n**Why the higher limit.** An applicable financial statement, such as an audited one, has been checked by someone outside the business, so the rule allows more trust.\n\n**What the $0 on the card means.** A $3,000 tablet is above the limit, so *this rule* gives nothing for it, not even part. The cost is not lost. It is capitalized and recovered under the ordinary depreciation rules, which may themselves allow a fast write-off.\n\nThe wrong answer an exam question may expect is $25,000, from allowing $2,500 for each of the 10 tablets. A limit that works as a ceiling asks one question: is the item at or below it?",
+          "text": "Depreciating every desk and tablet would cost more in bookkeeping than it is worth. The safe harbor lets a business deduct such items at once, if it follows the conditions exactly.\n\n- **A price limit for each item or invoice.** It is $5,000 with an applicable financial statement and $2,500 without one. The total spent does not matter, so 100 items at $2,400 each could all qualify.\n- **An annual election.** The business makes it on the tax return each year. It is not automatic.\n- **The same treatment on the books.** An item deducted on the return must be expensed in the accounts too.\n- **A written policy,** for a business with an applicable financial statement. It must be in place at the start of the year.\n\n**Why the higher limit.** An applicable financial statement, such as an audited one, has been checked by someone outside the business, so the rule allows more trust.\n\n**What the $0 on the card means.** A $3,000 tablet is above the limit, so *this rule* gives nothing for it, not even part. The cost is not lost. It is capitalized and recovered under the ordinary depreciation rules, which may themselves allow a fast write-off.\n\nA wrong answer an exam question may offer is $25,000, from allowing $2,500 for each of the 10 tablets. A limit that works as a ceiling asks one question: is the item at or below it?",
           "followups": [
             "What is the rule for materials and supplies?",
             "What if the tablets had cost exactly $2,500?",
@@ -382,7 +382,7 @@
         "reg-determination-of-basis.de-minimis-safe-harbor.card-plain": 1,
         "reg-determination-of-basis.de-minimis-safe-harbor.card-example": 2,
         "reg-determination-of-basis.de-minimis-safe-harbor.card-matters": 3,
-        "reg-determination-of-basis.de-minimis-safe-harbor.card-detail": 1
+        "reg-determination-of-basis.de-minimis-safe-harbor.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.gift-tax-basis-increase.card-steps.v2",
+          "id": "reg-determination-of-basis.gift-tax-basis-increase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the donor's basis,** which carries over: $30,000.\n2. **Find the donor's appreciation:** $90,000 - $30,000 = $60,000.\n3. **Compare it with the taxable gift.** The tax was charged on $75,000: $60,000 ÷ $75,000 = 80%.\n4. **Take that part of the gift tax:** $15,000 × 80% = $12,000.\n5. **Add it to the donor's basis:** $30,000 + $12,000 = **$42,000**.\n\nThe most common mistake is to divide by the stock's value instead of the taxable gift. $60,000 ÷ $90,000 of the $15,000 is only $10,000, for a basis of $40,000. The second is to add the whole $15,000 and answer $45,000. That would also give the donee credit for tax on the donor's own cost.",
+          "text": "1. **Start with the donor's basis,** which carries over: $30,000.\n2. **Find the donor's appreciation:** $90,000 - $30,000 = $60,000.\n3. **Compare it with the taxable gift.** The tax was charged on $75,000: $60,000 ÷ $75,000 = 80%.\n4. **Take that part of the gift tax:** $15,000 × 80% = $12,000.\n5. **Add it to the donor's basis:** $30,000 + $12,000 = **$42,000**.\n\nAn easy mistake is to divide by the stock's value instead of the taxable gift. $60,000 ÷ $90,000 of the $15,000 is only $10,000, for a basis of $40,000. The second is to add the whole $15,000 and answer $45,000. That would also give the donee credit for tax on the donor's own cost.",
           "followups": [
             "What if the donor had paid no gift tax?",
             "What is the donee's gain on a $100,000 sale?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.gift-tax-basis-increase.card-plain": 1,
-        "reg-determination-of-basis.gift-tax-basis-increase.card-steps": 2,
+        "reg-determination-of-basis.gift-tax-basis-increase.card-steps": 3,
         "reg-determination-of-basis.gift-tax-basis-increase.card-matters": 3,
         "reg-determination-of-basis.gift-tax-basis-increase.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.dual-basis-rule.card-steps.v3",
+          "id": "reg-determination-of-basis.dual-basis-rule.card-steps.v4",
           "preset": "card-steps",
-          "text": "Compare the gift-date value with the donor's basis first. $14,000 is less than $20,000, so the dual basis rule applies.\n\n1. **Sold for $23,000.** That is above the donor's basis, so use the donor's basis: $23,000 - $20,000 = **$3,000 gain**.\n2. **Sold for $11,000.** That is below the gift-date value, so use that value: $14,000 - $11,000 = **$3,000 loss**.\n3. **Sold for $17,000.** From $20,000 there is no gain, and from $14,000 there is no loss. The result is **zero**.\n\nThe most common mistake is to use $20,000 for every price. The $11,000 sale would then show a $9,000 loss, and the $17,000 sale a $3,000 loss. The extra $6,000 and the whole $3,000 are the donor's decline, which the donee may not deduct. Using $14,000 for every price fails the other way. It turns the $23,000 sale into a $9,000 gain.",
+          "text": "Compare the gift-date value with the donor's basis first. $14,000 is less than $20,000, so the dual basis rule applies.\n\n1. **Sold for $23,000.** That is above the donor's basis, so use the donor's basis: $23,000 - $20,000 = **$3,000 gain**.\n2. **Sold for $11,000.** That is below the gift-date value, so use that value: $14,000 - $11,000 = **$3,000 loss**.\n3. **Sold for $17,000.** From $20,000 there is no gain, and from $14,000 there is no loss. The result is **zero**.\n\nAn easy mistake is to use $20,000 for every price. The $11,000 sale would then show a $9,000 loss, and the $17,000 sale a $3,000 loss. The extra $6,000 and the whole $3,000 are the donor's decline, which the donee may not deduct. Using $14,000 for every price fails the other way. It turns the $23,000 sale into a $9,000 gain.",
           "followups": [
             "What if the stock were sold for exactly $20,000?",
             "What if the recipient were the donor's spouse?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.dual-basis-rule.card-plain": 2,
-        "reg-determination-of-basis.dual-basis-rule.card-steps": 3,
+        "reg-determination-of-basis.dual-basis-rule.card-steps": 4,
         "reg-determination-of-basis.dual-basis-rule.card-matters": 2,
         "reg-determination-of-basis.dual-basis-rule.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.transfer-between-spouses.card-steps.v2",
+          "id": "reg-determination-of-basis.transfer-between-spouses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Look at the first sale.** The buyer is Kai's spouse, so no gain or loss is recognized. The stock is $40,000 - $28,000 = $12,000 below its basis, but **Kai's loss is $0**.\n2. **Find the spouse's basis.** It is Kai's adjusted basis, **$40,000**. The $28,000 paid is ignored.\n3. **Look at the second sale.** The buyer is an outsider, so the result is recognized: $40,000 - $25,000 = **$15,000 loss** for the spouse.\n4. **Check the total.** The stock cost the couple $40,000 and brought in $25,000 from outside. The whole $15,000 has been reported once.\n\nThe most common mistake is to give the spouse a cost basis. $28,000 - $25,000 = $3,000 of loss, and the other $12,000 would never be deducted by anyone. Another is to let Kai deduct the $12,000 as well, which counts it twice.",
+          "text": "1. **Look at the first sale.** The buyer is Kai's spouse, so no gain or loss is recognized. The stock is $40,000 - $28,000 = $12,000 below its basis, but **Kai's loss is $0**.\n2. **Find the spouse's basis.** It is Kai's adjusted basis, **$40,000**. The $28,000 paid is ignored.\n3. **Look at the second sale.** The buyer is an outsider, so the result is recognized: $40,000 - $25,000 = **$15,000 loss** for the spouse.\n4. **Check the total.** The stock cost the couple $40,000 and brought in $25,000 from outside. The whole $15,000 has been reported once.\n\nAn easy mistake is to give the spouse a cost basis. $28,000 - $25,000 = $3,000 of loss, and the other $12,000 would never be deducted by anyone. Another is to let Kai deduct the $12,000 as well, which counts it twice.",
           "followups": [
             "What if the spouse sold the stock for $46,000?",
             "What if Kai had given the stock to a child?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.transfer-between-spouses.card-plain": 1,
-        "reg-determination-of-basis.transfer-between-spouses.card-steps": 2,
+        "reg-determination-of-basis.transfer-between-spouses.card-steps": 3,
         "reg-determination-of-basis.transfer-between-spouses.card-matters": 3,
         "reg-determination-of-basis.transfer-between-spouses.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "cf69e0fc8dc6",
       "answers": [
         {
-          "id": "reg-determination-of-basis.alternative-valuation-date.card-detail.v1",
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-detail.v2",
           "preset": "card-detail",
-          "text": "Estate tax is charged on the value of everything a person leaves. If markets fall soon after the death, the estate could owe tax on value that no longer exists. The election gives the executor a second date to use.\n\n**Two conditions, both required.** The election must reduce the *gross estate* and it must reduce the *estate tax*. An estate too small to owe estate tax can never meet the second one.\n\n**Why both.** The value used for the estate also becomes the heirs' basis. Without the conditions, an executor of a small estate could pick a later, higher value, owe no estate tax anyway, and give the heirs a larger basis for nothing.\n\n**All or nothing.** The election covers every asset in the estate. The executor cannot use the later value for what fell and the earlier value for what rose.\n\n**Which later date.** Six months after death is the general one. An asset that leaves the estate sooner, by sale or by distribution to an heir, is valued on the day it leaves.\n\n**The usual trap** gives three values: at death, on the date an heir received the asset in month four, and at six months. With a valid election, use the month-four value for that asset. If the question does not say that the executor made a valid election, use the value at death.",
+          "text": "Estate tax is charged on the value of everything a person leaves. If markets fall soon after the death, the estate could owe tax on value that no longer exists. The election gives the executor a second date to use.\n\n**Two conditions, both required.** The election must reduce the *gross estate* and it must reduce the *estate tax*. An estate too small to owe estate tax can never meet the second one.\n\n**Why both.** The value used for the estate also becomes the heirs' basis. Without the conditions, an executor of a small estate could pick a later, higher value, owe no estate tax anyway, and give the heirs a larger basis for nothing.\n\n**All or nothing.** The election covers every asset in the estate. The executor cannot use the later value for what fell and the earlier value for what rose.\n\n**Which later date.** Six months after death is the general one. An asset that leaves the estate sooner, by sale or by distribution to an heir, is valued on the day it leaves.\n\n**The trap to watch for** gives three values: at death, on the date an heir received the asset in month four, and at six months. With a valid election, use the month-four value for that asset. If the question does not say that the executor made a valid election, use the value at death.",
           "followups": [
             "What is an heir's basis without the election?",
             "Is the property still long-term after the election?",
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.alternative-valuation-date.card-matters.v3",
+          "id": "reg-determination-of-basis.alternative-valuation-date.card-matters.v4",
           "preset": "card-matters",
-          "text": "The election trades one tax for another, and an executor should look at both sides before making it.\n\nSuppose a taxable estate falls by $1,000,000 in the six months after a death. The estate tax rate is 40%.\n\n- **For the estate:** tax falls by $400,000.\n- **For the heirs:** their basis is $1,000,000 lower. If the property recovers and they sell it, they have $1,000,000 more gain. At a 20% rate, that is $200,000 of income tax, and only when they sell.\n\nThe family is ahead by at least $200,000, so an executor who misses the election costs it real money.\n\nThe more common error is using the later value when the election is not available. Suppose an estate of $3,000,000 owes no estate tax. By month six, the property is worth $3,400,000, and the executor tells the heirs to use that as their basis. They sell for $3,400,000 and report no gain. The basis is really $3,000,000, so $400,000 of gain is missing. At a 15% rate, the heirs owe $60,000 plus interest, because of a choice the executor had no right to make.",
+          "text": "The election trades one tax for another, and an executor should look at both sides before making it.\n\nSuppose a taxable estate falls by $1,000,000 in the six months after a death. The estate tax rate is 40%.\n\n- **For the estate:** tax falls by $400,000.\n- **For the heirs:** their basis is $1,000,000 lower. If the property recovers and they sell it, they have $1,000,000 more gain. At a 20% rate, that is $200,000 of income tax, and only when they sell.\n\nThe family is ahead by at least $200,000, so an executor who misses the election costs it real money.\n\nAn easy error is using the later value when the election is not available. Suppose an estate of $3,000,000 owes no estate tax. By month six, the property is worth $3,400,000, and the executor tells the heirs to use that as their basis. They sell for $3,400,000 and report no gain. The basis is really $3,000,000, so $400,000 of gain is missing. At a 15% rate, the heirs owe $60,000 plus interest, because of a choice the executor had no right to make.",
           "followups": [
             "Why does the law require estate tax to fall?",
             "What basis do heirs use for assets that rose?",
@@ -717,8 +717,8 @@
       "versions": {
         "reg-determination-of-basis.alternative-valuation-date.card-plain": 2,
         "reg-determination-of-basis.alternative-valuation-date.card-example": 2,
-        "reg-determination-of-basis.alternative-valuation-date.card-matters": 3,
-        "reg-determination-of-basis.alternative-valuation-date.card-detail": 1
+        "reg-determination-of-basis.alternative-valuation-date.card-matters": 4,
+        "reg-determination-of-basis.alternative-valuation-date.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.joint-tenancy-basis.card-steps.v2",
+          "id": "reg-determination-of-basis.joint-tenancy-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the cost:** $120,000 ÷ 2 = $60,000. This is the survivor's own half, and its basis does not change.\n2. **Split the value at death:** $500,000 ÷ 2 = $250,000. This is the half that passed from the decedent, with its new basis.\n3. **Add the two halves:** $60,000 + $250,000 = **$310,000**.\n4. **Check the range.** The answer must fall between the $120,000 cost and the $500,000 value, exactly halfway. If it does not, one half was handled wrongly.\n\nThe most common mistake is to answer $500,000, as if the survivor had inherited all of the land. That is right only for community property. The opposite mistake is to keep $120,000, which ignores the inheritance. A third is to add the full value to half of the cost, for $560,000, which is more than the land is worth.",
+          "text": "1. **Split the cost:** $120,000 ÷ 2 = $60,000. This is the survivor's own half, and its basis does not change.\n2. **Split the value at death:** $500,000 ÷ 2 = $250,000. This is the half that passed from the decedent, with its new basis.\n3. **Add the two halves:** $60,000 + $250,000 = **$310,000**.\n4. **Check the range.** The answer must fall between the $120,000 cost and the $500,000 value, exactly halfway. If it does not, one half was handled wrongly.\n\nAn easy mistake is to answer $500,000, as if the survivor had inherited all of the land. That is right only for community property. The opposite mistake is to keep $120,000, which ignores the inheritance. A third is to add the full value to half of the cost, for $560,000, which is more than the land is worth.",
           "followups": [
             "What if the land had been community property?",
             "What is the gain if the survivor sells for $550,000?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.joint-tenancy-basis.card-plain": 1,
-        "reg-determination-of-basis.joint-tenancy-basis.card-steps": 2,
+        "reg-determination-of-basis.joint-tenancy-basis.card-steps": 3,
         "reg-determination-of-basis.joint-tenancy-basis.card-matters": 2,
         "reg-determination-of-basis.joint-tenancy-basis.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.partial-wash-sale.card-steps.v2",
+          "id": "reg-determination-of-basis.partial-wash-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the window.** The purchase came 20 days after a sale at a loss, which is within 30 days, so the wash sale rule applies.\n2. **Find the loss on each share:** $6,000 ÷ 300 = $20.\n3. **Match the shares.** Only 100 were bought back, so only their loss is disallowed: 100 × $20 = $2,000.\n4. **Recognize the rest:** $6,000 - $2,000 = **$4,000**.\n5. **Add the disallowed part to the cost of the new shares:** $3,500 + $2,000 = **$5,500**, or $55 a share.\n\nThe most common mistake is to disallow all $6,000 because some shares were bought back. The investor would recognize $0 and give the new shares a basis of $9,500. Another is to do steps 1 to 4 and leave the basis at $3,500, which turns a postponed loss into a lost one.",
+          "text": "1. **Check the window.** The purchase came 20 days after a sale at a loss, which is within 30 days, so the wash sale rule applies.\n2. **Find the loss on each share:** $6,000 ÷ 300 = $20.\n3. **Match the shares.** Only 100 were bought back, so only their loss is disallowed: 100 × $20 = $2,000.\n4. **Recognize the rest:** $6,000 - $2,000 = **$4,000**.\n5. **Add the disallowed part to the cost of the new shares:** $3,500 + $2,000 = **$5,500**, or $55 a share.\n\nAn easy mistake is to disallow all $6,000 because some shares were bought back. The investor would recognize $0 and give the new shares a basis of $9,500. Another is to do steps 1 to 4 and leave the basis at $3,500, which turns a postponed loss into a lost one.",
           "followups": [
             "What if all 300 shares had been bought back?",
             "What if the purchase had come 40 days later?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.partial-wash-sale.card-plain": 1,
-        "reg-determination-of-basis.partial-wash-sale.card-steps": 2,
+        "reg-determination-of-basis.partial-wash-sale.card-steps": 3,
         "reg-determination-of-basis.partial-wash-sale.card-matters": 2,
         "reg-determination-of-basis.partial-wash-sale.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.converted-property-sale.card-steps.v2",
+          "id": "reg-determination-of-basis.converted-property-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain basis.** Take the adjusted basis at conversion, less depreciation since then: $240,000 - $20,000 = $220,000.\n2. **Test for a gain.** The price of $190,000 is not above $220,000, so there is **no gain**.\n3. **Find the loss basis.** Take the lesser of adjusted basis and value at conversion. $200,000 is less than $240,000, so $200,000 - $20,000 = $180,000.\n4. **Test for a loss.** The price is not below $180,000, so there is **no loss**.\n5. **Conclude.** The price falls between the two figures, and nothing is recognized.\n\nThe most common mistake is to stop after step 1 and report a loss of $220,000 - $190,000 = $30,000. Another is to forget the depreciation. The loss basis would then be $200,000, and the sale would seem to produce a $10,000 loss.",
+          "text": "1. **Find the gain basis.** Take the adjusted basis at conversion, less depreciation since then: $240,000 - $20,000 = $220,000.\n2. **Test for a gain.** The price of $190,000 is not above $220,000, so there is **no gain**.\n3. **Find the loss basis.** Take the lesser of adjusted basis and value at conversion. $200,000 is less than $240,000, so $200,000 - $20,000 = $180,000.\n4. **Test for a loss.** The price is not below $180,000, so there is **no loss**.\n5. **Conclude.** The price falls between the two figures, and nothing is recognized.\n\nAn easy mistake is to stop after step 1 and report a loss of $220,000 - $190,000 = $30,000. Another is to forget the depreciation. The loss basis would then be $200,000, and the sale would seem to produce a $10,000 loss.",
           "followups": [
             "What if the price had been $165,000?",
             "What if the price had been $230,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.converted-property-sale.card-plain": 1,
-        "reg-determination-of-basis.converted-property-sale.card-steps": 2,
+        "reg-determination-of-basis.converted-property-sale.card-steps": 3,
         "reg-determination-of-basis.converted-property-sale.card-matters": 3,
         "reg-determination-of-basis.converted-property-sale.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.residual-method-goodwill.card-steps.v2",
+          "id": "reg-determination-of-basis.residual-method-goodwill.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Put the assets in class order** with their fair market values: cash $30,000, inventory $120,000, equipment $300,000, customer list $150,000.\n2. **Add them:** $30,000 + $120,000 + $300,000 + $150,000 = $600,000.\n3. **Compare with the price.** $800,000 is more than enough, so each asset takes its full fair market value as basis, and no more.\n4. **Give the rest to goodwill:** $800,000 - $600,000 = **$200,000**.\n\nThe most common mistake is to share the $800,000 in proportion to value, the method used for land and a building. Every asset would be raised by a third. The equipment would show $400,000 and goodwill nothing. Another mistake is to count the customer list as part of goodwill, which gives $350,000. The list can be identified and valued on its own, so it is filled first.",
+          "text": "1. **Put the assets in class order** with their fair market values: cash $30,000, inventory $120,000, equipment $300,000, customer list $150,000.\n2. **Add them:** $30,000 + $120,000 + $300,000 + $150,000 = $600,000.\n3. **Compare with the price.** $800,000 is more than enough, so each asset takes its full fair market value as basis, and no more.\n4. **Give the rest to goodwill:** $800,000 - $600,000 = **$200,000**.\n\nAn easy mistake is to share the $800,000 in proportion to value, the method used for land and a building. Every asset would be raised by a third. The equipment would show $400,000 and goodwill nothing. Another mistake is to count the customer list as part of goodwill, which gives $350,000. The list can be identified and valued on its own, so it is filled first.",
           "followups": [
             "What if the price had been only $500,000?",
             "How much goodwill is amortized in a full year?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.residual-method-goodwill.card-plain": 1,
-        "reg-determination-of-basis.residual-method-goodwill.card-steps": 2,
+        "reg-determination-of-basis.residual-method-goodwill.card-steps": 3,
         "reg-determination-of-basis.residual-method-goodwill.card-matters": 2,
         "reg-determination-of-basis.residual-method-goodwill.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.start-up-phase-out.card-steps.v2",
+          "id": "reg-determination-of-basis.start-up-phase-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure how far the costs are over the line:** $52,000 - $50,000 = $2,000.\n2. **Reduce the $5,000 by that amount:** $5,000 - $2,000 = **$3,000**. This is the immediate deduction.\n3. **Find what is left to amortize.** Subtract what was deducted, not the $5,000: $52,000 - $3,000 = $49,000.\n4. **Spread it over 180 months:** $49,000 ÷ 180 = $272.22 a month, from the month the business begins.\n\nThe most common mistake is to deduct the full $5,000 because start-up costs \"always\" get it. That overstates the immediate deduction by $2,000 and leaves $47,000 to amortize. Another is to deduct $3,000 correctly and then amortize $47,000, which loses track of the $2,000. The two parts must add up to $52,000.",
+          "text": "1. **Measure how far the costs are over the line:** $52,000 - $50,000 = $2,000.\n2. **Reduce the $5,000 by that amount:** $5,000 - $2,000 = **$3,000**. This is the immediate deduction.\n3. **Find what is left to amortize.** Subtract what was deducted, not the $5,000: $52,000 - $3,000 = $49,000.\n4. **Spread it over 180 months:** $49,000 ÷ 180 = $272.22 a month, from the month the business begins.\n\nAn easy mistake is to deduct the full $5,000 because start-up costs \"always\" get it. That overstates the immediate deduction by $2,000 and leaves $47,000 to amortize. Another is to deduct $3,000 correctly and then amortize $47,000, which loses track of the $2,000. The two parts must add up to $52,000.",
           "followups": [
             "What if the costs had been $54,000?",
             "What if the business opened on October 1?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.start-up-phase-out.card-plain": 1,
-        "reg-determination-of-basis.start-up-phase-out.card-steps": 2,
+        "reg-determination-of-basis.start-up-phase-out.card-steps": 3,
         "reg-determination-of-basis.start-up-phase-out.card-matters": 3,
         "reg-determination-of-basis.start-up-phase-out.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-determination-of-basis.organizational-cost-amortization.card-steps.v2",
+          "id": "reg-determination-of-basis.organizational-cost-amortization.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the phase-out.** $41,000 is not above $50,000, so the immediate deduction is the full **$5,000**.\n2. **Find the remainder:** $41,000 - $5,000 = $36,000.\n3. **Spread it over 180 months:** $36,000 ÷ 180 = $200 a month.\n4. **Count the months in the first year.** The opening month counts: September, October, November, and December are 4 months, so 4 × $200 = $800.\n5. **Add the two parts:** $5,000 + $800 = **$5,800**.\n\nThe most common mistake is to take 12 months of amortization, for $5,000 + $2,400 = $7,400. Another is to divide the full $41,000 by 180 and add the $5,000 as well, which would deduct the same $5,000 twice. Starting the count in October gives $5,600.",
+          "text": "1. **Test the phase-out.** $41,000 is not above $50,000, so the immediate deduction is the full **$5,000**.\n2. **Find the remainder:** $41,000 - $5,000 = $36,000.\n3. **Spread it over 180 months:** $36,000 ÷ 180 = $200 a month.\n4. **Count the months in the first year.** The opening month counts: September, October, November, and December are 4 months, so 4 × $200 = $800.\n5. **Add the two parts:** $5,000 + $800 = **$5,800**.\n\nAn easy mistake is to take 12 months of amortization, for $5,000 + $2,400 = $7,400. Another is to divide the full $41,000 by 180 and add the $5,000 as well, which would deduct the same $5,000 twice. Starting the count in October gives $5,600.",
           "followups": [
             "What is the deduction in the second year?",
             "What if the business had begun on December 15?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "reg-determination-of-basis.organizational-cost-amortization.card-plain": 1,
-        "reg-determination-of-basis.organizational-cost-amortization.card-steps": 2,
+        "reg-determination-of-basis.organizational-cost-amortization.card-steps": 3,
         "reg-determination-of-basis.organizational-cost-amortization.card-matters": 2,
         "reg-determination-of-basis.organizational-cost-amortization.card-detail": 1
       }

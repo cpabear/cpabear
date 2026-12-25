@@ -246,9 +246,9 @@
       "hash": "0b6b568e132b",
       "answers": [
         {
-          "id": "aud-audit-evidence.rank-cash-evidence.card-detail.v1",
+          "id": "aud-audit-evidence.rank-cash-evidence.card-detail.v2",
           "preset": "card-detail",
-          "text": "Follow the information from the bank to the auditor, and count the hands it passes through.\n\n1. **Bank confirmation.** The bank answers the auditor directly. There is an independent source and no stop on the way.\n2. **Bank statement from the client.** It began at the same independent source, but it spent time in the client's office. A page could be swapped or a figure changed before the auditor saw it.\n3. **Oral statement.** It never came from the bank at all. It is what someone at the client says, with nothing written down to check later.\n\n**Two factors do the work here.** *Source* separates the first two from the third. *How the auditor obtained it* separates the first from the second. That second step is where exam questions put the trap. A bank statement is an external document, but in the client's hands it is not the best evidence.\n\n**What would change the order.** If the auditor received the statement straight from the bank, it would have the same clean path as a confirmation.\n\n**What the ranking does not say.** The weaker items are not worthless. An oral answer can point to an account that nobody listed. It just cannot support the balance on its own.\n\nThe same reasoning ranks other evidence: a customer's reply sent to the auditor, then a customer's letter from the client's files, then the sales manager's word.",
+          "text": "Follow the information from the bank to the auditor, and count the hands it passes through.\n\n1. **Bank confirmation.** The bank answers the auditor directly. There is an independent source and no stop on the way.\n2. **Bank statement from the client.** It began at the same independent source, but it spent time in the client's office. A page could be swapped or a figure changed before the auditor saw it.\n3. **Oral statement.** It never came from the bank at all. It is what someone at the client says, with nothing written down to check later.\n\n**Two factors do the work here.** *Source* separates the first two from the third. *How the auditor obtained it* separates the first from the second. That second step is where an exam question may put the trap. A bank statement is an external document, but in the client's hands it is not the best evidence.\n\n**What would change the order.** If the auditor received the statement straight from the bank, it would have the same clean path as a confirmation.\n\n**What the ranking does not say.** The weaker items are not worthless. An oral answer can point to an account that nobody listed. It just cannot support the balance on its own.\n\nThe same reasoning ranks other evidence: a customer's reply sent to the auditor, then a customer's letter from the client's files, then the sales manager's word.",
           "followups": [
             "Why must the bank reply directly to the auditor?",
             "What are the five factors of reliability?",
@@ -286,7 +286,7 @@
         "aud-audit-evidence.rank-cash-evidence.card-plain": 1,
         "aud-audit-evidence.rank-cash-evidence.card-example": 2,
         "aud-audit-evidence.rank-cash-evidence.card-matters": 3,
-        "aud-audit-evidence.rank-cash-evidence.card-detail": 1
+        "aud-audit-evidence.rank-cash-evidence.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "5636e4ba8739",
       "answers": [
         {
-          "id": "aud-audit-evidence.inspection-vs-observation.card-detail.v1",
+          "id": "aud-audit-evidence.inspection-vs-observation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Are you looking at people or at things? Watching someone else do a job is observation. Examining a paper, a file, or a machine yourself is inspection.\n\n**What inspection gives.** A document stays the same whether you read it in June or in January, so it can speak for any date in the year. Inspecting an *asset* shows that it exists. It does not by itself show who owns it or what it is worth.\n\n**What observation gives.** Direct knowledge of how a job is done, which no document can give. It has two limits:\n\n- It covers only the moment when the auditor was there.\n- People may work with more care while they are being watched.\n\nSo an observation usually needs support from other evidence for the rest of the year.\n\n**When observation is the natural choice.** For work that leaves no paper trail, such as whether two different people open the mail and record the cash.\n\n**The inventory count is the classic mix.** Watching the client's staff count is observation. The auditor's own test counts, and opening a carton, are inspection of tangible assets. Questions that describe both ask you to tell them apart.\n\nLook for the verb and its object. \"Watched the clerk\" is observation. \"Examined the approvals on 40 purchase orders\" is inspection, even though it is about a control.",
+          "text": "Are you looking at people or at things? Watching someone else do a job is observation. Examining a paper, a file, or a machine yourself is inspection.\n\n**What inspection gives.** A document stays the same whether you read it in June or in January, so it can speak for any date in the year. Inspecting an *asset* shows that it exists. It does not by itself show who owns it or what it is worth.\n\n**What observation gives.** Direct knowledge of how a job is done, which no document can give. It has two limits:\n\n- It covers only the moment when the auditor was there.\n- People may work with more care while they are being watched.\n\nSo an observation usually needs support from other evidence for the rest of the year.\n\n**When observation is the natural choice.** For work that leaves no paper trail, such as whether two different people open the mail and record the cash.\n\n**The inventory count is the classic mix.** Watching the client's staff count is observation. The auditor's own test counts, and opening a carton, are inspection of tangible assets. A question that describes both may ask you to tell them apart.\n\nLook for the verb and its object. \"Watched the clerk\" is observation. \"Examined the approvals on 40 purchase orders\" is inspection, even though it is about a control.",
           "followups": [
             "How does the auditor extend an observation over the year?",
             "Can inspection test whether a control worked?",
@@ -574,7 +574,7 @@
         "aud-audit-evidence.inspection-vs-observation.card-plain": 1,
         "aud-audit-evidence.inspection-vs-observation.card-example": 2,
         "aud-audit-evidence.inspection-vs-observation.card-matters": 2,
-        "aud-audit-evidence.inspection-vs-observation.card-detail": 1
+        "aud-audit-evidence.inspection-vs-observation.card-detail": 2
       }
     },
     {
@@ -582,9 +582,9 @@
       "hash": "79628db9960c",
       "answers": [
         {
-          "id": "aud-audit-evidence.inquiry-alone.card-detail.v1",
+          "id": "aud-audit-evidence.inquiry-alone.card-detail.v2",
           "preset": "card-detail",
-          "text": "An answer is a claim, and the auditor's job is to check claims. The controller may be right. Nothing in the words \"all sales are final\" shows it.\n\n**Why an honest answer can be wrong.** The controller sees invoices, not the conversations in which sales are made. A salesperson may have promised something that never reached accounting.\n\n**Why a dishonest one is possible.** The controller may be under pressure to report the revenue, and saying the comfortable thing costs nothing.\n\n**What corroboration looks like.** If all sales really are final, there will be signs of it.\n\n- **Contracts** have no return clause.\n- **January and February** bring back few goods.\n- **Sales staff** tell the same story without being led to it.\n\nIf sales are not final, the same places show that too. That is what makes them useful: they could prove the answer wrong.\n\n**What is not corroboration.** Asking the same person again does not help. Nor does a written representation from management on its own. It is the same claim in writing.\n\n**What the rule does not say.** Inquiry is not useless. It is used all through the audit, and it tells the auditor where to look. The exam's point is the word \"alone\". A choice that says the inquiry is sufficient because the controller is experienced, or honest, is wrong.",
+          "text": "An answer is a claim, and the auditor's job is to check claims. The controller may be right. Nothing in the words \"all sales are final\" shows it.\n\n**Why an honest answer can be wrong.** The controller sees invoices, not the conversations in which sales are made. A salesperson may have promised something that never reached accounting.\n\n**Why a dishonest one is possible.** The controller may be under pressure to report the revenue, and saying the comfortable thing costs nothing.\n\n**What corroboration looks like.** If all sales really are final, there will be signs of it.\n\n- **Contracts** have no return clause.\n- **January and February** bring back few goods.\n- **Sales staff** tell the same story without being led to it.\n\nIf sales are not final, the same places show that too. That is what makes them useful: they could prove the answer wrong.\n\n**What is not corroboration.** Asking the same person again does not help. Nor does a written representation from management on its own. It is the same claim in writing.\n\n**What the rule does not say.** Inquiry is not useless. It is used all through the audit, and it tells the auditor where to look. The word to watch is \"alone\". A choice that says the inquiry is sufficient because the controller is experienced, or honest, is wrong.",
           "followups": [
             "What makes a good open question?",
             "What if contracts and answers disagree?",
@@ -622,7 +622,7 @@
         "aud-audit-evidence.inquiry-alone.card-plain": 1,
         "aud-audit-evidence.inquiry-alone.card-example": 2,
         "aud-audit-evidence.inquiry-alone.card-matters": 3,
-        "aud-audit-evidence.inquiry-alone.card-detail": 1
+        "aud-audit-evidence.inquiry-alone.card-detail": 2
       }
     },
     {
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-evidence.interview-follow-up.card-matters.v2",
+          "id": "aud-audit-evidence.interview-follow-up.card-matters.v3",
           "preset": "card-matters",
-          "text": "Remarks like this come up once. The manager is relaxed, the auditor is there, and a week later someone may have told the manager to be careful.\n\nSuppose that a Kodiak Co. sales manager says, \"Our two biggest customers know they can ship it back.\" The auditor nods, finishes the coffee, and moves on to the next meeting. Nothing is written down.\n\nThose two customers took $3,000,000 of goods in December. In February, $1,900,000 of them come back. Revenue, receivables, and income for the year were overstated, and the related inventory was understated. The bonuses for the year have already been paid on that income. People who bought shares in January sell in March at a loss.\n\nThe remark held everything that the auditor needed: who and what kind of promise. Two more questions would have added how much. An afternoon with the contracts and the receiving records for January would have turned it into evidence.\n\nOnly large customers can demand terms like these. That is why one overheard sentence can matter more than fifty invoices picked at random.",
+          "text": "Remarks like this come up once. The manager is relaxed, the auditor is there, and a week later someone may have told the manager to be careful.\n\nSuppose that a Kodiak Co. sales manager says, \"Our two biggest customers know they can ship it back.\" The auditor nods, finishes the coffee, and moves on to the next meeting. Nothing is written down.\n\nThose two customers took $3,000,000 of goods in December. In February, $1,900,000 of them come back. Revenue, receivables, and income for the year were overstated, and the related inventory was understated. The bonuses for the year have already been paid on that income. People who bought shares in January sell in March at a loss.\n\nThe remark held everything that the auditor needed: who and what kind of promise. Two more questions would have added how much. An afternoon with the contracts and the receiving records for February would have turned it into evidence.\n\nLarge customers are the ones most able to demand terms like these. That is why one overheard sentence can matter more than fifty invoices picked at random.",
           "followups": [
             "What if the manager later denies saying it?",
             "Does this raise the assessed fraud risk?",
@@ -669,7 +669,7 @@
       "versions": {
         "aud-audit-evidence.interview-follow-up.card-plain": 1,
         "aud-audit-evidence.interview-follow-up.card-example": 2,
-        "aud-audit-evidence.interview-follow-up.card-matters": 2,
+        "aud-audit-evidence.interview-follow-up.card-matters": 3,
         "aud-audit-evidence.interview-follow-up.card-detail": 1
       }
     },

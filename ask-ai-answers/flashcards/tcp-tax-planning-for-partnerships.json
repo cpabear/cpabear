@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total tax gain.** The partnership took over Jordan's basis: $200,000 - $120,000 = $80,000.\n2. **Find the built-in gain.** FMV less basis on the day of the contribution: $180,000 - $120,000 = $60,000. It all goes to Jordan.\n3. **Find the later growth.** $200,000 - $180,000 = $20,000. Split equally, that is $10,000 to each partner.\n4. **Add up each partner.** Jordan: $60,000 + $10,000 = **$70,000**. Dana: **$10,000**.\n\nCheck: $70,000 + $10,000 = $80,000, the total from step 1.\n\nThe most common mistake is to split the total equally, for $40,000 each. That taxes Dana on $30,000 of Jordan's gain. Another is to give Jordan the entire $80,000, because Jordan contributed the land. Jordan's special share stops at the value on the day it went in.",
+          "text": "1. **Find the total tax gain.** The partnership took over Jordan's basis: $200,000 - $120,000 = $80,000.\n2. **Find the built-in gain.** FMV less basis on the day of the contribution: $180,000 - $120,000 = $60,000. It all goes to Jordan.\n3. **Find the later growth.** $200,000 - $180,000 = $20,000. Split equally, that is $10,000 to each partner.\n4. **Add up each partner.** Jordan: $60,000 + $10,000 = **$70,000**. Dana: **$10,000**.\n\nCheck: $70,000 + $10,000 = $80,000, the total from step 1.\n\nAn easy mistake is to split the total equally, for $40,000 each. That taxes Dana on $30,000 of Jordan's gain. Another is to give Jordan the entire $80,000, because Jordan contributed the land. Jordan's special share stops at the value on the day it went in.",
           "followups": [
             "What if Dana owned 60% of the partnership?",
             "What if the land sold for exactly $180,000?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-steps": 3,
         "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-matters": 2,
         "tcp-tax-planning-for-partnerships.built-in-gain-allocation.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Pat's share of book depreciation.** 50% × $30,000 = $15,000.\n2. **Find the tax depreciation available.** It is $10,000 for the whole partnership.\n3. **Give it to Pat first,** up to the $15,000 book share. Since $10,000 is less than $15,000, **Pat gets all $10,000**.\n4. **Find what is left for Sam.** $10,000 - $10,000 = $0.\n5. **Measure the shortfall.** $15,000 - $10,000 = **$5,000**, which stays under the traditional method.\n\nThe most common mistake is to split the tax depreciation equally, for $5,000 each, as if both partners had bought the equipment together. That leaves Pat $10,000 short of the book share and gives Sam a deduction that should have gone to Pat. Another is to give Pat the full $15,000. That is $5,000 more than the partnership has.",
+          "text": "1. **Find Pat's share of book depreciation.** 50% × $30,000 = $15,000.\n2. **Find the tax depreciation available.** It is $10,000 for the whole partnership.\n3. **Give it to Pat first,** up to the $15,000 book share. Since $10,000 is less than $15,000, **Pat gets all $10,000**.\n4. **Find what is left for Sam.** $10,000 - $10,000 = $0.\n5. **Measure the shortfall.** $15,000 - $10,000 = **$5,000**, which stays under the traditional method.\n\nAn easy mistake is to split the tax depreciation equally, for $5,000 each, as if both partners had bought the equipment together. That leaves Pat $10,000 short of the book share and gives Sam a deduction that should have gone to Pat. Another is to give Pat the full $15,000. That is $5,000 more than the partnership has.",
           "followups": [
             "What if tax depreciation were $20,000?",
             "What if Pat owned only 20%?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-steps": 3,
         "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-matters": 3,
         "tcp-tax-planning-for-partnerships.ceiling-rule-shortfall.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total tax loss.** The partnership has Alex's basis: $90,000 - $60,000 = $30,000.\n2. **Find the built-in loss.** Basis less FMV at contribution: $90,000 - $70,000 = $20,000. It goes to Alex only.\n3. **Find the later loss.** $70,000 - $60,000 = $10,000, which is $5,000 to each partner.\n4. **Add up each partner.** Alex: $20,000 + $5,000 = **$25,000**. Sam: **$5,000**.\n\nCheck: $25,000 + $5,000 = $30,000, the total from step 1.\n\nThe most common mistake is to divide the $30,000 equally, for $15,000 each. That gives Sam $10,000 that belongs to Alex. Another is to give Alex the whole $30,000. Alex's special share covers only the drop that took place before the contribution.",
+          "text": "1. **Find the total tax loss.** The partnership has Alex's basis: $90,000 - $60,000 = $30,000.\n2. **Find the built-in loss.** Basis less FMV at contribution: $90,000 - $70,000 = $20,000. It goes to Alex only.\n3. **Find the later loss.** $70,000 - $60,000 = $10,000, which is $5,000 to each partner.\n4. **Add up each partner.** Alex: $20,000 + $5,000 = **$25,000**. Sam: **$5,000**.\n\nCheck: $25,000 + $5,000 = $30,000, the total from step 1.\n\nAn easy mistake is to divide the $30,000 equally, for $15,000 each. That gives Sam $10,000 that belongs to Alex. Another is to give Alex the whole $30,000. Alex's special share covers only the drop that took place before the contribution.",
           "followups": [
             "What if Alex owned 75% of the partnership?",
             "What if the equipment sold for exactly $70,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-steps": 3,
         "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-matters": 2,
         "tcp-tax-planning-for-partnerships.built-in-loss-allocation.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example.v2",
+          "id": "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example.v3",
           "preset": "card-example",
-          "text": "Ava, a cash-method art dealer, contributes two things to Bruin Partners, which is not a dealer and holds art as an investment. The first is unpaid customer bills worth $40,000 with a zero basis. The second is paintings Ava held for sale, with a basis of $25,000, worth $35,000.\n\n1. **Year 3: Bruin collects the bills.** The $40,000 is **ordinary income**, and all of it is Ava's, because it was built in at contribution.\n2. **Year 4: Bruin sells the paintings for $45,000.** The gain is $20,000. The 5 years have not passed, so it is **ordinary**.\n3. **Who reports it.** The first $10,000 was built in and goes to Ava. The other $10,000 is shared by the partners.\n\n**Change one fact.** Both events happen in Year 8. The bills still give ordinary income, because that rule has no time limit. The paintings have passed the 5-year mark, so their character follows Bruin's use, and the $20,000 is capital gain.",
+          "text": "In Year 1, Ava, a cash-method art dealer, contributes two things to Bruin Partners, which is not a dealer and holds art as an investment. The first is unpaid customer bills worth $40,000 with a zero basis. The second is paintings Ava held for sale, with a basis of $25,000, worth $35,000.\n\n1. **Year 3: Bruin collects the bills.** The $40,000 is **ordinary income**, and all of it is Ava's, because it was built in at contribution.\n2. **Year 4: Bruin sells the paintings for $45,000.** The gain is $20,000. The 5 years have not passed, so it is **ordinary**.\n3. **Who reports it.** The first $10,000 was built in and goes to Ava. The other $10,000 is shared by the partners.\n\n**Change one fact.** Both events happen in Year 8. The bills still give ordinary income, because that rule has no time limit. The paintings have passed the 5-year mark, so their character follows Bruin's use, and the $20,000 is capital gain.",
           "followups": [
             "What if the paintings had lost value before the contribution?",
             "What if Bruin gave the paintings to another partner?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example": 2,
+        "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-example": 3,
         "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-matters": 2,
         "tcp-tax-planning-for-partnerships.character-of-contributed-property.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total loss.** The partnership has Sam's basis: $65,000 - $45,000 = $20,000.\n2. **Find the built-in part.** $65,000 - $50,000 = $15,000. It is Sam's alone.\n3. **Check the time.** The sale came two years after the contribution, within 5 years, so the $15,000 is a **capital loss**.\n4. **Find the later part.** $50,000 - $45,000 = $5,000. The land was the partnership's inventory, so this is an **ordinary loss**, shared by all partners.\n5. **Add Sam's share.** If Sam owns 40%, Sam also has 40% × $5,000 = $2,000 of ordinary loss.\n\nCheck: $15,000 + $5,000 = $20,000.\n\nThe most common mistake is to call all $20,000 ordinary. The opposite one is to call all $20,000 capital because Sam held the land as an investment. The special rule covers only the $15,000 that was there at the contribution.",
+          "text": "1. **Find the total loss.** The partnership has Sam's basis: $65,000 - $45,000 = $20,000.\n2. **Find the built-in part.** $65,000 - $50,000 = $15,000. It is Sam's alone.\n3. **Check the time.** The sale came two years after the contribution, within 5 years, so the $15,000 is a **capital loss**.\n4. **Find the later part.** $50,000 - $45,000 = $5,000. The land was the partnership's inventory, so this is an **ordinary loss**, shared by all partners.\n5. **Add Sam's share.** If Sam owns 40%, Sam also has 40% × $5,000 = $2,000 of ordinary loss.\n\nCheck: $15,000 + $5,000 = $20,000.\n\nAn easy mistake is to call all $20,000 ordinary. The opposite one is to call all $20,000 capital because Sam held the land as an investment. The special rule covers only the $15,000 that was there at the contribution.",
           "followups": [
             "What if the sale came six years after the contribution?",
             "What if Sam had been a land dealer too?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-steps": 3,
         "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-matters": 3,
         "tcp-tax-planning-for-partnerships.investment-land-to-a-dealer.card-detail": 1
       }
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters.v2",
+          "id": "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters.v3",
           "preset": "card-matters",
-          "text": "The tax is about 15% of earnings up to the Social Security wage base, on top of income tax. For many partners, it is the larger surprise of the two.\n\nSuppose Ben becomes a general partner in Grizzly Partners and has a $120,000 share of its first good year. The partners leave all the profit in the business to buy equipment. Ben receives no cash and assumes that there is nothing to report.\n\n- **Self-employment tax** on $120,000 is roughly $17,000.\n- **Income tax** on the same $120,000 is due as well.\n- **Ben has made no estimated payments,** so there is a penalty for underpaying during the year.\n\nThe money to pay all of this is in Grizzly's equipment, not in Ben's account.\n\nThe mistake is to follow the cash instead of the share of income. It can also go the other way. A limited partner who pays the tax on an entire profit share, out of caution, pays thousands of dollars that were not due.\n\nAn agreement can help by requiring the partnership to distribute enough cash each year to cover the partners' taxes, including this one.",
+          "text": "The tax is about 15% of earnings up to the Social Security wage base, on top of income tax. For many partners, it is the larger surprise of the two.\n\nSuppose Ben becomes a general partner in Grizzly Partners and has a $120,000 share of its first good year. The partners leave all the profit in the business to buy equipment. Ben receives no cash and assumes that there is nothing to report.\n\n- **Self-employment tax** on $120,000 is roughly $17,000.\n- **Income tax** on the same $120,000 is due as well.\n- **Ben has made no estimated payments,** so there may be a penalty for underpaying during the year.\n\nThe money to pay all of this is in Grizzly's equipment, not in Ben's account.\n\nThe mistake is to follow the cash instead of the share of income. It can also go the other way. A limited partner who pays the tax on an entire profit share, out of caution, pays thousands of dollars that were not due.\n\nAn agreement can help by requiring the partnership to distribute enough cash each year to cover the partners' taxes, including this one.",
           "followups": [
             "Do all partners owe income tax on undistributed profit?",
             "How would a guaranteed payment change Ben's position?",
@@ -477,7 +477,7 @@
       "versions": {
         "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-plain": 1,
         "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-example": 2,
-        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters": 2,
+        "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-matters": 3,
         "tcp-tax-planning-for-partnerships.self-employment-income-by-partner.card-detail": 1
       }
     },
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the time.** Four years is within 7, so the rule applies.\n2. **Check who received it.** Dana is another partner. A return of the land to Jordan would not count.\n3. **Find the built-in gain that remains.** No earlier event has reduced it, so it is the full $90,000.\n4. **Leave out the later growth.** The $40,000 arose after the contribution. Jordan recognizes **$90,000**.\n5. **Adjust the bases.** Jordan's outside basis and the partnership's basis in the land each rise by $90,000, before Dana takes the land.\n\nThe most common mistake is to add the later growth: $90,000 + $40,000 = $130,000. Another is to tax Dana, because Dana received the land. A third is to report no gain at all, because distributions of property are usually tax-free. That general rule is right for the $40,000 and wrong for the $90,000.",
+          "text": "1. **Check the time.** Four years is within 7, so the rule applies.\n2. **Check who received it.** Dana is another partner. A return of the land to Jordan would not count.\n3. **Find the built-in gain that remains.** No earlier event has reduced it, so it is the full $90,000.\n4. **Leave out the later growth.** The $40,000 arose after the contribution. Jordan recognizes **$90,000**.\n5. **Adjust the bases.** Jordan's outside basis and the partnership's basis in the land each rise by $90,000, before Dana takes the land.\n\nAn easy mistake is to add the later growth: $90,000 + $40,000 = $130,000. Another is to tax Dana, because Dana received the land. A third is to report no gain at all, because distributions of property are usually tax-free. That general rule is right for the $40,000 and wrong for the $90,000.",
           "followups": [
             "What if the distribution came eight years after the contribution?",
             "What if half of the land went to Dana?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-steps": 3,
         "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-matters": 2,
         "tcp-tax-planning-for-partnerships.contributed-property-to-another-partner.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the time and the land.** Three years is within 7, and the partnership still holds the land Riley contributed.\n2. **Find the excess value.** FMV of the equipment less outside basis: $100,000 - $70,000 = $30,000.\n3. **Find the net precontribution gain.** $50,000, the built-in gain on the land.\n4. **Take the lesser.** Riley recognizes **$30,000**.\n5. **Adjust the bases.** Riley's outside basis rises to $70,000 + $30,000 = $100,000, before the equipment's basis is set. The partnership's basis in the land also rises by $30,000.\n6. **See what remains.** $50,000 - $30,000 = $20,000 of built-in gain is still Riley's.\n\nThe most common mistake is to tax the full $50,000, because the 7 years have not passed. Another is to use the partnership's *basis* in the equipment in step 2. The test asks what the equipment is worth.",
+          "text": "1. **Check the time and the land.** Three years is within 7, and the partnership still holds the land Riley contributed.\n2. **Find the excess value.** FMV of the equipment less outside basis: $100,000 - $70,000 = $30,000.\n3. **Find the net precontribution gain.** $50,000, the built-in gain on the land.\n4. **Take the lesser.** Riley recognizes **$30,000**.\n5. **Adjust the bases.** Riley's outside basis rises to $70,000 + $30,000 = $100,000, before the equipment's basis is set. The partnership's basis in the land also rises by $30,000.\n6. **See what remains.** $50,000 - $30,000 = $20,000 of built-in gain is still Riley's.\n\nAn easy mistake is to tax the full $50,000, because the 7 years have not passed. Another is to use the partnership's *basis* in the equipment in step 2. The test asks what the equipment is worth.",
           "followups": [
             "What if Riley's outside basis had been $20,000?",
             "What if Riley also received $10,000 of cash?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-steps": 3,
         "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-matters": 2,
         "tcp-tax-planning-for-partnerships.receiving-other-property-within-seven-years.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the amount realized.** Cash plus the share of liabilities the seller no longer has: $50,000 + $40,000 = $90,000.\n2. **Subtract outside basis.** $90,000 - $65,000 = **$25,000** of gain.\n3. **Decide the character.** The facts give no hot assets, so all of it is capital gain.\n\nThe most common mistake is to compare only the cash with basis: $50,000 - $65,000, which looks like a $15,000 loss. That is $40,000 away from the right answer, exactly the debt left out. Another is to subtract the debt from the cash, as if the seller had to pay it: $50,000 - $40,000 = $10,000. The seller is getting rid of the debt, so it is added.",
+          "text": "1. **Find the amount realized.** Cash plus the share of liabilities the seller no longer has: $50,000 + $40,000 = $90,000.\n2. **Subtract outside basis.** $90,000 - $65,000 = **$25,000** of gain.\n3. **Decide the character.** The facts give no hot assets, so all of it is capital gain.\n\nAn easy mistake is to compare only the cash with basis: $50,000 - $65,000, which looks like a $15,000 loss. That is $40,000 away from the right answer, exactly the debt left out. Another is to subtract the debt from the cash, as if the seller had to pay it: $50,000 - $40,000 = $10,000. The seller is getting rid of the debt, so it is added.",
           "followups": [
             "What if outside basis were only $10,000?",
             "What if $15,000 of the gain came from receivables?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-steps": 3,
         "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-matters": 2,
         "tcp-tax-planning-for-partnerships.gain-on-sale-with-liabilities.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total gain.** $90,000 - $60,000 = $30,000.\n2. **Find the ordinary part.** The receivables have a zero basis, so all $12,000 is gain. Add the recapture: $12,000 + $8,000 = **$20,000 ordinary**.\n3. **Find the capital part.** $30,000 - $20,000 = **$10,000 capital**.\n\nCheck: $20,000 + $10,000 = $30,000.\n\nThe most common mistake is to stop after step 1 and report $30,000 of capital gain. Another is to treat the receivables as hot and forget the recapture, for $12,000 ordinary and $18,000 capital. A third is to add the ordinary income to the total gain, which reports $50,000 on a sale that earned $30,000. The hot assets divide the gain and do not increase it.",
+          "text": "1. **Find the total gain.** $90,000 - $60,000 = $30,000.\n2. **Find the ordinary part.** The receivables have a zero basis, so all $12,000 is gain. Add the recapture: $12,000 + $8,000 = **$20,000 ordinary**.\n3. **Find the capital part.** $30,000 - $20,000 = **$10,000 capital**.\n\nCheck: $20,000 + $10,000 = $30,000.\n\nAn easy mistake is to stop after step 1 and report $30,000 of capital gain. Another is to treat the receivables as hot and forget the recapture, for $12,000 ordinary and $18,000 capital. A third is to add the ordinary income to the total gain, which reports $50,000 on a sale that earned $30,000. The hot assets divide the gain and do not increase it.",
           "followups": [
             "What if the sale price were $75,000?",
             "What if the receivables had a basis of $5,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.hot-asset-split.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.hot-asset-split.card-steps": 3,
         "tcp-tax-planning-for-partnerships.hot-asset-split.card-matters": 2,
         "tcp-tax-planning-for-partnerships.hot-asset-split.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the overall result.** $70,000 - $90,000 = -$20,000, a loss.\n2. **Take out the ordinary part.** The seller's share of hot asset gain is **$15,000 of ordinary income**.\n3. **Find what is left.** -$20,000 - $15,000 = -$35,000, a **$35,000 capital loss**.\n4. **Check the two together.** $15,000 - $35,000 = -$20,000, which matches step 1.\n\nThe most common mistake is to report a single $20,000 capital loss and skip the hot assets, because a loss does not seem to need splitting. The other is to go the wrong way in step 3 and subtract the $15,000 from the loss, for a capital loss of $5,000. Then the two parts would add up to a $10,000 gain, on a sale that lost $20,000.",
+          "text": "1. **Find the overall result.** $70,000 - $90,000 = -$20,000, a loss.\n2. **Take out the ordinary part.** The seller's share of hot asset gain is **$15,000 of ordinary income**.\n3. **Find what is left.** -$20,000 - $15,000 = -$35,000, a **$35,000 capital loss**.\n4. **Check the two together.** $15,000 - $35,000 = -$20,000, which matches step 1.\n\nAn easy mistake is to report a single $20,000 capital loss and skip the hot assets, because a loss does not seem to need splitting. Another is to go the wrong way in step 3 and subtract the $15,000 from the loss, for a capital loss of $5,000. Then the two parts would add up to a $10,000 gain, on a sale that lost $20,000.",
           "followups": [
             "What if the interest had sold for exactly $90,000?",
             "What if the hot asset gain were $40,000?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-steps": 3,
         "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-matters": 2,
         "tcp-tax-planning-for-partnerships.ordinary-income-on-a-loss-sale.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps.v2",
+          "id": "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the part that was sold.** Cash ÷ FMV: $100,000 ÷ $200,000 = 50%.\n2. **Find the basis of that part.** 50% × $80,000 = $40,000.\n3. **Find the gain.** $100,000 - $40,000 = **$60,000**.\n4. **Account for the rest.** The other half, worth $100,000 with a $40,000 basis, is a tax-free contribution. It carries $60,000 of built-in gain.\n\nCheck: the full gain is $200,000 - $80,000 = $120,000, and $60,000 + $60,000 = $120,000.\n\nThe most common mistake is to subtract the whole basis from the cash: $100,000 - $80,000 = $20,000. That is also the gain Sam would have if the cash were an ordinary distribution above outside basis, which is why it looks right. Another is to tax the full $120,000, as if everything had been sold.",
+          "text": "1. **Find the part that was sold.** Cash ÷ FMV: $100,000 ÷ $200,000 = 50%.\n2. **Find the basis of that part.** 50% × $80,000 = $40,000.\n3. **Find the gain.** $100,000 - $40,000 = **$60,000**.\n4. **Account for the rest.** The other half, worth $100,000 with a $40,000 basis, is a tax-free contribution. It carries $60,000 of built-in gain.\n\nCheck: the full gain is $200,000 - $80,000 = $120,000, and $60,000 + $60,000 = $120,000.\n\nAn easy mistake is to subtract the whole basis from the cash: $100,000 - $80,000 = $20,000. That is also the gain Sam would have if the cash were an ordinary distribution above outside basis, which is why it looks right. Another is to tax the full $120,000, as if everything had been sold.",
           "followups": [
             "What if the cash were $50,000?",
             "What if the property's basis were $200,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-plain": 1,
-        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps": 2,
+        "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-steps": 3,
         "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-matters": 2,
         "tcp-tax-planning-for-partnerships.partial-disguised-sale.card-detail": 1
       }

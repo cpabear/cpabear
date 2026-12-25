@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-example.v2",
+          "id": "aud-sample-accountant-reports.compilation-departure-effects.card-example.v3",
           "preset": "card-example",
-          "text": "A CPA compiles statements for two private companies, each with a departure that the owner will not fix.\n\n1. **Bear Co. does not depreciate its building.** Its bookkeeper has worked out that depreciation for the year would be $40,000. The CPA's paragraph describes the departure and gives that amount, because **management determined it**: income and the building would both be $40,000 lower.\n2. **Cub Co. leaves overhead out of its inventory.** Nobody at Cub knows how much overhead there is. The paragraph says that GAAP requires overhead in the cost of inventory, that Cub's inventory leaves it out, and that **the effects of this departure have not been determined**.\n\nThe CPA does not visit Cub's factory to find out. Both reports are complete.\n\n**Change one fact.** While putting Cub's statements together, the CPA comes across a schedule that shows $85,000 of overhead for the goods on hand. The CPA now **knows** the effect from the compilation work. The paragraph has to give it, and \"have not been determined\" would no longer be true.",
+          "text": "A CPA compiles statements for two private companies, each with a departure that the owner will not fix.\n\n1. **Bear Co. does not depreciate the building it bought this year.** Its bookkeeper has worked out that depreciation for the year would be $40,000. The CPA's paragraph describes the departure and gives that amount, because **management determined it**: income and the building would both be $40,000 lower.\n2. **Cub Co. leaves overhead out of its inventory.** Nobody at Cub knows how much overhead there is. The paragraph says that GAAP requires overhead in the cost of inventory, that Cub's inventory leaves it out, and that **the effects of this departure have not been determined**.\n\nThe CPA does not visit Cub's factory to find out. Both reports are complete.\n\n**Change one fact.** While putting Cub's statements together, the CPA comes across a schedule that shows $85,000 of overhead for the goods on hand. The CPA now **knows** the effect from the compilation work. The paragraph has to give it, and \"have not been determined\" would no longer be true.",
           "followups": [
             "Would Cub's report say \"except for\" anywhere?",
             "What if Bear had many departures at once?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "aud-sample-accountant-reports.compilation-departure-effects.card-plain": 2,
-        "aud-sample-accountant-reports.compilation-departure-effects.card-example": 2,
+        "aud-sample-accountant-reports.compilation-departure-effects.card-example": 3,
         "aud-sample-accountant-reports.compilation-departure-effects.card-matters": 3,
         "aud-sample-accountant-reports.compilation-departure-effects.card-detail": 1
       }

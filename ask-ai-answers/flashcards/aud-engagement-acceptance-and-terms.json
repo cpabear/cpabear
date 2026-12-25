@@ -147,12 +147,12 @@
     },
     {
       "question": "aud-engagement-acceptance-and-terms.severe-scope-limitation",
-      "hash": "6ae5a83e77dc",
+      "hash": "853bf842cef5",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-detail.v1",
+          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two features make this limitation a reason to decline.\n\n**Management imposes it.** The client has chosen to keep something from the auditor. That is different from records lost in a fire. It raises doubt about management's integrity as well as about the evidence.\n\n**It is severe.** The part left out is so large that the auditor already expects to say, \"We do not express an opinion.\" The effects of what might be hidden would be both material and pervasive.\n\nStarting the work would then make no sense. The client would pay for an audit and receive a report that tells readers nothing, and the auditor would have known this from the beginning.\n\nA smaller limitation does not lead to the same automatic answer. The auditor asks for the reason and considers whether enough evidence can be obtained in other ways. A strange request can still count against the client in the acceptance decision.\n\n**Timing** matters on the exam. If the limitation is known **before** acceptance, the answer is to decline. If management imposes it **after** the audit has begun, the auditor asks for it to be removed and, if it stays, considers a modified opinion or withdrawal. \"Accept, and issue a disclaimer\" describes a possible ending for the second case and is the trap in the first.",
+          "text": "Two features make this limitation a reason to decline.\n\n**Management imposes it.** The client has chosen to keep something from the auditor. That is different from records lost in a fire. It raises doubt about management's integrity as well as about the evidence.\n\n**It is severe.** The part left out is so large that the auditor already expects to say, \"We do not express an opinion.\" The effects of what might be hidden would be both material and pervasive.\n\nStarting the work would then make no sense. The client would pay for an audit and receive a report that tells readers nothing, and the auditor would have known this from the beginning.\n\nA smaller limitation does not lead to the same automatic answer. The auditor asks for the reason and considers whether enough evidence can be obtained in other ways. A strange request can still count against the client in the acceptance decision.\n\n**Timing** matters on the exam. If the limitation is known **before** acceptance, the answer is to decline, unless law or regulation requires the entity to have an audit. Then, if a disclaimer is acceptable under that law, the auditor may accept but does not have to. If management imposes it **after** the audit has begun, the auditor asks for it to be removed and, if it stays, considers a modified opinion or withdrawal. \"Accept, and issue a disclaimer\" describes a possible ending for the second case and is the trap in the first.",
           "followups": [
             "How does this relate to the access that management must provide?",
             "What if management asks for a review instead?",
@@ -162,7 +162,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example.v2",
+          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example.v3",
           "preset": "card-example",
           "text": "Grizzly Inc., a private company, keeps 70% of its assets in a foreign subsidiary. Management asks for an audit of the group. The auditor may not visit the subsidiary, see its records, or speak with its staff.\n\n1. **Who imposed the limit?** Management.\n2. **How severe is it?** With 70% of the assets untested, the auditor could not form an opinion on the group.\n3. **What would the report be?** A disclaimer, and the auditor knows it now.\n\nThe auditor should decline.\n\n**Change one fact.** Management asks only that a $5,000 petty cash fund be left out. Grizzly has assets of $20,000,000, so the fund could not affect the opinion, and a disclaimer is not in sight. This limit alone does not force the auditor to decline. The auditor would still ask why anyone cares about $5,000, because an odd request can point to a problem elsewhere, and would take the answer into account in deciding about the client.",
           "followups": [
@@ -174,7 +174,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters.v2",
+          "id": "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters.v3",
           "preset": "card-matters",
           "text": "Some companies want to be able to say \"we are being audited\" more than they want an audit. Accepting under these conditions gives them the phrase.\n\nSuppose Polar Inc. owes $5,000,000 that it has hidden in an affiliate, and it tells its prospective auditor that the affiliate is off limits. The firm accepts anyway and plans to disclaim. From September to March, Polar tells its lenders that the audit is in progress. Two of them extend a total of $1,500,000 of new credit while they wait.\n\nThe disclaimer arrives in March. It is accurate, and it comes six months too late for the lenders, whose money has gone to pay older debts.\n\nThere is a danger inside the firm as well. By March, the client has paid $80,000 in fees and argues that it deserves more than a disclaimer. It offers a few selected documents from the affiliate and asks for a qualified opinion instead. Tired people under pressure sometimes agree.\n\nA refusal in September avoids all of it. The lenders would have heard that Polar could not find an auditor, or heard nothing about an audit at all, and either would have made them more careful.",
           "followups": [
@@ -188,9 +188,9 @@
       ],
       "versions": {
         "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-plain": 1,
-        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example": 2,
-        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters": 2,
-        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-detail": 1
+        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-example": 3,
+        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-matters": 3,
+        "aud-engagement-acceptance-and-terms.severe-scope-limitation.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "1697fac94ff6",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-detail.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-detail.v2",
           "preset": "card-detail",
-          "text": "All six topics help answer one question: is there something about this client that the new firm should know before it says yes?\n\n1. **Integrity.** Did anything lead the predecessor to doubt management's honesty?\n2. **Disagreements.** Were there disputes about accounting policies, audit procedures, or other significant matters?\n3. **Fraud and noncompliance.** What did the predecessor tell those charged with governance about identified or **suspected** fraud, and about broken laws?\n4. **Control deficiencies.** Which significant deficiencies and material weaknesses were reported?\n5. **Related parties and unusual transactions.** What did the predecessor understand about them? These are common hiding places.\n6. **The reason for the change.** Why, in the predecessor's view, is the client leaving? The answer can be compared with the client's own.\n\n**SAS 147** made the questions about fraud and noncompliance explicit. Before that, a predecessor might have mentioned nothing, because nobody had asked directly.\n\nThese are questions about what the predecessor **knows**. They do not ask for its opinion on this year's statements, its fees, its audit programs, or a promise that the client is honest. Such items appear as wrong choices. So do questions that belong to the later review of workpapers, such as details of opening balances.\n\nA troubling answer does not force the firm to decline. It has to be weighed.",
+          "text": "All six topics help answer one question: is there something about this client that the new firm should know before it says yes?\n\n1. **Integrity.** Did anything lead the predecessor to doubt management's honesty?\n2. **Disagreements.** Were there disputes about accounting policies, audit procedures, or other significant matters?\n3. **Fraud and noncompliance.** What did the predecessor tell those charged with governance about identified or **suspected** fraud, and about broken laws?\n4. **Control deficiencies.** Which significant deficiencies and material weaknesses were reported?\n5. **Related parties and unusual transactions.** What did the predecessor understand about them? These are common hiding places.\n6. **The reason for the change.** Why, in the predecessor's view, is the client leaving? The answer can be compared with the client's own.\n\n**SAS 147** made the questions about fraud and noncompliance explicit. Before that, a predecessor might have mentioned nothing, because nobody had asked directly.\n\nThese are questions about what the predecessor **knows**. They do not ask for its opinion on this year's statements, its fees, its audit programs, or a promise that the client is honest. Such items may appear as wrong choices. So may questions that belong to the later review of workpapers, such as details of opening balances.\n\nA troubling answer does not force the firm to decline. It has to be weighed.",
           "followups": [
             "Who must give permission before these questions are asked?",
             "What must the successor document about the answers?",
@@ -478,7 +478,7 @@
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-plain": 1,
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-example": 2,
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-matters": 2,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-detail": 1
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-topics.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "bdfd0a977997",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-detail.v1",
+          "id": "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The file needs both halves, because each proves something different.\n\n**The inquiries** show that the successor raised the subjects it had to raise: management's integrity, disagreements, fraud and noncompliance, control deficiencies, related parties and unusual transactions, and the reason for the change. Without them, a reader cannot tell whether \"no problems\" was the answer to a question about fraud or to \"How did it go?\"\n\n**The responses** show what the successor knew when it decided. They should be specific enough to use, and they should include any limit that the predecessor placed on its answers. \"Declined to discuss fraud because of pending litigation\" is a response, and an important one.\n\nThe documentation requirement came with **SAS 147**, effective for periods beginning on or after June 30, 2023. The same standard made the inquiries about fraud and noncompliance explicit.\n\nA sensible record also gives the date and the names of the people who spoke. That is good practice, and an exam question may focus on the two required parts.\n\nTypical wrong choices are \"only the matters that caused concern,\" \"only a conclusion that the client is acceptable,\" or \"copies of the predecessor's workpapers.\" A clean response still has to be recorded. And the workpaper review is a separate step, which is optional and usually takes place after acceptance.",
+          "text": "The file needs both halves, because each proves something different.\n\n**The inquiries** show that the successor raised the subjects it had to raise: management's integrity, disagreements, fraud and noncompliance, control deficiencies, related parties and unusual transactions, and the reason for the change. Without them, a reader cannot tell whether \"no problems\" was the answer to a question about fraud or to \"How did it go?\"\n\n**The responses** show what the successor knew when it decided. They should be specific enough to use, and they should include any limit that the predecessor placed on its answers. \"Declined to discuss fraud because of pending litigation\" is a response, and an important one.\n\nThe documentation requirement came with **SAS 147**, effective for periods beginning on or after June 30, 2023. The same standard made the inquiries about fraud and noncompliance explicit.\n\nA sensible record also gives the date and the names of the people who spoke. That is good practice, and an exam question may focus on the two required parts.\n\nWrong choices may offer \"only the matters that caused concern,\" \"only a conclusion that the client is acceptable,\" or \"copies of the predecessor's workpapers.\" A clean response still has to be recorded. And the workpaper review is a separate step, which is optional and usually takes place after acceptance.",
           "followups": [
             "When must the inquiry take place?",
             "Who authorizes the predecessor to respond?",
@@ -526,7 +526,7 @@
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-plain": 1,
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-example": 2,
         "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-matters": 2,
-        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-detail": 1
+        "aud-engagement-acceptance-and-terms.predecessor-inquiry-documentation.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "3dda54a76729",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-detail.v1",
+          "id": "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-detail.v2",
           "preset": "card-detail",
-          "text": "Sort each term by what it does.\n\n**Required terms explain the audit itself.** The **framework** tells the client which rules the statements will be measured against. The paragraph on **inherent limitations** tells the client why a properly performed audit may still miss a material misstatement. A client who lacks either one does not understand the service.\n\nThe other required terms belong to the same group: the objective and scope, the auditor's responsibilities, management's responsibilities, and the expected form and content of the report.\n\n**Optional terms arrange the business side.** Fees and billing, the timing of fieldwork, the involvement of specialists or internal auditors, and arrangements with a predecessor auditor all help the work go smoothly. A letter without them still tells the client what an audit is.\n\n\"Not required\" means not required by the **auditing standard**. A firm would be unwise to leave out its fee, and nearly every letter includes it. That is why exam questions use fees as a wrong choice: candidates remember seeing them in every letter.\n\nRead the question's wording with care. \"Which of the following would **most likely** be included?\" can have fees as a correct answer. \"Which of the following is **required** to be included?\" cannot. The same list of choices may lead to different answers.",
+          "text": "Sort each term by what it does.\n\n**Required terms explain the audit itself.** The **framework** tells the client which rules the statements will be measured against. The paragraph on **inherent limitations** tells the client why a properly performed audit may still miss a material misstatement. A client who lacks either one does not understand the service.\n\nThe other required terms belong to the same group: the objective and scope, the auditor's responsibilities, management's responsibilities, and the expected form and content of the report.\n\n**Optional terms arrange the business side.** Fees and billing, the timing of fieldwork, the involvement of specialists or internal auditors, and arrangements with a predecessor auditor all help the work go smoothly. A letter without them still tells the client what an audit is.\n\n\"Not required\" means not required by the **auditing standard**. A firm would be unwise to leave out its fee, and nearly every letter includes it. That is why fees can be a tempting wrong choice: they look as if they belong in every letter.\n\nRead the question's wording with care. \"Which of the following would **most likely** be included?\" can have fees as a correct answer. \"Which of the following is **required** to be included?\" cannot. The same list of choices may lead to different answers.",
           "followups": [
             "What are the six required elements?",
             "What does the letter say about the expected report?",
@@ -766,7 +766,7 @@
         "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-plain": 1,
         "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-example": 2,
         "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-matters": 2,
-        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-detail": 1
+        "aud-engagement-acceptance-and-terms.engagement-letter-optional-terms.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "41b25f767942",
       "answers": [
         {
-          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-detail.v1",
+          "id": "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-detail.v2",
           "preset": "card-detail",
-          "text": "An old letter still works while the same people run the same business under the same rules and remember what they agreed to. Each trigger is one way in which that stops being true.\n\n1. **People.** A new CEO or a new board may never have seen the letter. The change has to be in **senior** management or in governance. A new clerk does not count.\n2. **The business.** A sale of most of the shares, a large acquisition, or a move into a new industry can change what the audit has to cover. The change must be **significant**.\n3. **The rules.** A new law, a new regulatory requirement, or a switch from the tax basis to U.S. GAAP changes what the auditor measures.\n4. **Understanding.** Management says something that shows a wrong idea of the audit's objective or scope.\n\nThe first three are events. The fourth is a remark or an expectation, so an auditor has to listen for it.\n\nThe auditor looks for these **every year** for a nonissuer. When one is present, a new or revised letter is usually appropriate. When none is, a documented reminder of the terms is enough.\n\nOn the exam, wrong choices describe ordinary change: normal growth in sales, a new accounts payable clerk, or a new audit senior on the team. For an **issuer**, no trigger is needed, because a letter goes to the audit committee every year.",
+          "text": "An old letter still works while the same people run the same business under the same rules and remember what they agreed to. Each trigger is one way in which that stops being true.\n\n1. **People.** A new CEO or a new board may never have seen the letter. The change has to be in **senior** management or in governance. A new clerk does not count.\n2. **The business.** A sale of most of the shares, a large acquisition, or a move into a new industry can change what the audit has to cover. The change must be **significant**.\n3. **The rules.** A new law, a new regulatory requirement, or a switch from the tax basis to U.S. GAAP changes what the auditor measures.\n4. **Understanding.** Management says something that shows a wrong idea of the audit's objective or scope.\n\nThe first three are events. The fourth is a remark or an expectation, so an auditor has to listen for it.\n\nThe auditor looks for these **every year** for a nonissuer. When one is present, a new or revised letter is usually appropriate. When none is, a documented reminder of the terms is enough.\n\nOn the exam, wrong choices may describe ordinary change: normal growth in sales, a new accounts payable clerk, or a new audit senior on the team. For an **issuer**, no trigger is needed, because a letter goes to the audit committee every year.",
           "followups": [
             "What form may the yearly reminder take?",
             "What must a revised letter include?",
@@ -862,7 +862,7 @@
         "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-plain": 1,
         "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-example": 2,
         "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-matters": 2,
-        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-detail": 1
+        "aud-engagement-acceptance-and-terms.revised-letter-triggers.card-detail": 2
       }
     },
     {

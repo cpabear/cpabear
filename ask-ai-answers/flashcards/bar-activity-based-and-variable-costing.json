@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Allocate on labor hours.** The product takes the same share of setup cost as of labor: 10% × $200,000 = **$20,000**. The setups play no part in this method.\n2. **Find the ABC rate.** Divide the pool by all the setups: $200,000 ÷ 500 = $400 a setup.\n3. **Charge the product for its use.** 100 × $400 = **$40,000**.\n4. **Compare.** $40,000 - $20,000 = $20,000. The labor-hour figure is the lower one, so that method undercosts the product by $20,000.\n\nA quick check uses shares. The product has 100 ÷ 500 = 20% of the setups and 10% of the labor, so ABC should give it exactly twice as much, and it does.\n\nThe common mistake is to carry the 10% into the ABC step and charge the product for 10% × 500 = 50 setups. That gives 50 × $400 = $20,000 and makes the two methods seem to agree. Once the driver is setups, the labor percentage has no further use.",
+          "text": "1. **Allocate on labor hours.** The product takes the same share of setup cost as of labor: 10% × $200,000 = **$20,000**. The setups play no part in this method.\n2. **Find the ABC rate.** Divide the pool by all the setups: $200,000 ÷ 500 = $400 a setup.\n3. **Charge the product for its use.** 100 × $400 = **$40,000**.\n4. **Compare.** $40,000 - $20,000 = $20,000. The labor-hour figure is the lower one, so that method undercosts the product by $20,000.\n\nA quick check uses shares. The product has 100 ÷ 500 = 20% of the setups and 10% of the labor, so ABC should give it exactly twice as much, and it does.\n\nAn easy mistake is to carry the 10% into the ABC step and charge the product for 10% × 500 = 50 setups. That gives 50 × $400 = $20,000 and makes the two methods seem to agree. Once the driver is setups, the labor percentage has no further use.",
           "followups": [
             "How much setup cost do the other products get?",
             "What if the product used only 25 setups?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-plain": 1,
-        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps": 2,
+        "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-steps": 3,
         "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-matters": 2,
         "bar-activity-based-and-variable-costing.abc-vs-labor-hours.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "0cb78854b82a",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-detail.v1",
+          "id": "bar-activity-based-and-variable-costing.absorption-vs-variable.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both methods agree on almost everything. Direct materials, direct labor, and variable overhead are product costs under both. All selling and administrative costs, fixed and variable, are period costs under both. They disagree only about fixed manufacturing overhead, such as factory rent and the plant manager's salary.\n\n**Absorption costing** says that a unit cannot be made without a factory, so part of the factory's cost belongs to each unit. The cost waits in inventory and becomes expense, in cost of goods sold, when the unit is sold.\n\n**Variable costing** says that the factory costs the same this year whether one more unit is made or not. The cost buys a year of capacity, so all of it is expense in that year. It is shown below contribution margin.\n\nThe disagreement affects two figures. Inventory is higher under absorption costing, because each unit carries some fixed overhead. Income differs only when some of that cost moves into or out of inventory. If units on hand do not change, and the fixed overhead per unit stays the same, the two incomes are equal.\n\nGAAP requires absorption costing for external statements. Managers may use variable costing inside the company, where its contribution margin format shows what one more sale adds.\n\nTwo traps come up on the exam. **Variable** overhead is inventoried under both methods, so the difference is not \"overhead\" in general. And fixed **selling** costs are never inventoried, so they never explain a difference in income.",
+          "text": "Both methods agree on almost everything. Direct materials, direct labor, and variable overhead are product costs under both. All selling and administrative costs, fixed and variable, are period costs under both. They disagree only about fixed manufacturing overhead, such as factory rent and the plant manager's salary.\n\n**Absorption costing** says that a unit cannot be made without a factory, so part of the factory's cost belongs to each unit. The cost waits in inventory and becomes expense, in cost of goods sold, when the unit is sold.\n\n**Variable costing** says that the factory costs the same this year whether one more unit is made or not. The cost buys a year of capacity, so all of it is expense in that year. It is shown below contribution margin.\n\nThe disagreement affects two figures. Inventory is higher under absorption costing, because each unit carries some fixed overhead. Income differs only when some of that cost moves into or out of inventory. If units on hand do not change, and the fixed overhead per unit stays the same, the two incomes are equal.\n\nGAAP requires absorption costing for external statements. Managers may use variable costing inside the company, where its contribution margin format shows what one more sale adds.\n\nOn the exam, watch for two traps. **Variable** overhead is inventoried under both methods, so the difference is not \"overhead\" in general. And fixed **selling** costs are never inventoried, so they never explain a difference in income.",
           "followups": [
             "Which method shows higher income when production exceeds sales?",
             "What is contribution margin?",
@@ -526,7 +526,7 @@
         "bar-activity-based-and-variable-costing.absorption-vs-variable.card-plain": 2,
         "bar-activity-based-and-variable-costing.absorption-vs-variable.card-example": 2,
         "bar-activity-based-and-variable-costing.absorption-vs-variable.card-matters": 3,
-        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-detail": 1
+        "bar-activity-based-and-variable-costing.absorption-vs-variable.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the variable costs of making a unit.** $12 + $8 + $5 = **$25**. This is the full unit cost under variable costing, because no fixed cost is inventoried there.\n2. **Find fixed overhead per unit.** Divide by the units produced: $90,000 ÷ 10,000 = $9. The factory worked on every unit made, so every unit made takes a share, sold or not.\n3. **Add it for absorption costing.** $25 + $9 = **$34**.\n4. **Leave out the $3.** It is a cost of selling the unit. It goes to the income statement when the sale is made, under either method.\n\nA check: the two answers must differ by exactly the fixed overhead per unit, and $34 - $25 = $9.\n\nThe mistake that most often costs the point is adding the $3 because it is labeled variable. That gives $28 and $37. A second one appears when the question also gives units sold. Dividing the $90,000 by, say, 9,000 units sold gives $10 and a unit cost of $35, which is wrong for units that were part of a run of 10,000.",
+          "text": "1. **Add the variable costs of making a unit.** $12 + $8 + $5 = **$25**. This is the full unit cost under variable costing, because no fixed cost is inventoried there.\n2. **Find fixed overhead per unit.** Divide by the units produced: $90,000 ÷ 10,000 = $9. The factory worked on every unit made, so every unit made takes a share, sold or not.\n3. **Add it for absorption costing.** $25 + $9 = **$34**.\n4. **Leave out the $3.** It is a cost of selling the unit. It goes to the income statement when the sale is made, under either method.\n\nA check: the two answers must differ by exactly the fixed overhead per unit, and $34 - $25 = $9.\n\nAn easy mistake is adding the $3 because it is labeled variable. That gives $28 and $37. A second one appears when the question also gives units sold. Dividing the $90,000 by, say, 9,000 units sold gives $10 and a unit cost of $35, which is wrong for units that were part of a run of 10,000.",
           "followups": [
             "How would I value 1,000 unsold units under each method?",
             "What if direct labor were a fixed cost?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-plain": 1,
-        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps": 2,
+        "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-steps": 3,
         "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-matters": 2,
         "bar-activity-based-and-variable-costing.unit-cost-both-methods.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps.v3",
+          "id": "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps.v4",
           "preset": "card-steps",
-          "text": "**Variable costing**\n\n1. Contribution per unit takes out every variable cost: $100 - $40 - $5 = $55.\n2. Contribution margin covers the units sold: 8,000 × $55 = $440,000.\n3. Subtract all fixed costs, since none is inventoried: $440,000 - $200,000 - $150,000 = **$90,000**.\n\n**Absorption costing**\n\n4. Fixed factory cost per unit made is $200,000 ÷ 10,000 = $20, so a unit costs $40 + $20 = $60.\n5. Gross profit is 8,000 × ($100 - $60) = $320,000.\n6. Selling and other costs are 8,000 × $5 + $150,000 = $190,000.\n7. Income is $320,000 - $190,000 = **$130,000**.\n\n**Check.** The gap should equal the units added to inventory times $20: 2,000 × $20 = $40,000, and $130,000 - $90,000 = $40,000.\n\nThe usual mistake is dividing by the 8,000 units sold. That gives $25 of fixed cost and a $65 unit cost, so gross profit is 8,000 × $35 = $280,000 and income comes out at $90,000. It matches variable costing only because all the factory cost has been expensed, with none left for the unsold units.",
+          "text": "**Variable costing**\n\n1. Contribution per unit takes out every variable cost: $100 - $40 - $5 = $55.\n2. Contribution margin covers the units sold: 8,000 × $55 = $440,000.\n3. Subtract all fixed costs, since none is inventoried: $440,000 - $200,000 - $150,000 = **$90,000**.\n\n**Absorption costing**\n\n4. Fixed factory cost per unit made is $200,000 ÷ 10,000 = $20, so a unit costs $40 + $20 = $60.\n5. Gross profit is 8,000 × ($100 - $60) = $320,000.\n6. Selling and other costs are 8,000 × $5 + $150,000 = $190,000.\n7. Income is $320,000 - $190,000 = **$130,000**.\n\n**Check.** The gap should equal the units added to inventory times $20: 2,000 × $20 = $40,000, and $130,000 - $90,000 = $40,000.\n\nAn easy mistake is dividing by the 8,000 units sold. That gives $25 of fixed cost and a $65 unit cost, so gross profit is 8,000 × $35 = $280,000 and income comes out at $90,000. It matches variable costing only because all the factory cost has been expensed, with none left for the unsold units.",
           "followups": [
             "What if all 10,000 units had been sold?",
             "How would Year 2 look if production equaled sales?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-plain": 1,
-        "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 3,
+        "bar-activity-based-and-variable-costing.income-under-both-methods.card-steps": 4,
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-matters": 3,
         "bar-activity-based-and-variable-costing.income-under-both-methods.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "b07a281c53bb",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-detail.v1",
+          "id": "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-detail.v2",
           "preset": "card-detail",
-          "text": "Variable costing is the steady reference point. It expenses exactly one year of fixed overhead every year, whatever happens to inventory. Absorption costing may expense more or less than one year's worth, depending on which way inventory moves.\n\n**Production exceeds sales.** Some of this year's units are still on hand at year-end, holding part of this year's fixed overhead. Less than a full year's cost reaches expense, so absorption income is higher.\n\n**Sales exceed production.** The company sells everything it made this year plus units from before. This year's fixed overhead all becomes expense, and so does the amount the older units were holding. More than a year's cost reaches expense, so absorption income is lower.\n\n**Production equals sales.** As much goes in as comes out, provided that fixed overhead per unit is the same in both years. If the rate changed, the incomes can differ even though the number of units did not.\n\nA memory aid for exam day is to follow the inventory: inventory up, absorption up. Inventory down, absorption down.\n\nTwo traps are common. The first is to compare sales with **last year's sales** instead of this year's production. Rising sales alone say nothing about the direction. The second is to answer the wrong question. \"Which method is higher?\" depends only on production and sales. \"How much higher?\" also needs the fixed overhead per unit.",
+          "text": "Variable costing is the steady reference point. It expenses exactly one year of fixed overhead every year, whatever happens to inventory. Absorption costing may expense more or less than one year's worth, depending on which way inventory moves.\n\n**Production exceeds sales.** Some of this year's units are still on hand at year-end, holding part of this year's fixed overhead. Less than a full year's cost reaches expense, so absorption income is higher.\n\n**Sales exceed production.** The company sells everything it made this year plus units from before. This year's fixed overhead all becomes expense, and so does the amount the older units were holding. More than a year's cost reaches expense, so absorption income is lower.\n\n**Production equals sales.** As much goes in as comes out, provided that fixed overhead per unit is the same in both years. If the rate changed, the incomes can differ even though the number of units did not.\n\nA memory aid for exam day is to follow the inventory: inventory up, absorption up. Inventory down, absorption down.\n\nWatch for two traps. The first is to compare sales with **last year's sales** instead of this year's production. Rising sales alone say nothing about the direction. The second is to answer the wrong question. \"Which method is higher?\" depends only on production and sales. \"How much higher?\" also needs the fixed overhead per unit.",
           "followups": [
             "How do I measure the size of the difference?",
             "Do the methods agree in total over several years?",
@@ -766,7 +766,7 @@
         "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-plain": 1,
         "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-example": 2,
         "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-matters": 2,
-        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-detail": 1
+        "bar-activity-based-and-variable-costing.production-vs-sales-direction.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find fixed overhead per unit made.** $160,000 ÷ 20,000 = $8. Every unit produced takes the same share.\n2. **Find the change in inventory.** 20,000 made - 17,000 sold = 3,000 units added. There was nothing on hand at the start, so these are all from this year.\n3. **Find the overhead those units hold.** 3,000 × $8 = $24,000. Absorption costing defers it in inventory, while variable costing has already expensed it.\n4. **Move the amount in the right direction.** Inventory grew, so absorption income is higher: $90,000 + $24,000 = **$114,000**.\n\nThe most common mistake is to divide by the 17,000 units sold. That gives about $9.41 a unit, a deferral of about $28,235, and income of about $118,235. The fixed overhead was spent to make all 20,000 units, so all of them share it.\n\nThe other mistake is to subtract, which gives $90,000 - $24,000 = $66,000. When inventory grows, less fixed cost reaches the income statement under absorption costing, so its income cannot be the lower one.",
+          "text": "1. **Find fixed overhead per unit made.** $160,000 ÷ 20,000 = $8. Every unit produced takes the same share.\n2. **Find the change in inventory.** 20,000 made - 17,000 sold = 3,000 units added. There was nothing on hand at the start, so these are all from this year.\n3. **Find the overhead those units hold.** 3,000 × $8 = $24,000. Absorption costing defers it in inventory, while variable costing has already expensed it.\n4. **Move the amount in the right direction.** Inventory grew, so absorption income is higher: $90,000 + $24,000 = **$114,000**.\n\nAn easy mistake is to divide by the 17,000 units sold. That gives about $9.41 a unit, a deferral of about $28,235, and income of about $118,235. The fixed overhead was spent to make all 20,000 units, so all of them share it.\n\nAnother mistake is to subtract, which gives $90,000 - $24,000 = $66,000. When inventory grows, less fixed cost reaches the income statement under absorption costing, so its income cannot be the lower one.",
           "followups": [
             "What if 1,000 units had been on hand at the start?",
             "How do I convert absorption income back to variable?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-plain": 1,
-        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps": 2,
+        "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-steps": 3,
         "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-matters": 3,
         "bar-activity-based-and-variable-costing.variable-to-absorption-income.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the direction.** Inventory fell, so sales exceeded production. Absorption costing released fixed overhead from an earlier year into cost of goods sold, and its income is the lower one.\n2. **Measure the amount.** 1,500 × $12 = $18,000. One rate is enough, because fixed overhead was $12 a unit in both years.\n3. **Take the extra expense back out.** $70,000 + $18,000 = **$88,000** of variable costing income.\n4. **Check with the formula.** Absorption less variable is $70,000 - $88,000 = -$18,000, a negative number, which fits a fall in inventory.\n\nThe usual mistake is to subtract, which gives $70,000 - $18,000 = $52,000. It comes from remembering that absorption costing \"defers cost and reports more income.\" That holds only when inventory grows. To avoid the slip, decide which method has the extra expense before you touch the numbers. Here it is absorption costing, so leaving that method removes an expense.",
+          "text": "1. **Read the direction.** Inventory fell, so sales exceeded production. Absorption costing released fixed overhead from an earlier year into cost of goods sold, and its income is the lower one.\n2. **Measure the amount.** 1,500 × $12 = $18,000. One rate is enough, because fixed overhead was $12 a unit in both years.\n3. **Take the extra expense back out.** $70,000 + $18,000 = **$88,000** of variable costing income.\n4. **Check with the formula.** Absorption less variable is $70,000 - $88,000 = -$18,000, a negative number, which fits a fall in inventory.\n\nAn easy mistake is to subtract, which gives $70,000 - $18,000 = $52,000. It comes from remembering that absorption costing \"defers cost and reports more income.\" That holds only when inventory grows. To avoid the slip, decide which method has the extra expense before you touch the numbers. Here it is absorption costing, so leaving that method removes an expense.",
           "followups": [
             "What if last year's rate had been $10?",
             "How would the answer change if production equaled sales?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-plain": 1,
-        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps": 2,
+        "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-steps": 3,
         "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-matters": 2,
         "bar-activity-based-and-variable-costing.absorption-to-variable-income.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.low-production-overhead.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the rate on normal capacity.** $240,000 ÷ 20,000 = $12 a unit. The fire makes this year's output abnormally low, so it is not used in the denominator.\n2. **Charge the units actually made.** 15,000 × $12 = **$180,000** is allocated to production. It becomes cost of goods sold or inventory, depending on which units are sold.\n3. **Expense the rest now.** $240,000 - $180,000 = **$60,000** of unallocated overhead.\n4. **Check it from the other side.** 20,000 - 15,000 = 5,000 units were not made, and 5,000 × $12 = $60,000.\n\nThe common mistake is to divide by actual production: $240,000 ÷ 15,000 = $16. All $240,000 is then allocated to units, and nothing is expensed as unallocated. Each unit costs $4 more only because of the fire, and any unsold units carry that $4 into next year. GAAP does not let abnormally low production raise the fixed overhead per unit.",
+          "text": "1. **Set the rate on normal capacity.** $240,000 ÷ 20,000 = $12 a unit. The fire makes this year's output abnormally low, so it is not used in the denominator.\n2. **Charge the units actually made.** 15,000 × $12 = **$180,000** is allocated to production. It becomes cost of goods sold or inventory, depending on which units are sold.\n3. **Expense the rest now.** $240,000 - $180,000 = **$60,000** of unallocated overhead.\n4. **Check it from the other side.** 20,000 - 15,000 = 5,000 units were not made, and 5,000 × $12 = $60,000.\n\nAn easy mistake is to divide by actual production: $240,000 ÷ 15,000 = $16. All $240,000 is then allocated to units, and nothing is expensed as unallocated. Each unit costs $4 more only because of the fire, and any unsold units carry that $4 into next year. GAAP does not let abnormally low production raise the fixed overhead per unit.",
           "followups": [
             "How much overhead is in inventory if 3,000 units remain?",
             "What if only 12,000 units had been made?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.low-production-overhead.card-plain": 1,
-        "bar-activity-based-and-variable-costing.low-production-overhead.card-steps": 2,
+        "bar-activity-based-and-variable-costing.low-production-overhead.card-steps": 3,
         "bar-activity-based-and-variable-costing.low-production-overhead.card-matters": 3,
         "bar-activity-based-and-variable-costing.low-production-overhead.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-steps.v2",
+          "id": "bar-activity-based-and-variable-costing.high-production-overhead.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the normal rate.** $240,000 ÷ 20,000 = $12 a unit. This is the starting point in every year.\n2. **See what the units would absorb at that rate.** 24,000 × $12 = $288,000.\n3. **Compare with the cost incurred.** $288,000 - $240,000 = $48,000 too much. Inventory cannot be carried above cost, so the $12 has to come down.\n4. **Use actual production instead.** $240,000 ÷ 24,000 = **$10** a unit.\n5. **Check.** 24,000 × $10 = $240,000, exactly what was spent, with nothing left to expense separately.\n\nThe common mistake is to keep the normal $12 because the low-production rule does. The $2 excess sits on every unit. If 4,000 units are unsold, fixed overhead in inventory would be 4,000 × $12 = $48,000, where 4,000 × $10 = $40,000 is right, an overstatement of $8,000.",
+          "text": "1. **Find the normal rate.** $240,000 ÷ 20,000 = $12 a unit. This is the starting point in every year.\n2. **See what the units would absorb at that rate.** 24,000 × $12 = $288,000.\n3. **Compare with the cost incurred.** $288,000 - $240,000 = $48,000 too much. Inventory cannot be carried above cost, so the $12 has to come down.\n4. **Use actual production instead.** $240,000 ÷ 24,000 = **$10** a unit.\n5. **Check.** 24,000 × $10 = $240,000, exactly what was spent, with nothing left to expense separately.\n\nAn easy mistake is to keep the normal $12 because the low-production rule does. The $2 excess sits on every unit. If 4,000 units are unsold, fixed overhead in inventory would be 4,000 × $12 = $48,000, where 4,000 × $10 = $40,000 is right, an overstatement of $8,000.",
           "followups": [
             "How would the steps change at 16,000 units?",
             "How much overhead is expensed if 20,000 units are sold?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-activity-based-and-variable-costing.high-production-overhead.card-plain": 1,
-        "bar-activity-based-and-variable-costing.high-production-overhead.card-steps": 2,
+        "bar-activity-based-and-variable-costing.high-production-overhead.card-steps": 3,
         "bar-activity-based-and-variable-costing.high-production-overhead.card-matters": 2,
         "bar-activity-based-and-variable-costing.high-production-overhead.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "bfb29acfe596",
       "answers": [
         {
-          "id": "bar-activity-based-and-variable-costing.operation-costing.card-detail.v1",
+          "id": "bar-activity-based-and-variable-costing.operation-costing.card-detail.v2",
           "preset": "card-detail",
-          "text": "Some products differ in what they are made of but not in how they are made. A clothing maker cuts and sews every jacket the same way, whether the cloth is wool or nylon. Operation costing tracks closely what differs and averages what does not.\n\n- **Materials: by batch.** Each batch, or work order, is charged with the materials it uses. Averaging them would hide the largest difference between products. This half comes from job order costing.\n- **Conversion costs: by operation.** Direct labor and overhead are collected for each standard step, such as cutting or sewing. The step's cost divided by the units that go through it gives one rate per unit. This half comes from process costing.\n\nA batch's cost is its own materials plus the rate for each operation it goes through. A batch that skips a step is not charged for it, so two batches can differ in conversion cost as well as in materials.\n\nThe method depends on the steps being standard. If one product took far longer to sew than another, a single sewing rate would undercharge it, and the averaging would no longer be fair.\n\nOn the exam, compare it with its parents. Job order costing would track labor and overhead for each batch too, which is more record keeping than identical steps need. Process costing would average the materials as well. The usual wrong choice reverses the two halves and traces conversion costs to batches while averaging materials.",
+          "text": "Some products differ in what they are made of but not in how they are made. A clothing maker cuts and sews every jacket the same way, whether the cloth is wool or nylon. Operation costing tracks closely what differs and averages what does not.\n\n- **Materials: by batch.** Each batch, or work order, is charged with the materials it uses. Averaging them would hide the largest difference between products. This half comes from job order costing.\n- **Conversion costs: by operation.** Direct labor and overhead are collected for each standard step, such as cutting or sewing. The step's cost divided by the units that go through it gives one rate per unit. This half comes from process costing.\n\nA batch's cost is its own materials plus the rate for each operation it goes through. A batch that skips a step is not charged for it, so two batches can differ in conversion cost as well as in materials.\n\nThe method depends on the steps being standard. If one product took far longer to sew than another, a single sewing rate would undercharge it, and the averaging would no longer be fair.\n\nOn the exam, compare it with its parents. Job order costing would track labor and overhead for each batch too, which is more record keeping than identical steps need. Process costing would average the materials as well. The wrong choice to watch for reverses the two halves and traces conversion costs to batches while averaging materials.",
           "followups": [
             "When is full job order costing the better choice?",
             "Which industries make products in batches like this?",
@@ -1150,7 +1150,7 @@
         "bar-activity-based-and-variable-costing.operation-costing.card-plain": 1,
         "bar-activity-based-and-variable-costing.operation-costing.card-example": 2,
         "bar-activity-based-and-variable-costing.operation-costing.card-matters": 2,
-        "bar-activity-based-and-variable-costing.operation-costing.card-detail": 1
+        "bar-activity-based-and-variable-costing.operation-costing.card-detail": 2
       }
     }
   ]

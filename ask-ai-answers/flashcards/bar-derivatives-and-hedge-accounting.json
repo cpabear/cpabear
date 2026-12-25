@@ -102,9 +102,9 @@
       "hash": "8c4f0a97b5b1",
       "answers": [
         {
-          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-detail.v1",
+          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-detail.v2",
           "preset": "card-detail",
-          "text": "A fixed-price supply contract can have every characteristic of a derivative. The price of steel is an underlying, the tons are a notional amount, nothing is paid at signing, and steel may be easy to turn into cash. It still escapes ASC 815, because the company is buying something it will use.\n\nThe exclusion rests on two ideas:\n\n- **Delivery.** The entity will take delivery of the item (a purchase) or make delivery of it (a sale). It does not plan to collect or pay the difference in price.\n- **Normal course of business.** The item is one the entity uses or sells in its operations. Steel fits a trailer factory. It does not fit an insurance company.\n\nWhen the exclusion applies, the contract is treated like any other purchase order. It is not carried at fair value, no gain or loss is recorded as steel prices move, and the steel goes on the books at the contract price when it arrives.\n\nThis is an exclusion, not a failure to meet the definition. On the exam, a choice that says \"no, because the contract has no underlying\" reaches the right answer for the wrong reason.\n\nWatch how the contract is expected to end. The same document, signed by a company that has no use for steel and means to settle in cash, is not a normal purchase and is carried at fair value.",
+          "text": "A fixed-price supply contract can have every characteristic of a derivative. The price of steel is an underlying, the tons are a notional amount, nothing is paid at signing, and steel may be easy to turn into cash. It still escapes ASC 815, because the company is buying something it will use.\n\nThe exclusion rests on two ideas:\n\n- **Delivery.** The entity will take delivery of the item (a purchase) or make delivery of it (a sale). It does not plan to collect or pay the difference in price.\n- **Normal course of business.** The item is one the entity uses or sells in its operations. Steel fits a trailer factory. It does not fit an insurance company.\n\nThe company must also document that it is using the exclusion. The contract is then treated like any other purchase order. It is not carried at fair value, no gain or loss is recorded as steel prices move, and the steel goes on the books at the contract price when it arrives.\n\nThis is an exclusion, not a failure to meet the definition. On the exam, a choice that says \"no, because the contract has no underlying\" reaches the right answer for the wrong reason.\n\nWatch how the contract is expected to end. The same document, signed by a company that has no use for steel and means to settle in cash, is not a normal purchase and is carried at fair value.",
           "followups": [
             "What other contracts are excluded from ASC 815?",
             "How would the contract be reported if it were not excluded?",
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-example.v2",
+          "id": "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. builds trailers. In October, Year 1, it signs a contract to buy 500 tons of steel in April, Year 2, at $800 a ton. It will use all of the steel in its plant.\n\n1. **Does the exclusion apply?** Bear will take delivery, and steel is a normal purchase for a trailer maker. Yes.\n2. **December 31, Year 1.** Steel sells for $900. The contract has become a good deal, by about ($900 - $800) × 500 = $50,000, but Bear records **no gain**.\n3. **April, Year 2.** The steel arrives. Bear records inventory at the contract price, $800 × 500 = **$400,000**. The benefit reaches income later, as a lower cost of goods sold when the trailers are sold.\n\n**Change one fact.** Bear has no plant and plans to settle in cash for the difference in price. The purchase is no longer normal, so the exclusion is lost. Assuming no hedge designation, Bear carries the contract at fair value and reports a gain of about $50,000 in Year 1 earnings.",
+          "text": "Bear Co. builds trailers. In October, Year 1, it signs a contract to buy 500 tons of steel in April, Year 2, at $800 a ton. It will use all of the steel in its plant, and it documents the contract as a normal purchase.\n\n1. **Does the exclusion apply?** Bear will take delivery, and steel is a normal purchase for a trailer maker. Yes.\n2. **December 31, Year 1.** Steel sells for $900. The contract has become a good deal, by about ($900 - $800) × 500 = $50,000, but Bear records **no gain**.\n3. **April, Year 2.** The steel arrives. Bear records inventory at the contract price, $800 × 500 = **$400,000**. The benefit reaches income later, as a lower cost of goods sold when the trailers are sold.\n\n**Change one fact.** Bear has no plant and plans to settle in cash for the difference in price. The purchase is no longer normal, so the exclusion is lost. Assuming no hedge designation, Bear carries the contract at fair value and reports a gain of about $50,000 in Year 1 earnings.",
           "followups": [
             "Does the exclusion also cover contracts to sell?",
             "Which characteristic lets the contract settle for the difference?",
@@ -140,9 +140,9 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-example": 2,
+        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-example": 3,
         "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-matters": 2,
-        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-detail": 1
+        "bar-derivatives-and-hedge-accounting.normal-purchases-exclusion.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-example.v2",
+          "id": "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. licenses a medical device from Panda Industries. The two companies also sign two side contracts, neither of them traded on an exchange.\n\n1. **Contract 1** pays Panda $2,000,000 if its device wins regulatory approval. The driver is approval of Panda's own device, an event specific to one of the parties. The exception applies, and the contract is **not** accounted for as a derivative.\n2. **Contract 2** pays Panda more as a copper price index rises. Neither company's operations set that index. The exception does not help, so the contract goes through the usual test. If it has all three characteristics of a derivative, it is carried at **fair value**.\n\nBoth contracts were negotiated by the same two parties on the same day. Only the source of the payment differs.\n\n**Change one fact.** Contract 1 pays based on the device's sales reaching a target, not on approval. The answer holds, because Panda's sales are still its own operations. If it paid on a stock index for medical companies instead, it would lose the exception.",
+          "text": "Polar Inc. licenses a medical device from Panda Industries. The two companies also sign two side contracts, neither of them traded on an exchange.\n\n1. **Contract 1** pays Panda $2,000,000 if its device wins regulatory approval. The driver is approval of Panda's own device, an event specific to one of the parties. The exception applies, and the contract is **not** accounted for as a derivative.\n2. **Contract 2** pays Panda more as a copper price index rises. Neither company's operations set that index. The exception does not help, so the contract goes through the usual test. If it has all three characteristics of a derivative, it is carried at **fair value**.\n\nBoth contracts were negotiated by the same two parties on the same day. Only the source of the payment differs.\n\n**Change one fact.** Contract 1 pays based on the device's sales reaching a target, not on approval. The answer holds, because sales of the device are still the operations of one of the parties. If it paid on a stock index for medical companies instead, it would lose the exception.",
           "followups": [
             "Would a payment tied to emissions targets be excluded?",
             "How is Contract 2 reported at year-end?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-example": 2,
+        "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-example": 3,
         "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.operations-specific-underlying.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Cash received.** The note is issued at par, so cash is $3,000,000. This is the amount to be divided.\n2. **The derivative, at fair value.** The feature is measured first: $120,000. Holders are paid more if gold rises, so it is a liability.\n3. **The host, as the remainder.** $3,000,000 - $120,000 = **$2,880,000** goes to the note payable.\n4. **Check the entry.** Credits of $2,880,000 + $120,000 = $3,000,000 equal the debit to cash.\n5. **The discount.** The face amount less the carrying amount is $3,000,000 - $2,880,000 = $120,000. It is amortized to interest expense over the note's term, which brings the note back to $3,000,000 by maturity.\n\nNo gain or loss arises at issuance. The entry only divides one price between two liabilities.\n\nThe usual mistake is to credit the note for its full $3,000,000 face and debit a $120,000 loss to make room for the derivative. That overstates the note by $120,000 and invents a loss on the day of a fair exchange. The $120,000 is a cost of borrowing, and it belongs in interest expense over the note's life.",
+          "text": "1. **Cash received.** The note is issued at par, so cash is $3,000,000. This is the amount to be divided.\n2. **The derivative, at fair value.** The feature is measured first: $120,000. Holders are paid more if gold rises, so it is a liability.\n3. **The host, as the remainder.** $3,000,000 - $120,000 = **$2,880,000** goes to the note payable.\n4. **Check the entry.** Credits of $2,880,000 + $120,000 = $3,000,000 equal the debit to cash.\n5. **The discount.** The face amount less the carrying amount is $3,000,000 - $2,880,000 = $120,000. It is amortized to interest expense over the note's term, which brings the note back to $3,000,000 by maturity.\n\nNo gain or loss arises at issuance. The entry only divides one price between two liabilities.\n\nAn easy mistake is to credit the note for its full $3,000,000 face and debit a $120,000 loss to make room for the derivative. That overstates the note by $120,000 and invents a loss on the day of a fair exchange. The $120,000 is a cost of borrowing, and it belongs in interest expense over the note's life.",
           "followups": [
             "What entry follows if gold rises by year-end?",
             "Is the host remeasured at fair value too?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-matters": 3,
         "bar-derivatives-and-hedge-accounting.bifurcated-note-entry.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Starting balance.** The option was recorded at the premium paid, which was its fair value that day: $3,000.\n2. **Ending balance needed.** A derivative is carried at fair value, so the account must read $7,500.\n3. **The change.** $7,500 - $3,000 = **$4,500**. The first $3,000 is already on the books, so the entry records only the difference.\n4. **The debit.** The option is an asset, and it went up. Debit Call Option for $4,500.\n5. **The credit.** There is no hedge designation, so the $4,500 is a gain in earnings, not other comprehensive income (OCI). Time value is not separated.\n6. **Check.** $3,000 + $4,500 = $7,500, the year-end fair value.\n\nThe usual mistake is to record the full $7,500 as a gain. That happens when the $3,000 premium was charged to expense at purchase, or when the opening balance is forgotten. The gain would be $3,000 too high, and if the premium is still in the account, the option would stand at $3,000 + $7,500 = $10,500, more than anyone would pay for it.",
+          "text": "1. **Starting balance.** The option was recorded at the premium paid, which was its fair value that day: $3,000.\n2. **Ending balance needed.** A derivative is carried at fair value, so the account must read $7,500.\n3. **The change.** $7,500 - $3,000 = **$4,500**. The first $3,000 is already on the books, so the entry records only the difference.\n4. **The debit.** The option is an asset, and it went up. Debit Call Option for $4,500.\n5. **The credit.** There is no hedge designation, so the $4,500 is a gain in earnings, not other comprehensive income (OCI). Time value is not separated.\n6. **Check.** $3,000 + $4,500 = $7,500, the year-end fair value.\n\nAn easy mistake is to record the full $7,500 as a gain. That happens when the $3,000 premium was charged to expense at purchase, or when the opening balance is forgotten. The gain would be $3,000 too high, and if the premium is still in the account, the option would stand at $3,000 + $7,500 = $10,500, more than anyone would pay for it.",
           "followups": [
             "What entry follows if the option falls to $5,000?",
             "Would a cash flow hedge change where the gain goes?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.undesignated-option-entry.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "6a7c9fb7d170",
       "answers": [
         {
-          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-detail.v1",
+          "id": "bar-derivatives-and-hedge-accounting.three-hedge-types.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each type sends the derivative's gain to the place where the thing it offsets will appear, and at the same time. That one idea explains all three.\n\n- **Fair value hedge.** The company is exposed to changes in the value of something it already has or has committed to, such as fixed-rate debt. That item's own change in value is recorded now, through earnings. The derivative's gain joins it there, and the two offset.\n- **Cash flow hedge.** The company is exposed to cash flows that have not happened yet, such as next year's interest or a planned purchase. There is nothing to offset in this year's earnings, so the gain waits in accumulated other comprehensive income (AOCI). It is reclassified when the hedged transaction affects earnings.\n- **Net investment hedge.** The company owns a foreign operation. The effect of exchange rates on that investment already sits in other comprehensive income (OCI) as a translation adjustment, so the hedge's gain goes there too. It stays until the operation is sold or liquidated.\n\nThe hedged item is treated differently as well. Only in a fair value hedge is its carrying amount adjusted for the hedged risk.\n\nTwo mistakes are common. One is to think that OCI is the answer for every hedge. The other is to think that OCI is permanent. In a cash flow hedge, the amount always reaches earnings in the end, and what decides when is the hedged transaction, not the date the derivative is settled.",
+          "text": "Each type sends the derivative's gain to the place where the thing it offsets will appear, and at the same time. That one idea explains all three.\n\n- **Fair value hedge.** The company is exposed to changes in the value of something it already has or has committed to, such as fixed-rate debt. That item's own change in value is recorded now, through earnings. The derivative's gain joins it there, and the two offset.\n- **Cash flow hedge.** The company is exposed to cash flows that have not happened yet, such as next year's interest or a planned purchase. There is nothing to offset in this year's earnings, so the gain waits in accumulated other comprehensive income (AOCI). It is reclassified when the hedged transaction affects earnings.\n- **Net investment hedge.** The company owns a foreign operation. The effect of exchange rates on that investment already sits in other comprehensive income (OCI) as a translation adjustment, so the hedge's gain goes there too. It stays until the operation is sold or liquidated.\n\nThe hedged item is treated differently as well. Only in a fair value hedge is its carrying amount adjusted for the hedged risk.\n\nWatch for two mistakes. One is to think that OCI is the answer for every hedge. The other is to think that OCI is permanent. In a cash flow hedge, the amount always reaches earnings in the end, and what decides when is the hedged transaction, not the date the derivative is settled.",
           "followups": [
             "What if the derivative is not designated at all?",
             "Which income statement line does the gain reach?",
@@ -814,7 +814,7 @@
         "bar-derivatives-and-hedge-accounting.three-hedge-types.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.three-hedge-types.card-example": 2,
         "bar-derivatives-and-hedge-accounting.three-hedge-types.card-matters": 3,
-        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-detail": 1
+        "bar-derivatives-and-hedge-accounting.three-hedge-types.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "24d5b5437d67",
       "answers": [
         {
-          "id": "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-detail.v1",
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask what is uncertain. If the price or rate is already fixed, the company knows how much cash will move, and what can change is whether that fixed deal is still a good one. That is a **fair value** exposure. If the price or rate will be set later, the amount of cash is itself unknown. That is a **cash flow** exposure.\n\n**Debt** shows both. With a fixed rate, the payments are certain, but the debt's fair value rises when market rates fall. With a variable rate, the debt keeps pace with the market, and the payments are what move.\n\n**Purchases** show both as well. A **firm commitment** has a fixed price and binds the company, so the risk is that the market drops and the company overpays. A **forecasted transaction** has no fixed price and no contract, so the risk is that the market rises before the company buys.\n\nA forecasted transaction carries an extra condition. It must be probable and specifically identified. Hopes and rough plans do not qualify, because there may never be a cash flow to protect.\n\nThe answer sets the accounting. In a fair value hedge, the derivative and the hedged item both go through earnings. In a cash flow hedge, the derivative goes to other comprehensive income (OCI), and the hedged item is not adjusted.\n\nThe usual trap is to decide by the kind of item instead of the uncertainty. \"Debt\" or \"inventory purchase\" alone does not tell you which hedge applies.",
+          "text": "Ask what is uncertain. If the price or rate is already fixed, the company knows how much cash will move, and what can change is whether that fixed deal is still a good one. That is a **fair value** exposure. If the price or rate will be set later, the amount of cash is itself unknown. That is a **cash flow** exposure.\n\n**Debt** shows both. With a fixed rate, the payments are certain, but the debt's fair value rises when market rates fall. With a variable rate, the debt keeps pace with the market, and the payments are what move.\n\n**Purchases** show both as well. A **firm commitment** has a fixed price and binds the company, so the risk is that the market drops and the company overpays. A **forecasted transaction** has no fixed price and no contract, so the risk is that the market rises before the company buys.\n\nA forecasted transaction carries an extra condition. It must be probable and specifically identified. Hopes and rough plans do not qualify, because there may never be a cash flow to protect.\n\nThe answer sets the accounting. In a fair value hedge, the derivative and the hedged item both go through earnings. In a cash flow hedge, the derivative goes to other comprehensive income (OCI), and the hedged item is not adjusted.\n\nA trap to watch for is to decide by the kind of item instead of the uncertainty. \"Debt\" or \"inventory purchase\" alone does not tell you which hedge applies.",
           "followups": [
             "Which swap goes with each kind of debt?",
             "When is the amount in OCI reclassified?",
@@ -862,7 +862,7 @@
         "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-example": 2,
         "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-matters": 2,
-        "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-detail": 1
+        "bar-derivatives-and-hedge-accounting.fair-value-vs-cash-flow-hedge.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest on the note.** The lender is owed the fixed rate whatever the market does: 6% × $2,000,000 = $120,000.\n2. **The swap's direction.** The company receives 6% and pays SOFR, 4.5%. It receives the higher rate, so cash comes in.\n3. **The swap's net rate.** 6% - 4.5% = 1.5%.\n4. **The swap's cash.** 1.5% × $2,000,000 = $30,000 received.\n5. **Total interest cost.** The receipt offsets the interest paid: $120,000 - $30,000 = **$90,000**.\n6. **Check.** The 6% received cancels the 6% owed, so the cost should equal SOFR on the principal: 4.5% × $2,000,000 = $90,000.\n\nThe usual mistake is to add the swap instead of subtracting it, which gives $120,000 + $30,000 = $150,000. That would be the cost if the company had paid the higher rate on the swap. Work out who pays whom before you combine the two amounts. Stopping at $120,000 is the other slip, and it ignores the swap.",
+          "text": "1. **Interest on the note.** The lender is owed the fixed rate whatever the market does: 6% × $2,000,000 = $120,000.\n2. **The swap's direction.** The company receives 6% and pays SOFR, 4.5%. It receives the higher rate, so cash comes in.\n3. **The swap's net rate.** 6% - 4.5% = 1.5%.\n4. **The swap's cash.** 1.5% × $2,000,000 = $30,000 received.\n5. **Total interest cost.** The receipt offsets the interest paid: $120,000 - $30,000 = **$90,000**.\n6. **Check.** The 6% received cancels the 6% owed, so the cost should equal SOFR on the principal: 4.5% × $2,000,000 = $90,000.\n\nAn easy mistake is to add the swap instead of subtracting it, which gives $120,000 + $30,000 = $150,000. That would be the cost if the company had paid the higher rate on the swap. Work out who pays whom before you combine the two amounts. Stopping at $120,000 is another slip, and it ignores the swap.",
           "followups": [
             "What is the cost if SOFR is 7%?",
             "What entry records the net swap receipt?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.fair-value-hedge-interest-cost.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Identify the swap.** A fair value hedge of fixed-rate debt uses a receive-fixed, pay-variable swap. You need this to know which way it moves.\n2. **Swap entry.** Rates rose, so the company will pay more than it receives. The swap goes from zero to a $20,000 liability: debit a loss for $20,000 and credit the swap.\n3. **Note entry.** Higher market rates lower the fair value of fixed-rate debt, here by $20,000. The liability shrinks: debit the note for $20,000 and credit a gain.\n4. **Note's carrying amount.** $1,000,000 - $20,000 = **$980,000**.\n5. **Effect on earnings.** $20,000 gain - $20,000 loss = **$0**.\n6. **Check.** The swap's liability of $20,000 and the note of $980,000 total $1,000,000, the liabilities the company started with.\n\nThe usual mistake is to move both items the same way, by crediting the note because the swap was credited. That puts the note at $1,020,000 and charges earnings with $20,000 + $20,000 = $40,000 of losses, when the right net amount is zero. A hedge works because its two sides move in opposite directions.",
+          "text": "1. **Identify the swap.** A fair value hedge of fixed-rate debt uses a receive-fixed, pay-variable swap. You need this to know which way it moves.\n2. **Swap entry.** Rates rose, so the company will pay more than it receives. The swap goes from zero to a $20,000 liability: debit a loss for $20,000 and credit the swap.\n3. **Note entry.** Higher market rates lower the fair value of fixed-rate debt, here by $20,000. The liability shrinks: debit the note for $20,000 and credit a gain.\n4. **Note's carrying amount.** $1,000,000 - $20,000 = **$980,000**.\n5. **Effect on earnings.** $20,000 gain - $20,000 loss = **$0**.\n6. **Check.** The swap's liability of $20,000 and the note of $980,000 total $1,000,000, the liabilities the company started with.\n\nAn easy mistake is to move both items the same way, by crediting the note because the swap was credited. That puts the note at $1,020,000 and charges earnings with $20,000 + $20,000 = $40,000 of losses, when the right net amount is zero. A hedge works because its two sides move in opposite directions.",
           "followups": [
             "What if the note's gain were only $19,000?",
             "What are the entries if rates fall?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.fair-value-hedge-rates-rise.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest on the loan.** It floats with SOFR: 7% × $1,000,000 = $70,000. This is paid to the lender whatever the swap does.\n2. **The swap's direction.** The company receives SOFR, 7%, and pays 5%. It receives the higher rate, so cash comes in.\n3. **The swap's cash.** (7% - 5%) × $1,000,000 = $20,000 received.\n4. **Reclassify.** The hedged interest has now affected earnings, so the $20,000 moves from accumulated other comprehensive income (AOCI) to interest expense, as a reduction.\n5. **Net interest expense.** $70,000 - $20,000 = **$50,000**.\n6. **Check.** The cost should equal the fixed rate on the principal: 5% × $1,000,000 = $50,000.\n\nThe usual mistake is to stop at $70,000 and report the $20,000 as a separate gain or leave it in AOCI. Interest expense is then $20,000 too high. Another is to add the swap's cash, which gives $90,000. That is what a company on the wrong side of the swap would pay.",
+          "text": "1. **Interest on the loan.** It floats with SOFR: 7% × $1,000,000 = $70,000. This is paid to the lender whatever the swap does.\n2. **The swap's direction.** The company receives SOFR, 7%, and pays 5%. It receives the higher rate, so cash comes in.\n3. **The swap's cash.** (7% - 5%) × $1,000,000 = $20,000 received.\n4. **Reclassify.** The hedged interest has now affected earnings, so the $20,000 moves from accumulated other comprehensive income (AOCI) to interest expense, as a reduction.\n5. **Net interest expense.** $70,000 - $20,000 = **$50,000**.\n6. **Check.** The cost should equal the fixed rate on the principal: 5% × $1,000,000 = $50,000.\n\nAn easy mistake is to stop at $70,000 and report the $20,000 as a separate gain or leave it in AOCI. Interest expense is then $20,000 too high. Another is to add the swap's cash, which gives $90,000. That is what a company on the wrong side of the swap would pay.",
           "followups": [
             "What if SOFR falls to 4%?",
             "What entries record this year's interest and settlement?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.cash-flow-hedge-interest-cost.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Direction.** The company receives SOFR, 5.2%, and pays 4%. It receives the higher rate, so it collects the net amount. Settle this first, because the arithmetic will not tell you.\n2. **Rate difference.** 5.2% - 4% = 1.2%.\n3. **Settlement.** 1.2% × $5,000,000 = **$60,000 received**.\n4. **Check with the two legs.**\n   - Receive: 5.2% × $5,000,000 = $260,000.\n   - Pay: 4% × $5,000,000 = $200,000.\n   - Net: $260,000 - $200,000 = $60,000.\n\nTwo mistakes are common. The first is to reverse the direction and answer that the company pays $60,000. The amount is right, so nothing looks wrong, but the cash is off by $120,000. The company pays only when SOFR is below 4%. At 2.8%, for example, it would pay (4% - 2.8%) × $5,000,000 = $60,000.\n\nThe second is to report one leg, $260,000, as the receipt. That ignores the $200,000 the company owes on the other side.",
+          "text": "1. **Direction.** The company receives SOFR, 5.2%, and pays 4%. It receives the higher rate, so it collects the net amount. Settle this first, because the arithmetic will not tell you.\n2. **Rate difference.** 5.2% - 4% = 1.2%.\n3. **Settlement.** 1.2% × $5,000,000 = **$60,000 received**.\n4. **Check with the two legs.**\n   - Receive: 5.2% × $5,000,000 = $260,000.\n   - Pay: 4% × $5,000,000 = $200,000.\n   - Net: $260,000 - $200,000 = $60,000.\n\nWatch for two mistakes. The first is to reverse the direction and answer that the company pays $60,000. The amount is right, so nothing looks wrong, but the cash is off by $120,000. The company pays only when SOFR is below 4%. At 2.8%, for example, it would pay (4% - 2.8%) × $5,000,000 = $60,000.\n\nThe second is to report one leg, $260,000, as the receipt. That ignores the $200,000 the company owes on the other side.",
           "followups": [
             "What entry records the $60,000?",
             "What if SOFR had been exactly 4%?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.swap-net-settlement.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps.v3",
+          "id": "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the share that has reached earnings.** Products that used 25% of the copper were sold. The other 75% is still in inventory in some form.\n2. **Apply that share to the gain.** 25% × $80,000 = **$20,000**.\n3. **Choose the line.** The copper's cost reaches earnings through cost of goods sold, so the gain goes there too, as a reduction.\n\n```journal\nDr. Other Comprehensive Income[oci] 20,000\nCr. Cost of Goods Sold[x] 20,000\n```\n\n4. **Find what stays.** $80,000 - $20,000 = $60,000 remains in accumulated other comprehensive income (AOCI).\n5. **Check.** $60,000 ÷ $80,000 = 75%, the share of the copper not yet sold.\n\nThe usual mistake is to release the whole $80,000 when the copper is bought or the derivative is settled. Earnings are then $60,000 too high now and $60,000 too low later. Another is to credit the gain to inventory. That lowers the recorded cost of the copper by $80,000, which U.S. GAAP does not allow.",
+          "text": "1. **Find the share that has reached earnings.** Products that used 25% of the copper were sold. The other 75% is still in inventory in some form.\n2. **Apply that share to the gain.** 25% × $80,000 = **$20,000**.\n3. **Choose the line.** The copper's cost reaches earnings through cost of goods sold, so the gain goes there too, as a reduction.\n\n```journal\nDr. Other Comprehensive Income[oci] 20,000\nCr. Cost of Goods Sold[x] 20,000\n```\n\n4. **Find what stays.** $80,000 - $20,000 = $60,000 remains in accumulated other comprehensive income (AOCI).\n5. **Check.** $60,000 ÷ $80,000 = 75%, the share of the copper not yet sold.\n\nAn easy mistake is to release the whole $80,000 when the copper is bought or the derivative is settled. Earnings are then $60,000 too high now and $60,000 too low later. Another is to credit the gain to inventory. That lowers the recorded cost of the copper by $80,000, which U.S. GAAP does not allow.",
           "followups": [
             "What if the hedge had an $80,000 loss?",
             "How much would move if 60% were sold?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps": 3,
+        "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-steps": 4,
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-matters": 3,
         "bar-derivatives-and-hedge-accounting.forecasted-purchase-reclassification.card-detail": 1
       }
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-steps.v2",
+          "id": "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Is it worth exercising now?** A call lets the holder buy at the strike price. The market price of $53 is above the $50 strike, so yes, and there is intrinsic value.\n2. **Per unit.** $53 - $50 = $3.\n3. **Intrinsic value.** $3 × 1,000 = **$3,000**. The option's fair value is for the whole contract, so the per-unit figure must be multiplied by the units before you compare them.\n4. **Time value.** Whatever is left of the fair value: $4,200 - $3,000 = **$1,200**.\n5. **Check.** $3,000 + $1,200 = $4,200.\n\nThe usual mistake is to skip the units and subtract $3 from $4,200, which gives a time value of $4,197. Another is to call the full $4,200 intrinsic value because the option is worth exercising.\n\nIf the underlying were at $49, the holder would buy in the market and leave the option alone. Intrinsic value would be zero, not -$1,000, and all of the fair value would be time value.",
+          "text": "1. **Is it worth exercising now?** A call lets the holder buy at the strike price. The market price of $53 is above the $50 strike, so yes, and there is intrinsic value.\n2. **Per unit.** $53 - $50 = $3.\n3. **Intrinsic value.** $3 × 1,000 = **$3,000**. The option's fair value is for the whole contract, so the per-unit figure must be multiplied by the units before you compare them.\n4. **Time value.** Whatever is left of the fair value: $4,200 - $3,000 = **$1,200**.\n5. **Check.** $3,000 + $1,200 = $4,200.\n\nAn easy mistake is to skip the units and subtract $3 from $4,200, which gives a time value of $4,197. Another is to call the full $4,200 intrinsic value because the option is worth exercising.\n\nIf the underlying were at $49, the holder would buy in the market and leave the option alone. Intrinsic value would be zero, not -$1,000, and all of the fair value would be time value.",
           "followups": [
             "How would this work for a put?",
             "What is each part worth on the last day?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-plain": 1,
-        "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-steps": 2,
+        "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-steps": 3,
         "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-matters": 2,
         "bar-derivatives-and-hedge-accounting.intrinsic-vs-time-value.card-detail": 1
       }
@@ -1686,9 +1686,9 @@
       "hash": "7225907e9b6b",
       "answers": [
         {
-          "id": "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-detail.v1",
+          "id": "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-detail.v2",
           "preset": "card-detail",
-          "text": "Hedge accounting describes a pair: a risk, and a contract that offsets it. Each cause is a way in which the pair comes apart.\n\n1. **The derivative is gone.** It expired, or the company sold or terminated it. There is nothing left to offset the risk.\n2. **It no longer offsets.** An assessment shows that the hedge is not highly effective, usually meaning an offset outside about 80% to 125%. The company still holds the contract, but it cannot keep the special accounting.\n3. **The company says so.** Hedge accounting is elective, so the company may remove the designation at any time, even if the hedge is working well.\n\n**Prospectively** means from that point forward. Earlier periods stay as reported, because the hedge met the requirements then. If the company still has the derivative, it becomes an ordinary one, and every later change in fair value goes to earnings.\n\n**What was already recorded does not disappear.** The type of hedge decides what happens to it. In a fair value hedge, past adjustments stay in the hedged item's carrying amount and are amortized. In a cash flow hedge, the amount in accumulated other comprehensive income (AOCI) generally waits for the hedged transaction.\n\nTwo wrong choices come up often. One restates prior periods. The other sends everything in AOCI to earnings the moment the hedge ends. That second result needs a further event: it must become probable that the forecasted transaction will not occur.",
+          "text": "Hedge accounting describes a pair: a risk, and a contract that offsets it. Each cause is a way in which the pair comes apart.\n\n1. **The derivative is gone.** It expired, or the company sold or terminated it. There is nothing left to offset the risk.\n2. **It no longer offsets.** An assessment shows that the hedge is not highly effective, usually meaning an offset outside about 80% to 125%. The company still holds the contract, but it cannot keep the special accounting.\n3. **The company says so.** Hedge accounting is elective, so the company may remove the designation at any time, even if the hedge is working well.\n\n**Prospectively** means from that point forward. Earlier periods stay as reported, because the hedge met the requirements then. If the company still has the derivative, it becomes an ordinary one, and every later change in fair value goes to earnings.\n\n**What was already recorded does not disappear.** The type of hedge decides what happens to it. In a fair value hedge, past adjustments stay in the hedged item's carrying amount and are amortized. In a cash flow hedge, the amount in accumulated other comprehensive income (AOCI) generally waits for the hedged transaction.\n\nWatch for two wrong choices. One restates prior periods. The other sends everything in AOCI to earnings the moment the hedge ends. That second result needs a further event: it must become probable that the forecasted transaction will not occur.",
           "followups": [
             "How often must effectiveness be checked?",
             "Can a company start hedge accounting again later?",
@@ -1726,7 +1726,7 @@
         "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-plain": 1,
         "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-example": 2,
         "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-matters": 2,
-        "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-detail": 1
+        "bar-derivatives-and-hedge-accounting.why-hedge-accounting-stops.card-detail": 2
       }
     },
     {

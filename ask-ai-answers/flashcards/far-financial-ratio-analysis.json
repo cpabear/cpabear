@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.current-ratio-paying-payables.card-steps.v2",
+          "id": "far-financial-ratio-analysis.current-ratio-paying-payables.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure the starting point.** Current ratio: $300,000 ÷ $200,000 = 1.5. Working capital: $300,000 - $200,000 = $100,000. The ratio is above 1.0, so expect it to rise.\n2. **Change both sides.** Cash falls by $100,000, which leaves current assets of $300,000 - $100,000 = $200,000. Payables fall by $100,000, which leaves current liabilities of $200,000 - $100,000 = $100,000.\n3. **Compute the new ratio.** $200,000 ÷ $100,000 = **2.0**.\n4. **Compute the new working capital.** $200,000 - $100,000 = **$100,000**, the same as before.\n\nThe most common mistake is to change only one side. If you lower the liabilities and forget the cash, you get $300,000 ÷ $100,000 = 3.0, and working capital seems to have doubled to $200,000. If you lower the cash and forget the liabilities, you get $200,000 ÷ $200,000 = 1.0. Any payment of a bill has two sides, so both halves of the ratio have to move.",
+          "text": "1. **Measure the starting point.** Current ratio: $300,000 ÷ $200,000 = 1.5. Working capital: $300,000 - $200,000 = $100,000. The ratio is above 1.0, so expect it to rise.\n2. **Change both sides.** Cash falls by $100,000, which leaves current assets of $300,000 - $100,000 = $200,000. Payables fall by $100,000, which leaves current liabilities of $200,000 - $100,000 = $100,000.\n3. **Compute the new ratio.** $200,000 ÷ $100,000 = **2.0**.\n4. **Compute the new working capital.** $200,000 - $100,000 = **$100,000**, the same as before.\n\nAn easy mistake is to change only one side. If you lower the liabilities and forget the cash, you get $300,000 ÷ $100,000 = 3.0, and working capital seems to have doubled to $200,000. If you lower the cash and forget the liabilities, you get $200,000 ÷ $200,000 = 1.0. Any payment of a bill has two sides, so both halves of the ratio have to move.",
           "followups": [
             "What if the company paid only $50,000?",
             "What would buying $100,000 of inventory on account do?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.current-ratio-paying-payables.card-plain": 1,
-        "far-financial-ratio-analysis.current-ratio-paying-payables.card-steps": 2,
+        "far-financial-ratio-analysis.current-ratio-paying-payables.card-steps": 3,
         "far-financial-ratio-analysis.current-ratio-paying-payables.card-matters": 2,
         "far-financial-ratio-analysis.current-ratio-paying-payables.card-detail": 1
       }
@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.quick-ratio.card-matters.v2",
+          "id": "far-financial-ratio-analysis.quick-ratio.card-matters.v3",
           "preset": "card-matters",
-          "text": "The current ratio treats every current asset as equally good for paying bills. The quick ratio exists because that is not true, and the difference shows up when sales slow down, which is just when cash is needed.\n\nSuppose Polar Inc. sells winter coats and asks for a $500,000 short-term loan. It has $1,200,000 of current assets and $600,000 of current liabilities, for a current ratio of 2.0. The loan officer approves it on that number. But $900,000 of the current assets is coats, so the quick ratio is $300,000 ÷ $600,000 = 0.50.\n\nThen the winter is mild. The coats do not sell at full price, and Polar marks them down by half. The $600,000 of liabilities still falls due. With $300,000 of quick assets and few sales, Polar cannot pay everyone. The bank, which expected two dollars of cover for each dollar owed, is now waiting beside the coat manufacturers.\n\nThe wide gap between 2.0 and 0.50 was the warning. It said that Polar's ability to pay depended almost entirely on its stock. A lender who saw it would have lent less, asked for security, or checked how fast the coats had sold in past years.",
+          "text": "The current ratio treats every current asset as equally good for paying bills. The quick ratio exists because that is not true, and the difference shows up when sales slow down, which is just when cash is needed.\n\nSuppose Polar Inc. sells winter coats and asks for a $500,000 short-term loan. It has $1,200,000 of current assets and $600,000 of current liabilities, for a current ratio of 2.0. The loan officer approves it on that number. But $900,000 of the current assets is coats, so the quick ratio is $300,000 ÷ $600,000 = 0.50.\n\nThen the winter is mild. The coats do not sell at full price, and Polar marks them down by half. The $600,000 of liabilities still falls due, and now the $500,000 loan does too. Even with the loan's cash, quick assets are only $300,000 + $500,000 = $800,000, and with few sales Polar cannot pay everyone. The bank, which expected two dollars of cover for each dollar owed, is now waiting beside the coat manufacturers.\n\nThe wide gap between 2.0 and 0.50 was the warning. It said that Polar's ability to pay depended almost entirely on its stock. A lender who saw it would have lent less, asked for security, or checked how fast the coats had sold in past years.",
           "followups": [
             "What does inventory turnover tell a lender?",
             "What might a falling receivable turnover say about quick assets?",
@@ -141,7 +141,7 @@
       "versions": {
         "far-financial-ratio-analysis.quick-ratio.card-plain": 1,
         "far-financial-ratio-analysis.quick-ratio.card-example": 2,
-        "far-financial-ratio-analysis.quick-ratio.card-matters": 2,
+        "far-financial-ratio-analysis.quick-ratio.card-matters": 3,
         "far-financial-ratio-analysis.quick-ratio.card-detail": 1
       }
     },
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters.v3",
+          "id": "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters.v4",
           "preset": "card-matters",
-          "text": "Bills are paid with cash, and most other measures of health can look fine while cash is missing. A full warehouse lifts the current ratio. A sale on credit lifts net income at once. Neither one pays a supplier.\n\nSuppose Grizzly Inc. reports current assets of $2,000,000, current liabilities of $1,000,000, and net income of $400,000. A supplier sees a current ratio of 2.0 and a profitable customer, and ships $300,000 of parts on 60-day terms.\n\nThe supplier did not look at cash flow from operations, which was only $300,000. The operating cash flow ratio was $300,000 ÷ $1,000,000 = 0.30. Most of Grizzly's profit was sitting in unpaid invoices, and much of its current assets was inventory that had not moved. A year of operations would cover less than a third of what was falling due.\n\nSixty days later, Grizzly asks for more time. It has to borrow to pay the supplier, and if its bank says no, the supplier is out $300,000.\n\nA low number here beside a high current ratio should always lead to a question: where is the money? The answer is usually in receivables, in inventory, or in both.",
+          "text": "Bills are paid with cash, and most other measures of health can look fine while cash is missing. A full warehouse lifts the current ratio. A sale on credit lifts net income at once. Neither one pays a supplier.\n\nSuppose Grizzly Inc. reports current assets of $2,000,000, current liabilities of $1,000,000, and net income of $400,000. A supplier sees a current ratio of 2.0 and a profitable customer, and ships $300,000 of parts on 60-day terms.\n\nThe supplier did not look at cash flow from operations, which was only $300,000. The operating cash flow ratio was $300,000 ÷ $1,000,000 = 0.30. Part of Grizzly's profit was sitting in unpaid invoices, and much of its current assets was inventory that had not moved. A year of operations would cover less than a third of what was falling due.\n\nSixty days later, Grizzly asks for more time. It has to borrow to pay the supplier, and if its bank says no, the supplier is out $300,000.\n\nA low number here beside a high current ratio should always lead to a question: where is the money? The answer is usually in receivables, in inventory, or in both.",
           "followups": [
             "What does a rising days sales outstanding suggest?",
             "Which liquidity ratio is the strictest test?",
@@ -189,7 +189,7 @@
       "versions": {
         "far-financial-ratio-analysis.operating-cash-flow-ratio.card-plain": 1,
         "far-financial-ratio-analysis.operating-cash-flow-ratio.card-example": 2,
-        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters": 3,
+        "far-financial-ratio-analysis.operating-cash-flow-ratio.card-matters": 4,
         "far-financial-ratio-analysis.operating-cash-flow-ratio.card-detail": 1
       }
     },
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.days-sales-outstanding.card-steps.v2",
+          "id": "far-financial-ratio-analysis.days-sales-outstanding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Average the receivables.** ($80,000 + $100,000) ÷ 2 = $90,000. Sales took place all year, so they are compared with a typical balance.\n2. **Find the turnover.** $900,000 ÷ $90,000 = 10.0 times. The company collected its receivables ten times in the year.\n3. **Turn it into days.** 365 ÷ 10.0 = **36.5 days**.\n4. **Check it another way.** Credit sales per day are $900,000 ÷ 365 = $2,465.75. Average receivables of $90,000 ÷ $2,465.75 = 36.5 days of sales not yet collected.\n\nThe mistake that most often gives a wrong amount is using the ending balance. Then turnover is $900,000 ÷ $100,000 = 9.0 times, and DSO is 365 ÷ 9.0 = about 40.6 days, four days too long. Using the beginning balance errs the other way: $900,000 ÷ $80,000 = 11.25 times, or about 32.4 days. Some candidates also stop at 10.0, which is the turnover, not the days.",
+          "text": "1. **Average the receivables.** ($80,000 + $100,000) ÷ 2 = $90,000. Sales took place all year, so they are compared with a typical balance.\n2. **Find the turnover.** $900,000 ÷ $90,000 = 10.0 times. The company collected its receivables ten times in the year.\n3. **Turn it into days.** 365 ÷ 10.0 = **36.5 days**.\n4. **Check it another way.** Credit sales per day are $900,000 ÷ 365 = $2,465.75. Average receivables of $90,000 ÷ $2,465.75 = 36.5 days of sales not yet collected.\n\nAn easy mistake is using the ending balance. Then turnover is $900,000 ÷ $100,000 = 9.0 times, and DSO is 365 ÷ 9.0 = about 40.6 days, four days too long. Using the beginning balance errs the other way: $900,000 ÷ $80,000 = 11.25 times, or about 32.4 days. Some candidates also stop at 10.0, which is the turnover, not the days.",
           "followups": [
             "What if $200,000 of the sales had been for cash?",
             "What if ending receivables were $140,000 instead?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.days-sales-outstanding.card-plain": 1,
-        "far-financial-ratio-analysis.days-sales-outstanding.card-steps": 2,
+        "far-financial-ratio-analysis.days-sales-outstanding.card-steps": 3,
         "far-financial-ratio-analysis.days-sales-outstanding.card-matters": 2,
         "far-financial-ratio-analysis.days-sales-outstanding.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.days-in-inventory.card-steps.v2",
+          "id": "far-financial-ratio-analysis.days-in-inventory.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the right numerator.** Inventory is carried at cost, so use cost of goods sold of $500,000, not sales of $800,000.\n2. **Average the inventory.** ($90,000 + $110,000) ÷ 2 = $100,000. This stands for the stock held during the year.\n3. **Find the turnover.** $500,000 ÷ $100,000 = **5.0 times**.\n4. **Turn it into days.** 365 ÷ 5.0 = **73 days**.\n5. **Check it.** Daily cost of goods sold is $500,000 ÷ 365 = $1,369.86, and $100,000 ÷ $1,369.86 = 73 days of stock.\n\nThe mistake that most often gives a wrong amount is using sales. Then turnover is $800,000 ÷ $100,000 = 8.0 times and days in inventory is 365 ÷ 8.0 = about 45.6 days, nearly four weeks too short. Using the ending inventory is another slip: $500,000 ÷ $110,000 = about 4.5 times, or about 80 days. Both wrong amounts are likely to be among the choices.",
+          "text": "1. **Pick the right numerator.** Inventory is carried at cost, so use cost of goods sold of $500,000, not sales of $800,000.\n2. **Average the inventory.** ($90,000 + $110,000) ÷ 2 = $100,000. This stands for the stock held during the year.\n3. **Find the turnover.** $500,000 ÷ $100,000 = **5.0 times**.\n4. **Turn it into days.** 365 ÷ 5.0 = **73 days**.\n5. **Check it.** Daily cost of goods sold is $500,000 ÷ 365 = $1,369.86, and $100,000 ÷ $1,369.86 = 73 days of stock.\n\nAn easy mistake is using sales. Then turnover is $800,000 ÷ $100,000 = 8.0 times and days in inventory is 365 ÷ 8.0 = about 45.6 days, nearly four weeks too short. Using the ending inventory is another slip: $500,000 ÷ $110,000 = about 4.5 times, or about 80 days. Both wrong amounts may be among the choices.",
           "followups": [
             "What is this company's gross profit margin?",
             "What if ending inventory had been $150,000?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.days-in-inventory.card-plain": 1,
-        "far-financial-ratio-analysis.days-in-inventory.card-steps": 2,
+        "far-financial-ratio-analysis.days-in-inventory.card-steps": 3,
         "far-financial-ratio-analysis.days-in-inventory.card-matters": 2,
         "far-financial-ratio-analysis.days-in-inventory.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.days-payables-outstanding.card-steps.v2",
+          "id": "far-financial-ratio-analysis.days-payables-outstanding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find one day's cost of goods sold.** $365,000 ÷ 365 = $1,000. This turns the annual figure into a daily one, so the result will be in days.\n2. **Take the year-end payables.** $40,000. The ratio asks how much is unpaid now.\n3. **Divide.** $40,000 ÷ $1,000 = **40 days**.\n4. **Check it as a turnover.** $365,000 ÷ $40,000 = 9.125 times a year, and 365 ÷ 9.125 = 40 days.\n\nThe habit most likely to give a wrong amount is averaging. Suppose payables were $30,000 at the start of the year. An average of ($30,000 + $40,000) ÷ 2 = $35,000 would give 35 days, not 40. Averages are right for receivable and inventory turnover, but this ratio uses the ending balance unless the question says otherwise.\n\nDividing by daily sales is the other slip. If sales were $500,000, that gives $40,000 ÷ $1,369.86 = about 29 days.",
+          "text": "1. **Find one day's cost of goods sold.** $365,000 ÷ 365 = $1,000. This turns the annual figure into a daily one, so the result will be in days.\n2. **Take the year-end payables.** $40,000. The ratio asks how much is unpaid now.\n3. **Divide.** $40,000 ÷ $1,000 = **40 days**.\n4. **Check it as a turnover.** $365,000 ÷ $40,000 = 9.125 times a year, and 365 ÷ 9.125 = 40 days.\n\nOne habit that gives a wrong amount is averaging. Suppose payables were $30,000 at the start of the year. An average of ($30,000 + $40,000) ÷ 2 = $35,000 would give 35 days, not 40. Averages are right for receivable and inventory turnover, but this ratio uses the ending balance unless the question says otherwise.\n\nDividing by daily sales is the other slip. If sales were $500,000, that gives $40,000 ÷ $1,369.86 = about 29 days.",
           "followups": [
             "What if payables had been $50,000 at year-end?",
             "What if the question gave annual purchases of $400,000?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.days-payables-outstanding.card-plain": 1,
-        "far-financial-ratio-analysis.days-payables-outstanding.card-steps": 2,
+        "far-financial-ratio-analysis.days-payables-outstanding.card-steps": 3,
         "far-financial-ratio-analysis.days-payables-outstanding.card-matters": 2,
         "far-financial-ratio-analysis.days-payables-outstanding.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.cash-conversion-cycle.card-steps.v2",
+          "id": "far-financial-ratio-analysis.cash-conversion-cycle.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the days until cash comes in.** Goods wait 70 days to be sold, and customers take 40 more days to pay: 70 + 40 = 110 days. This is the full time from receiving goods to receiving cash.\n2. **Take off the days the supplier waits.** The company does not pay until day 35, so its own cash is out only after that: 110 - 35 = **75 days**.\n3. **Check the direction.** If the supplier gave more time, the answer should get smaller. At 45 days it would be 110 - 45 = 65, so the sign is right.\n\nThe classic mistake is adding all three, which gives 70 + 40 + 35 = 145 days. Paying suppliers later helps cash, so payables days must shorten the cycle, not lengthen it.\n\nThe other slip is subtracting the wrong piece. 70 + 35 - 40 = 65 days treats the customers' delay as a help and the supplier's as a cost, which is backward.",
+          "text": "1. **Count the days until cash comes in.** Goods wait 70 days to be sold, and customers take 40 more days to pay: 70 + 40 = 110 days. This is the full time from receiving goods to receiving cash.\n2. **Take off the days the supplier waits.** The company does not pay until day 35, so its own cash is out only after that: 110 - 35 = **75 days**.\n3. **Check the direction.** If the supplier gave more time, the answer should get smaller. At 45 days it would be 110 - 45 = 65, so the sign is right.\n\nAn easy mistake is adding all three, which gives 70 + 40 + 35 = 145 days. Paying suppliers later helps cash, so payables days must shorten the cycle, not lengthen it.\n\nAnother slip is subtracting the wrong piece. 70 + 35 - 40 = 65 days treats the customers' delay as a help and the supplier's as a cost, which is backward.",
           "followups": [
             "What if customers paid in 25 days instead?",
             "What would I need to compute the 70 days?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.cash-conversion-cycle.card-plain": 1,
-        "far-financial-ratio-analysis.cash-conversion-cycle.card-steps": 2,
+        "far-financial-ratio-analysis.cash-conversion-cycle.card-steps": 3,
         "far-financial-ratio-analysis.cash-conversion-cycle.card-matters": 2,
         "far-financial-ratio-analysis.cash-conversion-cycle.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.debt-ratios.card-steps.v2",
+          "id": "far-financial-ratio-analysis.debt-ratios.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total liabilities.** They are not given, but assets equal liabilities plus equity: $1,000,000 - $250,000 = $750,000. Both ratios need this figure on top.\n2. **Debt-to-assets.** $750,000 ÷ $1,000,000 = **0.75**. Creditors financed 75% of the assets.\n3. **Debt-to-equity.** $750,000 ÷ $250,000 = **3.0**. Creditors have put in three dollars for each dollar from the owners.\n4. **Check one against the other.** Owners financed 1 - 0.75 = 0.25 of the assets, and 0.75 ÷ 0.25 = 3.0.\n\nThe mistake that most often gives a wrong amount is counting only borrowings. Suppose $500,000 of the liabilities is bonds and $250,000 is accounts payable and accruals. Using the bonds alone gives $500,000 ÷ $1,000,000 = 0.50 and $500,000 ÷ $250,000 = 2.0. Both are too low, because suppliers and employees are owed money too.\n\nThe other slip is dividing assets by equity, which gives 4.0. That is the equity multiplier, not debt-to-equity.",
+          "text": "1. **Find total liabilities.** They are not given, but assets equal liabilities plus equity: $1,000,000 - $250,000 = $750,000. Both ratios need this figure on top.\n2. **Debt-to-assets.** $750,000 ÷ $1,000,000 = **0.75**. Creditors financed 75% of the assets.\n3. **Debt-to-equity.** $750,000 ÷ $250,000 = **3.0**. Creditors have put in three dollars for each dollar from the owners.\n4. **Check one against the other.** Owners financed 1 - 0.75 = 0.25 of the assets, and 0.75 ÷ 0.25 = 3.0.\n\nAn easy mistake is counting only borrowings. Suppose $500,000 of the liabilities is bonds and $250,000 is accounts payable and accruals. Using the bonds alone gives $500,000 ÷ $1,000,000 = 0.50 and $500,000 ÷ $250,000 = 2.0. Both are too low, because suppliers and employees are owed money too.\n\nAnother slip is dividing assets by equity, which gives 4.0. That is the equity multiplier, not debt-to-equity.",
           "followups": [
             "What if the company issued $250,000 of new stock?",
             "What if it used $250,000 of cash to repay debt?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.debt-ratios.card-plain": 1,
-        "far-financial-ratio-analysis.debt-ratios.card-steps": 2,
+        "far-financial-ratio-analysis.debt-ratios.card-steps": 3,
         "far-financial-ratio-analysis.debt-ratios.card-matters": 3,
         "far-financial-ratio-analysis.debt-ratios.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.return-on-common-equity.card-steps.v2",
+          "id": "far-financial-ratio-analysis.return-on-common-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find income for the common stockholders.** $230,000 - $30,000 = $200,000. Preferred dividends come first, so that part of net income is not theirs.\n2. **Find their equity.** $1,500,000 - $500,000 = $1,000,000. The preferred stock belongs to the other group. The card gives average balances, so no averaging is needed.\n3. **Divide.** $200,000 ÷ $1,000,000 = **20%**.\n4. **Test whether it makes sense.** Preferred stockholders earned $30,000 ÷ $500,000 = 6%. Plain ROE is $230,000 ÷ $1,500,000 = 15.3%, which lies between 6% and 20%, as a blend of the two should.\n\nThe most common mistake is to subtract the common dividends as well. That gives ($230,000 - $30,000 - $50,000) ÷ $1,000,000 = 15%. Common dividends are a payment of the return, not a reduction of it.\n\nAdjusting only one half is the other slip: $200,000 ÷ $1,500,000 = about 13.3%.",
+          "text": "1. **Find income for the common stockholders.** $230,000 - $30,000 = $200,000. Preferred dividends come first, so that part of net income is not theirs.\n2. **Find their equity.** $1,500,000 - $500,000 = $1,000,000. The preferred stock belongs to the other group. The card gives average balances, so no averaging is needed.\n3. **Divide.** $200,000 ÷ $1,000,000 = **20%**.\n4. **Test whether it makes sense.** Preferred stockholders earned $30,000 ÷ $500,000 = 6%. Plain ROE is $230,000 ÷ $1,500,000 = 15.3%, which lies between 6% and 20%, as a blend of the two should.\n\nAn easy mistake is to subtract the common dividends as well. That gives ($230,000 - $30,000 - $50,000) ÷ $1,000,000 = 15%. Common dividends are a payment of the return, not a reduction of it.\n\nAdjusting only one half is another slip: $200,000 ÷ $1,500,000 = about 13.3%.",
           "followups": [
             "What if the company paid no common dividends this year?",
             "What is basic EPS with 100,000 weighted average shares?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.return-on-common-equity.card-plain": 1,
-        "far-financial-ratio-analysis.return-on-common-equity.card-steps": 2,
+        "far-financial-ratio-analysis.return-on-common-equity.card-steps": 3,
         "far-financial-ratio-analysis.return-on-common-equity.card-matters": 2,
         "far-financial-ratio-analysis.return-on-common-equity.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.dupont-computation.card-steps.v2",
+          "id": "far-financial-ratio-analysis.dupont-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net profit margin.** $60,000 ÷ $1,200,000 = 5%. This is the profit in each sales dollar.\n2. **Total asset turnover.** $1,200,000 ÷ $600,000 = 2.0. This is the sales from each asset dollar.\n3. **Equity multiplier.** $600,000 ÷ $240,000 = 2.5. This is the assets supported by each equity dollar.\n4. **Multiply the first two.** 5% × 2.0 = 10%, which is return on assets.\n5. **Bring in leverage.** 10% × 2.5 = **25%**, the ROE.\n6. **Check it directly.** $60,000 ÷ $240,000 = 25%.\n\nThe mistake that most often gives a wrong amount is turning the last fraction upside down. Equity over assets is $240,000 ÷ $600,000 = 0.4, and 5% × 2.0 × 0.4 = 4%. Step 6 catches it at once. To get it right the first time, remember the order: the bottom of each fraction becomes the top of the next, from sales to assets to equity.",
+          "text": "1. **Net profit margin.** $60,000 ÷ $1,200,000 = 5%. This is the profit in each sales dollar.\n2. **Total asset turnover.** $1,200,000 ÷ $600,000 = 2.0. This is the sales from each asset dollar.\n3. **Equity multiplier.** $600,000 ÷ $240,000 = 2.5. This is the assets supported by each equity dollar.\n4. **Multiply the first two.** 5% × 2.0 = 10%, which is return on assets.\n5. **Bring in leverage.** 10% × 2.5 = **25%**, the ROE.\n6. **Check it directly.** $60,000 ÷ $240,000 = 25%.\n\nAn easy mistake is turning the last fraction upside down. Equity over assets is $240,000 ÷ $600,000 = 0.4, and 5% × 2.0 × 0.4 = 4%. Step 6 catches it at once. To get it right the first time, remember the order: the bottom of each fraction becomes the top of the next, from sales to assets to equity.",
           "followups": [
             "What if average equity were $300,000?",
             "What if sales doubled with the same margin and assets?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.dupont-computation.card-plain": 1,
-        "far-financial-ratio-analysis.dupont-computation.card-steps": 2,
+        "far-financial-ratio-analysis.dupont-computation.card-steps": 3,
         "far-financial-ratio-analysis.dupont-computation.card-matters": 2,
         "far-financial-ratio-analysis.dupont-computation.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.ebitda.card-steps.v2",
+          "id": "far-financial-ratio-analysis.ebitda.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from net income.** $90,000. All four items were deducted to reach it, so all four go back.\n2. **Undo financing and taxes.** $90,000 + $20,000 + $30,000 = $140,000. This is EBIT.\n3. **Undo the noncash charges.** $140,000 + $35,000 = **$175,000**.\n4. **Check it from the top.** $175,000 - $35,000 - $20,000 - $30,000 = $90,000, the net income given.\n\nThe mistake that most often gives a wrong amount is starting from the wrong line. If a problem gives EBIT of $140,000 and also lists interest and taxes, adding all four items gives $140,000 + $20,000 + $30,000 + $35,000 = $225,000. Interest and taxes are already in EBIT, so they would be counted twice. From EBIT, add only the $35,000.\n\nThe other slip is stopping at $140,000, or adding only depreciation to net income for $125,000.",
+          "text": "1. **Start from net income.** $90,000. All four items were deducted to reach it, so all four go back.\n2. **Undo financing and taxes.** $90,000 + $20,000 + $30,000 = $140,000. This is EBIT.\n3. **Undo the noncash charges.** $140,000 + $35,000 = **$175,000**.\n4. **Check it from the top.** $175,000 - $35,000 - $20,000 - $30,000 = $90,000, the net income given.\n\nAn easy mistake is starting from the wrong line. If a problem gives EBIT of $140,000 and also lists interest and taxes, adding all four items gives $140,000 + $20,000 + $30,000 + $35,000 = $225,000. Interest and taxes are already in EBIT, so they would be counted twice. From EBIT, add only the $35,000.\n\nAnother slip is stopping at $140,000, or adding only depreciation to net income for $125,000.",
           "followups": [
             "What is times interest earned with these figures?",
             "What would debt-to-EBITDA be with $350,000 of borrowings?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.ebitda.card-plain": 1,
-        "far-financial-ratio-analysis.ebitda.card-steps": 2,
+        "far-financial-ratio-analysis.ebitda.card-steps": 3,
         "far-financial-ratio-analysis.ebitda.card-matters": 2,
         "far-financial-ratio-analysis.ebitda.card-detail": 1
       }
@@ -1158,9 +1158,9 @@
       "hash": "370527800aa3",
       "answers": [
         {
-          "id": "far-financial-ratio-analysis.payout-vs-yield.card-detail.v1",
+          "id": "far-financial-ratio-analysis.payout-vs-yield.card-detail.v2",
           "preset": "card-detail",
-          "text": "The same $2.00 dividend answers two questions, and the denominator shows which one is being asked.\n\n**Payout ratio: what share of its profit does the company give away?** The dividend is compared with earnings per share. The company earned $5.00 a share and paid $2.00, so it paid out 40% and retained 60% to reinvest. The stock price plays no part. A growing company usually pays out little because it needs the money. A mature one often pays out more. Above 100%, it is paying more than it earned.\n\n**Dividend yield: what cash return does the share price buy?** The dividend is compared with the market price. An investor who pays $50 receives $2.00 a year, or 4%. That can be set beside the interest on a bond. It leaves out any change in the share price, so it is only part of the investor's return. When a question gives several prices, the one at the end of the period is usual.\n\n**How they connect.** The P/E ratio is price over earnings: $50 ÷ $5.00 = 10. Divide the payout ratio by it: 40% ÷ 10 = 4%, the yield. If you know any two of the three, you can find the third.\n\nBoth use dividends on common stock only. Preferred dividends have already been taken out in computing earnings per share.\n\nOn the exam, wrong choices swap the denominators or give the 60% retained. Ask whether the question is about the company's earnings or the investor's purchase.",
+          "text": "The same $2.00 dividend answers two questions, and the denominator shows which one is being asked.\n\n**Payout ratio: what share of its profit does the company give away?** The dividend is compared with earnings per share. The company earned $5.00 a share and paid $2.00, so it paid out 40% and retained 60% to reinvest. The stock price plays no part. A growing company usually pays out little because it needs the money. A mature one often pays out more. Above 100%, it is paying more than it earned.\n\n**Dividend yield: what cash return does the share price buy?** The dividend is compared with the market price. An investor who pays $50 receives $2.00 a year, or 4%. That can be set beside the interest on a bond. It leaves out any change in the share price, so it is only part of the investor's return. When a question gives several prices, the one at the end of the period is usual.\n\n**How they connect.** The P/E ratio is price over earnings: $50 ÷ $5.00 = 10. Divide the payout ratio by it: 40% ÷ 10 = 4%, the yield. If you know any two of the three, you can find the third.\n\nBoth use dividends on common stock only. Preferred dividends have already been taken out in computing earnings per share.\n\nOn the exam, wrong choices may swap the denominators or give the 60% retained. Ask whether the question is about the company's earnings or the investor's purchase.",
           "followups": [
             "Why do companies with a high P/E usually have low yields?",
             "What does a payout ratio above 100% mean over time?",
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.payout-vs-yield.card-steps.v2",
+          "id": "far-financial-ratio-analysis.payout-vs-yield.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Payout ratio: divide by earnings.** $2.00 ÷ $5.00 = **40%**. This is the share of profit paid out, so earnings belong below.\n2. **Dividend yield: divide by price.** $2.00 ÷ $50 = **4%**. This is the cash return on what a share costs, so the price belongs below.\n3. **Find the P/E ratio as a link.** $50 ÷ $5.00 = 10.\n4. **Check.** Payout ÷ P/E should equal the yield: 40% ÷ 10 = 4%.\n\nThe mistake that most often gives a wrong amount is swapping the denominators, which reports a payout of 4% and a yield of 40%. A 40% yield should look suspicious at once, since few stocks return that much in cash each year.\n\nA second slip is dividing earnings by price, $5.00 ÷ $50 = 10%. That is the P/E turned upside down, and no dividend is in it.",
+          "text": "1. **Payout ratio: divide by earnings.** $2.00 ÷ $5.00 = **40%**. This is the share of profit paid out, so earnings belong below.\n2. **Dividend yield: divide by price.** $2.00 ÷ $50 = **4%**. This is the cash return on what a share costs, so the price belongs below.\n3. **Find the P/E ratio as a link.** $50 ÷ $5.00 = 10.\n4. **Check.** Payout ÷ P/E should equal the yield: 40% ÷ 10 = 4%.\n\nAn easy mistake is swapping the denominators, which reports a payout of 4% and a yield of 40%. A 40% yield should look suspicious at once, since few stocks return that much in cash each year.\n\nA second slip is dividing earnings by price, $5.00 ÷ $50 = 10%. That is the P/E turned upside down, and no dividend is in it.",
           "followups": [
             "What if the price fell to $40 with the same dividend?",
             "What if EPS fell to $1.60 and the dividend stayed?",
@@ -1196,9 +1196,9 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.payout-vs-yield.card-plain": 1,
-        "far-financial-ratio-analysis.payout-vs-yield.card-steps": 2,
+        "far-financial-ratio-analysis.payout-vs-yield.card-steps": 3,
         "far-financial-ratio-analysis.payout-vs-yield.card-matters": 2,
-        "far-financial-ratio-analysis.payout-vs-yield.card-detail": 1
+        "far-financial-ratio-analysis.payout-vs-yield.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "24d7d78c90f0",
       "answers": [
         {
-          "id": "far-financial-ratio-analysis.variance-computation.card-detail.v1",
+          "id": "far-financial-ratio-analysis.variance-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Sales beat the plan by $30,000, but costs ran over it by $40,000. The extra spending used up all of the extra revenue and $10,000 more, so income fell short.\n\n**Each line is judged by its effect on income.** Both actual amounts are above budget. For revenue that raises income, so the variance is favorable. For costs it lowers income, so the variance is unfavorable.\n\n**The income variance can be found two ways,** and they must agree:\n\n- **From the totals.** Budgeted income is $400,000 - $320,000 = $80,000. Actual income is $430,000 - $360,000 = $70,000. The difference is $10,000 unfavorable.\n- **From the lines.** $30,000 favorable offsets part of $40,000 unfavorable, which leaves $10,000 unfavorable.\n\n**What the figures suggest.** Some cost increase is normal when more is sold. The budget expected costs of $320,000 on $400,000 of revenue, or 80%. If every cost moved with sales, $430,000 of revenue would carry $344,000 of cost. The other $16,000 has a different cause, such as higher prices, overtime, or waste. That is a rough test, because some costs, such as rent, do not move with sales at all.\n\nA variance says how much and in which direction. It does not say why. The $10,000 at the bottom is also the least informative number here, because it nets a gain against a larger problem.\n\nA frequent wrong answer adds $30,000 and $40,000 to get $70,000. They push income in opposite directions, so they are netted.",
+          "text": "Sales beat the plan by $30,000, but costs ran over it by $40,000. The extra spending used up all of the extra revenue and $10,000 more, so income fell short.\n\n**Each line is judged by its effect on income.** Both actual amounts are above budget. For revenue that raises income, so the variance is favorable. For costs it lowers income, so the variance is unfavorable.\n\n**The income variance can be found two ways,** and they must agree:\n\n- **From the totals.** Budgeted income is $400,000 - $320,000 = $80,000. Actual income is $430,000 - $360,000 = $70,000. The difference is $10,000 unfavorable.\n- **From the lines.** $30,000 favorable offsets part of $40,000 unfavorable, which leaves $10,000 unfavorable.\n\n**What the figures suggest.** Some cost increase is normal when more is sold. The budget expected costs of $320,000 on $400,000 of revenue, or 80%. If every cost moved with sales, $430,000 of revenue would carry $344,000 of cost. The other $16,000 has a different cause, such as higher prices, overtime, or waste. That is a rough test, because some costs, such as rent, do not move with sales at all.\n\nA variance says how much and in which direction. It does not say why. The $10,000 at the bottom is also the least informative number here, because it nets a gain against a larger problem.\n\nA wrong answer to watch for adds $30,000 and $40,000 to get $70,000. They push income in opposite directions, so they are netted.",
           "followups": [
             "Why can a favorable variance be bad news?",
             "How would gross profit be shown in a variance report?",
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-financial-ratio-analysis.variance-computation.card-steps.v2",
+          "id": "far-financial-ratio-analysis.variance-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Revenue variance.** $430,000 - $400,000 = $30,000 more than planned. More revenue raises income, so it is **$30,000 favorable**.\n2. **Cost variance.** $360,000 - $320,000 = $40,000 more than planned. More cost lowers income, so it is **$40,000 unfavorable**.\n3. **Budgeted income.** $400,000 - $320,000 = $80,000.\n4. **Actual income.** $430,000 - $360,000 = $70,000.\n5. **Income variance.** $80,000 - $70,000 = $10,000 less than planned, so it is **$10,000 unfavorable**.\n6. **Tie the lines to the total.** $30,000 favorable less $40,000 unfavorable = $10,000 unfavorable. It agrees with step 5.\n\nThe mistake that most often gives a wrong amount is adding the two variances because both actual figures are over budget. That gives $70,000, which happens to equal actual income and so looks familiar. Offsetting effects are subtracted. Labeling the cost overrun favorable leads to the same $70,000 error.",
+          "text": "1. **Revenue variance.** $430,000 - $400,000 = $30,000 more than planned. More revenue raises income, so it is **$30,000 favorable**.\n2. **Cost variance.** $360,000 - $320,000 = $40,000 more than planned. More cost lowers income, so it is **$40,000 unfavorable**.\n3. **Budgeted income.** $400,000 - $320,000 = $80,000.\n4. **Actual income.** $430,000 - $360,000 = $70,000.\n5. **Income variance.** $80,000 - $70,000 = $10,000 less than planned, so it is **$10,000 unfavorable**.\n6. **Tie the lines to the total.** $30,000 favorable less $40,000 unfavorable = $10,000 unfavorable. It agrees with step 5.\n\nAn easy mistake is adding the two variances because both actual figures are over budget. That gives $70,000, which happens to equal actual income and so looks familiar. Offsetting effects are subtracted. Labeling the cost overrun favorable leads to the same $70,000 error.",
           "followups": [
             "What if costs had come in at $310,000?",
             "What percentage over budget were the costs?",
@@ -1340,9 +1340,9 @@
       ],
       "versions": {
         "far-financial-ratio-analysis.variance-computation.card-plain": 1,
-        "far-financial-ratio-analysis.variance-computation.card-steps": 2,
+        "far-financial-ratio-analysis.variance-computation.card-steps": 3,
         "far-financial-ratio-analysis.variance-computation.card-matters": 3,
-        "far-financial-ratio-analysis.variance-computation.card-detail": 1
+        "far-financial-ratio-analysis.variance-computation.card-detail": 2
       }
     }
   ]

@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps.v3",
+          "id": "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **General Fund.** The fund carries no equipment, so the whole price is an inflow: **$30,000** other financing source.\n2. **Book value.** Government-wide, the equipment is an asset at cost less accumulated depreciation: $100,000 - $80,000 = $20,000.\n3. **Gain.** Compare the proceeds with the book value: $30,000 - $20,000 = **$10,000** in the statement of activities.\n4. **Reconciling item.** Fund balances rose by $30,000 and net position by $10,000, so subtract $30,000 - $10,000 = **$20,000**.\n5. **Check.** The reconciling item equals the book value of the asset that left.\n\nThe usual mistake is to subtract the $10,000 gain instead of the $20,000 book value. That leaves $30,000 - $10,000 = $20,000 in the change in net position, twice the true gain. Another is to add the gain without removing the proceeds, which gives $40,000 and counts the same sale twice. The proceeds are replaced by the gain. They do not sit beside it.",
+          "text": "1. **General Fund.** The fund carries no equipment, so the whole price is an inflow: **$30,000** other financing source.\n2. **Book value.** Government-wide, the equipment is an asset at cost less accumulated depreciation: $100,000 - $80,000 = $20,000.\n3. **Gain.** Compare the proceeds with the book value: $30,000 - $20,000 = **$10,000** in the statement of activities.\n4. **Reconciling item.** Fund balances rose by $30,000 and net position by $10,000, so subtract $30,000 - $10,000 = **$20,000**.\n5. **Check.** The reconciling item equals the book value of the asset that left.\n\nAn easy mistake is to subtract the $10,000 gain instead of the $20,000 book value. That leaves $30,000 - $10,000 = $20,000 in the change in net position, twice the true gain. Another is to add the gain without removing the proceeds, which gives $40,000 and counts the same sale twice. The proceeds are replaced by the gain. They do not sit beside it.",
           "followups": [
             "What if the proceeds were only $15,000?",
             "What if the equipment had been scrapped for nothing?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps": 3,
+        "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-steps": 4,
         "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-matters": 3,
         "bar-deriving-government-wide-financial-statements.sale-of-capital-asset.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps.v2",
+          "id": "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with fund balances:** $2,000,000.\n2. **Add net capital assets.** The funds charged them to expenditures, so they are missing: $2,000,000 + $9,000,000 = $11,000,000.\n3. **Subtract the bonds.** They are a long-term liability that the funds do not report: $11,000,000 - $5,000,000 = $6,000,000.\n4. **Add the unavailable property taxes.** The funds show the receivable with an equal deferred inflow, so the amount is not in fund balance yet: $6,000,000 + $150,000 = **$6,150,000**.\n5. **Check.** Total additions of $9,150,000 less $5,000,000 is $4,150,000, and $2,000,000 + $4,150,000 = $6,150,000.\n\nThe usual mistake is to subtract the taxes, because a deferred inflow is listed near the liabilities. That gives $6,000,000 - $150,000 = $5,850,000, which is $300,000 too low. The conversion removes the deferred inflow and recognizes revenue, and that raises net position. Leaving the taxes out gives $6,000,000, which is wrong by $150,000.",
+          "text": "1. **Start with fund balances:** $2,000,000.\n2. **Add net capital assets.** The funds charged them to expenditures, so they are missing: $2,000,000 + $9,000,000 = $11,000,000.\n3. **Subtract the bonds.** They are a long-term liability that the funds do not report: $11,000,000 - $5,000,000 = $6,000,000.\n4. **Add the unavailable property taxes.** The funds show the receivable with an equal deferred inflow, so the amount is not in fund balance yet: $6,000,000 + $150,000 = **$6,150,000**.\n5. **Check.** Total additions of $9,150,000 less $5,000,000 is $4,150,000, and $2,000,000 + $4,150,000 = $6,150,000.\n\nAn easy mistake is to subtract the taxes, because a deferred inflow is listed near the liabilities. That gives $6,000,000 - $150,000 = $5,850,000, which is $300,000 too low. The conversion removes the deferred inflow and recognizes revenue, and that raises net position. Leaving the taxes out gives $6,000,000, which is wrong by $150,000.",
           "followups": [
             "What if the taxes were levied for next year?",
             "What if the bonds had a $200,000 unamortized premium?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps": 2,
+        "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-steps": 3,
         "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-matters": 2,
         "bar-deriving-government-wide-financial-statements.net-position-from-fund-balance.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps.v2",
+          "id": "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start** with the net change in fund balances: $400,000.\n2. **Add the capital outlay.** It was an expenditure, but it bought an asset: $400,000 + $900,000 = $1,300,000.\n3. **Add the principal paid.** It was an expenditure, but it only reduced a liability: $1,300,000 + $250,000 = $1,550,000.\n4. **Subtract the bond proceeds.** They raised fund balance, but they must be repaid: $1,550,000 - $1,000,000 = $550,000.\n5. **Subtract depreciation.** It is an expense that the funds never record: $550,000 - $350,000 = **$200,000**.\n6. **Check in pairs.** Capital assets: $900,000 - $350,000 = +$550,000. Debt: $250,000 - $1,000,000 = -$750,000. Then $400,000 + $550,000 - $750,000 = $200,000.\n\nThe usual mistake is to stop after step 4, because depreciation does not appear anywhere in the funds. That gives $550,000, which is $350,000 too high. It is missing from the funds, and that is why it has to be subtracted here. Reversing all four signs is the other slip, and it gives $600,000.",
+          "text": "1. **Start** with the net change in fund balances: $400,000.\n2. **Add the capital outlay.** It was an expenditure, but it bought an asset: $400,000 + $900,000 = $1,300,000.\n3. **Add the principal paid.** It was an expenditure, but it only reduced a liability: $1,300,000 + $250,000 = $1,550,000.\n4. **Subtract the bond proceeds.** They raised fund balance, but they must be repaid: $1,550,000 - $1,000,000 = $550,000.\n5. **Subtract depreciation.** It is an expense that the funds never record: $550,000 - $350,000 = **$200,000**.\n6. **Check in pairs.** Capital assets: $900,000 - $350,000 = +$550,000. Debt: $250,000 - $1,000,000 = -$750,000. Then $400,000 + $550,000 - $750,000 = $200,000.\n\nAn easy mistake is to stop after step 4, because depreciation does not appear anywhere in the funds. That gives $550,000, which is $350,000 too high. It is missing from the funds, and that is why it has to be subtracted here. Reversing all four signs is another slip, and it gives $600,000.",
           "followups": [
             "What if no bonds had been issued this year?",
             "Why is principal paid not an expense?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-plain": 2,
-        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps": 2,
+        "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-steps": 3,
         "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-matters": 2,
         "bar-deriving-government-wide-financial-statements.change-in-net-position-computation.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps.v2",
+          "id": "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest.** The funds report interest when it is due, and the statement of activities as it accrues. The accrual grew by $10,000, so expense government-wide is **$10,000** higher than the fund's expenditure.\n2. **Compensated absences.** The funds report only matured amounts. The liability grew by $40,000, so there is **$40,000** of expense that the funds never showed.\n3. **Combine.** $10,000 + $40,000 = $50,000 of additional expense.\n4. **Choose the sign.** Expenses lower the change in net position, and the net change in fund balances does not include these. **Subtract $50,000.**\n5. **Check with the balance sheet.** Liabilities rose by $50,000 and no asset rose with them, so net position must be $50,000 lower.\n\nThe usual mistake is to add the $50,000, on the idea that a cost not yet paid leaves more money in the fund. It does, but the reconciliation starts from the fund's number, which already leaves the cost out. Adding it puts the answer $50,000 + $50,000 = $100,000 too high.",
+          "text": "1. **Interest.** The funds report interest when it is due, and the statement of activities as it accrues. The accrual grew by $10,000, so expense government-wide is **$10,000** higher than the fund's expenditure.\n2. **Compensated absences.** The funds report only matured amounts. The liability grew by $40,000, so there is **$40,000** of expense that the funds never showed.\n3. **Combine.** $10,000 + $40,000 = $50,000 of additional expense.\n4. **Choose the sign.** Expenses lower the change in net position, and the net change in fund balances does not include these. **Subtract $50,000.**\n5. **Check with the balance sheet.** Liabilities rose by $50,000 and no asset rose with them, so net position must be $50,000 lower.\n\nAn easy mistake is to add the $50,000, on the idea that a cost not yet paid leaves more money in the fund. It does, but the reconciliation starts from the fund's number, which already leaves the cost out. Adding it puts the answer $50,000 + $50,000 = $100,000 too high.",
           "followups": [
             "What if accrued interest had gone down by $10,000?",
             "How are the ending liabilities used in the other reconciliation?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps": 2,
+        "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-steps": 3,
         "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-matters": 3,
         "bar-deriving-government-wide-financial-statements.accruals-in-the-reconciliation.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "9288be871d84",
       "answers": [
         {
-          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-detail.v1",
+          "id": "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-detail.v2",
           "preset": "card-detail",
-          "text": "Repaying a loan leaves the government with less cash and less debt. It is no poorer. The fund's record shows only the first half.\n\n**What the fund did.** The debt service fund does not list the bonds as a liability, so it had nothing to reduce. It reported $300,000 of expenditures, because $300,000 of spendable resources went out.\n\n**What the entry does.** The credit removes the expenditure, so that no cost appears in the statement of activities. The debit lowers Bonds Payable, which the government-wide statements do carry.\n\n**What it leaves alone.** Interest is the price of using the money, and it is a cost on both bases. The fund's interest expenditure stays and becomes interest expense, adjusted for any change in accrued interest and for the amortization of a premium or discount. Exam questions may give one debt service total, so split it before you start.\n\n**Its mirror image.** When bonds are issued, the fund reports an other financing source. The worksheet debits that source and credits Bonds Payable. Issuance and repayment are both changes in a liability, and neither is revenue or expense.\n\n**Effect on the reconciliation.** Principal paid is added back to the net change in fund balances. In the other reconciliation, the lower bonds payable balance is subtracted.\n\nThe most common wrong choice debits an expense. That would treat repayment as a cost and leave the debt on the books.",
+          "text": "Repaying a loan leaves the government with less cash and less debt. It is no poorer. The fund's record shows only the first half.\n\n**What the fund did.** The debt service fund does not list the bonds as a liability, so it had nothing to reduce. It reported $300,000 of expenditures, because $300,000 of spendable resources went out.\n\n**What the entry does.** The credit removes the expenditure, so that no cost appears in the statement of activities. The debit lowers Bonds Payable, which the government-wide statements do carry.\n\n**What it leaves alone.** Interest is the price of using the money, and it is a cost on both bases. The fund's interest expenditure stays and becomes interest expense, adjusted for any change in accrued interest and for the amortization of a premium or discount. Exam questions may give one debt service total, so split it before you start.\n\n**Its mirror image.** When bonds are issued, the fund reports an other financing source. The worksheet debits that source and credits Bonds Payable. Issuance and repayment are both changes in a liability, and neither is revenue or expense.\n\n**Effect on the reconciliation.** Principal paid is added back to the net change in fund balances. In the other reconciliation, the lower bonds payable balance is subtracted.\n\nThe wrong choice to watch for debits an expense. That would treat repayment as a cost and leave the debt on the books.",
           "followups": [
             "How is the interest payment converted?",
             "How is a bond premium handled on the worksheet?",
@@ -382,7 +382,7 @@
         "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-plain": 1,
         "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-example": 2,
         "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-matters": 2,
-        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-detail": 1
+        "bar-deriving-government-wide-financial-statements.worksheet-debt-principal.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps.v2",
+          "id": "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the sign.** A $50,000 profit means that the departments were billed $50,000 more than the services cost. Their expenses are too high and must come down.\n2. **Public safety.** It received 70% of the billings: 70% × $50,000 = **$35,000** less expense.\n3. **Parks.** It received 30%: 30% × $50,000 = **$15,000** less expense.\n4. **Check the total.** $35,000 + $15,000 = $50,000, the whole profit, so no overcharge is left.\n\nThe usual mistake is the direction. Profit sounds like something to add, and a candidate raises public safety's expenses by $35,000. That leaves them $35,000 + $35,000 = $70,000 too high, because the overcharge was already in there once.\n\nA second mistake is to split the profit evenly, $25,000 each. The functions did not use the service evenly, so public safety would keep $10,000 of overcharge, and parks would be $10,000 below its real cost.\n\nWith a $50,000 loss, the amounts are the same and the signs reverse.",
+          "text": "1. **Read the sign.** A $50,000 profit means that the departments were billed $50,000 more than the services cost. Their expenses are too high and must come down.\n2. **Public safety.** It received 70% of the billings: 70% × $50,000 = **$35,000** less expense.\n3. **Parks.** It received 30%: 30% × $50,000 = **$15,000** less expense.\n4. **Check the total.** $35,000 + $15,000 = $50,000, the whole profit, so no overcharge is left.\n\nAn easy mistake is the direction. Profit sounds like something to add, and a candidate raises public safety's expenses by $35,000. That leaves them $35,000 + $35,000 = $70,000 too high, because the overcharge was already in there once.\n\nA second mistake is to split the profit evenly, $25,000 each. The functions did not use the service evenly, so public safety would keep $10,000 of overcharge, and parks would be $10,000 below its real cost.\n\nWith a $50,000 loss, the amounts are the same and the signs reverse.",
           "followups": [
             "What if the fund had lost $20,000?",
             "What if a third department had been billed?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-plain": 1,
-        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps": 2,
+        "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-steps": 3,
         "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-matters": 3,
         "bar-deriving-government-wide-financial-statements.look-back-adjustment.card-detail": 1
       }

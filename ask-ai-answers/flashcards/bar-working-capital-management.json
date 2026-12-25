@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.paying-payables-with-cash.card-steps.v2",
+          "id": "bar-working-capital-management.paying-payables-with-cash.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the figures before payment.** Working capital is $600,000 - $300,000 = $300,000. The current ratio is $600,000 ÷ $300,000 = 2.0.\n2. **Record the payment on both sides.** Cash falls, so current assets are $600,000 - $100,000 = $500,000. Payables fall, so current liabilities are $300,000 - $100,000 = $200,000.\n3. **Compute working capital again.** $500,000 - $200,000 = **$300,000**. It has not changed.\n4. **Compute the ratio again.** $500,000 ÷ $200,000 = **2.5**. It has gone up.\n\nThe usual mistake is to reduce only the liabilities, because the question says that the company \"pays payables\". That gives $600,000 ÷ $200,000 = 3.0 and working capital of $400,000. The cash that made the payment was a current asset, so it has to leave as well. If your working capital changes after a bill is paid with cash, one side of the payment is missing.",
+          "text": "1. **Start with the figures before payment.** Working capital is $600,000 - $300,000 = $300,000. The current ratio is $600,000 ÷ $300,000 = 2.0.\n2. **Record the payment on both sides.** Cash falls, so current assets are $600,000 - $100,000 = $500,000. Payables fall, so current liabilities are $300,000 - $100,000 = $200,000.\n3. **Compute working capital again.** $500,000 - $200,000 = **$300,000**. It has not changed.\n4. **Compute the ratio again.** $500,000 ÷ $200,000 = **2.5**. It has gone up.\n\nAn easy mistake is to reduce only the liabilities, because the question says that the company \"pays payables\". That gives $600,000 ÷ $200,000 = 3.0 and working capital of $400,000. The cash that made the payment was a current asset, so it has to leave as well. If your working capital changes after a bill is paid with cash, one side of the payment is missing.",
           "followups": [
             "What if current liabilities had been $800,000?",
             "How large a payment would raise the ratio to 3.0?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-working-capital-management.paying-payables-with-cash.card-plain": 1,
-        "bar-working-capital-management.paying-payables-with-cash.card-steps": 2,
+        "bar-working-capital-management.paying-payables-with-cash.card-steps": 3,
         "bar-working-capital-management.paying-payables-with-cash.card-matters": 2,
         "bar-working-capital-management.paying-payables-with-cash.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.short-term-rate-increase.card-steps.v2",
+          "id": "bar-working-capital-management.short-term-rate-increase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the added interest.** Short-term debt times the change in the rate: $4,000,000 × 2% = $80,000 a year. Pretax income falls by this amount.\n2. **Find the tax saved.** Interest is deductible: $80,000 × 25% = $20,000.\n3. **Find the drop in net income.** $80,000 - $20,000 = **$60,000**. The short way is $80,000 × 75%.\n\nThe figures assume that the $4,000,000 is outstanding all year and that it reprices right away.\n\nThe usual mistake is to stop at $80,000, which is the drop in **pretax** income. The government shares the cost through a lower tax bill, so the owners lose less than that. Another wrong answer is $20,000, from multiplying by the tax rate instead of by what is left after tax. A quick check: the answer has to be smaller than the added interest, but at a 25% tax rate it is still most of it.",
+          "text": "1. **Find the added interest.** Short-term debt times the change in the rate: $4,000,000 × 2% = $80,000 a year. Pretax income falls by this amount.\n2. **Find the tax saved.** Interest is deductible: $80,000 × 25% = $20,000.\n3. **Find the drop in net income.** $80,000 - $20,000 = **$60,000**. The short way is $80,000 × 75%.\n\nThe figures assume that the $4,000,000 is outstanding all year and that it reprices right away.\n\nAn easy mistake is to stop at $80,000, which is the drop in **pretax** income. The government shares the cost through a lower tax bill, so the owners lose less than that. Another wrong answer is $20,000, from multiplying by the tax rate instead of by what is left after tax. A quick check: the answer has to be smaller than the added interest, but at a 25% tax rate it is still most of it.",
           "followups": [
             "What if short-term debt averaged only $1,500,000?",
             "What if rates fell by 1 percentage point?",
@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.short-term-rate-increase.card-matters.v2",
+          "id": "bar-working-capital-management.short-term-rate-increase.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company that relies on short-term debt can lose a large part of its profit without losing a single customer. Working out the amount before borrowing shows whether the cheaper debt is worth it.\n\nSuppose Bear Co. has this $4,000,000 of short-term debt and net income of $300,000. Short-term debt costs it 6%, and long-term debt would have cost 8%.\n\n- **What it saves in a normal year:** $4,000,000 × 2% = $80,000 before tax, or $60,000 after tax.\n- **What a 2-point increase takes away:** $60,000 after tax, which is the whole saving.\n- **Net income after the increase:** $240,000, a fifth lower.\n\nAt a 3-point increase, Bear would have been better off with long-term debt. If its loan agreement requires income to cover interest a certain number of times, the increase hurts twice, because income falls while interest rises.\n\nA budget built on today's rate shows none of this. The owners see higher earnings each year and assume that they come from good management. When rates go up, they cut staff or dividends to make up for something that was a financing choice.\n\nWith the two-line computation in front of them, they could have fixed the rate on part of the debt while it was still cheap.",
+          "text": "A company that relies on short-term debt can lose a large part of its profit without losing a single customer. Working out the amount before borrowing shows whether the cheaper debt is worth it.\n\nSuppose Bear Co. has this $4,000,000 of short-term debt and net income of $300,000. Short-term debt costs it 6%, and long-term debt would have cost 8%.\n\n- **What it saves in a normal year:** $4,000,000 × 2% = $80,000 before tax, or $60,000 after tax.\n- **What a 2-point increase takes away:** $60,000 after tax, which is the whole saving.\n- **Net income after the increase:** $240,000, a fifth lower.\n\nAt a 3-point increase, Bear would have been better off with long-term debt. If its loan agreement requires operating income to cover interest a certain number of times, the increase also brings Bear closer to a breach, because interest rises while operating income does not.\n\nA budget built on today's rate shows none of this. The owners see higher earnings each year and assume that they come from good management. When rates go up, they cut staff or dividends to make up for something that was a financing choice.\n\nWith the two-line computation in front of them, they could have fixed the rate on part of the debt while it was still cheap.",
           "followups": [
             "How would the matching strategy do in the same year?",
             "What if long-term rates rose at the same time?",
@@ -428,8 +428,8 @@
       ],
       "versions": {
         "bar-working-capital-management.short-term-rate-increase.card-plain": 1,
-        "bar-working-capital-management.short-term-rate-increase.card-steps": 2,
-        "bar-working-capital-management.short-term-rate-increase.card-matters": 2,
+        "bar-working-capital-management.short-term-rate-increase.card-steps": 3,
+        "bar-working-capital-management.short-term-rate-increase.card-matters": 3,
         "bar-working-capital-management.short-term-rate-increase.card-detail": 1
       }
     },
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-steps.v2",
+          "id": "bar-working-capital-management.cash-conversion-cycle-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Days sales outstanding.** Receivables ÷ daily sales: $400,000 ÷ $10,000 = 40 days. Customers take this long to pay.\n2. **Days in inventory.** Inventory ÷ daily cost of goods sold: $350,000 ÷ $5,000 = 70 days. Goods wait this long to be sold.\n3. **Days payables.** Payables ÷ daily cost of goods sold: $175,000 ÷ $5,000 = 35 days. Suppliers finance this part.\n4. **Combine them.** 70 + 40 - 35 = **75 days**.\n\nThe most common mistake is to divide all three balances by daily sales. Inventory becomes $350,000 ÷ $10,000 = 35 days, payables become $175,000 ÷ $10,000 = 17.5 days, and the cycle comes out at 35 + 40 - 17.5 = 57.5 days. Inventory and payables hold no profit, so they need the daily cost.\n\nAnother is to add payables: 70 + 40 + 35 = 145. As a check, the cash conversion cycle can never be longer than the operating cycle, which is 110 days here.",
+          "text": "1. **Days sales outstanding.** Receivables ÷ daily sales: $400,000 ÷ $10,000 = 40 days. Customers take this long to pay.\n2. **Days in inventory.** Inventory ÷ daily cost of goods sold: $350,000 ÷ $5,000 = 70 days. Goods wait this long to be sold.\n3. **Days payables.** Payables ÷ daily cost of goods sold: $175,000 ÷ $5,000 = 35 days. Suppliers finance this part.\n4. **Combine them.** 70 + 40 - 35 = **75 days**.\n\nAn easy mistake is to divide all three balances by daily sales. Inventory becomes $350,000 ÷ $10,000 = 35 days, payables become $175,000 ÷ $10,000 = 17.5 days, and the cycle comes out at 35 + 40 - 17.5 = 57.5 days. Inventory and payables hold no profit, so they need the daily cost.\n\nAnother is to add payables: 70 + 40 + 35 = 145. As a check, the cash conversion cycle can never be longer than the operating cycle, which is 110 days here.",
           "followups": [
             "What if payables were $225,000?",
             "How do I get daily figures from annual amounts?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-working-capital-management.cash-conversion-cycle-computation.card-plain": 1,
-        "bar-working-capital-management.cash-conversion-cycle-computation.card-steps": 2,
+        "bar-working-capital-management.cash-conversion-cycle-computation.card-steps": 3,
         "bar-working-capital-management.cash-conversion-cycle-computation.card-matters": 3,
         "bar-working-capital-management.cash-conversion-cycle-computation.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.value-of-a-day.card-steps.v2",
+          "id": "bar-working-capital-management.value-of-a-day.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the faster collection.** Receivables are carried at selling price, so use daily sales: 5 × $20,000 = $100,000.\n2. **Value the lower inventory.** Inventory is carried at cost, so use daily cost of goods sold: 10 × $12,000 = $120,000.\n3. **Add the two.** $100,000 + $120,000 = **$220,000**.\n\nThe usual mistake is to add the days first and use one rate. The cycle is 5 + 10 = 15 days shorter, and 15 × $20,000 = $300,000 is too much, because it values inventory at selling price. Using cost for everything, 15 × $12,000 = $180,000, is too little, because it leaves the profit out of receivables. Both amounts tend to appear among the choices. The right answer has to fall between them, since it uses one rate for some days and the other rate for the rest.",
+          "text": "1. **Value the faster collection.** Receivables are carried at selling price, so use daily sales: 5 × $20,000 = $100,000.\n2. **Value the lower inventory.** Inventory is carried at cost, so use daily cost of goods sold: 10 × $12,000 = $120,000.\n3. **Add the two.** $100,000 + $120,000 = **$220,000**.\n\nAn easy mistake is to add the days first and use one rate. The cycle is 5 + 10 = 15 days shorter, and 15 × $20,000 = $300,000 is too much, because it values inventory at selling price. Using cost for everything, 15 × $12,000 = $180,000, is too little, because it leaves the profit out of receivables. Both amounts tend to appear among the choices. The right answer has to fall between them, since it uses one rate for some days and the other rate for the rest.",
           "followups": [
             "What if inventory rose by 3 days instead?",
             "What annual interest would $220,000 save at 5%?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-working-capital-management.value-of-a-day.card-plain": 1,
-        "bar-working-capital-management.value-of-a-day.card-steps": 2,
+        "bar-working-capital-management.value-of-a-day.card-steps": 3,
         "bar-working-capital-management.value-of-a-day.card-matters": 2,
         "bar-working-capital-management.value-of-a-day.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.growth-and-cash-needs.card-steps.v3",
+          "id": "bar-working-capital-management.growth-and-cash-needs.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Check what grows.** With days unchanged, receivables follow sales, and inventory and payables follow cost of goods sold. Both grow 10%, so the net investment does too.\n2. **Find the added financing.** $2,000,000 × 10% = **$200,000**. The new net investment is $2,200,000.\n3. **Choose the kind.** The need lasts as long as the higher sales do, so it is permanent: **long-term** debt or equity.\n\nThe usual mistake is to forget that payables grow as well. Suppose the $2,000,000 is made up of $1,200,000 of receivables and $1,500,000 of inventory, less $700,000 of payables. Counting only the assets gives $2,700,000 × 10% = $270,000. Suppliers provide $700,000 × 10% = $70,000 of that, which leaves $200,000. Another wrong choice has the right amount with \"short-term\" beside it, on the reasoning that inventory and receivables are current assets.",
+          "text": "1. **Check what grows.** With days unchanged, receivables follow sales, and inventory and payables follow cost of goods sold. Both grow 10%, so the net investment does too.\n2. **Find the added financing.** $2,000,000 × 10% = **$200,000**. The new net investment is $2,200,000.\n3. **Choose the kind.** The need lasts as long as the higher sales do, so it is permanent: **long-term** debt or equity.\n\nAn easy mistake is to forget that payables grow as well. Suppose the $2,000,000 is made up of $1,200,000 of receivables and $1,500,000 of inventory, less $700,000 of payables. Counting only the assets gives $2,700,000 × 10% = $270,000. Suppliers provide $700,000 × 10% = $70,000 of that, which leaves $200,000. Another wrong choice has the right amount with \"short-term\" beside it, on the reasoning that inventory and receivables are current assets.",
           "followups": [
             "What if sales grew 25% with the same days?",
             "What if suppliers cut their payment terms as well?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-working-capital-management.growth-and-cash-needs.card-plain": 1,
-        "bar-working-capital-management.growth-and-cash-needs.card-steps": 3,
+        "bar-working-capital-management.growth-and-cash-needs.card-steps": 4,
         "bar-working-capital-management.growth-and-cash-needs.card-matters": 2,
         "bar-working-capital-management.growth-and-cash-needs.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-steps.v2",
+          "id": "bar-working-capital-management.negative-cash-conversion-cycle.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the days the store waits.** 15 days in inventory and 3 days to collect: 15 + 3 = 18 days. This is the operating cycle.\n2. **Subtract the days suppliers wait.** 18 - 40 = **-22 days**.\n3. **Read the sign.** Cash from customers arrives on day 18, and suppliers are paid on day 40. The store has the money for 22 days before it owes it.\n\nThe usual mistake is to report 22 days, because a negative number of days looks like an error. That reverses the meaning: a positive 22 would say that the store has to finance its own goods for three weeks. Another is to add all three figures, 15 + 3 + 40 = 58, which treats supplier credit as a delay that the store pays for. Check the sign by asking who is paid first. If the store is paid before its supplier is, the cycle is negative.",
+          "text": "1. **Add the days the store waits.** 15 days in inventory and 3 days to collect: 15 + 3 = 18 days. This is the operating cycle.\n2. **Subtract the days suppliers wait.** 18 - 40 = **-22 days**.\n3. **Read the sign.** Cash from customers arrives on day 18, and suppliers are paid on day 40. The store has the money for 22 days before it owes it.\n\nAn easy mistake is to report 22 days, because a negative number of days looks like an error. That reverses the meaning: a positive 22 would say that the store has to finance its own goods for three weeks. Another is to add all three figures, 15 + 3 + 40 = 58, which treats supplier credit as a delay that the store pays for. Check the sign by asking who is paid first. If the store is paid before its supplier is, the cycle is negative.",
           "followups": [
             "What if inventory slowed to 45 days?",
             "What if the store paid suppliers in 18 days?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-working-capital-management.negative-cash-conversion-cycle.card-plain": 1,
-        "bar-working-capital-management.negative-cash-conversion-cycle.card-steps": 2,
+        "bar-working-capital-management.negative-cash-conversion-cycle.card-steps": 3,
         "bar-working-capital-management.negative-cash-conversion-cycle.card-matters": 2,
         "bar-working-capital-management.negative-cash-conversion-cycle.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.lockbox-decision.card-steps.v2",
+          "id": "bar-working-capital-management.lockbox-decision.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash freed.** Days saved × daily receipts: 2 × $200,000 = $400,000.\n2. **Find what it earns in a year.** $400,000 × 5% = $20,000.\n3. **Subtract the annual fee.** $20,000 - $12,000 = **$8,000** net gain, so the lockbox is worth using.\n4. **Test how safe the answer is.** The fee is covered when $12,000 ÷ 5% = $240,000 is freed. That takes $240,000 ÷ $200,000 = 1.2 days. The bank's estimate of 2 days could be too high by 0.8 days before the company lost money.\n\nThe usual mistake is to compare the fee with the freed cash: $400,000 - $12,000 = $388,000. That treats a one-time shift in timing as income. By that test, almost any lockbox would look good, even one whose freed cash earns less than its fee. The rate has to come in before the fee is subtracted.",
+          "text": "1. **Find the cash freed.** Days saved × daily receipts: 2 × $200,000 = $400,000.\n2. **Find what it earns in a year.** $400,000 × 5% = $20,000.\n3. **Subtract the annual fee.** $20,000 - $12,000 = **$8,000** net gain, so the lockbox is worth using.\n4. **Test how safe the answer is.** The fee is covered when $12,000 ÷ 5% = $240,000 is freed. That takes $240,000 ÷ $200,000 = 1.2 days. The bank's estimate of 2 days could be too high by 0.8 days before the company lost money.\n\nAn easy mistake is to compare the fee with the freed cash: $400,000 - $12,000 = $388,000. That treats a one-time shift in timing as income. By that test, almost any lockbox would look good, even one whose freed cash earns less than its fee. The rate has to come in before the fee is subtracted.",
           "followups": [
             "What if the lockbox saved only 1 day?",
             "What if freed cash could earn only 2%?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-working-capital-management.lockbox-decision.card-plain": 1,
-        "bar-working-capital-management.lockbox-decision.card-steps": 2,
+        "bar-working-capital-management.lockbox-decision.card-steps": 3,
         "bar-working-capital-management.lockbox-decision.card-matters": 2,
         "bar-working-capital-management.lockbox-decision.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.net-float.card-steps.v3",
+          "id": "bar-working-capital-management.net-float.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find disbursement float.** Checks written but not yet cleared: 5 × $50,000 = $250,000. The bank still shows this money, and the books do not.\n2. **Find collection float.** Deposits recorded but not yet available: 2 × $60,000 = $120,000. The books show this money, and the bank does not release it yet.\n3. **Take the difference.** $250,000 - $120,000 = **$130,000**.\n4. **Say which balance is higher.** Disbursement float is larger, so the **available bank balance** is $130,000 above the book balance.\n\nThe usual mistake is to add the two: $250,000 + $120,000 = $370,000. They pull in opposite directions, so one has to be subtracted from the other. A second trap is to compare the daily amounts and conclude that the books must be higher, because deposits of $60,000 are more than checks of $50,000. The number of days matters just as much, and checks take longer.",
+          "text": "1. **Find disbursement float.** Checks written but not yet cleared: 5 × $50,000 = $250,000. The bank still shows this money, and the books do not.\n2. **Find collection float.** Deposits recorded but not yet available: 2 × $60,000 = $120,000. The books show this money, and the bank does not release it yet.\n3. **Take the difference.** $250,000 - $120,000 = **$130,000**.\n4. **Say which balance is higher.** Disbursement float is larger, so the **available bank balance** is $130,000 above the book balance.\n\nAn easy mistake is to add the two: $250,000 + $120,000 = $370,000. They pull in opposite directions, so one has to be subtracted from the other. A second trap is to compare the daily amounts and conclude that the books must be higher, because deposits of $60,000 are more than checks of $50,000. The number of days matters just as much, and checks take longer.",
           "followups": [
             "What if checks cleared in only 2 days?",
             "What if deposits were available the same day?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-working-capital-management.net-float.card-plain": 1,
-        "bar-working-capital-management.net-float.card-steps": 3,
+        "bar-working-capital-management.net-float.card-steps": 4,
         "bar-working-capital-management.net-float.card-matters": 2,
         "bar-working-capital-management.net-float.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-working-capital-management.taxable-equivalent-yield.card-steps.v2",
+          "id": "bar-working-capital-management.taxable-equivalent-yield.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the two by tax treatment.** Municipal interest is exempt from federal income tax. Commercial paper interest is taxable.\n2. **Convert the exempt yield.** 3.6% ÷ (1 - 25%) = 3.6% ÷ 0.75 = **4.8%**. A taxable investment would have to pay this much to match the fund.\n3. **Compare with the taxable yield.** 4.8% is more than 4.6%, so the **municipal fund** is better.\n4. **Check the other way.** After tax, the paper leaves 4.6% × 75% = 3.45%, which is less than 3.6%.\n\nThe usual mistake is to compare the two yields as printed and choose the paper, because 4.6% is more than 3.6%. Another is to multiply where you should divide: 3.6% × 75% = 2.7%. That takes tax off the one yield that is not taxed. A taxable-equivalent yield is always **higher** than the tax-exempt yield, so 2.7% cannot be right.",
+          "text": "1. **Sort the two by tax treatment.** Municipal interest is exempt from federal income tax. Commercial paper interest is taxable.\n2. **Convert the exempt yield.** 3.6% ÷ (1 - 25%) = 3.6% ÷ 0.75 = **4.8%**. A taxable investment would have to pay this much to match the fund.\n3. **Compare with the taxable yield.** 4.8% is more than 4.6%, so the **municipal fund** is better.\n4. **Check the other way.** After tax, the paper leaves 4.6% × 75% = 3.45%, which is less than 3.6%.\n\nAn easy mistake is to compare the two yields as printed and choose the paper, because 4.6% is more than 3.6%. Another is to multiply where you should divide: 3.6% × 75% = 2.7%. That takes tax off the one yield that is not taxed. A taxable-equivalent yield is always **higher** than the tax-exempt yield, so 2.7% cannot be right.",
           "followups": [
             "What if the fund yielded only 3.3%?",
             "What if the tax rate were 15%?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-working-capital-management.taxable-equivalent-yield.card-plain": 1,
-        "bar-working-capital-management.taxable-equivalent-yield.card-steps": 2,
+        "bar-working-capital-management.taxable-equivalent-yield.card-steps": 3,
         "bar-working-capital-management.taxable-equivalent-yield.card-matters": 2,
         "bar-working-capital-management.taxable-equivalent-yield.card-detail": 1
       }

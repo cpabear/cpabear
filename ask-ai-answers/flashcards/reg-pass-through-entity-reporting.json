@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps.v2",
+          "id": "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of income.** 25% × $200,000 = **$50,000**. This is taxable to the partner this year and goes on Schedule E, Part II.\n2. **Test the distribution.** The partner has ample basis, so the $12,000 of cash is not income: **$0** taxed.\n3. **Update basis for both.** It rises by $50,000 and falls by $12,000, for a net increase of $50,000 - $12,000 = $38,000. That is the partner's share of the profit left in the partnership.\n\nIf basis had been $30,000 at the start of the year, it would end at $30,000 + $50,000 - $12,000 = $68,000.\n\nThe most common mistake is to report only the cash, **$12,000**, which leaves out $38,000 of income. The next is to add the two and report $50,000 + $12,000 = **$62,000**, which taxes the $12,000 twice. A quick check catches both: reported income should not change if the distribution changes. Put $0 or $50,000 in place of the $12,000, and step 1 is still $50,000.",
+          "text": "1. **Find the share of income.** 25% × $200,000 = **$50,000**. This is taxable to the partner this year and goes on Schedule E, Part II.\n2. **Test the distribution.** The partner has ample basis, so the $12,000 of cash is not income: **$0** taxed.\n3. **Update basis for both.** It rises by $50,000 and falls by $12,000, for a net increase of $50,000 - $12,000 = $38,000. That is the partner's share of the profit left in the partnership.\n\nIf basis had been $30,000 at the start of the year, it would end at $30,000 + $50,000 - $12,000 = $68,000.\n\nAn easy mistake is to report only the cash, **$12,000**, which leaves out $38,000 of income. The next is to add the two and report $50,000 + $12,000 = **$62,000**, which taxes the $12,000 twice. A quick check catches both: reported income should not change if the distribution changes. Put $0 or $50,000 in place of the $12,000, and step 1 is still $50,000.",
           "followups": [
             "What if the distribution were larger than basis?",
             "What if some of the $200,000 were capital gain?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-plain": 1,
-        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps": 2,
+        "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-steps": 3,
         "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-matters": 3,
         "reg-pass-through-entity-reporting.share-of-income-vs-distribution.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps.v2",
+          "id": "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find income per day.** $73,000 ÷ 365 = **$200**. The rule spreads the year's income evenly.\n2. **Count the seller's days.** Day 1 through day 100, with the day of the sale included: **100 days**.\n3. **Find the corporation's income for those days.** 100 × $200 = **$20,000**.\n4. **Take the seller's percentage.** 10% × $20,000 = **$2,000**.\n5. **Check with the buyer.** The buyer has 265 days: 265 × $200 × 10% = $5,300. Together, $2,000 + $5,300 = $7,300, which is 10% of $73,000.\n\nThe most common mistake is to give the day of the sale to the buyer. That leaves the seller with 99 days: 99 × $200 × 10% = **$1,980**. A bigger mistake is to give the seller nothing because the stock was not held at year-end, or to give the seller the full year's 10%, **$7,300**, because the K-1 percentage says 10%.",
+          "text": "1. **Find income per day.** $73,000 ÷ 365 = **$200**. The rule spreads the year's income evenly.\n2. **Count the seller's days.** Day 1 through day 100, with the day of the sale included: **100 days**.\n3. **Find the corporation's income for those days.** 100 × $200 = **$20,000**.\n4. **Take the seller's percentage.** 10% × $20,000 = **$2,000**.\n5. **Check with the buyer.** The buyer has 265 days: 265 × $200 × 10% = $5,300. Together, $2,000 + $5,300 = $7,300, which is 10% of $73,000.\n\nAn easy mistake is to give the day of the sale to the buyer. That leaves the seller with 99 days: 99 × $200 × 10% = **$1,980**. A bigger mistake is to give the seller nothing because the stock was not held at year-end, or to give the seller the full year's 10%, **$7,300**, because the K-1 percentage says 10%.",
           "followups": [
             "What if the books were closed on day 100?",
             "What if only half of the stock had been sold?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-plain": 1,
-        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps": 2,
+        "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-steps": 3,
         "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-matters": 3,
         "reg-pass-through-entity-reporting.s-corporation-midyear-stock-sale.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps.v2",
+          "id": "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Gather the §1231 items on Form 4797.** The K-1 brings a $15,000 gain. The owner's own business brings a $22,000 loss.\n2. **Net them.** $22,000 loss - $15,000 gain = a **$7,000 net loss**.\n3. **Give the result its character.** A net §1231 loss is **ordinary** and deductible in full.\n4. **Check the lookback.** It applies only to a net gain, so nothing happens this year. The $7,000 is recorded for the next five years.\n\nIf the K-1 gain had been $30,000, the net would be an $8,000 gain. It would be long-term capital gain unless the owner had unrecaptured §1231 losses from the past five years.\n\nThe most common mistake is to send the $15,000 to Schedule D as a capital gain and deduct the $22,000 separately as an ordinary loss. The other is to net correctly but call the $7,000 a capital loss, which would allow only **$3,000** this year if there are no capital gains.",
+          "text": "1. **Gather the §1231 items on Form 4797.** The K-1 brings a $15,000 gain. The owner's own business brings a $22,000 loss.\n2. **Net them.** $22,000 loss - $15,000 gain = a **$7,000 net loss**.\n3. **Give the result its character.** A net §1231 loss is **ordinary** and deductible in full.\n4. **Check the lookback.** It applies only to a net gain, so nothing happens this year. The $7,000 is recorded for the next five years.\n\nIf the K-1 gain had been $30,000, the net would be an $8,000 gain. It would be long-term capital gain unless the owner had unrecaptured §1231 losses from the past five years.\n\nAn easy mistake is to send the $15,000 to Schedule D as a capital gain and deduct the $22,000 separately as an ordinary loss. Another is to net correctly but call the $7,000 a capital loss, which would allow only **$3,000** this year if there are no capital gains.",
           "followups": [
             "What if this loss is followed by a gain next year?",
             "When does Form 4797 lead to Schedule D?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.owner-level-1231-netting.card-plain": 2,
-        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps": 2,
+        "reg-pass-through-entity-reporting.owner-level-1231-netting.card-steps": 3,
         "reg-pass-through-entity-reporting.owner-level-1231-netting.card-matters": 2,
         "reg-pass-through-entity-reporting.owner-level-1231-netting.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps.v2",
+          "id": "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with Schedule C net profit:** **$80,000**.\n2. **Subtract half of self-employment tax.** It arises from this profit: $80,000 - $5,650 = $74,350.\n3. **Subtract the owner's health insurance.** $74,350 - $4,350 = $70,000.\n4. **Subtract the SEP contribution.** $70,000 - $10,000 = **$60,000** of QBI.\n5. **If the deduction is asked for,** and taxable income is below the threshold, take 20% × $60,000 = $12,000, or 20% of taxable income before the deduction if that is less.\n\nA shorter way is to add the three first: $5,650 + $4,350 + $10,000 = $20,000, and $80,000 - $20,000 = $60,000.\n\nThe most common mistake is to stop at step 1 and take 20% of $80,000 = **$16,000**, which is $4,000 too much. Another is to subtract the whole self-employment tax, $11,300, instead of half. That gives QBI of $54,350, which is too low.",
+          "text": "1. **Start with Schedule C net profit:** **$80,000**.\n2. **Subtract half of self-employment tax.** It arises from this profit: $80,000 - $5,650 = $74,350.\n3. **Subtract the owner's health insurance.** $74,350 - $4,350 = $70,000.\n4. **Subtract the SEP contribution.** $70,000 - $10,000 = **$60,000** of QBI.\n5. **If the deduction is asked for,** and taxable income is below the threshold, take 20% × $60,000 = $12,000, or 20% of taxable income before the deduction if that is less.\n\nA shorter way is to add the three first: $5,650 + $4,350 + $10,000 = $20,000, and $80,000 - $20,000 = $60,000.\n\nAn easy mistake is to stop at step 1 and take 20% of $80,000 = **$16,000**, which is $4,000 too much. Another is to subtract the whole self-employment tax, $11,300, instead of half. That gives QBI of $54,350, which is too low.",
           "followups": [
             "What if only part of the SEP related to this business?",
             "Do itemized deductions reduce QBI too?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-plain": 1,
-        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps": 2,
+        "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-steps": 3,
         "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-matters": 2,
         "reg-pass-through-entity-reporting.deductions-that-reduce-qbi.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps.v2",
+          "id": "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Deduct the payment at the partnership.** $30,000 of income is less than the $50,000 payment: $50,000 - $30,000 = a **$20,000 ordinary loss**.\n2. **Take the partner's share of the loss.** 40% × $20,000 = **$8,000 loss**.\n3. **Report the payment.** The partner has **$50,000** of guaranteed payment income, not reduced by the loss.\n4. **Check the total.** This partner nets $50,000 - $8,000 = $42,000. The others share 60% × $20,000 = $12,000 of loss. $42,000 - $12,000 = $30,000, the income before the payment.\n\nIf the partnership had earned $80,000, step 1 would leave $30,000 of income, and the partner would report $50,000 plus 40% × $30,000 = $12,000.\n\nThe most common mistake is to divide first: 40% × $30,000 = $12,000 of income beside the $50,000, or **$62,000** in all. That is $20,000 too much, and the partnership's deduction has disappeared. Another is to net the two and report a single **$42,000**, which skips the loss limits.",
+          "text": "1. **Deduct the payment at the partnership.** $30,000 of income is less than the $50,000 payment: $50,000 - $30,000 = a **$20,000 ordinary loss**.\n2. **Take the partner's share of the loss.** 40% × $20,000 = **$8,000 loss**.\n3. **Report the payment.** The partner has **$50,000** of guaranteed payment income, not reduced by the loss.\n4. **Check the total.** This partner nets $50,000 - $8,000 = $42,000. The others share 60% × $20,000 = $12,000 of loss. $42,000 - $12,000 = $30,000, the income before the payment.\n\nIf the partnership had earned $80,000, step 1 would leave $30,000 of income, and the partner would report $50,000 plus 40% × $30,000 = $12,000.\n\nAn easy mistake is to divide first: 40% × $30,000 = $12,000 of income beside the $50,000, or **$62,000** in all. That is $20,000 too much, and the partnership's deduction has disappeared. Another is to net the two and report a single **$42,000**, which skips the loss limits.",
           "followups": [
             "What if the partner's basis were only $5,000?",
             "Is the whole $50,000 self-employment income?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-plain": 1,
-        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps": 2,
+        "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-steps": 3,
         "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-matters": 2,
         "reg-pass-through-entity-reporting.guaranteed-payment-creates-loss.card-detail": 1
       }
@@ -534,9 +534,9 @@
       "hash": "9f175abc609c",
       "answers": [
         {
-          "id": "reg-pass-through-entity-reporting.required-tax-years.card-detail.v1",
+          "id": "reg-pass-through-entity-reporting.required-tax-years.card-detail.v2",
           "preset": "card-detail",
-          "text": "Owners report an entity's income in the year the *entity's* year ends. If an entity could choose any year end, a calendar-year owner would choose January 31. Income earned from February through December would then go on the next year's return, and most of the tax would be put off by a year. The required tax years take that choice away.\n\n- **S corporation.** Its shareholders are mostly individuals on the calendar year, so it generally uses the calendar year too.\n- **Partnership.** Its partners may be individuals or companies with different years. It generally uses the year of its *majority* partners, those who together own more than half and share the same year. When the majority changes, the partnership's year may have to follow.\n\n**The election.** Under §444, either one may choose a fiscal year, with two conditions. The deferral may be no longer than three months, so an entity that would otherwise use the calendar year can choose a year ending in September, October, or November. And the entity must make a required payment, which roughly takes back the benefit of the deferral.\n\nThe largest single partner does not control the result. A 40% partner with a June year end loses to several smaller partners on the calendar year who total 60%.\n\nAn exam question may ask only for the general rule. Unless it mentions an election, the S corporation's answer is always the calendar year.",
+          "text": "Owners report an entity's income in the year the *entity's* year ends. If an entity could choose any year end, a calendar-year owner would choose January 31. Income earned from February through December would then go on the next year's return, and most of the tax would be put off by a year. The required tax years take that choice away.\n\n- **S corporation.** Its shareholders are mostly individuals on the calendar year, so it generally uses the calendar year too.\n- **Partnership.** Its partners may be individuals or companies with different years. It generally uses the year of its *majority* partners, those who together own more than half and share the same year. When the majority changes, the partnership's year may have to follow.\n\n**The election.** Under §444, either one may choose a fiscal year, with two conditions. The deferral may be no longer than three months, so an entity that would otherwise use the calendar year can choose a year ending in September, October, or November. And the entity must make a required payment, which roughly takes back the benefit of the deferral.\n\nThe largest single partner does not control the result. A 40% partner with a June year end loses to several smaller partners on the calendar year who total 60%.\n\nAn exam question may ask only for the general rule. Unless it mentions an election or a business purpose for another year, the S corporation's answer is the calendar year.",
           "followups": [
             "When does a partner report a fiscal-year partnership's income?",
             "What happens when a partner's whole interest ends?",
@@ -574,7 +574,7 @@
         "reg-pass-through-entity-reporting.required-tax-years.card-plain": 2,
         "reg-pass-through-entity-reporting.required-tax-years.card-example": 2,
         "reg-pass-through-entity-reporting.required-tax-years.card-matters": 3,
-        "reg-pass-through-entity-reporting.required-tax-years.card-detail": 1
+        "reg-pass-through-entity-reporting.required-tax-years.card-detail": 2
       }
     },
     {
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-matters.v2",
+          "id": "reg-pass-through-entity-reporting.partner-interest-ends.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rule makes sure that a departing partner reports a final share promptly. For the partner, it puts more than a year of income on one return, and few people see it coming.\n\nSuppose Mira's share of this partnership is $5,000 a month.\n\n- **A normal year:** 12 × $5,000 = $60,000.\n- **The year of the sale:** 16 × $5,000 = $80,000, plus any gain on the sale itself.\n\nThe extra $20,000 is taxed at Mira's highest rate. At 24%, that is $4,800 more than Mira planned for, and estimated payments based on a normal year may fall short.\n\nThe usual mistake on the return is to include only the 12 months ended June 30, on the theory that July through October will come on next year's K-1. That understates Year 1 by $20,000 and its tax by $4,800. The IRS can collect it with interest when the partnership's records show that Mira left in October.\n\nTiming could have helped. A sale on January 2 of Year 2 would close the year for Mira in Year 2 instead, and the July through December income would move with it. The tax is the same kind of tax, but in a year with less income it could be taxed at lower rates. The question has to be asked before the contract is signed.",
+          "text": "The rule makes sure that a departing partner reports a final share promptly. For the partner, it puts more than a year of income on one return, and few people see it coming.\n\nSuppose Mira's share of this partnership is $5,000 a month.\n\n- **A normal year:** 12 × $5,000 = $60,000.\n- **The year of the sale:** 16 × $5,000 = $80,000, plus any gain on the sale itself.\n\nThe extra $20,000 is taxed at Mira's highest rate. At 24%, that is $4,800 more than Mira planned for, and estimated payments based on a normal year may fall short.\n\nAn easy mistake on the return is to include only the 12 months ended June 30, on the theory that July through October will come on next year's K-1. That understates Year 1 by $20,000 and its tax by $4,800. The IRS can collect it with interest when the partnership's records show that Mira left in October.\n\nTiming could have helped. A sale on January 2 of Year 2 would close the year for Mira in Year 2 instead, and the July through December income would move with it. The tax is the same kind of tax, but in a year with less income it could be taxed at lower rates. The question has to be asked before the contract is signed.",
           "followups": [
             "Does selling half of an interest close the year?",
             "How is the gain on the sale affected by this income?",
@@ -621,7 +621,7 @@
       "versions": {
         "reg-pass-through-entity-reporting.partner-interest-ends.card-plain": 1,
         "reg-pass-through-entity-reporting.partner-interest-ends.card-example": 2,
-        "reg-pass-through-entity-reporting.partner-interest-ends.card-matters": 2,
+        "reg-pass-through-entity-reporting.partner-interest-ends.card-matters": 3,
         "reg-pass-through-entity-reporting.partner-interest-ends.card-detail": 1
       }
     }

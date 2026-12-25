@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.net-increase.card-steps.v3",
+          "id": "tcp-how-to-review-basis-schedules.net-increase.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the net increase.** Income less all decreases for the year: $45,000 - $15,000 = $30,000.\n2. **Check the loan's room.** Debt basis cannot pass the face amount: $60,000 - $25,000 = $35,000 of room. The $30,000 fits.\n3. **Restore debt basis.** $25,000 + $30,000 = **$55,000**.\n4. **Finish stock basis.** Start at zero, add the income, and take off what went to the loan and what was distributed: $45,000 - $30,000 - $15,000 = **$0**. The distribution is fully covered, so there is no gain.\n\nThe usual mistake is to send income to the loan first. That fills its $35,000 of room, showing $60,000 of debt basis, which is $5,000 too much. It leaves only $45,000 - $35,000 = $10,000 of stock basis for a $15,000 distribution, so it also creates a $5,000 gain that is not owed.",
+          "text": "1. **Find the net increase.** Income less all decreases for the year: $45,000 - $15,000 = $30,000.\n2. **Check the loan's room.** Debt basis cannot pass the face amount: $60,000 - $25,000 = $35,000 of room. The $30,000 fits.\n3. **Restore debt basis.** $25,000 + $30,000 = **$55,000**.\n4. **Finish stock basis.** Start at zero, add the income, and take off what went to the loan and what was distributed: $45,000 - $30,000 - $15,000 = **$0**. The distribution is fully covered, so there is no gain.\n\nAn easy mistake is to send income to the loan first. That fills its $35,000 of room, showing $60,000 of debt basis, which is $5,000 too much. It leaves only $45,000 - $35,000 = $10,000 of stock basis for a $15,000 distribution, so it also creates a $5,000 gain that is not owed.",
           "followups": [
             "What if income had been $60,000?",
             "What if the company had made no distributions?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-how-to-review-basis-schedules.net-increase.card-plain": 1,
-        "tcp-how-to-review-basis-schedules.net-increase.card-steps": 3,
+        "tcp-how-to-review-basis-schedules.net-increase.card-steps": 4,
         "tcp-how-to-review-basis-schedules.net-increase.card-matters": 2,
         "tcp-how-to-review-basis-schedules.net-increase.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-steps.v2",
+          "id": "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the value at death:** $150,000. What the decedent paid or deducted does not matter.\n2. **Add the share of partnership liabilities.** The $150,000 is already net of debt, and outside basis includes debt: $150,000 + $40,000 = $190,000.\n3. **Subtract the untaxed fees.** They are income in respect of a decedent, which gets no step-up: $190,000 - $10,000 = **$180,000**.\n\nThe common mistake is to stop at step 1 and show $150,000. The estate's appraisal mentions neither the debt nor the fees, so a schedule built from it alone is $30,000 too low. Forgetting only step 3 gives $190,000, which is $10,000 too high and leaves the fees untaxed on a later sale. The two missing amounts come from the partnership: its K-1 for the liabilities, and its list of uncollected fees.",
+          "text": "1. **Start with the value at death:** $150,000. What the decedent paid or deducted does not matter.\n2. **Add the share of partnership liabilities.** The $150,000 is already net of debt, and outside basis includes debt: $150,000 + $40,000 = $190,000.\n3. **Subtract the untaxed fees.** They are income in respect of a decedent, which gets no step-up: $190,000 - $10,000 = **$180,000**.\n\nAn easy mistake is to stop at step 1 and show $150,000. The estate's appraisal mentions neither the debt nor the fees, so a schedule built from it alone is $30,000 too low. Forgetting only step 3 gives $190,000, which is $10,000 too high and leaves the fees untaxed on a later sale. The two missing amounts come from the partnership: its K-1 for the liabilities, and its list of uncollected fees.",
           "followups": [
             "What if the partnership used the accrual method?",
             "What if there were no uncollected fees?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-plain": 1,
-        "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-steps": 2,
+        "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-steps": 3,
         "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-matters": 2,
         "tcp-how-to-review-basis-schedules.inherited-interest-basis.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-steps.v2",
+          "id": "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Recourse loan: use the loss ratio.** If the assets became worthless and the loan came due, losses would fall 80/20, and each partner would have to restore the deficit. Kim would pay 80% × $100,000 = **$80,000**.\n2. **Nonrecourse loan: use the profit ratio.** No partner would have to pay it, so it follows profits: 50% × $100,000 = **$50,000**.\n3. **Check the total.** Kim has $80,000 + $50,000 = $130,000. Dana has $20,000 + $50,000 = $70,000. Together they have $200,000, which is all of the debt.\n\nThe usual mistake is to use one ratio for everything. Half of each loan gives Kim $100,000, which is $30,000 too low. Eighty percent of each gives $160,000, which is $30,000 too high. Because one partner's error is the other's in reverse, the total still comes to $200,000, so the check in step 3 will not catch it.",
+          "text": "1. **Recourse loan: use the loss ratio.** If the assets became worthless and the loan came due, losses would fall 80/20, and each partner would have to restore the deficit. Kim would pay 80% × $100,000 = **$80,000**.\n2. **Nonrecourse loan: use the profit ratio.** No partner would have to pay it, so it follows profits: 50% × $100,000 = **$50,000**.\n3. **Check the total.** Kim has $80,000 + $50,000 = $130,000. Dana has $20,000 + $50,000 = $70,000. Together they have $200,000, which is all of the debt.\n\nAn easy mistake is to use one ratio for everything. Half of each loan gives Kim $100,000, which is $30,000 too low. Eighty percent of each gives $160,000, which is $30,000 too high. Because one partner's error is the other's in reverse, the total still comes to $200,000, so the check in step 3 will not catch it.",
           "followups": [
             "What if Kim guaranteed the nonrecourse loan?",
             "What if profits were shared 80/20 as well?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-plain": 1,
-        "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-steps": 2,
+        "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-steps": 3,
         "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-matters": 3,
         "tcp-how-to-review-basis-schedules.different-loss-and-profit-shares.card-detail": 1
       }
@@ -534,9 +534,9 @@
       "hash": "0f9232771450",
       "answers": [
         {
-          "id": "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-detail.v1",
+          "id": "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-detail.v2",
           "preset": "card-detail",
-          "text": "Alex wears two hats, and the repayment affects each one differently.\n\n**As a lender,** Alex gets back $25,000 of Alex's own money. That is tax-free, and only the interest on the loan is income.\n\n**As a partner,** Alex had been counting the loan in basis. A loan from a partner is allocated entirely to that partner when no other partner is personally liable for it, because the lender is the one who loses if the partnership cannot pay. Once the loan is repaid, that share of liabilities is gone. A drop in a partner's share of liabilities is treated as a distribution of money, so it is tested against basis like any cash distribution.\n\nThe gain looks odd until you ask why basis was below the loan. With the loan counted, basis was only $15,000. Earlier losses or distributions must have used up everything Alex invested and $10,000 of what the loan supplied. Alex enjoyed those tax benefits because the loan was there. When it goes away, the $10,000 is collected.\n\nIf basis had been $25,000 or more, the same repayment would have brought no gain, only lower basis.\n\nTwo traps appear on the exam. One is to say that the repayment has no tax effect at all, since it is only a loan. The other is to count both the cash and the drop in debt as distributions.",
+          "text": "Alex wears two hats, and the repayment affects each one differently.\n\n**As a lender,** Alex gets back $25,000 of Alex's own money. That is tax-free, and only the interest on the loan is income.\n\n**As a partner,** Alex had been counting the loan in basis. A loan from a partner is allocated entirely to that partner when no other partner is personally liable for it, because the lender is the one who loses if the partnership cannot pay. Once the loan is repaid, that share of liabilities is gone. A drop in a partner's share of liabilities is treated as a distribution of money, so it is tested against basis like any cash distribution.\n\nThe gain looks odd until you ask why basis was below the loan. With the loan counted, basis was only $15,000. Earlier losses or distributions must have used up everything Alex invested and $10,000 of what the loan supplied. Alex enjoyed those tax benefits because the loan was there. When it goes away, the $10,000 is collected.\n\nIf basis had been $25,000 or more, the same repayment would have brought no gain, only lower basis.\n\nOn the exam, watch for two traps. One is to say that the repayment has no tax effect at all, since it is only a loan. The other is to count both the cash and the drop in debt as distributions.",
           "followups": [
             "How is the interest on the loan taxed?",
             "How does an S corporation shareholder's loan repayment differ?",
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-steps.v2",
+          "id": "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Treat the cash as a loan repayment.** Alex receives $25,000 of principal as a lender. It is tax-free and is not a distribution.\n2. **Find the drop in Alex's share of liabilities.** The whole loan had been allocated to Alex, so the share falls by $25,000. That drop counts as a distribution of money.\n3. **Compare it with basis.** Basis covers $15,000, and the rest is gain: $25,000 - $15,000 = **$10,000**.\n4. **Finish basis.** The first $15,000 of the deemed distribution uses it up, so Alex's basis ends at zero, not below.\n\nThe common mistake is to count the money twice, as cash received and as the drop in debt: $25,000 + $25,000 = $50,000. That gives a gain of $50,000 - $15,000 = $35,000, which is $25,000 too high. The other mistake is to stop after step 1 and report nothing.",
+          "text": "1. **Treat the cash as a loan repayment.** Alex receives $25,000 of principal as a lender. It is tax-free and is not a distribution.\n2. **Find the drop in Alex's share of liabilities.** The whole loan had been allocated to Alex, so the share falls by $25,000. That drop counts as a distribution of money.\n3. **Compare it with basis.** Basis covers $15,000, and the rest is gain: $25,000 - $15,000 = **$10,000**.\n4. **Finish basis.** The first $15,000 of the deemed distribution uses it up, so Alex's basis ends at zero, not below.\n\nAn easy mistake is to count the money twice, as cash received and as the drop in debt: $25,000 + $25,000 = $50,000. That gives a gain of $50,000 - $15,000 = $35,000, which is $25,000 too high. Another mistake is to stop after step 1 and report nothing.",
           "followups": [
             "What if Alex's basis had been $40,000?",
             "What if only half of the loan were repaid?",
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-matters.v2",
+          "id": "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-matters.v3",
           "preset": "card-matters",
-          "text": "A partner who gets their own money back does not expect a tax bill, and nothing on the check warns them. For Alex the gain is $10,000, or $1,500 of tax at a 15% rate.\n\nThe loan's disappearance shows only indirectly. Last year's K-1 included it in Alex's share of liabilities, and this year's does not. If the preparer follows the cash alone, the ledger says \"loan repaid,\" no income is reported, and the schedule still carries $25,000 of basis for a debt that no longer exists. The next loss is deducted against that basis. Now two items are wrong, and Alex pays both back with interest.\n\nSpotted before the repayment, the same facts give Alex a choice. Basis is tested after the year's income goes in. If Alex's share of income for the year adds $10,000 or more, basis covers the whole drop and there is no gain. Repaying the loan in a profitable year instead of a lean one can save the $1,500.\n\nA reviewer who sees a partner's loan vanish from item K1 should look for a matching reduction on the basis schedule. If there is none, the schedule is wrong.",
+          "text": "A partner who gets their own money back does not expect a tax bill, and nothing on the check warns them. For Alex the gain is $10,000, or $1,500 of tax at a 15% rate.\n\nThe loan's disappearance shows only indirectly. Last year's K-1 included it in Alex's share of liabilities, and this year's does not. If the preparer follows the cash alone, the ledger says \"loan repaid,\" no income is reported, and the schedule still shows $15,000 of basis, all of it from a debt that no longer exists. The next loss is deducted against that basis. Now two items are wrong, and Alex pays both back with interest.\n\nSpotted before the repayment, the same facts give Alex a choice. Basis is tested after the year's income goes in. If Alex's share of income for the year adds $10,000 or more, basis covers the whole drop and there is no gain. Repaying the loan in a profitable year instead of a lean one can save the $1,500.\n\nA reviewer who sees a partner's loan vanish from item K1 should look for a matching reduction on the basis schedule. If there is none, the schedule is wrong.",
           "followups": [
             "Why is the loan allocated entirely to Alex?",
             "What if the partnership borrowed elsewhere to repay Alex?",
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-plain": 1,
-        "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-steps": 2,
-        "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-matters": 2,
-        "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-detail": 1
+        "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-steps": 3,
+        "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-matters": 3,
+        "tcp-how-to-review-basis-schedules.partner-loan-repaid.card-detail": 2
       }
     },
     {

@@ -151,13 +151,13 @@ Effect on that partner?
 title: Loan made by a partner
 section: partnership-liabilities-and-partner-loans
 
-Pat, a limited partner with 40% of profits, lends the partnership \$20,000.
+Pat, a limited partner with 40% of profits, lends the partnership \$20,000. No other partner is liable for it.
 
 How is the liability shared?
 
 ???
 
-**All \$20,000 goes to Pat.** A partner's own loan is allocated entirely to the partner who made it, because that partner loses the money if the partnership cannot pay.
+**All \$20,000 goes to Pat.** A partner's own loan, if no other partner is liable for it, is allocated entirely to the lender, who loses the money if the partnership cannot pay.
 
 ## required-tax-year
 title: Required tax year of a partnership

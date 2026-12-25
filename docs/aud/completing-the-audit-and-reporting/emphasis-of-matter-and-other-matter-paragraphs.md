@@ -277,7 +277,7 @@ Honeycomb & Hollow LLP audits Grizzly Industries, an issuer, and expresses an un
 - Significant transactions with entities that Grizzly's chief executive controls
   > Significant related party transactions are a typical subject for an emphasis paragraph, which the auditor may add at its discretion. Nothing requires it.
 - [o] Reliance on another firm's audit of a subsidiary, dividing responsibility
-  > When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so and state the magnitude of the portion that firm audited. That is required explanatory language.
+  > When the lead auditor divides responsibility with a referred-to auditor under AS 1206, the report must say so, name that firm, and state the magnitude of the portion it audited. That is required explanatory language.
 - An unusually important subsequent event that occurred after year-end
   > An unusually important subsequent event is a matter the auditor may emphasize at its discretion. It does not require an explanatory paragraph.
 - An uncertainty about the outcome of a significant pending lawsuit

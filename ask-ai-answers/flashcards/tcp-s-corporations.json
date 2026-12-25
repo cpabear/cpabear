@@ -150,9 +150,9 @@
       "hash": "53824d65803d",
       "answers": [
         {
-          "id": "tcp-s-corporations.stock-basis-order.card-detail.v1",
+          "id": "tcp-s-corporations.stock-basis-order.card-detail.v2",
           "preset": "card-detail",
-          "text": "Basis can never go below zero, so when income, distributions, and losses fall in one year, the order decides which item runs out of room. The law fixes the order for everyone.\n\n1. **Increases first.** Contributions and all income items go in before anything comes out. Tax-exempt income is included, because leaving it out would tax it later as gain on the stock.\n2. **Distributions second.** They get the first claim on basis, including this year's income. That is generous, since a distribution within basis is tax-free. One that is a dividend from old C corporation earnings is skipped, because it is taxed on its own.\n3. **Nondeductible expenses third.** Penalties and the disallowed half of business meals use up basis, although nobody deducts them.\n4. **Losses and deductions last.** If basis is short, they are what gets held back, and a loss that is held back can be used later.\n\nThe order is a yearly computation, not a diary. A distribution paid in January is still tested after the whole year's income has been added.\n\nA trap to watch for on the exam is a shareholder with both a distribution and a loss. Put the loss first, and a distribution that should be tax-free appears to exceed basis. The other trap is step 3: expenses that give no deduction still shrink the basis left for losses.",
+          "text": "Basis can never go below zero, so when income, distributions, and losses fall in one year, the order decides which item runs out of room. The law sets the order, and only steps 3 and 4 can be switched, by a shareholder's election.\n\n1. **Increases first.** Contributions and all income items go in before anything comes out. Tax-exempt income is included, because leaving it out would tax it later as gain on the stock.\n2. **Distributions second.** They get the first claim on basis, including this year's income. That is generous, since a distribution within basis is tax-free. One that is a dividend from old C corporation earnings is skipped, because it is taxed on its own.\n3. **Nondeductible expenses third.** Penalties and the disallowed half of business meals use up basis, although nobody deducts them.\n4. **Losses and deductions last.** If basis is short, they are what gets held back, and a loss that is held back can be used later.\n\nThe order is a yearly computation, not a diary. A distribution paid in January is still tested after the whole year's income has been added.\n\nA trap to watch for on the exam is a shareholder with both a distribution and a loss. Put the loss first, and a distribution that should be tax-free appears to exceed basis. The other trap is step 3: expenses that give no deduction still shrink the basis left for losses.",
           "followups": [
             "When can debt basis be used for a loss?",
             "How does a gift of property to charity reduce basis?",
@@ -190,7 +190,7 @@
         "tcp-s-corporations.stock-basis-order.card-plain": 1,
         "tcp-s-corporations.stock-basis-order.card-example": 2,
         "tcp-s-corporations.stock-basis-order.card-matters": 2,
-        "tcp-s-corporations.stock-basis-order.card-detail": 1
+        "tcp-s-corporations.stock-basis-order.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.stock-basis-computation.card-steps.v2",
+          "id": "tcp-s-corporations.stock-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the income.** It always goes in first: $20,000 + $35,000 = $55,000.\n2. **Subtract the distributions.** They are tested against basis that already includes the year's income: $55,000 - $45,000 = $10,000. Basis covers them in full, so none is taxed.\n3. **Subtract the nondeductible expenses.** They reduce basis before losses do: $10,000 - $4,000 = $6,000.\n4. **Test the loss.** The loss is $10,000, and only $6,000 of basis is left. So **$6,000 is allowed**, and basis falls to $0.\n5. **Suspend the rest.** $10,000 - $6,000 = $4,000 carries forward.\n\nCheck: $20,000 + $35,000 = $55,000 came in, and $45,000 + $4,000 + $6,000 = $55,000 was used.\n\nThe most common mistake is to leave out step 3, because nobody deducts those expenses. That leaves $10,000 of basis and allows the full $10,000 loss. Testing the loss before the nondeductible expenses gives the same wrong $10,000.",
+          "text": "1. **Add the income.** It always goes in first: $20,000 + $35,000 = $55,000.\n2. **Subtract the distributions.** They are tested against basis that already includes the year's income: $55,000 - $45,000 = $10,000. Basis covers them in full, so none is taxed.\n3. **Subtract the nondeductible expenses.** They reduce basis before losses do: $10,000 - $4,000 = $6,000.\n4. **Test the loss.** The loss is $10,000, and only $6,000 of basis is left. So **$6,000 is allowed**, and basis falls to $0.\n5. **Suspend the rest.** $10,000 - $6,000 = $4,000 carries forward.\n\nCheck: $20,000 + $35,000 = $55,000 came in, and $45,000 + $4,000 + $6,000 = $55,000 was used.\n\nAn easy mistake is to leave out step 3, because nobody deducts those expenses. That leaves $10,000 of basis and allows the full $10,000 loss. Testing the loss before the nondeductible expenses gives the same wrong $10,000.",
           "followups": [
             "What if the distributions had been $60,000?",
             "What if $5,000 of the income were tax-exempt?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-s-corporations.stock-basis-computation.card-plain": 1,
-        "tcp-s-corporations.stock-basis-computation.card-steps": 2,
+        "tcp-s-corporations.stock-basis-computation.card-steps": 3,
         "tcp-s-corporations.stock-basis-computation.card-matters": 3,
         "tcp-s-corporations.stock-basis-computation.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-steps.v2",
+          "id": "tcp-s-corporations.contributed-property-with-a-liability.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check for control.** The sole owner has at least 80% right after the transfer, so §351 applies and carryover basis is used.\n2. **Test for gain.** Compare the liability with the equipment's basis. $25,000 is less than $60,000, and no other property was received, so the **gain is $0**.\n3. **Find the stock basis added.** Start with the equipment's basis and subtract the debt the corporation took on, which counts as money received: $60,000 - $25,000 = **$35,000**.\n4. **Find the corporation's basis.** It takes the owner's basis plus any gain recognized: $60,000 + $0 = **$60,000**. The liability does not reduce it.\n\nThe usual mistake is to start from fair market value in step 3: $90,000 - $25,000 = $65,000. That is $30,000 too high, because it counts growth that has not been taxed. The other is to leave the debt out and add the full $60,000.",
+          "text": "1. **Check for control.** The sole owner has at least 80% right after the transfer, so §351 applies and carryover basis is used.\n2. **Test for gain.** Compare the liability with the equipment's basis. $25,000 is less than $60,000, and no other property was received, so the **gain is $0**.\n3. **Find the stock basis added.** Start with the equipment's basis and subtract the debt the corporation took on, which counts as money received: $60,000 - $25,000 = **$35,000**.\n4. **Find the corporation's basis.** It takes the owner's basis plus any gain recognized: $60,000 + $0 = **$60,000**. The liability does not reduce it.\n\nAn easy mistake is to start from fair market value in step 3: $90,000 - $25,000 = $65,000. That is $30,000 too high, because it counts growth that has not been taxed. Another is to leave the debt out and add the full $60,000.",
           "followups": [
             "How would the answers change if §351 did not apply?",
             "What if the liability were exactly $60,000?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-s-corporations.contributed-property-with-a-liability.card-plain": 1,
-        "tcp-s-corporations.contributed-property-with-a-liability.card-steps": 2,
+        "tcp-s-corporations.contributed-property-with-a-liability.card-steps": 3,
         "tcp-s-corporations.contributed-property-with-a-liability.card-matters": 3,
         "tcp-s-corporations.contributed-property-with-a-liability.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.liability-above-basis.card-steps.v2",
+          "id": "tcp-s-corporations.liability-above-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that §351 applies.** Jordan owns all of Bear Co., which is more than the 80% needed. No gain is recognized except where an exception applies.\n2. **Find the gain.** The liability exceeds the basis, and the excess is taxed: $42,000 - $30,000 = **$12,000**.\n3. **Find the stock basis added.** Take the property's basis, subtract the liability as money received, and add the gain: $30,000 - $42,000 + $12,000 = **$0**.\n4. **Find Bear Co.'s basis.** Take Jordan's basis and add the gain Jordan recognized: $30,000 + $12,000 = **$42,000**.\n\nStep 3 comes to zero every time the liability exceeds the basis, so any other figure there means an arithmetic slip.\n\nThe most common mistake is to stop at \"no gain under §351\" and carry the equipment at $30,000. That misses $12,000 of income for Jordan. It also gives Bear Co. $12,000 too little basis to depreciate.",
+          "text": "1. **Confirm that §351 applies.** Jordan owns all of Bear Co., which is more than the 80% needed. No gain is recognized except where an exception applies.\n2. **Find the gain.** The liability exceeds the basis, and the excess is taxed: $42,000 - $30,000 = **$12,000**.\n3. **Find the stock basis added.** Take the property's basis, subtract the liability as money received, and add the gain: $30,000 - $42,000 + $12,000 = **$0**.\n4. **Find Bear Co.'s basis.** Take Jordan's basis and add the gain Jordan recognized: $30,000 + $12,000 = **$42,000**.\n\nStep 3 comes to zero every time the liability exceeds the basis, so any other figure there means an arithmetic slip.\n\nAn easy mistake is to stop at \"no gain under §351\" and carry the equipment at $30,000. That misses $12,000 of income for Jordan. It also gives Bear Co. $12,000 too little basis to depreciate.",
           "followups": [
             "What if Jordan contributed cash along with the equipment?",
             "What if the liability were exactly $30,000?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "tcp-s-corporations.liability-above-basis.card-plain": 1,
-        "tcp-s-corporations.liability-above-basis.card-steps": 2,
+        "tcp-s-corporations.liability-above-basis.card-steps": 3,
         "tcp-s-corporations.liability-above-basis.card-matters": 3,
         "tcp-s-corporations.liability-above-basis.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.stock-then-debt-basis.card-steps.v2",
+          "id": "tcp-s-corporations.stock-then-debt-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Use stock basis.** Losses always start here. $15,000 of the $50,000 loss goes through, and stock basis falls to $0. Loss still to place: $50,000 - $15,000 = $35,000.\n2. **Use debt basis.** The shareholder's direct loan is next. Another $20,000 goes through, and debt basis falls to $0. Loss still to place: $35,000 - $20,000 = $15,000.\n3. **Add what cleared.** $15,000 + $20,000 = **$35,000** passes the basis limit.\n4. **Suspend the rest.** $15,000 carries forward until basis is restored.\n\nCheck: $35,000 cleared + $15,000 suspended = $50,000, the whole loss.\n\nThe most common mistake is to stop after step 1, as if only the stock counted. That allows $15,000 and suspends $35,000, which understates the loss by $20,000. The opposite mistake is to deduct $35,000 at once without testing it against the at-risk and passive activity limits.",
+          "text": "1. **Use stock basis.** Losses always start here. $15,000 of the $50,000 loss goes through, and stock basis falls to $0. Loss still to place: $50,000 - $15,000 = $35,000.\n2. **Use debt basis.** The shareholder's direct loan is next. Another $20,000 goes through, and debt basis falls to $0. Loss still to place: $35,000 - $20,000 = $15,000.\n3. **Add what cleared.** $15,000 + $20,000 = **$35,000** passes the basis limit.\n4. **Suspend the rest.** $15,000 carries forward until basis is restored.\n\nCheck: $35,000 cleared + $15,000 suspended = $50,000, the whole loss.\n\nAn easy mistake is to stop after step 1, as if only the stock counted. That allows $15,000 and suspends $35,000, which understates the loss by $20,000. The opposite mistake is to deduct $35,000 at once without testing it against the at-risk and passive activity limits.",
           "followups": [
             "What if the corporation earns $25,000 next year?",
             "What if the corporation repays the loan next year?",
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.stock-then-debt-basis.card-matters.v2",
+          "id": "tcp-s-corporations.stock-then-debt-basis.card-matters.v3",
           "preset": "card-matters",
-          "text": "Counting the loan is fair, because a shareholder who lends to a failing company can lose that money too. But the deduction is an advance, not a gift. The tax system collects it back when the loan is repaid.\n\nSay Dana is this shareholder, and Grizzly Inc. owes Dana $20,000 on a written note. After the loss year, Dana's basis in the note is zero. In January, Grizzly has some cash and repays it all, and it ends the year with no net income.\n\n- **What Dana expects:** nothing to report, since it was Dana's own money.\n- **What the law says:** $20,000 - $0 = $20,000 of capital gain, or $3,000 of tax at a 15% rate.\n\nIf Dana reports nothing, income is understated by $20,000. If Dana knows the rule, there is a choice. Waiting for a year in which Dana's share of net income is at least $20,000 rebuilds the note's basis just before the repayment, and the same cash comes back tax-free.\n\nSo the schedule has to carry both balances forward. A stock basis schedule alone would never show that Dana's loan is worth nothing for tax.",
+          "text": "Counting the loan is fair, because a shareholder who lends to a failing company can lose that money too. But the deduction is an advance, not a gift. The tax system collects it back when the loan is repaid.\n\nSay Dana is this shareholder, and Grizzly Inc. owes Dana $20,000 on a written note. After the loss year, Dana's basis in the note is zero. In January, Grizzly has some cash and repays it all, and it ends the year with no net income.\n\n- **What Dana expects:** nothing to report, since it was Dana's own money.\n- **What the law says:** $20,000 - $0 = $20,000 of capital gain, or $3,000 of tax at a 15% rate.\n\nIf Dana reports nothing, income is understated by $20,000. If Dana knows the rule, there is a choice. Waiting for a year in which Dana's share of income is at least $35,000 covers the $15,000 suspended loss and rebuilds the note's $20,000 basis just before the repayment, so the same cash comes back tax-free.\n\nSo the schedule has to carry both balances forward. A stock basis schedule alone would never show that Dana's loan is worth nothing for tax.",
           "followups": [
             "What if Grizzly repaid only half of the loan?",
             "Would the gain be ordinary without a written note?",
@@ -524,8 +524,8 @@
       ],
       "versions": {
         "tcp-s-corporations.stock-then-debt-basis.card-plain": 1,
-        "tcp-s-corporations.stock-then-debt-basis.card-steps": 2,
-        "tcp-s-corporations.stock-then-debt-basis.card-matters": 2,
+        "tcp-s-corporations.stock-then-debt-basis.card-steps": 3,
+        "tcp-s-corporations.stock-then-debt-basis.card-matters": 3,
         "tcp-s-corporations.stock-then-debt-basis.card-detail": 1
       }
     },
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.order-of-restoring-basis.card-matters.v2",
+          "id": "tcp-s-corporations.order-of-restoring-basis.card-matters.v3",
           "preset": "card-matters",
-          "text": "The order decides which kind of payment from the corporation is safe. Loan repayments draw on debt basis, and distributions draw on stock basis, so an owner needs to know which one the income has rebuilt.\n\nSuppose Ben lent Polar Inc. $20,000, and losses took both of Ben's bases to zero. In Year 2, Ben's share of income is $20,000. All of it goes to the loan. In Year 3, Polar has no income and Ben wants $20,000 of cash.\n\n- **As a loan repayment:** debt basis is $20,000, so the cash is tax-free.\n- **As a distribution:** stock basis is still zero, so all $20,000 is capital gain, or $3,000 of tax at a 15% rate.\n\nA preparer who restores stock basis first tells Ben the opposite. Ben takes a distribution, believing it to be covered, and reports nothing, so income is understated by $20,000. Or Polar repays the loan and the return shows a gain that never happened.\n\nThe cash is the same either way. Only a correct schedule tells Ben which label costs nothing.",
+          "text": "The order decides which kind of payment from the corporation is safe. Loan repayments draw on debt basis, and distributions draw on stock basis, so an owner needs to know which one the income has rebuilt.\n\nSuppose Ben lent Polar Inc. $20,000, and losses took both of Ben's bases to zero, with none left suspended. In Year 2, Ben's share of income is $20,000. All of it goes to the loan. In Year 3, Polar has no income and Ben wants $20,000 of cash.\n\n- **As a loan repayment:** debt basis is $20,000, so the cash is tax-free.\n- **As a distribution:** stock basis is still zero, so all $20,000 is capital gain, or $3,000 of tax at a 15% rate.\n\nA preparer who restores stock basis first tells Ben the opposite. Ben takes a distribution, believing it to be covered, and reports nothing, so income is understated by $20,000. Or Polar repays the loan and the return shows a gain that never happened.\n\nThe cash is the same either way. Only a correct schedule tells Ben which label costs nothing.",
           "followups": [
             "Does the dividend rule apply if Polar has accumulated E&P?",
             "When must Ben attach Form 7203 for these payments?",
@@ -573,7 +573,7 @@
       "versions": {
         "tcp-s-corporations.order-of-restoring-basis.card-plain": 1,
         "tcp-s-corporations.order-of-restoring-basis.card-example": 2,
-        "tcp-s-corporations.order-of-restoring-basis.card-matters": 2,
+        "tcp-s-corporations.order-of-restoring-basis.card-matters": 3,
         "tcp-s-corporations.order-of-restoring-basis.card-detail": 1
       }
     },
@@ -582,9 +582,9 @@
       "hash": "33ee6da46b4b",
       "answers": [
         {
-          "id": "tcp-s-corporations.partial-loan-repayment.card-detail.v1",
+          "id": "tcp-s-corporations.partial-loan-repayment.card-detail.v2",
           "preset": "card-detail",
-          "text": "A partial repayment is part return of the shareholder's own money and part gain, in the same proportion as the loan as a whole. Nothing comes out first.\n\n**Where the gap came from.** The shareholder lent $50,000 and later deducted $20,000 of the corporation's losses against the loan. That is why debt basis is $30,000. The $20,000 was already deducted, so if it comes back in cash, it has to be taxed.\n\n**Why the gain is spread.** Each dollar the corporation owes carries 60 cents of basis and 40 cents of earlier deductions. A repaid dollar brings that same mix with it. If basis came out first, a shareholder could take repayments for years and put off the gain until the last one.\n\n**Why the card mentions no net income.** Net income of the repayment year restores debt basis just before the payment. With $20,000 or more of it, basis would be back to $50,000, and there would be no gain at all. The exam always tells you about income, so look for it before computing the fraction.\n\n**Why the gain is capital.** The loan is on a written note. On an open account advance with no separate written instrument, the same $8,000 would be ordinary income.\n\nWhat remains keeps the same ratio: $18,000 of basis on $30,000 still owed. If the rest is repaid with no income in between, the other $12,000 is gain, for $20,000 in all.",
+          "text": "A partial repayment is part return of the shareholder's own money and part gain, in the same proportion as the loan as a whole. Nothing comes out first.\n\n**Where the gap came from.** The shareholder lent $50,000 and later deducted $20,000 of the corporation's losses against the loan. That is why debt basis is $30,000. The $20,000 was already deducted, so if it comes back in cash, it has to be taxed.\n\n**Why the gain is spread.** Each dollar the corporation owes carries 60 cents of basis and 40 cents of earlier deductions. A repaid dollar brings that same mix with it. If basis came out first, a shareholder could take repayments for years and put off the gain until the last one.\n\n**Why the card mentions no net income.** Net income of the repayment year restores debt basis just before the payment. With $20,000 or more of it, basis would be back to $50,000, and there would be no gain at all. A question has to give you the income, so look for it before computing the fraction.\n\n**Why the gain is capital.** The loan is on a written note. On an open account advance with no separate written instrument, the same $8,000 would be ordinary income.\n\nWhat remains keeps the same ratio: $18,000 of basis on $30,000 still owed. If the rest is repaid with no income in between, the other $12,000 is gain, for $20,000 in all.",
           "followups": [
             "What if net income that year had been $10,000?",
             "How does another loss affect the remaining $18,000 of basis?",
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.partial-loan-repayment.card-steps.v2",
+          "id": "tcp-s-corporations.partial-loan-repayment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check for income to restore basis.** There is no net income this year, so debt basis stays at $30,000.\n2. **Find the tax-free fraction.** Divide basis by the amount owed just before the payment: $30,000 ÷ $50,000 = 60%.\n3. **Split the repayment.** The tax-free part is 60% × $20,000 = $12,000. The rest is gain: $20,000 - $12,000 = **$8,000**. It is capital, because the loan is on a written note.\n4. **Update the loan.** Still owed: $50,000 - $20,000 = $30,000. Basis left: $30,000 - $12,000 = $18,000.\n\nCheck: $18,000 ÷ $30,000 = 60%, the same fraction as before.\n\nThe most common mistake is to compare the $20,000 with the $30,000 of basis and report **$0**, as if basis came out first. That also leaves the wrong balance: $10,000 of basis on the $30,000 still owed, instead of $18,000.",
+          "text": "1. **Check for income to restore basis.** There is no net income this year, so debt basis stays at $30,000.\n2. **Find the tax-free fraction.** Divide basis by the amount owed just before the payment: $30,000 ÷ $50,000 = 60%.\n3. **Split the repayment.** The tax-free part is 60% × $20,000 = $12,000. The rest is gain: $20,000 - $12,000 = **$8,000**. It is capital, because the loan is on a written note.\n4. **Update the loan.** Still owed: $50,000 - $20,000 = $30,000. Basis left: $30,000 - $12,000 = $18,000.\n\nCheck: $18,000 ÷ $30,000 = 60%, the same fraction as before.\n\nAn easy mistake is to compare the $20,000 with the $30,000 of basis and report **$0**, as if basis came out first. That also leaves the wrong balance: $10,000 of basis on the $30,000 still owed, instead of $18,000.",
           "followups": [
             "What if the whole $50,000 had been repaid?",
             "What if the loan were an open account advance?",
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.partial-loan-repayment.card-matters.v3",
+          "id": "tcp-s-corporations.partial-loan-repayment.card-matters.v4",
           "preset": "card-matters",
-          "text": "A shareholder who has deducted losses against a loan has already had the benefit of that money. Taxing each repayment in proportion collects it back steadily instead of leaving it all to the end.\n\nThe usual error is to report nothing, because getting back part of a loan does not feel like income. Suppose Mira is this shareholder and signs a return with no gain.\n\n- **This year:** income is short by $8,000. At a 15% rate, that is $1,200 of tax, plus interest once the IRS asks.\n- **On the schedule:** debt basis is shown as $10,000 instead of $18,000. When the last $30,000 is repaid, the schedule gives a gain of $20,000 instead of the correct $12,000.\n\nThe year of the repayment also mattered. If Mira had asked the corporation to wait for a year in which Mira's share of net income was $20,000, debt basis would have been whole again, and the same payment would have been tax-free. A phone call before the check was written could have saved the $1,200. Afterward, all that is left is to report it correctly.",
+          "text": "A shareholder who has deducted losses against a loan has already had the benefit of that money. Taxing each repayment in proportion collects it back steadily instead of leaving it all to the end.\n\nAn easy error is to report nothing, because getting back part of a loan does not feel like income. Suppose Mira is this shareholder and signs a return with no gain.\n\n- **This year:** income is short by $8,000. At a 15% rate, that is $1,200 of tax, plus interest once the IRS asks.\n- **On the schedule:** debt basis is shown as $10,000 instead of $18,000. When the last $30,000 is repaid, the schedule gives a gain of $20,000 instead of the correct $12,000.\n\nThe year of the repayment also mattered. If Mira had asked the corporation to wait for a year in which Mira's share of net income was $20,000, debt basis would have been whole again, and the same payment would have been tax-free. A phone call before the check was written could have saved the $1,200. Afterward, all that is left is to report it correctly.",
           "followups": [
             "What does net income restore after debt basis is whole?",
             "Would a distribution have been taxed differently from a repayment?",
@@ -620,9 +620,9 @@
       ],
       "versions": {
         "tcp-s-corporations.partial-loan-repayment.card-plain": 1,
-        "tcp-s-corporations.partial-loan-repayment.card-steps": 2,
-        "tcp-s-corporations.partial-loan-repayment.card-matters": 3,
-        "tcp-s-corporations.partial-loan-repayment.card-detail": 1
+        "tcp-s-corporations.partial-loan-repayment.card-steps": 3,
+        "tcp-s-corporations.partial-loan-repayment.card-matters": 4,
+        "tcp-s-corporations.partial-loan-repayment.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.distribution-without-ep.card-steps.v2",
+          "id": "tcp-s-corporations.distribution-without-ep.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that there is no dividend layer.** The company was never a C corporation, so it has no accumulated E&P. Only stock basis matters.\n2. **Add the year's income.** Income comes before distributions: $20,000 + $10,000 = $30,000.\n3. **Take the tax-free part.** Distributions are tax-free up to basis: **$30,000**. Basis falls to $0.\n4. **Tax the excess.** $36,000 - $30,000 = **$6,000** of capital gain.\n\nCheck: $30,000 + $6,000 = $36,000, the whole distribution.\n\nThe most common mistake is to test the distributions against the opening basis: $36,000 - $20,000 = $16,000 of gain. That is $10,000 too much, because the owner already reports the $10,000 of income from the K-1. Taxing the cash it produced would tax the same money twice.",
+          "text": "1. **Confirm that there is no dividend layer.** The company was never a C corporation, so it has no accumulated E&P. Only stock basis matters.\n2. **Add the year's income.** Income comes before distributions: $20,000 + $10,000 = $30,000.\n3. **Take the tax-free part.** Distributions are tax-free up to basis: **$30,000**. Basis falls to $0.\n4. **Tax the excess.** $36,000 - $30,000 = **$6,000** of capital gain.\n\nCheck: $30,000 + $6,000 = $36,000, the whole distribution.\n\nAn easy mistake is to test the distributions against the opening basis: $36,000 - $20,000 = $16,000 of gain. That is $10,000 too much, because the owner already reports the $10,000 of income from the K-1. Taxing the cash it produced would tax the same money twice.",
           "followups": [
             "What if $5,000 of the income were tax-exempt?",
             "What if the owner contributed $6,000 before year-end?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "tcp-s-corporations.distribution-without-ep.card-plain": 1,
-        "tcp-s-corporations.distribution-without-ep.card-steps": 2,
+        "tcp-s-corporations.distribution-without-ep.card-steps": 3,
         "tcp-s-corporations.distribution-without-ep.card-matters": 2,
         "tcp-s-corporations.distribution-without-ep.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.distribution-computation.card-steps.v2",
+          "id": "tcp-s-corporations.distribution-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **AAA.** The first $25,000 is tax-free, since basis of $30,000 covers it. Basis: $30,000 - $25,000 = $5,000. Still to place: $45,000 - $25,000 = $20,000.\n2. **AE&P.** The next **$10,000 is a dividend**. Basis stays at $5,000. Still to place: $20,000 - $10,000 = $10,000.\n3. **Remaining basis.** The next $5,000 is tax-free, and basis falls to $0. Still to place: $10,000 - $5,000 = $5,000.\n4. **Excess.** The last **$5,000 is capital gain**.\n\nCheck: $25,000 + $10,000 + $5,000 + $5,000 = $45,000.\n\nThe most common mistake is to let the dividend reduce basis in step 2. Then $5,000 of basis is gone before step 3, nothing more is tax-free, and the capital gain becomes $10,000 instead of $5,000.",
+          "text": "1. **AAA.** The first $25,000 is tax-free, since basis of $30,000 covers it. Basis: $30,000 - $25,000 = $5,000. Still to place: $45,000 - $25,000 = $20,000.\n2. **AE&P.** The next **$10,000 is a dividend**. Basis stays at $5,000. Still to place: $20,000 - $10,000 = $10,000.\n3. **Remaining basis.** The next $5,000 is tax-free, and basis falls to $0. Still to place: $10,000 - $5,000 = $5,000.\n4. **Excess.** The last **$5,000 is capital gain**.\n\nCheck: $25,000 + $10,000 + $5,000 + $5,000 = $45,000.\n\nAn easy mistake is to let the dividend reduce basis in step 2. Then $5,000 of basis is gone before step 3, nothing more is tax-free, and the capital gain becomes $10,000 instead of $5,000.",
           "followups": [
             "What if the distribution had been only $30,000?",
             "What if there were no AE&P?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "tcp-s-corporations.distribution-computation.card-plain": 1,
-        "tcp-s-corporations.distribution-computation.card-steps": 2,
+        "tcp-s-corporations.distribution-computation.card-steps": 3,
         "tcp-s-corporations.distribution-computation.card-matters": 2,
         "tcp-s-corporations.distribution-computation.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.aaa-and-basis-computation.card-steps.v2",
+          "id": "tcp-s-corporations.aaa-and-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start AAA at its opening balance and add taxable income only.** $10,000 + $30,000 = **$40,000**.\n2. **Leave out what does not belong in AAA.** The $4,000 of tax-exempt income goes to the other adjustments account. The $20,000 contribution is not income, so it goes to neither.\n3. **Start stock basis at its opening balance and add every increase.** $15,000 + $30,000 + $4,000 + $20,000 = **$69,000**.\n\nCheck the gap. It was $15,000 - $10,000 = $5,000 at the start. It should grow by the two items AAA left out: $5,000 + $4,000 + $20,000 = $29,000. And $69,000 - $40,000 = $29,000.\n\nThe most common mistake is to add the tax-exempt income to AAA, because it looks like income: $10,000 + $30,000 + $4,000 = $44,000. The other is to leave it out of stock basis, which gives $65,000.",
+          "text": "1. **Start AAA at its opening balance and add taxable income only.** $10,000 + $30,000 = **$40,000**.\n2. **Leave out what does not belong in AAA.** The $4,000 of tax-exempt income goes to the other adjustments account. The $20,000 contribution is not income, so it goes to neither.\n3. **Start stock basis at its opening balance and add every increase.** $15,000 + $30,000 + $4,000 + $20,000 = **$69,000**.\n\nCheck the gap. It was $15,000 - $10,000 = $5,000 at the start. It should grow by the two items AAA left out: $5,000 + $4,000 + $20,000 = $29,000. And $69,000 - $40,000 = $29,000.\n\nAn easy mistake is to add the tax-exempt income to AAA, because it looks like income: $10,000 + $30,000 + $4,000 = $44,000. Another is to leave it out of stock basis, which gives $65,000.",
           "followups": [
             "How would a $60,000 distribution be taxed with $12,000 of AE&P?",
             "What if the owner had lent the $20,000 instead?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-s-corporations.aaa-and-basis-computation.card-plain": 1,
-        "tcp-s-corporations.aaa-and-basis-computation.card-steps": 2,
+        "tcp-s-corporations.aaa-and-basis-computation.card-steps": 3,
         "tcp-s-corporations.aaa-and-basis-computation.card-matters": 3,
         "tcp-s-corporations.aaa-and-basis-computation.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.appreciated-property-distribution.card-steps.v2",
+          "id": "tcp-s-corporations.appreciated-property-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the corporation's gain.** It is treated as selling the land at fair market value: $80,000 - $30,000 = $50,000. The gain passes to the sole shareholder.\n2. **Raise stock basis.** Income goes in before distributions come out: $45,000 + $50,000 = $95,000.\n3. **Subtract the distribution.** Use the land's fair market value, not its old basis: $95,000 - $80,000 = **$15,000**. Basis covers all of it, so the distribution itself adds no tax.\n4. **Set the land's basis.** The shareholder takes it at fair market value: **$80,000**.\n\nCheck: the shareholder began with $45,000 and was taxed on $50,000, for $95,000 in all. That equals $80,000 of land + $15,000 of stock basis.\n\nThe most common mistake is to skip step 2. Then $80,000 - $45,000 = $35,000 looks like a capital gain on top of the $50,000, and stock basis comes out at $0. Subtracting the land's $30,000 basis in step 3 is the other, and it leaves stock basis at $65,000.",
+          "text": "1. **Find the corporation's gain.** It is treated as selling the land at fair market value: $80,000 - $30,000 = $50,000. The gain passes to the sole shareholder.\n2. **Raise stock basis.** Income goes in before distributions come out: $45,000 + $50,000 = $95,000.\n3. **Subtract the distribution.** Use the land's fair market value, not its old basis: $95,000 - $80,000 = **$15,000**. Basis covers all of it, so the distribution itself adds no tax.\n4. **Set the land's basis.** The shareholder takes it at fair market value: **$80,000**.\n\nCheck: the shareholder began with $45,000 and was taxed on $50,000, for $95,000 in all. That equals $80,000 of land + $15,000 of stock basis.\n\nAn easy mistake is to skip step 2. Then $80,000 - $45,000 = $35,000 looks like a capital gain on top of the $50,000, and stock basis comes out at $0. Subtracting the land's $30,000 basis in step 3 is the other, and it leaves stock basis at $65,000.",
           "followups": [
             "What if stock basis had started at $20,000?",
             "How would the same distribution work in a liquidation?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "tcp-s-corporations.appreciated-property-distribution.card-plain": 1,
-        "tcp-s-corporations.appreciated-property-distribution.card-steps": 2,
+        "tcp-s-corporations.appreciated-property-distribution.card-steps": 3,
         "tcp-s-corporations.appreciated-property-distribution.card-matters": 3,
         "tcp-s-corporations.appreciated-property-distribution.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.liquidating-gain.card-steps.v2",
+          "id": "tcp-s-corporations.liquidating-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the corporation's gain.** It is treated as selling the building at fair market value: $250,000 - $150,000 = $100,000. The gain passes to the shareholder.\n2. **Adjust stock basis.** The gain goes in before the stock is treated as sold: $120,000 + $100,000 = $220,000.\n3. **Find the gain on the stock.** $250,000 received - $220,000 = $30,000 of capital gain.\n4. **Add the two.** $100,000 + $30,000 = **$130,000**.\n\nCheck: the total should equal what the shareholder received less the original stock basis, $250,000 - $120,000 = $130,000.\n\nThe most common mistake is to skip step 2. The gain on the stock then comes out as $250,000 - $120,000 = $130,000 on top of the $100,000, for a total of $230,000. That counts the building's growth twice, which is how a C corporation's owner would be taxed, not an S corporation's.",
+          "text": "1. **Find the corporation's gain.** It is treated as selling the building at fair market value: $250,000 - $150,000 = $100,000. The gain passes to the shareholder.\n2. **Adjust stock basis.** The gain goes in before the stock is treated as sold: $120,000 + $100,000 = $220,000.\n3. **Find the gain on the stock.** $250,000 received - $220,000 = $30,000 of capital gain.\n4. **Add the two.** $100,000 + $30,000 = **$130,000**.\n\nCheck: the total should equal what the shareholder received less the original stock basis, $250,000 - $120,000 = $130,000.\n\nAn easy mistake is to skip step 2. The gain on the stock then comes out as $250,000 - $120,000 = $130,000 on top of the $100,000, for a total of $230,000. That counts the building's growth twice, which is how a C corporation's owner would be taxed, not an S corporation's.",
           "followups": [
             "What is the shareholder's basis in the building?",
             "What if stock basis had started at $200,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-s-corporations.liquidating-gain.card-plain": 1,
-        "tcp-s-corporations.liquidating-gain.card-steps": 2,
+        "tcp-s-corporations.liquidating-gain.card-steps": 3,
         "tcp-s-corporations.liquidating-gain.card-matters": 2,
         "tcp-s-corporations.liquidating-gain.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.liability-above-fmv.card-steps.v2",
+          "id": "tcp-s-corporations.liability-above-fmv.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the building's value with the debt.** The mortgage of $90,000 is larger than the fair market value of $70,000.\n2. **Set the deemed sale price.** The value is treated as no less than the liability, so use the larger figure: $90,000.\n3. **Subtract the building's basis.** $90,000 - $50,000 = **$40,000** of gain.\n4. **Pass it through.** An S corporation's gain goes to its shareholders and raises their stock basis before they figure gain or loss on the stock.\n\nThe gain has two parts, which is a useful check: $20,000 of real growth over basis ($70,000 - $50,000), and $20,000 of debt above value ($90,000 - $70,000).\n\nThe most common mistake is to use fair market value alone: $70,000 - $50,000 = $20,000, which is half the correct gain. Another is to see a building worth less than its mortgage and report a loss of $20,000. The mortgage is not the building's basis, so comparing value with debt never gives a gain or loss.",
+          "text": "1. **Compare the building's value with the debt.** The mortgage of $90,000 is larger than the fair market value of $70,000.\n2. **Set the deemed sale price.** The value is treated as no less than the liability, so use the larger figure: $90,000.\n3. **Subtract the building's basis.** $90,000 - $50,000 = **$40,000** of gain.\n4. **Pass it through.** An S corporation's gain goes to its shareholders and raises their stock basis before they figure gain or loss on the stock.\n\nThe gain has two parts, which is a useful check: $20,000 of real growth over basis ($70,000 - $50,000), and $20,000 of debt above value ($90,000 - $70,000).\n\nAn easy mistake is to use fair market value alone: $70,000 - $50,000 = $20,000, which is half the correct gain. Another is to see a building worth less than its mortgage and report a loss of $20,000. The mortgage is not the building's basis, so comparing value with debt never gives a gain or loss.",
           "followups": [
             "What if the mortgage were only $60,000?",
             "What if the building's basis were $95,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "tcp-s-corporations.liability-above-fmv.card-plain": 1,
-        "tcp-s-corporations.liability-above-fmv.card-steps": 2,
+        "tcp-s-corporations.liability-above-fmv.card-steps": 3,
         "tcp-s-corporations.liability-above-fmv.card-matters": 2,
         "tcp-s-corporations.liability-above-fmv.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.liability-in-liquidation-shareholder.card-steps.v2",
+          "id": "tcp-s-corporations.liability-in-liquidation-shareholder.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the building's fair market value.** The property received counts at $300,000.\n2. **Subtract the mortgage that comes with it.** The shareholder will be the one to pay it: $300,000 - $100,000 = **$200,000**. This is the amount realized for the stock. It is compared with stock basis, after the corporation's own gain or loss has passed through.\n3. **Set the basis in the building.** Use its full fair market value, **$300,000**. Do not subtract the mortgage.\n\nCheck: $200,000 of net value given up in stock + $100,000 of debt taken on = $300,000, the cost of the building.\n\nThe most common mistake is to use one number for both answers. Using $200,000 as the building's basis loses $100,000 of cost. Using $300,000 as the amount realized adds $100,000 to the gain on the stock, for value the shareholder never received.",
+          "text": "1. **Start with the building's fair market value.** The property received counts at $300,000.\n2. **Subtract the mortgage that comes with it.** The shareholder will be the one to pay it: $300,000 - $100,000 = **$200,000**. This is the amount realized for the stock. It is compared with stock basis, after the corporation's own gain or loss has passed through.\n3. **Set the basis in the building.** Use its full fair market value, **$300,000**. Do not subtract the mortgage.\n\nCheck: $200,000 of net value given up in stock + $100,000 of debt taken on = $300,000, the cost of the building.\n\nAn easy mistake is to use one number for both answers. Using $200,000 as the building's basis loses $100,000 of cost. Using $300,000 as the amount realized adds $100,000 to the gain on the stock, for value the shareholder never received.",
           "followups": [
             "What is the gain if adjusted stock basis is $150,000?",
             "What if the shareholder also received $20,000 of cash?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "tcp-s-corporations.liability-in-liquidation-shareholder.card-plain": 1,
-        "tcp-s-corporations.liability-in-liquidation-shareholder.card-steps": 2,
+        "tcp-s-corporations.liability-in-liquidation-shareholder.card-steps": 3,
         "tcp-s-corporations.liability-in-liquidation-shareholder.card-matters": 2,
         "tcp-s-corporations.liability-in-liquidation-shareholder.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.per-share-per-day.card-steps.v2",
+          "id": "tcp-s-corporations.per-share-per-day.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the income for one day.** The default treats every day alike: $365,000 ÷ 365 = $1,000.\n2. **Count the seller's days.** The seller owns the stock on the day of the sale, so days 1 through 100 count: 100 days.\n3. **Compute the seller's share.** 100 × $1,000 = **$100,000**.\n4. **Count the buyer's days.** The buyer starts on day 101: 365 - 100 = 265 days.\n5. **Compute the buyer's share.** 265 × $1,000 = **$265,000**.\n\nCheck: $100,000 + $265,000 = $365,000.\n\nThe most common mistake is to give the day of the sale to the buyer. That makes it 99 days and 266 days, or $99,000 and $266,000. If less than all of the stock is sold, there is one more factor: multiply each day's income by the fraction of the shares involved.",
+          "text": "1. **Find the income for one day.** The default treats every day alike: $365,000 ÷ 365 = $1,000.\n2. **Count the seller's days.** The seller owns the stock on the day of the sale, so days 1 through 100 count: 100 days.\n3. **Compute the seller's share.** 100 × $1,000 = **$100,000**.\n4. **Count the buyer's days.** The buyer starts on day 101: 365 - 100 = 265 days.\n5. **Compute the buyer's share.** 265 × $1,000 = **$265,000**.\n\nCheck: $100,000 + $265,000 = $365,000.\n\nAn easy mistake is to give the day of the sale to the buyer. That makes it 99 days and 266 days, or $99,000 and $266,000. If less than all of the stock is sold, there is one more factor: multiply each day's income by the fraction of the shares involved.",
           "followups": [
             "What if the seller had owned only 40% of the stock?",
             "What if the books were closed on day 100?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "tcp-s-corporations.per-share-per-day.card-plain": 1,
-        "tcp-s-corporations.per-share-per-day.card-steps": 2,
+        "tcp-s-corporations.per-share-per-day.card-steps": 3,
         "tcp-s-corporations.per-share-per-day.card-matters": 2,
         "tcp-s-corporations.per-share-per-day.card-detail": 1
       }
@@ -1302,9 +1302,9 @@
       "hash": "15b1f753558e",
       "answers": [
         {
-          "id": "tcp-s-corporations.electing-to-close-the-books.card-detail.v1",
+          "id": "tcp-s-corporations.electing-to-close-the-books.card-detail.v2",
           "preset": "card-detail",
-          "text": "Closing the books means stopping the corporation's records on the sale date and giving the seller a share of what was really earned by then. It replaces the daily average, and it is available only when two conditions are met.\n\n**The seller's entire interest ends.** The seller must sell every share. A shareholder who sells most of the stock and keeps a little stays under the daily method for this purpose. Actual results fit a clean break, where one owner's time with the company is over.\n\n**The corporation and all affected shareholders agree.** The affected shareholders are the seller and whoever acquired the shares. Every dollar taken off the seller's K-1 goes onto the buyer's, so the law does not let one of them choose for both. The other shareholders keep their usual shares and need not consent.\n\n**Partnerships are the mirror image.** When a partner sells an entire interest, the partnership closes its books for that partner by default, and proration by days is what the partners must agree to. Know this contrast for the exam, because the two entities are otherwise so alike.\n\n**Do not confuse this with a termination of the S election.** When the corporation stops being an S corporation, the year itself splits into an S part and a C part. That split has its own consent rule, and closing the books is required if 50% or more of the stock is sold.",
+          "text": "Closing the books means stopping the corporation's records on the sale date and giving the seller a share of what was really earned by then. It replaces the daily average, and it is available only when two conditions are met.\n\n**The seller's entire interest ends.** The seller must sell every share. A shareholder who sells most of the stock and keeps a little does not qualify, although a separate election exists for a sale of 20% or more of the corporation's stock. Actual results fit a clean break, where one owner's time with the company is over.\n\n**The corporation and all affected shareholders agree.** The affected shareholders are the seller and whoever acquired the shares. Every dollar taken off the seller's K-1 goes onto the buyer's, so the law does not let one of them choose for both. The other shareholders keep their usual shares and need not consent.\n\n**Partnerships are the mirror image.** When a partner sells an entire interest, the partnership closes its books for that partner by default, and proration by days is what the partners must agree to. Know this contrast for the exam, because the two entities are otherwise so alike.\n\n**Do not confuse this with a termination of the S election.** When the corporation stops being an S corporation, the year itself splits into an S part and a C part. That split has its own consent rule, and closing the books is required if 50% or more of the stock is sold.",
           "followups": [
             "What is the default if nobody makes the election?",
             "How does the choice change the seller's gain?",
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.electing-to-close-the-books.card-example.v2",
+          "id": "tcp-s-corporations.electing-to-close-the-books.card-example.v3",
           "preset": "card-example",
-          "text": "Honey Supply, an S corporation, earns $365,000 for the year. Kai owns 40% and sells every share to Mira on day 146. By then, Honey Supply had actually earned only $40,000.\n\n1. **Default, by days.** Each day has $1,000 of income. Kai's share is 40% × 146 × $1,000 = $58,400.\n2. **Books closed.** Kai's share is 40% × $40,000 = $16,000. The other $58,400 - $16,000 = $42,400 moves to Mira's K-1.\n3. **Is the election available?** Kai's entire interest has ended, so yes, if Honey Supply, Kai, and Mira all agree.\n\nMira will want something in return, such as a lower price, since Mira will report the $42,400.\n\n**Change one fact.** Kai keeps 5 shares. Kai's interest has not ended completely, so this election is not available. The daily method applies, and Kai reports income on the 5 shares for the rest of the year as well.",
+          "text": "Honey Supply, an S corporation, earns $365,000 for the year. Kai owns 40% and sells every share to Mira on day 146. By then, Honey Supply had actually earned only $40,000.\n\n1. **Default, by days.** Each day has $1,000 of income. Kai's share is 40% × 146 × $1,000 = $58,400.\n2. **Books closed.** Kai's share is 40% × $40,000 = $16,000. The other $58,400 - $16,000 = $42,400 moves to Mira's K-1.\n3. **Is the election available?** Kai's entire interest has ended, so yes, if Honey Supply, Kai, and Mira all agree.\n\nMira will want something in return, such as a lower price, since Mira will report the $42,400.\n\n**Change one fact.** Kai keeps 5 shares. Kai's interest has not ended completely, so this election is not available. Unless every shareholder consents to a separate election for sales of 20% or more of the stock, the daily method applies, and Kai reports income on the 5 shares for the rest of the year as well.",
           "followups": [
             "What is Kai's stock basis under each method?",
             "What if the first 146 days had shown a loss?",
@@ -1340,9 +1340,9 @@
       ],
       "versions": {
         "tcp-s-corporations.electing-to-close-the-books.card-plain": 1,
-        "tcp-s-corporations.electing-to-close-the-books.card-example": 2,
+        "tcp-s-corporations.electing-to-close-the-books.card-example": 3,
         "tcp-s-corporations.electing-to-close-the-books.card-matters": 2,
-        "tcp-s-corporations.electing-to-close-the-books.card-detail": 1
+        "tcp-s-corporations.electing-to-close-the-books.card-detail": 2
       }
     },
     {
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-s-corporations.sellers-basis-on-sale.card-steps.v2",
+          "id": "tcp-s-corporations.sellers-basis-on-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the seller's share of income through the sale date.** It is taxed on the K-1, so it raises basis: $40,000 + $25,000 = $65,000.\n2. **Subtract the distributions received before the sale.** That part of the investment has already come back: $65,000 - $5,000 = $60,000.\n3. **Compute the gain.** $100,000 - $60,000 = **$40,000**.\n\nCheck: the seller received $100,000 + $5,000 = $105,000 in cash against a starting basis of $40,000, a profit of $65,000. The return shows $25,000 of income + $40,000 of gain = $65,000.\n\nThe most common mistake is to use the January 1 basis: $100,000 - $40,000 = $60,000, which is $20,000 too much. Adding the income but forgetting the distributions gives $100,000 - $65,000 = $35,000, which is $5,000 too little.",
+          "text": "1. **Add the seller's share of income through the sale date.** It is taxed on the K-1, so it raises basis: $40,000 + $25,000 = $65,000.\n2. **Subtract the distributions received before the sale.** That part of the investment has already come back: $65,000 - $5,000 = $60,000.\n3. **Compute the gain.** $100,000 - $60,000 = **$40,000**.\n\nCheck: the seller received $100,000 + $5,000 = $105,000 in cash against a starting basis of $40,000, a profit of $65,000. The return shows $25,000 of income + $40,000 of gain = $65,000.\n\nAn easy mistake is to use the January 1 basis: $100,000 - $40,000 = $60,000, which is $20,000 too much. Adding the income but forgetting the distributions gives $100,000 - $65,000 = $35,000, which is $5,000 too little.",
           "followups": [
             "What if the books had been closed at the sale?",
             "What if the share of income had been $45,000?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "tcp-s-corporations.sellers-basis-on-sale.card-plain": 1,
-        "tcp-s-corporations.sellers-basis-on-sale.card-steps": 2,
+        "tcp-s-corporations.sellers-basis-on-sale.card-steps": 3,
         "tcp-s-corporations.sellers-basis-on-sale.card-matters": 3,
         "tcp-s-corporations.sellers-basis-on-sale.card-detail": 1
       }

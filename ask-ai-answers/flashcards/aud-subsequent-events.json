@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.customer-bankruptcy.card-example.v2",
+          "id": "aud-subsequent-events.customer-bankruptcy.card-example.v3",
           "preset": "card-example",
-          "text": "Two retailers owe Cub Co. money at December 31, and both file for bankruptcy on February 10, before the auditor's report is dated.\n\n1. **Elm Stores owes $120,000.** It returned two checks unpaid in the fall and had closed half of its shops by November. Cub's lawyer expects to recover 25%, or $30,000. The trouble existed at year-end, so the allowance for Elm should be $120,000 - $30,000 = **$90,000**. Cub had allowed $20,000, so it adds $90,000 - $20,000 = $70,000 in Year 1.\n2. **Oak Outfitters owes $90,000.** It paid every bill on time until January 20, when a fire destroyed its only warehouse, which was uninsured. The condition is new. The Year 1 allowance for Oak stays as it was, and Cub discloses the likely loss if it is material.\n\n**Change one fact.** Suppose Oak had also been four months behind on its bills in December. The fire finished it off, but the receivable was already in doubt at year-end. Cub would have to reconsider how much of Oak's balance was collectible on December 31 and adjust for that part.",
+          "text": "Two retailers owe Cub Co. money at December 31, and both file for bankruptcy on February 10, before the auditor's report is dated.\n\n1. **Elm Stores owes $120,000.** Two of its checks to Cub came back unpaid in the fall and had closed half of its shops by November. Cub's lawyer expects to recover 25%, or $30,000. The trouble existed at year-end, so the allowance for Elm should be $120,000 - $30,000 = **$90,000**. Cub had allowed $20,000, so it adds $90,000 - $20,000 = $70,000 in Year 1.\n2. **Oak Outfitters owes $90,000.** It paid every bill on time until January 20, when a fire destroyed its only warehouse, which was uninsured. The condition is new. The Year 1 allowance for Oak stays as it was, and Cub discloses the likely loss if it is material.\n\n**Change one fact.** Suppose Oak had also been four months behind on its bills in December. The fire finished it off, but the receivable was already in doubt at year-end. Cub would have to reconsider how much of Oak's balance was collectible on December 31 and adjust for that part.",
           "followups": [
             "How does Cub's auditor check Elm's payment history?",
             "When does Oak's loss reach the income statement?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "aud-subsequent-events.customer-bankruptcy.card-plain": 1,
-        "aud-subsequent-events.customer-bankruptcy.card-example": 2,
+        "aud-subsequent-events.customer-bankruptcy.card-example": 3,
         "aud-subsequent-events.customer-bankruptcy.card-matters": 2,
         "aud-subsequent-events.customer-bankruptcy.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-subsequent-events.evaluation-end-dates.card-example.v2",
+          "id": "aud-subsequent-events.evaluation-end-dates.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. files with the SEC. Its auditor's report is dated February 20, and Polar issues its statements on February 24. On February 22, a storm destroys one of its plants.\n\n1. **Polar's search runs to February 24,** the issuance date. The storm falls inside it. The plant was standing on December 31, so Polar does not adjust. It discloses the storm if it is material.\n2. **The auditor's search ended on February 20.** It had no duty to look for news on the 22nd.\n3. **Once the auditor hears of the storm,** it must respond. It discusses the matter with management, checks the new note, and decides how to date its report.\n\n**Change one fact.** Polar is a private company that does not file with the SEC, and its statements were complete and approved on February 21. Its own search then ends on **February 21**, the date they were available to be issued, and the notes state that date. The storm came a day later. A reader who sees \"February 21\" in the notes knows that anything after it was not considered.",
+          "text": "Polar Inc. files with the SEC. Its auditor's report is dated February 20, and Polar issues its statements on February 24. On February 22, a storm destroys one of its plants.\n\n1. **Polar's search runs to February 24,** the issuance date. The storm falls inside it. The plant was standing on December 31, so Polar does not adjust. It discloses the storm if it is material.\n2. **The auditor's search ended on February 20.** It had no duty to look for news on the 22nd.\n3. **Once the auditor hears of the storm,** it must respond. It discusses the matter with management, checks the new note, and decides how to date its report.\n\n**Change one fact.** Polar is a private company that does not file with the SEC, and its statements were complete and approved on February 20. Its own search then ends on **February 20**, the date they were available to be issued, and the notes state that date. The storm came two days later. A reader who sees \"February 20\" in the notes knows that anything after it was not considered.",
           "followups": [
             "How would the auditor dual date its report for the storm?",
             "What if Polar refuses to disclose the storm?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "aud-subsequent-events.evaluation-end-dates.card-plain": 1,
-        "aud-subsequent-events.evaluation-end-dates.card-example": 2,
+        "aud-subsequent-events.evaluation-end-dates.card-example": 3,
         "aud-subsequent-events.evaluation-end-dates.card-matters": 2,
         "aud-subsequent-events.evaluation-end-dates.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "ce6713d56141",
       "answers": [
         {
-          "id": "aud-subsequent-events.revision-after-release.card-detail.v1",
+          "id": "aud-subsequent-events.revision-after-release.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two versions of the same year's statements now exist, and one of them was wrong. The new report has to help a reader who may hold either version.\n\n**What always applies when a material misstatement is corrected.** The emphasis-of-matter paragraph says that the statements have been restated to correct a misstatement and points to the note. The note gives the details. As with any such paragraph, the opinion is not modified because of it, so the new report can be clean.\n\n**What applies only if the opinion changed.** Suppose the first opinion was unmodified and the new one is qualified, or the other way around. A reader who sees both would wonder which to believe. An emphasis-of-matter or other-matter paragraph then gives the date of the earlier report, the type of opinion it expressed, the main reasons for the change, and the fact that the two opinions differ.\n\nThe paragraph is the last step, not the first. Before it, the auditor discusses the matter with management, determines that a revision is needed, and performs the necessary procedures on the revision. The auditor also assesses whether management is taking timely and appropriate steps to inform everyone who received the original statements.\n\nThe common trap is to assume that a restatement needs a qualified opinion. It does not. Once the misstatement is corrected, the statements are fairly presented.",
+          "text": "Two versions of the same year's statements now exist, and one of them was wrong. The new report has to help a reader who may hold either version.\n\n**What always applies when a material misstatement is corrected.** The emphasis-of-matter paragraph says that the statements have been restated to correct a misstatement and points to the note. The note gives the details. As with any such paragraph, the opinion is not modified because of it, so the new report can be clean.\n\n**What applies only if the opinion changed.** Suppose the first opinion was unmodified and the new one is qualified, or the other way around. A reader who sees both would wonder which to believe. An emphasis-of-matter or other-matter paragraph then gives the date of the earlier report, the type of opinion it expressed, the main reasons for the change, and the fact that the two opinions differ.\n\nThe paragraph is the last step, not the first. Before it, the auditor discusses the matter with management, determines that a revision is needed, and performs the necessary procedures on the revision. The auditor also assesses whether management is taking timely and appropriate steps to inform everyone who received the original statements.\n\nA trap to watch for is to assume that a restatement needs a qualified opinion. It does not. Once the misstatement is corrected, the statements are fairly presented.",
           "followups": [
             "What if management corrects the statements but tells no one?",
             "How is the new report dated?",
@@ -670,7 +670,7 @@
         "aud-subsequent-events.revision-after-release.card-plain": 2,
         "aud-subsequent-events.revision-after-release.card-example": 3,
         "aud-subsequent-events.revision-after-release.card-matters": 3,
-        "aud-subsequent-events.revision-after-release.card-detail": 1
+        "aud-subsequent-events.revision-after-release.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "aaecb20907f8",
       "answers": [
         {
-          "id": "aud-subsequent-events.dual-date-wording.card-detail.v1",
+          "id": "aud-subsequent-events.dual-date-wording.card-detail.v2",
           "preset": "card-detail",
-          "text": "The sentence has three parts, and each one tells the reader something.\n\n- **\"February 20, Year 2\"** is the original report date. The auditor's search for all other events ended there.\n- **\"except for Note 9\"** limits the later date to one matter.\n- **\"as to which the date is March 8, Year 2\"** says when the auditor finished its work on that note.\n\nThree dates appear in the facts, and only two belong in the wording. March 4 is when the flood happened. It goes in Note 9, which describes the event. A report date always describes the auditor's work, and on March 4 there was no note to audit yet. The auditor needed until March 8 to get evidence about the damage and check the disclosure.\n\nThat matches the general rule: a report is dated no earlier than the day the auditor has sufficient appropriate evidence. Dual dating applies the same rule twice, once to the statements as a whole and once to the revised matter.\n\nThe flood arose after year-end, so it is disclosed and no December 31 balance changes. The dual date does not make the opinion modified.\n\nWrong choices usually put the event date in the second position, or drop the exception and use March 8 alone. The second version is allowed only if the auditor extends all of its subsequent events work to March 8.",
+          "text": "The sentence has three parts, and each one tells the reader something.\n\n- **\"February 20, Year 2\"** is the original report date. The auditor's search for all other events ended there.\n- **\"except for Note 9\"** limits the later date to one matter.\n- **\"as to which the date is March 8, Year 2\"** says when the auditor finished its work on that note.\n\nThree dates appear in the facts, and only two belong in the wording. March 4 is when the flood happened. It goes in Note 9, which describes the event. A report date always describes the auditor's work, and on March 4 there was no note to audit yet. The auditor needed until March 8 to get evidence about the damage and check the disclosure.\n\nThat matches the general rule: a report is dated no earlier than the day the auditor has sufficient appropriate evidence. Dual dating applies the same rule twice, once to the statements as a whole and once to the revised matter.\n\nThe flood arose after year-end, so it is disclosed and no December 31 balance changes. The dual date does not make the opinion modified.\n\nWrong choices may put the event date in the second position, or drop the exception and use March 8 alone. The second version is allowed only if the auditor extends all of its subsequent events work to March 8.",
           "followups": [
             "What must Note 9 say about the flood?",
             "What added work would a single date of March 8 require?",
@@ -814,7 +814,7 @@
         "aud-subsequent-events.dual-date-wording.card-plain": 1,
         "aud-subsequent-events.dual-date-wording.card-example": 2,
         "aud-subsequent-events.dual-date-wording.card-matters": 2,
-        "aud-subsequent-events.dual-date-wording.card-detail": 1
+        "aud-subsequent-events.dual-date-wording.card-detail": 2
       }
     },
     {

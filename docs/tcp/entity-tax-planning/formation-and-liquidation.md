@@ -241,7 +241,7 @@ Exactly 80% is enough. Stock issued for services is not issued for property, so 
 | **Gain** | Recognized only to the extent of boot (cash or other property) received, up to the realized gain, or to the extent liabilities assumed exceed basis (§357(c)) |
 | **Loss** | Never recognized |
 | **Shareholder's stock basis** | Basis of property transferred - boot received - liabilities assumed + gain recognized |
-| **Corporation's basis in property** | Shareholder's basis + gain recognized (limited to FMV for net built-in loss property unless the shareholder elects to reduce stock basis) |
+| **Corporation's basis in property** | Shareholder's basis + gain recognized (limited to FMV for net built-in loss property unless the shareholder and the corporation both elect to reduce the stock basis) |
 | **Liability assumed with no business purpose** | The entire liability is boot (§357(b)) |
 
 > **Example:** Sam transfers land (FMV \$300,000, adjusted basis \$100,000, subject to a \$130,000 mortgage) to newly formed Bear Co., a C corporation, for all of its stock. The \$130,000 liability exceeds Sam's \$100,000 basis by \$30,000, so Sam recognizes **\$30,000** of gain under §357(c). His stock basis is \$100,000 - \$130,000 + \$30,000 = **\$0**, and Bear Co.'s basis in the land is \$100,000 + \$30,000 = **\$130,000**.

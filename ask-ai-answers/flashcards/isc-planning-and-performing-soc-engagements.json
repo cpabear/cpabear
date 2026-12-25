@@ -54,9 +54,9 @@
       "hash": "a56363833a12",
       "answers": [
         {
-          "id": "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-detail.v1",
+          "id": "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-detail.v2",
           "preset": "card-detail",
-          "text": "A SOC 1® report exists because a company can hand off the work but not the responsibility for its financial statements. If a payroll processor withholds the wrong tax, the wrong liability is on the customer's balance sheet. The report covers the controls that keep such errors out.\n\n**What is in scope.** The test is whether a control could affect a number in a customer's financial statements. Controls over pay rates, tax tables, and posting qualify. A promise that the website will always be up does not, unless an outage would change what gets recorded. Management states the aims as control objectives, such as \"payroll is calculated accurately\".\n\n**Who may use it.** There are three groups:\n\n- Management of the service organization.\n- User entities, the customers whose books are affected.\n- User auditors, who audit those customers and use the report as evidence.\n\nThe list is short because the report is written for a reader who knows what the service does and how it feeds the financial statements. Others could easily read more into it than it says.\n\nThe most common trap is the prospective customer. It may receive a SOC 2® report if it has enough knowledge to understand it, but it is not among the users of a SOC 1®. Investors and the general public are not users of either one.\n\nThe restriction applies to a Type 1 and a Type 2 SOC 1® alike.",
+          "text": "A SOC 1® report exists because a company can hand off the work but not the responsibility for its financial statements. If a payroll processor withholds the wrong tax, the wrong liability is on the customer's balance sheet. The report covers the controls that keep such errors out.\n\n**What is in scope.** The test is whether a control could affect a number in a customer's financial statements. Controls over pay rates, tax tables, and posting qualify. A promise that the website will always be up does not, unless an outage would change what gets recorded. Management states the aims as control objectives, such as \"payroll is calculated accurately\".\n\n**Who may use it.** There are three groups:\n\n- Management of the service organization.\n- User entities, the customers whose books are affected.\n- User auditors, who audit those customers and use the report as evidence.\n\nThe list is short because the report is written for a reader who knows what the service does and how it feeds the financial statements. Others could easily read more into it than it says.\n\nA trap to watch for is the prospective customer. It may receive a SOC 2® report if it has enough knowledge to understand it, but it is not among the users of a SOC 1®. Investors and the general public are not users of either one.\n\nThe restriction applies to a Type 1 and a Type 2 SOC 1® alike.",
           "followups": [
             "Who writes the control objectives?",
             "Which standards does the service auditor follow in a SOC 1®?",
@@ -94,7 +94,7 @@
         "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-plain": 1,
         "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-example": 2,
         "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-matters": 2,
-        "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-detail": 1
+        "isc-planning-and-performing-soc-engagements.soc-1-purpose-and-users.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "6922f61c13b5",
       "answers": [
         {
-          "id": "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-detail.v1",
+          "id": "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-detail.v2",
           "preset": "card-detail",
-          "text": "The sorting rule is how much a reader needs to know to avoid being misled.\n\n**Restricted: SOC 1® and SOC 2®.** These reports describe a particular system and its controls in detail, and they depend on facts that outsiders may not have, such as what customers must do themselves. Their users are:\n\n- SOC 1®: management of the service organization, user entities, and user auditors.\n- SOC 2®: management, user entities, and other specified parties with enough knowledge, such as business partners, prospective customers, and regulators.\n\n**General use: SOC 3® and SOC for Cybersecurity.** These are written for people with no special knowledge of the system.\n\n- SOC 3® gives a conclusion on a service organization's controls without the detailed description or tests.\n- SOC for Cybersecurity covers how any entity manages cybersecurity risk across the whole organization. Boards, investors, lenders, and analysts are its natural readers.\n\nTwo traps come up often. First, the **type does not matter**. Type 1 or Type 2 says what was tested and over what time, not who may read the result, so a Type 1 SOC 2® is restricted too. Second, \"restricted\" does not mean secret. A service organization may send a SOC 2® to a prospective customer that can understand it. It may not post it for everyone.\n\nIf a question describes the reader as \"the public\", \"investors\", or \"visitors to the website\", neither SOC 1® nor SOC 2® can be the answer.",
+          "text": "The sorting rule is how much a reader needs to know to avoid being misled.\n\n**Restricted: SOC 1® and SOC 2®.** These reports describe a particular system and its controls in detail, and they depend on facts that outsiders may not have, such as what customers must do themselves. Their users are:\n\n- SOC 1®: management of the service organization, user entities, and user auditors.\n- SOC 2®: management, user entities, and other specified parties with enough knowledge, such as business partners, prospective customers, and regulators.\n\n**General use: SOC 3® and SOC for Cybersecurity.** These are written for people with no special knowledge of the system.\n\n- SOC 3® gives a conclusion on a service organization's controls without the detailed description or tests.\n- SOC for Cybersecurity covers how any entity manages cybersecurity risk across the whole organization. Boards, investors, lenders, and analysts are its natural readers.\n\nWatch for two traps. First, the **type does not matter**. Type 1 or Type 2 says what was tested and over what time, not who may read the result, so a Type 1 SOC 2® is restricted too. Second, \"restricted\" does not mean secret. A service organization may send a SOC 2® to a prospective customer that can understand it. It may not post it for everyone.\n\nIf a question describes the reader as \"the public\", \"investors\", or \"visitors to the website\", neither SOC 1® nor SOC 2® can be the answer.",
           "followups": [
             "Why may prospective customers receive a SOC 2® but not a SOC 1®?",
             "Which report suits a company with no user entities?",
@@ -286,7 +286,7 @@
         "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-plain": 1,
         "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-example": 2,
         "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-matters": 3,
-        "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-detail": 1
+        "isc-planning-and-performing-soc-engagements.soc-restricted-or-general-use.card-detail": 2
       }
     },
     {
@@ -750,9 +750,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-planning-and-performing-soc-engagements.points-of-focus.card-matters.v2",
+          "id": "isc-planning-and-performing-soc-engagements.points-of-focus.card-matters.v3",
           "preset": "card-matters",
-          "text": "Treating the points as a checklist does harm in two directions, and customers pay for both.\n\n**Marking down a company whose control works.** Suppose Koala Co. meets a criterion in an unusual way. A reviewer sees that one point of focus is blank and reports a deficiency. A hospital reads about a weakness that does not exist and takes its business elsewhere. Koala then spends $30,000 on a control it does not need, just to fill the line.\n\n**Passing a company whose control does not.** Suppose Grizzly Inc. can show something for every point under CC6. Its largest risk is a set of shared accounts on old factory machines that connect to customers' data. No point of focus describes that arrangement.\n\n1. The team ticks each point and concludes that access is controlled.\n2. The opinion says that the controls operated effectively.\n3. An intruder uses a shared account to reach customers' designs, and nobody can say whose account it was.\n\nIn both cases, the criterion was never really considered. The question \"is access to customers' information restricted to the right people?\" would have cleared Koala and caught Grizzly.\n\nThe points are most useful at the start, as reminders of what to think about. The judgment at the end belongs to the criterion.",
+          "text": "Treating the points as a checklist does harm in two directions, and customers pay for both.\n\n**Marking down a company whose control works.** Suppose Koala Co. meets a criterion on access in an unusual way. A reviewer sees that one point of focus is blank and reports a deficiency. A hospital reads about a weakness that does not exist and takes its business elsewhere. Koala then spends $30,000 on a control it does not need, just to fill the line.\n\n**Passing a company whose control does not.** Suppose Grizzly Inc. can show something for every point under CC6. Its largest risk is a set of shared accounts on old factory machines that connect to customers' data. No point of focus describes that arrangement.\n\n1. The team ticks each point and concludes that access is controlled.\n2. The opinion says that the controls operated effectively.\n3. An intruder uses a shared account to reach customers' designs, and nobody can say whose account it was.\n\nIn both cases, the criterion was never really considered. The question \"is access to customers' information restricted to the right people?\" would have cleared Koala and caught Grizzly.\n\nThe points are most useful at the start, as reminders of what to think about. The judgment at the end belongs to the criterion.",
           "followups": [
             "Who decides that a criterion has been met?",
             "How does the service auditor's risk assessment help here?",
@@ -765,7 +765,7 @@
       "versions": {
         "isc-planning-and-performing-soc-engagements.points-of-focus.card-plain": 1,
         "isc-planning-and-performing-soc-engagements.points-of-focus.card-example": 2,
-        "isc-planning-and-performing-soc-engagements.points-of-focus.card-matters": 2,
+        "isc-planning-and-performing-soc-engagements.points-of-focus.card-matters": 3,
         "isc-planning-and-performing-soc-engagements.points-of-focus.card-detail": 1
       }
     },
@@ -1638,9 +1638,9 @@
       "hash": "dd251919b776",
       "answers": [
         {
-          "id": "isc-planning-and-performing-soc-engagements.cuec-definition.card-detail.v1",
+          "id": "isc-planning-and-performing-soc-engagements.cuec-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "Some of the protection was always going to be the customer's job. A provider can lock its systems, but it cannot know that one of a customer's employees resigned yesterday. Only the customer knows that, so the system is designed on the assumption that the customer will act.\n\nTwo parts of the definition do the work:\n\n- **Assumed by management when it designed the system.** A CUEC is not an excuse added after something goes wrong. It is part of the design from the start.\n- **Necessary to achieve the objectives.** Good advice does not qualify. If the objective would be achieved without the customer's action, it is not a CUEC.\n\nTypical examples are managing the customer's own user accounts, telling the provider promptly when an authorized person leaves, reviewing and reconciling output reports, and keeping devices secure.\n\n**Who does what.** Management identifies the CUECs and lists them in the description. Each user entity performs them. The service auditor does not test them, because they operate at the user entities, outside the examination. A user auditor who relies on the report must consider whether its client performs them.\n\nSo the opinion on the service organization rests on a condition. The objectives are achieved if the customers' controls also operate.\n\nThe usual trap is responsibility. If a customer skips a CUEC and something goes wrong, the gap is the customer's, and it is not a deviation in the service organization's report.",
+          "text": "Some of the protection was always going to be the customer's job. A provider can lock its systems, but it cannot know that one of a customer's employees resigned yesterday. Only the customer knows that, so the system is designed on the assumption that the customer will act.\n\nTwo parts of the definition do the work:\n\n- **Assumed by management when it designed the system.** A CUEC is not an excuse added after something goes wrong. It is part of the design from the start.\n- **Necessary to achieve the objectives.** Good advice does not qualify. If the objective would be achieved without the customer's action, it is not a CUEC.\n\nTypical examples are managing the customer's own user accounts, telling the provider promptly when an authorized person leaves, reviewing and reconciling output reports, and keeping devices secure.\n\n**Who does what.** Management identifies the CUECs and lists them in the description. Each user entity performs them. The service auditor does not test them, because they operate at the user entities, outside the examination. A user auditor who relies on the report must consider whether its client performs them.\n\nSo the opinion on the service organization rests on a condition. The objectives are achieved if the customers' controls also operate.\n\nA trap to watch for is responsibility. If a customer skips a CUEC and something goes wrong, the gap is the customer's, and it is not a deviation in the service organization's report.",
           "followups": [
             "How do CUECs differ from CSOCs?",
             "What if a needed CUEC is missing from the description?",
@@ -1678,7 +1678,7 @@
         "isc-planning-and-performing-soc-engagements.cuec-definition.card-plain": 1,
         "isc-planning-and-performing-soc-engagements.cuec-definition.card-example": 2,
         "isc-planning-and-performing-soc-engagements.cuec-definition.card-matters": 2,
-        "isc-planning-and-performing-soc-engagements.cuec-definition.card-detail": 1
+        "isc-planning-and-performing-soc-engagements.cuec-definition.card-detail": 2
       }
     },
     {
@@ -1878,9 +1878,9 @@
       "hash": "6d028b6e0f65",
       "answers": [
         {
-          "id": "isc-planning-and-performing-soc-engagements.superseded-control.card-detail.v1",
+          "id": "isc-planning-and-performing-soc-engagements.superseded-control.card-detail.v2",
           "preset": "card-detail",
-          "text": "The opinion in a Type 2 report says that controls operated effectively **throughout the period**. From January through July, the old control was the one protecting customers. If nobody tests it, the auditor has an opinion about 12 months and evidence for only five.\n\n**When the old control must be tested.** The condition is that it matters to the objectives. If other controls that ran all year achieve the same objective, or the old control addressed something outside the objectives, there may be no need. Otherwise, both are tested.\n\n**How the work is divided.** The auditor treats them as two controls, each with its own period:\n\n- Old control: January 1 to July 31.\n- New control: August 1 to December 31.\n\nIt also looks at the changeover. If the old one stopped on July 20 and the new one started on August 1, nothing was protecting customers in between.\n\n**What the description says.** It should tell readers about the change, since the system in March was not the system in October.\n\nTwo wrong answers appear on the exam. One is that only the current control matters, because it is the one customers will rely on from now on. The report is about the past period, not the future. The other is that last year's tests can cover the old control. Evidence from prior years does not reduce the testing needed for this period, even when it is combined with current evidence.",
+          "text": "The opinion in a Type 2 report says that controls operated effectively **throughout the period**. From January through July, the old control was the one protecting customers. If nobody tests it, the auditor has an opinion about 12 months and evidence for only five.\n\n**When the old control must be tested.** The condition is that it matters to the objectives. If other controls that ran all year achieve the same objective, or the old control addressed something outside the objectives, there may be no need. Otherwise, both are tested.\n\n**How the work is divided.** The auditor treats them as two controls, each with its own period:\n\n- Old control: January 1 to July 31.\n- New control: August 1 to December 31.\n\nIt also looks at the changeover. If the old one stopped on July 20 and the new one started on August 1, nothing was protecting customers in between.\n\n**What the description says.** It should tell readers about the change, since the system in March was not the system in October.\n\nOn the exam, watch for two wrong answers. One is that only the current control matters, because it is the one customers will rely on from now on. The report is about the past period, not the future. The other is that last year's tests can cover the old control. Evidence from prior years does not reduce the testing needed for this period, even when it is combined with current evidence.",
           "followups": [
             "What if records of the old control no longer exist?",
             "How would deviations in the old control be reported?",
@@ -1918,7 +1918,7 @@
         "isc-planning-and-performing-soc-engagements.superseded-control.card-plain": 1,
         "isc-planning-and-performing-soc-engagements.superseded-control.card-example": 2,
         "isc-planning-and-performing-soc-engagements.superseded-control.card-matters": 2,
-        "isc-planning-and-performing-soc-engagements.superseded-control.card-detail": 1
+        "isc-planning-and-performing-soc-engagements.superseded-control.card-detail": 2
       }
     },
     {
@@ -1926,9 +1926,9 @@
       "hash": "8b2951b11417",
       "answers": [
         {
-          "id": "isc-planning-and-performing-soc-engagements.written-representations-required.card-detail.v1",
+          "id": "isc-planning-and-performing-soc-engagements.written-representations-required.card-detail.v2",
           "preset": "card-detail",
-          "text": "During the work, managers answer hundreds of questions. At the end, the service auditor asks them to put the important answers in writing, usually in one letter. Typical representations are that management:\n\n- Reaffirms its assertion about the description and the controls.\n- Accepts responsibility for the description, the assertion, and the choice of criteria.\n- Has provided all relevant information and access.\n- Has disclosed known deviations, design deficiencies, fraud, noncompliance, and, in a SOC 2®, system incidents.\n- Has disclosed events after the period that could significantly affect its assertion.\n\n**Why the report date.** The last item explains it. The auditor is responsible for asking about events up to the date of its report. A letter signed two weeks earlier would leave two weeks in which management could learn something and say nothing. The date is not the end of the period, which is the usual wrong answer.\n\n**Why the subservice organization.** Under the inclusive method, its controls are examined and its management has made an assertion, so it provides the same representations. Under the carve-out method, its controls are out of scope, and nothing is needed from it.\n\n**What the letter cannot do.** It supports other evidence and does not replace it. \"Management represented that the reviews were done\" is not a test of the reviews.\n\nDo not mix up the letter and the assertion. The assertion is the claim that the engagement examines. The letter is part of the evidence, and one of its lines confirms that the claim still stands.",
+          "text": "During the work, managers answer hundreds of questions. At the end, the service auditor asks them to put the important answers in writing, usually in one letter. Typical representations are that management:\n\n- Reaffirms its assertion about the description and the controls.\n- Accepts responsibility for the description, the assertion, and the choice of criteria.\n- Has provided all relevant information and access.\n- Has disclosed known deviations, design deficiencies, fraud, noncompliance, and, in a SOC 2®, system incidents.\n- Has disclosed events after the period that could significantly affect its assertion.\n\n**Why the report date.** The last item explains it. The auditor is responsible for asking about events up to the date of its report. A letter signed two weeks earlier would leave two weeks in which management could learn something and say nothing. The date is not the end of the period, which is a wrong answer to watch for.\n\n**Why the subservice organization.** Under the inclusive method, its controls are examined and its management has made an assertion, so it provides the same representations. Under the carve-out method, its controls are out of scope, and nothing is needed from it.\n\n**What the letter cannot do.** It supports other evidence and does not replace it. \"Management represented that the reviews were done\" is not a test of the reviews.\n\nDo not mix up the letter and the assertion. The assertion is the claim that the engagement examines. The letter is part of the evidence, and one of its lines confirms that the claim still stands.",
           "followups": [
             "What happens if management refuses to sign?",
             "Are representations needed for a Type 1 report?",
@@ -1966,7 +1966,7 @@
         "isc-planning-and-performing-soc-engagements.written-representations-required.card-plain": 1,
         "isc-planning-and-performing-soc-engagements.written-representations-required.card-example": 2,
         "isc-planning-and-performing-soc-engagements.written-representations-required.card-matters": 2,
-        "isc-planning-and-performing-soc-engagements.written-representations-required.card-detail": 1
+        "isc-planning-and-performing-soc-engagements.written-representations-required.card-detail": 2
       }
     },
     {

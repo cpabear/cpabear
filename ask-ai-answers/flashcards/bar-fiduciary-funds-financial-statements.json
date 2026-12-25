@@ -102,9 +102,9 @@
       "hash": "c511d8456f8d",
       "answers": [
         {
-          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-detail.v1",
+          "id": "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-detail.v2",
           "preset": "card-detail",
-          "text": "The deciding fact is the trust. School taxes go in a custodial fund because no qualifying trust holds them. The other two activities are in trusts, so their beneficiaries decide which trust fund they use.\n\n1. **Taxes collected for schools.** The county bills and collects, then passes the money on. It controls the cash for a while, but the districts levied the taxes, and the county does not decide how they are spent. The activity is fiduciary, and with no trust, the custodial fund is the only one left.\n2. **Unclaimed property in trust.** Forgotten bank balances and uncashed checks still belong to the people who lost track of them. The state holds the property until they come forward. The beneficiaries are private individuals, not employees or pool members, so the trust falls into the category for all other trusts: private-purpose.\n3. **External portion of an investment pool.** When a county treasurer invests cash for school districts along with the county's own, only the districts' share is fiduciary. \"External portion\" is the clue that points to an investment trust fund.\n\nA good order for the exam is: first check that the activity is fiduciary at all, then ask whether a qualifying trust exists, then ask who benefits.\n\nThe usual trap is to choose the fund by the beneficiary alone. School districts appear in both the first and third activities, yet the funds differ, because one has a trust and the other does not.",
+          "text": "The deciding fact is the trust. School taxes go in a custodial fund because no qualifying trust holds them. The other two activities are in trusts, so their beneficiaries decide which trust fund they use.\n\n1. **Taxes collected for schools.** The county bills and collects, then passes the money on. It controls the cash for a while, but the districts levied the taxes, and the county does not decide how they are spent. The activity is fiduciary, and with no trust, the custodial fund is the only one left.\n2. **Unclaimed property in trust.** Forgotten bank balances and uncashed checks still belong to the people who lost track of them. The state holds the property until they come forward. The beneficiaries are private individuals, not employees or pool members, so the trust falls into the category for all other trusts: private-purpose.\n3. **External portion of an investment pool.** When a county treasurer invests cash for school districts along with the county's own, only the districts' share is fiduciary. \"External portion\" is the clue that points to an investment trust fund.\n\nA good order for the exam is: first check that the activity is fiduciary at all, then ask whether a qualifying trust exists, then ask who benefits.\n\nA trap to watch for is to choose the fund by the beneficiary alone. School districts appear in both the first and third activities, yet the funds differ, because one has a trust and the other does not.",
           "followups": [
             "Where is the county's own share of the pool reported?",
             "What other activities use a custodial fund?",
@@ -142,7 +142,7 @@
         "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-plain": 2,
         "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-example": 2,
         "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-matters": 3,
-        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-detail": 1
+        "bar-fiduciary-funds-financial-statements.choosing-fiduciary-fund.card-detail": 2
       }
     },
     {
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-matters.v2",
+          "id": "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-matters.v3",
           "preset": "card-matters",
-          "text": "A government that holds other people's money has to be able to show where it went. A balance alone cannot do that, which is why a second statement is required.\n\nThe old agency funds had this gap. They reported assets and matching liabilities, with no statement of what had come in and gone out. Since GASB 84, custodial funds report additions and deductions like the trust funds.\n\nSuppose Bear County's custodial fund starts Year 2 with $1,000,000 and ends it with $1,000,000. During the year it took in $60,000,000 of taxes for school districts and paid out $60,000,000, but $700,000 of the payments went to the wrong district.\n\n- **With a balance only,** nothing looks unusual. The fund held $1,000,000 at both dates.\n- **With both statements,** the $60,000,000 of collections and payments is on the page and is audited. Each district has reported totals to compare with its own records, and questions follow.\n\nThe district that was underpaid is the one hurt. It planned its year around taxes that its residents really paid. The flows matter more than the balance in a fund like this, because almost all of the money passes through before year-end.",
+          "text": "A government that holds other people's money has to be able to show where it went. A balance alone cannot do that, which is why a second statement is required.\n\nThe old agency funds had this gap. They reported assets and matching liabilities, with no statement of what had come in and gone out. Since GASB 84, custodial funds report additions and deductions like the trust funds.\n\nSuppose Bear County's custodial fund starts Year 2 with $1,000,000 and ends it with $1,000,000. During the year it took in $60,000,000 of taxes for school districts and paid out $60,000,000, but $700,000 of the payments went to the wrong district.\n\n- **With a balance only,** nothing looks unusual. The fund held $1,000,000 at both dates.\n- **With both statements,** the $60,000,000 of collections and payments is on the page and is audited. The auditors compare payments with what each district was owed, and the mistake can come out.\n\nThe district that was underpaid is the one hurt. It planned its year around taxes that its residents really paid. The flows matter more than the balance in a fund like this, because almost all of the money passes through before year-end.",
           "followups": [
             "When may a custodial fund report each total as one line?",
             "What does net position restricted for pensions mean?",
@@ -189,7 +189,7 @@
       "versions": {
         "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-plain": 1,
         "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-example": 2,
-        "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-matters": 2,
+        "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-matters": 3,
         "bar-fiduciary-funds-financial-statements.fiduciary-fund-statements.card-detail": 1
       }
     },
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-steps.v2",
+          "id": "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the additions.** These are everything that increased what the trust holds for retirees: $2,200,000 of contributions + $1,300,000 of investment income = $3,500,000.\n2. **Add up the deductions.** These are everything that left the trust: $1,800,000 of benefits + $100,000 of refunds + $200,000 of administrative costs = $2,100,000.\n3. **Find the net increase.** This is the last line of the year's activity: $3,500,000 - $2,100,000 = $1,400,000.\n4. **Add the beginning balance.** Net position carries forward from year to year: $20,000,000 + $1,400,000 = **$21,400,000**.\n5. **Check it.** The trust's assets less its liabilities at year-end must also be $21,400,000. If they are not, an account has been left out or put in the wrong statement.\n\nThe most common mistake is to miss the refunds, because they look like a correction to contributions rather than a cost. Leaving them out gives deductions of $2,000,000 and an ending balance of $21,500,000, which is $100,000 too high. The refunds are listed separately because the money really left the trust.",
+          "text": "1. **Add up the additions.** These are everything that increased what the trust holds for retirees: $2,200,000 of contributions + $1,300,000 of investment income = $3,500,000.\n2. **Add up the deductions.** These are everything that left the trust: $1,800,000 of benefits + $100,000 of refunds + $200,000 of administrative costs = $2,100,000.\n3. **Find the net increase.** This is the last line of the year's activity: $3,500,000 - $2,100,000 = $1,400,000.\n4. **Add the beginning balance.** Net position carries forward from year to year: $20,000,000 + $1,400,000 = **$21,400,000**.\n5. **Check it.** The trust's assets less its liabilities at year-end must also be $21,400,000. If they are not, an account has been left out or put in the wrong statement.\n\nAn easy mistake is to miss the refunds, because they look like a correction to contributions rather than a cost. Leaving them out gives deductions of $2,000,000 and an ending balance of $21,500,000, which is $100,000 too high. The refunds are listed separately because the money really left the trust.",
           "followups": [
             "What if $150,000 of benefits were owed but unpaid?",
             "What if the investments had lost $1,300,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-plain": 1,
-        "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-steps": 2,
+        "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-steps": 3,
         "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-matters": 2,
         "bar-fiduciary-funds-financial-statements.pension-trust-net-position.card-detail": 1
       }

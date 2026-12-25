@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.four-classes.card-matters.v3",
+          "id": "bar-nonexchange-revenue-transactions.four-classes.card-matters.v4",
           "preset": "card-matters",
-          "text": "The class decides the year in which money counts, so a mistake in sorting becomes a mistake in the budget.\n\nSuppose Koala City wins a $500,000 federal grant that repays the costs of a job training program as they are incurred. Its accountant treats it like property tax, as money \"for this year\", and reports $500,000 of revenue. By year-end, the city has incurred only $120,000 of eligible costs.\n\n- Revenue is overstated by $380,000, and so is net position.\n- The council sees a surplus and gives $300,000 to street lighting.\n- The program is delayed. The federal agency asks for the part of its advance that was never earned.\n\nNow local taxpayers have to replace money that was supposed to help them. Nothing was stolen, and nobody intended to mislead. A voluntary grant was handled with a rule made for a different class.\n\nThe harm can run the other way too. A city that treats property tax like a reimbursement grant, and waits until the money is spent, reports too little in the year of the levy. It may raise the tax rate to cover a gap that does not exist.",
+          "text": "The class decides the year in which money counts, so a mistake in sorting becomes a mistake in the budget.\n\nSuppose Koala City wins a $500,000 federal grant for a job training program. The money comes in advance, but the city earns it only as it incurs eligible costs. Its accountant treats it like property tax, as money \"for this year\", and reports $500,000 of revenue. By year-end, the city has incurred only $120,000 of eligible costs.\n\n- Revenue is overstated by $380,000, and so is net position.\n- The council sees a surplus and gives $300,000 to street lighting.\n- The program is delayed. The federal agency asks for the part of its advance that was never earned.\n\nNow local taxpayers have to replace money that was supposed to help them. Nothing was stolen, and nobody intended to mislead. A voluntary grant was handled with a rule made for a different class.\n\nThe harm can run the other way too. A city that treats property tax like a reimbursement grant, and waits until the money is spent, reports too little in the year of the levy. It may raise the tax rate to cover a gap that does not exist.",
           "followups": [
             "How should Koala have recorded the grant?",
             "What does modified accrual add to these rules?",
@@ -45,7 +45,7 @@
       "versions": {
         "bar-nonexchange-revenue-transactions.four-classes.card-plain": 2,
         "bar-nonexchange-revenue-transactions.four-classes.card-example": 3,
-        "bar-nonexchange-revenue-transactions.four-classes.card-matters": 3,
+        "bar-nonexchange-revenue-transactions.four-classes.card-matters": 4,
         "bar-nonexchange-revenue-transactions.four-classes.card-detail": 1
       }
     },
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.early-grant-cash.card-example.v2",
+          "id": "bar-nonexchange-revenue-transactions.early-grant-cash.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly County's year ends June 30. In June of Year 1, it receives two checks from the state.\n\n1. **$200,000 that may be used only in Year 2,** with no other conditions. Only time is missing:\n\n```journal\nDr. Cash[a] 200,000\nCr. Deferred Inflows of Resources[di] 200,000\n```\n\n2. **$150,000 as an advance** on a grant that pays only for costs incurred. The county has incurred none:\n\n```journal\nDr. Cash[a] 150,000\nCr. Unearned Revenue (Grant Advance)[l] 150,000\n```\n\nOn July 1, the first amount becomes revenue with no further effort. The second waits for the county to spend money on the program.\n\n**Change one fact.** The first check also requires the county to be reimbursed only for costs. Now two things are missing, time and costs. The $200,000 is a **liability** as well, and July 1 alone does not turn it into revenue. The county must also incur the costs in Year 2.",
+          "text": "Grizzly County's year ends June 30. In June of Year 1, it receives two checks from the state.\n\n1. **$200,000 that may be used only in Year 2,** with no other conditions. Only time is missing:\n\n```journal\nDr. Cash[a] 200,000\nCr. Deferred Inflows of Resources[di] 200,000\n```\n\n2. **$150,000 as an advance** on a grant that pays only for costs incurred. The county has incurred none:\n\n```journal\nDr. Cash[a] 150,000\nCr. Unearned Revenue (Grant Advance)[l] 150,000\n```\n\nOn July 1, the first amount becomes revenue with no further effort. The second waits for the county to spend money on the program.\n\n**Change one fact.** The first grant also pays only for costs incurred. Now two things are missing, time and costs. The $200,000 is a **liability** as well, and July 1 alone does not turn it into revenue. The county must also incur the costs in Year 2.",
           "followups": [
             "What if $60,000 of eligible costs came in July?",
             "What does the state record for each check?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.early-grant-cash.card-plain": 1,
-        "bar-nonexchange-revenue-transactions.early-grant-cash.card-example": 2,
+        "bar-nonexchange-revenue-transactions.early-grant-cash.card-example": 3,
         "bar-nonexchange-revenue-transactions.early-grant-cash.card-matters": 2,
         "bar-nonexchange-revenue-transactions.early-grant-cash.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "e8c0856fd767",
       "answers": [
         {
-          "id": "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-detail.v1",
+          "id": "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both sets of statements record the same $80,000 receivable. They differ on the credit, because the General Fund asks one more question before it reports revenue.\n\n**First question, for both: was it earned this year?** Yes. The tax comes from December sales, and a derived tax belongs to the period of the sale.\n\n**Second question, for the fund only: is it available?** Money is available if it is collected during the year, or soon enough afterward to pay the year's bills. This city uses 60 days, and April is later than that. So the fund records a **deferred inflow of resources**, called unavailable revenue, and leaves the $80,000 out of revenue and out of fund balance.\n\n**What happens in April.** The fund receives the cash, clears the receivable, and moves the deferred inflow to revenue of the **new** year. The government-wide statements only exchange a receivable for cash.\n\n**Why not a liability?** The city does not owe the money to anybody. The sales have taken place, and nothing has to be returned. A liability would be right if the cash had come **before** the sales.\n\n**Whose limit is it?** Each government chooses and discloses its own availability period. The 60-day ceiling is a rule for property tax. For other revenues, a government may use a longer period, so read the period given in the question.\n\nWrong choices usually keep the receivable off the fund's balance sheet, or give the government-wide statements a deferred inflow too.",
+          "text": "Both sets of statements record the same $80,000 receivable. They differ on the credit, because the General Fund asks one more question before it reports revenue.\n\n**First question, for both: was it earned this year?** Yes. The tax comes from December sales, and a derived tax belongs to the period of the sale.\n\n**Second question, for the fund only: is it available?** Money is available if it is collected during the year, or soon enough afterward to pay the year's bills. This city uses 60 days, and April is later than that. So the fund records a **deferred inflow of resources**, called unavailable revenue, and leaves the $80,000 out of revenue and out of fund balance.\n\n**What happens in April.** The fund receives the cash, clears the receivable, and moves the deferred inflow to revenue of the **new** year. The government-wide statements only exchange a receivable for cash.\n\n**Why not a liability?** The city does not owe the money to anybody. The sales have taken place, and nothing has to be returned. A liability would be right if the cash had come **before** the sales.\n\n**Whose limit is it?** Each government chooses and discloses its own availability period. The 60-day ceiling is a rule for property tax. For other revenues, a government may use a longer period, so read the period given in the question.\n\nWrong choices may keep the receivable off the fund's balance sheet, or give the government-wide statements a deferred inflow too.",
           "followups": [
             "What entry does the General Fund make in April?",
             "What if the tax were due on February 15?",
@@ -334,7 +334,7 @@
         "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-plain": 1,
         "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-example": 2,
         "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-matters": 2,
-        "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-detail": 1
+        "bar-nonexchange-revenue-transactions.sales-tax-not-available.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "0ca76621842e",
       "answers": [
         {
-          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-detail.v1",
+          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The government-wide figure, $3,880,000, is the tax this year produced. The General Fund's figure, $3,750,000, is the part of it that came in time to be used. They differ by the $130,000 collected late.\n\n**Start from the levy, not from cash.** The city billed $4,000,000 for this year. Experience says that 3% will never be paid. That part is taken out of revenue at once, through an allowance, on both bases. It does not become an expense.\n\n**Government-wide,** the timing of collection does not matter. The taxes were levied for this year, so the whole net levy is this year's revenue.\n\n**In the General Fund,** the tax must also be available. For property tax, the window generally may not run past 60 days after year-end. Money collected within it counts for this year. Money collected later is a deferred inflow, and becomes revenue in the year it is collected.\n\n**The four amounts sort themselves:**\n\n| Amount | Government-wide | General Fund |\n|---|---|---|\n| Collected this year | Revenue | Revenue |\n| Within 60 days | Revenue | Revenue |\n| After 60 days | Revenue | Deferred inflow |\n| Uncollectible | Allowance | Allowance |\n\nOnly one row differs, so the two answers always differ by that row.\n\nEach usual wrong choice misses one row. Counting only this year's cash gives $3,500,000. Forgetting the allowance gives $4,000,000 or, for the fund, $3,870,000.",
+          "text": "The government-wide figure, $3,880,000, is the tax this year produced. The General Fund's figure, $3,750,000, is the part of it that came in time to be used. They differ by the $130,000 collected late.\n\n**Start from the levy, not from cash.** The city billed $4,000,000 for this year. Experience says that 3% will never be paid. That part is taken out of revenue at once, through an allowance, on both bases. It does not become an expense.\n\n**Government-wide,** the timing of collection does not matter. The taxes were levied for this year, so the whole net levy is this year's revenue.\n\n**In the General Fund,** the tax must also be available. For property tax, the window generally may not run past 60 days after year-end. Money collected within it counts for this year. Money collected later is a deferred inflow, and becomes revenue in the year it is collected.\n\n**The four amounts sort themselves:**\n\n| Amount | Government-wide | General Fund |\n|---|---|---|\n| Collected this year | Revenue | Revenue |\n| Within 60 days | Revenue | Revenue |\n| After 60 days | Revenue | Deferred inflow |\n| Uncollectible | Allowance | Allowance |\n\nOnly one row differs, so the two answers always differ by that row.\n\nEach wrong choice to watch for misses one row. Counting only this year's cash gives $3,500,000. Forgetting the allowance gives $4,000,000 or, for the fund, $3,870,000.",
           "followups": [
             "What happens to the $130,000 next year?",
             "What if some taxes were collected for next year?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-steps.v2",
+          "id": "bar-nonexchange-revenue-transactions.property-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Estimate what will never be collected.** 3% × $4,000,000 = $120,000.\n2. **Government-wide revenue is the net levy.** $4,000,000 - $120,000 = **$3,880,000**.\n3. **For the General Fund, take out what comes after 60 days.** $3,880,000 - $130,000 = **$3,750,000**. The $130,000 is a deferred inflow (unavailable revenue).\n4. **Check it from the cash side.** $3,500,000 + $250,000 = $3,750,000.\n5. **Check that every dollar has a place.** $3,750,000 + $130,000 + $120,000 = $4,000,000, the full levy.\n\nThe most common mistake is to stop at the cash collected during the year, $3,500,000. The $250,000 that arrived within 60 days is still this year's revenue in the fund. The next is to give both statements the same answer. If a question has money arriving after the availability period, the two figures cannot be equal.",
+          "text": "1. **Estimate what will never be collected.** 3% × $4,000,000 = $120,000.\n2. **Government-wide revenue is the net levy.** $4,000,000 - $120,000 = **$3,880,000**.\n3. **For the General Fund, take out what comes after 60 days.** $3,880,000 - $130,000 = **$3,750,000**. The $130,000 is a deferred inflow (unavailable revenue).\n4. **Check it from the cash side.** $3,500,000 + $250,000 = $3,750,000.\n5. **Check that every dollar has a place.** $3,750,000 + $130,000 + $120,000 = $4,000,000, the full levy.\n\nAn easy mistake is to stop at the cash collected during the year, $3,500,000. The $250,000 that arrived within 60 days is still this year's revenue in the fund. The next is to give both statements the same answer. If part of this year's levy arrives after the availability period, the two figures for that levy cannot be equal.",
           "followups": [
             "What are the General Fund's entries at year-end?",
             "What if the $130,000 had arrived on day 45?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.property-tax-computation.card-plain": 1,
-        "bar-nonexchange-revenue-transactions.property-tax-computation.card-steps": 2,
+        "bar-nonexchange-revenue-transactions.property-tax-computation.card-steps": 3,
         "bar-nonexchange-revenue-transactions.property-tax-computation.card-matters": 2,
-        "bar-nonexchange-revenue-transactions.property-tax-computation.card-detail": 1
+        "bar-nonexchange-revenue-transactions.property-tax-computation.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.lien-date-entry.card-steps.v2",
+          "id": "bar-nonexchange-revenue-transactions.lien-date-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record the claim.** The lien gives the city a right to the whole levy, so debit the receivable for $2,000,000.\n2. **Estimate what will not be collected.** 2% × $2,000,000 = $40,000. Credit the allowance.\n3. **Find the credit for the rest.** $2,000,000 - $40,000 = $1,960,000. The levy is for Year 2, so this is a deferred inflow and not revenue.\n\n```journal\nDr. Property Taxes Receivable[a] 2,000,000\nCr. Allowance for Uncollectible Taxes[ca] 40,000\nCr. Deferred Inflows of Resources[di] 1,960,000\n```\n\n4. **Check it.** The credits are $40,000 + $1,960,000 = $2,000,000, and Year 1 revenue is $0.\n\nThe usual mistake is to credit $1,960,000 to revenue on November 1 because the claim is enforceable. For a fine, that would be right. For property tax, it puts Year 2's money in Year 1. Another is to defer the full $2,000,000 and forget the allowance.",
+          "text": "1. **Record the claim.** The lien gives the city a right to the whole levy, so debit the receivable for $2,000,000.\n2. **Estimate what will not be collected.** 2% × $2,000,000 = $40,000. Credit the allowance.\n3. **Find the credit for the rest.** $2,000,000 - $40,000 = $1,960,000. The levy is for Year 2, so this is a deferred inflow and not revenue.\n\n```journal\nDr. Property Taxes Receivable[a] 2,000,000\nCr. Allowance for Uncollectible Taxes[ca] 40,000\nCr. Deferred Inflows of Resources[di] 1,960,000\n```\n\n4. **Check it.** The credits are $40,000 + $1,960,000 = $2,000,000, and Year 1 revenue is $0.\n\nAn easy mistake is to credit $1,960,000 to revenue on November 1 because the claim is enforceable. For a fine, that would be right. For property tax, it puts Year 2's money in Year 1. Another is to defer the full $2,000,000 and forget the allowance.",
           "followups": [
             "What if $300,000 is collected in December?",
             "What if the lien date were January 1, Year 2?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.lien-date-entry.card-plain": 1,
-        "bar-nonexchange-revenue-transactions.lien-date-entry.card-steps": 2,
+        "bar-nonexchange-revenue-transactions.lien-date-entry.card-steps": 3,
         "bar-nonexchange-revenue-transactions.lien-date-entry.card-matters": 2,
         "bar-nonexchange-revenue-transactions.lien-date-entry.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps.v2",
+          "id": "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the revenue.** It equals this year's eligible costs, $450,000. Credit grant revenue.\n2. **Use up the advance.** Last year's $200,000 was a liability. It has now been earned, so debit unearned revenue.\n3. **Bill the rest.** $450,000 - $200,000 = $250,000. Debit a receivable from the grantor.\n\n```journal\nDr. Unearned Revenue (Grant Advance)[l] 200,000\nDr. Intergovernmental Receivable[a] 250,000\nCr. Grant Revenue[r] 450,000\n```\n\n4. **Check it.** The debits are $200,000 + $250,000 = $450,000.\n\nThe usual mistake is to report only $250,000, on the thought that the $200,000 \"was last year's\". The **cash** was last year's. None of it was revenue then, because no costs had been incurred. Report $250,000, and the $200,000 never becomes revenue in any year. The opposite mistake adds the advance to the costs, for $650,000, which is more than the government spent.",
+          "text": "1. **Find the revenue.** It equals this year's eligible costs, $450,000. Credit grant revenue.\n2. **Use up the advance.** Last year's $200,000 was a liability. It has now been earned, so debit unearned revenue.\n3. **Bill the rest.** $450,000 - $200,000 = $250,000. Debit a receivable from the grantor.\n\n```journal\nDr. Unearned Revenue (Grant Advance)[l] 200,000\nDr. Intergovernmental Receivable[a] 250,000\nCr. Grant Revenue[r] 450,000\n```\n\n4. **Check it.** The debits are $200,000 + $250,000 = $450,000.\n\nAn easy mistake is to report only $250,000, on the thought that the $200,000 \"was last year's\". The **cash** was last year's. None of it was revenue then, because no costs had been incurred. Report $250,000, and the $200,000 never becomes revenue in any year. The opposite mistake adds the advance to the costs, for $650,000, which is more than the government spent.",
           "followups": [
             "What was last year's entry for the advance?",
             "What entry is made when the $250,000 arrives?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-plain": 1,
-        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps": 2,
+        "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-steps": 3,
         "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-matters": 3,
         "bar-nonexchange-revenue-transactions.reimbursement-grant-entry.card-detail": 1
       }

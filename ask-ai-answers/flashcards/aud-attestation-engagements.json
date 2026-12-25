@@ -342,9 +342,9 @@
       "hash": "8838a5173830",
       "answers": [
         {
-          "id": "aud-attestation-engagements.attestation-review-report.card-detail.v1",
+          "id": "aud-attestation-engagements.attestation-review-report.card-detail.v2",
           "preset": "card-detail",
-          "text": "An examination report tells the reader about the subject: in our opinion, this is right. A review report tells the reader about the practitioner's knowledge: we did not become aware of anything that needs a material change. The second is weaker, and the two wording differences make sure that the reader knows it.\n\n1. **The scope statement** comes before the conclusion. It says that a review is substantially less in scope than an examination, whose purpose is to express an opinion, and that no opinion is expressed here.\n2. **The negative-form conclusion** says what did not come to the practitioner's attention. It never says that the subject matter \"is fairly stated\" or \"complies\".\n\n**What the reports share.** Each has a title with the word \"independent\", identifies the subject matter, criteria, and responsible party, describes each side's responsibilities, says that AICPA attestation standards were followed, states that the practitioner is independent, and has a signature, city and state, and date. So wrong answers about \"the difference\" often name something that both contain, such as the statement on independence.\n\n**Negative form does not mean bad news.** \"We are not aware of any material modifications\" is the clean result of a review. If the practitioner does find a material misstatement that is not corrected, the conclusion is modified to say so.\n\nThe same pair of phrases appears in a review of financial statements, with \"audit\" in place of \"examination\".",
+          "text": "An examination report tells the reader about the subject: in our opinion, this is right. A review report tells the reader about the practitioner's knowledge: we did not become aware of anything that needs a material change. The second is weaker, and the two wording differences make sure that the reader knows it.\n\n1. **The scope statement** comes before the conclusion. It says that a review is substantially less in scope than an examination, whose purpose is to express an opinion, and that no opinion is expressed here.\n2. **The negative-form conclusion** says what did not come to the practitioner's attention. It never says that the subject matter \"is fairly stated\" or \"complies\".\n\n**What the reports share.** Each has a title with the word \"independent\", identifies the subject matter, criteria, and responsible party, describes each side's responsibilities, says that AICPA attestation standards were followed, states that the practitioner is required to be independent, and has a signature, city and state, and date. So wrong answers about \"the difference\" often name something that both contain, such as the statement on independence.\n\n**Negative form does not mean bad news.** \"We are not aware of any material modifications\" is the clean result of a review. If the practitioner does find a material misstatement that is not corrected, the conclusion is modified to say so.\n\nThe same pair of phrases appears in a review of financial statements, with \"audit\" in place of \"examination\".",
           "followups": [
             "Which subject matters can never have a review report?",
             "When must a review report restrict its use?",
@@ -382,7 +382,7 @@
         "aud-attestation-engagements.attestation-review-report.card-plain": 1,
         "aud-attestation-engagements.attestation-review-report.card-example": 2,
         "aud-attestation-engagements.attestation-review-report.card-matters": 2,
-        "aud-attestation-engagements.attestation-review-report.card-detail": 1
+        "aud-attestation-engagements.attestation-review-report.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "1b5efeec63b8",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-independence.card-detail.v1",
+          "id": "aud-attestation-engagements.aup-independence.card-detail.v2",
           "preset": "card-detail",
-          "text": "Independence means having no stake in the answer, so the question is whose answer it is. The findings are about Koala's records. A CPA with an interest in Koala might be tempted to soften them. A CPA with an interest in the bank has no such reason, because the bank only wants to know the facts.\n\nThat is why the modified rule looks at the **responsible party** and leaves out the engaging party when the two are different.\n\n**Three points that get mixed up:**\n\n- **Independence is still required.** An agreed-upon procedures engagement gives no assurance, and people conclude that independence does not matter, as in a compilation. In every attestation engagement, it does.\n- **Being hired by someone does not decide the matter.** Koala is not the client and pays nothing. The CPA must still be independent of Koala.\n- **If Koala were also the engaging party,** the answer would be the same name in both roles: independent of Koala.\n\n**Other services.** The modified rule is for agreed-upon procedures. An examination or a review under the attestation standards does not get this modification.\n\nThe report also says that the practitioner is required to be independent and to meet other ethical requirements, so the reader knows it.\n\nOn the exam, find the party whose records or performance are being tested. That is the responsible party, whoever signs the engagement letter.",
+          "text": "Independence means having no stake in the answer, so the question is whose answer it is. The findings are about Koala's records. A CPA with an interest in Koala might be tempted to soften them. A CPA with an interest in the bank has no such reason, because the bank only wants to know the facts.\n\nThat is why the modified rule looks at the **responsible party** and leaves out the engaging party when the two are different.\n\n**Three points that get mixed up:**\n\n- **Independence is still required.** An agreed-upon procedures engagement gives no assurance, and people conclude that independence does not matter, as in a compilation. In every attestation engagement, it does.\n- **Being hired by someone does not decide the matter.** Koala is not the client and pays nothing. The CPA must still be independent of Koala.\n- **If Koala were also the engaging party,** the answer would be the same name in both roles: independent of Koala.\n\n**Other services.** An examination or a review under the attestation standards also requires independence of the responsible party and not of a separate engaging party. Agreed-upon procedures go further: fewer people at the firm have to be independent.\n\nThe report also says that the practitioner is required to be independent and to meet other ethical requirements, so the reader knows it.\n\nOn the exam, find the party whose records or performance are being tested. That is the responsible party, whoever signs the engagement letter.",
           "followups": [
             "Who must acknowledge that the procedures are appropriate?",
             "Does Koala have to provide a written assertion?",
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-attestation-engagements.aup-independence.card-matters.v2",
+          "id": "aud-attestation-engagements.aup-independence.card-matters.v3",
           "preset": "card-matters",
-          "text": "A firm that looks at the wrong party can miss the only conflict that matters, or turn down work for no reason.\n\n**Missing the conflict.** A bank engages a CPA firm to compare Polar Inc.'s customer balances with invoices. The firm checks its ties to its client, the bank, finds none, and starts. Nobody asks about Polar. A partner's spouse owns 15% of it.\n\nThe report lists two differences out of 60 and says nothing of the shares. The bank lends $5,000,000. When Polar fails, the bank's lawyers find the connection. Every finding may have been accurate, but nobody will believe it now. The report is worthless as evidence, and the firm faces a claim and an ethics complaint.\n\n**Turning down good work.** Another firm refuses the same kind of job because a partner has shares in the bank. The bank has to find and brief a new firm, which costs time, and the borrower waits. The shares gave the partner no reason to shade the findings about the borrower.\n\nOne question asked first avoids both: whose records are these?",
+          "text": "A firm that looks at the wrong party can miss the only conflict that matters, or turn down work for no reason.\n\n**Missing the conflict.** A bank engages a CPA firm to compare Polar Inc.'s customer balances with invoices. The firm checks its ties to its client, the bank, finds none, and starts. Nobody asks about Polar. The engagement partner's spouse owns 15% of it.\n\nThe report lists two differences out of 60 and says nothing of the shares. The bank lends $5,000,000. When Polar fails, the bank's lawyers find the connection. Every finding may have been accurate, but nobody will believe it now. The report is worthless as evidence, and the firm faces a claim and an ethics complaint.\n\n**Turning down good work.** Another firm refuses the same kind of job because a partner has shares in the bank. The bank has to find and brief a new firm, which costs time, and the borrower waits. The shares gave the partner no reason to shade the findings about the borrower.\n\nOne question asked first avoids both: whose records are these?",
           "followups": [
             "How does an AUP report describe who is responsible?",
             "Why must findings be stated as facts?",
@@ -525,8 +525,8 @@
       "versions": {
         "aud-attestation-engagements.aup-independence.card-plain": 2,
         "aud-attestation-engagements.aup-independence.card-example": 2,
-        "aud-attestation-engagements.aup-independence.card-matters": 2,
-        "aud-attestation-engagements.aup-independence.card-detail": 1
+        "aud-attestation-engagements.aup-independence.card-matters": 3,
+        "aud-attestation-engagements.aup-independence.card-detail": 2
       }
     },
     {
@@ -582,9 +582,9 @@
       "hash": "3f25d5de7a12",
       "answers": [
         {
-          "id": "aud-attestation-engagements.aup-report-statements.card-detail.v1",
+          "id": "aud-attestation-engagements.aup-report-statements.card-detail.v2",
           "preset": "card-detail",
-          "text": "A list of findings is easy to overread, so each statement closes off a different misunderstanding.\n\n1. **Purpose.** The engaging party chose the procedures for its own reason, and acknowledged that they fit it. Another reader may have a different question. So the report says that it may not suit any other purpose, and that users are responsible for deciding whether the procedures meet their needs.\n2. **No assurance.** The practitioner was not engaged to examine or review the subject and did not. No opinion and no conclusion follows, even if every item agreed.\n3. **What more work might show.** If the practitioner had performed additional procedures, other matters might have come to light. Silence about something does not mean that it was looked at and found to be fine.\n\nThe practitioner does stand behind something: that the procedures were performed as described and that the findings are accurate. That is all.\n\n**Other parts of the report** include a title with \"independent\", the engaging and responsible parties, the subject matter, each procedure with its findings, a statement that AICPA attestation standards were followed, and one on independence and ethics.\n\n**Where an exam question may go wrong on purpose.** It offers a statement of limited assurance, such as \"nothing came to our attention\". That belongs to a review. It also offers \"the procedures are sufficient\". The practitioner makes no such claim.",
+          "text": "A list of findings is easy to overread, so each statement closes off a different misunderstanding.\n\n1. **Purpose.** The engaging party chose the procedures for its own reason, and acknowledged that they fit it. Another reader may have a different question. So the report says that it may not suit any other purpose, and that users are responsible for deciding whether the procedures meet their needs.\n2. **No assurance.** The practitioner was not engaged to examine or review the subject and did not. No opinion and no conclusion follows, even if every item agreed.\n3. **What more work might show.** If the practitioner had performed additional procedures, other matters might have come to light. Silence about something does not mean that it was looked at and found to be fine.\n\nThe practitioner does stand behind something: that the procedures were performed as described and that the findings are accurate. That is all.\n\n**Other parts of the report** include a title with \"independent\", the engaging and responsible parties, the subject matter, each procedure with its findings, a statement that AICPA attestation standards were followed, and one on independence and ethics.\n\n**Wrong choices to watch for on the exam.** One is a statement of limited assurance, such as \"nothing came to our attention\". That belongs to a review. Another is \"the procedures are sufficient\". The practitioner makes no such claim.",
           "followups": [
             "Is an AUP report always restricted in use?",
             "How are small differences treated in the findings?",
@@ -622,7 +622,7 @@
         "aud-attestation-engagements.aup-report-statements.card-plain": 2,
         "aud-attestation-engagements.aup-report-statements.card-example": 2,
         "aud-attestation-engagements.aup-report-statements.card-matters": 2,
-        "aud-attestation-engagements.aup-report-statements.card-detail": 1
+        "aud-attestation-engagements.aup-report-statements.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "4269503d8408",
       "answers": [
         {
-          "id": "aud-attestation-engagements.forecast-vs-projection.card-detail.v1",
+          "id": "aud-attestation-engagements.forecast-vs-projection.card-detail.v2",
           "preset": "card-detail",
-          "text": "The difference is belief. A forecast says what management thinks will happen. A projection says what would happen *if* something happened that management does not necessarily expect.\n\n**Forecast.** Every key assumption reflects conditions that management expects and actions it expects to take. Assumptions are still estimates: sales growth of 4%, a price increase of 2%. An assumption does not become hypothetical because it is uncertain. The future always is.\n\n**Projection.** At least one assumption is hypothetical: \"what if we build a second plant?\" Management may hope for it, or fear it, but does not say that it expects it. The other assumptions should be what management would expect if the hypothetical event happened.\n\n**What follows from the label:**\n\n- **Use.** A forecast is for general use. A projection is for the responsible party and those negotiating directly with it.\n- **What an examination covers.** For a forecast, whether the assumptions provide a reasonable basis. For a projection, whether they do, *given* the hypothetical assumptions. The practitioner does not say that the hypothetical event is likely.\n\n**What is the same.** Both are prospective financial statements. Both can be examined, compiled, or covered by agreed-upon procedures. Neither can be reviewed.\n\nA frequent trap calls any statement about the future a forecast. Look for \"if\", \"assuming that\", or a plan that nobody has approved. Those words mark a projection, however sure the numbers sound.",
+          "text": "The difference is belief. A forecast says what management thinks will happen. A projection says what would happen *if* something happened that management does not necessarily expect.\n\n**Forecast.** Every key assumption reflects conditions that management expects and actions it expects to take. Assumptions are still estimates: sales growth of 4%, a price increase of 2%. An assumption does not become hypothetical because it is uncertain. The future always is.\n\n**Projection.** At least one assumption is hypothetical: \"what if we build a second plant?\" Management may hope for it, or fear it, but does not say that it expects it. The other assumptions should be what management would expect if the hypothetical event happened.\n\n**What follows from the label:**\n\n- **Use.** A forecast is for general use. A projection is for the responsible party and those negotiating directly with it.\n- **What an examination covers.** For a forecast, whether the assumptions provide a reasonable basis. For a projection, whether they do, *given* the hypothetical assumptions. The practitioner does not say that the hypothetical event is likely.\n\n**What is the same.** Both are prospective financial statements. Both can be examined, compiled, or covered by agreed-upon procedures. Neither can be reviewed.\n\nOne trap calls any statement about the future a forecast. Look for \"if\", \"assuming that\", or a plan that nobody has approved. Those words mark a projection, however sure the numbers sound.",
           "followups": [
             "Who may receive a projection?",
             "What must a compiled projection include?",
@@ -718,7 +718,7 @@
         "aud-attestation-engagements.forecast-vs-projection.card-plain": 2,
         "aud-attestation-engagements.forecast-vs-projection.card-example": 2,
         "aud-attestation-engagements.forecast-vs-projection.card-matters": 3,
-        "aud-attestation-engagements.forecast-vs-projection.card-detail": 1
+        "aud-attestation-engagements.forecast-vs-projection.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "d082fd86f530",
       "answers": [
         {
-          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-detail.v1",
+          "id": "aud-attestation-engagements.pro-forma-assurance-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "Pro forma figures are made from the historical ones, so they cannot be more reliable than what they are made from.\n\n**The basic limit.** Audited history allows an examination or a review. Reviewed history allows only a review. History that was neither audited nor reviewed allows neither.\n\n**In a business combination,** each significant part contributes. The buyer's audited half is well supported. The target's half was only reviewed, so an undetected error there would pass straight into the combined figures. The strong half does not make up for the weak one, and there is no averaging. The **lowest** level among the significant parts sets the limit.\n\n**Which parts count.** Only significant ones. If the target is too small to matter to the combined figures, its reviewed statements do not hold the engagement down.\n\n**Lower is always allowed.** The limit is a ceiling. With two audited companies, the practitioner may still do a review if that is what the client wants.\n\n**What does not raise the ceiling.** Doing more work on the pro forma adjustments. The practitioner is testing the assumptions and the arithmetic, not the target's history. What would help is an audit of the target's historical statements.\n\nThe usual wrong choice is \"examination, because the acquirer was audited\". Another says that no attestation service is possible. Reviewed statements are enough for a review.",
+          "text": "Pro forma figures are made from the historical ones, so they cannot be more reliable than what they are made from.\n\n**The basic limit.** Audited history allows an examination or a review. Reviewed history allows only a review. History that was neither audited nor reviewed allows neither.\n\n**In a business combination,** each significant part contributes. The buyer's audited half is well supported. The target's half was only reviewed, so an undetected error there would pass straight into the combined figures. The strong half does not make up for the weak one, and there is no averaging. The **lowest** level among the significant parts sets the limit.\n\n**Which parts count.** Only significant ones. If the target is too small to matter to the combined figures, its reviewed statements do not hold the engagement down.\n\n**Lower is always allowed.** The limit is a ceiling. With two audited companies, the practitioner may still do a review if that is what the client wants.\n\n**What does not raise the ceiling.** Doing more work on the pro forma adjustments. The practitioner is testing the assumptions and the arithmetic, not the target's history. What would help is an audit of the target's historical statements.\n\nA wrong choice to watch for is \"examination, because the acquirer was audited\". Another says that no attestation service is possible. Reviewed statements are enough for a review.",
           "followups": [
             "What does a review of pro forma information conclude on?",
             "Can an accountant compile pro forma information?",
@@ -862,7 +862,7 @@
         "aud-attestation-engagements.pro-forma-assurance-limit.card-plain": 1,
         "aud-attestation-engagements.pro-forma-assurance-limit.card-example": 2,
         "aud-attestation-engagements.pro-forma-assurance-limit.card-matters": 2,
-        "aud-attestation-engagements.pro-forma-assurance-limit.card-detail": 1
+        "aud-attestation-engagements.pro-forma-assurance-limit.card-detail": 2
       }
     }
   ]

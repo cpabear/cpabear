@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.agi-first.card-matters.v3",
+          "id": "reg-how-to-review-form-1040.agi-first.card-matters.v4",
           "preset": "card-matters",
-          "text": "Congress ties many deductions to income so that they help people whose costs are large compared with what they earn. The result for a reviewer is that one correction at the top can change half a dozen lines below.\n\nAt high incomes, the second effect can be large. Take a couple whose 2026 draft shows AGI of $505,000. They paid $45,000 of state and local taxes, and the draft deducts the full 2026 cap of $40,400. The reviewer approves that deduction in the morning. In the afternoon, a missing Schedule K-1 adds $50,000 of income.\n\n- Above $505,000, the cap falls by 30 cents for each extra dollar.\n- $50,000 × 30% = $15,000, so the cap is now $25,400.\n- Taxable income should rise by $50,000 + $15,000 = $65,000. If nobody goes back to the morning's work, it rises by only $50,000.\n\nThe return would carry a $15,000 error with a tick mark beside it. The couple would hear about it later, with interest, from the IRS.\n\nThe deduction was reviewed correctly and still came out wrong. Only the order was at fault. Reviewing from the top down means that each number is checked once, when it can no longer change.",
+          "text": "Congress ties many deductions to income so that they help people whose costs are large compared with what they earn. The result for a reviewer is that one correction at the top can change half a dozen lines below.\n\nAt high incomes, the second effect can be large. Take a couple whose 2026 draft shows AGI of $505,000. They paid $20,000 of mortgage interest and $45,000 of state and local taxes, and the draft deducts the full 2026 cap of $40,400 for the taxes. The reviewer approves that deduction in the morning. In the afternoon, a missing Schedule K-1 adds $50,000 of income.\n\n- Above $505,000, the cap falls by 30 cents for each extra dollar.\n- $50,000 × 30% = $15,000, so the cap is now $25,400.\n- Taxable income should rise by $50,000 + $15,000 = $65,000. If nobody goes back to the morning's work, it rises by only $50,000.\n\nThe return would carry a $15,000 error with a tick mark beside it. The couple would hear about it later, with interest, from the IRS.\n\nThe deduction was reviewed correctly and still came out wrong. Only the order was at fault. Reviewing from the top down means that each number is checked once, when it can no longer change.",
           "followups": [
             "How low can the cap on state taxes go?",
             "Do tips and overtime deductions depend on income too?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-how-to-review-form-1040.agi-first.card-plain": 1,
         "reg-how-to-review-form-1040.agi-first.card-example": 2,
-        "reg-how-to-review-form-1040.agi-first.card-matters": 3,
+        "reg-how-to-review-form-1040.agi-first.card-matters": 4,
         "reg-how-to-review-form-1040.agi-first.card-detail": 1
       }
     },
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nominee-interest.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.nominee-interest.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Enter the form as printed.** Schedule B shows $2,000 of interest from the bank.\n2. **Subtract the sibling's share** on a separate line labeled \"Nominee Distribution\": $2,000 - $1,200 = **$800**.\n3. **Carry $800** to the taxable interest line of Form 1040.\n4. **Issue a Form 1099** to the sibling for $1,200. The sibling reports it as interest.\n\n**Check it across both people.** $800 + $1,200 = $2,000. All of the interest is taxed, and each dollar is taxed once.\n\nThe usual mistake is to enter $800 on Schedule B and stop. The tax is right, so it seems harmless. But the IRS sees $2,000 on its copy and $800 on the return, and the $1,200 difference looks like unreported income. The other mistake is to leave the $2,000 alone. That avoids the question from the IRS and makes the client pay tax on $1,200 that is not theirs.",
+          "text": "1. **Enter the form as printed.** Schedule B shows $2,000 of interest from the bank.\n2. **Subtract the sibling's share** on a separate line labeled \"Nominee Distribution\": $2,000 - $1,200 = **$800**.\n3. **Carry $800** to the taxable interest line of Form 1040.\n4. **Issue a Form 1099** to the sibling for $1,200. The sibling reports it as interest.\n\n**Check it across both people.** $800 + $1,200 = $2,000. All of the interest is taxed, and each dollar is taxed once.\n\nAn easy mistake is to enter $800 on Schedule B and stop. The tax is right, so it seems harmless. But the IRS sees $2,000 on its copy and $800 on the return, and the $1,200 difference looks like unreported income. Another mistake is to leave the $2,000 alone. That avoids the question from the IRS and makes the client pay tax on $1,200 that is not theirs.",
           "followups": [
             "What if the sibling had put in all of the money?",
             "What if the joint owner were the client's spouse?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.nominee-interest.card-plain": 1,
-        "reg-how-to-review-form-1040.nominee-interest.card-steps": 2,
+        "reg-how-to-review-form-1040.nominee-interest.card-steps": 3,
         "reg-how-to-review-form-1040.nominee-interest.card-matters": 2,
         "reg-how-to-review-form-1040.nominee-interest.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.rollover-withholding.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.rollover-withholding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Withholding:** 20% × $50,000 = $10,000.\n2. **Check received:** $50,000 - $10,000 = $40,000.\n3. **Deposited in the IRA in time:** $40,000.\n4. **Taxable amount:** $50,000 - $40,000 = **$10,000**.\n5. **Additional tax, if under 59½ with no exception:** 10% × $10,000 = $1,000.\n6. **Credit for tax already paid:** the $10,000 withheld goes with the other payments on the return.\n\nThe same number, $10,000, plays two parts. In step 4 it is income. In step 6 it is a payment. Neither cancels the other.\n\nThe usual mistake is to answer **$0**, because \"the whole check went into the IRA.\" The comparison has to start with the gross distribution, which is box 1 of Form 1099-R. Another mistake is to subtract the withholding from the distribution and treat only $40,000 as paid out. Tax withheld from a distribution is still part of the distribution, just as tax withheld from a paycheck is still part of wages.",
+          "text": "1. **Withholding:** 20% × $50,000 = $10,000.\n2. **Check received:** $50,000 - $10,000 = $40,000.\n3. **Deposited in the IRA in time:** $40,000.\n4. **Taxable amount:** $50,000 - $40,000 = **$10,000**.\n5. **Additional tax, if under 59½ with no exception:** 10% × $10,000 = $1,000.\n6. **Credit for tax already paid:** the $10,000 withheld goes with the other payments on the return.\n\nThe same number, $10,000, plays two parts. In step 4 it is income. In step 6 it is a payment. Neither cancels the other.\n\nAn easy mistake is to answer **$0**, because \"the whole check went into the IRA.\" The comparison has to start with the gross distribution, which is box 1 of Form 1099-R. Another mistake is to subtract the withholding from the distribution and treat only $40,000 as paid out. Tax withheld from a distribution is still part of the distribution, just as tax withheld from a paycheck is still part of wages.",
           "followups": [
             "What if the employee had deposited $45,000?",
             "What would the form show for a direct rollover?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.rollover-withholding.card-plain": 1,
-        "reg-how-to-review-form-1040.rollover-withholding.card-steps": 2,
+        "reg-how-to-review-form-1040.rollover-withholding.card-steps": 3,
         "reg-how-to-review-form-1040.rollover-withholding.card-matters": 2,
         "reg-how-to-review-form-1040.rollover-withholding.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "db07c9dd7e35",
       "answers": [
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-detail.v1",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-detail.v2",
           "preset": "card-detail",
-          "text": "Only the $8,000 that reached the owner is taxable, and the $4,000 gift gives no deduction. A qualified charitable distribution (QCD) goes from the IRA straight to a charity and is left out of income. The exclusion *is* the tax benefit, so deducting the gift too would count it twice.\n\n**The conditions, all of which must be met:**\n\n- **Age.** The owner is 70½ or older on the day of the transfer.\n- **Source.** The money comes from an IRA. A 401(k) or other employer plan does not qualify.\n- **Route.** The custodian pays the charity directly. If the owner gets the money first and passes it on, it is an ordinary taxable distribution.\n- **Recipient.** A public charity. Donor-advised funds, supporting organizations, and most private foundations do not qualify.\n- **Amount.** Up to $100,000 a year, indexed for inflation since 2024.\n\n**It counts toward the required minimum distribution (RMD).** The owner had to take out $12,000. The charity's $4,000 and the owner's $8,000 meet that together.\n\n**On the return,** the gross distribution is $12,000, the taxable amount is $8,000, and \"QCD\" is written beside it. Form 1099-R often shows all $12,000 as taxable, because the form does not separate the gift.\n\nOn the exam, check the route and the source before doing any arithmetic. \"The owner wrote a check to the charity\" turns the whole $12,000 into income.",
+          "text": "Only the $8,000 that reached the owner is taxable, and the $4,000 gift gives no deduction. A qualified charitable distribution (QCD) goes from the IRA straight to a charity and is left out of income. The exclusion *is* the tax benefit, so deducting the gift too would count it twice.\n\n**The conditions, all of which must be met:**\n\n- **Age.** The owner is 70½ or older on the day of the transfer.\n- **Source.** The money comes from an IRA. A 401(k) or other employer plan does not qualify.\n- **Route.** The custodian pays the charity directly. If the owner gets the money first and passes it on, it is an ordinary taxable distribution.\n- **Recipient.** A public charity. Donor-advised funds, supporting organizations, and most private foundations do not qualify.\n- **Amount.** Up to $100,000 a year, indexed for inflation since 2024.\n\n**It counts toward the required minimum distribution (RMD).** The owner had to take out $12,000. The charity's $4,000 and the owner's $8,000 meet that together.\n\n**On the return,** the gross distribution is $12,000, the taxable amount is $8,000, and the box marked \"QCD\" is checked. Form 1099-R often shows all $12,000 as taxable, because the payer does not have to mark the gift.\n\nOn the exam, check the route and the source before doing any arithmetic. \"The owner wrote a check to the charity\" turns the whole $12,000 into income.",
           "followups": [
             "Why is an exclusion usually better than a deduction?",
             "Can a QCD be larger than the required distribution?",
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the gross distribution:** $12,000, from box 1 of Form 1099-R.\n2. **Test the $4,000.** The owner is 80, the money came from an IRA, it went directly to the charity, and the charity is public. It qualifies.\n3. **Subtract it:** $12,000 - $4,000 = **$8,000 taxable**.\n4. **Check the required distribution:** $4,000 + $8,000 = $12,000. It is met.\n5. **Deduct nothing** on Schedule A for the gift: **$0**.\n\nOn Form 1040, the $12,000 goes on the line for the gross IRA distribution and the $8,000 on the taxable line, with \"QCD\" beside it.\n\nThe usual mistake is to report $12,000 as taxable because box 2a of the form says so. That taxes the gift. The opposite mistake is to report $8,000 *and* deduct $4,000, which would bring the taxable income from this IRA down to $4,000, as if the owner had given twice.",
+          "text": "1. **Start with the gross distribution:** $12,000, from box 1 of Form 1099-R.\n2. **Test the $4,000.** The owner is 80, the money came from an IRA, it went directly to the charity, and the charity is public. It qualifies.\n3. **Subtract it:** $12,000 - $4,000 = **$8,000 taxable**.\n4. **Check the required distribution:** $4,000 + $8,000 = $12,000. It is met.\n5. **Deduct nothing** on Schedule A for the gift: **$0**.\n\nOn Form 1040, the $12,000 goes on the line for the gross IRA distribution and the $8,000 on the taxable line, with the \"QCD\" box checked.\n\nAn easy mistake is to report $12,000 as taxable because box 2a of the form says so. That taxes the gift. The opposite mistake is to report $8,000 *and* deduct $4,000, which would bring the taxable income from this IRA down to $4,000, as if the owner had given twice.",
           "followups": [
             "What if the owner had been 69?",
             "What if the charity had received the full $12,000?",
@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters.v3",
+          "id": "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters.v4",
           "preset": "card-matters",
-          "text": "Many retirees have to take money out of an IRA that they do not need, and many of them give to charity. The rule lets the two meet without passing through the tax return.\n\nSuppose Morgan, 76, gives $5,000 a year to a food bank and takes the standard deduction.\n\n- **Paid from the bank account:** the IRA distribution is fully taxable, and most of the gift brings no deduction, because Morgan does not itemize.\n- **Paid by the IRA custodian:** $5,000 never enters income. At 22%, that is $1,100 less tax. AGI is lower too, so less of Morgan's Social Security may be taxed.\n\nThe gift is the same, the food bank gets the same amount, and only the route differs.\n\nThe benefit is lost in two ways. Morgan may take the full distribution in January and send a check in December. By then, the money has passed through Morgan's hands and nothing can make it a QCD. Or Morgan does it properly, but the preparer sees one number on Form 1099-R, copies it, and taxes the $5,000. The form gives no hint that part of it went to charity.\n\nOne question protects against both: \"Did your IRA send anything straight to a charity, or would you like it to next year?\"",
+          "text": "Many retirees have to take money out of an IRA that they do not need, and many of them give to charity. The rule lets the two meet without passing through the tax return.\n\nSuppose Morgan, 76, gives $5,000 a year to a food bank and takes the standard deduction.\n\n- **Paid from the bank account:** the IRA distribution is fully taxable, and most of the gift brings no deduction, because Morgan does not itemize.\n- **Paid by the IRA custodian:** $5,000 never enters income. At 22%, that is $1,100 less tax. AGI is lower too, so less of Morgan's Social Security may be taxed.\n\nThe gift is the same, the food bank gets the same amount, and only the route differs.\n\nThe benefit is lost in two ways. Morgan may take the full distribution in January and send a check in December. By then, the money has passed through Morgan's hands and nothing can make it a QCD. Or Morgan does it properly, but the preparer sees one number on Form 1099-R, copies it, and taxes the $5,000. The form often gives no hint that part of it went to charity.\n\nOne question protects against both: \"Did your IRA send anything straight to a charity, or would you like it to next year?\"",
           "followups": [
             "How does AGI affect the tax on Social Security?",
             "Would an itemizer also prefer a QCD?",
@@ -236,9 +236,9 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.qualified-charitable-distribution.card-plain": 1,
-        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps": 2,
-        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters": 3,
-        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-detail": 1
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-steps": 3,
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-matters": 4,
+        "reg-how-to-review-form-1040.qualified-charitable-distribution.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.simplified-method-pension.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Tax-free part of each payment:** $31,200 ÷ 260 = $120.\n2. **Payments in a full year:** 12.\n3. **Tax-free for the year:** $120 × 12 = $1,440.\n4. **Received for the year:** $1,500 × 12 = $18,000.\n5. **Taxable:** $18,000 - $1,440 = **$16,560**.\n\n**Check it by the month.** Each payment is $1,500 - $120 = $1,380 taxable, and $1,380 × 12 = $16,560.\n\nThe most common mistake is to copy the gross amount and report **$18,000**. It happens when the payer leaves box 2a blank, and it taxes $1,440 of the retiree's own money again. The other mistake is to recover the contributions first. Under that idea, the first year would show no taxable income at all, since $18,000 is less than $31,200. The law gives the money back evenly over 260 payments and does not let it come out first. Dividing by 12, or by the years of service, has no basis in the rule.",
+          "text": "1. **Tax-free part of each payment:** $31,200 ÷ 260 = $120.\n2. **Payments in a full year:** 12.\n3. **Tax-free for the year:** $120 × 12 = $1,440.\n4. **Received for the year:** $1,500 × 12 = $18,000.\n5. **Taxable:** $18,000 - $1,440 = **$16,560**.\n\n**Check it by the month.** Each payment is $1,500 - $120 = $1,380 taxable, and $1,380 × 12 = $16,560.\n\nAn easy mistake is to copy the gross amount and report **$18,000**. It happens when the payer leaves box 2a blank, and it taxes $1,440 of the retiree's own money again. Another mistake is to recover the contributions first. Under that idea, the first year would show no taxable income at all, since $18,000 is less than $31,200. The law gives the money back evenly over 260 payments and does not let it come out first. Dividing by 12, or by the years of service, has no basis in the rule.",
           "followups": [
             "What if the pension began in October?",
             "What if the pension rises to $1,600 next year?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.simplified-method-pension.card-plain": 1,
-        "reg-how-to-review-form-1040.simplified-method-pension.card-steps": 2,
+        "reg-how-to-review-form-1040.simplified-method-pension.card-steps": 3,
         "reg-how-to-review-form-1040.simplified-method-pension.card-matters": 2,
         "reg-how-to-review-form-1040.simplified-method-pension.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Rebuild the pool:** $90,000 at year-end + $10,000 withdrawn = $100,000.\n2. **Tax-free share:** $10,000 of basis ÷ $100,000 = 10%.\n3. **Tax-free part of the withdrawal:** 10% × $10,000 = $1,000.\n4. **Taxable part:** $10,000 - $1,000 = **$9,000**.\n5. **Basis carried to next year:** $10,000 - $1,000 = $9,000.\n\nIt is a coincidence that steps 4 and 5 give the same number. One is income this year, and the other is after-tax money still in the account.\n\nThe most common mistake is to let basis out first and report **$0**. Two smaller slips change the ratio. Leaving out the add-back gives $10,000 ÷ $90,000 = 11.1%, and $8,889 taxable. Using only the account that paid is worse. If that account held $20,000 at year-end, the ratio would be $10,000 ÷ $30,000 = 33.3%, and only $6,667 would be taxed.",
+          "text": "1. **Rebuild the pool:** $90,000 at year-end + $10,000 withdrawn = $100,000.\n2. **Tax-free share:** $10,000 of basis ÷ $100,000 = 10%.\n3. **Tax-free part of the withdrawal:** 10% × $10,000 = $1,000.\n4. **Taxable part:** $10,000 - $1,000 = **$9,000**.\n5. **Basis carried to next year:** $10,000 - $1,000 = $9,000.\n\nIt is a coincidence that steps 4 and 5 give the same number. One is income this year, and the other is after-tax money still in the account.\n\nAn easy mistake is to let basis out first and report **$0**. Two smaller slips change the ratio. Leaving out the add-back gives $10,000 ÷ $90,000 = 11.1%, and $8,889 taxable. Using only the account that paid is worse. If that account held $20,000 at year-end, the ratio would be $10,000 ÷ $30,000 = 33.3%, and only $6,667 would be taxed.",
           "followups": [
             "What if the owner also had $50,000 in a SEP IRA?",
             "How is next year's tax-free share figured?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.ira-basis-pro-rata.card-plain": 1,
-        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps": 2,
+        "reg-how-to-review-form-1040.ira-basis-pro-rata.card-steps": 3,
         "reg-how-to-review-form-1040.ira-basis-pro-rata.card-matters": 3,
         "reg-how-to-review-form-1040.ira-basis-pro-rata.card-detail": 1
       }
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters.v3",
+          "id": "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters.v4",
           "preset": "card-matters",
-          "text": "The form puts four or five amounts side by side, and they do not behave alike. Some overlap, some are taxed at special rates, and one is not income. Someone who adds them up gets a number that means nothing.\n\nThe basis reduction does its damage slowly. Suppose Ben has owned shares with a $12,000 basis for ten years. Each year the company paid $600 of nondividend distributions. Ben rightly paid no tax on them, but nobody recorded them.\n\n- True basis: $12,000 - (10 × $600) = $6,000.\n- Ben sells for $15,000 and reports a gain of $15,000 - $12,000 = $3,000.\n- The right gain is $15,000 - $6,000 = $9,000. At 15%, Ben has underpaid by $900.\n\nEach year's return was correct. The error was in what the preparer did *not* keep.\n\nThe first two boxes cause trouble at once. If a client has $5,000 of dividends, with $4,000 qualified, and the preparer reports $9,000, the client pays about $600 too much at 15%. A preparer who ignores the split makes a different mistake: all $5,000 is taxed at ordinary rates. At 24% against 15%, that costs $360. In neither case would the client know to complain.",
+          "text": "The form puts four or five amounts side by side, and they do not behave alike. Some overlap, some are taxed at special rates, and one is not income. Someone who adds them up gets a number that means nothing.\n\nThe basis reduction does its damage slowly. Suppose Ben has owned shares with a $12,000 basis for ten years. Each year the company paid $600 of nondividend distributions. Ben rightly paid no tax on them, but nobody recorded them.\n\n- True basis: $12,000 - (10 × $600) = $6,000.\n- Ben sells for $15,000 and reports a gain of $15,000 - $12,000 = $3,000.\n- The right gain is $15,000 - $6,000 = $9,000. At 15%, Ben has underpaid by $900.\n\nEach year's return was correct. The error was in what the preparer did *not* keep.\n\nThe first two boxes cause trouble at once. If a client has $5,000 of dividends, with $4,000 qualified, and the preparer reports $9,000, the client pays $960 too much at 24%, because the extra $4,000 is taxed as ordinary income. A preparer who ignores the split makes a different mistake: all $5,000 is taxed at ordinary rates. At 24% against 15%, that costs $360. In neither case would the client know to complain.",
           "followups": [
             "Who should keep track of the basis of shares?",
             "Where do exempt-interest dividends go?",
@@ -525,7 +525,7 @@
       "versions": {
         "reg-how-to-review-form-1040.form-1099-div-boxes.card-plain": 1,
         "reg-how-to-review-form-1040.form-1099-div-boxes.card-example": 2,
-        "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters": 3,
+        "reg-how-to-review-form-1040.form-1099-div-boxes.card-matters": 4,
         "reg-how-to-review-form-1040.form-1099-div-boxes.card-detail": 1
       }
     },
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.blank-broker-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Ask how the shares were acquired.** They were inherited.\n2. **Find the basis:** fair market value at the date of death, $8,800.\n3. **Compute the gain:** $9,000 - $8,800 = **$200**.\n4. **Set the holding period:** long-term, because the shares were inherited.\n5. **Report** the sale on Form 8949 with a basis of $8,800. The gain then goes to Schedule D and Form 1040.\n\nThe most common mistake is to read the blank as zero: $9,000 - $0 = **$9,000** of gain, which is 45 times the right amount. A second mistake gets the $200 right and calls it short-term, because two months is less than a year. A third, when the question gives it, is to use the price that the person who died paid. If that were $3,000, the gain would come out at $6,000, taxing growth that the date-of-death value was meant to remove.",
+          "text": "1. **Ask how the shares were acquired.** They were inherited.\n2. **Find the basis:** fair market value at the date of death, $8,800.\n3. **Compute the gain:** $9,000 - $8,800 = **$200**.\n4. **Set the holding period:** long-term, because the shares were inherited.\n5. **Report** the sale on Form 8949 with a basis of $8,800. The gain then goes to Schedule D and Form 1040.\n\nAn easy mistake is to read the blank as zero: $9,000 - $0 = **$9,000** of gain, which is 45 times the right amount. A second mistake gets the $200 right and calls it short-term, because two months is less than a year. A third, when the question gives it, is to use the price that the person who died paid. If that were $3,000, the gain would come out at $6,000, taxing growth that the date-of-death value was meant to remove.",
           "followups": [
             "What if the shares had been a gift from a living parent?",
             "What if they had sold for $8,000?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.blank-broker-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.blank-broker-basis.card-steps": 2,
+        "reg-how-to-review-form-1040.blank-broker-basis.card-steps": 3,
         "reg-how-to-review-form-1040.blank-broker-basis.card-matters": 2,
         "reg-how-to-review-form-1040.blank-broker-basis.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.stock-option-basis.card-steps.v2",
+          "id": "reg-how-to-review-form-1040.stock-option-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Cash paid:** 100 × $30 = $3,000. This is the broker's basis.\n2. **Bargain element, already taxed as wages:** 100 × ($45 - $30) = $1,500.\n3. **Correct basis:** $3,000 + $1,500 = $4,500, which is also 100 × $45.\n4. **Gain:** $4,800 - $4,500 = **$300**.\n5. **On Form 8949:** proceeds of $4,800, the broker's basis of $3,000, code B, and an adjustment of -$1,500. $1,800 - $1,500 = $300.\n\n**Check the whole story.** The employee paid $3,000 and received $4,800, so the total profit is $1,800. It is taxed as $1,500 of wages plus $300 of gain.\n\nThe usual mistake is to report the **$1,800**. Together with the wages, that taxes $3,300 on a profit of $1,800. Another slip is to change the basis to $4,500 without an adjustment, which leaves the return out of step with the $3,000 the IRS was given.",
+          "text": "1. **Cash paid:** 100 × $30 = $3,000. This is the broker's basis.\n2. **Bargain element, already taxed as wages:** 100 × ($45 - $30) = $1,500.\n3. **Correct basis:** $3,000 + $1,500 = $4,500, which is also 100 × $45.\n4. **Gain:** $4,800 - $4,500 = **$300**.\n5. **On Form 8949:** proceeds of $4,800, the broker's basis of $3,000, code B, and an adjustment of -$1,500. $1,800 - $1,500 = $300.\n\n**Check the whole story.** The employee paid $3,000 and received $4,800, so the total profit is $1,800. It is taxed as $1,500 of wages plus $300 of gain.\n\nAn easy mistake is to report the **$1,800**. Together with the wages, that taxes $3,300 on a profit of $1,800. Another slip is to change the basis to $4,500 without an adjustment, which leaves the return out of step with the $3,000 the IRS was given.",
           "followups": [
             "What if the shares had sold for $4,200?",
             "When does the holding period begin?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.stock-option-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.stock-option-basis.card-steps": 2,
+        "reg-how-to-review-form-1040.stock-option-basis.card-steps": 3,
         "reg-how-to-review-form-1040.stock-option-basis.card-matters": 2,
         "reg-how-to-review-form-1040.stock-option-basis.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps.v3",
+          "id": "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Original purchase:** $10,000.\n2. **Add the reinvested dividends:** $10,000 + $4,000 = $14,000. This is the basis.\n3. **Set aside the cash dividends.** The $1,000 bought no shares.\n4. **Compute the gain:** $19,000 - $14,000 = **$5,000**.\n\n**Check it against the cash.** The investor paid in $10,000 and took out $1,000 + $19,000 = $20,000, so the true profit is $10,000. It has been taxed as $5,000 of dividends over the years ($4,000 reinvested and $1,000 in cash) and $5,000 of gain now. The two add up.\n\nThe usual mistake is to use only the first check: $19,000 - $10,000 = **$9,000**. That taxes the $4,000 of reinvested dividends again. The opposite slip adds all $5,000 of dividends to basis and reports $4,000 of gain. That lets $1,000 of profit escape tax.",
+          "text": "1. **Original purchase:** $10,000.\n2. **Add the reinvested dividends:** $10,000 + $4,000 = $14,000. This is the basis.\n3. **Set aside the cash dividends.** The $1,000 bought no shares.\n4. **Compute the gain:** $19,000 - $14,000 = **$5,000**.\n\n**Check it against the cash.** The investor paid in $10,000 and took out $1,000 + $19,000 = $20,000, so the true profit is $10,000. It has been taxed as $5,000 of dividends over the years ($4,000 reinvested and $1,000 in cash) and $5,000 of gain now. The two add up.\n\nAn easy mistake is to use only the first check: $19,000 - $10,000 = **$9,000**. That taxes the $4,000 of reinvested dividends again. The opposite slip adds all $5,000 of dividends to basis and reports $4,000 of gain. That lets $1,000 of profit escape tax.",
           "followups": [
             "Could any of the $5,000 be short-term?",
             "What if the fund had also reinvested capital gain distributions?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.reinvested-dividends-basis.card-plain": 1,
-        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps": 3,
+        "reg-how-to-review-form-1040.reinvested-dividends-basis.card-steps": 4,
         "reg-how-to-review-form-1040.reinvested-dividends-basis.card-matters": 2,
         "reg-how-to-review-form-1040.reinvested-dividends-basis.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example.v2",
+          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example.v3",
           "preset": "card-example",
-          "text": "Alex's draft shows $30,000 of consulting fees as other income. Alex consults all year and has $10,000 of expenses.\n\n1. **Schedule C net profit:** $30,000 - $10,000 = $20,000.\n2. **Self-employment tax:** $20,000 × 92.35% × 15.3% = $2,826.\n3. **Deduction for half of it:** $1,413.\n4. **Effect on AGI:** $20,000 - $1,413 = $18,587 in place of $30,000, a drop of $11,413.\n5. **Income tax saved at 12%:** about $1,370.\n6. **Net effect:** $2,826 - $1,370 = **$1,456 more tax**.\n\n**Change one fact.** Alex had no expenses. Self-employment tax is now $30,000 × 92.35% × 15.3% = $4,239, and half of it is $2,119. AGI drops by only $2,119, which saves $254 at 12%. Alex owes $4,239 - $254 = $3,985 more. The direction is the same, but expenses make a big difference to how much the correction hurts, so the reviewer should ask for them before giving Alex a number.",
+          "text": "Alex's draft shows $30,000 of consulting fees as other income. Alex consults all year and has $10,000 of expenses.\n\n1. **Schedule C net profit:** $30,000 - $10,000 = $20,000.\n2. **Self-employment tax:** $20,000 × 92.35% × 15.3% = $2,826.\n3. **Deduction for half of it:** $1,413.\n4. **Effect on AGI:** $20,000 - $1,413 = $18,587 in place of $30,000, a drop of $11,413.\n5. **Income tax saved at 12%,** before any QBI deduction: about $1,370.\n6. **Net effect:** $2,826 - $1,370 = **$1,456 more tax**.\n\n**Change one fact.** Alex had no expenses. Self-employment tax is now $30,000 × 92.35% × 15.3% = $4,239, and half of it is $2,119. AGI drops by only $2,119, which saves $254 at 12%. Alex owes $4,239 - $254 = $3,985 more. The direction is the same, but expenses make a big difference to how much the correction hurts, so the reviewer should ask for them before giving Alex a number.",
           "followups": [
             "Could Alex also claim a QBI deduction?",
             "What if the $30,000 were from one unusual job?",
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters.v2",
+          "id": "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters.v3",
           "preset": "card-matters",
-          "text": "Employees pay Social Security and Medicare tax through their paychecks, with their employers paying half. A freelancer has no employer, so Schedule SE collects both halves. If fees are reported as \"other income,\" nobody collects either one.\n\nThe gap grows until it is found. Suppose Sam designs websites and receives $50,000 on Forms 1099-NEC. Expenses are $15,000. The draft shows $50,000 of other income.\n\n- **Sam pays too much income tax,** on $15,000 that was spent to earn the fees. At 22%, that is $3,300.\n- **Sam pays no self-employment tax.** On $35,000 of profit, it should be $4,945. The IRS knows from the form that the money was nonemployee pay, and it can bill Sam later, with interest.\n- **Sam's Social Security record shows nothing** for the year. A retirement or disability benefit may be smaller for good, and people rarely discover that until they apply.\n\nThe correction needs explaining. A client who hears \"your AGI went down by more than $17,000\" expects a refund and gets a larger bill. The preparer should say both parts together: income tax falls, because the costs now count, and a second tax appears, which was owed all along and which buys Sam Social Security coverage.",
+          "text": "Employees pay Social Security and Medicare tax through their paychecks, with their employers paying half. A freelancer has no employer, so Schedule SE collects both halves. If fees are reported as \"other income,\" nobody collects either one.\n\nThe gap grows until it is found. Suppose Sam designs websites and receives $50,000 on Forms 1099-NEC. Expenses are $15,000. The draft shows $50,000 of other income.\n\n- **Sam pays too much income tax,** on $15,000 that was spent to earn the fees. At 12%, that is $1,800.\n- **Sam pays no self-employment tax.** On $35,000 of profit, it should be $4,945. The IRS knows from the form that the money was nonemployee pay, and it can bill Sam later, with interest.\n- **Sam's Social Security record shows nothing** for the year. A retirement or disability benefit may be smaller for good, and people rarely discover that until they apply.\n\nThe correction needs explaining. A client who hears \"your AGI went down by more than $17,000\" expects a refund and gets a larger bill. The preparer should say both parts together: income tax falls, because the costs now count, and a second tax appears, which was owed all along and which buys Sam Social Security coverage.",
           "followups": [
             "Which income is not subject to self-employment tax?",
             "Would a hobby be reported on Schedule C?",
@@ -716,8 +716,8 @@
       ],
       "versions": {
         "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-plain": 1,
-        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example": 2,
-        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters": 2,
+        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-example": 3,
+        "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-matters": 3,
         "reg-how-to-review-form-1040.nonemployee-fees-misplaced.card-detail": 1
       }
     },

@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.co-surety-contribution.card-steps.v2",
+          "id": "reg-debtor-creditor-relationships.co-surety-contribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the maximums.** They set the proportions: $90,000 + $60,000 + $30,000 = $180,000.\n2. **Find each fraction.** A is $90,000 ÷ $180,000 = 1/2. B is $60,000 of the total, or 1/3. C is $30,000 of it, or 1/6.\n3. **Apply the fractions to the unpaid debt.** All $90,000 of the loan is unpaid. A bears $45,000, B bears $90,000 ÷ 3 = **$30,000**, and C bears $90,000 ÷ 6 = **$15,000**.\n4. **Find what A recovers.** A paid $90,000 and should bear $45,000, so it recovers the other $45,000: $30,000 from B and $15,000 from C.\n\nThe most common mistake is to split the loan equally, $90,000 ÷ 3 = $30,000 each. That gives the right amount for B by accident, but asks $30,000 of C, twice its share, and leaves A with only $30,000. Another mistake is to ask B and C for their maximums, $60,000 and $30,000, which would leave A bearing nothing.",
+          "text": "1. **Add the maximums.** They set the proportions: $90,000 + $60,000 + $30,000 = $180,000.\n2. **Find each fraction.** A is $90,000 ÷ $180,000 = 1/2. B is $60,000 of the total, or 1/3. C is $30,000 of it, or 1/6.\n3. **Apply the fractions to the unpaid debt.** All $90,000 of the loan is unpaid. A bears $45,000, B bears $90,000 ÷ 3 = **$30,000**, and C bears $90,000 ÷ 6 = **$15,000**.\n4. **Find what A recovers.** A paid $90,000 and should bear $45,000, so it recovers the other $45,000: $30,000 from B and $15,000 from C.\n\nAn easy mistake is to split the loan equally, $90,000 ÷ 3 = $30,000 each. That gives the right amount for B by accident, but asks $30,000 of C, twice its share, and leaves A with only $30,000. Another mistake is to ask B and C for their maximums, $60,000 and $30,000, which would leave A bearing nothing.",
           "followups": [
             "What if the unpaid balance were only $45,000?",
             "What if all three maximums were $90,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-debtor-creditor-relationships.co-surety-contribution.card-plain": 1,
-        "reg-debtor-creditor-relationships.co-surety-contribution.card-steps": 2,
+        "reg-debtor-creditor-relationships.co-surety-contribution.card-steps": 3,
         "reg-debtor-creditor-relationships.co-surety-contribution.card-matters": 2,
         "reg-debtor-creditor-relationships.co-surety-contribution.card-detail": 1
       }
@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-matters.v2",
+          "id": "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-matters.v3",
           "preset": "card-matters",
-          "text": "Without this rule, a dealer could sell its whole stock on Saturday, bank the money, and leave its lender with an empty lot. Few lenders would finance inventory on those terms.\n\nThe rule has a weak spot, though, and it is tracing. Suppose Grizzly Motors owes a bank $300,000, secured by its cars. In its last month, it sells $120,000 of cars. The money goes into the same account that takes in repair fees and pays the rent, the wages, and the utilities. Grizzly then files for bankruptcy with $40,000 in the account.\n\n- **What the bank expected:** a secured claim to $120,000 of sales money.\n- **What it can support:** at most the part of the $40,000 that it can show came from the cars. The rest of its claim is unsecured.\n\nThe bank could have required Grizzly to put sales money into a separate account and checked it each week. Then the $120,000 would be easy to identify.\n\nThe other creditors gain from the limit. The bank gets ahead of them only for value that really came from its collateral, not for every dollar the dealer happens to hold.",
+          "text": "Without this rule, a dealer could sell its whole stock on Saturday, bank the money, and leave its lender with an empty lot. Few lenders would finance inventory on those terms.\n\nThe rule has a weak spot, though, and it is tracing. Suppose Grizzly Motors owes a bank $300,000, secured by its cars. In its last month, it sells $120,000 of cars. The money goes into the same account that takes in repair fees and pays the rent, the wages, and the utilities. Grizzly then files for bankruptcy with $40,000 in the account.\n\n- **What the bank expected:** a secured claim to $120,000 of sales money.\n- **What it can support:** at most the part of the $40,000 that it can show came from the cars. For the rest of the $120,000, it has no collateral.\n\nThe bank could have required Grizzly to put sales money into a separate account and checked it each week. Then the $120,000 would be easy to identify.\n\nThe other creditors gain from the limit. The bank gets ahead of them only for value that really came from its collateral, not for every dollar the dealer happens to hold.",
           "followups": [
             "How does a lender get protection for the account itself?",
             "Do Grizzly's customers risk losing their cars?",
@@ -429,7 +429,7 @@
       "versions": {
         "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-plain": 1,
         "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-example": 2,
-        "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-matters": 2,
+        "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-matters": 3,
         "reg-debtor-creditor-relationships.security-interest-in-proceeds.card-detail": 1
       }
     },
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-steps.v2",
+          "id": "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pay the costs of repossession and sale.** They come off the top: $46,000 - $3,000 = $43,000 is left for the debt.\n2. **Pay the secured loan.** $43,000 - $40,000 = **$3,000** is left after it.\n3. **Look for a junior creditor.** None has sent a signed demand here, so nothing goes to one.\n4. **Give the rest to the debtor.** Panda receives the $3,000 **surplus**.\n\nFor the opposite result, suppose the sale had brought $38,000. After costs, $38,000 - $3,000 = $35,000 goes to the loan, and Panda owes a deficiency of $40,000 - $35,000 = $5,000.\n\nThe most common mistake is to compare the sale price with the loan and skip the costs: $46,000 - $40,000 = $6,000. In the second case, the same mistake gives a deficiency of $2,000 instead of $5,000.",
+          "text": "1. **Pay the costs of repossession and sale.** They come off the top: $46,000 - $3,000 = $43,000 is left for the debt.\n2. **Pay the secured loan.** $43,000 - $40,000 = **$3,000** is left after it.\n3. **Look for a junior creditor.** None has sent a signed demand here, so nothing goes to one.\n4. **Give the rest to the debtor.** Panda receives the $3,000 **surplus**.\n\nFor the opposite result, suppose the sale had brought $38,000. After costs, $38,000 - $3,000 = $35,000 goes to the loan, and Panda owes a deficiency of $40,000 - $35,000 = $5,000.\n\nAn easy mistake is to compare the sale price with the loan and skip the costs: $46,000 - $40,000 = $6,000. In the second case, the same mistake gives a deficiency of $2,000 instead of $5,000.",
           "followups": [
             "What if a junior creditor had demanded $2,000?",
             "What if the creditor kept the property in full satisfaction?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-plain": 1,
-        "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-steps": 2,
+        "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-steps": 3,
         "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-matters": 2,
         "reg-debtor-creditor-relationships.repossession-sale-proceeds.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "f04b8d9635f1",
       "answers": [
         {
-          "id": "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-detail.v1",
+          "id": "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-detail.v2",
           "preset": "card-detail",
-          "text": "Creditors can sometimes force a debtor into bankruptcy, and the law makes that hard on purpose. The headcount keeps one angry creditor from doing it alone when many others are willing to wait.\n\n**Count the creditors first.** With 12 or more, at least three must join the petition. With fewer than 12, one is enough, because finding three could be impossible when there are only a few.\n\n**Then check the claims.** The claims of the creditors who join must total at least the minimum. For cases filed on or after April 1, 2025, it is $21,050 for the group as a whole, not for each creditor. A claim counts only if it is:\n\n- **Unsecured.** If collateral covers part of it, only the part above the collateral's value counts.\n- **Not contingent.** A claim that depends on something that has not happened yet does not count.\n- **Not in genuine dispute.** A bill the debtor honestly contests does not count either.\n\n**Then look at the debtor.** It must generally be failing to pay its debts as they come due. Farmers and nonprofit corporations cannot be forced in.\n\n**Then the chapter.** Only Chapters 7 and 11 are open to creditors. Chapter 13 depends on the debtor paying from future income, so nobody can be forced into it.\n\nThe common trap is to stop after the first test. One creditor out of nine may file, but only if its own unsecured claim reaches the minimum.",
+          "text": "Creditors can sometimes force a debtor into bankruptcy, and the law makes that hard on purpose. The headcount keeps one angry creditor from doing it alone when many others are willing to wait.\n\n**Count the creditors first.** With 12 or more, at least three must join the petition. With fewer than 12, one is enough, because finding three could be impossible when there are only a few.\n\n**Then check the claims.** The claims of the creditors who join must total at least the minimum. For cases filed on or after April 1, 2025, it is $21,050 for the group as a whole, not for each creditor. A claim counts only if it is:\n\n- **Unsecured.** If collateral covers part of it, only the part above the collateral's value counts.\n- **Not contingent.** A claim that depends on something that has not happened yet does not count.\n- **Not in genuine dispute.** A bill the debtor honestly contests does not count either.\n\n**Then look at the debtor.** It must generally be failing to pay its debts as they come due. Farmers and nonprofit corporations cannot be forced in.\n\n**Then the chapter.** Only Chapters 7 and 11 are open to creditors. Chapter 13 depends on the debtor paying from future income, so nobody can be forced into it.\n\nA trap to watch for is to stop after the first test. One creditor out of nine may file, but only if its own unsecured claim reaches the minimum.",
           "followups": [
             "Must a debtor be insolvent to file voluntarily?",
             "What are gap claims in an involuntary case?",
@@ -862,7 +862,7 @@
         "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-plain": 1,
         "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-example": 2,
         "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-matters": 2,
-        "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-detail": 1
+        "reg-debtor-creditor-relationships.involuntary-petition-creditors.card-detail": 2
       }
     },
     {
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-steps.v3",
+          "id": "reg-debtor-creditor-relationships.undersecured-creditor.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the secured part.** It is the smaller of the debt and the collateral's value. The equipment is worth $35,000, less than the $50,000 owed, so the bank receives **$35,000** from it, ahead of all others.\n2. **Find the shortfall.** $50,000 - $35,000 = **$15,000**. No property stands behind this part, so it becomes a general unsecured claim.\n3. **Rank the shortfall.** It waits until every priority class has been paid in full, then shares with the other general creditors.\n4. **Work out what it may bring.** If general creditors receive 10 cents on the dollar, the bank gets $15,000 × 10% = $1,500 more, for a total of $36,500.\n\nThe most common mistake is to treat the whole $50,000 as secured because a security agreement covers it. The bank would then take $15,000 that belongs to other creditors. The opposite mistake is to stop at $35,000 and forget that the shortfall is still a claim.",
+          "text": "1. **Find the secured part.** It is the smaller of the debt and the collateral's value. The equipment is worth $35,000, less than the $50,000 owed, so the bank receives **$35,000** from it, ahead of all others.\n2. **Find the shortfall.** $50,000 - $35,000 = **$15,000**. No property stands behind this part, so it becomes a general unsecured claim.\n3. **Rank the shortfall.** It waits until every priority class has been paid in full, then shares with the other general creditors.\n4. **Work out what it may bring.** If general creditors receive 10 cents on the dollar, the bank gets $15,000 × 10% = $1,500 more, for a total of $36,500.\n\nAn easy mistake is to treat the whole $50,000 as secured because a security agreement covers it. The bank would then take $15,000 that belongs to other creditors. The opposite mistake is to stop at $35,000 and forget that the shortfall is still a claim.",
           "followups": [
             "What if the equipment were worth $60,000?",
             "What if a surety had guaranteed the loan?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "reg-debtor-creditor-relationships.undersecured-creditor.card-plain": 1,
-        "reg-debtor-creditor-relationships.undersecured-creditor.card-steps": 3,
+        "reg-debtor-creditor-relationships.undersecured-creditor.card-steps": 4,
         "reg-debtor-creditor-relationships.undersecured-creditor.card-matters": 2,
         "reg-debtor-creditor-relationships.undersecured-creditor.card-detail": 1
       }
@@ -1134,9 +1134,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-matters.v2",
+          "id": "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-matters.v3",
           "preset": "card-matters",
-          "text": "The order tells every creditor, before it gives credit, how much of a loss to expect if the customer fails.\n\nSuppose Grizzly Inc. supplies a chain of restaurants. The chain is in trouble and owes Grizzly $40,000. It also owes $60,000 of wages and $90,000 of recent taxes. Grizzly's manager reasons that the chain still has $150,000 of unpledged assets, \"more than enough to cover us,\" and ships another $25,000 on credit.\n\nThe chain files under Chapter 7, and the case costs $20,000.\n\n- **Ahead of Grizzly:** $20,000 + $60,000 + $90,000 = $170,000.\n- **Available:** $150,000.\n\nEven the taxes are not paid in full. Grizzly gets nothing on $65,000, including the last $25,000 it chose to ship. Its receivable was overstated for months, because the allowance ignored the line in front of it.\n\nTwo choices would have kept Grizzly out of that line. Cash on delivery would have meant no new debt. A perfected security interest would have given it property of its own to collect from.",
+          "text": "The order tells every creditor, before it gives credit, how much of a loss to expect if the customer fails.\n\nSuppose Grizzly Inc. supplies a chain of restaurants. The chain is in trouble and owes Grizzly $40,000. It also owes $60,000 of wages and $90,000 of recent taxes. Grizzly's manager reasons that the chain still has $150,000 of unpledged assets, \"more than enough to cover us,\" and ships another $25,000 on credit.\n\nTwo months later, the chain files under Chapter 7, and the case costs $20,000.\n\n- **Ahead of Grizzly:** $20,000 + $60,000 + $90,000 = $170,000.\n- **Available:** $150,000.\n\nEven the taxes are not paid in full. Grizzly gets nothing on $65,000, including the last $25,000 it chose to ship. Its receivable was overstated for months, because the allowance ignored the line in front of it.\n\nTwo choices would have kept Grizzly out of that line. Cash on delivery would have meant no new debt. A perfected security interest would have given it property of its own to collect from.",
           "followups": [
             "Can cash on delivery be taken back as a preference?",
             "What does a creditor need for a perfected security interest?",
@@ -1149,7 +1149,7 @@
       "versions": {
         "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-plain": 1,
         "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-example": 2,
-        "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-matters": 2,
+        "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-matters": 3,
         "reg-debtor-creditor-relationships.priority-of-unsecured-claims.card-detail": 1
       }
     },

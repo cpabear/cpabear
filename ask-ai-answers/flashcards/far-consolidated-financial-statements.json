@@ -6,9 +6,9 @@
       "hash": "384331d40dfd",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.ownership-levels.card-detail.v1",
+          "id": "far-consolidated-financial-statements.ownership-levels.card-detail.v2",
           "preset": "card-detail",
-          "text": "The percentages stand for how much say the investor has, and the method follows from that.\n\n**Less than 20%.** The investor usually has little influence. It holds something with a price, so it reports fair value, and changes in value go to net income. Dividends are income. If the investor does have significant influence, such as a seat on the board, it uses the equity method even with a small stake.\n\n**20% to 50%.** Significant influence is presumed. The investor helps to shape the company's results, so it reports its share of the profit, whether or not it is paid out. Dividends reduce the investment account.\n\n**More than 50%.** Control is presumed. The two companies run as one, so all of the subsidiary's assets, liabilities, revenues, and expenses are added in, and the other owners' share is shown separately as the noncontrolling interest.\n\n**The percentages are presumptions, not rules.** Facts can overturn each of them:\n\n- A 25% owner with no real influence does not use the equity method.\n- A 60% owner without control, for example when the company is in bankruptcy, does not consolidate.\n- The primary beneficiary of a variable interest entity consolidates it, even with no majority of votes.\n\nWatch the edges. Exactly 50% is in the middle group, because control needs more than half. The exam also counts votes, so nonvoting preferred stock does not help to reach 50%.",
+          "text": "The percentages stand for how much say the investor has, and the method follows from that.\n\n**Less than 20%.** The investor usually has little influence. It holds something with a price, so it reports fair value, and changes in value go to net income. Dividends are income. If the investor does have significant influence, such as a seat on the board, it uses the equity method even with a small stake.\n\n**20% to 50%.** Significant influence is presumed. The investor helps to shape the company's results, so it reports its share of the profit, whether or not it is paid out. Dividends reduce the investment account.\n\n**More than 50%.** Control is presumed. The two companies run as one, so all of the subsidiary's assets, liabilities, revenues, and expenses are added in, and the other owners' share is shown separately as the noncontrolling interest.\n\n**The percentages are presumptions, not rules.** Facts can overturn each of them:\n\n- A 25% owner with no real influence does not use the equity method.\n- A 60% owner without control, for example when the company is in bankruptcy, does not consolidate.\n- The primary beneficiary of a variable interest entity consolidates it, even with no majority of votes.\n\nWatch the edges. Exactly 50% is in the middle group, because control needs more than half. The rule also counts votes, so nonvoting preferred stock does not help to reach 50%.",
           "followups": [
             "When does a majority owner not consolidate?",
             "What is the noncontrolling interest?",
@@ -46,7 +46,7 @@
         "far-consolidated-financial-statements.ownership-levels.card-plain": 1,
         "far-consolidated-financial-statements.ownership-levels.card-example": 2,
         "far-consolidated-financial-statements.ownership-levels.card-matters": 2,
-        "far-consolidated-financial-statements.ownership-levels.card-detail": 1
+        "far-consolidated-financial-statements.ownership-levels.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "61969ac44479",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-detail.v1",
+          "id": "far-consolidated-financial-statements.intercompany-elimination-percentage.card-detail.v2",
           "preset": "card-detail",
-          "text": "All of it comes out, because all of it went in. The consolidated statements start by adding 100% of Bear's receivables and 100% of Polar's payables. The $40,000 is in both, and seen as one company the group owes that money to itself.\n\n**Why the 30% does not matter.** The outside shareholders own part of Polar's equity. They do not own part of this debt, and none of them owes or is owed any of the $40,000. Removing 70% would leave a $12,000 receivable that no outsider will ever pay.\n\n**Why income does not change.** The entry removes an asset and a liability of the same size. The same is true of intercompany interest or service fees: one member's revenue and the other's expense fall together.\n\n**What does change income.** Profit on goods or equipment sold within the group and not yet sold or used up. That profit has to be deferred. It is also eliminated at 100%, but if the subsidiary was the seller, the reduction is shared with the noncontrolling interest. So the ownership percentage can affect who bears an elimination, and never how much is eliminated.\n\n**Where the entry is made.** Only in the consolidation worksheet. Bear still has a real claim on Polar in its own books, and next year's worksheet starts again from both sets of books.\n\nThe usual wrong choice is $28,000, 70% of the balance.",
+          "text": "All of it comes out, because all of it went in. The consolidated statements start by adding 100% of Bear's receivables and 100% of Polar's payables. The $40,000 is in both, and seen as one company the group owes that money to itself.\n\n**Why the 30% does not matter.** The outside shareholders own part of Polar's equity. They do not own part of this debt, and none of them owes or is owed any of the $40,000. Removing 70% would leave a $12,000 receivable that no outsider will ever pay.\n\n**Why income does not change.** The entry removes an asset and a liability of the same size. The same is true of intercompany interest or service fees: one member's revenue and the other's expense fall together.\n\n**What does change income.** Profit on goods or equipment sold within the group and not yet sold or used up. That profit has to be deferred. It is also eliminated at 100%, but if the subsidiary was the seller, the reduction is shared with the noncontrolling interest. So the ownership percentage can affect who bears an elimination, and never how much is eliminated.\n\n**Where the entry is made.** Only in the consolidation worksheet. Bear still has a real claim on Polar in its own books, and next year's worksheet starts again from both sets of books.\n\nOne wrong choice is $28,000, 70% of the balance.",
           "followups": [
             "What are the three kinds of consolidation eliminations?",
             "How is an intercompany loan with interest eliminated?",
@@ -190,7 +190,7 @@
         "far-consolidated-financial-statements.intercompany-elimination-percentage.card-plain": 1,
         "far-consolidated-financial-statements.intercompany-elimination-percentage.card-example": 2,
         "far-consolidated-financial-statements.intercompany-elimination-percentage.card-matters": 2,
-        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-detail": 1
+        "far-consolidated-financial-statements.intercompany-elimination-percentage.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-steps.v2",
+          "id": "far-consolidated-financial-statements.subsidiary-dividends.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the dividend by ownership.** Parent: 75% × $40,000 = **$30,000**. Outside owners: 25% × $40,000 = **$10,000**.\n2. **Eliminate the parent's part.** The cash never left the group. Under the cost method, remove $30,000 from dividend income. Under the equity method, it comes out with the investment account.\n3. **Reduce the noncontrolling interest.** The outside owners took $10,000 of their claim in cash, so their balance falls by $10,000.\n4. **Check cash.** The group paid out $10,000 in all. That is the only amount in the consolidated statement of cash flows, under financing.\n5. **Check income.** Nothing from the $40,000 is left in consolidated net income.\n\nThe most common mistake is to leave the parent's $30,000 in income. Net income is then $30,000 too high, because the subsidiary's profit is already there. The other is to reduce the noncontrolling interest by the full $40,000, which takes $30,000 from owners who never received it.",
+          "text": "1. **Split the dividend by ownership.** Parent: 75% × $40,000 = **$30,000**. Outside owners: 25% × $40,000 = **$10,000**.\n2. **Eliminate the parent's part.** The cash never left the group. Under the cost method, remove $30,000 from dividend income. Under the equity method, it comes out with the investment account.\n3. **Reduce the noncontrolling interest.** The outside owners took $10,000 of their claim in cash, so their balance falls by $10,000.\n4. **Check cash.** The group paid out $10,000 in all. That is the only amount in the consolidated statement of cash flows, under financing.\n5. **Check income.** Nothing from the $40,000 is left in consolidated net income.\n\nAn easy mistake is to leave the parent's $30,000 in income. Net income is then $30,000 too high, because the subsidiary's profit is already there. Another is to reduce the noncontrolling interest by the full $40,000, which takes $30,000 from owners who never received it.",
           "followups": [
             "What if the subsidiary had declared but not yet paid it?",
             "What if the parent also paid $50,000 of dividends?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.subsidiary-dividends.card-plain": 1,
-        "far-consolidated-financial-statements.subsidiary-dividends.card-steps": 2,
+        "far-consolidated-financial-statements.subsidiary-dividends.card-steps": 3,
         "far-consolidated-financial-statements.subsidiary-dividends.card-matters": 2,
         "far-consolidated-financial-statements.subsidiary-dividends.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps.v2",
+          "id": "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the sale.** No outside customer was involved, so take the full **$120,000** out of sales and out of cost of goods sold.\n2. **Find the profit on the whole shipment.** $120,000 - $90,000 = $30,000.\n3. **Find the part not yet earned.** 30% of the goods are still on hand: 30% × $30,000 = **$9,000**.\n4. **Remove it.** Debit Cost of goods sold, which lowers income, and credit Inventory, for $9,000.\n5. **Check the inventory.** The subsidiary shows 30% × $120,000 = $36,000. Less $9,000, that is $27,000, which equals 30% of the $90,000 original cost.\n\nThe most common mistake is to defer the whole $30,000. Income would then be $21,000 too low, because the profit on the 70% that customers bought has been earned. The other is to take 30% of the $120,000 price, $36,000, which would remove the goods themselves and not just the profit in them.",
+          "text": "1. **Remove the sale.** No outside customer was involved, so take the full **$120,000** out of sales and out of cost of goods sold.\n2. **Find the profit on the whole shipment.** $120,000 - $90,000 = $30,000.\n3. **Find the part not yet earned.** 30% of the goods are still on hand: 30% × $30,000 = **$9,000**.\n4. **Remove it.** Debit Cost of goods sold, which lowers income, and credit Inventory, for $9,000.\n5. **Check the inventory.** The subsidiary shows 30% × $120,000 = $36,000. Less $9,000, that is $27,000, which equals 30% of the $90,000 original cost.\n\nAn easy mistake is to defer the whole $30,000. Income would then be $21,000 too low, because the profit on the 70% that customers bought has been earned. Another is to take 30% of the $120,000 price, $36,000, which would remove the goods themselves and not just the profit in them.",
           "followups": [
             "What if 50% of the goods were still on hand?",
             "What if the goods had been sold at a loss?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-inventory-entries.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps": 2,
+        "far-consolidated-financial-statements.intercompany-inventory-entries.card-steps": 3,
         "far-consolidated-financial-statements.intercompany-inventory-entries.card-matters": 2,
         "far-consolidated-financial-statements.intercompany-inventory-entries.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps.v2",
+          "id": "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the sales.** $900,000 + $400,000 = $1,300,000.\n2. **Take out the sale inside the group.** No customer made it: $1,300,000 - $50,000 = **$1,250,000**.\n3. **Add the costs.** $600,000 + $250,000 = $850,000.\n4. **Take out the same $50,000.** It is the price the subsidiary paid the parent, not a cost paid to outsiders: $850,000 - $50,000 = **$800,000**.\n5. **Look for unsold goods.** There are none, so no profit has to be deferred.\n6. **Check gross profit.** Before: $1,300,000 - $850,000 = $450,000. After: $1,250,000 - $800,000 = $450,000.\n\nThe most common mistake is to take the $50,000 out of sales alone, which leaves cost of goods sold at $850,000 and cuts gross profit to $400,000. A second is to remove the parent's original cost from cost of goods sold. That cost is real, because the group paid it to an outside supplier.",
+          "text": "1. **Add the sales.** $900,000 + $400,000 = $1,300,000.\n2. **Take out the sale inside the group.** No customer made it: $1,300,000 - $50,000 = **$1,250,000**.\n3. **Add the costs.** $600,000 + $250,000 = $850,000.\n4. **Take out the same $50,000.** It is the price the subsidiary paid the parent, not a cost paid to outsiders: $850,000 - $50,000 = **$800,000**.\n5. **Look for unsold goods.** There are none, so no profit has to be deferred.\n6. **Check gross profit.** Before: $1,300,000 - $850,000 = $450,000. After: $1,250,000 - $800,000 = $450,000.\n\nAn easy mistake is to take the $50,000 out of sales alone, which leaves cost of goods sold at $850,000 and cuts gross profit to $400,000. A second is to remove the parent's original cost from cost of goods sold. That cost is real, because the group paid it to an outside supplier.",
           "followups": [
             "What if 20% of the goods were still on hand?",
             "What single entry makes this elimination?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-plain": 1,
-        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps": 2,
+        "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-steps": 3,
         "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-matters": 2,
         "far-consolidated-financial-statements.consolidated-sales-and-cogs.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.markup-on-cost.card-steps.v2",
+          "id": "far-consolidated-financial-statements.markup-on-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Name the base.** \"Markup on cost\" means that the profit is 20% of the seller's cost.\n2. **Restate it as a share of the price.** The inventory is at the selling price, so you need a percentage of that: 20% ÷ (1 + 20%) = 20/120, or one-sixth.\n3. **Apply it.** $60,000 × 20/120 = **$10,000** of unrealized profit.\n4. **Find the group's cost.** $60,000 - $10,000 = $50,000, the inventory in the consolidated balance sheet.\n5. **Check by going forward.** $50,000 × 20% = $10,000 of markup, and $50,000 + $10,000 = $60,000.\n\nThe most common mistake is to take 20% of $60,000, which gives $12,000. It leaves a cost of $48,000. A 20% markup on $48,000 gives a price of $57,600, not $60,000, so the check in step 5 exposes the error at once.",
+          "text": "1. **Name the base.** \"Markup on cost\" means that the profit is 20% of the seller's cost.\n2. **Restate it as a share of the price.** The inventory is at the selling price, so you need a percentage of that: 20% ÷ (1 + 20%) = 20/120, or one-sixth.\n3. **Apply it.** $60,000 × 20/120 = **$10,000** of unrealized profit.\n4. **Find the group's cost.** $60,000 - $10,000 = $50,000, the inventory in the consolidated balance sheet.\n5. **Check by going forward.** $50,000 × 20% = $10,000 of markup, and $50,000 + $10,000 = $60,000.\n\nAn easy mistake is to take 20% of $60,000, which gives $12,000. It leaves a cost of $48,000. A 20% markup on $48,000 gives a price of $57,600, not $60,000, so the check in step 5 exposes the error at once.",
           "followups": [
             "What if the markup were 25% on cost?",
             "What if only half of these goods were unsold?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.markup-on-cost.card-plain": 1,
-        "far-consolidated-financial-statements.markup-on-cost.card-steps": 2,
+        "far-consolidated-financial-statements.markup-on-cost.card-steps": 3,
         "far-consolidated-financial-statements.markup-on-cost.card-matters": 3,
         "far-consolidated-financial-statements.markup-on-cost.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-land.card-steps.v2",
+          "id": "far-consolidated-financial-statements.intercompany-land.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1: find the inside gain.** $95,000 - $70,000 = **$25,000**. No outsider paid it, so remove it from income.\n2. **Reset the land.** $95,000 - $25,000 = $70,000, the group's original cost.\n3. **Years 2 and 3: hold it there.** Consolidated gain is $0 and the land stays at $70,000.\n4. **Year 4: start with the subsidiary's gain.** Its books show $110,000 - $95,000 = $15,000.\n5. **Add the gain that was waiting.** The land has left the group, so the $25,000 is earned: $15,000 + $25,000 = **$40,000**.\n6. **Check.** Outside price less original cost: $110,000 - $70,000 = $40,000.\n\nThe most common mistake is to report only the subsidiary's $15,000 in Year 4. The $25,000 removed in Year 1 would then never appear in any year. The other is to report $25,000 in Year 1 and $15,000 in Year 4. The total is right, but the first part comes three years too early.",
+          "text": "1. **Year 1: find the inside gain.** $95,000 - $70,000 = **$25,000**. No outsider paid it, so remove it from income.\n2. **Reset the land.** $95,000 - $25,000 = $70,000, the group's original cost.\n3. **Years 2 and 3: hold it there.** Consolidated gain is $0 and the land stays at $70,000.\n4. **Year 4: start with the subsidiary's gain.** Its books show $110,000 - $95,000 = $15,000.\n5. **Add the gain that was waiting.** The land has left the group, so the $25,000 is earned: $15,000 + $25,000 = **$40,000**.\n6. **Check.** Outside price less original cost: $110,000 - $70,000 = $40,000.\n\nAn easy mistake is to report only the subsidiary's $15,000 in Year 4. The $25,000 removed in Year 1 would then never appear in any year. Another is to report $25,000 in Year 1 and $15,000 in Year 4. The total is right, but the first part comes three years too early.",
           "followups": [
             "What if the outsider had paid only $80,000?",
             "What if the land were never sold outside?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-land.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-land.card-steps": 2,
+        "far-consolidated-financial-statements.intercompany-land.card-steps": 3,
         "far-consolidated-financial-statements.intercompany-land.card-matters": 2,
         "far-consolidated-financial-statements.intercompany-land.card-detail": 1
       }
@@ -582,9 +582,9 @@
       "hash": "bcfc24705f85",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-detail.v1",
+          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-detail.v2",
           "preset": "card-detail",
-          "text": "For the group nothing happened, so the entry puts three amounts back to where they were before the sale.\n\n**The gain, $30,000.** The parent sold equipment with a book value of $60,000 for $90,000. No outsider paid the difference, so the gain comes out of income.\n\n**The cost, $10,000.** The subsidiary lists the equipment at the $90,000 it paid. The group paid $100,000. The debit surprises people, because the equipment seems overpriced already. But two things hide inside the $90,000: the gain, which makes it too high, and the missing history, which makes it too low.\n\n**The accumulated depreciation, $40,000.** When the parent sold the equipment, it took the old depreciation off its books. The subsidiary started again from zero. For the group, the equipment is still a used machine that is 40% depreciated.\n\n**The result.** Cost of $100,000 less $40,000, for a carrying amount of $60,000, the same as before the sale.\n\n**What comes next.** The subsidiary will depreciate $90,000, and the group only $60,000, so a second entry removes the excess each year.\n\n**Later years.** The gain is then in the parent's beginning retained earnings, so the debit goes there, or to the investment account under the equity method. The other two lines stay the same.\n\nA question may ask for only one line, often the amount of accumulated depreciation, so know what each line does.",
+          "text": "For the group nothing happened, so the entry puts three amounts back to where they were before the sale.\n\n**The gain, $30,000.** The parent sold equipment with a book value of $60,000 for $90,000. No outsider paid the difference, so the gain comes out of income.\n\n**The cost, $10,000.** The subsidiary lists the equipment at the $90,000 it paid. The group paid $100,000. The debit surprises people, because the equipment seems overpriced already. But two things hide inside the $90,000: the gain, which makes it too high, and the missing history, which makes it too low.\n\n**The accumulated depreciation, $40,000.** When the parent sold the equipment, it took the old depreciation off its books. The subsidiary started again from zero. For the group, the equipment is still a used machine that is 40% depreciated.\n\n**The result.** Cost of $100,000 less $40,000, for a carrying amount of $60,000, the same as before the sale.\n\n**What comes next.** The subsidiary will depreciate $90,000, and the group only $60,000, so a second entry removes the excess each year.\n\n**Later years.** The gain is then in the parent's beginning retained earnings, so the debit goes there, or to the investment account under the equity method. The other two lines stay the same.\n\nA question may ask for only one line, such as the amount of accumulated depreciation, so know what each line does.",
           "followups": [
             "How much excess depreciation is removed each year?",
             "When does the group report the $30,000 gain?",
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps.v2",
+          "id": "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the seller's book value.** $100,000 - $40,000 = $60,000.\n2. **Find the gain to remove.** $90,000 - $60,000 = **$30,000**. Debit the gain, because no outsider paid it.\n3. **Restore the cost.** The subsidiary shows $90,000, and the group paid $100,000. Debit Equipment for **$10,000**.\n4. **Restore the accumulated depreciation.** The subsidiary started from zero. Credit Accumulated depreciation for **$40,000**.\n5. **Check the entry.** Debits of $30,000 + $10,000 = $40,000, equal to the credit.\n6. **Check the asset.** $100,000 - $40,000 = $60,000, the book value before the sale.\n\nThe most common mistake is to treat the equipment like land and credit it for the $30,000 gain. The net amount, $60,000, happens to be right. But the cost would show $60,000 instead of $100,000, and accumulated depreciation $0 instead of $40,000. A question that asks for either balance would catch it.",
+          "text": "1. **Find the seller's book value.** $100,000 - $40,000 = $60,000.\n2. **Find the gain to remove.** $90,000 - $60,000 = **$30,000**. Debit the gain, because no outsider paid it.\n3. **Restore the cost.** The subsidiary shows $90,000, and the group paid $100,000. Debit Equipment for **$10,000**.\n4. **Restore the accumulated depreciation.** The subsidiary started from zero. Credit Accumulated depreciation for **$40,000**.\n5. **Check the entry.** Debits of $30,000 + $10,000 = $40,000, equal to the credit.\n6. **Check the asset.** $100,000 - $40,000 = $60,000, the book value before the sale.\n\nAn easy mistake is to treat the equipment like land and credit it for the $30,000 gain. The net amount, $60,000, happens to be right. But the cost would show $60,000 instead of $100,000, and accumulated depreciation $0 instead of $40,000. A question that asks for either balance would catch it.",
           "followups": [
             "What if the subsidiary had paid $110,000?",
             "What if it had paid only $50,000?",
@@ -620,9 +620,9 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.intercompany-equipment-entry.card-plain": 1,
-        "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps": 2,
+        "far-consolidated-financial-statements.intercompany-equipment-entry.card-steps": 3,
         "far-consolidated-financial-statements.intercompany-equipment-entry.card-matters": 2,
-        "far-consolidated-financial-statements.intercompany-equipment-entry.card-detail": 1
+        "far-consolidated-financial-statements.intercompany-equipment-entry.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.excess-depreciation.card-steps.v2",
+          "id": "far-consolidated-financial-statements.excess-depreciation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find why depreciation is too high.** The buyer's cost includes the $30,000 gain, so $30,000 too much is being depreciated.\n2. **Spread it over the life left.** $30,000 ÷ 5 years = **$6,000 a year**.\n3. **Remove it from expense.** Credit Depreciation expense for $6,000, which raises consolidated income.\n4. **Remove it from the balance.** Debit Accumulated depreciation for $6,000, because the buyer has recorded that much too much.\n5. **Follow the gain.** After Year 1, $30,000 - $6,000 = $24,000 is still unrealized. After five years, 5 × $6,000 = $30,000, and nothing is left.\n\nThe most common mistake is to spread the gain over the equipment's original life. If that was 10 years, the answer would be $3,000, half of what it should be. Another is to remove the buyer's entire depreciation. Only the part caused by the gain is wrong, since the group really is using up the equipment.",
+          "text": "1. **Find why depreciation is too high.** The buyer's cost includes the $30,000 gain, so $30,000 too much is being depreciated.\n2. **Spread it over the life left.** $30,000 ÷ 5 years = **$6,000 a year**.\n3. **Remove it from expense.** Credit Depreciation expense for $6,000, which raises consolidated income.\n4. **Remove it from the balance.** Debit Accumulated depreciation for $6,000, because the buyer has recorded that much too much.\n5. **Follow the gain.** After Year 1, $30,000 - $6,000 = $24,000 is still unrealized. After five years, 5 × $6,000 = $30,000, and nothing is left.\n\nAn easy mistake is to spread the gain over the equipment's original life. If that was 10 years, the answer would be $3,000, half of what it should be. Another is to remove the buyer's entire depreciation. Only the part caused by the gain is wrong, since the group really is using up the equipment.",
           "followups": [
             "What if there were 10 years left?",
             "What if the sale had been on July 1?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.excess-depreciation.card-plain": 1,
-        "far-consolidated-financial-statements.excess-depreciation.card-steps": 2,
+        "far-consolidated-financial-statements.excess-depreciation.card-steps": 3,
         "far-consolidated-financial-statements.excess-depreciation.card-matters": 2,
         "far-consolidated-financial-statements.excess-depreciation.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-steps.v2",
+          "id": "far-consolidated-financial-statements.upstream-equipment-nci.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the seller.** The subsidiary sold to the parent, so this is upstream and the noncontrolling interest shares it.\n2. **Take out the unrealized gain.** $80,000 - $25,000 = $55,000.\n3. **Find the part realized this year.** $25,000 ÷ 5 years = $5,000, a full year because the sale was on January 1.\n4. **Add it back.** $55,000 + $5,000 = **$60,000** of adjusted income.\n5. **Take the outside percentage.** 100% - 70% = 30%, and 30% × $60,000 = **$18,000**.\n\nThe most common mistake is to use the reported income: 30% × $80,000 = $24,000. That gives the outside owners a share of a gain no one has paid. Another is to stop after step 2, which gives 30% × $55,000 = $16,500 and forgets the year of use. A third is to multiply by 70%, which answers a different question.",
+          "text": "1. **Find the seller.** The subsidiary sold to the parent, so this is upstream and the noncontrolling interest shares it.\n2. **Take out the unrealized gain.** $80,000 - $25,000 = $55,000.\n3. **Find the part realized this year.** $25,000 ÷ 5 years = $5,000, a full year because the sale was on January 1.\n4. **Add it back.** $55,000 + $5,000 = **$60,000** of adjusted income.\n5. **Take the outside percentage.** 100% - 70% = 30%, and 30% × $60,000 = **$18,000**.\n\nAn easy mistake is to use the reported income: 30% × $80,000 = $24,000. That gives the outside owners a share of a gain no one has paid. Another is to stop after step 2, which gives 30% × $55,000 = $16,500 and forgets the year of use. A third is to multiply by 70%, which answers a different question.",
           "followups": [
             "What if the sale had been on July 1?",
             "What is the share in Year 2 with $80,000 again?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.upstream-equipment-nci.card-plain": 1,
-        "far-consolidated-financial-statements.upstream-equipment-nci.card-steps": 2,
+        "far-consolidated-financial-statements.upstream-equipment-nci.card-steps": 3,
         "far-consolidated-financial-statements.upstream-equipment-nci.card-matters": 2,
         "far-consolidated-financial-statements.upstream-equipment-nci.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.constructive-retirement.card-steps.v2",
+          "id": "far-consolidated-financial-statements.constructive-retirement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the books say is owed.** Face less unamortized discount: $500,000 - $10,000 = **$490,000**.\n2. **Compare it with the price paid.** The group settled a $490,000 debt for $480,000, so there is a **$10,000 gain**.\n3. **Remove the debt.** Debit Bonds payable for $500,000 and credit the discount for $10,000.\n4. **Remove the investment.** Credit it for the $480,000 the subsidiary paid.\n5. **Record the gain.** Credit $10,000.\n6. **Check.** Credits are $10,000 + $480,000 + $10,000 = $500,000, equal to the debit.\n\nThe most common mistake is to compare the price with the face amount: $500,000 - $480,000 = $20,000, twice the right gain. Half of that is only discount that had not yet been charged to interest. Another mistake is to report no gain, because neither company recorded one. The group did settle its debt for less than it was carried at.",
+          "text": "1. **Find what the books say is owed.** Face less unamortized discount: $500,000 - $10,000 = **$490,000**.\n2. **Compare it with the price paid.** The group settled a $490,000 debt for $480,000, so there is a **$10,000 gain**.\n3. **Remove the debt.** Debit Bonds payable for $500,000 and credit the discount for $10,000.\n4. **Remove the investment.** Credit it for the $480,000 the subsidiary paid.\n5. **Record the gain.** Credit $10,000.\n6. **Check.** Credits are $10,000 + $480,000 + $10,000 = $500,000, equal to the debit.\n\nAn easy mistake is to compare the price with the face amount: $500,000 - $480,000 = $20,000, twice the right gain. Half of that is only discount that had not yet been charged to interest. Another mistake is to report no gain, because neither company recorded one. The group did settle its debt for less than it was carried at.",
           "followups": [
             "What if the subsidiary had paid $495,000?",
             "What if it had bought only half of the bonds?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.constructive-retirement.card-plain": 1,
-        "far-consolidated-financial-statements.constructive-retirement.card-steps": 2,
+        "far-consolidated-financial-statements.constructive-retirement.card-steps": 3,
         "far-consolidated-financial-statements.constructive-retirement.card-matters": 3,
         "far-consolidated-financial-statements.constructive-retirement.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-share-of-income.card-steps.v2",
+          "id": "far-consolidated-financial-statements.nci-share-of-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with reported income.** $120,000.\n2. **Take off the step-up depreciation.** The group carries the subsidiary's assets at fair value from the acquisition date, so its expense is higher: $120,000 - $15,000 = $105,000.\n3. **Check the direction of the sale.** The subsidiary sold to the parent, so it is upstream, and the profit is in the subsidiary's income.\n4. **Take off the unrealized profit.** $105,000 - $5,000 = **$100,000**.\n5. **Find the outside percentage.** 100% - 75% = 25%.\n6. **Multiply.** 25% × $100,000 = **$25,000**.\n\nThe most common mistake is to use the reported income: 25% × $120,000 = $30,000. A second is to treat every unrealized profit alike. If the parent had been the seller, step 4 would drop out, and the answer would be 25% × $105,000 = $26,250. A third is to use 75%, which gives $75,000, the parent's share.",
+          "text": "1. **Start with reported income.** $120,000.\n2. **Take off the step-up depreciation.** The group carries the subsidiary's assets at fair value from the acquisition date, so its expense is higher: $120,000 - $15,000 = $105,000.\n3. **Check the direction of the sale.** The subsidiary sold to the parent, so it is upstream, and the profit is in the subsidiary's income.\n4. **Take off the unrealized profit.** $105,000 - $5,000 = **$100,000**.\n5. **Find the outside percentage.** 100% - 75% = 25%.\n6. **Multiply.** 25% × $100,000 = **$25,000**.\n\nAn easy mistake is to use the reported income: 25% × $120,000 = $30,000. A second is to treat every unrealized profit alike. If the parent had been the seller, step 4 would drop out, and the answer would be 25% × $105,000 = $26,250. A third is to use 75%, which gives $75,000, the parent's share.",
           "followups": [
             "What if the subsidiary had a loss of $40,000?",
             "What if the goods had all been resold by year-end?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.nci-share-of-income.card-plain": 1,
-        "far-consolidated-financial-statements.nci-share-of-income.card-steps": 2,
+        "far-consolidated-financial-statements.nci-share-of-income.card-steps": 3,
         "far-consolidated-financial-statements.nci-share-of-income.card-matters": 2,
         "far-consolidated-financial-statements.nci-share-of-income.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-rollforward.card-steps.v2",
+          "id": "far-consolidated-financial-statements.nci-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** The outside owners' claim is **$90,000**.\n2. **Add their share of income.** 20% × $60,000 = $12,000. The $60,000 is already adjusted, so no further changes are needed.\n3. **Subtract their share of dividends.** 20% × $20,000 = $4,000, cash they have taken out.\n4. **Find the ending balance.** $90,000 + $12,000 - $4,000 = **$98,000**.\n5. **Check in one step.** The subsidiary kept $60,000 - $20,000 = $40,000, and 20% × $40,000 = $8,000 of growth.\n\nThe most common mistake is to subtract the whole $20,000 dividend, which gives $82,000. The other $16,000 went to the parent and is eliminated. A second is to leave dividends out and report $102,000. If a question gives the ending balance and asks for the subsidiary's income, run the same steps backward.",
+          "text": "1. **Start with the opening balance.** The outside owners' claim is **$90,000**.\n2. **Add their share of income.** 20% × $60,000 = $12,000. The $60,000 is already adjusted, so no further changes are needed.\n3. **Subtract their share of dividends.** 20% × $20,000 = $4,000, cash they have taken out.\n4. **Find the ending balance.** $90,000 + $12,000 - $4,000 = **$98,000**.\n5. **Check in one step.** The subsidiary kept $60,000 - $20,000 = $40,000, and 20% × $40,000 = $8,000 of growth.\n\nAn easy mistake is to subtract the whole $20,000 dividend, which gives $82,000. The other $16,000 went to the parent and is eliminated. A second is to leave dividends out and report $102,000. If a question gives the ending balance and asks for the subsidiary's income, run the same steps backward.",
           "followups": [
             "What if the subsidiary had lost $50,000?",
             "What if no dividends had been paid?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.nci-rollforward.card-plain": 1,
-        "far-consolidated-financial-statements.nci-rollforward.card-steps": 2,
+        "far-consolidated-financial-statements.nci-rollforward.card-steps": 3,
         "far-consolidated-financial-statements.nci-rollforward.card-matters": 2,
         "far-consolidated-financial-statements.nci-rollforward.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "ca68231cc5aa",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.consolidated-eps.card-detail.v1",
+          "id": "far-consolidated-financial-statements.consolidated-eps.card-detail.v2",
           "preset": "card-detail",
-          "text": "Earnings per share tells the parent's common stockholders how much profit stands behind each share they hold. So only their profit is on top and only their shares are below.\n\n**On top: three steps.**\n\n1. Start with consolidated net income.\n2. Take out the noncontrolling interest's share. It belongs to other owners.\n3. Subtract the parent's preferred dividends. Preferred stockholders come before common.\n\nMany questions give net income attributable to the parent directly. Then step 2 is already done, and subtracting the noncontrolling interest again would be an error.\n\n**Below: the parent's shares only.** Use the weighted average for the year. The subsidiary's shares are left out completely. Those the parent holds are inside the group, and the income of those held by outsiders has already been removed.\n\n**What about the subsidiary's own dividends?** They do not enter. Its common dividends are only a transfer of profit that has been counted already.\n\n**Discontinued operations.** If there are any, the earnings per share amounts for continuing operations, discontinued operations, and net income each use the part attributable to the parent.\n\n**Diluted earnings per share** starts from the same numerator and then adjusts for the potential shares.\n\nTwo traps appear together: consolidated net income in the numerator, and the subsidiary's shares added to the denominator. Each comes from thinking that \"consolidated\" should apply to everything. This figure is for one group of owners.",
+          "text": "Earnings per share tells the parent's common stockholders how much profit stands behind each share they hold. So only their profit is on top and only their shares are below.\n\n**On top: three steps.**\n\n1. Start with consolidated net income.\n2. Take out the noncontrolling interest's share. It belongs to other owners.\n3. Subtract the parent's preferred dividends. Preferred stockholders come before common.\n\nA question may give net income attributable to the parent directly. Then step 2 is already done, and subtracting the noncontrolling interest again would be an error.\n\n**Below: the parent's shares only.** Use the weighted average for the year. The subsidiary's shares are left out completely. Those the parent holds are inside the group, and the income of those held by outsiders has already been removed.\n\n**What about the subsidiary's own dividends?** They do not enter. Its common dividends are only a transfer of profit that has been counted already.\n\n**Discontinued operations.** If there are any, the earnings per share amounts for continuing operations, discontinued operations, and net income each use the part attributable to the parent.\n\n**Diluted earnings per share** starts from the same numerator and then adjusts for the potential shares.\n\nTwo traps appear together: consolidated net income in the numerator, and the subsidiary's shares added to the denominator. Each comes from thinking that \"consolidated\" should apply to everything. This figure is for one group of owners.",
           "followups": [
             "How is the noncontrolling interest's share of income computed?",
             "How do intercompany profits affect the numerator?",
@@ -958,7 +958,7 @@
         "far-consolidated-financial-statements.consolidated-eps.card-plain": 1,
         "far-consolidated-financial-statements.consolidated-eps.card-example": 2,
         "far-consolidated-financial-statements.consolidated-eps.card-matters": 2,
-        "far-consolidated-financial-statements.consolidated-eps.card-detail": 1
+        "far-consolidated-financial-statements.consolidated-eps.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps.v2",
+          "id": "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash paid.** The sellers received **$500,000**. If part of the price had been stock, only the cash part would count.\n2. **Find the cash that came with the company.** All **$60,000**. The subsidiary is consolidated at 100%, so every dollar of its cash is now in the group's balance.\n3. **Net them.** $500,000 - $60,000 = **$440,000**.\n4. **Choose the section.** The payment obtained control of a business, so it is an investing outflow.\n5. **Check against the balance.** The parent's cash fell by $500,000, and the group's rose by $60,000 when the subsidiary joined. The net drop is $440,000.\n\nThe most common mistake is to take only the parent's 80% of the subsidiary's cash: 80% × $60,000 = $48,000, which gives $452,000. The other is to report $500,000, which leaves $60,000 of the group's cash with no explanation. The percentage acquired does not enter the computation at all.",
+          "text": "1. **Find the cash paid.** The sellers received **$500,000**. If part of the price had been stock, only the cash part would count.\n2. **Find the cash that came with the company.** All **$60,000**. The subsidiary is consolidated at 100%, so every dollar of its cash is now in the group's balance.\n3. **Net them.** $500,000 - $60,000 = **$440,000**.\n4. **Choose the section.** The payment obtained control of a business, so it is an investing outflow.\n5. **Check against the balance.** The parent's cash fell by $500,000, and the group's rose by $60,000 when the subsidiary joined. The net drop is $440,000.\n\nAn easy mistake is to take only the parent's 80% of the subsidiary's cash: 80% × $60,000 = $48,000, which gives $452,000. Another is to report $500,000, which leaves $60,000 of the group's cash with no explanation. The percentage acquired does not enter the computation at all.",
           "followups": [
             "What if the subsidiary held $600,000 of cash?",
             "What if $200,000 of the price were paid in stock?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-consolidated-financial-statements.cash-paid-for-acquisition.card-plain": 1,
-        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps": 2,
+        "far-consolidated-financial-statements.cash-paid-for-acquisition.card-steps": 3,
         "far-consolidated-financial-statements.cash-paid-for-acquisition.card-matters": 2,
         "far-consolidated-financial-statements.cash-paid-for-acquisition.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "091e7677af14",
       "answers": [
         {
-          "id": "far-consolidated-financial-statements.nci-cash-flows.card-detail.v1",
+          "id": "far-consolidated-financial-statements.nci-cash-flows.card-detail.v2",
           "preset": "card-detail",
-          "text": "The outside shareholders own part of consolidated equity, so cash that passes between them and the group is a deal with owners. Deals with owners are financing.\n\n**Financing:**\n\n- Dividends the subsidiary pays to outside shareholders.\n- Cash the parent pays to buy more shares from them, when it already has control.\n- Cash the parent receives when it sells some shares and keeps control.\n\n**Investing:** cash paid to obtain control in the first place, net of the cash acquired. That brings a new business into the group. A later purchase of shares brings in no new factory or customer. It only changes who owns what the group already runs.\n\n**Not reported at all:** dividends the subsidiary pays to the parent, and loans or payments between members. The group's cash is the same before and after.\n\n**Why operating activities start from consolidated net income.** The statement covers all of the subsidiary's cash flows, 100% of them. Its customers' payments all come into the group, including those that produced the outside owners' share of profit. Dividing income between two sets of owners moves no cash. So their share is not subtracted at the start, and it is not added back later either.\n\nA trap in the indirect method starts from net income attributable to the parent. If a question gives only that figure, add the outside owners' share to get to consolidated net income first.",
+          "text": "The outside shareholders own part of consolidated equity, so cash that passes between them and the group is a deal with owners. Deals with owners are financing.\n\n**Financing:**\n\n- Dividends the subsidiary pays to outside shareholders.\n- Cash the parent pays to buy more shares from them, when it already has control.\n- Cash the parent receives when it sells some shares and keeps control.\n\n**Investing:** cash paid to obtain control in the first place, net of the cash acquired. That brings a new business into the group. A later purchase of shares brings in no new factory or customer. It only changes who owns what the group already runs.\n\n**Not reported at all:** dividends the subsidiary pays to the parent, and loans or payments between members. The group's cash is the same before and after.\n\n**Why operating activities start from consolidated net income.** The statement covers all of the subsidiary's cash flows, 100% of them. Its customers' payments all come into the group, including those that produced the outside owners' share of profit. Dividing income between two sets of owners moves no cash. So their share is not subtracted at the start, and it is not added back later either.\n\nA trap in the indirect method is to start from net income attributable to the parent. If a question gives only that figure, add the outside owners' share to get to consolidated net income first.",
           "followups": [
             "How is an ownership change recorded when control is kept?",
             "Why are dividends to the parent eliminated?",
@@ -1102,7 +1102,7 @@
         "far-consolidated-financial-statements.nci-cash-flows.card-plain": 1,
         "far-consolidated-financial-statements.nci-cash-flows.card-example": 2,
         "far-consolidated-financial-statements.nci-cash-flows.card-matters": 3,
-        "far-consolidated-financial-statements.nci-cash-flows.card-detail": 1
+        "far-consolidated-financial-statements.nci-cash-flows.card-detail": 2
       }
     }
   ]

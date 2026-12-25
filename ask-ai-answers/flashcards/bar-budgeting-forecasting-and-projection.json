@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what production will use.** 5,000 units × 3 pounds = 15,000 pounds. Use units to be produced, because that is when materials are consumed.\n2. **Add the pounds wanted at the end.** 15,000 + 2,500 = 17,500 pounds needed in all.\n3. **Subtract the pounds on hand at the start.** 17,500 - 4,000 = **13,500 pounds** to buy.\n4. **Prove it by following the storeroom.** 4,000 + 13,500 - 15,000 = 2,500 pounds left, which is the target.\n\nThe usual mistake is to swap the two inventories: 15,000 + 4,000 - 2,500 = 16,500 pounds, which is 3,000 too many. The direction check shows it. The stock of materials is meant to fall, so purchases have to be below the 15,000 used.\n\nA second mistake is to adjust the units before converting: (5,000 + 2,500 - 4,000) × 3 = 10,500. That treats pounds in the storeroom as if they were finished units.",
+          "text": "1. **Find what production will use.** 5,000 units × 3 pounds = 15,000 pounds. Use units to be produced, because that is when materials are consumed.\n2. **Add the pounds wanted at the end.** 15,000 + 2,500 = 17,500 pounds needed in all.\n3. **Subtract the pounds on hand at the start.** 17,500 - 4,000 = **13,500 pounds** to buy.\n4. **Prove it by following the storeroom.** 4,000 + 13,500 - 15,000 = 2,500 pounds left, which is the target.\n\nAn easy mistake is to swap the two inventories: 15,000 + 4,000 - 2,500 = 16,500 pounds, which is 3,000 too many. The direction check shows it. The stock of materials is meant to fall, so purchases have to be below the 15,000 used.\n\nA second mistake is to adjust the units before converting: (5,000 + 2,500 - 4,000) × 3 = 10,500. That treats pounds in the storeroom as if they were finished units.",
           "followups": [
             "What if desired ending materials were 5,000 pounds?",
             "How do 13,500 pounds become a dollar budget?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.materials-to-purchase.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the right volume.** Labor is spent on units made, so use 5,000 units, not the 4,800 to be sold.\n2. **Turn units into hours.** 5,000 × 0.5 = 2,500 hours. Production planners also use this figure to set shifts.\n3. **Price the hours.** 2,500 × $24 = **$60,000**.\n\nYou can check it with the cost of one unit: 0.5 × $24 = $12, and 5,000 × $12 = $60,000.\n\nThe usual mistake is to start from units sold: 4,800 × 0.5 × $24 = $57,600. That leaves out $2,400, the labor in the 200 units added to inventory. Another slip is to read \"half an hour a unit\" the wrong way around, as half a unit an hour. That would make it 2 hours a unit and give 5,000 × 2 × $24 = $240,000, four times the right amount.",
+          "text": "1. **Choose the right volume.** Labor is spent on units made, so use 5,000 units, not the 4,800 to be sold.\n2. **Turn units into hours.** 5,000 × 0.5 = 2,500 hours. Production planners also use this figure to set shifts.\n3. **Price the hours.** 2,500 × $24 = **$60,000**.\n\nYou can check it with the cost of one unit: 0.5 × $24 = $12, and 5,000 × $12 = $60,000.\n\nAn easy mistake is to start from units sold: 4,800 × 0.5 × $24 = $57,600. That leaves out $2,400, the labor in the 200 units added to inventory. Another slip is to read \"half an hour a unit\" the wrong way around, as half a unit an hour. That would make it 2 hours a unit and give 5,000 × 2 × $24 = $240,000, four times the right amount.",
           "followups": [
             "What if production were 4,600 units?",
             "How would a 5% wage increase change the budget?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.direct-labor-budget.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.budgeted-collections.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.budgeted-collections.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Collect from this month's sales.** 70% of February's sales are paid in February: $200,000 × 70% = $140,000.\n2. **Collect from last month's sales.** 25% of January's sales are paid in February: $100,000 × 25% = $25,000. The other 70% of January's sales came in during January, so it is not counted again.\n3. **Leave out the 5%.** It never becomes cash, so it needs no line.\n4. **Add the two receipts.** $140,000 + $25,000 = **$165,000**.\n\nThe usual mistake is to apply both percentages to February: 95% × $200,000 = $190,000. That counts $50,000 that will not arrive until March and leaves out the $25,000 from January, so the answer is $25,000 too high. When sales are growing, this error always overstates cash. Write the month beside each percentage before you multiply.",
+          "text": "1. **Collect from this month's sales.** 70% of February's sales are paid in February: $200,000 × 70% = $140,000.\n2. **Collect from last month's sales.** 25% of January's sales are paid in February: $100,000 × 25% = $25,000. The other 70% of January's sales came in during January, so it is not counted again.\n3. **Leave out the 5%.** It never becomes cash, so it needs no line.\n4. **Add the two receipts.** $140,000 + $25,000 = **$165,000**.\n\nAn easy mistake is to apply both percentages to February: 95% × $200,000 = $190,000. That counts $50,000 that will not arrive until March and leaves out the $25,000 from January, so the answer is $25,000 too high. When sales are growing, this error always overstates cash. Write the month beside each percentage before you multiply.",
           "followups": [
             "What are March collections if March sales are $300,000?",
             "What if 10% were never collected?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.budgeted-collections.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.budgeted-collections.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.budgeted-collections.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.budgeted-collections.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.budgeted-collections.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find cash before financing.** Beginning cash plus collections less payments: $15,000 + $90,000 - $112,000 = -$7,000. This shows where Cub would stand with no loan.\n2. **Find the gap to the minimum.** Cub wants $10,000, so it needs $10,000 + $7,000 = $17,000.\n3. **Round up to the bank's increment.** $17,000 is not a multiple of $5,000. The next one up is **$20,000**.\n4. **Check the ending balance.** -$7,000 + $20,000 = $13,000, which is at least $10,000.\n\nThe common mistake is to borrow only enough to get back to zero. $7,000 rounds up to $10,000, and Cub would end with $3,000, which is $7,000 below its minimum. The other is to round to the nearest increment. That gives $15,000 and an ending balance of $8,000, still too low. Step 4 catches both, so do not skip it.",
+          "text": "1. **Find cash before financing.** Beginning cash plus collections less payments: $15,000 + $90,000 - $112,000 = -$7,000. This shows where Cub would stand with no loan.\n2. **Find the gap to the minimum.** Cub wants $10,000, so it needs $10,000 + $7,000 = $17,000.\n3. **Round up to the bank's increment.** $17,000 is not a multiple of $5,000. The next one up is **$20,000**.\n4. **Check the ending balance.** -$7,000 + $20,000 = $13,000, which is at least $10,000.\n\nAn easy mistake is to borrow only enough to get back to zero. $7,000 rounds up to $10,000, and Cub would end with $3,000, which is $7,000 below its minimum. Another is to round to the nearest increment. That gives $15,000 and an ending balance of $8,000, still too low. Step 4 catches both, so do not skip it.",
           "followups": [
             "What if the bank lent only in multiples of $10,000?",
             "What if collections were $110,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.cash-budget-borrowing.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the periods.** A three-period average for Month 5 uses the three latest results: Months 2, 3, and 4. Month 1's $60,000 has dropped out.\n2. **Add them.** $70,000 + $90,000 + $110,000 = $270,000.\n3. **Divide by the number of periods.** $270,000 ÷ 3 = **$90,000**. Each month counts for one third.\n4. **Compare the answer with the data.** Sales have grown by $10,000 to $20,000 a month, and Month 4 was already $110,000. A forecast of $90,000 is likely to be too low. The arithmetic is right, and the method lags.\n\nThe usual mistake is to average everything given: ($60,000 + $70,000 + $90,000 + $110,000) ÷ 4 = $82,500. Another is to use the first three months, which gives $220,000 ÷ 3 = about $73,333. Count back from the month just before the forecast, and stop after three.",
+          "text": "1. **Choose the periods.** A three-period average for Month 5 uses the three latest results: Months 2, 3, and 4. Month 1's $60,000 has dropped out.\n2. **Add them.** $70,000 + $90,000 + $110,000 = $270,000.\n3. **Divide by the number of periods.** $270,000 ÷ 3 = **$90,000**. Each month counts for one third.\n4. **Compare the answer with the data.** Sales have grown by $10,000 to $20,000 a month, and Month 4 was already $110,000. A forecast of $90,000 is likely to be too low. The arithmetic is right, and the method lags.\n\nAn easy mistake is to average everything given: ($60,000 + $70,000 + $90,000 + $110,000) ÷ 4 = $82,500. Another is to use the first three months, which gives $220,000 ÷ 3 = about $73,333. Count back from the month just before the forecast, and stop after three.",
           "followups": [
             "What is Month 6's forecast if Month 5 is $120,000?",
             "What would a two-period average give for Month 5?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.moving-average-forecast.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Weight the actual result by the constant.** 0.4 × $60,000 = $24,000.\n2. **Find the other weight.** 1 - 0.4 = 0.6. The two weights must add up to 1, or the forecast would drift for no reason.\n3. **Weight the prior forecast.** 0.6 × $50,000 = $30,000.\n4. **Add them.** $24,000 + $30,000 = **$54,000**.\n5. **Check it as a correction.** The miss was $60,000 - $50,000 = $10,000. The old forecast plus 0.4 of the miss is $50,000 + $4,000 = $54,000.\n\nThe common mistake is to swap the weights: 0.6 × $60,000 + 0.4 × $50,000 = $36,000 + $20,000 = $56,000. The new forecast always lies between the old forecast and the actual result. With a constant below 0.5, it has to sit closer to the old forecast. $54,000 does, and $56,000 does not.",
+          "text": "1. **Weight the actual result by the constant.** 0.4 × $60,000 = $24,000.\n2. **Find the other weight.** 1 - 0.4 = 0.6. The two weights must add up to 1, or the forecast would drift for no reason.\n3. **Weight the prior forecast.** 0.6 × $50,000 = $30,000.\n4. **Add them.** $24,000 + $30,000 = **$54,000**.\n5. **Check it as a correction.** The miss was $60,000 - $50,000 = $10,000. The old forecast plus 0.4 of the miss is $50,000 + $4,000 = $54,000.\n\nAn easy mistake is to swap the weights: 0.6 × $60,000 + 0.4 × $50,000 = $36,000 + $20,000 = $56,000. The new forecast always lies between the old forecast and the actual result. With a constant below 0.5, it has to sit closer to the old forecast. $54,000 does, and $56,000 does not.",
           "followups": [
             "What is the next forecast if actual sales are $64,000?",
             "What happens if the constant is 1?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.exponential-smoothing-forecast.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the output into a formula.** The intercept is the fixed part, and the slope is the rate for each hour: cost = $15,000 + $6 × machine hours.\n2. **Find the variable cost.** $6 × 4,000 = $24,000. This part changes with activity.\n3. **Add the fixed cost.** $15,000 + $24,000 = **$39,000** for the month.\n4. **Say what each part means.** Of the $39,000, the company expects $15,000 however many hours are run, and $24,000 because of the 4,000 hours.\n\nThe usual mistake is to leave out the intercept and answer $24,000, which treats the whole cost as variable. Another is to multiply both numbers by the hours: ($15,000 + $6) × 4,000 = $60,024,000. Only the slope is a rate per hour. The intercept is a total for one month, so it is added once, whatever the volume.",
+          "text": "1. **Turn the output into a formula.** The intercept is the fixed part, and the slope is the rate for each hour: cost = $15,000 + $6 × machine hours.\n2. **Find the variable cost.** $6 × 4,000 = $24,000. This part changes with activity.\n3. **Add the fixed cost.** $15,000 + $24,000 = **$39,000** for the month.\n4. **Say what each part means.** Of the $39,000, the company expects $15,000 however many hours are run, and $24,000 because of the 4,000 hours.\n\nAn easy mistake is to leave out the intercept and answer $24,000, which treats the whole cost as variable. Another is to multiply both numbers by the hours: ($15,000 + $6) × 4,000 = $60,024,000. Only the slope is a rate per hour. The intercept is a total for one month, so it is added once, whatever the volume.",
           "followups": [
             "What is the expected cost at 5,000 hours?",
             "What is the cost per hour at 4,000 hours?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.regression-cost-equation.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find an average quarter.** The forecast covers the year, and the index compares a quarter with an average quarter, so begin there: $12,000,000 ÷ 4 = $3,000,000.\n2. **Apply the season.** The second quarter runs at 80% of average: $3,000,000 × 0.80 = **$2,400,000**.\n3. **Check the direction.** The index is below 1.00, so the quarter should be under $3,000,000, and it is.\n4. **See what it leaves.** The other three quarters must bring in $12,000,000 - $2,400,000 = $9,600,000, or $3,200,000 each on average. That fits, since their indexes add up to 4.00 - 0.80 = 3.20.\n\nThe common mistake is to divide by the index: $3,000,000 ÷ 0.80 = $3,750,000. That makes the slow quarter look like a busy one. A second mistake is to apply the index to the whole year, $12,000,000 × 0.80 = $9,600,000, which skips step 1.",
+          "text": "1. **Find an average quarter.** The forecast covers the year, and the index compares a quarter with an average quarter, so begin there: $12,000,000 ÷ 4 = $3,000,000.\n2. **Apply the season.** The second quarter runs at 80% of average: $3,000,000 × 0.80 = **$2,400,000**.\n3. **Check the direction.** The index is below 1.00, so the quarter should be under $3,000,000, and it is.\n4. **See what it leaves.** The other three quarters must bring in $12,000,000 - $2,400,000 = $9,600,000, or $3,200,000 each on average. That fits, since their indexes add up to 4.00 - 0.80 = 3.20.\n\nAn easy mistake is to divide by the index: $3,000,000 ÷ 0.80 = $3,750,000. That makes the slow quarter look like a busy one. A second mistake is to apply the index to the whole year, $12,000,000 × 0.80 = $9,600,000, which skips step 1.",
           "followups": [
             "What if the fourth-quarter index is 1.30?",
             "How would I use a monthly index of 0.80?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.seasonalize-forecast.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the season out.** Divide actual sales by the index: $3,900,000 ÷ 1.30 = **$3,000,000**. This is what the quarter would have been in an average season.\n2. **Check the direction.** The fourth quarter is a strong one, since its index is above 1.00. The adjusted figure should be below actual sales, and $3,000,000 is.\n3. **Turn it into a yearly pace.** $3,000,000 × 4 = **$12,000,000**.\n4. **Use it.** Compare the $12,000,000 with the annual plan, or the $3,000,000 with other deseasonalized quarters.\n\nThe common mistake is to multiply: $3,900,000 × 1.30 = $5,070,000. That adds the holiday lift a second time to a figure that already has it. Another is to annualize raw sales: $3,900,000 × 4 = $15,600,000. It assumes that every quarter is a holiday quarter and overstates the pace by $3,600,000.",
+          "text": "1. **Take the season out.** Divide actual sales by the index: $3,900,000 ÷ 1.30 = **$3,000,000**. This is what the quarter would have been in an average season.\n2. **Check the direction.** The fourth quarter is a strong one, since its index is above 1.00. The adjusted figure should be below actual sales, and $3,000,000 is.\n3. **Turn it into a yearly pace.** $3,000,000 × 4 = **$12,000,000**.\n4. **Use it.** Compare the $12,000,000 with the annual plan, or the $3,000,000 with other deseasonalized quarters.\n\nAn easy mistake is to multiply: $3,900,000 × 1.30 = $5,070,000. That adds the holiday lift a second time to a figure that already has it. Another is to annualize raw sales: $3,900,000 × 4 = $15,600,000. It assumes that every quarter is a holiday quarter and overstates the pace by $3,600,000.",
           "followups": [
             "How does this pace compare with a $12,600,000 forecast?",
             "What if actual sales had been $4,160,000?",
@@ -942,9 +942,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters.v3",
+          "id": "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters.v4",
           "preset": "card-matters",
-          "text": "A strong season can hide a shrinking business, and a weak one can hide a growing business. People then act at the wrong time and in the wrong direction.\n\nSuppose Panda Industries sells toys. Its third quarter deseasonalized to $3,200,000, and its fourth to $3,000,000. That is a drop of $200,000, about 6%, in one quarter. The managers see only the raw figure, $3,900,000, the highest of the year.\n\n- They tell the board that growth has returned.\n- They hire staff and order more stock for the first quarter, whose index is 0.70.\n- First-quarter sales come in near $3,000,000 × 0.70 = $2,100,000, or less if the decline goes on. The new stock does not sell, and the new staff are let go.\n\nThe money is lost on a decision that a single division would have questioned.\n\nThe reverse is just as costly. A company that reports $2,240,000 in a quarter with an index of 0.70 has an underlying level of $3,200,000. It is growing. If it cuts advertising because the quarter \"was weak\", it damages the business when things were improving. Investors and lenders who read quarterly results need the same adjustment.",
+          "text": "A strong season can hide a shrinking business, and a weak one can hide a growing business. People then act at the wrong time and in the wrong direction.\n\nSuppose Panda Industries sells toys. Its third quarter deseasonalized to $3,200,000, and its fourth to $3,000,000. That is a drop of $200,000, about 6%, in one quarter. The managers see only the raw figure, $3,900,000, the highest of the year.\n\n- They tell the board that growth has returned.\n- They hire staff and order more stock for the first quarter, whose index is 0.70.\n- First-quarter sales come in near $3,000,000 × 0.70 = $2,100,000, or less if the decline goes on. The new stock does not sell, and the new staff are let go.\n\nThe money is lost on a decision that a single division would have questioned.\n\nThe reverse is just as costly. A company that reports $2,240,000 in a quarter with an index of 0.70 has an underlying level of $3,200,000. If the quarter before came to $3,000,000 on the same basis, it is growing. If it cuts advertising because the quarter \"was weak\", it damages the business when things were improving. Investors and lenders who read quarterly results need the same adjustment.",
           "followups": [
             "What if the seasonal pattern itself is changing?",
             "How are seasonal indexes used in a budget?",
@@ -956,8 +956,8 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps": 2,
-        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters": 3,
+        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-steps": 3,
+        "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-matters": 4,
         "bar-budgeting-forecasting-and-projection.deseasonalize-results.card-detail": 1
       }
     },
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the average after 2 batches.** Output has doubled once: 200 × 80% = 160 hours a batch.\n2. **Find the total for 2 batches.** 160 × 2 = 320 hours. These are already worked before the new batches begin.\n3. **Find the average after 4 batches.** Output has doubled again: 160 × 80% = 128 hours a batch.\n4. **Find the total for 4 batches.** 128 × 4 = 512 hours.\n5. **Subtract.** 512 - 320 = **192 hours** for batches 3 and 4.\n\nThe usual mistake is to stop at step 3 and multiply: 2 × 128 = 256 hours. That treats 128 as the time for each new batch, when it is the average of all four, including the slow first one. It overstates the added labor by 64 hours. A second mistake is to apply 80% at every batch instead of every doubling. That would give an average of 200 × 0.8 × 0.8 × 0.8 = 102.4 after four.",
+          "text": "1. **Find the average after 2 batches.** Output has doubled once: 200 × 80% = 160 hours a batch.\n2. **Find the total for 2 batches.** 160 × 2 = 320 hours. These are already worked before the new batches begin.\n3. **Find the average after 4 batches.** Output has doubled again: 160 × 80% = 128 hours a batch.\n4. **Find the total for 4 batches.** 128 × 4 = 512 hours.\n5. **Subtract.** 512 - 320 = **192 hours** for batches 3 and 4.\n\nAn easy mistake is to stop at step 3 and multiply: 2 × 128 = 256 hours. That treats 128 as the time for each new batch, when it is the average of all four, including the slow first one. It overstates the added labor by 64 hours. A second mistake is to apply 80% at every batch instead of every doubling. That would give an average of 200 × 0.8 × 0.8 × 0.8 = 102.4 after four.",
           "followups": [
             "How many hours would batches 5 to 8 take?",
             "How long did the second batch take by itself?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.learning-curve-added-batches.card-detail": 1
       }
@@ -1230,9 +1230,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-matters.v2",
+          "id": "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-matters.v3",
           "preset": "card-matters",
-          "text": "When a lender says no, or its price is too high, managers need to know what else they can do. If they do not know what drives the gap, they borrow more than they need or give up growth they could have had.\n\nSuppose Grizzly Inc. projects a need of $800,000 and borrows it at 9%. Of that, $500,000 is for equipment, on the assumption that fixed assets must grow with sales. No one asks the plant manager, who knows that the plant runs at 70% of capacity.\n\n- Grizzly buys machines that stand idle.\n- It pays $500,000 × 9% = $45,000 a year in interest for them, plus depreciation, so income falls.\n- Its debt-to-equity ratio rises. The next time it needs a loan, for something real, it may be over the limit in its loan agreement.\n\nThe owners pay for a question that would have taken one phone call.\n\nA second loss is less visible. Another company sees the $800,000, decides that it cannot afford to grow, and turns down a large customer. A smaller dividend for one year might have covered most of the gap. The owners never had the chance to choose, because nobody showed them that the dividend was part of the calculation.",
+          "text": "When a lender says no, or its price is too high, managers need to know what else they can do. If they do not know what drives the gap, they borrow more than they need or give up growth they could have had.\n\nSuppose Grizzly Inc. projects a need of $800,000 and borrows it at 9%. Of that, $500,000 is for equipment, on the assumption that fixed assets must grow with sales. No one asks the plant manager, who knows that the plant runs at 70% of capacity.\n\n- Grizzly buys machines that stand idle.\n- It pays $500,000 × 9% = $45,000 a year in interest for them, plus depreciation, so income falls.\n- Its debt-to-equity ratio rises. The next time it needs a loan, for something real, it may be over the limit in its loan agreement.\n\nThe owners pay for a question that would have taken one phone call.\n\nA second loss is less visible. Another company with the same $800,000 need decides that it cannot afford to grow and turns down a large customer. A smaller dividend for one year might have covered most of the gap. The owners never had the chance to choose, because nobody showed them that the dividend was part of the calculation.",
           "followups": [
             "How does faster growth raise the financing need?",
             "Which projected ratios would new debt change?",
@@ -1245,7 +1245,7 @@
       "versions": {
         "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-plain": 1,
         "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-example": 2,
-        "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-matters": 2,
+        "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-matters": 3,
         "bar-budgeting-forecasting-and-projection.external-financing-drivers.card-detail": 1
       }
     },
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the margin into a cost percentage.** Gross profit is 30% of sales, so cost is 100% - 30% = 70%.\n2. **Find cost of goods sold.** $10,000,000 × 70% = $7,000,000. This puts the flow at cost, the same basis as inventory.\n3. **Divide by the turnover.** $7,000,000 ÷ 7 = **$1,000,000**.\n4. **Check by going back.** $1,000,000 of stock sold through 7 times is $7,000,000 of cost.\n\nThe common mistake is to divide sales by the turnover: $10,000,000 ÷ 7 = about $1,428,571. That values the stock at selling prices and overstates it by nearly $430,000. Another is to use the 30% directly, as if gross profit were the cost: $3,000,000 ÷ 7 = about $428,571. If you see either figure among the choices, the question is testing the driver.",
+          "text": "1. **Turn the margin into a cost percentage.** Gross profit is 30% of sales, so cost is 100% - 30% = 70%.\n2. **Find cost of goods sold.** $10,000,000 × 70% = $7,000,000. This puts the flow at cost, the same basis as inventory.\n3. **Divide by the turnover.** $7,000,000 ÷ 7 = **$1,000,000**.\n4. **Check by going back.** $1,000,000 of stock sold through 7 times is $7,000,000 of cost.\n\nAn easy mistake is to divide sales by the turnover: $10,000,000 ÷ 7 = about $1,428,571. That values the stock at selling prices and overstates it by nearly $430,000. Another is to use the 30% directly, as if gross profit were the cost: $3,000,000 ÷ 7 = about $428,571. If you see either figure among the choices, the question is testing the driver.",
           "followups": [
             "What if the gross margin were 40%?",
             "What if I were given 73 days in inventory instead?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-matters": 3,
         "bar-budgeting-forecasting-and-projection.projected-inventory-driver.card-detail": 1
       }
@@ -1302,9 +1302,9 @@
       "hash": "8226cf8d9aee",
       "answers": [
         {
-          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-detail.v1",
+          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every day the company sells $10,000 on credit, and each day's sales stay unpaid until the customer settles. If customers take 40 days, about 40 days of sales are always waiting. If they take 50, there are 50.\n\nSo the balance is a number of days times sales per day:\n\n- At 40 days: 40 × $10,000 = $400,000.\n- At 50 days: 50 × $10,000 = $500,000.\n\n**Why it needs financing.** The goods have been delivered and their cost has been paid, but the customers' cash has not arrived. The company has in effect lent its customers another $100,000. It has to find that money from its own cash, from a loan, or from paying its own suppliers later.\n\n**It is a one-time amount, not a yearly one.** The balance rises by $100,000 as the period lengthens and then stays there. What goes on every year is the cost of the money tied up. If collections later return to 40 days, the $100,000 comes back as cash.\n\n**It does not touch revenue.** Sales are the same $3,650,000. That is why the income statement gives no warning (except perhaps through more credit losses).\n\nUse **credit** sales, because cash sales never become receivables. The same result comes from turnover: 365 ÷ 50 = 7.3 times, and $3,650,000 ÷ 7.3 = $500,000.\n\nOn the exam, check whether the question asks for the new balance, $500,000, or the increase, $100,000. Both are usually among the choices.",
+          "text": "Every day the company sells $10,000 on credit, and each day's sales stay unpaid until the customer settles. If customers take 40 days, about 40 days of sales are always waiting. If they take 50, there are 50.\n\nSo the balance is a number of days times sales per day:\n\n- At 40 days: 40 × $10,000 = $400,000.\n- At 50 days: 50 × $10,000 = $500,000.\n\n**Why it needs financing.** The goods have been delivered and their cost has been paid, but the customers' cash has not arrived. The company has in effect lent its customers another $100,000. It has to find that money from its own cash, from a loan, or from paying its own suppliers later.\n\n**It is a one-time amount, not a yearly one.** The balance rises by $100,000 as the period lengthens and then stays there. What goes on every year is the cost of the money tied up. If collections later return to 40 days, the $100,000 comes back as cash.\n\n**It does not touch revenue.** Sales are the same $3,650,000. That is why the income statement gives no warning (except perhaps through more credit losses).\n\nUse **credit** sales, because cash sales never become receivables. The same result comes from turnover: 365 ÷ 50 = 7.3 times, and $3,650,000 ÷ 7.3 = $500,000.\n\nOn the exam, check whether the question asks for the new balance, $500,000, or the increase, $100,000. Both may be among the choices.",
           "followups": [
             "What would collecting in 30 days release?",
             "What drives the projected inventory balance?",
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.projected-receivables.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find credit sales per day.** $3,650,000 ÷ 365 = $10,000. Each day a customer waits keeps this much tied up.\n2. **Find the extra days.** 50 - 40 = 10.\n3. **Multiply.** 10 × $10,000 = **$100,000** of added receivables.\n4. **Check with the balances.** The new balance is 50 × $10,000 = $500,000, and the old one is 40 × $10,000 = $400,000. The difference is $100,000.\n\nThe common mistake is to answer $500,000, the whole new balance. The first $400,000 was already financed, so only the increase needs new money.\n\nAnother is to use a turnover of the wrong thing, such as $3,650,000 ÷ 50 = $73,000. That divides sales by days as if the 50 were a turnover ratio. Days multiply sales per day, and a turnover divides sales for the year.",
+          "text": "1. **Find credit sales per day.** $3,650,000 ÷ 365 = $10,000. Each day a customer waits keeps this much tied up.\n2. **Find the extra days.** 50 - 40 = 10.\n3. **Multiply.** 10 × $10,000 = **$100,000** of added receivables.\n4. **Check with the balances.** The new balance is 50 × $10,000 = $500,000, and the old one is 40 × $10,000 = $400,000. The difference is $100,000.\n\nAn easy mistake is to answer $500,000, the whole new balance. The first $400,000 was already financed, so only the increase needs new money.\n\nAnother is to use a turnover of the wrong thing, such as $3,650,000 ÷ 50 = $73,000. That divides sales by days as if the 50 were a turnover ratio. Days multiply sales per day, and a turnover divides sales for the year.",
           "followups": [
             "What if credit sales also grew to $4,015,000?",
             "What is receivables turnover at 50 days?",
@@ -1340,9 +1340,9 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.projected-receivables.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.projected-receivables.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.projected-receivables.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.projected-receivables.card-matters": 2,
-        "bar-budgeting-forecasting-and-projection.projected-receivables.card-detail": 1
+        "bar-budgeting-forecasting-and-projection.projected-receivables.card-detail": 2
       }
     },
     {
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-steps.v2",
+          "id": "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find each error, actual minus forecast.**\n   - $106,000 - $100,000 = +$6,000\n   - $97,000 - $100,000 = -$3,000\n   - $91,000 - $100,000 = -$9,000\n2. **For MAD, drop the signs and average.** $6,000 + $3,000 + $9,000 = $18,000, and $18,000 ÷ 3 = **$6,000**. Dropping the signs keeps misses in opposite directions from hiding each other.\n3. **For the average error, keep the signs.** $6,000 - $3,000 - $9,000 = -$6,000, and -$6,000 ÷ 3 = **-$2,000**.\n4. **Put the sign into words.** Actual sales were lower on average, so the forecasts ran $2,000 too high.\n\nThe usual mistake is to average with the signs and call the result MAD. That gives $2,000 and makes the forecast look three times as accurate as it was. The other is to read -$2,000 as a forecast that was too low.",
+          "text": "1. **Find each error, actual minus forecast.**\n   - $106,000 - $100,000 = +$6,000\n   - $97,000 - $100,000 = -$3,000\n   - $91,000 - $100,000 = -$9,000\n2. **For MAD, drop the signs and average.** $6,000 + $3,000 + $9,000 = $18,000, and $18,000 ÷ 3 = **$6,000**. Dropping the signs keeps misses in opposite directions from hiding each other.\n3. **For the average error, keep the signs.** $6,000 - $3,000 - $9,000 = -$6,000, and -$6,000 ÷ 3 = **-$2,000**.\n4. **Put the sign into words.** Actual sales were lower on average, so the forecasts ran $2,000 too high.\n\nAn easy mistake is to average with the signs and call the result MAD. That gives $2,000 and makes the forecast look three times as accurate as it was. Another is to read -$2,000 as a forecast that was too low.",
           "followups": [
             "What if the third month had been $109,000?",
             "How would I compute MAPE for these months?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-plain": 1,
-        "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-steps": 2,
+        "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-steps": 3,
         "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-matters": 2,
         "bar-budgeting-forecasting-and-projection.forecast-error-computation.card-detail": 1
       }

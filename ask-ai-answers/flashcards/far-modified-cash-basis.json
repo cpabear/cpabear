@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-modified-cash-basis.modified-cash-income.card-steps.v2",
+          "id": "far-modified-cash-basis.modified-cash-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the fees collected:** $180,000. On this basis, revenue follows the cash.\n2. **Subtract the expenses paid:** $180,000 - $110,000 = $70,000.\n3. **Subtract depreciation,** the part of the equipment used up this year: $70,000 - $8,000 = **$62,000**.\n4. **Leave out the rest.** The $25,000 loan is a liability. The equipment is an asset, reported at $40,000 - $8,000 = $32,000.\n\nThe most common slip is to treat every dollar of cash as income or expense: $180,000 + $25,000 - $110,000 - $40,000 = $55,000. That is the change in cash, not modified cash basis income. Two others mix the methods. Counting the equipment **and** its depreciation gives $22,000, which charges for the same equipment twice. Forgetting depreciation gives $70,000, as if using the equipment were free.",
+          "text": "1. **Start with the fees collected:** $180,000. On this basis, revenue follows the cash.\n2. **Subtract the expenses paid:** $180,000 - $110,000 = $70,000.\n3. **Subtract depreciation,** the part of the equipment used up this year: $70,000 - $8,000 = **$62,000**.\n4. **Leave out the rest.** The $25,000 loan is a liability. The equipment is an asset, reported at $40,000 - $8,000 = $32,000.\n\nAn easy slip is to treat every dollar of cash as income or expense: $180,000 + $25,000 - $110,000 - $40,000 = $55,000. That is the change in cash, not modified cash basis income. Two others mix the methods. Counting the equipment **and** its depreciation gives $22,000, which charges for the same equipment twice. Forgetting depreciation gives $70,000, as if using the equipment were free.",
           "followups": [
             "What would the next year's depreciation do to income?",
             "How would a loan repayment change income?",
@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-modified-cash-basis.modified-cash-income.card-matters.v2",
+          "id": "far-modified-cash-basis.modified-cash-income.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two items left out of income are the ones that would do the most damage if they were left in.\n\n**Counting the loan.** Income would read $62,000 + $25,000 = $87,000. Suppose the business belongs to two partners who split each year's profit. They take out $87,000, and the borrowed $25,000 goes with it. When the bank asks for repayment, the business has to find the money again, and the partners may have to put it back.\n\n**Expensing the equipment.** Income would read $62,000 - $32,000 = $30,000, because the full $40,000 is charged and not $8,000. A lender deciding this year may refuse a loan that the business could afford. Next year, with no equipment to buy, income jumps, although nothing about the business has improved. A buyer who comes along then could pay too much for what looks like growth.\n\nAt $62,000, each year is charged for the equipment it uses, and the bank's money is shown as the bank's. The partners can see how much is theirs to take. They should still look at the cash balance first, since income on this basis leaves out the $40,000 that went into equipment.",
+          "text": "The two items left out of income are the ones that would do the most damage if they were left in.\n\n**Counting the loan.** Income would read $62,000 + $25,000 = $87,000. Suppose the business belongs to two partners who split each year's profit. They take out $87,000, and the borrowed $25,000 goes with it. When the bank asks for repayment, the business has to find the money again, and the partners may have to put it back.\n\n**Expensing the equipment.** Income would read $62,000 - $32,000 = $30,000, because the full $40,000 is charged and not $8,000. A lender deciding this year may refuse a loan that the business could afford. Next year, with no equipment to buy, income jumps, although nothing about the business has improved. A buyer who comes along then could pay too much for what looks like growth.\n\nAt $62,000, each year is charged for the equipment it uses, and the bank's money is shown as the bank's. The partners can see how much is theirs to take. They should still look at the cash balance first, since income on this basis counts only $8,000 of the $40,000 that went into equipment.",
           "followups": [
             "Which modifications are at work here?",
             "What title does this statement carry?",
@@ -236,8 +236,8 @@
       ],
       "versions": {
         "far-modified-cash-basis.modified-cash-income.card-plain": 1,
-        "far-modified-cash-basis.modified-cash-income.card-steps": 2,
-        "far-modified-cash-basis.modified-cash-income.card-matters": 2,
+        "far-modified-cash-basis.modified-cash-income.card-steps": 3,
+        "far-modified-cash-basis.modified-cash-income.card-matters": 3,
         "far-modified-cash-basis.modified-cash-income.card-detail": 1
       }
     },
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-modified-cash-basis.accrual-revenue.card-steps.v2",
+          "id": "far-modified-cash-basis.accrual-revenue.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the cash collected:** $500,000.\n2. **Adjust for receivables.** They rose by $55,000 - $40,000 = $15,000. That was earned but not collected, so add it: $515,000.\n3. **Adjust for unearned revenue.** It fell by $20,000 - $12,000 = $8,000. That was collected earlier and earned this year, so add it: $515,000 + $8,000 = **$523,000**.\n4. **Check with the full formula.** $500,000 + $55,000 - $40,000 + $20,000 - $12,000 = $523,000.\n\nThe usual slip is to subtract the $8,000, as if \"went down\" always meant \"take away\". That gives $507,000. When customers' prepayments shrink, it is because the work was delivered. Another slip is to reverse the receivables and get $500,000 - $15,000 + $8,000 = $493,000. If customers owe more than before, revenue must have run ahead of collections.",
+          "text": "1. **Start with the cash collected:** $500,000.\n2. **Adjust for receivables.** They rose by $55,000 - $40,000 = $15,000. That was earned but not collected, so add it: $515,000.\n3. **Adjust for unearned revenue.** It fell by $20,000 - $12,000 = $8,000. That was collected earlier and earned this year, so add it: $515,000 + $8,000 = **$523,000**.\n4. **Check with the full formula.** $500,000 + $55,000 - $40,000 + $20,000 - $12,000 = $523,000.\n\nAn easy slip is to subtract the $8,000, as if \"went down\" always meant \"take away\". That gives $507,000. When customers' prepayments shrink, it is because the work was delivered. Another slip is to reverse the receivables and get $500,000 - $15,000 + $8,000 = $493,000. If customers owe more than before, revenue must have run ahead of collections.",
           "followups": [
             "What would the T-account for receivables show?",
             "What if receivables had fallen by $15,000?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-modified-cash-basis.accrual-revenue.card-plain": 1,
-        "far-modified-cash-basis.accrual-revenue.card-steps": 2,
+        "far-modified-cash-basis.accrual-revenue.card-steps": 3,
         "far-modified-cash-basis.accrual-revenue.card-matters": 3,
         "far-modified-cash-basis.accrual-revenue.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-modified-cash-basis.accrual-expense.card-steps.v2",
+          "id": "far-modified-cash-basis.accrual-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the cash paid:** $90,000.\n2. **Adjust for salaries payable.** It fell by $7,000 - $4,000 = $3,000, so $3,000 of the cash paid down last year's salaries. Subtract it: $87,000.\n3. **Adjust for prepaid insurance.** It rose by $9,000 - $5,000 = $4,000, so $4,000 of the cash bought future coverage. Subtract it: $87,000 - $4,000 = **$83,000**.\n4. **Check with the full formula.** $90,000 + $4,000 - $7,000 + $5,000 - $9,000 = $83,000.\n\nThe usual slip is a wrong sign. Adding both changes gives $97,000. Getting only the prepaid wrong gives $90,000 - $3,000 + $4,000 = $91,000, which comes from using the revenue rule, where a rise in an asset is added. For each change, ask whether the cash paid for this year or for another. Here both amounts were for another year, so the expense has to be below $90,000.",
+          "text": "1. **Start with the cash paid:** $90,000.\n2. **Adjust for salaries payable.** It fell by $7,000 - $4,000 = $3,000, so $3,000 of the cash paid down last year's salaries. Subtract it: $87,000.\n3. **Adjust for prepaid insurance.** It rose by $9,000 - $5,000 = $4,000, so $4,000 of the cash bought future coverage. Subtract it: $87,000 - $4,000 = **$83,000**.\n4. **Check with the full formula.** $90,000 + $4,000 - $7,000 + $5,000 - $9,000 = $83,000.\n\nAn easy slip is a wrong sign. Adding both changes gives $97,000. Getting only the prepaid wrong gives $90,000 - $3,000 + $4,000 = $91,000, which comes from using the revenue rule, where a rise in an asset is added. For each change, ask whether the cash paid for this year or for another. Here both amounts were for another year, so the expense has to be below $90,000.",
           "followups": [
             "What if both balances had risen?",
             "How would unpaid interest at year-end affect this?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-modified-cash-basis.accrual-expense.card-plain": 1,
-        "far-modified-cash-basis.accrual-expense.card-steps": 2,
+        "far-modified-cash-basis.accrual-expense.card-steps": 3,
         "far-modified-cash-basis.accrual-expense.card-matters": 2,
         "far-modified-cash-basis.accrual-expense.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-modified-cash-basis.cogs-from-payments.card-steps.v2",
+          "id": "far-modified-cash-basis.cogs-from-payments.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn payments into purchases.** Payables fell from $40,000 to $30,000, so $10,000 of the cash paid for last year's purchases: $300,000 + $30,000 - $40,000 = $290,000.\n2. **Find what was available to sell.** Add what was already on the shelves: $50,000 + $290,000 = $340,000.\n3. **Take out what is left.** $340,000 - $65,000 = **$275,000**.\n4. **Check with the changes.** $300,000 - $10,000 - $15,000 = $275,000.\n\nThe usual slip is the sign on payables. Adding the $10,000 decrease gives purchases of $310,000 and cost of goods sold of $295,000. If the company paid off old bills, its payments were larger than its purchases, so purchases have to come out **below** $300,000. Swapping beginning and ending inventory is the other one: $65,000 + $290,000 - $50,000 = $305,000.",
+          "text": "1. **Turn payments into purchases.** Payables fell from $40,000 to $30,000, so $10,000 of the cash paid for last year's purchases: $300,000 + $30,000 - $40,000 = $290,000.\n2. **Find what was available to sell.** Add what was already on the shelves: $50,000 + $290,000 = $340,000.\n3. **Take out what is left.** $340,000 - $65,000 = **$275,000**.\n4. **Check with the changes.** $300,000 - $10,000 - $15,000 = $275,000.\n\nAn easy slip is the sign on payables. Adding the $10,000 decrease gives purchases of $310,000 and cost of goods sold of $295,000. If the company paid off old bills, its payments were larger than its purchases, so purchases have to come out **below** $300,000. Swapping beginning and ending inventory is another: $65,000 + $290,000 - $50,000 = $305,000.",
           "followups": [
             "How do I check purchases with a T-account?",
             "What is gross profit if sales were $400,000?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-modified-cash-basis.cogs-from-payments.card-plain": 1,
-        "far-modified-cash-basis.cogs-from-payments.card-steps": 2,
+        "far-modified-cash-basis.cogs-from-payments.card-steps": 3,
         "far-modified-cash-basis.cogs-from-payments.card-matters": 2,
         "far-modified-cash-basis.cogs-from-payments.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-modified-cash-basis.gaap-to-tax-basis.card-steps.v2",
+          "id": "far-modified-cash-basis.gaap-to-tax-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with GAAP pretax income:** $200,000.\n2. **Depreciation.** Tax depreciation is higher by $50,000 - $30,000 = $20,000. More expense lowers income: $200,000 - $20,000 = $180,000.\n3. **Credit losses.** Tax counts only the $3,000 written off, so expense is lower by $8,000 - $3,000 = $5,000. Less expense raises income: $180,000 + $5,000 = **$185,000**.\n4. **Check by going back.** Before either cost, income was $200,000 + $30,000 + $8,000 = $238,000. Subtract the tax amounts: $238,000 - $50,000 - $3,000 = $185,000.\n\nThe usual slip is turning both signs around: $200,000 + $20,000 - $5,000 = $215,000. Another is to subtract the full tax amounts from GAAP income, $200,000 - $50,000 - $3,000 = $147,000. GAAP income already includes $38,000 of the same two costs, so that counts most of them twice.",
+          "text": "1. **Start with GAAP pretax income:** $200,000.\n2. **Depreciation.** Tax depreciation is higher by $50,000 - $30,000 = $20,000. More expense lowers income: $200,000 - $20,000 = $180,000.\n3. **Credit losses.** Tax counts only the $3,000 written off, so expense is lower by $8,000 - $3,000 = $5,000. Less expense raises income: $180,000 + $5,000 = **$185,000**.\n4. **Check by going back.** Before either cost, income was $200,000 + $30,000 + $8,000 = $238,000. Subtract the tax amounts: $238,000 - $50,000 - $3,000 = $185,000.\n\nAn easy slip is turning both signs around: $200,000 + $20,000 - $5,000 = $215,000. Another is to subtract the full tax amounts from GAAP income, $200,000 - $50,000 - $3,000 = $147,000. GAAP income already includes $38,000 of the same two costs, so that counts most of them twice.",
           "followups": [
             "What if tax depreciation were lower than GAAP's?",
             "How would municipal bond interest affect this?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-modified-cash-basis.gaap-to-tax-basis.card-plain": 1,
-        "far-modified-cash-basis.gaap-to-tax-basis.card-steps": 2,
+        "far-modified-cash-basis.gaap-to-tax-basis.card-steps": 3,
         "far-modified-cash-basis.gaap-to-tax-basis.card-matters": 2,
         "far-modified-cash-basis.gaap-to-tax-basis.card-detail": 1
       }

@@ -102,9 +102,9 @@
       "hash": "0ed60cdc0b38",
       "answers": [
         {
-          "id": "bar-internally-developed-software.three-stages.card-detail.v1",
+          "id": "bar-internally-developed-software.three-stages.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each stage answers the question of what the spending leaves behind.\n\n| Stage | Typical work | What it leaves | Treatment |\n|---|---|---|---|\n| Preliminary project | Forming the concept, comparing alternatives, choosing technology and vendors | A decision | Expense |\n| Application development | Designing the chosen path, coding, installing hardware, testing | Working software | Capitalize qualifying costs |\n| Post-implementation | Training, maintenance, minor bug fixes | Software that keeps running | Expense |\n\n**The kind of work decides the stage.** Design shows this well. Sketching several possible systems is preliminary, and designing the one that was chosen is development.\n\n**The middle stage is necessary but not enough.** Three more checks apply:\n\n- Management must have **committed to funding** the project, and completion must be probable.\n- The cost must be of a **kind** that qualifies: outside direct costs, direct payroll, or interest.\n- **Training, overhead, reengineering, and most data conversion** are expensed, even during development.\n\n**After launch,** an upgrade is capitalized only if it adds functionality that the software did not have before. Routine maintenance is always expensed.\n\nThe stages apply to internal-use software only. Software to be sold uses technological feasibility and general release in their place. A new standard, ASU 2025-06, removes the stages for annual periods beginning after December 15, 2027. Until then, the three stages are the tested rule.",
+          "text": "Each stage answers the question of what the spending leaves behind.\n\n| Stage | Typical work | What it leaves | Treatment |\n|---|---|---|---|\n| Preliminary project | Forming the concept, comparing alternatives, choosing technology and vendors | A decision | Expense |\n| Application development | Designing the chosen path, coding, installing the software on hardware, testing | Working software | Capitalize qualifying costs |\n| Post-implementation | Training, maintenance, minor bug fixes | Software that keeps running | Expense |\n\n**The kind of work decides the stage.** Design shows this well. Sketching several possible systems is preliminary, and designing the one that was chosen is development.\n\n**The middle stage is necessary but not enough.** Three more checks apply:\n\n- Management must have **committed to funding** the project, and completion must be probable.\n- The cost must be of a **kind** that qualifies: outside direct costs, direct payroll, or interest.\n- **Training, overhead, reengineering, and most data conversion** are expensed, even during development.\n\n**After launch,** an upgrade is capitalized only if it adds functionality that the software did not have before. Routine maintenance is always expensed.\n\nThe stages apply to internal-use software only. Software to be sold uses technological feasibility and general release in their place. A new standard, ASU 2025-06, removes the stages for annual periods beginning after December 15, 2027. Until then, the three stages are the tested rule.",
           "followups": [
             "What ends the application development stage?",
             "Which costs qualify during development?",
@@ -142,7 +142,7 @@
         "bar-internally-developed-software.three-stages.card-plain": 1,
         "bar-internally-developed-software.three-stages.card-example": 2,
         "bar-internally-developed-software.three-stages.card-matters": 3,
-        "bar-internally-developed-software.three-stages.card-detail": 1
+        "bar-internally-developed-software.three-stages.card-detail": 2
       }
     },
     {
@@ -198,9 +198,9 @@
       "hash": "ae689a99b0c4",
       "answers": [
         {
-          "id": "bar-internally-developed-software.internal-use-qualifying-costs.card-detail.v1",
+          "id": "bar-internally-developed-software.internal-use-qualifying-costs.card-detail.v2",
           "preset": "card-detail",
-          "text": "All three costs exist only because the software is being built. That is the thread that connects them.\n\n1. **External direct costs.** Money paid to outsiders for materials and services used in the project: consultants who write code, and software bought to become part of the system.\n2. **Direct payroll.** Pay and payroll-related costs of employees who work on the project itself, **to the extent of the time they spend on it**. A programmer who gives it half of the year contributes half of a year's cost.\n3. **Interest.** Interest incurred during development is capitalized under the usual rules for assets a company builds for itself.\n\n**Two limits apply to all three.** The cost must arise during the **application development stage**, after management has committed to the project. And capitalization ends when the software is ready for its intended use. A consultant's fee for choosing a vendor comes too early, and one for a minor bug fix after launch comes too late.\n\n**What stays out, even during development:** general and administrative overhead, training, reengineering of business processes, and data conversion other than the software for it.\n\nOverhead is the usual trap, because factories do include overhead in inventory. Here it is excluded. The other is an employee's **full** salary. If the question gives a percentage of time, use it. If it says that a manager supervises the whole department, treat the salary as overhead unless the facts tie some hours to the project.",
+          "text": "All three costs exist only because the software is being built. That is the thread that connects them.\n\n1. **External direct costs.** Money paid to outsiders for materials and services used in the project: consultants who write code, and software bought to become part of the system.\n2. **Direct payroll.** Pay and payroll-related costs of employees who work on the project itself, **to the extent of the time they spend on it**. A programmer who gives it half of the year contributes half of a year's cost.\n3. **Interest.** Interest incurred during development is capitalized under the usual rules for assets a company builds for itself.\n\n**Two limits apply to all three.** The cost must arise during the **application development stage**, after management has committed to the project. And capitalization ends when the software is ready for its intended use. A consultant's fee for choosing a vendor comes too early, and one for a minor bug fix after launch comes too late.\n\n**What stays out, even during development:** general and administrative overhead, training, reengineering of business processes, and data conversion other than the software for it.\n\nOverhead is a trap to watch for, because factories do include overhead in inventory. Here it is excluded. The other is an employee's **full** salary. If the question gives a percentage of time, use it. If it says that a manager supervises the whole department, treat the salary as overhead unless the facts tie some hours to the project.",
           "followups": [
             "Why is software for data conversion treated differently?",
             "When exactly does interest stop being capitalized?",
@@ -238,7 +238,7 @@
         "bar-internally-developed-software.internal-use-qualifying-costs.card-plain": 1,
         "bar-internally-developed-software.internal-use-qualifying-costs.card-example": 2,
         "bar-internally-developed-software.internal-use-qualifying-costs.card-matters": 2,
-        "bar-internally-developed-software.internal-use-qualifying-costs.card-detail": 1
+        "bar-internally-developed-software.internal-use-qualifying-costs.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "32e85f23f294",
       "answers": [
         {
-          "id": "bar-internally-developed-software.data-conversion-software.card-detail.v1",
+          "id": "bar-internally-developed-software.data-conversion-software.card-detail.v2",
           "preset": "card-detail",
-          "text": "Data conversion has two parts here, and only one of them produces software.\n\n**The $20,000 for clerks** pays for work on information: deleting duplicates, correcting errors, moving records, comparing balances. When it is finished, the records are in better shape, but the new system can do nothing that it could not do before. The rule treats this as an expense, even in the middle of the development stage.\n\n**The $12,000 for conversion software** buys a program that gives the new system access to the old data. It is capitalized like the rest of the software. The rule covers software that is **developed or obtained**, so it does not matter whether the company writes the program or buys it.\n\n**How to sort a mixed list:**\n\n| Item | Treatment |\n|---|---|\n| Buying a program that converts old files | Capitalize |\n| Programmers' pay for writing such a program | Capitalize |\n| Clerks who clean or enter data | Expense |\n| Staff who compare old and new balances | Expense |\n\nTwo mistakes are common. One applies the general rule to everything and capitalizes $0. The other reasons that the clerks were needed to get the system running and capitalizes $32,000. Being necessary is not the test, since training is necessary too.\n\nThe usual limits still hold for the $12,000: the project must be past the preliminary stage, and management must have committed to it.",
+          "text": "Data conversion has two parts here, and only one of them produces software.\n\n**The $20,000 for clerks** pays for work on information: deleting duplicates, correcting errors, moving records, comparing balances. When it is finished, the records are in better shape, but the new system can do nothing that it could not do before. The rule treats this as an expense, even in the middle of the development stage.\n\n**The $12,000 for conversion software** buys a program that gives the new system access to the old data. It is capitalized like the rest of the software. The rule covers software that is **developed or obtained**, so it does not matter whether the company writes the program or buys it.\n\n**How to sort a mixed list:**\n\n| Item | Treatment |\n|---|---|\n| Buying a program that converts old files | Capitalize |\n| Programmers' pay for writing such a program | Capitalize |\n| Clerks who clean or enter data | Expense |\n| Staff who compare old and new balances | Expense |\n\nWatch for two mistakes. One applies the general rule to everything and capitalizes $0. The other reasons that the clerks were needed to get the system running and capitalizes $32,000. Being necessary is not the test, since training is necessary too.\n\nThe usual limits still hold for the $12,000: the project must be past the preliminary stage, and management must have committed to it.",
           "followups": [
             "Which other costs are expensed during development?",
             "How would the capitalized $12,000 be amortized?",
@@ -334,7 +334,7 @@
         "bar-internally-developed-software.data-conversion-software.card-plain": 1,
         "bar-internally-developed-software.data-conversion-software.card-example": 2,
         "bar-internally-developed-software.data-conversion-software.card-matters": 2,
-        "bar-internally-developed-software.data-conversion-software.card-detail": 1
+        "bar-internally-developed-software.data-conversion-software.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.internal-use-cost-computation.card-steps.v2",
+          "id": "bar-internally-developed-software.internal-use-cost-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the stage.** All of the work is in application development, so capitalization is possible for each cost.\n2. **Check the kind of cost, one at a time.** Consultants are an external direct cost: yes. Programmers are direct payroll: yes. Testing is development work: yes. Overhead: no. Training: no.\n3. **Add the ones that qualify.** $250,000 + $120,000 = $370,000, and $370,000 + $50,000 = **$420,000**.\n4. **Expense the others.** $40,000 + $25,000 = $65,000.\n5. **Prove the total.** $420,000 + $65,000 = $485,000, which equals everything on the list.\n\nThe most common mistake is to include overhead because it is included in the cost of inventory and self-built equipment. That gives $460,000. Leaving out testing, on the theory that the software was already written, gives $370,000. Capitalizing everything because it was spent during development gives $485,000.",
+          "text": "1. **Check the stage.** All of the work is in application development, so capitalization is possible for each cost.\n2. **Check the kind of cost, one at a time.** Consultants are an external direct cost: yes. Programmers are direct payroll: yes. Testing is development work: yes. Overhead: no. Training: no.\n3. **Add the ones that qualify.** $250,000 + $120,000 = $370,000, and $370,000 + $50,000 = **$420,000**.\n4. **Expense the others.** $40,000 + $25,000 = $65,000.\n5. **Prove the total.** $420,000 + $65,000 = $485,000, which equals everything on the list.\n\nAn easy mistake is to include overhead because it is included in the cost of inventory and self-built equipment. That gives $460,000. Leaving out testing, on the theory that the software was already written, gives $370,000. Capitalizing everything because it was spent during development gives $485,000.",
           "followups": [
             "What if the programmers spent only half their time on it?",
             "What if interest of $8,000 were incurred during development?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.internal-use-cost-computation.card-plain": 1,
-        "bar-internally-developed-software.internal-use-cost-computation.card-steps": 2,
+        "bar-internally-developed-software.internal-use-cost-computation.card-steps": 3,
         "bar-internally-developed-software.internal-use-cost-computation.card-matters": 2,
         "bar-internally-developed-software.internal-use-cost-computation.card-detail": 1
       }
@@ -390,9 +390,9 @@
       "hash": "fc0ad1bdb499",
       "answers": [
         {
-          "id": "bar-internally-developed-software.internal-use-software-entry.card-detail.v1",
+          "id": "bar-internally-developed-software.internal-use-software-entry.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two debits and one credit tell the whole story: $290,000 of cash went out, $240,000 of it built something, and $50,000 of it did not.\n\n**The debit to the asset.** Coding of $200,000 and testing of $40,000 took place in the application development stage. They are what the software cost.\n\n**The debit to expense.** The two costs here fail for different reasons, and exams test both:\n\n- **Vendor evaluation, $30,000,** fails on **timing**. It belongs to the preliminary stage, before a path was chosen.\n- **Training, $20,000,** fails on **kind**. It is expensed whether it comes before or after launch.\n\n**The credit** is to cash because everything was paid. Amounts still owed would be credited to accounts payable, and nothing else would change.\n\n**Later entries** follow from the asset only. When testing is finished, amortization starts, normally straight-line: debit amortization expense and credit accumulated amortization. The $50,000 is never touched again.\n\nThe expense may appear under different names. The card uses one account, and a company might record the training separately. An exam question may care about the split between the asset and expense.\n\nA frequent wrong choice debits the software for $290,000. Another capitalizes $270,000, everything but training, because the candidate remembers the training rule and forgets the stage rule.",
+          "text": "Two debits and one credit tell the whole story: $290,000 of cash went out, $240,000 of it built something, and $50,000 of it did not.\n\n**The debit to the asset.** Coding of $200,000 and testing of $40,000 took place in the application development stage. They are what the software cost.\n\n**The debit to expense.** The two costs here fail for different reasons, and exams test both:\n\n- **Vendor evaluation, $30,000,** fails on **timing**. It belongs to the preliminary stage, before a path was chosen.\n- **Training, $20,000,** fails on **kind**. It is expensed whether it comes before or after launch.\n\n**The credit** is to cash because everything was paid. Amounts still owed would be credited to accounts payable, and nothing else would change.\n\n**Later entries** follow from the asset only. When testing is finished, amortization starts, normally straight-line: debit amortization expense and credit accumulated amortization. The $50,000 is never touched again.\n\nThe expense may appear under different names. The card uses one account, and a company might record the training separately. What an exam question tests is the split between the asset and expense.\n\nA wrong choice to watch for debits the software for $290,000. Another capitalizes $270,000, everything but training, because the candidate remembers the training rule and forgets the stage rule.",
           "followups": [
             "How would the entry differ for software to be sold?",
             "What is the amortization entry each year?",
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.internal-use-software-entry.card-steps.v2",
+          "id": "bar-internally-developed-software.internal-use-software-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort by stage.** Vendor evaluation comes before a choice is made, so it is preliminary. Coding and testing are application development.\n2. **Take out what never qualifies.** Training is expensed at any stage.\n3. **Compute the asset.** $200,000 + $40,000 = **$240,000**.\n4. **Compute the expense.** $30,000 + $20,000 = **$50,000**.\n5. **Make the entry balance.** Total paid is $30,000 + $200,000 + $40,000 + $20,000 = $290,000, and $240,000 + $50,000 = $290,000.\n\n```journal\nDr. Software (Internal Use)[a] 240,000\nDr. Software Development Expense[x] 50,000\nCr. Cash[a] 290,000\n```\n\nThe most common mistake is to remember only that training is expensed. That leaves vendor evaluation in the asset: $30,000 + $200,000 + $40,000 = $270,000. The project had begun in everyone's mind, but no path had been chosen when those costs were incurred.",
+          "text": "1. **Sort by stage.** Vendor evaluation comes before a choice is made, so it is preliminary. Coding and testing are application development.\n2. **Take out what never qualifies.** Training is expensed at any stage.\n3. **Compute the asset.** $200,000 + $40,000 = **$240,000**.\n4. **Compute the expense.** $30,000 + $20,000 = **$50,000**.\n5. **Make the entry balance.** Total paid is $30,000 + $200,000 + $40,000 + $20,000 = $290,000, and $240,000 + $50,000 = $290,000.\n\n```journal\nDr. Software (Internal Use)[a] 240,000\nDr. Software Development Expense[x] 50,000\nCr. Cash[a] 290,000\n```\n\nAn easy mistake is to remember only that training is expensed. That leaves vendor evaluation in the asset: $30,000 + $200,000 + $40,000 = $270,000. The project had begun in everyone's mind, but no path had been chosen when those costs were incurred.",
           "followups": [
             "What if the testing bill were unpaid at year-end?",
             "What would amortization be over 4 years?",
@@ -428,9 +428,9 @@
       ],
       "versions": {
         "bar-internally-developed-software.internal-use-software-entry.card-plain": 1,
-        "bar-internally-developed-software.internal-use-software-entry.card-steps": 2,
+        "bar-internally-developed-software.internal-use-software-entry.card-steps": 3,
         "bar-internally-developed-software.internal-use-software-entry.card-matters": 2,
-        "bar-internally-developed-software.internal-use-software-entry.card-detail": 1
+        "bar-internally-developed-software.internal-use-software-entry.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "c14de086990b",
       "answers": [
         {
-          "id": "bar-internally-developed-software.internal-use-amortization-method.card-detail.v1",
+          "id": "bar-internally-developed-software.internal-use-amortization-method.card-detail.v2",
           "preset": "card-detail",
-          "text": "Internal-use software usually serves the company in the same way each year, so each year takes an equal share of its cost. An accounting system closes the books twelve times this year and twelve times next year.\n\n**The computation** is the capitalized cost, less any residual value, divided by the estimated useful life. Software seldom has a residual value.\n\n**When it starts:** when the software is ready for its intended use, not when it is switched on.\n\n**When another method is allowed.** The exception needs a basis that is systematic, meaning it follows a set pattern, and rational, meaning it reflects how the software is really used. A system built for a two-year event, with most of its work in the first year, could qualify. Wanting lower expense this year is not a reason.\n\n**What is different for software to be sold.** That software earns revenue from customers, so its amortization is the greater of a revenue-based amount and straight-line. Internal-use software earns no sales of its own, so there is no revenue to base a ratio on. Mixing up the two methods is the most common trap here. If a question gives expected revenue for an internal system, the figure is probably bait.\n\n**After an impairment,** the lower carrying amount is spread over the remaining life.\n\nThe expense goes to the function that the software supports, such as selling or administrative expense.",
+          "text": "Internal-use software usually serves the company in the same way each year, so each year takes an equal share of its cost. An accounting system closes the books twelve times this year and twelve times next year.\n\n**The computation** is the capitalized cost, less any residual value, divided by the estimated useful life. Software seldom has a residual value.\n\n**When it starts:** when the software is ready for its intended use, not when it is switched on.\n\n**When another method is allowed.** The exception needs a basis that is systematic, meaning it follows a set pattern, and rational, meaning it reflects how the software is really used. A system built for a two-year event, with most of its work in the first year, could qualify. Wanting lower expense this year is not a reason.\n\n**What is different for software to be sold.** That software earns revenue from customers, so its amortization is the greater of a revenue-based amount and straight-line. Internal-use software earns no sales of its own, so there is no revenue to base a ratio on. Mixing up the two methods is a trap to watch for here. If a question gives expected revenue for an internal system, the figure is probably bait.\n\n**After an impairment,** the lower carrying amount is spread over the remaining life.\n\nThe expense goes to the function that the software supports, such as selling or administrative expense.",
           "followups": [
             "What date starts amortization of a dependent module?",
             "How is software to be sold amortized?",
@@ -526,7 +526,7 @@
         "bar-internally-developed-software.internal-use-amortization-method.card-plain": 1,
         "bar-internally-developed-software.internal-use-amortization-method.card-example": 2,
         "bar-internally-developed-software.internal-use-amortization-method.card-matters": 2,
-        "bar-internally-developed-software.internal-use-amortization-method.card-detail": 1
+        "bar-internally-developed-software.internal-use-amortization-method.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "bf24dd13cf90",
       "answers": [
         {
-          "id": "bar-internally-developed-software.dependent-module.card-detail.v1",
+          "id": "bar-internally-developed-software.dependent-module.card-detail.v2",
           "preset": "card-detail",
-          "text": "A system built in pieces is amortized piece by piece, and each piece starts when it can do something useful.\n\n**The general rule.** Each module is looked at separately. A module that works on its own is amortized from the day it is ready, even if the rest of the system is months away. The company's plan to launch everything together does not change this.\n\n**The exception.** Some modules can do nothing alone. If a module's functionality depends **entirely** on other modules, its amortization waits until it **and** the modules it depends on are all ready. Here the later date is July 1, so Year 1 gets six months, or $30,000.\n\n**\"Entirely\" is a high bar.** A module that could do part of its job without the other does not meet it, and it starts on its own date.\n\n**It waits only for the modules it needs.** If a third module arrives in November and this one does not rely on it, November has no effect.\n\n**Capitalization follows readiness too.** Once all substantial testing of a module is complete, later costs of keeping it in order are expenses.\n\nFor the exam, ask two things about each module: when is it ready, and what does it need? The usual wrong answers start from April 1 for a dependent module, or hold back an independent one until the full launch. Then watch the months. An asset ready on July 1 has six in a calendar year, not five.",
+          "text": "A system built in pieces is amortized piece by piece, and each piece starts when it can do something useful.\n\n**The general rule.** Each module is looked at separately. A module that works on its own is amortized from the day it is ready, even if the rest of the system is months away. The company's plan to launch everything together does not change this.\n\n**The exception.** Some modules can do nothing alone. If a module's functionality depends **entirely** on other modules, its amortization waits until it **and** the modules it depends on are all ready. Here the later date is July 1, so Year 1 gets six months, or $30,000.\n\n**\"Entirely\" is a high bar.** A module that could do part of its job without the other does not meet it, and it starts on its own date.\n\n**It waits only for the modules it needs.** If a third module arrives in November and this one does not rely on it, November has no effect.\n\n**Capitalization follows readiness too.** Once all substantial testing of a module is complete, later costs of keeping it in order are expenses.\n\nFor the exam, ask two things about each module: when is it ready, and what does it need? The wrong answers to watch for start from April 1 for a dependent module, or hold back an independent one until the full launch. Then watch the months. An asset ready on July 1 has six in a calendar year, not five.",
           "followups": [
             "What amortization would the second module have?",
             "What does \"ready for intended use\" mean?",
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.dependent-module.card-steps.v2",
+          "id": "bar-internally-developed-software.dependent-module.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether the module can work alone.** It cannot be used without the other one, so the exception applies.\n2. **Find the start date.** Both modules have to be ready: April 1 and July 1. The later date is July 1.\n3. **Compute a full year.** $180,000 ÷ 3 = $60,000.\n4. **Count the months.** July through December is 6 months.\n5. **Compute Year 1.** $60,000 × 6/12 = **$30,000**.\n6. **Look ahead.** Years 2 and 3 take $60,000 each, and the last $30,000 falls in the first half of Year 4. The total is $30,000 + $60,000 + $60,000 + $30,000 = $180,000.\n\nThe most common mistake is to start on April 1, when this module passed its own tests. That gives 9 months: $60,000 × 9/12 = $45,000, which is $15,000 too much. It would be right only for a module that works by itself. Taking a full year, $60,000, forgets the date altogether.",
+          "text": "1. **Decide whether the module can work alone.** It cannot be used without the other one, so the exception applies.\n2. **Find the start date.** Both modules have to be ready: April 1 and July 1. The later date is July 1.\n3. **Compute a full year.** $180,000 ÷ 3 = $60,000.\n4. **Count the months.** July through December is 6 months.\n5. **Compute Year 1.** $60,000 × 6/12 = **$30,000**.\n6. **Look ahead.** Years 2 and 3 take $60,000 each, and the last $30,000 falls in the first half of Year 4. The total is $30,000 + $60,000 + $60,000 + $30,000 = $180,000.\n\nAn easy mistake is to start on April 1, when this module passed its own tests. That gives 9 months: $60,000 × 9/12 = $45,000, which is $15,000 too much. It would be right only for a module that works by itself. Taking a full year, $60,000, forgets the date altogether.",
           "followups": [
             "What if the module could do part of its work alone?",
             "What if the other module slipped to October 1?",
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "bar-internally-developed-software.dependent-module.card-plain": 1,
-        "bar-internally-developed-software.dependent-module.card-steps": 2,
+        "bar-internally-developed-software.dependent-module.card-steps": 3,
         "bar-internally-developed-software.dependent-module.card-matters": 2,
-        "bar-internally-developed-software.dependent-module.card-detail": 1
+        "bar-internally-developed-software.dependent-module.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.internal-use-impairment.card-steps.v2",
+          "id": "bar-internally-developed-software.internal-use-impairment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test recoverability.** Compare the carrying amount with undiscounted cash flows. $300,000 is above $260,000, so the software fails, and there is a loss to measure.\n2. **Measure the loss with fair value.** $300,000 - $220,000 = **$80,000**.\n\n```journal\nDr. Impairment Loss[lo] 80,000\nCr. Accumulated Amortization (Software)[ca] 80,000\n```\n\n3. **Set the new basis.** $300,000 - $80,000 = $220,000, amortized over the remaining useful life.\n4. **See what the gate does.** With undiscounted cash flows of $310,000, step 1 would pass. The loss would be $0, even with fair value at $220,000.\n\nThe most common mistake is to use the cash flows in both steps: $300,000 - $260,000 = $40,000, half of the real loss. Cash flows only answer yes or no. Another is to compare the cash flows with fair value, $260,000 - $220,000 = $40,000, which gives the same wrong figure by a different path.",
+          "text": "1. **Test recoverability.** Compare the carrying amount with undiscounted cash flows. $300,000 is above $260,000, so the software fails, and there is a loss to measure.\n2. **Measure the loss with fair value.** $300,000 - $220,000 = **$80,000**.\n\n```journal\nDr. Impairment Loss[lo] 80,000\nCr. Accumulated Amortization (Software)[ca] 80,000\n```\n\n3. **Set the new basis.** $300,000 - $80,000 = $220,000, amortized over the remaining useful life.\n4. **See what the gate does.** With undiscounted cash flows of $310,000, step 1 would pass. The loss would be $0, even with fair value at $220,000.\n\nAn easy mistake is to use the cash flows in both steps: $300,000 - $260,000 = $40,000, half of the real loss. Cash flows only answer yes or no. Another is to compare the cash flows with fair value, $260,000 - $220,000 = $40,000, which gives the same wrong figure by a different path.",
           "followups": [
             "What if the carrying amount equaled the undiscounted cash flows?",
             "What if fair value recovered to $280,000 next year?",
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.internal-use-impairment.card-matters.v3",
+          "id": "bar-internally-developed-software.internal-use-impairment.card-matters.v4",
           "preset": "card-matters",
-          "text": "Internal software can lose its purpose while it still runs perfectly, so nothing on a screen warns anyone. The test makes the company ask whether the cost on the books will come back.\n\nSuppose Grizzly Inc. built an $8,000,000 system to run 200 stores and then decides to close half of them. The carrying amount is $6,000,000, undiscounted cash flows are $3,500,000, and fair value is $2,000,000. Nobody tests it.\n\n- Software and equity are overstated by $4,000,000.\n- Income is overstated by $4,000,000 in the year of the decision.\n\nGrizzly tells investors that closing the stores will be cheap. They approve of the plan and hold their shares. The next year, the system is replaced by a smaller one, and the loss is reported then, as if something new had gone wrong.\n\nMeasuring the loss with the undiscounted cash flows would do half of the damage. The loss would read $2,500,000, and the software would stay at $3,500,000 when it is worth $2,000,000. The other $1,500,000 would be charged to later years as amortization, and those years would look worse than they are.",
+          "text": "Internal software can lose its purpose while it still runs perfectly, so nothing on a screen warns anyone. The test makes the company ask whether the cost on the books will come back.\n\nSuppose Grizzly Inc. built an $8,000,000 system to run 200 stores and then decides to close half of them. The carrying amount is $6,000,000, undiscounted cash flows are $3,500,000, and fair value is $2,000,000. Nobody tests it.\n\n- Software and equity are overstated by $4,000,000.\n- Income is overstated by $4,000,000 in the year of the decision.\n\nGrizzly tells investors that closing the stores will be cheap. They approve of the plan and hold their shares. The next year, the system is replaced by a smaller one, and the loss is reported then, as if something new had gone wrong.\n\nMeasuring the loss with the undiscounted cash flows would do part of the damage. The loss would read $2,500,000, and the software would stay at $3,500,000 when it is worth $2,000,000. The other $1,500,000 would be charged to later years as amortization, and those years would look worse than they are.",
           "followups": [
             "Why is the loss never reversed?",
             "What events should lead to a test?",
@@ -620,8 +620,8 @@
       ],
       "versions": {
         "bar-internally-developed-software.internal-use-impairment.card-plain": 1,
-        "bar-internally-developed-software.internal-use-impairment.card-steps": 2,
-        "bar-internally-developed-software.internal-use-impairment.card-matters": 3,
+        "bar-internally-developed-software.internal-use-impairment.card-steps": 3,
+        "bar-internally-developed-software.internal-use-impairment.card-matters": 4,
         "bar-internally-developed-software.internal-use-impairment.card-detail": 1
       }
     },
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.licensing-internal-software.card-steps.v2",
+          "id": "bar-internally-developed-software.licensing-internal-software.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the net proceeds.** Subtract the direct cost of the deal: $70,000 - $5,000 = $65,000.\n2. **Compare with the carrying amount.** $65,000 is less than $90,000, so all of it goes to reduce the asset.\n3. **Reduce the asset.** $90,000 - $65,000 = $25,000.\n4. **Determine revenue.** The carrying amount is still above zero, so revenue is **$0**.\n\n```journal\nDr. Cash[a] 65,000\nCr. Software (Internal Use)[a] 65,000\n```\n\n5. **Go on amortizing.** The $25,000 is spread over the software's remaining life.\n\nThe most common mistake is to report the fee as revenue, $70,000, with a $5,000 commission expense. Income is then $65,000 too high. A smaller slip is to apply the whole fee to the asset, $90,000 - $70,000 = $20,000, and expense the commission. That leaves the asset $5,000 too low.",
+          "text": "1. **Find the net proceeds.** Subtract the direct cost of the deal: $70,000 - $5,000 = $65,000.\n2. **Compare with the carrying amount.** $65,000 is less than $90,000, so all of it goes to reduce the asset.\n3. **Reduce the asset.** $90,000 - $65,000 = $25,000.\n4. **Determine revenue.** The carrying amount is still above zero, so revenue is **$0**.\n\n```journal\nDr. Cash[a] 65,000\nCr. Software (Internal Use)[a] 65,000\n```\n\n5. **Go on amortizing.** The $25,000 is spread over the software's remaining life.\n\nAn easy mistake is to report the fee as revenue, $70,000, with a $5,000 commission expense. Income is then $65,000 too high. A smaller slip is to apply the whole fee to the asset, $90,000 - $70,000 = $20,000, and expense the commission. That leaves the asset $5,000 too low.",
           "followups": [
             "What if the net proceeds had been $100,000?",
             "What if installation had cost another $8,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.licensing-internal-software.card-plain": 1,
-        "bar-internally-developed-software.licensing-internal-software.card-steps": 2,
+        "bar-internally-developed-software.licensing-internal-software.card-steps": 3,
         "bar-internally-developed-software.licensing-internal-software.card-matters": 2,
         "bar-internally-developed-software.licensing-internal-software.card-detail": 1
       }
@@ -750,9 +750,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.technological-feasibility.card-matters.v2",
+          "id": "bar-internally-developed-software.technological-feasibility.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company developing a product usually believes in it. The two routes ask for proof, because belief is a poor reason to record an asset.\n\nSuppose Kodiak Co. spends $400,000 a month developing a game. It has no detailed program design. In June, managers show an exciting demonstration to the press and begin to capitalize. A tested working model does not exist until November.\n\n- Five months of cost, $2,000,000, is recorded as an asset.\n- Research and development expense is understated, and income overstated, by $2,000,000.\n\nInvestors read the asset as a sign that the hard part is over and buy shares. In October, testing shows that the design cannot work on most phones, and the game is canceled. The $2,000,000 is written off, and the investors lose money on a certainty that never existed. With correct accounting, they would have seen heavy research spending and no asset, and could have judged the risk for themselves.\n\nThe requirement protects honest managers too. A date supported by a completed design or by test results can be defended to an auditor, to the board, and to a buyer of the company. \"We were sure by June\" cannot.",
+          "text": "A company developing a product usually believes in it. The two routes ask for proof, because belief is a poor reason to record an asset.\n\nSuppose Kodiak Co. spends $400,000 a month developing a game. It has no detailed program design. In June, managers show an exciting demonstration to the press and begin to capitalize. At the end of October, there is still no tested working model.\n\n- Five months of cost, $2,000,000, is recorded as an asset.\n- Research and development expense is understated, and income overstated, by $2,000,000.\n\nInvestors read the asset as a sign that the hard part is over and buy shares. In November, testing shows that the design cannot work on most phones, and the game is canceled. The $2,000,000 is written off, and the investors lose money on a certainty that never existed. With correct accounting, they would have seen heavy research spending and no asset, and could have judged the risk for themselves.\n\nThe requirement protects honest managers too. A date supported by a completed design or by test results can be defended to an auditor, to the board, and to a buyer of the company. \"We were sure by June\" cannot.",
           "followups": [
             "Why do many software companies capitalize so little?",
             "Does funding approval matter for software to be sold?",
@@ -765,7 +765,7 @@
       "versions": {
         "bar-internally-developed-software.technological-feasibility.card-plain": 1,
         "bar-internally-developed-software.technological-feasibility.card-example": 3,
-        "bar-internally-developed-software.technological-feasibility.card-matters": 2,
+        "bar-internally-developed-software.technological-feasibility.card-matters": 3,
         "bar-internally-developed-software.technological-feasibility.card-detail": 1
       }
     },
@@ -774,9 +774,9 @@
       "hash": "2488436555c0",
       "answers": [
         {
-          "id": "bar-internally-developed-software.internal-use-vs-for-sale.card-detail.v1",
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "The question is the same for both: when is the company sure enough of a benefit to record an asset? The answers differ because the risks do.\n\n**Internal use.** The company is its own customer. Once it has chosen a design and committed the money, the software will probably be finished and used, so capitalization starts there.\n\n**To be sold.** The product has to work before anyone will pay for it, and that is uncertain until it has been shown. So capitalization waits for **technological feasibility**: a detailed program design, or a tested working model.\n\n| | Internal use | To be sold |\n|---|---|---|\n| Starts | Preliminary stage complete, funding committed, completion probable | Technological feasibility |\n| Earlier cost | Expense | Research and development expense |\n| Ends | Ready for intended use | Available for general release |\n| Amortization | Straight-line | Greater of revenue-based and straight-line |\n\n**Why internal use usually starts earlier.** Funding is normally approved before the coding begins. A working model exists only after most of the coding is done. That puts most of the coding cost on opposite sides.\n\n**Decide the purpose first.** A substantive plan to market the software makes it software to be sold, even if the company also uses it. A program that customers use only online is normally internal-use.\n\nThe usual trap is to give the milestone of one model to the other.",
+          "text": "The question is the same for both: when is the company sure enough of a benefit to record an asset? The answers differ because the risks do.\n\n**Internal use.** The company is its own customer. Once it has chosen a design and committed the money, the software will probably be finished and used, so capitalization starts there.\n\n**To be sold.** The product has to work before anyone will pay for it, and that is uncertain until it has been shown. So capitalization waits for **technological feasibility**: a detailed program design, or a tested working model.\n\n| | Internal use | To be sold |\n|---|---|---|\n| Starts | Preliminary stage complete, funding committed, completion probable | Technological feasibility |\n| Earlier cost | Expense | Research and development expense |\n| Ends | Ready for intended use | Available for general release |\n| Amortization | Straight-line | Greater of revenue-based and straight-line |\n\n**Why internal use usually starts earlier.** Funding is normally approved before the coding begins. A working model exists only after most of the coding is done. That puts most of the coding cost on opposite sides.\n\n**Decide the purpose first.** A substantive plan to market the software makes it software to be sold, even if the company also uses it. A program that customers use only online is normally internal-use.\n\nA trap to watch for is to give the milestone of one model to the other.",
           "followups": [
             "What if the plan to sell comes after completion?",
             "How do the impairment tests differ?",
@@ -814,7 +814,7 @@
         "bar-internally-developed-software.internal-use-vs-for-sale.card-plain": 1,
         "bar-internally-developed-software.internal-use-vs-for-sale.card-example": 2,
         "bar-internally-developed-software.internal-use-vs-for-sale.card-matters": 2,
-        "bar-internally-developed-software.internal-use-vs-for-sale.card-detail": 1
+        "bar-internally-developed-software.internal-use-vs-for-sale.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "15f743caefdf",
       "answers": [
         {
-          "id": "bar-internally-developed-software.for-sale-cost-computation.card-detail.v1",
+          "id": "bar-internally-developed-software.for-sale-cost-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both amounts paid for the same kind of work, coding. What separates them is an event in the middle: the working model.\n\n**Why the working model counts.** Technological feasibility can be established by a detailed program design. This company does not use one, so it has to rely on the other route, a **working model** that has been tested and found consistent with the product design.\n\n**Before it, $150,000.** The company did not yet know that the product could be built. These costs are research and development expense, and they stay there after the model succeeds.\n\n**After it, $110,000.** The product can be built, and the company is finishing the product masters. These costs are capitalized until general release.\n\n**What comes next.** At general release, capitalization stops, and amortization of the $110,000 begins. Support after that date is expensed. Duplicating and packaging go to inventory.\n\n**Read the first few words of such a question with care.** \"No detailed program design\" is what makes the working model the milestone. If a detailed design had been completed before the coding, feasibility would already have been established, and all $260,000 would be capitalized.\n\nThe usual traps are to treat all coding alike, giving $260,000 of asset or none, or to use the date when management approved the budget. Funding matters for internal-use software, not here.",
+          "text": "Both amounts paid for the same kind of work, coding. What separates them is an event in the middle: the working model.\n\n**Why the working model counts.** Technological feasibility can be established by a detailed program design. This company does not use one, so it has to rely on the other route, a **working model** that has been tested and found consistent with the product design.\n\n**Before it, $150,000.** The company did not yet know that the product could be built. These costs are research and development expense, and they stay there after the model succeeds.\n\n**After it, $110,000.** The product can be built, and the company is finishing the product masters. These costs are capitalized until general release.\n\n**What comes next.** At general release, capitalization stops, and amortization of the $110,000 begins. Support after that date is expensed. Duplicating and packaging go to inventory.\n\n**Read the first few words of such a question with care.** \"No detailed program design\" is what makes the working model the milestone. If a detailed design had been completed before the coding, feasibility would already have been established, and all $260,000 would be capitalized.\n\nThe traps to watch for are to treat all coding alike, giving $260,000 of asset or none, or to use the date when management approved the budget. Funding matters for internal-use software, not here.",
           "followups": [
             "How would the $110,000 be amortized?",
             "What if this program were for internal use?",
@@ -1006,7 +1006,7 @@
         "bar-internally-developed-software.for-sale-cost-computation.card-plain": 1,
         "bar-internally-developed-software.for-sale-cost-computation.card-example": 2,
         "bar-internally-developed-software.for-sale-cost-computation.card-matters": 2,
-        "bar-internally-developed-software.for-sale-cost-computation.card-detail": 1
+        "bar-internally-developed-software.for-sale-cost-computation.card-detail": 2
       }
     },
     {
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.for-sale-amortization-computation.card-steps.v2",
+          "id": "bar-internally-developed-software.for-sale-amortization-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find this year's share of revenue.** The $800,000 is the total, with Year 1 in it: $200,000 ÷ $800,000 = 25%.\n2. **Compute the revenue-based amount.** $300,000 × 25% = $75,000.\n3. **Compute the floor.** Straight-line over the full life: $300,000 ÷ 5 = $60,000.\n4. **Take the greater.** **$75,000**.\n\n```journal\nDr. Amortization Expense[x] 75,000\nCr. Accumulated Amortization (Software)[ca] 75,000\n```\n\n5. **Carry the balance forward.** $300,000 - $75,000 = $225,000 is the unamortized cost for Year 2.\n\nThe most common mistake is to add Year 1 revenue to the total a second time. The ratio becomes $200,000 ÷ $1,000,000 = 20%, and the revenue-based amount becomes $60,000. That equals the straight-line amount, so it looks like a confirmation and hides the error. The other is to use straight-line from habit, which also gives $60,000.",
+          "text": "1. **Find this year's share of revenue.** The $800,000 is the total, with Year 1 in it: $200,000 ÷ $800,000 = 25%.\n2. **Compute the revenue-based amount.** $300,000 × 25% = $75,000.\n3. **Compute the floor.** Straight-line over the full life: $300,000 ÷ 5 = $60,000.\n4. **Take the greater.** **$75,000**.\n\n```journal\nDr. Amortization Expense[x] 75,000\nCr. Accumulated Amortization (Software)[ca] 75,000\n```\n\n5. **Carry the balance forward.** $300,000 - $75,000 = $225,000 is the unamortized cost for Year 2.\n\nAn easy mistake is to add Year 1 revenue to the total a second time. The ratio becomes $200,000 ÷ $1,000,000 = 20%, and the revenue-based amount becomes $60,000. That equals the straight-line amount, so it looks like a confirmation and hides the error. Another is to use straight-line from habit, which also gives $60,000.",
           "followups": [
             "What if Year 1 revenue were $120,000?",
             "What if the life were 3 years?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.for-sale-amortization-computation.card-plain": 1,
-        "bar-internally-developed-software.for-sale-amortization-computation.card-steps": 2,
+        "bar-internally-developed-software.for-sale-amortization-computation.card-steps": 3,
         "bar-internally-developed-software.for-sale-amortization-computation.card-matters": 2,
         "bar-internally-developed-software.for-sale-amortization-computation.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.second-year-software-amortization.card-steps.v2",
+          "id": "bar-internally-developed-software.second-year-software-amortization.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the unamortized cost.** $200,000 is what remains to be charged.\n2. **Add up the revenue from this year on.** $300,000 + $700,000 = $1,000,000.\n3. **Find this year's share.** $300,000 ÷ $1,000,000 = 30%.\n4. **Compute the revenue-based amount.** $200,000 × 30% = $60,000.\n5. **Compute straight-line.** Four years are left, with this one included: $200,000 ÷ 4 = $50,000.\n6. **Take the greater.** **$60,000**. The unamortized cost becomes $200,000 - $60,000 = $140,000.\n\nThe most common mistake is in the denominator. Dividing by later revenue alone, $300,000 ÷ $700,000, gives about 43% and $85,714, which is too much. Adding Year 1's revenue makes the ratio too small instead, and straight-line may then win at $50,000. A slip in the life, 3 years and not 4, gives $66,667.",
+          "text": "1. **Take the unamortized cost.** $200,000 is what remains to be charged.\n2. **Add up the revenue from this year on.** $300,000 + $700,000 = $1,000,000.\n3. **Find this year's share.** $300,000 ÷ $1,000,000 = 30%.\n4. **Compute the revenue-based amount.** $200,000 × 30% = $60,000.\n5. **Compute straight-line.** Four years are left, with this one included: $200,000 ÷ 4 = $50,000.\n6. **Take the greater.** **$60,000**. The unamortized cost becomes $200,000 - $60,000 = $140,000.\n\nAn easy mistake is in the denominator. Dividing by later revenue alone, $300,000 ÷ $700,000, gives about 43% and $85,714, which is too much. Adding Year 1's revenue makes the ratio too small instead, and straight-line may then win at $50,000. A slip in the life, 3 years and not 4, gives $66,667.",
           "followups": [
             "What would straight-line be in Year 3?",
             "How can I check that the yearly amounts add up?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.second-year-software-amortization.card-plain": 1,
-        "bar-internally-developed-software.second-year-software-amortization.card-steps": 2,
+        "bar-internally-developed-software.second-year-software-amortization.card-steps": 3,
         "bar-internally-developed-software.second-year-software-amortization.card-matters": 3,
         "bar-internally-developed-software.second-year-software-amortization.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.revenue-estimate-change.card-steps.v2",
+          "id": "bar-internally-developed-software.revenue-estimate-change.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Replace the forecast.** Use $150,000 for later years, not $200,000.\n2. **Add this year's revenue.** $100,000 + $150,000 = $250,000.\n3. **Find the ratio.** $100,000 ÷ $250,000 = 40%.\n4. **Compute the revenue-based amount.** $120,000 × 40% = $48,000.\n5. **Compute straight-line.** $120,000 ÷ 3 = $40,000.\n6. **Take the greater.** **$48,000**. The unamortized cost becomes $120,000 - $48,000 = $72,000.\n\nThe most common mistake is to stay with the original forecast. $100,000 ÷ $300,000 is one third, which gives $40,000, and expense is $8,000 too low. The other is to divide by later revenue alone: $100,000 ÷ $150,000 is two thirds, which gives $80,000. Nothing is recorded for Year 1 in either case, because a change in estimate looks forward only.",
+          "text": "1. **Replace the forecast.** Use $150,000 for later years, not $200,000.\n2. **Add this year's revenue.** $100,000 + $150,000 = $250,000.\n3. **Find the ratio.** $100,000 ÷ $250,000 = 40%.\n4. **Compute the revenue-based amount.** $120,000 × 40% = $48,000.\n5. **Compute straight-line.** $120,000 ÷ 3 = $40,000.\n6. **Take the greater.** **$48,000**. The unamortized cost becomes $120,000 - $48,000 = $72,000.\n\nAn easy mistake is to stay with the original forecast. $100,000 ÷ $300,000 is one third, which gives $40,000, and expense is $8,000 too low. Another is to divide by later revenue alone: $100,000 ÷ $150,000 is two thirds, which gives $80,000. Nothing is recorded for Year 1 in either case, because a change in estimate looks forward only.",
           "followups": [
             "What if later revenue were cut to $60,000?",
             "What would straight-line be in Year 3?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.revenue-estimate-change.card-plain": 1,
-        "bar-internally-developed-software.revenue-estimate-change.card-steps": 2,
+        "bar-internally-developed-software.revenue-estimate-change.card-steps": 3,
         "bar-internally-developed-software.revenue-estimate-change.card-matters": 2,
         "bar-internally-developed-software.revenue-estimate-change.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-internally-developed-software.nrv-test.card-steps.v2",
+          "id": "bar-internally-developed-software.nrv-test.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find net realizable value.** Take future revenue and subtract the costs still needed to complete, support, and dispose of the product: $210,000 - $95,000 = $115,000.\n2. **Compare.** The unamortized cost of $140,000 is above $115,000, so there is a loss.\n3. **Measure it.** $140,000 - $115,000 = **$25,000**.\n\n```journal\nDr. Loss on Software Write-Down[lo] 25,000\nCr. Capitalized Software Costs[a] 25,000\n```\n\n4. **Set the new basis.** $140,000 - $25,000 = $115,000. Later amortization starts from here.\n\nThe most common mistake is to compare the cost with revenue alone. $210,000 is above $140,000, so the software seems safe by $70,000, and no loss is recorded. Another is to write the software down **by** its net realizable value and not **to** it, which gives a loss of $115,000 and leaves only $25,000 on the books.",
+          "text": "1. **Find net realizable value.** Take future revenue and subtract the costs still needed to complete, support, and dispose of the product: $210,000 - $95,000 = $115,000.\n2. **Compare.** The unamortized cost of $140,000 is above $115,000, so there is a loss.\n3. **Measure it.** $140,000 - $115,000 = **$25,000**.\n\n```journal\nDr. Loss on Software Write-Down[lo] 25,000\nCr. Capitalized Software Costs[a] 25,000\n```\n\n4. **Set the new basis.** $140,000 - $25,000 = $115,000. Later amortization starts from here.\n\nAn easy mistake is to compare the cost with revenue alone. $210,000 is above $140,000, so the software seems safe by $70,000, and no loss is recorded. Another is to write the software down **by** its net realizable value and not **to** it, which gives a loss of $115,000 and leaves only $25,000 on the books.",
           "followups": [
             "What if the unamortized cost were $110,000?",
             "What if future revenue rose to $260,000 next year?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-internally-developed-software.nrv-test.card-plain": 1,
-        "bar-internally-developed-software.nrv-test.card-steps": 2,
+        "bar-internally-developed-software.nrv-test.card-steps": 3,
         "bar-internally-developed-software.nrv-test.card-matters": 2,
         "bar-internally-developed-software.nrv-test.card-detail": 1
       }
@@ -1254,9 +1254,9 @@
       "hash": "cac61798da4e",
       "answers": [
         {
-          "id": "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-detail.v1",
+          "id": "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-detail.v2",
           "preset": "card-detail",
-          "text": "Software recovers its cost in one of two ways, by being used or by being sold. Each test is built around one of them.\n\n| | Internal use | To be sold |\n|---|---|---|\n| How the cost is recovered | Through use in the business | Through sales to customers |\n| When tested | When events suggest a problem | Every balance sheet date |\n| First comparison | Carrying amount against **undiscounted cash flows** | Unamortized cost against **net realizable value** |\n| Amount of the loss | Carrying amount less **fair value** | Unamortized cost less **net realizable value** |\n| Reversal | Never | Never |\n\n**Why internal use gets a gate.** The company plans to go on using the software. If use will return the cost, a fall in market value does not matter, so no loss is recorded.\n\n**Why software to be sold gets none.** Its value comes only from customers, and their demand can change quickly. The company looks at what sales will bring in, less the costs still to come, at every reporting date.\n\n**Net realizable value** counts future costs of completing and disposing of the product, with maintenance and support among them.\n\n**Typical triggers for internal use** are software that is no longer expected to provide substantive service, or a significant change in how it is used.\n\nOn the exam, decide the purpose of the software first. Questions often supply all four measures, undiscounted cash flows, fair value, future revenue, and future costs, and only two or three of them belong to the test you need.",
+          "text": "Software recovers its cost in one of two ways, by being used or by being sold. Each test is built around one of them.\n\n| | Internal use | To be sold |\n|---|---|---|\n| How the cost is recovered | Through use in the business | Through sales to customers |\n| When tested | When events suggest a problem | Every balance sheet date |\n| First comparison | Carrying amount against **undiscounted cash flows** | Unamortized cost against **net realizable value** |\n| Amount of the loss | Carrying amount less **fair value** | Unamortized cost less **net realizable value** |\n| Reversal | Never | Never |\n\n**Why internal use gets a gate.** The company plans to go on using the software. If use will return the cost, a fall in market value does not matter, so no loss is recorded.\n\n**Why software to be sold gets none.** Its value comes only from customers, and their demand can change quickly. The company looks at what sales will bring in, less the costs still to come, at every reporting date.\n\n**Net realizable value** counts future costs of completing and disposing of the product, with maintenance and support among them.\n\n**Typical triggers for internal use** are software that is no longer expected to provide substantive service, or a significant change in how it is used.\n\nOn the exam, decide the purpose of the software first. Questions often supply all four measures, undiscounted cash flows, fair value, future revenue, and future costs, and only two of them belong to the test you need.",
           "followups": [
             "What happens to an internal project abandoned before completion?",
             "Which test applies to software behind a subscription?",
@@ -1294,7 +1294,7 @@
         "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-plain": 1,
         "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-example": 2,
         "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-matters": 2,
-        "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-detail": 1
+        "bar-internally-developed-software.internal-use-vs-for-sale-impairment.card-detail": 2
       }
     },
     {

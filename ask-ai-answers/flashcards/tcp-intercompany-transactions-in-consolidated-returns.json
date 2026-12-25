@@ -6,9 +6,9 @@
       "hash": "92ad3da36f26",
       "answers": [
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-detail.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every deal between two members has two halves, and the names keep them apart because the halves often fall in different years.\n\n**S's half, the intercompany item,** is settled on the day of the deal. It is measured from S's own basis up to the price. If S performs a service, it is the fee less S's own costs of doing the work.\n\n**B's half, the corresponding item,** comes from what B does next. B may resell the asset, depreciate it, or deduct a payment. It is measured from the price B paid, not from S's old basis.\n\nThe two halves meet through one question: what would a single corporation have reported? That corporation would have kept S's basis. The regulations call its result the **recomputed corresponding item**. Each year, S reports just enough of its item to make up the difference between that figure and what B reports.\n\nTwo points prevent most errors:\n\n- **The letters belong to a transaction, not to a company.** A parent can be S when it sells goods to its subsidiary and B when it rents an office from the same subsidiary.\n- **B keeps its own cost basis.** A wrong answer often gives B the seller's old basis and also makes S report its gain, which taxes the same profit twice.\n\nOn the exam, label S and B first. Then compute each half from its own member's numbers.",
+          "text": "Every deal between two members has two halves, and the names keep them apart because the halves often fall in different years.\n\n**S's half, the intercompany item,** is settled on the day of the deal. It is measured from S's own basis up to the price. If S performs a service, it is the fee less S's own costs of doing the work.\n\n**B's half, the corresponding item,** comes from what B does next. B may resell the asset, depreciate it, or deduct a payment. It is measured from the price B paid, not from S's old basis.\n\nThe two halves meet through one question: what would a single corporation have reported? That corporation would have kept S's basis. The regulations call its result the **recomputed corresponding item**. Each year, S reports just enough of its item to make up the difference between that figure and what B reports.\n\nTwo points prevent most errors:\n\n- **The letters belong to a transaction, not to a company.** A parent can be S when it sells goods to its subsidiary and B when it rents an office from the same subsidiary.\n- **B keeps its own cost basis.** A wrong answer may give B the seller's old basis and also make S report its gain, which taxes the same profit twice.\n\nOn the exam, label S and B first. Then compute each half from its own member's numbers.",
           "followups": [
             "Which events make S report its item?",
             "What happens if B leaves the group first?",
@@ -46,7 +46,7 @@
         "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-plain": 1,
         "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-example": 2,
         "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-matters": 2,
-        "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-detail": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.s-and-b-items.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the whole intercompany profit.** $200,000 - $120,000 = $80,000.\n2. **Take the share sold to outsiders.** 75% × $80,000 = **$60,000**. The parent reports this now.\n3. **Defer the share still on hand.** 25% × $80,000 = $20,000. It waits in the group's records until those goods are sold.\n4. **Check.** $60,000 + $20,000 = $80,000, so no profit has been lost or counted twice.\n\nThe most common mistake is to defer the whole $80,000 because the sale was between related companies. The parent then reports $0, which is $60,000 too little.\n\nA second one is to apply the percentage to the selling price: 25% × $200,000 = $50,000 deferred, which leaves only $30,000 of profit reported. The $50,000 includes the parent's cost of the unsold goods, 25% × $120,000 = $30,000, and cost is not profit.",
+          "text": "1. **Find the whole intercompany profit.** $200,000 - $120,000 = $80,000.\n2. **Take the share sold to outsiders.** 75% × $80,000 = **$60,000**. The parent reports this now.\n3. **Defer the share still on hand.** 25% × $80,000 = $20,000. It waits in the group's records until those goods are sold.\n4. **Check.** $60,000 + $20,000 = $80,000, so no profit has been lost or counted twice.\n\nAn easy mistake is to defer the whole $80,000 because the sale was between related companies. The parent then reports $0, which is $60,000 too little.\n\nA second one is to apply the percentage to the selling price: 25% × $200,000 = $50,000 deferred, which leaves only $30,000 of profit reported. The $50,000 includes the parent's cost of the unsold goods, 25% × $120,000 = $30,000, and cost is not profit.",
           "followups": [
             "What if none of the goods had been resold?",
             "What if the goods had been sold at a loss?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-matters": 2,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-inventory-profit.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "862f06430b25",
       "answers": [
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-detail.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two members share one result, and each reports the part that happened while it owned the land.\n\n- **Kodiak's part:** the land rose from $100,000 to $160,000 in its hands. That is its $60,000 gain, fixed on the day it sold.\n- **The buyer's part:** the land fell from $160,000 to $150,000 after that. That is a $10,000 loss.\n\nLand has no depreciation, so nothing releases Kodiak's gain bit by bit. All of it waits for the sale to an outsider, and then all of it comes in at once, however long that takes.\n\nThe later fall in price does not reduce Kodiak's gain. It belongs to the buyer. The single-corporation figure, $50,000, is the *sum* of the two, not a limit on either one.\n\nThe buyer's loss is allowed, because its sale was to an outsider.\n\nThe character is also set as if one corporation had owned the land throughout. The two holding periods are added together, and what each member does with land is considered.\n\nWatch for three wrong answers. One has Kodiak reporting $60,000 in Year 1, as it would on a separate return. One has Kodiak reporting only $50,000 in Year 3. The last reports only the buyer's $10,000 loss, because the buyer is the one that sold to the outsider. Adding up the two members' amounts and comparing with $150,000 - $100,000 exposes all three.",
+          "text": "Two members share one result, and each reports the part that happened while it owned the land.\n\n- **Kodiak's part:** the land rose from $100,000 to $160,000 in its hands. That is its $60,000 gain, fixed on the day it sold.\n- **The buyer's part:** the land fell from $160,000 to $150,000 after that. That is a $10,000 loss.\n\nLand has no depreciation, so nothing releases Kodiak's gain bit by bit. All of it waits for the sale to an outsider, and then all of it comes in at once, however long that takes.\n\nThe later fall in price does not reduce Kodiak's gain. It belongs to the buyer. The single-corporation figure, $50,000, is the *sum* of the two, not a limit on either one.\n\nThe buyer's loss is allowed, because its sale was to an outsider.\n\nThe character is also set as if one corporation had owned the land throughout. The two holding periods are added together, and what each member does with land is considered.\n\nWatch for three wrong answers. One has Kodiak reporting $60,000 in Year 1, as it would on a separate return. One has Kodiak reporting only $50,000 in Year 3. The last reports only the buyer's $10,000 loss, because the buyer is the one that sold to the outsider. Adding up the two members' amounts and comparing with $150,000 - $100,000 exposes the last two. The first has the right total in the wrong year.",
           "followups": [
             "What if Kodiak left the group in Year 2?",
             "What if the first sale had been at a loss?",
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1: compute Kodiak's gain and hold it.** $160,000 - $100,000 = $60,000. The land is still in the group, so both members report $0.\n2. **Year 3: compute the buyer's result.** It paid $160,000 and received $150,000: $160,000 - $150,000 = a **$10,000 loss**.\n3. **Year 3: release Kodiak's gain.** The land has gone to an outsider, so the full **$60,000** comes in.\n4. **Combine and check.** $60,000 - $10,000 = $50,000, and a single corporation would have $150,000 - $100,000 = $50,000.\n\nThe most common mistake is to stop at step 2 and put a $10,000 loss on the return. That is $60,000 too low. Another is to cut Kodiak's gain to $50,000 and still report the buyer's loss, for a net of $40,000. The check in step 4 catches both.",
+          "text": "1. **Year 1: compute Kodiak's gain and hold it.** $160,000 - $100,000 = $60,000. The land is still in the group, so both members report $0.\n2. **Year 3: compute the buyer's result.** It paid $160,000 and received $150,000: $160,000 - $150,000 = a **$10,000 loss**.\n3. **Year 3: release Kodiak's gain.** The land has gone to an outsider, so the full **$60,000** comes in.\n4. **Combine and check.** $60,000 - $10,000 = $50,000, and a single corporation would have $150,000 - $100,000 = $50,000.\n\nAn easy mistake is to stop at step 2 and put a $10,000 loss on the return. That is $60,000 too low. Another is to cut Kodiak's gain to $50,000 and still report the buyer's loss, for a net of $40,000. The check in step 4 catches both.",
           "followups": [
             "What if the outsider had paid $180,000?",
             "What if the outsider had paid only $90,000?",
@@ -236,9 +236,9 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-matters": 2,
-        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-detail": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-land-resale.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the intercompany gain.** $150,000 - $90,000 = $60,000. Nothing is reported on the day of the sale.\n2. **Find the buyer's extra basis.** It is the same $60,000, because the buyer's basis is $150,000 instead of the seller's $90,000.\n3. **Find the extra depreciation.** $60,000 ÷ 6 = $10,000 a year.\n4. **Match the seller's gain to it.** The seller reports **$10,000 of ordinary income** each year, and after six years 6 × $10,000 = $60,000 has come in.\n\nThe most common mistake is to use the whole price: $150,000 ÷ 6 = $25,000 a year. That is $15,000 a year too much, and over six years it would report $150,000 of income on a $60,000 gain. The first $90,000 of basis is the seller's own cost carried on, so it has no gain in it.",
+          "text": "1. **Find the intercompany gain.** $150,000 - $90,000 = $60,000. Nothing is reported on the day of the sale.\n2. **Find the buyer's extra basis.** It is the same $60,000, because the buyer's basis is $150,000 instead of the seller's $90,000.\n3. **Find the extra depreciation.** $60,000 ÷ 6 = $10,000 a year.\n4. **Match the seller's gain to it.** The seller reports **$10,000 of ordinary income** each year, and after six years 6 × $10,000 = $60,000 has come in.\n\nAn easy mistake is to use the whole price: $150,000 ÷ 6 = $25,000 a year. That is $15,000 a year too much, and over six years it would report $150,000 of income on a $60,000 gain. The first $90,000 of basis is the seller's own cost carried on, so it has no gain in it.",
           "followups": [
             "How is the first $90,000 depreciated?",
             "What if the extra basis were written off over 5 years?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-matters": 2,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-sale.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the yearly release.** $60,000 ÷ 6 = $10,000, equal to the buyer's extra depreciation.\n2. **Add up what has already been reported.** The buyer held the equipment for 2 years: 2 × $10,000 = $20,000.\n3. **Release the rest in the year of the outside sale.** $60,000 - $20,000 = **$40,000**.\n4. **Add the buyer's own result.** The outside price less the buyer's remaining basis is reported separately. The card does not give those figures, so no amount can be stated.\n\nThe most common mistake is to go on reporting $10,000 a year for the four years left. The total would still be $60,000 in the end, but this year's income would be $30,000 too low. The yearly schedule only copied the buyer's depreciation, and after the sale there is none to copy.",
+          "text": "1. **Find the yearly release.** $60,000 ÷ 6 = $10,000, equal to the buyer's extra depreciation.\n2. **Add up what has already been reported.** The buyer held the equipment for 2 years: 2 × $10,000 = $20,000.\n3. **Release the rest in the year of the outside sale.** $60,000 - $20,000 = **$40,000**.\n4. **Add the buyer's own result.** The outside price less the buyer's remaining basis is reported separately. The card does not give those figures, so no amount can be stated.\n\nAn easy mistake is to go on reporting $10,000 a year for the four years left. The total would still be $60,000 in the end, but this year's income would be $30,000 too low. The yearly schedule only copied the buyer's depreciation, and after the sale there is none to copy.",
           "followups": [
             "What if the resale came after five years?",
             "What if the equipment had been kept all six years?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-matters": 2,
         "tcp-intercompany-transactions-in-consolidated-returns.intercompany-equipment-resale.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subsidiary's gain.** $90,000 - $60,000 = **$30,000**, as if it had sold the land at its value. The land is still in the group, so the gain is deferred.\n2. **Parent's income.** $0. A distribution from a member is excluded, and no DRD is claimed.\n3. **Parent's basis in the land.** Its fair market value, **$90,000**.\n4. **Parent's basis in the stock.** It goes down by the value distributed, **$90,000**.\n5. **Check with a later sale.** If the parent sells the land to an outsider for $100,000, it reports $10,000 and the subsidiary reports $30,000. The total is $40,000, or $100,000 - $60,000.\n\nThe most common mistake is to carry over the subsidiary's $60,000 as the parent's basis in the land. Then the parent would report $40,000 on that sale. With the subsidiary's $30,000 added, the group would be taxed on $70,000, so $30,000 is counted twice.",
+          "text": "1. **Subsidiary's gain.** $90,000 - $60,000 = **$30,000**, as if it had sold the land at its value. The land is still in the group, so the gain is deferred.\n2. **Parent's income.** $0. A distribution from a member is excluded, and no DRD is claimed.\n3. **Parent's basis in the land.** Its fair market value, **$90,000**.\n4. **Parent's basis in the stock.** It goes down by the value distributed, **$90,000**.\n5. **Check with a later sale.** If the parent sells the land to an outsider for $100,000, it reports $10,000 and the subsidiary reports $30,000. The total is $40,000, or $100,000 - $60,000.\n\nAn easy mistake is to carry over the subsidiary's $60,000 as the parent's basis in the land. Then the parent would report $40,000 on that sale. With the subsidiary's $30,000 added, the group would be taxed on $70,000, so $30,000 is counted twice.",
           "followups": [
             "What if the land had been worth only $50,000?",
             "What if the parent never sells the land?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-matters": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.property-dividend-between-members.card-detail": 1
       }
@@ -582,9 +582,9 @@
       "hash": "059e2c577139",
       "answers": [
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-detail.v1",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-detail.v2",
           "preset": "card-detail",
-          "text": "The worksheet starts with what the two companies report on their own and takes out whatever they earned only from each other.\n\n**Start: $430,000.** Each member's income is computed as if it filed alone.\n\n**The dividend, $30,000, is removed for good.** It is the subsidiary's own profit passed up to the parent. The subsidiary's $100,000 already contains that profit, because a dividend is paid out of profit and is never deducted. Leaving it in would tax it twice. No dividends-received deduction is claimed.\n\n**The inventory profit, $20,000, is removed for now.** The parent made $50,000 selling goods to the subsidiary, and 60% of them have reached customers. That $30,000 stays. The profit on the other 40% waits until those goods are sold.\n\nNote what needs no adjustment. If the parent also charged interest or fees that the subsidiary deducted, they would already cancel in the $430,000.\n\nSome items are not handled member by member at all. Capital gains and losses, Section 1231 items, charitable contributions, the DRD on outside dividends, and net operating losses are computed on the group's totals, after these adjustments. This problem has none, so $380,000 is the final figure.\n\nWrong answers usually come from one missed step: $400,000 skips the inventory, $410,000 skips the dividend, and $350,000 removes all of the inventory profit.",
+          "text": "The worksheet starts with what the two companies report on their own and takes out whatever they earned only from each other.\n\n**Start: $430,000.** Each member's income is computed as if it filed alone.\n\n**The dividend, $30,000, is removed for good.** It is the subsidiary's own profit passed up to the parent. The subsidiary's $100,000 already contains that profit, because a dividend is paid out of profit and is never deducted. Leaving it in would tax it twice. No dividends-received deduction is claimed.\n\n**The inventory profit, $20,000, is removed for now.** The parent made $50,000 selling goods to the subsidiary, and 60% of them have reached customers. That $30,000 stays. The profit on the other 40% waits until those goods are sold.\n\nNote what needs no adjustment. If the parent also charged interest or fees that the subsidiary deducted, they would already cancel in the $430,000.\n\nSome items are not handled member by member at all. Capital gains and losses, Section 1231 items, charitable contributions, the DRD on outside dividends, and net operating losses are computed on the group's totals, after these adjustments. This problem has none, so $380,000 is the final figure.\n\nWrong answers may come from one missed step: $400,000 skips the inventory, $410,000 skips the dividend, and $350,000 removes all of the inventory profit.",
           "followups": [
             "Where do charitable contributions enter the worksheet?",
             "What if the subsidiary had a loss instead?",
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the separate incomes.** $330,000 + $100,000 = $430,000.\n2. **Remove the intercompany dividend.** It is in the parent's $330,000: $430,000 - $30,000 = $400,000.\n3. **Find the profit to defer.** 40% × $50,000 = $20,000, the part on goods still in the subsidiary's inventory.\n4. **Subtract it.** $400,000 - $20,000 = **$380,000**.\n5. **Compute the tax, if asked.** 21% × $380,000 = $79,800.\n\nThe most common mistake is to remove the whole $50,000 of profit, which gives $350,000. That is $30,000 too low, because customers have already bought 60% of the goods. Another is to add $30,000 back to the subsidiary for the dividend it paid. A dividend is not deductible, so the subsidiary's $100,000 was never reduced by it.",
+          "text": "1. **Add the separate incomes.** $330,000 + $100,000 = $430,000.\n2. **Remove the intercompany dividend.** It is in the parent's $330,000: $430,000 - $30,000 = $400,000.\n3. **Find the profit to defer.** 40% × $50,000 = $20,000, the part on goods still in the subsidiary's inventory.\n4. **Subtract it.** $400,000 - $20,000 = **$380,000**.\n5. **Compute the tax, if asked.** 21% × $380,000 = $79,800.\n\nAn easy mistake is to remove the whole $50,000 of profit, which gives $350,000. That is $30,000 too low, because customers have already bought 60% of the goods. Another is to add $30,000 back to the subsidiary for the dividend it paid. A dividend is not deductible, so the subsidiary's $100,000 was never reduced by it.",
           "followups": [
             "What if the subsidiary had resold all the goods?",
             "What if the $30,000 were interest instead?",
@@ -620,9 +620,9 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-matters": 2,
-        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-detail": 1
+        "tcp-intercompany-transactions-in-consolidated-returns.consolidated-taxable-income-worksheet.card-detail": 2
       }
     },
     {
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps.v2",
+          "id": "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening basis:** $400,000.\n2. **Add the subsidiary's taxable income.** It was taxed on the group's return: $400,000 + $100,000 = $500,000.\n3. **Subtract the allocated federal income tax.** It is a nondeductible cost, so the $100,000 has not been reduced by it: $500,000 - $21,000 = $479,000.\n4. **Subtract the dividend paid to the parent.** The parent excluded it from income: $479,000 - $30,000 = **$449,000**.\n5. **Check.** Profit that stayed in the subsidiary: $100,000 - $21,000 - $30,000 = $49,000, and $400,000 + $49,000 = $449,000.\n\nThe most common mistake is to skip step 3, which gives $470,000. People assume that tax is already inside the income figure, as it is in net income on a financial statement. Taxable income is always before federal income tax.",
+          "text": "1. **Start with the opening basis:** $400,000.\n2. **Add the subsidiary's taxable income.** It was taxed on the group's return: $400,000 + $100,000 = $500,000.\n3. **Subtract the allocated federal income tax.** It is a nondeductible cost, so the $100,000 has not been reduced by it: $500,000 - $21,000 = $479,000.\n4. **Subtract the dividend paid to the parent.** The parent excluded it from income: $479,000 - $30,000 = **$449,000**.\n5. **Check.** Profit that stayed in the subsidiary: $100,000 - $21,000 - $30,000 = $49,000, and $400,000 + $49,000 = $449,000.\n\nAn easy mistake is to skip step 3, which gives $470,000. People assume that tax is already inside the income figure, as it is in net income on a financial statement. Taxable income is always before federal income tax.",
           "followups": [
             "What if the dividend had been $500,000?",
             "What if $15,000 of gain were still deferred?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-plain": 1,
-        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps": 2,
+        "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-steps": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-matters": 3,
         "tcp-intercompany-transactions-in-consolidated-returns.subsidiary-stock-basis-computation.card-detail": 1
       }

@@ -3,12 +3,12 @@
   "cards": [
     {
       "question": "aud-reporting-on-internal-control.who-must-assess-and-attest",
-      "hash": "b56c154da775",
+      "hash": "76212530330c",
       "answers": [
         {
-          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-detail.v1",
+          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-detail.v2",
           "preset": "card-detail",
-          "text": "Checking your own controls and having someone else check them are two separate duties, and SOX gives them to different groups of companies.\n\n**Management's duty, Section 404(a).** Every public company's management must assess internal control over financial reporting (ICFR) each year and report whether it is effective. It uses a suitable framework, almost always COSO. Size does not matter, and neither does the lack of an auditor's opinion.\n\n**The auditor's duty, Section 404(b).** The auditor must also give an opinion on ICFR, but only for accelerated filers and large accelerated filers. An audit of controls is costly, so smaller public companies (non-accelerated filers) and emerging growth companies are spared it. Their investors get management's word without a second opinion.\n\n**Nonissuers.** SOX requires neither from them. A private company can still engage its auditor for an integrated audit, which follows AU-C 940. For issuers, the standard is PCAOB AS 2201. Banks subject to FDICIA are the usual nonissuer example.\n\nExempt from attestation does not mean exempt from everything. The auditor of a non-accelerated filer still considers internal control to plan the financial statement audit. It just does not give an opinion on it.\n\nWatch for two wrong answers on the exam: that a small public company may skip the assessment altogether, and that all public companies need an auditor's opinion on ICFR. Find the filer status in the question first, then decide who has to do what.",
+          "text": "Checking your own controls and having someone else check them are two separate duties, and SOX gives them to different groups of companies.\n\n**Management's duty, Section 404(a).** Every public company's management must assess internal control over financial reporting (ICFR) each year and report whether it is effective. It uses a suitable framework, almost always COSO. Size does not matter, and neither does the lack of an auditor's opinion. A newly public company gets one year's grace and starts with its second annual report.\n\n**The auditor's duty, Section 404(b).** The auditor must also give an opinion on ICFR, but only for accelerated filers and large accelerated filers. An audit of controls is costly, so smaller public companies (non-accelerated filers) and emerging growth companies are spared it. Their investors get management's word without a second opinion.\n\n**Nonissuers.** SOX requires neither from them. A private company can still engage its auditor for an integrated audit, which follows AU-C 940. For issuers, the standard is PCAOB AS 2201. Banks subject to FDICIA are the usual nonissuer example.\n\nExempt from attestation does not mean exempt from everything. The auditor of a non-accelerated filer still considers internal control to plan the financial statement audit. It just does not give an opinion on it.\n\nWatch for two wrong answers on the exam: that a small public company may skip the assessment altogether, and that all public companies need an auditor's opinion on ICFR. Find the filer status in the question first, then decide who has to do what.",
           "followups": [
             "What must management's report on ICFR include?",
             "Does the auditor give an opinion on management's assessment?",
@@ -18,7 +18,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example.v2",
+          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example.v3",
           "preset": "card-example",
           "text": "Three companies ask the same auditor what SOX requires of them.\n\n1. **Polar Inc.**, a large accelerated filer. Management assesses ICFR and reports on it. The auditor also gives its own opinion on ICFR. Both duties apply.\n2. **Koala Co.**, a non-accelerated filer. Management assesses and reports. The auditor audits the financial statements only, and its report says that it was not engaged to audit ICFR.\n3. **Bear Savings Bank**, privately owned. SOX requires neither. If the bank wants an integrated audit, or another law calls for one, the auditor follows AU-C 940.\n\nKoala's chief executive suggests skipping management's assessment, since no auditor will check it. That is not allowed. Section 404(a) applies to every public company.\n\n**Change one fact.** Koala grows and becomes an accelerated filer. Management's duty stays the same. The auditor must now also give an opinion on ICFR, so the engagement becomes an integrated audit under AS 2201, with much more testing of controls.",
           "followups": [
@@ -30,7 +30,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters.v2",
+          "id": "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters.v3",
           "preset": "card-matters",
           "text": "Investors need to know whose word they are relying on. \"Our internal control is effective\" can mean that management says so, or that an auditor tested the controls and agrees.\n\nSuppose an investor reads that sentence in the annual report of Grizzly Inc., a non-accelerated filer, and assumes that the auditor stands behind it.\n\n- Grizzly's controller has been delaying the write-off of $800,000 of bad receivables.\n- The people who tested the controls report to the controller's boss, and they noted no problems.\n- The auditor's report covers the financial statements. It gives no opinion on ICFR.\n\nThe investor pays a price based on a second check that never took place. When the write-off comes, the shares fall, and nobody had promised what the investor thought was promised.\n\nGetting the split wrong costs companies as well. An accelerated filer that leaves out the auditor's opinion has filed an incomplete annual report. A small filer that thinks it is exempt from everything breaks the law by leaving out management's own assessment. In both cases, the missing piece is one that investors were entitled to read.",
           "followups": [
@@ -44,9 +44,9 @@
       ],
       "versions": {
         "aud-reporting-on-internal-control.who-must-assess-and-attest.card-plain": 1,
-        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example": 2,
-        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters": 2,
-        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-detail": 1
+        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-example": 3,
+        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-matters": 3,
+        "aud-reporting-on-internal-control.who-must-assess-and-attest.card-detail": 2
       }
     },
     {

@@ -6,9 +6,9 @@
       "hash": "b4ec00841149",
       "answers": [
         {
-          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail.v1",
+          "id": "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two kinds of tests answer different questions, and an auditor needs to know which one a given step answers.\n\n**Substantive procedures** ask whether an amount or a disclosure is right. The result is stated in dollars: this sale is recorded $27,000 too high. \"At the assertion level\" means that each test looks for one kind of error. Confirming a receivable tests whether it exists. Searching payments after year-end tests whether a liability was left out. No single test covers everything about an account.\n\n**Tests of controls** ask whether a safeguard operated. The result is stated as a rate of deviation: 2 of 40 invoices lacked the required match. A deviation does not mean that an amount is wrong, and a wrong amount can sit on an invoice that carries every signature.\n\nThey are linked through risk. If controls prove effective, the auditor may assess risk lower and do less substantive work. If they do not, substantive work grows.\n\nThey also differ in whether they are required. Substantive procedures are performed in every audit for each material class of transactions, account balance, and disclosure. Tests of controls are performed when the auditor plans to rely on controls, or when substantive procedures alone cannot provide enough evidence.\n\nOn the exam, look at what the step examines. \"Inspected invoices for the manager's approval\" tests a control. \"Compared the invoiced price with the contract\" tests an amount.",
+          "text": "The two kinds of tests answer different questions, and an auditor needs to know which one a given step answers.\n\n**Substantive procedures** ask whether an amount or a disclosure is right. The result is stated in dollars: this sale is recorded $27,000 too high. \"At the assertion level\" means that each test looks for one kind of error. Confirming a receivable tests whether it exists. Searching payments after year-end tests whether a liability was left out. No single test covers everything about an account.\n\n**Tests of controls** ask whether a safeguard operated. The result is stated as a rate of deviation: 2 of 40 invoices lacked the required match. A deviation does not mean that an amount is wrong, and a wrong amount can sit on an invoice that carries every signature.\n\nThey are linked through risk. If controls prove effective, the auditor may assess risk lower and do less substantive work. If they do not, substantive work grows.\n\nThey also differ in whether they are required. Substantive procedures are performed in every audit for each material class of transactions, account balance, and disclosure. Tests of controls are performed when the auditor plans to rely on controls, when substantive procedures alone cannot provide enough evidence, and in an integrated audit of an issuer.\n\nOn the exam, look at what the step examines. \"Inspected invoices for the manager's approval\" tests a control. \"Compared the invoiced price with the contract\" tests an amount.",
           "followups": [
             "What are the two kinds of substantive procedures?",
             "Can strong controls remove the need for substantive work?",
@@ -46,7 +46,7 @@
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-plain": 2,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-example": 2,
         "aud-substantive-procedures.purpose-of-substantive-procedures.card-matters": 3,
-        "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail": 1
+        "aud-substantive-procedures.purpose-of-substantive-procedures.card-detail": 2
       }
     },
     {
@@ -54,9 +54,9 @@
       "hash": "809ce40f1914",
       "answers": [
         {
-          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-detail.v1",
+          "id": "aud-substantive-procedures.skipping-substantive-procedures.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both reasons come down to the same point: strong controls lower the risk of a misstatement, but they never bring it to zero.\n\n**The assessment is a judgment.** The auditor decides that controls are good after testing samples and talking to people. The sample may have missed the failures, or the people may have described the process as it should work. If the judgment is wrong and no one looks at the numbers, nothing will show it.\n\n**Controls have inherent limitations.** People make mistakes, employees can work together to get around a check, and senior management can override a control that applies to everyone else. No amount of testing the control removes that risk.\n\nSo the rule is firm. Whatever the assessed risk, the auditor performs substantive procedures for the relevant assertions of each **material** class of transactions, account balance, and disclosure. PCAOB standards say the same about each relevant assertion of each **significant** account and disclosure.\n\nWhat strong controls do allow is less work: smaller samples, more analytical procedures, or some testing at an interim date.\n\nThe word \"material\" matters. The rule does not require substantive work on every small balance.\n\nA typical wrong choice says that substantive procedures may be omitted when control risk is assessed as low. Another says that tests of controls may be omitted in every audit. An exam question may want you to know which of the two is always required.",
+          "text": "Both reasons come down to the same point: strong controls lower the risk of a misstatement, but they never bring it to zero.\n\n**The assessment is a judgment.** The auditor decides that controls are good after testing samples and talking to people. The sample may have missed the failures, or the people may have described the process as it should work. If the judgment is wrong and no one looks at the numbers, nothing will show it.\n\n**Controls have inherent limitations.** People make mistakes, employees can work together to get around a check, and senior management can override a control that applies to everyone else. No amount of testing the control removes that risk.\n\nSo the rule is firm. Whatever the assessed risk, the auditor performs substantive procedures for the relevant assertions of each **material** class of transactions, account balance, and disclosure. PCAOB standards say the same about each relevant assertion of each **significant** account and disclosure.\n\nWhat strong controls do allow is less work: smaller samples, more analytical procedures, or some testing at an interim date.\n\nThe word \"material\" matters. The rule does not require substantive work on every small balance.\n\nOne wrong choice says that substantive procedures may be omitted when control risk is assessed as low. Another says that tests of controls may be omitted in every audit. An exam question may want you to know which of the two is always required.",
           "followups": [
             "What does a significant risk add to this requirement?",
             "What two closing steps apply in every audit?",
@@ -94,7 +94,7 @@
         "aud-substantive-procedures.skipping-substantive-procedures.card-plain": 1,
         "aud-substantive-procedures.skipping-substantive-procedures.card-example": 2,
         "aud-substantive-procedures.skipping-substantive-procedures.card-matters": 2,
-        "aud-substantive-procedures.skipping-substantive-procedures.card-detail": 1
+        "aud-substantive-procedures.skipping-substantive-procedures.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "51aa69380ac7",
       "answers": [
         {
-          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-detail.v1",
+          "id": "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both kinds aim at the same thing, a material misstatement in an amount or disclosure. They come at it from opposite ends.\n\n**Tests of details** start with single items. The auditor confirms a balance, inspects a machine, vouches a sale, or recomputes an accrual. The evidence is direct and specific, and it shows exactly what is wrong with the item. It also takes time, and a sample covers only part of the account.\n\n**Substantive analytical procedures** start with the whole. The auditor works out what the total should be from other data, compares that with the recorded amount, and investigates a difference larger than it can accept. This is quick and covers the whole account, but it depends on three things:\n\n- The relationship is plausible and **predictable**.\n- The data behind the expectation are **reliable**.\n- The expectation is **precise** enough to reveal a material misstatement.\n\nA difference in an analytical procedure is a signal and not an answer. It says that something may be wrong. The auditor must then find out what, often with tests of details.\n\nThe auditor may use either kind or both. One limit is tested often: if the response to a **significant risk** consists only of substantive procedures, it must include tests of details. For issuers, tests of details are part of the response to every significant risk.\n\nDo not confuse these with the analytical procedures used to plan an audit. Those identify risks. They are not evidence about an amount.",
+          "text": "Both kinds aim at the same thing, a material misstatement in an amount or disclosure. They come at it from opposite ends.\n\n**Tests of details** start with single items. The auditor confirms a balance, inspects a machine, vouches a sale, or recomputes an accrual. The evidence is direct and specific, and it shows exactly what is wrong with the item. It also takes time, and a sample covers only part of the account.\n\n**Substantive analytical procedures** start with the whole. The auditor works out what the total should be from other data, compares that with the recorded amount, and investigates a difference larger than it can accept. This is quick and covers the whole account, but it depends on three things:\n\n- The relationship is plausible and **predictable**.\n- The data behind the expectation are **reliable**.\n- The expectation is **precise** enough to reveal a material misstatement.\n\nA difference in an analytical procedure is a signal and not an answer. It says that something may be wrong. The auditor must then find out what, often with tests of details.\n\nThe auditor may use either kind or both. One limit to remember: if the response to a **significant risk** consists only of substantive procedures, it must include tests of details. For issuers, tests of details are part of the response to every significant risk.\n\nDo not confuse these with the analytical procedures used to plan an audit. Those identify risks. They are not evidence about an amount.",
           "followups": [
             "When are tests of details the better choice?",
             "What analytical procedure suits payroll expense?",
@@ -190,7 +190,7 @@
         "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-plain": 1,
         "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-example": 2,
         "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-matters": 2,
-        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-detail": 1
+        "aud-substantive-procedures.two-kinds-of-substantive-procedures.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "6c018cc54805",
       "answers": [
         {
-          "id": "aud-substantive-procedures.evaluating-an-exception.card-detail.v1",
+          "id": "aud-substantive-procedures.evaluating-an-exception.card-detail.v2",
           "preset": "card-detail",
-          "text": "An exception is a difference between what was recorded and what the evidence supports. It is where the work starts.\n\n**Cause** comes first because it tells the auditor how far the problem may reach.\n\n- A **one-time slip** may affect one item.\n- A **systematic** cause, such as a wrong price in the system, affects every item it touched. The auditor can have the client identify them all.\n- **Possible fraud** changes everything, even at a small amount, because someone was trying to hide it.\n\n**Misstatement or not** separates real errors from differences that explain themselves. A payment mailed on December 30 and received on January 2 makes the customer's records and the client's records differ, and neither is wrong.\n\n**Amount** feeds the evaluation. The auditor adds every misstatement to a running list. If it came from a sample, the auditor projects it, because the sample stands for items that were not tested.\n\nOne trap is tested often. A misstatement that looks like a freak event, such as a duplicate created in a power failure, is still projected. U.S. standards allow no exception for an error that seems isolated. Finding the cause shows where else to look, but it does not take the error out of the projection.\n\nThe auditor also asks what the exception says about the controls and about the original risk assessment.",
+          "text": "An exception is a difference between what was recorded and what the evidence supports. It is where the work starts.\n\n**Cause** comes first because it tells the auditor how far the problem may reach.\n\n- A **one-time slip** may affect one item.\n- A **systematic** cause, such as a wrong price in the system, affects every item it touched. The auditor can have the client identify them all.\n- **Possible fraud** changes everything, even at a small amount, because someone was trying to hide it.\n\n**Misstatement or not** separates real errors from differences that explain themselves. A payment mailed on December 30 and received on January 2 makes the customer's records and the client's records differ, and neither is wrong.\n\n**Amount** feeds the evaluation. The auditor adds every misstatement to a running list. If it came from a sample, the auditor projects it, because the sample stands for items that were not tested.\n\nHere is a trap to watch for. A misstatement that looks like a freak event, such as a duplicate created in a power failure, is still projected. U.S. standards allow no exception for an error that seems isolated. Finding the cause shows where else to look, but it does not take the error out of the projection.\n\nThe auditor also asks what the exception says about the controls and about the original risk assessment.",
           "followups": [
             "How is a projected misstatement calculated?",
             "What does a misstatement say about the related control?",
@@ -286,7 +286,7 @@
         "aud-substantive-procedures.evaluating-an-exception.card-plain": 1,
         "aud-substantive-procedures.evaluating-an-exception.card-example": 2,
         "aud-substantive-procedures.evaluating-an-exception.card-matters": 2,
-        "aud-substantive-procedures.evaluating-an-exception.card-detail": 1
+        "aud-substantive-procedures.evaluating-an-exception.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "e7ff8b9b84b6",
       "answers": [
         {
-          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-detail.v1",
+          "id": "aud-substantive-procedures.match-procedure-to-assertion.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each procedure answers one question well, so start with the question.\n\n**Confirming receivables** asks a customer whether it owes the amount. A reply is strong evidence that the receivable is real, which is **existence**. It says little about whether the customer will pay. A customer near bankruptcy may agree that it owes every dollar.\n\n**The search for unrecorded liabilities** starts outside the payables ledger, with cash paid and invoices received after year-end, and asks whether each item was owed on December 31. It can find what the books left out, which is **completeness**. Confirming recorded payables cannot do that as well, because it starts from what is already there.\n\n**Aging analysis** sorts receivables by how long they have been outstanding. Older balances are less likely to be collected, so it tests the allowance, which is **valuation**.\n\nThe direction of the likely error helps. Assets and revenue are more often overstated, so existence and occurrence are the usual worries. Liabilities are more often understated, so completeness is.\n\nExam questions may offer a famous procedure that does not match the assertion. If the worry is that customers cannot pay, \"confirm the balances\" is the tempting wrong answer. Name the assertion in your own words first (\"Is it real?\", \"Is anything missing?\", \"Is it worth this much?\"), and the right procedure usually stands out.",
+          "text": "Each procedure answers one question well, so start with the question.\n\n**Confirming receivables** asks a customer whether it owes the amount. A reply is strong evidence that the receivable is real, which is **existence**. It says little about whether the customer will pay. A customer near bankruptcy may agree that it owes every dollar.\n\n**The search for unrecorded liabilities** starts outside the payables ledger, with cash paid and invoices received after year-end, and asks whether each item was owed on December 31. It can find what the books left out, which is **completeness**. Confirming recorded payables cannot do that as well, because it starts from what is already there.\n\n**Aging analysis** sorts receivables by how long they have been outstanding. Older balances are less likely to be collected, so it tests the allowance, which is **valuation**.\n\nThe direction of the likely error helps. Assets and revenue are more often overstated, so existence and occurrence are the usual worries. Liabilities are more often understated, so completeness is.\n\nExam questions may offer a famous procedure that does not match the assertion. If the worry is that customers cannot pay, \"confirm the balances\" is a tempting wrong answer. Name the assertion in your own words first (\"Is it real?\", \"Is anything missing?\", \"Is it worth this much?\"), and the right procedure usually stands out.",
           "followups": [
             "Which assertion does observing an inventory count test?",
             "Which test shows whether all shipments were recorded as sales?",
@@ -574,7 +574,7 @@
         "aud-substantive-procedures.match-procedure-to-assertion.card-plain": 2,
         "aud-substantive-procedures.match-procedure-to-assertion.card-example": 2,
         "aud-substantive-procedures.match-procedure-to-assertion.card-matters": 2,
-        "aud-substantive-procedures.match-procedure-to-assertion.card-detail": 1
+        "aud-substantive-procedures.match-procedure-to-assertion.card-detail": 2
       }
     },
     {

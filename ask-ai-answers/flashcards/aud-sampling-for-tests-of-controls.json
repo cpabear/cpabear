@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-matters.v2",
+          "id": "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rate ties the strength of the evidence to what the auditor plans to do with it. A limit that is too generous, or one chosen after the results are in, breaks that tie.\n\nSuppose Polar Inc.'s auditor plans to drop most of the detailed testing of sales and rely on shipping approvals instead. That calls for a strict limit. The auditor sets 10% because it needs only a small sample. The upper deviation rate comes in at 9.5%, and the control passes.\n\nA control that may fail on nearly one shipment in ten is now carrying most of the evidence for revenue. If $20,000,000 of sales pass through it, up to about $1,900,000 may have had no approval. Some of those shipments could be fictitious or sent to customers who never ordered. The tests that would have caught them were cut. Investors pay for revenue that may not be there.\n\nTiming matters as well. If the auditor waits to see an upper rate of 9.5% and then decides that 10% is acceptable, every control will pass, because the limit always moves to fit. Fixing the rate first means that the control is measured against what the audit needs, not against what the auditor happened to find.",
+          "text": "The rate ties the strength of the evidence to what the auditor plans to do with it. A limit that is too generous, or one chosen after the results are in, breaks that tie.\n\nSuppose Polar Inc.'s auditor plans to drop most of the detailed testing of sales and rely on shipping approvals instead. That calls for a strict limit. The auditor sets 10% because it needs only a small sample. The upper deviation rate comes in at 9.5%, and the control passes.\n\nA control that may fail on nearly one shipment in ten is now carrying most of the evidence for revenue. If $20,000,000 of sales pass through it in shipments of similar size, up to about $1,900,000 may have had no approval. Some of those shipments could be fictitious or sent to customers who never ordered. The tests that would have caught them were cut. Investors pay for revenue that may not be there.\n\nTiming matters as well. If the auditor waits to see an upper rate of 9.5% and then decides that 10% is acceptable, every control will pass, because the limit always moves to fit. Fixing the rate first means that the control is measured against what the audit needs, not against what the auditor happened to find.",
           "followups": [
             "What sample size would a 5% limit have required?",
             "How does the expected rate differ from this rate?",
@@ -237,7 +237,7 @@
       "versions": {
         "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-plain": 1,
         "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-example": 2,
-        "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-matters": 2,
+        "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-matters": 3,
         "aud-sampling-for-tests-of-controls.tolerable-deviation-rate.card-detail": 1
       }
     },
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-steps.v3",
+          "id": "aud-sampling-for-tests-of-controls.allowance-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the sample deviation rate.** Deviations ÷ items tested = 3 ÷ 150 = **2%**. This is the auditor's best estimate of the rate in the population.\n2. **Take the upper deviation rate as given.** 5.1%, from a table or software. It depends on the 3 deviations, the 150 items, and the confidence level. The auditor does not compute it by hand.\n3. **Subtract to find the allowance.** 5.1% - 2% = **3.1 percentage points**. This is the part of the upper rate that comes from testing a sample and not the whole population.\n4. **Check by adding back.** 2% + 3.1% = 5.1%, the upper rate.\n\nTo decide on reliance, the auditor would compare the 5.1% with the tolerable rate, not the 2% or the 3.1 points.\n\nThe usual mistake is to subtract from the wrong starting point. If the tolerable rate were 6%, then 6% - 2% = 4 points might look like the allowance. That is only the gap between the sample and the limit. The allowance always starts from the **upper** rate.",
+          "text": "1. **Find the sample deviation rate.** Deviations ÷ items tested = 3 ÷ 150 = **2%**. This is the auditor's best estimate of the rate in the population.\n2. **Take the upper deviation rate as given.** 5.1%, from a table or software. It depends on the 3 deviations, the 150 items, and the confidence level. The auditor does not compute it by hand.\n3. **Subtract to find the allowance.** 5.1% - 2% = **3.1 percentage points**. This is the part of the upper rate that comes from testing a sample and not the whole population.\n4. **Check by adding back.** 2% + 3.1% = 5.1%, the upper rate.\n\nTo decide on reliance, the auditor would compare the 5.1% with the tolerable rate, not the 2% or the 3.1 points.\n\nAn easy mistake is to subtract from the wrong starting point. If the tolerable rate were 6%, then 6% - 2% = 4 points might look like the allowance. That is only the gap between the sample and the limit. The allowance always starts from the **upper** rate.",
           "followups": [
             "What if the tolerable rate were 5%?",
             "What would happen to the upper rate with a fourth deviation?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.allowance-computation.card-plain": 1,
-        "aud-sampling-for-tests-of-controls.allowance-computation.card-steps": 3,
+        "aud-sampling-for-tests-of-controls.allowance-computation.card-steps": 4,
         "aud-sampling-for-tests-of-controls.allowance-computation.card-matters": 2,
         "aud-sampling-for-tests-of-controls.allowance-computation.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps.v3",
+          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the sample deviation rate.** 2 ÷ 50 = **4%**.\n2. **Compare it with the expected rate.** The plan assumed 2%, and 2% × 50 = 1 deviation. The auditor found 2, twice as many, so 4% exceeds 2%.\n3. **Recall why that matters.** No upper deviation rate is computed for a nonstatistical sample. A rate no higher than expected would show that the planned margin for sampling risk was still in place. Here it is not.\n4. **Conclude.** The risk that the true rate is above 8% is unacceptably high. Generally, **do not rely** on the control as planned.\n\nThe usual mistake is to compare 4% with the 8% tolerable rate, see 4 points of room, and rely on the control. A statistical table shows how thin that room is: for 2 deviations in 50, the upper deviation rate at 95% confidence is about 12.1%, well above 8%.",
+          "text": "1. **Find the sample deviation rate.** 2 ÷ 50 = **4%**.\n2. **Compare it with the expected rate.** The plan assumed 2%, and 2% × 50 = 1 deviation. The auditor found 2, twice as many, so 4% exceeds 2%.\n3. **Recall why that matters.** No upper deviation rate is computed for a nonstatistical sample. A rate no higher than expected would show that the planned margin for sampling risk was still in place. Here it is not.\n4. **Conclude.** The risk that the true rate is above 8% is unacceptably high. Generally, **do not rely** on the control as planned.\n\nAn easy mistake is to compare 4% with the 8% tolerable rate, see 4 points of room, and rely on the control. A statistical table shows how thin that room is: for 2 deviations in 50, the upper deviation rate at 95% confidence is about 12.1%, well above 8%.",
           "followups": [
             "What would a sample rate of exactly 2% have meant?",
             "How could the auditor respond to the failed test?",
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters.v2",
+          "id": "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters.v3",
           "preset": "card-matters",
-          "text": "With no computed limit to stop them, auditors are most likely to talk themselves into a good result when they use a nonstatistical sample.\n\nSuppose Bear Co.'s auditor tests 40 journal entries for a reviewer's sign-off, expecting a 1% failure rate and accepting up to 10%. Two entries were not reviewed, a rate of 2 ÷ 40 = 5%. The deadline is close. \"Five percent against a limit of ten\" sounds comfortable, and the auditor relies on the review and tests few entries directly.\n\nThe plan assumed that failures would be rare, and they were five times as common as expected. A statistical table would put the upper rate near 15% at 95% confidence. In a company with 2,000 entries a year, that could mean up to 300 that nobody reviewed. Unreviewed entries at year-end are a common way to move expenses out of the period or to invent revenue. If one of them hides a $250,000 expense, net income is overstated before tax by that amount, and investors rely on a figure that a proper response would have questioned.\n\nUsing the expected rate as the test gives the auditor a firm reason to say no. It also leaves a record. A reviewer can see what was expected, what was found, and whether the conclusion follows, without having to trust anyone's sense that the result was \"fine\".",
+          "text": "With no computed limit to stop them, auditors are most likely to talk themselves into a good result when they use a nonstatistical sample.\n\nSuppose Bear Co.'s auditor tests 40 journal entries for a reviewer's sign-off, expecting a 1% failure rate and accepting up to 10%. Two entries were not reviewed, a rate of 2 ÷ 40 = 5%. The deadline is close. \"Five percent against a limit of ten\" sounds comfortable, and the auditor relies on the review and tests few entries directly.\n\nThe plan assumed that failures would be rare, and they were five times as common as expected. A statistical table would put the upper rate near 15% at 95% confidence. In a company with 2,000 entries a year, that could mean up to 300 that nobody reviewed. Unreviewed entries at year-end are a common way to move expenses out of the period or to invent revenue. If one of them hides a $250,000 expense, income before tax is overstated by that amount, and investors rely on a figure that a proper response would have questioned.\n\nUsing the expected rate as the test gives the auditor a firm reason to say no. It also leaves a record. A reviewer can see what was expected, what was found, and whether the conclusion follows, without having to trust anyone's sense that the result was \"fine\".",
           "followups": [
             "Which options remain if the review cannot be relied on?",
             "Where does the 1% expectation come from?",
@@ -668,8 +668,8 @@
       ],
       "versions": {
         "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-plain": 1,
-        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps": 3,
-        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters": 2,
+        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-steps": 4,
+        "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-matters": 3,
         "aud-sampling-for-tests-of-controls.nonstatistical-decision.card-detail": 1
       }
     },

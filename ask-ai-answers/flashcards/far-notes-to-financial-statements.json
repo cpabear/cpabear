@@ -294,9 +294,9 @@
       "hash": "d13e6861ebb0",
       "answers": [
         {
-          "id": "far-notes-to-financial-statements.contract-balance-disclosures.card-detail.v1",
+          "id": "far-notes-to-financial-statements.contract-balance-disclosures.card-detail.v2",
           "preset": "card-detail",
-          "text": "Some customers pay before they are served. The company holds that money as a contract liability until it does the work. When it does, the liability becomes revenue, although no new cash comes in.\n\nSo part of this year's revenue may have been paid for in an earlier year. The disclosure says how much. It is a little like a restaurant telling you how much of this month's sales came from gift cards sold last year. The meals were real, but the cash arrived long ago.\n\n**The full set of contract balance disclosures has two parts:**\n\n- the opening and closing balances of receivables, contract assets, and contract liabilities\n- the revenue recognized this period that was in the contract liability at the **beginning** of the period\n\nThe second part looks back to the opening balance only. Cash received this year and earned this year never sat in that balance, so it is not included. That is the point a question will test. If the contract liability opened at $40,000 and the company collected and earned another $90,000 during the year, the most this amount can be is $40,000.\n\n**Who may leave it out.** An entity that is not a public business entity may elect to give only the opening and closing balances.\n\nDo not confuse this with the remaining performance obligation, which looks forward to revenue still to come. This one looks back at cash already received.",
+          "text": "Some customers pay before they are served. The company holds that money as a contract liability until it does the work. When it does, the liability becomes revenue, although no new cash comes in.\n\nSo part of this year's revenue may have been paid for in an earlier year. The disclosure says how much. It is a little like a restaurant telling you how much of this month's sales came from gift cards sold last year. The meals were real, but the cash arrived long ago.\n\n**The full set of contract balance disclosures has two parts:**\n\n- the opening and closing balances of receivables, contract assets, and contract liabilities\n- the revenue recognized this period that was in the contract liability at the **beginning** of the period\n\nThe second part looks back to the opening balance only. Cash received this year and earned this year never sat in that balance, so it is not included. That is the point a question may test. If the contract liability opened at $40,000 and the company collected and earned another $90,000 during the year, the most this amount can be is $40,000.\n\n**Who may leave it out.** An entity that is not a public business entity may elect to give only the opening and closing balances.\n\nDo not confuse this with the remaining performance obligation, which looks forward to revenue still to come. This one looks back at cash already received.",
           "followups": [
             "What is a contract asset?",
             "Can this amount be less than the opening balance?",
@@ -334,7 +334,7 @@
         "far-notes-to-financial-statements.contract-balance-disclosures.card-plain": 1,
         "far-notes-to-financial-statements.contract-balance-disclosures.card-example": 2,
         "far-notes-to-financial-statements.contract-balance-disclosures.card-matters": 2,
-        "far-notes-to-financial-statements.contract-balance-disclosures.card-detail": 1
+        "far-notes-to-financial-statements.contract-balance-disclosures.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-steps.v2",
+          "id": "far-notes-to-financial-statements.remaining-performance-obligation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find a year's revenue.** The service is earned evenly, so $300,000 ÷ 3 = $100,000 a year.\n2. **Find what has been recognized.** One full year has passed since January 1, Year 1, so the total is $100,000.\n3. **Subtract it from the contract price.** $300,000 - $100,000 = **$200,000**. This is the revenue still to come.\n4. **Split it by time.** Year 2 will bring $100,000, so $100,000 is expected within one year and $100,000 after that.\n5. **Find the contract liability separately.** Cash received less revenue recognized: $120,000 - $100,000 = $20,000. This is the part of the $200,000 that the customer has already paid for.\n\nThe most common mistake is to subtract the cash instead of the revenue: $300,000 - $120,000 = **$180,000**. That is what the customer still has to **pay**, not what the company still has to **earn**. The other mistake is to answer $20,000, the contract liability, which counts only the part of the remaining work that was paid for in advance.",
+          "text": "1. **Find a year's revenue.** The service is earned evenly, so $300,000 ÷ 3 = $100,000 a year.\n2. **Find what has been recognized.** One full year has passed since January 1, Year 1, so the total is $100,000.\n3. **Subtract it from the contract price.** $300,000 - $100,000 = **$200,000**. This is the revenue still to come.\n4. **Split it by time.** Year 2 will bring $100,000, so $100,000 is expected within one year and $100,000 after that.\n5. **Find the contract liability separately.** Cash received less revenue recognized: $120,000 - $100,000 = $20,000. This is the part of the $200,000 that the customer has already paid for.\n\nAn easy mistake is to subtract the cash instead of the revenue: $300,000 - $120,000 = **$180,000**. That is what the customer still has to **pay**, not what the company still has to **earn**. Another mistake is to answer $20,000, the contract liability, which counts only the part of the remaining work that was paid for in advance.",
           "followups": [
             "What is the amount at the end of Year 2?",
             "What if the service were not earned evenly?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-notes-to-financial-statements.remaining-performance-obligation.card-plain": 1,
-        "far-notes-to-financial-statements.remaining-performance-obligation.card-steps": 2,
+        "far-notes-to-financial-statements.remaining-performance-obligation.card-steps": 3,
         "far-notes-to-financial-statements.remaining-performance-obligation.card-matters": 3,
         "far-notes-to-financial-statements.remaining-performance-obligation.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-notes-to-financial-statements.doubt-not-alleviated.card-example.v2",
+          "id": "far-notes-to-financial-statements.doubt-not-alleviated.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. issues its Year 1 statements on March 15, Year 2. A $2,000,000 loan comes due in November, Year 2, and Polar has no way to repay it. It hopes to sell a division, but it has no buyer, and its board has not approved a sale.\n\n1. **Is there doubt?** November falls within a year of March 15, and it is probable that Polar cannot pay. Yes.\n2. **Does the plan count?** The sale is neither approved nor probable, so no.\n3. **What do the notes say?** They describe the loan, how serious the problem is, and the plan to sell. They state that there is **substantial doubt** about Polar's ability to continue as a going concern.\n4. **Do the numbers change?** No. The statements stay on the going concern basis.\n\n**Change one fact.** Polar signs a new three-year loan on March 1 that replaces the old one. The fix is in place before issuance, so the doubt is removed. The notes still explain the problem and how it was solved, but they leave out the sentence about substantial doubt.",
+          "text": "Polar Inc. issues its Year 1 statements on March 15, Year 2. A $2,000,000 loan comes due in November, Year 2, and Polar has no way to repay it. It hopes to sell a division, but it has no buyer, and its board has not approved a sale.\n\n1. **Is there doubt?** November falls within a year of March 15, and it is probable that Polar cannot pay. Yes.\n2. **Does the plan count?** The sale is neither approved nor probable, so no.\n3. **What do the notes say?** They describe the loan, how serious the problem is, and the plan to sell. They state that there is **substantial doubt** about Polar's ability to continue as a going concern.\n4. **Do the numbers change?** No. The statements stay on the going concern basis.\n\n**Change one fact.** Polar's board approves a refinancing, and on March 1 a bank commits to a three-year loan that will replace the old one in June. It is probable that the plan will be carried out and will solve the problem, so the doubt is removed. The notes still explain the problem and how it will be solved, but they leave out the sentence about substantial doubt.",
           "followups": [
             "What if the loan came due in May, Year 3?",
             "What if the board had approved the sale without a buyer?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-notes-to-financial-statements.doubt-not-alleviated.card-plain": 1,
-        "far-notes-to-financial-statements.doubt-not-alleviated.card-example": 2,
+        "far-notes-to-financial-statements.doubt-not-alleviated.card-example": 3,
         "far-notes-to-financial-statements.doubt-not-alleviated.card-matters": 2,
         "far-notes-to-financial-statements.doubt-not-alleviated.card-detail": 1
       }

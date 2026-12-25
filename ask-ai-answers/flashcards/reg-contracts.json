@@ -102,9 +102,9 @@
       "hash": "9d5bb33113cd",
       "answers": [
         {
-          "id": "reg-contracts.void-voidable-unenforceable.card-detail.v1",
+          "id": "reg-contracts.void-voidable-unenforceable.card-detail.v2",
           "preset": "card-detail",
-          "text": "All three contracts can fail in court, but for different reasons, and the reason tells you whether the deal can still go through.\n\n| | Is there a contract? | Who can end it? | Can it become binding? |\n|---|---|---|---|\n| **Void** | No, never | No one needs to | No |\n| **Voidable** | Yes, until canceled | Only the protected party | Yes, if that party keeps it |\n| **Unenforceable** | Yes | Neither party has to honor it in court | Often, by a signed writing |\n\n**What puts a contract in each group:**\n\n- **Void:** an illegal purpose, fraud in the execution, or physical force. There was no lawful agreement at all.\n- **Voidable:** a minor or another person without capacity, fraud in the inducement, innocent misrepresentation, mutual mistake, threats, or undue influence. The agreement is real, but one person deserves a way out.\n- **Unenforceable:** a contract that the Statute of Frauds requires in writing and that was only spoken. The agreement is fine, and the proof is missing.\n\n**The usual trap** is to treat voidable as if it meant void. A voidable contract binds both sides until the protected person cancels. The adult who sold to a minor cannot use the minor's age to escape.\n\nAn unenforceable contract that both sides carry out is not undone afterward. The court only declines to **force** performance.",
+          "text": "All three contracts can fail in court, but for different reasons, and the reason tells you whether the deal can still go through.\n\n| | Is there a contract? | Who can end it? | Can it become binding? |\n|---|---|---|---|\n| **Void** | No, never | No one needs to | No |\n| **Voidable** | Yes, until canceled | Only the protected party | Yes, if that party keeps it |\n| **Unenforceable** | Yes | Neither party has to honor it in court | Often, by a signed writing |\n\n**What puts a contract in each group:**\n\n- **Void:** an illegal purpose, fraud in the execution, or physical force. There was no lawful agreement at all.\n- **Voidable:** a minor or another person without capacity, fraud in the inducement, innocent misrepresentation, mutual mistake, threats, or undue influence. The agreement is real, but one person deserves a way out.\n- **Unenforceable:** a contract that the Statute of Frauds requires in writing and that was only spoken. The agreement is fine, and the proof is missing.\n\n**The trap to watch for** is to treat voidable as if it meant void. A voidable contract binds both sides until the protected person cancels. The adult who sold to a minor cannot use the minor's age to escape.\n\nAn unenforceable contract that both sides carry out is not undone afterward. The court only declines to **force** performance.",
           "followups": [
             "Until when may a minor cancel?",
             "What is fraud in the execution?",
@@ -142,7 +142,7 @@
         "reg-contracts.void-voidable-unenforceable.card-plain": 1,
         "reg-contracts.void-voidable-unenforceable.card-example": 2,
         "reg-contracts.void-voidable-unenforceable.card-matters": 2,
-        "reg-contracts.void-voidable-unenforceable.card-detail": 1
+        "reg-contracts.void-voidable-unenforceable.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-contracts.settling-debt-for-less.card-steps.v2",
+          "id": "reg-contracts.settling-debt-for-less.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the debt.** This decides everything else. The $12,000 is due, fixed, and not disputed, so it is **liquidated**.\n2. **Look for something new from the debtor.** It paid $9,000 in cash on the due date, which it already owed. That is a preexisting duty, so there is no consideration for the promise to forgive the rest.\n3. **Find the balance.** $12,000 - $9,000 = **$3,000** is still recoverable.\n4. **Now assume an honest dispute.** The debt is **unliquidated**. Each side gave up a claim to settle, so the agreement binds, and the creditor recovers **$0** more.\n\nThe most common mistake is to treat the words \"in full payment\" as decisive and answer $0 in both cases. The words only state what the parties agreed. Consideration is what makes the agreement binding.\n\nThe opposite mistake is to answer $3,000 in both cases. In a disputed debt, the $12,000 was never certain, so there is no fixed balance left to collect.",
+          "text": "1. **Classify the debt.** This decides everything else. The $12,000 is due, fixed, and not disputed, so it is **liquidated**.\n2. **Look for something new from the debtor.** It paid $9,000 in cash on the due date, which it already owed. That is a preexisting duty, so there is no consideration for the promise to forgive the rest.\n3. **Find the balance.** $12,000 - $9,000 = **$3,000** is still recoverable.\n4. **Now assume an honest dispute.** The debt is **unliquidated**. Each side gave up a claim to settle, so the agreement binds, and the creditor recovers **$0** more.\n\nAn easy mistake is to treat the words \"in full payment\" as decisive and answer $0 in both cases. The words only state what the parties agreed. Consideration is what makes the agreement binding.\n\nThe opposite mistake is to answer $3,000 in both cases. In a disputed debt, the $12,000 was never certain, so there is no fixed balance left to collect.",
           "followups": [
             "What if the debtor had paid a week early?",
             "What if the debtor had given a used truck worth $9,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-contracts.settling-debt-for-less.card-plain": 1,
-        "reg-contracts.settling-debt-for-less.card-steps": 2,
+        "reg-contracts.settling-debt-for-less.card-steps": 3,
         "reg-contracts.settling-debt-for-less.card-matters": 2,
         "reg-contracts.settling-debt-for-less.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "4a9a975b07e0",
       "answers": [
         {
-          "id": "reg-contracts.regulatory-vs-revenue-license.card-detail.v1",
+          "id": "reg-contracts.regulatory-vs-revenue-license.card-detail.v2",
           "preset": "card-detail",
-          "text": "What the license is for decides whether the unlicensed worker is paid. A regulatory license tells the public that this person can be trusted with the work. A revenue license tells the city that a fee has been paid.\n\n**How to tell them apart:**\n\n| Sign | Regulatory | Revenue only |\n|---|---|---|\n| Exam or experience needed | Yes | No |\n| Bond or proof of character | Often | No |\n| Anyone who pays can get it | No | Yes |\n| Typical examples | Law, accounting, real estate sales, building | A general city business permit |\n\n**Without a regulatory license,** the contract is unenforceable by the worker, **even if the work was perfect**. Paying for it would weaken the protection the law was meant to give. Quality, the customer's satisfaction, and the cost of materials do not change this.\n\n**Without a revenue license,** the only one harmed is the city. The contract stands, the customer must pay, and the city can collect its fee and a penalty.\n\n**The usual traps** in a question are the facts that sound fair: the work was excellent, the customer knew, or the worker got the license a week later. They pull you toward letting the worker recover. Go back to the purpose of the license. If the stem mentions an examination, that settles it.",
+          "text": "What the license is for decides whether the unlicensed worker is paid. A regulatory license tells the public that this person can be trusted with the work. A revenue license tells the city that a fee has been paid.\n\n**How to tell them apart:**\n\n| Sign | Regulatory | Revenue only |\n|---|---|---|\n| Exam or experience needed | Yes | No |\n| Bond or proof of character | Often | No |\n| Anyone who pays can get it | No | Yes |\n| Typical examples | Law, accounting, real estate sales, building | A general city business permit |\n\n**Without a regulatory license,** the contract is unenforceable by the worker, **even if the work was perfect**. Paying for it would weaken the protection the law was meant to give. Quality, the customer's satisfaction, and the cost of materials do not change this.\n\n**Without a revenue license,** the only one harmed is the city. The contract stands, the customer must pay, and the city can collect its fee and a penalty.\n\n**The traps to watch for** in a question are the facts that sound fair: the work was excellent, the customer knew, or the worker got the license a week later. They pull you toward letting the worker recover. Go back to the purpose of the license. If the stem mentions an examination, that settles it.",
           "followups": [
             "What is the difference between void and unenforceable?",
             "When is a contract illegal in itself?",
@@ -718,7 +718,7 @@
         "reg-contracts.regulatory-vs-revenue-license.card-plain": 1,
         "reg-contracts.regulatory-vs-revenue-license.card-example": 2,
         "reg-contracts.regulatory-vs-revenue-license.card-matters": 2,
-        "reg-contracts.regulatory-vs-revenue-license.card-detail": 1
+        "reg-contracts.regulatory-vs-revenue-license.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-contracts.statute-of-frauds-categories.card-example.v2",
+          "id": "reg-contracts.statute-of-frauds-categories.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries makes four deals by phone. Nothing is in writing.\n\n| Deal | In MY LEGS? | Enforceable? |\n|---|---|---|\n| Consulting for six months, $40,000 | No | Yes |\n| Consulting for a fixed two years, $10,000 | Year | No |\n| One desk, $450 | No | Yes |\n| One desk, $600 | Goods | No, unless an exception applies |\n\nThe $40,000 deal needs no paper, and the $600 deal does. Type comes first, and price matters only for goods.\n\n**Change one fact.** In the third call, Panda orders two of the $450 desks from the same seller. The sale is now 2 × $450 = $900 in one contract. That is $500 or more, so the oral order is **unenforceable** without a writing or an exception.\n\nIf the seller confirms the order in a signed letter, the seller can be held to it. Panda has still signed nothing.",
+          "text": "Panda Industries makes four deals by phone. Nothing is in writing.\n\n| Deal | In MY LEGS? | Enforceable? |\n|---|---|---|\n| Consulting for six months, $40,000 | No | Yes |\n| Consulting for a fixed two years, $10,000 | Year | No |\n| One desk, $450 | No | Yes |\n| One desk, $600 | Goods | No, unless an exception applies |\n\nThe $40,000 deal needs no paper, and the $600 deal does. Type comes first, and price matters only for goods.\n\n**Change one fact.** In the third call, Panda orders two of the $450 desks from the same seller. The sale is now 2 × $450 = $900 in one contract. That is $500 or more, so the oral order is **unenforceable** without a writing or an exception.\n\nIf the seller confirms the order in a signed letter, the seller can be held to it. Panda, as a merchant, can be held to it too, unless it objects in writing within 10 days of receiving the letter.",
           "followups": [
             "What if the consulting could end early by its terms?",
             "What if Panda had promised to pay a supplier's debt?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-contracts.statute-of-frauds-categories.card-plain": 1,
-        "reg-contracts.statute-of-frauds-categories.card-example": 2,
+        "reg-contracts.statute-of-frauds-categories.card-example": 3,
         "reg-contracts.statute-of-frauds-categories.card-matters": 2,
         "reg-contracts.statute-of-frauds-categories.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-contracts.payment-after-assignment.card-steps.v3",
+          "id": "reg-contracts.payment-after-assignment.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the owner of the right.** The assignment took effect when it was made, so the $15,000 belongs to the bank. Koala did not have to agree.\n2. **Case 1, no notice.** Koala had no way to know. Its $15,000 payment to Cub discharges the debt: $15,000 - $15,000 = **$0** still owed to the bank. The bank must collect from Cub.\n3. **Case 2, notice received first.** The payment to Cub does not count against the bank's claim, so **$15,000** is still owed.\n4. **Add up Koala's cost in Case 2.** It pays 2 × $15,000 = $30,000 in all, and has a claim to get $15,000 back from Cub.\n\nThe most common mistake is to answer $15,000 in both cases, reasoning that the bank owned the debt from the start. It did, but the law protects a debtor who paid in good faith without knowing.\n\nThe opposite mistake is to answer $0 in both, because \"Koala already paid\". After notice, it paid the wrong party.",
+          "text": "1. **Find the owner of the right.** The assignment took effect when it was made, so the $15,000 belongs to the bank. Koala did not have to agree.\n2. **Case 1, no notice.** Koala had no way to know. Its $15,000 payment to Cub discharges the debt: $15,000 - $15,000 = **$0** still owed to the bank. The bank must collect from Cub.\n3. **Case 2, notice received first.** The payment to Cub does not count against the bank's claim, so **$15,000** is still owed.\n4. **Add up Koala's cost in Case 2.** It pays 2 × $15,000 = $30,000 in all, and has a claim to get $15,000 back from Cub.\n\nAn easy mistake is to answer $15,000 in both cases, reasoning that the bank owned the debt from the start. It did, but the law protects a debtor who paid in good faith without knowing.\n\nThe opposite mistake is to answer $0 in both, because \"Koala already paid\". After notice, it paid the wrong party.",
           "followups": [
             "What if Koala had paid only part before the notice?",
             "What if Cub's work was worth $2,000 less?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "reg-contracts.payment-after-assignment.card-plain": 1,
-        "reg-contracts.payment-after-assignment.card-steps": 3,
+        "reg-contracts.payment-after-assignment.card-steps": 4,
         "reg-contracts.payment-after-assignment.card-matters": 2,
         "reg-contracts.payment-after-assignment.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-contracts.substantial-performance.card-steps.v3",
+          "id": "reg-contracts.substantial-performance.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Choose the law.** Construction is a service, so the common law applies, and perfection is not required.\n2. **Classify the breach.** The defects are minor and the builder acted in good faith, so the contract was **substantially performed**. This is what entitles the builder to the contract price.\n3. **Measure the damages.** The owner's loss is the cost of the repairs, $2,000.\n4. **Subtract.** $50,000 - $2,000 = **$48,000**.\n\nIf the owner had already paid $30,000 along the way, the builder would now collect $48,000 - $30,000 = $18,000. The total stays at $48,000.\n\nThe most common mistake is to answer $0, reasoning that a builder in breach cannot sue. That treats a small defect as a material breach and hands the owner a $50,000 building for free.\n\nThe other is to answer $50,000 and leave the owner to pay for the repairs. The builder did break the contract, even if only slightly, so it bears the $2,000.",
+          "text": "1. **Choose the law.** Construction is a service, so the common law applies, and perfection is not required.\n2. **Classify the breach.** The defects are minor and the builder acted in good faith, so the contract was **substantially performed**. This is what entitles the builder to the contract price.\n3. **Measure the damages.** The owner's loss is the cost of the repairs, $2,000.\n4. **Subtract.** $50,000 - $2,000 = **$48,000**.\n\nIf the owner had already paid $30,000 along the way, the builder would now collect $48,000 - $30,000 = $18,000. The total stays at $48,000.\n\nAn easy mistake is to answer $0, reasoning that a builder in breach cannot sue. That treats a small defect as a material breach and hands the owner a $50,000 building for free.\n\nAnother is to answer $50,000 and leave the owner to pay for the repairs. The builder did break the contract, even if only slightly, so it bears the $2,000.",
           "followups": [
             "What if the repairs would cost $30,000?",
             "What if the builder had used cheap materials on purpose?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "reg-contracts.substantial-performance.card-plain": 1,
-        "reg-contracts.substantial-performance.card-steps": 3,
+        "reg-contracts.substantial-performance.card-steps": 4,
         "reg-contracts.substantial-performance.card-matters": 3,
         "reg-contracts.substantial-performance.card-detail": 1
       }
@@ -1890,9 +1890,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-contracts.mitigation-damages.card-steps.v2",
+          "id": "reg-contracts.mitigation-damages.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss that could not be avoided.** Equal work was available at $33,000, against a contract price of $30,000: $33,000 - $30,000 = **$3,000**. This is the answer.\n2. **Find what the owner really paid extra.** $38,000 - $30,000 = $8,000.\n3. **Remove the avoidable part.** Rejecting the equal bid added $38,000 - $33,000 = $5,000.\n4. **Check that they agree.** $8,000 - $5,000 = $3,000.\n5. **Add nothing for punishment.** No tort is mentioned, so punitive damages are $0.\n\nThe most common mistake is to award the full $8,000, because that is what the owner spent. That charges the painter for the owner's preference.\n\nAnother is to award the whole $33,000. The owner was always going to pay $30,000 to have the place painted, so only the extra cost is a loss.\n\nIf the $38,000 bid had been the **only** one available, nothing could have been avoided, and the full $8,000 would be recoverable.",
+          "text": "1. **Find the loss that could not be avoided.** Equal work was available at $33,000, against a contract price of $30,000: $33,000 - $30,000 = **$3,000**. This is the answer.\n2. **Find what the owner really paid extra.** $38,000 - $30,000 = $8,000.\n3. **Remove the avoidable part.** Rejecting the equal bid added $38,000 - $33,000 = $5,000.\n4. **Check that they agree.** $8,000 - $5,000 = $3,000.\n5. **Add nothing for punishment.** No tort is mentioned, so punitive damages are $0.\n\nAn easy mistake is to award the full $8,000, because that is what the owner spent. That charges the painter for the owner's preference.\n\nAnother is to award the whole $33,000. The owner was always going to pay $30,000 to have the place painted, so only the extra cost is a loss.\n\nIf the $38,000 bid had been the **only** one available, nothing could have been avoided, and the full $8,000 would be recoverable.",
           "followups": [
             "What if the $33,000 bid was for poorer work?",
             "What if the painter had already been paid $10,000?",
@@ -1916,7 +1916,7 @@
       ],
       "versions": {
         "reg-contracts.mitigation-damages.card-plain": 1,
-        "reg-contracts.mitigation-damages.card-steps": 2,
+        "reg-contracts.mitigation-damages.card-steps": 3,
         "reg-contracts.mitigation-damages.card-matters": 3,
         "reg-contracts.mitigation-damages.card-detail": 1
       }

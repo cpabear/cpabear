@@ -150,9 +150,9 @@
       "hash": "f9d7e1bb3469",
       "answers": [
         {
-          "id": "isc-the-system-description.source-of-description-criteria.card-detail.v1",
+          "id": "isc-the-system-description.source-of-description-criteria.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both reports measure the description against criteria, but they get those criteria from different places.\n\n**SOC 1®: management selects them.** Services that affect customers' financial statements vary widely, from payroll to loan servicing to claims processing. Management therefore sets criteria that fit its own service and states them in its written assertion. The freedom has a floor. AT-C section 320 lists what the criteria must include at a minimum, such as the types of services, how transactions are processed, and any subservice organizations. Management may add to the list. It may leave out an element only when that element does not apply.\n\n**SOC 2®: the AICPA publishes them.** DC section 200 holds one set of nine criteria for every company. Management does not write or choose them. It prepares its description to meet them.\n\nThe difference carries through to the opinion:\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| Opinion wording | Fairly presented | Presented in accordance with the description criteria |\n| Built around | Control objectives | Service commitments and system requirements |\n\nBoth sets must be **suitable** and **available** to readers. The SOC 2® criteria were developed for this purpose and are published. SOC 1® criteria are suitable only if nothing applicable is missing, and readers find them in the assertion, which is part of the report.\n\nThe usual trap says that SOC 1® management may use whatever criteria it likes. It may not go below the minimum.",
+          "text": "Both reports measure the description against criteria, but they get those criteria from different places.\n\n**SOC 1®: management selects them.** Services that affect customers' financial statements vary widely, from payroll to loan servicing to claims processing. Management therefore sets criteria that fit its own service and states them in its written assertion. The freedom has a floor. AT-C section 320 lists what the criteria must include at a minimum, such as the types of services, how transactions are processed, and any subservice organizations. Management may add to the list. It may leave out an element only when that element does not apply.\n\n**SOC 2®: the AICPA publishes them.** DC section 200 holds one set of nine criteria for every company. Management does not write or choose them. It prepares its description to meet them.\n\nThe difference carries through to the opinion:\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| Opinion wording | Fairly presented | Presented in accordance with the description criteria |\n| Built around | Control objectives | Service commitments and system requirements |\n\nBoth sets must be **suitable** and **available** to readers. The SOC 2® criteria were developed for this purpose and are published. SOC 1® criteria are suitable only if nothing applicable is missing, and readers find them in the assertion, which is part of the report.\n\nThe trap to watch for says that SOC 1® management may use whatever criteria it likes. It may not go below the minimum.",
           "followups": [
             "What are the four characteristics of suitable criteria?",
             "Which SOC 2® criteria have no SOC 1® counterpart?",
@@ -190,7 +190,7 @@
         "isc-the-system-description.source-of-description-criteria.card-plain": 2,
         "isc-the-system-description.source-of-description-criteria.card-example": 2,
         "isc-the-system-description.source-of-description-criteria.card-matters": 3,
-        "isc-the-system-description.source-of-description-criteria.card-detail": 1
+        "isc-the-system-description.source-of-description-criteria.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "d2f723305138",
       "answers": [
         {
-          "id": "isc-the-system-description.non-transaction-events.card-detail.v1",
+          "id": "isc-the-system-description.non-transaction-events.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test is what sets the change in motion. An early payoff starts with a borrower who sends money. The system records and processes it like any other payment, so it is a transaction. A rate reset starts with a date or a move in an index. The system finds the new rate and applies it without anyone sending anything.\n\nBoth change the bank's books. The second leaves no payment or form behind it, so a reader would not think to ask about it. That is why the SOC 1® minimum has a separate element for **significant events and conditions other than transactions**. The description should say:\n\n- **How the system captures the event.** For a reset, where the index rate comes from and what tells the system that the date has arrived.\n- **How it is processed.** The formula that gives the new rate, with any caps, and when it takes effect.\n- **How the result gets to users.** Which records change and which reports show it.\n\nOther examples are interest that accrues each day and investments that are repriced to market at the end of a period.\n\n\"Significant\" sets the limit. An event that has no real effect on user entities' financial statements does not need this treatment.\n\nThe usual trap is size or rarity. A large or unusual item, such as an early payoff or a refund, still counts as a transaction. Ask whether someone outside the system caused it.",
+          "text": "The test is what sets the change in motion. An early payoff starts with a borrower who sends money. The system records and processes it like any other payment, so it is a transaction. A rate reset starts with a date or a move in an index. The system finds the new rate and applies it without anyone sending anything.\n\nBoth change the bank's books. The second leaves no payment or form behind it, so a reader would not think to ask about it. That is why the SOC 1® minimum has a separate element for **significant events and conditions other than transactions**. The description should say:\n\n- **How the system captures the event.** For a reset, where the index rate comes from and what tells the system that the date has arrived.\n- **How it is processed.** The formula that gives the new rate, with any caps, and when it takes effect.\n- **How the result gets to users.** Which records change and which reports show it.\n\nOther examples are interest that accrues each day and investments that are repriced to market at the end of a period.\n\n\"Significant\" sets the limit. An event that has no real effect on user entities' financial statements does not need this treatment.\n\nA trap to watch for is size or rarity. A large or unusual item, such as an early payoff or a refund, still counts as a transaction. Ask whether someone outside the system caused it.",
           "followups": [
             "How should the description explain ordinary transactions?",
             "Must the description also cover errors in these events?",
@@ -382,7 +382,7 @@
         "isc-the-system-description.non-transaction-events.card-plain": 1,
         "isc-the-system-description.non-transaction-events.card-example": 2,
         "isc-the-system-description.non-transaction-events.card-matters": 2,
-        "isc-the-system-description.non-transaction-events.card-detail": 1
+        "isc-the-system-description.non-transaction-events.card-detail": 2
       }
     },
     {
@@ -483,10 +483,10 @@
     },
     {
       "question": "isc-the-system-description.true-but-incomplete-description",
-      "hash": "4c7c6c66c68b",
+      "hash": "849a1071fce0",
       "answers": [
         {
-          "id": "isc-the-system-description.true-but-incomplete-description.card-detail.v1",
+          "id": "isc-the-system-description.true-but-incomplete-description.card-detail.v2",
           "preset": "card-detail",
           "text": "A description is judged by what it leads readers to believe. If a fact that matters is missing, readers form a wrong picture even when every sentence is accurate. Why it is missing changes nothing for them, so the criteria reach omissions made **inadvertently or intentionally**.\n\nTwo tests decide whether an omission counts:\n\n- **Is the information likely to be relevant to users' decisions?** A new company holding customer files, a long outage, or a customer task that the security design depends on would be. The brand of the office printers would not.\n- **Does its absence omit or distort something about the system?** A description may be brief. It serves a broad range of users and need not answer every question that one of them might have.\n\nSome detail is left out on purpose and properly. The description should not hand an attacker a map, so it can say that a flaw was corrected without naming the server. The reader still learns of the event and its effect.\n\nGood faith matters elsewhere. An intentional omission makes the service auditor doubt management's integrity and what else it has said. An honest slip does not. The description needs the missing information in both cases.\n\nOn the exam, wrong choices excuse the gap because it was an oversight, because all the statements are true, or because the missing item is embarrassing. None of these is a reason. The only sound one is that the information would not matter to users.",
           "followups": [
@@ -498,7 +498,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-the-system-description.true-but-incomplete-description.card-example.v2",
+          "id": "isc-the-system-description.true-but-incomplete-description.card-example.v3",
           "preset": "card-example",
           "text": "Polar Inc.'s draft SOC 2® description explains its services, controls, and staff accurately. It does not mention that a second data center company began hosting half of its customers' files in April. The writer worked from last year's version and did not know.\n\n1. **Is it relevant to users?** Yes. Customers would want to know who holds their files.\n2. **Does the reason for the gap help?** No. Nobody meant to hide anything, but readers would still believe that Polar has only one host.\n3. **What is missing?** If the new company's controls are necessary to Polar's commitments, it is a subservice organization (DC7). Its arrival is also a significant change during the period (DC9).\n\nAs drafted, the description does not meet the criteria. Polar adds both disclosures, and the gap is closed.\n\n**Change one fact.** The company hired in April only prints Polar's brochures. It holds no customer files, and no commitment depends on it. No user's decision would turn on it, so the description is complete without it.",
           "followups": [
@@ -510,7 +510,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-the-system-description.true-but-incomplete-description.card-matters.v2",
+          "id": "isc-the-system-description.true-but-incomplete-description.card-matters.v3",
           "preset": "card-matters",
           "text": "If good faith were a defense, the safest course for a company would be to avoid looking. The person who writes the description could skip a call to the security team and then say, truthfully, that nobody mentioned an incident.\n\nSuppose that is what happens at Koala Co. In March, a coding error let some dental offices see other offices' patient lists for a week. The security team fixed it and told the offices affected. The description's author never asked, so the draft has no incident in it.\n\n- **A new dental group** reads the report, sees no incidents, and signs. It would have asked what now keeps one office's records apart from another's.\n- **Existing customers** who were not affected never learn that the system once mixed up records.\n- **The control weakness** gets no outside attention, since nothing in the report points to it.\n\nAn honest slip has done as much damage as a cover-up would have.\n\nJudging the document by its effect puts the work where it can be done. Management has to gather facts from the people who know them. The service auditor has to look for what the draft does not say, using logs, complaints, and contracts, and not only check what it does say.",
           "followups": [
@@ -524,9 +524,9 @@
       ],
       "versions": {
         "isc-the-system-description.true-but-incomplete-description.card-plain": 1,
-        "isc-the-system-description.true-but-incomplete-description.card-example": 2,
-        "isc-the-system-description.true-but-incomplete-description.card-matters": 2,
-        "isc-the-system-description.true-but-incomplete-description.card-detail": 1
+        "isc-the-system-description.true-but-incomplete-description.card-example": 3,
+        "isc-the-system-description.true-but-incomplete-description.card-matters": 3,
+        "isc-the-system-description.true-but-incomplete-description.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "914b6e79c9e9",
       "answers": [
         {
-          "id": "isc-the-system-description.principal-commitments.card-detail.v1",
+          "id": "isc-the-system-description.principal-commitments.card-detail.v2",
           "preset": "card-detail",
-          "text": "DC2 asks for the **principal** service commitments and system requirements. A commitment is a promise to customers about the service. A system requirement is what the system must do to keep the promises and to comply with laws and the company's own policies.\n\n**What makes a commitment principal.** It helps a broad range of users understand the service and the controls. A promise made to every customer nearly always does. One customer's custom report concerns only that customer, and listing hundreds of private terms would bury the promises that count.\n\n**Why it has to be stated.** Many readers have no contract to look in. A prospective customer, a business partner, or a regulator has only the report. Even a customer who has one should not have to find it to learn what the controls are meant to achieve. \"See your agreement\" therefore fails DC2, however accurate it is.\n\n**What a good statement looks like.** It can be checked. \"The service will be available 99.9% of each month\" gives a figure and a period. \"We are committed to reliability\" gives neither, and is close to an advertising claim.\n\nDC2 has no counterpart in the SOC 1® minimum, where management's control objectives take its place.\n\nTwo traps come up on the exam. One is a large customer's special term, which stays out however much that customer pays. The other is a reference to contracts, which sounds thorough and discloses nothing.",
+          "text": "DC2 asks for the **principal** service commitments and system requirements. A commitment is a promise to customers about the service. A system requirement is what the system must do to keep the promises and to comply with laws and the company's own policies.\n\n**What makes a commitment principal.** It helps a broad range of users understand the service and the controls. A promise made to every customer nearly always does. One customer's custom report concerns only that customer, and listing hundreds of private terms would bury the promises that count.\n\n**Why it has to be stated.** Many readers have no contract to look in. A prospective customer, a business partner, or a regulator has only the report. Even a customer who has one should not have to find it to learn what the controls are meant to achieve. \"See your agreement\" therefore fails DC2, however accurate it is.\n\n**What a good statement looks like.** It can be checked. \"The service will be available 99.9% of each month\" gives a figure and a period. \"We are committed to reliability\" gives neither, and is close to an advertising claim.\n\nDC2 has no counterpart in the SOC 1® minimum, where management's control objectives take its place.\n\nOn the exam, watch for two traps. One is a large customer's special term, which stays out however much that customer pays. The other is a reference to contracts, which sounds thorough and discloses nothing.",
           "followups": [
             "How does the auditor verify the stated commitments?",
             "Which criterion covers a failure to keep a commitment?",
@@ -574,7 +574,7 @@
         "isc-the-system-description.principal-commitments.card-plain": 1,
         "isc-the-system-description.principal-commitments.card-example": 2,
         "isc-the-system-description.principal-commitments.card-matters": 2,
-        "isc-the-system-description.principal-commitments.card-detail": 1
+        "isc-the-system-description.principal-commitments.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-the-system-description.incidents-to-disclose.card-example.v2",
+          "id": "isc-the-system-description.incidents-to-disclose.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. runs a document service and lists three incidents from its Type 2 period.\n\n1. **An old account.** A developer's account was never disabled, and someone used it to read customer files. Removing access is a control, and it did not operate. **Disclose** under the first test.\n2. **A cut fiber line.** A road crew cut a cable, and the service was down for 30 hours. Grizzly promises 99.9% uptime, which allows about 43 minutes in a 30-day month. No control failed, but the commitment was badly missed. **Disclose** under the second test.\n3. **A stolen laptop.** It was taken from a car. It was encrypted, and staff wiped it within the hour, as the procedure requires. The controls worked, and no commitment was missed. **Ordinarily not disclosed.**\n\n**Change one fact.** The laptop had not been encrypted, although Grizzly's policy requires it. A control did not operate, and customer files were exposed to a thief. The third incident now has to be disclosed as well, with what was on the laptop and what Grizzly did about it.",
+          "text": "Grizzly Inc. runs a document service and lists three incidents from its Type 2 period.\n\n1. **An old account.** A developer left, the account was never disabled, and someone used it to read customer files. Removing access is a control, and it did not operate. **Disclose** under the first test.\n2. **A cut fiber line.** A road crew cut a cable, and the service was down for 30 hours. Grizzly promises 99.9% uptime, which allows about 43 minutes in a 30-day month. No control failed, but the commitment was badly missed. **Disclose** under the second test.\n3. **A stolen laptop.** It was taken from a car. It was encrypted, and staff wiped it within the hour, as the procedure requires. The controls worked, and no commitment was missed. **Ordinarily not disclosed.**\n\n**Change one fact.** The laptop had not been encrypted, although Grizzly's policy requires it. A control did not operate, and customer files were exposed to a thief. The third incident now has to be disclosed as well, with what was on the laptop and what Grizzly did about it.",
           "followups": [
             "Would the fiber cut lead to a modified opinion on controls?",
             "How much detail about the old account is safe to give?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "isc-the-system-description.incidents-to-disclose.card-plain": 1,
-        "isc-the-system-description.incidents-to-disclose.card-example": 2,
+        "isc-the-system-description.incidents-to-disclose.card-example": 3,
         "isc-the-system-description.incidents-to-disclose.card-matters": 2,
         "isc-the-system-description.incidents-to-disclose.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "20807e4e8521",
       "answers": [
         {
-          "id": "isc-the-system-description.cuec-vs-user-responsibility.card-detail.v1",
+          "id": "isc-the-system-description.cuec-vs-user-responsibility.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both are things customers should do. The difference is whether the provider's design depends on it to keep the provider's own promises.\n\n**A complementary user entity control (CUEC)** passes two tests:\n\n- Management **assumed** it when it designed the system.\n- It is **necessary**, together with the provider's controls, to meet the service commitments and system requirements.\n\nRemoving departed users passes both. The provider promises that only authorized people can get in. Its logins and passwords can enforce that, but only the customer knows who has left. If the customer does nothing, the promise fails although the provider's controls all worked.\n\n**A user entity responsibility** is broader. It includes everything a customer should do to use the service properly, such as sending accurate data. A wrong figure gives that customer a wrong result, but the provider's safeguards still work as designed.\n\nThe description treats them differently. **DC6** asks for the CUECs, and they must be complete, accurately described, and relevant. For the other responsibilities, the description ordinarily says only how they are communicated.\n\nDo not confuse CUECs with complementary **subservice organization** controls. Those are expected of the provider's vendors.\n\nOn the exam, ask, \"If the customer skips this, could the provider's commitment fail?\" If yes, it is a CUEC. Payment terms, training, and accurate input are the usual wrong choices. All are sensible duties, and none is a control that the commitments depend on.",
+          "text": "Both are things customers should do. The difference is whether the provider's design depends on it to keep the provider's own promises.\n\n**A complementary user entity control (CUEC)** passes two tests:\n\n- Management **assumed** it when it designed the system.\n- It is **necessary**, together with the provider's controls, to meet the service commitments and system requirements.\n\nRemoving departed users passes both. The provider promises that only authorized people can get in. Its logins and passwords can enforce that, but only the customer knows who has left. If the customer does nothing, the promise fails although the provider's controls all worked.\n\n**A user entity responsibility** is broader. It includes everything a customer should do to use the service properly, such as sending accurate data. A wrong figure gives that customer a wrong result, but the provider's safeguards still work as designed.\n\nThe description treats them differently. **DC6** asks for the CUECs, and they must be complete, accurately described, and relevant. For the other responsibilities, the description ordinarily says only how they are communicated.\n\nDo not confuse CUECs with complementary **subservice organization** controls. Those are expected of the provider's vendors.\n\nOn the exam, ask, \"If the customer skips this, could the provider's commitment fail?\" If yes, it is a CUEC. Payment terms, training, and accurate input are wrong choices to watch for. All are sensible duties, and none is a control that the commitments depend on.",
           "followups": [
             "What other controls are common CUECs?",
             "What happens if a needed CUEC is missing from the description?",
@@ -958,7 +958,7 @@
         "isc-the-system-description.cuec-vs-user-responsibility.card-plain": 1,
         "isc-the-system-description.cuec-vs-user-responsibility.card-example": 2,
         "isc-the-system-description.cuec-vs-user-responsibility.card-matters": 2,
-        "isc-the-system-description.cuec-vs-user-responsibility.card-detail": 1
+        "isc-the-system-description.cuec-vs-user-responsibility.card-detail": 2
       }
     },
     {
@@ -1062,9 +1062,9 @@
       "hash": "593bf4aa5ed3",
       "answers": [
         {
-          "id": "isc-the-system-description.cloud-control-placement.card-detail.v1",
+          "id": "isc-the-system-description.cloud-control-placement.card-detail.v2",
           "preset": "card-detail",
-          "text": "The cloud provider runs the lower layers of the system, and the customer runs what it builds on top. The type of service decides where the line falls.\n\n| Layer | IaaS | PaaS |\n|---|---|---|\n| Data centers, hardware, virtualization | Provider | Provider |\n| Operating system and its patches | Customer | Provider |\n| Database or application platform | Customer | Provider |\n| Data, code, and who has access | Customer | Customer |\n\n**What the line does to the description.** Controls on the provider's side go under **DC7**. When the provider is carved out, they are listed as types of controls assumed to operate there (CSOCs), and the service auditor does not test them. Controls on Kodiak's side go under **DC5** as its own, and the auditor tests them.\n\n**The place where a control is performed does not matter.** Kodiak sets its firewall rules and user access on the provider's website. The provider supplies the switch, and Kodiak decides how to set it, so the control is Kodiak's.\n\nTwo errors are common. The first treats everything in the cloud as the provider's job, which leaves Kodiak's own controls out. The second describes the provider's guards and locks as if Kodiak ran them.\n\nOn the exam, find out first whether the service is IaaS or PaaS, since operating system patching changes sides. Access to the customer's own data never does. That stays with the customer under both.",
+          "text": "The cloud provider runs the lower layers of the system, and the customer runs what it builds on top. The type of service decides where the line falls.\n\n| Layer | IaaS | PaaS |\n|---|---|---|\n| Data centers, hardware, virtualization | Provider | Provider |\n| Operating system and its patches | Customer | Provider |\n| Database or application platform | Customer | Provider |\n| Data, code, and who has access | Customer | Customer |\n\n**What the line does to the description.** Controls on the provider's side go under **DC7**. When the provider is carved out, they are listed as types of controls assumed to operate there (CSOCs), and the service auditor does not test them. Controls on Kodiak's side go under **DC5** as its own, and the auditor tests them.\n\n**The place where a control is performed does not matter.** Kodiak sets its firewall rules and user access on the provider's website. The provider supplies the switch, and Kodiak decides how to set it, so the control is Kodiak's.\n\nWatch for two errors. The first treats everything in the cloud as the provider's job, which leaves Kodiak's own controls out. The second describes the provider's guards and locks as if Kodiak ran them.\n\nOn the exam, find out first whether the service is IaaS or PaaS, since operating system patching changes sides. Access to the customer's own data never does. That stays with the customer under both.",
           "followups": [
             "Who manages encryption keys and storage settings under IaaS?",
             "What if the provider's report lists CUECs for Kodiak?",
@@ -1102,7 +1102,7 @@
         "isc-the-system-description.cloud-control-placement.card-plain": 1,
         "isc-the-system-description.cloud-control-placement.card-example": 3,
         "isc-the-system-description.cloud-control-placement.card-matters": 2,
-        "isc-the-system-description.cloud-control-placement.card-detail": 1
+        "isc-the-system-description.cloud-control-placement.card-detail": 2
       }
     },
     {
@@ -1254,9 +1254,9 @@
       "hash": "f0a656cceb83",
       "answers": [
         {
-          "id": "isc-the-system-description.attack-absorbed-database-lost.card-detail.v1",
+          "id": "isc-the-system-description.attack-absorbed-database-lost.card-detail.v2",
           "preset": "card-detail",
-          "text": "Run each event through the two tests in DC4. Did it result from a control that was not suitably designed or operating effectively? If not, did it otherwise cause a significant failure to achieve a commitment or requirement?\n\n**(a) The attack.**\n\n- The filters did what they were designed to do, so no control failed.\n- Service never stopped, so no commitment was missed.\n- Both answers are no. It ordinarily need not be disclosed.\n\n**(b) The deletion.**\n\n- Access should have been removed when it was no longer needed, and it was not. A control did not operate. That alone is enough.\n- Customers lost data, so a commitment was probably missed in a significant way as well.\n- The description has to give the nature, the timing, and the extent and disposition.\n\n**Intent does not count.** Nobody meant any harm in (b), and an attacker did in (a). DC4 never asks who was behind the event or how alarming it sounds.\n\n**\"Ordinarily\" leaves room.** If the attack had slowed the service for a day, or got through because a filter was set up badly, the answers would change. A company may also mention an event that it is not required to disclose, as long as this does not distort the picture.\n\nAn exam question may rely on the instinct that an attack must be the serious one. It also offers \"both,\" for candidates who think that every incident has to be disclosed, and \"neither,\" on the ground that no outsider got in.",
+          "text": "Run each event through the two tests in DC4. Did it result from a control that was not suitably designed or operating effectively? If not, did it otherwise cause a significant failure to achieve a commitment or requirement?\n\n**(a) The attack.**\n\n- The filters did what they were designed to do, so no control failed.\n- Service never stopped, so no commitment was missed.\n- Both answers are no. It ordinarily need not be disclosed.\n\n**(b) The deletion.**\n\n- Access should have been removed when it was no longer needed, and it was not. A control did not operate. That alone is enough.\n- Customers lost data, so a commitment was probably missed in a significant way as well.\n- The description has to give the nature, the timing, and the extent and disposition.\n\n**Intent does not count.** Nobody meant any harm in (b), and an attacker did in (a). DC4 never asks who was behind the event or how alarming it sounds.\n\n**\"Ordinarily\" leaves room.** If the attack had slowed the service for a day, or got through because a filter was set up badly, the answers would change. A company may also mention an event that it is not required to disclose, as long as this does not distort the picture.\n\nAn exam question may rely on the instinct that an attack must be the serious one. It may also offer \"both,\" for candidates who think that every incident has to be disclosed, and \"neither,\" on the ground that no outsider got in.",
           "followups": [
             "Is the absorbed attack a system event or an incident?",
             "Does disclosing the deletion settle the access failure?",
@@ -1294,7 +1294,7 @@
         "isc-the-system-description.attack-absorbed-database-lost.card-plain": 1,
         "isc-the-system-description.attack-absorbed-database-lost.card-example": 2,
         "isc-the-system-description.attack-absorbed-database-lost.card-matters": 2,
-        "isc-the-system-description.attack-absorbed-database-lost.card-detail": 1
+        "isc-the-system-description.attack-absorbed-database-lost.card-detail": 2
       }
     },
     {

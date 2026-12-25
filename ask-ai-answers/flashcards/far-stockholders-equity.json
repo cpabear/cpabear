@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.common-stock-issuance.card-steps.v2",
+          "id": "far-stockholders-equity.common-stock-issuance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total price.** This is what investors pay for the shares: 5,000 × $20 = $100,000.\n2. **Subtract the issue costs to get the cash.** The costs reduce the proceeds: $100,000 - $4,000 = **$96,000**, debited to Cash.\n3. **Credit Common Stock at par.** The account holds only the legal amount: 5,000 × $1 = **$5,000**.\n4. **Credit the rest to APIC.** $96,000 - $5,000 = **$91,000**.\n5. **Check APIC another way.** The price above par is 5,000 × $19 = $95,000. Less the $4,000 of costs, that is $91,000.\n\nThe most common mistake is to debit an expense for the $4,000 and credit APIC for $95,000. Total equity comes out the same, because the expense lowers retained earnings by $4,000. But net income is $4,000 too low, and APIC is $4,000 too high.\n\nAnother is to credit Common Stock for the full $100,000. That ignores par value. Only no-par stock with no stated value puts all of the proceeds in Common Stock.",
+          "text": "1. **Find the total price.** This is what investors pay for the shares: 5,000 × $20 = $100,000.\n2. **Subtract the issue costs to get the cash.** The costs reduce the proceeds: $100,000 - $4,000 = **$96,000**, debited to Cash.\n3. **Credit Common Stock at par.** The account holds only the legal amount: 5,000 × $1 = **$5,000**.\n4. **Credit the rest to APIC.** $96,000 - $5,000 = **$91,000**.\n5. **Check APIC another way.** The price above par is 5,000 × $19 = $95,000. Less the $4,000 of costs, that is $91,000.\n\nAn easy mistake is to debit an expense for the $4,000 and credit APIC for $95,000. Total equity comes out the same, because the expense lowers retained earnings by $4,000. But net income is $4,000 too low, and APIC is $4,000 too high.\n\nAnother is to credit Common Stock for the full $100,000. That ignores par value. Only no-par stock with no stated value puts all of the proceeds in Common Stock.",
           "followups": [
             "What if the stock were no-par with a $2 stated value?",
             "How would two classes sold together be split?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-stockholders-equity.common-stock-issuance.card-plain": 1,
-        "far-stockholders-equity.common-stock-issuance.card-steps": 2,
+        "far-stockholders-equity.common-stock-issuance.card-steps": 3,
         "far-stockholders-equity.common-stock-issuance.card-matters": 2,
         "far-stockholders-equity.common-stock-issuance.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-steps.v2",
+          "id": "far-stockholders-equity.lump-sum-stock-issuance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the fair values.** This is what the package would cost bought separately: $40,000 + $120,000 = $160,000.\n2. **Find the preferred's share of the value.** $40,000 ÷ $160,000 = 25%.\n3. **Apply that share to the price paid.** Only $150,000 came in, so that is the amount to divide: 25% × $150,000 = **$37,500**.\n4. **Give the common the rest.** 75% × $150,000 = $112,500.\n5. **Check the total.** $37,500 + $112,500 = $150,000, so all the cash has been assigned.\n\nThe most common mistake is to credit the preferred with its full fair value of $40,000 and the common with $110,000. That is the incremental method, and it applies only when the common stock's fair value is not known. Here it would put the whole $10,000 discount on the common.\n\nApplying the 25% to $160,000 leads to the same $40,000. The percentage comes from the fair values, but it must be multiplied by the cash received.",
+          "text": "1. **Add the fair values.** This is what the package would cost bought separately: $40,000 + $120,000 = $160,000.\n2. **Find the preferred's share of the value.** $40,000 ÷ $160,000 = 25%.\n3. **Apply that share to the price paid.** Only $150,000 came in, so that is the amount to divide: 25% × $150,000 = **$37,500**.\n4. **Give the common the rest.** 75% × $150,000 = $112,500.\n5. **Check the total.** $37,500 + $112,500 = $150,000, so all the cash has been assigned.\n\nAn easy mistake is to credit the preferred with its full fair value of $40,000 and the common with $110,000. That is the incremental method, and it applies only when the common stock's fair value is not known. Here it would put the whole $10,000 discount on the common.\n\nApplying the 25% to $160,000 leads to the same $40,000. The percentage comes from the fair values, but it must be multiplied by the cash received.",
           "followups": [
             "What would the journal entry need besides these amounts?",
             "What if the package sold for $168,000?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-stockholders-equity.lump-sum-stock-issuance.card-plain": 1,
-        "far-stockholders-equity.lump-sum-stock-issuance.card-steps": 2,
+        "far-stockholders-equity.lump-sum-stock-issuance.card-steps": 3,
         "far-stockholders-equity.lump-sum-stock-issuance.card-matters": 3,
         "far-stockholders-equity.lump-sum-stock-issuance.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.stock-for-property.card-steps.v2",
+          "id": "far-stockholders-equity.stock-for-property.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the better evidence of value.** The stock has a quoted market price, and the land has only an appraisal. The quote is more readily determinable.\n2. **Value the stock given up.** 2,000 × $50 = **$100,000**. This is the cost of the land, so debit Land for it.\n3. **Credit Common Stock at par.** 2,000 × $5 = $10,000.\n4. **Credit APIC with the rest.** $100,000 - $10,000 = $90,000.\n5. **Check the entry.** $10,000 + $90,000 = $100,000, which equals the debit to Land.\n\nThe most common mistake is to record the land at its $95,000 appraisal, because the appraisal describes the asset being recorded. That understates land and equity by $5,000 each, and APIC would be $85,000.\n\nAnother is to debit Land for $95,000, credit equity for $100,000, and call the $5,000 difference a loss. The exchange produces no gain or loss for the company. One value measures both sides.",
+          "text": "1. **Choose the better evidence of value.** The stock has a quoted market price, and the land has only an appraisal. The quote is more readily determinable.\n2. **Value the stock given up.** 2,000 × $50 = **$100,000**. This is the cost of the land, so debit Land for it.\n3. **Credit Common Stock at par.** 2,000 × $5 = $10,000.\n4. **Credit APIC with the rest.** $100,000 - $10,000 = $90,000.\n5. **Check the entry.** $10,000 + $90,000 = $100,000, which equals the debit to Land.\n\nAn easy mistake is to record the land at its $95,000 appraisal, because the appraisal describes the asset being recorded. That understates land and equity by $5,000 each, and APIC would be $85,000.\n\nAnother is to debit Land for $95,000, credit equity for $100,000, and call the $5,000 difference a loss. The exchange produces no gain or loss for the company. One value measures both sides.",
           "followups": [
             "What if the stock were not publicly traded?",
             "What if the par value were $1?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-stockholders-equity.stock-for-property.card-plain": 1,
-        "far-stockholders-equity.stock-for-property.card-steps": 2,
+        "far-stockholders-equity.stock-for-property.card-steps": 3,
         "far-stockholders-equity.stock-for-property.card-matters": 2,
         "far-stockholders-equity.stock-for-property.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.issued-vs-outstanding.card-steps.v2",
+          "id": "far-stockholders-equity.issued-vs-outstanding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the shares outstanding.** Treasury shares are issued but held by the company: 80,000 - 5,000 = 75,000.\n2. **Compute the stock dividend on them.** Only stockholders receive it: 75,000 × 10% = 7,500 new shares.\n3. **Update the issued count.** The new shares have been distributed, so they are issued: 80,000 + 7,500 = **87,500**.\n4. **Update the outstanding count.** Stockholders now hold them: 75,000 + 7,500 = **82,500**.\n5. **Check.** The two counts should still differ by the shares in treasury: 87,500 - 82,500 = 5,000.\n\nThe most common mistake is to take 10% of the 80,000 issued. That adds 8,000 shares and gives 88,000 issued and 83,000 outstanding, as if the company had paid a dividend to itself.\n\nStep 5 does not catch that mistake, because both counts are too high by the same 500 shares. The place to be careful is step 2.",
+          "text": "1. **Find the shares outstanding.** Treasury shares are issued but held by the company: 80,000 - 5,000 = 75,000.\n2. **Compute the stock dividend on them.** Only stockholders receive it: 75,000 × 10% = 7,500 new shares.\n3. **Update the issued count.** The new shares have been distributed, so they are issued: 80,000 + 7,500 = **87,500**.\n4. **Update the outstanding count.** Stockholders now hold them: 75,000 + 7,500 = **82,500**.\n5. **Check.** The two counts should still differ by the shares in treasury: 87,500 - 82,500 = 5,000.\n\nAn easy mistake is to take 10% of the 80,000 issued. That adds 8,000 shares and gives 88,000 issued and 83,000 outstanding, as if the company had paid a dividend to itself.\n\nStep 5 does not catch that mistake, because both counts are too high by the same 500 shares. The place to be careful is step 2.",
           "followups": [
             "What if the event were a 2-for-1 split instead?",
             "What if the treasury shares were reissued before the dividend?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-stockholders-equity.issued-vs-outstanding.card-plain": 1,
-        "far-stockholders-equity.issued-vs-outstanding.card-steps": 2,
+        "far-stockholders-equity.issued-vs-outstanding.card-steps": 3,
         "far-stockholders-equity.issued-vs-outstanding.card-matters": 2,
         "far-stockholders-equity.issued-vs-outstanding.card-detail": 1
       }
@@ -390,9 +390,9 @@
       "hash": "888cb99b523a",
       "answers": [
         {
-          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-detail.v1",
+          "id": "far-stockholders-equity.mandatorily-redeemable-preferred.card-detail.v2",
           "preset": "card-detail",
-          "text": "What decides the classification is whether the company can avoid paying the money back. If it must redeem the stock on a set date, or on an event that is certain to occur, it has a debt, whatever the certificate says.\n\n**What follows from that:**\n\n- The stock is reported among the liabilities.\n- Its dividends are interest expense, so they reduce net income. Ordinary dividends reduce retained earnings and never touch income.\n\n**How the other kinds of preferred stock compare:**\n\n- **Callable.** The company may redeem it but does not have to. Equity.\n- **Convertible.** The holder may exchange it for common shares, which costs the company no cash. Equity.\n- **Redeemable at the holder's option.** The holder may demand cash, but might not. ASC 480 does not make it a liability. A company that is not an SEC registrant keeps it in stockholders' equity. An SEC registrant shows it as temporary equity, between liabilities and stockholders' equity.\n\n**When the answer changes.** If a holder exercises the right to redeem, repayment becomes certain, and those shares are reclassified as a liability.\n\n**How an exam question may test it.** The question describes the terms and seldom says \"mandatorily.\" Look for words such as \"must redeem,\" \"will be redeemed on June 30, Year 9,\" or \"at the holder's option.\" Then ask who has the choice. If no one has, it is a liability.",
+          "text": "What decides the classification is whether the company can avoid paying the money back. If it must redeem the stock on a set date, or on an event that is certain to occur, it has a debt, whatever the certificate says.\n\n**What follows from that:**\n\n- The stock is reported among the liabilities.\n- Its dividends are interest expense, so they reduce net income. Ordinary dividends reduce retained earnings and never touch income.\n\n**How the other kinds of preferred stock compare:**\n\n- **Callable.** The company may redeem it but does not have to. Equity.\n- **Convertible.** The holder may exchange it for common shares, which costs the company no cash. Equity.\n- **Redeemable at the holder's option.** The holder may demand cash, but might not. ASC 480 does not make it a liability. A company that is not an SEC registrant keeps it in stockholders' equity. An SEC registrant shows it as temporary equity, between liabilities and stockholders' equity.\n\n**When the answer changes.** If a holder exercises the right to redeem, repayment becomes certain, and those shares are reclassified as a liability.\n\n**How an exam question may test it.** The question may describe the terms without saying \"mandatorily.\" Look for words such as \"must redeem,\" \"will be redeemed on June 30, Year 9,\" or \"at the holder's option.\" Then ask who has the choice. If no one has, it is a liability.",
           "followups": [
             "What is temporary equity?",
             "Are arrears on cumulative preferred stock a liability?",
@@ -430,7 +430,7 @@
         "far-stockholders-equity.mandatorily-redeemable-preferred.card-plain": 1,
         "far-stockholders-equity.mandatorily-redeemable-preferred.card-example": 2,
         "far-stockholders-equity.mandatorily-redeemable-preferred.card-matters": 3,
-        "far-stockholders-equity.mandatorily-redeemable-preferred.card-detail": 1
+        "far-stockholders-equity.mandatorily-redeemable-preferred.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.preferred-conversion.card-steps.v2",
+          "id": "far-stockholders-equity.preferred-conversion.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the preferred stock at par.** Debit Preferred Stock for $100,000. Those shares no longer exist.\n2. **Remove the APIC that came with it.** The issue price was $104,000, so APIC is $104,000 - $100,000 = $4,000. Debit APIC (Preferred). The two debits add up to the $104,000 carrying amount.\n3. **Record the new common shares at par.** 10,000 × $2 = $20,000, credited to Common Stock.\n4. **Credit the rest to APIC (Common).** $104,000 - $20,000 = **$84,000**.\n5. **Check.** Debits are $100,000 + $4,000 = $104,000, and credits are $20,000 + $84,000 = $104,000. Total equity has not changed.\n\nThe most common mistake is to forget the $4,000 in step 2. APIC (Common) then comes out at $80,000, and $4,000 stays in the APIC of preferred shares that have been cancelled.\n\nA second is to credit the common at its market price. The entry would then need a loss or another charge to balance, and the book value method allows none.",
+          "text": "1. **Remove the preferred stock at par.** Debit Preferred Stock for $100,000. Those shares no longer exist.\n2. **Remove the APIC that came with it.** The issue price was $104,000, so APIC is $104,000 - $100,000 = $4,000. Debit APIC (Preferred). The two debits add up to the $104,000 carrying amount.\n3. **Record the new common shares at par.** 10,000 × $2 = $20,000, credited to Common Stock.\n4. **Credit the rest to APIC (Common).** $104,000 - $20,000 = **$84,000**.\n5. **Check.** Debits are $100,000 + $4,000 = $104,000, and credits are $20,000 + $84,000 = $104,000. Total equity has not changed.\n\nAn easy mistake is to forget the $4,000 in step 2. APIC (Common) then comes out at $80,000, and $4,000 stays in the APIC of preferred shares that have been cancelled.\n\nA second is to credit the common at its market price. The entry would then need a loss or another charge to balance, and the book value method allows none.",
           "followups": [
             "What if the common par value were $5?",
             "What if only half of the preferred converted?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-stockholders-equity.preferred-conversion.card-plain": 1,
-        "far-stockholders-equity.preferred-conversion.card-steps": 2,
+        "far-stockholders-equity.preferred-conversion.card-steps": 3,
         "far-stockholders-equity.preferred-conversion.card-matters": 2,
         "far-stockholders-equity.preferred-conversion.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.cumulative-dividend-allocation.card-steps.v2",
+          "id": "far-stockholders-equity.cumulative-dividend-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the yearly preferred dividend.** The rate applies to total par: 5,000 × $100 = $500,000, and $500,000 × 4% = $20,000.\n2. **Pay the arrears first.** The stock is cumulative and one year was missed: $20,000.\n3. **Pay the current year.** Preferred is entitled to this year's dividend before common receives anything: another $20,000. Preferred's total is $20,000 + $20,000 = **$40,000**.\n4. **Give common the rest.** $70,000 - $40,000 = **$30,000**.\n5. **Check.** $40,000 + $30,000 = $70,000, so the whole dividend has been handed out.\n\nThe most common mistake is to pay the preferred for only one year. That gives preferred $20,000 and common $50,000, which is the right split for noncumulative stock.\n\nThe other mistake is to count too many years. If you treat \"one year in arrears\" as if two years were missed besides the current one, preferred gets $60,000 and common only $10,000.",
+          "text": "1. **Find the yearly preferred dividend.** The rate applies to total par: 5,000 × $100 = $500,000, and $500,000 × 4% = $20,000.\n2. **Pay the arrears first.** The stock is cumulative and one year was missed: $20,000.\n3. **Pay the current year.** Preferred is entitled to this year's dividend before common receives anything: another $20,000. Preferred's total is $20,000 + $20,000 = **$40,000**.\n4. **Give common the rest.** $70,000 - $40,000 = **$30,000**.\n5. **Check.** $40,000 + $30,000 = $70,000, so the whole dividend has been handed out.\n\nAn easy mistake is to pay the preferred for only one year. That gives preferred $20,000 and common $50,000, which is the right split for noncumulative stock.\n\nAnother mistake is to count too many years. If you treat \"one year in arrears\" as if two years were missed besides the current one, preferred gets $60,000 and common only $10,000.",
           "followups": [
             "What if two years were in arrears?",
             "What if only $30,000 had been declared?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-stockholders-equity.cumulative-dividend-allocation.card-plain": 1,
-        "far-stockholders-equity.cumulative-dividend-allocation.card-steps": 2,
+        "far-stockholders-equity.cumulative-dividend-allocation.card-steps": 3,
         "far-stockholders-equity.cumulative-dividend-allocation.card-matters": 2,
         "far-stockholders-equity.cumulative-dividend-allocation.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.fully-participating-preferred.card-steps.v2",
+          "id": "far-stockholders-equity.fully-participating-preferred.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pay preferred its stated dividend.** It comes first: 5% × $200,000 = $10,000.\n2. **Give common the same rate on its own par.** This puts the classes level: 5% × $800,000 = $40,000.\n3. **Find what is left.** $90,000 - $10,000 - $40,000 = $40,000.\n4. **Share it in proportion to par.** Total par is $1,000,000, and preferred has $200,000 ÷ $1,000,000 = 20%. Its part is 20% × $40,000 = $8,000.\n5. **Add preferred's two amounts.** $10,000 + $8,000 = **$18,000**.\n6. **Check the rates.** Preferred: $18,000 ÷ $200,000 = 9%. Common: $90,000 - $18,000 = $72,000, and $72,000 ÷ $800,000 = 9%. Equal rates mean the split is right.\n\nThe most common mistake is to skip step 2. Sharing $90,000 - $10,000 = $80,000 straight away gives preferred $10,000 + 20% × $80,000 = $26,000, a 13% return against 8% for common.\n\nStopping after step 1 gives $10,000, which is the answer for nonparticipating stock.",
+          "text": "1. **Pay preferred its stated dividend.** It comes first: 5% × $200,000 = $10,000.\n2. **Give common the same rate on its own par.** This puts the classes level: 5% × $800,000 = $40,000.\n3. **Find what is left.** $90,000 - $10,000 - $40,000 = $40,000.\n4. **Share it in proportion to par.** Total par is $1,000,000, and preferred has $200,000 ÷ $1,000,000 = 20%. Its part is 20% × $40,000 = $8,000.\n5. **Add preferred's two amounts.** $10,000 + $8,000 = **$18,000**.\n6. **Check the rates.** Preferred: $18,000 ÷ $200,000 = 9%. Common: $90,000 - $18,000 = $72,000, and $72,000 ÷ $800,000 = 9%. Equal rates mean the split is right.\n\nAn easy mistake is to skip step 2. Sharing $90,000 - $10,000 = $80,000 straight away gives preferred $10,000 + 20% × $80,000 = $26,000, a 13% return against 8% for common.\n\nStopping after step 1 gives $10,000, which is the answer for nonparticipating stock.",
           "followups": [
             "What if participation were capped at 7%?",
             "What if the preferred were cumulative with one year missed?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-stockholders-equity.fully-participating-preferred.card-plain": 1,
-        "far-stockholders-equity.fully-participating-preferred.card-steps": 2,
+        "far-stockholders-equity.fully-participating-preferred.card-steps": 3,
         "far-stockholders-equity.fully-participating-preferred.card-matters": 2,
         "far-stockholders-equity.fully-participating-preferred.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.treasury-stock-purchase.card-steps.v2",
+          "id": "far-stockholders-equity.treasury-stock-purchase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total cost.** The company pays the market price for its shares: 1,000 × $35 = $35,000.\n2. **Record it in one account.** Debit Treasury Stock, which reduces equity, and credit Cash for **$35,000**.\n3. **Leave the original issue alone.** Common Stock keeps the par of 1,000 × $5 = $5,000, and APIC keeps 1,000 × ($20 - $5) = $15,000. The shares are still issued.\n4. **Check the effect.** Assets fall by $35,000 and equity falls by $35,000. Shares outstanding fall by 1,000.\n\nThe most common mistake is to debit Treasury Stock for the $5,000 of par, because that is how Common Stock was recorded. The rest of the $35,000 then has to come out of APIC and retained earnings, which is the par value method.\n\nAnother is to compare $35 with $20 and record a loss of $15,000. The company has not lost anything. It paid owners who were leaving, and such payments never go through income.",
+          "text": "1. **Find the total cost.** The company pays the market price for its shares: 1,000 × $35 = $35,000.\n2. **Record it in one account.** Debit Treasury Stock, which reduces equity, and credit Cash for **$35,000**.\n3. **Leave the original issue alone.** Common Stock keeps the par of 1,000 × $5 = $5,000, and APIC keeps 1,000 × ($20 - $5) = $15,000. The shares are still issued.\n4. **Check the effect.** Assets fall by $35,000 and equity falls by $35,000. Shares outstanding fall by 1,000.\n\nAn easy mistake is to debit Treasury Stock for the $5,000 of par, because that is how Common Stock was recorded. The rest of the $35,000 then has to come out of APIC and retained earnings, which is the par value method.\n\nAnother is to compare $35 with $20 and record a loss of $15,000. The company has not lost anything. It paid owners who were leaving, and such payments never go through income.",
           "followups": [
             "What if 400 of the shares are resold at $40?",
             "What if the shares had been donated to the company?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-stockholders-equity.treasury-stock-purchase.card-plain": 1,
-        "far-stockholders-equity.treasury-stock-purchase.card-steps": 2,
+        "far-stockholders-equity.treasury-stock-purchase.card-steps": 3,
         "far-stockholders-equity.treasury-stock-purchase.card-matters": 2,
         "far-stockholders-equity.treasury-stock-purchase.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-steps.v2",
+          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash received.** 500 × $26 = $13,000, debited to Cash.\n2. **Remove the shares at what they cost.** Treasury Stock was debited for $20 a share when they were bought, so credit it for the same: 500 × $20 = $10,000.\n3. **Credit the excess to paid-in capital.** $13,000 - $10,000 = **$3,000**, credited to APIC (Treasury Stock).\n4. **Check with the price per share.** The excess is $26 - $20 = $6, and 500 × $6 = $3,000.\n5. **See the effect on equity.** The deduction shrinks by $10,000 and APIC grows by $3,000, so equity rises by $13,000, the cash received.\n\nThe most common mistake is to credit a $3,000 gain. Total equity would be right in the end, but net income would be $3,000 too high.\n\nAnother is to credit Treasury Stock for the full $13,000. That removes $3,000 more than these shares cost. If other shares are still in treasury, they would be left on the books below their cost.",
+          "text": "1. **Find the cash received.** 500 × $26 = $13,000, debited to Cash.\n2. **Remove the shares at what they cost.** Treasury Stock was debited for $20 a share when they were bought, so credit it for the same: 500 × $20 = $10,000.\n3. **Credit the excess to paid-in capital.** $13,000 - $10,000 = **$3,000**, credited to APIC (Treasury Stock).\n4. **Check with the price per share.** The excess is $26 - $20 = $6, and 500 × $6 = $3,000.\n5. **See the effect on equity.** The deduction shrinks by $10,000 and APIC grows by $3,000, so equity rises by $13,000, the cash received.\n\nAn easy mistake is to credit a $3,000 gain. Total equity would be right in the end, but net income would be $3,000 too high.\n\nAnother is to credit Treasury Stock for the full $13,000. That removes $3,000 more than these shares cost. If other shares are still in treasury, they would be left on the books below their cost.",
           "followups": [
             "What if the shares were reissued at $18 instead?",
             "What if only 300 of the 500 shares were resold?",
@@ -750,9 +750,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-matters.v2",
+          "id": "far-stockholders-equity.treasury-reissue-above-cost.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company with a rising share price could look profitable without selling a thing if gains on its own stock counted as income.\n\nSuppose Panda Industries buys back 500,000 shares at $20 and resells them at $26. The excess is 500,000 × $6 = $3,000,000. Its business earns $2,000,000 before tax this year, down from $4,000,000 last year.\n\n- **With the excess in income,** Panda reports $5,000,000 and seems to have grown by 25%.\n- **With the excess in APIC,** it reports $2,000,000, and investors see that profit fell by half.\n\nSomeone who buys shares on the strength of the first figure pays for earnings that no customer provided and that depend entirely on the stock market.\n\nThe separate account has a second purpose. Suppose Panda later resells other treasury shares for $1,000,000 less than they cost. The shortfall comes out of the $3,000,000 in APIC (Treasury Stock), and retained earnings is untouched. If the earlier excess had been recorded as a gain, there would be no such balance. The full $1,000,000 would come out of retained earnings, and shareholders would see less available for dividends because of a mistake made years before.",
+          "text": "A company with a rising share price could look profitable without selling a thing if gains on its own stock counted as income.\n\nSuppose Panda Industries buys back 500,000 shares at $20 and resells them at $26. The excess is 500,000 × $6 = $3,000,000. Its business earns $2,000,000 before tax this year, down from $4,000,000 last year.\n\n- **With the excess in income,** Panda reports $5,000,000 and seems to have grown by 25%.\n- **With the excess in APIC,** it reports $2,000,000, and investors see that profit fell by half.\n\nSomeone who buys shares on the strength of the first figure pays for earnings that no customer provided and that depend entirely on the stock market.\n\nThe separate account has a second purpose. Suppose Panda later resells other treasury shares for $1,000,000 less than they cost. The shortfall comes out of the $3,000,000 in APIC (Treasury Stock), and retained earnings is untouched. If the earlier excess had been recorded as a gain, there would be no such balance. The full $1,000,000 would come out of retained earnings, and that account would still be $2,000,000 too high because of a mistake made years before.",
           "followups": [
             "Can APIC (Treasury Stock) fall below zero?",
             "Does this resale change the Common Stock account?",
@@ -764,8 +764,8 @@
       ],
       "versions": {
         "far-stockholders-equity.treasury-reissue-above-cost.card-plain": 1,
-        "far-stockholders-equity.treasury-reissue-above-cost.card-steps": 2,
-        "far-stockholders-equity.treasury-reissue-above-cost.card-matters": 2,
+        "far-stockholders-equity.treasury-reissue-above-cost.card-steps": 3,
+        "far-stockholders-equity.treasury-reissue-above-cost.card-matters": 3,
         "far-stockholders-equity.treasury-reissue-above-cost.card-detail": 1
       }
     },
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.treasury-reissue-below-cost.card-steps.v2",
+          "id": "far-stockholders-equity.treasury-reissue-below-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash received.** 1,000 × $25 = $25,000.\n2. **Remove the shares at cost.** Treasury Stock was debited at $30 when they were bought, so credit it for 1,000 × $30 = $30,000.\n3. **Find the shortfall.** $30,000 - $25,000 = $5,000. Equity accounts must absorb this.\n4. **Use APIC (Treasury Stock) first.** Debit all $3,000, which brings the account to zero.\n5. **Take the rest from retained earnings.** $5,000 - $3,000 = **$2,000**.\n6. **Check.** Debits are $25,000 + $3,000 + $2,000 = $30,000, equal to the credit.\n\nThe most common mistake is to charge the whole $5,000 to APIC (Treasury Stock). That leaves the account $2,000 below zero, which is not allowed, and leaves retained earnings $2,000 too high.\n\nAnother is to charge all $5,000 to retained earnings and forget the $3,000 balance. A third is to report a $5,000 loss. The total of equity would be right, but net income would not.",
+          "text": "1. **Find the cash received.** 1,000 × $25 = $25,000.\n2. **Remove the shares at cost.** Treasury Stock was debited at $30 when they were bought, so credit it for 1,000 × $30 = $30,000.\n3. **Find the shortfall.** $30,000 - $25,000 = $5,000. Equity accounts must absorb this.\n4. **Use APIC (Treasury Stock) first.** Debit all $3,000, which brings the account to zero.\n5. **Take the rest from retained earnings.** $5,000 - $3,000 = **$2,000**.\n6. **Check.** Debits are $25,000 + $3,000 + $2,000 = $30,000, equal to the credit.\n\nAn easy mistake is to charge the whole $5,000 to APIC (Treasury Stock). That leaves the account $2,000 below zero, which is not allowed, and leaves retained earnings $2,000 too high.\n\nAnother is to charge all $5,000 to retained earnings and forget the $3,000 balance. A third is to report a $5,000 loss. The total of equity would be right, but net income would not.",
           "followups": [
             "What if the shares were reissued at $28?",
             "What if APIC (Treasury Stock) had been $8,000?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-stockholders-equity.treasury-reissue-below-cost.card-plain": 1,
-        "far-stockholders-equity.treasury-reissue-below-cost.card-steps": 2,
+        "far-stockholders-equity.treasury-reissue-below-cost.card-steps": 3,
         "far-stockholders-equity.treasury-reissue-below-cost.card-matters": 2,
         "far-stockholders-equity.treasury-reissue-below-cost.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.retirement-above-issue-price.card-steps.v2",
+          "id": "far-stockholders-equity.retirement-above-issue-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the treasury stock at cost.** The shares leave treasury, so credit 1,000 × $22 = $22,000.\n2. **Remove the par.** The shares are cancelled: 1,000 × $1 = $1,000, debited to Common Stock.\n3. **Remove the original APIC.** Owners paid $15, of which $1 was par: 1,000 × ($15 - $1) = $14,000, debited to APIC.\n4. **Charge the excess to retained earnings.** $22,000 - $1,000 - $14,000 = **$7,000**. Check it per share: $22 - $15 = $7, and 1,000 × $7 = $7,000.\n5. **Check the entry.** $1,000 + $14,000 + $7,000 = $22,000. Every account is part of equity, so total equity does not change.\n\nThe most common mistake is to remove $15 of APIC for each share and forget that $1 of the issue price was par. APIC is then debited for $15,000, and only $6,000 is left for retained earnings.\n\nAnother is to report the $7,000 as a loss. Net income would be $7,000 too low, although the company only settled up with its own shareholders.",
+          "text": "1. **Remove the treasury stock at cost.** The shares leave treasury, so credit 1,000 × $22 = $22,000.\n2. **Remove the par.** The shares are cancelled: 1,000 × $1 = $1,000, debited to Common Stock.\n3. **Remove the original APIC.** Owners paid $15, of which $1 was par: 1,000 × ($15 - $1) = $14,000, debited to APIC.\n4. **Charge the excess to retained earnings.** $22,000 - $1,000 - $14,000 = **$7,000**. Check it per share: $22 - $15 = $7, and 1,000 × $7 = $7,000.\n5. **Check the entry.** $1,000 + $14,000 + $7,000 = $22,000. Every account is part of equity, so total equity does not change.\n\nAn easy mistake is to remove $15 of APIC for each share and forget that $1 of the issue price was par. APIC is then debited for $15,000, and only $6,000 is left for retained earnings.\n\nAnother is to report the $7,000 as a loss. Net income would be $7,000 too low, although the company only settled up with its own shareholders.",
           "followups": [
             "What if the shares had cost only $12?",
             "What if the entire excess over par went to retained earnings?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-stockholders-equity.retirement-above-issue-price.card-plain": 1,
-        "far-stockholders-equity.retirement-above-issue-price.card-steps": 2,
+        "far-stockholders-equity.retirement-above-issue-price.card-steps": 3,
         "far-stockholders-equity.retirement-above-issue-price.card-matters": 2,
         "far-stockholders-equity.retirement-above-issue-price.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.par-value-method-purchase.card-steps.v2",
+          "id": "far-stockholders-equity.par-value-method-purchase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash paid.** 1,000 × $24 = $24,000, credited to Cash.\n2. **Record Treasury Stock at par.** This method keeps only the legal amount in the account: 1,000 × $5 = $5,000.\n3. **Remove the original APIC.** The shares were sold for $20, or $15 above par: 1,000 × $15 = $15,000, debited to APIC.\n4. **Charge the rest to retained earnings.** $24,000 - $5,000 - $15,000 = **$4,000**. Check it per share: $24 - $20 = $4, and 1,000 × $4 = $4,000.\n5. **Check the entry.** $5,000 + $15,000 + $4,000 = $24,000.\n\nThe most common mistake is to use the current price in step 3. Debiting APIC for $24 - $5 = $19 a share gives $19,000 and leaves nothing for retained earnings. The APIC on these shares was $15 each, so only that much can be removed for them.\n\nThe other mistake is to record Treasury Stock at $24,000. That is the cost method, and then APIC and retained earnings are not touched at all.",
+          "text": "1. **Find the cash paid.** 1,000 × $24 = $24,000, credited to Cash.\n2. **Record Treasury Stock at par.** This method keeps only the legal amount in the account: 1,000 × $5 = $5,000.\n3. **Remove the original APIC.** The shares were sold for $20, or $15 above par: 1,000 × $15 = $15,000, debited to APIC.\n4. **Charge the rest to retained earnings.** $24,000 - $5,000 - $15,000 = **$4,000**. Check it per share: $24 - $20 = $4, and 1,000 × $4 = $4,000.\n5. **Check the entry.** $5,000 + $15,000 + $4,000 = $24,000.\n\nAn easy mistake is to use the current price in step 3. Debiting APIC for $24 - $5 = $19 a share gives $19,000 and leaves nothing for retained earnings. The APIC on these shares was $15 each, so only that much can be removed for them.\n\nAnother mistake is to record Treasury Stock at $24,000. That is the cost method, and then APIC and retained earnings are not touched at all.",
           "followups": [
             "What if the shares were bought back at $17?",
             "What would the entry be if 400 shares were resold?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-stockholders-equity.par-value-method-purchase.card-plain": 1,
-        "far-stockholders-equity.par-value-method-purchase.card-steps": 2,
+        "far-stockholders-equity.par-value-method-purchase.card-steps": 3,
         "far-stockholders-equity.par-value-method-purchase.card-matters": 3,
         "far-stockholders-equity.par-value-method-purchase.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "d80a331076d0",
       "answers": [
         {
-          "id": "far-stockholders-equity.cash-dividend-dates.card-detail.v1",
+          "id": "far-stockholders-equity.cash-dividend-dates.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each date answers a different question, and only two of them change the company's accounts.\n\n**Declaration: does the company owe anything?** Shareholders have no right to a dividend until the board votes for one. The vote creates the obligation. Retained earnings falls, a current liability appears, and total equity drops on this date, not when the cash goes out. Some companies debit an account called Dividends Declared and close it to retained earnings at year-end. The result is the same.\n\n**Record date: who gets it?** The company lists its shareholders on this date. The amount owed does not depend on whose names are on the list, so there is nothing to record.\n\n**Payment: how is the debt settled?** Cash and the liability both go down. Equity is not affected, because it fell earlier.\n\n**How much to record.** The dividend covers shares outstanding. Treasury shares receive nothing.\n\n**What the exam does with the dates:**\n\n- It places year-end between declaration and payment, and asks for the liability.\n- It asks when equity decreases, and offers the payment date.\n- It asks for the entry on the record date. There is none.\n\nA stock dividend follows the same dates, but it creates no liability, because no assets will leave. A property dividend is like a cash dividend, except that the asset is first remeasured to fair value on the declaration date.",
+          "text": "Each date answers a different question, and only two of them change the company's accounts.\n\n**Declaration: does the company owe anything?** Shareholders have no right to a dividend until the board votes for one. The vote creates the obligation. Retained earnings falls, a current liability appears, and total equity drops on this date, not when the cash goes out. Some companies debit an account called Dividends Declared and close it to retained earnings at year-end. The result is the same.\n\n**Record date: who gets it?** The company lists its shareholders on this date. The amount owed does not depend on whose names are on the list, so there is nothing to record.\n\n**Payment: how is the debt settled?** Cash and the liability both go down. Equity is not affected, because it fell earlier.\n\n**How much to record.** The dividend covers shares outstanding. Treasury shares receive nothing.\n\n**How a question can use the dates:**\n\n- It can place year-end between declaration and payment, and ask for the liability.\n- It can ask when equity decreases, and offer the payment date.\n- It can ask for the entry on the record date. There is none.\n\nA stock dividend follows the same dates, but it creates no liability, because no assets will leave. A property dividend is like a cash dividend, except that the asset is first remeasured to fair value on the declaration date.",
           "followups": [
             "When is part of a cash dividend charged to APIC?",
             "Are undeclared preferred dividends a liability?",
@@ -958,7 +958,7 @@
         "far-stockholders-equity.cash-dividend-dates.card-plain": 1,
         "far-stockholders-equity.cash-dividend-dates.card-example": 2,
         "far-stockholders-equity.cash-dividend-dates.card-matters": 2,
-        "far-stockholders-equity.cash-dividend-dates.card-detail": 1
+        "far-stockholders-equity.cash-dividend-dates.card-detail": 2
       }
     },
     {
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.dividend-on-outstanding-shares.card-steps.v2",
+          "id": "far-stockholders-equity.dividend-on-outstanding-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the shares outstanding.** Treasury shares are issued but belong to the company, so take them out: 100,000 - 8,000 = 92,000.\n2. **Multiply by the dividend per share.** 92,000 × $2 = **$184,000**.\n3. **Record the declaration.** Debit Retained Earnings for $184,000, because profits are being distributed. Credit Dividends Payable, because the company now owes the money and has not paid it.\n4. **Look ahead to the payment.** On that date, debit Dividends Payable and credit Cash for the same $184,000. The liability returns to zero.\n\nThe most common mistake is to use the shares issued: 100,000 × $2 = $200,000. The extra $16,000 is 8,000 × $2, a dividend on the company's own shares.\n\nA second mistake is to credit Cash in step 3. The amount is right, but the balance sheet between the two dates would show $184,000 too little cash and no liability.",
+          "text": "1. **Find the shares outstanding.** Treasury shares are issued but belong to the company, so take them out: 100,000 - 8,000 = 92,000.\n2. **Multiply by the dividend per share.** 92,000 × $2 = **$184,000**.\n3. **Record the declaration.** Debit Retained Earnings for $184,000, because profits are being distributed. Credit Dividends Payable, because the company now owes the money and has not paid it.\n4. **Look ahead to the payment.** On that date, debit Dividends Payable and credit Cash for the same $184,000. The liability returns to zero.\n\nAn easy mistake is to use the shares issued: 100,000 × $2 = $200,000. The extra $16,000 is 8,000 × $2, a dividend on the company's own shares.\n\nA second mistake is to credit Cash in step 3. The amount is right, but the balance sheet between the two dates would show $184,000 too little cash and no liability.",
           "followups": [
             "What if the company resold the treasury shares first?",
             "What if retained earnings were only $150,000?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-stockholders-equity.dividend-on-outstanding-shares.card-plain": 1,
-        "far-stockholders-equity.dividend-on-outstanding-shares.card-steps": 2,
+        "far-stockholders-equity.dividend-on-outstanding-shares.card-steps": 3,
         "far-stockholders-equity.dividend-on-outstanding-shares.card-matters": 2,
         "far-stockholders-equity.dividend-on-outstanding-shares.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.liquidating-dividend.card-steps.v2",
+          "id": "far-stockholders-equity.liquidating-dividend.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the dividend with retained earnings.** $330,000 is more than $250,000, so part of the dividend is liquidating.\n2. **Charge retained earnings as far as it goes.** Debit **$250,000**. The account falls to zero, because all past profits have been distributed.\n3. **Charge the rest to APIC.** $330,000 - $250,000 = **$80,000**. This part returns the stockholders' own investment. APIC falls to $600,000 - $80,000 = $520,000.\n4. **Record what is owed.** Credit Dividends Payable for the full $330,000. The company owes the whole amount, whichever accounts absorb it.\n5. **Check.** $250,000 + $80,000 = $330,000.\n\nThe most common mistake is to charge all $330,000 to retained earnings. That leaves a negative balance of $80,000, as if the company had lost money, and leaves APIC $80,000 too high.\n\nThe other is to charge the whole $330,000 to APIC, because the dividend is \"liquidating.\" Only the part above retained earnings is, unless the board says otherwise.",
+          "text": "1. **Compare the dividend with retained earnings.** $330,000 is more than $250,000, so part of the dividend is liquidating.\n2. **Charge retained earnings as far as it goes.** Debit **$250,000**. The account falls to zero, because all past profits have been distributed.\n3. **Charge the rest to APIC.** $330,000 - $250,000 = **$80,000**. This part returns the stockholders' own investment. APIC falls to $600,000 - $80,000 = $520,000.\n4. **Record what is owed.** Credit Dividends Payable for the full $330,000. The company owes the whole amount, whichever accounts absorb it.\n5. **Check.** $250,000 + $80,000 = $330,000.\n\nAn easy mistake is to charge all $330,000 to retained earnings. That leaves a negative balance of $80,000, as if the company had lost money, and leaves APIC $80,000 too high.\n\nAnother is to charge the whole $330,000 to APIC, because the dividend is \"liquidating.\" Only the part above retained earnings is, unless the board says otherwise.",
           "followups": [
             "What if the board called the entire dividend a return of capital?",
             "What if the dividend were $200,000?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-stockholders-equity.liquidating-dividend.card-plain": 1,
-        "far-stockholders-equity.liquidating-dividend.card-steps": 2,
+        "far-stockholders-equity.liquidating-dividend.card-steps": 3,
         "far-stockholders-equity.liquidating-dividend.card-matters": 2,
         "far-stockholders-equity.liquidating-dividend.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.property-dividend.card-steps.v2",
+          "id": "far-stockholders-equity.property-dividend.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remeasure the investments to fair value.** $55,000 - $40,000 = $15,000. Debit Investments and credit a gain, which goes to income. The company has to report how the asset did while it held it.\n2. **Record the dividend at fair value.** Debit Retained Earnings and credit Property Dividends Payable for **$55,000**, which is what shareholders will receive.\n3. **Settle it on the payment date.** Debit the payable and credit Investments for $55,000. Both accounts go to zero.\n4. **Check the effect on equity.** Before taxes, $55,000 - $15,000 = $40,000. Equity falls by what the asset was carried at, because that is the amount that has left the books.\n\nThe most common mistake is to record the dividend at the $40,000 carrying amount and skip the gain. Total equity ends up right, but income is $15,000 too low and the dividend is reported as $15,000 less than it was worth.\n\nAnother is to record the gain but charge the dividend at $40,000. The liability would then be too small to remove a $55,000 asset.",
+          "text": "1. **Remeasure the investments to fair value.** $55,000 - $40,000 = $15,000. Debit Investments and credit a gain, which goes to income. The company has to report how the asset did while it held it.\n2. **Record the dividend at fair value.** Debit Retained Earnings and credit Property Dividends Payable for **$55,000**, which is what shareholders will receive.\n3. **Settle it on the payment date.** Debit the payable and credit Investments for $55,000. Both accounts go to zero.\n4. **Check the effect on equity.** Before taxes, $55,000 - $15,000 = $40,000. Equity falls by what the asset was carried at, because that is the amount that has left the books.\n\nAn easy mistake is to record the dividend at the $40,000 carrying amount and skip the gain. Total equity ends up right, but income is $15,000 too low and the dividend is reported as $15,000 less than it was worth.\n\nAnother is to record the gain but charge the dividend at $40,000. The liability would then be too small to remove a $55,000 asset.",
           "followups": [
             "What if fair value were $32,000?",
             "Which date's fair value is used?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "far-stockholders-equity.property-dividend.card-plain": 1,
-        "far-stockholders-equity.property-dividend.card-steps": 2,
+        "far-stockholders-equity.property-dividend.card-steps": 3,
         "far-stockholders-equity.property-dividend.card-matters": 2,
         "far-stockholders-equity.property-dividend.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.small-stock-dividend.card-steps.v2",
+          "id": "far-stockholders-equity.small-stock-dividend.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the size.** 5% is below 20% to 25%, so this is a small stock dividend, recorded at fair value.\n2. **Count the new shares.** 5% × 200,000 = 10,000.\n3. **Value them at the market price.** 10,000 × $20 = **$200,000**. Debit Retained Earnings, because this amount is becoming permanent capital.\n4. **Credit the par.** 10,000 × $1 = $10,000 to Common Stock Dividend Distributable, since the shares have not been issued yet.\n5. **Credit the rest to APIC.** $200,000 - $10,000 = $190,000.\n6. **Check.** $10,000 + $190,000 = $200,000, and every account is in equity, so total equity does not change.\n\nThe most common mistake is to use par value: 10,000 × $1 = $10,000 debited to Retained Earnings. That is the rule for a large stock dividend, and here it moves $190,000 too little.\n\nAnother is to report the $10,000 as a liability because the shares are \"distributable.\" It will be settled with shares, not with assets.",
+          "text": "1. **Check the size.** 5% is below 20% to 25%, so this is a small stock dividend, recorded at fair value.\n2. **Count the new shares.** 5% × 200,000 = 10,000.\n3. **Value them at the market price.** 10,000 × $20 = **$200,000**. Debit Retained Earnings, because this amount is becoming permanent capital.\n4. **Credit the par.** 10,000 × $1 = $10,000 to Common Stock Dividend Distributable, since the shares have not been issued yet.\n5. **Credit the rest to APIC.** $200,000 - $10,000 = $190,000.\n6. **Check.** $10,000 + $190,000 = $200,000, and every account is in equity, so total equity does not change.\n\nAn easy mistake is to use par value: 10,000 × $1 = $10,000 debited to Retained Earnings. That is the rule for a large stock dividend, and here it moves $190,000 too little.\n\nAnother is to report the $10,000 as a liability because the shares are \"distributable.\" It will be settled with shares, not with assets.",
           "followups": [
             "What if the dividend were 40%?",
             "What if 20,000 of the shares were in treasury?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "far-stockholders-equity.small-stock-dividend.card-plain": 1,
-        "far-stockholders-equity.small-stock-dividend.card-steps": 2,
+        "far-stockholders-equity.small-stock-dividend.card-steps": 3,
         "far-stockholders-equity.small-stock-dividend.card-matters": 2,
         "far-stockholders-equity.small-stock-dividend.card-detail": 1
       }
@@ -1158,9 +1158,9 @@
       "hash": "adf94bfc3abe",
       "answers": [
         {
-          "id": "far-stockholders-equity.large-stock-dividend-entry.card-detail.v1",
+          "id": "far-stockholders-equity.large-stock-dividend-entry.card-detail.v2",
           "preset": "card-detail",
-          "text": "A 40% stock dividend behaves more like a split than like a payment. The same company is divided among many more shares, so each one should be worth less.\n\n**Why market price is not used.** The shares trade at $30 today, with 100,000 outstanding. With 140,000 outstanding and nothing added to the company, the price would be expected to fall to about $30 ÷ 1.4, or $21. Recording the new shares at $30 would claim a value they will not have.\n\n**Why par is used.** Issued shares have to carry their par value in Common Stock. The new shares keep the $1 par, so 40,000 × $1 = $40,000 has to come from somewhere, and it comes from retained earnings. No excess is recorded, so APIC is not affected.\n\n**How it differs from a split.** In a 7-for-5 split, the share count would also rise by 40%, but par per share would fall in proportion. Total par would stay the same, and only a memo entry would be made. A large stock dividend leaves par per share alone, which is why it needs an entry.\n\n**The range in the middle.** The guideline is 20% to 25%, not one exact number. Exam questions normally use a percentage clearly on one side.\n\n**What stays the same.** Total equity, assets, and each shareholder's percentage. The credit is to an equity account, Common Stock Dividend Distributable, and it moves to Common Stock when the shares go out.",
+          "text": "A 40% stock dividend behaves more like a split than like a payment. The same company is divided among many more shares, so each one should be worth less.\n\n**Why market price is not used.** The shares trade at $30 today, with 100,000 outstanding. With 140,000 outstanding and nothing added to the company, the price would be expected to fall to about $30 ÷ 1.4, or $21. Recording the new shares at $30 would claim a value they will not have.\n\n**Why par is used.** Issued shares have to carry their par value in Common Stock. The new shares keep the $1 par, so 40,000 × $1 = $40,000 has to come from somewhere, and it comes from retained earnings. No excess is recorded, so APIC is not affected.\n\n**How it differs from a split.** In a 7-for-5 split, the share count would also rise by 40%, but par per share would fall in proportion. Total par would stay the same, and only a memo entry would be made. A large stock dividend leaves par per share alone, which is why it needs an entry.\n\n**The range in the middle.** The guideline is 20% to 25%, not one exact number. On the exam, look for a percentage clearly on one side.\n\n**What stays the same.** Total equity, assets, and each shareholder's percentage. The credit is to an equity account, Common Stock Dividend Distributable, and it moves to Common Stock when the shares go out.",
           "followups": [
             "How would a 10% stock dividend be recorded instead?",
             "Is Common Stock Dividend Distributable ever a liability?",
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.large-stock-dividend-entry.card-steps.v2",
+          "id": "far-stockholders-equity.large-stock-dividend-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the size.** 40% is well above 25%, so this is a large stock dividend, recorded at par.\n2. **Count the new shares.** 40% × 100,000 = 40,000.\n3. **Multiply by par.** 40,000 × $1 = **$40,000**. Debit Retained Earnings and credit Common Stock Dividend Distributable. Only the legal amount of the new shares is moved.\n4. **Skip APIC.** Par is the only amount used, so there is no excess to credit.\n5. **Record the distribution later.** Debit Common Stock Dividend Distributable and credit Common Stock for $40,000. Common Stock then carries 140,000 × $1 = $140,000.\n\nThe most common mistake is to use the market price: 40,000 × $30 = $1,200,000 debited to Retained Earnings, with $1,160,000 credited to APIC. That is how a small stock dividend is recorded, and it takes out thirty times as much as it should.\n\nThe opposite mistake is to make no entry at all, as for a stock split. Here par per share stays at $1, so the par of the new shares has to be recorded.",
+          "text": "1. **Check the size.** 40% is well above 25%, so this is a large stock dividend, recorded at par.\n2. **Count the new shares.** 40% × 100,000 = 40,000.\n3. **Multiply by par.** 40,000 × $1 = **$40,000**. Debit Retained Earnings and credit Common Stock Dividend Distributable. Only the legal amount of the new shares is moved.\n4. **Skip APIC.** Par is the only amount used, so there is no excess to credit.\n5. **Record the distribution later.** Debit Common Stock Dividend Distributable and credit Common Stock for $40,000. Common Stock then carries 140,000 × $1 = $140,000.\n\nAn easy mistake is to use the market price: 40,000 × $30 = $1,200,000 debited to Retained Earnings, with $1,160,000 credited to APIC. That is how a small stock dividend is recorded, and it takes out thirty times as much as it should.\n\nThe opposite mistake is to make no entry at all, as for a stock split. Here par per share stays at $1, so the par of the new shares has to be recorded.",
           "followups": [
             "What if par value were $5 a share?",
             "What if the company held 10,000 treasury shares?",
@@ -1196,9 +1196,9 @@
       ],
       "versions": {
         "far-stockholders-equity.large-stock-dividend-entry.card-plain": 1,
-        "far-stockholders-equity.large-stock-dividend-entry.card-steps": 2,
+        "far-stockholders-equity.large-stock-dividend-entry.card-steps": 3,
         "far-stockholders-equity.large-stock-dividend-entry.card-matters": 2,
-        "far-stockholders-equity.large-stock-dividend-entry.card-detail": 1
+        "far-stockholders-equity.large-stock-dividend-entry.card-detail": 2
       }
     },
     {
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-stockholders-equity.book-value-per-share.card-steps.v2",
+          "id": "far-stockholders-equity.book-value-per-share.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Price the preferred shares.** Use the call price, which is what the company would pay to retire them: 1,000 × $110 = $110,000.\n2. **Add the arrears.** Preferred holders must receive missed dividends before common: $110,000 + $10,000 = $120,000. This is preferred stock equity.\n3. **Find what is left for common.** $920,000 - $120,000 = $800,000.\n4. **Divide by the common shares.** $800,000 ÷ 40,000 = **$20.00**.\n5. **Check by working back.** 40,000 × $20 = $800,000, and adding the preferred's $120,000 gives the total of $920,000.\n\nThe most common mistakes are in the first two steps:\n\n- **Par instead of the call price:** preferred is $100,000 + $10,000 = $110,000, and the result is $810,000 ÷ 40,000 = $20.25.\n- **Arrears forgotten:** preferred is $110,000, and the result is also $20.25.\n- **Both:** preferred is $100,000, and the result is $820,000 ÷ 40,000 = $20.50.",
+          "text": "1. **Price the preferred shares.** Use the call price, which is what the company would pay to retire them: 1,000 × $110 = $110,000.\n2. **Add the arrears.** Preferred holders must receive missed dividends before common: $110,000 + $10,000 = $120,000. This is preferred stock equity.\n3. **Find what is left for common.** $920,000 - $120,000 = $800,000.\n4. **Divide by the common shares.** $800,000 ÷ 40,000 = **$20.00**.\n5. **Check by working back.** 40,000 × $20 = $800,000, and adding the preferred's $120,000 gives the total of $920,000.\n\nThe mistakes to watch for are in the first two steps:\n\n- **Par instead of the call price:** preferred is $100,000 + $10,000 = $110,000, and the result is $810,000 ÷ 40,000 = $20.25.\n- **Arrears forgotten:** preferred is $110,000, and the result is also $20.25.\n- **Both:** preferred is $100,000, and the result is $820,000 ÷ 40,000 = $20.50.",
           "followups": [
             "What if the preferred had no call or liquidation value?",
             "What if the company held 5,000 treasury shares?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "far-stockholders-equity.book-value-per-share.card-plain": 1,
-        "far-stockholders-equity.book-value-per-share.card-steps": 2,
+        "far-stockholders-equity.book-value-per-share.card-steps": 3,
         "far-stockholders-equity.book-value-per-share.card-matters": 2,
         "far-stockholders-equity.book-value-per-share.card-detail": 1
       }

@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-steps.v2",
+          "id": "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the old machine's basis.** It is fully depreciated: $50,000 - $50,000 = $0.\n2. **Find the amount realized.** The dealer's allowance is the sales price: $25,000.\n3. **Find the gain.** $25,000 - $0 = $25,000.\n4. **Set its character.** Recapture is the lesser of the gain, $25,000, or the depreciation, $50,000. All **$25,000** is Section 1245 ordinary income.\n5. **Find the new machine's basis.** Add everything given for it: $65,000 cash + $25,000 allowance = **$90,000**, which agrees with its price.\n\nThe mistake that most often gives a wrong amount is recording the new machine at $65,000, the check that was written. That is the pre-2018 method: old basis of $0 plus cash. It also reports no gain. If your basis for the new machine does not equal its invoice price, the allowance has been left out.",
+          "text": "1. **Find the old machine's basis.** It is fully depreciated: $50,000 - $50,000 = $0.\n2. **Find the amount realized.** The dealer's allowance is the sales price: $25,000.\n3. **Find the gain.** $25,000 - $0 = $25,000.\n4. **Set its character.** Recapture is the lesser of the gain, $25,000, or the depreciation, $50,000. All **$25,000** is Section 1245 ordinary income.\n5. **Find the new machine's basis.** Add everything given for it: $65,000 cash + $25,000 allowance = **$90,000**, which agrees with its price.\n\nAn easy mistake is recording the new machine at $65,000, the check that was written. That is the pre-2018 method: old basis of $0 plus cash. It also reports no gain. If your basis for the new machine does not equal its invoice price, the allowance has been left out.",
           "followups": [
             "What if the allowance were $55,000?",
             "What if the old machine still had $30,000 of basis?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-plain": 1,
-        "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-steps": 2,
+        "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-steps": 3,
         "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-matters": 2,
         "tcp-reviewing-asset-disposition-schedules.trade-in-new-asset-basis.card-detail": 1
       }
@@ -102,9 +102,9 @@
       "hash": "3a00a527271e",
       "answers": [
         {
-          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-detail.v1",
+          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-detail.v2",
           "preset": "card-detail",
-          "text": "The installment method lets a seller spread a gain over the years the money comes in. But it never applies to recapture, and here the whole gain is recapture.\n\n**Why it is all recapture.** The seller deducted the full $60,000 cost, so the basis is zero and the gain is $36,000. Section 1245 treats a gain as ordinary up to the depreciation taken. Since $36,000 is less than $60,000, nothing is left above it.\n\n**Why recapture cannot wait.** The earlier deductions lowered ordinary income right away. When a sale shows that some of them were not needed, the law takes them back at once, whether or not the buyer has paid.\n\n**When something could be spread.** Only the part of a gain above the depreciation can use the method. With equipment, that means selling for more than it cost, which is unusual. So for most used equipment, an installment sale defers nothing.\n\n**What the later payments are.** The $12,000 received in each of the next two years is money already taxed. Only the interest on the note is new income.\n\n**On the forms.** The gain goes in Form 4797, Part III, for the year of sale. On Form 6252, the recapture line takes up the whole gain and leaves zero to spread.\n\nThe usual wrong answer is $12,000 a year. It treats the sale like one of land, where there is no depreciation to recapture.",
+          "text": "The installment method lets a seller spread a gain over the years the money comes in. But it never applies to recapture, and here the whole gain is recapture.\n\n**Why it is all recapture.** The seller deducted the full $60,000 cost, so the basis is zero and the gain is $36,000. Section 1245 treats a gain as ordinary up to the depreciation taken. Since $36,000 is less than $60,000, nothing is left above it.\n\n**Why recapture cannot wait.** The earlier deductions lowered ordinary income right away. When a sale shows that some of them were not needed, the law takes them back at once, whether or not the buyer has paid.\n\n**When something could be spread.** Only the part of a gain above the depreciation can use the method. With equipment, that means selling for more than it cost, which is unusual. So for most used equipment, an installment sale defers nothing.\n\n**What the later payments are.** The $12,000 received in each of the next two years is money already taxed. Only the interest on the note is new income.\n\n**On the forms.** The gain goes in Form 4797, Part III, for the year of sale. On Form 6252, the recapture line takes up the whole gain and leaves zero to spread.\n\nA wrong answer to watch for is $12,000 a year. It treats the sale like one of land, where there is no depreciation to recapture.",
           "followups": [
             "At what price would part of the gain be spread?",
             "What if the buyer never pays the later installments?",
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-steps.v2",
+          "id": "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the adjusted basis.** The equipment was fully expensed: $60,000 - $60,000 = $0.\n2. **Find the gain.** $36,000 - $0 = $36,000.\n3. **Find the recapture.** It is the lesser of the gain, $36,000, or the depreciation, $60,000: **$36,000** of ordinary income, all in the year of sale.\n4. **Find what the installment method may spread.** $36,000 - $36,000 = $0.\n5. **Look at the later years.** Two payments of $12,000 bring **$0** of gain. Only interest is income.\n\nThe mistake that most often gives a wrong amount is $12,000 a year. It comes from a gross profit percentage of $36,000 ÷ $36,000 = 100%, applied to each payment. The three years add up to the right total, but $24,000 of the income is reported too late. Always take out recapture before computing a gross profit percentage.",
+          "text": "1. **Find the adjusted basis.** The equipment was fully expensed: $60,000 - $60,000 = $0.\n2. **Find the gain.** $36,000 - $0 = $36,000.\n3. **Find the recapture.** It is the lesser of the gain, $36,000, or the depreciation, $60,000: **$36,000** of ordinary income, all in the year of sale.\n4. **Find what the installment method may spread.** $36,000 - $36,000 = $0.\n5. **Look at the later years.** Two payments of $12,000 bring **$0** of gain. Only interest is income.\n\nAn easy mistake is $12,000 a year. It comes from a gross profit percentage of $36,000 ÷ $36,000 = 100%, applied to each payment. The three years add up to the right total, but $24,000 of the income is reported too late. Always take out recapture before computing a gross profit percentage.",
           "followups": [
             "What if the equipment had sold for $72,000?",
             "What if only $40,000 had been depreciated?",
@@ -140,9 +140,9 @@
       ],
       "versions": {
         "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-plain": 1,
-        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-steps": 2,
+        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-steps": 3,
         "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-matters": 2,
-        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-detail": 1
+        "tcp-reviewing-asset-disposition-schedules.installment-sale-all-recapture.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-steps.v2",
+          "id": "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the tax figures.** The tax ledger shows cost of $250,000 and depreciation of $250,000.\n2. **Find the tax basis.** $250,000 - $250,000 = $0.\n3. **Find the gain.** $190,000 - $0 = **$190,000**.\n4. **Set its character.** The gain is less than the $250,000 of depreciation, so all of it is Section 1245 **ordinary income**.\n5. **Trace the draft's number.** Book basis is $250,000 - $50,000 = $200,000, and $200,000 - $190,000 = $10,000 loss. That confirms where it came from.\n6. **Measure the correction.** Income moves from a $10,000 loss to a $190,000 gain, a change of $200,000. It equals the gap in depreciation: $250,000 - $50,000.\n\nThe mistake that most often gives a wrong amount is the $10,000 loss itself, from using book depreciation. A match like the one in step 6 is good evidence that nothing else is wrong with the line.",
+          "text": "1. **Take the tax figures.** The tax ledger shows cost of $250,000 and depreciation of $250,000.\n2. **Find the tax basis.** $250,000 - $250,000 = $0.\n3. **Find the gain.** $190,000 - $0 = **$190,000**.\n4. **Set its character.** The gain is less than the $250,000 of depreciation, so all of it is Section 1245 **ordinary income**.\n5. **Trace the draft's number.** Book basis is $250,000 - $50,000 = $200,000, and $200,000 - $190,000 = $10,000 loss. That confirms where it came from.\n6. **Measure the correction.** Income moves from a $10,000 loss to a $190,000 gain, a change of $200,000. It equals the gap in depreciation: $250,000 - $50,000.\n\nAn easy mistake is the $10,000 loss itself, from using book depreciation. A match like the one in step 6 is good evidence that nothing else is wrong with the line.",
           "followups": [
             "What if the machine had sold for $260,000?",
             "What if the tax ledger showed $180,000 of depreciation?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-plain": 1,
-        "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-steps": 2,
+        "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-steps": 3,
         "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-matters": 2,
         "tcp-reviewing-asset-disposition-schedules.book-basis-vs-tax-basis.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-steps.v2",
+          "id": "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the relationship.** 90% is more than 50%, so the buyer is related.\n2. **Compute the building alone.** The gain is $80,000. The buyer will depreciate it, so Section 1239 makes all **$80,000** ordinary.\n3. **Compute the land alone.** The loss is $50,000. Section 267 disallows it: **$0** is deducted.\n4. **Add what counts.** $80,000 + $0 = **$80,000** of ordinary income.\n5. **Keep a record of the $50,000.** The shareholder may use it against a later gain on the land.\n\nThe mistake that most often gives a wrong amount is entering the property on one line: $80,000 - $50,000 = $30,000. That lets a disallowed loss hide $50,000 of income. A second mistake keeps the $80,000 but applies only Section 291, so just a slice is ordinary and the rest is Section 1231 gain. That is the answer for an unrelated buyer.",
+          "text": "1. **Test the relationship.** 90% is more than 50%, so the buyer is related.\n2. **Compute the building alone.** The gain is $80,000. The buyer will depreciate it, so Section 1239 makes all **$80,000** ordinary.\n3. **Compute the land alone.** The loss is $50,000. Section 267 disallows it: **$0** is deducted.\n4. **Add what counts.** $80,000 + $0 = **$80,000** of ordinary income.\n5. **Keep a record of the $50,000.** The shareholder may use it against a later gain on the land.\n\nAn easy mistake is entering the property on one line: $80,000 - $50,000 = $30,000. That lets a disallowed loss hide $50,000 of income. A second mistake keeps the $80,000 but applies only Section 291, so just a slice is ordinary and the rest is Section 1231 gain. That is the answer for an unrelated buyer.",
           "followups": [
             "What if the land had been sold at a gain?",
             "What does the shareholder report on later selling the land?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-plain": 1,
-        "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-steps": 2,
+        "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-steps": 3,
         "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-matters": 2,
         "tcp-reviewing-asset-disposition-schedules.property-sold-to-shareholder.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-steps.v2",
+          "id": "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the draft.** Net Section 1231 gain of $200,000 less the $200,000 carryover adds $0 to taxable income.\n2. **Take out the recapture.** $200,000 - $60,000 = $140,000 is still Section 1231 gain. The $60,000 is ordinary income.\n3. **Use the carryover against the gain only.** $140,000 - $140,000 = $0.\n4. **Find the carryover left.** $200,000 - $140,000 = **$60,000**.\n5. **Find the change in taxable income.** Ordinary income of $60,000 + capital gain of $0 = **$60,000**, up from $0. At 21%, that is $12,600 of tax.\n\nThe mistake that most often gives a wrong amount is $0, on the reasoning that the total gain has not changed. The other is to subtract the whole $200,000 carryover from all of the income, ordinary part included, which also gives $0. The carryover stops at the capital gain.",
+          "text": "1. **Read the draft.** Net Section 1231 gain of $200,000 less the $200,000 carryover adds $0 to taxable income.\n2. **Take out the recapture.** $200,000 - $60,000 = $140,000 is still Section 1231 gain. The $60,000 is ordinary income.\n3. **Use the carryover against the gain only.** $140,000 - $140,000 = $0.\n4. **Find the carryover left.** $200,000 - $140,000 = **$60,000**.\n5. **Find the change in taxable income.** Ordinary income of $60,000 + capital gain of $0 = **$60,000**, up from $0. At 21%, that is $12,600 of tax.\n\nAn easy mistake is $0, on the reasoning that the total gain has not changed. Another is to subtract the whole $200,000 carryover from all of the income, ordinary part included, which also gives $0. The carryover stops at the capital gain.",
           "followups": [
             "What if the recapture had been $200,000?",
             "What if the carryover were only $100,000?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-plain": 1,
-        "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-steps": 2,
+        "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-steps": 3,
         "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-matters": 2,
         "tcp-reviewing-asset-disposition-schedules.character-and-loss-carryover.card-detail": 1
       }

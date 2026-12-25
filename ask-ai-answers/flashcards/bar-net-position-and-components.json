@@ -198,9 +198,9 @@
       "hash": "eeb8be7b3d6d",
       "answers": [
         {
-          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-detail.v1",
+          "id": "bar-net-position-and-components.committed-amounts-in-net-position.card-detail.v2",
           "preset": "card-detail",
-          "text": "Restricted net position is kept for limits that the government cannot remove by itself. An ordinance that sets money aside does not pass that test. The same council that passed it can repeal it, so the money is still the council's to use.\n\n**What counts as restricted.** The limit must come from one of two places:\n\n- An **outside party**: creditors, grantors, contributors, or the laws of another government.\n- **Law**, through a constitutional provision or enabling legislation.\n\n**The enabling legislation puzzle.** That last one is also passed by the government itself, so why does it count? Because it does two things at once. It authorizes the government to raise a revenue, and it requires that revenue to be used only for a named purpose. It must also be legally enforceable, so that citizens or a court could compel the government to follow it. An ordinance that only commits **existing** general revenue raises nothing and binds nobody.\n\n**Why fund balance differs.** Governmental funds report committed and assigned amounts separately, because their readers want to know what the council plans to do with spendable money. The government-wide statements ask a stricter question: what is truly out of the council's hands?\n\nSo the same dollars can be committed in the General Fund and unrestricted in the statement of net position, and both are correct. Board designations are treated the same way. They are never restricted net position.\n\nOn the exam, look for who could undo the limit. If it is the government's own governing body, the answer is unrestricted.",
+          "text": "Restricted net position is kept for limits that the government cannot remove by itself. An ordinance that sets money aside does not pass that test. The same council that passed it can repeal it, so the money is still the council's to use.\n\n**What counts as restricted.** The limit must come from one of two places:\n\n- An **outside party**: creditors, grantors, contributors, or the laws of another government.\n- **Law**, through a constitutional provision or enabling legislation.\n\n**The enabling legislation puzzle.** That last one is also passed by the government itself, so why does it count? Because it does two things at once. It authorizes the government to raise a revenue, and it requires that revenue to be used only for a named purpose. It must also be legally enforceable, so that citizens or a court could compel the government to follow it. An ordinance that only commits **existing** general revenue raises nothing, and the council can repeal it.\n\n**Why fund balance differs.** Governmental funds report committed and assigned amounts separately, because their readers want to know what the council plans to do with spendable money. The government-wide statements ask a stricter question: what is truly out of the council's hands?\n\nSo the same dollars can be committed in the General Fund and unrestricted in the statement of net position, and both are correct. Board designations are treated the same way. They are never restricted net position.\n\nOn the exam, look for who could undo the limit. If it is the government's own governing body, the answer is unrestricted.",
           "followups": [
             "What makes a restriction legally enforceable?",
             "How do committed and assigned fund balance differ?",
@@ -238,7 +238,7 @@
         "bar-net-position-and-components.committed-amounts-in-net-position.card-plain": 1,
         "bar-net-position-and-components.committed-amounts-in-net-position.card-example": 2,
         "bar-net-position-and-components.committed-amounts-in-net-position.card-matters": 3,
-        "bar-net-position-and-components.committed-amounts-in-net-position.card-detail": 1
+        "bar-net-position-and-components.committed-amounts-in-net-position.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-net-position-and-components.restricted-net-of-liabilities.card-steps.v2",
+          "id": "bar-net-position-and-components.restricted-net-of-liabilities.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the restricted assets.** The unspent grant cash is $500,000.\n2. **Find the liabilities tied to them.** The $80,000 of payables will be paid from the grant, so they belong with it.\n3. **Look for deferred inflows from the same grant.** None is given, so nothing more comes off. If $50,000 of the cash could be used only next year, a $50,000 deferred inflow would come off too.\n4. **Subtract.** $500,000 - $80,000 = **$420,000**.\n5. **Test the answer.** Imagine paying the bills today. Cash falls to $420,000, and the payables fall to zero. Restricted net position is still $420,000. Paying a bill should not change net position, and with the right answer it does not.\n\nThe usual mistake is to stop at $500,000, because all of the cash is restricted. The $80,000 then has to reduce something else, so unrestricted net position comes out $80,000 too low.",
+          "text": "1. **Start with the restricted assets.** The unspent grant cash is $500,000.\n2. **Find the liabilities tied to them.** The $80,000 of payables will be paid from the grant, so they belong with it.\n3. **Look for deferred inflows from the same grant.** None is given, so nothing more comes off. If $50,000 of the cash could be used only next year, a $50,000 deferred inflow would come off too.\n4. **Subtract.** $500,000 - $80,000 = **$420,000**.\n5. **Test the answer.** Imagine paying the bills today. Cash falls to $420,000, and the payables fall to zero. Restricted net position is still $420,000. Paying a bill should not change net position, and with the right answer it does not.\n\nAn easy mistake is to stop at $500,000, because all of the cash is restricted. The $80,000 then has to reduce something else, so unrestricted net position comes out $80,000 too low.",
           "followups": [
             "What if the payables belonged to another program?",
             "What if the county spent $100,000 more on the program?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-net-position-and-components.restricted-net-of-liabilities.card-plain": 1,
-        "bar-net-position-and-components.restricted-net-of-liabilities.card-steps": 2,
+        "bar-net-position-and-components.restricted-net-of-liabilities.card-steps": 3,
         "bar-net-position-and-components.restricted-net-of-liabilities.card-matters": 2,
         "bar-net-position-and-components.restricted-net-of-liabilities.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "eaf790d8c955",
       "answers": [
         {
-          "id": "bar-net-position-and-components.grant-spent-on-capital-asset.card-detail.v1",
+          "id": "bar-net-position-and-components.grant-spent-on-capital-asset.card-detail.v2",
           "preset": "card-detail",
-          "text": "The county traded $700,000 of cash for a $700,000 bridge. It is no richer and no poorer, but the wealth has changed form, so it is reported in a different component.\n\n**When net position rose.** It rose on the day the county met the grant's eligibility requirements and recognized revenue. The cash could be used only for the grantor's purpose, so the increase went to restricted net position.\n\n**What the purchase does.** The restricted cash is gone, so restricted falls by $700,000. The bridge is a capital asset, so net investment in capital assets rises. No debt paid for it, so the full amount counts, with nothing subtracted.\n\n**The word \"capitalized\" matters.** If the county had spent the grant on ordinary repairs, there would be an expense and no asset. Restricted net position would still fall by $700,000, and so would the total.\n\n**What happens next.** Depreciation lowers net investment in capital assets and total net position each year. That is when the cost of the bridge is recognized, over the years people use it.\n\nThe governmental fund tells the story differently. It reports the purchase as an expenditure, and its fund balance falls by $700,000, because a fund tracks spendable resources and a bridge is not spendable. A question about **fund balance** and one about **net position** therefore have different answers to the same facts.\n\nThe most common wrong choice says that net investment in capital assets rises and total net position rises with it. That counts the grant twice, once as revenue and again as a bridge.",
+          "text": "The county traded $700,000 of cash for a $700,000 bridge. It is no richer and no poorer, but the wealth has changed form, so it is reported in a different component.\n\n**When net position rose.** It rose on the day the county met the grant's eligibility requirements and recognized revenue. The cash could be used only for the grantor's purpose, so the increase went to restricted net position.\n\n**What the purchase does.** The restricted cash is gone, so restricted falls by $700,000. The bridge is a capital asset, so net investment in capital assets rises. No debt paid for it, so the full amount counts, with nothing subtracted.\n\n**The word \"capitalized\" matters.** If the county had spent the grant on ordinary repairs, there would be an expense and no asset. Restricted net position would still fall by $700,000, and so would the total.\n\n**What happens next.** Depreciation lowers net investment in capital assets and total net position each year. That is when the cost of the bridge is recognized, over the years people use it.\n\nThe governmental fund tells the story differently. It reports the purchase as an expenditure, and its fund balance falls by $700,000, because a fund tracks spendable resources and a bridge is not spendable. A question about **fund balance** and one about **net position** therefore have different answers to the same facts.\n\nA wrong choice to watch for says that net investment in capital assets rises and total net position rises with it. That counts the grant twice, once as revenue and again as a bridge.",
           "followups": [
             "When does a grant become revenue?",
             "What if a loan had paid for half of the bridge?",
@@ -334,7 +334,7 @@
         "bar-net-position-and-components.grant-spent-on-capital-asset.card-plain": 1,
         "bar-net-position-and-components.grant-spent-on-capital-asset.card-example": 2,
         "bar-net-position-and-components.grant-spent-on-capital-asset.card-matters": 2,
-        "bar-net-position-and-components.grant-spent-on-capital-asset.card-detail": 1
+        "bar-net-position-and-components.grant-spent-on-capital-asset.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-net-position-and-components.components-computation.card-steps.v2",
+          "id": "bar-net-position-and-components.components-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total net position.** It is given: $4,000,000.\n2. **Net investment in capital assets.** All of the bond money was spent on the assets, so all of the debt counts: $15,000,000 - $9,000,000 = $6,000,000.\n3. **Restricted.** The grants have no liabilities against them in the facts, so the full $700,000 counts.\n4. **Unrestricted is what remains.** The first two take $6,000,000 + $700,000 = $6,700,000. That is more than the total: $6,700,000 - $4,000,000 = a **$2,700,000 deficit**.\n5. **Check the sum.** $6,000,000 + $700,000 - $2,700,000 = $4,000,000.\n\nThe most common mistake is to take away the full $15,000,000 of capital assets. That gives $15,700,000 - $4,000,000 = an $11,700,000 deficit, too large by the $9,000,000 of bonds. The bonds have already reduced the total, so they must also be counted in step 2. Another is to drop the minus sign because a negative balance looks wrong. It is allowed, and it is common.",
+          "text": "1. **Total net position.** It is given: $4,000,000.\n2. **Net investment in capital assets.** All of the bond money was spent on the assets, so all of the debt counts: $15,000,000 - $9,000,000 = $6,000,000.\n3. **Restricted.** The grants have no liabilities against them in the facts, so the full $700,000 counts.\n4. **Unrestricted is what remains.** The first two take $6,000,000 + $700,000 = $6,700,000. That is more than the total: $6,700,000 - $4,000,000 = a **$2,700,000 deficit**.\n5. **Check the sum.** $6,000,000 + $700,000 - $2,700,000 = $4,000,000.\n\nAn easy mistake is to take away the full $15,000,000 of capital assets. That gives $15,700,000 - $4,000,000 = an $11,700,000 deficit, too large by the $9,000,000 of bonds. The bonds have already reduced the total, so they must also be counted in step 2. Another is to drop the minus sign because a negative balance looks wrong. It is allowed, and it is common.",
           "followups": [
             "What if $200,000 of payables were owed from the grants?",
             "What if $2,000,000 of the bonds had funded operations?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-net-position-and-components.components-computation.card-plain": 2,
-        "bar-net-position-and-components.components-computation.card-steps": 2,
+        "bar-net-position-and-components.components-computation.card-steps": 3,
         "bar-net-position-and-components.components-computation.card-matters": 2,
         "bar-net-position-and-components.components-computation.card-detail": 1
       }

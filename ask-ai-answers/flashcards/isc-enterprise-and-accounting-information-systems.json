@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.real-time-controls.card-matters.v2",
+          "id": "isc-enterprise-and-accounting-information-systems.real-time-controls.card-matters.v3",
           "preset": "card-matters",
-          "text": "In a real-time system, the distance between a mistake and its effect is almost nothing. An order can reserve stock, use up a customer's credit, and start a truck loading before anyone reads a report.\n\nSuppose Bear Co. moves its order entry online and drops its old batch totals, but adds nothing in their place. In the first month:\n\n- A clerk enters a customer's order under the wrong customer number. The goods, worth $12,000, go to a company that did not order them. **The real customer** gets nothing.\n- Someone uses a shared login to enter an order for a friend. Nobody can say who it was, because **the log** shows only \"sales1.\"\n- The server fails on a Thursday. Bear has Wednesday night's backup and no transaction log. **Receivables and sales** for the day are missing, and staff rebuild what they can from emails.\n\nEach of the three controls would have dealt with one of these.\n\nFor a reviewer, the change itself is the time to ask questions. A company that moves from batch to real time has not only bought faster software. It has given up its natural checkpoint. The review should confirm that validation, access rights, logging, and recovery were ready on the first day.",
+          "text": "In a real-time system, the distance between a mistake and its effect is almost nothing. An order can reserve stock, use up a customer's credit, and start a truck loading before anyone reads a report.\n\nSuppose Bear Co. moves its order entry online and drops its old batch totals, but adds nothing in their place. In the first month:\n\n- A clerk types 1,000 units instead of 10, and nothing questions it. Goods worth $12,000 go to a customer who wanted $120 of them. **Other customers** are told that the item is out of stock.\n- Someone uses a shared login to enter an order for a friend. Nobody can say who it was, because **the log** shows only \"sales1.\"\n- The server fails on a Thursday. Bear has Wednesday night's backup and no transaction log. **Receivables and sales** for the day are missing, and staff rebuild what they can from emails.\n\nEach of the three controls would have dealt with one of these.\n\nFor a reviewer, the change itself is the time to ask questions. A company that moves from batch to real time has not only bought faster software. It has given up its natural checkpoint. The review should confirm that validation, access rights, logging, and recovery were ready on the first day.",
           "followups": [
             "Which edit check would catch a wrong customer number?",
             "Why is a shared login a problem for logs?",
@@ -381,7 +381,7 @@
       "versions": {
         "isc-enterprise-and-accounting-information-systems.real-time-controls.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.real-time-controls.card-example": 2,
-        "isc-enterprise-and-accounting-information-systems.real-time-controls.card-matters": 2,
+        "isc-enterprise-and-accounting-information-systems.real-time-controls.card-matters": 3,
         "isc-enterprise-and-accounting-information-systems.real-time-controls.card-detail": 1
       }
     },
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-matters.v2",
+          "id": "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-matters.v3",
           "preset": "card-matters",
-          "text": "If posted entries can be changed, every past figure is provisional. The people who depend on those figures have no way to know which ones moved.\n\nSuppose Grizzly Inc.'s system lets accounting staff edit posted entries. In February, after a weak year, a manager changes the date on $180,000 of January sales to December.\n\n- **Year 1 revenue** is overstated by $180,000, and Year 2 revenue is understated by the same amount.\n- **The bank** renews a loan that depended on Year 1 results.\n- **The auditor** compares the ledger with a December report and finds two different totals. There is no record of who made the change, or how many others there are.\n\nThe auditor cannot treat this as one error. If entries can be changed without a trace, the whole ledger is open to question, including the parts that are right.\n\nHonest edits do damage too. A clerk who neatly fixes an entry in March leaves the company unable to explain why its first-quarter report no longer matches the books.\n\nBlocking edits costs a little extra typing when a mistake is made. In return, a figure that was reported once can always be found again, and a correction can be told apart from a cover-up.",
+          "text": "If posted entries can be changed, every past figure is provisional. The people who depend on those figures have no way to know which ones moved.\n\nSuppose Grizzly Inc.'s system lets accounting staff edit posted entries. In February, after a weak year, a manager changes the date on $180,000 of January sales to December.\n\n- **Year 1 revenue** is overstated by $180,000, and Year 2 revenue is understated by the same amount.\n- **The bank** renews a loan that depended on Year 1 results.\n- **The auditor** compares the ledger with a December report and finds two different totals. There is no record of who made the change, or how many others there are.\n\nThe auditor cannot treat this as one error. If entries can be changed without a trace, the whole ledger is open to question, including the parts that are right.\n\nHonest edits do damage too. A clerk who neatly fixes a March entry in May leaves the company unable to explain why its first-quarter report no longer matches the books.\n\nBlocking edits costs a little extra typing when a mistake is made. In return, a figure that was reported once can always be found again, and a correction can be told apart from a cover-up.",
           "followups": [
             "What would the log show if the date had been changed?",
             "Who might still change data directly in the database?",
@@ -477,7 +477,7 @@
       "versions": {
         "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-example": 2,
-        "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-matters": 2,
+        "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-matters": 3,
         "isc-enterprise-and-accounting-information-systems.correcting-posted-entries.card-detail": 1
       }
     },
@@ -1062,9 +1062,9 @@
       "hash": "da5e34ce8897",
       "answers": [
         {
-          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-detail.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-detail.v2",
           "preset": "card-detail",
-          "text": "A hash total adds up a field that nobody would normally add, such as vendor, employee, or invoice numbers. The sum of 110, 225, and 340 is 675, and no manager will ever ask for it. Its only use is to be **the same before and after**.\n\n**Why it catches what others miss.** Each record contributes its own number. If a record is dropped, the total falls by that number. If one is added, it rises. If a number is altered, it moves by the size of the change. A dollar total does not react when a payment is assigned to the wrong vendor. The hash total does.\n\n**Why the difference is a clue.** Here the total is short by 225, and 225 is one of the vendors. The simplest explanation is that this record is missing. It is not proof. Vendor 340's number keyed as 115 would also lower the total by 225. The record count tells the two apart: 2 records means one was dropped, and 3 means a number was changed.\n\n**What it misses.** Errors that offset each other leave it unchanged. So does a wrong dollar amount with the right vendor number.\n\nA **cryptographic hash,** used in blockchains, shares the word and nothing else. It is a fingerprint of data produced by a formula, not a sum.\n\nOn the exam, the figure to pick is the sum of identification numbers. A wrong choice usually offers the number of invoices or their dollar total.",
+          "text": "A hash total adds up a field that nobody would normally add, such as vendor, employee, or invoice numbers. The sum of 110, 225, and 340 is 675, and no manager will ever ask for it. Its only use is to be **the same before and after**.\n\n**Why it catches what others miss.** Each record contributes its own number. If a record is dropped, the total falls by that number. If one is added, it rises. If a number is altered, it moves by the size of the change. A dollar total does not react when a payment is assigned to the wrong vendor. The hash total does.\n\n**Why the difference is a clue.** Here the total is short by 225, and 225 is one of the vendors. The simplest explanation is that this record is missing. It is not proof. Vendor 340's number keyed as 115 would also lower the total by 225. The record count tells the two apart: 2 records means one was dropped, and 3 means a number was changed.\n\n**What it misses.** Errors that offset each other leave it unchanged. So does a wrong dollar amount with the right vendor number.\n\nA **cryptographic hash,** used in blockchains, shares the word and nothing else. It is a fingerprint of data produced by a formula, not a sum.\n\nOn the exam, the figure to pick is the sum of identification numbers. A wrong choice may offer the number of invoices or their dollar total.",
           "followups": [
             "How is a hash total different from a record count?",
             "What should be done when the totals disagree?",
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-steps.v3",
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Add the vendor numbers before processing.** 110 + 225 + 340 = **675**. This is the figure to compare with later. It has no other use.\n2. **Compare it with the total afterward.** 675 - 450 = **225** short. The total fell, so a record was dropped or a number was changed to a lower one.\n3. **See whether the difference matches a record.** It does: 225 is one of the three vendors, and 110 + 340 = 450 is exactly what remains.\n4. **Confirm with the record count.** If only 2 invoices were processed, **vendor 225's record was dropped**. Find that invoice and process it.\n5. **Compare again.** 450 + 225 = 675, and the batch agrees.\n\nThe usual mistake is to read the difference as money and search for a missing $225 invoice. The 225 is a vendor's number. That vendor's invoice could be for $90 or $9,000, and nothing in the hash total says which.",
+          "text": "1. **Add the vendor numbers before processing.** 110 + 225 + 340 = **675**. This is the figure to compare with later. It has no other use.\n2. **Compare it with the total afterward.** 675 - 450 = **225** short. The total fell, so a record was dropped or a number was changed to a lower one.\n3. **See whether the difference matches a record.** It does: 225 is one of the three vendors, and 110 + 340 = 450 is exactly what remains.\n4. **Confirm with the record count.** If only 2 invoices were processed, **vendor 225's record was dropped**. Find that invoice and process it.\n5. **Compare again.** 450 + 225 = 675, and the batch agrees.\n\nAn easy mistake is to read the difference as money and search for a missing $225 invoice. The 225 is a vendor's number. That vendor's invoice could be for $90 or $9,000, and nothing in the hash total says which.",
           "followups": [
             "What if the total had been 900 instead?",
             "What if the count still showed three invoices?",
@@ -1086,9 +1086,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-matters.v3",
+          "id": "isc-enterprise-and-accounting-information-systems.hash-total.card-matters.v4",
           "preset": "card-matters",
-          "text": "Some errors leave the money exactly where it was in total, and only move it to the wrong person. Those are the ones that a dollar total approves.\n\nSuppose Kodiak Co. pays 400 employees and checks each run by record count and total pay. A clerk keys employee 1286 as 1268 on a time card for 40 hours. Both employees earn $28 an hour.\n\n- **The count** is right, and so are the hours and the total pay.\n- **Employee 1268** is paid for 80 hours, an extra 40 × $28 = $1,120.\n- **Employee 1286** worked all week and gets nothing. The employee finds out on payday, with bills due.\n- **Tax records** for both are wrong until someone corrects them.\n\nA hash total of employee numbers would have been 1286 - 1268 = 18 too low. That difference appears before any money leaves, and it narrows the search to a number that is 18 lower than it should be.\n\nAdding a field for the computer to sum costs almost nothing. The value depends on someone acting on it. If the system prints \"difference: 18\" and the run goes ahead because the dollars agree, Kodiak had the warning and ignored the only control that saw the problem.",
+          "text": "Some errors leave the money exactly where it was in total, and only move it to the wrong person. Those are the ones that a dollar total approves.\n\nSuppose Kodiak Co. pays 400 employees and checks each run by record count and total pay. A clerk keys employee 1286 as 1268 on a time card for 40 hours. Both employees earn $28 an hour, and the system works out pay card by card, with no overtime rate.\n\n- **The count** is right, and so are the hours and the total pay.\n- **Employee 1268** is paid for 80 hours, an extra 40 × $28 = $1,120.\n- **Employee 1286** worked all week and gets nothing. The employee finds out on payday, with bills due.\n- **Tax records** for both are wrong until someone corrects them.\n\nA hash total of employee numbers would have been 1286 - 1268 = 18 too low. That difference appears before any money leaves, and it narrows the search to a number that is 18 lower than it should be.\n\nAdding a field for the computer to sum costs almost nothing. The value depends on someone acting on it. If the system prints \"difference: 18\" and the run goes ahead because the dollars agree, Kodiak had the warning and ignored the only control that saw the problem.",
           "followups": [
             "What other fields could Kodiak use for a hash total?",
             "Which errors would still get past all three totals?",
@@ -1100,9 +1100,9 @@
       ],
       "versions": {
         "isc-enterprise-and-accounting-information-systems.hash-total.card-plain": 1,
-        "isc-enterprise-and-accounting-information-systems.hash-total.card-steps": 3,
-        "isc-enterprise-and-accounting-information-systems.hash-total.card-matters": 3,
-        "isc-enterprise-and-accounting-information-systems.hash-total.card-detail": 1
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-steps": 4,
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-matters": 4,
+        "isc-enterprise-and-accounting-information-systems.hash-total.card-detail": 2
       }
     },
     {
@@ -1350,9 +1350,9 @@
       "hash": "ec8f8efdd8a9",
       "answers": [
         {
-          "id": "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-detail.v1",
+          "id": "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-detail.v2",
           "preset": "card-detail",
-          "text": "A bot does what a person does at a keyboard: it opens a screen, reads a value, compares it, and enters a result. Each word in the description of a suitable task is a condition.\n\n- **Repetitive.** There must be enough volume to repay the cost of building and watching the bot. A task done twice a year is rarely worth it.\n- **Rule-based.** Someone can write down every step and every decision. \"Match if the quantity and price agree\" is a rule. \"Approve if it looks reasonable\" is not.\n- **Stable systems.** The bot expects each screen and file to look the way it did yesterday. If the bank moves a column, the bot may read the wrong one without knowing it.\n\n**Exceptions still go to people.** A good design lets the bot handle the items that fit the rules and sends the rest to a queue that a person works.\n\n**The flaw comes along.** A bot does not improve a process. If invoices are being paid without a receiving report, the bot will pay them faster. So fix the process first. Sometimes that removes the need for a bot, because the ERP system can already do the matching.\n\nOn the exam, choose the task with high volume and clear rules. Wrong choices usually involve judgment, such as estimating credit losses, negotiating with a vendor, or deciding whether an asset is impaired. Another wrong choice says that a bot removes the need for controls. It needs its own.",
+          "text": "A bot does what a person does at a keyboard: it opens a screen, reads a value, compares it, and enters a result. Each word in the description of a suitable task is a condition.\n\n- **Repetitive.** There must be enough volume to repay the cost of building and watching the bot. A task done twice a year is rarely worth it.\n- **Rule-based.** Someone can write down every step and every decision. \"Match if the quantity and price agree\" is a rule. \"Approve if it looks reasonable\" is not.\n- **Stable systems.** The bot expects each screen and file to look the way it did yesterday. If the bank moves a column, the bot may read the wrong one without knowing it.\n\n**Exceptions still go to people.** A good design lets the bot handle the items that fit the rules and sends the rest to a queue that a person works.\n\n**The flaw comes along.** A bot does not improve a process. If invoices are being paid without a receiving report, the bot will pay them faster. So fix the process first. Sometimes that removes the need for a bot, because the ERP system can already do the matching.\n\nOn the exam, choose the task with high volume and clear rules. Wrong choices may involve judgment, such as estimating credit losses, negotiating with a vendor, or deciding whether an asset is impaired. Another wrong choice says that a bot removes the need for controls. It needs its own.",
           "followups": [
             "What controls does a bot need?",
             "What should happen to the items a bot cannot match?",
@@ -1390,7 +1390,7 @@
         "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-plain": 1,
         "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-example": 2,
         "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-matters": 2,
-        "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-detail": 1
+        "isc-enterprise-and-accounting-information-systems.rpa-suitable-tasks.card-detail": 2
       }
     },
     {

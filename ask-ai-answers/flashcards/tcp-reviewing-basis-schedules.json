@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-steps.v2",
+          "id": "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with basis after income.** $50,000. Income goes in first, so everything after it is tested against the higher figure.\n2. **Take the distribution.** $50,000 - $45,000 = $5,000 left. It is fully covered, so the **gain is $0**.\n3. **Take the loss, up to what is left.** With no debt basis, **$5,000** of the $30,000 clears.\n4. **Suspend the rest.** $30,000 - $5,000 = $25,000 carries forward.\n5. **Close the schedule.** $5,000 - $5,000 = $0 of stock basis.\n\nThe mistake that most often gives a wrong amount is taking the loss first. That leaves $50,000 - $30,000 = $20,000 for the distribution, and $45,000 - $20,000 = $25,000 shows up as gain, beside a $30,000 deduction. Notice that the false gain and the extra deduction are the same $25,000. That match is a sign that the order is the problem.",
+          "text": "1. **Start with basis after income.** $50,000. Income goes in first, so everything after it is tested against the higher figure.\n2. **Take the distribution.** $50,000 - $45,000 = $5,000 left. It is fully covered, so the **gain is $0**.\n3. **Take the loss, up to what is left.** With no debt basis, **$5,000** of the $30,000 clears.\n4. **Suspend the rest.** $30,000 - $5,000 = $25,000 carries forward.\n5. **Close the schedule.** $5,000 - $5,000 = $0 of stock basis.\n\nAn easy mistake is taking the loss first. That leaves $50,000 - $30,000 = $20,000 for the distribution, and $45,000 - $20,000 = $25,000 shows up as gain, beside a $30,000 deduction. Notice that the false gain and the extra deduction are the same $25,000. That match is a sign that the order is the problem.",
           "followups": [
             "What if the distribution were $60,000?",
             "What if there were also $3,000 of nondeductible expenses?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-plain": 1,
-        "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-steps": 2,
+        "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-steps": 3,
         "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-matters": 2,
         "tcp-reviewing-basis-schedules.losses-taken-before-distributions.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.debt-basis-at-face.card-steps.v2",
+          "id": "tcp-reviewing-basis-schedules.debt-basis-at-face.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take last year's ending balance.** It is this year's beginning balance: **$35,000**.\n2. **Explain the difference from the note.** $60,000 - $35,000 = $25,000 of the loan was used up by earlier losses.\n3. **Look for a restoration.** Only a net increase this year can raise the $35,000, and never above $60,000. The facts show none.\n4. **Measure the error in the draft.** Starting at $60,000 overstates debt basis by $60,000 - $35,000 = **$25,000**. Up to that much of this year's losses would wrongly clear the basis limit.\n\nThe mistake that most often gives a wrong amount is $60,000, copied from the note or the company's balance sheet. A quick test exposes it. If the beginning balance equals the full loan, and an earlier year shows losses deducted beyond stock basis, those losses must have reduced the loan's basis. Unless later income restored it, the full balance cannot be right.",
+          "text": "1. **Take last year's ending balance.** It is this year's beginning balance: **$35,000**.\n2. **Explain the difference from the note.** $60,000 - $35,000 = $25,000 of the loan was used up by earlier losses.\n3. **Look for a restoration.** Only a net increase this year can raise the $35,000, and never above $60,000. The facts show none.\n4. **Measure the error in the draft.** Starting at $60,000 overstates debt basis by $60,000 - $35,000 = **$25,000**. Up to that much of this year's losses would wrongly clear the basis limit.\n\nAn easy mistake is $60,000, copied from the note or the company's balance sheet. A quick test exposes it. If the beginning balance equals the full loan, and an earlier year shows losses deducted beyond stock basis, those losses must have reduced the loan's basis. Unless later income restored it, the full balance cannot be right.",
           "followups": [
             "How is a net increase computed?",
             "What if the shareholder lent another $10,000 this year?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.debt-basis-at-face.card-plain": 1,
-        "tcp-reviewing-basis-schedules.debt-basis-at-face.card-steps": 2,
+        "tcp-reviewing-basis-schedules.debt-basis-at-face.card-steps": 3,
         "tcp-reviewing-basis-schedules.debt-basis-at-face.card-matters": 2,
         "tcp-reviewing-basis-schedules.debt-basis-at-face.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-steps.v2",
+          "id": "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add everything that needs basis.** $45,000 + $5,000 = $50,000.\n2. **Find the percentage that basis covers.** $30,000 ÷ $50,000 = 60%.\n3. **Apply it to the loss.** 60% × $45,000 = **$27,000**.\n4. **Apply it to the contributions.** 60% × $5,000 = **$3,000**. The two use up the $30,000 exactly.\n5. **Find what waits.** Loss: $45,000 - $27,000 = $18,000. Contributions: $5,000 - $3,000 = $2,000. Together they are $20,000, the same as $50,000 - $30,000.\n\nThe mistake that most often gives a wrong amount is allowing $30,000 of the ordinary loss and none of the contributions, because the loss comes first on the K-1. The opposite slip allows all $5,000 of the contributions and $25,000 of the loss. Both add up to $30,000, so the total will not reveal the error. Check each item's percentage.",
+          "text": "1. **Add everything that needs basis.** $45,000 + $5,000 = $50,000.\n2. **Find the percentage that basis covers.** $30,000 ÷ $50,000 = 60%.\n3. **Apply it to the loss.** 60% × $45,000 = **$27,000**.\n4. **Apply it to the contributions.** 60% × $5,000 = **$3,000**. The two use up the $30,000 exactly.\n5. **Find what waits.** Loss: $45,000 - $27,000 = $18,000. Contributions: $5,000 - $3,000 = $2,000. Together they are $20,000, the same as $50,000 - $30,000.\n\nAn easy mistake is allowing $30,000 of the ordinary loss and none of the contributions, because the loss comes first on the K-1. The opposite slip allows all $5,000 of the contributions and $25,000 of the loss. Both add up to $30,000, so the total will not reveal the error. Check each item's percentage.",
           "followups": [
             "What if the basis left were $40,000?",
             "What if there were also $10,000 of debt basis?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-plain": 1,
-        "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-steps": 2,
+        "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-steps": 3,
         "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-matters": 2,
         "tcp-reviewing-basis-schedules.prorating-allowed-losses.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps.v2",
+          "id": "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the old share.** The general partner bore all of the recourse loan: $120,000.\n2. **Find the new share.** The nonrecourse loan follows profits: 40% × $120,000 = $48,000.\n3. **Find the change.** $120,000 - $48,000 = **$72,000** decrease.\n4. **Make the entry.** Subtract $72,000 with the year's cash distributions, before losses.\n5. **Check the other partners.** Their shares rise by 60% × $120,000 = $72,000 in total. The two changes offset, which is why total debt does not move.\n\nThe mistake that most often gives a wrong amount is $0, because the partnership's debt is $120,000 before and after. Another is $48,000, which is the new share, not the change. A third treats the full $120,000 as distributed, forgetting that the partner still has a share of the new loan.",
+          "text": "1. **Find the old share.** The general partner bore all of the recourse loan: $120,000.\n2. **Find the new share.** The nonrecourse loan follows profits: 40% × $120,000 = $48,000.\n3. **Find the change.** $120,000 - $48,000 = **$72,000** decrease.\n4. **Make the entry.** Subtract $72,000 with the year's cash distributions, before losses.\n5. **Check the other partners.** Their shares rise by 60% × $120,000 = $72,000 in total. The two changes offset, which is why total debt does not move.\n\nAn easy mistake is $0, because the partnership's debt is $120,000 before and after. Another is $48,000, which is the new share, not the change. A third treats the full $120,000 as distributed, forgetting that the partner still has a share of the new loan.",
           "followups": [
             "What if the partner's profit share were 50%?",
             "What if the new loan were $150,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-plain": 1,
-        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps": 2,
+        "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-steps": 3,
         "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-matters": 3,
         "tcp-reviewing-basis-schedules.refinancing-recourse-debt.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps.v2",
+          "id": "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the partner's recognized gain.** The cash was above outside basis by $6,000.\n2. **Find the partnership's basis in the stock.** $9,000.\n3. **Find the partner's basis in the stock.** The cash used up all of the outside basis, so it is $0.\n4. **Find the basis the stock lost.** $9,000 - $0 = $9,000.\n5. **Add the two pieces.** $6,000 + $9,000 = **$15,000 increase**.\n6. **Place it.** It goes to the partnership's remaining capital assets and Section 1231 property.\n\nThe mistake that most often gives a wrong amount is stopping at $6,000. The gain appears on the partner's return, so it is easy to remember. The $9,000 appears on no form as a loss, and it is found only by comparing the two bases in step 4. Another slip subtracts the pieces, $9,000 - $6,000 = $3,000. Both are increases, so they add.",
+          "text": "1. **Take the partner's recognized gain.** The cash was above outside basis by $6,000.\n2. **Find the partnership's basis in the stock.** $9,000.\n3. **Find the partner's basis in the stock.** The cash used up all of the outside basis, so it is $0.\n4. **Find the basis the stock lost.** $9,000 - $0 = $9,000.\n5. **Add the two pieces.** $6,000 + $9,000 = **$15,000 increase**.\n6. **Place it.** It goes to the partnership's remaining capital assets and Section 1231 property.\n\nAn easy mistake is stopping at $6,000. The gain appears on the partner's return, so it is easy to remember. The $9,000 appears on no form as a loss, and it is found only by comparing the two bases in step 4. Another slip subtracts the pieces, $9,000 - $6,000 = $3,000. Both are increases, so they add.",
           "followups": [
             "What if the partner took the stock at $4,000?",
             "What if the partnership has no election in effect?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-plain": 1,
-        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps": 2,
+        "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-steps": 3,
         "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-matters": 3,
         "tcp-reviewing-basis-schedules.section-734b-after-shortfall.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "6395fe41826a",
       "answers": [
         {
-          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-detail.v1",
+          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each loss limit keeps its own records. A loss that passes one limit has used up that limit, whatever happens to it at the next.\n\n**The at-risk limit** asks how much of the taxpayer's own money could be lost. There was $50,000, and a $50,000 loss passed. All of the money at risk has now supported a loss, so the balance is zero.\n\n**The passive limit** asks a different question: is there passive income to set the loss against? It let $15,000 through and held $35,000. That decision does not give any money back to the at-risk balance.\n\n**Where the $35,000 is now.** It is a passive carryforward. It waits for passive income or a sale of the interest, and it does not have to pass the at-risk limit a second time.\n\n**What would go wrong otherwise.** If only the $15,000 were subtracted, $35,000 would remain at risk. A new $35,000 loss could pass next year on the same dollars, while the old $35,000 was still waiting. One dollar of risk would support two dollars of loss.\n\n**Outside basis works in the same way.** It falls by the loss that cleared the basis limit, even if a later limit suspends it.\n\nA question on this will usually give $35,000 as a choice. Subtract the loss that **cleared**, not the loss that was **deducted**.",
+          "text": "Each loss limit keeps its own records. A loss that passes one limit has used up that limit, whatever happens to it at the next.\n\n**The at-risk limit** asks how much of the taxpayer's own money could be lost. There was $50,000, and a $50,000 loss passed. All of the money at risk has now supported a loss, so the balance is zero.\n\n**The passive limit** asks a different question: is there passive income to set the loss against? It let $15,000 through and held $35,000. That decision does not give any money back to the at-risk balance.\n\n**Where the $35,000 is now.** It is a passive carryforward. It waits for passive income or a sale of the interest, and it does not have to pass the at-risk limit a second time.\n\n**What would go wrong otherwise.** If only the $15,000 were subtracted, $35,000 would remain at risk. A new $35,000 loss could pass next year on the same dollars, while the old $35,000 was still waiting. One dollar of risk would support two dollars of loss.\n\n**Outside basis works in the same way.** It falls by the loss that cleared the basis limit, even if a later limit suspends it.\n\nA question on this may give $35,000 as a choice. Subtract the loss that **cleared**, not the loss that was **deducted**.",
           "followups": [
             "What raises the amount at risk?",
             "Is a seller's nonrecourse note counted as at risk?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-steps.v2",
+          "id": "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the amount at risk.** $50,000.\n2. **Find the loss that clears this limit.** The $50,000 loss is not more than the amount at risk, so all $50,000 clears.\n3. **Reduce the balance by that loss.** $50,000 - $50,000 = **$0**. This finishes the at-risk schedule for the year.\n4. **Apply the passive limit separately.** $50,000 - $35,000 = $15,000 is deducted, and $35,000 is carried forward as a passive loss.\n\nThe mistake that most often gives a wrong amount is doing step 4 before step 3: $50,000 - $15,000 = $35,000 still at risk. The clue is that the wrong balance equals the suspended passive loss. When those two figures match, the preparer has subtracted the deduction instead of the loss that cleared.",
+          "text": "1. **Start with the amount at risk.** $50,000.\n2. **Find the loss that clears this limit.** The $50,000 loss is not more than the amount at risk, so all $50,000 clears.\n3. **Reduce the balance by that loss.** $50,000 - $50,000 = **$0**. This finishes the at-risk schedule for the year.\n4. **Apply the passive limit separately.** $50,000 - $35,000 = $15,000 is deducted, and $35,000 is carried forward as a passive loss.\n\nAn easy mistake is doing step 4 before step 3: $50,000 - $15,000 = $35,000 still at risk. The clue is that the wrong balance equals the suspended passive loss. When those two figures match, the preparer has subtracted the deduction instead of the loss that cleared.",
           "followups": [
             "What if only $40,000 had been at risk?",
             "Which form tracks the amount at risk?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-plain": 1,
-        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-steps": 2,
+        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-steps": 3,
         "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-matters": 2,
-        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-detail": 1
+        "tcp-reviewing-basis-schedules.ending-amount-at-risk.card-detail": 2
       }
     },
     {

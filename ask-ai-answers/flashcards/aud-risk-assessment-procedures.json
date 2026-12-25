@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.detection-risk-definition.card-matters.v2",
+          "id": "aud-risk-assessment-procedures.detection-risk-definition.card-matters.v3",
           "preset": "card-matters",
-          "text": "This is the part of audit risk that the auditor controls, so it is where the auditor's care, or lack of it, has its effect.\n\nSuppose Grizzly Inc. recorded $1,500,000 of false sales near year-end. Its auditor assessed the client as risky and planned detection risk of 5%, with 90 sales to be traced to shipping documents. In February the team falls behind.\n\n- It traces 30 sales and writes that the results were good.\n- It replaces the rest with a comparison of monthly totals.\n- None of the 30 is false, and the monthly totals look smooth, because whoever invented the sales made sure of it.\n\nThe report does not say that the work was cut. Investors see a clean opinion and buy shares on income that is $1,500,000 too high. The real chance of missing the fraud was far above 5%, and nobody outside knew.\n\nTwo lessons follow. Because the risk is never zero, the auditor should not promise certainty. And because it can be lowered, \"we just didn't find it\" is no defense when the tests that were done had little chance of finding it.",
+          "text": "This is the part of audit risk that the auditor controls, so it is where the auditor's care, or lack of it, has its effect.\n\nSuppose Grizzly Inc. recorded $1,500,000 of false sales near year-end. Its auditor assessed the client as risky and planned detection risk of 5%, with 90 sales to be vouched to shipping documents. In February the team falls behind.\n\n- It vouches 30 sales and writes that the results were good.\n- It replaces the rest with a comparison of monthly totals.\n- None of the 30 is false, and the monthly totals look smooth, because whoever invented the sales made sure of it.\n\nThe report does not say that the work was cut. Investors see a clean opinion and buy shares on income that is $1,500,000 too high. The real chance of missing the fraud was far above 5%, and nobody outside knew.\n\nTwo lessons follow. Because the risk is never zero, the auditor should not promise certainty. And because it can be lowered, \"we just didn't find it\" is no defense when the tests that were done had little chance of finding it.",
           "followups": [
             "How do nature, timing, and extent lower this risk?",
             "Why were the monthly comparisons weak evidence here?",
@@ -381,7 +381,7 @@
       "versions": {
         "aud-risk-assessment-procedures.detection-risk-definition.card-plain": 1,
         "aud-risk-assessment-procedures.detection-risk-definition.card-example": 2,
-        "aud-risk-assessment-procedures.detection-risk-definition.card-matters": 2,
+        "aud-risk-assessment-procedures.detection-risk-definition.card-matters": 3,
         "aud-risk-assessment-procedures.detection-risk-definition.card-detail": 1
       }
     },
@@ -390,9 +390,9 @@
       "hash": "c9465851ee1a",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.audit-risk-model.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.audit-risk-model.card-detail.v2",
           "preset": "card-detail",
-          "text": "The model multiplies because three things must all go wrong before a bad opinion comes out. The item is misstated, the company's controls miss it, and the auditor misses it as well. If any one of the three works, the chain is broken.\n\n| Risk | Whose is it? | What the auditor does |\n|---|---|---|\n| Inherent | The entity's | Assesses it |\n| Control | The entity's | Assesses it |\n| Detection | The auditor's | Sets it |\n\n**How it is used.** The auditor rarely computes audit risk from the other three. It starts with the audit risk it can accept, assesses the first two, and **solves for detection risk**:\n\nDetection risk = audit risk ÷ (inherent risk × control risk)\n\nThat answer drives the work. The higher the entity's risk, the smaller the detection risk, and the more persuasive the evidence has to be.\n\n**The percentages are judgments.** Nobody can measure inherent risk to the point. Many auditors use high, medium, and low in place of numbers. The logic is the same, and an exam question may use both forms.\n\n**A quick check.** Each risk is at most 100%, so audit risk can never be larger than any of the three.\n\nTwo traps come up often. One is the direction: when control risk rises, detection risk must **fall** to keep audit risk the same. The other is control risk with untested controls. It is at the maximum, so the model becomes audit risk = inherent risk × detection risk.",
+          "text": "The model multiplies because three things must all go wrong before a bad opinion comes out. The item is misstated, the company's controls miss it, and the auditor misses it as well. If any one of the three works, the chain is broken.\n\n| Risk | Whose is it? | What the auditor does |\n|---|---|---|\n| Inherent | The entity's | Assesses it |\n| Control | The entity's | Assesses it |\n| Detection | The auditor's | Sets it |\n\n**How it is used.** The auditor rarely computes audit risk from the other three. It starts with the audit risk it can accept, assesses the first two, and **solves for detection risk**:\n\nDetection risk = audit risk ÷ (inherent risk × control risk)\n\nThat answer drives the work. The higher the entity's risk, the smaller the detection risk, and the more persuasive the evidence has to be.\n\n**The percentages are judgments.** Nobody can measure inherent risk to the point. Many auditors use high, medium, and low in place of numbers. The logic is the same, and an exam question may use both forms.\n\n**A quick check.** Each risk is at most 100%, so audit risk can never be larger than any of the three.\n\nWatch for two traps. One is the direction: when control risk rises, detection risk must **fall** to keep audit risk the same. The other is control risk with untested controls. It is at the maximum, so the model becomes audit risk = inherent risk × detection risk.",
           "followups": [
             "How does the auditor lower detection risk?",
             "When may control risk be assessed below the maximum?",
@@ -430,7 +430,7 @@
         "aud-risk-assessment-procedures.audit-risk-model.card-plain": 1,
         "aud-risk-assessment-procedures.audit-risk-model.card-example": 2,
         "aud-risk-assessment-procedures.audit-risk-model.card-matters": 3,
-        "aud-risk-assessment-procedures.audit-risk-model.card-detail": 1
+        "aud-risk-assessment-procedures.audit-risk-model.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "38a344fb2265",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.match-inherent-risk-factors.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.match-inherent-risk-factors.card-detail.v2",
           "preset": "card-detail",
-          "text": "To match a fact with its factor, ask why it makes a wrong number more likely and listen to the first word of the answer.\n\n- **New billing system: \"because it changed.\"** Staff are learning it, old data had to be moved across, and errors gather around the changeover date. The factor is **change**.\n- **Bonuses tied to earnings: \"because someone gains.\"** The pay plan gives people a reason to lean on the numbers. The factor is **susceptibility to management bias or other fraud risk factors**. The bonus does not prove that anyone did anything wrong.\n- **Unresolved lawsuit: \"because nobody knows yet.\"** The amount depends on a future ruling. The factor is **uncertainty**.\n\n**Near misses.** A new system is often described as complex, and it may be. But if the fact given is that it is **new**, the factor is change. A lawsuit also needs judgment, so subjectivity is tempting. If the fact is that the outcome is **unresolved**, choose uncertainty.\n\n**What does not belong.** A fact about a control is not an inherent risk factor. \"The new system lets everyone change prices\" describes control risk.\n\n**What to do with the match.** Tie each factor to the accounts and assertions it affects. The system affects billing and receivables around the changeover. The bonus affects any estimate that moves earnings. The lawsuit affects a liability and its disclosure. A factor noted with no assertion attached does not change the audit plan.",
+          "text": "To match a fact with its factor, ask why it makes a wrong number more likely and listen to your own answer.\n\n- **New billing system: \"because it changed.\"** Staff are learning it, old data had to be moved across, and errors gather around the changeover date. The factor is **change**.\n- **Bonuses tied to earnings: \"because someone gains.\"** The pay plan gives people a reason to lean on the numbers. The factor is **susceptibility to management bias or other fraud risk factors**. The bonus does not prove that anyone did anything wrong.\n- **Unresolved lawsuit: \"because nobody knows yet.\"** The amount depends on a future ruling. The factor is **uncertainty**.\n\n**Near misses.** A new system is often described as complex, and it may be. But if the fact given is that it is **new**, the factor is change. A lawsuit also needs judgment, so subjectivity is tempting. If the fact is that the outcome is **unresolved**, choose uncertainty.\n\n**What does not belong.** A fact about a control is not an inherent risk factor. \"The new system lets everyone change prices\" describes control risk.\n\n**What to do with the match.** Tie each factor to the accounts and assertions it affects. The system affects billing and receivables around the changeover. The bonus affects any estimate that moves earnings. The lawsuit affects a liability and its disclosure. A factor noted with no assertion attached does not change the audit plan.",
           "followups": [
             "What kinds of facts point to complexity?",
             "Why does change make errors more likely?",
@@ -718,7 +718,7 @@
         "aud-risk-assessment-procedures.match-inherent-risk-factors.card-plain": 1,
         "aud-risk-assessment-procedures.match-inherent-risk-factors.card-example": 2,
         "aud-risk-assessment-procedures.match-inherent-risk-factors.card-matters": 2,
-        "aud-risk-assessment-procedures.match-inherent-risk-factors.card-detail": 1
+        "aud-risk-assessment-procedures.match-inherent-risk-factors.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.separate-assessments.card-example.v2",
+          "id": "aud-risk-assessment-procedures.separate-assessments.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. is a private company, and its auditor makes two assessments.\n\n1. **Equipment purchases.** Inherent risk is moderate. The approvals look sensible, but there were only 9 purchases, so the auditor will examine all 9 and will not test the approvals. Control risk is at the **maximum**, and the risk of material misstatement is moderate, the same as inherent risk.\n2. **Payroll.** Inherent risk is moderate. There were 60,000 payments, so testing the controls saves work. The auditor tests them, finds that they work, and assesses control risk as low. The risk of material misstatement ends up **below** inherent risk.\n\nThe equipment controls may be just as good as the payroll controls. They get no credit, because nobody tested them.\n\n**Change one fact.** The payroll tests show that supervisors did not review overtime in 7 of 25 cases. The auditor can no longer rely on that review. Control risk goes up, perhaps to the maximum, and the risk of material misstatement rises to the level of inherent risk. The auditor now does more substantive work on payroll, although it had already spent time on the controls.",
+          "text": "Koala Co. is a private company, and its auditor makes two assessments.\n\n1. **Equipment purchases.** Inherent risk is moderate. The approvals look sensible, but there were only 9 purchases, so the auditor will examine all 9 and will not test the approvals. Control risk is at the **maximum**, and the risk of material misstatement is moderate, the same as inherent risk.\n2. **Payroll.** Inherent risk is moderate. There were 60,000 payments, so testing the controls saves work. The auditor tests them, finds that they work, and assesses control risk as low. The risk of material misstatement ends up **below** inherent risk.\n\nThe equipment controls may be just as good as the payroll controls. They get no credit, because nobody tested them.\n\n**Change one fact.** The payroll tests show that supervisors did not review overtime in 7 of 25 cases. The auditor can no longer rely on that review. Control risk goes up, perhaps to the maximum, where the risk of material misstatement equals inherent risk. The auditor now does more substantive work on payroll, although it had already spent time on the controls.",
           "followups": [
             "Must the auditor still understand the equipment controls?",
             "What substantive work would replace the failed payroll control?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.separate-assessments.card-plain": 1,
-        "aud-risk-assessment-procedures.separate-assessments.card-example": 2,
+        "aud-risk-assessment-procedures.separate-assessments.card-example": 3,
         "aud-risk-assessment-procedures.separate-assessments.card-matters": 2,
         "aud-risk-assessment-procedures.separate-assessments.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "c09d344ebe70",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.sort-risk-levels.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.sort-risk-levels.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask how many numbers the problem could spoil.\n\n- **Doubts about management's integrity.** Management prepares the records, makes the estimates, and signs the representations. If it cannot be trusted, no account is safe. This is at the **financial statement level**.\n- **Slow-moving inventory.** The problem has a name and an address: the inventory account, and whether it is carried at too much. This is at the **assertion level**, for valuation. The goods exist and are owned, so existence and rights are not in question.\n- **Going concern problems.** Values on the balance sheet assume that the business carries on. If it may not, the basis of almost every number is open to question, along with disclosures. A struggling company also has a reason to make things look better. This is at the **financial statement level**.\n\n**Size does not decide the level.** Inventory may be the largest balance the company has. The risk is still about one assertion. A small matter, such as a lie about a $2,000 expense, may be pervasive because of what it says about the person.\n\n**The number of accounts is only a guide.** An error in billing touches both revenue and receivables, but it is a risk about particular assertions, not about the statements as a whole.\n\nWhy an exam question may ask: the level decides the response. Statement-level risks need **overall responses**. Assertion-level risks need **further audit procedures**. Many questions give the risk and ask for the response, so the sorting is the first step.",
+          "text": "Ask how many numbers the problem could spoil.\n\n- **Doubts about management's integrity.** Management prepares the records, makes the estimates, and signs the representations. If it cannot be trusted, no account is safe. This is at the **financial statement level**.\n- **Slow-moving inventory.** The problem has a name and an address: the inventory account, and whether it is carried at too much. This is at the **assertion level**, for valuation. The goods exist and are owned, so existence and rights are not in question.\n- **Going concern problems.** Values on the balance sheet assume that the business carries on. If it may not, the basis of almost every number is open to question, along with disclosures. A struggling company also has a reason to make things look better. This is at the **financial statement level**.\n\n**Size does not decide the level.** Inventory may be the largest balance the company has. The risk is still about one assertion. A small matter, such as a lie about a $2,000 expense, may be pervasive because of what it says about the person.\n\n**The number of accounts is only a guide.** An error in billing touches both revenue and receivables, but it is a risk about particular assertions, not about the statements as a whole.\n\nThe sorting matters because the level decides the response. Statement-level risks need **overall responses**. Assertion-level risks need **further audit procedures**. Many questions give the risk and ask for the response, so the sorting is the first step.",
           "followups": [
             "What overall responses fit doubts about integrity?",
             "Is a weak control environment a statement-level risk?",
@@ -958,7 +958,7 @@
         "aud-risk-assessment-procedures.sort-risk-levels.card-plain": 1,
         "aud-risk-assessment-procedures.sort-risk-levels.card-example": 2,
         "aud-risk-assessment-procedures.sort-risk-levels.card-matters": 2,
-        "aud-risk-assessment-procedures.sort-risk-levels.card-detail": 1
+        "aud-risk-assessment-procedures.sort-risk-levels.card-detail": 2
       }
     },
     {
@@ -1110,9 +1110,9 @@
       "hash": "1a40d04295d7",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.significant-risk-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "A risk becomes significant either because the auditor judges it to be so or because a standard says so. Only the first route leaves room for opinion.\n\n**Route 1: judgment.** The auditor places the risk on the spectrum of inherent risk by weighing how likely a misstatement is and how large it could be. If the result is close to the upper end, the risk is significant. A fair value built on uncertain forecasts often lands there.\n\n**Route 2: another standard.** Some risks are significant however calm they look:\n\n- **fraud risks**, which include the presumed risk of improper revenue recognition and the risk of management override of controls\n- **significant related party transactions outside the normal course of business**\n\n**Why a second route?** Auditors tend to underrate certain dangers, above all the idea that a client they like may be dishonest. The rule takes that choice away.\n\n**Controls play no part.** The first route looks at **inherent** risk only. Strong controls do not remove the label, and weak controls do not create it. A simple account with poor controls may have a high risk of material misstatement and still not be a significant risk.\n\nKeep \"significant risk\" apart from \"significant account\". An account is significant once it has a single relevant assertion, which is a much lower bar.\n\nOn the exam, watch for a related party transaction in the **ordinary** course of business, such as routine sales at normal prices. The second route does not cover it automatically.",
+          "text": "A risk becomes significant either because the auditor judges it to be so or because a standard says so. Only the first route leaves room for opinion.\n\n**Route 1: judgment.** The auditor places the risk on the spectrum of inherent risk by weighing how likely a misstatement is and how large it could be. If the result is close to the upper end, the risk is significant. A fair value built on uncertain forecasts often lands there.\n\n**Route 2: another standard.** Some risks are significant however calm they look:\n\n- **fraud risks**, which include the presumed risk of improper revenue recognition and the risk of management override of controls\n- **significant related party transactions outside the normal course of business**\n\n**Why a second route?** Auditors tend to underrate certain dangers, above all the idea that a client they like may be dishonest. The rule takes that choice away.\n\n**Controls play no part.** The first route looks at **inherent** risk only. Strong controls do not remove the label, and weak controls do not create it. A simple account with poor controls gets no credit for them, and it is still not a significant risk, because its inherent risk is low.\n\nKeep \"significant risk\" apart from \"significant account\". An account is significant once it has a single relevant assertion, which is a much lower bar.\n\nOn the exam, watch for a related party transaction in the **ordinary** course of business, such as routine sales at normal prices. The second route does not cover it automatically.",
           "followups": [
             "What extra work does a significant risk require?",
             "How does the PCAOB define a significant risk?",
@@ -1150,7 +1150,7 @@
         "aud-risk-assessment-procedures.significant-risk-definition.card-plain": 1,
         "aud-risk-assessment-procedures.significant-risk-definition.card-example": 3,
         "aud-risk-assessment-procedures.significant-risk-definition.card-matters": 3,
-        "aud-risk-assessment-procedures.significant-risk-definition.card-detail": 1
+        "aud-risk-assessment-procedures.significant-risk-definition.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "e980513230f4",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.controls-over-significant-risk.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.controls-over-significant-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "Reliance is a claim about **this year's** statements: the control worked, so fewer errors reached the books. Last year's test cannot support that claim for the riskiest items.\n\n**Why controls go stale.** The person who did the review leaves, the software is updated, or the volume doubles and the check becomes a quick signature. None of these has to be announced to the auditor, and the written procedure may read the same as before.\n\n**What the rule covers.** Three conditions together:\n\n- the risk is **significant**\n- the auditor **plans to rely** on the control\n- the reliance concerns the **current period**\n\n**If the auditor does not plan to rely,** no test of operating effectiveness is needed. Control risk is at the maximum, and substantive procedures, including tests of details, carry the response. The auditor still has to evaluate whether the control is well designed and in place.\n\n**Other risks.** For risks that are not significant, the standards may allow evidence from earlier audits in some circumstances. That is why an exam question may offer it as a choice, and why the word \"significant\" in the question matters so much.\n\n**No shortcut through inquiry.** Asking whether anything has changed and hearing \"no\" does not replace the test.\n\nWrong choices usually say that last year's results may be used if the control has not changed, or if the auditor rotates its testing every third year. For a significant risk, neither is allowed.",
+          "text": "Reliance is a claim about **this year's** statements: the control worked, so fewer errors reached the books. Last year's test cannot support that claim for the riskiest items.\n\n**Why controls go stale.** The person who did the review leaves, the software is updated, or the volume doubles and the check becomes a quick signature. None of these has to be announced to the auditor, and the written procedure may read the same as before.\n\n**What the rule covers.** Three conditions together:\n\n- the risk is **significant**\n- the auditor **plans to rely** on the control\n- the reliance concerns the **current period**\n\n**If the auditor does not plan to rely,** no test of operating effectiveness is needed. Control risk is at the maximum, and substantive procedures, including tests of details, carry the response. The auditor still has to evaluate whether the control is well designed and in place.\n\n**Other risks.** For risks that are not significant, the standards may allow evidence from earlier audits in some circumstances. That is why an exam question may offer it as a choice, and why the word \"significant\" in the question matters so much.\n\n**No shortcut through inquiry.** Asking whether anything has changed and hearing \"no\" does not replace the test.\n\nWrong choices may say that last year's results may be used if the control has not changed, or if the auditor rotates its testing every third year. For a significant risk, neither is allowed.",
           "followups": [
             "What does testing operating effectiveness involve?",
             "What happens to detection risk without control reliance?",
@@ -1342,7 +1342,7 @@
         "aud-risk-assessment-procedures.controls-over-significant-risk.card-plain": 1,
         "aud-risk-assessment-procedures.controls-over-significant-risk.card-example": 2,
         "aud-risk-assessment-procedures.controls-over-significant-risk.card-matters": 2,
-        "aud-risk-assessment-procedures.controls-over-significant-risk.card-detail": 1
+        "aud-risk-assessment-procedures.controls-over-significant-risk.card-detail": 2
       }
     },
     {
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-steps.v2",
+          "id": "aud-risk-assessment-procedures.compute-audit-risk.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the company's part, the risk of material misstatement.** Multiply inherent risk by control risk, because controls act only on the errors that arise: 80% × 50% = 0.80 × 0.50 = 0.40, or **40%**.\n2. **Bring in the auditor's part.** The auditor's procedures miss 10% of the misstatements that remain: 40% × 10% = 0.40 × 0.10 = 0.04, or **4%**. This is audit risk.\n3. **Check the size.** Audit risk has to be smaller than or equal to each of the three risks that went into it. 4% is below 80%, 50%, and 10%, so the result makes sense.\n\nThe most common mistake is to stop after step 1 and report **40%** as audit risk. That is the risk in the company's books before the auditor has done anything. Another slip is to add the three percentages: 80% + 50% + 10% = **140%**, which is impossible, since no risk can be more than 100%. Writing the percentages as decimals first also prevents a slip of the decimal point.",
+          "text": "1. **Find the company's part, the risk of material misstatement.** Multiply inherent risk by control risk, because controls act only on the errors that arise: 80% × 50% = 0.80 × 0.50 = 0.40, or **40%**.\n2. **Bring in the auditor's part.** The auditor's procedures miss 10% of the misstatements that remain: 40% × 10% = 0.40 × 0.10 = 0.04, or **4%**. This is audit risk.\n3. **Check the size.** Audit risk has to be smaller than or equal to each of the three risks that went into it. 4% is below 80%, 50%, and 10%, so the result makes sense.\n\nAn easy mistake is to stop after step 1 and report **40%** as audit risk. That is the risk in the company's books before the auditor has done anything. Another slip is to add the three percentages: 80% + 50% + 10% = **140%**, which is impossible, since no risk can be more than 100%. Writing the percentages as decimals first also prevents a slip of the decimal point.",
           "followups": [
             "What happens to audit risk if control risk rises?",
             "Can these steps be done with high, medium, and low?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.compute-audit-risk.card-plain": 1,
-        "aud-risk-assessment-procedures.compute-audit-risk.card-steps": 2,
+        "aud-risk-assessment-procedures.compute-audit-risk.card-steps": 3,
         "aud-risk-assessment-procedures.compute-audit-risk.card-matters": 3,
         "aud-risk-assessment-procedures.compute-audit-risk.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-steps.v2",
+          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the risk of material misstatement.** It shows what the auditor is facing before doing any tests. Multiply inherent risk by control risk: 100% × 50% = 1.00 × 0.50 = **50%**.\n2. **Solve the model for detection risk.** Audit risk = risk of material misstatement × detection risk. Audit risk is given, so divide: 5% ÷ 50% = 0.05 ÷ 0.50 = 0.10, or **10%**.\n3. **Check it by running the model forward.** 100% × 50% × 10% = **5%**, the audit risk that the auditor set out to reach.\n\nThe most common mistake is to multiply in step 2, 5% × 50% = **2.5%**. That treats detection risk as something the auditor already had and produces a far stricter plan than the target calls for. A second slip is to divide the wrong way, 50% ÷ 5% = **10 times, or 1,000%**. No risk can be above 100%, so a result like that shows at once that the division is upside down.",
+          "text": "1. **Find the risk of material misstatement.** It shows what the auditor is facing before doing any tests. Multiply inherent risk by control risk: 100% × 50% = 1.00 × 0.50 = **50%**.\n2. **Solve the model for detection risk.** Audit risk = risk of material misstatement × detection risk. Audit risk is given, so divide: 5% ÷ 50% = 0.05 ÷ 0.50 = 0.10, or **10%**.\n3. **Check it by running the model forward.** 100% × 50% × 10% = **5%**, the audit risk that the auditor set out to reach.\n\nAn easy mistake is to multiply in step 2, 5% × 50% = **2.5%**. That treats detection risk as something the auditor already had and produces a far stricter plan than the target calls for. A second slip is to divide the wrong way, 50% ÷ 5% = **10 times, or 1,000%**. No risk can be above 100%, so a result like that shows at once that the division is upside down.",
           "followups": [
             "What if inherent risk were 50% instead of 100%?",
             "How would the plan change if controls failed testing?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.compute-detection-risk.card-plain": 1,
-        "aud-risk-assessment-procedures.compute-detection-risk.card-steps": 2,
+        "aud-risk-assessment-procedures.compute-detection-risk.card-steps": 3,
         "aud-risk-assessment-procedures.compute-detection-risk.card-matters": 2,
         "aud-risk-assessment-procedures.compute-detection-risk.card-detail": 1
       }
@@ -1542,9 +1542,9 @@
       "hash": "2aaf26f51943",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.when-to-revise-risk.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.when-to-revise-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "Risk assessment is made early, on limited information. Every later test is a chance to find out that it was wrong.\n\n**A control fails its tests.** The auditor assessed control risk below the maximum because it expected the control to work. The test shows that it often did not. The support for the lower figure is gone, so control risk rises, often to the maximum. The auditor may instead look for **another control** that covers the same risk and test that one.\n\n**Misstatements are larger or more frequent than expected.** A few small errors are normal. A steady stream of them, or one very large one, says that the item is more prone to error than the auditor thought (inherent risk), that the company's checks are not catching errors (control risk), or both. A misstatement that the company's controls missed is also evidence of a **control deficiency**.\n\n**What follows.** The risk of material misstatement goes up, acceptable detection risk goes down, and the planned procedures are changed. Revising the number and leaving the tests as they were would be pointless.\n\n**When.** At any time, as soon as the evidence turns up. In addition, AU-C 330 requires the auditor to evaluate, before the audit ends, whether its assessments at the assertion level are still appropriate.\n\nOn the exam, the wrong choice may be to treat the finding as an isolated case, or to lower materiality or audit risk to make the numbers fit.",
+          "text": "Risk assessment is made early, on limited information. Every later test is a chance to find out that it was wrong.\n\n**A control fails its tests.** The auditor assessed control risk below the maximum because it expected the control to work. The test shows that it often did not. The support for the lower figure is gone, so control risk rises, often to the maximum. The auditor may instead look for **another control** that covers the same risk and test that one.\n\n**Misstatements are larger or more frequent than expected.** A few small errors are normal. A steady stream of them, or one very large one, says that the item is more prone to error than the auditor thought (inherent risk), that the company's checks are not catching errors (control risk), or both. A misstatement that the company's controls missed is also evidence of a **control deficiency**.\n\n**What follows.** The risk of material misstatement goes up, acceptable detection risk goes down, and the planned procedures are changed. Revising the number and leaving the tests as they were would be pointless.\n\n**When.** At any time, as soon as the evidence turns up. In addition, AU-C 330 requires the auditor to evaluate, before the audit ends, whether its assessments at the assertion level are still appropriate.\n\nOn the exam, the wrong choice may be to treat the finding as an isolated case, or to raise materiality or acceptable audit risk to make the numbers fit.",
           "followups": [
             "How does a failed control change detection risk?",
             "What if another control covers the same risk?",
@@ -1582,7 +1582,7 @@
         "aud-risk-assessment-procedures.when-to-revise-risk.card-plain": 1,
         "aud-risk-assessment-procedures.when-to-revise-risk.card-example": 2,
         "aud-risk-assessment-procedures.when-to-revise-risk.card-matters": 2,
-        "aud-risk-assessment-procedures.when-to-revise-risk.card-detail": 1
+        "aud-risk-assessment-procedures.when-to-revise-risk.card-detail": 2
       }
     },
     {
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-steps.v3",
+          "id": "aud-risk-assessment-procedures.revised-detection-risk.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find detection risk before the test.** Divide the acceptable audit risk by the company's risk: 80% × 50% = 40%, and 4% ÷ 40% = **10%**.\n2. **Update control risk only.** The control failed, so control risk is 100%. Inherent risk (80%) and audit risk (4%) stay as they were.\n3. **Find detection risk after the test.** 80% × 100% = 80%, and 4% ÷ 80% = **5%**.\n4. **Check both.** 80% × 50% × 10% = 4%, and 80% × 100% × 5% = 4%. Audit risk is the same, as it should be.\n5. **Respond.** Detection risk fell from 10% to 5%, so the auditor plans more persuasive substantive work.\n\nThe most common mistake is to move detection risk the wrong way and double it to **20%**, on the feeling that more risk means a larger number. The check shows the harm: 80% × 100% × 20% = 16%, four times the audit risk that the auditor can accept.",
+          "text": "1. **Find detection risk before the test.** Divide the acceptable audit risk by the company's risk: 80% × 50% = 40%, and 4% ÷ 40% = **10%**.\n2. **Update control risk only.** The control failed, so control risk is 100%. Inherent risk (80%) and audit risk (4%) stay as they were.\n3. **Find detection risk after the test.** 80% × 100% = 80%, and 4% ÷ 80% = **5%**.\n4. **Check both.** 80% × 50% × 10% = 4%, and 80% × 100% × 5% = 4%. Audit risk is the same, as it should be.\n5. **Respond.** Detection risk fell from 10% to 5%, so the auditor plans more persuasive substantive work.\n\nAn easy mistake is to move detection risk the wrong way and double it to **20%**, on the feeling that more risk means a larger number. The check shows the harm: 80% × 100% × 20% = 16%, four times the audit risk that the auditor can accept.",
           "followups": [
             "What kinds of procedures bring detection risk to 5%?",
             "Could a second control bring the risk back down?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.revised-detection-risk.card-plain": 1,
-        "aud-risk-assessment-procedures.revised-detection-risk.card-steps": 3,
+        "aud-risk-assessment-procedures.revised-detection-risk.card-steps": 4,
         "aud-risk-assessment-procedures.revised-detection-risk.card-matters": 2,
         "aud-risk-assessment-procedures.revised-detection-risk.card-detail": 1
       }

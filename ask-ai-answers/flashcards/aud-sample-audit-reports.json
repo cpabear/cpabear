@@ -102,9 +102,9 @@
       "hash": "874e094848eb",
       "answers": [
         {
-          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-detail.v1",
+          "id": "aud-sample-audit-reports.missing-cash-flow-statement.card-detail.v2",
           "preset": "card-detail",
-          "text": "A missing statement is a **departure from GAAP**, since GAAP requires a statement of cash flows. It is not a scope limitation. The auditor knows exactly what is wrong: something that should be there is not.\n\n**Why qualified and not adverse?** The balance sheet and the income statement may be perfectly right. The presentation as a set is incomplete. The auditor therefore normally qualifies the opinion, with its own wording: \"except that the omission of a statement of cash flows results in an **incomplete presentation**\".\n\n**What the explanatory paragraph says.** The company declined to present the statement, and GAAP requires it. For an issuer, this paragraph comes right after the opinion paragraph.\n\n**Why the auditor does not fill the gap.** For an ordinary omitted **disclosure**, the auditor provides the information in the report **if practicable**: it can reasonably be obtained from the company's records, and providing it does not turn the auditor into the preparer. A few lines about related party purchases can meet that test. A whole statement of cash flows does not. Preparing it is management's job.\n\n**The exam pair to keep apart:**\n\n- omitted note that is easy to obtain: qualify **and supply** the information\n- omitted statement of cash flows: qualify and **do not** prepare it\n\nWrong choices usually offer a disclaimer, an unqualified opinion with an extra paragraph, or a duty to include the statement in the report.",
+          "text": "A missing statement is a **departure from GAAP**, since GAAP requires a statement of cash flows. It is not a scope limitation. The auditor knows exactly what is wrong: something that should be there is not.\n\n**Why qualified and not adverse?** The balance sheet and the income statement may be perfectly right. The presentation as a set is incomplete. The auditor therefore normally qualifies the opinion, with its own wording: \"except that the omission of a statement of cash flows results in an **incomplete presentation**\".\n\n**What the explanatory paragraph says.** The company declined to present the statement, and GAAP requires it. For an issuer, this paragraph comes right after the opinion paragraph.\n\n**Why the auditor does not fill the gap.** For an ordinary omitted **disclosure**, the auditor provides the information in the report **if practicable**: it can reasonably be obtained from the company's records, and providing it does not turn the auditor into the preparer. A few lines about related party purchases can meet that test. A whole statement of cash flows does not. Preparing it is management's job.\n\n**The exam pair to keep apart:**\n\n- omitted note that is easy to obtain: qualify **and supply** the information\n- omitted statement of cash flows: qualify and **do not** prepare it\n\nWrong choices may offer a disclaimer, an unqualified opinion with an extra paragraph, or a duty to include the statement in the report.",
           "followups": [
             "When is it practicable to supply an omitted disclosure?",
             "Could any omission lead to an adverse opinion?",
@@ -142,7 +142,7 @@
         "aud-sample-audit-reports.missing-cash-flow-statement.card-plain": 2,
         "aud-sample-audit-reports.missing-cash-flow-statement.card-example": 2,
         "aud-sample-audit-reports.missing-cash-flow-statement.card-matters": 2,
-        "aud-sample-audit-reports.missing-cash-flow-statement.card-detail": 1
+        "aud-sample-audit-reports.missing-cash-flow-statement.card-detail": 2
       }
     },
     {

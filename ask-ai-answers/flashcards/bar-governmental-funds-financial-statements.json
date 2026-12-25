@@ -102,9 +102,9 @@
       "hash": "bac370db2d81",
       "answers": [
         {
-          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-detail.v1",
+          "id": "bar-governmental-funds-financial-statements.measurable-and-available.card-detail.v2",
           "preset": "card-detail",
-          "text": "A governmental fund asks whether this year's money covered this year's bills. Revenue counts only if it can answer that question, and the two conditions check it.\n\n**Measurable** means the amount can be reasonably estimated. An exact figure is not needed. A city can usually estimate its tax collections from past years.\n\n**Available** means collected during the year, or soon enough afterward to pay the year's liabilities. For property taxes, \"soon enough\" is 60 days after year-end, and many governments use a similar period for other revenues. This condition is what separates modified accrual from full accrual.\n\nThe conditions come on top of the usual rule for each revenue. Sales taxes need the sale to have happened, property taxes need the levy year to have begun, and an expenditure-driven grant needs the qualifying cost to have been incurred.\n\nWhen an amount is owed but not yet available, the fund still reports the **receivable**. The other side is a **deferred inflow of resources**, called unavailable revenue. It is not a liability, since nobody has to be repaid. It becomes revenue in the period when it becomes available.\n\nTwo mistakes are common. One is to count the whole levy, which is the government-wide answer. The other is to count only cash received by year-end and forget the 60 days that follow. Amounts expected to be uncollectible are not revenue in either set of statements.",
+          "text": "A governmental fund asks whether this year's money covered this year's bills. Revenue counts only if it can answer that question, and the two conditions check it.\n\n**Measurable** means the amount can be reasonably estimated. An exact figure is not needed. A city can usually estimate its tax collections from past years.\n\n**Available** means collected during the year, or soon enough afterward to pay the year's liabilities. For property taxes, \"soon enough\" is 60 days after year-end, and many governments use a similar period for other revenues. This condition is what separates modified accrual from full accrual.\n\nThe conditions come on top of the usual rule for each revenue. Sales taxes need the sale to have happened, property taxes need the levy year to have begun, and an expenditure-driven grant needs the qualifying cost to have been incurred.\n\nWhen an amount is owed but not yet available, the fund still reports the **receivable**. The other side is a **deferred inflow of resources**, called unavailable revenue. It is not a liability, since nobody has to be repaid. It becomes revenue in the period when it becomes available.\n\nWatch for two mistakes. One is to count the whole levy, which is the government-wide answer. The other is to count only cash received by year-end and forget the 60 days that follow. Amounts expected to be uncollectible are not revenue in either set of statements.",
           "followups": [
             "What about taxes paid early, before their year begins?",
             "Is a grant received in advance also a deferred inflow?",
@@ -142,7 +142,7 @@
         "bar-governmental-funds-financial-statements.measurable-and-available.card-plain": 2,
         "bar-governmental-funds-financial-statements.measurable-and-available.card-example": 2,
         "bar-governmental-funds-financial-statements.measurable-and-available.card-matters": 2,
-        "bar-governmental-funds-financial-statements.measurable-and-available.card-detail": 1
+        "bar-governmental-funds-financial-statements.measurable-and-available.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "b0c6634a296b",
       "answers": [
         {
-          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-detail.v1",
+          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two things happened at once, and netting them would hide both. The city borrowed, and it paid for the help it needed to borrow.\n\n**The borrowing.** The fund reports what investors paid. The $2,000,000 face amount and the $40,000 premium are both **other financing sources**, shown in full. Investors paid the premium because the bonds carry a stated rate above the market rate, so it is part of what was borrowed.\n\n**The cost.** Underwriting and legal fees are **debt service expenditures**. The underwriter kept its $30,000 and sent the rest. That changes only the path of the cash. The result is the same as if the city had received $2,040,000 and then written a check for $30,000.\n\nThe two amounts reconcile to the bank deposit: $2,040,000 - $30,000 = $2,010,000. Fund balance rises by $2,010,000 however the city reports it, so the check on the total will not catch a wrong presentation.\n\nPoints an exam question may vary:\n\n- With a **discount**, the face amount is still a source in full, and the discount is an other financing use.\n- Issuance costs are **not** part of the discount or a reduction of the premium.\n- They are not **capital outlay** either, even when the bonds pay for a building.\n- The $2,000,000 owed is a liability only in the government-wide statements.\n\nThe common wrong answer is $2,010,000, the amount received.",
+          "text": "Two things happened at once, and netting them would hide both. The city borrowed, and it paid for the help it needed to borrow.\n\n**The borrowing.** The fund reports what investors paid. The $2,000,000 face amount and the $40,000 premium are both **other financing sources**, shown in full. Investors paid the premium because the bonds carry a stated rate above the market rate, so it is part of what was borrowed.\n\n**The cost.** Underwriting and legal fees are **debt service expenditures**. The underwriter kept its $30,000 and sent the rest. That changes only the path of the cash. The result is the same as if the city had received $2,040,000 and then written a check for $30,000.\n\nThe two amounts reconcile to the bank deposit: $2,040,000 - $30,000 = $2,010,000. Fund balance rises by $2,010,000 however the city reports it, so the check on the total will not catch a wrong presentation.\n\nPoints an exam question may vary:\n\n- With a **discount**, the face amount is still a source in full, and the discount is an other financing use.\n- Issuance costs are **not** part of the discount or a reduction of the premium.\n- They are not **capital outlay** either, even when the bonds pay for a building.\n- The $2,000,000 owed is a liability only in the government-wide statements.\n\nA wrong answer to watch for is $2,010,000, the amount received.",
           "followups": [
             "How are issuance costs reported government-wide?",
             "Which fund usually receives bond proceeds for a building?",
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-steps.v2",
+          "id": "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the borrowing raised.** The face amount and the premium are both other financing sources: $2,000,000 + $40,000 = **$2,040,000**.\n2. **Report the issuance costs.** They are a cost of borrowing, so they are debt service expenditures of **$30,000**. It does not matter whether the city writes a check or the underwriter keeps the money.\n3. **Check against the cash.** Sources less costs should equal the deposit: $2,040,000 - $30,000 = $2,010,000. It does.\n\nThe entry shows all four amounts:\n\n```journal\nDr. Cash[a] 2,010,000\nDr. Expenditures: Debt Service, Issuance Costs[xp] 30,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 2,000,000\nCr. Other Financing Sources: Bond Premium[ofs] 40,000\n```\n\nThe most common mistake is to report only what arrived, a source of $2,010,000 and no expenditure. Both amounts are then $30,000 too low, and fund balance still comes out right, so nothing warns you. A second slip is to take the costs out of the premium and report it as $10,000.",
+          "text": "1. **Find what the borrowing raised.** The face amount and the premium are both other financing sources: $2,000,000 + $40,000 = **$2,040,000**.\n2. **Report the issuance costs.** They are a cost of borrowing, so they are debt service expenditures of **$30,000**. It does not matter whether the city writes a check or the underwriter keeps the money.\n3. **Check against the cash.** Sources less costs should equal the deposit: $2,040,000 - $30,000 = $2,010,000. It does.\n\nThe entry shows all four amounts:\n\n```journal\nDr. Cash[a] 2,010,000\nDr. Expenditures: Debt Service, Issuance Costs[xp] 30,000\nCr. Other Financing Sources: Bond Proceeds[ofs] 2,000,000\nCr. Other Financing Sources: Bond Premium[ofs] 40,000\n```\n\nAn easy mistake is to report only what arrived, a source of $2,010,000 and no expenditure. Both amounts are then $30,000 too low, and fund balance still comes out right, so nothing warns you. A second slip is to take the costs out of the premium and report it as $10,000.",
           "followups": [
             "What if the bonds had sold at a $40,000 discount?",
             "Where is the bond liability reported?",
@@ -428,9 +428,9 @@
       ],
       "versions": {
         "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-plain": 1,
-        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-steps": 2,
+        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-steps": 3,
         "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-matters": 2,
-        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-detail": 1
+        "bar-governmental-funds-financial-statements.bond-issue-costs-withheld.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-steps.v2",
+          "id": "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess.** Compare the fund's own revenues with its expenditures: $5,000,000 - $4,600,000 = $400,000.\n2. **Find the net other financing sources and uses.** The transfer in is a source and the transfer out is a use: $50,000 - $300,000 = -$250,000.\n3. **Find the net change in fund balance.** Combine the two parts: $400,000 - $250,000 = $150,000.\n4. **Add the beginning balance.** $900,000 + $150,000 = **$1,050,000**.\n\nThe most common mistake is to put the transfers in step 1, as revenue and expenditure. The excess then reads $5,050,000 - $4,900,000 = $150,000, not $400,000. The ending balance still comes out right, so the error hides until a question asks for the excess. Reversing the two transfers does change the ending balance: $900,000 + $400,000 + $300,000 - $50,000 = $1,550,000.",
+          "text": "1. **Find the excess.** Compare the fund's own revenues with its expenditures: $5,000,000 - $4,600,000 = $400,000.\n2. **Find the net other financing sources and uses.** The transfer in is a source and the transfer out is a use: $50,000 - $300,000 = -$250,000.\n3. **Find the net change in fund balance.** Combine the two parts: $400,000 - $250,000 = $150,000.\n4. **Add the beginning balance.** $900,000 + $150,000 = **$1,050,000**.\n\nAn easy mistake is to put the transfers in step 1, as revenue and expenditure. The excess then reads $5,050,000 - $4,900,000 = $150,000, not $400,000. The ending balance still comes out right, so the error hides until a question asks for the excess. Reversing the two transfers does change the ending balance: $900,000 + $400,000 + $300,000 - $50,000 = $1,550,000.",
           "followups": [
             "Where would an unusual item go in this computation?",
             "What if $30,000 of the revenue were not yet available?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-plain": 1,
-        "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-steps": 2,
+        "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-steps": 3,
         "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-matters": 2,
         "bar-governmental-funds-financial-statements.ending-fund-balance-computation.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps.v3",
+          "id": "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Test expenditures against the fund's own category.** The fund is governmental, so use the governmental total: $900,000 ÷ $8,000,000 = 11.25%. That is at least 10%, so it passes.\n2. **Test the same element against the combined total.** Use governmental and enterprise funds together: $900,000 ÷ $20,000,000 = 4.5%. That is below 5%, so it fails.\n3. **Check the other elements.** Assets, liabilities, and revenues could each make the fund major. None reaches 10%, so none can pass both tests.\n4. **Conclude.** No element passes both, so the fund is **not major**, unless management chooses to report it as major.\n\nThe most common mistake is to stop after step 1 and call the fund major at 11.25%. Another is to use the enterprise funds alone in step 2: $900,000 ÷ $12,000,000 = 7.5%, which seems to pass. The 5% test always uses the two categories added together.",
+          "text": "1. **Test expenditures against the fund's own category.** The fund is governmental, so use the governmental total: $900,000 ÷ $8,000,000 = 11.25%. That is at least 10%, so it passes.\n2. **Test the same element against the combined total.** Use governmental and enterprise funds together: $900,000 ÷ $20,000,000 = 4.5%. That is below 5%, so it fails.\n3. **Check the other elements.** Assets, liabilities, and revenues could each make the fund major. None reaches 10%, so none can pass both tests.\n4. **Conclude.** No element passes both, so the fund is **not major**, unless management chooses to report it as major.\n\nAn easy mistake is to stop after step 1 and call the fund major at 11.25%. Another is to use the enterprise funds alone in step 2: $900,000 ÷ $12,000,000 = 7.5%, which seems to pass. The 5% test always uses the two categories added together.",
           "followups": [
             "What if the fund's expenditures were $1,000,000?",
             "Can assets pass one test and expenditures the other?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-governmental-funds-financial-statements.major-fund-scenario.card-plain": 1,
-        "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps": 3,
+        "bar-governmental-funds-financial-statements.major-fund-scenario.card-steps": 4,
         "bar-governmental-funds-financial-statements.major-fund-scenario.card-matters": 2,
         "bar-governmental-funds-financial-statements.major-fund-scenario.card-detail": 1
       }

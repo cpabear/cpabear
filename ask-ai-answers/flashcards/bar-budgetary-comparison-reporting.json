@@ -102,9 +102,9 @@
       "hash": "e0779df3f2d0",
       "answers": [
         {
-          "id": "bar-budgetary-comparison-reporting.comparison-columns.card-detail.v1",
+          "id": "bar-budgetary-comparison-reporting.comparison-columns.card-detail.v2",
           "preset": "card-detail",
-          "text": "The schedule follows the budget through three stages, and each variance measures the step from one stage to the next.\n\n1. **Original budget.** The first complete appropriated budget. It includes changes authorized before the year begins, and amounts that a law carries over automatically from the prior year.\n2. **Final budget.** The original plus every legally authorized change for the year, whenever it was approved.\n3. **Actual, budgetary basis.** Results measured the way the budget was measured. If the budget counts open purchase orders as spending, so does this column. Comparing a budget on one basis with results on another would show variances that come only from the accounting.\n4. **Original to final.** How much the council changed its plan.\n5. **Final to actual.** How well the government kept to the plan it ended with.\n\nFor the final-to-actual column, \"favorable\" depends on the line. Actual revenue **above** the budget is favorable. Actual spending **below** the budget is favorable. A schedule may use \"over (under)\" labels instead, and either works if it is applied consistently.\n\nNotice what is missing. There is no required column for GAAP amounts and none for original budget to actual. When the budgetary basis differs from GAAP, the difference is handled in a reconciliation, either in a separate schedule or in the notes to RSI.\n\nAn exam question may describe the actual column as \"GAAP basis\" or call a variance column optional. Both were attractive wrong answers under the old rules, and both are wrong now.",
+          "text": "The schedule follows the budget through three stages, and each variance measures the step from one stage to the next.\n\n1. **Original budget.** The first complete appropriated budget. It includes changes authorized before the year begins, and amounts that a law carries over automatically from the prior year.\n2. **Final budget.** The original plus every legally authorized change for the year, whenever it was approved.\n3. **Actual, budgetary basis.** Results measured the way the budget was measured. If the budget counts open purchase orders as spending, so does this column. Comparing a budget on one basis with results on another would show variances that come only from the accounting.\n4. **Original to final.** How much the council changed its plan.\n5. **Final to actual.** How well the government kept to the plan it ended with.\n\nFor the final-to-actual column, \"favorable\" depends on the line. Actual revenue **above** the budget is favorable. Actual spending **below** the budget is favorable. A schedule may use \"over (under)\" labels instead, and either works if it is applied consistently.\n\nNotice what is missing. There is no required column for GAAP amounts and none for original budget to actual. When the budgetary basis differs from GAAP, the difference is handled in a reconciliation, either in a separate schedule or in the notes to RSI.\n\nAn exam question may describe the actual column as \"GAAP basis\" or call a variance column optional. The first was wrong under the old rules too. The second was true under GASB 34, but it is wrong now.",
           "followups": [
             "How does an amendment after year-end affect the columns?",
             "Which funds must present this schedule?",
@@ -142,7 +142,7 @@
         "bar-budgetary-comparison-reporting.comparison-columns.card-plain": 1,
         "bar-budgetary-comparison-reporting.comparison-columns.card-example": 2,
         "bar-budgetary-comparison-reporting.comparison-columns.card-matters": 2,
-        "bar-budgetary-comparison-reporting.comparison-columns.card-detail": 1
+        "bar-budgetary-comparison-reporting.comparison-columns.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-comparison-reporting.original-and-final-computation.card-steps.v2",
+          "id": "bar-budgetary-comparison-reporting.original-and-final-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the adopted budget:** $5,000,000.\n2. **Add changes authorized before the year began.** They were part of the plan on the first day: $5,000,000 + $150,000 = $5,150,000.\n3. **Add the automatic carryover.** The law brought last year's encumbered amounts forward without a new vote: $5,150,000 + $50,000 = **$5,200,000**, the original budget.\n4. **Add changes for the year authorized after it began:** $5,200,000 + $200,000 = **$5,400,000**, the final budget.\n5. **Check the variance.** $5,400,000 - $5,200,000 = $200,000, the only change made after the start of the year.\n\nThe usual mistake is to report $5,000,000 as the original budget because that is the figure the council adopted. The final budget would still be $5,400,000, so the error is easy to miss. But the original-to-final variance would become $400,000, twice what it should be, and the notes to RSI would try to explain changes that never happened during the year.",
+          "text": "1. **Start with the adopted budget:** $5,000,000.\n2. **Add changes authorized before the year began.** They were part of the plan on the first day: $5,000,000 + $150,000 = $5,150,000.\n3. **Add the automatic carryover.** The law brought last year's encumbered amounts forward without a new vote: $5,150,000 + $50,000 = **$5,200,000**, the original budget.\n4. **Add changes for the year authorized after it began:** $5,200,000 + $200,000 = **$5,400,000**, the final budget.\n5. **Check the variance.** $5,400,000 - $5,200,000 = $200,000, the only change made after the start of the year.\n\nAn easy mistake is to report $5,000,000 as the original budget because that is the figure the council adopted. The final budget would still be $5,400,000, so the error is easy to miss. But the original-to-final variance would become $400,000, twice what it should be, and the notes to RSI would try to explain changes that never happened during the year.",
           "followups": [
             "What if another $30,000 were approved after year-end?",
             "What if the $50,000 needed a new council vote?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-budgetary-comparison-reporting.original-and-final-computation.card-plain": 1,
-        "bar-budgetary-comparison-reporting.original-and-final-computation.card-steps": 2,
+        "bar-budgetary-comparison-reporting.original-and-final-computation.card-steps": 3,
         "bar-budgetary-comparison-reporting.original-and-final-computation.card-matters": 2,
         "bar-budgetary-comparison-reporting.original-and-final-computation.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-steps.v2",
+          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from the budgetary change:** an increase of $400,000. This is after charging all orders placed this year.\n2. **Add ending encumbrances.** The budget treated these orders as spending, but the goods have not come, so GAAP has no expenditure yet: $400,000 + $60,000 = $460,000.\n3. **Subtract beginning encumbrances.** Last year's budget paid for these, but the goods arrived this year, so GAAP has the expenditure now: $460,000 - $45,000 = **$415,000**.\n4. **Check with the net change.** Open orders grew by $60,000 - $45,000 = $15,000. The budget charged $15,000 more than GAAP did, so the GAAP result should be $15,000 better, and $400,000 + $15,000 = $415,000.\n\nThe common mistake is to swap the signs: $400,000 - $60,000 + $45,000 = $385,000. To avoid it, ask which basis has charged the ending orders. Only the budget has, so its result is the lower one. Another slip is to use the ending amount alone, which gives $460,000.",
+          "text": "1. **Start from the budgetary change:** an increase of $400,000. This is after charging all orders placed this year.\n2. **Add ending encumbrances.** The budget treated these orders as spending, but the goods have not come, so GAAP has no expenditure yet: $400,000 + $60,000 = $460,000.\n3. **Subtract beginning encumbrances.** Last year's budget paid for these, but the goods arrived this year, so GAAP has the expenditure now: $460,000 - $45,000 = **$415,000**.\n4. **Check with the net change.** Open orders grew by $60,000 - $45,000 = $15,000. The budget charged $15,000 more than GAAP did, so the GAAP result should be $15,000 better, and $400,000 + $15,000 = $415,000.\n\nAn easy mistake is to swap the signs: $400,000 - $60,000 + $45,000 = $385,000. To avoid it, ask which basis has charged the ending orders. Only the budget has, so its result is the lower one. Another slip is to use the ending amount alone, which gives $460,000.",
           "followups": [
             "What if open orders had fallen to $20,000?",
             "How do I go from the GAAP change to the budgetary one?",
@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-matters.v2",
+          "id": "bar-budgetary-comparison-reporting.reconciliation-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The same annual report shows this fund twice: up $400,000 in the budgetary schedule and up $415,000 in the fund statements. Without a reconciliation, a reader has to guess which is right, and people quote whichever helps their case.\n\nThe size of the gap also carries information. Suppose Grizzly County's open orders jump from $45,000 to $600,000 in one year. The budgetary change is a decrease of $155,000. The GAAP change is -$155,000 + $600,000 - $45,000 = $400,000, an increase. A council member who reads only the fund statements sees a strong year and proposes a tax cut. Most of that increase is already promised to vendors, and the bills will arrive in a few months. The tax cut would leave the county short when it has to pay them.\n\nThe budgetary figure alone misleads as well. A lender who sees a decrease of $155,000 might think that the county has run down its resources, when the money is still in the fund.\n\nThe reconciliation puts the two figures on one page and names the reason for the gap. Each reader can then use the one that fits the question: did the county stay within its budget, or what does it have today?",
+          "text": "The same annual report shows this fund twice: up $400,000 in the budgetary schedule and up $415,000 in the fund statements. Without a reconciliation, a reader has to guess which is right, and people quote whichever helps their case.\n\nThe size of the gap also carries information. Suppose Grizzly County's open orders jump from $45,000 to $600,000 in one year. The budgetary change is a decrease of $155,000. The GAAP change is -$155,000 + $600,000 - $45,000 = $400,000, an increase. A council member who reads only the fund statements sees a strong year and proposes a tax cut. All of that increase is already promised to vendors, and the bills will arrive in a few months. The tax cut would leave the county short when it has to pay them.\n\nThe budgetary figure alone misleads as well. A lender who sees a decrease of $155,000 might think that the county has run down its resources, when the money is still in the fund.\n\nThe reconciliation puts the two figures on one page and names the reason for the gap. Each reader can then use the one that fits the question: did the county stay within its budget, or what does it have today?",
           "followups": [
             "When is no reconciliation needed?",
             "Which of the two figures appears in the fund statements?",
@@ -236,8 +236,8 @@
       ],
       "versions": {
         "bar-budgetary-comparison-reporting.reconciliation-computation.card-plain": 1,
-        "bar-budgetary-comparison-reporting.reconciliation-computation.card-steps": 2,
-        "bar-budgetary-comparison-reporting.reconciliation-computation.card-matters": 2,
+        "bar-budgetary-comparison-reporting.reconciliation-computation.card-steps": 3,
+        "bar-budgetary-comparison-reporting.reconciliation-computation.card-matters": 3,
         "bar-budgetary-comparison-reporting.reconciliation-computation.card-detail": 1
       }
     },

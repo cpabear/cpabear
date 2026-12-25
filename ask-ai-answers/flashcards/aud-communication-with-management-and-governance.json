@@ -342,9 +342,9 @@
       "hash": "d906aaaf9239",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.material-weakness-definition.card-detail.v1",
+          "id": "aud-communication-with-management-and-governance.material-weakness-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "A material weakness means that a serious error could realistically get into the financial statements and stay there. The definition asks three things, and all three must be met.\n\n1. **Could the misstatement be material?** Look at how large an error could pass through the gap, not at how large any error has been so far. If only trivial amounts are exposed, it is not a material weakness.\n2. **Is there a reasonable possibility?** The chance has to be more than remote. It does not have to be likely or probable, so a low but real chance is enough.\n3. **Would the company miss it?** The company's own controls must be unable to prevent it, or to detect and correct it, on a timely basis. Another control that works may close the gap. The auditor's own testing does not count, because the auditor is not part of the company's internal control.\n\nOne deficiency can meet the test alone, or several can meet it together.\n\nThe words \"reasonable possibility\" are the usual trap. Choices that say \"probable\" or \"more likely than not\" set the bar too high, and \"any possibility\" sets it too low.\n\nA second trap is to assume that a material weakness spoils the opinion on the statements. In an audit of the financial statements alone, the statements can still be fairly presented once errors are corrected. In an integrated audit of an issuer, a material weakness does lead to an adverse opinion on internal control.",
+          "text": "A material weakness means that a serious error could realistically get into the financial statements and stay there. The definition asks three things, and all three must be met.\n\n1. **Could the misstatement be material?** Look at how large an error could pass through the gap, not at how large any error has been so far. If only trivial amounts are exposed, it is not a material weakness.\n2. **Is there a reasonable possibility?** The chance has to be more than remote. It does not have to be likely or probable, so a low but real chance is enough.\n3. **Would the company miss it?** The company's own controls must be unable to prevent it, or to detect and correct it, on a timely basis. Another control that works may close the gap. The auditor's own testing does not count, because the auditor is not part of the company's internal control.\n\nOne deficiency can meet the test alone, or several can meet it together.\n\nThe words \"reasonable possibility\" can be a trap. Choices that say \"probable\" or \"more likely than not\" set the bar too high, and \"any possibility\" sets it too low.\n\nA second trap is to assume that a material weakness spoils the opinion on the statements. In an audit of the financial statements alone, the statements can still be fairly presented once errors are corrected. In an integrated audit of an issuer, a material weakness does lead to an adverse opinion on internal control.",
           "followups": [
             "What findings are indicators of a material weakness?",
             "How soon must an issuer's audit committee be told?",
@@ -382,7 +382,7 @@
         "aud-communication-with-management-and-governance.material-weakness-definition.card-plain": 1,
         "aud-communication-with-management-and-governance.material-weakness-definition.card-example": 2,
         "aud-communication-with-management-and-governance.material-weakness-definition.card-matters": 2,
-        "aud-communication-with-management-and-governance.material-weakness-definition.card-detail": 1
+        "aud-communication-with-management-and-governance.material-weakness-definition.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "be4e709957a5",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-detail.v1",
+          "id": "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-detail.v2",
           "preset": "card-detail",
-          "text": "Magnitude asks how large a misstatement could be, so the starting point is everything that passes through the weak control. Here that is all $3,000,000 of travel expense.\n\n**Why not the $800?** The auditor tested a sample. The $800 is what turned up in the reports that were pulled. It says nothing about the size of an error in the reports that were not, and the deficient control was supposed to protect those too.\n\n**What the exposed amount includes.** The auditor looks at the account balance or the total of the transactions, and at the volume of activity in the account. Activity expected in future periods counts as well as this year's. If travel is about to double, so is the exposure.\n\n**What the $800 is good for.** It belongs to the other question, likelihood. It shows that errors really do get past the control. How often exceptions appear, and why, helps the auditor judge how probable a misstatement is.\n\nThe $3,000,000 is not a prediction that all of it is wrong, and it does not settle the classification by itself. The auditor still asks how likely a material error is and whether another control would catch it.\n\nOn the exam, a small error in a sample is placed next to a large total on purpose. Choices built on the $800, or on the $800 projected to the whole account, answer a different question.",
+          "text": "Magnitude asks how large a misstatement could be, so the starting point is everything that passes through the weak control. Here that is all $3,000,000 of travel expense.\n\n**Why not the $800?** The auditor tested a sample. The $800 is what turned up in the reports that were pulled. It says nothing about the size of an error in the reports that were not, and the deficient control was supposed to protect those too.\n\n**What the exposed amount includes.** The auditor looks at the account balance or the total of the transactions, and at the volume of activity in the account. Activity expected in future periods counts as well as this year's. If travel is about to double, so is the exposure.\n\n**What the $800 is good for.** It belongs to the other question, likelihood. It shows that errors really do get past the control. How often exceptions appear, and why, helps the auditor judge how probable a misstatement is.\n\nThe $3,000,000 is not a prediction that all of it is wrong, and it does not settle the classification by itself. The auditor still asks how likely a material error is and whether another control would catch it.\n\nOn the exam, a small error in a sample may be placed next to a large total on purpose. Choices built on the $800, or on the $800 projected to the whole account, answer a different question.",
           "followups": [
             "Which factors bear on likelihood?",
             "Does large exposure alone make a material weakness?",
@@ -574,7 +574,7 @@
         "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-plain": 1,
         "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-example": 2,
         "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-matters": 2,
-        "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-detail": 1
+        "aud-communication-with-management-and-governance.magnitude-exposed-amount.card-detail": 2
       }
     },
     {
@@ -582,9 +582,9 @@
       "hash": "c24cb1e6a4e7",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-detail.v1",
+          "id": "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every judgment about a weak control rests on two separate questions: will something get through, and how bad could it be? Each fact in a case helps to answer one of them.\n\n**Facts about likelihood** describe the account and the control:\n\n- the nature of the item, since related party transactions, for example, carry more risk\n- how easily the asset can be stolen or the amount manipulated\n- how much judgment or complexity goes into the number, as with an accounting estimate\n- how often the control failed in testing, and why\n- how the control interacts with other controls and other deficiencies\n\n**Facts about magnitude** describe size:\n\n- the balance or the total of transactions exposed\n- the volume of activity, this year and expected in future years\n\nBoth answers are needed. A weakness with a high chance and a tiny ceiling cannot produce a material misstatement. One with a huge exposure is not a material weakness if the chance of a material misstatement is remote.\n\nThe factor most often misplaced is testing results. The number and cause of exceptions go to likelihood, because they show how often the control fails. The dollar amount of the errors found is not a measure of magnitude, although an exam question may present it as one. When a question lists four facts and asks which bears on magnitude, look for the one about total dollars or number of transactions.",
+          "text": "Every judgment about a weak control rests on two separate questions: will something get through, and how bad could it be? Each fact in a case helps to answer one of them.\n\n**Facts about likelihood** describe the account and the control:\n\n- the nature of the item, since related party transactions, for example, carry more risk\n- how easily the asset can be stolen or the amount manipulated\n- how much judgment or complexity goes into the number, as with an accounting estimate\n- how often the control failed in testing, and why\n- how the control interacts with other controls and other deficiencies\n\n**Facts about magnitude** describe size:\n\n- the balance or the total of transactions exposed\n- the volume of activity, this year and expected in future years\n\nBoth answers are needed. A weakness with a high chance and a tiny ceiling cannot produce a material misstatement. One with a huge exposure is not a material weakness if the chance of a material misstatement is remote.\n\nOne factor is easy to misplace: testing results. The number and cause of exceptions go to likelihood, because they show how often the control fails. The dollar amount of the errors found is not a measure of magnitude, although an exam question may present it as one. When a question lists four facts and asks which bears on magnitude, look for the one about total dollars or number of transactions.",
           "followups": [
             "What does \"reasonable possibility\" mean?",
             "How do compensating controls affect severity?",
@@ -622,7 +622,7 @@
         "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-plain": 1,
         "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-example": 2,
         "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-matters": 2,
-        "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-detail": 1
+        "aud-communication-with-management-and-governance.likelihood-vs-magnitude-factors.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "4b3162fcaf03",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.written-communication-elements.card-detail.v1",
+          "id": "aud-communication-with-management-and-governance.written-communication-elements.card-detail.v2",
           "preset": "card-detail",
-          "text": "The letter has to warn the board without promising more than the audit can support. Two elements deliver the warning, and two keep readers from taking it the wrong way.\n\n1. **Definitions.** Most directors have never studied the term \"material weakness\". Without the definition, they cannot tell how serious the auditor means to be. The definition of a significant deficiency is added when the letter reports one.\n2. **Deficiencies and potential effects.** The letter says what is wrong and what could happen because of it. \"Payroll is not reviewed\" is a fact. \"Payments to people who do not work here could go unnoticed\" is the reason to act.\n3. **Limits.** The audit was performed to express an opinion on the financial statements. The auditor considered internal control only to design audit procedures, gives no opinion on its effectiveness, and did not set out to find every deficiency. Others may exist.\n4. **Restriction on use.** The letter is for management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report. Outsiders lack the background to read it properly.\n\nSome things are allowed but not required. The auditor may suggest repairs, and the letter may describe management's response.\n\nAn exam question may mix an optional item into a list of required ones. Recommendations for corrective action and management's plan to fix the problem are the usual decoys.",
+          "text": "The letter has to warn the board without promising more than the audit can support. Two elements deliver the warning, and two keep readers from taking it the wrong way.\n\n1. **Definitions.** Most directors have never studied the term \"material weakness\". Without the definition, they cannot tell how serious the auditor means to be. The definition of a significant deficiency is added when the letter reports one.\n2. **Deficiencies and potential effects.** The letter says what is wrong and what could happen because of it. \"Payroll is not reviewed\" is a fact. \"Payments to people who do not work here could go unnoticed\" is the reason to act.\n3. **Limits.** The audit was performed to express an opinion on the financial statements. The auditor considered internal control only to design audit procedures, gives no opinion on its effectiveness, and did not set out to find every deficiency. Others may exist.\n4. **Restriction on use.** The letter is for management, those charged with governance, others within the organization, and any governmental authority to which the auditor must report. Outsiders lack the background to read it properly.\n\nSome things are allowed but not required. The auditor may suggest repairs, and the letter may describe management's response.\n\nAn exam question may mix an optional item into a list of required ones. Recommendations for corrective action and management's plan to fix the problem are two decoys to watch for.",
           "followups": [
             "By when must a nonissuer's letter be sent?",
             "What if management's response is bound with the letter?",
@@ -862,7 +862,7 @@
         "aud-communication-with-management-and-governance.written-communication-elements.card-plain": 1,
         "aud-communication-with-management-and-governance.written-communication-elements.card-example": 2,
         "aud-communication-with-management-and-governance.written-communication-elements.card-matters": 2,
-        "aud-communication-with-management-and-governance.written-communication-elements.card-detail": 1
+        "aud-communication-with-management-and-governance.written-communication-elements.card-detail": 2
       }
     },
     {
@@ -870,9 +870,9 @@
       "hash": "8f8e1d128a97",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.no-deficiencies-letter.card-detail.v1",
+          "id": "aud-communication-with-management-and-governance.no-deficiencies-letter.card-detail.v2",
           "preset": "card-detail",
-          "text": "The auditor declines because the letter would sound like an opinion on internal control, and no work was done to support one.\n\nIn an audit of financial statements, the auditor studies controls for one purpose: to design the audit procedures. Many controls get little attention because the auditor tests the numbers in another way. Significant deficiencies may exist in those areas, and the auditor would not know.\n\nSo \"we identified none\" is a true sentence that says very little. Most readers would hear something else: \"the controls were examined, and they are sound.\" The standard forbids the letter because of that gap between what it says and what people will understand.\n\nThe result does not depend on how the request is worded or who makes it. It does not help to add that the audit was limited, or to address the letter to management alone.\n\n**What the client can have instead.** A company that wants assurance about its controls can engage the auditor to audit internal control over financial reporting, integrated with the audit of the statements. For a nonissuer that is optional. There the auditor tests the controls in order to give an opinion on them.\n\nOn the exam, do not confuse this with a letter that does report significant deficiencies. That one is required, in writing, and it states the auditor's limits. The prohibited letter is the one that says there is nothing to report.",
+          "text": "The auditor declines because the letter would sound like an opinion on internal control, and no work was done to support one.\n\nIn an audit of financial statements, the auditor studies controls for one purpose: to design the audit procedures. Many controls get little attention because the auditor tests the numbers in another way. Significant deficiencies may exist in those areas, and the auditor would not know.\n\nSo \"we identified none\" is a true sentence that says very little. Most readers would hear something else: \"the controls were examined, and they are sound.\" The standard forbids the letter because of that gap between what it says and what people will understand.\n\nThe result does not depend on how the request is worded or who makes it. It does not help to add that the audit was limited, or to address the letter to management alone.\n\n**What the client can have instead.** A company that wants assurance about its controls can engage the auditor to audit internal control over financial reporting, integrated with the audit of the statements. For a nonissuer that is optional. There the auditor tests the controls in order to give an opinion on them.\n\nOn the exam, do not confuse this with a letter that does report significant deficiencies. That one is required, in writing, and it states the auditor's limits. The prohibited letter is the one that says no significant deficiencies were identified.",
           "followups": [
             "What limits must a deficiency letter state?",
             "For which issuers is an integrated audit required?",
@@ -910,7 +910,7 @@
         "aud-communication-with-management-and-governance.no-deficiencies-letter.card-plain": 1,
         "aud-communication-with-management-and-governance.no-deficiencies-letter.card-example": 2,
         "aud-communication-with-management-and-governance.no-deficiencies-letter.card-matters": 2,
-        "aud-communication-with-management-and-governance.no-deficiencies-letter.card-detail": 1
+        "aud-communication-with-management-and-governance.no-deficiencies-letter.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "ca865d1640b2",
       "answers": [
         {
-          "id": "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-detail.v1",
+          "id": "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two deadlines differ because the audiences differ. An issuer's audit committee needs the information before the public relies on the report. A private company's readers are fewer, so the standard allows some time afterward.\n\n**Nonissuer.** The best time is by the report release date, which is the date the auditor lets the client use the report. The outer limit is 60 days after that date. The 60 days do not run from the balance sheet date or from the date on the report. The same 60 days apply to completing the audit documentation, which makes the two easy to remember together.\n\n**Issuer.** The written communication goes to management and the audit committee before the auditor's report is issued. There is no period afterward.\n\n**Both are ceilings.** Some problems cannot wait. If the auditor finds a gap in October that could be losing money now, it tells the client at once. An early conversation does not replace the letter. The deficiency still has to be communicated in writing by the deadline, even if it has been fixed by then.\n\nOn the exam, check first whether the company is an issuer. Then look for a date planted to mislead. A common wrong choice gives an issuer 60 days, or counts a nonissuer's 60 days from year-end. Another says that the letter must wait until the audit is finished, when nothing stops the auditor from sending it earlier.",
+          "text": "The two deadlines differ because the audiences differ. An issuer's audit committee needs the information before the public relies on the report. A private company's readers are fewer, so the standard allows some time afterward.\n\n**Nonissuer.** The best time is by the report release date, which is the date the auditor lets the client use the report. The outer limit is 60 days after that date. The 60 days do not run from the balance sheet date or from the date on the report. The same 60 days apply to completing the audit documentation, which makes the two easy to remember together.\n\n**Issuer.** The written communication goes to management and the audit committee before the auditor's report is issued. There is no period afterward.\n\n**Both are ceilings.** Some problems cannot wait. If the auditor finds a gap in October that could be losing money now, it tells the client at once. An early conversation does not replace the letter. The deficiency still has to be communicated in writing by the deadline, even if it has been fixed by then.\n\nOn the exam, check first whether the company is an issuer. Then look for a date planted to mislead. One wrong choice gives an issuer 60 days, or counts a nonissuer's 60 days from year-end. Another says that the letter must wait until the audit is finished, when nothing stops the auditor from sending it earlier.",
           "followups": [
             "Which matters are communicated as they arise?",
             "What must the written letter contain?",
@@ -1006,7 +1006,7 @@
         "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-plain": 1,
         "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-example": 2,
         "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-matters": 2,
-        "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-detail": 1
+        "aud-communication-with-management-and-governance.deficiency-letter-deadline.card-detail": 2
       }
     },
     {

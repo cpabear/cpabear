@@ -246,9 +246,9 @@
       "hash": "0e2164f8d968",
       "answers": [
         {
-          "id": "tcp-trusts.fiduciary-exemptions.card-detail.v1",
+          "id": "tcp-trusts.fiduciary-exemptions.card-detail.v2",
           "preset": "card-detail",
-          "text": "The exemption is a small amount of income that a trust or estate can receive free of tax. Which amount applies depends on what the instrument requires, not on whether the trust is called simple or complex.\n\n- **$300:** the instrument requires all income to be distributed currently. Every simple trust fits. So does a trust that is complex this year only because it distributed corpus or gave to charity.\n- **$100:** every other trust, meaning one whose trustee may keep some income.\n- **$600:** a decedent's estate, whatever it distributes. A revocable trust can share this amount for a time after the grantor's death by electing under Section 645 to be taxed as part of the estate.\n\n**Where it goes in the computation.** It is subtracted along with the distribution deduction to reach taxable income. It is added back when DNI is figured, because it is an allowance and not money the trust spent. It does not reduce what the beneficiaries report.\n\n**Why the amounts look so small.** Congress wrote them into the Code as fixed dollars. The trust tax brackets are adjusted for inflation each year, but these are not.\n\nThe usual trap is \"complex, therefore $100.\" A trust that must pay out all of its income and also gives $5,000 of corpus to a beneficiary is complex that year, and it still deducts $300.",
+          "text": "The exemption is a small amount of income that a trust or estate can receive free of tax. Which amount applies depends on what the instrument requires, not on whether the trust is called simple or complex.\n\n- **$300:** the instrument requires all income to be distributed currently. Every simple trust fits. So does a trust that is complex this year only because it distributed corpus or gave to charity.\n- **$100:** every other trust, meaning one whose trustee may keep some income.\n- **$600:** a decedent's estate, whatever it distributes. A revocable trust can share this amount for a time after the grantor's death by electing under Section 645 to be taxed as part of the estate.\n\n**Where it goes in the computation.** It is subtracted along with the distribution deduction to reach taxable income. It is added back when DNI is figured, because it is an allowance and not money the trust spent. It does not reduce what the beneficiaries report.\n\n**Why the amounts look so small.** Congress wrote them into the Code as fixed dollars. The trust tax brackets are adjusted for inflation each year, but these are not.\n\nA trap to watch for is \"complex, therefore $100.\" A trust that must pay out all of its income and also gives $5,000 of corpus to a beneficiary is complex that year, and it still deducts $300.",
           "followups": [
             "Does a grantor trust use an exemption of its own?",
             "What makes a trust complex for only one year?",
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.fiduciary-exemptions.card-matters.v3",
+          "id": "tcp-trusts.fiduciary-exemptions.card-matters.v4",
           "preset": "card-matters",
-          "text": "At the 37% rate, the difference between $300 and $100 is worth only $200 × 37% = $74. The number matters more for what it reveals and for where it goes next.\n\nFirst, it is a sign. The exemption depends on the same sentence of the instrument that decides whether beneficiaries are taxed on income they have not received. A return with the wrong exemption usually means that nobody read that sentence.\n\nSecond, it feeds DNI. Suppose a trust that may accumulate income has taxable income of $60,000 after its $100 exemption. The preparer adds back $300 out of habit, so DNI comes out as $60,300 instead of $60,100. The trustee has distributed more than that. The trust now deducts $200 too much, and the beneficiaries report $200 too much. It is small this year, but the two schedules no longer agree with the instrument or with each other, and next year's preparer has to work out why.\n\nFor an estate, using a trust's amount wastes $300 or $500 of exemption every year it stays open.",
+          "text": "At the 37% rate, the difference between $300 and $100 is worth only $200 × 37% = $74. The number matters more for what it reveals and for where it goes next.\n\nFirst, it is a sign. The exemption depends on the same sentence of the instrument that decides whether beneficiaries are taxed on income they have not received. A return with the wrong exemption usually means that nobody read that sentence.\n\nSecond, it feeds DNI. Suppose a trust that may accumulate income has taxable income of $60,000 before the distribution deduction and after its $100 exemption. The preparer adds back $300 out of habit, so DNI comes out as $60,300 instead of $60,100. The trustee has distributed more than that. The trust now deducts $200 too much, and the beneficiaries report $200 too much. It is small this year, but the two schedules no longer agree with the instrument or with each other, and next year's preparer has to work out why.\n\nFor an estate, using a trust's amount wastes $300 or $500 of exemption every year it stays open.",
           "followups": [
             "What is the full formula for DNI?",
             "When does a Section 645 election end?",
@@ -285,8 +285,8 @@
       "versions": {
         "tcp-trusts.fiduciary-exemptions.card-plain": 1,
         "tcp-trusts.fiduciary-exemptions.card-example": 3,
-        "tcp-trusts.fiduciary-exemptions.card-matters": 3,
-        "tcp-trusts.fiduciary-exemptions.card-detail": 1
+        "tcp-trusts.fiduciary-exemptions.card-matters": 4,
+        "tcp-trusts.fiduciary-exemptions.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.trust-accounting-income.card-steps.v2",
+          "id": "tcp-trusts.trust-accounting-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the receipts that belong to income.** Interest, rent, and tax-exempt interest all do: $60,000 + $10,000 = $70,000. Tax-exempt interest is included because this is not a tax figure.\n2. **Leave out the gain.** The $30,000 is allocated to corpus, so it belongs to the principal.\n3. **Find income's share of the fees.** Half goes to each side: 50% × $4,000 = $2,000.\n4. **Subtract that share.** $70,000 - $2,000 = **$68,000**. This is what the income beneficiary can be paid.\n5. **Account for the other side.** Corpus keeps the gain less its half of the fees: $30,000 - $2,000 = $28,000.\n\nTwo mistakes are common. Dropping the tax-exempt interest because it is not taxable gives $60,000 - $2,000 = $58,000. Charging all of the fees to income gives $70,000 - $4,000 = $66,000. The second one is DNI's treatment of fees, used in the wrong place.",
+          "text": "1. **Add the receipts that belong to income.** Interest, rent, and tax-exempt interest all do: $60,000 + $10,000 = $70,000. Tax-exempt interest is included because this is not a tax figure.\n2. **Leave out the gain.** The $30,000 is allocated to corpus, so it belongs to the principal.\n3. **Find income's share of the fees.** Half goes to each side: 50% × $4,000 = $2,000.\n4. **Subtract that share.** $70,000 - $2,000 = **$68,000**. This is what the income beneficiary can be paid.\n5. **Account for the other side.** Corpus keeps the gain less its half of the fees: $30,000 - $2,000 = $28,000.\n\nWatch for two mistakes. Dropping the tax-exempt interest because it is not taxable gives $60,000 - $2,000 = $58,000. Charging all of the fees to income gives $70,000 - $4,000 = $66,000. The second one is DNI's treatment of fees, used in the wrong place.",
           "followups": [
             "What would DNI be for this trust?",
             "What if all the fees were charged to corpus?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-trusts.trust-accounting-income.card-plain": 1,
-        "tcp-trusts.trust-accounting-income.card-steps": 2,
+        "tcp-trusts.trust-accounting-income.card-steps": 3,
         "tcp-trusts.trust-accounting-income.card-matters": 2,
         "tcp-trusts.trust-accounting-income.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.dni-computation.card-steps.v2",
+          "id": "tcp-trusts.dni-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with taxable income before the distribution deduction:** $75,900. DNI limits that deduction, so it has to come before it.\n2. **Add back the exemption.** It is an allowance, not money spent: $75,900 + $100 = $76,000.\n3. **Add net tax-exempt interest.** The trust can distribute it although it is not taxed: $76,000 + $4,000 = $80,000.\n4. **Take out the corpus gain.** It stays with the principal: $80,000 - $20,000 = **$60,000**.\n5. **Note the makeup.** $4,000 is tax-exempt, and $60,000 - $4,000 = $56,000 is taxable. The character of any distribution comes from this split.\n\nThe most frequent mistake is to stop at $80,000, because the gain was part of taxable income. That would let the trust pass $20,000 of its own gain to the beneficiaries. Leaving out the tax-exempt interest gives $56,000, which is only the taxable part of DNI.",
+          "text": "1. **Start with taxable income before the distribution deduction:** $75,900. DNI limits that deduction, so it has to come before it.\n2. **Add back the exemption.** It is an allowance, not money spent: $75,900 + $100 = $76,000.\n3. **Add net tax-exempt interest.** The trust can distribute it although it is not taxed: $76,000 + $4,000 = $80,000.\n4. **Take out the corpus gain.** It stays with the principal: $80,000 - $20,000 = **$60,000**.\n5. **Note the makeup.** $4,000 is tax-exempt, and $60,000 - $4,000 = $56,000 is taxable. The character of any distribution comes from this split.\n\nAn easy mistake is to stop at $80,000, because the gain was part of taxable income. That would let the trust pass $20,000 of its own gain to the beneficiaries. Leaving out the tax-exempt interest gives $56,000, which is only the taxable part of DNI.",
           "followups": [
             "What is the deduction if $30,000 is distributed?",
             "What if the trustee had discretion and distributed the gain?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "tcp-trusts.dni-computation.card-plain": 1,
-        "tcp-trusts.dni-computation.card-steps": 2,
+        "tcp-trusts.dni-computation.card-steps": 3,
         "tcp-trusts.dni-computation.card-matters": 2,
         "tcp-trusts.dni-computation.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "09a253e8dd91",
       "answers": [
         {
-          "id": "tcp-trusts.fees-and-dni.card-detail.v1",
+          "id": "tcp-trusts.fees-and-dni.card-detail.v2",
           "preset": "card-detail",
-          "text": "The same $10,000 answers two different questions, and the split matters for only one of them.\n\n**Who bears the fee?** The trustee divides it between the income side and the principal side, $5,000 each. That affects accounting income, which decides how much the income beneficiary is paid.\n\n**How much net income did the trust have for tax?** For this, all $10,000 was spent. DNI starts from taxable income, which already has every deductible expense taken off, and nothing in the formula adds back the half charged to corpus.\n\n**The effect on the beneficiary.** The payment was reduced by $5,000, and the taxable amount by $10,000. The beneficiary can receive cash that is not taxed, because nobody reports more than DNI.\n\n**Why trustee fees are deductible at all.** Costs that arise only because property is held in a trust are deductible under Section 67(e). The permanent repeal of miscellaneous itemized deductions, which stops an individual from deducting investment fees, does not reach them.\n\n**Fees tied to tax-exempt interest.** That part is not deductible. It still lowers DNI, because tax-exempt interest goes into DNI net of its share of expenses. So the full fee comes out of DNI one way or the other.\n\nThe usual trap is to carry the $5,000 from the accounting income schedule into DNI. Whenever a question splits a fee, check which figure it asks for.",
+          "text": "The same $10,000 answers two different questions, and the split matters for only one of them.\n\n**Who bears the fee?** The trustee divides it between the income side and the principal side, $5,000 each. That affects accounting income, which decides how much the income beneficiary is paid.\n\n**How much net income did the trust have for tax?** For this, all $10,000 was spent. DNI starts from taxable income, which already has every deductible expense taken off, and nothing in the formula adds back the half charged to corpus.\n\n**The effect on the beneficiary.** The payment was reduced by $5,000, and the taxable amount by $10,000. The beneficiary can receive cash that is not taxed, because nobody reports more than DNI.\n\n**Why trustee fees are deductible at all.** Costs that arise only because property is held in a trust are deductible under Section 67(e). The permanent repeal of miscellaneous itemized deductions, which stops an individual from deducting investment fees, does not reach them.\n\n**Fees tied to tax-exempt interest.** That part is not deductible. It still lowers DNI, because tax-exempt interest goes into DNI net of its share of expenses. So the full fee comes out of DNI one way or the other.\n\nA trap to watch for is to carry the $5,000 from the accounting income schedule into DNI. Whenever a question splits a fee, check which figure it asks for.",
           "followups": [
             "How is a fee allocated between taxable and tax-exempt income?",
             "How is trust accounting income computed?",
@@ -958,7 +958,7 @@
         "tcp-trusts.fees-and-dni.card-plain": 1,
         "tcp-trusts.fees-and-dni.card-example": 2,
         "tcp-trusts.fees-and-dni.card-matters": 2,
-        "tcp-trusts.fees-and-dni.card-detail": 1
+        "tcp-trusts.fees-and-dni.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.simple-trust-taxable-income.card-steps.v2",
+          "id": "tcp-trusts.simple-trust-taxable-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up gross income.** $10,000 of interest + $5,000 of gain = $15,000. Both belong to the trust at the start.\n2. **Find DNI.** The corpus gain is left out and there are no expenses, so DNI is the $10,000 of interest.\n3. **Find the distribution deduction.** The trust must pay out $10,000, which is no more than DNI, so the full **$10,000** is deductible.\n4. **Subtract the deduction and the exemption.** The exemption is $300, because all income must be distributed: $15,000 - $10,000 - $300 = **$4,700**.\n5. **Check with the shortcut.** Corpus gain less the exemption: $5,000 - $300 = $4,700.\n\nThe most common wrong answer is $4,900, which uses the $100 exemption because the trust \"kept\" the gain. Keeping a corpus gain does not make the trust complex. Another is $0, from assuming that a simple trust distributes its gain too. The $4,700 also differs from the beneficiary's side, where $10,000 of interest is reported.",
+          "text": "1. **Add up gross income.** $10,000 of interest + $5,000 of gain = $15,000. Both belong to the trust at the start.\n2. **Find DNI.** The corpus gain is left out and there are no expenses, so DNI is the $10,000 of interest.\n3. **Find the distribution deduction.** The trust must pay out $10,000, which is no more than DNI, so the full **$10,000** is deductible.\n4. **Subtract the deduction and the exemption.** The exemption is $300, because all income must be distributed: $15,000 - $10,000 - $300 = **$4,700**.\n5. **Check with the shortcut.** Corpus gain less the exemption: $5,000 - $300 = $4,700.\n\nA wrong answer to watch for is $4,900, which uses the $100 exemption because the trust \"kept\" the gain. Keeping a corpus gain does not make the trust complex. Another is $0, from assuming that a simple trust distributes its gain too. The $4,700 also differs from the beneficiary's side, where $10,000 of interest is reported.",
           "followups": [
             "What if $2,000 of the interest were tax-exempt?",
             "What if the trust paid $1,000 of trustee fees?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "tcp-trusts.simple-trust-taxable-income.card-plain": 2,
-        "tcp-trusts.simple-trust-taxable-income.card-steps": 2,
+        "tcp-trusts.simple-trust-taxable-income.card-steps": 3,
         "tcp-trusts.simple-trust-taxable-income.card-matters": 2,
         "tcp-trusts.simple-trust-taxable-income.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.complex-trust-distribution-deduction.card-steps.v2",
+          "id": "tcp-trusts.complex-trust-distribution-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up what was distributed.** $25,000 required + $30,000 discretionary = $55,000. A complex trust counts both.\n2. **Compare it with DNI.** $40,000 is less than $55,000, so DNI sets the limit.\n3. **Take out tax-exempt income.** DNI is all taxable, so nothing comes off. The deduction is **$40,000**.\n4. **Account for the rest.** $55,000 - $40,000 = $15,000 is principal: no deduction for the trust, no income for the beneficiaries.\n5. **Check it against the K-1s.** The required $25,000 carries out $25,000 of DNI, and the discretionary payments carry out the other $15,000. $25,000 + $15,000 = $40,000, the same as the deduction.\n\nThe most common mistake is to deduct only the required $25,000, which leaves $15,000 taxed to the trust that the beneficiaries also report. Deducting all $55,000 is the other. It claims $15,000 for giving away the trust's own principal.",
+          "text": "1. **Add up what was distributed.** $25,000 required + $30,000 discretionary = $55,000. A complex trust counts both.\n2. **Compare it with DNI.** $40,000 is less than $55,000, so DNI sets the limit.\n3. **Take out tax-exempt income.** DNI is all taxable, so nothing comes off. The deduction is **$40,000**.\n4. **Account for the rest.** $55,000 - $40,000 = $15,000 is principal: no deduction for the trust, no income for the beneficiaries.\n5. **Check it against the K-1s.** The required $25,000 carries out $25,000 of DNI, and the discretionary payments carry out the other $15,000. $25,000 + $15,000 = $40,000, the same as the deduction.\n\nAn easy mistake is to deduct only the required $25,000, which leaves $15,000 taxed to the trust that the beneficiaries also report. Deducting all $55,000 is another. It claims $15,000 for giving away the trust's own principal.",
           "followups": [
             "What if $8,000 of DNI were tax-exempt interest?",
             "What if the trust paid only the required $25,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-trusts.complex-trust-distribution-deduction.card-plain": 1,
-        "tcp-trusts.complex-trust-distribution-deduction.card-steps": 2,
+        "tcp-trusts.complex-trust-distribution-deduction.card-steps": 3,
         "tcp-trusts.complex-trust-distribution-deduction.card-matters": 2,
         "tcp-trusts.complex-trust-distribution-deduction.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.complex-trust-taxable-income.card-steps.v2",
+          "id": "tcp-trusts.complex-trust-taxable-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the income.** $50,000 + $12,000 = $62,000. The gain counts, because the trust is taxed on what it keeps.\n2. **Find DNI.** The corpus gain is left out and there are no expenses, so DNI is $50,000. This is the cap on the deduction.\n3. **Find the distribution deduction.** The lesser of $20,000 paid or $50,000 of DNI is **$20,000**.\n4. **Subtract the deduction and the exemption.** $62,000 - $20,000 - $100 = **$41,900**. The exemption is $100, because the trust may keep income.\n5. **Check from the other side.** The trust kept $50,000 - $20,000 = $30,000 of interest and the $12,000 gain: $30,000 + $12,000 - $100 = $41,900.\n\nThe most common mistake is the $300 exemption, which gives $41,700. The other is to leave the gain out because it is not in DNI: $50,000 - $20,000 - $100 = $29,900. DNI limits the deduction. It does not decide what the trust itself is taxed on.",
+          "text": "1. **Total the income.** $50,000 + $12,000 = $62,000. The gain counts, because the trust is taxed on what it keeps.\n2. **Find DNI.** The corpus gain is left out and there are no expenses, so DNI is $50,000. This is the cap on the deduction.\n3. **Find the distribution deduction.** The lesser of $20,000 paid or $50,000 of DNI is **$20,000**.\n4. **Subtract the deduction and the exemption.** $62,000 - $20,000 - $100 = **$41,900**. The exemption is $100, because the trust may keep income.\n5. **Check from the other side.** The trust kept $50,000 - $20,000 = $30,000 of interest and the $12,000 gain: $30,000 + $12,000 - $100 = $41,900.\n\nAn easy mistake is the $300 exemption, which gives $41,700. Another is to leave the gain out because it is not in DNI: $50,000 - $20,000 - $100 = $29,900. DNI limits the deduction. It does not decide what the trust itself is taxed on.",
           "followups": [
             "What if the trust had distributed $60,000?",
             "What if $10,000 of the interest were tax-exempt?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-trusts.complex-trust-taxable-income.card-plain": 1,
-        "tcp-trusts.complex-trust-taxable-income.card-steps": 2,
+        "tcp-trusts.complex-trust-taxable-income.card-steps": 3,
         "tcp-trusts.complex-trust-taxable-income.card-matters": 2,
         "tcp-trusts.complex-trust-taxable-income.card-detail": 1
       }
@@ -1158,9 +1158,9 @@
       "hash": "4a7f224d5276",
       "answers": [
         {
-          "id": "tcp-trusts.in-kind-distribution.card-detail.v1",
+          "id": "tcp-trusts.in-kind-distribution.card-detail.v2",
           "preset": "card-detail",
-          "text": "The stock carries $8,000 of growth that nobody has been taxed on. When the trust hands the stock over, someone has to deal with that growth. The two columns are two complete answers.\n\n**No election.** The beneficiary steps into the trust's place. The $10,000 basis carries over, nobody is taxed on the growth yet, and the trust is treated as having given away only $10,000. The beneficiary will be taxed on the $8,000 after selling the stock.\n\n**Election under Section 643(e)(3).** The trust is treated as selling the stock to the beneficiary at its value. It is taxed on the $8,000 now. Because the growth has been taxed, the distribution counts at the full $18,000, and so does the beneficiary's basis.\n\n**The \"lesser of\" rule.** Without the election, stock that has lost value counts at its lower fair market value, while the beneficiary still takes the trust's higher basis.\n\n**When neither column applies.**\n\n- Property that the instrument specifically leaves to someone carries out no DNI at all.\n- Property used to pay a fixed dollar amount, or income that must be distributed, is treated as sold by the trust, with or without an election.\n\n**All or nothing.** The election covers every in-kind distribution of that year. The trustee cannot elect for one block of stock and skip another.\n\nRead across one column at a time. Wrong answers usually mix the two.",
+          "text": "The stock carries $8,000 of growth that nobody has been taxed on. When the trust hands the stock over, someone has to deal with that growth. The two columns are two complete answers.\n\n**No election.** The beneficiary steps into the trust's place. The $10,000 basis carries over, nobody is taxed on the growth yet, and the trust is treated as having given away only $10,000. The beneficiary will be taxed on the $8,000 after selling the stock.\n\n**Election under Section 643(e)(3).** The trust is treated as selling the stock to the beneficiary at its value. It is taxed on the $8,000 now. Because the growth has been taxed, the distribution counts at the full $18,000, and so does the beneficiary's basis.\n\n**The \"lesser of\" rule.** Without the election, stock that has lost value counts at its lower fair market value, while the beneficiary still takes the trust's higher basis.\n\n**When neither column applies.**\n\n- Property that the instrument specifically leaves to someone carries out no DNI at all.\n- Property used to pay a fixed dollar amount, or income that must be distributed, is treated as sold by the trust, with or without an election.\n\n**All or nothing.** The election covers every in-kind distribution of that year. The trustee cannot elect for one block of stock and skip another.\n\nRead across one column at a time. Wrong answers may mix the two.",
           "followups": [
             "Where does the trustee make the election?",
             "Which rate applies to the trust's $8,000 gain?",
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.in-kind-distribution.card-steps.v2",
+          "id": "tcp-trusts.in-kind-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Without the election**\n\n1. **Gain:** $0. The trustee chose to make the distribution and owed no fixed amount, so there is no deemed sale.\n2. **Amount distributed:** the lesser of $10,000 basis or $18,000 value is **$10,000**. The trust deducts it, and the beneficiary reports it, since DNI is ample.\n3. **Beneficiary's basis:** the trust's **$10,000**. The $8,000 of growth is still untaxed.\n\n**With the election**\n\n1. **Gain:** $18,000 - $10,000 = **$8,000**, taxed to the trust as if it had sold the stock.\n2. **Amount distributed:** the full **$18,000**, because the growth has now been taxed.\n3. **Beneficiary's basis:** **$18,000**.\n\nThe usual mistake is to mix the two: no gain, but an $18,000 deduction. That gives the trust $8,000 too much deduction, and nobody pays tax on the growth. The larger deduction and basis come only with the gain.",
+          "text": "**Without the election**\n\n1. **Gain:** $0. The trustee chose to make the distribution and owed no fixed amount, so there is no deemed sale.\n2. **Amount distributed:** the lesser of $10,000 basis or $18,000 value is **$10,000**. The trust deducts it, and the beneficiary reports it, since DNI is ample.\n3. **Beneficiary's basis:** the trust's **$10,000**. The $8,000 of growth is still untaxed.\n\n**With the election**\n\n1. **Gain:** $18,000 - $10,000 = **$8,000**, taxed to the trust as if it had sold the stock.\n2. **Amount distributed:** the full **$18,000**, because the growth has now been taxed.\n3. **Beneficiary's basis:** **$18,000**.\n\nAn easy mistake is to mix the two: no gain, but an $18,000 deduction. That gives the trust $8,000 too much deduction, and nobody pays tax on the growth. The larger deduction and basis come only with the gain.",
           "followups": [
             "What if DNI were only $12,000?",
             "What if the stock's value were $7,000?",
@@ -1196,9 +1196,9 @@
       ],
       "versions": {
         "tcp-trusts.in-kind-distribution.card-plain": 1,
-        "tcp-trusts.in-kind-distribution.card-steps": 2,
+        "tcp-trusts.in-kind-distribution.card-steps": 3,
         "tcp-trusts.in-kind-distribution.card-matters": 3,
-        "tcp-trusts.in-kind-distribution.card-detail": 1
+        "tcp-trusts.in-kind-distribution.card-detail": 2
       }
     },
     {
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.character-of-distributions.card-steps.v2",
+          "id": "tcp-trusts.character-of-distributions.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up DNI.** $40,000 + $10,000 = $50,000. The tax-exempt interest belongs in it.\n2. **Find the share distributed.** $30,000 ÷ $50,000 = 60%.\n3. **Apply it to each class.** Taxable interest: 60% × $40,000 = **$24,000**. Tax-exempt interest: 60% × $10,000 = $6,000. Together they are the $30,000 paid.\n4. **Find what the beneficiary reports.** $24,000, with the $6,000 excluded.\n5. **Find the trust's deduction.** The $30,000 paid is less than DNI, so start there and take out the tax-exempt part: $30,000 - $6,000 = **$24,000**.\n\nThe usual mistake is a $30,000 deduction. The trust never included the tax-exempt interest in its income, so deducting it takes $6,000 too much. The other is to assume that taxable interest goes out first, which would tax the beneficiary on all $30,000.",
+          "text": "1. **Add up DNI.** $40,000 + $10,000 = $50,000. The tax-exempt interest belongs in it.\n2. **Find the share distributed.** $30,000 ÷ $50,000 = 60%.\n3. **Apply it to each class.** Taxable interest: 60% × $40,000 = **$24,000**. Tax-exempt interest: 60% × $10,000 = $6,000. Together they are the $30,000 paid.\n4. **Find what the beneficiary reports.** $24,000, with the $6,000 excluded.\n5. **Find the trust's deduction.** The $30,000 paid is less than DNI, so start there and take out the tax-exempt part: $30,000 - $6,000 = **$24,000**.\n\nAn easy mistake is a $30,000 deduction. The trust never included the tax-exempt interest in its income, so deducting it takes $6,000 too much. Another is to assume that taxable interest goes out first, which would tax the beneficiary on all $30,000.",
           "followups": [
             "What if the trust distributed all $50,000?",
             "What if it distributed $70,000?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "tcp-trusts.character-of-distributions.card-plain": 1,
-        "tcp-trusts.character-of-distributions.card-steps": 2,
+        "tcp-trusts.character-of-distributions.card-steps": 3,
         "tcp-trusts.character-of-distributions.card-matters": 2,
         "tcp-trusts.character-of-distributions.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.tier-system.card-steps.v3",
+          "id": "tcp-trusts.tier-system.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Fill the first tier.** Dana's $40,000 is required income, so it takes $40,000 of DNI, and Dana reports all of it.\n2. **Find what is left.** $60,000 - $40,000 = $20,000 of DNI for the second tier.\n3. **Find each second-tier share.** The discretionary payments total $30,000 + $10,000 = $40,000. Alex has $30,000 ÷ $40,000 = 75%, and Sam has 25%.\n4. **Share the $20,000.** Alex: 75% × $20,000 = **$15,000**. Sam: 25% × $20,000 = **$5,000**.\n5. **Check the total.** $40,000 + $15,000 + $5,000 = $60,000, all of DNI. The other $20,000 of the $80,000 paid is tax-free principal.\n\nThe usual mistake is to share DNI over all three payments at once. Dana received half of the $80,000, so Dana would report only $30,000, which is $10,000 too little. Splitting the second tier equally is another slip: it gives Alex and Sam $10,000 each.",
+          "text": "1. **Fill the first tier.** Dana's $40,000 is required income, so it takes $40,000 of DNI, and Dana reports all of it.\n2. **Find what is left.** $60,000 - $40,000 = $20,000 of DNI for the second tier.\n3. **Find each second-tier share.** The discretionary payments total $30,000 + $10,000 = $40,000. Alex has $30,000 ÷ $40,000 = 75%, and Sam has 25%.\n4. **Share the $20,000.** Alex: 75% × $20,000 = **$15,000**. Sam: 25% × $20,000 = **$5,000**.\n5. **Check the total.** $40,000 + $15,000 + $5,000 = $60,000, all of DNI. The other $20,000 of the $80,000 paid is tax-free principal.\n\nAn easy mistake is to share DNI over all three payments at once. Dana received half of the $80,000, so Dana would report only $30,000, which is $10,000 too little. Splitting the second tier equally is another slip: it gives Alex and Sam $10,000 each.",
           "followups": [
             "What if DNI were only $35,000?",
             "What if the trustee had paid Alex and Sam nothing?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "tcp-trusts.tier-system.card-plain": 2,
-        "tcp-trusts.tier-system.card-steps": 3,
+        "tcp-trusts.tier-system.card-steps": 4,
         "tcp-trusts.tier-system.card-matters": 3,
         "tcp-trusts.tier-system.card-detail": 1
       }
@@ -1326,9 +1326,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.trust-depreciation.card-matters.v2",
+          "id": "tcp-trusts.trust-depreciation.card-matters.v3",
           "preset": "card-matters",
-          "text": "A deduction is worth something only to a taxpayer who has income to use it against. Dividing depreciation by income puts it where the rent is taxed.\n\nSuppose the Koala Family Trust pays all of its rental income to Kai each year, and its preparer deducts the full $10,000 of depreciation on the trust's return. The trust has little income left after its distribution deduction, so most of the depreciation is wasted there. Kai's K-1 shows the rent and nothing else. Kai's taxable income is overstated by $10,000, which costs $2,400 a year at a 24% rate.\n\nIt can go on for years, because Kai would not know to ask. The deduction is missing from a K-1 rather than wrong on it. Over 10 years, that is $24,000.\n\nThe error can also run the other way. If the instrument requires a reserve and the preparer sends the deduction to Kai anyway, Kai's income is understated, and Kai owes the difference with interest. Two facts settle it each year: how accounting income was divided, and whether the instrument requires a reserve.",
+          "text": "A deduction is worth something only to a taxpayer who has income to use it against. Dividing depreciation by income puts it where the rent is taxed.\n\nSuppose the Koala Family Trust pays all of its rental income to Kai each year, and its preparer deducts the full $10,000 of depreciation on the trust's return without taking it off DNI. The trust has little income left after its distribution deduction, so most of the depreciation is wasted there. Kai's K-1 shows the rent and nothing else. Kai's taxable income is overstated by $10,000, which costs $2,400 a year at a 24% rate.\n\nIt can go on for years, because Kai would not know to ask. The deduction is missing from a K-1 rather than wrong on it. Over 10 years, that is $24,000.\n\nThe error can also run the other way. If the instrument requires a reserve and the preparer sends the deduction to Kai anyway, Kai's income is understated, and Kai owes the difference with interest. Two facts settle it each year: how accounting income was divided, and whether the instrument requires a reserve.",
           "followups": [
             "What if the instrument requires a reserve?",
             "Where is depreciation charged when the instrument is silent?",
@@ -1341,7 +1341,7 @@
       "versions": {
         "tcp-trusts.trust-depreciation.card-plain": 1,
         "tcp-trusts.trust-depreciation.card-example": 2,
-        "tcp-trusts.trust-depreciation.card-matters": 2,
+        "tcp-trusts.trust-depreciation.card-matters": 3,
         "tcp-trusts.trust-depreciation.card-detail": 1
       }
     },
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.trust-charitable-deduction.card-steps.v2",
+          "id": "tcp-trusts.trust-charitable-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that the gift qualifies.** The instrument authorizes it, and it is paid from the year's income, so it does. No percentage limit applies.\n2. **Find the part treated as paid from tax-exempt income.** No source was named, so the gift has the same mix as the income: 25% × $8,000 = $2,000. This part is not deductible.\n3. **Find the deductible part.** 75% × $8,000 = **$6,000**.\n4. **Check the total.** $2,000 + $6,000 = $8,000, the whole gift.\n5. **Carry it forward.** The $6,000 is subtracted before the distribution deduction is figured, so it lowers taxable income and DNI. The $2,000 also reduces the net tax-exempt interest that is left to distribute.\n\nThe usual mistake is to deduct all $8,000, on the ground that trusts have no percentage limit. That is true, but the rule about tax-exempt income is a separate one, and it takes away $2,000.",
+          "text": "1. **Check that the gift qualifies.** The instrument authorizes it, and it is paid from the year's income, so it does. No percentage limit applies.\n2. **Find the part treated as paid from tax-exempt income.** No source was named, so the gift has the same mix as the income: 25% × $8,000 = $2,000. This part is not deductible.\n3. **Find the deductible part.** 75% × $8,000 = **$6,000**.\n4. **Check the total.** $2,000 + $6,000 = $8,000, the whole gift.\n5. **Carry it forward.** The $6,000 is subtracted before the distribution deduction is figured, so it lowers taxable income and DNI. The $2,000 also reduces the net tax-exempt interest that is left to distribute.\n\nAn easy mistake is to deduct all $8,000, on the ground that trusts have no percentage limit. That is true, but the rule about tax-exempt income is a separate one, and it takes away $2,000.",
           "followups": [
             "What if none of the income were tax-exempt?",
             "What if the instrument did not mention charity?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "tcp-trusts.trust-charitable-deduction.card-plain": 1,
-        "tcp-trusts.trust-charitable-deduction.card-steps": 2,
+        "tcp-trusts.trust-charitable-deduction.card-steps": 3,
         "tcp-trusts.trust-charitable-deduction.card-matters": 3,
         "tcp-trusts.trust-charitable-deduction.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-trusts.terminating-trust-losses.card-example.v2",
+          "id": "tcp-trusts.terminating-trust-losses.card-example.v3",
           "preset": "card-example",
-          "text": "A trust ends in Year 5 and gives half of its property to Ava and half to Ben. It has a $20,000 long-term capital loss carryover, and its trustee fees were $6,000 more than its gross income in the final year.\n\nEach of them receives:\n\n1. **Loss carryover:** 50% × $20,000 = **$10,000**, long-term, usable in Year 5 and later years.\n2. **Excess deductions:** 50% × $6,000 = **$3,000**, usable only on the Year 5 return.\n\nAva has $12,000 of long-term gains and uses both amounts at once. Ben has almost no income in Year 5. Most of Ben's $3,000 is wasted, but the $10,000 loss waits for later years.\n\n**Change one fact.** The trust does not end until Year 6. Nothing passes to Ava or Ben in Year 5. The loss carryover stays in the trust, and the $6,000 of fees above its Year 5 income helps no one, because excess deductions pass out only in the final year.",
+          "text": "A trust ends in Year 5 and gives half of its property to Ava and half to Ben. It has a $20,000 long-term capital loss carryover, and its trustee fees were $6,000 more than its gross income in the final year.\n\nEach of them receives:\n\n1. **Loss carryover:** 50% × $20,000 = **$10,000**, long-term, usable in Year 5 and later years.\n2. **Excess deductions:** 50% × $6,000 = **$3,000**, usable only on the Year 5 return.\n\nAva has a salary and $12,000 of long-term gains and uses both amounts at once. Ben has almost no income in Year 5. Most of Ben's $3,000 is wasted, but the $10,000 loss waits for later years.\n\n**Change one fact.** The trust does not end until Year 6. Nothing passes to Ava or Ben in Year 5. The loss carryover stays in the trust, and the $6,000 of fees above its Year 5 income helps no one, because excess deductions pass out only in the final year.",
           "followups": [
             "How much of the loss can offset Ben's wages?",
             "What if Ava received three quarters of the property?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "tcp-trusts.terminating-trust-losses.card-plain": 1,
-        "tcp-trusts.terminating-trust-losses.card-example": 2,
+        "tcp-trusts.terminating-trust-losses.card-example": 3,
         "tcp-trusts.terminating-trust-losses.card-matters": 2,
         "tcp-trusts.terminating-trust-losses.card-detail": 1
       }

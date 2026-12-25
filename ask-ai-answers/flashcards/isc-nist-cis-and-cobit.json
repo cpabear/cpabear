@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-matters.v2",
+          "id": "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-matters.v3",
           "preset": "card-matters",
-          "text": "Much of a company's data sits with outside firms that it does not run. If supplier security belongs to nobody at the top, purchasing signs the cheapest contract, and the security team hears about it when it is too late to ask for anything.\n\nSuppose Panda Industries hires a marketing firm to run its customer mailings. The contract covers price, volume, and delivery dates. It says nothing about security, because the buyer did not know that anyone wanted it to.\n\nIn March the marketing firm is breached, and 250,000 of Panda's customers have their addresses and purchases exposed. The firm has no duty under the contract to say so. Panda learns of it in May from a journalist. For two months its customers received convincing scam messages, and Panda could not warn them.\n\nThe customers blame Panda, whose name they know. Panda's directors ask who approved the arrangement and find that nobody was asked.\n\nPlacing the topic in Govern makes leadership answer for those terms before anyone signs. A breach at a supplier may still happen, but the company would hear of it in two days and not in two months.",
+          "text": "Much of a company's data sits with outside firms that it does not run. If supplier security belongs to nobody at the top, purchasing signs the cheapest contract, and the security team hears about it when it is too late to ask for anything.\n\nSuppose Panda Industries hires a marketing firm to run its customer mailings. The contract covers price, volume, and delivery dates. It says nothing about security, because the buyer did not know that anyone wanted it to.\n\nIn March the marketing firm is breached, and 250,000 of Panda's customers have their addresses and purchases exposed. The firm has no duty under the contract to say so. Panda learns of it in May from a journalist. For two months its customers received convincing scam messages, and Panda could not warn them.\n\nThe customers blame Panda, whose name they know. Panda's directors ask who approved the arrangement and find that nobody was asked.\n\nPlacing the topic in Govern makes leadership answer for those terms before anyone signs. A breach at a supplier may still happen, but with a duty to report in the contract, the company would hear of it in days and not in two months.",
           "followups": [
             "What should a company check before hiring a supplier?",
             "What would a Tier 4 company know about its suppliers?",
@@ -141,7 +141,7 @@
       "versions": {
         "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-plain": 1,
         "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-example": 2,
-        "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-matters": 2,
+        "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-matters": 3,
         "isc-nist-cis-and-cobit.csf-supplier-requirements-function.card-detail": 1
       }
     },
@@ -486,9 +486,9 @@
       "hash": "253110723682",
       "answers": [
         {
-          "id": "isc-nist-cis-and-cobit.csf-profile-steps.card-detail.v1",
+          "id": "isc-nist-cis-and-cobit.csf-profile-steps.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each step produces something that the next one needs, which is why the order matters.\n\n1. **Scope.** Decide what the Profile covers and write down the facts and assumptions behind it. It may be the whole organization, one division, or one set of systems. Without a boundary, no one knows whose policies to collect.\n2. **Gather.** Collect policies, risk priorities, business impact analyses, the requirements that apply, and the practices and tools already in use.\n3. **Create.** For each chosen outcome, record current practices in the Current Profile and desired outcomes in the Target Profile.\n4. **Analyze the gaps.** Compare the two and turn the differences into a prioritized plan. A risk register or a plan of action and milestones can hold it.\n5. **Implement and update.** Do the work, and change the Profile as the work proceeds.\n\n**It is a cycle.** The updated Profile becomes the starting point for the next comparison, so an organization repeats the steps as needed.\n\n**An organization can have several Profiles.** Since each has its own scope, one may cover the online store and another the payroll system.\n\nAn exam question may test the order. Two mistakes are common: starting with information gathering, and choosing tools before the gap analysis. The plan comes from comparing Current with Target, so it cannot come before both exist. The last step is not only \"implement\". It also includes updating the Profile.",
+          "text": "Each step produces something that the next one needs, which is why the order matters.\n\n1. **Scope.** Decide what the Profile covers and write down the facts and assumptions behind it. It may be the whole organization, one division, or one set of systems. Without a boundary, no one knows whose policies to collect.\n2. **Gather.** Collect policies, risk priorities, business impact analyses, the requirements that apply, and the practices and tools already in use.\n3. **Create.** For each chosen outcome, record current practices in the Current Profile and desired outcomes in the Target Profile.\n4. **Analyze the gaps.** Compare the two and turn the differences into a prioritized plan. A risk register or a plan of action and milestones can hold it.\n5. **Implement and update.** Do the work, and change the Profile as the work proceeds.\n\n**It is a cycle.** The updated Profile becomes the starting point for the next comparison, so an organization repeats the steps as needed.\n\n**An organization can have several Profiles.** Since each has its own scope, one may cover the online store and another the payroll system.\n\nAn exam question may test the order. Watch for two mistakes: starting with information gathering, and choosing tools before the gap analysis. The plan comes from comparing Current with Target, so it cannot come before both exist. The last step is not only \"implement\". It also includes updating the Profile.",
           "followups": [
             "What is a business impact analysis used for here?",
             "What is the difference between a Current and a Target Profile?",
@@ -526,7 +526,7 @@
         "isc-nist-cis-and-cobit.csf-profile-steps.card-plain": 1,
         "isc-nist-cis-and-cobit.csf-profile-steps.card-example": 2,
         "isc-nist-cis-and-cobit.csf-profile-steps.card-matters": 2,
-        "isc-nist-cis-and-cobit.csf-profile-steps.card-detail": 1
+        "isc-nist-cis-and-cobit.csf-profile-steps.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "ecf20e1f154d",
       "answers": [
         {
-          "id": "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-detail.v1",
+          "id": "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-detail.v2",
           "preset": "card-detail",
-          "text": "NIST gave the Privacy Framework the same shape as the CSF on purpose, so that an organization can use the two together. The structure is familiar, and the subject is different: harm to people from the way their data is processed.\n\n- **Framework Core.** A list of privacy activities and outcomes, in Functions, then Categories, then Subcategories. Its five Functions are not the CSF's. They carry a \"-P\", as in Control-P and Communicate-P.\n- **Framework Profiles.** An organization's own selection from the Core. A current Profile shows the privacy activities it carries out now, and a target Profile shows those it wants. The gap points to the work to do.\n- **Framework Implementation Tiers.** Four levels with the same names as the CSF's: Partial, Risk Informed, Repeatable, and Adaptive. They describe how mature the organization's *privacy* risk management is. A company can be at a higher Tier for security than for privacy.\n\n**The names differ slightly,** and the exam may use that. The CSF has \"Organizational Profiles\" and \"Tiers\". The Privacy Framework has \"Framework Profiles\" and \"Framework Implementation Tiers\".\n\nThe framework is voluntary. Version 1.0, issued in January 2020, is the current final version. A draft of version 1.1 was released for comment in April 2025 and is not final.\n\nIf a question offers \"control baselines\" or \"Implementation Groups\" as a part, reject it. Those belong to NIST's control catalog and to the CIS Controls.",
+          "text": "NIST gave the Privacy Framework the same shape as the CSF on purpose, so that an organization can use the two together. The structure is familiar, and the subject is different: harm to people from the way their data is processed.\n\n- **Framework Core.** A list of privacy activities and outcomes, in Functions, then Categories, then Subcategories. Its five Functions are not the CSF's. They carry a \"-P\", as in Control-P and Communicate-P.\n- **Framework Profiles.** An organization's own selection from the Core. A current Profile shows the privacy activities it carries out now, and a target Profile shows those it wants. The gap points to the work to do.\n- **Framework Implementation Tiers.** Four levels with the same names as the CSF's: Partial, Risk Informed, Repeatable, and Adaptive. They describe how mature the organization's *privacy* risk management is. A company can be at a higher Tier for security than for privacy.\n\n**The names differ slightly,** and the exam may use that. The CSF has \"Organizational Profiles\" and \"Tiers\". The Privacy Framework has \"Framework Profiles\" and \"Framework Implementation Tiers\".\n\nThe framework is voluntary. Version 1.0 was issued in January 2020. Version 1.1 became final on December 8, 2026, and uses the CSF's names, Organizational Profiles and Tiers. The 2027 blueprint uses the version 1.0 names, so learn those.\n\nIf a question offers \"control baselines\" or \"Implementation Groups\" as a part, reject it. Those belong to NIST's control catalog and to the CIS Controls.",
           "followups": [
             "What are the five Functions in this Core?",
             "How does privacy risk differ from cybersecurity risk?",
@@ -670,7 +670,7 @@
         "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-plain": 1,
         "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-example": 2,
         "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-matters": 2,
-        "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-detail": 1
+        "isc-nist-cis-and-cobit.privacy-framework-three-parts.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "8a56b867a1a4",
       "answers": [
         {
-          "id": "isc-nist-cis-and-cobit.sp-800-53-applicability.card-detail.v1",
+          "id": "isc-nist-cis-and-cobit.sp-800-53-applicability.card-detail.v2",
           "preset": "card-detail",
-          "text": "Whether the catalog is mandatory depends on the information system, not on the size or type of the organization that runs it.\n\n**Required: U.S. federal information systems.** The duty comes from the Federal Information Security Modernization Act (FISMA) and related federal standards. NIST writes the catalog, and the law is what makes federal systems follow it.\n\n**Voluntary: everyone else.** State and local governments, private companies, and other organizations may use all of it, part of it, or none. A state agency is a government body, but its own systems are not federal, and this is a favorite trap.\n\n**What Revision 5 changed.** It states each control as an outcome, without naming who must carry it out, so that any organization can use the wording as it stands. It also built privacy controls into the catalog and moved the control baselines to a separate publication, SP 800-53B.\n\n**What a catalog is.** It lists controls and leaves the choosing to the organization. Even a federal system does not apply every control in it. The organization selects and tailors them to its systems and risks.\n\nCompare two neighbors. The CSF is voluntary and describes outcomes for a whole security program, without prescribing controls. The CIS Controls are a shorter, prioritized list, and companies choose to use them. When a question joins the word \"required\" to federal systems, the answer is SP 800-53.",
+          "text": "Whether the catalog is mandatory depends on the information system, not on the size or type of the organization that runs it.\n\n**Required: U.S. federal information systems.** The duty comes from the Federal Information Security Modernization Act (FISMA) and related federal standards. NIST writes the catalog, and the law is what makes federal systems follow it.\n\n**Voluntary: everyone else.** State and local governments, private companies, and other organizations may use all of it, part of it, or none. A state agency is a government body, but its own systems are not federal, and this is a trap to watch for.\n\n**What Revision 5 changed.** It states each control as an outcome, without naming who must carry it out, so that any organization can use the wording as it stands. It also built privacy controls into the catalog and moved the control baselines to a separate publication, SP 800-53B.\n\n**What a catalog is.** It lists controls and leaves the choosing to the organization. Even a federal system does not apply every control in it. The organization selects and tailors them to its systems and risks.\n\nCompare two neighbors. The CSF is voluntary and describes outcomes for a whole security program, without prescribing controls. The CIS Controls are a shorter, prioritized list, and companies choose to use them. When a question joins the word \"required\" to federal systems, the answer is SP 800-53.",
           "followups": [
             "How does an organization choose controls from the catalog?",
             "What are the baselines in SP 800-53B?",
@@ -1006,7 +1006,7 @@
         "isc-nist-cis-and-cobit.sp-800-53-applicability.card-plain": 1,
         "isc-nist-cis-and-cobit.sp-800-53-applicability.card-example": 2,
         "isc-nist-cis-and-cobit.sp-800-53-applicability.card-matters": 2,
-        "isc-nist-cis-and-cobit.sp-800-53-applicability.card-detail": 1
+        "isc-nist-cis-and-cobit.sp-800-53-applicability.card-detail": 2
       }
     },
     {
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-nist-cis-and-cobit.cis-controls-definition.card-example.v2",
+          "id": "isc-nist-cis-and-cobit.cis-controls-definition.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co. is a trucking firm with 60 employees and wants a plan for the first three months. It uses the list from the top.\n\n1. **Control 1, enterprise assets.** It lists every device and finds 84, although the accounting records show 70. The other 14 are looked into.\n2. **Control 5, account management.** It compares 92 accounts with 60 employees and disables the leftovers that no one can explain.\n3. **Control 11, data recovery.** It sets up automatic backups and tries a restore.\n\nEach number is a **Control**, and what Kodiak did inside it, such as disabling leftover accounts, is a **safeguard**. Kodiak has started on 3 of the 18 Controls. It can say exactly which steps are finished and which are not.\n\n**Change one fact.** Suppose Kodiak had started with Control 18, Penetration Testing, because it sounds impressive. Paid testers would have walked in through one of the 14 unknown devices or an old account, and the report would have told Kodiak to do Controls 1 and 5. A test is worth more after the basics are in place.",
+          "text": "Kodiak Co. is a trucking firm with 60 employees and wants a plan for the first three months. It starts with three basic Controls.\n\n1. **Control 1, enterprise assets.** It lists every device and finds 84, although the accounting records show 70. The other 14 are looked into.\n2. **Control 5, account management.** It compares 92 accounts with 60 employees and disables the leftovers that no one can explain.\n3. **Control 11, data recovery.** It sets up automatic backups and tries a restore.\n\nEach number is a **Control**, and what Kodiak did inside it, such as disabling leftover accounts, is a **safeguard**. Kodiak has started on 3 of the 18 Controls. It can say exactly which steps are finished and which are not.\n\n**Change one fact.** Suppose Kodiak had started with Control 18, Penetration Testing, because it sounds impressive. Paid testers would have walked in through one of the 14 unknown devices or an old account, and the report would have told Kodiak to do Controls 1 and 5. A test is worth more after the basics are in place.",
           "followups": [
             "Which Implementation Group fits a firm like Kodiak?",
             "What does Control 11 say about backups?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "isc-nist-cis-and-cobit.cis-controls-definition.card-plain": 1,
-        "isc-nist-cis-and-cobit.cis-controls-definition.card-example": 2,
+        "isc-nist-cis-and-cobit.cis-controls-definition.card-example": 3,
         "isc-nist-cis-and-cobit.cis-controls-definition.card-matters": 2,
         "isc-nist-cis-and-cobit.cis-controls-definition.card-detail": 1
       }
@@ -1374,9 +1374,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-nist-cis-and-cobit.cis-matching-controls.card-matters.v2",
+          "id": "isc-nist-cis-and-cobit.cis-matching-controls.card-matters.v3",
           "preset": "card-matters",
-          "text": "A problem that is filed under the wrong Control goes to the wrong people, and they fix something else.\n\nSuppose Grizzly Inc. finds in May that an intruder has used its file server since February. The server was running with its factory password. Management calls it \"a hacking problem\" and spends $90,000 on a new firewall. The firewall is a good one. Four more servers, set up by the same technician in the same way, still have the factory password.\n\nIn August the intruder signs in to the network with an employee's stolen password, which gets them past the firewall, and opens one of the four. Customers whose designs were on that server learn that their files were copied twice in six months.\n\nHad someone matched the February failure to Control 4, the next step would have been obvious: check the settings on every server. That costs a day.\n\nThe logs tell the same story. They had recorded the intruder's first visit, and nobody read them (Control 8). For three months Grizzly held the evidence and did not know it.\n\nFor an auditor, matching the finding to a Control turns \"security was weak\" into a statement that names a task, an owner, and a way to test the fix.",
+          "text": "A problem that is filed under the wrong Control goes to the wrong people, and they fix something else.\n\nSuppose Grizzly Inc. finds in May that an intruder has used its file server since February. The server was running with its factory password. Management calls it \"a hacking problem\" and spends $90,000 on a new firewall. The firewall is a good one. Four more servers, set up by the same technician in the same way, still have the factory password.\n\nIn August the intruder signs in to the network with an employee's stolen password, which gets them past the firewall, and opens one of the four. Customers whose designs were on it learn that Grizzly has been broken into twice in six months.\n\nHad someone matched the February failure to Control 4, the next step would have been obvious: check the settings on every server. That costs a day.\n\nThe logs tell the same story. They had recorded the intruder's first visit, and nobody read them (Control 8). For three months Grizzly held the evidence and did not know it.\n\nFor an auditor, matching the finding to a Control turns \"security was weak\" into a statement that names a task, an owner, and a way to test the fix.",
           "followups": [
             "How often should logs be reviewed?",
             "Which Control covers the firewall that Grizzly bought?",
@@ -1389,7 +1389,7 @@
       "versions": {
         "isc-nist-cis-and-cobit.cis-matching-controls.card-plain": 1,
         "isc-nist-cis-and-cobit.cis-matching-controls.card-example": 2,
-        "isc-nist-cis-and-cobit.cis-matching-controls.card-matters": 2,
+        "isc-nist-cis-and-cobit.cis-matching-controls.card-matters": 3,
         "isc-nist-cis-and-cobit.cis-matching-controls.card-detail": 1
       }
     },
@@ -1638,9 +1638,9 @@
       "hash": "bdd779eff135",
       "answers": [
         {
-          "id": "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-detail.v1",
+          "id": "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each Control deals with a weakness at a different point: before an attack, during one, and in a rehearsal.\n\n(a) **Unpatched flaws: Control 7.** Known flaws are found by scanning and are repaired, usually with a patch from the software's maker. The word **continuous** matters. New flaws are published all the time, so a scan done once a year leaves long gaps. \"Months\" in the scenario is the clue that no one is keeping up.\n\n(b) **No anti-malware: Control 10.** This one prevents or controls harmful software, both its installation and its running.\n\n(c) **No simulated attacks: Control 18.** Testers copy an attacker's methods. They look for weaknesses *and exploit them*, to see how far they can get and whether anybody notices.\n\n**The usual trap is (a) against (c).** Both find weaknesses. Vulnerability management covers the whole environment again and again and ends with a repair. A penetration test is an occasional exercise by people who chain weaknesses together. A scan can say, \"this door is unlocked.\" A test shows what is reachable once someone has gone through it.\n\n**A second trap is (a) against Control 4,** Secure Configuration. If the product has a defect, it is Control 7. If the owner left an unsafe setting, it is Control 4.\n\nThe order of the numbers helps as well. Penetration testing is the last of the 18 because it tells a company the most once the others are working.",
+          "text": "Each Control deals with a weakness at a different point: before an attack, during one, and in a rehearsal.\n\n(a) **Unpatched flaws: Control 7.** Known flaws are found by scanning and are repaired, usually with a patch from the software's maker. The word **continuous** matters. New flaws are published all the time, so a scan done once a year leaves long gaps. \"Months\" in the scenario is the clue that no one is keeping up.\n\n(b) **No anti-malware: Control 10.** This one prevents or controls harmful software, both its installation and its running.\n\n(c) **No simulated attacks: Control 18.** Testers copy an attacker's methods. They look for weaknesses *and exploit them*, to see how far they can get and whether anybody notices.\n\n**A trap to watch for is (a) against (c).** Both find weaknesses. Vulnerability management covers the whole environment again and again and ends with a repair. A penetration test is an occasional exercise by people who chain weaknesses together. A scan can say, \"this door is unlocked.\" A test shows what is reachable once someone has gone through it.\n\n**A second trap is (a) against Control 4,** Secure Configuration. If the product has a defect, it is Control 7. If the owner left an unsafe setting, it is Control 4.\n\nThe order of the numbers helps as well. Penetration testing is the last of the 18 because it tells a company the most once the others are working.",
           "followups": [
             "What does Control 16 have to do with software flaws?",
             "Which Controls should come before a penetration test?",
@@ -1678,7 +1678,7 @@
         "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-plain": 1,
         "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-example": 2,
         "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-matters": 2,
-        "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-detail": 1
+        "isc-nist-cis-and-cobit.cis-vulnerabilities-malware-testing.card-detail": 2
       }
     },
     {
@@ -2022,9 +2022,9 @@
       "hash": "579a7ac7d7e1",
       "answers": [
         {
-          "id": "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-detail.v1",
+          "id": "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-detail.v2",
           "preset": "card-detail",
-          "text": "Digital transformation is a focus area because it is a subject to be governed, not a trait of one company.\n\n**Focus area: a topic.** It is a governance topic, domain, or issue that a collection of objectives and their components can address. COBIT's examples include small and medium enterprises, cybersecurity, digital transformation, cloud computing, privacy, and DevOps. New topics keep arising, so their number is virtually unlimited. A company turns to a focus area for guidance.\n\n**Design factor: a fact about the enterprise.** There are 11, and the list is fixed. Enterprise strategy, risk profile, compliance requirements, and enterprise size are among them. Each has values that differ from one company to the next. They influence how a company designs its governance system.\n\n**A quick test.** Try the sentence \"Our ___ is ...\". \"Our risk profile is high\" makes sense, so risk profile is a design factor. \"Our digital transformation is ...\" describes a project or a theme, so it is a focus area.\n\n**Close calls:**\n\n- *Technology adoption strategy* is a design factor. It says whether the company is a first mover, a follower, or a slow adopter.\n- *Enterprise size* is a design factor, while *small and medium enterprises* is a focus area.\n- *Cloud* is a value of the sourcing model factor, while *cloud computing* is a focus area.\n- *DevOps* is a value of the IT implementation methods factor, and it is also a focus area.",
+          "text": "Digital transformation is a focus area because it is a subject to be governed, not a trait of one company.\n\n**Focus area: a topic.** It is a governance topic, domain, or issue that a collection of objectives and their components can address. COBIT's examples include small and medium enterprises, cybersecurity, digital transformation, cloud computing, privacy, and DevOps. New topics keep arising, so their number is virtually unlimited. A company turns to a focus area for guidance.\n\n**Design factor: a fact about the enterprise.** COBIT 2019 lists 11. Enterprise strategy, risk profile, compliance requirements, and enterprise size are among them. Each has values that differ from one company to the next. They influence how a company designs its governance system.\n\n**A quick test.** Try the sentence \"Our ___ is ...\". \"Our risk profile is high\" makes sense, so risk profile is a design factor. \"Our digital transformation is ...\" describes a project or a theme, so it is a focus area.\n\n**Close calls:**\n\n- *Technology adoption strategy* is a design factor. It says whether the company is a first mover, a follower, or a slow adopter.\n- *Enterprise size* is a design factor, while *small and medium enterprises* is a focus area.\n- *Cloud* is a value of the sourcing model factor, while *cloud computing* is a focus area.\n- *DevOps* is a value of the IT implementation methods factor, and it is also a focus area.",
           "followups": [
             "What are all 11 design factors?",
             "Which system principles depend on design factors?",
@@ -2062,7 +2062,7 @@
         "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-plain": 1,
         "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-example": 2,
         "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-matters": 2,
-        "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-detail": 1
+        "isc-nist-cis-and-cobit.cobit-design-factor-vs-focus-area.card-detail": 2
       }
     },
     {

@@ -37,9 +37,9 @@ Home office deduction: two tests
 ???
 
 1. It is used **regularly and exclusively** for the business.
-2. It is the owner's **principal place of business** or a place where the owner regularly meets clients.
+2. It is the owner's **principal place of business**, a regular place to meet clients, or a separate structure used for the business.
 
-A room used for the business's administrative and management work qualifies as the principal place if there is no other fixed location for that work.
+A room for administrative and management work is the principal place if there is no other fixed location for that work.
 
 ## simplified-home-office
 title: Simplified home office method

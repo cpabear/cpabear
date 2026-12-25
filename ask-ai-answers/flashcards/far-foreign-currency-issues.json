@@ -54,9 +54,9 @@
       "hash": "91f17bd63d54",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.three-dates.card-detail.v1",
+          "id": "far-foreign-currency-issues.three-dates.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each date answers a different question about the same foreign currency amount.\n\n1. **Transaction date: what was the deal worth?** The spot rate is the exchange rate on that day. It fixes the dollar amount of the sale, the inventory, or the equipment for good. The date is when GAAP records the transaction, not when an order is placed. For goods, that is when title and control pass to the buyer.\n2. **Balance sheet date: what is the open balance worth now?** Only monetary items (foreign currency cash, receivables, and payables) are adjusted, because only they will turn into a set number of pounds or yen. The change goes to net income even though no cash has moved. Waiting would leave the balance sheet at an outdated rate.\n3. **Settlement date: what did it bring or cost in the end?** Cash is recorded at that day's rate. The receivable or payable is removed at its carrying amount, and the difference is a gain or loss.\n\nEach measurement starts where the last one stopped. That is why a transaction open over year-end usually has two gains or losses, one in each year. Added together, they equal the full change from the transaction date to settlement.\n\nA trap to watch for is to ask for the second year only. Measure it from the rate at the last balance sheet date, not from the original rate. If the bill is settled before year-end, there is no second date, and the whole change falls in one year.",
+          "text": "Each date answers a different question about the same foreign currency amount.\n\n1. **Transaction date: what was the deal worth?** The spot rate is the exchange rate on that day. It fixes the dollar amount of the sale, the inventory, or the equipment for good. The date is when GAAP records the transaction, not when an order is placed. For goods, that is when title and control pass to the buyer.\n2. **Balance sheet date: what is the open balance worth now?** Only monetary items (foreign currency cash, receivables, and payables) are adjusted, because only they will turn into a set number of pounds or yen. The change goes to net income even though no cash has moved. Waiting would leave the balance sheet at an outdated rate.\n3. **Settlement date: what did it bring or cost in the end?** Cash is recorded at that day's rate. The receivable or payable is removed at its carrying amount, and the difference is a gain or loss.\n\nEach measurement starts where the last one stopped. That is why a transaction open over year-end usually has two gains or losses, one in each year. Added together, they equal the full change from the transaction date to settlement.\n\nA trap to watch for is a question about the second year only. Measure it from the rate at the last balance sheet date, not from the original rate. If the bill is settled before year-end, there is no second date, and the whole change falls in one year.",
           "followups": [
             "Does the inventory's cost change at any of these dates?",
             "What is recorded when the purchase contract is signed?",
@@ -94,7 +94,7 @@
         "far-foreign-currency-issues.three-dates.card-plain": 1,
         "far-foreign-currency-issues.three-dates.card-example": 2,
         "far-foreign-currency-issues.three-dates.card-matters": 3,
-        "far-foreign-currency-issues.three-dates.card-detail": 1
+        "far-foreign-currency-issues.three-dates.card-detail": 2
       }
     },
     {
@@ -102,9 +102,9 @@
       "hash": "0af9871bb945",
       "answers": [
         {
-          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-detail.v1",
+          "id": "far-foreign-currency-issues.monetary-vs-nonmonetary.card-detail.v2",
           "preset": "card-detail",
-          "text": "The dividing line is whether the item will turn into a fixed number of foreign currency units.\n\n**Monetary items.** A €50,000 receivable will bring in exactly €50,000. A €50,000 payable will take exactly €50,000. The number of euros is set, so the only thing left to change is what each euro is worth in dollars. When the rate moves, the dollar value moves with it, and the item is adjusted to the spot rate at each balance sheet date. The change goes to net income as a transaction gain or loss. Loans in a foreign currency, and interest accrued on them, work the same way.\n\n**Nonmonetary items.** A machine is not a claim to a set number of euros. The company gave up a certain number of dollars' worth of value to get it, measured on the day it was recorded, and that is its cost. A later change in the euro does not change the price that was paid. The cost is then depreciated, or in the case of inventory moved to cost of goods sold, in those original dollars.\n\nOne purchase on credit creates one of each. On the first day the asset and the payable are equal. After that they part ways: the payable follows the rate, and the asset does not.\n\nThe common trap is an answer that adds the exchange loss on the payable to the cost of the asset. The purchase and the debt are treated as separate matters, so the loss belongs in net income.",
+          "text": "The dividing line is whether the item will turn into a fixed number of foreign currency units.\n\n**Monetary items.** A €50,000 receivable will bring in exactly €50,000. A €50,000 payable will take exactly €50,000. The number of euros is set, so the only thing left to change is what each euro is worth in dollars. When the rate moves, the dollar value moves with it, and the item is adjusted to the spot rate at each balance sheet date. The change goes to net income as a transaction gain or loss. Loans in a foreign currency, and interest accrued on them, work the same way.\n\n**Nonmonetary items.** A machine is not a claim to a set number of euros. The company gave up a certain number of dollars' worth of value to get it, measured on the day it was recorded, and that is its cost. A later change in the euro does not change the price that was paid. The cost is then depreciated, or in the case of inventory moved to cost of goods sold, in those original dollars.\n\nOne purchase on credit creates one of each. On the first day the asset and the payable are equal. After that they part ways: the payable follows the rate, and the asset does not.\n\nA trap to watch for is an answer that adds the exchange loss on the payable to the cost of the asset. The purchase and the debt are treated as separate matters, so the loss belongs in net income.",
           "followups": [
             "On what date is an imported machine first recorded?",
             "Is a prior sale's revenue adjusted for later rate changes?",
@@ -142,7 +142,7 @@
         "far-foreign-currency-issues.monetary-vs-nonmonetary.card-plain": 1,
         "far-foreign-currency-issues.monetary-vs-nonmonetary.card-example": 2,
         "far-foreign-currency-issues.monetary-vs-nonmonetary.card-matters": 3,
-        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-detail": 1
+        "far-foreign-currency-issues.monetary-vs-nonmonetary.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-year-end.card-steps.v2",
+          "id": "far-foreign-currency-issues.receivable-year-end.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the amount on the books.** £50,000 × $1.20 = $60,000. This is the receivable, and the sales revenue, recorded on November 1.\n2. **Find the amount at year-end.** £50,000 × $1.26 = $63,000. This is what the balance sheet must show for an unpaid pound receivable.\n3. **Find the change.** $63,000 - $60,000 = **$3,000**. The shortcut gives the same result: £50,000 × ($1.26 - $1.20) = $3,000.\n4. **Decide the direction.** The company will collect more dollars than it had recorded, so it is a gain.\n5. **Record it.** Debit Accounts receivable to raise it to $63,000, and credit Foreign currency gain. Sales revenue is not touched.\n\nThe quoted rate here is dollars per pound, a direct quote, so every step multiplies.\n\nThe mistake that most often gives a wrong amount is to credit revenue with the increase, which reports sales of $63,000. The right figures are $60,000 of sales and $3,000 of gain. Net income is the same either way, so checking the bottom line will not reveal the error.",
+          "text": "1. **Find the amount on the books.** £50,000 × $1.20 = $60,000. This is the receivable, and the sales revenue, recorded on November 1.\n2. **Find the amount at year-end.** £50,000 × $1.26 = $63,000. This is what the balance sheet must show for an unpaid pound receivable.\n3. **Find the change.** $63,000 - $60,000 = **$3,000**. The shortcut gives the same result: £50,000 × ($1.26 - $1.20) = $3,000.\n4. **Decide the direction.** The company will collect more dollars than it had recorded, so it is a gain.\n5. **Record it.** Debit Accounts receivable to raise it to $63,000, and credit Foreign currency gain. Sales revenue is not touched.\n\nThe quoted rate here is dollars per pound, a direct quote, so every step multiplies.\n\nAn easy mistake is to credit revenue with the increase, which reports sales of $63,000. The right figures are $60,000 of sales and $3,000 of gain. Net income is the same either way, so checking the bottom line will not reveal the error.",
           "followups": [
             "What if half the balance had been collected in December?",
             "What entry records the original sale on November 1?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-foreign-currency-issues.receivable-year-end.card-plain": 1,
-        "far-foreign-currency-issues.receivable-year-end.card-steps": 2,
+        "far-foreign-currency-issues.receivable-year-end.card-steps": 3,
         "far-foreign-currency-issues.receivable-year-end.card-matters": 2,
         "far-foreign-currency-issues.receivable-year-end.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-foreign-currency-issues.receivable-settlement.card-steps.v2",
+          "id": "far-foreign-currency-issues.receivable-settlement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash received.** £50,000 × $1.24 = $62,000. Cash is always recorded at the rate on the day it arrives.\n2. **Find the carrying amount.** £50,000 × $1.26 = $63,000. This is the balance after last year-end's adjustment, and it is what must be removed.\n3. **Find the difference.** $63,000 - $62,000 = $1,000. The company collected less than the amount it was carrying, so this is a **$1,000 loss**.\n4. **Write the entry.** Debit Cash $62,000, debit Foreign currency loss $1,000, and credit Accounts receivable $63,000. The debits total $63,000, so the entry balances.\n\nThe mistake that most often gives a wrong amount is measuring from the rate on the date of sale. If the sale was made at $1.20, that gives £50,000 × ($1.24 - $1.20) = a $2,000 gain. That figure is the result over the whole life of the receivable. Last year already reported £50,000 × ($1.26 - $1.20) = $3,000 of gain, so this year's part is $2,000 - $3,000 = a $1,000 loss.",
+          "text": "1. **Find the cash received.** £50,000 × $1.24 = $62,000. Cash is always recorded at the rate on the day it arrives.\n2. **Find the carrying amount.** £50,000 × $1.26 = $63,000. This is the balance after last year-end's adjustment, and it is what must be removed.\n3. **Find the difference.** $63,000 - $62,000 = $1,000. The company collected less than the amount it was carrying, so this is a **$1,000 loss**.\n4. **Write the entry.** Debit Cash $62,000, debit Foreign currency loss $1,000, and credit Accounts receivable $63,000. The debits total $63,000, so the entry balances.\n\nAn easy mistake is measuring from the rate on the date of sale. If the sale was made at $1.20, that gives £50,000 × ($1.24 - $1.20) = a $2,000 gain. That figure is the result over the whole life of the receivable. Last year already reported £50,000 × ($1.26 - $1.20) = $3,000 of gain, so this year's part is $2,000 - $3,000 = a $1,000 loss.",
           "followups": [
             "What was last year's adjusting entry?",
             "What if the sale and the collection fell in one year?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-foreign-currency-issues.receivable-settlement.card-plain": 1,
-        "far-foreign-currency-issues.receivable-settlement.card-steps": 2,
+        "far-foreign-currency-issues.receivable-settlement.card-steps": 3,
         "far-foreign-currency-issues.receivable-settlement.card-matters": 3,
         "far-foreign-currency-issues.receivable-settlement.card-detail": 1
       }

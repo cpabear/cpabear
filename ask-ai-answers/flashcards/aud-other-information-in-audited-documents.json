@@ -54,9 +54,9 @@
       "hash": "14eaa8ec3308",
       "answers": [
         {
-          "id": "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-detail.v1",
+          "id": "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two questions sort any item. Is it in the annual report? And does another auditing standard already deal with it? Other information is what gets a yes to the first and a no to the second.\n\n- **CEO's letter:** in the annual report, with no other standard. It is **other information**.\n- **Operating statistics:** the same. They are **other information**, even though they are numbers.\n- **Required supplementary information (RSI):** often published with the statements, but a standard setter requires it, and AU-C 730 sets its own limited procedures. **Not** other information.\n- **Earnings release:** issued on its own, outside the annual report. **Not** other information, although the figures come from the same year.\n\nTwo more items appear in questions. **Supplementary information** that the auditor is engaged to report on, such as a detailed expense schedule, falls under AU-C 725. **Offering documents,** such as a prospectus, are covered by other standards.\n\nSo the term is a leftover category. Neither the subject nor the format of an item puts it in or out. A press release can be packed with accounting figures and still be outside, while a page of photographs with captions about new stores can be inside.\n\nThe trap most often used is RSI. It is unaudited and appears beside the statements, so it feels like other information. Its separate standard is what takes it out.",
+          "text": "Two questions sort any item. Is it in the annual report? And does another auditing standard already deal with it? Other information is what gets a yes to the first and a no to the second.\n\n- **CEO's letter:** in the annual report, with no other standard. It is **other information**.\n- **Operating statistics:** the same. They are **other information**, even though they are numbers.\n- **Required supplementary information (RSI):** often published with the statements, but a standard setter requires it, and AU-C 730 sets its own limited procedures. **Not** other information.\n- **Earnings release:** issued on its own, outside the annual report. **Not** other information, although the figures come from the same year.\n\nTwo more items appear in questions. **Supplementary information** that the auditor is engaged to report on, such as a detailed expense schedule, falls under AU-C 725. **Offering documents,** such as a prospectus, are covered by other standards.\n\nSo the term is a leftover category. Neither the subject nor the format of an item puts it in or out. A press release can be packed with accounting figures and still be outside, while a page of photographs with captions about new stores can be inside.\n\nThe trap to watch for is RSI. It is unaudited and appears beside the statements, so it feels like other information. Its separate standard is what takes it out.",
           "followups": [
             "What are the limited procedures for RSI?",
             "Is a company's MD&A treated like a government's?",
@@ -94,7 +94,7 @@
         "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-plain": 1,
         "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-example": 3,
         "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-matters": 2,
-        "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-detail": 1
+        "aud-other-information-in-audited-documents.inside-or-outside-the-term.card-detail": 2
       }
     },
     {
@@ -102,9 +102,9 @@
       "hash": "b8a21ff03beb",
       "answers": [
         {
-          "id": "aud-other-information-in-audited-documents.mdna-company-vs-government.card-detail.v1",
+          "id": "aud-other-information-in-audited-documents.mdna-company-vs-government.card-detail.v2",
           "preset": "card-detail",
-          "text": "Management's discussion and analysis (MD&A) explains in plain language what happened during the year. A company's and a city's can look alike. What differs is **who requires it**, and the auditor's work follows from that.\n\n- **Nonissuer company.** The accounting standards do not require an MD&A. It is something that management chose to put in the annual report, so it is **other information** under AU-C 720. The auditor reads it, considers whether it is inconsistent with the statements or with its knowledge from the audit, and names it in the report's Other Information section.\n- **State or local government.** GASB requires an MD&A along with the basic financial statements. That makes it **required supplementary information (RSI)** under AU-C 730. The auditor asks management how it was prepared and compares it with management's answers, the statements, and other knowledge from the audit. The report covers it as RSI.\n\nNeither one is audited, and neither receives an opinion. The difference is in the procedures and in the part of the report where it is mentioned.\n\nThe rest of a government's report does not all follow the MD&A. The letter of transmittal and the statistical section are other information, because GASB does not require them with the basic statements.\n\nThe common mistake is to decide by the title. When a question says MD&A, look first for the kind of entity.",
+          "text": "Management's discussion and analysis (MD&A) explains in plain language what happened during the year. A company's and a city's can look alike. What differs is **who requires it**, and the auditor's work follows from that.\n\n- **Nonissuer company.** The accounting standards do not require an MD&A. It is something that management chose to put in the annual report, so it is **other information** under AU-C 720. The auditor reads it, considers whether it is inconsistent with the statements or with its knowledge from the audit, and names it in the report's Other Information section.\n- **State or local government.** GASB requires an MD&A along with the basic financial statements. That makes it **required supplementary information (RSI)** under AU-C 730. The auditor asks management how it was prepared and compares it with management's answers, the statements, and other knowledge from the audit. The report covers it as RSI.\n\nNeither one is audited, and neither receives an opinion. The difference is in the procedures and in the part of the report where it is mentioned.\n\nThe rest of a government's report does not all follow the MD&A. The letter of transmittal and the statistical section are other information, because GASB does not require them with the basic statements.\n\nAn easy mistake is to decide by the title. When a question says MD&A, look first for the kind of entity.",
           "followups": [
             "What other items in a government's report are RSI?",
             "What happens if a government leaves out its MD&A?",
@@ -142,7 +142,7 @@
         "aud-other-information-in-audited-documents.mdna-company-vs-government.card-plain": 2,
         "aud-other-information-in-audited-documents.mdna-company-vs-government.card-example": 2,
         "aud-other-information-in-audited-documents.mdna-company-vs-government.card-matters": 2,
-        "aud-other-information-in-audited-documents.mdna-company-vs-government.card-detail": 1
+        "aud-other-information-in-audited-documents.mdna-company-vs-government.card-detail": 2
       }
     },
     {
@@ -198,9 +198,9 @@
       "hash": "89c7429bcbaf",
       "answers": [
         {
-          "id": "aud-other-information-in-audited-documents.read-and-consider.card-detail.v1",
+          "id": "aud-other-information-in-audited-documents.read-and-consider.card-detail.v2",
           "preset": "card-detail",
-          "text": "The auditor has two sources to hold the other information against: the numbers it audited, and what it learned while auditing them.\n\n1. **The financial statements.** The auditor picks amounts that are meant to be **the same as**, to **summarize**, or to **give more detail about** something in the statements, and compares them. Revenue quoted in the CEO's letter is one. A table that splits revenue by product is another. The choice is a matter of judgment. The auditor does not have to check every number, and looks mainly at those that matter most to users.\n2. **Its knowledge from the audit.** Many claims have no counterpart in the statements, such as the number of stores or how busy a plant was. The auditor may still know something about them from inventory counts, contracts, minutes, and conversations.\n\nBeyond these two, the auditor **stays alert**. If a claim about something else looks materially wrong on its face, the auditor does not ignore it.\n\nThe limits are as important as the duties. The auditor does not have to look for outside evidence to support a claim, does not become an expert in unfamiliar subjects, and does not search for what management left out.\n\nWrong choices usually go too far, such as \"obtain evidence to support each statement,\" or stop short, such as \"compare the amounts with the statements only.\"",
+          "text": "The auditor has two sources to hold the other information against: the numbers it audited, and what it learned while auditing them.\n\n1. **The financial statements.** The auditor picks amounts that are meant to be **the same as**, to **summarize**, or to **give more detail about** something in the statements, and compares them. Revenue quoted in the CEO's letter is one. A table that splits revenue by product is another. The choice is a matter of judgment. The auditor does not have to check every number, and looks mainly at those that matter most to users.\n2. **Its knowledge from the audit.** Many claims have no counterpart in the statements, such as the number of stores or how busy a plant was. The auditor may still know something about them from inventory counts, contracts, minutes, and conversations.\n\nBeyond these two, the auditor **stays alert**. If a claim about something else looks materially wrong on its face, the auditor does not ignore it.\n\nThe limits are as important as the duties. The auditor does not have to look for outside evidence to support a claim, does not become an expert in unfamiliar subjects, and does not search for what management left out.\n\nWrong choices may go too far, such as \"obtain evidence to support each statement,\" or stop short, such as \"compare the amounts with the statements only.\"",
           "followups": [
             "What happens after the auditor finds an inconsistency?",
             "What if a claim is outside the auditor's expertise?",
@@ -238,7 +238,7 @@
         "aud-other-information-in-audited-documents.read-and-consider.card-plain": 2,
         "aud-other-information-in-audited-documents.read-and-consider.card-example": 2,
         "aud-other-information-in-audited-documents.read-and-consider.card-matters": 2,
-        "aud-other-information-in-audited-documents.read-and-consider.card-detail": 1
+        "aud-other-information-in-audited-documents.read-and-consider.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "4728b0dc46a2",
       "answers": [
         {
-          "id": "aud-other-information-in-audited-documents.statements-are-wrong.card-detail.v1",
+          "id": "aud-other-information-in-audited-documents.statements-are-wrong.card-detail.v2",
           "preset": "card-detail",
-          "text": "When the MD&A and the statements disagree, the auditor first has to find out **which one is wrong**. It discusses the matter with management and does whatever other work is needed. The answer decides everything that follows.\n\nIf the **statements** are wrong, this is no longer a question about other information. The auditor has found a misstatement in the document on which it gives an opinion. It then follows the usual path:\n\n1. Ask management to correct the statements.\n2. If management refuses, evaluate the misstatement by size and by nature, along with the other uncorrected ones.\n3. If it is material, modify the opinion: **qualified** if the effect is contained, **adverse** if it is also pervasive.\n\nThe Other Information section is the wrong place to report it, because the MD&A is right.\n\nIf the **MD&A** had been wrong, the path would be different. The auditor would ask for a correction, go to those charged with governance, and, for a nonissuer, describe the uncorrected misstatement in the Other Information section. The opinion on the statements would not change.\n\nSo match the remedy to the document in error. Statements wrong: the opinion. Other information wrong: the section on it. Exam choices swap the two. People also assume that the unaudited page must be the mistaken one, and the question is often written to test that assumption.",
+          "text": "When the MD&A and the statements disagree, the auditor first has to find out **which one is wrong**. It discusses the matter with management and does whatever other work is needed. The answer decides everything that follows.\n\nIf the **statements** are wrong, this is no longer a question about other information. The auditor has found a misstatement in the document on which it gives an opinion. It then follows the usual path:\n\n1. Ask management to correct the statements.\n2. If management refuses, evaluate the misstatement by size and by nature, along with the other uncorrected ones.\n3. If it is material, modify the opinion: **qualified** if the effect is contained, **adverse** if it is also pervasive.\n\nThe Other Information section is the wrong place to report it, because the MD&A is right.\n\nIf the **MD&A** had been wrong, the path would be different. The auditor would ask for a correction, go to those charged with governance, and, for a nonissuer, describe the uncorrected misstatement in the Other Information section. The opinion on the statements would not change.\n\nSo match the remedy to the document in error. Statements wrong: the opinion. Other information wrong: the section on it. Exam choices swap the two. People also assume that the unaudited page must be the mistaken one, and a question may be written to test that assumption.",
           "followups": [
             "How does the auditor find out which document is wrong?",
             "When is the effect of a misstatement pervasive?",
@@ -286,7 +286,7 @@
         "aud-other-information-in-audited-documents.statements-are-wrong.card-plain": 1,
         "aud-other-information-in-audited-documents.statements-are-wrong.card-example": 2,
         "aud-other-information-in-audited-documents.statements-are-wrong.card-matters": 2,
-        "aud-other-information-in-audited-documents.statements-are-wrong.card-detail": 1
+        "aud-other-information-in-audited-documents.statements-are-wrong.card-detail": 2
       }
     },
     {

@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.goodwill-formula.card-steps.v2",
+          "id": "far-business-combinations.goodwill-formula.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the two ownership values.** The acquirer paid $500,000 for 80%, and the other 20% is worth $120,000: $620,000 for the whole company.\n2. **Take the identifiable net assets at fair value.** $540,000, all of them.\n3. **Subtract.** $620,000 - $540,000 = **$80,000**.\n4. **Check that like is compared with like.** Both figures describe 100% of the company.\n\nThe most common mistake is to use only the acquirer's share: 80% × $540,000 = $432,000, and $500,000 - $432,000 = $68,000. The missing $12,000 is the noncontrolling interest's part of goodwill: $120,000 - (20% × $540,000) = $12,000.\n\nAnother is to leave out the noncontrolling interest and keep 100% of the net assets. $500,000 - $540,000 is -$40,000, which looks like a bargain purchase. A bargain that appears when the acquirer bought less than 100% is a sign that the $120,000 has been forgotten.",
+          "text": "1. **Add the two ownership values.** The acquirer paid $500,000 for 80%, and the other 20% is worth $120,000: $620,000 for the whole company.\n2. **Take the identifiable net assets at fair value.** $540,000, all of them.\n3. **Subtract.** $620,000 - $540,000 = **$80,000**.\n4. **Check that like is compared with like.** Both figures describe 100% of the company.\n\nAn easy mistake is to use only the acquirer's share: 80% × $540,000 = $432,000, and $500,000 - $432,000 = $68,000. The missing $12,000 is the noncontrolling interest's part of goodwill: $120,000 - (20% × $540,000) = $12,000.\n\nAnother is to leave out the noncontrolling interest and keep 100% of the net assets. $500,000 - $540,000 is -$40,000, which looks like a bargain purchase. A bargain that appears when the acquirer bought less than 100% is a sign that the $120,000 has been forgotten.",
           "followups": [
             "What if the NCI's shares trade at a known price?",
             "What if net assets were worth $640,000?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-business-combinations.goodwill-formula.card-plain": 1,
-        "far-business-combinations.goodwill-formula.card-steps": 2,
+        "far-business-combinations.goodwill-formula.card-steps": 3,
         "far-business-combinations.goodwill-formula.card-matters": 3,
         "far-business-combinations.goodwill-formula.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.bargain-purchase.card-steps.v2",
+          "id": "far-business-combinations.bargain-purchase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the difference.** $340,000 - $300,000 = $40,000. Net assets are higher than the price, so there is no goodwill.\n2. **Reassess.** Go over the list of assets and liabilities and the way they were measured. Record nothing until this is done.\n3. **Suppose the amounts hold.** Debit the net identifiable assets for their full fair value, $340,000.\n4. **Credit cash** for what was paid, $300,000.\n5. **Credit the gain** for the rest: **$40,000**, in earnings on the acquisition date.\n\nThe most common mistake is to record the assets at $300,000, because that was the cost. That hides the bargain and leaves the assets $40,000 below fair value, so later depreciation will be too low.\n\nAnother is to go straight to the entry. If the question asks for the **first** step, the answer is the reassessment and not the gain. A choice that records goodwill of -$40,000 is also wrong, since goodwill is never negative.",
+          "text": "1. **Compute the difference.** $340,000 - $300,000 = $40,000. Net assets are higher than the price, so there is no goodwill.\n2. **Reassess.** Go over the list of assets and liabilities and the way they were measured. Record nothing until this is done.\n3. **Suppose the amounts hold.** Debit the net identifiable assets for their full fair value, $340,000.\n4. **Credit cash** for what was paid, $300,000.\n5. **Credit the gain** for the rest: **$40,000**, in earnings on the acquisition date.\n\nAn easy mistake is to record the assets at $300,000, because that was the cost. That hides the bargain and leaves the assets $40,000 below fair value, so later depreciation will be too low.\n\nAnother is to go straight to the entry. If the question asks for the **first** step, the answer is the reassessment and not the gain. A choice that records goodwill of -$40,000 is also wrong, since goodwill is never negative.",
           "followups": [
             "What if the review cut net assets to $320,000?",
             "What if 90% had been bought for $300,000?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-business-combinations.bargain-purchase.card-plain": 1,
-        "far-business-combinations.bargain-purchase.card-steps": 2,
+        "far-business-combinations.bargain-purchase.card-steps": 3,
         "far-business-combinations.bargain-purchase.card-matters": 2,
         "far-business-combinations.bargain-purchase.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.elimination-entry.card-steps.v2",
+          "id": "far-business-combinations.elimination-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total Polar's equity.** $50,000 + $90,000 + $160,000 = $300,000. This is its net assets at book value. Debit all three accounts.\n2. **Add the step-up.** The equipment is worth $60,000 more, so identifiable net assets are $360,000 at fair value. Debit $60,000.\n3. **Value the whole company.** $300,000 for 75% plus $100,000 for the NCI is $400,000. Credit both.\n4. **Compute goodwill.** $400,000 - $360,000 = **$40,000**. Debit it.\n5. **Check the entry.** Debits: $300,000 + $60,000 + $40,000 = $400,000. Credits: $300,000 + $100,000 = $400,000.\n\nThe most common mistake is to forget the step-up when computing goodwill: $400,000 - $300,000 = $100,000. That puts $60,000 of equipment into goodwill.\n\nAnother is to eliminate only 75% of Polar's equity, or $225,000. The entry no longer balances: debits are $325,000, and credits are $400,000.",
+          "text": "1. **Total Polar's equity.** $50,000 + $90,000 + $160,000 = $300,000. This is its net assets at book value. Debit all three accounts.\n2. **Add the step-up.** The equipment is worth $60,000 more, so identifiable net assets are $360,000 at fair value. Debit $60,000.\n3. **Value the whole company.** $300,000 for 75% plus $100,000 for the NCI is $400,000. Credit both.\n4. **Compute goodwill.** $400,000 - $360,000 = **$40,000**. Debit it.\n5. **Check the entry.** Debits: $300,000 + $60,000 + $40,000 = $400,000. Credits: $300,000 + $100,000 = $400,000.\n\nAn easy mistake is to forget the step-up when computing goodwill: $400,000 - $300,000 = $100,000. That puts $60,000 of equipment into goodwill.\n\nAnother is to eliminate only 75% of Polar's equity, or $225,000. The entry no longer balances: debits are $325,000, and credits are $400,000.",
           "followups": [
             "What if the NCI were worth $90,000?",
             "What if Polar also had land worth $20,000 over book?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-business-combinations.elimination-entry.card-plain": 1,
-        "far-business-combinations.elimination-entry.card-steps": 2,
+        "far-business-combinations.elimination-entry.card-steps": 3,
         "far-business-combinations.elimination-entry.card-matters": 2,
         "far-business-combinations.elimination-entry.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "979051cab5d9",
       "answers": [
         {
-          "id": "far-business-combinations.consolidated-total-assets.card-detail.v1",
+          "id": "far-business-combinations.consolidated-total-assets.card-detail.v2",
           "preset": "card-detail",
-          "text": "Consolidated assets are the things the group controls, each counted once. The parent's $900,000 has to lose one item and gain two.\n\n**Out: the investment, $240,000.** It is the parent's claim on the subsidiary. In the consolidated statements, the subsidiary's own assets take its place, so keeping both would count them twice.\n\n**In: the subsidiary's assets at fair value, $400,000.** Use total assets here and not net assets, because its liabilities go on the other side. The fair value includes identifiable intangibles that the subsidiary never recorded. Include 100%, even if the parent owns less.\n\n**In: goodwill, $50,000.** It arises in the deal and is on neither company's books.\n\n**Unchanged: the parent's other assets, $660,000.** The parent was not acquired, so nothing about its own land or equipment is measured again. The $360,000 book value of the subsidiary's assets is not used at all.\n\n**If the parent paid in cash,** that cash has already left its $900,000. Do not subtract it a second time. The usual question gives the parent's balance sheet **after** it recorded the purchase. Check for the words \"including the investment.\"\n\n**How to check the total.** Add the parent's liabilities, the subsidiary's liabilities at fair value, the parent's equity, and any NCI. The sum should be $1,110,000.\n\nThis works only on the acquisition date. Later, the step-ups shrink, and amounts that the two companies owe each other have to be removed.",
+          "text": "Consolidated assets are the things the group controls, each counted once. The parent's $900,000 has to lose one item and gain two.\n\n**Out: the investment, $240,000.** It is the parent's claim on the subsidiary. In the consolidated statements, the subsidiary's own assets take its place, so keeping both would count them twice.\n\n**In: the subsidiary's assets at fair value, $400,000.** Use total assets here and not net assets, because its liabilities go on the other side. The fair value includes identifiable intangibles that the subsidiary never recorded. Include 100%, even if the parent owns less.\n\n**In: goodwill, $50,000.** It arises in the deal and is on neither company's books.\n\n**Unchanged: the parent's other assets, $660,000.** The parent was not acquired, so nothing about its own land or equipment is measured again. The $360,000 book value of the subsidiary's assets is not used at all.\n\n**If the parent paid in cash,** that cash has already left its $900,000. Do not subtract it a second time. A question may give the parent's balance sheet **after** it recorded the purchase. Check for the words \"including the investment.\"\n\n**How to check the total.** Add the parent's liabilities, the subsidiary's liabilities at fair value, the parent's equity, and any NCI. The sum should be $1,110,000.\n\nThis works only on the acquisition date. Later, the step-ups shrink, and amounts that the two companies owe each other have to be removed.",
           "followups": [
             "How are consolidated liabilities computed?",
             "What if the parent owned only 80%?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.consolidated-total-assets.card-steps.v2",
+          "id": "far-business-combinations.consolidated-total-assets.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the parent's own assets.** Its total includes the investment, so take that out: $900,000 - $240,000 = $660,000.\n2. **Choose the right value for the subsidiary.** Fair value, $400,000, not the $360,000 on its books.\n3. **Add it.** $660,000 + $400,000 = $1,060,000.\n4. **Add goodwill.** $1,060,000 + $50,000 = **$1,110,000**.\n5. **Check the change.** The group's assets are $210,000 above the parent's $900,000: $450,000 came in, and $240,000 went out.\n\nThe most common mistake is to skip step 1. That gives $1,350,000, with the subsidiary counted once as an investment and once as assets.\n\nUsing book value gives $1,070,000, and forgetting goodwill gives $1,060,000. Adding the parent's and the subsidiary's book totals without any change gives $1,260,000, which contains all three mistakes at once.",
+          "text": "1. **Find the parent's own assets.** Its total includes the investment, so take that out: $900,000 - $240,000 = $660,000.\n2. **Choose the right value for the subsidiary.** Fair value, $400,000, not the $360,000 on its books.\n3. **Add it.** $660,000 + $400,000 = $1,060,000.\n4. **Add goodwill.** $1,060,000 + $50,000 = **$1,110,000**.\n5. **Check the change.** The group's assets are $210,000 above the parent's $900,000: $450,000 came in, and $240,000 went out.\n\nAn easy mistake is to skip step 1. That gives $1,350,000, with the subsidiary counted once as an investment and once as assets.\n\nUsing book value gives $1,070,000, and forgetting goodwill gives $1,060,000. Adding the parent's and the subsidiary's book totals without any change gives $1,260,000, which contains all three mistakes at once.",
           "followups": [
             "What if goodwill were not given in the question?",
             "What if the subsidiary's fair value were below book?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "far-business-combinations.consolidated-total-assets.card-plain": 1,
-        "far-business-combinations.consolidated-total-assets.card-steps": 2,
+        "far-business-combinations.consolidated-total-assets.card-steps": 3,
         "far-business-combinations.consolidated-total-assets.card-matters": 2,
-        "far-business-combinations.consolidated-total-assets.card-detail": 1
+        "far-business-combinations.consolidated-total-assets.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-business-combinations.step-up-expense-computation.card-steps.v2",
+          "id": "far-business-combinations.step-up-expense-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Inventory.** All of it was sold in Year 1: $20,000 to cost of goods sold, once.\n2. **Equipment.** $80,000 ÷ 8 years = $10,000 of depreciation every year.\n3. **Customer list.** $30,000 ÷ 5 years = $6,000 of amortization every year.\n4. **Year 1:** $20,000 + $10,000 + $6,000 = **$36,000**.\n5. **Year 2:** $10,000 + $6,000 = **$16,000**. Nothing is left of the inventory step-up.\n6. **Check the balances after Year 2.** Equipment: $80,000 - $20,000 = $60,000. Customer list: $30,000 - $12,000 = $18,000.\n\nThe most common mistake is to report $36,000 in Year 2 as well, which charges the inventory twice.\n\nAnother is to spread the inventory over several years, as if it were equipment. Leaving the customer list out, because the subsidiary's books do not show it, gives $30,000 and $10,000. That understates expense by $6,000 in each year.",
+          "text": "1. **Inventory.** All of it was sold in Year 1: $20,000 to cost of goods sold, once.\n2. **Equipment.** $80,000 ÷ 8 years = $10,000 of depreciation every year.\n3. **Customer list.** $30,000 ÷ 5 years = $6,000 of amortization every year.\n4. **Year 1:** $20,000 + $10,000 + $6,000 = **$36,000**.\n5. **Year 2:** $10,000 + $6,000 = **$16,000**. Nothing is left of the inventory step-up.\n6. **Check the balances after Year 2.** Equipment: $80,000 - $20,000 = $60,000. Customer list: $30,000 - $12,000 = $18,000.\n\nAn easy mistake is to report $36,000 in Year 2 as well, which charges the inventory twice.\n\nAnother is to spread the inventory over several years, as if it were equipment. Leaving the customer list out, because the subsidiary's books do not show it, gives $30,000 and $10,000. That understates expense by $6,000 in each year.",
           "followups": [
             "What if a quarter of the inventory were still unsold?",
             "What is the added expense in Year 7?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-business-combinations.step-up-expense-computation.card-plain": 1,
-        "far-business-combinations.step-up-expense-computation.card-steps": 2,
+        "far-business-combinations.step-up-expense-computation.card-steps": 3,
         "far-business-combinations.step-up-expense-computation.card-matters": 2,
         "far-business-combinations.step-up-expense-computation.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "09ae0543f129",
       "answers": [
         {
-          "id": "far-business-combinations.acquisition-costs.card-detail.v1",
+          "id": "far-business-combinations.acquisition-costs.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask what the money paid for. Help with the **deal** is an expense. The cost of raising **money** follows the debt or the shares that were issued.\n\n**Acquisition fees** include finder's fees, legal, accounting, and advisory fees, and due diligence. They are expensed as incurred, in the period when the service is received, even if the deal closes later or not at all.\n\n**Why they are not in goodwill.** The consideration is what the **sellers** receive for their business. Lawyers and advisers are paid for a service of their own, and it adds nothing to the business that was bought. So the fees change neither the consideration nor goodwill.\n\n**Debt issue costs** reduce the carrying amount of the debt, much like a discount. They reach income gradually, as part of interest expense over the life of the debt.\n\n**Stock issue costs** reduce APIC. Selling shares is a transaction with owners, so its cost is not an expense and never reaches income.\n\n**When this comes up in a question,** sort the costs before you do anything else:\n\n| Cost | Where it goes |\n|---|---|\n| Due diligence, legal, finder's fee | Expense now |\n| Issuing bonds | Lower carrying amount of the bonds |\n| Registering and issuing shares | Lower APIC |\n\nThe usual traps are a legal fee added to the purchase price and a stock issue cost added to expense. \"Legal fees\" can belong to either group, so read what the lawyers were hired to do.",
+          "text": "Ask what the money paid for. Help with the **deal** is an expense. The cost of raising **money** follows the debt or the shares that were issued.\n\n**Acquisition fees** include finder's fees, legal, accounting, and advisory fees, and due diligence. They are expensed as incurred, in the period when the service is received, even if the deal closes later or not at all.\n\n**Why they are not in goodwill.** The consideration is what the **sellers** receive for their business. Lawyers and advisers are paid for a service of their own, and it adds nothing to the business that was bought. So the fees change neither the consideration nor goodwill.\n\n**Debt issue costs** reduce the carrying amount of the debt, much like a discount. They reach income gradually, as part of interest expense over the life of the debt.\n\n**Stock issue costs** reduce APIC. Selling shares is a transaction with owners, so its cost is not an expense and never reaches income.\n\n**When this comes up in a question,** sort the costs before you do anything else:\n\n| Cost | Where it goes |\n|---|---|\n| Due diligence, legal, finder's fee | Expense now |\n| Issuing bonds | Lower carrying amount of the bonds |\n| Registering and issuing shares | Lower APIC |\n\nTwo traps are a legal fee added to the purchase price and a stock issue cost added to expense. \"Legal fees\" can belong to either group, so read what the lawyers were hired to do.",
           "followups": [
             "What if fees are paid before the acquisition date?",
             "Do acquisition fees affect a bargain purchase gain?",
@@ -382,7 +382,7 @@
         "far-business-combinations.acquisition-costs.card-plain": 1,
         "far-business-combinations.acquisition-costs.card-example": 2,
         "far-business-combinations.acquisition-costs.card-matters": 2,
-        "far-business-combinations.acquisition-costs.card-detail": 1
+        "far-business-combinations.acquisition-costs.card-detail": 2
       }
     }
   ]

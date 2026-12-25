@@ -54,9 +54,9 @@
       "hash": "0ef4a5168bbc",
       "answers": [
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-detail.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"Unlimited\" describes whom and what these three may represent. They may act for any client, on any federal tax matter, and before any office of the IRS, from the first letter through Appeals. It makes no difference who prepared the return in question.\n\nEach group proved its competence somewhere before the IRS accepted it:\n\n| Practitioner | Who vouches for them |\n|---|---|\n| CPA | A state board of accountancy |\n| Attorney | A state bar |\n| Enrolled agent | The IRS, through its Special Enrollment Examination or its own work experience |\n\nThe enrolled agent is the one candidates tend to underrate. It is a federal credential for tax work alone, and before the IRS its rights are as broad as a CPA's or an attorney's.\n\nEnrolled actuaries and enrolled retirement plan agents are practitioners too, but they are specialists. Their credential shows that they know retirement plans, so their right to represent clients stops there.\n\nTwo other groups should not be confused with the three. Annual Filing Season Program participants may represent only clients whose returns they prepared and signed, and only during an examination. A company's officers and full-time employees may represent that one company, because of their job rather than a credential.\n\nUnlimited rights are not freedom from the rules. A CPA, attorney, or enrolled agent must follow every duty in Circular 230, and a suspension or disbarment from practice takes the right away, whatever license hangs on the wall.",
+          "text": "\"Unlimited\" describes whom and what these three may represent. They may act for any client, on any federal tax matter, and before any office of the IRS, from the first letter through Appeals. It makes no difference who prepared the return in question.\n\nEach group proved its competence somewhere before the IRS accepted it:\n\n| Practitioner | Who vouches for them |\n|---|---|\n| CPA | A state board of accountancy |\n| Attorney | A state bar |\n| Enrolled agent | The IRS, through its Special Enrollment Examination or past work experience at the IRS |\n\nThe enrolled agent is the one candidates tend to underrate. It is a federal credential for tax work alone, and before the IRS its rights are as broad as a CPA's or an attorney's.\n\nEnrolled actuaries and enrolled retirement plan agents are practitioners too, but they are specialists. Their credential shows that they know retirement plans, so their right to represent clients stops there.\n\nTwo other groups should not be confused with the three. Annual Filing Season Program participants may represent only clients whose returns they prepared and signed, and only during an examination. A company's officers and full-time employees may represent that one company, because of their job rather than a credential.\n\nUnlimited rights are not freedom from the rules. A CPA, attorney, or enrolled agent must follow every duty in Circular 230, and a suspension or disbarment from practice takes the right away, whatever license hangs on the wall.",
           "followups": [
             "What are the limits on AFSP participants?",
             "May an enrolled agent advertise as \"certified\"?",
@@ -94,7 +94,7 @@
         "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-matters": 3,
-        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-detail": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.unlimited-representation.card-detail": 2
       }
     },
     {
@@ -1038,9 +1038,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-matters.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-matters.v3",
           "preset": "card-matters",
-          "text": "A reprimand alone could be a bargain. Someone who earned a large sum from a scheme might gladly accept a public scolding and keep the money. This penalty takes away the reason to do it.\n\nSuppose a firm runs a campaign that charges clients 25% of the refund on ordinary amended returns, with no examination in sight. It collects $50,000 in fees and spends $15,000 running it.\n\n- **With no monetary penalty,** the firm keeps $50,000 - $15,000 = $35,000, whatever OPR says about it publicly.\n- **With a penalty at the ceiling,** the firm loses the full $50,000 and is $15,000 worse off than if it had never started.\n\nMeasuring gross income is what turns a profit into a loss. A cap based on profit would leave the firm no worse off for trying.\n\nReaching the firm matters for the same reason. If only the individual could be made to pay, a firm could collect the fees, let one employee take the blame, and hire another. The clients would be no safer. With the firm's own money at risk, the partners have a reason to ask how each fee is being charged before the returns go out.",
+          "text": "A reprimand alone could be a bargain. Someone who earned a large sum from a scheme might gladly accept a public scolding and keep the money. This penalty takes away the reason to do it.\n\nSuppose a firm runs a campaign that charges clients 25% of the refund on their original returns, with no examination in sight. It collects $50,000 in fees and spends $15,000 running it.\n\n- **With no monetary penalty,** the firm keeps $50,000 - $15,000 = $35,000, whatever OPR says about it publicly.\n- **With a penalty at the ceiling,** the firm loses the full $50,000 and is $15,000 worse off than if it had never started.\n\nMeasuring gross income is what turns a profit into a loss. A cap based on profit would leave the firm no worse off for trying.\n\nReaching the firm matters for the same reason. If only the individual could be made to pay, a firm could collect the fees, let one employee take the blame, and hire another. The clients would be no safer. With the firm's own money at risk, the partners have a reason to ask how each fee is being charged before the returns go out.",
           "followups": [
             "Why are those amended return fees barred?",
             "When can a firm's tax leader be disciplined?",
@@ -1053,7 +1053,7 @@
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-example": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-matters": 2,
+        "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-matters": 3,
         "reg-ethics-and-responsibilities-in-tax-practice.circular-230-monetary-penalty.card-detail": 1
       }
     },
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-steps.v3",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Check who is asking.** The advisor does not sign the return, so the safe harbor is available.\n2. **Try the small-item test.** $30,000 is not less than $10,000, so this test fails. That does not end the question, because the tests are joined by \"or.\"\n3. **Try the dollar half of the second test.** $30,000 is less than $400,000. Passed.\n4. **Try the percentage half.** For an individual, the base is AGI: $30,000 ÷ $200,000 = 15%, which is less than 20%. Passed.\n5. **Conclude.** Both halves of the second test are met, so the portion is **not substantial**, and the advisor is not a preparer of this return.\n\nA quick way to see the line is to turn the percentage into dollars: 20% × $200,000 = $40,000. Any item under $40,000 on this return meets the percentage half.\n\nThe mistake that most often gives the wrong answer is stopping after step 2. An advisor who does that decides that anything of $10,000 or more is substantial. For this client, that draws the line at $10,000 when it really sits at $40,000.",
+          "text": "1. **Check who is asking.** The advisor does not sign the return, so the safe harbor is available.\n2. **Try the small-item test.** $30,000 is not less than $10,000, so this test fails. That does not end the question, because the tests are joined by \"or.\"\n3. **Try the dollar half of the second test.** $30,000 is less than $400,000. Passed.\n4. **Try the percentage half.** For an individual, the base is AGI: $30,000 ÷ $200,000 = 15%, which is less than 20%. Passed.\n5. **Conclude.** Both halves of the second test are met, so the portion is **not substantial**, and the advisor is not a preparer of this return.\n\nA quick way to see the line is to turn the percentage into dollars: 20% × $200,000 = $40,000. Any item under $40,000 on this return meets the percentage half.\n\nAn easy mistake is stopping after step 2. An advisor who does that decides that anything of $10,000 or more is substantial. For this client, that draws the line at $10,000 when it really sits at $40,000.",
           "followups": [
             "What if the client's AGI were $140,000?",
             "What if the item were $500,000 on a very large return?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-plain": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-steps": 3,
+        "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-steps": 4,
         "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.substantial-portion-safe-harbor.card-detail": 1
       }
@@ -1254,9 +1254,9 @@
       "hash": "6e3f16e2516a",
       "answers": [
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-detail.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rule trades openness for certainty. If the return says nothing about a doubtful position, the IRS may never notice it, so the position needs strong legal support. If the return points it out, the IRS can look for itself, and weaker but real support will do.\n\nAs rough guides, people attach percentages to the levels:\n\n| Level | Rough chance of being upheld | When it is enough |\n|---|---|---|\n| Reasonable basis | About 20% | The position is disclosed |\n| Substantial authority | About 40% | It is not disclosed |\n| More likely than not | Over 50% | It is a tax shelter or reportable transaction |\n\n**Disclosed** has a precise meaning: on Form 8275, on Form 8275-R when the position is contrary to a regulation, or on the return itself. Telling the client, or putting a memo in the file, is not disclosure to the IRS.\n\n**Tax shelters** lose the trade because the danger there is different. The transaction was built around the tax result, so a flag on the return does not make a weak position acceptable. The preparer must reasonably believe that it would win more often than lose.\n\nNotice that \"more likely than not\" is not the ordinary standard. An undisclosed position with a 45% chance is fine for a preparer if it is not a shelter item. A frequent wrong choice demands more than 50% for every position. Another says that disclosure protects any position, which fails for shelters and for anything below a reasonable basis.",
+          "text": "The rule trades openness for certainty. If the return says nothing about a doubtful position, the IRS may never notice it, so the position needs strong legal support. If the return points it out, the IRS can look for itself, and weaker but real support will do.\n\nAs rough guides, people attach percentages to the levels:\n\n| Level | Rough chance of being upheld | When it is enough |\n|---|---|---|\n| Reasonable basis | About 20% | The position is disclosed |\n| Substantial authority | About 40% | It is not disclosed |\n| More likely than not | Over 50% | It is a tax shelter or reportable transaction |\n\n**Disclosed** has a precise meaning: on Form 8275, on Form 8275-R when the position is contrary to a regulation, or on the return itself. Telling the client, or putting a memo in the file, is not disclosure to the IRS.\n\n**Tax shelters** lose the trade because the danger there is different. The transaction was built around the tax result, so a flag on the return does not make a weak position acceptable. The preparer must reasonably believe that it would win more often than lose.\n\nNotice that \"more likely than not\" is not the ordinary standard. An undisclosed position with a 45% chance is fine for a preparer if it is not a shelter item. A wrong choice to watch for demands more than 50% for every position. Another says that disclosure protects any position, which fails for shelters and for anything below a reasonable basis.",
           "followups": [
             "Which sources count toward substantial authority?",
             "What does the preparer pay for falling short?",
@@ -1294,7 +1294,7 @@
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-matters": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-detail": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-standards.card-detail": 2
       }
     },
     {
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that the penalty applies.** The return has an unreasonable position, and the preparer has shown no reasonable cause. If it did not cause an understatement, or the preparer had a good defense, the answer would be zero.\n2. **Find half of the income from the return.** 50% × $1,500 = $750. Use only the fee for this return, not the preparer's income for the year.\n3. **Compare it with the floor.** The rule takes the greater amount, and $1,000 is more than $750.\n4. **State the penalty.** It is **$1,000**.\n\nA check on step 3: the floor and the percentage meet at a fee of $2,000, since 50% × $2,000 = $1,000. This fee is below that, so the floor should win, and it does.\n\nThe mistake that comes up most is to apply the percentage and stop, which gives $750. That ignores the words \"greater of.\" Another is to add the two, $1,000 + $750 = $1,750. The rule gives a choice between two amounts, never a sum.",
+          "text": "1. **Confirm that the penalty applies.** The return has an unreasonable position, and the preparer has shown no reasonable cause. If it did not cause an understatement, or the preparer had a good defense, the answer would be zero.\n2. **Find half of the income from the return.** 50% × $1,500 = $750. Use only the fee for this return, not the preparer's income for the year.\n3. **Compare it with the floor.** The rule takes the greater amount, and $1,000 is more than $750.\n4. **State the penalty.** It is **$1,000**.\n\nA check on step 3: the floor and the percentage meet at a fee of $2,000, since 50% × $2,000 = $1,000. This fee is below that, so the floor should win, and it does.\n\nAn easy mistake is to apply the percentage and stop, which gives $750. That ignores the words \"greater of.\" Another is to add the two, $1,000 + $750 = $1,750. The rule gives a choice between two amounts, never a sum.",
           "followups": [
             "What would the penalty be on a $5,000 fee?",
             "What if the preparer had fabricated the deduction?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-plain": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps": 2,
+        "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-steps": 3,
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.unreasonable-position-penalty.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-steps.v2",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the percentage amount.** 75% × $8,000 = $6,000. The 75% rate applies because a fabricated deduction is willful.\n2. **Compare it with the floor.** $6,000 is more than $5,000, and the rule takes the greater, so the full penalty is $6,000.\n3. **Confirm that the credit applies.** The $4,000 was paid for the same position, so it reduces this penalty.\n4. **Subtract.** $6,000 - $4,000 = **$2,000** still to pay.\n\nAs a check, the first penalty was 50% × $8,000 = $4,000, and the two payments together come to $4,000 + $2,000 = $6,000, the larger penalty alone.\n\nThe most common mistake is to skip step 4 and add the whole $6,000, for a total of $10,000. Another is to subtract too early: $6,000 - $4,000 = $2,000, then compare $2,000 with the $5,000 floor and answer $5,000. The floor sets the full penalty. Choose the greater amount first, and take off the credit last.",
+          "text": "1. **Find the percentage amount.** 75% × $8,000 = $6,000. The 75% rate applies because a fabricated deduction is willful.\n2. **Compare it with the floor.** $6,000 is more than $5,000, and the rule takes the greater, so the full penalty is $6,000.\n3. **Confirm that the credit applies.** The $4,000 was paid for the same position, so it reduces this penalty.\n4. **Subtract.** $6,000 - $4,000 = **$2,000** still to pay.\n\nAs a check, the first penalty was 50% × $8,000 = $4,000, and the two payments together come to $4,000 + $2,000 = $6,000, the larger penalty alone.\n\nAn easy mistake is to skip step 4 and add the whole $6,000, for a total of $10,000. Another is to subtract too early: $6,000 - $4,000 = $2,000, then compare $2,000 with the $5,000 floor and answer $5,000. The floor sets the full penalty. Choose the greater amount first, and take off the credit last.",
           "followups": [
             "What if the preparer's fee had been $3,000?",
             "What if the two penalties were for different positions?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-plain": 1,
-        "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-steps": 2,
+        "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-steps": 3,
         "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-matters": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.willful-reckless-penalty.card-detail": 1
       }
@@ -1686,9 +1686,9 @@
       "hash": "2f3f63b5ab50",
       "answers": [
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-detail.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-detail.v2",
           "preset": "card-detail",
-          "text": "Most preparer penalties reach only people who prepare returns for pay. This one, §6701, reaches anyone who knowingly helps to create the false paper behind a return: a bookkeeper, an appraiser, a vendor, or a preparer.\n\n**Knowledge is the test.** The person must know that the document will be used in a way that understates someone's tax. An honest document that turns out to be wrong is not enough, and neither is mere carelessness.\n\n**The amount follows the taxpayer.** Ask whose tax the document concerns, not who wrote it:\n\n- A corporation's tax: $10,000, even if the helper is one person.\n- Anyone else's: $1,000, even if the helper is a large firm.\n\n**The count follows the taxpayer and the period.** The penalty is per document, but several documents for the same taxpayer and the same tax period bring only one penalty. Five false invoices for one corporation's Year 1 return cost $10,000, not $50,000. The same invoices for five corporations would cost five penalties.\n\nTwo contrasts help on the exam. The unreasonable position penalty needs a **tax return preparer** and turns on the preparer's income from the return. This one needs neither. And the felony of willfully aiding a false return is the **criminal** counterpart, with prison instead of a fixed amount.\n\nThe usual trap is to set the amount by the helper. An individual who falsifies a corporation's document owes the $10,000.",
+          "text": "Most preparer penalties reach only people who prepare returns for pay. This one, §6701, reaches anyone who knowingly helps to create the false paper behind a return: a bookkeeper, an appraiser, a vendor, or a preparer.\n\n**Knowledge is the test.** The person must know that the document will be used in a way that understates someone's tax. An honest document that turns out to be wrong is not enough, and neither is mere carelessness.\n\n**The amount follows the taxpayer.** Ask whose tax the document concerns, not who wrote it:\n\n- A corporation's tax: $10,000, even if the helper is one person.\n- Anyone else's: $1,000, even if the helper is a large firm.\n\n**The count follows the taxpayer and the period.** The penalty is per document, but several documents for the same taxpayer and the same tax period bring only one penalty. Five false invoices for one corporation's Year 1 return cost $10,000, not $50,000. The same invoices for five corporations would cost five penalties.\n\nTwo contrasts help on the exam. The unreasonable position penalty needs a **tax return preparer** and turns on the preparer's income from the return. This one needs neither. And the felony of willfully aiding a false return is the **criminal** counterpart, with prison instead of a fixed amount.\n\nA trap to watch for is to set the amount by the helper. An individual who falsifies a corporation's document owes the $10,000.",
           "followups": [
             "How long a prison term can the felony bring?",
             "What penalty would the corporation itself face?",
@@ -1726,7 +1726,7 @@
         "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-matters": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-detail": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-understatement.card-detail": 2
       }
     },
     {
@@ -1782,9 +1782,9 @@
       "hash": "320fc2dd1e37",
       "answers": [
         {
-          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-detail.v1",
+          "id": "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-detail.v2",
           "preset": "card-detail",
-          "text": "The crime, §7206(2), belongs to the person who puts the lie on the return. The taxpayer signs, but if the taxpayer believed the numbers, the guilt is not theirs. The law looks at what the helper did and knew.\n\nThe elements are worth learning one at a time:\n\n- **Anyone.** A preparer, a bookkeeper, or an adviser. Pay and credentials do not matter.\n- **Aids, assists in, or advises on.** Suggesting the false entry can be enough. The person need not fill in the form.\n- **A return or other document.** The document is false or fraudulent as to a **material matter**, one that counts for the tax. A misspelled street name does not.\n- **Willfully.** The person knew that the entry was false and meant to include it. An honest mistake is not this crime, even a costly one, though it may still bring a civil penalty.\n\nPlace it among its neighbors, because an exam question may test the differences:\n\n| Conduct | Class | Most time in prison |\n|---|---|---|\n| Willfully aiding a false return | Felony | 3 years |\n| Knowing or reckless disclosure of client information | Misdemeanor | 1 year |\n\nThere is also a civil penalty for knowingly aiding an understatement: $1,000, or $10,000 when the document concerns a corporation. The conduct is close to this crime, but the result is a payment and not a prison term.\n\nThe usual trap says that nobody committed a crime because the taxpayer acted in good faith. The taxpayer's innocence protects only the taxpayer.",
+          "text": "The crime, §7206(2), belongs to the person who puts the lie on the return. The taxpayer signs, but if the taxpayer believed the numbers, the guilt is not theirs. The law looks at what the helper did and knew.\n\nThe elements are worth learning one at a time:\n\n- **Anyone.** A preparer, a bookkeeper, or an adviser. Pay and credentials do not matter.\n- **Aids, assists in, or advises on.** Suggesting the false entry can be enough. The person need not fill in the form.\n- **A return or other document.** The document is false or fraudulent as to a **material matter**, one that counts for the tax. A misspelled street name does not.\n- **Willfully.** The person knew that the entry was false and meant to include it. An honest mistake is not this crime, even a costly one, though it may still bring a civil penalty.\n\nPlace it among its neighbors, because an exam question may test the differences:\n\n| Conduct | Class | Most time in prison |\n|---|---|---|\n| Willfully aiding a false return | Felony | 3 years |\n| Knowing or reckless disclosure of client information | Misdemeanor | 1 year |\n\nThere is also a civil penalty for knowingly aiding an understatement: $1,000, or $10,000 when the document concerns a corporation. The conduct is close to this crime, but the result is a payment and not a prison term.\n\nThe trap to watch for says that nobody committed a crime because the taxpayer acted in good faith. The taxpayer's innocence protects only the taxpayer.",
           "followups": [
             "When can a court order a preparer to stop working?",
             "What civil penalty applies to a willful understatement?",
@@ -1822,7 +1822,7 @@
         "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-plain": 1,
         "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-example": 2,
         "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-matters": 2,
-        "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-detail": 1
+        "reg-ethics-and-responsibilities-in-tax-practice.aiding-false-return-felony.card-detail": 2
       }
     }
   ]

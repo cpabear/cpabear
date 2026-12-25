@@ -342,9 +342,9 @@
       "hash": "3e3f4ed3cc6c",
       "answers": [
         {
-          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-detail.v1",
+          "id": "aud-business-processes-and-walkthroughs.estimate-controls.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each input can fail on its own, so each needs its own guard. The control has to match the kind of error.\n\n- **Method: approval and protection of the model.** Someone competent approves the technique before it is used. After that, the formulas are locked, so a careless keystroke or a quiet change cannot alter the result.\n- **Data: agreement to the ledger.** The total of the aging report is compared with the receivables control account before the report is used. A missing branch shows up as a difference.\n- **Assumptions: an informed challenge.** The reviewer needs two things. **Expertise** means knowing enough to see that a rate is unrealistic. **Authority** means being able to say so and be heard. A junior accountant who reviews the sales director's forecast may have neither.\n\nThe look-back is a different kind of control, because it tests the process as a whole. Compare last year's estimate with what followed. One difference may be due to events nobody could have foreseen. Differences in the same direction every year suggest bias.\n\nA wrong estimate is not in itself an error. If it was reasonable on the information available at the time, the difference is part of the uncertainty.\n\nA frequent exam trap is a single sign-off on the final figure, presented as control over all three. An approval by someone who never saw the data source protects only the assumptions, if that.",
+          "text": "Each input can fail on its own, so each needs its own guard. The control has to match the kind of error.\n\n- **Method: approval and protection of the model.** Someone competent approves the technique before it is used. After that, the formulas are locked, so a careless keystroke or a quiet change cannot alter the result.\n- **Data: agreement to the ledger.** The total of the aging report is compared with the receivables control account before the report is used. A missing branch shows up as a difference.\n- **Assumptions: an informed challenge.** The reviewer needs two things. **Expertise** means knowing enough to see that a rate is unrealistic. **Authority** means being able to say so and be heard. A junior accountant who reviews the sales director's forecast may have neither.\n\nThe look-back is a different kind of control, because it tests the process as a whole. Compare last year's estimate with what followed. One difference may be due to events nobody could have foreseen. Differences in the same direction every year suggest bias.\n\nA wrong estimate is not in itself an error. If it was reasonable on the information available at the time, the difference is part of the uncertainty.\n\nA trap to watch for is a single sign-off on the final figure, presented as control over all three. An approval by someone who never saw the data source protects only the assumptions, if that.",
           "followups": [
             "What are the three inputs to an accounting estimate?",
             "Why does agreeing data to the ledger not test the assumptions?",
@@ -382,7 +382,7 @@
         "aud-business-processes-and-walkthroughs.estimate-controls.card-plain": 1,
         "aud-business-processes-and-walkthroughs.estimate-controls.card-example": 2,
         "aud-business-processes-and-walkthroughs.estimate-controls.card-matters": 3,
-        "aud-business-processes-and-walkthroughs.estimate-controls.card-detail": 1
+        "aud-business-processes-and-walkthroughs.estimate-controls.card-detail": 2
       }
     },
     {
@@ -798,9 +798,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-business-processes-and-walkthroughs.placed-in-operation.card-matters.v2",
+          "id": "aud-business-processes-and-walkthroughs.placed-in-operation.card-matters.v3",
           "preset": "card-matters",
-          "text": "A phrase in an audit file is read by people who did not write it. \"Control placed in operation\" sounds like a seal of approval, and someone planning later work may treat it as permission to test less.\n\nSuppose the note concerns Sloth Bear Co.'s monthly review of overdue customers. It was seen once, in October. In fact the reviews stopped from February to May, while a job was vacant.\n\n- **The receivables team** reads the note and cuts its testing of the allowance.\n- **Overdue balances** went unexamined for four months, and $130,000 of them can no longer be collected.\n- **The allowance** is too low by that amount, net receivables and income are too high, and a lender counts on money that will not arrive.\n\nThe note was true. It said that the control existed and was in use. The harm came from hearing more than it said.\n\nReading the phrase for exactly what it means keeps the testing where it belongs. Either the auditor tests the control across the year and earns the right to do less, or the auditor leaves the substantive work as planned.\n\nThis is also why newer standards changed the word. \"Implemented\" gives the next reader less room to mistake existence for performance.",
+          "text": "A phrase in an audit file is read by people who did not write it. \"Control placed in operation\" sounds like a seal of approval, and someone planning later work may treat it as permission to test less.\n\nSuppose the note concerns Sloth Bear Co.'s monthly review of overdue customers. It was seen once, in October. In fact the reviews stopped from February to May, while a job was vacant.\n\n- **The receivables team** reads the note and cuts its testing of the allowance.\n- **Overdue balances** went unexamined for four months, and $130,000 of them can no longer be collected.\n- **The allowance** is too low by that amount, net receivables and income are too high, and a lender counts on money that will not arrive.\n\nThe note was true. It said that the control existed and was in use. The harm came from hearing more than it said.\n\nReading the phrase for exactly what it means keeps the testing where it belongs. Either the auditor tests the control across the year and earns the right to do less, or the auditor leaves the substantive work as planned.\n\nThe word in newer standards helps too. \"Implemented\" gives the next reader less room to mistake existence for performance.",
           "followups": [
             "What is the difference between design and implementation?",
             "What would a test of this review across the year involve?",
@@ -813,7 +813,7 @@
       "versions": {
         "aud-business-processes-and-walkthroughs.placed-in-operation.card-plain": 1,
         "aud-business-processes-and-walkthroughs.placed-in-operation.card-example": 2,
-        "aud-business-processes-and-walkthroughs.placed-in-operation.card-matters": 2,
+        "aud-business-processes-and-walkthroughs.placed-in-operation.card-matters": 3,
         "aud-business-processes-and-walkthroughs.placed-in-operation.card-detail": 1
       }
     },
@@ -870,9 +870,9 @@
       "hash": "b050964ad4a3",
       "answers": [
         {
-          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-detail.v1",
+          "id": "aud-business-processes-and-walkthroughs.probing-questions.card-detail.v2",
           "preset": "card-detail",
-          "text": "The transaction chosen for a walkthrough is typical, so it usually passes through without trouble. Controls earn their keep when something is wrong, and a smooth transaction never shows that. Probing questions bring the difficult cases into view.\n\nThey have two purposes:\n\n1. **Test the design.** \"What do you do if the documents do not match?\" \"What happens when the nightly interface fails?\" \"Who does this review when you are on vacation?\" \"Can anyone change this field after approval?\" An answer such as \"I use my judgment\" or \"nobody\" shows that a control is missing or poorly designed.\n2. **Find other types of transactions.** \"What other kinds of orders come through here?\" One domestic order cannot show how export orders, returns, or rush orders are handled. Each may follow its own path with its own risks.\n\nThe auditor asks these at each point where **important processing** occurs, and asks the people who do the work, not only their managers. The clerk knows what happens on a bad day.\n\nAn answer is still inquiry. If a clerk says that rejected invoices go to the supervisor, the auditor looks at one that did.\n\nCompare a weak question: \"Do you check that the documents match?\" It invites a yes and tells the auditor nothing. A probing question cannot be answered with one word.",
+          "text": "The transaction chosen for a walkthrough is typical, so it usually passes through without trouble. Controls earn their keep when something is wrong, and a smooth transaction never shows that. Probing questions bring the difficult cases into view.\n\nThey have two purposes:\n\n1. **Test the design.** \"What do you do if the documents do not match?\" \"What happens when the nightly interface fails?\" \"Who does this review when you are on vacation?\" \"Can anyone change this field after approval?\" An answer such as \"I use my judgment\" or \"nobody\" shows that a control is missing or poorly designed.\n2. **Find other types of transactions.** \"What other kinds of orders come through here?\" One domestic order cannot show how export orders, returns, or rush orders are handled. Each may follow its own path with its own risks.\n\nThe auditor asks these at each point where **important processing** occurs, and asks the people who do the work, not only their managers. The clerk knows what happens on a bad day.\n\nAn answer is still inquiry. If a clerk says that rejected invoices go to the supervisor, the auditor looks at one that did.\n\nCompare a weak question: \"Do you check that the documents match?\" It invites a yes and tells the auditor nothing. A probing question asks what happens when things go wrong.",
           "followups": [
             "What evidence corroborates the answers people give?",
             "How do the answers feed the list of what could go wrong?",
@@ -910,7 +910,7 @@
         "aud-business-processes-and-walkthroughs.probing-questions.card-plain": 1,
         "aud-business-processes-and-walkthroughs.probing-questions.card-example": 2,
         "aud-business-processes-and-walkthroughs.probing-questions.card-matters": 3,
-        "aud-business-processes-and-walkthroughs.probing-questions.card-detail": 1
+        "aud-business-processes-and-walkthroughs.probing-questions.card-detail": 2
       }
     },
     {

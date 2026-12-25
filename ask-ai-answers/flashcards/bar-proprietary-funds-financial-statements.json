@@ -6,9 +6,9 @@
       "hash": "65ab0ec6abfd",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-detail.v1",
+          "id": "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both kinds of fund charge for what they do, and both keep their books like a business, with depreciation and long-term debt in the fund. What separates them is who the customer is.\n\n**Enterprise fund.** It sells to the public: households that buy water, airlines that rent gates, golfers who pay for a round. Its bondholders and customers care about that one activity, so the fund statements give each major enterprise fund a column. A fund is major when an element, such as its revenues, is at least 10% of the enterprise total **and** at least 5% of the combined governmental and enterprise total. Government-wide, enterprise funds are business-type activities.\n\n**Internal service fund.** It sells to the government's own departments, or sometimes to other governments, to recover its cost. Examples are a motor pool, central printing, and self-insurance. It is never required. Management chooses it to gather the cost of a shared service and bill it to the users. All internal service funds share one column in the fund statements, whatever their size.\n\n**Government-wide, the internal service fund moves.** It usually serves departments such as police and parks, so its balances go into **governmental** activities. If it mainly serves enterprise funds, it goes into business-type activities.\n\nThat last point is the usual trap. \"Proprietary\" describes how the fund measures its results. It does not decide which government-wide column the fund lands in.",
+          "text": "Both kinds of fund charge for what they do, and both keep their books like a business, with depreciation and long-term debt in the fund. What separates them is who the customer is.\n\n**Enterprise fund.** It sells to the public: households that buy water, airlines that rent gates, golfers who pay for a round. Its bondholders and customers care about that one activity, so the fund statements give each major enterprise fund a column. A fund is major when an element, such as its revenues, is at least 10% of the enterprise total **and** at least 5% of the combined governmental and enterprise total. Government-wide, enterprise funds are business-type activities.\n\n**Internal service fund.** It sells to the government's own departments, or sometimes to other governments, to recover its cost. Examples are a motor pool, central printing, and self-insurance. It is never required. Management chooses it to gather the cost of a shared service and bill it to the users. All internal service funds share one column in the fund statements, whatever their size.\n\n**Government-wide, the internal service fund moves.** It usually serves departments such as police and parks, so its balances go into **governmental** activities. If it mainly serves enterprise funds, it goes into business-type activities.\n\nThat last point is a trap to watch for. \"Proprietary\" describes how the fund measures its results. It does not decide which government-wide column the fund lands in.",
           "followups": [
             "When is an enterprise fund mandatory?",
             "Which three statements do both kinds of fund present?",
@@ -46,7 +46,7 @@
         "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-plain": 1,
         "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-example": 2,
         "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-matters": 2,
-        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-detail": 1
+        "bar-proprietary-funds-financial-statements.enterprise-vs-internal-service.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps.v2",
+          "id": "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find total use to date,** because the liability covers all the space filled so far: 100,000 + 150,000 = 250,000 tons.\n2. **Turn it into a share of capacity:** 250,000 ÷ 1,000,000 = 25%.\n3. **Find what the liability should be now,** using this year's cost estimate: $8,400,000 × 25% = $2,100,000.\n4. **Take off what was already recognized,** since Year 1 expense is on the books: $2,100,000 - $800,000 = **$1,300,000**.\n\nThe usual mistake is to apply only Year 2's tons to the new estimate: $8,400,000 × 15% = $1,260,000. That is $40,000 too low. The estimate rose from $8,000,000 ($800,000 ÷ 10%) to $8,400,000, and the 10% of capacity used in Year 1 has to catch up with the increase: $400,000 × 10% = $40,000. Another mistake is to stop at $2,100,000, which is the liability at year-end and not the year's expense.",
+          "text": "1. **Find total use to date,** because the liability covers all the space filled so far: 100,000 + 150,000 = 250,000 tons.\n2. **Turn it into a share of capacity:** 250,000 ÷ 1,000,000 = 25%.\n3. **Find what the liability should be now,** using this year's cost estimate: $8,400,000 × 25% = $2,100,000.\n4. **Take off what was already recognized,** since Year 1 expense is on the books: $2,100,000 - $800,000 = **$1,300,000**.\n\nAn easy mistake is to apply only Year 2's tons to the new estimate: $8,400,000 × 15% = $1,260,000. That is $40,000 too low. The estimate rose from $8,000,000 ($800,000 ÷ 10%) to $8,400,000, and the 10% of capacity used in Year 1 has to catch up with the increase: $400,000 × 10% = $40,000. Another mistake is to stop at $2,100,000, which is the liability at year-end and not the year's expense.",
           "followups": [
             "What if Year 3 uses another 200,000 tons?",
             "What if total capacity were revised to 1,250,000 tons?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps": 2,
+        "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-steps": 3,
         "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-matters": 2,
         "bar-proprietary-funds-financial-statements.landfill-expense-computation.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps.v2",
+          "id": "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with operating income:** $1,500,000. It already includes fees and operating expenses such as depreciation.\n2. **Add the noncapital subsidy.** The transfer in supports operations, so it comes next: $1,500,000 + $200,000 = **$1,700,000**, operating income and noncapital subsidies.\n3. **Net the other nonoperating items.** Interest is a financing expense, and the capital grant is a capital contribution: $500,000 - $300,000 = $200,000.\n4. **Add them to the subtotal:** $1,700,000 + $200,000 = **$1,900,000**. There are no unusual or infrequent items, so this is the increase in net position.\n5. **Check in one line:** $1,500,000 + $200,000 - $300,000 + $500,000 = $1,900,000.\n\nThe usual mistake is to put the capital grant into the first subtotal with the transfer: $1,500,000 + $200,000 + $500,000 = $2,200,000. The bottom line still comes out right, so a check of the total does not catch it. The subtotal is overstated by $500,000, because a grant that must be spent on capital assets does not help pay running costs.",
+          "text": "1. **Start with operating income:** $1,500,000. It already includes fees and operating expenses such as depreciation.\n2. **Add the noncapital subsidy.** The transfer in supports operations, so it comes next: $1,500,000 + $200,000 = **$1,700,000**, operating income and noncapital subsidies.\n3. **Net the other nonoperating items.** Interest is a financing expense, and the capital grant is a capital contribution: $500,000 - $300,000 = $200,000.\n4. **Add them to the subtotal:** $1,700,000 + $200,000 = **$1,900,000**. There are no unusual or infrequent items, so this is the increase in net position.\n5. **Check in one line:** $1,500,000 + $200,000 - $300,000 + $500,000 = $1,900,000.\n\nAn easy mistake is to put the capital grant into the first subtotal with the transfer: $1,500,000 + $200,000 + $500,000 = $2,200,000. The bottom line still comes out right, so a check of the total does not catch it. The subtotal is overstated by $500,000, because a grant that must be spent on capital assets does not help pay running costs.",
           "followups": [
             "What if the $200,000 transfer had gone out instead?",
             "Where would $20,000 of investment income go?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps": 2,
+        "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-steps": 3,
         "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-matters": 2,
         "bar-proprietary-funds-financial-statements.required-subtotals-computation.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example.v2",
+          "id": "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example.v3",
           "preset": "card-example",
-          "text": "In Year 2, Panda City's airport fund:\n\n- receives $40,000 of interest on its Treasury bills: an **investing** inflow\n- pays $750,000 of interest on bonds that built a terminal: a **capital and related financing** outflow\n- pays $15,000 of interest on a short loan that covered payroll in a slow month: a **noncapital financing** outflow\n\nOperating activities contain none of these. A private airport under FASB rules would put all three in operating, and its operating cash flow would be lower by $750,000 + $15,000 - $40,000 = **$725,000**. To compare the two airports, an analyst would have to adjust for that.\n\n**Change one fact.** The $15,000 loan was taken to buy baggage carts, not to cover payroll. The carts are capital assets, so the interest moves to capital and related financing, which now has $765,000 of interest paid. Noncapital financing has none. The lender, the amount, and the date are the same. Only the use of the money changed.",
+          "text": "In Year 2, Panda City's airport fund:\n\n- receives $40,000 of interest on its Treasury bills: an **investing** inflow\n- pays $750,000 of interest on bonds that built a terminal: a **capital and related financing** outflow\n- pays $15,000 of interest on a short loan that covered payroll in a slow month: a **noncapital financing** outflow\n\nOperating activities contain none of these. A private airport under FASB rules would put all three in operating, and its operating cash flow would be lower by $750,000 + $15,000 - $40,000 = **$725,000**. To compare the two airports, an analyst would have to adjust for that.\n\n**Change one fact.** The short loan was taken to buy baggage carts, not to cover payroll. The carts are capital assets, so the interest moves to capital and related financing, which now has $765,000 of interest paid. Noncapital financing has none. The lender, the amount, and the date are the same. Only the use of the money changed.",
           "followups": [
             "Where would buying more Treasury bills go?",
             "How does the terminal interest appear on the operating statement?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example": 2,
+        "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-example": 3,
         "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-matters": 3,
         "bar-proprietary-funds-financial-statements.interest-in-cash-flows.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "39ff15a84a6e",
       "answers": [
         {
-          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-detail.v1",
+          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Capital and related financing gathers every cash flow tied to capital assets, whichever direction it goes. All four items qualify, each for its own reason.\n\n- **Buses, $900,000 out.** They are capital assets. A company would call this investing, but a government's investing category is only for investments.\n- **Bonds, $600,000 in.** They were issued to acquire capital assets, so the proceeds follow the assets.\n- **Capital grant, $250,000 in.** It must be spent on capital assets. A grant for fuel or wages would be noncapital financing.\n- **Bond interest, $80,000 out.** Interest follows the debt, and this debt is capital. So would any principal repaid.\n\n**What the net figure means.** Outflows were $130,000 more than inflows, so the project took cash from elsewhere, such as fares or savings. \"Used\" is the statement's word for a negative total. It is common in a year of building and is not a sign of trouble by itself.\n\n**What would be left out.** An operating subsidy from the city, a short loan for payroll, and depreciation, which is not a cash flow at all. Buses given by another government would also be left out of the body and disclosed as a noncash capital activity.\n\n**How an exam question may test it.** The question usually adds one item that belongs elsewhere, or move the interest. Decide item by item whether it concerns a capital asset, before you add anything.",
+          "text": "Capital and related financing gathers every cash flow tied to capital assets, whichever direction it goes. All four items qualify, each for its own reason.\n\n- **Buses, $900,000 out.** They are capital assets. A company would call this investing, but a government's investing category is only for investments.\n- **Bonds, $600,000 in.** They were issued to acquire capital assets, so the proceeds follow the assets.\n- **Capital grant, $250,000 in.** It must be spent on capital assets. A grant for fuel or wages would be noncapital financing.\n- **Bond interest, $80,000 out.** Interest follows the debt, and this debt is capital. So would any principal repaid.\n\n**What the net figure means.** Outflows were $130,000 more than inflows, so the project took cash from elsewhere, such as fares or savings. \"Used\" is the statement's word for a negative total. It is common in a year of building and is not a sign of trouble by itself.\n\n**What would be left out.** An operating subsidy from the city, a short loan for payroll, and depreciation, which is not a cash flow at all. Buses given by another government would also be left out of the body and disclosed as a noncash capital activity.\n\n**How an exam question may test it.** The question may add one item that belongs elsewhere, or move the interest. Decide item by item whether it concerns a capital asset, before you add anything.",
           "followups": [
             "Where would cash from selling an old bus go?",
             "Which of these items would a company classify differently?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps.v2",
+          "id": "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the inflows for capital purposes.** The bonds and the grant were both raised for capital assets: $600,000 + $250,000 = $850,000.\n2. **Add the outflows for capital purposes.** The buses are capital assets, and the interest is on the debt that financed them: $900,000 + $80,000 = $980,000.\n3. **Net them.** Outflows are larger: $980,000 - $850,000 = $130,000, so the fund reports **$130,000 used**.\n\nThe usual mistake is to send the $80,000 of interest to operating activities, as a business would. That gives $900,000 - $850,000 = $50,000 used here. It understates the cash cost of the bus program and makes daily operations look $80,000 worse.\n\nThe other common mistake is to treat the buses as an investing activity. Then this category would show $850,000 - $80,000 = $770,000 **provided**, as if the fund had raised money for buses and bought none.",
+          "text": "1. **Add the inflows for capital purposes.** The bonds and the grant were both raised for capital assets: $600,000 + $250,000 = $850,000.\n2. **Add the outflows for capital purposes.** The buses are capital assets, and the interest is on the debt that financed them: $900,000 + $80,000 = $980,000.\n3. **Net them.** Outflows are larger: $980,000 - $850,000 = $130,000, so the fund reports **$130,000 used**.\n\nAn easy mistake is to send the $80,000 of interest to operating activities, as a business would. That gives $900,000 - $850,000 = $50,000 used here. It understates the cash cost of the bus program and makes daily operations look $80,000 worse.\n\nAnother easy mistake is to treat the buses as an investing activity. Then this category would show $850,000 - $80,000 = $770,000 **provided**, as if the fund had raised money for buses and bought none.",
           "followups": [
             "What if the fund also repaid $100,000 of principal?",
             "What if $50,000 of the grant could be spent on fuel?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps": 2,
+        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-steps": 3,
         "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-matters": 2,
-        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-detail": 1
+        "bar-proprietary-funds-financial-statements.capital-financing-cash-computation.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps.v2",
+          "id": "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from operating income:** $600,000. GASB requires this starting point.\n2. **Add back depreciation,** an expense with no cash behind it: $600,000 + $250,000 = $850,000.\n3. **Subtract the rise in receivables,** which was counted as revenue but not collected: $850,000 - $70,000 = $780,000.\n4. **Add the rise in payables,** which was counted as expense but not paid: $780,000 + $30,000 = **$810,000**.\n5. **Leave the $90,000 of interest alone.** It is nonoperating, so operating income was never reduced by it.\n\nThe usual mistake is to adjust for the interest. Subtracting it gives $810,000 - $90,000 = $720,000, and adding it back gives $900,000. Someone who subtracts it treats it as an operating outflow, as a business would. Someone who adds it back assumes that it was already taken out, as it is in net income. Neither is true here.",
+          "text": "1. **Start from operating income:** $600,000. GASB requires this starting point.\n2. **Add back depreciation,** an expense with no cash behind it: $600,000 + $250,000 = $850,000.\n3. **Subtract the rise in receivables,** which was counted as revenue but not collected: $850,000 - $70,000 = $780,000.\n4. **Add the rise in payables,** which was counted as expense but not paid: $780,000 + $30,000 = **$810,000**.\n5. **Leave the $90,000 of interest alone.** It is nonoperating, so operating income was never reduced by it.\n\nAn easy mistake is to adjust for the interest. Subtracting it gives $810,000 - $90,000 = $720,000, and adding it back gives $900,000. Someone who subtracts it treats it as an operating outflow, as a business would. Someone who adds it back assumes that it was already taken out, as it is in net income. Neither is true here.",
           "followups": [
             "What if receivables had fallen by $70,000?",
             "What if the fund had a $20,000 gain on equipment?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-plain": 1,
-        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps": 2,
+        "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-steps": 3,
         "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-matters": 3,
         "bar-proprietary-funds-financial-statements.operating-cash-reconciliation.card-detail": 1
       }

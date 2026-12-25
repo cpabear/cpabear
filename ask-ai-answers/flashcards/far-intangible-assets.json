@@ -150,9 +150,9 @@
       "hash": "147d11cbf851",
       "answers": [
         {
-          "id": "far-intangible-assets.asset-acquisition-vs-business-combination.card-detail.v1",
+          "id": "far-intangible-assets.asset-acquisition-vs-business-combination.card-detail.v2",
           "preset": "card-detail",
-          "text": "Buying a group of assets and buying a business can look alike, but the accounting differs in three places.\n\n**1. How the assets are measured.** In an asset acquisition, total *cost* is what matters. It is spread over the assets in proportion to their relative fair values, so each may end up above or below its own fair value. In a business combination, each identifiable asset is recorded at its *fair value*.\n\n**2. Transaction costs.** In an asset acquisition, direct costs such as legal fees are part of the cost and are spread over the assets. In a business combination they are expensed.\n\n**3. The difference between price and value.** An asset acquisition has nowhere to put it except in the assets. So it never produces goodwill or a gain. In a business combination, a price above the fair value of the net identifiable assets is goodwill.\n\n**Why goodwill needs a business.** A going business has staff, customers, and ways of working that make the whole worth more than its parts. A patent and a machine in a truck do not.\n\n**The results differ over time.** In the first case, everything paid reaches income through depreciation and amortization. In the second, part of the price sits in goodwill, which a public company does not amortize.\n\n**How an exam question may set the trap.** It says \"not a business\" or \"a group of assets\" and then offer a choice with goodwill. It may also include legal fees to see whether you add them or expense them. Settle which kind of purchase it is before computing anything.",
+          "text": "Buying a group of assets and buying a business can look alike, but the accounting differs in three places.\n\n**1. How the assets are measured.** In an asset acquisition, total *cost* is what matters. It is spread over the assets in proportion to their relative fair values, so each may end up above or below its own fair value. In a business combination, each identifiable asset is recorded at its *fair value*.\n\n**2. Transaction costs.** In an asset acquisition, direct costs such as legal fees are part of the cost and are spread over the assets. In a business combination they are expensed.\n\n**3. The difference between price and value.** An asset acquisition has nowhere to put it except in the assets. So it never produces goodwill or a gain. In a business combination, a price above the fair value of the net identifiable assets is goodwill.\n\n**Why goodwill needs a business.** A going business has staff, customers, and ways of working that make the whole worth more than its parts. A patent and a machine in a truck do not.\n\n**The results differ over time.** In the first case, everything paid reaches income through depreciation and amortization. In the second, part of the price sits in goodwill, which a public company does not amortize.\n\n**How an exam question may set the trap.** It says \"not a business\" or \"a group of assets\" and then offers a choice with goodwill. It may also include legal fees to see whether you add them or expense them. Settle which kind of purchase it is before computing anything.",
           "followups": [
             "What if the price is below the assets' total fair value?",
             "How often is goodwill tested for impairment?",
@@ -190,7 +190,7 @@
         "far-intangible-assets.asset-acquisition-vs-business-combination.card-plain": 1,
         "far-intangible-assets.asset-acquisition-vs-business-combination.card-example": 2,
         "far-intangible-assets.asset-acquisition-vs-business-combination.card-matters": 2,
-        "far-intangible-assets.asset-acquisition-vs-business-combination.card-detail": 1
+        "far-intangible-assets.asset-acquisition-vs-business-combination.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.asset-acquisition-allocation.card-steps.v2",
+          "id": "far-intangible-assets.asset-acquisition-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total cost.** $290,000 + $10,000 = $300,000. Direct costs of the purchase, such as legal fees, are part of it.\n2. **Find the total fair value.** $300,000 + $100,000 = $400,000.\n3. **Find the patent's share.** $300,000 ÷ $400,000 = 75%.\n4. **Allocate the cost.** Patent: $300,000 × 75% = **$225,000**. Machine: $300,000 × 25% = $75,000.\n5. **Check.** $225,000 + $75,000 = $300,000, the amount spent.\n\n```journal\nDr. Patent[a] 225,000\nDr. Machinery[a] 75,000\nCr. Cash[a] 300,000\n```\n\nThe mistake that most often gives a wrong amount is expensing the legal fees, as in a business combination. That gives $290,000 × 75% = $217,500. Recording the patent at its fair value of $300,000 is the other. It would leave nothing for the machine, or force a gain that GAAP does not allow.",
+          "text": "1. **Find the total cost.** $290,000 + $10,000 = $300,000. Direct costs of the purchase, such as legal fees, are part of it.\n2. **Find the total fair value.** $300,000 + $100,000 = $400,000.\n3. **Find the patent's share.** $300,000 ÷ $400,000 = 75%.\n4. **Allocate the cost.** Patent: $300,000 × 75% = **$225,000**. Machine: $300,000 × 25% = $75,000.\n5. **Check.** $225,000 + $75,000 = $300,000, the amount spent.\n\n```journal\nDr. Patent[a] 225,000\nDr. Machinery[a] 75,000\nCr. Cash[a] 300,000\n```\n\nAn easy mistake is expensing the legal fees, as in a business combination. That gives $290,000 × 75% = $217,500. Recording the patent at its fair value of $300,000 is another. It would leave nothing for the machine, or force a gain that GAAP does not allow.",
           "followups": [
             "What if the price had been $450,000 plus the fees?",
             "What is annual amortization if the patent lasts 9 years?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-intangible-assets.asset-acquisition-allocation.card-plain": 1,
-        "far-intangible-assets.asset-acquisition-allocation.card-steps": 2,
+        "far-intangible-assets.asset-acquisition-allocation.card-steps": 3,
         "far-intangible-assets.asset-acquisition-allocation.card-matters": 2,
         "far-intangible-assets.asset-acquisition-allocation.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.amortization-period.card-steps.v2",
+          "id": "far-intangible-assets.amortization-period.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost.** $90,000 + $6,000 = $96,000. Registration secures the legal right, so the fee is part of the patent.\n2. **Choose the period.** Compare 15 years of legal life with 8 years of expected use. The shorter is 8.\n3. **Check for a residual value.** None is given, and intangibles are assumed to have none: $96,000 - $0 = $96,000.\n4. **Divide.** $96,000 ÷ 8 = **$12,000 a year**.\n\n```journal\nDr. Amortization expense[x] 12,000\nCr. Accumulated amortization (patent)[ca] 12,000\n```\n\nThe mistake that most often gives a wrong amount is using the legal life because it sounds official: $96,000 ÷ 15 = $6,400. The other is expensing the registration fee: $90,000 ÷ 8 = $11,250. Watch for choices that match both of these.",
+          "text": "1. **Find the cost.** $90,000 + $6,000 = $96,000. Registration secures the legal right, so the fee is part of the patent.\n2. **Choose the period.** Compare 15 years of legal life with 8 years of expected use. The shorter is 8.\n3. **Check for a residual value.** None is given, and intangibles are assumed to have none: $96,000 - $0 = $96,000.\n4. **Divide.** $96,000 ÷ 8 = **$12,000 a year**.\n\n```journal\nDr. Amortization expense[x] 12,000\nCr. Accumulated amortization (patent)[ca] 12,000\n```\n\nAn easy mistake is using the legal life because it sounds official: $96,000 ÷ 15 = $6,400. The other is expensing the registration fee: $90,000 ÷ 8 = $11,250. Watch for choices that match both of these.",
           "followups": [
             "What if the patent were bought on July 1?",
             "What is the carrying amount after three years?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-intangible-assets.amortization-period.card-plain": 1,
-        "far-intangible-assets.amortization-period.card-steps": 2,
+        "far-intangible-assets.amortization-period.card-steps": 3,
         "far-intangible-assets.amortization-period.card-matters": 2,
         "far-intangible-assets.amortization-period.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.revised-useful-life.card-steps.v2",
+          "id": "far-intangible-assets.revised-useful-life.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the original yearly amount.** $100,000 ÷ 10 = $10,000.\n2. **Find the amortization to date.** $10,000 × 4 = $40,000.\n3. **Find the carrying amount.** $100,000 - $40,000 = $60,000. This is all that is left to charge.\n4. **Divide by the revised remaining life.** $60,000 ÷ 3 = **$20,000 a year**, starting now.\n5. **Check.** $40,000 already charged plus 3 × $20,000 = $100,000, the full cost.\n\nThe mistake that most often gives a wrong amount is starting over with the original cost and a total life of 4 + 3 = 7 years: $100,000 ÷ 7 = $14,286. After three more years, $17,143 would still be on the books. Dividing by the 6 years left under the old estimate gives $10,000, which changes nothing.",
+          "text": "1. **Find the original yearly amount.** $100,000 ÷ 10 = $10,000.\n2. **Find the amortization to date.** $10,000 × 4 = $40,000.\n3. **Find the carrying amount.** $100,000 - $40,000 = $60,000. This is all that is left to charge.\n4. **Divide by the revised remaining life.** $60,000 ÷ 3 = **$20,000 a year**, starting now.\n5. **Check.** $40,000 already charged plus 3 × $20,000 = $100,000, the full cost.\n\nAn easy mistake is starting over with the original cost and a total life of 4 + 3 = 7 years: $100,000 ÷ 7 = $14,286. After three more years, $17,143 would still be on the books. Dividing by the 6 years left under the old estimate gives $10,000, which changes nothing.",
           "followups": [
             "What is the carrying amount at the end of Year 5?",
             "What if the remaining life were revised to 12 years?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-intangible-assets.revised-useful-life.card-plain": 1,
-        "far-intangible-assets.revised-useful-life.card-steps": 2,
+        "far-intangible-assets.revised-useful-life.card-steps": 3,
         "far-intangible-assets.revised-useful-life.card-matters": 2,
         "far-intangible-assets.revised-useful-life.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.amortization-partial-year.card-steps.v2",
+          "id": "far-intangible-assets.amortization-partial-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the life.** The shorter of 8 and 16 years is 8.\n2. **Find a full year's amortization.** $96,000 ÷ 8 = $12,000.\n3. **Count the months owned.** April through December is 9 months.\n4. **Prorate.** $12,000 × 9/12 = **$9,000**.\n5. **Record it.**\n\n```journal\nDr. Amortization expense[x] 9,000\nCr. Accumulated amortization (patent)[ca] 9,000\n```\n\n6. **Find the carrying amount.** $96,000 - $9,000 = $87,000 at December 31.\n\nThe mistake that most often gives a wrong amount is charging the full year, $12,000. Using the 16-year legal life gives $96,000 ÷ 16 × 9/12 = $4,500. Counting only 8 months, by leaving out April, gives $8,000. The patent was owned from the first day of April, so April counts.",
+          "text": "1. **Choose the life.** The shorter of 8 and 16 years is 8.\n2. **Find a full year's amortization.** $96,000 ÷ 8 = $12,000.\n3. **Count the months owned.** April through December is 9 months.\n4. **Prorate.** $12,000 × 9/12 = **$9,000**.\n5. **Record it.**\n\n```journal\nDr. Amortization expense[x] 9,000\nCr. Accumulated amortization (patent)[ca] 9,000\n```\n\n6. **Find the carrying amount.** $96,000 - $9,000 = $87,000 at December 31.\n\nAn easy mistake is charging the full year, $12,000. Using the 16-year legal life gives $96,000 ÷ 16 × 9/12 = $4,500. Counting only 8 months, by leaving out April, gives $8,000. The patent was owned from the first day of April, so April counts.",
           "followups": [
             "What if there were $4,800 of registration fees?",
             "What is amortization in the final calendar year?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-intangible-assets.amortization-partial-year.card-plain": 1,
-        "far-intangible-assets.amortization-partial-year.card-steps": 2,
+        "far-intangible-assets.amortization-partial-year.card-steps": 3,
         "far-intangible-assets.amortization-partial-year.card-matters": 2,
         "far-intangible-assets.amortization-partial-year.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.finite-lived-impairment.card-steps.v2",
+          "id": "far-intangible-assets.finite-lived-impairment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test recoverability.** Undiscounted cash flows of $70,000 are less than the carrying amount of $90,000, so the patent fails and a loss must be measured.\n2. **Measure the loss with fair value.** $90,000 - $55,000 = **$35,000**.\n3. **Record it.**\n\n```journal\nDr. Impairment loss[lo] 35,000\nCr. Accumulated amortization (patent)[ca] 35,000\n```\n\n4. **Reset the carrying amount.** The patent is now at $55,000. With 5 years left, for example, amortization would be $55,000 ÷ 5 = $11,000 a year.\n\nThe mistake that most often gives a wrong amount is measuring the loss with the cash flows from step 1: $90,000 - $70,000 = $20,000. The cash flows decide *whether* there is a loss. Fair value decides *how much*. Taking the difference between the cash flows and fair value, $15,000, mixes the two steps in another way.",
+          "text": "1. **Test recoverability.** Undiscounted cash flows of $70,000 are less than the carrying amount of $90,000, so the patent fails and a loss must be measured.\n2. **Measure the loss with fair value.** $90,000 - $55,000 = **$35,000**.\n3. **Record it.**\n\n```journal\nDr. Impairment loss[lo] 35,000\nCr. Accumulated amortization (patent)[ca] 35,000\n```\n\n4. **Reset the carrying amount.** The patent is now at $55,000. With 5 years left, for example, amortization would be $55,000 ÷ 5 = $11,000 a year.\n\nAn easy mistake is measuring the loss with the cash flows from step 1: $90,000 - $70,000 = $20,000. The cash flows decide *whether* there is a loss. Fair value decides *how much*. Taking the difference between the cash flows and fair value, $15,000, mixes the two steps in another way.",
           "followups": [
             "What if fair value recovers to $75,000 next year?",
             "What if fair value were $72,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-intangible-assets.finite-lived-impairment.card-plain": 1,
-        "far-intangible-assets.finite-lived-impairment.card-steps": 2,
+        "far-intangible-assets.finite-lived-impairment.card-steps": 3,
         "far-intangible-assets.finite-lived-impairment.card-matters": 2,
         "far-intangible-assets.finite-lived-impairment.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.purchased-software-cost.card-steps.v2",
+          "id": "far-intangible-assets.purchased-software-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the price.** $40,000, the cost of the software itself.\n2. **Add the costs of getting the software ready for use.** Configuring and testing: $15,000. Without them the program could not do the company's work.\n3. **Total the asset.** $40,000 + $15,000 = **$55,000**.\n4. **Expense what prepares people and records.** $4,000 of training + $6,000 of data conversion = $10,000, charged as incurred.\n5. **Check.** $55,000 + $10,000 = $65,000, everything spent.\n\n```journal\nDr. Software[a] 55,000\nDr. Training and data conversion expense[x] 10,000\nCr. Cash[a] 65,000\n```\n\nThe mistake that most often gives a wrong amount is capitalizing data conversion, because the system needs the old data to be useful: $61,000. Capitalizing everything gives $65,000. Leaving out the configuration gives $40,000, as if only the license fee counted.",
+          "text": "1. **Start with the price.** $40,000, the cost of the software itself.\n2. **Add the costs of getting the software ready for use.** Configuring and testing: $15,000. Without them the program could not do the company's work.\n3. **Total the asset.** $40,000 + $15,000 = **$55,000**.\n4. **Expense what prepares people and records.** $4,000 of training + $6,000 of data conversion = $10,000, charged as incurred.\n5. **Check.** $55,000 + $10,000 = $65,000, everything spent.\n\n```journal\nDr. Software[a] 55,000\nDr. Training and data conversion expense[x] 10,000\nCr. Cash[a] 65,000\n```\n\nAn easy mistake is capitalizing data conversion, because the system needs the old data to be useful: $61,000. Capitalizing everything gives $65,000. Leaving out the configuration gives $40,000, as if only the license fee counted.",
           "followups": [
             "What is annual amortization over five years?",
             "What if $2,000 of installation were added?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-intangible-assets.purchased-software-cost.card-plain": 1,
-        "far-intangible-assets.purchased-software-cost.card-steps": 2,
+        "far-intangible-assets.purchased-software-cost.card-steps": 3,
         "far-intangible-assets.purchased-software-cost.card-matters": 2,
         "far-intangible-assets.purchased-software-cost.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.bundled-software-allocation.card-steps.v2",
+          "id": "far-intangible-assets.bundled-software-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the separate prices.** $75,000 + $15,000 + $10,000 = $100,000.\n2. **Find the rate.** $80,000 ÷ $100,000 = 80%.\n3. **Apply it to each element.**\n   - License: $75,000 × 80% = **$60,000**, capitalized\n   - Maintenance: $15,000 × 80% = **$12,000**, a prepaid expense\n   - Training: $10,000 × 80% = **$8,000**, expensed when it takes place\n4. **Check.** $60,000 + $12,000 + $8,000 = $80,000, the price paid.\n\nThe mistake that most often gives a wrong amount is capitalizing the whole $80,000 as software because it came on one invoice. Recording the license at its separate price of $75,000 is the next most common. It gives the license none of the discount and leaves only $5,000 for a year of support and the training.",
+          "text": "1. **Add the separate prices.** $75,000 + $15,000 + $10,000 = $100,000.\n2. **Find the rate.** $80,000 ÷ $100,000 = 80%.\n3. **Apply it to each element.**\n   - License: $75,000 × 80% = **$60,000**, capitalized\n   - Maintenance: $15,000 × 80% = **$12,000**, a prepaid expense\n   - Training: $10,000 × 80% = **$8,000**, expensed when it takes place\n4. **Check.** $60,000 + $12,000 + $8,000 = $80,000, the price paid.\n\nAn easy mistake is capitalizing the whole $80,000 as software because it came on one invoice. Recording the license at its separate price of $75,000 is another. It gives the license none of the discount and leaves only $5,000 for a year of support and the training.",
           "followups": [
             "How much maintenance is expensed after six months?",
             "What if the bundle had cost $90,000?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-intangible-assets.bundled-software-allocation.card-plain": 1,
-        "far-intangible-assets.bundled-software-allocation.card-steps": 2,
+        "far-intangible-assets.bundled-software-allocation.card-steps": 3,
         "far-intangible-assets.bundled-software-allocation.card-matters": 2,
         "far-intangible-assets.bundled-software-allocation.card-detail": 1
       }
@@ -870,9 +870,9 @@
       "hash": "8163c8278a2f",
       "answers": [
         {
-          "id": "far-intangible-assets.cloud-implementation-stages.card-detail.v1",
+          "id": "far-intangible-assets.cloud-implementation-stages.card-detail.v2",
           "preset": "card-detail",
-          "text": "Even when hosted software is only a service, the work of setting it up can help the company for years. The rule sorts that work by stage and carries forward only the part that builds something.\n\n**Preliminary project stage: expense.** Comparing alternatives, watching demonstrations, and choosing a vendor. At this point the company might still walk away, so nothing has been created.\n\n**Application development stage: capitalize.** Configuring the software, connecting it to other systems, and testing it. This work makes the hosted service usable and benefits the whole contract.\n\n**Post-implementation stage: expense.** Training people and maintaining the system. These costs keep things running but add nothing lasting to the setup.\n\n**The kind of cost counts, not the date.** Training is expensed even if it takes place while the system is still being tested. The calendar is a guide to the stage, but the nature of the activity decides.\n\n**Where the capitalized costs go.** With prepaid hosting fees, not with intangible assets. They are amortized over the hosting term.\n\n**Which contracts this covers.** Hosting arrangements that are *service contracts*. If the arrangement includes a software license, the rules for purchased software apply. The two lead to similar sorting: configuration and testing in, training out.\n\n**A coming change.** ASU 2025-06 removes the stages from this guidance, and it can be tested from January 1, 2028. Until then, an exam question may use the stage model.\n\nThe usual trap is a total \"project cost\" that mixes all three stages.",
+          "text": "Even when hosted software is only a service, the work of setting it up can help the company for years. The rule sorts that work by stage and carries forward only the part that builds something.\n\n**Preliminary project stage: expense.** Comparing alternatives, watching demonstrations, and choosing a vendor. At this point the company might still walk away, so nothing has been created.\n\n**Application development stage: capitalize.** Configuring the software, connecting it to other systems, and testing it. This work makes the hosted service usable and benefits the whole contract.\n\n**Post-implementation stage: expense.** Training people and maintaining the system. These costs keep things running but add nothing lasting to the setup.\n\n**The kind of cost counts, not the date.** Training is expensed even if it takes place while the system is still being tested. The calendar is a guide to the stage, but the nature of the activity decides.\n\n**Where the capitalized costs go.** With prepaid hosting fees, not with intangible assets. They are amortized over the hosting term.\n\n**Which contracts this covers.** Hosting arrangements that are *service contracts*. If the arrangement includes a software license, the rules for purchased software apply. The two lead to similar sorting: configuration and testing in, training out.\n\n**A coming change.** ASU 2025-06 removes the stages from this guidance, and it can be tested from January 1, 2028. Until then, the stage model is the tested rule.\n\nA trap to watch for is a total \"project cost\" that mixes all three stages.",
           "followups": [
             "What will replace the stages under ASU 2025-06?",
             "How long are the capitalized costs amortized?",
@@ -910,7 +910,7 @@
         "far-intangible-assets.cloud-implementation-stages.card-plain": 1,
         "far-intangible-assets.cloud-implementation-stages.card-example": 2,
         "far-intangible-assets.cloud-implementation-stages.card-matters": 3,
-        "far-intangible-assets.cloud-implementation-stages.card-detail": 1
+        "far-intangible-assets.cloud-implementation-stages.card-detail": 2
       }
     },
     {
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.hosting-implementation-computation.card-steps.v2",
+          "id": "far-intangible-assets.hosting-implementation-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the costs by stage.** Evaluation ($5,000) is preliminary, configuration and testing ($48,000) is development, and training ($7,000) is post-implementation.\n2. **Capitalize the development stage only.** **$48,000**. Only this work makes the hosted software usable.\n3. **Find the period.** The hosting term is 4 years, with no renewal mentioned.\n4. **Amortize straight-line.** $48,000 ÷ 4 = **$12,000 a year**, in the hosting expense line.\n5. **Expense the rest as incurred.** $5,000 + $7,000 = $12,000.\n\n```journal\nDr. Hosting service expense[x] 12,000\nCr. Prepaid hosting implementation costs[a] 12,000\n```\n\nThe mistake that most often gives a wrong amount is capitalizing the whole project: $60,000 ÷ 4 = $15,000 a year. Capitalizing training along with the setup gives $55,000 ÷ 4 = $13,750. Both treat a useful cost as if it had built something.",
+          "text": "1. **Sort the costs by stage.** Evaluation ($5,000) is preliminary, configuration and testing ($48,000) is development, and training ($7,000) is post-implementation.\n2. **Capitalize the development stage only.** **$48,000**. Only this work makes the hosted software usable.\n3. **Find the period.** The hosting term is 4 years, with no renewal mentioned.\n4. **Amortize straight-line.** $48,000 ÷ 4 = **$12,000 a year**, in the hosting expense line.\n5. **Expense the rest as incurred.** $5,000 + $7,000 = $12,000.\n\n```journal\nDr. Hosting service expense[x] 12,000\nCr. Prepaid hosting implementation costs[a] 12,000\n```\n\nAn easy mistake is capitalizing the whole project: $60,000 ÷ 4 = $15,000 a year. Capitalizing training along with the setup gives $55,000 ÷ 4 = $13,750. Both treat a useful cost as if it had built something.",
           "followups": [
             "What if the service starts on July 1 of the first year?",
             "What is total first-year expense apart from the fees?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-intangible-assets.hosting-implementation-computation.card-plain": 1,
-        "far-intangible-assets.hosting-implementation-computation.card-steps": 2,
+        "far-intangible-assets.hosting-implementation-computation.card-steps": 3,
         "far-intangible-assets.hosting-implementation-computation.card-matters": 3,
         "far-intangible-assets.hosting-implementation-computation.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-intangible-assets.franchise-fee.card-steps.v2",
+          "id": "far-intangible-assets.franchise-fee.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value each payment today.** The $10,000 down payment is already at present value. The note is worth $26,000.\n2. **Add them.** $10,000 + $26,000 = **$36,000**, the cost of the franchise.\n3. **Find the discount.** $30,000 - $26,000 = **$4,000**, the interest built into the note.\n4. **Record the entry.**\n\n```journal\nDr. Franchise[a] 36,000\nDr. Discount on note payable[cl] 4,000\nCr. Cash[a] 10,000\nCr. Note payable[l] 30,000\n```\n\n5. **Check.** Debits of $36,000 + $4,000 and credits of $10,000 + $30,000 both total $40,000.\n\nThe mistake that most often gives a wrong amount is recording the franchise at $40,000, the sum of all the payments. That counts $4,000 of interest as part of the right to operate. Forgetting the down payment gives $26,000, the value of the note alone.",
+          "text": "1. **Value each payment today.** The $10,000 down payment is already at present value. The note is worth $26,000.\n2. **Add them.** $10,000 + $26,000 = **$36,000**, the cost of the franchise.\n3. **Find the discount.** $30,000 - $26,000 = **$4,000**, the interest built into the note.\n4. **Record the entry.**\n\n```journal\nDr. Franchise[a] 36,000\nDr. Discount on note payable[cl] 4,000\nCr. Cash[a] 10,000\nCr. Note payable[l] 30,000\n```\n\n5. **Check.** Debits of $36,000 + $4,000 and credits of $10,000 + $30,000 both total $40,000.\n\nAn easy mistake is recording the franchise at $40,000, the sum of all the payments. That counts $4,000 of interest as part of the right to operate. Forgetting the down payment gives $26,000, the value of the note alone.",
           "followups": [
             "What is yearly amortization over a 12-year term?",
             "What is the note's carrying amount at signing?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "far-intangible-assets.franchise-fee.card-plain": 1,
-        "far-intangible-assets.franchise-fee.card-steps": 2,
+        "far-intangible-assets.franchise-fee.card-steps": 3,
         "far-intangible-assets.franchise-fee.card-matters": 2,
         "far-intangible-assets.franchise-fee.card-detail": 1
       }

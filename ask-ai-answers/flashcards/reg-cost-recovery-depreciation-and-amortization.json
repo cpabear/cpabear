@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the gross rent.** All of the building's rent belongs in the base, whoever pays it: $120,000 + $40,000 = $160,000.\n2. **Find the share from dwelling units.** Only the apartments count: $120,000 ÷ $160,000 = 75%.\n3. **Compare it with 80%.** To pass, the apartments would have needed at least 80% × $160,000 = $128,000. They fall $8,000 short.\n4. **Classify the whole building.** It is nonresidential real property, so the recovery period is **39 years** for every part of it.\n\nThe usual mistake is to split the building, with 75% on the 27.5-year schedule and 25% on the 39-year schedule. For a building that cost $780,000, the split gives $585,000 ÷ 27.5 = $21,273 plus $195,000 ÷ 39 = $5,000, or $26,273 for a full year. The right amount is $780,000 ÷ 39 = $20,000.",
+          "text": "1. **Add up the gross rent.** All of the building's rent belongs in the base, whoever pays it: $120,000 + $40,000 = $160,000.\n2. **Find the share from dwelling units.** Only the apartments count: $120,000 ÷ $160,000 = 75%.\n3. **Compare it with 80%.** To pass, the apartments would have needed at least 80% × $160,000 = $128,000. They fall $8,000 short.\n4. **Classify the whole building.** It is nonresidential real property, so the recovery period is **39 years** for every part of it.\n\nAn easy mistake is to split the building, with 75% on the 27.5-year schedule and 25% on the 39-year schedule. For a building that cost $780,000, the split gives $585,000 ÷ 27.5 = $21,273 plus $195,000 ÷ 39 = $5,000, or $26,273 for a full year. The right amount is $780,000 ÷ 39 = $20,000.",
           "followups": [
             "What if the owner lived in one of the apartments?",
             "Which convention applies in this building's first year?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.eighty-percent-rent-test.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the yearly rate.** MACRS uses twice the straight-line rate for 5-year property: 2 ÷ 5 = 40%.\n2. **Work out Year 1.** The half-year convention allows half a year: $50,000 × 40% × ½ = $10,000. You need this amount only to find what is left.\n3. **Find the cost not yet recovered.** Declining balance works on what remains: $50,000 - $10,000 = $40,000.\n4. **Apply the full rate for Year 2.** The convention limits only the first year and the last, so this year gets all 40%: $40,000 × 40% = **$16,000**.\n5. **Check it with the table.** The second-year rate goes on the original basis: $50,000 × 32% = $16,000.\n\nThe most common mistake is to mix the two routes. Applying the 32% table rate to the $40,000 gives $12,800, which counts the Year 1 deduction against the owner twice. Skipping step 3 gives $50,000 × 40% = $20,000, which is too much.",
+          "text": "1. **Find the yearly rate.** MACRS uses twice the straight-line rate for 5-year property: 2 ÷ 5 = 40%.\n2. **Work out Year 1.** The half-year convention allows half a year: $50,000 × 40% × ½ = $10,000. You need this amount only to find what is left.\n3. **Find the cost not yet recovered.** Declining balance works on what remains: $50,000 - $10,000 = $40,000.\n4. **Apply the full rate for Year 2.** The convention limits only the first year and the last, so this year gets all 40%: $40,000 × 40% = **$16,000**.\n5. **Check it with the table.** The second-year rate goes on the original basis: $50,000 × 32% = $16,000.\n\nAn easy mistake is to mix the two routes. Applying the 32% table rate to the $40,000 gives $12,800, which counts the Year 1 deduction against the owner twice. Skipping step 3 gives $50,000 × 40% = $20,000, which is too much.",
           "followups": [
             "What is the depreciation for Year 3?",
             "What if the mid-quarter convention had applied in Year 1?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-matters": 3,
         "reg-cost-recovery-depreciation-and-amortization.second-year-depreciation.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required.card-example.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.ads-required.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. buys two identical sets of office furniture for $50,000 each. One goes to its Ohio office and the other to its office in Canada. Grizzly elects out of bonus depreciation for furniture, and the half-year convention applies.\n\n1. **Ohio set.** None of the four cases fits, so the regular system applies: 7 years, 200% declining balance. First year: $50,000 × 2/7 × ½ = $7,143.\n2. **Canada set.** It is used mainly outside the United States, so ADS is required: straight-line over 10 years. First year: $50,000 ÷ 10 × ½ = **$2,500**.\n\nThe place of use is the only difference, and it costs Grizzly $4,643 of first-year depreciation.\n\n**Change one fact.** Suppose the purchases were computers. The ADS period for computers is 5 years, the same as the regular one, so only the method differs. The Ohio set would give $50,000 × 40% × ½ = $10,000, and the Canada set $50,000 ÷ 5 × ½ = $5,000. ADS still slows the deduction, even when the life is the same.",
+          "text": "Grizzly Inc. buys two identical sets of office furniture for $50,000 each. One goes to its Ohio office and the other to its office in Canada. Grizzly elects out of bonus depreciation for furniture, and the half-year convention applies.\n\n1. **Ohio set.** None of the four cases fits, so the regular system applies: 7 years, 200% declining balance. First year: $50,000 × 2/7 × ½ = $7,143.\n2. **Canada set.** It is used mainly outside the United States, so ADS is required: straight-line over 10 years. First year: $50,000 ÷ 10 × ½ = **$2,500**.\n\nThe place of use is the only difference, and it costs Grizzly $4,643 of first-year depreciation.\n\n**Change one fact.** Suppose the purchases were computers, again with no bonus depreciation. The ADS period for computers is 5 years, the same as the regular one, so only the method differs. The Ohio set would give $50,000 × 40% × ½ = $10,000, and the Canada set $50,000 ÷ 5 × ½ = $5,000. ADS still slows the deduction, even when the life is the same.",
           "followups": [
             "What if Grizzly had not elected out of bonus for Ohio?",
             "What if tax-exempt bonds had paid for the Ohio set?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.ads-required.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.ads-required.card-example": 2,
+        "reg-cost-recovery-depreciation-and-amortization.ads-required.card-example": 3,
         "reg-cost-recovery-depreciation-and-amortization.ads-required.card-matters": 3,
         "reg-cost-recovery-depreciation-and-amortization.ads-required.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "712d1bab65cc",
       "answers": [
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-detail.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-detail.v2",
           "preset": "card-detail",
-          "text": "The half-year convention is generous to someone who buys on December 30, who gets six months of depreciation for two days of ownership. The law accepts that until too much of the year's buying is crowded into the last three months. Then the mid-quarter convention takes over.\n\n**The test is a fraction:**\n\n- **Top:** basis placed in service in the last quarter.\n- **Bottom:** basis placed in service during the whole year.\n\nLeave 27.5- and 39-year buildings out of both, and leave out any cost expensed under Section 179. Bonus depreciation is different: it does not reduce the basis used in the test.\n\n**More than 40%.** Exactly 40% is not enough to trigger the rule.\n\n**What happens then.** Every asset in the group is treated as placed in service at the midpoint of its own quarter:\n\n| Quarter | Months in the first year |\n|---|---:|\n| First | 10.5 |\n| Second | 7.5 |\n| Third | 4.5 |\n| Fourth | 1.5 |\n\nThe usual trap is to apply the convention only to the late purchases. It covers the whole year's property, so a big December order changes the depreciation on a machine bought in March.\n\nThe rule does not always cost the taxpayer. Purchases from the first two quarters get more than half a year, so if they are large enough, the total deduction can go up.",
+          "text": "The half-year convention is generous to someone who buys on December 30, who gets six months of depreciation for two days of ownership. The law accepts that until too much of the year's buying is crowded into the last three months. Then the mid-quarter convention takes over.\n\n**The test is a fraction:**\n\n- **Top:** basis placed in service in the last quarter.\n- **Bottom:** basis placed in service during the whole year.\n\nLeave 27.5- and 39-year buildings out of both, and leave out any cost expensed under Section 179. Bonus depreciation is different: it does not reduce the basis used in the test.\n\n**More than 40%.** Exactly 40% is not enough to trigger the rule.\n\n**What happens then.** Every asset in the group is treated as placed in service at the midpoint of its own quarter:\n\n| Quarter | Months in the first year |\n|---|---:|\n| First | 10.5 |\n| Second | 7.5 |\n| Third | 4.5 |\n| Fourth | 1.5 |\n\nA trap to watch for is to apply the convention only to the late purchases. It covers the whole year's property, so a big December order changes the depreciation on a machine bought in March.\n\nThe rule does not always cost the taxpayer. Purchases from the first two quarters get more than half a year, so if they are large enough, the total deduction can go up.",
           "followups": [
             "What if the fourth-quarter assets are expensed under Section 179?",
             "Which convention applies to an office building bought in November?",
@@ -382,7 +382,7 @@
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-example": 2,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-matters": 3,
-        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-detail": 1
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-trigger.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the yearly rate.** For 5-year property, 200% declining balance gives 2 ÷ 5 = 40%.\n2. **Find a full year at that rate.** $80,000 × 40% = $32,000. No Section 179 or bonus comes off first, so the whole cost is the base.\n3. **Count the months.** November is in the fourth quarter. The convention puts the property at the middle of that quarter, which leaves 1.5 months of the year.\n4. **Take that share of the year.** $32,000 × 1.5/12 = **$4,000**.\n\nThe most common mistake is to use the half-year rate out of habit: $80,000 × 20% = $16,000, four times the right amount. Another is to count November and December as two months, which gives $32,000 × 2/12 = $5,333. The convention ignores the actual date and looks only at the quarter.",
+          "text": "1. **Find the yearly rate.** For 5-year property, 200% declining balance gives 2 ÷ 5 = 40%.\n2. **Find a full year at that rate.** $80,000 × 40% = $32,000. No Section 179 or bonus comes off first, so the whole cost is the base.\n3. **Count the months.** November is in the fourth quarter. The convention puts the property at the middle of that quarter, which leaves 1.5 months of the year.\n4. **Take that share of the year.** $32,000 × 1.5/12 = **$4,000**.\n\nAn easy mistake is to use the half-year rate out of habit: $80,000 × 20% = $16,000, four times the right amount. Another is to count November and December as two months, which gives $32,000 × 2/12 = $5,333. The convention ignores the actual date and looks only at the quarter.",
           "followups": [
             "What would the answer be for a February purchase?",
             "What test shows that the mid-quarter convention applies?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.mid-quarter-computation.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm the class.** An office building is nonresidential real property: 39 years, straight-line, mid-month convention. The $468,000 already leaves out the land, so all of it is depreciable.\n2. **Find a full year.** Straight-line spreads the cost evenly: $468,000 ÷ 39 = $12,000.\n3. **Find a month.** The first year is counted in months: $12,000 ÷ 12 = $1,000.\n4. **Count the months.** August is half a month, and September through December are 4 full ones: 0.5 + 4 = 4.5.\n5. **Multiply.** 4.5 × $1,000 = **$4,500**.\n\nThe most common mistake is to count August as a full month, which gives 5 × $1,000 = $5,000. The half-year convention is another: $12,000 × ½ = $6,000. It never applies to a building, even one bought in the middle of the year.",
+          "text": "1. **Confirm the class.** An office building is nonresidential real property: 39 years, straight-line, mid-month convention. The $468,000 already leaves out the land, so all of it is depreciable.\n2. **Find a full year.** Straight-line spreads the cost evenly: $468,000 ÷ 39 = $12,000.\n3. **Find a month.** The first year is counted in months: $12,000 ÷ 12 = $1,000.\n4. **Count the months.** August is half a month, and September through December are 4 full ones: 0.5 + 4 = 4.5.\n5. **Multiply.** 4.5 × $1,000 = **$4,500**.\n\nAn easy mistake is to count August as a full month, which gives 5 × $1,000 = $5,000. The half-year convention is another: $12,000 × ½ = $6,000. It never applies to a building, even one bought in the middle of the year.",
           "followups": [
             "What if the building were placed in service on August 1?",
             "What is the depreciation for the second year?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.mid-month-computation.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "b2f7b43f91e2",
       "answers": [
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-detail.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-detail.v2",
           "preset": "card-detail",
-          "text": "Property does not have to be new to qualify for bonus depreciation. It has to be new to the taxpayer, and it has to come from someone who is truly a separate party.\n\nThe deduction is meant to reward a business for putting its own money into something it did not have. Each condition blocks a way of getting the deduction without doing that.\n\n1. **Not used before by the taxpayer.** Otherwise a business could sell its truck, buy it back, and deduct the same truck again. The question is about this particular item, so buying a different truck of the same model is fine.\n2. **Not bought from a related party.** Otherwise a group could pass one machine from company to company, with a fresh 100% deduction at every stop. A parent company and its subsidiary are related, and so are certain family members.\n\nBoth conditions must be met. A machine bought from a stranger fails if the buyer used it earlier, and one the buyer never touched fails if the seller is related.\n\nThese tests come on top of the usual ones. The property still needs a recovery period of 20 years or less, and the date it was acquired still sets the rate.\n\nFailing a condition costs only the bonus. The buyer still depreciates what it paid under regular MACRS. An exam question may hide the relationship in the story, such as a purchase from \"its wholly owned subsidiary,\" so read who the seller is.",
+          "text": "Property does not have to be new to qualify for bonus depreciation. It has to be new to the taxpayer, and it has to come from someone who is truly a separate party.\n\nThe deduction is meant to reward a business for putting its own money into something it did not have. Each condition blocks a way of getting the deduction without doing that.\n\n1. **Not used before by the taxpayer.** Otherwise a business could sell its truck, buy it back, and deduct the same truck again. The question is about this particular item, so buying a different truck of the same model is fine.\n2. **Not bought from a related party.** Otherwise a group could pass one machine from company to company, with a fresh 100% deduction at every stop. A parent company and its subsidiary are related, and so are certain family members.\n\nBoth conditions must be met. A machine bought from a stranger fails if the buyer used it earlier, and one the buyer never touched fails if the seller is related.\n\nThese tests come on top of the usual ones. The property still needs a recovery period of 20 years or less, and the date it was acquired still sets the rate.\n\nFailing a condition costs the bonus, not regular depreciation. The buyer still depreciates what it paid under regular MACRS. An exam question may hide the relationship in the story, such as a purchase from \"its wholly owned subsidiary,\" so read who the seller is.",
           "followups": [
             "What bonus rate applies to qualifying used property?",
             "When is property treated as acquired?",
@@ -670,7 +670,7 @@
         "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-example": 2,
         "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-matters": 2,
-        "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-detail": 1
+        "reg-cost-recovery-depreciation-and-amortization.used-property-bonus-rule.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "8f925322aefd",
       "answers": [
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-detail.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-detail.v2",
           "preset": "card-detail",
-          "text": "A new roof on a store is treated as part of the building, so its cost normally comes back over 39 years. Bonus depreciation does not help, because it stops at property with a life of 20 years or less. Section 179 names these four improvements specifically, so an owner can elect to deduct them at once.\n\nThey are work that owners must do from time to time to keep a building safe and usable: **roofs, HVAC, fire protection and alarms, and security systems**.\n\nThree conditions go with the list:\n\n- **The building must be nonresidential.** The same roof on an apartment house does not qualify.\n- **The owner must elect it.** With no election, the cost goes on the 39-year schedule.\n- **The Section 179 limits apply.** The dollar cap and its phase-out come first, then the limit based on business income.\n\n**The overlap.** Qualified improvement property is interior work on a nonresidential building. It has a 15-year life, so bonus depreciation covers it automatically, and Section 179 covers it by election. An alarm system installed inside a store may fit both descriptions. A roof never does, because it is not an interior improvement.\n\nThis is why Section 179 still matters when bonus depreciation is 100%. For equipment, bonus does the same job with no limits. For a roof, Section 179 is the only way to a first-year deduction. An exam question that offers bonus depreciation on a new roof is offering a wrong answer.",
+          "text": "A new roof on a store is treated as part of the building, so its cost normally comes back over 39 years. Bonus depreciation does not help, because it stops at property with a life of 20 years or less. Section 179 names these four improvements specifically, so an owner can elect to deduct them at once.\n\nThey are work that owners must do from time to time to keep a building safe and usable: **roofs, HVAC, fire protection and alarms, and security systems**.\n\nThree conditions go with the list:\n\n- **The building must be nonresidential.** The same roof on an apartment house does not qualify.\n- **The owner must elect it.** With no election, the cost goes on the 39-year schedule.\n- **The Section 179 limits apply.** The dollar cap and its phase-out come first, then the limit based on business income.\n\n**The overlap.** Qualified improvement property is interior work on a nonresidential building. It has a 15-year life, so bonus depreciation covers it automatically, and Section 179 covers it by election. An alarm system installed inside a store may fit both descriptions. A roof never does, because it is not an interior improvement.\n\nThis is why Section 179 still matters when bonus depreciation is 100%. For equipment, bonus does the same job with no limits. For a roof, Section 179 is the only way to deduct the whole cost in the first year. An exam question that offers bonus depreciation on a new roof is offering a wrong answer.",
           "followups": [
             "What are the Section 179 dollar limits for 2026?",
             "How is a roof depreciated without the election?",
@@ -814,7 +814,7 @@
         "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-example": 2,
         "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-matters": 2,
-        "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-detail": 1
+        "reg-cost-recovery-depreciation-and-amortization.section-179-building-improvements.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "fbaee9415329",
       "answers": [
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-detail.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-detail.v2",
           "preset": "card-detail",
-          "text": "Section 179 is aimed at small and midsize businesses, and the phase-out keeps it that way. Once a business places more than the threshold amount in service, each extra dollar takes a dollar off the maximum. Here the company is $300,000 over, so its maximum falls from $2,500,000 to $2,200,000.\n\nKeep going and the maximum disappears. With these figures, that happens at $4,000,000 + $2,500,000 = $6,500,000 of purchases.\n\n**Two limits, applied in order:**\n\n1. **Dollar limit.** The cap, reduced by the phase-out, sets the most the company can elect.\n2. **Business income limit.** The deduction cannot exceed taxable income from the company's active trades or businesses.\n\n**They treat the excess differently.** An amount blocked by the income limit was properly elected, so it carries forward. An amount cut by the phase-out was never allowed as Section 179 at all. It stays in the property's basis, where bonus depreciation and regular MACRS can recover it.\n\n**What counts toward the threshold.** The test uses the cost of Section 179 property *placed in service* during the year, not the amount elected. A company that elects on only $1,000,000 of its equipment still counts all $4,300,000.\n\nBoth amounts are indexed, so check which year a question is about. The common trap is to stop at $2,500,000 because the question never uses the word \"phase-out.\"",
+          "text": "Section 179 is aimed at small and midsize businesses, and the phase-out keeps it that way. Once a business places more than the threshold amount in service, each extra dollar takes a dollar off the maximum. Here the company is $300,000 over, so its maximum falls from $2,500,000 to $2,200,000.\n\nKeep going and the maximum disappears. With these figures, that happens at $4,000,000 + $2,500,000 = $6,500,000 of purchases.\n\n**Two limits, applied in order:**\n\n1. **Dollar limit.** The cap, reduced by the phase-out, sets the most the company can elect.\n2. **Business income limit.** The deduction cannot exceed taxable income from the company's active trades or businesses.\n\n**They treat the excess differently.** An amount blocked by the income limit was properly elected, so it carries forward. An amount cut by the phase-out was never allowed as Section 179 at all. It stays in the property's basis, where bonus depreciation and regular MACRS can recover it.\n\n**What counts toward the threshold.** The test uses the cost of Section 179 property *placed in service* during the year, not the amount elected. A company that elects on only $1,000,000 of its equipment still counts all $4,300,000.\n\nBoth amounts are indexed, so check which year a question is about. A trap to watch for is to stop at $2,500,000 because the question never uses the word \"phase-out.\"",
           "followups": [
             "What are the cap and threshold for 2026?",
             "What income counts for the second limit?",
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the purchases with the threshold.** $4,300,000 is more than $4,000,000, so the phase-out applies.\n2. **Find the excess.** Only the part above the threshold reduces the cap: $4,300,000 - $4,000,000 = $300,000.\n3. **Reduce the cap dollar for dollar.** $2,500,000 - $300,000 = **$2,200,000**. This is the most the company can elect.\n4. **Keep the income limit for last.** The question asks for the maximum before it. If business income were $1,900,000, the deduction would stop there, and $2,200,000 - $1,900,000 = $300,000 would carry forward.\n\nThe most common mistake is to ignore the phase-out and answer $2,500,000. Another is to subtract the cap from the purchases, which gives $4,300,000 - $2,500,000 = $1,800,000. That is only the part of the cost the cap would not cover.",
+          "text": "1. **Compare the purchases with the threshold.** $4,300,000 is more than $4,000,000, so the phase-out applies.\n2. **Find the excess.** Only the part above the threshold reduces the cap: $4,300,000 - $4,000,000 = $300,000.\n3. **Reduce the cap dollar for dollar.** $2,500,000 - $300,000 = **$2,200,000**. This is the most the company can elect.\n4. **Keep the income limit for last.** The question asks for the maximum before it. If business income were $1,900,000, the deduction would stop there, and $2,200,000 - $1,900,000 = $300,000 would carry forward.\n\nAn easy mistake is to ignore the phase-out and answer $2,500,000. Another is to subtract the cap from the purchases, which gives $4,300,000 - $2,500,000 = $1,800,000. That is only the part of the cost the cap would not cover.",
           "followups": [
             "What if $6,600,000 had been placed in service?",
             "How is the cost that is not expensed recovered?",
@@ -860,9 +860,9 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-matters": 2,
-        "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-detail": 1
+        "reg-cost-recovery-depreciation-and-amortization.section-179-phase-out.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the business.** Its income before the Section 179 deduction is $40,000.\n2. **Add the wages.** Being an employee counts as an active trade or business: $40,000 + $25,000 = $65,000. This is the business income limit.\n3. **Leave out the interest.** The $6,000 is investment income, so it adds nothing to the limit.\n4. **Deduct the smaller amount.** The owner elected $80,000 and the limit is $65,000, so the deduction is **$65,000**.\n5. **Carry the rest forward.** $80,000 - $65,000 = $15,000, which has no expiration date.\n\nThe most common mistake is to stop at the business's own $40,000, because the equipment belongs to the business. That answer gives up $25,000 of deduction this year. The opposite mistake is to add all of the income on the return, which gives $40,000 + $25,000 + $6,000 = $71,000.",
+          "text": "1. **Start with the business.** Its income before the Section 179 deduction is $40,000.\n2. **Add the wages.** Being an employee counts as an active trade or business: $40,000 + $25,000 = $65,000. This is the business income limit.\n3. **Leave out the interest.** The $6,000 is investment income, so it adds nothing to the limit.\n4. **Deduct the smaller amount.** The owner elected $80,000 and the limit is $65,000, so the deduction is **$65,000**.\n5. **Carry the rest forward.** $80,000 - $65,000 = $15,000, which has no expiration date.\n\nAn easy mistake is to stop at the business's own $40,000, because the equipment belongs to the business. That answer gives up $25,000 of deduction this year. The opposite mistake is to add all of the income on the return, which gives $40,000 + $25,000 + $6,000 = $71,000.",
           "followups": [
             "What if a spouse earned $30,000 of wages?",
             "What if the business had lost $10,000 instead?",
@@ -894,9 +894,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-matters.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-matters.v3",
           "preset": "card-matters",
-          "text": "Many people start a business while keeping a job. The business may earn very little at first, just when it needs the most equipment. Counting wages lets those owners use the deduction in the year they pay for it.\n\nSuppose Alex earns a $50,000 salary and starts a landscaping business that makes $10,000 before any Section 179 deduction. Alex buys $45,000 of equipment and elects to expense it all, having elected out of bonus depreciation. The preparer limits the deduction to the business's own $10,000.\n\n- **As filed:** $10,000 is deducted and $35,000 is carried forward.\n- **Correct:** the limit is $10,000 + $50,000 = $60,000, so the full $45,000 is deductible now.\n\nTaxable income is overstated by $35,000. In a 22% bracket, Alex pays $7,700 of tax too early, in the year cash is shortest.\n\nCounting too much causes the opposite problem. An owner with little salary but large dividends might include them and deduct more than the limit. The IRS disallows the excess. The amount does carry forward, but only if someone tracks it, and a carryforward that nobody records tends to be forgotten.",
+          "text": "Many people start a business while keeping a job. The business may earn very little at first, just when it needs the most equipment. Counting wages lets those owners use the deduction in the year they pay for it.\n\nSuppose Alex earns a $50,000 salary and starts a landscaping business that makes $10,000 before any Section 179 deduction. Alex buys $45,000 of equipment and elects to expense it all, having elected out of bonus depreciation. The preparer limits the deduction to the business's own $10,000.\n\n- **As filed:** $10,000 is deducted and $35,000 is carried forward.\n- **Correct:** the limit is $10,000 + $50,000 = $60,000, so the full $45,000 is deductible now.\n\nTaxable income is overstated by $35,000. If other income puts Alex in the 22% bracket, that is $7,700 of tax too early, in the year cash is shortest.\n\nCounting too much causes the opposite problem. An owner with little salary but large dividends might include them and deduct more than the limit. The IRS disallows the excess. The amount does carry forward, but only if someone tracks it, and a carryforward that nobody records tends to be forgotten.",
           "followups": [
             "What order do the two Section 179 limits follow?",
             "When is Section 179 better than bonus depreciation?",
@@ -908,8 +908,8 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-steps": 2,
-        "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-matters": 2,
+        "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-steps": 3,
+        "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-matters": 3,
         "reg-cost-recovery-depreciation-and-amortization.section-179-income-limit-wages.card-detail": 1
       }
     },
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take Section 179 first.** The company elected $20,000, so it deducts $20,000. The basis left is $120,000 - $20,000 = $100,000.\n2. **Take bonus depreciation next.** There is none here, so the basis stays at $100,000. Check this step anyway, because bonus applies unless the taxpayer elects out.\n3. **Apply regular MACRS to what remains.** $100,000 × 20% = $20,000.\n4. **Add the pieces.** $20,000 + $20,000 = **$40,000**.\n\nThe most common mistake is to apply the 20% rate to the full cost: $120,000 × 20% = $24,000, for a total of $44,000. That deducts part of the first $20,000 a second time. The opposite mistake is to forget step 1 when adding up, which gives only the $20,000 of MACRS.",
+          "text": "1. **Take Section 179 first.** The company elected $20,000, so it deducts $20,000. The basis left is $120,000 - $20,000 = $100,000.\n2. **Take bonus depreciation next.** There is none here, so the basis stays at $100,000. Check this step anyway, because bonus applies unless the taxpayer elects out.\n3. **Apply regular MACRS to what remains.** $100,000 × 20% = $20,000.\n4. **Add the pieces.** $20,000 + $20,000 = **$40,000**.\n\nAn easy mistake is to apply the 20% rate to the full cost: $120,000 × 20% = $24,000, for a total of $44,000. That deducts part of the first $20,000 a second time. The opposite mistake is to forget step 1 when adding up, which gives only the $20,000 of MACRS.",
           "followups": [
             "What is the second-year deduction on this equipment?",
             "What would 100% bonus depreciation change?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.order-of-first-year-deductions.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the business share of the cost.** Only this part can be depreciated: $60,000 × 75% = $45,000.\n2. **Find the depreciation without the cap.** Business use is above 50%, so bonus is allowed, and at 100% it covers the full $45,000.\n3. **Reduce the cap for personal use.** The $20,000 is for a car used entirely for business: $20,000 × 75% = $15,000.\n4. **Deduct the smaller amount.** $15,000 is less than $45,000, so the deduction is **$15,000**.\n5. **Note what is left.** $45,000 - $15,000 = $30,000 is recovered in later years, within those years' caps.\n\nThe most common mistake is to compare $45,000 with the full cap and deduct $20,000. That overstates the deduction by $5,000. The reduction for personal use belongs on both sides of the comparison, the cost and the cap.",
+          "text": "1. **Find the business share of the cost.** Only this part can be depreciated: $60,000 × 75% = $45,000.\n2. **Find the depreciation without the cap.** Business use is above 50%, so bonus is allowed, and at 100% it covers the full $45,000.\n3. **Reduce the cap for personal use.** The $20,000 is for a car used entirely for business: $20,000 × 75% = $15,000.\n4. **Deduct the smaller amount.** $15,000 is less than $45,000, so the deduction is **$15,000**.\n5. **Note what is left.** $45,000 - $15,000 = $30,000 is recovered in later years, within those years' caps.\n\nAn easy mistake is to compare $45,000 with the full cap and deduct $20,000. That overstates the deduction by $5,000. The reduction for personal use belongs on both sides of the comparison, the cost and the cap.",
           "followups": [
             "What if the car had cost $18,000?",
             "What if business use were 100%?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.auto-cap-partial-use.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-steps.v3",
+          "id": "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Check the trigger.** Business use fell to 40%, which is not more than 50%. Recapture applies in Year 2, the first year of low use.\n2. **Add up what was claimed.** The only earlier year is Year 1, with $40,000 of bonus depreciation. Section 179 and regular depreciation would count too.\n3. **Find what ADS would have allowed.** Straight-line over 5 years is 20% a year, and half a year is 10%: $40,000 × 10% = $4,000.\n4. **Subtract.** $40,000 - $4,000 = **$36,000** of ordinary income in Year 2.\n\nThe most common mistake is to recapture only the personal share. With 60% personal use, that gives $36,000 × 60% = $21,600. The new percentage only sets off the recapture. Once it does, the whole excess is income. Another mistake is to forget the ADS amount and report all $40,000.",
+          "text": "1. **Check the trigger.** Business use fell to 40%, which is not more than 50%. Recapture applies in Year 2, the first year of low use.\n2. **Add up what was claimed.** The only earlier year is Year 1, with $40,000 of bonus depreciation. Section 179 and regular depreciation would count too.\n3. **Find what ADS would have allowed.** Straight-line over 5 years is 20% a year, and half a year is 10%: $40,000 × 10% = $4,000.\n4. **Subtract.** $40,000 - $4,000 = **$36,000** of ordinary income in Year 2.\n\nAn easy mistake is to recapture only the personal share. With 60% personal use, that gives $36,000 × 60% = $21,600. The new percentage only sets off the recapture. Once it does, the whole excess is income. Another mistake is to forget the ADS amount and report all $40,000.",
           "followups": [
             "What if use had fallen to 40% in Year 3 instead?",
             "What if business use had dropped only to 55%?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-steps": 3,
+        "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-steps": 4,
         "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-matters": 3,
         "reg-cost-recovery-depreciation-and-amortization.excess-depreciation-recapture.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "775d879db252",
       "answers": [
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-detail.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-detail.v2",
           "preset": "card-detail",
-          "text": "When someone buys a business, much of the price is for things that cannot be touched: its name, its customers, its reputation. Nobody can say how long each will last. The tax law ends that argument with one answer for all of them: 15 years, or 180 equal months, starting in the month of purchase.\n\n**What is included**\n\n- Goodwill and going-concern value.\n- Customer lists, supplier relationships, and the workforce in place.\n- Franchises, trademarks, and trade names.\n- Government licenses and permits.\n- Patents, copyrights, and custom software, when they are acquired as part of a business.\n- Covenants not to compete made in connection with buying a business.\n\n**The covenant is the favorite trap.** A three-year promise clearly lasts three years, yet it is still amortized over 15. If its own term counted, a buyer and seller could move part of the price from goodwill to a short covenant and speed up the deductions.\n\n**What is left out**\n\n- Most intangibles the taxpayer creates. A patent from its own research was not bought with a business.\n- Off-the-shelf software, which anyone can buy and which qualifies for bonus depreciation instead.\n\n**One more limit.** If the owner sells or abandons one of these intangibles at a loss while keeping others from the same purchase, the loss is not deductible. It is added to the basis of the ones kept.\n\nOn the exam, ask two things: was it acquired, and did it come with a business?",
+          "text": "When someone buys a business, much of the price is for things that cannot be touched: its name, its customers, its reputation. Nobody can say how long each will last. The tax law ends that argument with one answer for all of them: 15 years, or 180 equal months, starting in the month of purchase.\n\n**What is included**\n\n- Goodwill and going-concern value.\n- Customer lists, supplier relationships, and the workforce in place.\n- Franchises, trademarks, and trade names.\n- Government licenses and permits.\n- Patents, copyrights, and custom software, when they are acquired as part of a business.\n- Covenants not to compete made in connection with buying a business.\n\n**The covenant is a trap to watch for.** A three-year promise clearly lasts three years, yet it is still amortized over 15. If its own term counted, a buyer and seller could move part of the price from goodwill to a short covenant and speed up the deductions.\n\n**What is left out**\n\n- Most intangibles the taxpayer creates. A patent from its own research was not bought with a business.\n- Off-the-shelf software, which anyone can buy and which qualifies for bonus depreciation instead.\n\n**One more limit.** If the owner sells or abandons one of these intangibles at a loss while keeping others from the same purchase, the loss is not deductible. It is added to the basis of the ones kept.\n\nOn the exam, ask two things: was it acquired, and is it on the list? A franchise or trademark counts even when it is bought alone.",
           "followups": [
             "How is the first year's amortization figured?",
             "How are costs of the taxpayer's own research treated?",
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-example.v3",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-example.v4",
           "preset": "card-example",
-          "text": "On July 1, Cub Co., a calendar-year company, buys a bakery. The price includes $90,000 for a trademark, $36,000 for a three-year covenant not to compete, and $2,000 for off-the-shelf accounting software.\n\n1. **Sort the items.** The trademark and the covenant are Section 197 intangibles. The software is not, because anyone can buy it off the shelf.\n2. **Find the monthly amounts over 180 months.** Trademark: $90,000 ÷ 180 = $500. Covenant: $36,000 ÷ 180 = $200.\n3. **Count the months.** July through December is 6 months, because the month of purchase counts.\n4. **Multiply.** 6 × ($500 + $200) = **$4,200** for the first year.\n\nThe software qualifies for bonus depreciation, so its $2,000 can be deducted at once.\n\n**Change one fact.** Suppose Cub had developed the trademark itself for years instead of buying it with the bakery. A self-created intangible is generally not a Section 197 intangible, so there is no $90,000 purchase cost to amortize over 15 years.",
+          "text": "On July 1, Cub Co., a calendar-year company, buys a bakery. The price includes $90,000 for a trademark, $36,000 for a three-year covenant not to compete, and $2,000 for off-the-shelf accounting software.\n\n1. **Sort the items.** The trademark and the covenant are Section 197 intangibles. The software is not, because anyone can buy it off the shelf.\n2. **Find the monthly amounts over 180 months.** Trademark: $90,000 ÷ 180 = $500. Covenant: $36,000 ÷ 180 = $200.\n3. **Count the months.** July through December is 6 months, because the month of purchase counts.\n4. **Multiply.** 6 × ($500 + $200) = **$4,200** for the first year.\n\nThe software qualifies for bonus depreciation, so its $2,000 can be deducted at once.\n\n**Change one fact.** Suppose Cub had developed the trademark itself for years instead of buying it with the bakery. A trademark is a Section 197 intangible even when the owner creates it, but there is no $90,000 purchase cost. Only what Cub spent to create it, such as legal fees, is amortized over 15 years.",
           "followups": [
             "What would a full year's amortization be?",
             "What if Cub abandons the trademark but keeps the covenant?",
@@ -1148,9 +1148,9 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-example": 3,
+        "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-example": 4,
         "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-matters": 3,
-        "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-detail": 1
+        "reg-cost-recovery-depreciation-and-amortization.section-197-list.card-detail": 2
       }
     },
     {
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-steps.v2",
+          "id": "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn 15 years into months.** Amortization runs by the month, so you need the number of months: 15 × 12 = 180.\n2. **Find the monthly amount.** Straight-line gives every month the same share: $360,000 ÷ 180 = $2,000.\n3. **Count the months owned this year.** The month of acquisition counts, so October, November, and December make 3.\n4. **Multiply.** 3 × $2,000 = **$6,000**.\n\nThe most common mistake is to deduct a full year, $360,000 ÷ 15 = $24,000. Another is to borrow the half-year convention from equipment, which gives $24,000 × ½ = $12,000. A third is to start in the month after the purchase, which gives 2 × $2,000 = $4,000. The rule begins *with* the month of acquisition, not after it.",
+          "text": "1. **Turn 15 years into months.** Amortization runs by the month, so you need the number of months: 15 × 12 = 180.\n2. **Find the monthly amount.** Straight-line gives every month the same share: $360,000 ÷ 180 = $2,000.\n3. **Count the months owned this year.** The month of acquisition counts, so October, November, and December make 3.\n4. **Multiply.** 3 × $2,000 = **$6,000**.\n\nAn easy mistake is to deduct a full year, $360,000 ÷ 15 = $24,000. Another is to borrow the half-year convention from equipment, which gives $24,000 × ½ = $12,000. A third is to start in the month after the purchase, which gives 2 × $2,000 = $4,000. The rule begins *with* the month of acquisition, not after it.",
           "followups": [
             "What if the purchase had closed on October 28?",
             "What is the goodwill's basis after two calendar years?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-plain": 1,
-        "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-steps": 2,
+        "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-steps": 3,
         "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-matters": 2,
         "reg-cost-recovery-depreciation-and-amortization.section-197-amortization.card-detail": 1
       }
@@ -1206,9 +1206,9 @@
       "hash": "a5914e1f2270",
       "answers": [
         {
-          "id": "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-detail.v1",
+          "id": "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-detail.v2",
           "preset": "card-detail",
-          "text": "Where the work is done decides the treatment. Research performed in the United States can be deducted right away. The same research performed abroad takes 15 years to deduct. Congress wants the laboratories and the jobs here, so what counts is the place of the work, not the nationality of the company that pays for it.\n\n**Domestic research**\n\n- The usual choice is a full deduction in the year the cost is paid or incurred.\n- A company may elect to capitalize the costs instead and amortize them over at least 60 months. That can suit a company with little income now and more expected later.\n\n**Foreign research**\n\n- There is no choice. The costs are amortized over 15 years.\n- The first year starts at the midpoint, so it gets half a year, or 1/30 of the cost, whether the money was spent in January or in December.\n\n**Software development counts as research.** A company that writes its programs overseas is under the foreign rule, even if it has never thought of itself as doing research.\n\n**The dates.** These rules apply to tax years beginning after 2024. For 2022 through 2024, even domestic costs had to be amortized, over 5 years. Older study material may still show that rule.\n\nThe common mistake is to treat both kinds alike. A question that gives one total for research needs to be split by location before anything is deducted.",
+          "text": "Where the work is done decides the treatment. Research performed in the United States can be deducted right away. The same research performed abroad takes 15 years to deduct. Congress wants the laboratories and the jobs here, so what counts is the place of the work, not the nationality of the company that pays for it.\n\n**Domestic research**\n\n- The usual choice is a full deduction in the year the cost is paid or incurred.\n- A company may elect to capitalize the costs instead and amortize them over at least 60 months. That can suit a company with little income now and more expected later.\n\n**Foreign research**\n\n- There is no choice. The costs are amortized over 15 years.\n- The first year starts at the midpoint, so it gets half a year, or 1/30 of the cost, whether the money was spent in January or in December.\n\n**Software development counts as research.** A company that writes its programs overseas is under the foreign rule, even if it has never thought of itself as doing research.\n\n**The dates.** These rules apply to tax years beginning after 2024. For 2022 through 2024, even domestic costs had to be amortized, over 5 years. Older study material may still show that rule.\n\nAn easy mistake is to treat both kinds alike. A question that gives one total for research needs to be split by location before anything is deducted.",
           "followups": [
             "What happens to unamortized domestic costs from 2022 through 2024?",
             "How does the research credit affect the deduction?",
@@ -1246,7 +1246,7 @@
         "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-plain": 1,
         "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-example": 2,
         "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-matters": 3,
-        "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-detail": 1
+        "reg-cost-recovery-depreciation-and-amortization.domestic-vs-foreign-research.card-detail": 2
       }
     }
   ]

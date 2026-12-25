@@ -54,9 +54,9 @@
       "hash": "258f13049745",
       "answers": [
         {
-          "id": "aud-engagement-documentation.experienced-auditor-test.card-detail.v1",
+          "id": "aud-engagement-documentation.experienced-auditor-test.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test asks whether a stranger could follow the audit from the file alone. The stranger is skilled: someone who understands audit processes, the standards, the client's business environment, and the accounting and auditing issues of its industry. But this person has never worked on the engagement and cannot call the team.\n\nThat mix sets the level of detail. The file need not explain what a confirmation is, because the reader knows. It must say which customers were confirmed, because the reader cannot know that.\n\nThe three things follow the audit from start to finish:\n\n1. **What was done.** Nature is the kind of procedure, timing is when, and extent is how much. \"Agreed 25 invoices from December to shipping documents\" covers all three.\n2. **What it showed.** The results and the evidence, including exceptions, not only the final \"no problem\".\n3. **How the hard questions were settled.** The significant findings, the conclusions, and the judgments behind them. A reader may disagree with a judgment, but must be able to see how it was made.\n\nThe test is the same for every client. A small, simple entity needs fewer pages to pass it, not a lower standard. AICPA and PCAOB standards share it too.\n\nOn the exam, watch who the reader is. Wrong choices name the engagement team, the client's management, or any member of the public. The right one is an experienced auditor with no previous connection to the engagement.",
+          "text": "The test asks whether a stranger could follow the audit from the file alone. The stranger is skilled: someone who understands audit processes, the standards, the client's business environment, and the accounting and auditing issues of its industry. But this person has never worked on the engagement and cannot call the team.\n\nThat mix sets the level of detail. The file need not explain what a confirmation is, because the reader knows. It must say which customers were confirmed, because the reader cannot know that.\n\nThe three things follow the audit from start to finish:\n\n1. **What was done.** Nature is the kind of procedure, timing is when, and extent is how much. \"Agreed 25 invoices from December to shipping documents\" covers all three.\n2. **What it showed.** The results and the evidence, including exceptions, not only the final \"no problem\".\n3. **How the hard questions were settled.** The significant findings, the conclusions, and the judgments behind them. A reader may disagree with a judgment, but must be able to see how it was made.\n\nThe test is the same for every client. A small, simple entity needs fewer pages to pass it, not a lower standard. AICPA and PCAOB standards share it too.\n\nOn the exam, watch who the reader is. Wrong choices may name the engagement team, the client's management, or any member of the public. The right one is an experienced auditor with no previous connection to the engagement.",
           "followups": [
             "What may a sole practitioner leave out of the file?",
             "Can the team fill a gap by explaining it orally?",
@@ -94,7 +94,7 @@
         "aud-engagement-documentation.experienced-auditor-test.card-plain": 1,
         "aud-engagement-documentation.experienced-auditor-test.card-example": 2,
         "aud-engagement-documentation.experienced-auditor-test.card-matters": 2,
-        "aud-engagement-documentation.experienced-auditor-test.card-detail": 1
+        "aud-engagement-documentation.experienced-auditor-test.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "27a2a2eee501",
       "answers": [
         {
-          "id": "aud-engagement-documentation.four-items-recorded.card-detail.v1",
+          "id": "aud-engagement-documentation.four-items-recorded.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each item answers a question that a later reader will ask about the test.\n\n1. **Which items?** Identifying characteristics point to the exact items: invoice numbers, check numbers, entry numbers, or transaction dates. The aim is that another auditor could pull the same items and repeat the test. \"Tested 40 invoices\" gives a count, not an identity.\n2. **Who did it, and when was it finished?** The name shows who can be held responsible and whether the person had enough experience for the task. The date shows what could have been known by then, and that the work was done before the report.\n3. **Who reviewed it, when, and how far?** A review of every line is different from a glance at the conclusion, so the extent is recorded along with the date.\n4. **What was concluded?** Results alone are not enough. A list of 40 invoices with one exception leaves the reader asking whether that exception matters.\n\nThe form does not matter. A memo, a schedule, a screenshot, or a data analytics output can all serve, on paper or electronically, as long as the four items are there.\n\nOn the exam, watch for the first item. A stem describes a note such as \"tested a sample of entries, no exceptions\" and asks what is wrong. The missing piece is usually the identity of the items, not the size of the sample. Copies of every document tested are not required, because identifying them is enough.",
+          "text": "Each item answers a question that a later reader will ask about the test.\n\n1. **Which items?** Identifying characteristics point to the exact items: invoice numbers, check numbers, entry numbers, or transaction dates. The aim is that another auditor could pull the same items and repeat the test. \"Tested 40 invoices\" gives a count, not an identity.\n2. **Who did it, and when was it finished?** The name shows who can be held responsible and whether the person had enough experience for the task. The date shows what could have been known by then, and that the work was done before the report.\n3. **Who reviewed it, when, and how far?** A review of every line is different from a glance at the conclusion, so the extent is recorded along with the date.\n4. **What was concluded?** Results alone are not enough. A list of 40 invoices with one exception leaves the reader asking whether that exception matters.\n\nThe form does not matter. A memo, a schedule, a screenshot, or a data analytics output can all serve, on paper or electronically, as long as the four items are there.\n\nOn the exam, watch for the first item. A stem may describe a note such as \"tested a sample of entries, no exceptions\" and ask what is wrong. What is missing there is the identity of the items, not the size of the sample. Copies of every document tested are not required, because identifying them is enough.",
           "followups": [
             "How would a journal entry test identify its items?",
             "What if one person performs all of the audit work?",
@@ -190,7 +190,7 @@
         "aud-engagement-documentation.four-items-recorded.card-plain": 1,
         "aud-engagement-documentation.four-items-recorded.card-example": 2,
         "aud-engagement-documentation.four-items-recorded.card-matters": 2,
-        "aud-engagement-documentation.four-items-recorded.card-detail": 1
+        "aud-engagement-documentation.four-items-recorded.card-detail": 2
       }
     },
     {
@@ -222,9 +222,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-engagement-documentation.departure-from-requirement.card-matters.v2",
+          "id": "aud-engagement-documentation.departure-from-requirement.card-matters.v3",
           "preset": "card-matters",
-          "text": "On paper, a justified departure and a forgotten step look the same: the usual work is not there. Only the explanation tells them apart. The rule leaves room for judgment in unusual cases while making the auditor answer for using it.\n\nWriting the reason down also tests it. Suppose the team auditing Koala Co. skips a required procedure on $700,000 of consigned inventory because the warehouse is far away. The senior relies on a list that the warehouse manager emailed.\n\nAsked to document the departure, the senior would have to write two sentences: why the procedure could not work, and how the emailed list did the same job. Neither can be written honestly. Distance is an inconvenience, and the list proves only that someone typed it.\n\nIf nothing is written, nobody faces that question:\n\n- The reviewer sees a list and assumes that the procedure was done.\n- $250,000 of the goods had already been sold, so inventory is overstated and cost of goods sold is understated.\n- Profit is overstated by the same $250,000, before tax, and Koala's bank renews its loan on the strength of it.\n\nThe bank carries a risk it did not agree to, and the firm cannot say whether it chose to skip the step or simply missed it.",
+          "text": "On paper, a justified departure and a forgotten step look the same: the usual work is not there. Only the explanation tells them apart. The rule leaves room for judgment in unusual cases while making the auditor answer for using it.\n\nWriting the reason down also tests it. Suppose the team auditing Koala Co. skips a required procedure on $700,000 of consigned inventory because the warehouse is far away. The senior relies on a list that the warehouse manager emailed.\n\nAsked to document the departure, the senior would have to write two sentences: why the procedure could not work, and how the emailed list did the same job. Neither can be written honestly. Distance is an inconvenience, and the list proves only that someone typed it.\n\nIf nothing is written, nobody faces that question:\n\n- The reviewer sees a list and assumes that the procedure was done.\n- $250,000 of the goods had already been sold and billed but were still on the list, so inventory is overstated and cost of goods sold is understated.\n- Profit is overstated by the same $250,000, before tax, and Koala's bank renews its loan on the strength of it.\n\nThe bank carries a risk it did not agree to, and the firm cannot say whether it chose to skip the step or simply missed it.",
           "followups": [
             "Do issuer audits have the same documentation test?",
             "Who has to review a workpaper like this one?",
@@ -237,7 +237,7 @@
       "versions": {
         "aud-engagement-documentation.departure-from-requirement.card-plain": 1,
         "aud-engagement-documentation.departure-from-requirement.card-example": 2,
-        "aud-engagement-documentation.departure-from-requirement.card-matters": 2,
+        "aud-engagement-documentation.departure-from-requirement.card-matters": 3,
         "aud-engagement-documentation.departure-from-requirement.card-detail": 1
       }
     },
@@ -342,9 +342,9 @@
       "hash": "82b2e0fa63dc",
       "answers": [
         {
-          "id": "aud-engagement-documentation.significant-findings-kinds.card-detail.v1",
+          "id": "aud-engagement-documentation.significant-findings-kinds.card-detail.v2",
           "preset": "card-detail",
-          "text": "These are the parts of the audit that someone will ask about later. The four kinds cover the places where an opinion is most likely to go wrong.\n\n1. **Significant risks.** These areas were marked in planning as needing special attention, such as revenue recognition or a complex estimate. The work on them matters even when nothing goes wrong.\n2. **Results that do not fit.** A test shows that the statements could be materially misstated, or that the original risk assessment was too low. The file must show what changed in response.\n3. **Significant difficulty.** The auditor could not do the work as planned: records were missing, access was delayed, or a count could not be observed on time. The reader needs to see how the evidence was obtained in the end.\n4. **Possible modification of the report.** Anything that might lead to a qualified opinion, an adverse opinion, or a disclaimer belongs here, even if the final report is clean.\n\nFor each one, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others. Routine work needs far less.\n\nTwo traps appear on the exam. One is to pick a trivial misstatement because it is an actual error, when size and consequence matter more. The other is to leave out a matter that was resolved. A matter is significant because of what it could have done to the audit, not because it stayed open.",
+          "text": "These are the parts of the audit that someone will ask about later. The four kinds cover the places where an opinion is most likely to go wrong.\n\n1. **Significant risks.** These areas were marked in planning as needing special attention, such as revenue recognition or a complex estimate. The work on them matters even when nothing goes wrong.\n2. **Results that do not fit.** A test shows that the statements could be materially misstated, or that the original risk assessment was too low. The file must show what changed in response.\n3. **Significant difficulty.** The auditor could not do the work as planned: records were missing, access was delayed, or a count could not be observed on time. The reader needs to see how the evidence was obtained in the end.\n4. **Possible modification of the report.** Anything that might lead to a qualified opinion, an adverse opinion, or a disclaimer belongs here, even if the final report is clean.\n\nFor each one, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others. Routine work needs far less.\n\nWatch for two traps on the exam. One is to pick a trivial misstatement because it is an actual error, when size and consequence matter more. The other is to leave out a matter that was resolved. A matter is significant because of what it could have done to the audit, not because it stayed open.",
           "followups": [
             "What does consultation look like in the file?",
             "What must an issuer's auditor do with these findings?",
@@ -382,7 +382,7 @@
         "aud-engagement-documentation.significant-findings-kinds.card-plain": 1,
         "aud-engagement-documentation.significant-findings-kinds.card-example": 2,
         "aud-engagement-documentation.significant-findings-kinds.card-matters": 3,
-        "aud-engagement-documentation.significant-findings-kinds.card-detail": 1
+        "aud-engagement-documentation.significant-findings-kinds.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "f53ae0238acf",
       "answers": [
         {
-          "id": "aud-engagement-documentation.completion-date-computation.card-detail.v1",
+          "id": "aud-engagement-documentation.completion-date-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The count starts on the day after the release date and runs in calendar days. April 1 is day zero and April 2 is day one. For a nonissuer the last day is day 60, and for an issuer it is day 14.\n\n**Why 60 days is not two months.** Months have different lengths. Two months after April 1 is June 1, but April has only 30 days, so June 1 is day 61. Counting month by month avoids the slip: take the days left in the first month, add each full month, and stop at the limit.\n\n**What the deadline means.** By that day the final file has to be assembled. \"No later than\" sets an outer limit, so finishing sooner is fine. After the documentation completion date, nothing may be removed, and any addition must be explained.\n\n**Which facts to ignore.** Exam questions may surround the release date with others: the balance sheet date, the end of fieldwork, the report date, the date of the representation letter, or the day the client sent the statements to its bank. None of them starts the count.\n\n**Which facts to use.** There are only two, the date on which the auditor let the client use the report and whether the client is an issuer.\n\nWrong answers usually come from one slip: the PCAOB's old 45 days, the report date, two months instead of 60 days, or the other type of client. If two choices are a day apart, count again, month by month.",
+          "text": "The count starts on the day after the release date and runs in calendar days. April 1 is day zero and April 2 is day one. For a nonissuer the last day is day 60, and for an issuer it is day 14.\n\n**Why 60 days is not two months.** Months have different lengths. Two months after April 1 is June 1, but April has only 30 days, so June 1 is day 61. Counting month by month avoids the slip: take the days left in the first month, add each full month, and stop at the limit.\n\n**What the deadline means.** By that day the final file has to be assembled. \"No later than\" sets an outer limit, so finishing sooner is fine. After the documentation completion date, nothing may be removed, and any addition must be explained.\n\n**Which facts to ignore.** Exam questions may surround the release date with others: the balance sheet date, the end of fieldwork, the report date, the date of the representation letter, or the day the client sent the statements to its bank. None of them starts the count.\n\n**Which facts to use.** There are only two, the date on which the auditor let the client use the report and whether the client is an issuer.\n\nA wrong answer may come from a single slip: the PCAOB's old 45 days, the report date, two months instead of 60 days, or the other type of client. If two choices are a day apart, count again, month by month.",
           "followups": [
             "Which work is allowed before the deadline?",
             "How long must each file be kept?",
@@ -574,7 +574,7 @@
         "aud-engagement-documentation.completion-date-computation.card-plain": 1,
         "aud-engagement-documentation.completion-date-computation.card-example": 2,
         "aud-engagement-documentation.completion-date-computation.card-matters": 2,
-        "aud-engagement-documentation.completion-date-computation.card-detail": 1
+        "aud-engagement-documentation.completion-date-computation.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "5e8347dc4071",
       "answers": [
         {
-          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-detail.v1",
+          "id": "aud-engagement-documentation.pcaob-undocumented-work.card-detail.v2",
           "preset": "card-detail",
-          "text": "In an issuer audit, a gap in the file starts out as evidence against the auditor. The presumption is that work not shown was not done, and the auditor carries the burden of proving otherwise. It covers three things: a procedure performed, evidence obtained, or a conclusion reached.\n\n**What can meet the burden.** The other evidence has to be persuasive in its own right. Good candidates were created at the time of the work and can be checked by someone else: a bank's emailed reply, a dated spreadsheet on the firm's server, or a message to the manager with the results attached.\n\n**What cannot.** Oral explanation alone does not count, whether from one person or the whole team. It can still help a reader understand the other evidence.\n\n**How it compares with a nonissuer audit.** AICPA standards also say that oral explanations do not, on their own, support work that is not documented. The PCAOB goes a step further by stating the presumption and saying what kind of proof overcomes it.\n\nThe rule sits beside the experienced auditor test, not in place of it. The file should have shown the work in the first place. Persuasive other evidence is a way to answer a challenge, not a second way to document an audit.\n\nOn the exam, wrong choices offer a signed statement written by the team after the challenge, the partner's word, or the engagement letter. None of them shows that a particular procedure was performed.",
+          "text": "In an issuer audit, a gap in the file starts out as evidence against the auditor. The presumption is that work not shown was not done, and the auditor carries the burden of proving otherwise. It covers three things: a procedure performed, evidence obtained, or a conclusion reached.\n\n**What can meet the burden.** The other evidence has to be persuasive in its own right. Good candidates were created at the time of the work and can be checked by someone else: a bank's emailed reply, a dated spreadsheet on the firm's server, or a message to the manager with the results attached.\n\n**What cannot.** Oral explanation alone does not count, whether from one person or the whole team. It can still help a reader understand the other evidence.\n\n**How it compares with a nonissuer audit.** AICPA standards also say that oral explanations do not, on their own, support work that is not documented. The PCAOB goes a step further by stating the presumption and saying what kind of proof overcomes it.\n\nThe rule sits beside the experienced auditor test, not in place of it. The file should have shown the work in the first place. Persuasive other evidence is a way to answer a challenge, not a second way to document an audit.\n\nOn the exam, wrong choices may offer a signed statement written by the team after the challenge, the partner's word, or the engagement letter. None of them shows that a particular procedure was performed.",
           "followups": [
             "What else does the PCAOB require beyond AU-C 230?",
             "Can the missing record be added to the file later?",
@@ -814,7 +814,7 @@
         "aud-engagement-documentation.pcaob-undocumented-work.card-plain": 1,
         "aud-engagement-documentation.pcaob-undocumented-work.card-example": 2,
         "aud-engagement-documentation.pcaob-undocumented-work.card-matters": 2,
-        "aud-engagement-documentation.pcaob-undocumented-work.card-detail": 1
+        "aud-engagement-documentation.pcaob-undocumented-work.card-detail": 2
       }
     },
     {

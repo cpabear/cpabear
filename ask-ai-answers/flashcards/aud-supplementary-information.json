@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-definition.card-matters.v2",
+          "id": "aud-supplementary-information.rsi-definition.card-matters.v3",
           "preset": "card-matters",
-          "text": "Some facts do not belong in one year's statements, yet the statements are hard to judge without them. Making them required keeps an embarrassed government from leaving them out.\n\nSuppose Grizzly County reports a net pension liability of $40,000,000. By itself, the figure could be a small problem or a large one. The pension schedule shows that the liability was $10,000,000 ten years ago and has grown every year, while the county paid less than the actuary recommended. A bondholder can now see a pattern that the balance sheet cannot show.\n\nIf the schedule were optional, the county with the worst history would be the one most likely to omit it.\n\nThe other half of the name protects the same reader. The bondholder should know that no one has audited those ten years of figures. Someone who misses the word \"supplementary\" may lend on the strength of the trend as if the auditor stood behind it. If an early year was wrong, the trend is wrong, and the opinion never covered it.\n\nSo the category does two jobs. It makes sure that the information is there, and it tells readers how much weight it can carry.",
+          "text": "Some facts do not belong in one year's statements, yet the statements are hard to judge without them. Making them required keeps an embarrassed government from leaving them out.\n\nSuppose Grizzly County reports a net pension liability of $40,000,000. By itself, the figure could be a small problem or a large one. The pension schedule shows that the liability was $10,000,000 ten years ago and has grown every year, while the county paid less than the actuary recommended. A bondholder can now see a pattern that the balance sheet cannot show.\n\nIf the schedule were optional, the county with the worst history would be the one most likely to omit it.\n\nThe other half of the name protects the same reader. The bondholder should know that the auditor's opinion does not cover that ten-year schedule. Someone who misses the word \"supplementary\" may lend on the strength of the trend as if the auditor stood behind it. If an early year was wrong, the trend is wrong, and the opinion never covered it.\n\nSo the category does two jobs. It makes sure that the information is there, and it tells readers how much weight it can carry.",
           "followups": [
             "How does the auditor tell readers that RSI is not audited?",
             "What if the schedule conflicts with the pension note?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-supplementary-information.rsi-definition.card-plain": 1,
         "aud-supplementary-information.rsi-definition.card-example": 2,
-        "aud-supplementary-information.rsi-definition.card-matters": 2,
+        "aud-supplementary-information.rsi-definition.card-matters": 3,
         "aud-supplementary-information.rsi-definition.card-detail": 1
       }
     },
@@ -269,9 +269,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters.v3",
+          "id": "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters.v4",
           "preset": "card-matters",
-          "text": "Readers learn what a report means from the reports they are used to. Someone who knows one system can misread the other.\n\nSuppose an analyst has followed cities for years. Every report has a paragraph saying that RSI is unaudited. The analyst then studies Kodiak Drilling, a public company. Its report says nothing about the reserve information, and the analyst concludes that it was audited with the rest.\n\n- The reserves are management's estimates, and the auditor gave no assurance on them.\n- The analyst values the company as if they were certain and recommends the shares.\n- The estimate is later cut by 40%, and clients who followed the advice lose money.\n\nSilence meant \"no exception,\" not \"audited.\"\n\nThe auditor can fall into the same trap. A firm that mostly audits public companies may leave the section out of a city's report because everything was in order. That report does not meet AICPA standards. A firm that mostly audits cities may know that a public company's table is missing and describe it nowhere, thinking that routine wording would have been enough. Investors then never learn of a gap that the standards say they must be told about.",
+          "text": "Readers learn what a report means from the reports they are used to. Someone who knows one system can misread the other.\n\nSuppose an analyst has followed cities for years. Every report has a paragraph saying that RSI is unaudited. The analyst then studies Kodiak Drilling, a public company. Its report says nothing about the reserve information, and the analyst concludes that it was audited with the rest.\n\n- The reserves are management's estimates, and the auditor gave no assurance on them.\n- The analyst values the company as if they were certain and recommends the shares.\n- The estimate is later cut by 40%, and clients who followed the advice lose money.\n\nSilence meant \"no exception,\" not \"audited.\"\n\nThe auditor can fall into the same trap. A firm that mostly audits public companies may leave the section out of a city's report because everything was in order. That report does not meet AICPA standards. A firm may also know that a public company's table is missing and describe it nowhere, because an issuer's report is usually silent on RSI. Investors then never learn of a gap that the standards say they must be told about.",
           "followups": [
             "How does a city's report tell readers that RSI is unaudited?",
             "Does an exception ever change the opinion?",
@@ -284,7 +284,7 @@
       "versions": {
         "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-plain": 1,
         "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-example": 2,
-        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters": 3,
+        "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-matters": 4,
         "aud-supplementary-information.rsi-issuer-vs-nonissuer.card-detail": 1
       }
     },
@@ -389,9 +389,9 @@
       "hash": "33e7041d401c",
       "answers": [
         {
-          "id": "aud-supplementary-information.where-supplementary-is-reported.card-detail.v1",
+          "id": "aud-supplementary-information.where-supplementary-is-reported.card-detail.v2",
           "preset": "card-detail",
-          "text": "The opinion is the same in both places. What decides between them is how the schedule reaches its readers.\n\n**A section of the audit report.** This fits when the schedule is issued together with the audited statements. The reader has the audit report in hand, so a section headed \"Supplementary Information\" in it is enough.\n\n**Separate report.** This fits when the schedule goes to someone on its own, perhaps months later. That reader may not have the audit report, so the separate report has to connect the two. It says that the auditor audited the statements and refers to the report on them, giving:\n\n- the **date** of that report;\n- the **nature of the opinion**; and\n- any **modification** of it.\n\nA separate report is dated no earlier than the day the auditor completed its procedures on the schedule. The statements must accompany the schedule or be readily available, which means that a user can get them without any further action by the entity.\n\nDo not mix this up with RSI. For a nonissuer, RSI has a section of the report too, but that section says that **no** assurance is given. The one on supplementary information gives an opinion. Both can appear in the same report on a government.\n\nTwo frequent wrong choices are an emphasis-of-matter paragraph, which points to something in the statements or notes, and an other-matter paragraph, where the opinion on the schedule went before SAS 140.",
+          "text": "The opinion is the same in both places. What decides between them is how the schedule reaches its readers.\n\n**A section of the audit report.** This fits when the schedule is issued together with the audited statements. The reader has the audit report in hand, so a section headed \"Supplementary Information\" in it is enough.\n\n**Separate report.** This fits when the schedule goes to someone on its own, perhaps months later. That reader may not have the audit report, so the separate report has to connect the two. It says that the auditor audited the statements and refers to the report on them, giving:\n\n- the **date** of that report;\n- the **nature of the opinion**; and\n- any **modification** of it.\n\nA separate report is dated no earlier than the day the auditor completed its procedures on the schedule. The statements must accompany the schedule or be readily available, which means that a user can get them without any further action by the entity.\n\nDo not mix this up with RSI. For a nonissuer, RSI has a section of the report too, but that section says that **no** assurance is given. The one on supplementary information gives an opinion. Both can appear in the same report on a government.\n\nTwo wrong choices to watch for are an emphasis-of-matter paragraph, which points to something in the statements or notes, and an other-matter paragraph, where the opinion on the schedule went before SAS 140.",
           "followups": [
             "What happens to a separate report if the schedule is misstated?",
             "What extra procedures support the opinion on the schedule?",
@@ -429,7 +429,7 @@
         "aud-supplementary-information.where-supplementary-is-reported.card-plain": 1,
         "aud-supplementary-information.where-supplementary-is-reported.card-example": 2,
         "aud-supplementary-information.where-supplementary-is-reported.card-matters": 3,
-        "aud-supplementary-information.where-supplementary-is-reported.card-detail": 1
+        "aud-supplementary-information.where-supplementary-is-reported.card-detail": 2
       }
     },
     {

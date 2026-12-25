@@ -54,9 +54,9 @@
       "hash": "f71c418b8068",
       "answers": [
         {
-          "id": "bar-financial-reporting-entity.component-unit-criteria.card-detail.v1",
+          "id": "bar-financial-reporting-entity.component-unit-criteria.card-detail.v2",
           "preset": "card-detail",
-          "text": "A component unit is a legally separate organization that the primary government still has to answer for. There are three routes, and each asks for real accountability, not only a connection.\n\n1. **Appointment plus power or money.** Appointing a voting majority of the board is half of the first route. The other half is either the ability to impose its will, such as approving the budget or removing members at will, or a financial benefit or burden, such as a guarantee of the organization's debt.\n2. **Fiscal dependency plus money.** An organization is fiscally dependent if it needs the government's approval to adopt a budget, levy taxes or set rates, or issue debt. A financial benefit or burden must exist too. This route catches an organization with its own elected board.\n3. **Misleading to exclude.** Some organizations fail both tests, yet a report without them would mislead. A tax-exempt foundation that raises money almost entirely for the government is the main case. It is included if the government can access a majority of its resources and those resources are significant.\n\nNotice the second half of routes 1 and 2. Imposing will works only with route 1, while a benefit or burden can complete either one.\n\nBefore any of this, check that the organization is legally separate. If it is not, it is already part of the primary government, and the tests do not apply.\n\nThe usual trap stops at the board. A mayor who names most of the directors but has no further power and nothing at stake has a related organization, not a component unit.",
+          "text": "A component unit is a legally separate organization that the primary government still has to answer for. There are three routes, and each asks for real accountability, not only a connection.\n\n1. **Appointment plus power or money.** Appointing a voting majority of the board is half of the first route. The other half is either the ability to impose its will, such as approving the budget or removing members at will, or a financial benefit or burden, such as a guarantee of the organization's debt.\n2. **Fiscal dependency plus money.** An organization is fiscally dependent if it needs the government's approval to adopt a budget, levy taxes or set rates, or issue debt. A financial benefit or burden must exist too. This route catches an organization with its own elected board.\n3. **Misleading to exclude.** Some organizations fail both tests, yet a report without them would mislead. A tax-exempt foundation that raises money almost entirely for the government is the main case. It is included if the government can access a majority of its resources and those resources are significant.\n\nNotice the second half of routes 1 and 2. Imposing will works only with route 1, while a benefit or burden can complete either one.\n\nBefore any of this, check that the organization is legally separate. If it is not, it is already part of the primary government, and the tests do not apply.\n\nThe trap to watch for stops at the board. A mayor who names most of the directors but has no further power and nothing at stake has a related organization, not a component unit.",
           "followups": [
             "Which five powers show that a government can impose its will?",
             "How does a component unit become blended?",
@@ -94,7 +94,7 @@
         "bar-financial-reporting-entity.component-unit-criteria.card-plain": 2,
         "bar-financial-reporting-entity.component-unit-criteria.card-example": 3,
         "bar-financial-reporting-entity.component-unit-criteria.card-matters": 2,
-        "bar-financial-reporting-entity.component-unit-criteria.card-detail": 1
+        "bar-financial-reporting-entity.component-unit-criteria.card-detail": 2
       }
     },
     {
@@ -198,9 +198,9 @@
       "hash": "dd9c47bf15f2",
       "answers": [
         {
-          "id": "bar-financial-reporting-entity.blending-criteria.card-detail.v1",
+          "id": "bar-financial-reporting-entity.blending-criteria.card-detail.v2",
           "preset": "card-detail",
-          "text": "Most component units are presented separately. The four criteria pick out the few that are separate in law but, in substance, are part of the primary government.\n\n1. **Same governing body, plus a link.** The two boards are substantively the same people. That alone falls short. There must also be a financial benefit or burden, or the government's own managers must have operational responsibility for the unit.\n2. **Exclusive benefit.** The unit serves the government itself, entirely or almost entirely. A corporation that builds city offices serves the city. A housing authority serves the public, even though the city cares about housing.\n3. **Debt repaid by the government.** All or almost all of the unit's total debt, including leases, is expected to be repaid with the government's resources. A guarantee is different: the city stands behind the debt but expects the unit to pay it.\n4. **Sole corporate member.** The unit is a not-for-profit corporation, and the government is its only member. GASB 80 added this one.\n\nA blended unit's funds are reported as funds of the primary government. If it has its own general fund, that fund becomes a special revenue fund, because the primary government's general fund is the only general fund.\n\nThe criteria apply only after the organization has been found to be a component unit. A unit that meets none of them is discretely presented.\n\nTwo traps are common: accepting a shared board with no link, and treating a guarantee as if the city were expected to repay the debt.",
+          "text": "Most component units are presented separately. The four criteria pick out the few that are separate in law but, in substance, are part of the primary government.\n\n1. **Same governing body, plus a link.** The two boards are substantively the same people. That alone falls short. There must also be a financial benefit or burden, or the government's own managers must have operational responsibility for the unit.\n2. **Exclusive benefit.** The unit serves the government itself, entirely or almost entirely. A corporation that builds city offices serves the city. A housing authority serves the public, even though the city cares about housing.\n3. **Debt repaid by the government.** All or almost all of the unit's total debt, including leases, is expected to be repaid with the government's resources. A guarantee is different: the city stands behind the debt but expects the unit to pay it.\n4. **Sole corporate member.** The unit is a not-for-profit corporation, and the government is its only member. GASB 80 added this one.\n\nA blended unit's funds are reported as funds of the primary government. If it has its own general fund, that fund becomes a special revenue fund, because the primary government's general fund is the only general fund.\n\nThe criteria apply only after the organization has been found to be a component unit. A unit that meets none of them is discretely presented.\n\nWatch for two traps: accepting a shared board with no link, and treating a guarantee as if the city were expected to repay the debt.",
           "followups": [
             "Where do blended units appear in the statements?",
             "How are transactions with a blended unit reported?",
@@ -238,7 +238,7 @@
         "bar-financial-reporting-entity.blending-criteria.card-plain": 2,
         "bar-financial-reporting-entity.blending-criteria.card-example": 2,
         "bar-financial-reporting-entity.blending-criteria.card-matters": 3,
-        "bar-financial-reporting-entity.blending-criteria.card-detail": 1
+        "bar-financial-reporting-entity.blending-criteria.card-detail": 2
       }
     },
     {

@@ -6,9 +6,9 @@
       "hash": "e8d68676b28b",
       "answers": [
         {
-          "id": "far-statement-of-cash-flows.what-counts-as-cash.card-detail.v1",
+          "id": "far-statement-of-cash-flows.what-counts-as-cash.card-detail.v2",
           "preset": "card-detail",
-          "text": "The statement treats three kinds of money as one total, and it reports only what enters or leaves that total.\n\n**Cash** is currency and bank balances the company can use freely.\n\n**Cash equivalents** are safe, short-term investments that are almost cash, such as Treasury bills, commercial paper, and money market funds. They must have three months or less to maturity when the company buys them.\n\n**Restricted cash** is money set aside for one purpose, often because a contract requires it. A lender may insist on a reserve account, for example.\n\nMoves among the three are not cash flows. Putting $5,000 into escrow leaves the total exactly where it was. A flow appears only when the money goes to someone outside. If the escrow account later pays for land, that payment is an investing outflow on that day.\n\n**Tying to the balance sheet.** Restricted cash may have a line of its own there, separate from cash. The statement's ending total can then be larger than the \"cash and cash equivalents\" line. The company has to show how the balance sheet lines add up to the total, and explain the nature of the restrictions.\n\nAn exam question may use this in two ways. It lists a transfer to a restricted account among the investing activities, where it does not belong. Or it gives restricted cash separately and waits to see whether you include it in both the beginning and the ending balance.",
+          "text": "The statement treats three kinds of money as one total, and it reports only what enters or leaves that total.\n\n**Cash** is currency and bank balances the company can use freely.\n\n**Cash equivalents** are safe, short-term investments that are almost cash, such as Treasury bills, commercial paper, and money market funds. They must have three months or less to maturity when the company buys them.\n\n**Restricted cash** is money set aside for one purpose, often because a contract requires it. A lender may insist on a reserve account, for example.\n\nMoves among the three are not cash flows. Putting $5,000 into escrow leaves the total exactly where it was. A flow appears only when the money goes to someone outside. If the escrow account later pays for land, that payment is an investing outflow on that day.\n\n**Tying to the balance sheet.** Restricted cash may have a line of its own there, separate from cash. The statement's ending total can then be larger than the \"cash and cash equivalents\" line. The company has to show how the balance sheet lines add up to the total, and explain the nature of the restrictions.\n\nAn exam question may use this in two ways. It may list a transfer to a restricted account among the investing activities, where it does not belong. Or it may give restricted cash separately and wait to see whether you include it in both the beginning and the ending balance.",
           "followups": [
             "What happens when a Treasury bill matures?",
             "How is ending cash computed with restricted cash?",
@@ -46,7 +46,7 @@
         "far-statement-of-cash-flows.what-counts-as-cash.card-plain": 1,
         "far-statement-of-cash-flows.what-counts-as-cash.card-example": 2,
         "far-statement-of-cash-flows.what-counts-as-cash.card-matters": 2,
-        "far-statement-of-cash-flows.what-counts-as-cash.card-detail": 1
+        "far-statement-of-cash-flows.what-counts-as-cash.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-steps.v2",
+          "id": "far-statement-of-cash-flows.dividends-paid-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with what was declared: $50,000.** This is the total the board promised during the year.\n2. **See what is still owed.** Dividends payable rose by $8,000, so $8,000 of the promises had not been kept by year-end.\n3. **Take off the unpaid part.** $50,000 - $8,000 = **$42,000**.\n4. **Place it.** Cash paid to owners is a financing outflow.\n5. **Check with balances.** Suppose the payable began at $5,000. Then $5,000 + $50,000 - $42,000 = $13,000, which is $8,000 higher, as stated.\n\nThe most common mistake is to add the $8,000 because the payable went up: $50,000 + $8,000 = **$58,000**. An increase in a payable always means that less cash went out. Another is to use the $50,000 as it stands, which reports the promise and not the payment.",
+          "text": "1. **Start with what was declared: $50,000.** This is the total the board promised during the year.\n2. **See what is still owed.** Dividends payable rose by $8,000, so $8,000 of the promises had not been kept by year-end.\n3. **Take off the unpaid part.** $50,000 - $8,000 = **$42,000**.\n4. **Place it.** Cash paid to owners is a financing outflow.\n5. **Check with balances.** Suppose the payable began at $5,000. Then $5,000 + $50,000 - $42,000 = $13,000, which is $8,000 higher, as stated.\n\nAn easy mistake is to add the $8,000 because the payable went up: $50,000 + $8,000 = **$58,000**. An increase in a payable always means that less cash went out. Another is to use the $50,000 as it stands, which reports the promise and not the payment.",
           "followups": [
             "What if dividends payable had fallen by $8,000?",
             "How do I find dividends declared from retained earnings?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.dividends-paid-computation.card-plain": 1,
-        "far-statement-of-cash-flows.dividends-paid-computation.card-steps": 2,
+        "far-statement-of-cash-flows.dividends-paid-computation.card-steps": 3,
         "far-statement-of-cash-flows.dividends-paid-computation.card-matters": 3,
         "far-statement-of-cash-flows.dividends-paid-computation.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.equity-method-adjustment.card-steps.v2",
+          "id": "far-statement-of-cash-flows.equity-method-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the income that brought no cash.** Net income includes $50,000 of equity in earnings, so subtract $50,000.\n2. **Add the cash that did arrive.** The $20,000 is a return on the investment, so it is operating.\n3. **Combine the two.** $20,000 - $50,000 = **-$30,000**, a net subtraction.\n4. **Check with the investment account.** It rose by $50,000 for the earnings and fell by $20,000 for the dividends: $50,000 - $20,000 = $30,000. A growing asset is subtracted, so the answers agree.\n\nThe most common mistake is to subtract the $50,000 and stop, as if the dividends were already in net income. That gives **-$50,000** and leaves $20,000 of real cash out of the statement.\n\nAnother is to subtract the dividends too, for -$70,000. Dividends lower the investment account, but they raise cash.",
+          "text": "1. **Take out the income that brought no cash.** Net income includes $50,000 of equity in earnings, so subtract $50,000.\n2. **Add the cash that did arrive.** The $20,000 is a return on the investment, so it is operating.\n3. **Combine the two.** $20,000 - $50,000 = **-$30,000**, a net subtraction.\n4. **Check with the investment account.** It rose by $50,000 for the earnings and fell by $20,000 for the dividends: $50,000 - $20,000 = $30,000. A growing asset is subtracted, so the answers agree.\n\nAn easy mistake is to subtract the $50,000 and stop, as if the dividends were already in net income. That gives **-$50,000** and leaves $20,000 of real cash out of the statement.\n\nAnother is to subtract the dividends too, for -$70,000. Dividends lower the investment account, but they raise cash.",
           "followups": [
             "What if the dividends had exceeded the earnings?",
             "What if the investee paid no dividends?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.equity-method-adjustment.card-plain": 1,
-        "far-statement-of-cash-flows.equity-method-adjustment.card-steps": 2,
+        "far-statement-of-cash-flows.equity-method-adjustment.card-steps": 3,
         "far-statement-of-cash-flows.equity-method-adjustment.card-matters": 2,
         "far-statement-of-cash-flows.equity-method-adjustment.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.cumulative-earnings-approach.card-steps.v2",
+          "id": "far-statement-of-cash-flows.cumulative-earnings-approach.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the distributions to date.** $70,000 + $50,000 = $120,000. All of the earlier $70,000 was operating, so there is no past return of investment to take out.\n2. **Compare with earnings to date.** $120,000 - $100,000 = $20,000 of excess.\n3. **Classify the excess.** $20,000 is a return of investment: **investing**.\n4. **Classify the rest.** $50,000 - $20,000 = **$30,000 operating**.\n5. **Check from the other side.** Before this payment, earnings exceeded distributions by $100,000 - $70,000 = $30,000. So only $30,000 more could count as profit.\n\nThe most common mistake is to call the whole **$50,000** operating, because it is less than the $100,000 of earnings. That compares one payment with all the earnings and forgets that $70,000 has already been received.\n\nThe opposite mistake puts all $50,000 in investing once the total goes over. Only the part above the limit goes there.",
+          "text": "1. **Add up the distributions to date.** $70,000 + $50,000 = $120,000. All of the earlier $70,000 was operating, so there is no past return of investment to take out.\n2. **Compare with earnings to date.** $120,000 - $100,000 = $20,000 of excess.\n3. **Classify the excess.** $20,000 is a return of investment: **investing**.\n4. **Classify the rest.** $50,000 - $20,000 = **$30,000 operating**.\n5. **Check from the other side.** Before this payment, earnings exceeded distributions by $100,000 - $70,000 = $30,000. So only $30,000 more could count as profit.\n\nAn easy mistake is to call the whole **$50,000** operating, because it is less than the $100,000 of earnings. That compares one payment with all the earnings and forgets that $70,000 has already been received.\n\nThe opposite mistake puts all $50,000 in investing once the total goes over. Only the part above the limit goes there.",
           "followups": [
             "What if this distribution were only $25,000?",
             "What if $10,000 of the earlier amount had been investing?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.cumulative-earnings-approach.card-plain": 1,
-        "far-statement-of-cash-flows.cumulative-earnings-approach.card-steps": 2,
+        "far-statement-of-cash-flows.cumulative-earnings-approach.card-steps": 3,
         "far-statement-of-cash-flows.cumulative-earnings-approach.card-matters": 2,
         "far-statement-of-cash-flows.cumulative-earnings-approach.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.gain-on-equipment-sale.card-steps.v2",
+          "id": "far-statement-of-cash-flows.gain-on-equipment-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain.** $42,000 - $30,000 = $12,000. It is already inside net income.\n2. **Remove it from operating.** Subtract $12,000 from net income.\n3. **Report the full cash received.** Investing shows a **$42,000** inflow.\n4. **Check the total.** The gain in net income, its removal, and the proceeds come to $12,000 - $12,000 + $42,000 = $42,000, exactly what the buyer paid.\n\nThe most common mistake is to skip step 2. The statement then shows $42,000 + $12,000 = **$54,000** coming in from a sale that brought in $42,000.\n\nAnother is to report $30,000 or $12,000 in investing. The first is a book value, and the second is a difference. Neither is an amount that changed hands.\n\nA third adds the gain in step 2. That puts operating cash $24,000 too high, twice the gain.",
+          "text": "1. **Find the gain.** $42,000 - $30,000 = $12,000. It is already inside net income.\n2. **Remove it from operating.** Subtract $12,000 from net income.\n3. **Report the full cash received.** Investing shows a **$42,000** inflow.\n4. **Check the total.** The gain in net income, its removal, and the proceeds come to $12,000 - $12,000 + $42,000 = $42,000, exactly what the buyer paid.\n\nAn easy mistake is to skip step 2. The statement then shows $42,000 + $12,000 = **$54,000** coming in from a sale that brought in $42,000.\n\nAnother is to report $30,000 or $12,000 in investing. The first is a book value, and the second is a difference. Neither is an amount that changed hands.\n\nA third adds the gain in step 2. That puts operating cash $24,000 too high, twice the gain.",
           "followups": [
             "What would change if the price were $25,000?",
             "What entry records this sale?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.gain-on-equipment-sale.card-plain": 1,
-        "far-statement-of-cash-flows.gain-on-equipment-sale.card-steps": 2,
+        "far-statement-of-cash-flows.gain-on-equipment-sale.card-steps": 3,
         "far-statement-of-cash-flows.gain-on-equipment-sale.card-matters": 2,
         "far-statement-of-cash-flows.gain-on-equipment-sale.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.operating-cash-indirect.card-steps.v2",
+          "id": "far-statement-of-cash-flows.operating-cash-indirect.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with net income.** $200,000.\n2. **Add back depreciation,** which used no cash. $200,000 + $40,000 = $240,000.\n3. **Add back the loss on the sale,** whose cash is in investing. $240,000 + $5,000 = $245,000.\n4. **Subtract the increase in receivables,** sales not yet collected. $245,000 - $15,000 = $230,000.\n5. **Subtract the decrease in payables,** extra cash paid to suppliers. $230,000 - $10,000 = **$220,000**.\n\nThe most common mistake is in step 5. \"Down\" suggests adding, as it would for an asset, and that gives **$240,000**. A falling liability means that more cash went out.\n\nTwo others are worth knowing. Subtracting the loss gives $210,000, because the loss has then been taken off twice. Leaving out the depreciation gives $180,000.",
+          "text": "1. **Start with net income.** $200,000.\n2. **Add back depreciation,** which used no cash. $200,000 + $40,000 = $240,000.\n3. **Add back the loss on the sale,** whose cash is in investing. $240,000 + $5,000 = $245,000.\n4. **Subtract the increase in receivables,** sales not yet collected. $245,000 - $15,000 = $230,000.\n5. **Subtract the decrease in payables,** extra cash paid to suppliers. $230,000 - $10,000 = **$220,000**.\n\nAn easy mistake is in step 5. \"Down\" suggests adding, as it would for an asset, and that gives **$240,000**. A falling liability means that more cash went out.\n\nTwo others are worth knowing. Subtracting the loss gives $210,000, because the loss has then been taken off twice. Leaving out the depreciation gives $180,000.",
           "followups": [
             "What if the $5,000 were a gain?",
             "What if receivables had fallen by $15,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.operating-cash-indirect.card-plain": 1,
-        "far-statement-of-cash-flows.operating-cash-indirect.card-steps": 2,
+        "far-statement-of-cash-flows.operating-cash-indirect.card-steps": 3,
         "far-statement-of-cash-flows.operating-cash-indirect.card-matters": 2,
         "far-statement-of-cash-flows.operating-cash-indirect.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.equipment-in-accounts-payable.card-steps.v2",
+          "id": "far-statement-of-cash-flows.equipment-in-accounts-payable.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the increase in payables.** $50,000 - $20,000 for the machine = $30,000 of operating bills.\n2. **Adjust operating for the operating part.** The company owes its suppliers more, so it held on to cash: **add $30,000**.\n3. **Report the machine.** No cash was paid, so investing shows **nothing** this year. The $20,000 is disclosed as a noncash investing activity if it is significant.\n4. **Look ahead.** Paying the vendor early next year is a $20,000 investing outflow of that year. The $20,000 drop in payables is left out of next year's operating adjustment.\n\nThe most common mistake is to add all **$50,000**, because it sits in one account. Operating cash is then $20,000 too high.\n\nThe second mistake usually follows the first. To make the total agree, someone reports a $20,000 investing outflow for the machine, though no money has left the bank.",
+          "text": "1. **Split the increase in payables.** $50,000 - $20,000 for the machine = $30,000 of operating bills.\n2. **Adjust operating for the operating part.** The company owes its suppliers more, so it held on to cash: **add $30,000**.\n3. **Report the machine.** No cash was paid, so investing shows **nothing** this year. The $20,000 is disclosed as a noncash investing activity if it is significant.\n4. **Look ahead.** Paying the vendor early next year is a $20,000 investing outflow of that year. The $20,000 drop in payables is left out of next year's operating adjustment.\n\nAn easy mistake is to add all **$50,000**, because it sits in one account. Operating cash is then $20,000 too high.\n\nThe second mistake usually follows the first. To make the total agree, someone reports a $20,000 investing outflow for the machine, though no money has left the bank.",
           "followups": [
             "What if half the price had been paid at purchase?",
             "What if the vendor gave three years to pay?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.equipment-in-accounts-payable.card-plain": 1,
-        "far-statement-of-cash-flows.equipment-in-accounts-payable.card-steps": 2,
+        "far-statement-of-cash-flows.equipment-in-accounts-payable.card-steps": 3,
         "far-statement-of-cash-flows.equipment-in-accounts-payable.card-matters": 2,
         "far-statement-of-cash-flows.equipment-in-accounts-payable.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.cash-from-customers.card-steps.v2",
+          "id": "far-statement-of-cash-flows.cash-from-customers.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with revenue.** $500,000 is what was earned this year, paid for or not.\n2. **Take out sales not yet collected.** Receivables rose by $30,000. $500,000 - $30,000 = $470,000.\n3. **Add cash collected ahead of the sale.** Unearned revenue rose by $10,000. $470,000 + $10,000 = **$480,000**.\n4. **Check with balances.** Suppose receivables began at $50,000 and unearned revenue at $5,000. Customers owed $50,000, were charged $500,000, and still owe $80,000, so they paid $470,000 on account. Advances added $10,000 more.\n\nThe most common mistake is to give both increases the same sign because both went up: $500,000 - $30,000 - $10,000 = **$460,000**. Receivables are an asset, and unearned revenue is a liability, so they pull in opposite directions.\n\nReversing both signs gives $520,000. That would mean customers paid more than they were charged while their unpaid balances were growing.",
+          "text": "1. **Start with revenue.** $500,000 is what was earned this year, paid for or not.\n2. **Take out sales not yet collected.** Receivables rose by $30,000. $500,000 - $30,000 = $470,000.\n3. **Add cash collected ahead of the sale.** Unearned revenue rose by $10,000. $470,000 + $10,000 = **$480,000**.\n4. **Check with balances.** Suppose receivables began at $50,000 and unearned revenue at $5,000. Customers owed $50,000, were charged $500,000, and still owe $80,000, so they paid $470,000 on account. Advances added $10,000 more.\n\nAn easy mistake is to give both increases the same sign because both went up: $500,000 - $30,000 - $10,000 = **$460,000**. Receivables are an asset, and unearned revenue is a liability, so they pull in opposite directions.\n\nReversing both signs gives $520,000. That would mean customers paid more than they were charged while their unpaid balances were growing.",
           "followups": [
             "What if unearned revenue had fallen by $10,000?",
             "How do I work backward from cash to revenue?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.cash-from-customers.card-plain": 1,
-        "far-statement-of-cash-flows.cash-from-customers.card-steps": 2,
+        "far-statement-of-cash-flows.cash-from-customers.card-steps": 3,
         "far-statement-of-cash-flows.cash-from-customers.card-matters": 2,
         "far-statement-of-cash-flows.cash-from-customers.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-steps.v2",
+          "id": "far-statement-of-cash-flows.cash-to-suppliers.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn cost of goods sold into purchases.** Inventory fell by $20,000, so that much of what was sold did not have to be bought this year. $300,000 - $20,000 = $280,000.\n2. **Turn purchases into payments.** Payables fell by $15,000, so the company paid for those purchases and $15,000 of older bills. $280,000 + $15,000 = **$295,000**.\n3. **Check the payables account.** Suppose it began at $40,000. Then $40,000 + $280,000 - $295,000 = $25,000, which is $15,000 lower, as stated.\n\nThe most common mistake is to subtract both decreases: $300,000 - $20,000 - $15,000 = **$265,000**. A smaller payable means that more cash went out, not less.\n\nAnother reverses both signs and gets $305,000. That treats falling inventory as if the company had bought extra goods.",
+          "text": "1. **Turn cost of goods sold into purchases.** Inventory fell by $20,000, so that much of what was sold did not have to be bought this year. $300,000 - $20,000 = $280,000.\n2. **Turn purchases into payments.** Payables fell by $15,000, so the company paid for those purchases and $15,000 of older bills. $280,000 + $15,000 = **$295,000**.\n3. **Check the payables account.** Suppose it began at $40,000. Then $40,000 + $280,000 - $295,000 = $25,000, which is $15,000 lower, as stated.\n\nAn easy mistake is to subtract both decreases: $300,000 - $20,000 - $15,000 = **$265,000**. A smaller payable means that more cash went out, not less.\n\nAnother reverses both signs and gets $305,000. That treats falling inventory as if the company had bought extra goods.",
           "followups": [
             "What if inventory had risen by $20,000?",
             "What if payables included $5,000 for equipment?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.cash-to-suppliers.card-plain": 1,
-        "far-statement-of-cash-flows.cash-to-suppliers.card-steps": 2,
+        "far-statement-of-cash-flows.cash-to-suppliers.card-steps": 3,
         "far-statement-of-cash-flows.cash-to-suppliers.card-matters": 3,
         "far-statement-of-cash-flows.cash-to-suppliers.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.cash-for-operating-expenses.card-steps.v2",
+          "id": "far-statement-of-cash-flows.cash-for-operating-expenses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the expense that used no cash.** $120,000 - $20,000 of depreciation = $100,000.\n2. **Add what was paid ahead.** Prepaids rose by $5,000, cash spent on future expenses. $100,000 + $5,000 = $105,000.\n3. **Subtract what is still owed.** Accrued liabilities rose by $3,000, expenses not yet paid. $105,000 - $3,000 = **$102,000**.\n4. **Ask whether it makes sense.** The company paid $2,000 more than its cash-type expenses of $100,000. It paid $5,000 early and put off $3,000, which fits.\n\nThe most common mistake is to skip step 1, which gives $120,000 + $5,000 - $3,000 = **$122,000**.\n\nReversing the two signs gives $100,000 - $5,000 + $3,000 = $98,000. That happens when you copy the signs from the indirect method. There, you adjust income, and here, you adjust a payment, so each sign is the opposite.",
+          "text": "1. **Remove the expense that used no cash.** $120,000 - $20,000 of depreciation = $100,000.\n2. **Add what was paid ahead.** Prepaids rose by $5,000, cash spent on future expenses. $100,000 + $5,000 = $105,000.\n3. **Subtract what is still owed.** Accrued liabilities rose by $3,000, expenses not yet paid. $105,000 - $3,000 = **$102,000**.\n4. **Ask whether it makes sense.** The company paid $2,000 more than its cash-type expenses of $100,000. It paid $5,000 early and put off $3,000, which fits.\n\nAn easy mistake is to skip step 1, which gives $120,000 + $5,000 - $3,000 = **$122,000**.\n\nReversing the two signs gives $100,000 - $5,000 + $3,000 = $98,000. That happens when you copy the signs from the indirect method. There, you adjust income, and here, you adjust a payment, so each sign is the opposite.",
           "followups": [
             "What if prepaids had fallen by $5,000?",
             "What other expenses use no cash?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.cash-for-operating-expenses.card-plain": 1,
-        "far-statement-of-cash-flows.cash-for-operating-expenses.card-steps": 2,
+        "far-statement-of-cash-flows.cash-for-operating-expenses.card-steps": 3,
         "far-statement-of-cash-flows.cash-for-operating-expenses.card-matters": 2,
         "far-statement-of-cash-flows.cash-for-operating-expenses.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.net-investing-cash-flow.card-steps.v2",
+          "id": "far-statement-of-cash-flows.net-investing-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the inflow.** The building brought in its full price, $190,000.\n2. **Subtract the equipment.** $190,000 - $250,000 = -$60,000.\n3. **Subtract the loan.** Lending money is investing. -$60,000 - $30,000 = **-$90,000**, a net outflow.\n4. **Leave out the land.** Stock paid for it, so the $60,000 is only disclosed.\n\nThe most common mistake is to use the gain in place of the proceeds: $40,000 - $250,000 - $30,000 = -$240,000, an outflow of **$240,000**. The gain is not an amount that anyone paid.\n\nTwo other slips are easy to make. Counting the land as a purchase gives an outflow of $150,000. Leaving out the loan, because it involves a supplier, gives $60,000.",
+          "text": "1. **Start with the inflow.** The building brought in its full price, $190,000.\n2. **Subtract the equipment.** $190,000 - $250,000 = -$60,000.\n3. **Subtract the loan.** Lending money is investing. -$60,000 - $30,000 = **-$90,000**, a net outflow.\n4. **Leave out the land.** Stock paid for it, so the $60,000 is only disclosed.\n\nAn easy mistake is to use the gain in place of the proceeds: $40,000 - $250,000 - $30,000 = -$240,000, an outflow of **$240,000**. The gain is not an amount that anyone paid.\n\nTwo other slips are easy to make. Counting the land as a purchase gives an outflow of $150,000. Leaving out the loan, because it involves a supplier, gives $60,000.",
           "followups": [
             "What if the building had been sold at a loss?",
             "What if the company paid $20,000 in cash for the land?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.net-investing-cash-flow.card-plain": 1,
-        "far-statement-of-cash-flows.net-investing-cash-flow.card-steps": 2,
+        "far-statement-of-cash-flows.net-investing-cash-flow.card-steps": 3,
         "far-statement-of-cash-flows.net-investing-cash-flow.card-matters": 2,
         "far-statement-of-cash-flows.net-investing-cash-flow.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.net-financing-cash-flow.card-steps.v2",
+          "id": "far-statement-of-cash-flows.net-financing-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the inflow.** Issuing stock brought in $100,000.\n2. **Subtract the bond principal.** $100,000 - $150,000 = -$50,000.\n3. **Subtract the dividends.** -$50,000 - $80,000 = -$130,000.\n4. **Subtract the treasury stock.** -$130,000 - $20,000 = **-$150,000**, a net outflow.\n5. **Leave out the interest.** The $30,000 is an operating outflow.\n\nThe most common mistake is to include the interest because it was paid on the same bonds. That gives an outflow of **$180,000**.\n\nTwo other slips change the answer. Treating the treasury stock as an investment leaves it out and gives $130,000. Moving the dividends to operating, as if they were an expense, gives $70,000.",
+          "text": "1. **Start with the inflow.** Issuing stock brought in $100,000.\n2. **Subtract the bond principal.** $100,000 - $150,000 = -$50,000.\n3. **Subtract the dividends.** -$50,000 - $80,000 = -$130,000.\n4. **Subtract the treasury stock.** -$130,000 - $20,000 = **-$150,000**, a net outflow.\n5. **Leave out the interest.** The $30,000 is an operating outflow.\n\nAn easy mistake is to include the interest because it was paid on the same bonds. That gives an outflow of **$180,000**.\n\nTwo other slips change the answer. Treating the treasury stock as an investment leaves it out and gives $130,000. Moving the dividends to operating, as if they were an expense, gives $70,000.",
           "followups": [
             "What if the bonds had been converted into stock instead?",
             "What if $10,000 of the dividends were still unpaid?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.net-financing-cash-flow.card-plain": 1,
-        "far-statement-of-cash-flows.net-financing-cash-flow.card-steps": 2,
+        "far-statement-of-cash-flows.net-financing-cash-flow.card-steps": 3,
         "far-statement-of-cash-flows.net-financing-cash-flow.card-matters": 2,
         "far-statement-of-cash-flows.net-financing-cash-flow.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.ending-cash-with-restricted.card-steps.v2",
+          "id": "far-statement-of-cash-flows.ending-cash-with-restricted.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Build the beginning total.** $90,000 + $10,000 = $100,000. Restricted cash is included.\n2. **Find the change for the year.** $300,000 - $60,000 - $130,000 = $110,000, an increase.\n3. **Add the change.** $100,000 + $110,000 = **$210,000**.\n4. **Compare with the balance sheet.** The cash line and the restricted cash line at year-end should add up to $210,000. The facts here do not give the split.\n\nThe most common mistake is to start from $90,000 and get **$200,000**. The statement explains cash, cash equivalents, and restricted cash together, so the starting point has to hold all of them.\n\nAnother is to get the right total and then subtract the restricted $10,000, which also gives $200,000. Restricted cash belongs in the total at both ends.",
+          "text": "1. **Build the beginning total.** $90,000 + $10,000 = $100,000. Restricted cash is included.\n2. **Find the change for the year.** $300,000 - $60,000 - $130,000 = $110,000, an increase.\n3. **Add the change.** $100,000 + $110,000 = **$210,000**.\n4. **Compare with the balance sheet.** The cash line and the restricted cash line at year-end should add up to $210,000. The facts here do not give the split.\n\nAn easy mistake is to start from $90,000 and get **$200,000**. The statement explains cash, cash equivalents, and restricted cash together, so the starting point has to hold all of them.\n\nAnother is to get the right total and then subtract the restricted $10,000, which also gives $200,000. Restricted cash belongs in the total at both ends.",
           "followups": [
             "What if restricted cash rose to $25,000 during the year?",
             "How do I solve for investing if the totals are given?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.ending-cash-with-restricted.card-plain": 1,
-        "far-statement-of-cash-flows.ending-cash-with-restricted.card-steps": 2,
+        "far-statement-of-cash-flows.ending-cash-with-restricted.card-steps": 3,
         "far-statement-of-cash-flows.ending-cash-with-restricted.card-matters": 2,
         "far-statement-of-cash-flows.ending-cash-with-restricted.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.interest-paid-computation.card-steps.v2",
+          "id": "far-statement-of-cash-flows.interest-paid-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with interest expense.** $60,000.\n2. **Take out the noncash part.** $60,000 - $4,000 = $56,000. This is the interest that the bonds' stated rate called for.\n3. **Take out what has not been paid.** Interest payable rose, so some of that $56,000 is still owed. $56,000 - $3,000 = **$53,000**.\n4. **Prove it with one entry** for the year:\n\n```journal\nDr. Interest expense[x] 60,000\nCr. Discount on bonds payable[cl] 4,000\nCr. Interest payable[l] 3,000\nCr. Cash[a] 53,000\n```\n\nThe most common mistake is to add the discount amortization, as the indirect method does: $60,000 + $4,000 - $3,000 = **$61,000**. The indirect method corrects net income, which the amortization lowered. Here you are correcting the expense, which it raised.\n\nForgetting the amortization altogether gives $57,000, which treats all of the expense as if lenders were owed it in cash.",
+          "text": "1. **Start with interest expense.** $60,000.\n2. **Take out the noncash part.** $60,000 - $4,000 = $56,000. This is the interest that the bonds' stated rate called for.\n3. **Take out what has not been paid.** Interest payable rose, so some of that $56,000 is still owed. $56,000 - $3,000 = **$53,000**.\n4. **Prove it with one entry** for the year:\n\n```journal\nDr. Interest expense[x] 60,000\nCr. Discount on bonds payable[cl] 4,000\nCr. Interest payable[l] 3,000\nCr. Cash[a] 53,000\n```\n\nAn easy mistake is to add the discount amortization, as the indirect method does: $60,000 + $4,000 - $3,000 = **$61,000**. The indirect method corrects net income, which the amortization lowered. Here you are correcting the expense, which it raised.\n\nForgetting the amortization altogether gives $57,000, which treats all of the expense as if lenders were owed it in cash.",
           "followups": [
             "What if the $4,000 were premium amortization?",
             "What if interest payable had fallen by $3,000?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.interest-paid-computation.card-plain": 1,
-        "far-statement-of-cash-flows.interest-paid-computation.card-steps": 2,
+        "far-statement-of-cash-flows.interest-paid-computation.card-steps": 3,
         "far-statement-of-cash-flows.interest-paid-computation.card-matters": 2,
         "far-statement-of-cash-flows.interest-paid-computation.card-detail": 1
       }
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-statement-of-cash-flows.income-taxes-paid-computation.card-steps.v2",
+          "id": "far-statement-of-cash-flows.income-taxes-paid-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with income tax expense.** $80,000.\n2. **Take out the deferred part.** No one has been paid for it. $80,000 - $10,000 = $70,000, the current tax expense.\n3. **Add the extra payment.** Taxes payable fell by $6,000, so the company paid this year's $70,000 and $6,000 more. $70,000 + $6,000 = **$76,000**.\n4. **Prove it with one entry** for the year:\n\n```journal\nDr. Income tax expense[x] 80,000\nDr. Income taxes payable[l] 6,000\nCr. Deferred tax liability[l] 10,000\nCr. Cash[a] 76,000\n```\n\nThe most common mistake is to subtract the $6,000 in step 3, which gives **$64,000**. A payable that falls means that more cash went out, not less.\n\nTwo others: forgetting the deferred part gives $86,000, and adding it instead of subtracting gives $96,000.",
+          "text": "1. **Start with income tax expense.** $80,000.\n2. **Take out the deferred part.** No one has been paid for it. $80,000 - $10,000 = $70,000, the current tax expense.\n3. **Add the extra payment.** Taxes payable fell by $6,000, so the company paid this year's $70,000 and $6,000 more. $70,000 + $6,000 = **$76,000**.\n4. **Prove it with one entry** for the year:\n\n```journal\nDr. Income tax expense[x] 80,000\nDr. Income taxes payable[l] 6,000\nCr. Deferred tax liability[l] 10,000\nCr. Cash[a] 76,000\n```\n\nAn easy mistake is to subtract the $6,000 in step 3, which gives **$64,000**. A payable that falls means that more cash went out, not less.\n\nTwo others: forgetting the deferred part gives $86,000, and adding it instead of subtracting gives $96,000.",
           "followups": [
             "What if taxes payable had risen by $6,000?",
             "What if a deferred tax asset had also increased by $2,000?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "far-statement-of-cash-flows.income-taxes-paid-computation.card-plain": 1,
-        "far-statement-of-cash-flows.income-taxes-paid-computation.card-steps": 2,
+        "far-statement-of-cash-flows.income-taxes-paid-computation.card-steps": 3,
         "far-statement-of-cash-flows.income-taxes-paid-computation.card-matters": 2,
         "far-statement-of-cash-flows.income-taxes-paid-computation.card-detail": 1
       }

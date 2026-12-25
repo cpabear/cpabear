@@ -102,9 +102,9 @@
       "hash": "9ec648f19d80",
       "answers": [
         {
-          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-detail.v1",
+          "id": "bar-managements-discussion-and-analysis.acfr-sections.card-detail.v2",
           "preset": "card-detail",
-          "text": "MD&A is in the financial section because it explains the financial statements, and it is most useful just before a reader reaches them.\n\nThe three sections do different jobs.\n\n- **Introductory section:** who the government is. It has the letter of transmittal, an organization chart, and a list of principal officials. None of it is audited.\n- **Financial section:** the finances. In order, it holds the auditor's report, MD&A, the basic financial statements with their notes, the other RSI, and supplementary information, such as combining statements for nonmajor funds.\n- **Statistical section:** the longer view. It has tables, mostly covering ten years, on financial trends, revenue capacity, debt capacity, demographic and economic information, and operating information. It is not audited either.\n\nOnly the basic financial statements and notes are always covered by the auditor's opinion. MD&A and the other RSI get limited procedures.\n\nThe usual trap is the **letter of transmittal**. Like MD&A, it is written by management in plain language and comes before the statements. But it is in the introductory section, it is not RSI, and the auditor only reads it for material inconsistencies with the statements. GASB encourages governments not to repeat MD&A in the letter.\n\nThe second trap is a ten-year table. It looks like analysis, but it belongs in the statistical section, because MD&A compares two years.",
+          "text": "MD&A is in the financial section because it explains the financial statements, and it is most useful just before a reader reaches them.\n\nThe three sections do different jobs.\n\n- **Introductory section:** who the government is. It has the letter of transmittal, an organization chart, and a list of principal officials. None of it is audited.\n- **Financial section:** the finances. In order, it holds the auditor's report, MD&A, the basic financial statements with their notes, the other RSI, and supplementary information, such as combining statements for nonmajor funds.\n- **Statistical section:** the longer view. It has tables, mostly covering ten years, on financial trends, revenue capacity, debt capacity, demographic and economic information, and operating information. It is not audited either.\n\nOnly the basic financial statements and notes are always covered by the auditor's opinion. MD&A and the other RSI get limited procedures.\n\nA trap to watch for is the **letter of transmittal**. Like MD&A, it is written by management in plain language and comes before the statements. But it is in the introductory section, it is not RSI, and the auditor only reads it for material inconsistencies with the statements. GASB encourages governments not to repeat MD&A in the letter.\n\nThe second trap is a ten-year table. It looks like analysis, but it belongs in the statistical section, because MD&A compares two years.",
           "followups": [
             "Which RSI comes after the notes?",
             "What is shown under debt capacity?",
@@ -142,7 +142,7 @@
         "bar-managements-discussion-and-analysis.acfr-sections.card-plain": 1,
         "bar-managements-discussion-and-analysis.acfr-sections.card-example": 2,
         "bar-managements-discussion-and-analysis.acfr-sections.card-matters": 3,
-        "bar-managements-discussion-and-analysis.acfr-sections.card-detail": 1
+        "bar-managements-discussion-and-analysis.acfr-sections.card-detail": 2
       }
     },
     {

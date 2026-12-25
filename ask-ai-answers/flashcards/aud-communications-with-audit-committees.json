@@ -438,9 +438,9 @@
       "hash": "318963e7e795",
       "answers": [
         {
-          "id": "aud-communications-with-audit-committees.alternative-treatments.card-detail.v1",
+          "id": "aud-communications-with-audit-committees.alternative-treatments.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rule opens a private conversation to the audit committee. Management and the auditor discussed more than one treatment that GAAP permits, management chose, and the committee was not in the room.\n\nEach of the three parts adds something:\n\n1. **The alternatives** tell the committee that there was a choice.\n2. **The ramifications** tell it whether the choice matters, such as higher income now and lower income later.\n3. **The auditor's preference** gives it an independent expert's view.\n\nThe requirement comes from Rule 2-07 of the SEC's Regulation S-X, and AS 1301 builds on it. It applies when three conditions are met: the company is an issuer, the item is material, and the auditor and management actually discussed the alternatives. The auditor also passes on other material written communications with management, such as a management letter or the schedule of unadjusted differences.\n\nThe roles do not change. Management chooses the treatment, the committee oversees the choice, and the auditor gives an opinion on the result. If the chosen method is acceptable and correctly applied, the opinion is unmodified, even when the auditor preferred the other one.\n\nOn the exam, be wary of a choice that turns the preference into a proposed adjustment, a qualified opinion, or a demand that management switch. Also be wary of one that has the auditor report only the method that was chosen. The method not chosen is the point of the rule.",
+          "text": "The rule opens a private conversation to the audit committee. Management and the auditor discussed more than one treatment that GAAP permits, management chose, and the committee was not in the room.\n\nEach of the three parts adds something:\n\n1. **The alternatives** tell the committee that there was a choice.\n2. **The ramifications** tell it whether the choice matters, such as higher income now and lower income later.\n3. **The auditor's preference** gives it an independent expert's view.\n\nThe requirement comes from Rule 2-07 of the SEC's Regulation S-X, and AS 1301 builds on it. It applies when three conditions are met: the company is an issuer, the item is material, and the auditor and management actually discussed the alternatives. The auditor also passes on other material written communications with management, such as a management letter or the schedule of unadjusted differences.\n\nThe roles do not change. Management chooses the treatment, the committee oversees the choice, and the auditor gives an opinion on the result. If the chosen method is acceptable and correctly applied, the opinion is unqualified, even when the auditor preferred the other one.\n\nOn the exam, be wary of a choice that turns the preference into a proposed adjustment, a qualified opinion, or a demand that management switch. Also be wary of one that has the auditor report only the method that was chosen. The method not chosen is the point of the rule.",
           "followups": [
             "How does this differ from the rule for nonissuers?",
             "When must the committee hear about the alternatives?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-communications-with-audit-committees.alternative-treatments.card-example.v2",
+          "id": "aud-communications-with-audit-committees.alternative-treatments.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc., a public company, buys trucks for $10,000,000. They have a five-year life and no residual value. Its CFO and the auditor discuss how to depreciate them, and the CFO chooses straight-line. The auditor tells the audit committee:\n\n1. **The alternatives.** Straight-line and double-declining-balance. GAAP permits both.\n2. **The ramifications.** Straight-line expense in Year 1 is $10,000,000 ÷ 5 = $2,000,000. The accelerated method gives $10,000,000 × 40% = $4,000,000. So straight-line reports $2,000,000 more income before tax in Year 1, and less in the later years.\n3. **Its preference.** The accelerated method, because the trucks work hardest when new.\n\nThe statements are fairly presented, and the opinion is unmodified. The committee may leave the choice alone or ask the CFO to defend it.\n\n**Change one fact.** The CFO wants to charge no depreciation until Year 2. GAAP does not permit that, so it is not an alternative treatment. The missing $2,000,000 would be a misstatement, and the auditor would ask for a correction.",
+          "text": "Grizzly Inc., a public company, buys trucks for $10,000,000. They have a five-year life and no residual value. Its CFO and the auditor discuss how to depreciate them, and the CFO chooses straight-line. The auditor tells the audit committee:\n\n1. **The alternatives.** Straight-line and double-declining-balance. GAAP permits both.\n2. **The ramifications.** Straight-line expense in Year 1 is $10,000,000 ÷ 5 = $2,000,000. The accelerated method gives $10,000,000 × 40% = $4,000,000. So straight-line reports $2,000,000 more income before tax in Year 1, and less in the later years.\n3. **Its preference.** The accelerated method, because the trucks work hardest when new.\n\nThe statements are fairly presented, and the opinion is unqualified. The committee may leave the choice alone or ask the CFO to defend it.\n\n**Change one fact.** The CFO wants to charge no depreciation until Year 2. GAAP does not permit that, so it is not an alternative treatment. The missing $2,000,000 would be a misstatement, and the auditor would ask for a correction.",
           "followups": [
             "What if Grizzly were a private company?",
             "Could this also count as a disagreement with management?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "aud-communications-with-audit-committees.alternative-treatments.card-plain": 1,
-        "aud-communications-with-audit-committees.alternative-treatments.card-example": 2,
+        "aud-communications-with-audit-committees.alternative-treatments.card-example": 3,
         "aud-communications-with-audit-committees.alternative-treatments.card-matters": 2,
-        "aud-communications-with-audit-committees.alternative-treatments.card-detail": 1
+        "aud-communications-with-audit-committees.alternative-treatments.card-detail": 2
       }
     },
     {

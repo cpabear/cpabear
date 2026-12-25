@@ -294,9 +294,9 @@
       "hash": "0a8b81423436",
       "answers": [
         {
-          "id": "tcp-tax-exempt-organizations.public-support-test.card-detail.v1",
+          "id": "tcp-tax-exempt-organizations.public-support-test.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test asks whether the public really stands behind a charity. It compares public support with total support over five years, the current year and the four before it. One-third is enough.\n\n**What counts as public.**\n\n- **Gifts from ordinary donors,** but only up to 2% of total support from any one of them. Here the ceiling is $20,000. The smaller donors are all under it, so they count in full. The founder counts only up to it.\n- **Government grants,** with no ceiling. A government speaks for all its taxpayers, so the city's $80,000 is already public.\n- **Grants from other publicly supported charities,** also with no ceiling.\n\n**What counts in the total.** All gifts and grants, membership fees, and investment income such as interest and dividends. The founder's full $400,000 is there, and so is the $220,000 of investment income, which is never public support. Gains from selling capital assets are left out.\n\n**What happens below one-third.** The organization can still be a public charity with public support of at least 10%, if the facts show that it keeps trying to attract the public. An organization that passes no test is a private foundation.\n\nThe most common trap is to handle a large donor the same way in both numbers. The 2% limit shrinks the donor's amount in the numerator only. The denominator always takes the whole gift.",
+          "text": "The test asks whether the public really stands behind a charity. It compares public support with total support over five years, the current year and the four before it. One-third is enough.\n\n**What counts as public.**\n\n- **Gifts from ordinary donors,** but only up to 2% of total support from any one of them. Here the ceiling is $20,000. The smaller donors are all under it, so they count in full. The founder counts only up to it.\n- **Government grants,** with no ceiling. A government speaks for all its taxpayers, so the city's $80,000 is already public.\n- **Grants from other publicly supported charities,** also with no ceiling.\n\n**What counts in the total.** All gifts and grants, membership fees, and investment income such as interest and dividends. The founder's full $400,000 is there, and so is the $220,000 of investment income, which is never public support. Gains from selling capital assets are left out.\n\n**What happens below one-third.** The organization can still be a public charity with public support of at least 10%, if the facts show that it keeps trying to attract the public. An organization that passes no test is a private foundation.\n\nA trap to watch for is to handle a large donor the same way in both numbers. The 2% limit shrinks the donor's amount in the numerator only. The denominator always takes the whole gift.",
           "followups": [
             "What if the city's grant had come from another charity?",
             "How can a theater that lives on ticket sales qualify?",
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.public-support-test.card-steps.v2",
+          "id": "tcp-tax-exempt-organizations.public-support-test.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the ceiling for one donor.** It is 2% of total support: 2% × $1,000,000 = $20,000.\n2. **Count the founder up to the ceiling.** $20,000 of the $400,000 is public support.\n3. **Count the smaller donors.** Each gave less than $20,000, so the whole $300,000 counts.\n4. **Count the city's grant.** Government support has no ceiling, so all $80,000 counts.\n5. **Add public support.** $20,000 + $300,000 + $80,000 = $400,000.\n6. **Divide by total support.** $400,000 ÷ $1,000,000 = **40%**. That is more than one-third, so the test is **passed**.\n\nThe investment income adds to the total only. It is not a gift from the public.\n\nThe most common mistake is to leave the founder's excess out of the total as well: $1,000,000 - $380,000 = $620,000, which gives $400,000 ÷ $620,000 = 65%. Counting the founder's gift in full is the other: $780,000 ÷ $1,000,000 = 78%. Both make the charity look far more public than it is.",
+          "text": "1. **Find the ceiling for one donor.** It is 2% of total support: 2% × $1,000,000 = $20,000.\n2. **Count the founder up to the ceiling.** $20,000 of the $400,000 is public support.\n3. **Count the smaller donors.** Each gave less than $20,000, so the whole $300,000 counts.\n4. **Count the city's grant.** Government support has no ceiling, so all $80,000 counts.\n5. **Add public support.** $20,000 + $300,000 + $80,000 = $400,000.\n6. **Divide by total support.** $400,000 ÷ $1,000,000 = **40%**. That is more than one-third, so the test is **passed**.\n\nThe investment income adds to the total only. It is not a gift from the public.\n\nAn easy mistake is to leave the founder's excess out of the total as well: $1,000,000 - $380,000 = $620,000, which gives $400,000 ÷ $620,000 = 65%. Counting the founder's gift in full is another: $780,000 ÷ $1,000,000 = 78%. Both make the charity look far more public than it is.",
           "followups": [
             "What if the $220,000 had been gains on selling stock?",
             "What if two founders had each given $200,000?",
@@ -332,9 +332,9 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.public-support-test.card-plain": 1,
-        "tcp-tax-exempt-organizations.public-support-test.card-steps": 2,
+        "tcp-tax-exempt-organizations.public-support-test.card-steps": 3,
         "tcp-tax-exempt-organizations.public-support-test.card-matters": 2,
-        "tcp-tax-exempt-organizations.public-support-test.card-detail": 1
+        "tcp-tax-exempt-organizations.public-support-test.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps.v2",
+          "id": "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess benefit.** Only pay above the value of the work counts: $350,000 - $250,000 = $100,000.\n2. **Compute the director's first tax.** 25% × $100,000 = **$25,000**. It is due even if the director later repays the excess.\n3. **Compute the tax if it is not corrected.** 200% × $100,000 = **$200,000** more, also owed by the director. Repaying the $100,000 in time avoids it.\n4. **Compute the manager's tax.** A board member who knowingly approved the pay owes 10% × $100,000 = $10,000. That is under the $20,000 cap, so it applies in full.\n\nIf the director never corrects it, the two taxes come to $25,000 + $200,000 = $225,000.\n\nThe most common mistake is to tax the entire salary: 25% × $350,000 = $87,500. The first $250,000 paid for $250,000 of work, so it was not a benefit at all. The charity's own share of these taxes is $0.",
+          "text": "1. **Find the excess benefit.** Only pay above the value of the work counts: $350,000 - $250,000 = $100,000.\n2. **Compute the director's first tax.** 25% × $100,000 = **$25,000**. It is due even if the director later repays the excess.\n3. **Compute the tax if it is not corrected.** 200% × $100,000 = **$200,000** more, also owed by the director. Repaying the $100,000 in time avoids it.\n4. **Compute the manager's tax.** A board member who knowingly approved the pay owes 10% × $100,000 = $10,000. That is under the $20,000 cap, so it applies in full.\n\nIf the director never corrects it, the two taxes come to $25,000 + $200,000 = $225,000.\n\nAn easy mistake is to tax the entire salary: 25% × $350,000 = $87,500. The first $250,000 paid for $250,000 of work, so it was not a benefit at all. The charity's own share of these taxes is $0.",
           "followups": [
             "What would the manager owe on a $300,000 excess?",
             "What if the director were an ordinary employee without influence?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.excess-benefit-transaction.card-plain": 1,
-        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps": 2,
+        "tcp-tax-exempt-organizations.excess-benefit-transaction.card-steps": 3,
         "tcp-tax-exempt-organizations.excess-benefit-transaction.card-matters": 2,
         "tcp-tax-exempt-organizations.excess-benefit-transaction.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps.v2",
+          "id": "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the directly connected expenses.** These are the costs of earning this income: $80,000 - $49,000 = $31,000.\n2. **Subtract the specific deduction.** Every exempt organization gets one a year: $31,000 - $1,000 = $30,000. This is unrelated business taxable income.\n3. **Apply the corporate rate.** The organization is a corporation: 21% × $30,000 = **$6,300**.\n\nCheck: the business keeps $31,000 - $6,300 = $24,700 after tax for the exempt purpose.\n\nThe most common mistake is to leave out step 2: 21% × $31,000 = $6,510, which is $210 too much. A more serious one is to deduct costs that belong to the charitable programs. If $20,000 of teachers' salaries were slipped in, taxable income would fall to $10,000 and the tax to $2,100, which is $4,200 too little.",
+          "text": "1. **Subtract the directly connected expenses.** These are the costs of earning this income: $80,000 - $49,000 = $31,000.\n2. **Subtract the specific deduction.** Every exempt organization gets one a year: $31,000 - $1,000 = $30,000. This is unrelated business taxable income.\n3. **Apply the corporate rate.** The organization is a corporation: 21% × $30,000 = **$6,300**.\n\nCheck: the business keeps $31,000 - $6,300 = $24,700 after tax for the exempt purpose.\n\nAn easy mistake is to leave out step 2: 21% × $31,000 = $6,510, which is $210 too much. A more serious one is to deduct costs that belong to the charitable programs. If $20,000 of teachers' salaries were slipped in, taxable income would fall to $10,000 and the tax to $2,100, which is $4,200 too little.",
           "followups": [
             "What if the direct expenses had been $85,000?",
             "What if the organization were a trust?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-plain": 1,
-        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps": 2,
+        "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-steps": 3,
         "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-matters": 2,
         "tcp-tax-exempt-organizations.unrelated-business-tax-computation.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-steps.v2",
+          "id": "tcp-tax-exempt-organizations.debt-financed-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the debt-financed percentage.** Average acquisition debt over average adjusted basis: $200,000 ÷ $800,000 = 25%.\n2. **Apply it to the rent.** 25% × $60,000 = **$15,000** of gross unrelated business income. The other $45,000 stays excluded.\n3. **Apply it to the deductions later.** The same percentage is used. If the building's interest, depreciation, and other expenses were $40,000, then 25% × $40,000 = $10,000 could be deducted against the $15,000.\n\nThe most common mistake is to put the wrong number at the bottom of the fraction. If the building is worth $1,600,000 today, dividing by value gives $200,000 ÷ $1,600,000 = 12.5% and income of only $7,500. The rule uses the average adjusted basis, which is cost less depreciation, so the answer does not move with the market.\n\nThe other mistake is to call all $60,000 taxable because the building has a mortgage. Only the debt's share is.",
+          "text": "1. **Find the debt-financed percentage.** Average acquisition debt over average adjusted basis: $200,000 ÷ $800,000 = 25%.\n2. **Apply it to the rent.** 25% × $60,000 = **$15,000** of gross unrelated business income. The other $45,000 stays excluded.\n3. **Apply it to the deductions later.** The same percentage is used. If the building's interest, depreciation, and other expenses were $40,000, then 25% × $40,000 = $10,000 could be deducted against the $15,000.\n\nAn easy mistake is to put the wrong number at the bottom of the fraction. If the building is worth $1,600,000 today, dividing by value gives $200,000 ÷ $1,600,000 = 12.5% and income of only $7,500. The rule uses the average adjusted basis, which is cost less depreciation, so the answer does not move with the market.\n\nAnother mistake is to call all $60,000 taxable because the building has a mortgage. Only the debt's share is.",
           "followups": [
             "What if the charity paid off half the debt?",
             "How much tax would remain after the $10,000 of deductions?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.debt-financed-income.card-plain": 1,
-        "tcp-tax-exempt-organizations.debt-financed-income.card-steps": 2,
+        "tcp-tax-exempt-organizations.debt-financed-income.card-steps": 3,
         "tcp-tax-exempt-organizations.debt-financed-income.card-matters": 2,
         "tcp-tax-exempt-organizations.debt-financed-income.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-exempt-organizations.separate-businesses.card-steps.v2",
+          "id": "tcp-tax-exempt-organizations.separate-businesses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the garage by itself.** It has $30,000 of income.\n2. **Compute the advertising by itself.** It has a $12,000 loss, which counts as $0 this year.\n3. **Add the results.** $30,000 + $0 = $30,000.\n4. **Take one specific deduction from the total.** $30,000 - $1,000 = **$29,000** of unrelated business taxable income.\n5. **Apply the corporate rate.** 21% × $29,000 = $6,090 of tax.\n6. **Record the carryforward.** The $12,000 can offset only advertising income in later years.\n\nThe most common mistake is to net the two businesses, as a taxable corporation would: $30,000 - $12,000 - $1,000 = $17,000. The tax would then be 21% × $17,000 = $3,570, which is $2,520 too little.",
+          "text": "1. **Compute the garage by itself.** It has $30,000 of income.\n2. **Compute the advertising by itself.** It has a $12,000 loss, which counts as $0 this year.\n3. **Add the results.** $30,000 + $0 = $30,000.\n4. **Take one specific deduction from the total.** $30,000 - $1,000 = **$29,000** of unrelated business taxable income.\n5. **Apply the corporate rate.** 21% × $29,000 = $6,090 of tax.\n6. **Record the carryforward.** The $12,000 can offset only advertising income in later years.\n\nAn easy mistake is to net the two businesses, as a taxable corporation would: $30,000 - $12,000 - $1,000 = $17,000. The tax would then be 21% × $17,000 = $3,570, which is $2,520 too little.",
           "followups": [
             "What if the garage had lost money too?",
             "What if both businesses were profitable?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "tcp-tax-exempt-organizations.separate-businesses.card-plain": 1,
-        "tcp-tax-exempt-organizations.separate-businesses.card-steps": 2,
+        "tcp-tax-exempt-organizations.separate-businesses.card-steps": 3,
         "tcp-tax-exempt-organizations.separate-businesses.card-matters": 3,
         "tcp-tax-exempt-organizations.separate-businesses.card-detail": 1
       }

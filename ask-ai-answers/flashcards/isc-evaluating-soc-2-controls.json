@@ -675,12 +675,12 @@
     },
     {
       "question": "isc-evaluating-soc-2-controls.no-harm-done",
-      "hash": "34e0da8b49e9",
+      "hash": "9b95ecc927c6",
       "answers": [
         {
-          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-detail.v1",
+          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-detail.v2",
           "preset": "card-detail",
-          "text": "Harm depends on two things: whether the control failed, and whether anyone took advantage of it. The examination is about the first. A year in which nobody used the old accounts says something about luck, and nothing about whether access was removed on time.\n\n**What the auditor weighs instead:**\n\n- **The deviation rate against the tolerable rate.** The tolerable rate is the highest failure rate at which the control can still be considered effective, and it was set before testing.\n- **The kind of access or data.** A late removal for an administrator matters more than one for a user who could only read a public page.\n- **How long the failure lasted.** Six hours late is not six months late.\n- **Whether it was intentional.** Someone who ignored the rule on purpose may have ignored it elsewhere.\n- **Whether a commitment actually failed.** A promise to remove access within 24 hours is broken at hour 25, whether or not anyone signed in.\n\n**What can still change the conclusion.** Another control that is described, tested, effective, and quick enough might meet the criterion on its own. That is a fact about controls, unlike the absence of harm.\n\nRead the question carefully, since \"caused no harm\" is usually placed there as a distraction. The late removals also have to be reported in the results, whatever the auditor concludes about the criterion.",
+          "text": "Harm depends on two things: whether the control failed, and whether anyone took advantage of it. The examination is about the first. A year in which nobody used the old accounts says something about luck, and nothing about whether access was removed on time.\n\n**What the auditor weighs instead:**\n\n- **The deviation rate against the tolerable rate.** The tolerable rate is the highest failure rate at which the control can still be considered effective, and it was set before testing.\n- **The kind of access or data.** A late removal for an administrator matters more than one for a user who could only read a public page.\n- **How long the failure lasted.** Six hours late is not six months late.\n- **Whether it was intentional.** Someone who ignored the rule on purpose may have ignored it elsewhere.\n- **Whether a commitment actually failed.** A promise to remove access within 24 hours is broken at hour 25, whether or not anyone signed in.\n\n**What can still change the conclusion.** Another control that is described, tested, effective, and quick enough might meet the criterion on its own. That is a fact about controls, unlike the absence of harm.\n\nRead the question carefully, since \"caused no harm\" may be placed there as a distraction. The late removals also have to be reported in the results, whatever the auditor concludes about the criterion.",
           "followups": [
             "When does a failure become a system incident?",
             "Could a single late removal leave the criterion met?",
@@ -690,7 +690,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-example.v2",
+          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-example.v3",
           "preset": "card-example",
           "text": "Koala Co. promises to encrypt every laptop. The service auditor tests 25 and finds 4 that are not encrypted. All 4 belong to engineers who keep copies of customers' files. None was lost or stolen, and the manager says, \"So there's no issue.\"\n\n1. **Compute the rate.** 4 ÷ 25 = 16%, far above a tolerable rate of about 10%.\n2. **Weigh the data.** The laptops held customers' files, which makes the finding more serious.\n3. **Weigh the time.** Three of the 4 had been unencrypted for most of the year.\n4. **Look for another control.** Nothing else that was tested protects files on a laptop.\n\nThe control did not operate effectively, and the criterion is **not met**. The fact that no laptop was stolen changes none of the four steps.\n\n**Change one fact.** The auditor finds 1 unencrypted laptop in 25, new that week, with no customer files on it. The cause is isolated, and 15 more laptops are clean, so the rate is 1 ÷ 40 = 2.5%. Now the control may be judged effective, and the 1 deviation is still reported.",
           "followups": [
@@ -702,7 +702,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-matters.v2",
+          "id": "isc-evaluating-soc-2-controls.no-harm-done.card-matters.v3",
           "preset": "card-matters",
           "text": "Customers use a SOC 2® report to decide what to do next: whether to keep their data with the provider, and which protections to add. For that they need to know how reliable the control is, not how the past year happened to turn out.\n\nSuppose Polar Inc. was late in removing access for 5 of 25 departed employees, and nobody misused the accounts. The auditor is persuaded that no harm means no problem and concludes that the criterion was met.\n\nA customer renews for three years on the strength of that. The process has not changed, so about one departure in five still leaves a door open. In the second year, a dismissed technician uses an old account to copy the customer's client list. The report the customer relied on had the warning in hand and called it harmless.\n\n\"No harm\" is also a weaker statement than it sounds. It usually means that nobody has noticed any. A person who signs in with a valid password leaves few signs, and the company that was slow to remove the account may not have been watching it.\n\nJudging the control by its failure rate and its seriousness gives customers the same warning in a lucky year as in an unlucky one.",
           "followups": [
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.no-harm-done.card-plain": 1,
-        "isc-evaluating-soc-2-controls.no-harm-done.card-example": 2,
-        "isc-evaluating-soc-2-controls.no-harm-done.card-matters": 2,
-        "isc-evaluating-soc-2-controls.no-harm-done.card-detail": 1
+        "isc-evaluating-soc-2-controls.no-harm-done.card-example": 3,
+        "isc-evaluating-soc-2-controls.no-harm-done.card-matters": 3,
+        "isc-evaluating-soc-2-controls.no-harm-done.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps.v3",
+          "id": "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the total number of items tested.** The second batch extends the first, so both count: 30 + 20 = 50 items.\n2. **Find the total number of deviations.** The first batch had 1, and the second had none: 1 + 0 = 1 deviation.\n3. **Compute the rate.** Divide the deviations by all of the items: 1 ÷ 50 = 0.02, or **2%**.\n4. **Compare it with the plan.** The auditor sets the 2% beside the tolerable rate chosen before testing, allowing for the chance that the sample looks better than the population. This tells the auditor whether the control operated effectively.\n5. **Report the deviation.** The results state that 50 items were tested, that 1 deviated, and what went wrong. This step does not depend on step 4.\n\nThe most common mistake is to treat the clean second batch as a fresh start: 0 ÷ 20 = 0%, with \"no exceptions noted.\" That erases a failure that happened. The other mistake is to stop at the first batch: 1 ÷ 30 = 3.3%, which ignores 20 items of evidence.",
+          "text": "1. **Find the total number of items tested.** The second batch extends the first, so both count: 30 + 20 = 50 items.\n2. **Find the total number of deviations.** The first batch had 1, and the second had none: 1 + 0 = 1 deviation.\n3. **Compute the rate.** Divide the deviations by all of the items: 1 ÷ 50 = 0.02, or **2%**.\n4. **Compare it with the plan.** The auditor sets the 2% beside the tolerable rate chosen before testing, allowing for the chance that the sample looks better than the population. This tells the auditor whether the control operated effectively.\n5. **Report the deviation.** The results state that 50 items were tested, that 1 deviated, and what went wrong. This step does not depend on step 4.\n\nAn easy mistake is to treat the clean second batch as a fresh start: 0 ÷ 20 = 0%, with \"no exceptions noted.\" That erases a failure that happened. Another mistake is to stop at the first batch: 1 ÷ 30 = 3.3%, which ignores 20 items of evidence.",
           "followups": [
             "What would the rate be with two deviations in 50?",
             "Why is the sample extended at all?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.extended-sample-rate.card-plain": 1,
-        "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps": 3,
+        "isc-evaluating-soc-2-controls.extended-sample-rate.card-steps": 4,
         "isc-evaluating-soc-2-controls.extended-sample-rate.card-matters": 2,
         "isc-evaluating-soc-2-controls.extended-sample-rate.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps.v3",
+          "id": "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the sample rate.** Divide the missed days by the days tested: 2 ÷ 40 = 0.05, or **5%**. This describes the sample only.\n2. **Compare the count with the plan.** A sample of 40 allows 1 deviation, and there were 2. This alone settles the answer. The next steps show why the plan was set that way.\n3. **Allow for sampling risk.** The other days might be worse than the 40 tested. At 90% confidence, 2 deviations in 40 leave open a true rate as high as 12.8%.\n4. **Compare that upper rate with the tolerable rate.** 12.8% - 10% = 2.8 percentage points over the limit.\n5. **Conclude.** The control **did not operate effectively**. The results report 2 deviations in 40 days tested.\n\nThe usual mistake is to stop after step 1 and compare 5% with the tolerable 10%. That seems to leave 5 points to spare and passes a control that the evidence does not support. The number to compare with 10% is 12.8%.",
+          "text": "1. **Find the sample rate.** Divide the missed days by the days tested: 2 ÷ 40 = 0.05, or **5%**. This describes the sample only.\n2. **Compare the count with the plan.** A sample of 40 allows 1 deviation, and there were 2. This alone settles the answer. The next steps show why the plan was set that way.\n3. **Allow for sampling risk.** The other days might be worse than the 40 tested. At 90% confidence, 2 deviations in 40 leave open a true rate as high as 12.8%.\n4. **Compare that upper rate with the tolerable rate.** 12.8% - 10% = 2.8 percentage points over the limit.\n5. **Conclude.** The control **did not operate effectively**. The results report 2 deviations in 40 days tested.\n\nAn easy mistake is to stop after step 1 and compare 5% with the tolerable 10%. That seems to leave 5 points to spare and passes a control that the evidence does not support. The number to compare with 10% is 12.8%.",
           "followups": [
             "What is the upper rate with 1 deviation in 40?",
             "What must the results entry say about the two days?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-plain": 1,
-        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps": 3,
+        "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-steps": 4,
         "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-matters": 2,
         "isc-evaluating-soc-2-controls.two-deviations-in-forty.card-detail": 1
       }

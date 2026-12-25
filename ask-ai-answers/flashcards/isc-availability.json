@@ -534,9 +534,9 @@
       "hash": "2b390437dc0a",
       "answers": [
         {
-          "id": "isc-availability.raid-usable-space.card-detail.v1",
+          "id": "isc-availability.raid-usable-space.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each level sets some space aside for rebuilding lost data, and what is left is usable. The eight disks hold 8 × 2 TB = 16 TB in total. The levels differ in how the space given up grows with the size of the array.\n\n- **RAID 5 gives up one disk's worth, whatever the number of disks.** One set of parity is enough to rebuild any one disk. The parity is spread across all the disks, not kept on one, but it adds up to the size of one.\n- **RAID 6 gives up two disks' worth.** Two sets of parity allow it to rebuild any two.\n- **RAID 10 gives up half.** Every disk has a twin that holds the same data. Here that is four disks' worth.\n\nSo for the parity levels, a larger array wastes a smaller share. RAID 5 gives up 1 of 8 disks here, or 12.5%, and would give up 1 of 4, or 25%, in a four-disk array. RAID 10 gives up 50% at any size.\n\nMore space given up does not always mean more failures survived. RAID 10 gives up more than RAID 6, yet two failures in the same mirrored pair destroy its data, while RAID 6 survives **any** two.\n\nOn the exam, count disks first and multiply second. The usual mistakes are to forget the protection and answer 16 TB, or to give RAID 5 the half that belongs to mirroring. RAID 0 is the only level that keeps the full 16 TB, because it protects nothing.",
+          "text": "Each level sets some space aside for rebuilding lost data, and what is left is usable. The eight disks hold 8 × 2 TB = 16 TB in total. The levels differ in how the space given up grows with the size of the array.\n\n- **RAID 5 gives up one disk's worth, whatever the number of disks.** One set of parity is enough to rebuild any one disk. The parity is spread across all the disks, not kept on one, but it adds up to the size of one.\n- **RAID 6 gives up two disks' worth.** Two sets of parity allow it to rebuild any two.\n- **RAID 10 gives up half.** Every disk has a twin that holds the same data. Here that is four disks' worth.\n\nSo for the parity levels, a larger array wastes a smaller share. RAID 5 gives up 1 of 8 disks here, or 12.5%, and would give up 1 of 4, or 25%, in a four-disk array. RAID 10 gives up 50% at any size.\n\nMore space given up does not always mean more failures survived. RAID 10 gives up more than RAID 6, yet two failures in the same mirrored pair destroy its data, while RAID 6 survives **any** two.\n\nOn the exam, count disks first and multiply second. The mistakes to watch for are to forget the protection and answer 16 TB, or to give RAID 5 the half that belongs to mirroring. RAID 0 is the only level that keeps the full 16 TB, because it protects nothing.",
           "followups": [
             "How many failures does each level survive?",
             "What is parity?",
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-availability.raid-usable-space.card-steps.v3",
+          "id": "isc-availability.raid-usable-space.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the raw capacity.** 8 disks × 2 TB = 16 TB. Every level starts from this total and gives some of it up.\n2. **RAID 5: take away one disk.** One set of parity needs one disk's worth of space, which leaves 8 - 1 = 7 disks for data. 7 × 2 TB = **14 TB**.\n3. **RAID 6: take away two disks.** Two sets of parity need two disks' worth, which leaves 8 - 2 = 6 disks. 6 × 2 TB = **12 TB**.\n4. **RAID 10: take half.** The disks form four pairs, and both disks of a pair hold the same data. 16 TB ÷ 2 = **8 TB**, or four disks × 2 TB.\n5. **Check the order.** The more space a level sets aside, the less is left: 14, then 12, then 8, and all are under 16.\n\nThe usual mistake is to subtract from the terabytes instead of the disks. Taking 1 from 16 TB gives 15 TB for RAID 5, and taking 2 gives 14 TB for RAID 6. Parity takes up one or two whole **disks**, and each disk here is 2 TB, so subtract disks before you multiply.",
+          "text": "1. **Find the raw capacity.** 8 disks × 2 TB = 16 TB. Every level starts from this total and gives some of it up.\n2. **RAID 5: take away one disk.** One set of parity needs one disk's worth of space, which leaves 8 - 1 = 7 disks for data. 7 × 2 TB = **14 TB**.\n3. **RAID 6: take away two disks.** Two sets of parity need two disks' worth, which leaves 8 - 2 = 6 disks. 6 × 2 TB = **12 TB**.\n4. **RAID 10: take half.** The disks form four pairs, and both disks of a pair hold the same data. 16 TB ÷ 2 = **8 TB**, or four disks × 2 TB.\n5. **Check the order.** The more space a level sets aside, the less is left: 14, then 12, then 8, and all are under 16.\n\nAn easy mistake is to subtract from the terabytes instead of the disks. Taking 1 from 16 TB gives 15 TB for RAID 5, and taking 2 gives 14 TB for RAID 6. Parity takes up one or two whole **disks**, and each disk here is 2 TB, so subtract disks before you multiply.",
           "followups": [
             "What would RAID 0 give with these disks?",
             "How much would five 4 TB disks hold in RAID 5?",
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "isc-availability.raid-usable-space.card-plain": 1,
-        "isc-availability.raid-usable-space.card-steps": 3,
+        "isc-availability.raid-usable-space.card-steps": 4,
         "isc-availability.raid-usable-space.card-matters": 2,
-        "isc-availability.raid-usable-space.card-detail": 1
+        "isc-availability.raid-usable-space.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "3e97b2b101c6",
       "answers": [
         {
-          "id": "isc-availability.bia-steps.card-detail.v1",
+          "id": "isc-availability.bia-steps.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each step produces something that the next one needs, which is why the order is fixed.\n\n1. **Identify critical functions.** List what the business must keep doing, then the systems behind each function. Starting from functions prevents a small program that everything depends on from being overlooked.\n2. **Assess the impact.** For each function, estimate the financial, operational, legal, and reputational harm, and how it grows with time. This is the evidence for everything that follows.\n3. **Set recovery objectives.** The impact shows how long the function can be down (the recovery time objective, **RTO**) and how much data it can lose (the recovery point objective, **RPO**). The maximum tolerable downtime (**MTD**), the point where the damage becomes severe or irreversible, also comes out of the analysis and puts a ceiling on the RTO.\n4. **Identify the resources.** Now that the target is known, list the technology, people, and facilities needed to reach it. A 2-hour target calls for very different resources than a 3-day one.\n5. **Prioritize recovery.** Put the functions in the order in which they will be restored, the most critical first.\n\nAn exam question may test the order. The most common wrong answer sets the objectives before assessing the impact, or starts with the resources the company already owns. Either way, the target reflects a guess or the present equipment, not what the business can survive. Another wrong answer puts restoring the systems on the list. That belongs to the disaster recovery plan, which uses the results of the BIA.",
+          "text": "Each step produces something that the next one needs, which is why the order is fixed.\n\n1. **Identify critical functions.** List what the business must keep doing, then the systems behind each function. Starting from functions prevents a small program that everything depends on from being overlooked.\n2. **Assess the impact.** For each function, estimate the financial, operational, legal, and reputational harm, and how it grows with time. This is the evidence for everything that follows.\n3. **Set recovery objectives.** The impact shows how long the function can be down (the recovery time objective, **RTO**) and how much data it can lose (the recovery point objective, **RPO**). The maximum tolerable downtime (**MTD**), the point where the damage becomes severe or irreversible, also comes out of the analysis and puts a ceiling on the RTO.\n4. **Identify the resources.** Now that the target is known, list the technology, people, and facilities needed to reach it. A 2-hour target calls for very different resources than a 3-day one.\n5. **Prioritize recovery.** Put the functions in the order in which they will be restored, the most critical first.\n\nAn exam question may test the order. The wrong answer to watch for sets the objectives before assessing the impact, or starts with the resources the company already owns. Either way, the target reflects a guess or the present equipment, not what the business can survive. Another wrong answer puts restoring the systems on the list. That belongs to the disaster recovery plan, which uses the results of the BIA.",
           "followups": [
             "What kinds of resources belong in step 4?",
             "Why can the RTO not exceed the MTD?",
@@ -670,7 +670,7 @@
         "isc-availability.bia-steps.card-plain": 2,
         "isc-availability.bia-steps.card-example": 2,
         "isc-availability.bia-steps.card-matters": 2,
-        "isc-availability.bia-steps.card-detail": 1
+        "isc-availability.bia-steps.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-availability.availability-percentage.card-steps.v2",
+          "id": "isc-availability.availability-percentage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the agreed service time.** The agreement covers 200 business hours. This is the base for everything that follows.\n2. **Sort the outages.** The 3 hours fell inside the business hours, so they are downtime. The 8 hours on a Sunday fell outside, so they are not.\n3. **Find the time delivered.** 200 - 3 = 197 hours.\n4. **Divide by the agreed service time.** 197 ÷ 200 = 0.985, or **98.5%**.\n5. **Check it from the other side.** The share lost is 3 ÷ 200 = 1.5%, and 100% - 1.5% = 98.5%.\n\nThe usual mistake is to count both outages: 200 - 11 = 189, and 189 ÷ 200 = 94.5%. That charges the provider for hours it never promised.\n\nA second mistake uses every hour in a 30-day month as the base: (720 - 3) ÷ 720 = 99.6%. That goes wrong in the other direction and makes the provider look better than it was. The numerator and the denominator must both follow the same agreement.",
+          "text": "1. **Find the agreed service time.** The agreement covers 200 business hours. This is the base for everything that follows.\n2. **Sort the outages.** The 3 hours fell inside the business hours, so they are downtime. The 8 hours on a Sunday fell outside, so they are not.\n3. **Find the time delivered.** 200 - 3 = 197 hours.\n4. **Divide by the agreed service time.** 197 ÷ 200 = 0.985, or **98.5%**.\n5. **Check it from the other side.** The share lost is 3 ÷ 200 = 1.5%, and 100% - 1.5% = 98.5%.\n\nAn easy mistake is to count both outages: 200 - 11 = 189, and 189 ÷ 200 = 94.5%. That charges the provider for hours it never promised.\n\nA second mistake uses every hour in a 30-day month as the base: (720 - 3) ÷ 720 = 99.6%. That goes wrong in the other direction and makes the provider look better than it was. The numerator and the denominator must both follow the same agreement.",
           "followups": [
             "Would 98.5% meet a 99% commitment?",
             "What if one outage started at 4 p.m. and ran overnight?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "isc-availability.availability-percentage.card-plain": 1,
-        "isc-availability.availability-percentage.card-steps": 2,
+        "isc-availability.availability-percentage.card-steps": 3,
         "isc-availability.availability-percentage.card-matters": 2,
         "isc-availability.availability-percentage.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-availability.sla-allowed-downtime.card-steps.v2",
+          "id": "isc-availability.sla-allowed-downtime.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the agreed service time.** The agreement runs around the clock for 30 days: 30 × 24 = 720 hours. Nights and weekends are included, because the provider promised them.\n2. **Find the share that may be lost.** If the system must be up 99.5% of the time, it may be down for 100% - 99.5% = 0.5%.\n3. **Write that share as a decimal.** 0.5% = 0.005. The percentage is already smaller than one, so there are two zeros after the point.\n4. **Apply it to the hours.** 720 × 0.005 = **3.6 hours**, which is 3 hours 36 minutes.\n5. **Check it.** (720 - 3.6) ÷ 720 = 716.4 ÷ 720 = 99.5%.\n\nThe usual mistake is the decimal in step 3. Using 0.05 instead of 0.005 gives 720 × 0.05 = 36 hours, ten times too much: a day and a half of permitted downtime each month.\n\nAnother mistake is to read 3.6 hours as 3 hours 6 minutes. The 0.6 is a share of an hour: 0.6 × 60 = 36 minutes.",
+          "text": "1. **Find the agreed service time.** The agreement runs around the clock for 30 days: 30 × 24 = 720 hours. Nights and weekends are included, because the provider promised them.\n2. **Find the share that may be lost.** If the system must be up 99.5% of the time, it may be down for 100% - 99.5% = 0.5%.\n3. **Write that share as a decimal.** 0.5% = 0.005. The percentage is already smaller than one, so there are two zeros after the point.\n4. **Apply it to the hours.** 720 × 0.005 = **3.6 hours**, which is 3 hours 36 minutes.\n5. **Check it.** (720 - 3.6) ÷ 720 = 716.4 ÷ 720 = 99.5%.\n\nAn easy mistake is the decimal in step 3. Using 0.05 instead of 0.005 gives 720 × 0.05 = 36 hours, ten times too much: a day and a half of permitted downtime each month.\n\nAnother mistake is to read 3.6 hours as 3 hours 6 minutes. The 0.6 is a share of an hour: 0.6 × 60 = 36 minutes.",
           "followups": [
             "How would a 31-day month change the answer?",
             "What was availability if the system was down 5 hours?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "isc-availability.sla-allowed-downtime.card-plain": 1,
-        "isc-availability.sla-allowed-downtime.card-steps": 2,
+        "isc-availability.sla-allowed-downtime.card-steps": 3,
         "isc-availability.sla-allowed-downtime.card-matters": 2,
         "isc-availability.sla-allowed-downtime.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-availability.availability-from-mtbf-mttr.card-steps.v2",
+          "id": "isc-availability.availability-from-mtbf-mttr.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the length of one full cycle.** On average the system runs for 285 hours and is then repaired for 15. The cycle is 285 + 15 = 300 hours.\n2. **Pick out the time it is up.** That is the MTBF, 285 hours.\n3. **Divide the time up by the cycle.** 285 ÷ 300 = 0.95, or **95%**.\n4. **Check it from the other side.** The share spent on repairs is 15 ÷ 300 = 5%, and 100% - 5% = 95%.\n\nThe usual mistake is to leave the repair time out of the denominator. Taking the 15 hours off 285 and dividing by 285 gives (285 - 15) ÷ 285 = 94.7%. That is close enough to 95% to look like a rounding difference, which makes it a good wrong choice on the exam. It treats the repair as part of the 285 hours, but the repair comes on top of them.\n\nDividing the two numbers directly is the same mistake in another form: 15 ÷ 285 = 5.3%, and 100% - 5.3% = 94.7%.",
+          "text": "1. **Find the length of one full cycle.** On average the system runs for 285 hours and is then repaired for 15. The cycle is 285 + 15 = 300 hours.\n2. **Pick out the time it is up.** That is the MTBF, 285 hours.\n3. **Divide the time up by the cycle.** 285 ÷ 300 = 0.95, or **95%**.\n4. **Check it from the other side.** The share spent on repairs is 15 ÷ 300 = 5%, and 100% - 5% = 95%.\n\nAn easy mistake is to leave the repair time out of the denominator. Taking the 15 hours off 285 and dividing by 285 gives (285 - 15) ÷ 285 = 94.7%. That is close enough to 95% to look like a rounding difference, which makes it a good wrong choice on the exam. It treats the repair as part of the 285 hours, but the repair comes on top of them.\n\nDividing the two numbers directly is the same mistake in another form: 15 ÷ 285 = 5.3%, and 100% - 5.3% = 94.7%.",
           "followups": [
             "What if the repair time were cut to 5 hours?",
             "What MTBF would give 99% with this repair time?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "isc-availability.availability-from-mtbf-mttr.card-plain": 1,
-        "isc-availability.availability-from-mtbf-mttr.card-steps": 2,
+        "isc-availability.availability-from-mtbf-mttr.card-steps": 3,
         "isc-availability.availability-from-mtbf-mttr.card-matters": 2,
         "isc-availability.availability-from-mtbf-mttr.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "50b899c65b66",
       "answers": [
         {
-          "id": "isc-availability.backups-needed-to-restore.card-detail.v1",
+          "id": "isc-availability.backups-needed-to-restore.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every restore starts with the last full backup, here Saturday's. What comes next depends on what each partial backup holds.\n\n**Incremental: load every one since the full backup.** Sunday's copy holds the changes since Saturday, Monday's holds the changes since Sunday, and Tuesday's holds the changes since Monday. Each is a different slice, so skipping one leaves a hole. The order matters as well. If the same customer record changed on Sunday and again on Tuesday, loading Tuesday's copy last leaves the newest version in place.\n\n**Differential: load only the latest.** Tuesday's copy holds everything that changed since Saturday, including what Sunday's and Monday's held. Loading those as well would add time and nothing else.\n\nA quick way to count the sets for a crash that comes after a number of nightly partials:\n\n- Incremental: 1 full + the number of partials. Here, 1 + 3 = 4 sets.\n- Differential: 1 full + 1 = 2 sets, on any day of the week.\n\nNeither method recovers what was entered between Tuesday night's backup and the crash on Wednesday.\n\nOn the exam, check two dates. First, when was the last **full** backup? Anything before it is not needed. Second, had the backup of the crash day already run? Here the crash comes on Wednesday before that night's backup, so Tuesday's is the latest. A wrong choice often lists a Wednesday backup that does not exist yet.",
+          "text": "Every restore starts with the last full backup, here Saturday's. What comes next depends on what each partial backup holds.\n\n**Incremental: load every one since the full backup.** Sunday's copy holds the changes since Saturday, Monday's holds the changes since Sunday, and Tuesday's holds the changes since Monday. Each is a different slice, so skipping one leaves a hole. The order matters as well. If the same customer record changed on Sunday and again on Tuesday, loading Tuesday's copy last leaves the newest version in place.\n\n**Differential: load only the latest.** Tuesday's copy holds everything that changed since Saturday, including what Sunday's and Monday's held. Loading those as well would add time and nothing else.\n\nA quick way to count the sets for a crash that comes after a number of nightly partials:\n\n- Incremental: 1 full + the number of partials. Here, 1 + 3 = 4 sets.\n- Differential: 1 full + 1 = 2 sets, on any day of the week.\n\nNeither method recovers what was entered between Tuesday night's backup and the crash on Wednesday.\n\nOn the exam, check two dates. First, when was the last **full** backup? Anything before it is not needed. Second, had the backup of the crash day already run? Here the crash comes on Wednesday before that night's backup, so Tuesday's is the latest. A wrong choice may list a Wednesday backup that does not exist yet.",
           "followups": [
             "What if Tuesday's differential is damaged?",
             "How could the work after Tuesday night be protected?",
@@ -1150,7 +1150,7 @@
         "isc-availability.backups-needed-to-restore.card-plain": 1,
         "isc-availability.backups-needed-to-restore.card-example": 2,
         "isc-availability.backups-needed-to-restore.card-matters": 3,
-        "isc-availability.backups-needed-to-restore.card-detail": 1
+        "isc-availability.backups-needed-to-restore.card-detail": 2
       }
     },
     {

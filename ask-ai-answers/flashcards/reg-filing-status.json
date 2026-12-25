@@ -150,9 +150,9 @@
       "hash": "b567de3993d2",
       "answers": [
         {
-          "id": "reg-filing-status.nonresident-alien-spouse.card-detail.v1",
+          "id": "reg-filing-status.nonresident-alien-spouse.card-detail.v2",
           "preset": "card-detail",
-          "text": "The citizen files alone, because a joint return is not allowed when either spouse was a nonresident alien at any time during the year, unless the couple makes an election.\n\nThe reason is what each spouse reports. A joint return puts all of both spouses' income on one return. A nonresident alien generally pays U.S. tax only on certain income, mostly from U.S. sources, so joining the return without more would give the couple joint brackets while part of their income stayed outside the system.\n\nThat leaves these choices:\n\n- **Elect to treat the spouse as a U.S. resident.** A joint return is then allowed, but the spouse's worldwide income goes on it.\n- **Head of household.** The nonresident alien spouse is disregarded for this status, so the citizen can qualify without having lived apart for six months. The citizen must still pay more than half the cost of the home and have a qualifying person.\n- **Married filing separately.** This is what remains when there is no election and no qualifying person.\n\nTwo traps are common. The foreign spouse cannot be the qualifying person, so a couple with no child or other dependent relative does not get head of household this way. And \"disregarded\" applies only to head of household. The citizen is still married, so single is never an answer.",
+          "text": "The citizen files alone, because a joint return is not allowed when either spouse was a nonresident alien at any time during the year, unless the couple makes an election.\n\nThe reason is what each spouse reports. A joint return puts all of both spouses' income on one return. A nonresident alien generally pays U.S. tax only on certain income, mostly from U.S. sources, so joining the return without more would give the couple joint brackets while part of their income stayed outside the system.\n\nThat leaves these choices:\n\n- **Elect to treat the spouse as a U.S. resident.** A joint return is then allowed, but the spouse's worldwide income goes on it.\n- **Head of household.** The nonresident alien spouse is disregarded for this status, so the citizen can qualify without having lived apart for six months. The citizen must still pay more than half the cost of the home and have a qualifying person.\n- **Married filing separately.** This is what remains when there is no election and no qualifying person.\n\nWatch for two traps. The foreign spouse cannot be the qualifying person, so a couple with no child or other dependent relative does not get head of household this way. And \"disregarded\" applies only to head of household. The citizen is still married, so single is never an answer.",
           "followups": [
             "Who counts as a qualifying person for head of household?",
             "What costs count as keeping up a home?",
@@ -190,7 +190,7 @@
         "reg-filing-status.nonresident-alien-spouse.card-plain": 1,
         "reg-filing-status.nonresident-alien-spouse.card-example": 2,
         "reg-filing-status.nonresident-alien-spouse.card-matters": 2,
-        "reg-filing-status.nonresident-alien-spouse.card-detail": 1
+        "reg-filing-status.nonresident-alien-spouse.card-detail": 2
       }
     },
     {
@@ -246,9 +246,9 @@
       "hash": "abe5f56a9428",
       "answers": [
         {
-          "id": "reg-filing-status.surviving-spouse-years.card-detail.v1",
+          "id": "reg-filing-status.surviving-spouse-years.card-detail.v2",
           "preset": "card-detail",
-          "text": "The survivor steps down one status at a time: joint for the year of death, qualifying surviving spouse for the next two years, then head of household.\n\n**Year 1.** The survivor is treated as married for the year of death and may file a joint return with the late spouse. It makes no difference whether the death was in January or on December 28.\n\n**Years 2 and 3.** The survivor files alone but keeps the joint brackets and standard deduction. The status is meant to give a family with a child time to adjust, so it has conditions, tested again each year:\n\n- The survivor has not remarried by year-end.\n- A dependent child or stepchild lives in the home for the entire year.\n- The survivor pays more than half the cost of keeping up the home.\n- The couple could have filed jointly for the year of death, whether or not they did.\n\n**Year 4.** The two years are used up. The survivor is now an unmarried parent, and head of household is the best status that fits. If the child has left home by then and there is no other qualifying person, the answer is single.\n\nThe usual error is to count the year of death as the first of the two years, which ends the status a year too soon. Start counting on January 1 after the death. On the exam, write down the year of death, then add two.",
+          "text": "The survivor steps down one status at a time: joint for the year of death, qualifying surviving spouse for the next two years, then head of household.\n\n**Year 1.** The survivor is treated as married for the year of death and may file a joint return with the late spouse. It makes no difference whether the death was in January or on December 28.\n\n**Years 2 and 3.** The survivor files alone but keeps the joint brackets and standard deduction. The status is meant to give a family with a child time to adjust, so it has conditions, tested again each year:\n\n- The survivor has not remarried by year-end.\n- A dependent child or stepchild lives in the home for the entire year.\n- The survivor pays more than half the cost of keeping up the home.\n- The couple could have filed jointly for the year of death, whether or not they did.\n\n**Year 4.** The two years are used up. The survivor is now an unmarried parent, and head of household is the best status that fits. If the child has left home by then and there is no other qualifying person, the answer is single.\n\nAn easy error is to count the year of death as the first of the two years, which ends the status a year too soon. Start counting on January 1 after the death. On the exam, write down the year of death, then add two.",
           "followups": [
             "Does a foster child or grandchild count for this status?",
             "What if the survivor remarries in Year 2?",
@@ -286,7 +286,7 @@
         "reg-filing-status.surviving-spouse-years.card-plain": 1,
         "reg-filing-status.surviving-spouse-years.card-example": 2,
         "reg-filing-status.surviving-spouse-years.card-matters": 2,
-        "reg-filing-status.surviving-spouse-years.card-detail": 1
+        "reg-filing-status.surviving-spouse-years.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "b337d191331e",
       "answers": [
         {
-          "id": "reg-filing-status.widowed-no-children.card-detail.v1",
+          "id": "reg-filing-status.widowed-no-children.card-detail.v2",
           "preset": "card-detail",
-          "text": "The survivor files as single, because the better status for widowed taxpayers belongs only to those who are raising a child.\n\nThe name misleads. \"Qualifying surviving spouse\" sounds like a status for anyone whose spouse has died. The word \"qualifying\" carries the condition: a dependent child or stepchild must have the survivor's home as a main home for the entire year, and the survivor must pay more than half the cost of keeping it up. The purpose is to help a family with a child after a parent dies, not to extend the marriage's tax rates to every survivor.\n\nWithout a child, the statuses go straight from one to the next:\n\n- **Year of death:** married filing jointly, since the survivor is treated as married for that year.\n- **The year after:** single.\n\nOne status in between is still worth checking. Head of household does not need a child. A survivor who pays more than half the cost of a home for a dependent parent, or for another dependent relative who lives there for more than half the year, can use it. A survivor who lives alone and supports nobody cannot.\n\nOn the exam, a widowed person's facts may mention the death and then say something short about children. That short phrase decides the answer. If the child is grown, independent, or not mentioned at all, surviving spouse status is out.",
+          "text": "The survivor files as single, because the better status for widowed taxpayers belongs only to those who are raising a child.\n\nThe name misleads. \"Qualifying surviving spouse\" sounds like a status for anyone whose spouse has died. The word \"qualifying\" carries the condition: a dependent child or stepchild must have the survivor's home as a main home for the entire year, and the survivor must pay more than half the cost of keeping it up. The purpose is to help a family with a child after a parent dies, not to extend the marriage's tax rates to every survivor.\n\nWithout a child, the statuses go straight from one to the next:\n\n- **Year of death:** married filing jointly, since the survivor is treated as married for that year.\n- **The year after:** single.\n\nOne status in between is still worth checking. Head of household does not need a child. A survivor who pays more than half the cost of a home for a dependent parent, or for another dependent relative who lives there for more than half the year, can use it. A survivor who lives alone and supports nobody cannot.\n\nOn the exam, a widowed person's facts may mention the death and then say something short about children. That short phrase decides the answer. If the child is no longer a dependent, or no child is mentioned at all, surviving spouse status is out.",
           "followups": [
             "What would a dependent child change for the two years?",
             "Does a grandchild count for surviving spouse status?",
@@ -334,7 +334,7 @@
         "reg-filing-status.widowed-no-children.card-plain": 1,
         "reg-filing-status.widowed-no-children.card-example": 2,
         "reg-filing-status.widowed-no-children.card-matters": 3,
-        "reg-filing-status.widowed-no-children.card-detail": 1
+        "reg-filing-status.widowed-no-children.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "105096b3c759",
       "answers": [
         {
-          "id": "reg-filing-status.qss-vs-hoh-person.card-detail.v1",
+          "id": "reg-filing-status.qss-vs-hoh-person.card-detail.v2",
           "preset": "card-detail",
-          "text": "Surviving spouse status accepts far fewer people and asks for more time in the home, because it gives the bigger benefit: the full joint brackets and standard deduction.\n\n**Who counts.** Surviving spouse status continues a marriage's tax rates for the sake of the family's child. Only a dependent child or stepchild will do. A grandchild, a niece, a parent, or a foster child will not. Head of household helps anyone who carries a home for a relative, so its list is long: a qualifying child (which can be a grandchild, sibling, niece, or nephew), a dependent parent, or another relative who is the taxpayer's dependent.\n\n**How long.** Surviving spouse status needs the home to be the child's main home for the entire year. Head of household needs more than half the year. A dependent parent need not live there at all, if the taxpayer pays more than half the cost of the parent's own home.\n\n**What is the same.** Both statuses require the taxpayer to pay more than half the cost of keeping up the home. A temporary absence, such as a semester at school, counts as time at home. And an unrelated person never qualifies the taxpayer for either one.\n\nWhen a widowed taxpayer supports someone, test surviving spouse status first, since it is worth more. If the person or the time fails, go on to head of household. An exam question may give a grandchild or a niece to see whether you stop too early.",
+          "text": "Surviving spouse status accepts far fewer people and asks for more time in the home, because it gives the bigger benefit: the full joint brackets and standard deduction.\n\n**Who counts.** Surviving spouse status continues a marriage's tax rates for the sake of the family's child. Only a dependent child or stepchild will do. A grandchild, a niece, a parent, or a foster child will not. Head of household helps anyone who carries a home for a relative, so its list is long: a qualifying child (which can be a grandchild, sibling, niece, or nephew), a dependent parent, or another relative who is the taxpayer's dependent.\n\n**How long.** Surviving spouse status needs the home to be the child's main home for the entire year. Head of household needs more than half the year. A dependent parent need not live there at all, if the taxpayer pays more than half the cost of the parent's own home.\n\n**What is the same.** Both statuses require the taxpayer to pay more than half the cost of keeping up the home. A temporary absence, such as a semester at school, counts as time at home. And an unrelated person does not qualify the taxpayer for either one, except that a foster child can count for head of household.\n\nWhen a widowed taxpayer supports someone, test surviving spouse status first, since it is worth more. If the person or the time fails, go on to head of household. An exam question may give a grandchild or a niece to see whether you stop too early.",
           "followups": [
             "Which costs count as keeping up the home?",
             "Must a qualifying child be my dependent for head of household?",
@@ -382,7 +382,7 @@
         "reg-filing-status.qss-vs-hoh-person.card-plain": 1,
         "reg-filing-status.qss-vs-hoh-person.card-example": 2,
         "reg-filing-status.qss-vs-hoh-person.card-matters": 3,
-        "reg-filing-status.qss-vs-hoh-person.card-detail": 1
+        "reg-filing-status.qss-vs-hoh-person.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "be2c757117ca",
       "answers": [
         {
-          "id": "reg-filing-status.mfs-itemizing.card-detail.v1",
+          "id": "reg-filing-status.mfs-itemizing.card-detail.v2",
           "preset": "card-detail",
-          "text": "The second spouse deducts only the $2,000 actually spent, because the first spouse's choice to itemize takes the standard deduction away from both.\n\nMost taxpayers choose between two methods: list their actual deductions or take the flat standard amount. A couple filing separately could try to have both. They would put every large deduction on one return and take the standard deduction on the other. The law stops this by requiring one method for the pair. If either spouse itemizes, the other's standard deduction becomes zero.\n\nWhat follows from that:\n\n- The second spouse must list real deductions, however few there are. Here that is $2,000.\n- The order of filing makes no difference. If the second return was filed first with a standard deduction, it becomes wrong once the other spouse itemizes.\n- The couple may still both use the standard deduction. The rule requires the same method, not itemizing.\n- A joint return removes the issue, since there is only one return and one choice.\n\nAn exam question may expect one of two wrong answers. One gives the second spouse a full standard deduction, as if the returns were unrelated. The other splits the couple's $32,000 total evenly, which has no basis in the rule. Each spouse deducts what that spouse is entitled to list.\n\nThe method should be chosen for the couple as a whole, not for one return.",
+          "text": "The second spouse deducts only the $2,000 actually spent, because the first spouse's choice to itemize takes the standard deduction away from both.\n\nMost taxpayers choose between two methods: list their actual deductions or take the flat standard amount. A couple filing separately could try to have both. They would put every large deduction on one return and take the standard deduction on the other. The law stops this by requiring one method for the pair. If either spouse itemizes, the other's standard deduction becomes zero.\n\nWhat follows from that:\n\n- The second spouse must list real deductions, however few there are. Here that is $2,000.\n- The order of filing makes no difference. If the second return was filed first with a standard deduction, it becomes wrong once the other spouse itemizes.\n- The couple may still both use the standard deduction. The rule requires the same method, not itemizing.\n- A joint return removes the issue, since there is only one return and one choice.\n\nAn exam question may tempt you with one of two wrong answers. One gives the second spouse a full standard deduction, as if the returns were unrelated. The other splits the couple's $32,000 total evenly, which has no basis in the rule. Each spouse deducts what that spouse is entitled to list.\n\nThe method should be chosen for the couple as a whole, not for one return.",
           "followups": [
             "Why would this couple file separately at all?",
             "What other limits apply to separate returns?",
@@ -766,7 +766,7 @@
         "reg-filing-status.mfs-itemizing.card-plain": 1,
         "reg-filing-status.mfs-itemizing.card-example": 2,
         "reg-filing-status.mfs-itemizing.card-matters": 2,
-        "reg-filing-status.mfs-itemizing.card-detail": 1
+        "reg-filing-status.mfs-itemizing.card-detail": 2
       }
     },
     {
@@ -894,9 +894,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-filing-status.cares-tests.card-matters.v2",
+          "id": "reg-filing-status.cares-tests.card-matters.v3",
           "preset": "card-matters",
-          "text": "A qualifying child can bring the child tax credit, the earned income credit, and head of household status at the same time, so one misread test can cost a family thousands of dollars.\n\n**Dropping the child too early.** Ava's daughter, 16, earns $9,000 at a summer job and saves most of it. Ava thinks a child who earns that much cannot be a dependent, because a coworker lost a claim for a parent with $6,000 of income. The coworker's rule was the one for a qualifying relative. Ava files without the daughter, as single, and gives up the credits and $24,150 - $16,100 = $8,050 of standard deduction in 2026. The IRS sends no correction, because Ava paid too much.\n\n**Keeping the child too long.** The same daughter is 20, has left school, and still lives at home. Ava goes on claiming her, since nothing about the household has changed. The age test ended the claim. The credits must be repaid with interest, and head of household falls with them.\n\nThe tests are read fresh every year. A birthday, a graduation, or a move can change the answer even when the family feels exactly the same.",
+          "text": "A qualifying child can bring the child tax credit, the earned income credit, and head of household status at the same time, so one misread test can cost a family thousands of dollars.\n\n**Dropping the child too early.** Ava's daughter, 16, earns $9,000 at a summer job and saves most of it. Ava thinks a child who earns that much cannot be a dependent, because a coworker lost a claim for a parent with $6,000 of income. The coworker's rule was the one for a qualifying relative. Ava files without the daughter, as single, and gives up the credits and $24,150 - $16,100 = $8,050 of standard deduction in 2026. The IRS sends no correction, because Ava paid too much.\n\n**Keeping the child too long.** The same daughter is 20, has left school, earns $25,000 a year, and still lives at home. Ava goes on claiming her, since nothing about the household has changed. The age test ended the claim, and her income is too high for a qualifying relative. The credits must be repaid with interest, and head of household falls with them.\n\nThe tests are read fresh every year. A birthday, a graduation, or a move can change the answer even when the family feels exactly the same.",
           "followups": [
             "What is the age limit for a full-time student?",
             "Which relatives besides my own children can qualify?",
@@ -909,7 +909,7 @@
       "versions": {
         "reg-filing-status.cares-tests.card-plain": 1,
         "reg-filing-status.cares-tests.card-example": 2,
-        "reg-filing-status.cares-tests.card-matters": 2,
+        "reg-filing-status.cares-tests.card-matters": 3,
         "reg-filing-status.cares-tests.card-detail": 1
       }
     },
@@ -1182,9 +1182,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-filing-status.qualifying-relative-tests.card-matters.v2",
+          "id": "reg-filing-status.qualifying-relative-tests.card-matters.v3",
           "preset": "card-matters",
-          "text": "For anyone who supports a parent, a grown child, or another adult, this is the only way to a dependent. Passing the tests brings the $500 credit for other dependents. For an unmarried taxpayer it can also open head of household status, which is often worth more.\n\nThe risk is that one test is out of the taxpayer's control. Suppose Kai has claimed a father for years and files as head of household on his account. In 2026 the father takes a part-time job and earns $6,500. Kai's payments do not change, and neither does the father's need. But $6,500 is more than $5,300, so the father is no longer a dependent.\n\nIf Kai files as before, the correction removes the $500 credit and $24,150 - $16,100 = $8,050 of standard deduction. In a 22% bracket that is $500 + $1,771 = $2,271, plus interest. More than a third of what the father earned goes to that extra tax.\n\nOne question early in the year would have helped: how much taxable income will the relative have? Had Kai known the limit, the father could have worked fewer hours, or the family could have planned for the higher tax.",
+          "text": "For anyone who supports a parent, a grown child, or another adult, this is usually the only way to a dependent. Passing the tests brings the $500 credit for other dependents. For an unmarried taxpayer it can also open head of household status, which is often worth more.\n\nThe risk is that one test is out of the taxpayer's control. Suppose Kai has claimed a father for years and files as head of household on his account. In 2026 the father takes a part-time job and earns $6,500. Kai's payments do not change, and neither does the father's need. But $6,500 is more than $5,300, so the father is no longer a dependent.\n\nIf Kai files as before, the correction removes the $500 credit and $24,150 - $16,100 = $8,050 of standard deduction. In a 22% bracket that is $500 + $1,771 = $2,271, plus interest. More than a third of what the father earned goes to that extra tax.\n\nOne question early in the year would have helped: how much taxable income will the relative have? Had Kai known the limit, the father could have worked fewer hours, or the family could have planned for the higher tax.",
           "followups": [
             "Which kinds of income does the test ignore?",
             "Can an unrelated dependent support head of household?",
@@ -1197,7 +1197,7 @@
       "versions": {
         "reg-filing-status.qualifying-relative-tests.card-plain": 1,
         "reg-filing-status.qualifying-relative-tests.card-example": 2,
-        "reg-filing-status.qualifying-relative-tests.card-matters": 2,
+        "reg-filing-status.qualifying-relative-tests.card-matters": 3,
         "reg-filing-status.qualifying-relative-tests.card-detail": 1
       }
     },
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-filing-status.income-ignored-for-relative.card-example.v2",
+          "id": "reg-filing-status.income-ignored-for-relative.card-example.v3",
           "preset": "card-example",
-          "text": "Morgan's father receives $16,000 of Social Security, none of it taxable, $1,500 of municipal bond interest, and a taxable pension of $2,500. He spends $14,000 of his money on his own needs, and Morgan spends $15,000 on him.\n\n1. **Gross income.** Leave out the Social Security and the municipal interest. Only the pension counts: **$2,500**. That is below the 2026 limit of $5,300, so he passes.\n2. **Support.** Total support is $14,000 + $15,000 = $29,000, and half is $14,500. Morgan's $15,000 is just over half, so he passes this test too.\n\nHe is Morgan's dependent.\n\n**Change one fact.** $4,000 of the Social Security becomes taxable. Gross income is now $2,500 + $4,000 = $6,500, which is above $5,300. He fails, although he received exactly the same money.\n\n**Or change his spending.** If he spent $15,000 on himself, the shares would be equal. A tie is not more than half, so he would fail the support test instead.",
+          "text": "Morgan's father receives $16,000 of Social Security, none of it taxable, $1,500 of municipal bond interest, and a taxable pension of $2,500. He spends $14,000 of his money on his own needs, and Morgan spends $15,000 on him.\n\n1. **Gross income.** Leave out the Social Security and the municipal interest. Only the pension counts: **$2,500**. That is below the 2026 limit of $5,300, so he passes.\n2. **Support.** Total support is $14,000 + $15,000 = $29,000, and half is $14,500. Morgan's $15,000 is just over half, so he passes this test too.\n\nHe is Morgan's dependent.\n\n**Change one fact.** The municipal bond interest is $21,000, not $1,500, and he is single. The interest is still ignored, but it raises his provisional income to $2,500 + $21,000 + $8,000 = $31,500, which makes 50% × ($31,500 - $25,000) = $3,250 of the Social Security taxable. Gross income is now $2,500 + $3,250 = $5,750, which is above $5,300, so he fails.\n\n**Or change his spending.** If he spent $15,000 on himself, the shares would be equal. A tie is not more than half, so he would fail the support test instead.",
           "followups": [
             "Does the father have to live with Morgan?",
             "What if he put $5,000 of the benefits into savings?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "reg-filing-status.income-ignored-for-relative.card-plain": 1,
-        "reg-filing-status.income-ignored-for-relative.card-example": 2,
+        "reg-filing-status.income-ignored-for-relative.card-example": 3,
         "reg-filing-status.income-ignored-for-relative.card-matters": 2,
         "reg-filing-status.income-ignored-for-relative.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-filing-status.total-support-computation.card-steps.v2",
+          "id": "reg-filing-status.total-support-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the lodging.** No rent was paid, so use the room's fair rental value: $8,000. Mira provides it.\n2. **Add what else Mira provides.** Room and food: $8,000 + $4,000 = $12,000.\n3. **Find what the father provides.** He spent $5,000 of his own money on clothing and care. Both are support items, so all $5,000 counts as his.\n4. **Find total support.** This is the bottom of the fraction, so it must include everyone: $12,000 + $5,000 = $17,000.\n5. **Compare with half.** $17,000 ÷ 2 = $8,500. Mira's $12,000 is more, at $12,000 ÷ $17,000 = 71%. The support test is **met**.\n\nThe usual mistake is to leave out the room because nobody wrote a check for it. Mira would then show $4,000 of a $9,000 total, or 44%, and seem to fail.\n\nA useful check is to ask how much more he could spend on himself before the answer changes. At $12,000 of his own spending, the shares would be equal, and Mira would no longer provide more than half.",
+          "text": "1. **Value the lodging.** No rent was paid, so use the room's fair rental value: $8,000. Mira provides it.\n2. **Add what else Mira provides.** Room and food: $8,000 + $4,000 = $12,000.\n3. **Find what the father provides.** He spent $5,000 of his own money on clothing and care. Both are support items, so all $5,000 counts as his.\n4. **Find total support.** This is the bottom of the fraction, so it must include everyone: $12,000 + $5,000 = $17,000.\n5. **Compare with half.** $17,000 ÷ 2 = $8,500. Mira's $12,000 is more, at $12,000 ÷ $17,000 = 71%. The support test is **met**.\n\nAn easy mistake is to leave out the room because nobody wrote a check for it. Mira would then show $4,000 of a $9,000 total, or 44%, and seem to fail.\n\nA useful check is to ask how much more he could spend on himself before the answer changes. At $12,000 of his own spending, the shares would be equal, and Mira would no longer provide more than half.",
           "followups": [
             "How would a brother's $3,000 contribution change the result?",
             "Would money he put in savings change the total?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "reg-filing-status.total-support-computation.card-plain": 1,
-        "reg-filing-status.total-support-computation.card-steps": 2,
+        "reg-filing-status.total-support-computation.card-steps": 3,
         "reg-filing-status.total-support-computation.card-matters": 2,
         "reg-filing-status.total-support-computation.card-detail": 1
       }

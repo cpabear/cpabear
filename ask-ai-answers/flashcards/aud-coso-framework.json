@@ -54,9 +54,9 @@
       "hash": "ae0c78c614db",
       "answers": [
         {
-          "id": "aud-coso-framework.objective-categories.card-detail.v1",
+          "id": "aud-coso-framework.objective-categories.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask what would fail if the activity stopped, and the category follows.\n\n- **Operations.** The business would run less well or lose assets. Tracking machine downtime keeps the plant productive. This category also covers financial performance goals and safeguarding assets against loss.\n- **Reporting.** Someone would receive unreliable information. Reconciling the subledgers keeps the statements accurate. The category includes internal and external reports, financial and nonfinancial, so a report on energy use belongs here too.\n- **Compliance.** The entity would break a law or a regulation. Logging waste shipments is required by environmental rules.\n\nThe usual trap is **safeguarding assets**. Inventory and cash appear on the balance sheet, so a locked warehouse feels like a reporting control. COSO classifies it by its main purpose, which is to prevent loss, and that is operations.\n\nCategories can overlap. A control over warehouse access protects the goods and also supports the existence of recorded inventory. That is why an auditor, who cares mainly about reporting, still pays attention to some operations and compliance controls: the ones that affect the financial statements.\n\nDo not confuse the three objectives with the five components. The objectives are what the entity wants to achieve. The components are what it needs in order to get there. Every component applies to every objective, which is one of the things COSO's cube shows.",
+          "text": "Ask what would fail if the activity stopped, and the category follows.\n\n- **Operations.** The business would run less well or lose assets. Tracking machine downtime keeps the plant productive. This category also covers financial performance goals and safeguarding assets against loss.\n- **Reporting.** Someone would receive unreliable information. Reconciling the subledgers keeps the statements accurate. The category includes internal and external reports, financial and nonfinancial, so a report on energy use belongs here too.\n- **Compliance.** The entity would break a law or a regulation. Logging waste shipments is required by environmental rules.\n\nA trap to watch for is **safeguarding assets**. Inventory and cash appear on the balance sheet, so a locked warehouse feels like a reporting control. COSO classifies it by its main purpose, which is to prevent loss, and that is operations.\n\nCategories can overlap. A control over warehouse access protects the goods and also supports the existence of recorded inventory. That is why an auditor, who cares mainly about reporting, still pays attention to some operations and compliance controls: the ones that affect the financial statements.\n\nDo not confuse the three objectives with the five components. The objectives are what the entity wants to achieve. The components are what it needs in order to get there. Every component applies to every objective, which is one of the things COSO's cube shows.",
           "followups": [
             "What are the five components of internal control?",
             "What does the third face of the COSO cube show?",
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-coso-framework.objective-categories.card-example.v2",
+          "id": "aud-coso-framework.objective-categories.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. makes ice cream. Sort four of its activities by what each protects:\n\n1. It checks freezer temperatures every hour so that stock does not melt. The goods are being protected: **operations**.\n2. An accountant reviews the inventory valuation each quarter-end. The accuracy of a reported number is at stake: **reporting**.\n3. It trains staff on the food labeling law: **compliance**.\n4. It times its deliveries to cut fuel costs. Efficiency is the aim: **operations**.\n\nThe auditor is most interested in the second. The first may deserve a look as well, because if the freezers failed in December, $250,000 of ice cream on the balance sheet might be worth nothing.\n\n**Change one fact.** A food safety law requires Polar to log the hourly temperatures and keep the logs for inspectors. The same check now serves two objectives. Protecting the stock is still operations, and meeting the legal requirement is compliance. One control can support more than one objective, so an exam question will give a purpose to point to one of them.",
+          "text": "Polar Inc. makes ice cream. Sort four of its activities by what each protects:\n\n1. It checks freezer temperatures every hour so that stock does not melt. The goods are being protected: **operations**.\n2. An accountant reviews the inventory valuation each quarter-end. The accuracy of a reported number is at stake: **reporting**.\n3. It trains staff on the food labeling law: **compliance**.\n4. It times its deliveries to cut fuel costs. Efficiency is the aim: **operations**.\n\nThe auditor is most interested in the second. The first may deserve a look as well, because if the freezers failed in December, $250,000 of ice cream on the balance sheet might be worth nothing.\n\n**Change one fact.** A food safety law requires Polar to log the hourly temperatures and keep the logs for inspectors. The same check now serves two objectives. Protecting the stock is still operations, and meeting the legal requirement is compliance. One control can support more than one objective, so on the exam, look for a stated purpose that points to one of them.",
           "followups": [
             "Which category would a report on energy use fall into?",
             "Why might failed freezers interest an auditor?",
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "aud-coso-framework.objective-categories.card-plain": 1,
-        "aud-coso-framework.objective-categories.card-example": 2,
+        "aud-coso-framework.objective-categories.card-example": 3,
         "aud-coso-framework.objective-categories.card-matters": 2,
-        "aud-coso-framework.objective-categories.card-detail": 1
+        "aud-coso-framework.objective-categories.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "5837de68b620",
       "answers": [
         {
-          "id": "aud-coso-framework.sort-components.card-detail.v1",
+          "id": "aud-coso-framework.sort-components.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask what the activity is for, and match the purpose to a component.\n\n- **Code of conduct.** It sets expectations about behavior for the whole organization, so it belongs to the **control environment**. The code is evidence of a commitment to integrity.\n- **Bank reconciliation.** It compares two records of cash and corrects differences. It acts on the numbers, so it is a **control activity**.\n- **Anonymous hotline.** It is a channel through which people inside the company can report concerns. Its job is to move information: **information and communication**.\n- **Internal audit's tests.** They ask whether other controls are working, so they are **monitoring activities**.\n\nTwo pairs cause most of the errors.\n\n**Control activity or monitoring?** Look at the object of the check. Work that finds and fixes errors in transactions is a control activity. Work that judges a control is monitoring. A supervisor who reviews reconciliations to catch mistakes is performing a control. A controller who studies how often those mistakes occur, to see whether the process works, is monitoring.\n\n**Control environment or communication?** Setting the standard belongs to the environment. Telling people about it, or training them, is communication.\n\nThe fifth component, **risk assessment**, is not on the card. Signs of it are lists of what could go wrong, a discussion of how fraud might occur, or a review of a planned change before it happens.",
+          "text": "Ask what the activity is for, and match the purpose to a component.\n\n- **Code of conduct.** It sets expectations about behavior for the whole organization, so it belongs to the **control environment**. The code is evidence of a commitment to integrity.\n- **Bank reconciliation.** It compares two records of cash and corrects differences. It acts on the numbers, so it is a **control activity**.\n- **Anonymous hotline.** It is a channel through which people inside the company can report concerns. Its job is to move information: **information and communication**.\n- **Internal audit's tests.** They ask whether other controls are working, so they are **monitoring activities**.\n\nTwo pairs are easy to mix up.\n\n**Control activity or monitoring?** Look at the object of the check. Work that finds and fixes errors in transactions is a control activity. Work that judges a control is monitoring. A supervisor who reviews reconciliations to catch mistakes is performing a control. A controller who studies how often those mistakes occur, to see whether the process works, is monitoring.\n\n**Control environment or communication?** Setting the standard belongs to the environment. Telling people about it, or training them, is communication.\n\nThe fifth component, **risk assessment**, is not on the card. Signs of it are lists of what could go wrong, a discussion of how fraud might occur, or a review of a planned change before it happens.",
           "followups": [
             "Where does a workshop on fraud risk belong?",
             "What are the principles of information and communication?",
@@ -334,7 +334,7 @@
         "aud-coso-framework.sort-components.card-plain": 1,
         "aud-coso-framework.sort-components.card-example": 2,
         "aud-coso-framework.sort-components.card-matters": 2,
-        "aud-coso-framework.sort-components.card-detail": 1
+        "aud-coso-framework.sort-components.card-detail": 2
       }
     },
     {
@@ -582,9 +582,9 @@
       "hash": "05271c64639e",
       "answers": [
         {
-          "id": "aud-coso-framework.risk-responses.card-detail.v1",
+          "id": "aud-coso-framework.risk-responses.card-detail.v2",
           "preset": "card-detail",
-          "text": "The response depends on what management does about the activity, the risk, and the cost.\n\n- **Avoid.** Stop the activity, and the risk goes with it. Leaving a market also gives up whatever profit it brought, so this is for risks that are not worth the reward.\n- **Share.** Keep the activity and pass part of the consequences to someone else. Insurance, outsourcing, and hedging all do this. The event can still happen. What changes is who bears the loss.\n- **Reduce.** Keep the activity and make the risk less likely or less harmful. This usually means **control activities**, so it is the link between risk assessment and the next component.\n- **Accept.** Take no action. This makes sense when the risk is tolerable, or when a response would cost more than it saves.\n\nThe pair most often confused is **avoid** and **share**. Ask whether the company is still doing the thing that could go wrong. If it is, the risk has not been avoided.\n\n\"Share\" is also not complete relief. Insurance has limits and deductibles, and a company that outsources its payroll is still responsible to its employees for correct pay.\n\nResponses can be combined. A company might install sprinklers to reduce the damage from a fire and insure what remains. Accepting is a real decision too, as long as someone makes it on purpose, after estimating the likelihood and the impact.",
+          "text": "The response depends on what management does about the activity, the risk, and the cost.\n\n- **Avoid.** Stop the activity, and the risk goes with it. Leaving a market also gives up whatever profit it brought, so this is for risks that are not worth the reward.\n- **Share.** Keep the activity and pass part of the consequences to someone else. Insurance, outsourcing, and hedging all do this. The event can still happen. What changes is who bears the loss.\n- **Reduce.** Keep the activity and make the risk less likely or less harmful. This usually means **control activities**, so it is the link between risk assessment and the next component.\n- **Accept.** Take no action. This makes sense when the risk is tolerable, or when a response would cost more than it saves.\n\nA pair that is easy to confuse is **avoid** and **share**. Ask whether the company is still doing the thing that could go wrong. If it is, the risk has not been avoided.\n\n\"Share\" is also not complete relief. Insurance has limits and deductibles, and a company that outsources its payroll is still responsible to its employees for correct pay.\n\nResponses can be combined. A company might install sprinklers to reduce the damage from a fire and insure what remains. Accepting is a real decision too, as long as someone makes it on purpose, after estimating the likelihood and the impact.",
           "followups": [
             "What should management estimate before choosing a response?",
             "Which principle covers analyzing risks?",
@@ -622,7 +622,7 @@
         "aud-coso-framework.risk-responses.card-plain": 1,
         "aud-coso-framework.risk-responses.card-example": 2,
         "aud-coso-framework.risk-responses.card-matters": 3,
-        "aud-coso-framework.risk-responses.card-detail": 1
+        "aud-coso-framework.risk-responses.card-detail": 2
       }
     },
     {
@@ -1062,9 +1062,9 @@
       "hash": "65966aec46fc",
       "answers": [
         {
-          "id": "aud-coso-framework.same-report-three-components.card-detail.v1",
+          "id": "aud-coso-framework.same-report-three-components.card-detail.v2",
           "preset": "card-detail",
-          "text": "A report is only paper. The component depends on what someone does with it.\n\n- **Producing and sending it** creates information and puts it in front of a person who needs it. That is **information and communication**.\n- **Using it to find and correct errors** changes transactions or records. That is a **control activity**, usually a detective one.\n- **Using it to judge whether a control works** produces a conclusion about the control. That is **monitoring**.\n\nThe second and third are the ones that candidates mix up, because in both cases a person reads the same list. Look at what comes out of the reading. If the result is a corrected invoice, it was a control activity. If the result is \"our automatic check has stopped working,\" it was monitoring.\n\nThe three depend on one another. If the report is incomplete, the clerk cannot correct what it leaves out, and the controller draws the wrong conclusion about the control. If nobody corrects the items, good information is wasted. If nobody looks at the pattern, the same errors are corrected forever.\n\nExam questions describe the actor and the purpose, and the purpose decides. \"The controller reviews the report\" is not enough to answer. \"The controller reviews the report to correct mispriced invoices\" is a control activity, and \"to determine whether the pricing control is operating\" is monitoring.",
+          "text": "A report is only paper. The component depends on what someone does with it.\n\n- **Producing and sending it** creates information and puts it in front of a person who needs it. That is **information and communication**.\n- **Using it to find and correct errors** changes transactions or records. That is a **control activity**, usually a detective one.\n- **Using it to judge whether a control works** produces a conclusion about the control. That is **monitoring**.\n\nThe second and third are easy to mix up, because in both cases a person reads the same list. Look at what comes out of the reading. If the result is a corrected invoice, it was a control activity. If the result is \"our automatic check has stopped working,\" it was monitoring.\n\nThe three depend on one another. If the report is incomplete, the clerk cannot correct what it leaves out, and the controller draws the wrong conclusion about the control. If nobody corrects the items, good information is wasted. If nobody looks at the pattern, the same errors are corrected forever.\n\nExam questions describe the actor and the purpose, and the purpose decides. \"The controller reviews the report\" is not enough to answer. \"The controller reviews the report to correct mispriced invoices\" is a control activity, and \"to determine whether the pricing control is operating\" is monitoring.",
           "followups": [
             "What makes information relevant and of good quality?",
             "Is the controller's monitoring ongoing or separate?",
@@ -1102,7 +1102,7 @@
         "aud-coso-framework.same-report-three-components.card-plain": 1,
         "aud-coso-framework.same-report-three-components.card-example": 2,
         "aud-coso-framework.same-report-three-components.card-matters": 3,
-        "aud-coso-framework.same-report-three-components.card-detail": 1
+        "aud-coso-framework.same-report-three-components.card-detail": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
       "hash": "4a9f9c777e98",
       "answers": [
         {
-          "id": "aud-coso-framework.monitoring-principles.card-detail.v1",
+          "id": "aud-coso-framework.monitoring-principles.card-detail.v2",
           "preset": "card-detail",
-          "text": "Principles 16 and 17 answer two questions: are the controls still working, and what happens when one is not?\n\n**Evaluate.** Management selects a mix of evaluations. **Ongoing** ones are built into daily operations, such as a controller who watches exception reports for signs that a control has stopped working. **Separate** ones are done from time to time by people outside the process, such as internal audit. The aim is to judge all five components, not only control activities.\n\n**Communicate deficiencies.** What is found goes, on time, to the people responsible for fixing it. The news also travels up, to senior management and the board, according to how serious it is. Sending it only to the person who caused the problem defeats the purpose.\n\n**Follow up.** Under the second principle, management tracks whether each deficiency was corrected. A deficiency that is reported and never fixed leaves the risk where it was.\n\nThe line between monitoring and control activities is tested often. A control activity acts on **transactions**: it finds a wrong invoice and corrects it. Monitoring acts on **controls**: it asks whether the check that should have caught the invoice is present and functioning.\n\nThe external audit is not part of a client's monitoring. The auditor may report deficiencies, and management may find that useful, but the entity needs its own way of finding them.",
+          "text": "Principles 16 and 17 answer two questions: are the controls still working, and what happens when one is not?\n\n**Evaluate.** Management selects a mix of evaluations. **Ongoing** ones are built into daily operations, such as a controller who watches exception reports for signs that a control has stopped working. **Separate** ones are done from time to time by people outside the process, such as internal audit. The aim is to judge all five components, not only control activities.\n\n**Communicate deficiencies.** What is found goes, on time, to the people responsible for fixing it. The news also travels up, to senior management and the board, according to how serious it is. Sending it only to the person who caused the problem defeats the purpose.\n\n**Follow up.** Under the second principle, management tracks whether each deficiency was corrected. A deficiency that is reported and never fixed leaves the risk where it was.\n\nOn the exam, watch the line between monitoring and control activities. A control activity acts on **transactions**: it finds a wrong invoice and corrects it. Monitoring acts on **controls**: it asks whether the check that should have caught the invoice is present and functioning.\n\nThe external audit is not part of a client's monitoring. The auditor may report deficiencies, and management may find that useful, but the entity needs its own way of finding them.",
           "followups": [
             "How do ongoing and separate evaluations differ?",
             "What decides how often separate evaluations take place?",
@@ -1198,7 +1198,7 @@
         "aud-coso-framework.monitoring-principles.card-plain": 1,
         "aud-coso-framework.monitoring-principles.card-example": 2,
         "aud-coso-framework.monitoring-principles.card-matters": 2,
-        "aud-coso-framework.monitoring-principles.card-detail": 1
+        "aud-coso-framework.monitoring-principles.card-detail": 2
       }
     },
     {
@@ -1206,9 +1206,9 @@
       "hash": "829ceeb381a8",
       "answers": [
         {
-          "id": "aud-coso-framework.ongoing-vs-separate.card-detail.v1",
+          "id": "aud-coso-framework.ongoing-vs-separate.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two kinds differ in when they happen, who does them, and what they are good at.\n\n| | Ongoing | Separate |\n|---|---|---|\n| **When** | As part of routine operations | From time to time |\n| **Who** | People in or near the process | People outside it, such as internal audit |\n| **Strength** | Finds a failure quickly | Fresh and objective |\n| **Weakness** | Reviewers get used to problems, or have a stake in them | Can miss a failure for months |\n\nNeither can fully replace the other. A company with good ongoing evaluations has less need of separate ones, because most failures come to light in the normal course of work. So management can hold them less often. It still needs an occasional outside look, since the people inside may have stopped noticing something, or may be the problem.\n\nThe relationship runs in one direction on the exam: **more effective ongoing evaluations, fewer separate ones**. Choices often reverse it.\n\n\"Ongoing\" does not mean any daily activity. A clerk who corrects errors every day is performing a control activity. The activity becomes an ongoing evaluation when its purpose is to judge whether controls are present and functioning.\n\nA baseline helps both. Management first establishes how the system is designed, and later evaluations compare what they find with that starting point.",
+          "text": "The two kinds differ in when they happen, who does them, and what they are good at.\n\n| | Ongoing | Separate |\n|---|---|---|\n| **When** | As part of routine operations | From time to time |\n| **Who** | People in or near the process | People outside it, such as internal audit |\n| **Strength** | Finds a failure quickly | Fresh and objective |\n| **Weakness** | Reviewers get used to problems, or have a stake in them | Can miss a failure for months |\n\nNeither can fully replace the other. A company with good ongoing evaluations has less need of separate ones, because most failures come to light in the normal course of work. So management can hold them less often. It still needs an occasional outside look, since the people inside may have stopped noticing something, or may be the problem.\n\nThe relationship runs in one direction on the exam: **more effective ongoing evaluations, fewer separate ones**. A wrong choice may reverse it.\n\n\"Ongoing\" does not mean any daily activity. A clerk who corrects errors every day is performing a control activity. The activity becomes an ongoing evaluation when its purpose is to judge whether controls are present and functioning.\n\nA baseline helps both. Management first establishes how the system is designed, and later evaluations compare what they find with that starting point.",
           "followups": [
             "What factors call for separate evaluations sooner?",
             "What happens to the deficiencies that evaluations find?",
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-coso-framework.ongoing-vs-separate.card-example.v2",
+          "id": "aud-coso-framework.ongoing-vs-separate.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. pays 600 employees every two weeks.\n\n1. **Ongoing.** The payroll manager reads an exception report each payday, looking for signs that the time clock controls are failing. That is 26 looks a year, so a broken clock is noticed within days.\n2. **Separate.** Once a year, internal audit picks 40 employees, checks that they exist, and compares their pay rates with their contracts. This year it finds three rates that the payroll manager had raised without authority.\n\nThe manager's own reviews would never have reported that. The yearly test would never have caught a broken clock in time. Speed came from the first, and independence from the second.\n\n**Change one fact.** Koala's exception reports now go to the controller, who is outside payroll, and list every change in a pay rate. The ongoing evaluation has become both quick and more objective. Koala could then reasonably hold its separate evaluation of payroll every second year, unless something changes in the process.",
+          "text": "Koala Co. pays 600 employees every two weeks.\n\n1. **Ongoing.** The payroll manager reads an exception report each payday, looking for signs that the time clock controls are failing. That is 26 looks a year, so a broken clock is noticed within two weeks.\n2. **Separate.** Once a year, internal audit picks 40 employees, checks that they exist, and compares their pay rates with their contracts. This year it finds three rates that the payroll manager had raised without authority.\n\nThe manager's own reviews would never have reported that. The yearly test would never have caught a broken clock in time. Speed came from the first, and independence from the second.\n\n**Change one fact.** Koala's exception reports now go to the controller, who is outside payroll, and list every change in a pay rate. The ongoing evaluation has become both quick and more objective. Koala could then reasonably hold its separate evaluation of payroll every second year, unless something changes in the process.",
           "followups": [
             "Who should be told about the three pay rates?",
             "What change in payroll would call for an earlier review?",
@@ -1244,9 +1244,9 @@
       ],
       "versions": {
         "aud-coso-framework.ongoing-vs-separate.card-plain": 1,
-        "aud-coso-framework.ongoing-vs-separate.card-example": 2,
+        "aud-coso-framework.ongoing-vs-separate.card-example": 3,
         "aud-coso-framework.ongoing-vs-separate.card-matters": 3,
-        "aud-coso-framework.ongoing-vs-separate.card-detail": 1
+        "aud-coso-framework.ongoing-vs-separate.card-detail": 2
       }
     },
     {
@@ -1254,9 +1254,9 @@
       "hash": "ea9783cb7220",
       "answers": [
         {
-          "id": "aud-coso-framework.separate-evaluation-frequency.card-detail.v1",
+          "id": "aud-coso-framework.separate-evaluation-frequency.card-detail.v2",
           "preset": "card-detail",
-          "text": "Separate evaluations take time from skilled people, so management has to decide where they go. COSO points to two factors.\n\n**Risk.** How much harm would follow if the controls in this area failed? A process that moves large sums, involves difficult judgments, or invites fraud deserves an outside look more often.\n\n**Rate of change.** How different is the area from the last time it was evaluated? Earlier conclusions lose their value when the system, the structure, or the people change. A new system may have dropped an old control. A new manager may not know why a step exists.\n\nBoth affect **scope** as well as frequency. A risky or changing area gets a review that comes sooner and goes deeper, not only one more visit.\n\nA third consideration works in the other direction. Where **ongoing evaluations** are effective, separate ones can be less frequent, because failures would come to light anyway.\n\nA fixed rotation, such as every department once in three years, is simple and treats unlike areas alike. It can leave a new system unexamined for years while a stable process is tested again on schedule. That is the weakness exam questions point to.\n\nA stable, low-risk process still needs an occasional look. \"Less often\" is a judgment about timing, and it is not permission to stop.",
+          "text": "Separate evaluations take time from skilled people, so management has to decide where they go. COSO points to two factors.\n\n**Risk.** How much harm would follow if the controls in this area failed? A process that moves large sums, involves difficult judgments, or invites fraud deserves an outside look more often.\n\n**Rate of change.** How different is the area from the last time it was evaluated? Earlier conclusions lose their value when the system, the structure, or the people change. A new system may have dropped an old control. A new manager may not know why a step exists.\n\nBoth affect **scope** as well as frequency. A risky or changing area gets a review that comes sooner and goes deeper, not only one more visit.\n\nA third consideration works in the other direction. Where **ongoing evaluations** are effective, separate ones can be less frequent, because failures would come to light anyway.\n\nA fixed rotation, such as every department once in three years, is simple and treats unlike areas alike. It can leave a new system unexamined for years while a stable process is tested again on schedule. That is the weakness an exam question may point to.\n\nA stable, low-risk process still needs an occasional look. \"Less often\" is a judgment about timing, and it is not permission to stop.",
           "followups": [
             "What baseline do later evaluations compare against?",
             "Which principle requires these evaluations?",
@@ -1294,7 +1294,7 @@
         "aud-coso-framework.separate-evaluation-frequency.card-plain": 1,
         "aud-coso-framework.separate-evaluation-frequency.card-example": 2,
         "aud-coso-framework.separate-evaluation-frequency.card-matters": 3,
-        "aud-coso-framework.separate-evaluation-frequency.card-detail": 1
+        "aud-coso-framework.separate-evaluation-frequency.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "6c671c67862c",
       "answers": [
         {
-          "id": "aud-coso-framework.purpose-of-understanding.card-detail.v1",
+          "id": "aud-coso-framework.purpose-of-understanding.card-detail.v2",
           "preset": "card-detail",
-          "text": "The understanding is a tool for planning. Before the auditor can decide what to test, someone has to know how the entity's numbers are produced and where they could go wrong.\n\n**What it is for.** A weak area tells the auditor that misstatements are more likely there, so stronger evidence is needed. A strong area may allow a different approach. Either way, the result is an assessment of the **risks of material misstatement** and a set of procedures that respond to them.\n\n**What it covers.** All five components, on **every audit**. Within control activities, the auditor identifies the controls that address assertion-level risks, evaluates their design, and determines whether they have been implemented. That takes inquiry together with observation, inspection, or a walkthrough. Inquiry alone is not enough.\n\n**What it is not.** It is not a test of whether controls worked all year. Testing **operating effectiveness** is a further step. It is needed when the auditor plans to rely on the controls, when substantive procedures alone cannot provide enough evidence, or in an integrated audit.\n\nIt is not an opinion for the client either. In an audit of the statements alone, the auditor expresses no opinion on internal control.\n\nThe classic wrong answer says that the auditor may skip this step because no reliance is planned. The step is about finding risk, and risk exists whether or not controls are relied on.",
+          "text": "The understanding is a tool for planning. Before the auditor can decide what to test, someone has to know how the entity's numbers are produced and where they could go wrong.\n\n**What it is for.** A weak area tells the auditor that misstatements are more likely there, so stronger evidence is needed. A strong area may allow a different approach. Either way, the result is an assessment of the **risks of material misstatement** and a set of procedures that respond to them.\n\n**What it covers.** All five components, on **every audit**. Within control activities, the auditor identifies the controls that address assertion-level risks, evaluates their design, and determines whether they have been implemented. That takes inquiry together with observation, inspection, or a walkthrough. Inquiry alone is not enough.\n\n**What it is not.** It is not a test of whether controls worked all year. Testing **operating effectiveness** is a further step. It is needed when the auditor plans to rely on the controls, when substantive procedures alone cannot provide enough evidence, or in an integrated audit.\n\nIt is not an opinion for the client either. In an audit of the statements alone, the auditor expresses no opinion on internal control.\n\nA wrong answer to watch for says that the auditor may skip this step because no reliance is planned. The step is about finding risk, and risk exists whether or not controls are relied on.",
           "followups": [
             "What does it mean that a control has been implemented?",
             "What does the auditor do when a needed control is missing?",
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-coso-framework.purpose-of-understanding.card-example.v2",
+          "id": "aud-coso-framework.purpose-of-understanding.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. is a small private company, and its auditor has already decided to test balances directly and not rely on controls. Someone on the team suggests skipping them altogether. The auditor looks anyway.\n\n1. **Walk through one sale.** The auditor follows it from the order to the cash receipt.\n2. **Find the weakness.** A salesperson can change a price after the invoice has gone out, and nobody reviews the changes.\n3. **Reassess the risk.** The assessed risk for the **accuracy** of revenue goes up.\n4. **Respond.** The auditor plans to compare 60 invoices with signed price agreements.\n\nWithout the walkthrough, the team would have tested whether the sales existed and never looked at the prices.\n\n**Change one fact.** The system locks the price once an invoice is issued, and the auditor sees a change being refused. The risk for accuracy may be assessed lower, and the comparison with price agreements can be smaller. If the auditor wants to rely on the lock to reduce testing, its operating effectiveness has to be tested as well.",
+          "text": "Polar Inc. is a small private company, and its auditor has already decided to test balances directly and not rely on controls. Someone on the team suggests skipping them altogether. The auditor looks anyway.\n\n1. **Walk through one sale.** The auditor follows it from the order to the cash receipt.\n2. **Find the weakness.** A salesperson can change a price after the invoice has gone out, and nobody reviews the changes.\n3. **Reassess the risk.** The assessed risk for the **accuracy** of revenue goes up.\n4. **Respond.** The auditor plans to compare 60 invoices with signed price agreements.\n\nWithout the walkthrough, the team would have tested whether the sales existed and never looked at the prices.\n\n**Change one fact.** The system locks the price once an invoice is issued, and the auditor sees a change being refused. The walkthrough gives no reason to raise the risk for accuracy. But it is not enough to make the comparison with price agreements smaller. To rely on the lock and reduce that work, the auditor has to test its operating effectiveness as well.",
           "followups": [
             "Would asking the sales manager have been enough?",
             "Should the auditor tell Polar about the pricing weakness?",
@@ -1340,9 +1340,9 @@
       ],
       "versions": {
         "aud-coso-framework.purpose-of-understanding.card-plain": 1,
-        "aud-coso-framework.purpose-of-understanding.card-example": 2,
+        "aud-coso-framework.purpose-of-understanding.card-example": 3,
         "aud-coso-framework.purpose-of-understanding.card-matters": 2,
-        "aud-coso-framework.purpose-of-understanding.card-detail": 1
+        "aud-coso-framework.purpose-of-understanding.card-detail": 2
       }
     }
   ]

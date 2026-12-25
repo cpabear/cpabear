@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.bargain-sale-gift.card-steps.v2",
+          "id": "tcp-gift-taxation.bargain-sale-gift.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the value given up:** $300,000, the land's fair market value on the date of the sale.\n2. **Subtract what came back:** $300,000 - $220,000 = $80,000. This is the gift, because the sibling paid nothing for it.\n3. **Check for a present interest.** The sibling owns the land at once, so the annual exclusion is available.\n4. **Subtract the exclusion:** $80,000 - $20,000 = **$60,000** taxable gift.\n\nThe common mistake is to see a signed contract and a real payment and report a taxable gift of $0. The other is to forget that this gift, like any other to a sibling, gets the annual exclusion, and to report $80,000.\n\nWatch the size of the gap when the numbers change. Alex would need a price of at least $300,000 - $20,000 = $280,000 to keep the taxable gift at zero.",
+          "text": "1. **Find the value given up:** $300,000, the land's fair market value on the date of the sale.\n2. **Subtract what came back:** $300,000 - $220,000 = $80,000. This is the gift, because the sibling paid nothing for it.\n3. **Check for a present interest.** The sibling owns the land at once, so the annual exclusion is available.\n4. **Subtract the exclusion:** $80,000 - $20,000 = **$60,000** taxable gift.\n\nAn easy mistake is to see a signed contract and a real payment and report a taxable gift of $0. Another is to forget that this gift, like any other to a sibling, gets the annual exclusion, and to report $80,000.\n\nWatch the size of the gap when the numbers change. Alex would need a price of at least $300,000 - $20,000 = $280,000 to keep the taxable gift at zero.",
           "followups": [
             "What if Alex were married and split gifts?",
             "What if Alex also gave the sibling $10,000 this year?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.bargain-sale-gift.card-plain": 1,
-        "tcp-gift-taxation.bargain-sale-gift.card-steps": 2,
+        "tcp-gift-taxation.bargain-sale-gift.card-steps": 3,
         "tcp-gift-taxation.bargain-sale-gift.card-matters": 2,
         "tcp-gift-taxation.bargain-sale-gift.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "1787df977887",
       "answers": [
         {
-          "id": "tcp-gift-taxation.minors-trust-requirements.card-detail.v1",
+          "id": "tcp-gift-taxation.minors-trust-requirements.card-detail.v2",
           "preset": "card-detail",
-          "text": "A trust that makes a child wait normally gives only a future interest. The law makes an exception when the trust is the child's in every way that counts, and the three terms define that.\n\n1. **The trustee may spend for the child before 21.** Both the property and its income must be available. The trustee does not have to spend anything, but the power must be there. A trust that allows spending only for a narrow purpose, or only from income, may not meet the test.\n2. **What is left passes to the child at 21.** A later age, such as 25, fails.\n3. **If the child dies first, the property goes to the child's estate,** or to whomever the child appoints. It cannot go back to the donor, or straight to a sibling named in the trust. That is where the child's own property would go.\n\nAll three are needed. Miss one, and every contribution is a future interest: no annual exclusion, a taxable gift from the first dollar, and a return each year.\n\n**How it compares.** A custodian account reaches the same result with no trust document, but the custodian's powers come from state law. A Crummey trust can last beyond 21, but it needs a real withdrawal right for each contribution.\n\nIn a question, check the three terms one at a time. Two correct terms with one altered, usually the age or the recipient at death, is the standard trap.",
+          "text": "A trust that makes a child wait normally gives only a future interest. The law makes an exception when the trust is the child's in every way that counts, and the three terms define that.\n\n1. **The trustee may spend for the child before 21.** Both the property and its income must be available. The trustee does not have to spend anything, but the power must be there. A trust that allows spending only for a narrow purpose, or only from income, may not meet the test.\n2. **What is left passes to the child at 21.** A later age, such as 25, fails.\n3. **If the child dies first, the property goes to the child's estate,** or to whomever the child appoints. It cannot go back to the donor, or straight to a sibling named in the trust. That is where the child's own property would go.\n\nAll three are needed. Miss one, and every contribution is a future interest: no annual exclusion, a taxable gift from the first dollar, and a return each year.\n\n**How it compares.** A custodian account reaches the same result with no trust document, but the custodian's powers come from state law. A Crummey trust can last beyond 21, but it needs a real withdrawal right for each contribution.\n\nIn a question, check the three terms one at a time. Two correct terms with one altered, usually the age or the recipient at death, is a trap to watch for.",
           "followups": [
             "What would save a trust that pays out at 25?",
             "Does the child need a withdrawal right in this trust?",
@@ -670,7 +670,7 @@
         "tcp-gift-taxation.minors-trust-requirements.card-plain": 1,
         "tcp-gift-taxation.minors-trust-requirements.card-example": 2,
         "tcp-gift-taxation.minors-trust-requirements.card-matters": 2,
-        "tcp-gift-taxation.minors-trust-requirements.card-detail": 1
+        "tcp-gift-taxation.minors-trust-requirements.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "e2526397e4d8",
       "answers": [
         {
-          "id": "tcp-gift-taxation.gift-splitting-computation.card-detail.v1",
+          "id": "tcp-gift-taxation.gift-splitting-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Sam wrote both checks, but the election treats each one as half from Sam and half from Pat. That changes how many exclusions the family can use.\n\n**Count the exclusions.** The annual exclusion belongs to each donor for each donee. Two donors and two children make four exclusions, 4 × $20,000 = $80,000. Sam alone would have two, or $40,000. The couple gave $100,000, so $20,000 is left over, and half of it belongs to each spouse.\n\n**Why the order matters.** Splitting comes first, then the exclusions, child by child. An exclusion not used for one child cannot be moved to the other. Here both gifts are the same size, so nothing is lost. If Sam had given one child $90,000 and the other $10,000, the smaller gift would leave exclusions unused, and more would be taxable.\n\n**What each spouse reports.** Both have taxable gifts of $10,000, and each spouse's own unified credit covers the tax. No gift tax is due unless a spouse has already used up the lifetime exclusion.\n\n**What stays the same.** The children receive the same $100,000. Pat needs no income or assets of any kind. The consent alone brings Pat's exclusions into the computation.\n\nThe wrong choices usually come from stopping halfway: $20,000 is the couple's total, not each spouse's amount, and $60,000 is Sam's result with no election.",
+          "text": "Sam wrote both checks, but the election treats each one as half from Sam and half from Pat. That changes how many exclusions the family can use.\n\n**Count the exclusions.** The annual exclusion belongs to each donor for each donee. Two donors and two children make four exclusions, 4 × $20,000 = $80,000. Sam alone would have two, or $40,000. The couple gave $100,000, so $20,000 is left over, and half of it belongs to each spouse.\n\n**Why the order matters.** Splitting comes first, then the exclusions, child by child. An exclusion not used for one child cannot be moved to the other. Here both gifts are the same size, so nothing is lost. If Sam had given one child $90,000 and the other $10,000, the smaller gift would leave exclusions unused, and more would be taxable.\n\n**What each spouse reports.** Both have taxable gifts of $10,000, and each spouse's own unified credit covers the tax. No gift tax is due unless a spouse has already used up the lifetime exclusion.\n\n**What stays the same.** The children receive the same $100,000. Pat needs no income or assets of any kind. The consent alone brings Pat's exclusions into the computation.\n\nThe wrong choices may come from stopping halfway: $20,000 is the couple's total, not each spouse's amount, and $60,000 is Sam's result with no election.",
           "followups": [
             "What conditions must the couple meet to split gifts?",
             "Which gift size would leave nothing taxable?",
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.gift-splitting-computation.card-steps.v2",
+          "id": "tcp-gift-taxation.gift-splitting-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split each gift:** $50,000 ÷ 2 = $25,000 from each spouse to each child.\n2. **Subtract the exclusion, child by child:** $25,000 - $20,000 = $5,000. Each spouse has a separate exclusion for each child.\n3. **Add up the children:** $5,000 × 2 = **$10,000** of taxable gifts for each spouse.\n4. **Compare with no election.** Sam alone: ($50,000 - $20,000) × 2 = $60,000. Together after splitting: $10,000 × 2 = $20,000. The election saves $40,000 of taxable gifts.\n\nThe common mistake is to use one exclusion per spouse for the year instead of one per child. Each spouse is treated as giving $50,000 in all, so that gives $50,000 - $20,000 = $30,000 each, three times the right amount. Another is to answer $20,000, which is the couple's total and not each spouse's.",
+          "text": "1. **Split each gift:** $50,000 ÷ 2 = $25,000 from each spouse to each child.\n2. **Subtract the exclusion, child by child:** $25,000 - $20,000 = $5,000. Each spouse has a separate exclusion for each child.\n3. **Add up the children:** $5,000 × 2 = **$10,000** of taxable gifts for each spouse.\n4. **Compare with no election.** Sam alone: ($50,000 - $20,000) × 2 = $60,000. Together after splitting: $10,000 × 2 = $20,000. The election saves $40,000 of taxable gifts.\n\nAn easy mistake is to use one exclusion per spouse for the year instead of one per child. Each spouse is treated as giving $50,000 in all, so that gives $50,000 - $20,000 = $30,000 each, three times the right amount. Another is to answer $20,000, which is the couple's total and not each spouse's.",
           "followups": [
             "What if Sam had given to three children?",
             "What if Pat also gave each child $10,000?",
@@ -764,9 +764,9 @@
       ],
       "versions": {
         "tcp-gift-taxation.gift-splitting-computation.card-plain": 1,
-        "tcp-gift-taxation.gift-splitting-computation.card-steps": 2,
+        "tcp-gift-taxation.gift-splitting-computation.card-steps": 3,
         "tcp-gift-taxation.gift-splitting-computation.card-matters": 3,
-        "tcp-gift-taxation.gift-splitting-computation.card-detail": 1
+        "tcp-gift-taxation.gift-splitting-computation.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.charitable-gift-deduction.card-example.v2",
+          "id": "tcp-gift-taxation.charitable-gift-deduction.card-example.v3",
           "preset": "card-example",
-          "text": "Mira has adjusted gross income of $200,000 and gives $500,000 of cash savings to a public charity. Suppose the annual exclusion is $20,000, and the income tax limit for this kind of gift is 60% of AGI.\n\n- **Gift tax.** The exclusion covers $20,000, and the charitable deduction covers $500,000 - $20,000 = $480,000. Taxable gift: **$0**.\n- **Income tax.** The deduction this year is at most 60% × $200,000 = **$120,000**. The other $500,000 - $120,000 = $380,000 carries over to later years.\n\n**Change one fact.** Mira gives the $500,000 to a friend who runs a small shelter, not to the charity itself. The friend is not a qualified charity. There is no income tax deduction at all, and the taxable gift is $500,000 - $20,000 = **$480,000**, which uses up that much of Mira's lifetime exclusion. The purpose may be the same, but the recipient decides both results.",
+          "text": "Mira has adjusted gross income of $200,000 and gives $500,000 of cash savings to a public charity. Suppose the annual exclusion is $20,000, the income tax limit for this kind of gift is 60% of AGI, and the small 0.5% of AGI floor is ignored.\n\n- **Gift tax.** The exclusion covers $20,000, and the charitable deduction covers $500,000 - $20,000 = $480,000. Taxable gift: **$0**.\n- **Income tax.** The deduction this year is at most 60% × $200,000 = **$120,000**. The other $500,000 - $120,000 = $380,000 carries over to later years.\n\n**Change one fact.** Mira gives the $500,000 to a friend who runs a small shelter, not to the charity itself. The friend is not a qualified charity. There is no income tax deduction at all, and the taxable gift is $500,000 - $20,000 = **$480,000**, which uses up that much of Mira's lifetime exclusion. The purpose may be the same, but the recipient decides both results.",
           "followups": [
             "What if Mira's AGI were $1,000,000?",
             "Would Mira owe gift tax on the $480,000?",
@@ -942,9 +942,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.charitable-gift-deduction.card-matters.v3",
+          "id": "tcp-gift-taxation.charitable-gift-deduction.card-matters.v4",
           "preset": "card-matters",
-          "text": "Congress wants to encourage giving, but it also wants people with income to pay some tax each year. Removing the limit from one tax and keeping it in the other serves both aims.\n\nMixing up the two rules hurts in either direction. Suppose Polar's founder, with AGI of $400,000, plans a $1,000,000 gift to a university. If the adviser says \"charitable gifts are deductible without limit\", the founder may expect no income tax this year. With a limit of, say, 60% of AGI, only $240,000 is deductible now. The founder still has $160,000 of income, and a tax bill nobody planned for in April.\n\nNow reverse it. A preparer who applies the income tax limit to the gift tax return deducts $240,000 and shows most of the other $760,000 as a taxable gift. If the founder's estate is over the exclusion, that wrong record can cost 40% × $740,000 = $296,000 at death, assuming a $20,000 exclusion.\n\nThe gift tax rule is good news for someone who wants a smaller estate: any amount, in any year, at no transfer tax cost.",
+          "text": "Congress wants to encourage giving, but it also wants people with income to pay some tax each year. Removing the limit from one tax and keeping it in the other serves both aims.\n\nMixing up the two rules hurts in either direction. Suppose Polar's founder, with AGI of $400,000, plans a $1,000,000 gift to a university. If the adviser says \"charitable gifts are deductible without limit\", the founder may expect no income tax this year. With a limit of, say, 60% of AGI, and setting aside the small 0.5% floor, only $240,000 is deductible now. The founder still has $160,000 of income, and a tax bill nobody planned for in April.\n\nNow reverse it. A preparer who applies the income tax limit to the gift tax return deducts $240,000 and shows most of the other $760,000 as a taxable gift. If the founder's estate is over the exclusion, that wrong record can cost 40% × $740,000 = $296,000 at death, assuming a $20,000 exclusion.\n\nThe gift tax rule is good news for someone who wants a smaller estate: any amount, in any year, at no transfer tax cost.",
           "followups": [
             "Which property should a donor with a large estate give?",
             "Does the annual exclusion apply to a charity too?",
@@ -956,8 +956,8 @@
       ],
       "versions": {
         "tcp-gift-taxation.charitable-gift-deduction.card-plain": 1,
-        "tcp-gift-taxation.charitable-gift-deduction.card-example": 2,
-        "tcp-gift-taxation.charitable-gift-deduction.card-matters": 3,
+        "tcp-gift-taxation.charitable-gift-deduction.card-example": 3,
+        "tcp-gift-taxation.charitable-gift-deduction.card-matters": 4,
         "tcp-gift-taxation.charitable-gift-deduction.card-detail": 1
       }
     },
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-steps.v2",
+          "id": "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the lifetime taxable gifts to the estate:** $13,000,000 + $4,500,000 = $17,500,000. The tax is figured on everything passed on, in life and at death.\n2. **Subtract the basic exclusion amount:** $17,500,000 - $15,000,000 = $2,500,000. The credit wipes out the tax on the first $15,000,000.\n3. **Apply the top rate:** 40% × $2,500,000 = **$1,000,000**.\n\nYou can check it from the other side. The gifts left $10,500,000 of exclusion, and 40% × ($13,000,000 - $10,500,000) is also $1,000,000.\n\nThe common mistake is to compare $13,000,000 with $15,000,000 and report $0. That lets the $4,500,000 of gifts use the exclusion during life and then lets the estate use the same room again. The other mistake is to tax the gifts alone, 40% × $4,500,000 = $1,800,000, as if none of the exclusion were left for them.",
+          "text": "1. **Add the lifetime taxable gifts to the estate:** $13,000,000 + $4,500,000 = $17,500,000. The tax is figured on everything passed on, in life and at death.\n2. **Subtract the basic exclusion amount:** $17,500,000 - $15,000,000 = $2,500,000. The credit wipes out the tax on the first $15,000,000.\n3. **Apply the top rate:** 40% × $2,500,000 = **$1,000,000**.\n\nYou can check it from the other side. The gifts left $10,500,000 of exclusion, and 40% × ($13,000,000 - $10,500,000) is also $1,000,000.\n\nAn easy mistake is to compare $13,000,000 with $15,000,000 and report $0. That lets the $4,500,000 of gifts use the exclusion during life and then lets the estate use the same room again. Another mistake is to tax the gifts alone, 40% × $4,500,000 = $1,800,000, as if none of the exclusion were left for them.",
           "followups": [
             "What if the exclusion had risen to $16,000,000?",
             "What if gift tax had been paid on the earlier gifts?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-plain": 1,
-        "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-steps": 2,
+        "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-steps": 3,
         "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-matters": 2,
         "tcp-gift-taxation.estate-tax-with-lifetime-gifts.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.dsue-amount.card-steps.v2",
+          "id": "tcp-gift-taxation.dsue-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the first spouse left unused:** $15,000,000 - $5,000,000 = $10,000,000. Use the exclusion in effect at that death.\n2. **Leave it alone.** It is fixed on that date, so there is no inflation adjustment, however many years pass.\n3. **Confirm the election.** The card says portability was elected. Without it, the $10,000,000 would be $0.\n4. **Add the survivor's own exclusion,** at the amount for the year it is used: $10,000,000 + $16,000,000 = **$26,000,000**.\n\nThe common mistake is to measure the first spouse's leftover with the later exclusion: $16,000,000 - $5,000,000 = $11,000,000, for a total of $27,000,000. Another is to double the survivor's amount, 2 × $16,000,000 = $32,000,000, which ignores both the freeze and the $5,000,000 already used.",
+          "text": "1. **Find what the first spouse left unused:** $15,000,000 - $5,000,000 = $10,000,000. Use the exclusion in effect at that death.\n2. **Leave it alone.** It is fixed on that date, so there is no inflation adjustment, however many years pass.\n3. **Confirm the election.** The card says portability was elected. Without it, the $10,000,000 would be $0.\n4. **Add the survivor's own exclusion,** at the amount for the year it is used: $10,000,000 + $16,000,000 = **$26,000,000**.\n\nAn easy mistake is to measure the first spouse's leftover with the later exclusion: $16,000,000 - $5,000,000 = $11,000,000, for a total of $27,000,000. Another is to double the survivor's amount, 2 × $16,000,000 = $32,000,000, which ignores both the freeze and the $5,000,000 already used.",
           "followups": [
             "What if the first spouse had used nothing?",
             "Which part of the $26,000,000 does the survivor use first?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.dsue-amount.card-plain": 1,
-        "tcp-gift-taxation.dsue-amount.card-steps": 2,
+        "tcp-gift-taxation.dsue-amount.card-steps": 3,
         "tcp-gift-taxation.dsue-amount.card-matters": 2,
         "tcp-gift-taxation.dsue-amount.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.taxable-gifts-computation.card-steps.v3",
+          "id": "tcp-gift-taxation.taxable-gifts-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Leave out the tuition.** $30,000 paid directly to the college is not a gift.\n2. **Total the gifts:** $70,000 + $300,000 + $50,000 = $420,000.\n3. **Subtract the annual exclusions,** one for each of three donees: 3 × $20,000 = $60,000.\n4. **Subtract the marital deduction,** the part the exclusion did not cover: $300,000 - $20,000 = $280,000.\n5. **Subtract the charitable deduction** in the same way: $50,000 - $20,000 = $30,000.\n6. **Finish:** $420,000 - $60,000 - $280,000 - $30,000 = **$50,000**.\n\nThe common mistake is to deduct the full spouse and charity gifts after also taking their exclusions: $420,000 - $60,000 - $300,000 - $50,000 = $10,000. That counts $40,000 twice and shelters part of the child's gift with exclusions that belong to others. Including the tuition as a gift to the niece adds $10,000 and gives $60,000.",
+          "text": "1. **Leave out the tuition.** $30,000 paid directly to the college is not a gift.\n2. **Total the gifts:** $70,000 + $300,000 + $50,000 = $420,000.\n3. **Subtract the annual exclusions,** one for each of three donees: 3 × $20,000 = $60,000.\n4. **Subtract the marital deduction,** the part the exclusion did not cover: $300,000 - $20,000 = $280,000.\n5. **Subtract the charitable deduction** in the same way: $50,000 - $20,000 = $30,000.\n6. **Finish:** $420,000 - $60,000 - $280,000 - $30,000 = **$50,000**.\n\nAn easy mistake is to deduct the full spouse and charity gifts after also taking their exclusions: $420,000 - $60,000 - $300,000 - $50,000 = $10,000. That counts $40,000 twice and shelters part of the child's gift with exclusions that belong to others. Including the tuition as a gift to the niece adds $10,000 and gives $60,000.",
           "followups": [
             "What if the spouse were not a U.S. citizen?",
             "What if the $30,000 had gone to the niece first?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.taxable-gifts-computation.card-plain": 1,
-        "tcp-gift-taxation.taxable-gifts-computation.card-steps": 3,
+        "tcp-gift-taxation.taxable-gifts-computation.card-steps": 4,
         "tcp-gift-taxation.taxable-gifts-computation.card-matters": 2,
         "tcp-gift-taxation.taxable-gifts-computation.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.gift-tax-owed.card-steps.v2",
+          "id": "tcp-gift-taxation.gift-tax-owed.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add all taxable gifts to date:** $14,000,000 + $3,000,000 = $17,000,000.\n2. **Find the tax on this year's gifts before credit.** Both totals are far past $1,000,000, where the 40% rate starts, so the difference in tentative tax is 40% × $3,000,000 = $1,200,000.\n3. **Find the unused credit.** The exclusion left is $15,000,000 - $14,000,000 = $1,000,000, which shelters 40% × $1,000,000 = $400,000 of tax.\n4. **Subtract it:** $1,200,000 - $400,000 = **$800,000**.\n5. **Check with the shortcut:** 40% × ($17,000,000 - $15,000,000) = $800,000.\n\nThe common mistake is to compare this year's $3,000,000 with the full $15,000,000 and report $0. That uses the same exclusion twice. The opposite mistake is to stop at $1,200,000 and forget the $400,000 of credit still available.",
+          "text": "1. **Add all taxable gifts to date:** $14,000,000 + $3,000,000 = $17,000,000.\n2. **Find the tax on this year's gifts before credit.** Both totals are far past $1,000,000, where the 40% rate starts, so the difference in tentative tax is 40% × $3,000,000 = $1,200,000.\n3. **Find the unused credit.** The exclusion left is $15,000,000 - $14,000,000 = $1,000,000, which shelters 40% × $1,000,000 = $400,000 of tax.\n4. **Subtract it:** $1,200,000 - $400,000 = **$800,000**.\n5. **Check with the shortcut:** 40% × ($17,000,000 - $15,000,000) = $800,000.\n\nAn easy mistake is to compare this year's $3,000,000 with the full $15,000,000 and report $0. That uses the same exclusion twice. The opposite mistake is to stop at $1,200,000 and forget the $400,000 of credit still available.",
           "followups": [
             "What if the prior taxable gifts had been $11,000,000?",
             "What if the donor had a deceased spouse's unused exclusion?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.gift-tax-owed.card-plain": 1,
-        "tcp-gift-taxation.gift-tax-owed.card-steps": 2,
+        "tcp-gift-taxation.gift-tax-owed.card-steps": 3,
         "tcp-gift-taxation.gift-tax-owed.card-matters": 3,
         "tcp-gift-taxation.gift-tax-owed.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.gift-tax-added-to-basis.card-steps.v2",
+          "id": "tcp-gift-taxation.gift-tax-added-to-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the net appreciation:** $1,020,000 - $400,000 = $620,000. This is the profit the donee takes over.\n2. **Find the amount of the gift:** $1,020,000 - $20,000 = $1,000,000. This is what the gift tax was figured on.\n3. **Find the share of the tax due to appreciation:** $620,000 ÷ $1,000,000 = 62%, and 62% × $400,000 = $248,000.\n4. **Add it to the donor's basis:** $400,000 + $248,000 = **$648,000**.\n\nDo not mix up the two $400,000 amounts. One is the donor's basis and the other is the gift tax. They are equal by chance.\n\nThe common mistake is to add all of the gift tax: $400,000 + $400,000 = $800,000. Another is to divide by the full $1,020,000. That gives an increase of about $243,137 and a basis of about $643,137, slightly too low.",
+          "text": "1. **Find the net appreciation:** $1,020,000 - $400,000 = $620,000. This is the profit the donee takes over.\n2. **Find the amount of the gift:** $1,020,000 - $20,000 = $1,000,000. This is what the gift tax was figured on.\n3. **Find the share of the tax due to appreciation:** $620,000 ÷ $1,000,000 = 62%, and 62% × $400,000 = $248,000.\n4. **Add it to the donor's basis:** $400,000 + $248,000 = **$648,000**.\n\nDo not mix up the two $400,000 amounts. One is the donor's basis and the other is the gift tax. They are equal by chance.\n\nAn easy mistake is to add all of the gift tax: $400,000 + $400,000 = $800,000. Another is to divide by the full $1,020,000. That gives an increase of about $243,137 and a basis of about $643,137, slightly too low.",
           "followups": [
             "What if the donor's basis were $1,020,000?",
             "What if the donor had paid no gift tax?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.gift-tax-added-to-basis.card-plain": 1,
-        "tcp-gift-taxation.gift-tax-added-to-basis.card-steps": 2,
+        "tcp-gift-taxation.gift-tax-added-to-basis.card-steps": 3,
         "tcp-gift-taxation.gift-tax-added-to-basis.card-matters": 2,
         "tcp-gift-taxation.gift-tax-added-to-basis.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps.v2",
+          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **By gift, take the owner's basis.** No gift tax was paid, so it stays at $50,000.\n2. **Find the donee's gain:** $210,000 - $50,000 = **$160,000**.\n3. **By inheritance, take the value at death:** $200,000.\n4. **Find the heir's gain:** $210,000 - $200,000 = **$10,000**.\n5. **Compare them:** $160,000 - $10,000 = $150,000. This is exactly the gain that existed at the transfer, $200,000 - $50,000.\n\nThe common mistake is to use $200,000 as the donee's basis, because it is the value reported on the gift tax return. That gives a gain of $10,000 for the gift, understated by $150,000. The gift-date value measures the gift. It serves as basis only when the property is worth less than the donor's basis and is later sold at a loss.",
+          "text": "1. **By gift, take the owner's basis.** No gift tax was paid, so it stays at $50,000.\n2. **Find the donee's gain:** $210,000 - $50,000 = **$160,000**.\n3. **By inheritance, take the value at death:** $200,000.\n4. **Find the heir's gain:** $210,000 - $200,000 = **$10,000**.\n5. **Compare them:** $160,000 - $10,000 = $150,000. This is exactly the gain that existed at the transfer, $200,000 - $50,000.\n\nAn easy mistake is to use $200,000 as the donee's basis, because it is the value reported on the gift tax return. That gives a gain of $10,000 for the gift, understated by $150,000. The gift-date value measures the gift. It serves as basis only when the property is worth less than the donor's basis and is later sold at a loss.",
           "followups": [
             "What if the recipient sold for $180,000?",
             "What if $40,000 of gift tax had been paid?",
@@ -1518,9 +1518,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters.v3",
+          "id": "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters.v4",
           "preset": "card-matters",
-          "text": "The new basis at death is one of the largest breaks in the income tax, and a gift gives it up. Many people do not know that they are choosing.\n\nSuppose Polar's founder, whose estate is well below the exclusion, signs over old shares to a son \"to keep things simple\". The founder paid $50,000 for them, and they are worth $200,000. The son sells at $210,000 and has a $160,000 gain. At a 15% rate, the tax is $24,000. Had he inherited them, the gain would be $10,000 and the tax $1,500. The family paid $22,500 more and saved no estate tax, since none would have been due.\n\nA completed gift is hard to undo, and the son cannot return to the other path by giving the shares back.\n\nFor some families, the answer runs the other way. An estate far above the exclusion may save more at 40% on future growth than it loses in income tax. So the comparison has two numbers: the income tax a gift causes, and the estate tax it saves. For most families, the second one is zero.",
+          "text": "The new basis at death is one of the largest breaks in the income tax, and a gift gives it up. Many people do not know that they are choosing.\n\nSuppose Polar's founder, whose estate is well below the exclusion, signs over old shares to a son \"to keep things simple\". The founder paid $50,000 for them, and they are worth $200,000. The son sells at $210,000 and has a $160,000 gain. At a 15% rate, the tax is $24,000. Had he inherited them, the gain would be $10,000 and the tax $1,500. The family paid $22,500 more and saved no estate tax, since none would have been due.\n\nA completed gift is hard to undo. If the son gives the shares back and inherits them within a year, he still takes the old basis.\n\nFor some families, the answer runs the other way. An estate far above the exclusion may save more at 40% on future growth than it loses in income tax. So the comparison has two numbers: the income tax a gift causes, and the estate tax it saves. For most families, the second one is zero.",
           "followups": [
             "Which property is better to give than to keep?",
             "How large must an estate be before estate tax applies?",
@@ -1532,8 +1532,8 @@
       ],
       "versions": {
         "tcp-gift-taxation.gift-vs-inheritance-gain.card-plain": 1,
-        "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps": 2,
-        "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters": 3,
+        "tcp-gift-taxation.gift-vs-inheritance-gain.card-steps": 3,
+        "tcp-gift-taxation.gift-vs-inheritance-gain.card-matters": 4,
         "tcp-gift-taxation.gift-vs-inheritance-gain.card-detail": 1
       }
     },
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.gift-of-loss-property.card-steps.v3",
+          "id": "tcp-gift-taxation.gift-of-loss-property.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Set the two figures.** The basis for gain is the donor's $50,000. The basis for loss is the lower gift-date value, $30,000.\n2. **Sale at $55,000.** The price is above $50,000, so there is a gain: $55,000 - $50,000 = **$5,000 gain**.\n3. **Sale at $40,000.** The price is between the two figures. Test for a gain: $40,000 is not above $50,000. Test for a loss: it is not below $30,000. The result is **$0**.\n4. **Sale at $25,000.** The price is below $30,000, so there is a loss: $30,000 - $25,000 = **$5,000 loss**.\n\nThe common mistake is to use the donor's basis for everything. At $40,000, that gives a $10,000 loss, and at $25,000 a $25,000 loss. Both would hand the donee a decline that took place before the gift. Using $30,000 for everything is wrong as well: a sale at $55,000 would show a $25,000 gain.",
+          "text": "1. **Set the two figures.** The basis for gain is the donor's $50,000. The basis for loss is the lower gift-date value, $30,000.\n2. **Sale at $55,000.** The price is above $50,000, so there is a gain: $55,000 - $50,000 = **$5,000 gain**.\n3. **Sale at $40,000.** The price is between the two figures. Test for a gain: $40,000 is not above $50,000. Test for a loss: it is not below $30,000. The result is **$0**.\n4. **Sale at $25,000.** The price is below $30,000, so there is a loss: $30,000 - $25,000 = **$5,000 loss**.\n\nAn easy mistake is to use the donor's basis for everything. At $40,000, that gives a $10,000 loss, and at $25,000 a $25,000 loss. Both would hand the donee a decline that took place before the gift. Using $30,000 for everything is wrong as well: a sale at $55,000 would show a $25,000 gain.",
           "followups": [
             "What if the donee sold for exactly $30,000?",
             "What if the stock had been worth $60,000 at the gift?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.gift-of-loss-property.card-plain": 2,
-        "tcp-gift-taxation.gift-of-loss-property.card-steps": 3,
+        "tcp-gift-taxation.gift-of-loss-property.card-steps": 4,
         "tcp-gift-taxation.gift-of-loss-property.card-matters": 2,
         "tcp-gift-taxation.gift-of-loss-property.card-detail": 1
       }
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-steps.v2",
+          "id": "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the tax if the asset is kept.** The full value is in the estate: 40% × $1,400,000 = $560,000.\n2. **Find the tax if it is given now.** It is counted as an adjusted taxable gift at its gift-date value: 40% × $400,000 = $160,000.\n3. **Take the difference:** $560,000 - $160,000 = **$400,000**.\n4. **Check it through the growth:** $1,400,000 - $400,000 = $1,000,000, and 40% × $1,000,000 = $400,000.\n\nBoth lines are taxed at 40% because the estate is well over the exclusion with or without this asset.\n\nThe common mistake is to claim that the whole $560,000 is saved, as if a gift simply dropped out of the estate tax. Only the growth does. Do not confuse the answer with the gift's own $400,000 value either: the two are equal only by coincidence.",
+          "text": "1. **Find the tax if the asset is kept.** The full value is in the estate: 40% × $1,400,000 = $560,000.\n2. **Find the tax if it is given now.** It is counted as an adjusted taxable gift at its gift-date value: 40% × $400,000 = $160,000.\n3. **Take the difference:** $560,000 - $160,000 = **$400,000**.\n4. **Check it through the growth:** $1,400,000 - $400,000 = $1,000,000, and 40% × $1,000,000 = $400,000.\n\nBoth lines are taxed at 40% because the estate is well over the exclusion with or without this asset.\n\nAn easy mistake is to claim that the whole $560,000 is saved, as if a gift simply dropped out of the estate tax. Only the growth does. Do not confuse the answer with the gift's own $400,000 value either: the two are equal only by coincidence.",
           "followups": [
             "What if the asset grew to only $600,000?",
             "What if the owner waited until it was worth $900,000?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-plain": 1,
-        "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-steps": 2,
+        "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-steps": 3,
         "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-matters": 2,
         "tcp-gift-taxation.estate-tax-saved-by-a-gift.card-detail": 1
       }
@@ -1746,9 +1746,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.minority-interest-discount.card-steps.v2",
+          "id": "tcp-gift-taxation.minority-interest-discount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the pro rata share:** 20% × $2,000,000 = $400,000.\n2. **Find the discount:** 25% × $400,000 = $100,000.\n3. **Find the gift's value:** $400,000 - $100,000 = $300,000. This is what a stranger would pay.\n4. **Subtract the annual exclusion:** $300,000 - $20,000 = **$280,000** taxable gift.\n\nThe order matters. The discount is part of finding the value, and the exclusion comes off the value. Reversing them gives ($400,000 - $20,000) × 75% = $285,000, which is too high.\n\nThe other common mistake is to refuse the discount because Lee's family controls the whole company. That gives $400,000 - $20,000 = $380,000, overstated by the full $100,000. Each gift is valued on its own.",
+          "text": "1. **Find the pro rata share:** 20% × $2,000,000 = $400,000.\n2. **Find the discount:** 25% × $400,000 = $100,000.\n3. **Find the gift's value:** $400,000 - $100,000 = $300,000. This is what a stranger would pay.\n4. **Subtract the annual exclusion:** $300,000 - $20,000 = **$280,000** taxable gift.\n\nThe order matters. The discount is part of finding the value, and the exclusion comes off the value. Reversing them gives ($400,000 - $20,000) × 75% = $285,000, which is too high.\n\nAnother easy mistake is to refuse the discount because Lee's family controls the whole company. That gives $400,000 - $20,000 = $380,000, overstated by the full $100,000. Each gift is valued on its own.",
           "followups": [
             "What if Lee and a spouse split the gift?",
             "What if Lee gave 20% to each of two children?",
@@ -1772,7 +1772,7 @@
       ],
       "versions": {
         "tcp-gift-taxation.minority-interest-discount.card-plain": 1,
-        "tcp-gift-taxation.minority-interest-discount.card-steps": 2,
+        "tcp-gift-taxation.minority-interest-discount.card-steps": 3,
         "tcp-gift-taxation.minority-interest-discount.card-matters": 2,
         "tcp-gift-taxation.minority-interest-discount.card-detail": 1
       }
@@ -1782,9 +1782,9 @@
       "hash": "8a27e38f3b44",
       "answers": [
         {
-          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-detail.v1",
+          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both taxes say 40%, but they apply it to different amounts.\n\n**The gift tax is charged on top.** Like a sales tax, it is figured on what the donee receives. The child gets $500,000, and the donor pays 40% of that, $200,000. The dollars that pay the tax are never taxed themselves.\n\n**The estate tax is taken out of the pile.** All $700,000 is in the estate, including the $280,000 that will go to the government. Each of those tax dollars is taxed at 40% too.\n\n**The size of the gap.** The donor's $200,000 of gift tax leaves the estate. At death, it would have borne 40% × $200,000 = $80,000 of estate tax. That is exactly the difference between $500,000 and $420,000. Put as a share of the total cost, the gift tax takes $200,000 ÷ $700,000, about 28.6%, and the estate tax takes 40%.\n\n**When it applies.** Only to a donor who has used up the exclusion. Anyone else would use the unified credit and pay no gift tax now.\n\n**What can undo it.** If the donor dies within 3 years of the gift, the gift tax paid is added to the gross estate, and the saving is gone. For property with a large built-in gain, the lost step-up in basis may cost the child more than the $80,000.\n\nThe trap is to tax the full $700,000 as the gift. Part of that money pays the tax.",
+          "text": "Both taxes say 40%, but they apply it to different amounts.\n\n**The gift tax is charged on top.** Like a sales tax, it is figured on what the donee receives. The child gets $500,000, and the donor pays 40% of that, $200,000. The dollars that pay the tax are never taxed themselves.\n\n**The estate tax is taken out of the pile.** All $700,000 is in the estate, including the $280,000 that will go to the government. Each of those tax dollars is taxed at 40% too.\n\n**The size of the gap.** The donor's $200,000 of gift tax leaves the estate. At death, it would have borne 40% × $200,000 = $80,000 of estate tax. That is exactly the difference between $500,000 and $420,000. Put as a share of the total cost, the gift tax takes $200,000 ÷ $700,000, about 28.6%, and the estate tax takes 40%.\n\n**When it applies.** Only to a donor who has used up the exclusion. Anyone else would use the unified credit and pay no gift tax now.\n\n**What can undo it.** If the donor dies within 3 years of the gift, the gift tax paid is added to the gross estate, and the saving is gone. For property with a large built-in gain, the lost step-up in basis may cost the child much of the $80,000.\n\nThe trap is to tax the full $700,000 as the gift. Part of that money pays the tax.",
           "followups": [
             "What if the donor dies 18 months after the gift?",
             "What if the donor still had $500,000 of exclusion?",
@@ -1794,9 +1794,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-steps.v2",
+          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set up the gift.** The $700,000 must cover the gift and a tax of 40% of the gift, so it equals 140% of the gift.\n2. **Find the gift:** $700,000 ÷ 1.40 = **$500,000** to the child.\n3. **Find the gift tax:** 40% × $500,000 = $200,000. Check: $500,000 + $200,000 = $700,000.\n4. **Find the estate tax at death.** The whole amount is taxed: 40% × $700,000 = $280,000.\n5. **Find what the child receives at death:** $700,000 - $280,000 = **$420,000**.\n6. **Compare:** $500,000 - $420,000 = $80,000 more by gift.\n\nThe common mistake is to tax the full $700,000 as if it were the gift: 40% × $700,000 = $280,000, leaving $420,000 in both cases. That hides the whole difference. The tax-inclusive method belongs only to the estate tax.",
+          "text": "1. **Set up the gift.** The $700,000 must cover the gift and a tax of 40% of the gift, so it equals 140% of the gift.\n2. **Find the gift:** $700,000 ÷ 1.40 = **$500,000** to the child.\n3. **Find the gift tax:** 40% × $500,000 = $200,000. Check: $500,000 + $200,000 = $700,000.\n4. **Find the estate tax at death.** The whole amount is taxed: 40% × $700,000 = $280,000.\n5. **Find what the child receives at death:** $700,000 - $280,000 = **$420,000**.\n6. **Compare:** $500,000 - $420,000 = $80,000 more by gift.\n\nAn easy mistake is to tax the full $700,000 as if it were the gift: 40% × $700,000 = $280,000, leaving $420,000 in both cases. That hides the whole difference. The tax-inclusive method belongs only to the estate tax.",
           "followups": [
             "What if the amount available were $1,400,000?",
             "What if the donor gave only $300,000 now?",
@@ -1806,9 +1806,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-matters.v3",
+          "id": "tcp-gift-taxation.tax-exclusive-gift-tax.card-matters.v4",
           "preset": "card-matters",
-          "text": "Few people volunteer to pay a tax they could put off. For most taxes, waiting is right. Here, for a donor with no exclusion left, waiting is the expensive choice, and many wealthy families are never told.\n\nSuppose Panda's founder has used the full exclusion and holds $7,000,000 in cash meant for a son. At death, the estate tax takes 40%, or $2,800,000, and the son receives $4,200,000. A gift now of $5,000,000, with $2,000,000 of gift tax, gives him $800,000 more. He also has the money years earlier, and what it earns stays out of the founder's estate.\n\nThere are fair reasons to hesitate. The founder parts with $7,000,000 today and cannot get it back. If the founder's health is poor, death within three years removes the saving. And the plan suits cash or high-basis property. With shares that cost almost nothing, the son would lose the step-up and might owe 20% on nearly all of the value.\n\nAn adviser who mentions only \"you would have to pay gift tax now\" has left out the half of the comparison that matters.",
+          "text": "Few people volunteer to pay a tax they could put off. For most taxes, waiting is right. Here, for a donor with no exclusion left, waiting is the expensive choice, and many wealthy families are never told.\n\nSuppose Panda's founder has used the full exclusion and holds $7,000,000 in cash meant for a son. At death, the estate tax takes 40%, or $2,800,000, and the son receives $4,200,000. A gift now of $5,000,000, with $2,000,000 of gift tax, gives him $800,000 more. He also has the money years earlier, and what it earns stays out of the founder's estate.\n\nThere are fair reasons to hesitate. The founder parts with $7,000,000 today and cannot get it back. If the founder's health is poor, death within three years removes the saving. And the plan suits cash or high-basis property. With shares that cost almost nothing, the son would lose the step-up and might owe 20% on about 60% of the value, even after the gift tax is added to his basis.\n\nAn adviser who mentions only \"you would have to pay gift tax now\" has left out the half of the comparison that matters.",
           "followups": [
             "Why does the law add back gift tax near death?",
             "Who has to pay the gift tax to the IRS?",
@@ -1820,9 +1820,9 @@
       ],
       "versions": {
         "tcp-gift-taxation.tax-exclusive-gift-tax.card-plain": 1,
-        "tcp-gift-taxation.tax-exclusive-gift-tax.card-steps": 2,
-        "tcp-gift-taxation.tax-exclusive-gift-tax.card-matters": 3,
-        "tcp-gift-taxation.tax-exclusive-gift-tax.card-detail": 1
+        "tcp-gift-taxation.tax-exclusive-gift-tax.card-steps": 3,
+        "tcp-gift-taxation.tax-exclusive-gift-tax.card-matters": 4,
+        "tcp-gift-taxation.tax-exclusive-gift-tax.card-detail": 2
       }
     },
     {

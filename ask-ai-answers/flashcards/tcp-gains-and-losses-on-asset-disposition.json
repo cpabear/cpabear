@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example.v3",
           "preset": "card-example",
-          "text": "Ava runs a sole proprietorship. This year Ava sells four things, each held 3 years and each at a $10,000 loss, and has no gains.\n\n1. **Investment stock.** A capital asset, so the loss is capital. Only $3,000 is deductible this year, and $7,000 carries forward.\n2. **Delivery truck used in the business.** Section 1231 property. With no gains to net against, the net loss is ordinary, and all $10,000 is deductible.\n3. **Old inventory.** An ordinary asset, so the $10,000 is an ordinary loss, deductible in full.\n4. **Family car.** A personal-use capital asset. The loss is never deductible.\n\nAva lost $40,000 in all and deducts $3,000 + $10,000 + $10,000 = $23,000 this year.\n\n**Change one fact.** Each asset sells at a $10,000 gain instead, and the truck had $6,000 of depreciation. The stock and the car each give $10,000 of long-term capital gain. The truck gives $6,000 of ordinary recapture and $4,000 of Section 1231 gain. The inventory profit is ordinary. The car now counts, because a gain on personal property is taxed even though a loss is ignored.",
+          "text": "Ava runs a sole proprietorship. This year Ava sells four things, each held 3 years and each at a $10,000 loss, and has no gains.\n\n1. **Investment stock.** A capital asset, so the loss is capital. Only $3,000 is deductible this year, and $7,000 carries forward.\n2. **Delivery truck used in the business.** Section 1231 property. With no gains to net against, the net loss is ordinary, and all $10,000 is deductible.\n3. **Old inventory.** An ordinary asset, so the $10,000 is an ordinary loss, deductible in full.\n4. **Family car.** A personal-use capital asset. The loss is never deductible.\n\nAva lost $40,000 in all and deducts $3,000 + $10,000 + $10,000 = $23,000 this year.\n\n**Change one fact.** Each asset sells at a $10,000 gain instead, and the truck had $6,000 of depreciation. The stock and the car each give $10,000 of long-term capital gain. The truck gives $6,000 of ordinary recapture and $4,000 of Section 1231 gain. The inventory profit is ordinary. The car now counts, because a gain on personal-use property is taxed even though a loss is ignored.",
           "followups": [
             "What if Ava had held the truck for six months?",
             "What happens to Ava's $7,000 carryforward next year?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-plain": 2,
-        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example": 2,
+        "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-example": 3,
         "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-matters": 3,
         "tcp-gains-and-losses-on-asset-disposition.three-kinds-of-property.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "ea10e37f9817",
       "answers": [
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-detail.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-detail.v2",
           "preset": "card-detail",
-          "text": "The whole gain is ordinary because, one day short, the van fits neither of the two groups that can produce capital gain.\n\n- **It is not a capital asset.** Depreciable property used in a business is excluded from that definition, however long it is held.\n- **It is not Section 1231 property.** That group could have given long-term capital gain treatment, but it requires a holding period of more than one year. Exactly one year is not enough.\n\nWith both doors closed, what is left is ordinary income. That covers the $5,000 that only reverses past depreciation and also the $4,000 that is true profit.\n\nThe $5,000 would be ordinary in any case. Had the van been held a day longer, Section 1245 would have recaptured it. The holding period changes only the $4,000 above the depreciation, which would then have been Section 1231 gain.\n\nA loss works differently. If the van had been sold below its adjusted basis, the loss would be ordinary either way for an owner with no other Section 1231 items. A short holding period can even help, because the loss stays out of the Section 1231 netting and can never cause a lookback in later years.\n\nThe usual trap is a question that gives a neat depreciation figure and dates exactly one year apart. The figure invites you to split the gain into recapture and Section 1231 gain. Check the dates before you split anything.",
+          "text": "The whole gain is ordinary because, one day short, the van fits neither of the two groups that can produce capital gain.\n\n- **It is not a capital asset.** Depreciable property used in a business is excluded from that definition, however long it is held.\n- **It is not Section 1231 property.** That group could have given long-term capital gain treatment, but it requires a holding period of more than one year. Exactly one year is not enough.\n\nWith both doors closed, what is left is ordinary income. That covers the $5,000 that only reverses past depreciation and also the $4,000 that is true profit.\n\nThe $5,000 would be ordinary in any case. Had the van been held a day longer, Section 1245 would have recaptured it. The holding period changes only the $4,000 above the depreciation, which would then have been Section 1231 gain.\n\nA loss works differently. If the van had been sold below its adjusted basis, the loss would be ordinary either way for an owner with no other Section 1231 items. A short holding period can even help, because the loss stays out of the Section 1231 netting and can never cause a lookback in later years.\n\nA trap to watch for is a question that gives a neat depreciation figure and dates exactly one year apart. The figure invites you to split the gain into recapture and Section 1231 gain. Check the dates before you split anything.",
           "followups": [
             "Which day would have been the first safe sale date?",
             "What does the lookback rule do to later gains?",
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the holding period.** The van was held exactly one year. Section 1231 requires more than one year, so the van fails by a day.\n2. **Classify the property.** Depreciable business property is not a capital asset, and it is not Section 1231 property here. That makes it ordinary property.\n3. **Find the part that matches depreciation:** $5,000. It reverses deductions already taken, so it would be ordinary under any classification.\n4. **Find the part above the depreciation:** $9,000 - $5,000 = $4,000. With no Section 1231 treatment available, it is ordinary too.\n5. **Add them:** $5,000 + $4,000 = **$9,000** of ordinary income.\n\nOne more day would have changed step 4 only. The $4,000 would have been Section 1231 gain, which is long-term capital gain if the year nets to a gain and no earlier losses are recaptured.\n\nThe common mistake is to stop at the recapture formula and report $5,000 of ordinary income and $4,000 of Section 1231 gain. The formula is right, but it answers the question for a van held more than one year.",
+          "text": "1. **Count the holding period.** The van was held exactly one year. Section 1231 requires more than one year, so the van fails by a day.\n2. **Classify the property.** Depreciable business property is not a capital asset, and it is not Section 1231 property here. That makes it ordinary property.\n3. **Find the part that matches depreciation:** $5,000. It reverses deductions already taken, so it would be ordinary under any classification.\n4. **Find the part above the depreciation:** $9,000 - $5,000 = $4,000. With no Section 1231 treatment available, it is ordinary too.\n5. **Add them:** $5,000 + $4,000 = **$9,000** of ordinary income.\n\nOne more day would have changed step 4 only. The $4,000 would have been Section 1231 gain, which is long-term capital gain if the year nets to a gain and no earlier losses are recaptured.\n\nAn easy mistake is to stop at the recapture formula and report $5,000 of ordinary income and $4,000 of Section 1231 gain. The formula is right, but it answers the question for a van held more than one year.",
           "followups": [
             "What if the van had been sold at a $3,000 loss?",
             "How would bonus depreciation change the split after one year?",
@@ -188,9 +188,9 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-matters": 3,
-        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-detail": 1
+        "tcp-gains-and-losses-on-asset-disposition.business-property-one-year-or-less.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Report income on receipt.** The ether was worth $6,000 when the freelancer gained control of it. That is **$6,000 of ordinary income**, subject to self-employment tax.\n2. **Set the basis.** The amount taxed becomes the basis: $6,000. Without this step, the same value would be taxed again at sale.\n3. **Compute the result of the sale:** $6,000 basis - $4,500 proceeds = a **$1,500 loss**.\n4. **Find the term.** The holding period starts the day after receipt, and five months is not more than one year, so the loss is **short-term capital**.\n5. **Apply the limit.** The loss offsets capital gains first, then up to $3,000 of other income. With no gains, the whole $1,500 is within the limit and is deductible this year.\n\nThe common mistake is to report $4,500 of income and no loss, because that is the cash received in the end. Total taxable income may come out the same in this case, but self-employment income is understated by $1,500. With a larger loss, the $3,000 limit would make the income tax wrong as well.",
+          "text": "1. **Report income on receipt.** The ether was worth $6,000 when the freelancer gained control of it. That is **$6,000 of ordinary income**, subject to self-employment tax.\n2. **Set the basis.** The amount taxed becomes the basis: $6,000. Without this step, the same value would be taxed again at sale.\n3. **Compute the result of the sale:** $6,000 basis - $4,500 proceeds = a **$1,500 loss**.\n4. **Find the term.** The holding period starts the day after receipt, and five months is not more than one year, so the loss is **short-term capital**.\n5. **Apply the limit.** The loss offsets capital gains first, then up to $3,000 of other income. With no gains, the whole $1,500 is within the limit and is deductible this year.\n\nAn easy mistake is to report $4,500 of income and no loss, because that is the cash received in the end. Total taxable income may come out the same in this case, but self-employment income is understated by $1,500. With a larger loss, the $3,000 limit would make the income tax wrong as well.",
           "followups": [
             "What if the ether had been sold after 14 months?",
             "What if the ether were spent on goods instead?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-matters": 3,
         "tcp-gains-and-losses-on-asset-disposition.digital-asset-for-services.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "f63e3d679962",
       "answers": [
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-detail.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-detail.v2",
           "preset": "card-detail",
-          "text": "Section 1231 is for the lasting assets a business works with, and each of the three tests shuts out a different kind of property.\n\n1. **Depreciable property or real property.** Machinery, vehicles, and furniture qualify because they wear out. Buildings qualify as both. Land qualifies as real property, although it is never depreciated. The word \"or\" matters: candidates often reject land because it has no depreciation.\n2. **Used in a trade or business.** Property held for sale to customers is out, because selling it is the business itself. Personal property such as a home is out, because no business uses it. Investment land and stock are out as well: they are capital assets.\n3. **Held more than one year.** A machine sold sooner is an ordinary asset, not a capital one, so failing this test does not send it to the capital group.\n\nA few kinds of property have rules of their own. Cattle and horses must be held 24 months or more, other livestock 12 months or more, and poultry never qualifies. Timber, coal, iron ore, and unharvested crops sold with the land can qualify. A copyright or artistic work in the hands of its creator does not.\n\nPassing the tests does not settle the tax. It puts the asset into the year-end netting, after any depreciation recapture has been taken out as ordinary income. Only the net result for the year gets a label.",
+          "text": "Section 1231 is for the lasting assets a business works with, and each of the three tests shuts out a different kind of property.\n\n1. **Depreciable property or real property.** Machinery, vehicles, and furniture qualify because they wear out. Buildings qualify as both. Land qualifies as real property, although it is never depreciated. The word \"or\" matters: candidates often reject land because it has no depreciation.\n2. **Used in a trade or business.** Property held for sale to customers is out, because selling it is the business itself. Personal-use property such as a home is out, because no business uses it. Investment land and stock are out as well: they are capital assets.\n3. **Held more than one year.** A machine sold sooner is an ordinary asset, not a capital one, so failing this test does not send it to the capital group.\n\nA few kinds of property have rules of their own. Cattle and horses must be held 24 months or more, other livestock 12 months or more, and poultry never qualifies. Timber, coal, iron ore, and unharvested crops sold with the land can qualify. A copyright or artistic work in the hands of its creator does not.\n\nPassing the tests does not settle the tax. It puts the asset into the year-end netting, after any depreciation recapture has been taken out as ordinary income. Only the net result for the year gets a label.",
           "followups": [
             "How are the year's Section 1231 results netted?",
             "When does a forced sale fall under Section 1231?",
@@ -286,7 +286,7 @@
         "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-plain": 1,
         "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-example": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-matters": 2,
-        "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-detail": 1
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-property.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify each sale.** Both assets were used in the business and held 4 years, so both are Section 1231 property.\n2. **Check for recapture.** Land is not depreciable, and the truck was sold at a loss, so nothing is taken out as ordinary income.\n3. **Net the year's items:** $150,000 - $20,000 = **$130,000** net gain. This has to come before any label, because the label belongs to the total.\n4. **Apply the lookback.** There are no prior Section 1231 losses, so $0 turns ordinary.\n5. **Label the result:** $130,000 - $0 = **$130,000 of long-term capital gain**.\n\nThe common mistake is to skip step 3 and report $150,000 of capital gain plus a separate $20,000 ordinary loss. The two still add up to $130,000, so the total looks right. But the loss is set against income taxed at higher rates, and the gain taxed at the low rate is too large by $20,000.",
+          "text": "1. **Classify each sale.** Both assets were used in the business and held 4 years, so both are Section 1231 property.\n2. **Check for recapture.** Land is not depreciable, and the truck was sold at a loss, so nothing is taken out as ordinary income.\n3. **Net the year's items:** $150,000 - $20,000 = **$130,000** net gain. This has to come before any label, because the label belongs to the total.\n4. **Apply the lookback.** There are no prior Section 1231 losses, so $0 turns ordinary.\n5. **Label the result:** $130,000 - $0 = **$130,000 of long-term capital gain**.\n\nAn easy mistake is to skip step 3 and report $150,000 of capital gain plus a separate $20,000 ordinary loss. The two still add up to $130,000, so the total looks right. But the loss is set against income taxed at higher rates, and the gain taxed at the low rate is too large by $20,000.",
           "followups": [
             "What if the truck's loss were larger than the land's gain?",
             "What if both assets had been held for ten months?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-1231-netting-computation.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the window.** The lookback covers the 5 years before the gain. Year 2 is within that period for a Year 5 gain, so the loss counts.\n2. **Find what is still outstanding:** $28,000 - $10,000 = **$18,000**. The $10,000 was already taxed as ordinary income in Year 4.\n3. **Compare it with this year's net gain.** The recapture is the lesser of $18,000 and $45,000, so **$18,000** is ordinary income.\n4. **Find what is left:** $45,000 - $18,000 = **$27,000** of long-term capital gain.\n5. **Update the record:** $18,000 - $18,000 = $0. Nothing from the Year 2 loss carries into Year 6.\n\nThe common mistake is to use the full loss and report $28,000 of ordinary income and $17,000 of capital gain. That charges Avery a second time for the $10,000 already recaptured in Year 4. The opposite mistake is to skip the lookback and call all $45,000 capital.",
+          "text": "1. **Check the window.** The lookback covers the 5 years before the gain. Year 2 is within that period for a Year 5 gain, so the loss counts.\n2. **Find what is still outstanding:** $28,000 - $10,000 = **$18,000**. The $10,000 was already taxed as ordinary income in Year 4.\n3. **Compare it with this year's net gain.** The recapture is the lesser of $18,000 and $45,000, so **$18,000** is ordinary income.\n4. **Find what is left:** $45,000 - $18,000 = **$27,000** of long-term capital gain.\n5. **Update the record:** $18,000 - $18,000 = $0. Nothing from the Year 2 loss carries into Year 6.\n\nAn easy mistake is to use the full loss and report $28,000 of ordinary income and $17,000 of capital gain. That charges Avery a second time for the $10,000 already recaptured in Year 4. The opposite mistake is to skip the lookback and call all $45,000 capital.",
           "followups": [
             "What if the Year 2 loss had never been recaptured?",
             "What if Year 5 had been a net loss instead?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-1231-lookback.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Bring in the K-1 share.** Dana's Section 1231 gain from the partnership is $25,000. It enters Dana's own netting, not the partnership's.\n2. **Net it with Dana's other items.** The card gives none, so the net gain is $25,000 + $0 = $25,000.\n3. **Find Dana's nonrecaptured losses** from the past 5 years: $9,000. The partnership's record is not used.\n4. **Apply the lookback.** The lesser of $9,000 and $25,000 is **$9,000** of ordinary income.\n5. **Find the rest:** $25,000 - $9,000 = **$16,000** of long-term capital gain.\n6. **Update Dana's record:** $9,000 - $9,000 = $0 left to recapture in later years.\n\nThe common mistake is to look for losses in the partnership's history, find none, and report the whole $25,000 as long-term capital gain. The lookback follows the person who took the deductions.",
+          "text": "1. **Bring in the K-1 share.** Dana's Section 1231 gain from the partnership is $25,000. It enters Dana's own netting, not the partnership's.\n2. **Net it with Dana's other items.** The card gives none, so the net gain is $25,000 + $0 = $25,000.\n3. **Find Dana's nonrecaptured losses** from the past 5 years: $9,000. The partnership's record is not used.\n4. **Apply the lookback.** The lesser of $9,000 and $25,000 is **$9,000** of ordinary income.\n5. **Find the rest:** $25,000 - $9,000 = **$16,000** of long-term capital gain.\n6. **Update Dana's record:** $9,000 - $9,000 = $0 left to recapture in later years.\n\nAn easy mistake is to look for losses in the partnership's history, find none, and report the whole $25,000 as long-term capital gain. The lookback follows the person who took the deductions.",
           "followups": [
             "What if Dana's own prior losses were $30,000?",
             "What if Dana sold equipment at an $8,000 loss this year?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.pass-through-section-1231.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the adjusted basis:** $80,000 - $30,000 = $50,000. Depreciation has already returned part of the cost.\n2. **Find the gain:** $95,000 - $50,000 = $45,000.\n3. **Find the recapture,** the lesser of the gain ($45,000) and all the depreciation ($30,000): **$30,000** of ordinary income.\n4. **Find the rest:** $45,000 - $30,000 = **$15,000** of Section 1231 gain, which goes into the year's netting. The equipment was held 3 years, so it qualifies.\n5. **Check it.** The Section 1231 part should equal the price above original cost: $95,000 - $80,000 = $15,000.\n\nThe common mistake is to call the whole $45,000 Section 1231 gain, because equipment held over a year is Section 1231 property. That gives $0 of ordinary income and skips step 3. The other mistake is to start from cost and report a gain of only $15,000, which forgets that depreciation lowered the basis.",
+          "text": "1. **Find the adjusted basis:** $80,000 - $30,000 = $50,000. Depreciation has already returned part of the cost.\n2. **Find the gain:** $95,000 - $50,000 = $45,000.\n3. **Find the recapture,** the lesser of the gain ($45,000) and all the depreciation ($30,000): **$30,000** of ordinary income.\n4. **Find the rest:** $45,000 - $30,000 = **$15,000** of Section 1231 gain, which goes into the year's netting. The equipment was held 3 years, so it qualifies.\n5. **Check it.** The Section 1231 part should equal the price above original cost: $95,000 - $80,000 = $15,000.\n\nAn easy mistake is to call the whole $45,000 Section 1231 gain, because equipment held over a year is Section 1231 property. That gives $0 of ordinary income and skips step 3. Another mistake is to start from cost and report a gain of only $15,000, which forgets that depreciation lowered the basis.",
           "followups": [
             "What if the equipment had sold for $45,000?",
             "What if the full cost had been expensed under Section 179?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-recapture.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the adjusted basis:** $50,000 - $35,000 = $15,000.\n2. **Compare it with the price:** $15,000 - $11,000 = a **$4,000 loss**. The price is below the basis.\n3. **Test for recapture.** It is the lesser of the gain and the depreciation. The gain is $0, so recapture is **$0**, although $35,000 was deducted.\n4. **Characterize the loss.** The equipment was used in the business and held 4 years, so it is a **Section 1231 loss**.\n5. **Send it to the netting.** Alone, it would be an ordinary deduction of $4,000. With Section 1231 gains in the same year, it would offset them.\n\nThe common mistake is to see $35,000 of depreciation and report it as ordinary income, or to compare the price with the original cost and claim a $39,000 loss. The first taxes income that does not exist. The second deducts the same $35,000 twice.",
+          "text": "1. **Find the adjusted basis:** $50,000 - $35,000 = $15,000.\n2. **Compare it with the price:** $15,000 - $11,000 = a **$4,000 loss**. The price is below the basis.\n3. **Test for recapture.** It is the lesser of the gain and the depreciation. The gain is $0, so recapture is **$0**, although $35,000 was deducted.\n4. **Characterize the loss.** The equipment was used in the business and held 4 years, so it is a **Section 1231 loss**.\n5. **Send it to the netting.** Alone, it would be an ordinary deduction of $4,000. With Section 1231 gains in the same year, it would offset them.\n\nAn easy mistake is to see $35,000 of depreciation and report it as ordinary income, or to compare the price with the original cost and claim a $39,000 loss. The first taxes income that does not exist. The second deducts the same $35,000 twice.",
           "followups": [
             "What if the equipment had sold for exactly $15,000?",
             "What if a $10,000 Section 1231 gain occurred this year?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-matters": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-1245-sale-at-a-loss.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-example.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-example.v3",
           "preset": "card-example",
-          "text": "Morgan, an individual, sells two apartment buildings. Each brings a $120,000 gain, and each has $200,000 of depreciation.\n\n- **Bought in 1984** and written off with an accelerated method. Straight-line would have been $170,000, so excess depreciation is $200,000 - $170,000 = $30,000. That is less than the gain, so $30,000 is **ordinary income**. The other $120,000 - $30,000 = $90,000 is Section 1231 gain.\n- **Bought in 1995** and written off straight-line. Excess depreciation is $200,000 - $200,000 = $0. There is **no recapture**, and all $120,000 is Section 1231 gain.\n\nIn both sales, the Section 1231 part comes from depreciation, so Morgan pays no more than 25% on it if the year nets to a gain.\n\n**Change one fact.** The 1984 building brings a gain of only $20,000. Recapture is the lesser of the $20,000 gain and the $30,000 excess, so all $20,000 is ordinary income, and no Section 1231 gain is left. The other $10,000 of excess depreciation is never recaptured, because the gain was too small to reach it.",
+          "text": "Morgan, an individual, sells two apartment buildings in 2000. Each brings a $120,000 gain, and each has $200,000 of depreciation.\n\n- **Bought in 1984** and written off with an accelerated method. Straight-line would have been $170,000, so excess depreciation is $200,000 - $170,000 = $30,000. That is less than the gain, so $30,000 is **ordinary income**. The other $120,000 - $30,000 = $90,000 is Section 1231 gain.\n- **Bought in 1995** and written off straight-line. Excess depreciation is $200,000 - $200,000 = $0. There is **no recapture**, and all $120,000 is Section 1231 gain.\n\nIn both sales, the Section 1231 part comes from depreciation, so Morgan pays no more than 25% on it if the year nets to a gain.\n\n**Change one fact.** The 1984 building brings a gain of only $20,000. Recapture is the lesser of the $20,000 gain and the $30,000 excess, so all $20,000 is ordinary income, and no Section 1231 gain is left. The other $10,000 of excess depreciation is never recaptured, because the gain was too small to reach it.",
           "followups": [
             "What if the 1984 building had been sold at a loss?",
             "Why is the whole $90,000 taxed at up to 25%?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-example": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-example": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-1250-excess-depreciation.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Identify the property.** These are interior improvements to a nonresidential building, so they are Section 1250 property. Only excess depreciation is recaptured.\n2. **Find the excess:** $60,000 taken - $15,000 straight-line = $45,000.\n3. **Find the ordinary income,** the lesser of the gain ($60,000) and the excess ($45,000): **$45,000**.\n4. **Find the rest:** $60,000 - $45,000 = $15,000.\n5. **Characterize the rest.** It is within the depreciation taken, so for an individual all **$15,000** is unrecaptured Section 1250 gain, taxed at up to 25%.\n6. **Check:** $45,000 + $15,000 = $60,000, the whole gain.\n\nThe common mistake is to rely on \"Section 1250 recapture is zero for newer buildings\" and report $0 of ordinary income, with all $60,000 taxed at up to 25%. The other wrong amount is $60,000 of ordinary income, which treats the improvements like equipment.",
+          "text": "1. **Identify the property.** These are interior improvements to a nonresidential building, so they are Section 1250 property. Only excess depreciation is recaptured.\n2. **Find the excess:** $60,000 taken - $15,000 straight-line = $45,000.\n3. **Find the ordinary income,** the lesser of the gain ($60,000) and the excess ($45,000): **$45,000**.\n4. **Find the rest:** $60,000 - $45,000 = $15,000.\n5. **Characterize the rest.** It is within the depreciation taken, so for an individual all **$15,000** is unrecaptured Section 1250 gain, taxed at up to 25%.\n6. **Check:** $45,000 + $15,000 = $60,000, the whole gain.\n\nAn easy mistake is to rely on \"Section 1250 recapture is zero for newer buildings\" and report $0 of ordinary income, with all $60,000 taxed at up to 25%. The other wrong amount is $60,000 of ordinary income, which treats the improvements like equipment.",
           "followups": [
             "What if the improvements had been held for 15 years?",
             "What if Section 179 had been used instead of bonus?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-matters": 3,
         "tcp-gains-and-losses-on-asset-disposition.bonus-on-building-improvements.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the roof.** Its cost was expensed under Section 179, so it is Section 1245 property to that extent, not Section 1250 property.\n2. **Find the basis left in it:** $60,000 - $60,000 = $0.\n3. **Find the recapture,** the lesser of the gain and the deduction. Both are $60,000, so **$60,000** is ordinary income.\n4. **Find what is left:** $60,000 - $60,000 = $0. There is no Section 1231 gain and nothing for the 25% rate.\n5. **Treat the rest of the building separately.** Its own gain and straight-line depreciation are not part of this figure.\n\nThe common mistake is to subtract straight-line depreciation first. If straight-line would have been $12,000 by the sale date, that gives $48,000 of ordinary income and $12,000 taxed at up to 25%. The method fits bonus depreciation on interior improvements. Under Section 179, the whole deduction comes back.",
+          "text": "1. **Classify the roof.** Its cost was expensed under Section 179, so it is Section 1245 property to that extent, not Section 1250 property.\n2. **Find the basis left in it:** $60,000 - $60,000 = $0.\n3. **Find the recapture,** the lesser of the gain and the deduction. Both are $60,000, so **$60,000** is ordinary income.\n4. **Find what is left:** $60,000 - $60,000 = $0. There is no Section 1231 gain and nothing for the 25% rate.\n5. **Treat the rest of the building separately.** Its own gain and straight-line depreciation are not part of this figure.\n\nAn easy mistake is to subtract straight-line depreciation first. If straight-line would have been $12,000 by the sale date, that gives $48,000 of ordinary income and $12,000 taxed at up to 25%. The method fits bonus depreciation on interior improvements. Under Section 179, the whole deduction comes back.",
           "followups": [
             "What if the roof had been replaced with no Section 179 election?",
             "What if the gain on the roof were $70,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-179-on-building-improvements.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check for regular recapture.** The depreciation was straight-line, so excess depreciation is $0 and Section 1250 takes nothing.\n2. **Find the depreciation-related gain,** the lesser of the gain ($150,000) and the straight-line depreciation ($200,000): $150,000.\n3. **Apply Section 291:** 20% × $150,000 = **$30,000** of ordinary income.\n4. **Find the rest:** $150,000 - $30,000 = **$120,000** of Section 1231 gain, which goes into the corporation's netting.\n5. **Leave out the 25% rate.** It is for individuals and other noncorporate owners.\n\nThe common mistake is to apply 20% to all the depreciation: 20% × $200,000 = $40,000. Depreciation counts only up to the gain, because the other $50,000 of it was a real loss in value. If the gain had been more than $200,000, the depreciation would have been the smaller number and the right base.",
+          "text": "1. **Check for regular recapture.** The depreciation was straight-line, so excess depreciation is $0 and Section 1250 takes nothing.\n2. **Find the depreciation-related gain,** the lesser of the gain ($150,000) and the straight-line depreciation ($200,000): $150,000.\n3. **Apply Section 291:** 20% × $150,000 = **$30,000** of ordinary income.\n4. **Find the rest:** $150,000 - $30,000 = **$120,000** of Section 1231 gain, which goes into the corporation's netting.\n5. **Leave out the 25% rate.** It is for individuals and other noncorporate owners.\n\nAn easy mistake is to apply 20% to all the depreciation: 20% × $200,000 = $40,000. Depreciation counts only up to the gain, because the other $50,000 of it was a real loss in value. If the gain had been more than $200,000, the depreciation would have been the smaller number and the right base.",
           "followups": [
             "What if the seller were an S corporation shareholder?",
             "What if the building were sold at a loss?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.section-291-building.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-steps.v3",
+          "id": "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the adjusted basis:** $600,000 - $180,000 = $420,000.\n2. **Find the gain:** $700,000 - $420,000 = $280,000.\n3. **Check recapture.** The depreciation was straight-line, as the law requires after 1986, so excess depreciation is $0. No part is ordinary income.\n4. **Find the 25% layer,** the lesser of the gain ($280,000) and the depreciation ($180,000): **$180,000**.\n5. **Find the rest:** $280,000 - $180,000 = **$100,000**, taxed at 0%, 15%, or 20%.\n6. **Check it.** The last layer should equal the price above cost: $700,000 - $600,000 = $100,000.\n\nThe split assumes that the owner has no other business property sales this year and no Section 1231 losses to recapture.\n\nThe common mistake is to report the $180,000 as ordinary income, as if the building were equipment. The other is to tax the full $280,000 at the regular long-term rates because recapture is zero. Zero recapture is what creates the 25% layer; it does not remove it.",
+          "text": "1. **Find the adjusted basis:** $600,000 - $180,000 = $420,000.\n2. **Find the gain:** $700,000 - $420,000 = $280,000.\n3. **Check recapture.** The depreciation was straight-line, as the law requires after 1986, so excess depreciation is $0. No part is ordinary income.\n4. **Find the 25% layer,** the lesser of the gain ($280,000) and the depreciation ($180,000): **$180,000**.\n5. **Find the rest:** $280,000 - $180,000 = **$100,000**, taxed at 0%, 15%, or 20%.\n6. **Check it.** The last layer should equal the price above cost: $700,000 - $600,000 = $100,000.\n\nThe split assumes that the owner has no other business property sales this year and no Section 1231 losses to recapture.\n\nAn easy mistake is to report the $180,000 as ordinary income, as if the building were equipment. Another is to tax the full $280,000 at the regular long-term rates because recapture is zero. Zero recapture is what creates the 25% layer; it does not remove it.",
           "followups": [
             "What if the building had sold for $550,000?",
             "What if the seller were a C corporation?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-steps": 3,
+        "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-steps": 4,
         "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.building-gain-layers.card-detail": 1
       }
@@ -1206,9 +1206,9 @@
       "hash": "cb288950fc0e",
       "answers": [
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-detail.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "Dana's $70,000 loss splits at the annual limit. Up to it, the loss is ordinary. Above it, the loss is an ordinary investor's capital loss.\n\n**The first $50,000.** It offsets salary, interest, or any other income this year, at Dana's regular rate. The limit is $50,000 for single filers, heads of household, and married people filing separately, and $100,000 on a joint return. These amounts are fixed in the statute and do not rise with inflation.\n\n**The other $20,000.** It is long-term, because Dana held the stock three years. It offsets capital gains first, then up to $3,000 of other income a year, and the rest carries forward.\n\n**The limit is for a year, not for a company.** Losses on two qualifying stocks in the same year share one $50,000 limit. Losses in two different years each get a limit of their own.\n\n**On a joint return,** the $100,000 applies to the couple together. It does not matter which spouse owned the stock. Dana's whole $70,000 would be ordinary if Dana were married and filed jointly.\n\nThe usual trap is the filing status, hidden early in the facts. The other is to stop at $50,000 and forget the capital loss.",
+          "text": "Dana's $70,000 loss splits at the annual limit. Up to it, the loss is ordinary. Above it, the loss is a capital loss, like any other loss on stock.\n\n**The first $50,000.** It offsets salary, interest, or any other income this year, at Dana's regular rate. The limit is $50,000 for single filers, heads of household, and married people filing separately, and $100,000 on a joint return. These amounts are fixed in the statute and do not rise with inflation.\n\n**The other $20,000.** It is long-term, because Dana held the stock three years. It offsets capital gains first, then up to $3,000 of other income a year, and the rest carries forward.\n\n**The limit is for a year, not for a company.** Losses on two qualifying stocks in the same year share one $50,000 limit. Losses in two different years each get a limit of their own.\n\n**On a joint return,** the $100,000 applies to the couple together. It does not matter which spouse owned the stock. Dana's whole $70,000 would be ordinary if Dana were married and filed jointly.\n\nA trap to watch for is the filing status, hidden early in the facts. The other is to stop at $50,000 and forget the capital loss.",
           "followups": [
             "What if Dana had bought the shares from another investor?",
             "What if Dana had $20,000 of capital gains this year?",
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-steps.v3",
+          "id": "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the loss:** $90,000 - $20,000 = $70,000.\n2. **Check the stock.** It is Section 1244 stock, and Dana bought it from the issuer, so the ordinary treatment is available.\n3. **Apply the limit for a single filer.** The lesser of $70,000 and $50,000 is **$50,000**, an ordinary loss.\n4. **Find the excess:** $70,000 - $50,000 = **$20,000**. After three years of ownership, it is a long-term capital loss.\n5. **See what is deductible this year.** With no capital gains, Dana deducts $50,000 + $3,000 = $53,000 and carries $20,000 - $3,000 = $17,000 forward.\n\nThe common mistake is to use the joint limit of $100,000 and call all $70,000 ordinary. The other is to treat the whole amount as a capital loss, which would allow only $3,000 this year and leave out $50,000 of deductions.",
+          "text": "1. **Find the loss:** $90,000 - $20,000 = $70,000.\n2. **Check the stock.** It is Section 1244 stock, and Dana bought it from the issuer, so the ordinary treatment is available.\n3. **Apply the limit for a single filer.** The lesser of $70,000 and $50,000 is **$50,000**, an ordinary loss.\n4. **Find the excess:** $70,000 - $50,000 = **$20,000**. After three years of ownership, it is a long-term capital loss.\n5. **See what is deductible this year.** With no capital gains, Dana deducts $50,000 + $3,000 = $53,000 and carries $20,000 - $3,000 = $17,000 forward.\n\nAn easy mistake is to use the joint limit of $100,000 and call all $70,000 ordinary. Another is to treat the whole amount as a capital loss, which would allow only $3,000 this year and leave out $50,000 of deductions.",
           "followups": [
             "What if Dana filed jointly with a spouse?",
             "What if Dana sold half the shares each year?",
@@ -1244,9 +1244,9 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-steps": 3,
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-steps": 4,
         "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-matters": 3,
-        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-detail": 1
+        "tcp-gains-and-losses-on-asset-disposition.section-1244-loss-limit.card-detail": 2
       }
     },
     {
@@ -1254,9 +1254,9 @@
       "hash": "94f0c3ec784f",
       "answers": [
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-detail.v1",
+          "id": "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-detail.v2",
           "preset": "card-detail",
-          "text": "A collapsed company leaves no sale to date the loss, so the law supplies one. The shares are treated as sold for nothing on the last day of the taxable year in which they became worthless. For someone on the calendar year, that is December 31, whenever in the year the company failed.\n\n**The date sets the holding period.** From October 1, Year 1, to December 31, Year 2, is 15 months, so the loss is long-term. The 8 months from purchase to the actual collapse do not matter.\n\n**The amount** is the full basis, since the deemed price is zero.\n\n**The character** is capital, limited to capital gains plus $3,000 a year for an individual. Two exceptions make it ordinary. An individual may qualify under Section 1244, and a corporation may qualify for the stock of an 80%-owned operating subsidiary.\n\n**\"Worthless\" means completely.** Stock that has fallen 95% still has value, and no loss is allowed until it is sold. The rule replaces the missing sale only when there is nothing left to sell.\n\nIt can be hard to tell which year a company's stock died. For that reason, a claim for refund based on worthless securities can be made for 7 years instead of the usual 3.\n\nThe common trap is to measure the holding period to June 1 and call the loss short-term. Move the date to year end before counting.",
+          "text": "A collapsed company leaves no sale to date the loss, so the law supplies one. The shares are treated as sold for nothing on the last day of the taxable year in which they became worthless. For someone on the calendar year, that is December 31, whenever in the year the company failed.\n\n**The date sets the holding period.** From October 1, Year 1, to December 31, Year 2, is 15 months, so the loss is long-term. The 8 months from purchase to the actual collapse do not matter.\n\n**The amount** is the full basis, since the deemed price is zero.\n\n**The character** is capital, limited to capital gains plus $3,000 a year for an individual. Two exceptions make it ordinary. An individual may qualify under Section 1244, and a corporation may qualify for the stock of an 80%-owned operating subsidiary.\n\n**\"Worthless\" means completely.** Stock that has fallen 95% still has value, and no loss is allowed until it is sold. The rule replaces the missing sale only when there is nothing left to sell.\n\nIt can be hard to tell which year a company's stock died. For that reason, a claim for refund based on worthless securities can be made for 7 years instead of the usual 3.\n\nA trap to watch for is to measure the holding period to June 1 and call the loss short-term. Move the date to year end before counting.",
           "followups": [
             "What does Section 1244 require for an ordinary loss?",
             "When is a subsidiary's worthless stock an ordinary loss?",
@@ -1294,7 +1294,7 @@
         "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-plain": 2,
         "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-example": 2,
         "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-matters": 3,
-        "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-detail": 1
+        "tcp-gains-and-losses-on-asset-disposition.worthless-stock-date.card-detail": 2
       }
     },
     {
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gross profit:** $150,000 - $90,000 = $60,000. There are no selling expenses.\n2. **Find the contract price.** The buyer assumes no mortgage, so it is the full $150,000.\n3. **Find the gross profit percentage:** $60,000 ÷ $150,000 = 40%. This is the share of each dollar that is profit.\n4. **Apply it to this year's payment:** 40% × $30,000 = **$12,000**.\n5. **Check the later years:** 40% × $40,000 = $16,000 each, and $12,000 + (3 × $16,000) = $60,000, the whole profit.\n\nThe common mistake is to treat the first payments as a return of basis and report $0 now, waiting until $90,000 has come in. Each payment carries its share of profit from the first day. The opposite mistake is to report all $60,000 in the year of sale, which is right only if the seller elects out.",
+          "text": "1. **Find the gross profit:** $150,000 - $90,000 = $60,000. There are no selling expenses.\n2. **Find the contract price.** The buyer assumes no mortgage, so it is the full $150,000.\n3. **Find the gross profit percentage:** $60,000 ÷ $150,000 = 40%. This is the share of each dollar that is profit.\n4. **Apply it to this year's payment:** 40% × $30,000 = **$12,000**.\n5. **Check the later years:** 40% × $40,000 = $16,000 each, and $12,000 + (3 × $16,000) = $60,000, the whole profit.\n\nAn easy mistake is to treat the first payments as a return of basis and report $0 now, waiting until $90,000 has come in. Each payment carries its share of profit from the first day. The opposite mistake is to report all $60,000 in the year of sale, which is right only if the seller elects out.",
           "followups": [
             "What if there were $6,000 of selling expenses?",
             "What if the buyer paid the full balance next year?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.installment-gain.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-steps.v3",
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Compare the mortgage with basis:** $140,000 - $100,000 = **$40,000** of excess. It is treated as a payment in the year of sale.\n2. **Find the gross profit:** $300,000 - $100,000 = $200,000.\n3. **Find the contract price:** $300,000 - $140,000 + $40,000 = **$200,000**. The mortgage comes out, and its excess goes back in.\n4. **Find the percentage:** $200,000 ÷ $200,000 = **100%**.\n5. **Check it.** The seller's payments are the $40,000 deemed payment and $300,000 - $140,000 = $160,000 from the buyer. Together they are $200,000, all gain.\n\nThe common mistake is to leave out the excess in step 3. The contract price is then $160,000, and the percentage is $200,000 ÷ $160,000 = 125%. No payment can be more than 100% profit, so a result above 100% is a sign that the add-back is missing.",
+          "text": "1. **Compare the mortgage with basis:** $140,000 - $100,000 = **$40,000** of excess. It is treated as a payment in the year of sale.\n2. **Find the gross profit:** $300,000 - $100,000 = $200,000.\n3. **Find the contract price:** $300,000 - $140,000 + $40,000 = **$200,000**. The mortgage comes out, and its excess goes back in.\n4. **Find the percentage:** $200,000 ÷ $200,000 = **100%**.\n5. **Check it.** The seller's payments are the $40,000 deemed payment and $300,000 - $140,000 = $160,000 from the buyer. Together they are $200,000, all gain.\n\nAn easy mistake is to leave out the excess in step 3. The contract price is then $160,000, and the percentage is $200,000 ÷ $160,000 = 125%. No payment can be more than 100% profit, so a result above 100% is a sign that the add-back is missing.",
           "followups": [
             "How much gain falls in the year of sale?",
             "What if selling expenses were $10,000?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-steps": 3,
+        "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-steps": 4,
         "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.installment-mortgage-over-basis.card-detail": 1
       }
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total gain:** $200,000 - $60,000 = $140,000.\n2. **Find the recapture,** the lesser of the gain ($140,000) and the depreciation ($40,000): **$40,000**, all taxed now.\n3. **Find the gain that can be spread:** $140,000 - $40,000 = $100,000.\n4. **Find the percentage** on that part: $100,000 ÷ $200,000 = 50%.\n5. **Apply it to the first payment:** 50% × $50,000 = $25,000.\n6. **Add them up:** $40,000 + $25,000 = **$65,000**.\n\nCheck: three later payments bring 3 × $25,000 = $75,000, and $65,000 + $75,000 = $140,000.\n\nThe common mistake is to use the full gain in the percentage, $140,000 ÷ $200,000 = 70%, and add the recapture as well. That gives $35,000 + $40,000 = $75,000 for the first year and taxes the $40,000 twice over the four payments. Ignoring recapture gives $35,000, which defers what cannot be deferred.",
+          "text": "1. **Find the total gain:** $200,000 - $60,000 = $140,000.\n2. **Find the recapture,** the lesser of the gain ($140,000) and the depreciation ($40,000): **$40,000**, all taxed now.\n3. **Find the gain that can be spread:** $140,000 - $40,000 = $100,000.\n4. **Find the percentage** on that part: $100,000 ÷ $200,000 = 50%.\n5. **Apply it to the first payment:** 50% × $50,000 = $25,000.\n6. **Add them up:** $40,000 + $25,000 = **$65,000**.\n\nCheck: three later payments bring 3 × $25,000 = $75,000, and $65,000 + $75,000 = $140,000.\n\nAn easy mistake is to use the full gain in the percentage, $140,000 ÷ $200,000 = 70%, and add the recapture as well. That gives $35,000 + $40,000 = $75,000 for the first year and taxes the $40,000 twice over the four payments. Ignoring recapture gives $35,000, which defers what cannot be deferred.",
           "followups": [
             "What if the equipment had been fully depreciated?",
             "What is the character of each part of the $65,000?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.installment-sale-recapture.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-steps.v2",
+          "id": "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gross profit percentage:** $200,000 - $60,000 = $140,000 of profit, and $140,000 ÷ $200,000 = 70%.\n2. **Take the lesser price.** The resale at $180,000 is below the contract price of $200,000, so use $180,000.\n3. **Subtract what Alex has already been paid:** $180,000 - $50,000 = $130,000. This is the deemed payment.\n4. **Apply the percentage:** 70% × $130,000 = **$91,000** of gain in the year of the resale.\n5. **Check the running total.** Alex reported 70% × $50,000 = $35,000 at closing, and $35,000 + $91,000 = $126,000. The other $14,000 comes with the last $20,000 of payments.\n\nThe common mistake is to skip step 3: 70% × $180,000 = $126,000, which taxes the $50,000 down payment a second time. Using the contract price in step 2 gives 70% × $150,000 = $105,000, which taxes money the daughter never received.",
+          "text": "1. **Find the gross profit percentage:** $200,000 - $60,000 = $140,000 of profit, and $140,000 ÷ $200,000 = 70%.\n2. **Take the lesser price.** The resale at $180,000 is below the contract price of $200,000, so use $180,000.\n3. **Subtract what Alex has already been paid:** $180,000 - $50,000 = $130,000. This is the deemed payment.\n4. **Apply the percentage:** 70% × $130,000 = **$91,000** of gain in the year of the resale.\n5. **Check the running total.** Alex reported 70% × $50,000 = $35,000 at closing, and $35,000 + $91,000 = $126,000. The other $14,000 comes with the last $20,000 of payments.\n\nAn easy mistake is to skip step 3: 70% × $180,000 = $126,000, which taxes the $50,000 down payment a second time. Using the contract price in step 2 gives 70% × $150,000 = $105,000, which taxes money the daughter never received.",
           "followups": [
             "What if the daughter had paid another $30,000 before reselling?",
             "What if the resale price had been $250,000?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-plain": 1,
-        "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-steps": 2,
+        "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-steps": 3,
         "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-matters": 2,
         "tcp-gains-and-losses-on-asset-disposition.related-buyer-resale.card-detail": 1
       }

@@ -246,9 +246,9 @@
       "hash": "45383ad840f7",
       "answers": [
         {
-          "id": "bar-risk-management.erm-vs-internal-control.card-detail.v1",
+          "id": "bar-risk-management.erm-vs-internal-control.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both frameworks come from COSO, and the difference is one of scope.\n\n| | ERM | Internal Control |\n|---|---|---|\n| Starts with | Choosing strategy and objectives | Objectives already set |\n| Asks | Is this the right risk to take? | Is the work done properly? |\n| Covers | Strategy, performance, and value | Operations, reporting, and compliance |\n| Risk includes | Threats and opportunities | Mainly what could prevent an objective from being met |\n\n**ERM is the wider one.** It covers which markets to enter, how much risk the board will accept, and how several risks combine. Its goal is value.\n\n**Internal Control is narrower and more detailed.** It gives reasonable assurance that operations run well, that reports can be relied on, and that laws are followed. Separating duties, reconciling accounts, and restricting access belong here.\n\nThey complement each other. The ERM framework did not replace Internal Control, and controls are one of the ways a company reduces a risk that ERM has identified. A company needs both. Perfect controls will carry it smoothly toward a poor strategy, and a sound strategy will not survive a payroll system that anyone can cheat.\n\nOn the exam, \"strategy\", \"risk appetite\", and \"creating value\" point to ERM. \"Reliable financial reporting\" and \"compliance with laws\" point to Internal Control. The usual wrong choice says that ERM is a department, or that it is an expanded checklist of controls.",
+          "text": "Both frameworks come from COSO, and the difference is one of scope.\n\n| | ERM | Internal Control |\n|---|---|---|\n| Starts with | Choosing strategy and objectives | Objectives already set |\n| Asks | Is this the right risk to take? | Is the work done properly? |\n| Covers | Strategy, performance, and value | Operations, reporting, and compliance |\n| Risk includes | Threats and opportunities | Mainly what could prevent an objective from being met |\n\n**ERM is the wider one.** It covers which markets to enter, how much risk the board will accept, and how several risks combine. Its goal is value.\n\n**Internal Control is narrower and more detailed.** It gives reasonable assurance that operations run well, that reports can be relied on, and that laws are followed. Separating duties, reconciling accounts, and restricting access belong here.\n\nThey complement each other. The ERM framework did not replace Internal Control, and controls are one of the ways a company reduces a risk that ERM has identified. A company needs both. Perfect controls will carry it smoothly toward a poor strategy, and a sound strategy will not survive a payroll system that anyone can cheat.\n\nOn the exam, \"strategy\", \"risk appetite\", and \"creating value\" point to ERM. \"Reliable financial reporting\" and \"compliance with laws\" point to Internal Control. A wrong choice to watch for says that ERM is a department, or that it is an expanded checklist of controls.",
           "followups": [
             "What are the five components of the ERM framework?",
             "Which risk response do controls represent?",
@@ -286,7 +286,7 @@
         "bar-risk-management.erm-vs-internal-control.card-plain": 1,
         "bar-risk-management.erm-vs-internal-control.card-example": 2,
         "bar-risk-management.erm-vs-internal-control.card-matters": 3,
-        "bar-risk-management.erm-vs-internal-control.card-detail": 1
+        "bar-risk-management.erm-vs-internal-control.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "8e95e17affed",
       "answers": [
         {
-          "id": "bar-risk-management.performance-component-principles.card-detail.v1",
+          "id": "bar-risk-management.performance-component-principles.card-detail.v2",
           "preset": "card-detail",
-          "text": "The Performance component is where a company deals with particular risks. The five activities run in an order, because each uses the result of the one before.\n\n1. **Identify.** Find the events that could affect the objectives, for better or worse. Techniques include brainstorming, scenario analysis, process flow analysis, and industry benchmarking.\n2. **Assess severity.** Judge each risk on likelihood and impact. A heat map shows the results.\n3. **Prioritize.** Decide which risks come first, using criteria agreed on in advance, such as how fast a risk strikes and how long it lasts. Severity alone does not settle the order.\n4. **Respond.** Accept, avoid, pursue, reduce, or share. This is the only step that changes anything about the risk.\n5. **Take a portfolio view.** Look at the risks and responses together. Several acceptable risks with the same cause may add up to more than the company is willing to take.\n\nThe portfolio view comes last because it needs the other results. It may send the company back to an earlier step to choose a different response.\n\nTwo neighbors are easy to mistake for part of this list. **Defining risk appetite** and setting objectives come earlier, in Strategy and Objective-Setting. **Assessing substantial change** comes later, in Review and Revision. Wrong choices often borrow one of them, since \"assessing\" sounds like severity. The Performance activities are about individual risks and how they combine, not about the company's whole approach.",
+          "text": "The Performance component is where a company deals with particular risks. The five activities run in an order, because each uses the result of the one before.\n\n1. **Identify.** Find the events that could affect the objectives, for better or worse. Techniques include brainstorming, scenario analysis, process flow analysis, and industry benchmarking.\n2. **Assess severity.** Judge each risk on likelihood and impact. A heat map shows the results.\n3. **Prioritize.** Decide which risks come first, using criteria agreed on in advance, such as how fast a risk strikes and how long it lasts. Severity alone does not settle the order.\n4. **Respond.** Accept, avoid, pursue, reduce, or share. This is the only step that changes anything about the risk.\n5. **Take a portfolio view.** Look at the risks and responses together. Several acceptable risks with the same cause may add up to more than the company is willing to take.\n\nThe portfolio view comes last because it needs the other results. It may send the company back to an earlier step to choose a different response.\n\nTwo neighbors are easy to mistake for part of this list. **Defining risk appetite** and setting objectives come earlier, in Strategy and Objective-Setting. **Assessing substantial change** comes later, in Review and Revision. Wrong choices may borrow one of them, since \"assessing\" sounds like severity. The Performance activities are about individual risks and how they combine, not about the company's whole approach.",
           "followups": [
             "What five criteria does COSO suggest for prioritizing?",
             "How is expected loss used when choosing a response?",
@@ -478,7 +478,7 @@
         "bar-risk-management.performance-component-principles.card-plain": 1,
         "bar-risk-management.performance-component-principles.card-example": 2,
         "bar-risk-management.performance-component-principles.card-matters": 2,
-        "bar-risk-management.performance-component-principles.card-detail": 1
+        "bar-risk-management.performance-component-principles.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.expected-cost-of-a-response.card-steps.v2",
+          "id": "bar-risk-management.expected-cost-of-a-response.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost of accepting.** Nothing is spent, so the cost is the whole expected loss: 5% × $1,000,000 = $50,000 a year.\n2. **Find the expected loss that remains with the control.** The impact is unchanged and the likelihood is 2%: 2% × $1,000,000 = $20,000.\n3. **Add what the control costs each year:** $20,000 + $20,000 = **$40,000**.\n4. **Compare the two totals:** $50,000 - $40,000 = **$10,000** a year in favor of the control.\n\nThe two amounts of $20,000 are different things that happen to be equal. One is the bill for the control. The other is the average loss it does not prevent.\n\nThe usual mistake is to count only the bill. That gives **$20,000** for the control and a saving of $30,000, three times the true figure. The opposite slip adds the control's cost to the original expected loss, $20,000 + $50,000 = **$70,000**, as if the control did nothing, and makes a good response look like a waste.",
+          "text": "1. **Find the cost of accepting.** Nothing is spent, so the cost is the whole expected loss: 5% × $1,000,000 = $50,000 a year.\n2. **Find the expected loss that remains with the control.** The impact is unchanged and the likelihood is 2%: 2% × $1,000,000 = $20,000.\n3. **Add what the control costs each year:** $20,000 + $20,000 = **$40,000**.\n4. **Compare the two totals:** $50,000 - $40,000 = **$10,000** a year in favor of the control.\n\nThe two amounts of $20,000 are different things that happen to be equal. One is the bill for the control. The other is the average loss it does not prevent.\n\nAn easy mistake is to count only the bill. That gives **$20,000** for the control and a saving of $30,000, three times the true figure. The opposite slip adds the control's cost to the original expected loss, $20,000 + $50,000 = **$70,000**, as if the control did nothing, and makes a good response look like a waste.",
           "followups": [
             "What if the control cut the likelihood only to 4%?",
             "What is the largest single loss left after the control?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-risk-management.expected-cost-of-a-response.card-plain": 1,
-        "bar-risk-management.expected-cost-of-a-response.card-steps": 2,
+        "bar-risk-management.expected-cost-of-a-response.card-steps": 3,
         "bar-risk-management.expected-cost-of-a-response.card-matters": 2,
         "bar-risk-management.expected-cost-of-a-response.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.futures-price-hedge.card-steps.v2",
+          "id": "bar-risk-management.futures-price-hedge.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the company pays for the oil itself.** It buys at the market price, $52 a barrel.\n2. **Find the gain or loss on the futures.** The contracts oblige it to buy at $60 something worth $52, so it loses $60 - $52 = $8 a barrel.\n3. **Add the two.** $52 + $8 = **$60** a barrel.\n4. **Compare with the market.** $60 - $52 = $8 more than an unhedged buyer pays.\n5. **Check with another price.** At $70, the company pays $70 and gains $70 - $60 = $10 on the futures. The cost is $70 - $10 = $60 again.\n\nThe amount scales with volume. On 10,000 barrels, the futures lose $8 × 10,000 = $80,000, and the oil costs $80,000 less than the $60 price would have.\n\nThe usual mistake is to answer **$52**, as if the company could drop the hedge once it was no longer wanted. The other is to subtract the futures loss instead of adding it, which gives $52 - $8 = **$44**, a price that nobody was ever offered.",
+          "text": "1. **Find what the company pays for the oil itself.** It buys at the market price, $52 a barrel.\n2. **Find the gain or loss on the futures.** The contracts oblige it to buy at $60 something worth $52, so it loses $60 - $52 = $8 a barrel.\n3. **Add the two.** $52 + $8 = **$60** a barrel.\n4. **Compare with the market.** $60 - $52 = $8 more than an unhedged buyer pays.\n5. **Check with another price.** At $70, the company pays $70 and gains $70 - $60 = $10 on the futures. The cost is $70 - $10 = $60 again.\n\nThe amount scales with volume. On 10,000 barrels, the futures lose $8 × 10,000 = $80,000, and the oil costs $80,000 less than the $60 price would have.\n\nAn easy mistake is to answer **$52**, as if the company could drop the hedge once it was no longer wanted. Another is to subtract the futures loss instead of adding it, which gives $52 - $8 = **$44**, a price that nobody was ever offered.",
           "followups": [
             "What if the company hedged only half of its oil?",
             "What would the total be if oil rose to $90?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-risk-management.futures-price-hedge.card-plain": 1,
-        "bar-risk-management.futures-price-hedge.card-steps": 2,
+        "bar-risk-management.futures-price-hedge.card-steps": 3,
         "bar-risk-management.futures-price-hedge.card-matters": 2,
         "bar-risk-management.futures-price-hedge.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "88b4f4a08587",
       "answers": [
         {
-          "id": "bar-risk-management.fixed-or-variable-borrowing.card-detail.v1",
+          "id": "bar-risk-management.fixed-or-variable-borrowing.card-detail.v2",
           "preset": "card-detail",
-          "text": "The choice depends on who should gain or lose when rates move.\n\n**Fixed-rate debt** costs the same whatever the market does. If rates rise, the borrower is glad. If they fall, it goes on paying the old rate.\n\n**Variable-rate debt** follows the market. The borrower gains when rates fall and pays more when they rise.\n\nSo a borrower that expects a rise, or that could not afford one, wants a fixed rate. One that expects a fall may prefer a variable rate.\n\n**Changing debt that already exists.** Refinancing means repaying one loan and arranging another, which can bring fees, penalties, and delay. A swap leaves the loan alone and adds a contract beside it:\n\n- Owe **variable**, want fixed: **pay fixed, receive variable**. The variable amount received covers the loan's variable rate, and a fixed payment remains. This is synthetic fixed-rate debt.\n- Owe **fixed**, want variable: **receive fixed, pay variable**. This is synthetic variable-rate debt.\n\nTo choose the right swap, look at what the loan makes the company pay. The swap should **bring in** that same kind of rate, so that the two cancel.\n\nThe usual trap offers a receive-variable swap for fixed-rate debt, or the reverse. Then nothing cancels and the exposure gets larger. Another wrong choice says to borrow at a variable rate because rates are expected to rise, on the idea that higher rates are better. That is true for a lender, not for a borrower.",
+          "text": "The choice depends on who should gain or lose when rates move.\n\n**Fixed-rate debt** costs the same whatever the market does. If rates rise, the borrower is glad. If they fall, it goes on paying the old rate.\n\n**Variable-rate debt** follows the market. The borrower gains when rates fall and pays more when they rise.\n\nSo a borrower that expects a rise, or that could not afford one, wants a fixed rate. One that expects a fall may prefer a variable rate.\n\n**Changing debt that already exists.** Refinancing means repaying one loan and arranging another, which can bring fees, penalties, and delay. A swap leaves the loan alone and adds a contract beside it:\n\n- Owe **variable**, want fixed: **pay fixed, receive variable**. The variable amount received covers the loan's variable rate, and a fixed payment remains. This is synthetic fixed-rate debt.\n- Owe **fixed**, want variable: **receive fixed, pay variable**. This is synthetic variable-rate debt.\n\nTo choose the right swap, look at what the loan makes the company pay. The swap should **bring in** that same kind of rate, so that the two cancel.\n\nThe trap to watch for offers a receive-variable swap for fixed-rate debt, or the reverse. Then nothing cancels and the exposure gets larger. Another wrong choice says to borrow at a variable rate because rates are expected to rise, on the idea that higher rates are better. That is true for a lender, not for a borrower.",
           "followups": [
             "How is the net cost of a loan and swap computed?",
             "How does an interest rate cap differ from a swap?",
@@ -1102,7 +1102,7 @@
         "bar-risk-management.fixed-or-variable-borrowing.card-plain": 2,
         "bar-risk-management.fixed-or-variable-borrowing.card-example": 2,
         "bar-risk-management.fixed-or-variable-borrowing.card-matters": 2,
-        "bar-risk-management.fixed-or-variable-borrowing.card-detail": 1
+        "bar-risk-management.fixed-or-variable-borrowing.card-detail": 2
       }
     },
     {
@@ -1110,9 +1110,9 @@
       "hash": "612ebcfed017",
       "answers": [
         {
-          "id": "bar-risk-management.pay-fixed-swap-cost.card-detail.v1",
+          "id": "bar-risk-management.pay-fixed-swap-cost.card-detail.v2",
           "preset": "card-detail",
-          "text": "Follow the variable rate and you will see it leave. The company owes SOFR to its lender and receives SOFR from the swap, so whether SOFR is 1% or 10%, that part passes straight through. Two fixed amounts remain: the 1.5% the lender adds to SOFR and the 4% paid on the swap. Together they are 5.5%.\n\n**Why the 1.5% does not cancel.** The spread is the lender's charge for the borrower's credit risk. The swap exchanges only the market rate, so it leaves the spread where it was.\n\n**What \"synthetic\" means.** The loan has not changed. It is still a variable-rate loan, owed to the same bank on the same terms. The company has put a second contract beside it, and the pair behaves like a fixed-rate loan at 5.5%.\n\n**What the company gives up.** If SOFR drops to 1%, the loan alone would have cost 2.5%, and the company still pays 5.5%. A swap removes good surprises along with bad ones.\n\n**The reverse case.** A company with a fixed 6% loan that receives 4% fixed and pays SOFR has a net cost of SOFR + 2%. Its cost now falls and rises with the market.\n\nOne method handles all of these: list every rate the company pays, then subtract every rate it receives. The popular wrong answer is 4%, which forgets the spread. The other is SOFR + 5.5%, which adds everything and forgets that the swap brings SOFR in.",
+          "text": "Follow the variable rate and you will see it leave. The company owes SOFR to its lender and receives SOFR from the swap, so whether SOFR is 1% or 10%, that part passes straight through. Two fixed amounts remain: the 1.5% the lender adds to SOFR and the 4% paid on the swap. Together they are 5.5%.\n\n**Why the 1.5% does not cancel.** The spread is the lender's charge for the borrower's credit risk. The swap exchanges only the market rate, so it leaves the spread where it was.\n\n**What \"synthetic\" means.** The loan has not changed. It is still a variable-rate loan, owed to the same bank on the same terms. The company has put a second contract beside it, and the pair behaves like a fixed-rate loan at 5.5%.\n\n**What the company gives up.** If SOFR drops to 1%, the loan alone would have cost 2.5%, and the company still pays 5.5%. A swap removes good surprises along with bad ones.\n\n**The reverse case.** A company with a fixed 6% loan that receives 4% fixed and pays SOFR has a net cost of SOFR + 2%. Its cost now falls and rises with the market.\n\nOne method handles all of these: list every rate the company pays, then subtract every rate it receives. The wrong answer to watch for is 4%, which forgets the spread. The other is SOFR + 5.5%, which adds everything and forgets that the swap brings SOFR in.",
           "followups": [
             "How is the yearly cash settlement on a swap found?",
             "When would a cap be better than this swap?",
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.pay-fixed-swap-cost.card-steps.v2",
+          "id": "bar-risk-management.pay-fixed-swap-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List what the company pays.** SOFR + 1.5% on the loan, and 4% on the swap.\n2. **List what it receives.** SOFR on the swap.\n3. **Subtract.** SOFR + 1.5% + 4% - SOFR leaves 1.5% + 4% = **5.5%**.\n4. **Test it at two levels of SOFR.**\n   - SOFR at 3%: the loan costs 4.5%, so 4.5% + 4% - 3% = 5.5%.\n   - SOFR at 6%: the loan costs 7.5%, so 7.5% + 4% - 6% = 5.5%.\n5. **Name the result.** The cost does not move with SOFR, so the pair is **synthetic fixed-rate debt**.\n\nThe test in step 4 is worth the few seconds it takes. If the two answers differ, a rate is on the wrong side.\n\nThe usual mistake is to answer **4%**, the swap's fixed rate, and leave out the 1.5% spread. Another is to put the rates on the wrong sides, as if the company paid SOFR and received 4%. That gives SOFR + 1.5% + SOFR - 4%, which moves twice as fast as the market.",
+          "text": "1. **List what the company pays.** SOFR + 1.5% on the loan, and 4% on the swap.\n2. **List what it receives.** SOFR on the swap.\n3. **Subtract.** SOFR + 1.5% + 4% - SOFR leaves 1.5% + 4% = **5.5%**.\n4. **Test it at two levels of SOFR.**\n   - SOFR at 3%: the loan costs 4.5%, so 4.5% + 4% - 3% = 5.5%.\n   - SOFR at 6%: the loan costs 7.5%, so 7.5% + 4% - 6% = 5.5%.\n5. **Name the result.** The cost does not move with SOFR, so the pair is **synthetic fixed-rate debt**.\n\nThe test in step 4 is worth the few seconds it takes. If the two answers differ, a rate is on the wrong side.\n\nAn easy mistake is to answer **4%**, the swap's fixed rate, and leave out the 1.5% spread. Another is to put the rates on the wrong sides, as if the company paid SOFR and received 4%. That gives SOFR + 1.5% + SOFR - 4%, which moves twice as fast as the market.",
           "followups": [
             "What would the cost be in dollars on a $10,000,000 loan?",
             "What if the swap's fixed rate were 5%?",
@@ -1148,9 +1148,9 @@
       ],
       "versions": {
         "bar-risk-management.pay-fixed-swap-cost.card-plain": 1,
-        "bar-risk-management.pay-fixed-swap-cost.card-steps": 2,
+        "bar-risk-management.pay-fixed-swap-cost.card-steps": 3,
         "bar-risk-management.pay-fixed-swap-cost.card-matters": 2,
-        "bar-risk-management.pay-fixed-swap-cost.card-detail": 1
+        "bar-risk-management.pay-fixed-swap-cost.card-detail": 2
       }
     },
     {
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.swap-net-settlement.card-steps.v2",
+          "id": "bar-risk-management.swap-net-settlement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the company owes.** It pays fixed: 4% × $10,000,000 = $400,000.\n2. **Find what it is owed.** It receives SOFR: 5% × $10,000,000 = $500,000.\n3. **Net the two.** $500,000 - $400,000 = **$100,000**, and the company **receives** it, because it is owed more than it owes.\n4. **Check with the rates alone.** (5% - 4%) × $10,000,000 = $100,000.\n\nThe same steps work when SOFR is low. At 3.5%, the company owes $400,000 and is owed $350,000, so it **pays** $400,000 - $350,000 = $50,000.\n\nThe most common mistake is in the direction: the right amount, but **$100,000 paid**. It comes from thinking that a rise in rates must hurt a borrower. It does hurt on the loan, and that is why the swap was signed to pay the company when rates rise. Another mistake is to stop at step 2 and answer **$500,000**, which is what the other side owes before netting.",
+          "text": "1. **Find what the company owes.** It pays fixed: 4% × $10,000,000 = $400,000.\n2. **Find what it is owed.** It receives SOFR: 5% × $10,000,000 = $500,000.\n3. **Net the two.** $500,000 - $400,000 = **$100,000**, and the company **receives** it, because it is owed more than it owes.\n4. **Check with the rates alone.** (5% - 4%) × $10,000,000 = $100,000.\n\nThe same steps work when SOFR is low. At 3.5%, the company owes $400,000 and is owed $350,000, so it **pays** $400,000 - $350,000 = $50,000.\n\nAn easy mistake is in the direction: the right amount, but **$100,000 paid**. It comes from thinking that a rise in rates must hurt a borrower. It does hurt on the loan, and that is why the swap was signed to pay the company when rates rise. Another mistake is to stop at step 2 and answer **$500,000**, which is what the other side owes before netting.",
           "followups": [
             "What would the settlement be if SOFR were 4%?",
             "What if this swap settled every six months?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-risk-management.swap-net-settlement.card-plain": 1,
-        "bar-risk-management.swap-net-settlement.card-steps": 2,
+        "bar-risk-management.swap-net-settlement.card-steps": 3,
         "bar-risk-management.swap-net-settlement.card-matters": 2,
         "bar-risk-management.swap-net-settlement.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.interest-rate-cap-cost.card-steps.v2",
+          "id": "bar-risk-management.interest-rate-cap-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interest on the loan.** 6% + 2% = 8%.\n2. **Find what the cap pays.** SOFR is above the cap rate, so it pays 6% - 4% = 2%.\n3. **Add the premium.** 0.5%, owed in every year of the cap.\n4. **Combine what is paid and received.** 8% - 2% + 0.5% = **6.5%**.\n5. **Check with the ceiling.** Once SOFR is above the cap, the cost is cap rate + spread + premium: 4% + 2% + 0.5% = 6.5%.\n\nIn dollars, on a $10,000,000 loan: $800,000 of interest, less $200,000 from the cap, plus a $50,000 premium, is $650,000.\n\nThere are two common mistakes. Leaving out the premium gives **6%**, which looks like a complete answer because the loan and the cap are both in it. Comparing the cap rate with the loan's full 8% gives a cap payment of 4% and a cost of 8% - 4% + 0.5% = **4.5%**. The cap is written on SOFR alone, so the lender's spread has no part in step 2.",
+          "text": "1. **Find the interest on the loan.** 6% + 2% = 8%.\n2. **Find what the cap pays.** SOFR is above the cap rate, so it pays 6% - 4% = 2%.\n3. **Add the premium.** 0.5%, owed in every year of the cap.\n4. **Combine what is paid and received.** 8% - 2% + 0.5% = **6.5%**.\n5. **Check with the ceiling.** Once SOFR is above the cap, the cost is cap rate + spread + premium: 4% + 2% + 0.5% = 6.5%.\n\nIn dollars, on a $10,000,000 loan: $800,000 of interest, less $200,000 from the cap, plus a $50,000 premium, is $650,000.\n\nWatch for two mistakes. Leaving out the premium gives **6%**, which looks like a complete answer because the loan and the cap are both in it. Comparing the cap rate with the loan's full 8% gives a cap payment of 4% and a cost of 8% - 4% + 0.5% = **4.5%**. The cap is written on SOFR alone, so the lender's spread has no part in step 2.",
           "followups": [
             "What if SOFR stayed at 3% all year?",
             "What if the cap rate were 5% with a 0.3% premium?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-risk-management.interest-rate-cap-cost.card-plain": 1,
-        "bar-risk-management.interest-rate-cap-cost.card-steps": 2,
+        "bar-risk-management.interest-rate-cap-cost.card-steps": 3,
         "bar-risk-management.interest-rate-cap-cost.card-matters": 2,
         "bar-risk-management.interest-rate-cap-cost.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.currency-option-outcome.card-steps.v2",
+          "id": "bar-risk-management.currency-option-outcome.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether to use the option.** It allows a sale at $1.10, and the market pays $1.20. The market is better, so the option **lapses**.\n2. **Sell the euros at the market rate.** 100,000 × $1.20 = $120,000.\n3. **Find the premium.** 100,000 × $0.02 = $2,000. It was paid at the start and is not refunded.\n4. **Subtract it.** $120,000 - $2,000 = **$118,000**.\n\nFor comparison, compute what the option would have given: 100,000 × $1.10 = $110,000, or $108,000 after the premium. Letting it lapse is worth $10,000 more.\n\nThere are two common mistakes. Using the option's rate because the company paid for it gives **$108,000**. A right should be used only when it is better than the market. Forgetting the premium because the option was never exercised gives **$120,000**. The premium is the price of having had the protection, and it is owed in every case.",
+          "text": "1. **Decide whether to use the option.** It allows a sale at $1.10, and the market pays $1.20. The market is better, so the option **lapses**.\n2. **Sell the euros at the market rate.** 100,000 × $1.20 = $120,000.\n3. **Find the premium.** 100,000 × $0.02 = $2,000. It was paid at the start and is not refunded.\n4. **Subtract it.** $120,000 - $2,000 = **$118,000**.\n\nFor comparison, compute what the option would have given: 100,000 × $1.10 = $110,000, or $108,000 after the premium. Letting it lapse is worth $10,000 more.\n\nWatch for two mistakes. Using the option's rate because the company paid for it gives **$108,000**. A right should be used only when it is better than the market. Forgetting the premium because the option was never exercised gives **$120,000**. The premium is the price of having had the protection, and it is owed in every case.",
           "followups": [
             "What if the euro had fallen to $1.00?",
             "What would a forward at $1.09 have given?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-risk-management.currency-option-outcome.card-plain": 2,
-        "bar-risk-management.currency-option-outcome.card-steps": 2,
+        "bar-risk-management.currency-option-outcome.card-steps": 3,
         "bar-risk-management.currency-option-outcome.card-matters": 2,
         "bar-risk-management.currency-option-outcome.card-detail": 1
       }
@@ -1494,9 +1494,9 @@
       "hash": "b9a098d2dcfa",
       "answers": [
         {
-          "id": "bar-risk-management.tows-matrix.card-detail.v1",
+          "id": "bar-risk-management.tows-matrix.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every TOWS strategy joins one internal factor with one external factor. Find the two, and their first letters name the cell.\n\n**Here,** the internal factor is a lack of experience abroad, which is a weakness. The external factor is a growing market, which is an opportunity. The partnership uses the second to deal with the first: the chance to share in the growth attracts a local firm that has the experience the company lacks. So it is **WO**.\n\n**The four kinds:**\n\n- **SO:** use a strength to pursue an opportunity. It is usually the most attractive, because the entity does what it is good at while the market helps.\n- **ST:** use a strength to counter a threat.\n- **WO:** use an opportunity to overcome a weakness.\n- **WT:** limit a weakness and avoid a threat. It is defensive, and may mean cutting back, partnering, or leaving.\n\n**How it differs from SWOT.** SWOT describes the situation. TOWS turns the description into things to do.\n\nThe action alone does not name the cell. A partnership can be WO, as here, or WT, if a weak company joins another to survive a strong new rival. Look at **why** the company acts, not at what it does.\n\nThe usual wrong choice here is SO, because entering a growing market sounds like strength. The stem names no strength, only inexperience. When a stem mentions both a strength and a weakness, ask which one the option actually uses or fixes.",
+          "text": "Every TOWS strategy joins one internal factor with one external factor. Find the two, and their first letters name the cell.\n\n**Here,** the internal factor is a lack of experience abroad, which is a weakness. The external factor is a growing market, which is an opportunity. The partnership uses the second to deal with the first: the chance to share in the growth attracts a local firm that has the experience the company lacks. So it is **WO**.\n\n**The four kinds:**\n\n- **SO:** use a strength to pursue an opportunity. It is usually the most attractive, because the entity does what it is good at while the market helps.\n- **ST:** use a strength to counter a threat.\n- **WO:** use an opportunity to overcome a weakness.\n- **WT:** limit a weakness and avoid a threat. It is defensive, and may mean cutting back, partnering, or leaving.\n\n**How it differs from SWOT.** SWOT describes the situation. TOWS turns the description into things to do.\n\nThe action alone does not name the cell. A partnership can be WO, as here, or WT, if a weak company joins another to survive a strong new rival. Look at **why** the company acts, not at what it does.\n\nA wrong choice to watch for here is SO, because entering a growing market sounds like strength. The stem names no strength, only inexperience. When a stem mentions both a strength and a weakness, ask which one the option actually uses or fixes.",
           "followups": [
             "What would an SO strategy need in this case?",
             "When does an entity need a WT strategy?",
@@ -1534,7 +1534,7 @@
         "bar-risk-management.tows-matrix.card-plain": 1,
         "bar-risk-management.tows-matrix.card-example": 2,
         "bar-risk-management.tows-matrix.card-matters": 2,
-        "bar-risk-management.tows-matrix.card-detail": 1
+        "bar-risk-management.tows-matrix.card-detail": 2
       }
     },
     {
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.leveraged-buyback-ratios.card-steps.v2",
+          "id": "bar-risk-management.leveraged-buyback-ratios.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the starting position.** Assets are $500,000 + $1,000,000 = $1,500,000. Debt-to-equity is $500,000 ÷ $1,000,000 = 0.5.\n2. **Record the borrowing.** Cash rises by $250,000, and liabilities become $500,000 + $250,000 = $750,000.\n3. **Record the buyback.** The $250,000 of cash goes out, and equity becomes $1,000,000 - $250,000 = $750,000.\n4. **Recompute.** Assets are $1,500,000 + $250,000 - $250,000 = **$1,500,000**. Debt-to-equity is $750,000 ÷ $750,000 = **1.0**.\n5. **Check the balance sheet.** $750,000 + $750,000 = $1,500,000, so it still balances.\n6. **Turn to income.** The new debt adds interest, so net income falls. With the same assets, return on assets **falls**.\n\nThe usual mistake is to change only the liabilities: $750,000 ÷ $1,000,000 = **0.75**. The check in step 5 catches it, because $750,000 + $1,000,000 is $1,750,000, which is more than the assets.",
+          "text": "1. **Compute the starting position.** Assets are $500,000 + $1,000,000 = $1,500,000. Debt-to-equity is $500,000 ÷ $1,000,000 = 0.5.\n2. **Record the borrowing.** Cash rises by $250,000, and liabilities become $500,000 + $250,000 = $750,000.\n3. **Record the buyback.** The $250,000 of cash goes out, and equity becomes $1,000,000 - $250,000 = $750,000.\n4. **Recompute.** Assets are $1,500,000 + $250,000 - $250,000 = **$1,500,000**. Debt-to-equity is $750,000 ÷ $750,000 = **1.0**.\n5. **Check the balance sheet.** $750,000 + $750,000 = $1,500,000, so it still balances.\n6. **Turn to income.** The new debt adds interest, so net income falls. With the same assets, return on assets **falls**.\n\nAn easy mistake is to change only the liabilities: $750,000 ÷ $1,000,000 = **0.75**. The check in step 5 catches it, because $750,000 + $1,000,000 is $1,750,000, which is more than the assets.",
           "followups": [
             "What if the $250,000 bought equipment instead?",
             "How much would 6% interest reduce net income?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "bar-risk-management.leveraged-buyback-ratios.card-plain": 1,
-        "bar-risk-management.leveraged-buyback-ratios.card-steps": 2,
+        "bar-risk-management.leveraged-buyback-ratios.card-steps": 3,
         "bar-risk-management.leveraged-buyback-ratios.card-matters": 2,
         "bar-risk-management.leveraged-buyback-ratios.card-detail": 1
       }
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-risk-management.buyback-effect-on-eps.card-steps.v2",
+          "id": "bar-risk-management.buyback-effect-on-eps.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the after-tax interest rate.** 8% × (100% - 25%) = 6%.\n2. **Find the earnings yield on the shares bought.** $4 ÷ $50 = 8%.\n3. **Compare.** 6% is below 8%, so EPS will **rise**.\n4. **Prove it with a round number of shares.** Say there are 100,000 shares, so net income is 100,000 × $4 = $400,000.\n   - Borrow $500,000 and buy $500,000 ÷ $50 = 10,000 shares.\n   - After-tax interest is $500,000 × 6% = $30,000, so net income is $370,000.\n   - Shares are 100,000 - 10,000 = 90,000.\n   - EPS is $370,000 ÷ 90,000 = **$4.11**, up from $4.00.\n\nThe usual mistake is to use the pretax rate. Interest of $40,000 gives $360,000 ÷ 90,000 = **$4.00**, and the buyback seems to change nothing. Forgetting the interest altogether gives $400,000 ÷ 90,000 = **$4.44**, which makes a gain of $0.11 look like $0.44.",
+          "text": "1. **Find the after-tax interest rate.** 8% × (100% - 25%) = 6%.\n2. **Find the earnings yield on the shares bought.** $4 ÷ $50 = 8%.\n3. **Compare.** 6% is below 8%, so EPS will **rise**.\n4. **Prove it with a round number of shares.** Say there are 100,000 shares, so net income is 100,000 × $4 = $400,000.\n   - Borrow $500,000 and buy $500,000 ÷ $50 = 10,000 shares.\n   - After-tax interest is $500,000 × 6% = $30,000, so net income is $370,000.\n   - Shares are 100,000 - 10,000 = 90,000.\n   - EPS is $370,000 ÷ 90,000 = **$4.11**, up from $4.00.\n\nAn easy mistake is to use the pretax rate. Interest of $40,000 gives $360,000 ÷ 90,000 = **$4.00**, and the buyback seems to change nothing. Forgetting the interest altogether gives $400,000 ÷ 90,000 = **$4.44**, which makes a gain of $0.11 look like $0.44.",
           "followups": [
             "What if the stock price were $100?",
             "What if the shares were bought halfway through the year?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "bar-risk-management.buyback-effect-on-eps.card-plain": 1,
-        "bar-risk-management.buyback-effect-on-eps.card-steps": 2,
+        "bar-risk-management.buyback-effect-on-eps.card-steps": 3,
         "bar-risk-management.buyback-effect-on-eps.card-matters": 3,
         "bar-risk-management.buyback-effect-on-eps.card-detail": 1
       }

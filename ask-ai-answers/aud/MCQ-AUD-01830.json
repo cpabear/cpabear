@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01830.mcq-concept.v3",
+      "id": "MCQ-AUD-01830.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests what a review engagement under AT-C 210 reports.\n\nThe idea: a review sits in the middle of the assurance ladder. Users get some comfort at a lower cost than an examination, and the report says so carefully: the practitioner does not say the subject matter is right, only that nothing came to light suggesting it needs material changes.\n\nThe rule: a review under AT-C 210, as revised by SSAE 22, provides limited assurance. The practitioner performs mainly inquiry and analytical procedures. The report follows the examination report's structure, with a title that includes the word \"independent\" and a statement that the practitioner is independent, but it states that a review is substantially less in scope than an examination and that no opinion is expressed. It ends with a negative-form conclusion: \"Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria].\"\n\nApplied to Grizzly: the company wanted limited assurance at less cost, its complaint schedule is a subject matter the SSAEs allow to be reviewed, and the CPA's inquiry and analytical procedures turned up nothing that needs to change. The report therefore ends with the negative-form conclusion, not with an opinion, a compilation's disclaimer of assurance, or a list of findings.\n\nSee [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements) for the report's wording and the subject matters that cannot be reviewed.",
+      "text": "The question tests what a review engagement under AT-C 210 reports.\n\nThe idea: a review sits in the middle of the assurance ladder. Users get some comfort at a lower cost than an examination, and the report says so carefully: the practitioner does not say the subject matter is right, only that nothing came to light suggesting it needs material changes.\n\nThe rule: a review under AT-C 210, as revised by SSAE 22, provides limited assurance. The practitioner performs mainly inquiry and analytical procedures. The report follows the examination report's structure, with a title that includes the word \"independent\" and a statement that the practitioner is required to be independent, but it states that a review is substantially less in scope than an examination and that no opinion is expressed. It ends with a negative-form conclusion: \"Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria].\"\n\nApplied to Grizzly: the company wanted limited assurance at less cost, its complaint schedule is a subject matter the SSAEs allow to be reviewed, and the CPA's inquiry and analytical procedures turned up nothing that needs to change. The report therefore ends with the negative-form conclusion, not with an opinion, a compilation's disclaimer of assurance, or a list of findings.\n\nSee [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements) for the report's wording and the subject matters that cannot be reviewed.",
       "followups": [
         "Why are internal control and compliance excluded from reviews?",
         "How does limited assurance differ from reasonable assurance?",
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-AUD-01830.mcq-explain-choices": 3,
-    "MCQ-AUD-01830.mcq-concept": 3
+    "MCQ-AUD-01830.mcq-concept": 4
   }
 }

@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.principal-owner-threshold.card-matters.v2",
+          "id": "aud-auditing-related-parties.principal-owner-threshold.card-matters.v3",
           "preset": "card-matters",
-          "text": "Whoever falls outside the definition falls outside the note. The line has to be low enough to catch people with real influence, and clear enough that management cannot argue its way around it.\n\nSuppose a 12% owner of Koala Co. has a daughter who sells the company supplies for $600,000 a year, at double the market price. The auditor asks only about contracts in the owner's own name, and nobody mentions the daughter.\n\n- **Expenses** are recorded at what was paid, so the totals look normal.\n- **The notes** stay silent about $600,000 of purchases from a principal owner's family.\n- **The other shareholders** lose about $300,000 a year to an insider's family and never learn of it.\n\nThe cost is real, and no figure on the statements gives it away. Only the disclosure would have prompted someone to ask about the price.\n\nThe threshold protects readers in the other direction as well. If every shareholder counted as related, the few dealings that deserve attention would be buried among hundreds that do not.\n\nFor the auditor, the definition is the starting list for the work. Miss a category, such as managers' families, and nobody will look for those transactions.",
+          "text": "Whoever falls outside the definition falls outside the note. The line has to be low enough to catch people with real influence, and clear enough that management cannot argue its way around it.\n\nSuppose a 12% owner of Koala Co. has a daughter who sells the company supplies for $600,000 a year, at double the market price. The auditor asks only about contracts in the owner's own name, and nobody mentions the daughter.\n\n- **Expenses** are recorded at what was paid, so the totals look normal.\n- **The notes** stay silent about $600,000 of purchases from a principal owner's family.\n- **The company** loses about $300,000 a year to an insider's family, and the other shareholders never learn of it.\n\nThe cost is real, and no figure on the statements gives it away. Only the disclosure would have prompted someone to ask about the price.\n\nThe threshold protects readers in the other direction as well. If every shareholder counted as related, the few dealings that deserve attention would be buried among hundreds that do not.\n\nFor the auditor, the definition is the starting list for the work. Miss a category, such as managers' families, and nobody will look for those transactions.",
           "followups": [
             "Which sources reveal officers' outside business interests?",
             "When does a major customer become a related party?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-auditing-related-parties.principal-owner-threshold.card-plain": 1,
         "aud-auditing-related-parties.principal-owner-threshold.card-example": 2,
-        "aud-auditing-related-parties.principal-owner-threshold.card-matters": 2,
+        "aud-auditing-related-parties.principal-owner-threshold.card-matters": 3,
         "aud-auditing-related-parties.principal-owner-threshold.card-detail": 1
       }
     },
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-matters.v2",
+          "id": "aud-auditing-related-parties.significant-unusual-transactions.card-matters.v3",
           "preset": "card-matters",
-          "text": "A large misstatement does not need hundreds of false entries. One or two transactions booked near year-end can turn a loss into a profit. Tested like any other invoice, such a sale passes: there is a signed contract, an entry, and sometimes even cash.\n\nSuppose Koala Co. sells an unused patent for $5,000,000 on December 31 to a company nobody has heard of. The patent cost $200,000, and the buyer is really funded by Koala's own chair.\n\n- **Pretax income** rises by $5,000,000 - $200,000 = $4,800,000.\n- **The notes** say nothing about a related party.\n- **Investors** buy shares on earnings that will not recur and were never bargained for.\n\nThe auditor who agrees the $5,000,000 to the contract and the bank deposit finds no error, because the paper is in order. Only one question exposes the problem: why would an independent buyer pay 25 times the cost of a patent that nobody uses?\n\nThat is the reason the standards ask for the business purpose and not only for support. The documents show what was agreed. They do not show why anyone would agree to it.",
+          "text": "A large misstatement does not need hundreds of false entries. One or two transactions booked near year-end can turn a loss into a profit. Tested like any other invoice, such a sale passes: there is a signed contract, an entry, and sometimes even cash.\n\nSuppose Koala Co. sells an unused patent for $5,000,000 on December 31 to a company nobody has heard of. The patent cost $200,000 a few weeks earlier, and the buyer is really funded by Koala's own chair.\n\n- **Pretax income** rises by $5,000,000 - $200,000 = $4,800,000.\n- **The notes** say nothing about a related party.\n- **Investors** buy shares on earnings that will not recur and were never bargained for.\n\nThe auditor who agrees the $5,000,000 to the contract and the bank deposit finds no error, because the paper is in order. Only one question exposes the problem: why would an independent buyer pay 25 times the cost of a patent that nobody uses?\n\nThat is the reason the standards ask for the business purpose and not only for support. The documents show what was agreed. They do not show why anyone would agree to it.",
           "followups": [
             "What does the auditor tell those charged with governance?",
             "How does a related party with dominant influence raise this risk?",
@@ -285,7 +285,7 @@
       "versions": {
         "aud-auditing-related-parties.significant-unusual-transactions.card-plain": 1,
         "aud-auditing-related-parties.significant-unusual-transactions.card-example": 2,
-        "aud-auditing-related-parties.significant-unusual-transactions.card-matters": 2,
+        "aud-auditing-related-parties.significant-unusual-transactions.card-matters": 3,
         "aud-auditing-related-parties.significant-unusual-transactions.card-detail": 1
       }
     },

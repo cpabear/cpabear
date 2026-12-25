@@ -102,9 +102,9 @@
       "hash": "362ad8107c40",
       "answers": [
         {
-          "id": "isc-soc-2-control-cases.cuec-too-late.card-detail.v1",
+          "id": "isc-soc-2-control-cases.cuec-too-late.card-detail.v2",
           "preset": "card-detail",
-          "text": "A control supports a commitment only if it can act before the commitment is broken. Polar promises that transactions will be posted by the next morning. A customer who reconciles once a month finds a missing file up to a month too late.\n\n**What a CUEC is.** A complementary user entity control is something the service organization assumes that its customers will do, such as telling it when an employee should lose access. Some commitments truly need the customer's part, and then the CUEC belongs in the design and in the description.\n\n**Why this one does not help.** Two tests decide it:\n\n- **Does it address the same risk?** Partly. A reconciliation to the bank statement would show that transactions are missing.\n- **Does it act in time?** No. The commitment is measured in hours, and the control works in weeks.\n\nFailing the second test is enough. The reconciliation finds a broken promise and does not keep it.\n\n**Whose job it is.** Watching for expected files is something the service organization can do itself. A CUEC should not be used to pass its own responsibility to customers.\n\nThe result is a design deficiency for input completeness, since no control that works in time covers a missing file.\n\nAn exam question may use the same test for other rescuers, such as a quarterly review offered to make up for a failed daily control. Compare the timing of the substitute with the timing of the promise.",
+          "text": "A control supports a commitment only if it can act before the commitment is broken. Here, the promise is that transactions will be posted by the next morning. A customer who reconciles once a month finds a missing file up to a month too late.\n\n**What a CUEC is.** A complementary user entity control is something the service organization assumes that its customers will do, such as telling it when an employee should lose access. Some commitments truly need the customer's part, and then the CUEC belongs in the design and in the description.\n\n**Why this one does not help.** Two tests decide it:\n\n- **Does it address the same risk?** Partly. A reconciliation to the bank statement would show that transactions are missing.\n- **Does it act in time?** No. The commitment is measured in hours, and the control works in weeks.\n\nFailing the second test is enough. The reconciliation finds a broken promise and does not keep it.\n\n**Whose job it is.** Watching for expected files is something the service organization can do itself. A CUEC should not be used to pass its own responsibility to customers.\n\nThe result is a design deficiency for input completeness, since no control that works in time covers a missing file.\n\nAn exam question may use the same test for other rescuers, such as a quarterly review offered to make up for a failed daily control. Compare the timing of the substitute with the timing of the promise.",
           "followups": [
             "When does a CUEC properly support a criterion?",
             "What control would act before the next morning?",
@@ -142,7 +142,7 @@
         "isc-soc-2-control-cases.cuec-too-late.card-plain": 1,
         "isc-soc-2-control-cases.cuec-too-late.card-example": 2,
         "isc-soc-2-control-cases.cuec-too-late.card-matters": 2,
-        "isc-soc-2-control-cases.cuec-too-late.card-detail": 1
+        "isc-soc-2-control-cases.cuec-too-late.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-soc-2-control-cases.capacity-warning-period.card-steps.v3",
+          "id": "isc-soc-2-control-cases.capacity-warning-period.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the room left when the alert sounds.** 100% - 85% = 15 percentage points. This is the headroom.\n2. **Find how long the headroom lasts.** 15 points ÷ 3 points a day = 5 days. This is the warning period.\n3. **Find how long the team needs.** 2 days to respond + 4 days to add storage = 6 days. The response time counts, because the control allows it before work begins.\n4. **Compare.** The team needs 6 days and has 5, so it falls 6 - 5 = 1 day short. The design is **not suitable**.\n5. **Find a threshold that works.** In 6 days, usage grows 6 × 3 = 18 points. The alert must come with more than 18 points left, which is below 100% - 18% = 82%.\n\nThe most common mistake is to leave out the response time and compare 5 days with 4. That suggests a day to spare and a suitable design, which is the wrong conclusion.\n\nAnother is to divide 85 by 3, about 28 days. That measures how long the storage took to fill, not how long is left.",
+          "text": "1. **Find the room left when the alert sounds.** 100% - 85% = 15 percentage points. This is the headroom.\n2. **Find how long the headroom lasts.** 15 points ÷ 3 points a day = 5 days. This is the warning period.\n3. **Find how long the team needs.** 2 days to respond + 4 days to add storage = 6 days. The response time counts, because the control allows it before work begins.\n4. **Compare.** The team needs 6 days and has 5, so it falls 6 - 5 = 1 day short. The design is **not suitable**.\n5. **Find a threshold that works.** In 6 days, usage grows 6 × 3 = 18 points. The alert must come with more than 18 points left, which is below 100% - 18% = 82%.\n\nAn easy mistake is to leave out the response time and compare 5 days with 4. That suggests a day to spare and a suitable design, which is the wrong conclusion.\n\nAnother is to divide 85 by 3, about 28 days. That measures how long the storage took to fill, not how long is left.",
           "followups": [
             "What threshold would work if growth were 4 points a day?",
             "What if the team had to respond the same day?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "isc-soc-2-control-cases.capacity-warning-period.card-plain": 2,
-        "isc-soc-2-control-cases.capacity-warning-period.card-steps": 3,
+        "isc-soc-2-control-cases.capacity-warning-period.card-steps": 4,
         "isc-soc-2-control-cases.capacity-warning-period.card-matters": 2,
         "isc-soc-2-control-cases.capacity-warning-period.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-steps.v3",
+          "id": "isc-soc-2-control-cases.backup-deletion-deadline.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the final deadline.** Everything must be gone by day 60, and \"all data\" includes the copies in backups.\n2. **Find what disappears last.** The last backup made before the live data is deleted still holds it, and backups are kept 14 days.\n3. **Count back.** 60 - 14 = **day 46**. This is the last day to delete the production data.\n4. **Check forward.** Delete on day 46, and the last copy expires on day 46 + 14 = 60, just within the deadline.\n5. **Test the script as scheduled.** Run on day 60, it would leave copies until day 60 + 14 = 74, which is 74 - 60 = 14 days late.\n\nThe most common mistake is to answer day 60, because that is when the live data must be gone by the plain reading of the promise. It ignores the backups.\n\nAnother is to add the 14 days and answer day 74. That is when the last copy would expire under the faulty schedule, not a date by which anything may be deleted.",
+          "text": "1. **Find the final deadline.** Everything must be gone by day 60, and \"all data\" includes the copies in backups.\n2. **Find what disappears last.** The last backup made before the live data is deleted still holds it, and backups are kept 14 days.\n3. **Count back.** 60 - 14 = **day 46**. This is the last day to delete the production data.\n4. **Check forward.** Delete on day 46, and the last copy expires on day 46 + 14 = 60, just within the deadline.\n5. **Test the script as scheduled.** Run on day 60, it would leave copies until day 60 + 14 = 74, which is 74 - 60 = 14 days late.\n\nAn easy mistake is to answer day 60, because that is when the live data must be gone by the plain reading of the promise. It ignores the backups.\n\nAnother is to add the 14 days and answer day 74. That is when the last copy would expire under the faulty schedule, not a date by which anything may be deleted.",
           "followups": [
             "What if backups were kept for 70 days?",
             "How would destroying an encryption key change the dates?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "isc-soc-2-control-cases.backup-deletion-deadline.card-plain": 1,
-        "isc-soc-2-control-cases.backup-deletion-deadline.card-steps": 3,
+        "isc-soc-2-control-cases.backup-deletion-deadline.card-steps": 4,
         "isc-soc-2-control-cases.backup-deletion-deadline.card-matters": 2,
         "isc-soc-2-control-cases.backup-deletion-deadline.card-detail": 1
       }

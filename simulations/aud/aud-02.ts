@@ -1517,7 +1517,7 @@ export const simulations: TbsQuestion[] = [
               "Treat the pension obligation as a scope limitation, because it was measured by management's specialist",
             ],
             "Evaluate the actuary's competence, capabilities and objectivity, understand the work, and evaluate it as audit evidence",
-            "Ostley works for Thornlea, so it is a management's specialist. Under AU-C 500 the auditor evaluates its competence, capabilities and objectivity, obtains an understanding of its work, and evaluates whether the work is appropriate evidence for the pension assertions. A written agreement on scope is for an auditor's own specialist.",
+            "Ostley works for Thornlea, so it is a management's specialist. Under AU-C 501 the auditor evaluates its competence, capabilities and objectivity, obtains an understanding of its work, and evaluates whether the work is appropriate evidence for the pension assertions. A written agreement on scope is for an auditor's own specialist.",
           ),
         ],
         [

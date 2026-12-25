@@ -481,7 +481,7 @@ The fair value option is available for most recognized financial assets and fina
 - An investment in a subsidiary (or a variable interest entity) that the entity must consolidate
 - Obligations for pension and other postretirement benefits and other deferred compensation
 - Financial assets and financial liabilities recognized under leases
-- Deposit liabilities of banks and similar institutions
+- Demand deposit liabilities of banks and similar institutions
 - Financial instruments the issuer classifies, in whole or in part, as equity
 
 The option cannot be elected whenever the entity likes. It is chosen at specific events: when the entity first recognizes the item, when it enters into an eligible firm commitment, and when the accounting for an investment changes, for example when an investment first becomes subject to the equity method or when the entity stops consolidating a subsidiary but keeps an interest in it. Between those events, an item measured at cost or by the equity method stays that way, and an item measured under the option stays at fair value.

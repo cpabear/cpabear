@@ -51,10 +51,10 @@
     },
     {
       "question": "aud-auditing-payables-and-expenses.three-way-match",
-      "hash": "4e8fdf79350e",
+      "hash": "8bd11f9e4cd4",
       "answers": [
         {
-          "id": "aud-auditing-payables-and-expenses.three-way-match.card-detail.v1",
+          "id": "aud-auditing-payables-and-expenses.three-way-match.card-detail.v2",
           "preset": "card-detail",
           "text": "Each document answers one question, and none of them can answer the other two.\n\n- **Purchase order: did we agree to this?** It comes from purchasing and fixes the items, the quantity, and the price.\n- **Receiving report: did it arrive?** It comes from the dock and shows what was counted, whatever had been ordered.\n- **Vendor invoice: what do they want?** It comes from outside and is only a request.\n\nAccounts payable compares all three **before** the invoice is approved. If they disagree, the difference is resolved first. The company usually pays for what it agreed to **and** received, at the agreed price.\n\n**What each comparison catches:**\n\n- Order against invoice: a wrong price, or something never ordered.\n- Report against invoice: goods billed that did not arrive.\n- Order against report: too few or too many goods, or the wrong ones.\n\n**Its limits.** The match does not show that the vendor is real, or that the documents have not been used before. Approval of vendor changes and cancellation of paid documents cover those gaps. The documents must also come from different people, or agreement among them means little.\n\nThe purchase requisition is a tempting wrong answer on the exam. It starts the process, but it is not one of the three. Neither is the check or the vendor's statement.",
           "followups": [
@@ -66,7 +66,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-payables-and-expenses.three-way-match.card-example.v2",
+          "id": "aud-auditing-payables-and-expenses.three-way-match.card-example.v3",
           "preset": "card-example",
           "text": "Polar Inc. orders 300 fans at $40 each, or $12,000.\n\n1. **Receiving report.** 300 fans arrived in good condition.\n2. **Invoice.** The vendor bills 300 fans at $44, 300 × $44 = $13,200.\n3. **Compare quantities.** All three say 300. No problem.\n4. **Compare prices.** The order says $40 and the invoice says $44. The receiving report has no price, so only the order could reveal this.\n5. **Resolve.** The clerk holds the invoice and calls the vendor, which admits the error. Polar pays 300 × $40 = **$12,000** and saves $1,200.\n\nThe auditor later tests the control by selecting paid invoices and checking that each has the three documents, that they agree, and that any difference was cleared before payment.\n\n**Change one fact.** The invoice price is correct at $40, but the receiving report shows 280 fans. Now it is the report that reveals the problem. Polar pays for what arrived, 280 × $40 = $11,200, and asks the vendor about the other 20.",
           "followups": [
@@ -78,7 +78,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-payables-and-expenses.three-way-match.card-matters.v2",
+          "id": "aud-auditing-payables-and-expenses.three-way-match.card-matters.v3",
           "preset": "card-matters",
           "text": "Every vendor invoice is a claim that someone else wrote. Without the match, the company pays whatever is claimed, and each missing document lets a different loss through.\n\nSuppose Panda Industries pays invoices as soon as they are approved for coding, with no receiving report attached. In December, a vendor bills $90,000 for steel that is still at the vendor's plant. Panda records it and pays.\n\n- **Cash** has gone out for goods that Panda does not have. If the vendor fails, Panda is one more creditor waiting in line.\n- **Inventory** shows $90,000 of steel that is not there, unless someone notices at the count.\n- **Overbilling** passes the same way. If vendors bill for 2% more than they deliver, purchases of $10,000,000 cost Panda $200,000 a year.\n\nPanda's owners pay for all of this, and nothing in the ledger looks wrong. The invoice is real, and the entry agrees with it.\n\nFor the auditor, the match decides how much testing to do. When it works, recorded purchases are likely to be real and correctly priced. When it does not, an invoice in the file proves only that a vendor asked for money, and the auditor needs to look for proof of delivery.",
           "followups": [
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "aud-auditing-payables-and-expenses.three-way-match.card-plain": 1,
-        "aud-auditing-payables-and-expenses.three-way-match.card-example": 2,
-        "aud-auditing-payables-and-expenses.three-way-match.card-matters": 2,
-        "aud-auditing-payables-and-expenses.three-way-match.card-detail": 1
+        "aud-auditing-payables-and-expenses.three-way-match.card-example": 3,
+        "aud-auditing-payables-and-expenses.three-way-match.card-matters": 3,
+        "aud-auditing-payables-and-expenses.three-way-match.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-steps.v2",
+          "id": "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure the gap.** Statement less books: $45,000 - $30,000 = $15,000. The two known items explain it: $8,000 + $7,000 = $15,000. Nothing else is missing.\n2. **Decide who is right on the check.** Bear sent it before year-end, so the vendor's figure is too high: $45,000 - $8,000 = $37,000.\n3. **Decide who is right on the goods.** Bear owned them once they shipped, so Bear's figure is too low: $30,000 + $7,000 = $37,000.\n4. **Confirm that the two sides meet.** Both give **$37,000**.\n5. **Record only Bear's error:**\n\n```journal\nDr. Inventory[a] 7,000\nCr. Accounts payable[l] 7,000\n```\n\nThe most common mistake is to bring Bear's books up to the vendor's $45,000 by recording both items. That adds back an $8,000 bill that Bear has already paid. The opposite slip is to call the whole $15,000 \"timing\" and leave the payable at $30,000, which is $7,000 too low.",
+          "text": "1. **Measure the gap.** Statement less books: $45,000 - $30,000 = $15,000. The two known items explain it: $8,000 + $7,000 = $15,000. Nothing else is missing.\n2. **Decide who is right on the check.** Bear sent it before year-end, so the vendor's figure is too high: $45,000 - $8,000 = $37,000.\n3. **Decide who is right on the goods.** Bear owned them once they shipped, so Bear's figure is too low: $30,000 + $7,000 = $37,000.\n4. **Confirm that the two sides meet.** Both give **$37,000**.\n5. **Record only Bear's error:**\n\n```journal\nDr. Inventory[a] 7,000\nCr. Accounts payable[l] 7,000\n```\n\nAn easy mistake is to bring Bear's books up to the vendor's $45,000 by recording both items. That adds back an $8,000 bill that Bear has already paid. The opposite slip is to call the whole $15,000 \"timing\" and leave the payable at $30,000, which is $7,000 too low.",
           "followups": [
             "What if the goods had been shipped FOB destination?",
             "What if the statement had shown $50,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-plain": 1,
-        "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-steps": 2,
+        "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-steps": 3,
         "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-matters": 2,
         "aud-auditing-payables-and-expenses.vendor-statement-reconciliation.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "305aee0360ee",
       "answers": [
         {
-          "id": "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-detail.v1",
+          "id": "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-detail.v2",
           "preset": "card-detail",
-          "text": "Vouching starts from an entry in the books and goes back to the documents that support it. For a payable, those are the purchase order, the receiving report, and the vendor's invoice. If they agree, the recorded debt is real. That is **existence**.\n\nThe test cannot say anything about debts that are not in the books, since they are never selected. No sample size changes that. An auditor who vouched every recorded payable would still not know whether one had been left out.\n\n**Why the direction matters more for payables.** Companies that want to look healthy do not invent debts. They leave them out. So the primary risk is understatement, and the assertion is **completeness**.\n\n**What does test completeness** starts outside the payables records:\n\n- Payments made after year-end.\n- Receiving reports with no matching invoice.\n- Vendor statements, and confirmations sent to vendors with small or zero balances.\n\nVouching still has a place. A payable can be overstated, for example when an invoice was recorded twice or a false purchase was entered to cover a theft.\n\nReceivables work the other way. There, the primary risk is overstatement, and vouching recorded balances to shipping documents addresses it directly. An exam question may offer \"vouch recorded payables to invoices\" as an answer to a question about unrecorded liabilities.",
+          "text": "Vouching starts from an entry in the books and goes back to the documents that support it. For a payable, those are the purchase order, the receiving report, and the vendor's invoice. If they agree, the recorded debt is real. That is **existence**.\n\nThe test cannot say anything about debts that are not in the books, since they are never selected. No sample size changes that. An auditor who vouched every recorded payable would still not know whether one had been left out.\n\n**Why the direction matters more for payables.** Companies that want to look healthy do not invent debts. They leave them out. So the primary risk is understatement, and the assertion is **completeness**.\n\n**What does test completeness** starts outside the payables records:\n\n- Payments made after year-end.\n- Receiving reports with no matching invoice.\n- Vendor statements, and confirmations sent to vendors with small or zero balances.\n\nVouching still has a place. A payable can be overstated, for example when an invoice was recorded twice or a false purchase was entered to cover a theft.\n\nReceivables work the other way. There, the primary risk is overstatement, and vouching recorded balances to shipping documents addresses it directly. An exam question about unrecorded liabilities may offer \"vouch recorded payables to invoices\" as a choice, and it is wrong.",
           "followups": [
             "Which procedure is the main search for missing payables?",
             "When would a company overstate its payables?",
@@ -526,7 +526,7 @@
         "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-plain": 1,
         "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-example": 2,
         "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-matters": 2,
-        "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-detail": 1
+        "aud-auditing-payables-and-expenses.vouching-recorded-payables.card-detail": 2
       }
     },
     {

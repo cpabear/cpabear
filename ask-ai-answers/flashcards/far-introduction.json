@@ -102,9 +102,9 @@
       "hash": "4b8e8b2648e3",
       "answers": [
         {
-          "id": "far-introduction.advance-receipt-across-statements.card-detail.v1",
+          "id": "far-introduction.advance-receipt-across-statements.card-detail.v2",
           "preset": "card-detail",
-          "text": "Cash and revenue arrive at different times here, and each statement follows one or the other. Under accrual accounting, Panda recognizes revenue when it provides the service, not when the customer pays.\n\n**Balance sheet, now.** Cash rises by $30,000. So does unearned revenue, a liability, because Panda owes the customer ten months of service. An asset and a liability rise by the same amount, so equity does not change yet.\n\n**Statement of cash flows, now.** This statement reports cash when it moves, so the whole $30,000 appears in the period of receipt. It is operating because it came from a customer for the company's ordinary services.\n\n**Income statement, later.** Each month Panda earns $30,000 ÷ 10 = $3,000 and records:\n\n```journal\nDr. Unearned revenue[l] 3,000\nCr. Service revenue[r] 3,000\n```\n\nThis entry moves no cash. It reduces the liability and raises net income, which then raises retained earnings. So the balance sheet changes again each month, while the statement of cash flows shows nothing more from this contract.\n\nThe common trap is to treat every cash receipt as revenue. \"Unearned revenue\" adds to the confusion, because the name sounds like income. Look at the word \"unearned\": it is an obligation until the work is done. For any transaction, ask what the entry is, then which statements that entry changes today.",
+          "text": "Cash and revenue arrive at different times here, and each statement follows one or the other. Under accrual accounting, Panda recognizes revenue when it provides the service, not when the customer pays.\n\n**Balance sheet, now.** Cash rises by $30,000. So does unearned revenue, a liability, because Panda owes the customer ten months of service. An asset and a liability rise by the same amount, so equity does not change yet.\n\n**Statement of cash flows, now.** This statement reports cash when it moves, so the whole $30,000 appears in the period of receipt. It is operating because it came from a customer for the company's ordinary services.\n\n**Income statement, later.** Each month Panda earns $30,000 ÷ 10 = $3,000 and records:\n\n```journal\nDr. Unearned revenue[l] 3,000\nCr. Service revenue[r] 3,000\n```\n\nThis entry moves no cash. It reduces the liability and raises net income, which then raises retained earnings. So the balance sheet changes again each month, while the statement of cash flows shows nothing more from this contract.\n\nA trap to watch for is to treat every cash receipt as revenue. \"Unearned revenue\" adds to the confusion, because the name sounds like income. Look at the word \"unearned\": it is an obligation until the work is done. For any transaction, ask what the entry is, then which statements that entry changes today.",
           "followups": [
             "What is the unearned revenue balance after four months?",
             "How does a prepaid expense compare with unearned revenue?",
@@ -142,7 +142,7 @@
         "far-introduction.advance-receipt-across-statements.card-plain": 1,
         "far-introduction.advance-receipt-across-statements.card-example": 2,
         "far-introduction.advance-receipt-across-statements.card-matters": 3,
-        "far-introduction.advance-receipt-across-statements.card-detail": 1
+        "far-introduction.advance-receipt-across-statements.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "e49d105ad10b",
       "answers": [
         {
-          "id": "far-introduction.how-statements-tie.card-detail.v1",
+          "id": "far-introduction.how-statements-tie.card-detail.v2",
           "preset": "card-detail",
-          "text": "The statements share numbers, so the ending figure in one has to agree with a figure in another. Accountants say the statements articulate. Two of the links explain equity, and the third explains cash.\n\n1. **Net income to retained earnings.** Beginning retained earnings + net income - dividends declared = ending retained earnings. Net income is added because profit belongs to the owners. Dividends are subtracted when declared, whether or not they have been paid.\n2. **OCI to AOCI.** Beginning AOCI + OCI for the period = ending AOCI. OCI holds items that GAAP keeps out of net income, such as unrealized gains on available-for-sale debt securities. Because they are not in net income, they go to an equity account of their own.\n3. **Cash flows to cash.** Beginning cash + the net change from operating, investing, and financing activities = ending cash. Restricted cash is part of this total, so if the balance sheet shows it on a separate line, add the lines together before you compare.\n\nThe first two links meet in the statement of changes in stockholders' equity, which has a rollforward for each account. The ending balances then go to the balance sheet.\n\nOn the exam, the links work in both directions. A question may give both balances and ask for the missing item in the middle, or give all the pieces and ask why they do not tie. The usual trap is OCI added to retained earnings. Total equity still comes out right, so only the separate rollforwards show the error.",
+          "text": "The statements share numbers, so the ending figure in one has to agree with a figure in another. Accountants say the statements articulate. Two of the links explain equity, and the third explains cash.\n\n1. **Net income to retained earnings.** Beginning retained earnings + net income - dividends declared = ending retained earnings. Net income is added because profit belongs to the owners. Dividends are subtracted when declared, whether or not they have been paid.\n2. **OCI to AOCI.** Beginning AOCI + OCI for the period = ending AOCI. OCI holds items that GAAP keeps out of net income, such as unrealized gains on available-for-sale debt securities. Because they are not in net income, they go to an equity account of their own.\n3. **Cash flows to cash.** Beginning cash + the net change from operating, investing, and financing activities = ending cash. Restricted cash is part of this total, so if the balance sheet shows it on a separate line, add the lines together before you compare.\n\nThe first two links meet in the statement of changes in stockholders' equity, which has a rollforward for each account. The ending balances then go to the balance sheet.\n\nOn the exam, the links work in both directions. A question may give both balances and ask for the missing item in the middle, or give all the pieces and ask why they do not tie. A trap to watch for is OCI added to retained earnings. Total equity still comes out right, so only the separate rollforwards show the error.",
           "followups": [
             "What if a company's statements do not tie?",
             "Which statement shows dividends when they are paid?",
@@ -190,7 +190,7 @@
         "far-introduction.how-statements-tie.card-plain": 1,
         "far-introduction.how-statements-tie.card-example": 2,
         "far-introduction.how-statements-tie.card-matters": 2,
-        "far-introduction.how-statements-tie.card-detail": 1
+        "far-introduction.how-statements-tie.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.net-income-from-retained-earnings.card-steps.v2",
+          "id": "far-introduction.net-income-from-retained-earnings.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write the rollforward.** Beginning retained earnings + net income - dividends declared = ending retained earnings. It lists everything that moved the balance, so the unknown has one place to go.\n2. **Choose the dividend figure.** Use the $30,000 declared. The $20,000 paid reduced cash and a liability, not retained earnings.\n3. **Fill in the numbers.** $300,000 + net income - $30,000 = $350,000.\n4. **Find the change in the balance.** $350,000 - $300,000 = $50,000. This is what was left of the year's profit after the dividends.\n5. **Add the dividends back.** $50,000 + $30,000 = **$80,000**. Net income had to cover both the increase and the dividends.\n6. **Check by going forward.** $300,000 + $80,000 - $30,000 = $350,000, which matches the ending balance.\n\nThe most common wrong answer is **$70,000**, from adding back the $20,000 paid instead of the $30,000 declared. The other is $20,000, from subtracting the $30,000 rather than adding it back. The forward check catches both: $300,000 + $70,000 - $30,000 is only $340,000.",
+          "text": "1. **Write the rollforward.** Beginning retained earnings + net income - dividends declared = ending retained earnings. It lists everything that moved the balance, so the unknown has one place to go.\n2. **Choose the dividend figure.** Use the $30,000 declared. The $20,000 paid reduced cash and a liability, not retained earnings.\n3. **Fill in the numbers.** $300,000 + net income - $30,000 = $350,000.\n4. **Find the change in the balance.** $350,000 - $300,000 = $50,000. This is what was left of the year's profit after the dividends.\n5. **Add the dividends back.** $50,000 + $30,000 = **$80,000**. Net income had to cover both the increase and the dividends.\n6. **Check by going forward.** $300,000 + $80,000 - $30,000 = $350,000, which matches the ending balance.\n\nA wrong answer to watch for is **$70,000**, from adding back the $20,000 paid instead of the $30,000 declared. Another is $20,000, from subtracting the $30,000 rather than adding it back. The forward check catches both: $300,000 + $70,000 - $30,000 is only $340,000.",
           "followups": [
             "What if retained earnings had fallen during the year?",
             "What if no dividends had been declared?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-introduction.net-income-from-retained-earnings.card-plain": 1,
-        "far-introduction.net-income-from-retained-earnings.card-steps": 2,
+        "far-introduction.net-income-from-retained-earnings.card-steps": 3,
         "far-introduction.net-income-from-retained-earnings.card-matters": 2,
         "far-introduction.net-income-from-retained-earnings.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-introduction.comprehensive-income-excludes-dividends.card-steps.v2",
+          "id": "far-introduction.comprehensive-income-excludes-dividends.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with net income: $150,000.** It is the first part of comprehensive income and already includes the year's revenues, expenses, gains, and losses.\n2. **Find other comprehensive income: $20,000.** The unrealized gain on the available-for-sale debt securities bypassed net income, so it has not been counted yet. It is given net of tax, so no tax adjustment is needed.\n3. **Add the two.** $150,000 + $20,000 = **$170,000**.\n4. **Leave out the $35,000 dividend.** It is a transaction with owners, not a result of the business.\n5. **Check against equity.** Retained earnings rise by $150,000 - $35,000 = $115,000, and AOCI rises by $20,000, so equity rises by $135,000. Add back the dividend, the only owner transaction: $135,000 + $35,000 = $170,000.\n\nThe most common wrong answer is **$135,000**, from subtracting the dividend. That is the change in total equity, not comprehensive income. Stopping at $150,000 is the other mistake, because it leaves out the gain.",
+          "text": "1. **Start with net income: $150,000.** It is the first part of comprehensive income and already includes the year's revenues, expenses, gains, and losses.\n2. **Find other comprehensive income: $20,000.** The unrealized gain on the available-for-sale debt securities bypassed net income, so it has not been counted yet. It is given net of tax, so no tax adjustment is needed.\n3. **Add the two.** $150,000 + $20,000 = **$170,000**.\n4. **Leave out the $35,000 dividend.** It is a transaction with owners, not a result of the business.\n5. **Check against equity.** Retained earnings rise by $150,000 - $35,000 = $115,000, and AOCI rises by $20,000, so equity rises by $135,000. Add back the dividend, the only owner transaction: $135,000 + $35,000 = $170,000.\n\nA wrong answer to watch for is **$135,000**, from subtracting the dividend. That is the change in total equity, not comprehensive income. Stopping at $150,000 is another mistake, because it leaves out the gain.",
           "followups": [
             "What if the company had also issued stock this year?",
             "What if the bonds had lost value instead?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-introduction.comprehensive-income-excludes-dividends.card-plain": 1,
-        "far-introduction.comprehensive-income-excludes-dividends.card-steps": 2,
+        "far-introduction.comprehensive-income-excludes-dividends.card-steps": 3,
         "far-introduction.comprehensive-income-excludes-dividends.card-matters": 3,
         "far-introduction.comprehensive-income-excludes-dividends.card-detail": 1
       }

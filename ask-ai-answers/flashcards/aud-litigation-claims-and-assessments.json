@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps.v2",
+          "id": "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that an accrual is due.** The loss is probable, and it can be estimated as a range. Both conditions are met.\n2. **Choose the amount.** No figure in the range is a better estimate than another, so use the minimum: **$1,000,000**.\n3. **Compare it with the books.** $2,500,000 - $1,000,000 = **$1,500,000** too much.\n4. **State the adjustment.** Reduce the accrual and the loss by $1,500,000. Pretax income rises by the same amount.\n\n```journal\nDr. Lawsuit liability[l] 1,500,000\nCr. Loss from litigation[lo] 1,500,000\n```\n\n5. **Check the disclosure.** The notes describe the suit and the possible additional loss: $4,000,000 - $1,000,000 = $3,000,000.\n\nThe usual mistake is averaging the ends of the range: ($1,000,000 + $4,000,000) ÷ 2 = $2,500,000. That is the figure already on the books, so a candidate who does this concludes that no adjustment is needed.",
+          "text": "1. **Confirm that an accrual is due.** The loss is probable, and it can be estimated as a range. Both conditions are met.\n2. **Choose the amount.** No figure in the range is a better estimate than another, so use the minimum: **$1,000,000**.\n3. **Compare it with the books.** $2,500,000 - $1,000,000 = **$1,500,000** too much.\n4. **State the adjustment.** Reduce the accrual and the loss by $1,500,000. Pretax income rises by the same amount.\n\n```journal\nDr. Lawsuit liability[l] 1,500,000\nCr. Loss from litigation[lo] 1,500,000\n```\n\n5. **Check the disclosure.** The notes describe the suit and the possible additional loss: $4,000,000 - $1,000,000 = $3,000,000.\n\nAn easy mistake is averaging the ends of the range: ($1,000,000 + $4,000,000) ÷ 2 = $2,500,000. That is the figure already on the books, so a candidate who does this concludes that no adjustment is needed.",
           "followups": [
             "What if $3,000,000 were the best estimate?",
             "What if management had accrued the maximum of the range?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-plain": 1,
-        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps": 2,
+        "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-steps": 3,
         "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-matters": 2,
         "aud-litigation-claims-and-assessments.accrual-at-the-midpoint.card-detail": 1
       }
@@ -102,9 +102,9 @@
       "hash": "59edc9033bc4",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-detail.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-detail.v2",
           "preset": "card-detail",
-          "text": "An unasserted claim is one that nobody has made. A product has a defect no customer has complained about, or a tax position has not been challenged. When the person who could claim has shown no awareness of it, there is one extra question before the usual ones: is it probable that the claim will be made?\n\n- **Not probable:** stop. Nothing is accrued or disclosed.\n- **Probable:** continue as for any other loss contingency. Ask how likely a loss is and whether it can be estimated.\n\nThe size of the loss does not matter at the first step. A claim that could cost $50,000,000 is left out if no one is likely to bring it. This surprises people, but the reason is practical. A note describing the claim would tell the potential claimant about it. The disclosure itself could cause the loss.\n\nThe first question applies only when the claimant has shown no awareness. Once a customer has written to complain or a regulator has opened a file, that step is over.\n\nThe judgment needs support. \"No one will notice\" is an opinion. A recall, a request for information, or similar claims against competitors all suggest that someone will come forward.\n\nOn the exam, watch for a stem that says assertion is not probable and then gives a large, estimable, probable loss. The answer is still neither accrue nor disclose.",
+          "text": "An unasserted claim is one that nobody has made. A product has a defect no customer has complained about, or a store owes a sales tax the state has not asked about. When the person who could claim has shown no awareness of it, there is one extra question before the usual ones: is it probable that the claim will be made?\n\n- **Not probable:** stop. Nothing is accrued or disclosed.\n- **Probable:** continue as for any other loss contingency. Ask how likely a loss is and whether it can be estimated.\n\nThe size of the loss does not matter at the first step. A claim that could cost $50,000,000 is left out if no one is likely to bring it. This surprises people, but the reason is practical. A note describing the claim would tell the potential claimant about it. The disclosure itself could cause the loss.\n\nThe first question applies only when the claimant has shown no awareness. Once a customer has written to complain or a regulator has opened a file, that step is over.\n\nThe judgment needs support. \"No one will notice\" is an opinion. A recall, a request for information, or similar claims against competitors all suggest that someone will come forward.\n\nOn the exam, watch for a stem that says assertion is not probable and then gives a large, estimable, probable loss. The answer is still neither accrue nor disclose.",
           "followups": [
             "How is the matter treated once assertion becomes probable?",
             "Which unasserted claims go into the inquiry letter?",
@@ -142,7 +142,7 @@
         "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-plain": 1,
         "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-example": 2,
         "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-matters": 2,
-        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-detail": 1
+        "aud-litigation-claims-and-assessments.unasserted-claim-first-question.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "01a7448f6d88",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-detail.v1",
+          "id": "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-detail.v2",
           "preset": "card-detail",
-          "text": "The word \"probable\" appears twice in this area, and it answers a different question each time.\n\n**First: will someone make the claim?** The card says that this is probable. That only moves the matter into the ordinary rules, as if the claim had already arrived.\n\n**Second: will the entity lose?** The card says that this is reasonably possible, meaning more than remote but less than likely. Under the ordinary rules, that calls for disclosure and no accrual.\n\nThe full set of outcomes, once assertion is probable:\n\n| Chance of a loss | Treatment |\n|---|---|\n| Probable and can be estimated | Accrue and disclose |\n| Probable, cannot be estimated | Disclose, and say so |\n| Reasonably possible | Disclose the nature and the possible loss or range |\n| Remote | Generally nothing |\n\nThe disclosure describes the matter and gives the possible loss or range, or states that an estimate cannot be made. A reader should be able to see what could happen and how large it might be.\n\nThe common mistake is to let the first \"probable\" do the work of the second, and accrue. A claim that will surely be made may still be one the entity will win. The reverse mistake is to say that nothing is reported because no customer has complained. Lack of a claim matters only when assertion is not probable.",
+          "text": "The word \"probable\" appears twice in this area, and it answers a different question each time.\n\n**First: will someone make the claim?** The card says that this is probable. That only moves the matter into the ordinary rules, as if the claim had already arrived.\n\n**Second: will the entity lose?** The card says that this is reasonably possible, meaning more than remote but less than likely. Under the ordinary rules, that calls for disclosure and no accrual.\n\nThe full set of outcomes, once assertion is probable:\n\n| Chance of a loss | Treatment |\n|---|---|\n| Probable and can be estimated | Accrue and disclose |\n| Probable, cannot be estimated | Disclose, and say so |\n| Reasonably possible | Disclose the nature and the possible loss or range |\n| Remote | Generally nothing |\n\nThe disclosure describes the matter and gives the possible loss or range, or states that an estimate cannot be made. A reader should be able to see what could happen and how large it might be.\n\nAn easy mistake is to let the first \"probable\" do the work of the second, and accrue. A claim that will surely be made may still be one the entity will win. The reverse mistake is to say that nothing is reported because no customer has complained. Lack of a claim matters only when assertion is not probable.",
           "followups": [
             "What makes assertion of a claim probable?",
             "What does the lawyer say about this in the reply?",
@@ -190,7 +190,7 @@
         "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-plain": 1,
         "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-example": 2,
         "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-matters": 3,
-        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-detail": 1
+        "aud-litigation-claims-and-assessments.unasserted-claim-treatment.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps.v2",
+          "id": "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether the settlement affects December 31.** The suit was pending at year-end, and it settled before the statements were issued. Both conditions for a recognized subsequent event are met.\n2. **Set the liability to the settlement: $275,000.** An actual amount replaces the estimate.\n3. **Compare it with the accrual.** $275,000 - $200,000 = **$75,000** more is needed.\n4. **Record it in the year that ended.** The loss and the liability both rise by $75,000, so pretax income falls by $75,000.\n\n```journal\nDr. Loss from litigation[lo] 75,000\nCr. Lawsuit liability[l] 75,000\n```\n\nThe usual mistake is to leave $200,000 at December 31 and charge the $75,000 to February, because that is when the deal was signed. That understates the year-end liability by $75,000 and pushes part of the loss into the wrong year. Another slip is to add the full settlement to the accrual, which gives $200,000 + $275,000 = $475,000.",
+          "text": "1. **Decide whether the settlement affects December 31.** The suit was pending at year-end, and it settled before the statements were issued. Both conditions for a recognized subsequent event are met.\n2. **Set the liability to the settlement: $275,000.** An actual amount replaces the estimate.\n3. **Compare it with the accrual.** $275,000 - $200,000 = **$75,000** more is needed.\n4. **Record it in the year that ended.** The loss and the liability both rise by $75,000, so pretax income falls by $75,000.\n\n```journal\nDr. Loss from litigation[lo] 75,000\nCr. Lawsuit liability[l] 75,000\n```\n\nAn easy mistake is to leave $200,000 at December 31 and charge the $75,000 to February, because that is when the deal was signed. That understates the year-end liability by $75,000 and pushes part of the loss into the wrong year. Another slip is to add the full settlement to the accrual, which gives $200,000 + $275,000 = $475,000.",
           "followups": [
             "What if the settlement had been $150,000?",
             "What if no accrual had been recorded at year-end?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "aud-litigation-claims-and-assessments.settlement-before-issuance.card-plain": 1,
-        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps": 2,
+        "aud-litigation-claims-and-assessments.settlement-before-issuance.card-steps": 3,
         "aud-litigation-claims-and-assessments.settlement-before-issuance.card-matters": 2,
         "aud-litigation-claims-and-assessments.settlement-before-issuance.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "cf3b31c01e08",
       "answers": [
         {
-          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-detail.v1",
+          "id": "aud-litigation-claims-and-assessments.litigation-search-procedures.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each kind of document records legal trouble at a different stage, and none was written with the auditor in mind.\n\n1. **Minutes: where trouble is discussed.** Boards hear reports from counsel, approve settlements, and talk about investigations. The audit committee and other committees have minutes too, so reading only the board's is not enough.\n2. **Legal expense accounts and invoices: where trouble costs money.** An invoice does two jobs. It identifies a law firm that may be missing from management's list, and its description often names the matter.\n3. **Contracts, loan agreements, and correspondence: where trouble begins.** They reveal guarantees, penalties, indemnifications, and disputed taxes. A letter from a regulator may be the first sign of a claim.\n\nThese support other procedures and do not replace them. The auditor also asks management, including in-house counsel, using broad questions. Management may not think of a tax dispute or a demand letter from a former employee as \"litigation\". It also obtains a description and evaluation of each matter, with a representation that the list is complete.\n\nThe order matters. This search produces the names of the lawyers who should receive an inquiry letter. If a firm is missed here, the letter cannot make up for it.\n\nOn the exam, \"examine lawyers' invoices\" is the answer to how the auditor finds an attorney management did not mention. Confirming receivables is a common distractor.",
+          "text": "Each kind of document records legal trouble at a different stage, and none was written with the auditor in mind.\n\n1. **Minutes: where trouble is discussed.** Boards hear reports from counsel, approve settlements, and talk about investigations. The audit committee and other committees have minutes too, so reading only the board's is not enough.\n2. **Legal expense accounts and invoices: where trouble costs money.** An invoice does two jobs. It identifies a law firm that may be missing from management's list, and its description often names the matter.\n3. **Contracts, loan agreements, and correspondence: where trouble begins.** They reveal guarantees, penalties, indemnifications, and disputed taxes. A letter from a regulator may be the first sign of a claim.\n\nThese support other procedures and do not replace them. The auditor also asks management, including in-house counsel, using broad questions. Management may not think of a tax dispute or a demand letter from a former employee as \"litigation\". The auditor also obtains a description and evaluation of each matter, with a representation that the list is complete.\n\nThe order matters. This search produces the names of the lawyers who should receive an inquiry letter. If a firm is missed here, the letter cannot make up for it.\n\nOn the exam, \"examine lawyers' invoices\" is the answer to how the auditor finds an attorney management did not mention. Confirming receivables is a common distractor.",
           "followups": [
             "What does the auditor do after finding a new law firm?",
             "How can a bank confirmation reveal a contingency?",
@@ -286,7 +286,7 @@
         "aud-litigation-claims-and-assessments.litigation-search-procedures.card-plain": 1,
         "aud-litigation-claims-and-assessments.litigation-search-procedures.card-example": 2,
         "aud-litigation-claims-and-assessments.litigation-search-procedures.card-matters": 2,
-        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-detail": 1
+        "aud-litigation-claims-and-assessments.litigation-search-procedures.card-detail": 2
       }
     },
     {

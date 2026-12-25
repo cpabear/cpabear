@@ -27,7 +27,7 @@ Three-way match: three documents
 2. **Receiving report:** what actually arrived.
 3. **Vendor invoice:** what the vendor is billing.
 
-All three must agree on items, quantities, and prices.
+All three must agree on items and quantities, and the invoice price must match the order.
 
 ## canceling-documents
 title: Canceling supporting documents

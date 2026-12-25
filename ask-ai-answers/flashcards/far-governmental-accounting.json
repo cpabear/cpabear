@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-governmental-accounting.general-fund-capital-asset.card-steps.v2",
+          "id": "far-governmental-accounting.general-fund-capital-asset.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **General Fund.** The whole price is an expenditure when the truck is bought: **$500,000**. The fund records no asset, so it has no depreciation.\n2. **Government-wide asset.** The same $500,000 is capitalized, because this view reports everything the city owns.\n3. **Government-wide depreciation.** ($500,000 - $0 residual value) ÷ 10 years = **$50,000** a year. The truck was bought on January 1, so Year 1 takes a full year.\n4. **Carrying amount at year-end.** $500,000 - $50,000 = $450,000.\n5. **Difference between the views.** The fund charged $500,000 to Year 1 and the government-wide statements charged $50,000. The $450,000 gap equals the carrying amount and is a reconciling item.\n\nThe most common mistake is to mix the two treatments. Reporting $50,000 of depreciation in the General Fund understates its expenditures by $450,000. Reporting a $500,000 expense government-wide overstates the year's cost of services by the same $450,000.",
+          "text": "1. **General Fund.** The whole price is an expenditure when the truck is bought: **$500,000**. The fund records no asset, so it has no depreciation.\n2. **Government-wide asset.** The same $500,000 is capitalized, because this view reports everything the city owns.\n3. **Government-wide depreciation.** ($500,000 - $0 residual value) ÷ 10 years = **$50,000** a year. The truck was bought on January 1, so Year 1 takes a full year.\n4. **Carrying amount at year-end.** $500,000 - $50,000 = $450,000.\n5. **Difference between the views.** The fund charged $500,000 to Year 1 and the government-wide statements charged $50,000. The $450,000 gap equals the carrying amount and is a reconciling item.\n\nAn easy mistake is to mix the two treatments. Reporting $50,000 of depreciation in the General Fund understates its expenditures by $450,000. Reporting a $500,000 expense government-wide overstates the year's cost of services by the same $450,000.",
           "followups": [
             "What if the truck were bought on July 1?",
             "What is the difference between the views after Year 2?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-governmental-accounting.general-fund-capital-asset.card-plain": 1,
-        "far-governmental-accounting.general-fund-capital-asset.card-steps": 2,
+        "far-governmental-accounting.general-fund-capital-asset.card-steps": 3,
         "far-governmental-accounting.general-fund-capital-asset.card-matters": 3,
         "far-governmental-accounting.general-fund-capital-asset.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-governmental-accounting.property-tax-levy-entry.card-steps.v3",
+          "id": "far-governmental-accounting.property-tax-levy-entry.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Record the full claim.** Debit Property taxes receivable for $2,000,000. Owners owe the whole amount, whatever the city expects to collect.\n2. **Take out what will not be collected.** Credit Allowance for uncollectible taxes for $40,000. That leaves $2,000,000 - $40,000 = $1,960,000 collectible.\n3. **Take out what comes too late.** Credit Deferred inflows of resources for $60,000, because it arrives after the 60-day limit.\n4. **Find revenue as the remainder.** $1,960,000 - $60,000 = **$1,900,000**, credited to Property tax revenue.\n5. **Check that the entry balances.** Credits are $40,000 + $1,900,000 + $60,000 = $2,000,000, equal to the debit.\n\nThe mistake that most often gives a wrong amount is stopping at $1,960,000. That is the right revenue for the government-wide statements, but the General Fund must also pass the availability test. Deducting only the late amount is the other slip: $2,000,000 - $60,000 = $1,940,000 counts taxes that will never be paid.",
+          "text": "1. **Record the full claim.** Debit Property taxes receivable for $2,000,000. Owners owe the whole amount, whatever the city expects to collect.\n2. **Take out what will not be collected.** Credit Allowance for uncollectible taxes for $40,000. That leaves $2,000,000 - $40,000 = $1,960,000 collectible.\n3. **Take out what comes too late.** Credit Deferred inflows of resources for $60,000, because it arrives after the 60-day limit.\n4. **Find revenue as the remainder.** $1,960,000 - $60,000 = **$1,900,000**, credited to Property tax revenue.\n5. **Check that the entry balances.** Credits are $40,000 + $1,900,000 + $60,000 = $2,000,000, equal to the debit.\n\nAn easy mistake is stopping at $1,960,000. That is the right revenue for the government-wide statements, but the General Fund must also pass the availability test. Deducting only the late amount is another slip: $2,000,000 - $60,000 = $1,940,000 counts taxes that will never be paid.",
           "followups": [
             "What if the $60,000 were expected on February 15?",
             "What two entries are made when the $60,000 arrives?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-governmental-accounting.property-tax-levy-entry.card-plain": 1,
-        "far-governmental-accounting.property-tax-levy-entry.card-steps": 3,
+        "far-governmental-accounting.property-tax-levy-entry.card-steps": 4,
         "far-governmental-accounting.property-tax-levy-entry.card-matters": 2,
         "far-governmental-accounting.property-tax-levy-entry.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "631773e480da",
       "answers": [
         {
-          "id": "far-governmental-accounting.property-tax-two-views.card-detail.v1",
+          "id": "far-governmental-accounting.property-tax-two-views.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two views agree on everything except the $30,000 that arrives late.\n\n**What they share.** Both start with the $1,000,000 levied for the year. Both remove the 2%, or $20,000, that will never be collected, because an amount nobody will pay is not revenue under any basis. That leaves $980,000.\n\n**Where they part.** The General Fund uses modified accrual. It asks whether the money will be here soon enough to pay this year's bills, and for property taxes that means within 60 days after year-end. Ninety days is too late. So the fund reports $950,000 of revenue and a $30,000 deferred inflow of resources.\n\nThe government-wide statements use accrual. They ask which year the taxes belong to. They were levied for this year and are expected to be collected, so all $980,000 is this year's revenue.\n\n**The gap is only timing.** Next year the fund recognizes the $30,000 as revenue when it becomes available, and the government-wide statements do not, because they already have. Over the two years, both views report the same total.\n\nThe $30,000 is one of the standard reconciling items between governmental funds and governmental activities.\n\nTwo traps are common. One is to subtract the uncollectible amount in the General Fund only. The other is to assume that every deferred inflow differs between the views. Taxes collected before the year they are levied for are deferred in both.",
+          "text": "The two views agree on everything except the $30,000 that arrives late.\n\n**What they share.** Both start with the $1,000,000 levied for the year. Both remove the 2%, or $20,000, that will never be collected, because an amount nobody will pay is not revenue under any basis. That leaves $980,000.\n\n**Where they part.** The General Fund uses modified accrual. It asks whether the money will be here soon enough to pay this year's bills, and for property taxes that means within 60 days after year-end. Ninety days is too late. So the fund reports $950,000 of revenue and a $30,000 deferred inflow of resources.\n\nThe government-wide statements use accrual. They ask which year the taxes belong to. They were levied for this year and are expected to be collected, so all $980,000 is this year's revenue.\n\n**The gap is only timing.** Next year the fund recognizes the $30,000 as revenue when it becomes available, and the government-wide statements do not, because they already have. Over the two years, both views report the same total.\n\nThe $30,000 is one of the standard reconciling items between governmental funds and governmental activities.\n\nWatch for two traps. One is to subtract the uncollectible amount in the General Fund only. The other is to assume that every deferred inflow differs between the views. Taxes collected before the year they are levied for are deferred in both.",
           "followups": [
             "What are the other reconciling items between the views?",
             "Why are taxes paid early deferred in both views?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-governmental-accounting.property-tax-two-views.card-steps.v2",
+          "id": "far-governmental-accounting.property-tax-two-views.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the uncollectible part.** $1,000,000 × 2% = $20,000. Neither view will count it.\n2. **Find what will be collected.** $1,000,000 - $20,000 = $980,000.\n3. **Government-wide revenue.** Accrual has no availability test, so all of it counts: **$980,000**.\n4. **Apply the 60-day test for the General Fund.** The $30,000 arrives 90 days after year-end, which is 30 days too late. Take it out: $980,000 - $30,000 = **$950,000**.\n5. **Explain the difference.** $980,000 - $950,000 = $30,000. The fund reports it as a deferred inflow of resources and as revenue next year.\n\nThe mistake that most often gives a wrong amount is skipping the uncollectible part in one view. Without it, government-wide revenue would be $1,000,000, and the fund's would be $1,000,000 - $30,000 = $970,000. Another slip is to give both views $950,000, as if the 60-day limit applied everywhere.",
+          "text": "1. **Find the uncollectible part.** $1,000,000 × 2% = $20,000. Neither view will count it.\n2. **Find what will be collected.** $1,000,000 - $20,000 = $980,000.\n3. **Government-wide revenue.** Accrual has no availability test, so all of it counts: **$980,000**.\n4. **Apply the 60-day test for the General Fund.** The $30,000 arrives 90 days after year-end, which is 30 days too late. Take it out: $980,000 - $30,000 = **$950,000**.\n5. **Explain the difference.** $980,000 - $950,000 = $30,000. The fund reports it as a deferred inflow of resources and as revenue next year.\n\nAn easy mistake is skipping the uncollectible part in one view. Without it, government-wide revenue would be $1,000,000, and the fund's would be $1,000,000 - $30,000 = $970,000. Another slip is to give both views $950,000, as if the 60-day limit applied everywhere.",
           "followups": [
             "What if the $30,000 arrived 45 days after year-end?",
             "What revenue will the fund report from this levy next year?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "far-governmental-accounting.property-tax-two-views.card-plain": 1,
-        "far-governmental-accounting.property-tax-two-views.card-steps": 2,
+        "far-governmental-accounting.property-tax-two-views.card-steps": 3,
         "far-governmental-accounting.property-tax-two-views.card-matters": 2,
-        "far-governmental-accounting.property-tax-two-views.card-detail": 1
+        "far-governmental-accounting.property-tax-two-views.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-governmental-accounting.claim-in-installments.card-steps.v2",
+          "id": "far-governmental-accounting.claim-in-installments.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what came due this year.** $600,000 ÷ 4 = $150,000. A governmental fund reports only matured amounts.\n2. **General Fund.** A **$150,000 expenditure**. The installment was paid, so the fund has no liability.\n3. **Governmental activities, expense.** The city became liable for the whole claim this year, so the expense is **$600,000**.\n4. **Governmental activities, liability.** $600,000 - $150,000 paid = **$450,000** at year-end.\n5. **Check the difference.** The government-wide view has charged $600,000 - $150,000 = $450,000 more than the fund, which equals the liability the fund does not show.\n\nThe mistake that most often gives a wrong amount is reporting only $150,000 of expense in governmental activities, as if the cost followed the payments. That understates this year's expense by $450,000 and leaves out the liability. The reverse mistake is a $600,000 expenditure in the General Fund, which overstates it by $450,000.",
+          "text": "1. **Find what came due this year.** $600,000 ÷ 4 = $150,000. A governmental fund reports only matured amounts.\n2. **General Fund.** A **$150,000 expenditure**. The installment was paid, so the fund has no liability.\n3. **Governmental activities, expense.** The city became liable for the whole claim this year, so the expense is **$600,000**.\n4. **Governmental activities, liability.** $600,000 - $150,000 paid = **$450,000** at year-end.\n5. **Check the difference.** The government-wide view has charged $600,000 - $150,000 = $450,000 more than the fund, which equals the liability the fund does not show.\n\nAn easy mistake is reporting only $150,000 of expense in governmental activities, as if the cost followed the payments. That understates this year's expense by $450,000 and leaves out the liability. The reverse mistake is a $600,000 expenditure in the General Fund, which overstates it by $450,000.",
           "followups": [
             "What do both views report next year?",
             "What if two installments were due this year?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-governmental-accounting.claim-in-installments.card-plain": 1,
-        "far-governmental-accounting.claim-in-installments.card-steps": 2,
+        "far-governmental-accounting.claim-in-installments.card-steps": 3,
         "far-governmental-accounting.claim-in-installments.card-matters": 2,
         "far-governmental-accounting.claim-in-installments.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "268160063692",
       "answers": [
         {
-          "id": "far-governmental-accounting.enterprise-fund-criteria.card-detail.v1",
+          "id": "far-governmental-accounting.enterprise-fund-criteria.card-detail.v2",
           "preset": "card-detail",
-          "text": "All three criteria look for the same thing: a service whose costs are meant to be paid by the people who use it. If any one is met, the government has no choice, and the activity must be reported in an enterprise fund.\n\n1. **Debt.** The activity is financed with debt whose only security is a pledge of its net revenues from fees and charges. The word *solely* matters. If the city's taxes also stand behind the bonds, this criterion is not met.\n2. **Law.** Laws or regulations require fees to recover the costs of the activity, including capital costs such as depreciation or debt service.\n3. **Pricing policy.** The government itself sets its fees to recover the costs, again including capital costs.\n\n**Why capital costs are mentioned twice.** Many programs charge something. A fee that covers part of the wages is not a sign of a business. A fee that is meant to cover the wages, the repairs, and the building is.\n\n**What the fund then does.** It is a proprietary fund, so it uses the economic resources focus and the accrual basis. It reports its own capital assets, depreciation, and long-term debt, and a reader can see whether the fees are enough.\n\n**May versus must.** The criteria say when the fund is required. An activity that charges the public a fee but meets none of them may still use an enterprise fund.\n\nA frequent wrong answer requires all three criteria, or says that charging any fee is enough.",
+          "text": "All three criteria look for the same thing: a service whose costs are meant to be paid by the people who use it. If any one is met, the government has no choice, and the activity must be reported in an enterprise fund.\n\n1. **Debt.** The activity is financed with debt whose only security is a pledge of its net revenues from fees and charges. The word *solely* matters. If the city's taxes also stand behind the bonds, this criterion is not met.\n2. **Law.** Laws or regulations require fees to recover the costs of the activity, including capital costs such as depreciation or debt service.\n3. **Pricing policy.** The government itself sets its fees to recover the costs, again including capital costs.\n\n**Why capital costs are mentioned twice.** Many programs charge something. A fee that covers part of the wages is not a sign of a business. A fee that is meant to cover the wages, the repairs, and the building is.\n\n**What the fund then does.** It is a proprietary fund, so it uses the economic resources focus and the accrual basis. It reports its own capital assets, depreciation, and long-term debt, and a reader can see whether the fees are enough.\n\n**May versus must.** The criteria say when the fund is required. An activity that charges the public a fee but meets none of them may still use an enterprise fund.\n\nA wrong answer to watch for requires all three criteria, or says that charging any fee is enough.",
           "followups": [
             "What if the bonds are also backed by the city's taxes?",
             "Which statements report enterprise funds as business-type activities?",
@@ -718,7 +718,7 @@
         "far-governmental-accounting.enterprise-fund-criteria.card-plain": 2,
         "far-governmental-accounting.enterprise-fund-criteria.card-example": 2,
         "far-governmental-accounting.enterprise-fund-criteria.card-matters": 2,
-        "far-governmental-accounting.enterprise-fund-criteria.card-detail": 1
+        "far-governmental-accounting.enterprise-fund-criteria.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "23f5f369bc5e",
       "answers": [
         {
-          "id": "far-governmental-accounting.fiduciary-fund-types.card-detail.v1",
+          "id": "far-governmental-accounting.fiduciary-fund-types.card-detail.v2",
           "preset": "card-detail",
-          "text": "All of these hold resources for someone other than the government. The types differ by whose money it is and whether it sits in a qualifying trust.\n\n- **Custodial.** Money held for others that is *not* in a qualifying trust, such as property taxes a county collects for a school district.\n- **Investment trust.** The outside governments' share of an investment pool the government manages. The government's own share is not fiduciary.\n- **Private-purpose trust.** Other trust arrangements that benefit individuals, private organizations, or other governments, such as unclaimed property held in trust for its owners.\n- **Pension trust.** Resources held in trust for employees' retirement plans.\n- **Other employee benefit trust.** Resources held in trust for retiree health care and similar plans.\n\n**What they share.** They use the economic resources focus and the accrual basis. They have their own fund statements but are left out of the government-wide statements, because the government cannot use the money for its own programs.\n\n**How the count works.** GASB treats pension and other employee benefit trust funds as one type, so officially there are four fiduciary types. With five governmental and two proprietary, that makes eleven fund types in all. CIPPOE lists five names because it splits that one type in two.\n\n**The usual trap** is a permanent fund. It holds an endowment and sounds like a trust, but its earnings support the government's own programs, so it is governmental. A gift to the government is not fiduciary under GASB 84, even when a donor says how it must be used.",
+          "text": "All of these hold resources for someone other than the government. The types differ by whose money it is and whether it sits in a qualifying trust.\n\n- **Custodial.** Money held for others that is *not* in a qualifying trust, such as property taxes a county collects for a school district.\n- **Investment trust.** The outside governments' share of an investment pool the government manages. The government's own share is not fiduciary.\n- **Private-purpose trust.** Other trust arrangements that benefit individuals, private organizations, or other governments, such as unclaimed property held in trust for its owners.\n- **Pension trust.** Resources held in trust for employees' retirement plans.\n- **Other employee benefit trust.** Resources held in trust for retiree health care and similar plans.\n\n**What they share.** They use the economic resources focus and the accrual basis. They have their own fund statements but are left out of the government-wide statements, because the government cannot use the money for its own programs.\n\n**How the count works.** GASB treats pension and other employee benefit trust funds as one type, so officially there are four fiduciary types. With five governmental and two proprietary, that makes eleven fund types in all. CIPPOE lists five names because it splits that one type in two.\n\n**The trap to watch for** is a permanent fund. It holds an endowment and sounds like a trust, but its earnings support the government's own programs, so it is governmental. A gift to the government is not fiduciary under GASB 84, even when a donor says how it must be used.",
           "followups": [
             "Which fund holds a donated scholarship endowment?",
             "What do the letters in GRaSPP stand for?",
@@ -814,7 +814,7 @@
         "far-governmental-accounting.fiduciary-fund-types.card-plain": 2,
         "far-governmental-accounting.fiduciary-fund-types.card-example": 2,
         "far-governmental-accounting.fiduciary-fund-types.card-matters": 3,
-        "far-governmental-accounting.fiduciary-fund-types.card-detail": 1
+        "far-governmental-accounting.fiduciary-fund-types.card-detail": 2
       }
     },
     {
@@ -870,9 +870,9 @@
       "hash": "5bc7e16223ca",
       "answers": [
         {
-          "id": "far-governmental-accounting.bond-financed-building-funds.card-detail.v1",
+          "id": "far-governmental-accounting.bond-financed-building-funds.card-detail.v2",
           "preset": "card-detail",
-          "text": "Building the city hall and paying for it are two jobs with different money, different timing, and different promises. Each gets its own fund.\n\n**Capital projects fund: the building.** It receives the bond proceeds, reported as an other financing source rather than revenue, because borrowed money has to be repaid. As the work proceeds it reports construction expenditures. When the building is finished, the fund's job is done.\n\n**Debt service fund: the loan.** Year after year it receives money, often from the General Fund, and pays the bondholders. Principal and interest are both expenditures, generally recognized when they are due.\n\n**What neither fund shows.** Both are governmental funds on the current financial resources focus, so the city hall is not an asset and the bonds are not a liability in either one. The building, its depreciation, and the debt all appear in the government-wide statements, under governmental activities.\n\n**When the answer changes.** This applies to general obligation bonds for general government assets. If the city's water utility built a plant and issued the bonds, everything would stay in the enterprise fund: the plant, the debt, and the interest. A capital projects fund is not used for assets of proprietary funds.\n\nAn exam question may ask where the building is reported and offer \"capital projects fund.\" The fund pays for it but does not carry it. It also likes to put the bond proceeds in the debt service fund, whose name mentions debt. That fund handles repayment, not borrowing.",
+          "text": "Building the city hall and paying for it are two jobs with different money, different timing, and different promises. Each gets its own fund.\n\n**Capital projects fund: the building.** It receives the bond proceeds, reported as an other financing source rather than revenue, because borrowed money has to be repaid. As the work proceeds it reports construction expenditures. When the building is finished, the fund's job is done.\n\n**Debt service fund: the loan.** Year after year it receives money, often from the General Fund, and pays the bondholders. Principal and interest are both expenditures, generally recognized when they are due.\n\n**What neither fund shows.** Both are governmental funds on the current financial resources focus, so the city hall is not an asset and the bonds are not a liability in either one. The building, its depreciation, and the debt all appear in the government-wide statements, under governmental activities.\n\n**When the answer changes.** This applies to general obligation bonds for general government assets. If the city's water utility built a plant and issued the bonds, everything would stay in the enterprise fund: the plant, the debt, and the interest. A capital projects fund is not used for assets of proprietary funds.\n\nAn exam question may ask where the building is reported and offer \"capital projects fund.\" The fund pays for it but does not carry it. Another trap puts the bond proceeds in the debt service fund, whose name mentions debt. That fund handles repayment, not borrowing.",
           "followups": [
             "How is a premium on the bonds reported?",
             "What if special assessments repay the bonds?",
@@ -910,7 +910,7 @@
         "far-governmental-accounting.bond-financed-building-funds.card-plain": 1,
         "far-governmental-accounting.bond-financed-building-funds.card-example": 2,
         "far-governmental-accounting.bond-financed-building-funds.card-matters": 3,
-        "far-governmental-accounting.bond-financed-building-funds.card-detail": 1
+        "far-governmental-accounting.bond-financed-building-funds.card-detail": 2
       }
     },
     {

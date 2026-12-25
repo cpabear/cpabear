@@ -6,9 +6,9 @@
       "hash": "b81f64664c0d",
       "answers": [
         {
-          "id": "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-detail.v1",
+          "id": "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-detail.v2",
           "preset": "card-detail",
-          "text": "Customers paid for 24 months of visits and have had three. The company still owes 21 months of admission, and that debt is what unearned revenue measures.\n\nIt is a liability even though no cash will leave. A liability is a present obligation to provide an economic benefit, and services count as well as cash. Selling the passes created the obligation.\n\n**The first division is by performance.** Revenue moves out of the liability as the months go by, $10,000 each, whether or not a customer visits. By December 31, three months are earned.\n\n**The second division is by time.** The rest is current to the extent that the company expects to perform within one year of the balance sheet date, or within the operating cycle if that is longer. The next 12 months are January through December of Year 2. Everything after that is noncurrent.\n\nNotice what the split does not use. It does not follow the passes' own first and second years, and it does not follow when the cash came in, since all of it arrived on October 1.\n\nThe current part changes at each year-end. At the end of Year 2, nine months are left, so all $90,000 is current and nothing is noncurrent.\n\nOn the exam, read whether the question wants the current portion, the noncurrent portion, or the total. The $210,000 total is usually among the choices for a question that asks only for the current part.",
+          "text": "Customers paid for 24 months of visits and have had three. The company still owes 21 months of admission, and that debt is what unearned revenue measures.\n\nIt is a liability even though no cash will leave. A liability is a present obligation to provide an economic benefit, and services count as well as cash. Selling the passes created the obligation.\n\n**The first division is by performance.** Revenue moves out of the liability as the months go by, $10,000 each, whether or not a customer visits. By December 31, three months are earned.\n\n**The second division is by time.** The rest is current to the extent that the company expects to perform within one year of the balance sheet date, or within the operating cycle if that is longer. The next 12 months are January through December of Year 2. Everything after that is noncurrent.\n\nNotice what the split does not use. It does not follow the passes' own first and second years, and it does not follow when the cash came in, since all of it arrived on October 1.\n\nThe current part changes at each year-end. At the end of Year 2, nine months are left, so all $90,000 is current and nothing is noncurrent.\n\nOn the exam, read whether the question wants the current portion, the noncurrent portion, or the total. The $210,000 total may be among the choices for a question that asks only for the current part.",
           "followups": [
             "What entry moves unearned revenue to revenue?",
             "How does a refundable deposit differ from this?",
@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find one month's revenue.** The passes cover 24 months: $240,000 ÷ 24 = $10,000.\n2. **Find what has been earned.** October, November, and December are 3 months: 3 × $10,000 = $30,000. This is Year 1 revenue.\n3. **Find what is still owed.** $240,000 - $30,000 = $210,000, or 21 months of admission.\n4. **Take the next 12 months.** January through December of Year 2: 12 × $10,000 = **$120,000 current**.\n5. **Take the rest.** January through September of Year 3: 9 × $10,000 = **$90,000 noncurrent**.\n6. **Check.** $120,000 + $90,000 = $210,000.\n\nThe mistake that most often gives a wrong amount is drawing the line 12 months after the sale instead of 12 months after the balance sheet date. That treats the nine months left in the first pass year, $90,000, as current and the whole second pass year, $120,000, as noncurrent. The two answers are swapped, so the total still checks and the error is easy to miss.",
+          "text": "1. **Find one month's revenue.** The passes cover 24 months: $240,000 ÷ 24 = $10,000.\n2. **Find what has been earned.** October, November, and December are 3 months: 3 × $10,000 = $30,000. This is Year 1 revenue.\n3. **Find what is still owed.** $240,000 - $30,000 = $210,000, or 21 months of admission.\n4. **Take the next 12 months.** January through December of Year 2: 12 × $10,000 = **$120,000 current**.\n5. **Take the rest.** January through September of Year 3: 9 × $10,000 = **$90,000 noncurrent**.\n6. **Check.** $120,000 + $90,000 = $210,000.\n\nAn easy mistake is drawing the line 12 months after the sale instead of 12 months after the balance sheet date. That treats the nine months left in the first pass year, $90,000, as current and the whole second pass year, $120,000, as noncurrent. The two answers are swapped, so the total still checks and the error is easy to miss.",
           "followups": [
             "What if the passes had been sold on July 1?",
             "How much revenue does the company report in Year 2?",
@@ -44,9 +44,9 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-plain": 1,
-        "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-steps": 2,
+        "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-steps": 3,
         "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-matters": 3,
-        "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-detail": 1
+        "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-detail": 2
       }
     },
     {
@@ -102,9 +102,9 @@
       "hash": "a376db09d5c6",
       "answers": [
         {
-          "id": "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-detail.v1",
+          "id": "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-detail.v2",
           "preset": "card-detail",
-          "text": "A debt is current when it will use up current assets soon. If long-term financing is going to replace it, no current assets will be used, so the debt can be shown as noncurrent. The rule makes the company prove that this is what will happen.\n\n**Intent** is what management plans. It is necessary but easy to claim, so it never works alone.\n\n**Ability** has to be shown by something outside management's control, before the statements are issued (or available to be issued). There are two ways:\n\n1. **Refinance.** The company issues long-term debt or equity and uses it to replace the short-term debt.\n2. **Sign a qualifying financing agreement.** It must clearly permit long-term refinancing on readily determinable terms, last at least a year from the balance sheet date (or the operating cycle, if longer), and be one that the lender cannot easily leave.\n\nThis is one of the few places where an event after year-end changes how a year-end balance is classified. The amount owed does not change, only its place on the balance sheet.\n\nTwo limits follow. The amount moved to noncurrent cannot exceed what was refinanced or is available under the agreement. And the new financing must replace the old debt. If the company pays with its own cash first and borrows afterward, the debt stays current.\n\nOn the exam, \"management intends to refinance\" with nothing signed is the usual trap. The debt is current, however sincere the plan.",
+          "text": "A debt is current when it will use up current assets soon. If long-term financing is going to replace it, no current assets will be used, so the debt can be shown as noncurrent. The rule makes the company prove that this is what will happen.\n\n**Intent** is what management plans. It is necessary but easy to claim, so it never works alone.\n\n**Ability** has to be shown by something outside management's control, before the statements are issued (or available to be issued). There are two ways:\n\n1. **Refinance.** The company issues long-term debt or equity and uses it to replace the short-term debt.\n2. **Sign a qualifying financing agreement.** It must clearly permit long-term refinancing on readily determinable terms, last at least a year from the balance sheet date (or the operating cycle, if longer), and be one that the lender cannot easily leave.\n\nThis is one of the few places where an event after year-end changes how a year-end balance is classified. The amount owed does not change, only its place on the balance sheet.\n\nTwo limits follow. The amount moved to noncurrent cannot exceed what was refinanced or is available under the agreement. And the new financing must replace the old debt. If the company pays with its own cash first and borrows afterward, the debt stays current.\n\nOn the exam, \"management intends to refinance\" with nothing signed is a trap to watch for. The debt is current, however sincere the plan.",
           "followups": [
             "Which three conditions must a financing agreement meet?",
             "What if the lender can cancel at its own judgment?",
@@ -142,7 +142,7 @@
         "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-plain": 1,
         "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-example": 2,
         "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-matters": 3,
-        "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-detail": 1
+        "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the timing.** The five-year notes were issued before the statements, so the refinancing counts for the year-end classification.\n2. **Find the amount replaced with long-term debt.** The notes brought in $450,000, so **$450,000** of the old note is noncurrent.\n3. **Find the rest.** $600,000 - $450,000 = **$150,000**. The company paid it with cash, a current asset, so it is current.\n4. **Check the total.** $450,000 + $150,000 = $600,000, the whole note. The split changes no totals: the company owed $600,000 at year-end either way.\n\nThe mistake that most often gives a wrong amount is reporting all $600,000 as noncurrent. That understates current liabilities by $150,000. The amount that leaves current liabilities can never exceed the long-term financing that replaced it.\n\nThe opposite slip keeps the full $600,000 in current liabilities because the new notes came after year-end. It overstates current liabilities by $450,000 and ignores a refinancing that was finished before the statements went out.",
+          "text": "1. **Check the timing.** The five-year notes were issued before the statements, so the refinancing counts for the year-end classification.\n2. **Find the amount replaced with long-term debt.** The notes brought in $450,000, so **$450,000** of the old note is noncurrent.\n3. **Find the rest.** $600,000 - $450,000 = **$150,000**. The company paid it with cash, a current asset, so it is current.\n4. **Check the total.** $450,000 + $150,000 = $600,000, the whole note. The split changes no totals: the company owed $600,000 at year-end either way.\n\nAn easy mistake is reporting all $600,000 as noncurrent. That understates current liabilities by $150,000. The amount that leaves current liabilities can never exceed the long-term financing that replaced it.\n\nThe opposite slip keeps the full $600,000 in current liabilities because the new notes came after year-end. It overstates current liabilities by $450,000 and ignores a refinancing that was finished before the statements went out.",
           "followups": [
             "What if the new notes were for $700,000?",
             "What if cash had paid the whole note first?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-plain": 1,
-        "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-steps": 2,
+        "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-steps": 3,
         "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-matters": 2,
         "far-current-liabilities-and-contingencies.refinancing-amount-limit.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that the agreement qualifies.** The facts say it does. Otherwise the whole note would be current.\n2. **Take the lowest expected receivables.** The range is $400,000 to $600,000, so use $400,000.\n3. **Apply the lending percentage.** 75% × $400,000 = $300,000. This is the least the company expects to be able to borrow.\n4. **Compare it with the note.** $300,000 is less than $500,000, so **$300,000** is noncurrent.\n5. **Leave the rest current.** $500,000 - $300,000 = **$200,000**.\n\nThe mistake that most often gives a wrong amount is using a better month. The top of the range gives 75% × $600,000 = $450,000, and the middle gives 75% × $500,000 = $375,000. Either one overstates the noncurrent part and understates current liabilities, by $150,000 or $75,000.\n\nAnother slip is to forget the percentage and use the $400,000 of receivables itself. The bank lends against receivables, not dollar for dollar.",
+          "text": "1. **Confirm that the agreement qualifies.** The facts say it does. Otherwise the whole note would be current.\n2. **Take the lowest expected receivables.** The range is $400,000 to $600,000, so use $400,000.\n3. **Apply the lending percentage.** 75% × $400,000 = $300,000. This is the least the company expects to be able to borrow.\n4. **Compare it with the note.** $300,000 is less than $500,000, so **$300,000** is noncurrent.\n5. **Leave the rest current.** $500,000 - $300,000 = **$200,000**.\n\nAn easy mistake is using a better month. The top of the range gives 75% × $600,000 = $450,000, and the middle gives 75% × $500,000 = $375,000. Either one overstates the noncurrent part and understates current liabilities, by $150,000 or $75,000.\n\nAnother slip is to forget the percentage and use the $400,000 of receivables itself. The bank lends against receivables, not dollar for dollar.",
           "followups": [
             "What if the lowest receivables were $700,000?",
             "Which dates does the estimate have to cover?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-plain": 1,
-        "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-steps": 2,
+        "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-steps": 3,
         "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-matters": 2,
         "far-current-liabilities-and-contingencies.fluctuating-borrowing-limit.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.net-method-late-payment.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.net-method-late-payment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the discount.** 2% × $20,000 = $400.\n2. **Find what was recorded at purchase.** The net method uses the price after the discount: $20,000 - $400 = $19,600. That amount is in inventory and in accounts payable.\n3. **Find what is paid.** Day 30 is past the 10-day window, so the full invoice, $20,000, is due.\n4. **Clear the payable.** Debit accounts payable for what was recorded, $19,600.\n5. **Explain the difference.** $20,000 - $19,600 = **$400**, debited to purchase discounts lost.\n6. **Check.** Debits of $19,600 + $400 equal the $20,000 credit to cash.\n\nThe mistake that most often gives a wrong amount is debiting accounts payable for $20,000. That entry belongs to the gross method. Here only $19,600 was ever recorded, so the account would end with a $400 debit balance, as if the supplier owed the company money. The financing cost would not be reported at all, and income would be overstated by $400.",
+          "text": "1. **Find the discount.** 2% × $20,000 = $400.\n2. **Find what was recorded at purchase.** The net method uses the price after the discount: $20,000 - $400 = $19,600. That amount is in inventory and in accounts payable.\n3. **Find what is paid.** Day 30 is past the 10-day window, so the full invoice, $20,000, is due.\n4. **Clear the payable.** Debit accounts payable for what was recorded, $19,600.\n5. **Explain the difference.** $20,000 - $19,600 = **$400**, debited to purchase discounts lost.\n6. **Check.** Debits of $19,600 + $400 equal the $20,000 credit to cash.\n\nAn easy mistake is debiting accounts payable for $20,000. That entry belongs to the gross method. Here only $19,600 was ever recorded, so the account would end with a $400 debit balance, as if the supplier owed the company money. The financing cost would not be reported at all, and income would be overstated by $400.",
           "followups": [
             "What was the entry on the purchase date?",
             "What if half the invoice were paid on day 9?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.net-method-late-payment.card-plain": 1,
-        "far-current-liabilities-and-contingencies.net-method-late-payment.card-steps": 2,
+        "far-current-liabilities-and-contingencies.net-method-late-payment.card-steps": 3,
         "far-current-liabilities-and-contingencies.net-method-late-payment.card-matters": 2,
         "far-current-liabilities-and-contingencies.net-method-late-payment.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the window.** The terms 2/10, n/30 give 2% off for payment within 10 days. Day 8 qualifies.\n2. **Find the discount.** 2% × $30,000 = $600.\n3. **Find the cash paid.** $30,000 - $600 = $29,400.\n4. **Clear the payable in full.** The purchase was recorded at the invoice price, so debit accounts payable for $30,000.\n5. **Record the saving.** $30,000 - $29,400 = **$600**, credited to purchase discounts. It reduces the cost of the inventory, which ends at a net $29,400.\n6. **Check.** The $30,000 debit equals $29,400 + $600 of credits.\n\nThe mistake that most often gives a wrong amount is debiting accounts payable for only the $29,400 paid. That leaves $600 on the books as owed to a supplier who has been paid in full, and leaves inventory $600 too high.\n\nA second slip is to compute the discount on the wrong base, such as 2% × $29,400 = $588. The 2% applies to the invoice price.",
+          "text": "1. **Check the window.** The terms 2/10, n/30 give 2% off for payment within 10 days. Day 8 qualifies.\n2. **Find the discount.** 2% × $30,000 = $600.\n3. **Find the cash paid.** $30,000 - $600 = $29,400.\n4. **Clear the payable in full.** The purchase was recorded at the invoice price, so debit accounts payable for $30,000.\n5. **Record the saving.** $30,000 - $29,400 = **$600**, credited to purchase discounts. It reduces the cost of the inventory, which ends at a net $29,400.\n6. **Check.** The $30,000 debit equals $29,400 + $600 of credits.\n\nAn easy mistake is debiting accounts payable for only the $29,400 paid. That leaves $600 on the books as owed to a supplier who has been paid in full, and leaves inventory $600 too high.\n\nA second slip is to compute the discount on the wrong base, such as 2% × $29,400 = $588. The 2% applies to the invoice price.",
           "followups": [
             "What would the entry be if paid on day 20?",
             "What if only $10,000 of the invoice were paid early?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-plain": 1,
-        "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-steps": 2,
+        "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-steps": 3,
         "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-matters": 2,
         "far-current-liabilities-and-contingencies.gross-method-discount-taken.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.vendor-debit-balance.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.vendor-debit-balance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **See what the $140,000 contains.** It is a net figure: the credit balances less one $6,000 debit balance.\n2. **Undo the netting.** $140,000 + $6,000 = **$146,000**. This is what the company owes, reported as accounts payable.\n3. **Report what is owed back.** The $6,000 is a separate current asset, such as other receivables.\n4. **Check.** $146,000 - $6,000 = $140,000, which agrees with the subledger's net total.\n\nThe reclassification for the balance sheet is:\n\n```journal\nDr. Other receivables[a] 6,000\nCr. Accounts payable[l] 6,000\n```\n\nThe mistake that most often gives a wrong amount is subtracting the $6,000 a second time: $140,000 - $6,000 = $134,000. A debit balance does reduce a payables total, but that reduction is already in the $140,000. It has to be put back, not taken out again.\n\nLeaving payables at $140,000 is the other slip. It understates both assets and liabilities by $6,000. The net difference looks right, so nothing else on the balance sheet signals the error.",
+          "text": "1. **See what the $140,000 contains.** It is a net figure: the credit balances less one $6,000 debit balance.\n2. **Undo the netting.** $140,000 + $6,000 = **$146,000**. This is what the company owes, reported as accounts payable.\n3. **Report what is owed back.** The $6,000 is a separate current asset, such as other receivables.\n4. **Check.** $146,000 - $6,000 = $140,000, which agrees with the subledger's net total.\n\nThe reclassification for the balance sheet is:\n\n```journal\nDr. Other receivables[a] 6,000\nCr. Accounts payable[l] 6,000\n```\n\nAn easy mistake is subtracting the $6,000 a second time: $140,000 - $6,000 = $134,000. A debit balance does reduce a payables total, but that reduction is already in the $140,000. It has to be put back, not taken out again.\n\nLeaving payables at $140,000 is another slip. It understates both assets and liabilities by $6,000. The net difference looks right, so nothing else on the balance sheet signals the error.",
           "followups": [
             "What if goods shipped FOB shipping point were also in transit?",
             "What if two vendors had debit balances?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.vendor-debit-balance.card-plain": 1,
-        "far-current-liabilities-and-contingencies.vendor-debit-balance.card-steps": 2,
+        "far-current-liabilities-and-contingencies.vendor-debit-balance.card-steps": 3,
         "far-current-liabilities-and-contingencies.vendor-debit-balance.card-matters": 2,
         "far-current-liabilities-and-contingencies.vendor-debit-balance.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the months.** September, October, November, and December: 4 months.\n2. **Find a full year's interest.** $100,000 × 9% = $9,000. The stated rate is annual.\n3. **Take the share used so far.** $9,000 × 4/12 = **$3,000**.\n4. **Record it.** Debit interest expense and credit interest payable for $3,000. Notes payable does not change.\n5. **Check with what is left.** The other 8 months cost $9,000 × 8/12 = $6,000, and $3,000 + $6,000 = $9,000. That $6,000 is next year's expense.\n\nThe mistake that most often gives a wrong amount is recording the full $9,000 because the note runs for one year. That overstates this year's expense and liabilities by $6,000.\n\nThe opposite slip records nothing, since no payment is due yet, and leaves income $3,000 too high. A third one miscounts and uses 3 months, for $2,250, by leaving out September. The note was issued on the 1st, so all of September counts.",
+          "text": "1. **Count the months.** September, October, November, and December: 4 months.\n2. **Find a full year's interest.** $100,000 × 9% = $9,000. The stated rate is annual.\n3. **Take the share used so far.** $9,000 × 4/12 = **$3,000**.\n4. **Record it.** Debit interest expense and credit interest payable for $3,000. Notes payable does not change.\n5. **Check with what is left.** The other 8 months cost $9,000 × 8/12 = $6,000, and $3,000 + $6,000 = $9,000. That $6,000 is next year's expense.\n\nAn easy mistake is recording the full $9,000 because the note runs for one year. That overstates this year's expense and liabilities by $6,000.\n\nThe opposite slip records nothing, since no payment is due yet, and leaves income $3,000 too high. A third one miscounts and uses 3 months, for $2,250, by leaving out September. The note was issued on the 1st, so all of September counts.",
           "followups": [
             "What if the note were issued on September 16?",
             "How much cash is paid at maturity?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-plain": 1,
-        "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-steps": 2,
+        "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-steps": 3,
         "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-matters": 2,
         "far-current-liabilities-and-contingencies.accrued-interest-on-note.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the discount.** The bank applies its rate to the face amount: $50,000 × 12% = $6,000.\n2. **Find the cash received.** $50,000 - $6,000 = $44,000. This is the carrying amount on April 1.\n3. **Count the months.** April 1 to December 31 is 9 months.\n4. **Amortize that share.** $6,000 × 9/12 = $4,500 of interest expense.\n5. **Find the discount left.** $6,000 - $4,500 = $1,500.\n6. **Find the carrying amount.** $50,000 - $1,500 = **$48,500**.\n7. **Check from the other side.** $44,000 received + $4,500 of interest so far = $48,500.\n\nThe mistake that most often gives a wrong amount is subtracting the amortization instead of what remains: $50,000 - $4,500 = $45,500. The $4,500 has already become expense. Only the unamortized $1,500 still reduces the note.\n\nReporting the $50,000 face amount is another slip. Kodiak will owe that much only on the due date, three months later.",
+          "text": "1. **Find the discount.** The bank applies its rate to the face amount: $50,000 × 12% = $6,000.\n2. **Find the cash received.** $50,000 - $6,000 = $44,000. This is the carrying amount on April 1.\n3. **Count the months.** April 1 to December 31 is 9 months.\n4. **Amortize that share.** $6,000 × 9/12 = $4,500 of interest expense.\n5. **Find the discount left.** $6,000 - $4,500 = $1,500.\n6. **Find the carrying amount.** $50,000 - $1,500 = **$48,500**.\n7. **Check from the other side.** $44,000 received + $4,500 of interest so far = $48,500.\n\nAn easy mistake is subtracting the amortization instead of what remains: $50,000 - $4,500 = $45,500. The $4,500 has already become expense. Only the unamortized $1,500 still reduces the note.\n\nReporting the $50,000 face amount is another slip. Kodiak will owe that much only on the due date, three months later.",
           "followups": [
             "How much interest expense belongs to next year?",
             "What is the December 31 journal entry?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-plain": 1,
-        "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-steps": 2,
+        "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-steps": 3,
         "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-matters": 2,
         "far-current-liabilities-and-contingencies.discounted-note-carrying-amount.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find one day's pay.** $80,000 ÷ 10 working days = $8,000.\n2. **Find what was accrued.** 6 × $8,000 = $48,000. It was expensed last year and has been sitting in wages payable.\n3. **Clear the liability.** Debit wages payable for $48,000.\n4. **Find the new year's cost.** The other 4 days were worked in January: 4 × $8,000 = **$32,000**, debited to wages expense.\n5. **Credit cash.** $48,000 + $32,000 = **$80,000**, the full payroll.\n\nThe mistake that most often gives a wrong amount is debiting the whole $80,000 to wages expense in January. The six days are then charged twice, once in each year, so the new year's expense is $48,000 too high. And wages payable still shows $48,000 for a payroll that has been paid.\n\nSome companies reverse the accrual on January 1, which gives wages expense a $48,000 credit. Then debiting the full $80,000 is right, because $80,000 - $48,000 = $32,000. The slip is to do that with no reversing entry.",
+          "text": "1. **Find one day's pay.** $80,000 ÷ 10 working days = $8,000.\n2. **Find what was accrued.** 6 × $8,000 = $48,000. It was expensed last year and has been sitting in wages payable.\n3. **Clear the liability.** Debit wages payable for $48,000.\n4. **Find the new year's cost.** The other 4 days were worked in January: 4 × $8,000 = **$32,000**, debited to wages expense.\n5. **Credit cash.** $48,000 + $32,000 = **$80,000**, the full payroll.\n\nAn easy mistake is debiting the whole $80,000 to wages expense in January. The six days are then charged twice, once in each year, so the new year's expense is $48,000 too high. And wages payable still shows $48,000 for a payroll that has been paid.\n\nSome companies reverse the accrual on January 1, which gives wages expense a $48,000 credit. Then debiting the full $80,000 is right, because $80,000 - $48,000 = $32,000. The slip is to do that with no reversing entry.",
           "followups": [
             "How would withholdings change the January entry?",
             "What if a paid holiday fell in the pay period?",
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-matters.v2",
+          "id": "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-matters.v3",
           "preset": "card-matters",
-          "text": "Payday is an accident of the calendar. Without an accrual, profit would rise or fall depending on which day of the week the year ended.\n\nSuppose Koala Co. pays $80,000 every two weeks and does the same amount of work each year. This year ends with six unpaid days, and Koala skips the accrual.\n\n- **This year** income is overstated and liabilities are understated by $48,000.\n- **Next year** starts by absorbing $48,000 of this year's cost. If its profit would have been $200,000, it reports $152,000, a drop of 24% with no change in the business.\n\nAn owner comparing the two years might cut staff to fix a problem that is only a missing entry. A buyer valuing Koala on this year's income pays too much.\n\nThe error in the January entry harms the balance sheet. If Koala accrues correctly and then expenses the whole $80,000, wages payable keeps a $48,000 balance forever. A lender sees a debt to employees that has already been paid. An employee or a labor agency that saw it might even ask why wages have not been.\n\nBoth mistakes come from following the check. The days worked are what decide the cost.",
+          "text": "Payday is an accident of the calendar. Without an accrual, profit would rise or fall depending on which day of the week the year ended.\n\nSuppose Koala Co. pays $80,000 every two weeks and does the same amount of work each year. This year ends with six unpaid days, and Koala skips the accrual.\n\n- **This year** income is overstated and liabilities are understated by $48,000.\n- **Next year** starts by absorbing $48,000 of this year's cost. If its profit would have been $200,000, it reports $152,000, a drop of 24% with no change in the business.\n\nAn owner comparing the two years might cut staff to fix a problem that is only a missing entry. A buyer valuing Koala on this year's income pays too much.\n\nThe error in the January entry harms the balance sheet. If Koala accrues correctly and then expenses the whole $80,000, wages payable keeps a $48,000 balance forever. A lender sees a debt to employees that has already been paid. An employee or a labor agency that saw it might even ask why wages have not been paid.\n\nBoth mistakes come from following the check. The days worked are what decide the cost.",
           "followups": [
             "How is a year-end bonus accrued?",
             "What records support the number of accrued days?",
@@ -716,8 +716,8 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-plain": 1,
-        "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-steps": 2,
-        "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-matters": 2,
+        "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-steps": 3,
+        "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-matters": 3,
         "far-current-liabilities-and-contingencies.payroll-straddles-year-end.card-detail": 1
       }
     },
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.bonus-after-bonus.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.bonus-after-bonus.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the contract into an equation.** The bonus B is 10% of income after B: B = 0.10 × ($550,000 - B).\n2. **Multiply it out.** B = $55,000 - 0.10B.\n3. **Bring the B terms together.** B + 0.10B = $55,000, so 1.10B = $55,000.\n4. **Divide.** $55,000 ÷ 1.10 = **$50,000**.\n5. **Check against the contract.** Income after the bonus is $550,000 - $50,000 = $500,000, and 10% of that is $50,000. It agrees.\n\nThe mistake that most often gives a wrong amount is stopping at 10% × $550,000 = $55,000. That is a bonus on income **before** the bonus, and it is $5,000 too high.\n\nA second slip deducts once and stops: $550,000 - $55,000 = $495,000, and 10% of that is $49,500. The check catches it, because income after a $49,500 bonus is $500,500, and 10% of that is $50,050, not $49,500.",
+          "text": "1. **Turn the contract into an equation.** The bonus B is 10% of income after B: B = 0.10 × ($550,000 - B).\n2. **Multiply it out.** B = $55,000 - 0.10B.\n3. **Bring the B terms together.** B + 0.10B = $55,000, so 1.10B = $55,000.\n4. **Divide.** $55,000 ÷ 1.10 = **$50,000**.\n5. **Check against the contract.** Income after the bonus is $550,000 - $50,000 = $500,000, and 10% of that is $50,000. It agrees.\n\nAn easy mistake is stopping at 10% × $550,000 = $55,000. That is a bonus on income **before** the bonus, and it is $5,000 too high.\n\nA second slip deducts once and stops: $550,000 - $55,000 = $495,000, and 10% of that is $49,500. The check catches it, because income after a $49,500 bonus is $500,500, and 10% of that is $50,050, not $49,500.",
           "followups": [
             "What is the year-end entry for this bonus?",
             "What if income before the bonus were $660,000?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.bonus-after-bonus.card-plain": 1,
-        "far-current-liabilities-and-contingencies.bonus-after-bonus.card-steps": 2,
+        "far-current-liabilities-and-contingencies.bonus-after-bonus.card-steps": 3,
         "far-current-liabilities-and-contingencies.bonus-after-bonus.card-matters": 3,
         "far-current-liabilities-and-contingencies.bonus-after-bonus.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.property-tax-year.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.property-tax-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find one month's tax.** The bill covers 12 months: $48,000 ÷ 12 = $4,000.\n2. **Count the months of the tax year that have passed.** July through December is 6 months.\n3. **Expense them.** 6 × $4,000 = **$24,000**.\n4. **Find what is paid for but not used.** January through June is 6 months: 6 × $4,000 = **$24,000** of prepaid property tax.\n5. **Check.** $24,000 + $24,000 = $48,000, the amount paid.\n\nThe mistake that most often gives a wrong amount is counting from the payment date. September through December is 4 months, or $16,000 of expense, which leaves a $32,000 prepaid. That leaves out July and August. The tax began to run on July 1, whenever the bill was paid.\n\nAnother slip expenses the whole $48,000 when it is paid. That charges this year for six months that have not happened and leaves no asset, although half the bill is for next year.",
+          "text": "1. **Find one month's tax.** The bill covers 12 months: $48,000 ÷ 12 = $4,000.\n2. **Count the months of the tax year that have passed.** July through December is 6 months.\n3. **Expense them.** 6 × $4,000 = **$24,000**.\n4. **Find what is paid for but not used.** January through June is 6 months: 6 × $4,000 = **$24,000** of prepaid property tax.\n5. **Check.** $24,000 + $24,000 = $48,000, the amount paid.\n\nAn easy mistake is counting from the payment date. September through December is 4 months, or $16,000 of expense, which leaves a $32,000 prepaid. That leaves out July and August. The tax began to run on July 1, whenever the bill was paid.\n\nAnother slip expenses the whole $48,000 when it is paid. That charges this year for six months that have not happened and leaves no asset, although half the bill is for next year.",
           "followups": [
             "What was the liability just before the payment?",
             "What if the company's own year ended on September 30?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.property-tax-year.card-plain": 1,
-        "far-current-liabilities-and-contingencies.property-tax-year.card-steps": 2,
+        "far-current-liabilities-and-contingencies.property-tax-year.card-steps": 3,
         "far-current-liabilities-and-contingencies.property-tax-year.card-matters": 3,
         "far-current-liabilities-and-contingencies.property-tax-year.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.sales-tax-collected.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.sales-tax-collected.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **See what the total contains.** Customers paid the price plus 6% of the price, so $21,200 is 106% of sales.\n2. **Work back to the sales.** $21,200 ÷ 1.06 = **$20,000**.\n3. **Find the tax.** $21,200 - $20,000 = **$1,200**.\n4. **Check it forward.** 6% × $20,000 = $1,200, and $20,000 + $1,200 = $21,200.\n5. **Record it.** Debit cash for $21,200, credit sales revenue for $20,000, and credit sales taxes payable for $1,200.\n\nThe mistake that most often gives a wrong amount is taking 6% of the total: 6% × $21,200 = $1,272 of tax, which leaves $19,928 of sales. The 6% applies to the price, not to a total that already has the tax in it. The check exposes the slip, because 6% × $19,928 is $1,195.68, not $1,272.\n\nCrediting the full $21,200 to sales is the other slip. It overstates revenue by $1,200 and records no liability.",
+          "text": "1. **See what the total contains.** Customers paid the price plus 6% of the price, so $21,200 is 106% of sales.\n2. **Work back to the sales.** $21,200 ÷ 1.06 = **$20,000**.\n3. **Find the tax.** $21,200 - $20,000 = **$1,200**.\n4. **Check it forward.** 6% × $20,000 = $1,200, and $20,000 + $1,200 = $21,200.\n5. **Record it.** Debit cash for $21,200, credit sales revenue for $20,000, and credit sales taxes payable for $1,200.\n\nAn easy mistake is taking 6% of the total: 6% × $21,200 = $1,272 of tax, which leaves $19,928 of sales. The 6% applies to the price, not to a total that already has the tax in it. The check exposes the slip, because 6% × $19,928 is $1,195.68, not $1,272.\n\nCrediting the full $21,200 to sales is another slip. It overstates revenue by $1,200 and records no liability.",
           "followups": [
             "What if the $21,200 did not include the tax?",
             "What if $5,300 of the sales were on credit?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.sales-tax-collected.card-plain": 1,
-        "far-current-liabilities-and-contingencies.sales-tax-collected.card-steps": 2,
+        "far-current-liabilities-and-contingencies.sales-tax-collected.card-steps": 3,
         "far-current-liabilities-and-contingencies.sales-tax-collected.card-matters": 2,
         "far-current-liabilities-and-contingencies.sales-tax-collected.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.payroll-tax-expense.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.payroll-tax-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the items by who bears them.** Employee FICA ($7,650) and income tax withheld ($20,000) come out of the employees' pay. Employer FICA ($7,650) and FUTA and SUTA ($2,600) are the company's own.\n2. **Add only the company's taxes.** $7,650 + $2,600 = **$10,250**.\n3. **Find the full cost of the payroll.** $100,000 + $10,250 = $110,250.\n4. **Find what must be sent to the governments.** $7,650 + $20,000 + $10,250 = $37,900.\n\nThe mistake that most often gives a wrong amount is reporting that $37,900 as payroll tax expense. It includes $27,650 of the employees' own money, which is already in the $100,000 of wages, so expense is overstated by $27,650.\n\nA smaller slip counts both shares of FICA: $7,650 + $7,650 + $2,600 = $17,900. The employee's share is a withholding, however similar it looks to the employer's.",
+          "text": "1. **Sort the items by who bears them.** Employee FICA ($7,650) and income tax withheld ($20,000) come out of the employees' pay. Employer FICA ($7,650) and FUTA and SUTA ($2,600) are the company's own.\n2. **Add only the company's taxes.** $7,650 + $2,600 = **$10,250**.\n3. **Find the full cost of the payroll.** $100,000 + $10,250 = $110,250.\n4. **Find what must be sent to the governments.** $7,650 + $20,000 + $10,250 = $37,900.\n\nAn easy mistake is reporting that $37,900 as payroll tax expense. It includes $27,650 of the employees' own money, which is already in the $100,000 of wages, so expense is overstated by $27,650.\n\nA smaller slip counts both shares of FICA: $7,650 + $7,650 + $2,600 = $17,900. The employee's share is a withholding, however similar it looks to the employer's.",
           "followups": [
             "What entry records the employer's payroll taxes?",
             "How much cash do the employees receive?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.payroll-tax-expense.card-plain": 1,
-        "far-current-liabilities-and-contingencies.payroll-tax-expense.card-steps": 2,
+        "far-current-liabilities-and-contingencies.payroll-tax-expense.card-steps": 3,
         "far-current-liabilities-and-contingencies.payroll-tax-expense.card-matters": 3,
         "far-current-liabilities-and-contingencies.payroll-tax-expense.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that an accrual is required.** The work is done, the days carry forward, use is expected, and the amount can be estimated. All four conditions are met.\n2. **Count the days owed.** 40 employees × 5 unused days = 200 days.\n3. **Put a price on them.** 200 days × $200 = **$40,000**.\n4. **Record it at year-end.** Debit vacation expense and credit vacation liability for $40,000. Income falls this year, when the days were earned.\n5. **Use the liability later.** A day taken next year is $200 debited to the liability, so next year's expense is not charged again.\n\nThe mistake that most often gives a wrong amount is recording $0 because the days do not vest. Vesting **or** accumulating is enough, and days that carry forward accumulate. The slip overstates this year's income by $40,000.\n\nA second slip prices the full yearly allowance instead of what is left. If each employee earned 10 days and used 5, then 40 × 10 × $200 = $80,000 counts days that have already been taken and paid.",
+          "text": "1. **Check that an accrual is required.** The work is done, the days carry forward, use is expected, and the amount can be estimated. All four conditions are met.\n2. **Count the days owed.** 40 employees × 5 unused days = 200 days.\n3. **Put a price on them.** 200 days × $200 = **$40,000**.\n4. **Record it at year-end.** Debit vacation expense and credit vacation liability for $40,000. Income falls this year, when the days were earned.\n5. **Use the liability later.** A day taken next year is $200 debited to the liability, so next year's expense is not charged again.\n\nAn easy mistake is recording $0 because the days do not vest. Vesting **or** accumulating is enough, and days that carry forward accumulate. The slip overstates this year's income by $40,000.\n\nA second slip prices the full yearly allowance instead of what is left. If each employee earned 10 days and used 5, then 40 × 10 × $200 = $80,000 counts days that have already been taken and paid.",
           "followups": [
             "What if the account had an opening balance of $6,000?",
             "What if the days were sick days instead?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-plain": 1,
-        "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-steps": 2,
+        "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-steps": 3,
         "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-matters": 2,
         "far-current-liabilities-and-contingencies.vacation-accrual-computation.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.self-insurance-liability.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.self-insurance-liability.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the claims already filed.** $25,000 is unpaid at year-end. The care was given and the bills are in hand.\n2. **Add care received but not yet claimed.** The visits happened before year-end, so the $10,000 estimate counts as well.\n3. **Total the past events.** $25,000 + $10,000 = **$35,000**.\n4. **Leave out the future.** The $60,000 is for care that no one has received. No loss event has occurred, so none of it is a liability.\n5. **Record the balance.** With no earlier accrual, the entry is:\n\n```journal\nDr. Employee medical claims expense[x] 35,000\nCr. Self-insurance liability[l] 35,000\n```\n\nThe mistake that most often gives a wrong amount is adding all three: $25,000 + $10,000 + $60,000 = $95,000. That overstates this year's expense by $60,000 for illnesses that have not happened.\n\nThe opposite slip stops at the $25,000 of filed claims. It treats the arrival of the paperwork as the event, and understates the liability by $10,000.",
+          "text": "1. **Take the claims already filed.** $25,000 is unpaid at year-end. The care was given and the bills are in hand.\n2. **Add care received but not yet claimed.** The visits happened before year-end, so the $10,000 estimate counts as well.\n3. **Total the past events.** $25,000 + $10,000 = **$35,000**.\n4. **Leave out the future.** The $60,000 is for care that no one has received. No loss event has occurred, so none of it is a liability.\n5. **Record the balance.** With no earlier accrual, the entry is:\n\n```journal\nDr. Employee medical claims expense[x] 35,000\nCr. Self-insurance liability[l] 35,000\n```\n\nAn easy mistake is adding all three: $25,000 + $10,000 + $60,000 = $95,000. That overstates this year's expense by $60,000 for illnesses that have not happened.\n\nThe opposite slip stops at the $25,000 of filed claims. It treats the arrival of the paperwork as the event, and understates the liability by $10,000.",
           "followups": [
             "What if the unfiled claims come in at $12,000?",
             "What if the company buys insurance above a certain amount?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.self-insurance-liability.card-plain": 1,
-        "far-current-liabilities-and-contingencies.self-insurance-liability.card-steps": 2,
+        "far-current-liabilities-and-contingencies.self-insurance-liability.card-steps": 3,
         "far-current-liabilities-and-contingencies.self-insurance-liability.card-matters": 3,
         "far-current-liabilities-and-contingencies.self-insurance-liability.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.termination-benefits-retention.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.termination-benefits-retention.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether to spread the cost.** Employees must work from November 1 to February 28, past the minimum retention period. So the cost is recognized over their service.\n2. **Count the service months.** November, December, January, and February: 4.\n3. **Find one month's share.** $240,000 ÷ 4 = $60,000.\n4. **Count the months served by year-end.** November and December: 2.\n5. **Find the liability.** 2 × $60,000 = **$120,000**. This year's expense is the same amount.\n6. **Check.** January and February add 2 × $60,000 = $120,000, which brings the liability to the full $240,000 just as it comes due.\n\nThe mistake that most often gives a wrong amount is recording all $240,000 on November 1, the communication date. That would be right if employees could leave within the minimum retention period and still be paid. Here it overstates this year's expense and liability by $120,000.\n\nRecording $0 until the money is paid is the other slip. It ignores two months of service that have already earned half of the benefit.",
+          "text": "1. **Decide whether to spread the cost.** Employees must work from November 1 to February 28, past the minimum retention period. So the cost is recognized over their service.\n2. **Count the service months.** November, December, January, and February: 4.\n3. **Find one month's share.** $240,000 ÷ 4 = $60,000.\n4. **Count the months served by year-end.** November and December: 2.\n5. **Find the liability.** 2 × $60,000 = **$120,000**. This year's expense is the same amount.\n6. **Check.** January and February add 2 × $60,000 = $120,000, which brings the liability to the full $240,000 just as it comes due.\n\nAn easy mistake is recording all $240,000 on November 1, the communication date. That would be right if employees could leave within the minimum retention period and still be paid. Here it overstates this year's expense and liability by $120,000.\n\nRecording $0 until the money is paid is another slip. It ignores two months of service that have already earned half of the benefit.",
           "followups": [
             "What if the announcement came on November 16?",
             "What if employees could leave on December 15 and be paid?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.termination-benefits-retention.card-plain": 1,
-        "far-current-liabilities-and-contingencies.termination-benefits-retention.card-steps": 2,
+        "far-current-liabilities-and-contingencies.termination-benefits-retention.card-steps": 3,
         "far-current-liabilities-and-contingencies.termination-benefits-retention.card-matters": 2,
         "far-current-liabilities-and-contingencies.termination-benefits-retention.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.aro-first-year-expense.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.aro-first-year-expense.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute accretion.** Multiply the opening liability by the rate: $200,000 × 6% = $12,000.\n2. **Update the liability.** $200,000 + $12,000 = $212,000 at December 31.\n3. **Compute depreciation.** The asset retirement cost started at the same $200,000 and is spread over the asset's life: $200,000 ÷ 20 = $10,000.\n4. **Add them.** $12,000 + $10,000 = **$22,000**.\n\n```journal\nDec 31\nDr. Accretion expense[x] 12,000\nCr. Asset retirement obligation[l] 12,000\n```\n\n```journal\nDec 31\nDr. Depreciation expense[x] 10,000\nCr. Accumulated depreciation[ca] 10,000\n```\n\nThe mistake that most often gives a wrong amount is stopping after one of the two, for $12,000 or $10,000. The obligation affects both sides of the balance sheet, so it brings two expenses.\n\nAnother slip depreciates the new balance: $212,000 ÷ 20 = $10,600, for a total of $22,600. Accretion raises the liability, not the asset, so depreciation stays on the original $200,000.",
+          "text": "1. **Compute accretion.** Multiply the opening liability by the rate: $200,000 × 6% = $12,000.\n2. **Update the liability.** $200,000 + $12,000 = $212,000 at December 31.\n3. **Compute depreciation.** The asset retirement cost started at the same $200,000 and is spread over the asset's life: $200,000 ÷ 20 = $10,000.\n4. **Add them.** $12,000 + $10,000 = **$22,000**.\n\n```journal\nDec 31\nDr. Accretion expense[x] 12,000\nCr. Asset retirement obligation[l] 12,000\n```\n\n```journal\nDec 31\nDr. Depreciation expense[x] 10,000\nCr. Accumulated depreciation[ca] 10,000\n```\n\nAn easy mistake is stopping after one of the two, for $12,000 or $10,000. The obligation affects both sides of the balance sheet, so it brings two expenses.\n\nAnother slip depreciates the new balance: $212,000 ÷ 20 = $10,600, for a total of $22,600. Accretion raises the liability, not the asset, so depreciation stays on the original $200,000.",
           "followups": [
             "What is the total expense in Year 2?",
             "What if the obligation were recorded on July 1?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.aro-first-year-expense.card-plain": 1,
-        "far-current-liabilities-and-contingencies.aro-first-year-expense.card-steps": 2,
+        "far-current-liabilities-and-contingencies.aro-first-year-expense.card-steps": 3,
         "far-current-liabilities-and-contingencies.aro-first-year-expense.card-matters": 3,
         "far-current-liabilities-and-contingencies.aro-first-year-expense.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.aro-settlement.card-steps.v2",
+          "id": "far-current-liabilities-and-contingencies.aro-settlement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the liability at settlement.** Accretion has brought it to $500,000.\n2. **Take the actual cost.** Removal took $460,000 in cash.\n3. **Compare them.** $500,000 - $460,000 = **$40,000**. The company paid less than it had recorded, so this is a gain.\n4. **Clear the liability:**\n\n```journal\nDr. Asset retirement obligation[l] 500,000\nCr. Cash[a] 460,000\nCr. Gain on settlement of ARO[g] 40,000\n```\n\n5. **Check.** Credits of $460,000 + $40,000 equal the $500,000 debit, and the obligation is now zero.\n\nThe mistake that most often gives a wrong amount is debiting the $460,000 to removal expense. The cost was already recognized through accretion and depreciation, so expensing it counts it twice. Income is $460,000 too low from the expense and $40,000 too low from the missing gain, $500,000 in all, and the $500,000 liability stays on the books for an asset that is gone.\n\nReading the difference backward, as a $40,000 loss, is the other slip. Paying **less** than was recorded is a gain.",
+          "text": "1. **Take the liability at settlement.** Accretion has brought it to $500,000.\n2. **Take the actual cost.** Removal took $460,000 in cash.\n3. **Compare them.** $500,000 - $460,000 = **$40,000**. The company paid less than it had recorded, so this is a gain.\n4. **Clear the liability:**\n\n```journal\nDr. Asset retirement obligation[l] 500,000\nCr. Cash[a] 460,000\nCr. Gain on settlement of ARO[g] 40,000\n```\n\n5. **Check.** Credits of $460,000 + $40,000 equal the $500,000 debit, and the obligation is now zero.\n\nAn easy mistake is debiting the $460,000 to removal expense. The cost was already recognized through accretion and depreciation, so expensing it counts it twice. Income is $460,000 too low from the expense and $40,000 too low from the missing gain, $500,000 in all, and the $500,000 liability stays on the books for an asset that is gone.\n\nReading the difference backward, as a $40,000 loss, is another slip. Paying **less** than was recorded is a gain.",
           "followups": [
             "What if the removal had cost $530,000?",
             "What if the work took two years to finish?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.aro-settlement.card-plain": 1,
-        "far-current-liabilities-and-contingencies.aro-settlement.card-steps": 2,
+        "far-current-liabilities-and-contingencies.aro-settlement.card-steps": 3,
         "far-current-liabilities-and-contingencies.aro-settlement.card-matters": 2,
         "far-current-liabilities-and-contingencies.aro-settlement.card-detail": 1
       }
@@ -1566,9 +1566,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.conditional-aro.card-matters.v2",
+          "id": "far-current-liabilities-and-contingencies.conditional-aro.card-matters.v3",
           "preset": "card-matters",
-          "text": "Owners rarely set a demolition date decades ahead. If they could wait for one, almost no old building would show the cost of its asbestos.\n\nSuppose Koala Co. owns a 60-year-old factory with $800,000 of asbestos to remove. It has no demolition plans and records nothing.\n\n1. A buyer looks at Koala's balance sheet, sees no obligation, and offers $2,000,000 for the factory.\n2. After the sale, the buyer starts a renovation, which triggers the law. The $800,000 is due within months.\n3. The buyer has paid 40% more than it would have if it had taken the cost off the price ($2,000,000 against $1,200,000).\n\nKoala's own records were wrong for years before that. Liabilities were understated, and so was the yearly cost of owning the factory, because no depreciation of the retirement cost and no accretion were charged. Managers comparing it with a newer building would have thought the old one cheap.\n\nAn estimate built from several dates is not exact, but it puts a warning in front of everyone. Where no estimate is possible, the note does that job. Silence is the one answer that serves no reader, and it is the one an unknown date most tempts a company to give.",
+          "text": "Owners rarely set a demolition date decades ahead. If they could wait for one, almost no old building would show the cost of its asbestos.\n\nSuppose Koala Co. owns a 60-year-old factory with $800,000 of asbestos to remove. It has no demolition plans and records nothing.\n\n1. A buyer looks at Koala's balance sheet, sees no obligation, and offers $2,000,000 for the factory.\n2. After the sale, the buyer starts a renovation, which triggers the law. The $800,000 is due within months.\n3. The buyer has paid about 67% more than it would have if it had taken the cost off the price ($2,000,000 against $1,200,000).\n\nKoala's own records were wrong for years before that. Liabilities were understated, and so was the yearly cost of owning the factory, because no depreciation of the retirement cost and no accretion were charged. Managers comparing it with a newer building would have thought the old one cheap.\n\nAn estimate built from several dates is not exact, but it puts a warning in front of everyone. Where no estimate is possible, the note does that job. Silence is the one answer that serves no reader, and it is the one an unknown date most tempts a company to give.",
           "followups": [
             "When does a legal duty go unrecorded?",
             "How are probabilities used to measure the obligation?",
@@ -1581,7 +1581,7 @@
       "versions": {
         "far-current-liabilities-and-contingencies.conditional-aro.card-plain": 1,
         "far-current-liabilities-and-contingencies.conditional-aro.card-example": 2,
-        "far-current-liabilities-and-contingencies.conditional-aro.card-matters": 2,
+        "far-current-liabilities-and-contingencies.conditional-aro.card-matters": 3,
         "far-current-liabilities-and-contingencies.conditional-aro.card-detail": 1
       }
     }

@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Margin on the new sales.** $500,000 × 30% = $150,000. This is what the sales add before any cost of granting credit.\n2. **New sales that will never be collected.** $500,000 × 5% = $25,000.\n3. **Money tied up in receivables.** The variable cost ratio is 100% - 30% = 70%, so the investment is $100,000 × 70% = $70,000. Only this much was spent on the goods.\n4. **Yearly cost of tying it up.** $70,000 × 10% = $7,000. The required return is what that money could have earned elsewhere.\n5. **Net the three.** $150,000 - $25,000 - $7,000 = **$118,000 more pretax income**.\n\nThe most common mistake is to stop after step 2, which gives $125,000 and treats waiting for cash as free. A second is to charge 10% on the full $100,000. That makes the carrying cost $10,000 and the answer $115,000, which is right only if the question says to use the whole balance. Subtracting the $100,000 itself is worse: it treats a rise in an asset as an expense and gives $25,000.",
+          "text": "1. **Margin on the new sales.** $500,000 × 30% = $150,000. This is what the sales add before any cost of granting credit.\n2. **New sales that will never be collected.** $500,000 × 5% = $25,000.\n3. **Money tied up in receivables.** The variable cost ratio is 100% - 30% = 70%, so the investment is $100,000 × 70% = $70,000. Only this much was spent on the goods.\n4. **Yearly cost of tying it up.** $70,000 × 10% = $7,000. The required return is what that money could have earned elsewhere.\n5. **Net the three.** $150,000 - $25,000 - $7,000 = **$118,000 more pretax income**.\n\nAn easy mistake is to stop after step 2, which gives $125,000 and treats waiting for cash as free. A second is to charge 10% on the full $100,000. That makes the carrying cost $10,000 and the answer $115,000, which is right only if the question says to use the whole balance. Subtracting the $100,000 itself is worse: it treats a rise in an asset as an expense and gives $25,000.",
           "followups": [
             "What bad debt rate would wipe out the gain?",
             "What if collection costs rose by $20,000?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.looser-credit-computation.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the sales that get the discount.** 30% × $10,000,000 = $3,000,000. The other $7,000,000 is collected at full price.\n2. **Apply the discount rate to them.** 2% × $3,000,000 = **$60,000** a year.\n3. **Set it against the savings.** The card gives no savings, so suppose earlier payment cuts the carrying cost by $45,000 and bad debts by $25,000. Then $70,000 saved - $60,000 paid = $10,000, and the offer is worth making.\n\nStep 3 shows why the $60,000 is not yet a decision. With savings of only $50,000, the same discount would lose $60,000 - $50,000 = $10,000.\n\nThe usual mistake is to apply 2% to all sales, which gives $200,000. That would be the cost only if every customer took the offer. Another is to multiply 2% by 30% of the **receivables** balance rather than of the year's sales. The discount is given on every invoice through the year, so the base is annual sales.",
+          "text": "1. **Find the sales that get the discount.** 30% × $10,000,000 = $3,000,000. The other $7,000,000 is collected at full price.\n2. **Apply the discount rate to them.** 2% × $3,000,000 = **$60,000** a year.\n3. **Set it against the savings.** The card gives no savings, so suppose earlier payment cuts the carrying cost by $45,000 and bad debts by $25,000. Then $70,000 saved - $60,000 paid = $10,000, and the offer is worth making.\n\nStep 3 shows why the $60,000 is not yet a decision. With savings of only $50,000, the same discount would lose $60,000 - $50,000 = $10,000.\n\nAn easy mistake is to apply 2% to all sales, which gives $200,000. That would be the cost only if every customer took the offer. Another is to multiply 2% by 30% of the **receivables** balance rather than of the year's sales. The discount is given on every invoice through the year, so the base is annual sales.",
           "followups": [
             "What would the cost be if 50% took it?",
             "What if a 1% discount drew the same customers?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.cost-of-offering-discounts.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Fee, on all receivables sold in the year.** 2% × $12,000,000 = $240,000.\n2. **Interest, only on the cash advanced.** 8% × $1,000,000 = $80,000.\n3. **Gross cost.** $240,000 + $80,000 = $320,000.\n4. **Subtract the credit costs that go away.** $320,000 - $200,000 = $120,000. The factor now does that work, so this is the price of the money alone.\n5. **Divide by the cash the company can use.** $120,000 ÷ $1,000,000 = **12%**.\n\nThe mistake seen most often is skipping step 4. That gives $320,000 ÷ $1,000,000 = 32%, which charges the money with the price of the service. Another is to charge 8% on the $12,000,000 of yearly receivables. That puts the interest at $960,000, far more than any lender would receive on a $1,000,000 advance.\n\nIf the question mentions a reserve, use it only to find the advance. Do not add it to the cost, because it comes back to the company.",
+          "text": "1. **Fee, on all receivables sold in the year.** 2% × $12,000,000 = $240,000.\n2. **Interest, only on the cash advanced.** 8% × $1,000,000 = $80,000.\n3. **Gross cost.** $240,000 + $80,000 = $320,000.\n4. **Subtract the credit costs that go away.** $320,000 - $200,000 = $120,000. The factor now does that work, so this is the price of the money alone.\n5. **Divide by the cash the company can use.** $120,000 ÷ $1,000,000 = **12%**.\n\nAn easy mistake is skipping step 4. That gives $320,000 ÷ $1,000,000 = 32%, which charges the money with the price of the service. Another is to charge 8% on the $12,000,000 of yearly receivables. That puts the interest at $960,000, far more than any lender would receive on a $1,000,000 advance.\n\nIf the question mentions a reserve, use it only to find the advance. Do not add it to the cost, because it comes back to the company.",
           "followups": [
             "What if the fee were only 1.5%?",
             "What if factoring saved nothing at all?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.factoring-effective-cost.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "Work with a $100,000 loan, so each percentage becomes a dollar amount.\n\n1. **Interest taken at the start.** 8% × $100,000 = $8,000. This is the full cost of the loan.\n2. **Balance left on deposit.** 12% × $100,000 = $12,000. It is not a cost, but it cannot be used.\n3. **Cash the borrower can use.** $100,000 - $8,000 - $12,000 = $80,000, or 80% of the loan.\n4. **Effective rate.** $8,000 ÷ $80,000 = **10%**. In percentages, 8% ÷ 80% is the same thing.\n\nThe usual mistake is to subtract only one of the two amounts:\n\n- Leaving out the balance: 8% ÷ 92% = 8.70%.\n- Leaving out the discounted interest: 8% ÷ 88% = 9.09%.\n\nA third mistake is to treat the balance as a cost, too. That gives 20% ÷ 80% = 25%, far too high, because the $12,000 comes back when the loan ends.",
+          "text": "Work with a $100,000 loan, so each percentage becomes a dollar amount.\n\n1. **Interest taken at the start.** 8% × $100,000 = $8,000. This is the full cost of the loan.\n2. **Balance left on deposit.** 12% × $100,000 = $12,000. It is not a cost, but it cannot be used.\n3. **Cash the borrower can use.** $100,000 - $8,000 - $12,000 = $80,000, or 80% of the loan.\n4. **Effective rate.** $8,000 ÷ $80,000 = **10%**. In percentages, 8% ÷ 80% is the same thing.\n\nAn easy mistake is to subtract only one of the two amounts:\n\n- Leaving out the balance: 8% ÷ 92% = 8.70%.\n- Leaving out the discounted interest: 8% ÷ 88% = 9.09%.\n\nA third mistake is to treat the balance as a cost, too. That gives 20% ÷ 80% = 25%, far too high, because the $12,000 comes back when the loan ends.",
           "followups": [
             "What if the company already kept $12,000 there?",
             "What is the rate if interest is paid at maturity?",
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-matters.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-matters.v3",
           "preset": "card-matters",
-          "text": "Loan terms can each sound mild while the package is expensive. A fair rate, interest settled in advance, and a modest deposit turn 8% into 10%, which is a quarter more than the borrower thought it was paying.\n\nGrizzly Inc. needs $100,000 for a machine and compares this loan with a plain one-year loan at 9.5%, interest at maturity.\n\n- **Plain loan:** borrow $100,000 and pay $9,500.\n- **This loan:** borrow $100,000 ÷ 80% = $125,000 and pay 8% × $125,000 = $10,000.\n\nThe loan with the lower rate costs $500 more. If Grizzly compares only 8% with 9.5%, it picks the dearer one, and interest expense is too high.\n\nA second mistake does more damage. Suppose Grizzly borrows $100,000 because it needs $100,000. It walks out with $80,000 and is $20,000 short of the machine's price. It may have to delay the purchase, or cover the gap by paying suppliers late, at a rate far above either loan.\n\nReported debt is affected as well. The larger loan puts $125,000 of liabilities on the balance sheet to finance a $100,000 machine.",
+          "text": "Loan terms can each sound mild while the package is expensive. A fair rate, interest settled in advance, and a modest deposit turn 8% into 10%, which is a quarter more than the borrower thought it was paying.\n\nGrizzly Inc. needs $100,000 for a machine and compares this loan with a plain one-year loan at 9.5%, interest at maturity.\n\n- **Plain loan:** borrow $100,000 and pay $9,500.\n- **This loan:** borrow $100,000 ÷ 80% = $125,000 and pay 8% × $125,000 = $10,000.\n\nThe loan with the lower rate costs $500 more. If Grizzly compares only 8% with 9.5%, it picks the dearer one, and interest expense is too high.\n\nA second mistake does more damage. Suppose Grizzly borrows $100,000 because it needs $100,000. It walks out with $80,000 and is $20,000 short of the machine's price. It may have to delay the purchase, or cover the gap by paying suppliers late, at a rate far above either loan.\n\nReported debt is affected as well. The larger loan starts at $115,000 on the balance sheet ($125,000 less the $10,000 discount) and grows to $125,000 at maturity, all to finance a $100,000 machine.",
           "followups": [
             "What stated rate would make the two loans equal?",
             "How does this loan compare with skipping a trade discount?",
@@ -380,8 +380,8 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-steps": 2,
-        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-matters": 2,
+        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-steps": 3,
+        "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-matters": 3,
         "bar-managing-receivables-inventory-and-payables.discounted-loan-rate.card-detail": 1
       }
     },
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest on the amount borrowed.** 6% × $600,000 = $36,000.\n2. **Unused part of the line.** $1,000,000 - $600,000 = $400,000. The fee is charged on this, because the bank earns no interest on it but must keep it available.\n3. **Commitment fee.** 0.5% × $400,000 = $2,000.\n4. **Total yearly cost.** $36,000 + $2,000 = $38,000.\n5. **Effective rate.** $38,000 ÷ $600,000 = **6.33%**. Divide by the amount borrowed, since that is the money the company had to use.\n\nThe most common mistake is to charge the fee on the whole line. That gives 0.5% × $1,000,000 = $5,000 and a rate of $41,000 ÷ $600,000 = 6.83%. Adding the two percentages to get 6.5% is wrong too: it charges the fee on the $600,000 that was borrowed. And dividing the $38,000 by the full $1,000,000 gives 3.8%, less than the stated interest rate, which should warn you that the base is wrong.",
+          "text": "1. **Interest on the amount borrowed.** 6% × $600,000 = $36,000.\n2. **Unused part of the line.** $1,000,000 - $600,000 = $400,000. The fee is charged on this, because the bank earns no interest on it but must keep it available.\n3. **Commitment fee.** 0.5% × $400,000 = $2,000.\n4. **Total yearly cost.** $36,000 + $2,000 = $38,000.\n5. **Effective rate.** $38,000 ÷ $600,000 = **6.33%**. Divide by the amount borrowed, since that is the money the company had to use.\n\nAn easy mistake is to charge the fee on the whole line. That gives 0.5% × $1,000,000 = $5,000 and a rate of $41,000 ÷ $600,000 = 6.83%. Adding the two percentages to get 6.5% is wrong too: it charges the fee on the $600,000 that was borrowed. And dividing the $38,000 by the full $1,000,000 gives 3.8%, less than the stated interest rate, which should warn you that the base is wrong.",
           "followups": [
             "What if the company borrowed only $300,000 all year?",
             "What if the fee were 1% of the unused part?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.commitment-fee-rate.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-steps.v3",
           "preset": "card-steps",
-          "text": "Assume that sales average $10,000 a day over the year, since no dollar amount is given. Any amount leads to the same answer.\n\n1. **Last month's daily sales.** $10,000 × 1.5 = $15,000. These are the sales not yet collected.\n2. **Year-end receivables.** Customers pay in 30 days, so 30 days of sales are still owed: 30 × $15,000 = $450,000.\n3. **Days sales outstanding.** The formula divides by the year's average: $450,000 ÷ $10,000 = **45 days**.\n4. **Check against the right sales.** $450,000 ÷ $15,000 = 30 days, which is how customers really pay.\n\nThere is a shortcut: 30 days × 1.5 = 45 days. It works because the last month's pace runs through all of the receivables, and that holds only while the balance comes from that month alone.\n\nThe usual mistake is to answer 30, because that is what customers do. The question asks what the **ratio** will show. Another is to divide instead of multiply, which gives 30 ÷ 1.5 = 20 days, the wrong direction for a busy year-end.",
+          "text": "Assume that sales average $10,000 a day over the year, since no dollar amount is given. Any amount leads to the same answer.\n\n1. **Last month's daily sales.** $10,000 × 1.5 = $15,000. These are the sales not yet collected.\n2. **Year-end receivables.** Customers pay in 30 days, so 30 days of sales are still owed: 30 × $15,000 = $450,000.\n3. **Days sales outstanding.** The formula divides by the year's average: $450,000 ÷ $10,000 = **45 days**.\n4. **Check against the right sales.** $450,000 ÷ $15,000 = 30 days, which is how customers really pay.\n\nThere is a shortcut: 30 days × 1.5 = 45 days. It works because the last month's pace runs through all of the receivables, and that holds only while the balance comes from that month alone.\n\nAn easy mistake is to answer 30, because that is what customers do. The question asks what the **ratio** will show. Another is to divide instead of multiply, which gives 30 ÷ 1.5 = 20 days, the wrong direction for a busy year-end.",
           "followups": [
             "What if last month ran at 60% of the average?",
             "What if customers really took 45 days in even sales?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.seasonal-dso.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.eoq-computation.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.eoq-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Top of the fraction.** 2 × 10,000 × $50 = $1,000,000. Demand is for a full year, to match the yearly holding cost.\n2. **Divide by the holding cost.** $1,000,000 ÷ $4 = 250,000.\n3. **Take the square root.** The square root of 250,000 is **500 units**.\n4. **Check the ordering cost.** 10,000 ÷ 500 = 20 orders a year, and 20 × $50 = $1,000.\n5. **Check the holding cost.** Average stock is 500 ÷ 2 = 250 units, and 250 × $4 = $1,000. The two match, so the answer is right, and the total is $2,000 a year.\n\nThe usual mistakes are with the pieces of the formula. Leaving out the 2 gives the square root of 125,000, or about 354 units. The check catches it: ordering then costs about $1,412 a year and holding only $708. Forgetting the square root gives 250,000 units, which is 25 years of demand in one order, so a quick look at the size of the answer catches that one.",
+          "text": "1. **Top of the fraction.** 2 × 10,000 × $50 = $1,000,000. Demand is for a full year, to match the yearly holding cost.\n2. **Divide by the holding cost.** $1,000,000 ÷ $4 = 250,000.\n3. **Take the square root.** The square root of 250,000 is **500 units**.\n4. **Check the ordering cost.** 10,000 ÷ 500 = 20 orders a year, and 20 × $50 = $1,000.\n5. **Check the holding cost.** Average stock is 500 ÷ 2 = 250 units, and 250 × $4 = $1,000. The two match, so the answer is right, and the total is $2,000 a year.\n\nThe mistakes to watch for are with the pieces of the formula. Leaving out the 2 gives the square root of 125,000, or about 354 units. The check catches it: ordering then costs about $1,412 a year and holding only $708. Forgetting the square root gives 250,000 units, which is 25 years of demand in one order, so a quick look at the size of the answer catches that one.",
           "followups": [
             "What is the total cost at 250 units an order?",
             "What if each order cost $200 instead?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.eoq-computation.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.eoq-computation.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.eoq-computation.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.eoq-computation.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.eoq-computation.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Price saved in a year.** 2% × $500,000 = $10,000. The base is a year's purchases, since the discount applies to every order.\n2. **Added cost of larger orders.** $13,000 - $9,000 = $4,000. Only the increase comes from the decision.\n3. **Net gain.** $10,000 - $4,000 = **$6,000 a year**, so take the offer.\n4. **Find the break-even discount.** $4,000 ÷ $500,000 = 0.8%. Any discount above that is worth taking on these figures, and 2% clears it easily.\n\nThe usual mistake is to set the $10,000 against the whole $13,000 and refuse, because $13,000 - $10,000 = $3,000 looks like a loss. But the company already spends $9,000 a year on ordering and holding, and it will go on doing so if it refuses.\n\nThe opposite mistake is to count the $10,000 as the gain and leave out the added costs. The answer is still yes here, but with a 0.5% discount it would be wrong: $2,500 saved would not cover $4,000.",
+          "text": "1. **Price saved in a year.** 2% × $500,000 = $10,000. The base is a year's purchases, since the discount applies to every order.\n2. **Added cost of larger orders.** $13,000 - $9,000 = $4,000. Only the increase comes from the decision.\n3. **Net gain.** $10,000 - $4,000 = **$6,000 a year**, so take the offer.\n4. **Find the break-even discount.** $4,000 ÷ $500,000 = 0.8%. Any discount above that is worth taking on these figures, and 2% clears it easily.\n\nAn easy mistake is to set the $10,000 against the whole $13,000 and refuse, because $13,000 - $10,000 = $3,000 looks like a loss. But the company already spends $9,000 a year on ordering and holding, and it will go on doing so if it refuses.\n\nThe opposite mistake is to count the $10,000 as the gain and leave out the added costs. The answer is still yes here, but with a 0.5% discount it would be wrong: $2,500 saved would not cover $4,000.",
           "followups": [
             "What if annual purchases were only $150,000?",
             "What if holding costs rose by more than expected?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.quantity-discount-decision.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.reorder-point.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.reorder-point.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Match the units.** Usage is per day and the lead time is in days, so they can be multiplied as they are.\n2. **Units used while waiting.** 60 × 8 = 480. An order must be placed while at least this many are left.\n3. **Add the cushion.** 480 + 100 = **580 units**.\n4. **Check by running it forward.** The order goes in at 580. After 8 normal days, 580 - 480 = 100 units remain, which is exactly the safety stock.\n\nThe most common mistake is to stop at 480. That plans for the shelf to be empty at the moment the truck arrives, so any delay or busy day causes a stockout. Subtracting the safety stock instead of adding it gives 380 units, which would run out after 380 ÷ 60 = 6.3 days, before the delivery. If the question also gives an order size, leave it out: adding it raises the answer for no reason.",
+          "text": "1. **Match the units.** Usage is per day and the lead time is in days, so they can be multiplied as they are.\n2. **Units used while waiting.** 60 × 8 = 480. An order must be placed while at least this many are left.\n3. **Add the cushion.** 480 + 100 = **580 units**.\n4. **Check by running it forward.** The order goes in at 580. After 8 normal days, 580 - 480 = 100 units remain, which is exactly the safety stock.\n\nAn easy mistake is to stop at 480. That plans for the shelf to be empty at the moment the truck arrives, so any delay or busy day causes a stockout. Subtracting the safety stock instead of adding it gives 380 units, which would run out after 380 ÷ 60 = 6.3 days, before the delivery. If the question also gives an order size, leave it out: adding it raises the answer for no reason.",
           "followups": [
             "What if usage rose to 75 units a day?",
             "What if the supplier cut the lead time to 5 days?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.reorder-point.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.reorder-point.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.reorder-point.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.reorder-point.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.reorder-point.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "ce96b80fcb0e",
       "answers": [
         {
-          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-detail.v1",
+          "id": "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-detail.v2",
           "preset": "card-detail",
-          "text": "Keep adding safety stock while each block saves more in stockout costs than it costs to hold, and stop at the first block that does not.\n\nThe rule works because the two sides behave differently as stock grows:\n\n- **Holding cost rises steadily.** Each extra block costs about the same to store, insure, and finance.\n- **The savings shrink.** The first units prevent the shortages that happen often. Later ones guard against rare surges in demand, so they are seldom needed.\n\nAt some point, the shrinking saving drops below the steady cost. Going further costs more than it prevents, which is why the best level may still allow some stockouts. Running out now and then can be the cheaper choice.\n\n**Finding the stockout cost.** For each level, take the expected shortage per order: each possible shortage times its probability, added up. Multiply by the cost of each unit short and by the number of orders a year.\n\n**What a shortage costs decides a lot.** If customers will wait, the cost may be a small rush charge. If they walk away, it is the lost margin, and maybe later sales too. The higher the cost, the more safety stock pays. For a part that stops a production line, it can pay to cover nearly every case.\n\nOn the exam, compare the **change** from one level to the next, or compare the total cost at each level. Both give the same answer. Choosing the level with no stockouts at all is the usual wrong choice.",
+          "text": "Keep adding safety stock while each block saves more in stockout costs than it costs to hold, and stop at the first block that does not.\n\nThe rule works because the two sides behave differently as stock grows:\n\n- **Holding cost rises steadily.** Each extra block costs about the same to store, insure, and finance.\n- **The savings shrink.** The first units prevent the shortages that happen often. Later ones guard against rare surges in demand, so they are seldom needed.\n\nAt some point, the shrinking saving drops below the steady cost. Going further costs more than it prevents, which is why the best level may still allow some stockouts. Running out now and then can be the cheaper choice.\n\n**Finding the stockout cost.** For each level, take the expected shortage per order: each possible shortage times its probability, added up. Multiply by the cost of each unit short and by the number of orders a year.\n\n**What a shortage costs decides a lot.** If customers will wait, the cost may be a small rush charge. If they walk away, it is the lost margin, and maybe later sales too. The higher the cost, the more safety stock pays. For a part that stops a production line, it can pay to cover nearly every case.\n\nOn the exam, compare the **change** from one level to the next, or compare the total cost at each level. Both give the same answer. Choosing the level with no stockouts at all is a wrong choice to watch for.",
           "followups": [
             "How does safety stock enter the reorder point?",
             "How do I estimate the cost of a lost sale?",
@@ -766,7 +766,7 @@
         "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-plain": 1,
         "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-example": 3,
         "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-matters": 2,
-        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-detail": 1
+        "bar-managing-receivables-inventory-and-payables.safety-stock-rule.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managing-receivables-inventory-and-payables.abc-classification.card-steps.v2",
+          "id": "bar-managing-receivables-inventory-and-payables.abc-classification.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Item X, annual dollar usage.** $500 × 200 = $100,000. This is what the company spends on it in a year.\n2. **Item Y, annual dollar usage.** $10 × 50,000 = $500,000.\n3. **Compare.** $500,000 ÷ $100,000 = 5, so five times as much money goes through Y.\n4. **Decide.** **Item Y gets the tighter control.** A 1% error in Y's quantities affects $5,000 a year, and the same error in X affects $1,000.\n\nThe common mistake is to rank by unit cost and choose X, because $500 is fifty times $10. That ignores the other half of the sum.\n\nRanking by number of units alone is wrong as well, though it happens to pick Y here. Try it on a washer that costs $0.01 and is used 100,000 times a year. It has twice Y's units, but its dollar usage is 100,000 × $0.01 = $1,000, so it is clearly a C item.",
+          "text": "1. **Item X, annual dollar usage.** $500 × 200 = $100,000. This is what the company spends on it in a year.\n2. **Item Y, annual dollar usage.** $10 × 50,000 = $500,000.\n3. **Compare.** $500,000 ÷ $100,000 = 5, so five times as much money goes through Y.\n4. **Decide.** **Item Y gets the tighter control.** A 1% error in Y's quantities affects $5,000 a year, and the same error in X affects $1,000.\n\nAn easy mistake is to rank by unit cost and choose X, because $500 is fifty times $10. That ignores the other half of the sum.\n\nRanking by number of units alone is wrong as well, though it happens to pick Y here. Try it on a washer that costs $0.01 and is used 100,000 times a year. It has twice Y's units, but its dollar usage is 100,000 × $0.01 = $1,000, so it is clearly a C item.",
           "followups": [
             "Where would an item with $200,000 of usage rank?",
             "What if Item X were used 1,200 times a year?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-managing-receivables-inventory-and-payables.abc-classification.card-plain": 1,
-        "bar-managing-receivables-inventory-and-payables.abc-classification.card-steps": 2,
+        "bar-managing-receivables-inventory-and-payables.abc-classification.card-steps": 3,
         "bar-managing-receivables-inventory-and-payables.abc-classification.card-matters": 2,
         "bar-managing-receivables-inventory-and-payables.abc-classification.card-detail": 1
       }

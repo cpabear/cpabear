@@ -150,9 +150,9 @@
       "hash": "2808ec42fa87",
       "answers": [
         {
-          "id": "aud-written-representations.responsibility-representations.card-detail.v1",
+          "id": "aud-written-representations.responsibility-representations.card-detail.v2",
           "preset": "card-detail",
-          "text": "These four statements are the conditions under which an audit makes sense, so the auditor needs all of them in every audit.\n\n1. **Preparing the statements.** Management says that the statements are its own work and are fairly presented under the framework agreed in the terms of the engagement. The auditor's role is to give an opinion on them, not to produce them.\n2. **Internal control.** Management says that it designed, put in place, and maintained the controls needed to keep the statements free from material misstatement, whether from error or fraud. This is a statement about its responsibility. It does not claim that every control worked.\n3. **Information and access.** Management says that nothing relevant was held back. The auditor tests only what it is shown.\n4. **All transactions recorded.** Management says that the records are complete. Testing recorded items cannot fully show what was left out.\n\nThe third and fourth are easy to mix up. The third is about what the **auditor** was given. The fourth is about what the **books** contain. A company can hand over every record it has, and still have made sales that were never written down.\n\nThese representations are not limited by materiality where they have no amount attached. \"We gave you all relevant information\" does not become \"all material information\".\n\nA refusal of any of the four has one result: the auditor disclaims an opinion or withdraws. The same holds if the four are signed but cannot be believed, because of serious doubts about management's integrity.",
+          "text": "These four statements are the conditions under which an audit makes sense, so the auditor needs all of them in every audit.\n\n1. **Preparing the statements.** Management says that the statements are its own work and are fairly presented under the framework agreed in the terms of the engagement. The auditor's role is to give an opinion on them, not to produce them.\n2. **Internal control.** Management says that it designed, put in place, and maintained the controls needed to keep the statements free from material misstatement, whether from error or fraud. This is a statement about its responsibility. It does not claim that every control worked.\n3. **Information and access.** Management says that nothing relevant was held back. The auditor tests only what it is shown.\n4. **All transactions recorded.** Management says that the records are complete. Testing recorded items cannot fully show what was left out.\n\nThe third and fourth are easy to mix up. The third is about what the **auditor** was given. The fourth is about what the **books** contain. A company can hand over every record it has, and still have made sales that were never written down.\n\nThese representations are not limited by materiality where they have no amount attached. \"We gave you all relevant information\" does not become \"all material information\".\n\nFor a nonissuer, a refusal of any of the four has one result: the auditor disclaims an opinion or withdraws. The same holds if the four are signed but cannot be believed, because of serious doubts about management's integrity.",
           "followups": [
             "Why can't a qualified opinion fix such a refusal?",
             "What does management represent about fraud?",
@@ -190,7 +190,7 @@
         "aud-written-representations.responsibility-representations.card-plain": 1,
         "aud-written-representations.responsibility-representations.card-example": 2,
         "aud-written-representations.responsibility-representations.card-matters": 2,
-        "aud-written-representations.responsibility-representations.card-detail": 1
+        "aud-written-representations.responsibility-representations.card-detail": 2
       }
     },
     {

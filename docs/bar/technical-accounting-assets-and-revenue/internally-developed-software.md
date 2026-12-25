@@ -82,7 +82,7 @@ graph LR
 | Stage | Typical activities | Treatment |
 | --- | --- | --- |
 | **1. Preliminary project** | Conceptual formulation, evaluating alternatives, choosing the technology, selecting vendors | Expense as incurred |
-| **2. Application development** | Designing the chosen path, coding, installing hardware, testing (including parallel processing) | Capitalize |
+| **2. Application development** | Designing the chosen path, coding, installing the software on hardware, testing (including parallel processing) | Capitalize |
 | **3. Post-implementation and operation** | Training, maintenance, minor bug fixes | Expense as incurred |
 
 Capitalization **begins** when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software will be used as intended. Capitalization **stops** when the software is substantially complete and ready for its intended use, which means all substantial testing is done.

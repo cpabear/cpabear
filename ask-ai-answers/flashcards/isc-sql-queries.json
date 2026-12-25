@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.select-query-clauses.card-matters.v3",
+          "id": "isc-sql-queries.select-query-clauses.card-matters.v4",
           "preset": "card-matters",
-          "text": "Many audit procedures begin with a list that someone else pulled. The list shows its rows and hides the decisions behind them. Those decisions are in these four clauses.\n\nSuppose Koala Co.'s auditor asks for unpaid vendor bills at year-end, to test whether payables are complete. The list arrives with 212 bills and a neat total. The query behind it has `FROM Bills_Nov`, a copy made on November 30.\n\nThe auditor tests the 212 bills and finds them all supported. The bills that came in during December, $180,000 of them, were never in the table that was read. Payables and expenses are understated by that amount, and net income is overstated. The bank relies on those figures when it renews Koala's loan.\n\nNobody lied, and nothing on the list looked wrong. The error was a single word after `FROM`.\n\nAn auditor who asks for the query along with the list can read it in a minute: which table, which rows, which columns. That is a better use of time than testing 212 bills from the wrong month.",
+          "text": "Many audit procedures begin with a list that someone else pulled. The list shows its rows and hides the decisions behind them. Those decisions are in these four clauses.\n\nSuppose Koala Co.'s auditor asks for unpaid vendor bills at year-end, to test whether payables are complete. The list arrives with 212 bills and a neat total. The query behind it has `FROM Bills_Nov`, a copy made on November 30.\n\nThe auditor tests the 212 bills and finds them all supported. The bills that came in during December, $180,000 of them, were never in the table that was read. If Koala drew its year-end payables from the same query, payables and expenses are understated by that amount, and net income is overstated. The bank relies on those figures when it renews Koala's loan.\n\nNobody lied, and nothing on the list looked wrong. The error was a single word after `FROM`.\n\nAn auditor who asks for the query along with the list can read it in a minute: which table, which rows, which columns. That is a better use of time than testing 212 bills from the wrong month.",
           "followups": [
             "How would the auditor check that the list is complete?",
             "What makes a data set relevant?",
@@ -45,7 +45,7 @@
       "versions": {
         "isc-sql-queries.select-query-clauses.card-plain": 1,
         "isc-sql-queries.select-query-clauses.card-example": 2,
-        "isc-sql-queries.select-query-clauses.card-matters": 3,
+        "isc-sql-queries.select-query-clauses.card-matters": 4,
         "isc-sql-queries.select-query-clauses.card-detail": 1
       }
     },
@@ -246,9 +246,9 @@
       "hash": "7b7b64a6f4d8",
       "answers": [
         {
-          "id": "isc-sql-queries.and-before-or.card-detail.v1",
+          "id": "isc-sql-queries.and-before-or.card-detail.v2",
           "preset": "card-detail",
-          "text": "SQL joins the two conditions around `AND` first, as arithmetic multiplies before it adds. So the filter reads:\n\n`State = 'TX' OR (State = 'CA' AND Amount > 5000)`\n\n**What each order goes through.**\n\n- **Texas, any amount:** the first condition is true, so the order is kept. The amount is never a factor.\n- **California, over 5,000:** both parts of the bracket are true, so it is kept.\n- **California, 5,000 or less:** the amount test fails, and it is not in Texas, so it is dropped.\n\n**The repair.** `WHERE (State = 'TX' OR State = 'CA') AND Amount > 5000` settles the state first and then applies the amount to both. `State IN ('TX', 'CA') AND Amount > 5000` says the same with no `OR` at all, which leaves less to go wrong.\n\n**What does not help.** Line breaks and indents are for people. The database ignores them, so a query can be laid out as if the amount covered both states and still not work that way.\n\n**Where `NOT` fits.** It is applied before `AND`, and only to the condition right after it.\n\nOn the exam, when a filter has both `AND` and `OR` and no parentheses, write them in yourself around the `AND`. Then test one row of each kind. The usual wrong choice is the one that describes what the author meant, not what the query says.",
+          "text": "SQL joins the two conditions around `AND` first, as arithmetic multiplies before it adds. So the filter reads:\n\n`State = 'TX' OR (State = 'CA' AND Amount > 5000)`\n\n**What each order goes through.**\n\n- **Texas, any amount:** the first condition is true, so the order is kept. The amount is never a factor.\n- **California, over 5,000:** both parts of the bracket are true, so it is kept.\n- **California, 5,000 or less:** the amount test fails, and it is not in Texas, so it is dropped.\n\n**The repair.** `WHERE (State = 'TX' OR State = 'CA') AND Amount > 5000` settles the state first and then applies the amount to both. `State IN ('TX', 'CA') AND Amount > 5000` says the same with no `OR` at all, which leaves less to go wrong.\n\n**What does not help.** Line breaks and indents are for people. The database ignores them, so a query can be laid out as if the amount covered both states and still not work that way.\n\n**Where `NOT` fits.** It is applied before `AND`, and only to the condition right after it.\n\nOn the exam, when a filter has both `AND` and `OR` and no parentheses, write them in yourself around the `AND`. Then test one row of each kind. A wrong choice to watch for is the one that describes what the author meant, not what the query says.",
           "followups": [
             "How does De Morgan's law affect NOT with OR?",
             "What if the amount test were written first?",
@@ -286,7 +286,7 @@
         "isc-sql-queries.and-before-or.card-plain": 1,
         "isc-sql-queries.and-before-or.card-example": 3,
         "isc-sql-queries.and-before-or.card-matters": 3,
-        "isc-sql-queries.and-before-or.card-detail": 1
+        "isc-sql-queries.and-before-or.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "6ce8823368b5",
       "answers": [
         {
-          "id": "isc-sql-queries.null-meaning.card-detail.v1",
+          "id": "isc-sql-queries.null-meaning.card-detail.v2",
           "preset": "card-detail",
-          "text": "NULL says, \"We have no value here.\" It does not say why, and it does not stand for any amount.\n\n**How it differs from its neighbors.**\n\n- **Zero** is a known number. A credit limit of 0 means that someone decided to give no credit.\n- **Blank text** is a known value with no characters in it.\n- **NULL** means that nobody has supplied an answer.\n\n**Why comparisons are unknown.** Is a missing limit less than 25,000? It might be, or it might not. SQL does not guess, so the result is neither true nor false. That holds for `=`, `<>`, `<`, `>`, `LIKE`, `IN`, and `BETWEEN` alike. Even NULL compared with NULL is unknown, because two missing values need not be the same.\n\n**Why the row disappears.** `WHERE` keeps a row only if its condition is *true*. Unknown is not good enough, so the row is dropped as if the test had failed. No message appears.\n\n**What does work.** `IS NULL` asks whether the value is missing, and it always gets a yes or a no. Its opposite is `IS NOT NULL`.\n\n**Elsewhere,** most aggregates skip NULLs, arithmetic with a NULL gives NULL, and `GROUP BY` puts them all in one group.\n\nOn the exam, look for NULL in the sample table before you read the query. If a condition uses that column, decide first what happens to that row. Treating NULL as zero is the most common wrong choice.",
+          "text": "NULL says, \"We have no value here.\" It does not say why, and it does not stand for any amount.\n\n**How it differs from its neighbors.**\n\n- **Zero** is a known number. A credit limit of 0 means that someone decided to give no credit.\n- **Blank text** is a known value with no characters in it.\n- **NULL** means that nobody has supplied an answer.\n\n**Why comparisons are unknown.** Is a missing limit less than 25,000? It might be, or it might not. SQL does not guess, so the result is neither true nor false. That holds for `=`, `<>`, `<`, `>`, `LIKE`, `IN`, and `BETWEEN` alike. Even NULL compared with NULL is unknown, because two missing values need not be the same.\n\n**Why the row disappears.** `WHERE` keeps a row only if its condition is *true*. Unknown is not good enough, so the row is dropped as if the test had failed. No message appears.\n\n**What does work.** `IS NULL` asks whether the value is missing, and it always gets a yes or a no. Its opposite is `IS NOT NULL`.\n\n**Elsewhere,** most aggregates skip NULLs, arithmetic with a NULL gives NULL, and `GROUP BY` puts them all in one group.\n\nOn the exam, look for NULL in the sample table before you read the query. If a condition uses that column, decide first what happens to that row. Treating NULL as zero is a wrong choice to watch for.",
           "followups": [
             "What does COUNT do with a NULL?",
             "How do I treat a missing value as zero on purpose?",
@@ -574,7 +574,7 @@
         "isc-sql-queries.null-meaning.card-plain": 1,
         "isc-sql-queries.null-meaning.card-example": 2,
         "isc-sql-queries.null-meaning.card-matters": 2,
-        "isc-sql-queries.null-meaning.card-detail": 1
+        "isc-sql-queries.null-meaning.card-detail": 2
       }
     },
     {
@@ -798,9 +798,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.count-star-vs-column.card-matters.v2",
+          "id": "isc-sql-queries.count-star-vs-column.card-matters.v3",
           "preset": "card-matters",
-          "text": "A person who picks the wrong count reports the wrong number of vendors, and leaves out the ones that most need a question.\n\nSuppose Polar Inc.'s auditor asks how many vendors are on file, in order to choose a sample. A clerk runs `COUNT(TaxID)` and answers 385. The list behind the sample is then built from vendors with a tax ID, and it agrees with the 385, so it is accepted as complete.\n\nThe 15 vendors without one are never sampled. One of them is a company that exists only on paper. An employee set it up and could not supply a real tax ID. It has been paid $72,000 this year. Expenses include $72,000 for services that nobody provided, and the cash is gone.\n\nPolar's own rule says that every vendor must supply a tax ID before the first payment. Fifteen did not, and someone paid them all the same.\n\nUsed on purpose, the two counts are a cheap test of that rule. 400 against 385 shows in a second that it was broken 15 times. Then the auditor asks which 15, and who approved them.",
+          "text": "A person who picks the wrong count reports the wrong number of vendors, and leaves out the ones that most need a question.\n\nSuppose Polar Inc.'s auditor asks how many vendors are on file, in order to choose a sample. A clerk runs `COUNT(TaxID)` and answers 385. The list behind the sample is then built from vendors with a tax ID, and it agrees with the 385, so it is accepted as complete.\n\nThe 15 vendors without one are never sampled. One of them is a company that exists only on paper. An employee set it up and could not supply a real tax ID. It has been paid $72,000 this year. Expenses include $72,000 for services that nobody provided, and the cash is gone.\n\nPolar's own rule says that every vendor must supply a tax ID before the first payment. Fifteen did not, and someone paid them all the same.\n\nUsed on purpose, the two counts are a cheap test of that rule. 400 against 385 shows in a second that 15 vendors have no tax ID. Then the auditor asks which 15, and who approved them.",
           "followups": [
             "What else should be checked for the 15 vendors?",
             "How do I list vendors with no tax ID?",
@@ -813,7 +813,7 @@
       "versions": {
         "isc-sql-queries.count-star-vs-column.card-plain": 1,
         "isc-sql-queries.count-star-vs-column.card-example": 2,
-        "isc-sql-queries.count-star-vs-column.card-matters": 2,
+        "isc-sql-queries.count-star-vs-column.card-matters": 3,
         "isc-sql-queries.count-star-vs-column.card-detail": 1
       }
     },
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-sql-queries.average-with-null.card-steps.v2",
+          "id": "isc-sql-queries.average-with-null.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **For `AVG(Bonus)`, add the values that exist.** $3,000 + $6,000 + $9,000 = $18,000. The NULL has nothing to add.\n2. **Count those values.** There are 3. The NULL is skipped here too, because aggregates ignore it.\n3. **Divide.** $18,000 ÷ 3 = **$6,000**.\n4. **For the second expression, work from the inside out.** `COALESCE(Bonus, 0)` runs on each row first, so the list becomes 3,000, 6,000, 9,000, and 0.\n5. **Add the new list.** The total is still $18,000.\n6. **Count it.** Zero is a real value, so there are now 4.\n7. **Divide.** $18,000 ÷ 4 = **$4,500**.\n\n**Check the two against each other.** $6,000 × 3 = $18,000, and $4,500 × 4 = $18,000. Both come from one total, so only the count can explain the gap.\n\nThe most common mistake is to divide by 4 in step 3, because the table has four rows. That gives $4,500 for `AVG(Bonus)` and makes the two expressions look the same. `AVG` counts values, not rows.",
+          "text": "1. **For `AVG(Bonus)`, add the values that exist.** $3,000 + $6,000 + $9,000 = $18,000. The NULL has nothing to add.\n2. **Count those values.** There are 3. The NULL is skipped here too, because aggregates ignore it.\n3. **Divide.** $18,000 ÷ 3 = **$6,000**.\n4. **For the second expression, work from the inside out.** `COALESCE(Bonus, 0)` runs on each row first, so the list becomes 3,000, 6,000, 9,000, and 0.\n5. **Add the new list.** The total is still $18,000.\n6. **Count it.** Zero is a real value, so there are now 4.\n7. **Divide.** $18,000 ÷ 4 = **$4,500**.\n\n**Check the two against each other.** $6,000 × 3 = $18,000, and $4,500 × 4 = $18,000. Both come from one total, so only the count can explain the gap.\n\nAn easy mistake is to divide by 4 in step 3, because the table has four rows. That gives $4,500 for `AVG(Bonus)` and makes the two expressions look the same. `AVG` counts values, not rows.",
           "followups": [
             "What would SUM(Bonus) / COUNT(*) return?",
             "What would MIN return in each version?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "isc-sql-queries.average-with-null.card-plain": 1,
-        "isc-sql-queries.average-with-null.card-steps": 2,
+        "isc-sql-queries.average-with-null.card-steps": 3,
         "isc-sql-queries.average-with-null.card-matters": 3,
         "isc-sql-queries.average-with-null.card-detail": 1
       }

@@ -3,9 +3,9 @@
   "hash": "c79f9375704f",
   "answers": [
     {
-      "id": "MCQ-AUD-00588.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00588.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is the form of the report Den & Ridge will provide to Honeycomb. Den & Ridge is an auditor's specialist, and AU-C 620 requires Honeycomb to agree with it, in writing when appropriate, on four matters: the nature, scope, and objectives of the work; the respective roles and responsibilities of Honeycomb and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist, the need to keep Panda's information confidential.\n\n**Den & Ridge's acceptance of part of the responsibility for the opinion.** Using a specialist never divides responsibility. Honeycomb keeps sole responsibility for the opinion, so no agreement can share it. The agreement on roles and responsibilities is about who does what in the work, not about the opinion.\n\n**Den & Ridge's consent to be named in the report.** Honeycomb does not refer to its specialist in a report with an unmodified opinion, so there is nothing to consent to. Naming with permission belongs to a referred-to auditor in a group audit.\n\n**The form of the report Den & Ridge will provide.** This is the answer. It is part of the agreement on the nature, timing, and extent of communication between the auditor and its specialist.\n\n**Panda management's approval of the scope of work.** Den & Ridge is Honeycomb's specialist, so Honeycomb, not Panda's management, sets the nature, scope, and objectives of the work and agrees them with the specialist.\n\nPanda's own engineers, whose estimate Panda recorded, are management's specialists. Honeycomb evaluates their work separately under AU-C 500.",
+      "text": "The answer is the form of the report Den & Ridge will provide to Honeycomb. Den & Ridge is an auditor's specialist, and AU-C 620 requires Honeycomb to agree with it, in writing when appropriate, on four matters: the nature, scope, and objectives of the work; the respective roles and responsibilities of Honeycomb and the specialist; the nature, timing, and extent of communication between them, including the form of any report; and, for an outside specialist, the need to keep Panda's information confidential.\n\n**Den & Ridge's acceptance of part of the responsibility for the opinion.** Using a specialist never divides responsibility. Honeycomb keeps sole responsibility for the opinion, so no agreement can share it. The agreement on roles and responsibilities is about who does what in the work, not about the opinion.\n\n**Den & Ridge's consent to be named in the report.** Honeycomb does not refer to its specialist in a report with an unmodified opinion, so there is nothing to consent to. Naming with permission belongs to a referred-to auditor in a group audit.\n\n**The form of the report Den & Ridge will provide.** This is the answer. It is part of the agreement on the nature, timing, and extent of communication between the auditor and its specialist.\n\n**Panda management's approval of the scope of work.** Den & Ridge is Honeycomb's specialist, so Honeycomb, not Panda's management, sets the nature, scope, and objectives of the work and agrees them with the specialist.\n\nPanda's own engineers, whose estimate Panda recorded, are management's specialists. Honeycomb evaluates their work separately under AU-C 501.",
       "followups": [
         "Why must an outside specialist agree to confidentiality?",
         "What does Honeycomb do when the specialist's report arrives?",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00588.mcq-explain-choices": 3,
+    "MCQ-AUD-00588.mcq-explain-choices": 4,
     "MCQ-AUD-00588.mcq-concept": 3,
     "MCQ-AUD-00588.mcq-remember": 1
   }

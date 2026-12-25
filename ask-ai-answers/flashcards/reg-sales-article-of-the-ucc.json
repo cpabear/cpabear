@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters.v3",
+          "id": "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters.v4",
           "preset": "card-matters",
-          "text": "Commercial buyers and sellers need to know which rules they are working under before a dispute, not after. A single test for the whole contract gives them one answer, and the 2022 amendments keep that answer from stripping buyers of basic protection for the goods.\n\nThe choice of law can decide a case. Suppose Grizzly Inc. pays $40,000 for a cooling system with installation. The system arrives with a minor flaw that would cost $600 to fix.\n\n- **If goods predominate,** the buyer may reject goods that fail in any respect, subject to the seller's right to cure. Grizzly could refuse the system and hold back the whole $40,000.\n- **If services predominate,** substantial performance is enough under the common law. Grizzly must pay $40,000 - $600 = $39,400.\n\nA buyer who assumes the wrong side can refuse to pay when it had no right to, and then it is the party in breach. A seller who assumes the wrong side may believe that a small defect does not matter and lose the entire sale. The parties can reduce the doubt by describing clearly in the contract what is being bought.",
+          "text": "Commercial buyers and sellers need to know which rules they are working under before a dispute, not after. A single test for the whole contract gives them one answer, and the 2022 amendments keep that answer from stripping buyers of basic protection for the goods.\n\nThe choice of law can decide a case. Suppose Grizzly Inc. pays $40,000 for a cooling system with installation. The system arrives with a minor flaw that would cost $600 to fix.\n\n- **If goods predominate,** the buyer may reject goods that fail in any respect, subject to the seller's right to cure. Grizzly could refuse the system and hold back the whole $40,000.\n- **If services predominate** in a state without the 2022 amendments, substantial performance is enough under the common law. Grizzly must pay $40,000 - $600 = $39,400. With the amendments, Article 2 would still decide whether Grizzly may reject the system itself.\n\nA buyer who assumes the wrong side can refuse to pay when it had no right to, and then it is the party in breach. A seller who assumes the wrong side may believe that a small defect does not matter and lose the entire sale. The parties can reduce the doubt by describing clearly in the contract what is being bought.",
           "followups": [
             "What is the seller's right to cure?",
             "Does a price change need new consideration under Article 2?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.predominant-purpose-test.card-plain": 1,
         "reg-sales-article-of-the-ucc.predominant-purpose-test.card-example": 2,
-        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters": 3,
+        "reg-sales-article-of-the-ucc.predominant-purpose-test.card-matters": 4,
         "reg-sales-article-of-the-ucc.predominant-purpose-test.card-detail": 1
       }
     },
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.merchant-only-rules.card-example.v2",
+          "id": "reg-sales-article-of-the-ucc.merchant-only-rules.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. deals in office furniture. It makes two sales to Mira, a consumer.\n\n1. **A desk.** Bear deals in desks, so it is a merchant for this sale. The desk comes with a warranty of merchantability. If it collapses in normal use, Bear has breached that warranty.\n2. **Bear's old delivery van.** Bear does not deal in vehicles, so it is probably not a merchant for the van. No warranty of merchantability comes with it. If the van breaks down, Mira needs some other ground, such as something Bear said about it.\n\nThe seller and the buyer are the same in both sales. The kind of goods makes the difference.\n\n**Change one fact.** A year later, Mira sells the desk to a neighbor and gives a signed promise to hold the price for a month. Mira is not a merchant, so this is not a firm offer. Mira may withdraw it the next day, unless the neighbor paid to keep it open. The desk also carries no warranty of merchantability this time.",
+          "text": "Bear Co. deals in office furniture. It makes two sales to Mira, a consumer.\n\n1. **A desk.** Bear deals in desks, so it is a merchant for this sale. The desk comes with a warranty of merchantability. If it collapses in normal use, Bear has breached that warranty.\n2. **Bear's old delivery van.** Bear does not deal in vehicles, so it is probably not a merchant for the van. No warranty of merchantability comes with it. If the van breaks down, Mira needs some other ground, such as something Bear said about it.\n\nThe seller and the buyer are the same in both sales. The kind of goods makes the difference.\n\n**Change one fact.** A year later, Mira offers the desk to a neighbor and gives a signed promise to hold the price for a month. Mira is not a merchant, so this is not a firm offer. Mira may withdraw it the next day, unless the neighbor paid to keep it open. The desk also carries no warranty of merchantability this time.",
           "followups": [
             "What if Bear had said the van was recently rebuilt?",
             "Does Mira owe the neighbor a duty of good faith?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.merchant-only-rules.card-plain": 1,
-        "reg-sales-article-of-the-ucc.merchant-only-rules.card-example": 2,
+        "reg-sales-article-of-the-ucc.merchant-only-rules.card-example": 3,
         "reg-sales-article-of-the-ucc.merchant-only-rules.card-matters": 2,
         "reg-sales-article-of-the-ucc.merchant-only-rules.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "8a004db14b12",
       "answers": [
         {
-          "id": "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-detail.v1",
+          "id": "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-detail.v2",
           "preset": "card-detail",
-          "text": "When a buyer orders goods for prompt shipment, the seller can accept in two ways: by promising to ship, or by shipping. Sending the goods says yes just as clearly as a letter would.\n\nIf the goods are the wrong ones, the seller has done two things with one act. It has accepted the order, so a contract exists for the goods the buyer asked for. And it has broken that contract by sending something else. Without this rule, a seller could ship whatever was in stock and, when the buyer complained, argue that there had never been a contract.\n\n**What the buyer can do.** Because there is a breach, the buyer may reject the goods, accept them all, or accept some units and reject the rest. The buyer may also claim damages.\n\n**The accommodation notice.** An honest seller who lacks the right goods can offer a substitute. If the seller tells the buyer that the shipment is only an accommodation, it is not an acceptance. It is a counteroffer. The buyer may keep the goods and pay, or refuse them, and neither side has breached.\n\n**The usual trap.** The notice decides everything, not the seller's motive. A seller who substitutes a better product, meaning well, but says nothing, has still accepted and breached. The rule covers wrong goods and defective ones alike.",
+          "text": "When a buyer orders goods for prompt shipment, the seller can accept in two ways: by promising to ship, or by shipping. Sending the goods says yes just as clearly as a letter would.\n\nIf the goods are the wrong ones, the seller has done two things with one act. It has accepted the order, so a contract exists for the goods the buyer asked for. And it has broken that contract by sending something else. Without this rule, a seller could ship whatever was in stock and, when the buyer complained, argue that there had never been a contract.\n\n**What the buyer can do.** Because there is a breach, the buyer may reject the goods, accept them all, or accept some units and reject the rest. The buyer may also claim damages.\n\n**The accommodation notice.** An honest seller who lacks the right goods can offer a substitute. If the seller tells the buyer that the shipment is only an accommodation, it is not an acceptance. It is a counteroffer. The buyer may keep the goods and pay, or refuse them, and neither side has breached.\n\n**The trap to watch for.** The notice decides everything, not the seller's motive. A seller who substitutes a better product, meaning well, but says nothing, has still accepted and breached. The rule covers wrong goods and defective ones alike.",
           "followups": [
             "Can the seller still fix the wrong shipment?",
             "What damages can the buyer recover?",
@@ -334,7 +334,7 @@
         "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-plain": 1,
         "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-example": 2,
         "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-matters": 2,
-        "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-detail": 1
+        "reg-sales-article-of-the-ucc.nonconforming-shipment-acceptance.card-detail": 2
       }
     },
     {
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters.v3",
+          "id": "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters.v4",
           "preset": "card-matters",
-          "text": "Sellers and buyers adjust their deals all the time, and the law should support an honest adjustment without making the parties invent a token payment. But a claimed change is easy to misremember or make up, so larger ones need a signature.\n\nThe seller in this question is the one at risk. Suppose Cub Co. agrees by phone with a customer to raise the price of a machine part from $400 to $650, because its supplier's price went up. Cub delivers the part and sends a bill for $650.\n\n- The customer pays $400 and says that nothing was signed.\n- The oral change does not count, so the original $400 contract still governs.\n- Cub has already paid the higher cost and is $250 short on a deal it thought was settled.\n\nOne signed sentence from the customer, even in an email, would have fixed it. Cub should have asked for it before ordering the material.\n\nThe lack of a consideration rule protects parties in a different way. Once the customer has signed, it cannot refuse the $650 by saying that it got nothing in return.",
+          "text": "Sellers and buyers adjust their deals all the time, and the law should support an honest adjustment without making the parties invent a token payment. But a claimed change is easy to misremember or make up, so larger ones need a signature.\n\nThe seller in this question is the one at risk. Suppose Cub Co. agrees by phone with a customer to raise the price of a machine part from $400 to $650, because its supplier's price went up. Cub buys the costlier part and tells the customer that it is ready for $650.\n\n- Before taking delivery, the customer says that nothing was signed and offers only $400.\n- The oral change does not count, so the original $400 contract still governs.\n- Cub has already paid the higher cost and is $250 short on a deal it thought was settled.\n\nOne signed sentence from the customer, even in an email, would have fixed it. Cub should have asked for it before ordering the material.\n\nThe lack of a consideration rule protects parties in a different way. Once the customer has signed, it cannot refuse the $650 by saying that it got nothing in return.",
           "followups": [
             "How does the common law treat this change?",
             "Does the $500 test use the old price or the new one?",
@@ -381,7 +381,7 @@
       "versions": {
         "reg-sales-article-of-the-ucc.modification-without-consideration.card-plain": 1,
         "reg-sales-article-of-the-ucc.modification-without-consideration.card-example": 2,
-        "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters": 3,
+        "reg-sales-article-of-the-ucc.modification-without-consideration.card-matters": 4,
         "reg-sales-article-of-the-ucc.modification-without-consideration.card-detail": 1
       }
     },
@@ -534,9 +534,9 @@
       "hash": "677a2ffaaf5e",
       "answers": [
         {
-          "id": "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-detail.v1",
+          "id": "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-detail.v2",
           "preset": "card-detail",
-          "text": "The law sets an end to every claim, so that sellers can close their books on old sales and courts do not decide disputes after the evidence is gone. For goods, the limit is four years, and the harder question is when it starts.\n\n**The clock starts at the breach, not at the discovery.**\n\n- **Failure to deliver:** on the day delivery was due.\n- **Breach of warranty:** usually on the day the goods are delivered. If the goods are defective, the promise was already broken when they were handed over, even though nobody could see it.\n\nSo a hidden flaw that shows itself in the fifth year is usually too late for a contract claim, however careful the buyer was.\n\n**What the parties may change.** They can agree on a shorter period, down to 1 year. They cannot make it longer, because the law does not want old claims kept alive by contract. A clause that gives six months is too short, and one that gives six years is too long.\n\n**What this limit does not cover.** It applies to a suit for breach of a sales contract. Claims such as negligence or product liability are torts, with time limits of their own.\n\nThe common trap is a choice that starts the clock when the buyer \"discovers\" the defect. That is how some other claims work, but not a sales warranty.",
+          "text": "The law sets an end to every claim, so that sellers can close their books on old sales and courts do not decide disputes after the evidence is gone. For goods, the limit is four years, and the harder question is when it starts.\n\n**The clock starts at the breach, not at the discovery.**\n\n- **Failure to deliver:** on the day delivery was due.\n- **Breach of warranty:** usually on the day the goods are delivered. If the goods are defective, the promise was already broken when they were handed over, even though nobody could see it.\n\nSo a hidden flaw that shows itself in the fifth year is usually too late for a contract claim, however careful the buyer was.\n\n**What the parties may change.** They can agree on a shorter period, down to 1 year. They cannot make it longer, because the law does not want old claims kept alive by contract. A clause that gives six months is too short, and one that gives six years is too long.\n\n**What this limit does not cover.** It applies to a suit for breach of a sales contract. Claims such as negligence or product liability are torts, with time limits of their own.\n\nA trap to watch for is a choice that starts the clock when the buyer \"discovers\" the defect. That is how some other claims work, but not a sales warranty.",
           "followups": [
             "Which warranties come with goods automatically?",
             "Does the 4-year limit apply to a service contract?",
@@ -574,7 +574,7 @@
         "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-plain": 1,
         "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-example": 2,
         "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-matters": 2,
-        "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-detail": 1
+        "reg-sales-article-of-the-ucc.ucc-statute-of-limitations.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-example.v2",
+          "id": "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. sells Dana a tent for $400. The salesperson says two things: \"It stays dry in up to 3 inches of rain an hour,\" and \"You'll never find a better tent.\" The tent leaks in light rain. A tent that leaks like this is worth $150.\n\n1. **The first statement** gives a number that can be tested. It is an **express warranty**, and it was false, so Koala is in breach.\n2. **The second statement** is **puffery**. Dana could not sue after finding a better tent.\n3. **Damages.** Dana keeps the tent and recovers the difference in value: $400 - $150 = $250.\n\n**Change one fact.** Koala's receipt says, \"No warranties, express or implied.\" It contradicts what the salesperson said about rain, so it does not remove that promise. Dana's claim is the same.\n\nIf the salesperson had made only the second statement, there would be no express warranty. Dana would need an implied warranty instead.",
+          "text": "Koala Co. sells Dana a tent for $400. The salesperson says two things: \"It stays dry in up to 3 inches of rain an hour,\" and \"You'll never find a better tent.\" The tent leaks in light rain. A tent that stayed dry would be worth its $400 price, and one that leaks like this is worth $150.\n\n1. **The first statement** gives a number that can be tested. It is an **express warranty**, and it was false, so Koala is in breach.\n2. **The second statement** is **puffery**. Dana could not sue after finding a better tent.\n3. **Damages.** Dana keeps the tent and recovers the difference in value: $400 - $150 = $250.\n\n**Change one fact.** Koala's receipt says, \"No warranties, express or implied.\" It contradicts what the salesperson said about rain, so it does not remove that promise. Dana's claim is the same.\n\nIf the salesperson had made only the second statement, there would be no express warranty. Dana would need an implied warranty instead.",
           "followups": [
             "Would the leak also breach the warranty of merchantability?",
             "What if a private seller had made the first statement?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-plain": 1,
-        "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-example": 2,
+        "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-example": 3,
         "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-matters": 2,
         "reg-sales-article-of-the-ucc.express-warranty-vs-puffery.card-detail": 1
       }
@@ -870,9 +870,9 @@
       "hash": "ac707c135368",
       "answers": [
         {
-          "id": "reg-sales-article-of-the-ucc.as-is-sale.card-detail.v1",
+          "id": "reg-sales-article-of-the-ucc.as-is-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"As is\" means \"I make no promise about how well it works.\" The words remove the promises that the law would have added on its own. They do not touch promises that come from somewhere else.\n\n- **Merchantability: gone.** The buyer accepts that the goods may not do what such goods ordinarily do.\n- **Fitness: gone.** The buyer cannot rely later on an unspoken promise that the goods would suit a special job.\n- **Express warranties: still there.** They come from what the seller said or showed. A statement such as \"new engine\" is a fact about the goods, and a general phrase does not cancel it.\n- **Title: still there.** Condition and ownership are different questions. A buyer who agrees to take a worn-out machine has not agreed to take a stolen one, or one with a hidden lien.\n\n**How title can be disclaimed.** The seller must say so specifically, or the circumstances must make it clear. At a sheriff's sale, for example, everyone understands that the sheriff does not claim to own the goods.\n\n**Other ways to disclaim.** \"With all faults\" has the same effect as \"as is.\" A seller who uses neither must name merchantability in the disclaimer, conspicuously if it is written. A disclaimer of fitness must be in writing and conspicuous.\n\nOn the exam, \"as is\" is never the whole answer. Look for a statement of fact, or a problem with ownership.",
+          "text": "\"As is\" means \"I make no promise about how well it works.\" The words remove the promises that the law would have added on its own. They do not touch promises that come from somewhere else.\n\n- **Merchantability: gone.** The buyer accepts that the goods may not do what such goods ordinarily do.\n- **Fitness: gone.** The buyer cannot rely later on an unspoken promise that the goods would suit a special job.\n- **Express warranties: still there.** They come from what the seller said or showed. A statement such as \"new engine\" is a fact about the goods, and a general phrase does not cancel it.\n- **Title: still there.** Condition and ownership are different questions. A buyer who agrees to take a worn-out machine has not agreed to take a stolen one, or one with a hidden lien.\n\n**How title can be disclaimed.** The seller must say so specifically, or the circumstances must make it clear. At a sheriff's sale, for example, everyone understands that the sheriff does not claim to own the goods.\n\n**Other ways to disclaim.** \"With all faults\" has the same effect as \"as is.\" A seller who uses neither must name merchantability in the disclaimer, conspicuously if it is written. A disclaimer of fitness must be in writing and conspicuous.\n\nOn the exam, \"as is\" may not be the whole answer. Look for a statement of fact, or a problem with ownership.",
           "followups": [
             "What does the warranty of title promise?",
             "Can a disclaimer of merchantability be oral?",
@@ -910,7 +910,7 @@
         "reg-sales-article-of-the-ucc.as-is-sale.card-plain": 1,
         "reg-sales-article-of-the-ucc.as-is-sale.card-example": 2,
         "reg-sales-article-of-the-ucc.as-is-sale.card-matters": 2,
-        "reg-sales-article-of-the-ucc.as-is-sale.card-detail": 1
+        "reg-sales-article-of-the-ucc.as-is-sale.card-detail": 2
       }
     },
     {
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps.v2",
+          "id": "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the shortfall in price.** This is what the breach cost on the goods themselves: $20,000 - $16,500 = $3,500.\n2. **Add incidental damages.** They would not have been spent without the breach: $3,500 + $400 = $3,900.\n3. **Subtract the expenses saved.** The seller avoided these costs because the first sale did not go through: $3,900 - $300 = **$3,600**.\n4. **Check the result.** The seller should end up with the contract price in its pocket: $16,500 + $3,600 - $400 + $300 = $20,000. The $300 is added in the check because the seller still has that money.\n\nThe most common mistake is to stop after step 2 and answer $3,900, forgetting the savings. Another is to add both adjustments, which gives $3,500 + $400 + $300 = $4,200. Think about direction: a cost the breach **caused** goes up, and a cost the breach **prevented** comes off.",
+          "text": "1. **Find the shortfall in price.** This is what the breach cost on the goods themselves: $20,000 - $16,500 = $3,500.\n2. **Add incidental damages.** They would not have been spent without the breach: $3,500 + $400 = $3,900.\n3. **Subtract the expenses saved.** The seller avoided these costs because the first sale did not go through: $3,900 - $300 = **$3,600**.\n4. **Check the result.** The seller should end up with the contract price in its pocket: $16,500 + $3,600 - $400 + $300 = $20,000. The $300 is added in the check because the seller still has that money.\n\nAn easy mistake is to stop after step 2 and answer $3,900, forgetting the savings. Another is to add both adjustments, which gives $3,500 + $400 + $300 = $4,200. Think about direction: a cost the breach **caused** goes up, and a cost the breach **prevented** comes off.",
           "followups": [
             "What if the goods had been resold for $21,000?",
             "How would damages change with a market price of $17,000?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.seller-resale-damages.card-plain": 1,
-        "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps": 2,
+        "reg-sales-article-of-the-ucc.seller-resale-damages.card-steps": 3,
         "reg-sales-article-of-the-ucc.seller-resale-damages.card-matters": 2,
         "reg-sales-article-of-the-ucc.seller-resale-damages.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps.v2",
+          "id": "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the extra cost of the goods.** Compare what the buyer paid with what it had agreed to pay: $9,500 - $8,000 = $1,500.\n2. **Add incidental damages.** The breach also caused $200 of extra shipping: $1,500 + $200 = **$1,700**.\n3. **Look for consequential damages.** The facts give none, so nothing is added.\n4. **Look for expenses saved.** None are given here either. If the buyer had avoided a cost because of the breach, that would come off.\n5. **Check the result.** The buyer spent $9,500 + $200 = $9,700 and recovers $1,700. Its net cost is $9,700 - $1,700 = $8,000, the contract price.\n\nThe most common mistake is to claim everything the buyer spent, $9,700. That would leave the buyer with the goods for nothing. Leaving out the shipping, which gives $1,500, is the other frequent slip.",
+          "text": "1. **Find the extra cost of the goods.** Compare what the buyer paid with what it had agreed to pay: $9,500 - $8,000 = $1,500.\n2. **Add incidental damages.** The breach also caused $200 of extra shipping: $1,500 + $200 = **$1,700**.\n3. **Look for consequential damages.** The facts give none, so nothing is added.\n4. **Look for expenses saved.** None are given here either. If the buyer had avoided a cost because of the breach, that would come off.\n5. **Check the result.** The buyer spent $9,500 + $200 = $9,700 and recovers $1,700. Its net cost is $9,700 - $1,700 = $8,000, the contract price.\n\nAn easy mistake is to claim everything the buyer spent, $9,700. That would leave the buyer with the goods for nothing. Leaving out the shipping, which gives $1,500, is another easy slip.",
           "followups": [
             "What if the buyer had covered for $7,500?",
             "What if the buyer had already paid $2,000 to the seller?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-plain": 1,
-        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps": 2,
+        "reg-sales-article-of-the-ucc.buyer-cover-damages.card-steps": 3,
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-matters": 3,
         "reg-sales-article-of-the-ucc.buyer-cover-damages.card-detail": 1
       }

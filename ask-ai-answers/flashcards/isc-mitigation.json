@@ -6,9 +6,9 @@
       "hash": "d69d04eaed3f",
       "answers": [
         {
-          "id": "isc-mitigation.segmentation-techniques.card-detail.v1",
+          "id": "isc-mitigation.segmentation-techniques.card-detail.v2",
           "preset": "card-detail",
-          "text": "Segmentation divides a network into zones, and the right technique depends on who has to reach the system.\n\n- **DMZ, for systems the public must reach.** A public web server has to accept connections from strangers, so it is a likely target. A perimeter network lets the internet reach the server without reaching anything behind it. The database that feeds the site stays on the internal network, behind its own rules.\n- **Air gap, for systems no other network should reach.** There is no connection to other networks at all. It suits industrial control systems and other highly sensitive equipment. The price is convenience: updates and data must be carried in by hand, and an infected USB drive becomes the remaining way in.\n- **VLAN, for groups that share equipment but should not share access.** The separation is logical. The same switches carry both kinds of traffic, and the configuration keeps them apart. That is cheap and flexible, but it works only while the configuration is right.\n\nA fourth technique, **microsegmentation**, draws the zones around single workloads, such as each virtual machine or container in the cloud.\n\nOn the exam, \"public-facing\" points to a DMZ, \"no connection to any other network\" to an air gap, and \"same physical network\" to a VLAN. The usual trap is to treat a VLAN as physical isolation. It is not, because both groups still use the same hardware.",
+          "text": "Segmentation divides a network into zones, and the right technique depends on who has to reach the system.\n\n- **DMZ, for systems the public must reach.** A public web server has to accept connections from strangers, so it is a likely target. A perimeter network lets the internet reach the server without reaching anything behind it. The database that feeds the site stays on the internal network, behind its own rules.\n- **Air gap, for systems no other network should reach.** There is no connection to other networks at all. It suits industrial control systems and other highly sensitive equipment. The price is convenience: updates and data must be carried in by hand, and an infected USB drive becomes the remaining way in.\n- **VLAN, for groups that share equipment but should not share access.** The separation is logical. The same switches carry both kinds of traffic, and the configuration keeps them apart. That is cheap and flexible, but it works only while the configuration is right.\n\nA fourth technique, **microsegmentation**, draws the zones around single workloads, such as each virtual machine or container in the cloud.\n\nOn the exam, \"public-facing\" points to a DMZ, \"no connection to any other network\" to an air gap, and \"same physical network\" to a VLAN. A trap to watch for is to treat a VLAN as physical isolation. It is not, because both groups still use the same hardware.",
           "followups": [
             "Which protection should Wi-Fi have besides a separate guest network?",
             "How does segmentation fit into zero trust?",
@@ -46,7 +46,7 @@
         "isc-mitigation.segmentation-techniques.card-plain": 2,
         "isc-mitigation.segmentation-techniques.card-example": 3,
         "isc-mitigation.segmentation-techniques.card-matters": 3,
-        "isc-mitigation.segmentation-techniques.card-detail": 1
+        "isc-mitigation.segmentation-techniques.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "4efebeaa8a43",
       "answers": [
         {
-          "id": "isc-mitigation.vulnerability-management-definition.card-detail.v1",
+          "id": "isc-mitigation.vulnerability-management-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "The process never ends, because the weaknesses keep arriving. Software ships with flaws nobody has noticed. When one is found and published, defenders and attackers learn of it at the same time, and the race begins.\n\nEach word of the definition carries part of the idea:\n\n- **Finding** means looking on a schedule, not waiting for news. It covers flaws in software and also bad settings, such as a default password.\n- **Ranking** is needed because there are always more findings than hours. Severity matters, and so does the importance of the system that has the flaw.\n- **Fixing** usually means applying the vendor's patch. It can also mean changing a setting or adding a compensating control while no patch exists.\n- **Ongoing** means that last month's clean result does not cover a flaw announced this morning.\n\nThe goal is not zero weaknesses, which no one achieves. It is a short **window**: the time between the day a weakness becomes known and the day it is closed on the company's own systems. That is something a company can measure and set a limit on, such as critical patches within days.\n\nVulnerability management is wider than patching. Patch management installs updates safely. Vulnerability management decides which weaknesses exist, which come first, and whether the fix worked. The exam's classic scenario is a breach through a flaw whose patch had been available for weeks.",
+          "text": "The process never ends, because the weaknesses keep arriving. Software ships with flaws nobody has noticed. When one is found and published, defenders and attackers learn of it at the same time, and the race begins.\n\nEach word of the definition carries part of the idea:\n\n- **Finding** means looking on a schedule, not waiting for news. It covers flaws in software and also bad settings, such as a default password.\n- **Ranking** is needed because there are always more findings than hours. Severity matters, and so does the importance of the system that has the flaw.\n- **Fixing** usually means applying the vendor's patch. It can also mean changing a setting or adding a compensating control while no patch exists.\n- **Ongoing** means that last month's clean result does not cover a flaw announced this morning.\n\nThe goal is not zero weaknesses, which no one achieves. It is a short **window**: the time between the day a weakness becomes known and the day it is closed on the company's own systems. That is something a company can measure and set a limit on, such as critical patches within days.\n\nVulnerability management is wider than patching. Patch management installs updates safely. Vulnerability management decides which weaknesses exist, which come first, and whether the fix worked. A classic scenario is a breach through a flaw whose patch had been available for weeks.",
           "followups": [
             "What are the five steps of the cycle?",
             "How are severity scores used to set deadlines?",
@@ -526,7 +526,7 @@
         "isc-mitigation.vulnerability-management-definition.card-plain": 1,
         "isc-mitigation.vulnerability-management-definition.card-example": 2,
         "isc-mitigation.vulnerability-management-definition.card-matters": 2,
-        "isc-mitigation.vulnerability-management-definition.card-detail": 1
+        "isc-mitigation.vulnerability-management-definition.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "fe98b0494502",
       "answers": [
         {
-          "id": "isc-mitigation.coso-cyber-guide.card-detail.v1",
+          "id": "isc-mitigation.coso-cyber-guide.card-detail.v2",
           "preset": "card-detail",
-          "text": "The guide takes a method that companies already use for every other major risk and applies it to cyber risk. It is not a new framework and not a technical standard. It explains how the five components of COSO's 2017 enterprise risk management framework work when the risk is a cyberattack.\n\n**Why cyber risk counts as a business risk.** Its effects are not technical. An attack can stop sales, empty a bank account, break contracts, and damage a reputation. Those are the effects that directors weigh when they consider a new market or a large loan, so the same people should weigh this one.\n\n**What follows from that.** Some decisions cannot be made in the IT department. How much downtime is acceptable? Should the company launch a product that adds risk? Is it better to spend on controls or on insurance? IT supplies the facts, and management and the board decide against the risk appetite they have set.\n\nKeep it apart from its neighbors on the exam:\n\n- COSO's *Internal Control - Integrated Framework* (2013) is about controls. The Trust Services Criteria restate its principles.\n- COSO's *Enterprise Risk Management for Cloud Computing* also uses ERM, but for cloud services.\n\nThe common wrong answer says that the guide lists technical safeguards for the security team, or that it applies the internal control framework.",
+          "text": "The guide takes a method that companies already use for every other major risk and applies it to cyber risk. It is not a new framework and not a technical standard. It explains how the five components of COSO's 2017 enterprise risk management framework work when the risk is a cyberattack.\n\n**Why cyber risk counts as a business risk.** Its effects are not technical. An attack can stop sales, empty a bank account, break contracts, and damage a reputation. Those are the effects that directors weigh when they consider a new market or a large loan, so the same people should weigh this one.\n\n**What follows from that.** Some decisions cannot be made in the IT department. How much downtime is acceptable? Should the company launch a product that adds risk? Is it better to spend on controls or on insurance? IT supplies the facts, and management and the board decide against the risk appetite they have set.\n\nKeep it apart from its neighbors on the exam:\n\n- COSO's *Internal Control - Integrated Framework* (2013) is about controls. The Trust Services Criteria restate its principles.\n- COSO's *Enterprise Risk Management for Cloud Computing* also uses ERM, but for cloud services.\n\nA wrong answer to watch for says that the guide lists technical safeguards for the security team, or that it applies the internal control framework.",
           "followups": [
             "What are the five components of the ERM framework?",
             "How does risk appetite guide the choice of response?",
@@ -1342,7 +1342,7 @@
         "isc-mitigation.coso-cyber-guide.card-plain": 1,
         "isc-mitigation.coso-cyber-guide.card-example": 2,
         "isc-mitigation.coso-cyber-guide.card-matters": 2,
-        "isc-mitigation.coso-cyber-guide.card-detail": 1
+        "isc-mitigation.coso-cyber-guide.card-detail": 2
       }
     },
     {
@@ -1890,9 +1890,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-mitigation.biometric-error-rates.card-steps.v3",
+          "id": "isc-mitigation.biometric-error-rates.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Separate the two groups.** Unauthorized tries: 1,000. Authorized tries: 500. Each error can happen to only one group, so each rate needs its own base.\n2. **False acceptance rate.** Strangers let in ÷ all unauthorized tries: 10 ÷ 1,000 = 0.01, or **1%**. This shows how often the reader fails to keep someone out.\n3. **False rejection rate.** Staff refused ÷ all authorized tries: 20 ÷ 500 = 0.04, or **4%**. This shows how often it fails to let the right person in.\n4. **Compare the two.** The rates are not equal, so this setting is not the crossover point. False rejection is higher, so the reader is set on the strict side. A looser setting would raise the 1% and lower the 4%.\n5. **Crossover error rate.** It cannot be computed from these figures. It would take tests at other settings to find where the two rates meet.\n\n**The usual mistake** is to divide both counts by all the tries, 1,000 + 500 = 1,500. That gives 10 ÷ 1,500 = 0.67% and 20 ÷ 1,500 = 1.33%. Both are too low, because each base includes people who could not have suffered that error.",
+          "text": "1. **Separate the two groups.** Unauthorized tries: 1,000. Authorized tries: 500. Each error can happen to only one group, so each rate needs its own base.\n2. **False acceptance rate.** Strangers let in ÷ all unauthorized tries: 10 ÷ 1,000 = 0.01, or **1%**. This shows how often the reader fails to keep someone out.\n3. **False rejection rate.** Staff refused ÷ all authorized tries: 20 ÷ 500 = 0.04, or **4%**. This shows how often it fails to let the right person in.\n4. **Compare the two.** The rates are not equal, so this setting is not the crossover point. False rejection is higher, so the reader is set on the strict side. A looser setting would raise the 1% and lower the 4%.\n5. **Crossover error rate.** It cannot be computed from these figures. It would take tests at other settings to find where the two rates meet.\n\n**An easy mistake** is to divide both counts by all the tries, 1,000 + 500 = 1,500. That gives 10 ÷ 1,500 = 0.67% and 20 ÷ 1,500 = 1.33%. Both are too low, because each base includes people who could not have suffered that error.",
           "followups": [
             "Which of two readers is better, judging by crossover rate?",
             "When would a company prefer a strict setting?",
@@ -1916,7 +1916,7 @@
       ],
       "versions": {
         "isc-mitigation.biometric-error-rates.card-plain": 2,
-        "isc-mitigation.biometric-error-rates.card-steps": 3,
+        "isc-mitigation.biometric-error-rates.card-steps": 4,
         "isc-mitigation.biometric-error-rates.card-matters": 3,
         "isc-mitigation.biometric-error-rates.card-detail": 1
       }
@@ -2166,9 +2166,9 @@
       "hash": "2b030abab082",
       "answers": [
         {
-          "id": "isc-mitigation.role-based-vs-rule-based.card-detail.v1",
+          "id": "isc-mitigation.role-based-vs-rule-based.card-detail.v2",
           "preset": "card-detail",
-          "text": "The weekend ban looks at the situation, not at the person. The payroll manager holds the right job on Tuesday and on Saturday, and the system lets them in on one day and refuses them on the other. Since the job did not change and the answer did, the job is not what decided.\n\n**Rule-based control** applies conditions that an administrator has set, and it applies them to every request. Typical conditions are the time, the place the request comes from, or the network address. A firewall works this way: it checks each packet against its list and does not care who sent it.\n\n**Role-based control** starts from the user's job. A payroll clerk gets the payroll screens and a buyer gets the purchasing screens, at any hour.\n\nThe two are often used together. The role says that a payroll clerk may open payroll, and the rule says that nobody may open it on a weekend. A request has to pass both.\n\nA quick test for a scenario is to change the person's job in your mind. If the answer changes, access is role-based. If the answer stays the same until you change the time or the place, it is rule-based.\n\nThe shared abbreviation, RBAC, is where the trap lies. An exam question that uses the letters alone will describe the behavior, so decide from the description. When a *combination* of user, resource, and conditions decides, look for attribute-based control.",
+          "text": "The weekend ban looks at the situation, not at the person. The payroll manager holds the right job on Tuesday and on Saturday, and the system lets them in on one day and refuses them on the other. Since the job did not change and the answer did, the job is not what decided.\n\n**Rule-based control** applies conditions that an administrator has set, and it applies them to every request. Typical conditions are the time, the place the request comes from, or the network address. A firewall works this way: it checks each packet against its list, whatever job the sender holds.\n\n**Role-based control** starts from the user's job. A payroll clerk gets the payroll screens and a buyer gets the purchasing screens, at any hour.\n\nThe two are often used together. The role says that a payroll clerk may open payroll, and the rule says that nobody may open it on a weekend. A request has to pass both.\n\nA quick test for a scenario is to change the person's job in your mind. If the answer changes, access is role-based. If the answer stays the same until you change the time or the place, it is rule-based.\n\nThe shared abbreviation, RBAC, is where the trap lies. An exam question that uses the letters alone will describe the behavior, so decide from the description. When a *combination* of user, resource, and conditions decides, look for attribute-based control.",
           "followups": [
             "What attributes can attribute-based control weigh?",
             "Which model helps enforce segregation of duties?",
@@ -2206,7 +2206,7 @@
         "isc-mitigation.role-based-vs-rule-based.card-plain": 1,
         "isc-mitigation.role-based-vs-rule-based.card-example": 2,
         "isc-mitigation.role-based-vs-rule-based.card-matters": 3,
-        "isc-mitigation.role-based-vs-rule-based.card-detail": 1
+        "isc-mitigation.role-based-vs-rule-based.card-detail": 2
       }
     },
     {

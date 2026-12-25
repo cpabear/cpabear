@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps.v2",
+          "id": "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash expected each year.** Only collectible amounts count: $125,000 × 80% = $100,000.\n2. **Discount each payment.** Year 1: $100,000 × 0.952381 = $95,238. Year 2: $100,000 × 0.907029 = $90,703.\n3. **Add them:** $95,238 + $90,703 = **$185,941**.\n4. **Tie it to the books.** The receivable stays at its face amount, less two deductions. The allowance is 20% × $250,000 = $50,000. The discount is $200,000 - $185,941 = $14,059. Then $250,000 - $50,000 - $14,059 = $185,941.\n\nThe common mistake is to discount the full promise: $125,000 × (0.952381 + 0.907029) = $232,426. It counts cash that the organization does not expect to receive. Stopping after the allowance gives $200,000, which ignores the wait. Using one factor for both payments, $200,000 × 0.907029 = $181,406, treats the first payment as if it came a year later than it does.",
+          "text": "1. **Find the cash expected each year.** Only collectible amounts count: $125,000 × 80% = $100,000.\n2. **Discount each payment.** Year 1: $100,000 × 0.952381 = $95,238. Year 2: $100,000 × 0.907029 = $90,703.\n3. **Add them:** $95,238 + $90,703 = **$185,941**.\n4. **Tie it to the books.** The receivable stays at its face amount, less two deductions. The allowance is 20% × $250,000 = $50,000. The discount is $200,000 - $185,941 = $14,059. Then $250,000 - $50,000 - $14,059 = $185,941.\n\nAn easy mistake is to discount the full promise: $125,000 × (0.952381 + 0.907029) = $232,426. It counts cash that the organization does not expect to receive. Stopping after the allowance gives $200,000, which ignores the wait. Using one factor for both payments, $200,000 × 0.907029 = $181,406, treats the first payment as if it came a year later than it does.",
           "followups": [
             "What entry records this pledge?",
             "How much accretion is recognized in the first year?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.multi-year-pledge.card-plain": 1,
-        "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps": 2,
+        "far-nfp-statement-of-financial-position.multi-year-pledge.card-steps": 3,
         "far-nfp-statement-of-financial-position.multi-year-pledge.card-matters": 2,
         "far-nfp-statement-of-financial-position.multi-year-pledge.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps.v2",
+          "id": "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split each payment.** $120 buys benefits, and $300 - $120 = $180 is a gift.\n2. **Contribution revenue.** The gift is recognized when received: 50 × $180 = **$9,000**.\n3. **Exchange part.** 50 × $120 = $6,000, earned over twelve months.\n4. **Earned by December 31.** Three months have passed since October 1: $6,000 × 3/12 = **$1,500** of membership dues revenue.\n5. **Still owed.** $6,000 - $1,500 = **$4,500**, a liability.\n6. **Check the total.** $9,000 + $1,500 + $4,500 = $15,000, which is 50 × $300.\n\nThe common mistake is to spread the whole $15,000 over the year: $15,000 × 3/12 = $3,750 of revenue, when the right total is $9,000 + $1,500 = $10,500. The opposite mistake is to recognize all $15,000 on October 1, as if members had been promised nothing.",
+          "text": "1. **Split each payment.** $120 buys benefits, and $300 - $120 = $180 is a gift.\n2. **Contribution revenue.** The gift is recognized when received: 50 × $180 = **$9,000**.\n3. **Exchange part.** 50 × $120 = $6,000, earned over twelve months.\n4. **Earned by December 31.** Three months have passed since October 1: $6,000 × 3/12 = **$1,500** of membership dues revenue.\n5. **Still owed.** $6,000 - $1,500 = **$4,500**, a liability.\n6. **Check the total.** $9,000 + $1,500 + $4,500 = $15,000, which is 50 × $300.\n\nAn easy mistake is to spread the whole $15,000 over the year: $15,000 × 3/12 = $3,750 of revenue, when the right total is $9,000 + $1,500 = $10,500. The opposite mistake is to recognize all $15,000 on October 1, as if members had been promised nothing.",
           "followups": [
             "What entry records the cash on October 1?",
             "How much revenue is recognized in Year 2?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.dues-above-benefits.card-plain": 1,
-        "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps": 2,
+        "far-nfp-statement-of-financial-position.dues-above-benefits.card-steps": 3,
         "far-nfp-statement-of-financial-position.dues-above-benefits.card-matters": 2,
         "far-nfp-statement-of-financial-position.dues-above-benefits.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps.v2",
+          "id": "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the period the donor set:** eight years, starting January 1, Year 2.\n2. **Divide the gift over it:** $80,000 ÷ 8 = **$10,000** a year.\n3. **Count the time in Year 2.** The van was used all year, so a full $10,000 is released:\n\n```journal\nDr. Net assets with donor restrictions[e] 10,000\nCr. Net assets without donor restrictions[e] 10,000\n```\n\n4. **See what is left.** $80,000 - $10,000 = $70,000 is still restricted at the end of Year 2.\n\nThe usual slip is to release all $80,000 when the van goes into service. That is the rule when the donor says nothing about how long the asset must be used, and here it overstates the release by $70,000. The other slip is to release nothing until the eight years are over, which gives $0 for Year 2 and leaves seven more years of depreciation with nothing to match it.",
+          "text": "1. **Find the period the donor set:** eight years, starting January 1, Year 2.\n2. **Divide the gift over it:** $80,000 ÷ 8 = **$10,000** a year.\n3. **Count the time in Year 2.** The van was used all year, so a full $10,000 is released:\n\n```journal\nDr. Net assets with donor restrictions[e] 10,000\nCr. Net assets without donor restrictions[e] 10,000\n```\n\n4. **See what is left.** $80,000 - $10,000 = $70,000 is still restricted at the end of Year 2.\n\nAn easy slip is to release all $80,000 when the van goes into service. That is the rule when the donor says nothing about how long the asset must be used, and here it overstates the release by $70,000. Another slip is to release nothing until the eight years are over, which gives $0 for Year 2 and leaves seven more years of depreciation with nothing to match it.",
           "followups": [
             "What if the van went into service on July 1?",
             "What if the van cost $96,000 in total?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.stipulated-use-period.card-plain": 1,
-        "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps": 2,
+        "far-nfp-statement-of-financial-position.stipulated-use-period.card-steps": 3,
         "far-nfp-statement-of-financial-position.stipulated-use-period.card-matters": 2,
         "far-nfp-statement-of-financial-position.stipulated-use-period.card-detail": 1
       }

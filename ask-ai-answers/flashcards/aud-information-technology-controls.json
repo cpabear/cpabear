@@ -630,9 +630,9 @@
       "hash": "4adb440f7c4a",
       "answers": [
         {
-          "id": "aud-information-technology-controls.program-change-controls.card-detail.v1",
+          "id": "aud-information-technology-controls.program-change-controls.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each element catches a kind of bad change that the others would let through.\n\n1. **Change request.** Someone with authority asks for the change in writing. Without this, a programmer could decide alone what the system should do.\n2. **Testing in a separate environment.** The change runs on a copy first, so an error harms test data and not real transactions.\n3. **Approval by both IT and the business owner.** IT can say that the code works. The business owner, such as the controller for a revenue program, can say that it computes the right thing. Code can run perfectly and still apply the wrong rule.\n4. **Separate environments.** Keeping development, testing, and production apart means that unfinished work cannot slip into live use.\n5. **A different person moves it.** This enforces the other four. If the writer could install the change, every earlier step would depend on the writer's word.\n\nThe process covers more than programs. Changes to databases and infrastructure, new systems, and data conversions go through the same discipline.\n\nFor the auditor, the records matter: the request, the test results, both approvals, and the names of the writer and the mover. Those are what an inspection would look for.\n\nAn exam question may give a process with every step but one. The missing one is usually the separation of writer and mover, or the business owner's approval.",
+          "text": "Each element catches a kind of bad change that the others would let through.\n\n1. **Change request.** Someone with authority asks for the change in writing. Without this, a programmer could decide alone what the system should do.\n2. **Testing in a separate environment.** The change runs on a copy first, so an error harms test data and not real transactions.\n3. **Approval by both IT and the business owner.** IT can say that the code works. The business owner, such as the controller for a revenue program, can say that it computes the right thing. Code can run perfectly and still apply the wrong rule.\n4. **Separate environments.** Keeping development, testing, and production apart means that unfinished work cannot slip into live use.\n5. **A different person moves it.** This enforces the other four. If the writer could install the change, every earlier step would depend on the writer's word.\n\nThe process covers more than programs. Changes to databases and infrastructure, new systems, and data conversions go through the same discipline.\n\nFor the auditor, the records matter: the request, the test results, both approvals, and the names of the writer and the mover. Those are what an inspection would look for.\n\nAn exam question may give a process with every step but one. Look for a missing separation of writer and mover, or a missing approval by the business owner.",
           "followups": [
             "What happens when a fix cannot wait for these steps?",
             "How do these controls support automated controls?",
@@ -670,7 +670,7 @@
         "aud-information-technology-controls.program-change-controls.card-plain": 1,
         "aud-information-technology-controls.program-change-controls.card-example": 2,
         "aud-information-technology-controls.program-change-controls.card-matters": 2,
-        "aud-information-technology-controls.program-change-controls.card-detail": 1
+        "aud-information-technology-controls.program-change-controls.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "ace4fccf0d8b",
       "answers": [
         {
-          "id": "aud-information-technology-controls.emergency-changes.card-detail.v1",
+          "id": "aud-information-technology-controls.emergency-changes.card-detail.v2",
           "preset": "card-detail",
-          "text": "An emergency process allows the order of the controls to change, not their removal. Normally testing and approval come first and the change goes live last. In an emergency the change goes live first, and the rest has to catch up quickly, often by the next business day.\n\nWhat a well-controlled process needs:\n\n- **During the fix.** The programmer gets production access for this repair only, often through a special account that is logged. The change is documented as it is made.\n- **As soon as the fix works.** The access is disabled. Otherwise a one-night exception becomes a standing right to change live programs.\n- **Promptly afterward.** The change is tested, and both the IT manager and the business owner approve it. If the change was wrong, this is when it is caught and reversed.\n- **Over time.** Management watches how many changes use this path. A rising count may mean unstable systems, but it also suggests that people are avoiding the normal steps.\n\nTwo opposite mistakes appear on the exam. One says that any untested change in production is a control failure. It is not, if the emergency process allowed it and the follow-up was done. The other says that a fix that works needs no further approval. It does, because a program can run again and still calculate wrongly.",
+          "text": "An emergency process allows the order of the controls to change, not their removal. Normally testing and approval come first and the change goes live last. In an emergency the change goes live first, and the rest has to catch up quickly, often by the next business day.\n\nWhat a well-controlled process needs:\n\n- **During the fix.** The programmer gets production access for this repair only, often through a special account that is logged. The change is documented as it is made.\n- **As soon as the fix works.** The access is disabled. Otherwise a one-night exception becomes a standing right to change live programs.\n- **Promptly afterward.** The change is tested, and both the IT manager and the business owner approve it. If the change was wrong, this is when it is caught and reversed.\n- **Over time.** Management watches how many changes use this path. A rising count may mean unstable systems, but it also suggests that people are avoiding the normal steps.\n\nTwo opposite mistakes are easy to make. One says that any untested change in production is a control failure. It is not, if the emergency process allowed it and the follow-up was done. The other says that a fix that works needs no further approval. It does, because a program can run again and still calculate wrongly.",
           "followups": [
             "What are the normal steps for a program change?",
             "Why must a different person usually move changes to production?",
@@ -718,7 +718,7 @@
         "aud-information-technology-controls.emergency-changes.card-plain": 1,
         "aud-information-technology-controls.emergency-changes.card-example": 2,
         "aud-information-technology-controls.emergency-changes.card-matters": 3,
-        "aud-information-technology-controls.emergency-changes.card-detail": 1
+        "aud-information-technology-controls.emergency-changes.card-detail": 2
       }
     },
     {
@@ -822,9 +822,9 @@
       "hash": "3c657c921574",
       "answers": [
         {
-          "id": "aud-information-technology-controls.it-operations-controls.card-detail.v1",
+          "id": "aud-information-technology-controls.it-operations-controls.card-detail.v2",
           "preset": "card-detail",
-          "text": "Operations controls answer one question: did the computer work that should have happened actually happen, completely and once?\n\n1. **Job scheduling.** Many entries reach the ledger in batches that run at night. Order matters. If the job that updates the ledger runs before the job that loads the day's sales, the ledger is a day behind.\n2. **Monitoring.** Computers fail without complaint. An automatic alert tells a person that a job stopped, so that someone can act before the next business day.\n3. **Backup and recovery.** A copy of the data is worth something only if it can be restored. That is why the card says the procedures are tested periodically. Until someone has tried a restore, nobody knows whether the copy works.\n4. **Incident management.** Someone records the problem, finds the cause, fixes it, and confirms the result. For a failed job, that includes checking that the rerun was complete and that nothing posted twice.\n\nThese controls protect mainly the completeness of recorded transactions, with some protection against duplicates.\n\nDo not confuse them with the other two IT processes. Deciding who may restart a job is access. Editing the job's code is a program change. Running it, watching it, and recovering from its failure are operations.\n\nAn exam question may describe a daily backup and ask what is missing. The answer is usually evidence that a restore was ever tried.",
+          "text": "Operations controls answer one question: did the computer work that should have happened actually happen, completely and once?\n\n1. **Job scheduling.** Many entries reach the ledger in batches that run at night. Order matters. If the job that updates the ledger runs before the job that loads the day's sales, the ledger is a day behind.\n2. **Monitoring.** Computers fail without complaint. An automatic alert tells a person that a job stopped, so that someone can act before the next business day.\n3. **Backup and recovery.** A copy of the data is worth something only if it can be restored. That is why the card says the procedures are tested periodically. Until someone has tried a restore, nobody knows whether the copy works.\n4. **Incident management.** Someone records the problem, finds the cause, fixes it, and confirms the result. For a failed job, that includes checking that the rerun was complete and that nothing posted twice.\n\nThese controls protect mainly the completeness of recorded transactions, with some protection against duplicates.\n\nDo not confuse them with the other two IT processes. Deciding who may restart a job is access. Editing the job's code is a program change. Running it, watching it, and recovering from its failure are operations.\n\nAn exam question may describe a daily backup and ask what is missing. Look for evidence that a restore was ever tried.",
           "followups": [
             "How would these controls help after a ransomware attack?",
             "Are operations controls general or application controls?",
@@ -862,7 +862,7 @@
         "aud-information-technology-controls.it-operations-controls.card-plain": 2,
         "aud-information-technology-controls.it-operations-controls.card-example": 2,
         "aud-information-technology-controls.it-operations-controls.card-matters": 2,
-        "aud-information-technology-controls.it-operations-controls.card-detail": 1
+        "aud-information-technology-controls.it-operations-controls.card-detail": 2
       }
     },
     {
@@ -1110,9 +1110,9 @@
       "hash": "7885a71ca4b3",
       "answers": [
         {
-          "id": "aud-information-technology-controls.output-controls.card-detail.v1",
+          "id": "aud-information-technology-controls.output-controls.card-detail.v2",
           "preset": "card-detail",
-          "text": "Output controls protect the last step: getting complete, accurate results to the right people, and making sure that someone acts on them. Each example covers a different risk.\n\n1. **Reconciling output totals to input totals.** What came out is compared with what went in. A difference means that items were lost, added, or rejected along the way. This catches problems from any earlier stage, even ones no other control was watching for.\n2. **Restricting distribution of sensitive reports.** The figures can be perfectly right and still do harm in the wrong hands. Pay registers and customer price lists go only to people authorized to see them.\n3. **Review of exception reports.** The system sets aside items it could not process, such as an invoice with no valid customer number. They stay unprocessed until a person corrects them.\n\nThe third is where an automated control and a manual one meet. The edit check that rejects an item is an automated input control. The review that clears it is an output control performed by a person. If either half fails, the transaction may never be recorded.\n\nTwo sorting mistakes are common. Run-to-run totals are processing controls, because they compare totals between programs before the results are final. And restricting who receives a report is an output control, while restricting who can log in to the system is a general IT control.",
+          "text": "Output controls protect the last step: getting complete, accurate results to the right people, and making sure that someone acts on them. Each example covers a different risk.\n\n1. **Reconciling output totals to input totals.** What came out is compared with what went in. A difference means that items were lost, added, or rejected along the way. This can catch items lost or added at any point after entry, even where no other control was watching.\n2. **Restricting distribution of sensitive reports.** The figures can be perfectly right and still do harm in the wrong hands. Pay registers and customer price lists go only to people authorized to see them.\n3. **Review of exception reports.** The system sets aside items it could not process, such as an invoice with no valid customer number. They stay unprocessed until a person corrects them.\n\nThe third is where an automated control and a manual one meet. The edit check that rejects an item is an automated input control. The review that clears it is an output control performed by a person. If either half fails, the transaction may never be recorded.\n\nTwo sorting mistakes are common. Run-to-run totals are processing controls, because they compare totals between programs before the results are final. And restricting who receives a report is an output control, while restricting who can log in to the system is a general IT control.",
           "followups": [
             "Which controls come before output in the process?",
             "What makes a report reliable enough to review?",
@@ -1150,7 +1150,7 @@
         "aud-information-technology-controls.output-controls.card-plain": 1,
         "aud-information-technology-controls.output-controls.card-example": 2,
         "aud-information-technology-controls.output-controls.card-matters": 2,
-        "aud-information-technology-controls.output-controls.card-detail": 1
+        "aud-information-technology-controls.output-controls.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "12a11c0e90e9",
       "answers": [
         {
-          "id": "aud-information-technology-controls.ai-risks.card-detail.v1",
+          "id": "aud-information-technology-controls.ai-risks.card-detail.v2",
           "preset": "card-detail",
-          "text": "An ordinary program follows rules that somebody wrote down, so an auditor can read the rule and test it. Many AI tools follow patterns found in past data. The four risks come from that difference.\n\n1. **Data quality.** The tool learns what the past looked like, mistakes included. If old invoices were coded wrongly, the tool will repeat the error consistently. Missing data matters as well: a tool that never saw a type of transaction can only guess.\n2. **Change without formal control.** Retraining alters the tool's behavior, though no programmer edited any code. An entity may not think of it as a program change, so no one requests, tests, or approves it.\n3. **Hard to explain, or wrong with confidence.** The tool may not show why it chose an answer. Its wrong answers look the same as its right ones, so nothing invites a second look.\n4. **Bias.** Past choices may have favored or targeted some group, and the tool carries that forward. This differs from bad data in general. Each record may be accurate, while the pattern in them is lopsided.\n\nFor the auditor, an AI tool is still an IT application. The usual questions apply: what does it do in financial reporting, what could go wrong, and which controls address it? The exam's wrong choices treat AI as either exempt from general IT controls or impossible to audit.",
+          "text": "An ordinary program follows rules that somebody wrote down, so an auditor can read the rule and test it. Many AI tools follow patterns found in past data. The four risks come from that difference.\n\n1. **Data quality.** The tool learns what the past looked like, mistakes included. If old invoices were coded wrongly, the tool will repeat the error consistently. Missing data matters as well: a tool that never saw a type of transaction can only guess.\n2. **Change without formal control.** Retraining alters the tool's behavior, though no programmer edited any code. An entity may not think of it as a program change, so no one requests, tests, or approves it.\n3. **Hard to explain, or wrong with confidence.** The tool may not show why it chose an answer. Its wrong answers look the same as its right ones, so nothing invites a second look.\n4. **Bias.** Past choices may have favored or targeted some group, and the tool carries that forward. This differs from bad data in general. Each record may be accurate, while the pattern in them is lopsided.\n\nFor the auditor, an AI tool is still an IT application. The usual questions apply: what does it do in financial reporting, what could go wrong, and which controls address it? A wrong choice on the exam may treat AI as either exempt from general IT controls or impossible to audit.",
           "followups": [
             "Which controls address these four risks?",
             "When would an AI tool be relevant to the audit?",
@@ -1342,7 +1342,7 @@
         "aud-information-technology-controls.ai-risks.card-plain": 1,
         "aud-information-technology-controls.ai-risks.card-example": 2,
         "aud-information-technology-controls.ai-risks.card-matters": 2,
-        "aud-information-technology-controls.ai-risks.card-detail": 1
+        "aud-information-technology-controls.ai-risks.card-detail": 2
       }
     },
     {
@@ -1422,9 +1422,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-information-technology-controls.cyber-incident.card-matters.v2",
+          "id": "aud-information-technology-controls.cyber-incident.card-matters.v3",
           "preset": "card-matters",
-          "text": "Auditors are trained to suspect recorded sales, and after an outage that habit points the wrong way. Every recorded sale can be genuine while a week of shipments goes unbilled.\n\nSuppose Panda Industries loses its billing system for two weeks in November. The auditor samples 60 November invoices and agrees each to a shipping document. All 60 are fine, and revenue is accepted.\n\nBut $180,000 of goods shipped during the outage were never invoiced. Revenue and receivables are understated by $180,000. Panda loses cash it had earned, and its owners judge the season by a figure that leaves part of it out.\n\nThere is a further gap if nobody asks about the attack itself. Customer data was copied, and three customers are preparing claims. Readers of the statements see no liability and no disclosure. An investor who buys in January learns of the claims from the news in March.\n\nNeither problem shows up in the accounts as something odd. The first is an absence, and the second has not reached the ledger at all. The auditor finds them only by asking what the incident could have kept out of the books.",
+          "text": "Auditors are trained to suspect recorded sales, and after an outage that habit points the wrong way. Every recorded sale can be genuine while a week of shipments goes unbilled.\n\nSuppose Panda Industries loses its billing system for two weeks in November. The auditor samples 60 November invoices and agrees each to a shipping document. All 60 are fine, and revenue is accepted.\n\nBut $180,000 of goods shipped during the outage were never invoiced. Revenue and receivables are understated by $180,000. Panda loses cash it had earned, and its owners judge the season by a figure that leaves part of it out.\n\nThere is a further gap if nobody asks about the attack itself. Customer data was copied, and three customers are preparing claims. Readers of the statements see no liability and no disclosure. An investor who buys after reading them learns of the claims from the news a month later.\n\nNeither problem shows up in the accounts as something odd. The first is an absence, and the second has not reached the ledger at all. The auditor finds them only by asking what the incident could have kept out of the books.",
           "followups": [
             "How would the auditor test for unbilled shipments?",
             "What does the auditor consider about the entity's cyber risks?",
@@ -1437,7 +1437,7 @@
       "versions": {
         "aud-information-technology-controls.cyber-incident.card-plain": 1,
         "aud-information-technology-controls.cyber-incident.card-example": 2,
-        "aud-information-technology-controls.cyber-incident.card-matters": 2,
+        "aud-information-technology-controls.cyber-incident.card-matters": 3,
         "aud-information-technology-controls.cyber-incident.card-detail": 1
       }
     },
@@ -1446,9 +1446,9 @@
       "hash": "9360db88544d",
       "answers": [
         {
-          "id": "aud-information-technology-controls.cybersecurity-considerations.card-detail.v1",
+          "id": "aud-information-technology-controls.cybersecurity-considerations.card-detail.v2",
           "preset": "card-detail",
-          "text": "The four questions follow the path from threat to financial statements.\n\n1. **Has the entity assessed its risks?** An entity that has never thought about cyber threats probably has no controls aimed at them. The answer also shows how seriously management takes the subject.\n2. **How do access and network controls protect financial systems?** The word \"financial\" sets the limit. A weak public website matters less to the audit than a weak login to the general ledger.\n3. **Did any significant incidents occur?** Data could have been lost or corrupted, unauthorized transactions could have been processed, or an outage could have kept transactions out of the books.\n4. **How were incidents reflected in the statements?** Look for recovery costs, losses, contingent liabilities for claims, insurance recoveries, and disclosures.\n\nThe purpose sets the scope. The auditor asks because an attack could cause a material misstatement, not in order to rate the entity's security. A financial statement audit gives no opinion on cybersecurity.\n\nTwo answers on the exam go too far in opposite directions. One says that cybersecurity is an IT matter outside the audit. The other says that the auditor must test every security control the entity has. The right answer connects cyber risk to financial reporting and stops there.\n\nAn incident that management calls \"resolved\" still needs the fourth question. Fixing the system does not record the loss.",
+          "text": "The four questions follow the path from threat to financial statements.\n\n1. **Has the entity assessed its risks?** An entity that has never thought about cyber threats probably has no controls aimed at them. The answer also shows how seriously management takes the subject.\n2. **How do access and network controls protect financial systems?** The word \"financial\" sets the limit. A weak public website matters less to the audit than a weak login to the general ledger.\n3. **Did any significant incidents occur?** Data could have been lost or corrupted, unauthorized transactions could have been processed, or an outage could have kept transactions out of the books.\n4. **How were incidents reflected in the statements?** Look for recovery costs, losses, contingent liabilities for claims, insurance recoveries, and disclosures.\n\nThe purpose sets the scope. The auditor asks because an attack could cause a material misstatement, not in order to rate the entity's security. A financial statement audit gives no opinion on cybersecurity.\n\nTwo wrong answers go too far in opposite directions. One says that cybersecurity is an IT matter outside the audit. The other says that the auditor must test every security control the entity has. The right answer connects cyber risk to financial reporting and stops there.\n\nAn incident that management calls \"resolved\" still needs the fourth question. Fixing the system does not record the loss.",
           "followups": [
             "Which general IT controls protect against unauthorized access?",
             "What assertion is most at risk after an outage?",
@@ -1486,7 +1486,7 @@
         "aud-information-technology-controls.cybersecurity-considerations.card-plain": 1,
         "aud-information-technology-controls.cybersecurity-considerations.card-example": 2,
         "aud-information-technology-controls.cybersecurity-considerations.card-matters": 2,
-        "aud-information-technology-controls.cybersecurity-considerations.card-detail": 1
+        "aud-information-technology-controls.cybersecurity-considerations.card-detail": 2
       }
     },
     {
@@ -1566,9 +1566,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-matters.v3",
+          "id": "aud-information-technology-controls.itgc-effect-on-approach.card-matters.v4",
           "preset": "card-matters",
-          "text": "The amount of testing is set by how much the auditor can trust the system. If the trust is wrong and the plan is not changed, nothing makes up the difference.\n\nSuppose Polar Inc.'s auditor plans a combined approach and sets a small sample of sales. In November, the tests show that program changes at Polar are not approved. The team notes the finding, but fieldwork is nearly over, so the sample stays as it was.\n\nA pricing change in June had added a 1% surcharge to every invoice, though contracts do not allow it. Polar billed $15,000,000 before surcharge in the second half: 1% × $15,000,000 = $150,000.\n\nRevenue and receivables are overstated by about $150,000, and Polar will have to give the money back. Each invoice is off by 1%, and with a small sample nobody compares enough prices with contracts to notice.\n\nTiming is part of the lesson. General IT controls are best tested early. A failure found in the summer leaves time to redesign the work. The same failure found in the last week leaves a choice between missing the deadline and issuing an opinion with too little behind it.",
+          "text": "The amount of testing is set by how much the auditor can trust the system. If the trust is wrong and the plan is not changed, nothing makes up the difference.\n\nSuppose Polar Inc.'s auditor plans a combined approach and sets a small sample of sales. In November, the tests show that program changes at Polar are not approved. The team notes the finding, but fieldwork is nearly over, so the sample stays as it was.\n\nA pricing change in June had added a 1% surcharge to every invoice, though contracts do not allow it. Polar billed $15,000,000 before surcharge in the second half: 1% × $15,000,000 = $150,000.\n\nRevenue and receivables are overstated by about $150,000, and Polar will have to give the money back. Each invoice is off by only 1%, and the small sample relied on the system's prices, so nobody compared them with the contracts.\n\nTiming is part of the lesson. General IT controls are best tested early. A failure found in the summer leaves time to redesign the work. The same failure found in the last week leaves a choice between missing the deadline and issuing an opinion with too little behind it.",
           "followups": [
             "What happens to assessed control risk after such a finding?",
             "Which other Polar controls would now be in doubt?",
@@ -1581,7 +1581,7 @@
       "versions": {
         "aud-information-technology-controls.itgc-effect-on-approach.card-plain": 1,
         "aud-information-technology-controls.itgc-effect-on-approach.card-example": 2,
-        "aud-information-technology-controls.itgc-effect-on-approach.card-matters": 3,
+        "aud-information-technology-controls.itgc-effect-on-approach.card-matters": 4,
         "aud-information-technology-controls.itgc-effect-on-approach.card-detail": 1
       }
     },

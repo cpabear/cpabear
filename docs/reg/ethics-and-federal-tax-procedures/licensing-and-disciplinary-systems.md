@@ -109,7 +109,7 @@ To keep a license active, a CPA must complete the CPE the board requires: typica
 
 ### Firm Permits {/* #firm-permits */}
 
-Boards license firms as well as individuals. Under the UAA approach, a firm needs a **permit** from a state's board if it has an office in the state and performs attest services or uses the title "CPA" or "CPA firm". A firm with no office in the state also needs one to perform audits and certain other attest engagements for a client whose home office is there. To get and keep a permit, a firm must meet the UAA's ownership rules:
+Boards license firms as well as individuals. Under the UAA approach, a firm needs a **permit** from a state's board if it has an office in the state and performs attest services or uses the title "CPA" or "CPA firm". A firm with no office in the state also needs one to perform attest services there, unless it meets the UAA's ownership and peer review requirements and does the work through a CPA with practice privileges. This exception is called **firm mobility**. Some states have not adopted it and still require a permit. To get and keep a permit, a firm must meet the UAA's ownership rules:
 
 - A **simple majority** of the firm's ownership, measured by both financial interests and voting rights, must belong to CPAs licensed in some state.
 - Owners who are not CPAs must be individuals who **actively participate** in the firm or an affiliated entity. A passive investor who does not work in the firm cannot be an owner.
@@ -267,7 +267,7 @@ A CPA license is granted under state law by a board of accountancy, and only tha
 
 **Mobility**, also called the **practice privilege**, lets a CPA licensed in one state serve clients in another state without getting a second license. Under the UAA approach most states follow, a CPA who holds a license in good standing can practice across state lines without notice or fees, as long as the CPA's qualifications meet the model's standards. The 2025 model legislation that added the newer licensure pathway also moves mobility to an **individual-based** test, so the privilege depends on the individual CPA's qualifications. A safe harbor keeps the privilege for CPAs who were licensed by December 31, 2024 under different education, experience, or exam requirements.
 
-The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work for clients based in a state generally needs a permit from that state as well.
+The privilege comes with a condition: by practicing in a state, the CPA **consents to the jurisdiction** of that state's board. The CPA therefore answers to both the home state board and the board of any state where the CPA practices. A firm that performs attest work in another state needs a permit from that state as well, unless it qualifies for [firm mobility](#firm-permits).
 
 <MultipleChoice id="MCQ-REG-00039">
 

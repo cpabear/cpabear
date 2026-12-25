@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters.v3",
           "preset": "card-matters",
-          "text": "The threshold decides whether anyone independent looks at how the federal money was spent. It is set where it is for a reason: a full audit is worth its cost for a large recipient, while a small one is better off spending the money on its clients.\n\nThe usual mistake is to leave something out of the total. Bear City spends $600,000 of grants it received directly from federal agencies and $450,000 of federal money that came through the state. The finance director thinks of the second amount as state money and reports $600,000, so no audit is ordered. The correct total is $600,000 + $450,000 = $1,050,000, and an audit was required.\n\nThe harm builds from there:\n\n- Nobody tests whether the $1,050,000 went to eligible people or allowable costs.\n- Federal agencies can withhold payments, which the city was counting on for wages.\n- A late submission keeps the city from qualifying as a low-risk auditee, so its next audits must cover more of its spending.\n\nThe opposite mistake wastes money instead. A charity that goes by a $3,000,000 award, when it spent $700,000, pays for an audit that the rules never asked for.",
+          "text": "The threshold decides whether anyone independent looks at how the federal money was spent. It is set where it is for a reason: a full audit is worth its cost for a large recipient, while a small one is better off spending the money on its clients.\n\nAn easy mistake is to leave something out of the total. Bear City spends $600,000 of grants it received directly from federal agencies and $450,000 of federal money that came through the state. The finance director thinks of the second amount as state money and reports $600,000, so no audit is ordered. The correct total is $600,000 + $450,000 = $1,050,000, and an audit was required.\n\nThe harm builds from there:\n\n- Nobody tests whether the $1,050,000 went to eligible people or allowable costs.\n- Federal agencies can withhold payments, which the city was counting on for wages.\n- A late submission keeps the city from qualifying as a low-risk auditee, so its next audits must cover more of its spending.\n\nThe opposite mistake wastes money instead. A charity that goes by a $3,000,000 award, when it spent $700,000, pays for an audit that the rules never asked for.",
           "followups": [
             "When is the reporting package due?",
             "How much coverage does a low-risk auditee need?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-plain": 2,
         "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-example": 2,
-        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters": 2,
+        "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-matters": 3,
         "aud-uniform-guidance-for-single-audits.single-audit-trigger.card-detail": 1
       }
     },
@@ -198,9 +198,9 @@
       "hash": "f3308fb86afa",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-detail.v1",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-detail.v2",
           "preset": "card-detail",
-          "text": "The threshold is a share of the auditee's total federal spending, so a program that is large for one entity can be small for another. At $50 million in total, the line sits at $1,500,000, and a $1,300,000 program falls below it.\n\nThe full scale alternates between fixed amounts and percentages of the total:\n\n| Total federal awards expended | Type A threshold |\n|---|---|\n| $1,000,000 to $34 million | $1,000,000 |\n| Over $34 million to $100 million | 3% of the total |\n| Over $100 million to $1 billion | $3 million |\n| Over $1 billion to $10 billion | 0.3% of the total |\n| Over $10 billion to $20 billion | $30 million |\n| Over $20 billion | 0.15% of the total |\n\nThe tiers join smoothly. At $100 million, 3% gives $3 million, which is the fixed amount for the next tier.\n\nThe label sets where the auditor starts. A Type A program is a major program unless it is shown to be low risk. A Type B program is usually left alone unless it is found to be high risk or is needed for coverage. So Type B does not mean exempt.\n\nBefore classifying anything, combine the programs in a cluster. A cluster, such as student financial assistance, counts as one program.\n\nWatch for old figures. Before the 2024 revision, the first tier was $750,000 and the 3% rate began above $25 million, so older questions may expect different answers.",
+          "text": "The threshold is a share of the auditee's total federal spending, so a program that is large for one entity can be small for another. At $50 million in total, the line sits at $1,500,000, and a $1,300,000 program falls below it.\n\nThe full scale alternates between fixed amounts and percentages of the total:\n\n| Total federal awards expended | Type A threshold |\n|---|---|\n| $1,000,000 to $34 million | $1,000,000 |\n| Over $34 million to $100 million | 3% of the total |\n| Over $100 million to $1 billion | $3 million |\n| Over $1 billion to $10 billion | 0.3% of the total |\n| Over $10 billion to $20 billion | $30 million |\n| Over $20 billion | 0.15% of the total |\n\nAbove $34 million, the tiers join smoothly. At $100 million, 3% gives $3 million, which is the fixed amount for the next tier.\n\nThe label sets where the auditor starts. A Type A program is a major program unless it is shown to be low risk. A Type B program is usually left alone unless it is found to be high risk or is needed for coverage. So Type B does not mean exempt.\n\nBefore classifying anything, combine the programs in a cluster. A cluster, such as student financial assistance, counts as one program.\n\nWatch for old figures. Before the 2024 revision, the first tier was $750,000 and the 3% rate began above $25 million, so older questions may expect different answers.",
           "followups": [
             "Which Type B programs must be assessed for risk?",
             "What makes a Type A program low risk?",
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps.v3",
+          "id": "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Take the right total.** Use all federal awards expended by the auditee in the year, $50,000,000. The size of the one program plays no part yet.\n2. **Find the tier.** $50 million is over $34 million and not over $100 million, so the threshold is 3% of the total.\n3. **Compute the threshold.** $50,000,000 × 3% = **$1,500,000**.\n4. **Compare the program.** Type A programs are those that exceed the threshold. The program spent $1,300,000, which is $200,000 below it, so it is **Type B**.\n5. **Check the result another way.** $1,300,000 ÷ $50,000,000 = 2.6% of the total, less than the 3% needed.\n\nThe mistake that most often gives a wrong answer is using the flat **$1,000,000**. That amount applies only when the total is $34 million or less, and here it would make the program Type A.\n\nAnother slip is to apply 3% only to the part above $34 million: $16,000,000 × 3% = $480,000. The rate applies to the whole total, not to the excess.",
+          "text": "1. **Take the right total.** Use all federal awards expended by the auditee in the year, $50,000,000. The size of the one program plays no part yet.\n2. **Find the tier.** $50 million is over $34 million and not over $100 million, so the threshold is 3% of the total.\n3. **Compute the threshold.** $50,000,000 × 3% = **$1,500,000**.\n4. **Compare the program.** Type A programs are those that exceed the threshold. The program spent $1,300,000, which is $200,000 below it, so it is **Type B**.\n5. **Check the result another way.** $1,300,000 ÷ $50,000,000 = 2.6% of the total, less than the 3% needed.\n\nAn easy mistake is using the flat **$1,000,000**. That amount applies only when the total is $34 million or less, and here it would make the program Type A.\n\nAnother slip is to apply 3% only to the part above $34 million: $16,000,000 × 3% = $480,000. The rate applies to the whole total, not to the excess.",
           "followups": [
             "What would the threshold be with $30 million expended?",
             "Would this Type B program be assessed for risk?",
@@ -236,9 +236,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.type-a-threshold.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps": 3,
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-steps": 4,
         "aud-uniform-guidance-for-single-audits.type-a-threshold.card-matters": 3,
-        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-detail": 1
+        "aud-uniform-guidance-for-single-audits.type-a-threshold.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps.v3",
+          "id": "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Was it audited recently?** The program was major last year, which is within the two most recent audit periods. It passes this test, so go on to its results.\n2. **Find the questioned cost rate.** Likely questioned costs count as well as known ones: $240,000 ÷ $4,000,000 = **6%**.\n3. **Compare with the limit.** The limit in dollars is $4,000,000 × 5% = $200,000. The $240,000 is $40,000 over it.\n4. **Conclude.** One failed condition is enough, so the program is **not low risk**. There is no need to ask about a material weakness or a modified opinion. As a Type A program that is not low risk, it must be audited as a major program this year.\n\nThe usual mistake is dividing by the wrong base. The rate uses this program's own expenditures, not the auditee's total. If the auditee expended $20,000,000 in all, the wrong base would give $240,000 ÷ $20,000,000 = 1.2%, and the program would seem to pass easily.",
+          "text": "1. **Was it audited recently?** The program was major last year, which is within the two most recent audit periods. It passes this test, so go on to its results.\n2. **Find the questioned cost rate.** Likely questioned costs count as well as known ones: $240,000 ÷ $4,000,000 = **6%**.\n3. **Compare with the limit.** The limit in dollars is $4,000,000 × 5% = $200,000. The $240,000 is $40,000 over it.\n4. **Conclude.** One failed condition is enough, so the program is **not low risk**. There is no need to ask about a material weakness or a modified opinion. As a Type A program that is not low risk, it must be audited as a major program this year.\n\nAn easy mistake is dividing by the wrong base. The rate uses this program's own expenditures, not the auditee's total. If the auditee expended $20,000,000 in all, the wrong base would give $240,000 ÷ $20,000,000 = 1.2%, and the program would seem to pass easily.",
           "followups": [
             "What if likely questioned costs were exactly $200,000?",
             "What if it was last audited three years ago?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps": 3,
+        "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-steps": 4,
         "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-matters": 2,
         "aud-uniform-guidance-for-single-audits.low-risk-type-a.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps.v2",
+          "id": "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the rate.** The auditee is low risk, so the major programs must cover at least 20% of federal awards expended.\n2. **Compute the coverage needed.** $12,000,000 × 20% = $2,400,000.\n3. **Measure what is already covered.** $2,100,000 ÷ $12,000,000 = 17.5%, which is short of 20%.\n4. **Find the gap.** $2,400,000 - $2,100,000 = **$300,000**. The auditor must add one or more programs with at least that much in expenditures.\n5. **Check the new total.** A program counts whole. If the next one has $750,000 of expenditures, coverage becomes $2,100,000 + $750,000 = $2,850,000, or 23.75%. Going over is fine, because 20% is a minimum.\n\nThe mistake that most often gives a wrong amount is using 40%, the rate for an auditee that is **not** low risk. It gives $12,000,000 × 40% = $4,800,000 and a gap of $4,800,000 - $2,100,000 = $2,700,000, nine times too large.",
+          "text": "1. **Pick the rate.** The auditee is low risk, so the major programs must cover at least 20% of federal awards expended.\n2. **Compute the coverage needed.** $12,000,000 × 20% = $2,400,000.\n3. **Measure what is already covered.** $2,100,000 ÷ $12,000,000 = 17.5%, which is short of 20%.\n4. **Find the gap.** $2,400,000 - $2,100,000 = **$300,000**. The auditor must add one or more programs with at least that much in expenditures.\n5. **Check the new total.** A program counts whole. If the next one has $750,000 of expenditures, coverage becomes $2,100,000 + $750,000 = $2,850,000, or 23.75%. Going over is fine, because 20% is a minimum.\n\nAn easy mistake is using 40%, the rate for an auditee that is **not** low risk. It gives $12,000,000 × 40% = $4,800,000 and a gap of $4,800,000 - $2,100,000 = $2,700,000, nine times too large.",
           "followups": [
             "Must the added program be a high-risk one?",
             "What conditions made this auditee low risk?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps": 2,
+        "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-steps": 3,
         "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-matters": 2,
         "aud-uniform-guidance-for-single-audits.coverage-shortfall.card-detail": 1
       }
@@ -531,12 +531,12 @@
     },
     {
       "question": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance",
-      "hash": "c3e40780e76a",
+      "hash": "8a0e870d41df",
       "answers": [
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-detail.v1",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-detail.v2",
           "preset": "card-detail",
-          "text": "For a major program, testing controls over compliance is part of the job, not a choice about efficiency. In a financial statement audit, the auditor may skip tests of controls and rely on substantive work. A single audit has a further aim: the federal government wants to know whether the auditee has a system that will keep the program in compliance.\n\nFor each direct and material compliance requirement, the auditor must:\n\n1. **Understand** the controls over it.\n2. **Plan** tests that would support a low assessed level of control risk. This means enough testing to conclude that the controls work, if they do.\n3. **Perform** the tests as planned.\n4. **Evaluate** deficiencies, and report significant deficiencies and material weaknesses.\n\nPlanning for low control risk is not the same as reaching it. If the tests show that a control failed, the auditor assesses risk higher and reports the deficiency.\n\n**The exception.** When the controls over a requirement are likely to be ineffective, the auditor need not plan and perform those tests. There is no point in testing a control that does not exist. The auditor instead reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.\n\nThese controls are separate from controls over financial reporting. An entity can keep excellent books and still have no reliable way to check who qualifies for its program. The work also leads to a report, but not to an opinion on the controls.",
+          "text": "For a major program, testing controls over compliance is part of the job, not a choice about efficiency. In a financial statement audit, the auditor may often skip tests of controls and rely on substantive work. A single audit has a further aim: the federal government wants to know whether the auditee has a system that will keep the program in compliance.\n\nFor each direct and material compliance requirement, the auditor must:\n\n1. **Understand** the controls over it.\n2. **Plan** tests that would support a low assessed level of control risk. This means enough testing to conclude that the controls work, if they do.\n3. **Perform** the tests as planned.\n4. **Evaluate** deficiencies, and report significant deficiencies and material weaknesses.\n\nPlanning for low control risk is not the same as reaching it. If the tests show that a control failed, the auditor assesses risk higher and reports the deficiency.\n\n**The exception.** When the controls over a requirement are likely to be ineffective, the auditor need not plan and perform those tests. There is no point in testing a control that does not exist. The auditor instead reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers whether more compliance testing is needed.\n\nThese controls are separate from controls over financial reporting. An entity can keep excellent books and still have no reliable way to check who qualifies for its program. The work also leads to a report, but not to an opinion on the controls.",
           "followups": [
             "Which report describes controls over compliance?",
             "Must the auditor also test compliance itself?",
@@ -546,7 +546,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example.v2",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example.v3",
           "preset": "card-example",
           "text": "Grizzly Foundation's food program is a major program. Its rule is that a supervisor checks each family's income and signs the application before any food is given out.\n\n1. **Understand the control.** The auditor learns who signs, when, and what the supervisor looks at.\n2. **Plan and test the control.** The auditor takes 40 applications and looks for the signature and evidence of the income check. All 40 have both.\n3. **Test compliance separately.** The auditor recomputes income for a sample of families and compares it with the limit. The signature shows that the control ran. The recomputation shows whether the families qualified.\n\n**Change one fact.** Nobody reviews the applications at all. The control over eligibility is likely to be ineffective, so there is nothing to test. The auditor reports a significant deficiency or, as is likely here, a material weakness. It sets control risk at the maximum and considers recomputing income for many more families.\n\nThe compliance test is done in both cases. Only the test of the control drops out.",
           "followups": [
@@ -558,7 +558,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters.v2",
+          "id": "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters.v3",
           "preset": "card-matters",
           "text": "A program can comply for a year by luck, and only a test of controls shows the difference. Federal awards often continue for years, so the agency needs to know whether the next grant will be handled properly too.\n\nSuppose that every family in Polar Center's housing program qualified this year because one careful clerk turned the others away. There is no written procedure and no review of the clerk's work. The auditor is used to commercial audits, where testing controls is optional. It tests a sample of families, finds no errors, and skips the controls.\n\n- **The report** says nothing about the missing review, so it looks as though controls were tested and found sound.\n- **The agency** awards another $2,000,000.\n- **The clerk** retires in March. The replacement approves whoever applies, and homes go to families who do not qualify while others wait.\n\nThe single audit was also not done properly. Tests of controls over compliance are required for a major program, and nothing suggested to the auditor that this control was ineffective, because it never looked.\n\nHad it looked, the report would have described a weakness before any money was lost. Polar Center would have had to write a corrective action plan, and next year's auditor would have followed up on it.",
           "followups": [
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-plain": 2,
-        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example": 2,
-        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters": 2,
-        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-detail": 1
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-example": 3,
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-matters": 3,
+        "aud-uniform-guidance-for-single-audits.testing-controls-over-compliance.card-detail": 2
       }
     },
     {

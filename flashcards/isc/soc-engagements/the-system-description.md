@@ -132,7 +132,7 @@ SOC 2® description true but incomplete by oversight: criteria met?
 
 ???
 
-**No.** The description must not omit or distort such information, whether **inadvertently or intentionally**.
+**No.** The description must not omit or distort information likely to be relevant to users' decisions, whether **inadvertently or intentionally**.
 
 ## principal-commitments
 title: Commitments to disclose under DC2

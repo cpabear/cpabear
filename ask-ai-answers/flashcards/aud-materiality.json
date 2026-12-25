@@ -150,9 +150,9 @@
       "hash": "93f7e1b16247",
       "answers": [
         {
-          "id": "aud-materiality.qualitative-factors.card-detail.v1",
+          "id": "aud-materiality.qualitative-factors.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each factor describes an error that sits on a line people care about, or that says something about the people who made it.\n\n1. **Profit and loss.** Readers treat \"made money\" and \"lost money\" as different stories. A small error that moves the company across that line changes the story.\n2. **Debt covenant.** A loan may require a minimum income or a maximum debt ratio. If an error hides a breach, the lender is denied a right it should have.\n3. **Fraud or an illegal act.** The amount may be tiny. What matters is that someone did it on purpose, which raises doubts about management's other statements.\n4. **Management's bonus.** An error that gets executives over a bonus target pays the people who prepared the figures.\n5. **Trend.** Suppose income has grown every year, and an error hides the first decline. Readers lose the signal they most needed.\n\nThe first, second, and fifth depend on **where** the figure stands. The same $30,000 error may be harmless at one company and decisive at another. The third and fourth depend on **who gains and why**.\n\nThese factors are used mostly when the auditor evaluates errors it has found. It cannot plan every test to catch tiny errors that happen to sit on a line.\n\nOn the exam, a stem that gives an error far below materiality often includes one of these facts. Look for it before you answer \"immaterial\".",
+          "text": "Each factor describes an error that sits on a line people care about, or that says something about the people who made it.\n\n1. **Profit and loss.** Readers treat \"made money\" and \"lost money\" as different stories. A small error that moves the company across that line changes the story.\n2. **Debt covenant.** A loan may require a minimum income or a maximum debt ratio. If an error hides a breach, the lender is denied a right it should have.\n3. **Fraud or an illegal act.** The amount may be tiny. What matters is that someone did it on purpose, which raises doubts about management's other statements.\n4. **Management's bonus.** An error that gets executives over a bonus target pays the people who prepared the figures.\n5. **Trend.** Suppose income has grown every year, and an error hides the first decline. Readers lose the signal they most needed.\n\nThe first, second, and fifth depend on **where** the figure stands. The same $30,000 error may be harmless at one company and decisive at another. The third and fourth depend on **who gains and why**.\n\nThese factors are used mostly when the auditor evaluates errors it has found. It cannot plan every test to catch tiny errors that happen to sit on a line.\n\nOn the exam, a stem that gives an error far below materiality may include one of these facts. Look for it before you answer \"immaterial\".",
           "followups": [
             "When does the auditor set a lower level in advance?",
             "Does passing the size test end the evaluation?",
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.qualitative-factors.card-matters.v3",
+          "id": "aud-materiality.qualitative-factors.card-matters.v4",
           "preset": "card-matters",
-          "text": "A test based only on size can be gamed. A manager who learns that the auditor ignores anything under $300,000 knows exactly how much can be hidden.\n\nSuppose Kodiak Co.'s managers share a bonus of $400,000 if pretax income reaches $5,000,000. The true figure is $4,940,000. In December, they record $60,000 of January's sales, and income becomes $4,940,000 + $60,000 = $5,000,000. The auditor finds the entry and compares $60,000 with overall materiality of $300,000. It is 20%, so the auditor marks it as immaterial.\n\nThe owners pay $400,000 for a target that was missed. Income is overstated by only $60,000, but the cost to the owners is more than six times that. Worse, the managers have learned that the method works, and next year's entry may be larger.\n\nThree of the factors were present: the error raised a bonus, looked deliberate, and sat exactly on a line. An auditor who asked what the entry did, not only how large it was, would have insisted on a correction and looked harder at the other December sales.",
+          "text": "A test based only on size can be gamed. A manager who learns that the auditor ignores anything under $300,000 knows exactly how much can be hidden.\n\nSuppose Kodiak Co.'s managers share a bonus of $400,000 if pretax income reaches $5,000,000. The true figure is $4,940,000. In December, they record $60,000 of January's sales, and income becomes $4,940,000 + $60,000 = $5,000,000. The auditor finds the entry and compares $60,000 with overall materiality of $300,000. It is 20%, so the auditor marks it as immaterial.\n\nThe owners pay $400,000 for a target that was missed. Income is overstated by only $60,000, but the cost to the owners is more than six times that. Worse, the managers have learned that the method works, and next year's entry may be larger.\n\nTwo of the factors were present: the error raised a bonus, and it looked deliberate. An auditor who asked what the entry did, not only how large it was, would have insisted on a correction and looked harder at the other December sales.",
           "followups": [
             "Would the December entry matter if it were an honest mistake?",
             "How does the expected level of error affect performance materiality?",
@@ -189,8 +189,8 @@
       "versions": {
         "aud-materiality.qualitative-factors.card-plain": 1,
         "aud-materiality.qualitative-factors.card-example": 2,
-        "aud-materiality.qualitative-factors.card-matters": 3,
-        "aud-materiality.qualitative-factors.card-detail": 1
+        "aud-materiality.qualitative-factors.card-matters": 4,
+        "aud-materiality.qualitative-factors.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.profit-to-loss.card-steps.v2",
+          "id": "aud-materiality.profit-to-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the error with overall materiality.** $35,000 ÷ $300,000 is about 12%. By size alone, it would not be material.\n2. **Find the effect on income.** Revenue is too high by $35,000, so pretax income is too high by the same amount.\n3. **Correct it.** $35,000 - $20,000 = **$15,000 pretax loss**. The $20,000 profit is gone.\n4. **Ask what changed.** A reported profit became a loss. That is a qualitative factor, so the misstatement is **material** in spite of step 1.\n5. **Act on it.** The auditor asks management to correct the error.\n\nThe most common mistake is to stop after step 1 and answer \"not material\" because $300,000 - $35,000 = $265,000 of room is left. That room is for errors that matter only by amount. A second mistake is to compare $35,000 with $20,000 and call it material because it is 175% of income. The conclusion is right, but the reason is the change from profit to loss, not a percentage.",
+          "text": "1. **Compare the error with overall materiality.** $35,000 ÷ $300,000 is about 12%. By size alone, it would not be material.\n2. **Find the effect on income.** Revenue is too high by $35,000, so pretax income is too high by the same amount.\n3. **Correct it.** $35,000 - $20,000 = **$15,000 pretax loss**. The $20,000 profit is gone.\n4. **Ask what changed.** A reported profit became a loss. That is a qualitative factor, so the misstatement is **material** in spite of step 1.\n5. **Act on it.** The auditor asks management to correct the error.\n\nAn easy mistake is to stop after step 1 and answer \"not material\" because $300,000 - $35,000 = $265,000 of room is left. That room is for errors that matter only by amount. A second mistake is to compare $35,000 with $20,000 and call it material because it is 175% of income. The conclusion is right, but the reason is the change from profit to loss, not a percentage.",
           "followups": [
             "What if the error had been $15,000?",
             "What if the error had understated revenue?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "aud-materiality.profit-to-loss.card-plain": 1,
-        "aud-materiality.profit-to-loss.card-steps": 2,
+        "aud-materiality.profit-to-loss.card-steps": 3,
         "aud-materiality.profit-to-loss.card-matters": 2,
         "aud-materiality.profit-to-loss.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.volatile-earnings-computation.card-steps.v2",
+          "id": "aud-materiality.volatile-earnings-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test pretax income as a base.** $40,000 × 5% = $2,000. For a company with $60,000,000 of sales, that would make almost any slip material.\n2. **Ask whether the base is steady.** Income swings every year and is close to zero now. It fails on both counts.\n3. **Move to revenue.** It is the usual benchmark when earnings are volatile or near zero.\n4. **Turn the percentage into a decimal.** 0.5% = 0.005.\n5. **Multiply.** $60,000,000 × 0.005 = **$300,000**.\n\nThe most common mistake is to stop at step 1 and choose $2,000, because pretax income is the benchmark people learn first. The next is a slip in the decimal: $60,000,000 × 0.05 = $3,000,000, which is ten times too high. A quick check helps. One percent of $60,000,000 is $600,000, so half a percent must be $300,000.",
+          "text": "1. **Test pretax income as a base.** $40,000 × 5% = $2,000. For a company with $60,000,000 of sales, that would make almost any slip material.\n2. **Ask whether the base is steady.** Income swings every year and is close to zero now. It fails on both counts.\n3. **Move to revenue.** It is the usual benchmark when earnings are volatile or near zero.\n4. **Turn the percentage into a decimal.** 0.5% = 0.005.\n5. **Multiply.** $60,000,000 × 0.005 = **$300,000**.\n\nAn easy mistake is to stop at step 1 and choose $2,000, because pretax income is the benchmark people learn first. The next is a slip in the decimal: $60,000,000 × 0.05 = $3,000,000, which is ten times too high. A quick check helps. One percent of $60,000,000 is $600,000, so half a percent must be $300,000.",
           "followups": [
             "What would performance materiality be at 70%?",
             "What would 1% of revenue suggest about this client?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "aud-materiality.volatile-earnings-computation.card-plain": 1,
-        "aud-materiality.volatile-earnings-computation.card-steps": 2,
+        "aud-materiality.volatile-earnings-computation.card-steps": 3,
         "aud-materiality.volatile-earnings-computation.card-matters": 2,
         "aud-materiality.volatile-earnings-computation.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.overall-materiality-nfp.card-steps.v2",
+          "id": "aud-materiality.overall-materiality-nfp.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the base.** The usual benchmark for a not-for-profit is total expenses: $8,000,000. Set revenue and assets aside.\n2. **Turn the percentage into a decimal.** 0.5% = 0.005.\n3. **Multiply.** $8,000,000 × 0.005 = **$40,000**.\n4. **Check the size.** One percent of $8,000,000 is $80,000, and half of that is $40,000.\n\nThe most common mistake is to use revenue: $9,000,000 × 0.005 = $45,000. Revenue feels natural because it is the benchmark for a business with unsteady earnings. A not-for-profit goes by what it spends, not by what it receives.\n\nUsing assets gives $20,000,000 × 0.005 = $100,000, which suits a bank or an investment fund. Another slip is to take 5%, the figure for pretax income, which gives $8,000,000 × 0.05 = $400,000. That is ten times the right amount.",
+          "text": "1. **Choose the base.** The usual benchmark for a not-for-profit is total expenses: $8,000,000. Set revenue and assets aside.\n2. **Turn the percentage into a decimal.** 0.5% = 0.005.\n3. **Multiply.** $8,000,000 × 0.005 = **$40,000**.\n4. **Check the size.** One percent of $8,000,000 is $80,000, and half of that is $40,000.\n\nAn easy mistake is to use revenue: $9,000,000 × 0.005 = $45,000. Revenue feels natural because it is the benchmark for a business with unsteady earnings. A not-for-profit goes by what it spends, not by what it receives.\n\nUsing assets gives $20,000,000 × 0.005 = $100,000, which suits a bank or an investment fund. Another slip is to take 5%, the figure for pretax income, which gives $8,000,000 × 0.05 = $400,000. That is ten times the right amount.",
           "followups": [
             "What would the answer be at 1% of expenses?",
             "What would performance materiality be at 75%?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "aud-materiality.overall-materiality-nfp.card-plain": 1,
-        "aud-materiality.overall-materiality-nfp.card-steps": 2,
+        "aud-materiality.overall-materiality-nfp.card-steps": 3,
         "aud-materiality.overall-materiality-nfp.card-matters": 2,
         "aud-materiality.overall-materiality-nfp.card-detail": 1
       }
@@ -534,9 +534,9 @@
       "hash": "ba9a05b58647",
       "answers": [
         {
-          "id": "aud-materiality.related-party-level-applied.card-detail.v1",
+          "id": "aud-materiality.related-party-level-applied.card-detail.v2",
           "preset": "card-detail",
-          "text": "The auditor compares the misstatement with the level that covers it. This one is a related party transaction, so the measure is $40,000, and $60,000 is above it.\n\nTwo features of the finding are easy to miss.\n\n**It is an omission.** The purchase may have been recorded at the right amount. What is wrong is that the notes do not disclose it. Misstatements include omissions, so the missing note is judged like a wrong number.\n\n**The 12% is a distraction.** $60,000 ÷ $500,000 = 12%, which looks small. But overall materiality is for the statements in general. Once a lower level has been set for an item, an error in that item is measured against the lower level.\n\nWhy would users care about $60,000? The CFO's own company was the seller. Readers would ask whether the price was fair, whether the goods were needed, and why nobody mentioned it. The CFO is also responsible for the statements that left it out.\n\nThe result is that the auditor asks management to add the disclosure. A fair price would not remove the need for it, because users want to know that the dealing took place.\n\nThe auditor may set such levels for issuers and nonissuers alike. On the exam, when a stem gives two amounts, match the error to the one that covers its type. The larger amount is usually there to produce the wrong answer.",
+          "text": "The auditor compares the misstatement with the level that covers it. This one is a related party transaction, so the measure is $40,000, and $60,000 is above it.\n\nTwo features of the finding are easy to miss.\n\n**It is an omission.** The purchase may have been recorded at the right amount. What is wrong is that the notes do not disclose it. Misstatements include omissions, so the missing note is judged like a wrong number.\n\n**The 12% is a distraction.** $60,000 ÷ $500,000 = 12%, which looks small. But overall materiality is for the statements in general. Once a lower level has been set for an item, an error in that item is measured against the lower level.\n\nWhy would users care about $60,000? The CFO's own company was the seller. Readers would ask whether the price was fair, whether the goods were needed, and why nobody mentioned it. The CFO is also responsible for the statements that left it out.\n\nThe result is that the auditor asks management to add the disclosure. A fair price would not remove the need for it, because users want to know that the dealing took place.\n\nThe auditor may set such levels for issuers and nonissuers alike. On the exam, when a stem gives two amounts, match the error to the one that covers its type. The larger amount may be there to produce the wrong answer.",
           "followups": [
             "Why did the auditor set a lower level at all?",
             "What is the performance materiality for related parties used for?",
@@ -574,7 +574,7 @@
         "aud-materiality.related-party-level-applied.card-plain": 1,
         "aud-materiality.related-party-level-applied.card-example": 2,
         "aud-materiality.related-party-level-applied.card-matters": 2,
-        "aud-materiality.related-party-level-applied.card-detail": 1
+        "aud-materiality.related-party-level-applied.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.annualized-benchmark.card-steps.v2",
+          "id": "aud-materiality.annualized-benchmark.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that annualizing is fair.** The business is not seasonal, so the first eight months are a guide to the last four.\n2. **Find the average month.** $1,600,000 ÷ 8 = $200,000.\n3. **Extend it to a year.** $200,000 × 12 = $2,400,000.\n4. **Apply the percentage.** $2,400,000 × 5% = **$120,000**.\n5. **Check the direction.** A full year must be larger than eight months, and $2,400,000 is 1.5 times $1,600,000, just as 12 is 1.5 times 8.\n\nThe most common mistake is to skip steps 2 and 3: $1,600,000 × 5% = $80,000. That measures a year's statements with two thirds of a year's income, so materiality is one third too low. Another is to turn the fraction upside down: $1,600,000 ÷ 12 × 8 is about $1,066,667, which is less than what has already been earned.",
+          "text": "1. **Check that annualizing is fair.** The business is not seasonal, so the first eight months are a guide to the last four.\n2. **Find the average month.** $1,600,000 ÷ 8 = $200,000.\n3. **Extend it to a year.** $200,000 × 12 = $2,400,000.\n4. **Apply the percentage.** $2,400,000 × 5% = **$120,000**.\n5. **Check the direction.** A full year must be larger than eight months, and $2,400,000 is 1.5 times $1,600,000, just as 12 is 1.5 times 8.\n\nAn easy mistake is to skip steps 2 and 3: $1,600,000 × 5% = $80,000. That measures a year's statements with two thirds of a year's income, so materiality is one third too low. Another is to turn the fraction upside down: $1,600,000 ÷ 12 × 8 is about $1,066,667, which is less than what has already been earned.",
           "followups": [
             "What would performance materiality be at 60%?",
             "How would prior years help to check the $2,400,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "aud-materiality.annualized-benchmark.card-plain": 1,
-        "aud-materiality.annualized-benchmark.card-steps": 2,
+        "aud-materiality.annualized-benchmark.card-steps": 3,
         "aud-materiality.annualized-benchmark.card-matters": 2,
         "aud-materiality.annualized-benchmark.card-detail": 1
       }
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.normalized-benchmark.card-matters.v2",
+          "id": "aud-materiality.normalized-benchmark.card-matters.v3",
           "preset": "card-matters",
-          "text": "The adjustment protects against two different errors, and the second is the more dangerous.\n\n**Not normalizing when the year is unusual.** A company that normally earns millions has a fire and barely breaks even. If the auditor uses the bare figure, the team starts testing for errors of a few thousand dollars. The company pays for a much longer audit in the year when it can least afford it, and the work tells readers nothing more.\n\n**Normalizing when the change is real.** Suppose Kodiak Co. reports pretax income of $1,000,000 after \"one-time\" costs of $3,000,000. The auditor adds them back and uses $1,000,000 + $3,000,000 = $4,000,000. At 5%, materiality is $200,000. But Kodiak had similar one-time costs in each of the last three years.\n\nThe costs were a normal part of its business. Based on $1,000,000, materiality would have been $50,000. The auditor lets through errors of $180,000, which is 18% of what Kodiak really earned. A lender relying on the statements sees income that is too high by that amount.\n\nThe question that prevents this is simple: did it happen last year too? The prior years' statements are already in the auditor's file.",
+          "text": "The adjustment protects against two different errors, and the second is the more dangerous.\n\n**Not normalizing when the year is unusual.** A company that normally earns millions has a fire and barely breaks even. If the auditor uses the bare figure, the team starts testing for errors of a few thousand dollars. The company pays for a much longer audit in the year when it can least afford it, and the work tells readers nothing more.\n\n**Normalizing when the change is real.** Suppose Kodiak Co. reports pretax income of $1,000,000 after \"one-time\" costs of $3,000,000. The auditor adds them back and uses $1,000,000 + $3,000,000 = $4,000,000. At 5%, materiality is $200,000. But Kodiak had similar one-time costs in each of the last three years.\n\nThe costs were a normal part of its business. Based on $1,000,000, materiality would have been $50,000. The auditor lets through errors of $180,000, which is 18% of the income Kodiak reported. A lender relying on the statements sees income that is too high by that amount.\n\nThe question that prevents this is simple: did it happen last year too? The prior years' statements are already in the auditor's file.",
           "followups": [
             "When is revenue the better choice than a normalized figure?",
             "Is a normalized benchmark allowed by the standards?",
@@ -669,7 +669,7 @@
       "versions": {
         "aud-materiality.normalized-benchmark.card-plain": 1,
         "aud-materiality.normalized-benchmark.card-example": 2,
-        "aud-materiality.normalized-benchmark.card-matters": 2,
+        "aud-materiality.normalized-benchmark.card-matters": 3,
         "aud-materiality.normalized-benchmark.card-detail": 1
       }
     },
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.performance-materiality-computation.card-steps.v2",
+          "id": "aud-materiality.performance-materiality-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the history.** The last audit found many misstatements, so more are likely this year.\n2. **Choose the end of the range.** More expected error calls for a wider cushion, which means the **low end, 50%**.\n3. **Compute the amount.** $400,000 × 50% = **$200,000**.\n4. **Compute the cushion.** $400,000 - $200,000 = $200,000.\n5. **Compare with the other end.** $400,000 × 75% = $300,000, which leaves $400,000 - $300,000 = $100,000. That is half the cushion, for a client that needs more.\n\nThe most common mistake is to match \"more errors\" with \"higher percentage\" and answer $300,000. It sounds logical, but it means less testing for the riskier client. Another is to confuse the cushion with the amount. At 50% they happen to be equal, so check with 75%: performance materiality is $300,000, not $100,000.",
+          "text": "1. **Read the history.** The last audit found many misstatements, so more are likely this year.\n2. **Choose the end of the range.** More expected error calls for a wider cushion, which means the **low end, 50%**.\n3. **Compute the amount.** $400,000 × 50% = **$200,000**.\n4. **Compute the cushion.** $400,000 - $200,000 = $200,000.\n5. **Compare with the other end.** $400,000 × 75% = $300,000, which leaves $400,000 - $300,000 = $100,000. That is half the cushion, for a client that needs more.\n\nAn easy mistake is to match \"more errors\" with \"higher percentage\" and answer $300,000. It sounds logical, but it means less testing for the riskier client. Another is to confuse the cushion with the amount. At 50% they happen to be equal, so check with 75%: performance materiality is $300,000, not $100,000.",
           "followups": [
             "What would the amount be at 60%?",
             "What if this were also a first-year audit?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "aud-materiality.performance-materiality-computation.card-plain": 1,
-        "aud-materiality.performance-materiality-computation.card-steps": 2,
+        "aud-materiality.performance-materiality-computation.card-steps": 3,
         "aud-materiality.performance-materiality-computation.card-matters": 2,
         "aud-materiality.performance-materiality-computation.card-detail": 1
       }
@@ -1086,9 +1086,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.integrated-audit-materiality.card-matters.v2",
+          "id": "aud-materiality.integrated-audit-materiality.card-matters.v3",
           "preset": "card-matters",
-          "text": "With two different amounts, a problem could be too large for one opinion and too small for the other, and readers would get reports that do not fit together.\n\nSuppose Grizzly Inc., an issuer, has materiality of $2,000,000 for its statements. The auditor uses $5,000,000 for controls, thinking that controls are \"only a process\". It finds that no one checks year-end sales entries, and estimates that errors of up to $4,000,000 could get through. That is below $5,000,000, so the weakness is reported to management as minor. The opinion on controls says that they are effective.\n\nAn investor reads both opinions. The second says that Grizzly's controls would prevent or detect a material misstatement. They would not. They could let through one twice the size that the auditor itself treats as material in the statements.\n\nThe next year, a $3,500,000 error in sales goes unnoticed until after the results are announced. The share price falls on the correction, and the investor who trusted the opinion on controls bears the loss.\n\nWith $2,000,000 used throughout, the $4,000,000 exposure would have been a material weakness. Grizzly would have had to fix the check before the error happened.",
+          "text": "With two different amounts, a problem could be too large for one opinion and too small for the other, and readers would get reports that do not fit together.\n\nSuppose Grizzly Inc., an issuer, has materiality of $2,000,000 for its statements. The auditor uses $5,000,000 for controls, thinking that controls are \"only a process\". It finds that no one checks year-end sales entries, and estimates that errors of up to $4,000,000 could get through. That is below $5,000,000, so the weakness is reported to management as minor. The opinion on controls says that they are effective.\n\nAn investor reads both opinions. The second says that Grizzly's controls would prevent or detect a material misstatement. They would not. They could let through one twice the size that the auditor itself treats as material in the statements.\n\nThe next year, a $3,500,000 error in sales goes unnoticed until after the results are announced. The share price falls on the correction, and the investor who trusted the opinion on controls bears the loss.\n\nWith $2,000,000 used throughout, the $4,000,000 exposure would have been a material weakness. Grizzly would have had to report it, and would have had a strong reason to fix the check before the error happened.",
           "followups": [
             "Would a lower amount for controls be safer?",
             "What makes an account significant?",
@@ -1101,7 +1101,7 @@
       "versions": {
         "aud-materiality.integrated-audit-materiality.card-plain": 1,
         "aud-materiality.integrated-audit-materiality.card-example": 2,
-        "aud-materiality.integrated-audit-materiality.card-matters": 2,
+        "aud-materiality.integrated-audit-materiality.card-matters": 3,
         "aud-materiality.integrated-audit-materiality.card-detail": 1
       }
     },
@@ -1158,9 +1158,9 @@
       "hash": "815386641b98",
       "answers": [
         {
-          "id": "aud-materiality.after-lowering-materiality.card-detail.v1",
+          "id": "aud-materiality.after-lowering-materiality.card-detail.v2",
           "preset": "card-detail",
-          "text": "Lowering overall materiality means that smaller errors now count, so everything built on the old amount needs another look.\n\n**Performance materiality comes first,** because it was set below the old amount. If overall materiality falls from $400,000 to $240,000 and performance materiality stays at $300,000, the search amount is larger than the amount that matters. The auditor sets a new one, and may choose a different percentage if the reason for the change also points to more errors. Tolerable misstatement for samples follows.\n\n**Then the procedures.** The auditor asks whether each kind of choice is still good enough:\n\n- **Nature:** what kind of test? Inspecting documents may be needed where comparing totals was enough.\n- **Timing:** as of what date? Work done in October may have to be repeated or extended to year-end.\n- **Extent:** how many items? A sample sized for $300,000 is probably too small for $180,000.\n\n\"Reconsider\" does not always mean \"redo\". Some tests may already have covered enough. The auditor has to check and to be able to show why.\n\nErrors already found need another look as well. A total that was acceptable under the old amount may be material now.\n\nA typical wrong answer says that lower materiality lets the auditor reduce testing. It is the reverse: a lower amount is a stricter standard, and it means more work, not less.",
+          "text": "Lowering overall materiality means that smaller errors now count, so everything built on the old amount needs another look.\n\n**Performance materiality comes first,** because it was set below the old amount. If overall materiality falls from $400,000 to $240,000 and performance materiality stays at $300,000, the search amount is larger than the amount that matters. The auditor sets a new one (75% again would give $180,000), and may choose a different percentage if the reason for the change also points to more errors. Tolerable misstatement for samples follows.\n\n**Then the procedures.** The auditor asks whether each kind of choice is still good enough:\n\n- **Nature:** what kind of test? Inspecting documents may be needed where comparing totals was enough.\n- **Timing:** as of what date? Work done in October may have to be repeated or extended to year-end.\n- **Extent:** how many items? A sample sized for $300,000 is probably too small for $180,000.\n\n\"Reconsider\" does not always mean \"redo\". Some tests may already have covered enough. The auditor has to check and to be able to show why.\n\nErrors already found need another look as well. A total that was acceptable under the old amount may be material now.\n\nOne wrong answer says that lower materiality lets the auditor reduce testing. It is the reverse: a lower amount is a stricter standard, and it means more work, not less.",
           "followups": [
             "What kinds of events lead to lower materiality?",
             "What does the file need to show about the change?",
@@ -1198,7 +1198,7 @@
         "aud-materiality.after-lowering-materiality.card-plain": 1,
         "aud-materiality.after-lowering-materiality.card-example": 2,
         "aud-materiality.after-lowering-materiality.card-matters": 2,
-        "aud-materiality.after-lowering-materiality.card-detail": 1
+        "aud-materiality.after-lowering-materiality.card-detail": 2
       }
     },
     {
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-materiality.revised-materiality-computation.card-steps.v2",
+          "id": "aud-materiality.revised-materiality-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the old amounts, for comparison.** Overall: $6,000,000 × 5% = $300,000. Performance: $300,000 × 70% = $210,000.\n2. **Compute the new overall materiality.** $4,000,000 × 5% = **$200,000**.\n3. **Compute the new performance materiality.** $200,000 × 70% = **$140,000**.\n4. **Compute the new cushion.** $200,000 - $140,000 = $60,000. It was $300,000 - $210,000 = $90,000.\n5. **State the effect.** Tests must now find errors of $140,000, not $210,000, so the auditor does **more** work.\n\nThe most common mistake is to lower overall materiality and leave performance materiality at $210,000. That is above the new overall amount of $200,000, which can never be right. Another is to take 70% of income in step 3: $4,000,000 × 70% = $2,800,000. Performance materiality is always a share of overall materiality.",
+          "text": "1. **Find the old amounts, for comparison.** Overall: $6,000,000 × 5% = $300,000. Performance: $300,000 × 70% = $210,000.\n2. **Compute the new overall materiality.** $4,000,000 × 5% = **$200,000**.\n3. **Compute the new performance materiality.** $200,000 × 70% = **$140,000**.\n4. **Compute the new cushion.** $200,000 - $140,000 = $60,000. It was $300,000 - $210,000 = $90,000.\n5. **State the effect.** Tests must now find errors of $140,000, not $210,000, so the auditor does **more** work.\n\nAn easy mistake is to lower overall materiality and leave performance materiality at $210,000. That is above the new overall amount of $200,000, which can never be right. Another is to take 70% of income in step 3: $4,000,000 × 70% = $2,800,000. Performance materiality is always a share of overall materiality.",
           "followups": [
             "What would the amounts be at 60% for performance materiality?",
             "What if uncorrected errors already total $190,000?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "aud-materiality.revised-materiality-computation.card-plain": 1,
-        "aud-materiality.revised-materiality-computation.card-steps": 2,
+        "aud-materiality.revised-materiality-computation.card-steps": 3,
         "aud-materiality.revised-materiality-computation.card-matters": 2,
         "aud-materiality.revised-materiality-computation.card-detail": 1
       }

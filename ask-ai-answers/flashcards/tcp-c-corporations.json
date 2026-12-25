@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.nol-dividends-received-deduction.card-steps.v2",
+          "id": "tcp-c-corporations.nol-dividends-received-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up gross income.** The dividends go in at their full amount: $300,000 + $100,000 = $400,000.\n2. **Find the loss before the DRD.** Expenses are larger than income: $420,000 - $400,000 = $20,000. The company is already in a loss before the special deduction.\n3. **Compute the full DRD.** 50% × $100,000 = $50,000.\n4. **Test the income limit.** Ask whether the full DRD leaves a loss. It does, since the company had one to begin with. So the limit is switched off, and all $50,000 is allowed.\n5. **Combine.** $20,000 + $50,000 = **$70,000** NOL.\n\nThe usual mistake is to apply the limit anyway. With no taxable income, 50% of nothing would allow no DRD, and the NOL would stop at $20,000, which is $50,000 too low. A second slip is to leave the dividends out of income and still deduct the DRD. That gives $420,000 - $300,000 + $50,000 = $170,000, far too high, because the deduction only makes sense against dividends that were first counted as income.",
+          "text": "1. **Add up gross income.** The dividends go in at their full amount: $300,000 + $100,000 = $400,000.\n2. **Find the loss before the DRD.** Expenses are larger than income: $420,000 - $400,000 = $20,000. The company is already in a loss before the special deduction.\n3. **Compute the full DRD.** 50% × $100,000 = $50,000.\n4. **Test the income limit.** Ask whether the full DRD leaves a loss. It does, since the company had one to begin with. So the limit is switched off, and all $50,000 is allowed.\n5. **Combine.** $20,000 + $50,000 = **$70,000** NOL.\n\nAn easy mistake is to apply the limit anyway. With no taxable income, 50% of nothing would allow no DRD, and the NOL would stop at $20,000, which is $50,000 too low. A second slip is to leave the dividends out of income and still deduct the DRD. That gives $420,000 - $300,000 + $50,000 = $170,000, far too high, because the deduction only makes sense against dividends that were first counted as income.",
           "followups": [
             "What if operating expenses were only $300,000?",
             "How much of the $70,000 could offset $50,000 of income next year?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-c-corporations.nol-dividends-received-deduction.card-plain": 2,
-        "tcp-c-corporations.nol-dividends-received-deduction.card-steps": 2,
+        "tcp-c-corporations.nol-dividends-received-deduction.card-steps": 3,
         "tcp-c-corporations.nol-dividends-received-deduction.card-matters": 2,
         "tcp-c-corporations.nol-dividends-received-deduction.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.nol-computation.card-steps.v2",
+          "id": "tcp-c-corporations.nol-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare gross income with operating expenses.** These expenses are deductible without an income limit, so they set the loss: $580,000 - $500,000 = $80,000.\n2. **Test the gifts.** Their limit is a percentage of taxable income, and there is none, so $0 is deductible. The $10,000 carries forward 5 years.\n3. **Test the capital loss.** It is already a net figure, so no capital gains are left to absorb it. $0 is deductible. The $15,000 goes back 3 years first, then forward 5.\n4. **State the NOL.** Nothing from steps 2 and 3 is added, so the NOL is **$80,000**.\n\nThe usual mistake is to add everything the company lost or paid: $80,000 + $10,000 + $15,000 = $105,000. That overstates the NOL by $25,000. It is closer to the loss on the income statement than to the one on the tax return, because the books record the gift and the capital loss when they happen, while the tax law gives each its own limit.",
+          "text": "1. **Compare gross income with operating expenses.** These expenses are deductible without an income limit, so they set the loss: $580,000 - $500,000 = $80,000.\n2. **Test the gifts.** Their limit is a percentage of taxable income, and there is none, so $0 is deductible. The $10,000 carries forward 5 years.\n3. **Test the capital loss.** It is already a net figure, so no capital gains are left to absorb it. $0 is deductible. The $15,000 goes back 3 years first, then forward 5.\n4. **State the NOL.** Nothing from steps 2 and 3 is added, so the NOL is **$80,000**.\n\nAn easy mistake is to add everything the company lost or paid: $80,000 + $10,000 + $15,000 = $105,000. That overstates the NOL by $25,000. It is closer to the loss on the income statement than to the one on the tax return, because the books record the gift and the capital loss when they happen, while the tax law gives each its own limit.",
           "followups": [
             "What if the company had a $15,000 net capital gain instead?",
             "What if an NOL from last year were still unused?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-c-corporations.nol-computation.card-plain": 1,
-        "tcp-c-corporations.nol-computation.card-steps": 2,
+        "tcp-c-corporations.nol-computation.card-steps": 3,
         "tcp-c-corporations.nol-computation.card-matters": 2,
         "tcp-c-corporations.nol-computation.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.nol-old-and-new-losses.card-steps.v2",
+          "id": "tcp-c-corporations.nol-old-and-new-losses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Use the pre-2018 NOL.** It has no percentage limit, so all of it comes off: $400,000 - $100,000 = $300,000.\n2. **Set the ceiling for the newer NOL.** It is measured on what step 1 left: 80% × $300,000 = $240,000.\n3. **Compare with the newer NOL.** The $500,000 available is larger, so the ceiling decides, and the deduction is $240,000.\n4. **Find taxable income.** $300,000 - $240,000 = **$60,000**. The tax is 21% × $60,000 = $12,600.\n5. **Carry the rest.** $500,000 - $240,000 = $260,000 of the newer NOL.\n\nThe mistake that gives a wrong amount is measuring the ceiling on the full $400,000. That allows 80% × $400,000 = $320,000. Together with the old $100,000, it comes to $420,000, more than the year's income, so taxable income would be $0. A second slip is to apply the 80% limit to both losses together, which allows only $320,000 in total and leaves $80,000 taxed.",
+          "text": "1. **Use the pre-2018 NOL.** It has no percentage limit, so all of it comes off: $400,000 - $100,000 = $300,000.\n2. **Set the ceiling for the newer NOL.** It is measured on what step 1 left: 80% × $300,000 = $240,000.\n3. **Compare with the newer NOL.** The $500,000 available is larger, so the ceiling decides, and the deduction is $240,000.\n4. **Find taxable income.** $300,000 - $240,000 = **$60,000**. The tax is 21% × $60,000 = $12,600.\n5. **Carry the rest.** $500,000 - $240,000 = $260,000 of the newer NOL.\n\nAn easy mistake is measuring the ceiling on the full $400,000. That allows 80% × $400,000 = $320,000. Together with the old $100,000, it comes to $420,000, more than the year's income, so taxable income would be $0. A second slip is to apply the 80% limit to both losses together, which allows only $320,000 in total and leaves $80,000 taxed.",
           "followups": [
             "What if the pre-2018 NOL were $350,000?",
             "What if the post-2017 NOL were only $200,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-c-corporations.nol-old-and-new-losses.card-plain": 1,
-        "tcp-c-corporations.nol-old-and-new-losses.card-steps": 2,
+        "tcp-c-corporations.nol-old-and-new-losses.card-steps": 3,
         "tcp-c-corporations.nol-old-and-new-losses.card-matters": 2,
         "tcp-c-corporations.nol-old-and-new-losses.card-detail": 1
       }
@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.corporate-capital-loss-carryovers.card-matters.v2",
+          "id": "tcp-c-corporations.corporate-capital-loss-carryovers.card-matters.v3",
           "preset": "card-matters",
-          "text": "The two time limits are what make these losses easy to waste. An NOL can wait forever for a better year. A capital loss cannot, and part of its value lies in years that are already over.\n\nSuppose Bear Co. has a $40,000 net capital loss in Year 4. Its preparer sees no gains this year, enters the full $40,000 as a carryforward, and moves on. Two things go wrong.\n\n- **A refund is missed.** Bear Co. had a $15,000 net capital gain in Year 1. A carryback would have returned 21% × $15,000 = $3,150 of tax already paid.\n- **The carryforward is overstated.** The Year 1 gain uses up $15,000 of the loss whether or not anyone claims the refund. Only $25,000 truly carries forward.\n\nThen the clock runs. If Bear Co. has no capital gains in Years 5 through 9, the $25,000 expires, and up to 21% × $25,000 = $5,250 of savings goes with it.\n\nThat deadline affects ordinary decisions. A company that plans to sell appreciated land in Year 10 could sell in Year 9 instead and shelter part of the gain. Someone can suggest that only if the loss, and the year it expires, are written down where the owners will see them.",
+          "text": "The two time limits are what make these losses easy to waste. An NOL can wait forever for a better year. A capital loss cannot, and part of its value lies in years that are already over.\n\nSuppose Bear Co. has a $40,000 net capital loss in Year 4. Its preparer sees no gains this year, enters the full $40,000 as a carryforward, and moves on. Two things go wrong.\n\n- **A refund is missed.** Bear Co. had a $15,000 net capital gain in Year 1 and none in Years 2 and 3. A carryback would have returned 21% × $15,000 = $3,150 of tax already paid.\n- **The carryforward is overstated.** The Year 1 gain uses up $15,000 of the loss whether or not anyone claims the refund. Only $25,000 truly carries forward.\n\nThen the clock runs. If Bear Co. has no capital gains in Years 5 through 9, the $25,000 expires, and up to 21% × $25,000 = $5,250 of savings goes with it.\n\nThat deadline affects ordinary decisions. A company that plans to sell appreciated land in Year 10 could sell in Year 9 instead and shelter part of the gain. Someone can suggest that only if the loss, and the year it expires, are written down where the owners will see them.",
           "followups": [
             "Why can't the loss offset Bear Co.'s business income?",
             "Does the loss keep its long-term character?",
@@ -429,7 +429,7 @@
       "versions": {
         "tcp-c-corporations.corporate-capital-loss-carryovers.card-plain": 1,
         "tcp-c-corporations.corporate-capital-loss-carryovers.card-example": 2,
-        "tcp-c-corporations.corporate-capital-loss-carryovers.card-matters": 2,
+        "tcp-c-corporations.corporate-capital-loss-carryovers.card-matters": 3,
         "tcp-c-corporations.corporate-capital-loss-carryovers.card-detail": 1
       }
     },
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.capital-loss-carryback-refund.card-steps.v2",
+          "id": "tcp-c-corporations.capital-loss-carryback-refund.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List the carryback years.** Three years before 2026: 2023, 2024, and 2025, earliest first.\n2. **Apply the loss to 2023.** The $25,000 net capital gain absorbs $25,000 of the loss, and the gain falls to zero.\n3. **Compute the refund.** The company recovers the tax it paid on that gain: 21% × $25,000 = **$5,250**.\n4. **Try 2024 and 2025.** There were no capital gains, so nothing more is used and no tax comes back.\n5. **Carry the rest forward.** $60,000 - $25,000 = **$35,000**, available for 5 years, 2027 through 2031, as a short-term loss.\n\nThe mistake to avoid is computing the refund on the whole loss: 21% × $60,000 = $12,600. A refund can only return tax that was paid on past capital gains, and the company had $25,000 of them. The other common slip is to skip the carryback and carry all $60,000 forward, which overstates the carryforward by $25,000.",
+          "text": "1. **List the carryback years.** Three years before 2026: 2023, 2024, and 2025, earliest first.\n2. **Apply the loss to 2023.** The $25,000 net capital gain absorbs $25,000 of the loss, and the gain falls to zero.\n3. **Compute the refund.** The company recovers the tax it paid on that gain: 21% × $25,000 = **$5,250**.\n4. **Try 2024 and 2025.** There were no capital gains, so nothing more is used and no tax comes back.\n5. **Carry the rest forward.** $60,000 - $25,000 = **$35,000**, available for 5 years, 2027 through 2031, as a short-term loss.\n\nThe mistake to avoid is computing the refund on the whole loss: 21% × $60,000 = $12,600. A refund can only return tax that was paid on past capital gains, and the company had $25,000 of them. Another easy slip is to skip the carryback and carry all $60,000 forward, which overstates the carryforward by $25,000.",
           "followups": [
             "What if the 2023 gain had been $80,000?",
             "What if a $20,000 gain appears in 2028?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "tcp-c-corporations.capital-loss-carryback-refund.card-plain": 1,
-        "tcp-c-corporations.capital-loss-carryback-refund.card-steps": 2,
+        "tcp-c-corporations.capital-loss-carryback-refund.card-steps": 3,
         "tcp-c-corporations.capital-loss-carryback-refund.card-matters": 2,
         "tcp-c-corporations.capital-loss-carryback-refund.card-detail": 1
       }
@@ -534,9 +534,9 @@
       "hash": "4d1350040824",
       "answers": [
         {
-          "id": "tcp-c-corporations.section-351-control.card-detail.v1",
+          "id": "tcp-c-corporations.section-351-control.card-detail.v2",
           "preset": "card-detail",
-          "text": "Section 351 postpones tax because the owners have only changed the form of their investment. They held property directly, and now they hold it through a company they control. The two requirements test whether that is really what happened.\n\n**Solely for stock.** Stock keeps the owner invested in the property. Cash or other property (boot) does not, since the owner has taken value out. Boot does not disqualify the exchange. It makes gain taxable up to the amount of the boot, and losses are still not recognized.\n\n**Control immediately afterward.** Both parts are needed:\n\n- at least 80% of the total voting power, and\n- at least 80% of the shares of **each** other class of stock. A class of nonvoting stock is tested on its own.\n\n**Who is counted.** Only persons who transfer property, and they are counted **as a group**. No one person needs 80%. Cash counts as property. Services do not, so stock issued for work alone is left out of the group's share.\n\n**What the rule is not.** It is not a choice. If the requirements are met, gain is not recognized, and a loss is blocked as well.\n\n**What happens to the gain.** It is postponed, not forgiven. The owner's basis in the stock and the corporation's basis in the property both carry it forward until one of them is sold.\n\nThe usual trap is a third party who holds more than 20% without transferring property.",
+          "text": "Section 351 postpones tax because the owners have only changed the form of their investment. They held property directly, and now they hold it through a company they control. The two requirements test whether that is really what happened.\n\n**Solely for stock.** Stock keeps the owner invested in the property. Cash or other property (boot) does not, since the owner has taken value out. Boot does not disqualify the exchange. It makes gain taxable up to the amount of the boot, and losses are still not recognized.\n\n**Control immediately afterward.** Both parts are needed:\n\n- at least 80% of the total voting power, and\n- at least 80% of the shares of **each** other class of stock. A class of nonvoting stock is tested on its own.\n\n**Who is counted.** Only persons who transfer property, and they are counted **as a group**. No one person needs 80%. Cash counts as property. Services do not, so stock issued for work alone is left out of the group's share.\n\n**What the rule is not.** It is not a choice. If the requirements are met, gain is not recognized, and a loss is blocked as well.\n\n**What happens to the gain.** It is postponed, not forgiven. The owner's basis in the stock and the corporation's basis in the property both carry it forward until one of them is sold.\n\nA trap to watch for is a third party who holds more than 20% without transferring property.",
           "followups": [
             "How is the shareholder's stock basis computed?",
             "What happens if the corporation takes over a debt?",
@@ -574,7 +574,7 @@
         "tcp-c-corporations.section-351-control.card-plain": 1,
         "tcp-c-corporations.section-351-control.card-example": 2,
         "tcp-c-corporations.section-351-control.card-matters": 2,
-        "tcp-c-corporations.section-351-control.card-detail": 1
+        "tcp-c-corporations.section-351-control.card-detail": 2
       }
     },
     {
@@ -582,9 +582,9 @@
       "hash": "e24157012b8e",
       "answers": [
         {
-          "id": "tcp-c-corporations.section-351-basis-formulas.card-detail.v1",
+          "id": "tcp-c-corporations.section-351-basis-formulas.card-detail.v2",
           "preset": "card-detail",
-          "text": "Basis is how the law remembers the gain it did not tax. After the exchange, that gain sits in two places: in the shareholder's stock and in the corporation's property.\n\n**Stock basis, piece by piece:**\n\n- **Start with the basis of the property given.** The investment has only changed form, so its cost carries over.\n- **Subtract boot.** Cash taken out is a return of part of that cost.\n- **Subtract liabilities the corporation assumed.** Being freed from a debt is like receiving cash and using it to pay the debt.\n- **Add gain recognized.** That part has been taxed, so it must not be taxed again.\n\n**The corporation's basis.** It steps into the shareholder's shoes and takes the shareholder's basis, plus the gain the shareholder recognized. The boot and the liabilities do **not** reduce the corporation's basis. That is the difference candidates miss most often.\n\n**The loss limit.** Without a limit, one economic loss could be deducted twice: once by the corporation on the property and once by the shareholder on the stock. So if the property's total basis would exceed its total FMV, the corporation's basis is generally cut to FMV. The shareholder may elect to reduce the stock basis instead.\n\n**A quick check.** FMV of the stock minus its basis should equal the gain or loss that has not yet been recognized. If it does not, a step was missed.",
+          "text": "Basis is how the law remembers the gain it did not tax. After the exchange, that gain sits in two places: in the shareholder's stock and in the corporation's property.\n\n**Stock basis, piece by piece:**\n\n- **Start with the basis of the property given.** The investment has only changed form, so its cost carries over.\n- **Subtract boot.** Cash taken out is a return of part of that cost.\n- **Subtract liabilities the corporation assumed.** Being freed from a debt is like receiving cash and using it to pay the debt.\n- **Add gain recognized.** That part has been taxed, so it must not be taxed again.\n\n**The corporation's basis.** It steps into the shareholder's shoes and takes the shareholder's basis, plus the gain the shareholder recognized. The boot and the liabilities do **not** reduce the corporation's basis. That is the difference candidates miss most often.\n\n**The loss limit.** Without a limit, one economic loss could be deducted twice: once by the corporation on the property and once by the shareholder on the stock. So if the property's total basis would exceed its total FMV, the corporation's basis is generally cut to FMV. The shareholder and the corporation may elect together to reduce the stock basis instead.\n\n**A quick check.** FMV of the stock minus its basis should equal the gain or loss that has not yet been recognized. If it does not, a step was missed.",
           "followups": [
             "How does this work when several assets are transferred?",
             "When does an assumed liability create gain?",
@@ -622,7 +622,7 @@
         "tcp-c-corporations.section-351-basis-formulas.card-plain": 2,
         "tcp-c-corporations.section-351-basis-formulas.card-example": 2,
         "tcp-c-corporations.section-351-basis-formulas.card-matters": 3,
-        "tcp-c-corporations.section-351-basis-formulas.card-detail": 1
+        "tcp-c-corporations.section-351-basis-formulas.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.section-351-boot-and-basis.card-steps.v2",
+          "id": "tcp-c-corporations.section-351-boot-and-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Realized gain.** Add up what Jordan received and subtract the basis: $70,000 + $20,000 = $90,000, and $90,000 - $50,000 = $40,000.\n2. **Recognized gain.** Take the lesser of the boot, $20,000, and the realized gain, $40,000: **$20,000**.\n3. **Stock basis.** Start with the old basis, subtract the cash, and add the gain: $50,000 - $20,000 + $20,000 = **$50,000**.\n4. **Bear Co.'s basis.** Take Jordan's basis and add Jordan's gain: $50,000 + $20,000 = **$70,000**.\n5. **Check.** Selling the stock for its $70,000 value would show $70,000 - $50,000 = $20,000 of gain. That equals the $40,000 realized less the $20,000 already taxed, so nothing was lost or counted twice.\n\nThe most common mistake is to add the gain to the stock basis and forget to subtract the cash. That gives $70,000, so a later sale at $70,000 would show no gain, and the postponed $20,000 would never be taxed.",
+          "text": "1. **Realized gain.** Add up what Jordan received and subtract the basis: $70,000 + $20,000 = $90,000, and $90,000 - $50,000 = $40,000.\n2. **Recognized gain.** Take the lesser of the boot, $20,000, and the realized gain, $40,000: **$20,000**.\n3. **Stock basis.** Start with the old basis, subtract the cash, and add the gain: $50,000 - $20,000 + $20,000 = **$50,000**.\n4. **Bear Co.'s basis.** Take Jordan's basis and add Jordan's gain: $50,000 + $20,000 = **$70,000**.\n5. **Check.** Selling the stock for its $70,000 value would show $70,000 - $50,000 = $20,000 of gain. That equals the $40,000 realized less the $20,000 already taxed, so nothing was lost or counted twice.\n\nAn easy mistake is to add the gain to the stock basis and forget to subtract the cash. That gives $70,000, so a later sale at $70,000 would show no gain, and the postponed $20,000 would never be taxed.",
           "followups": [
             "What if the cash had been $45,000?",
             "What if the equipment's basis had been $95,000?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-c-corporations.section-351-boot-and-basis.card-plain": 1,
-        "tcp-c-corporations.section-351-boot-and-basis.card-steps": 2,
+        "tcp-c-corporations.section-351-boot-and-basis.card-steps": 3,
         "tcp-c-corporations.section-351-boot-and-basis.card-matters": 2,
         "tcp-c-corporations.section-351-boot-and-basis.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.transfer-to-existing-corporation.card-steps.v2",
+          "id": "tcp-c-corporations.transfer-to-existing-corporation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Name the transferors.** Only Dana gives property in this exchange, so only Dana's shares are counted.\n2. **Count Dana's shares afterward.** Old plus new: 70 + 25 = 95.\n3. **Count all shares afterward.** The new shares raise the total as well: 100 + 25 = 125.\n4. **Compute control.** 95 ÷ 125 = **76%**. That is below 80%, so Section 351 does not apply.\n5. **State the result.** Dana recognizes the whole realized gain, which is the land's FMV minus its basis.\n\nThe mistake that gives a wrong answer is dividing by the old total: 95 ÷ 100 = 95%, which seems to pass easily. A second is to count every shareholder's stock, 125 ÷ 125 = 100%, on the idea that \"the shareholders\" control the company. A third is to count only the new shares, 25 ÷ 125 = 20%. That fails too, but for the wrong reason, and it would give the wrong answer for someone who already owned 90%.",
+          "text": "1. **Name the transferors.** Only Dana gives property in this exchange, so only Dana's shares are counted.\n2. **Count Dana's shares afterward.** Old plus new: 70 + 25 = 95.\n3. **Count all shares afterward.** The new shares raise the total as well: 100 + 25 = 125.\n4. **Compute control.** 95 ÷ 125 = **76%**. That is below 80%, so Section 351 does not apply.\n5. **State the result.** Dana recognizes the whole realized gain, which is the land's FMV minus its basis.\n\nAn easy mistake is dividing by the old total: 95 ÷ 100 = 95%, which seems to pass easily. A second is to count every shareholder's stock, 125 ÷ 125 = 100%, on the idea that \"the shareholders\" control the company. A third is to count only the new shares, 25 ÷ 125 = 20%. That fails too, but for the wrong reason, and it would give the wrong answer for someone who already owned 90%.",
           "followups": [
             "What if another shareholder transferred equipment in the same exchange?",
             "How many new shares would bring Dana to 80%?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "tcp-c-corporations.transfer-to-existing-corporation.card-plain": 1,
-        "tcp-c-corporations.transfer-to-existing-corporation.card-steps": 2,
+        "tcp-c-corporations.transfer-to-existing-corporation.card-steps": 3,
         "tcp-c-corporations.transfer-to-existing-corporation.card-matters": 2,
         "tcp-c-corporations.transfer-to-existing-corporation.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "93c16d8ea946",
       "answers": [
         {
-          "id": "tcp-c-corporations.ep-deficits.card-detail.v1",
+          "id": "tcp-c-corporations.ep-deficits.card-detail.v2",
           "preset": "card-detail",
-          "text": "Current and accumulated E&P are two separate pools, and a deficit in one is treated differently from a deficit in the other.\n\n**(a) Good year, bad past.** Current E&P is positive and accumulated E&P is a deficit. A distribution is a dividend up to **current** E&P. This year's profit does not have to fill the old hole first. The idea is simple: the company earned something this year and paid it out this year.\n\n**(b) Bad year, good past.** Accumulated E&P is positive and current E&P is a deficit. Now the two are netted, but only up to the day of the distribution. If the loss builds evenly, half of it has arisen by midyear. When the company knows its actual loss to that date, it uses that figure and does not prorate. Whatever is still positive after netting can be a dividend.\n\n**Both negative.** There are no profits to share, so nothing is a dividend. The payment first reduces stock basis and is then capital gain.\n\nA way to keep them straight:\n\n| Current | Accumulated | Do you net? |\n|---|---|---|\n| Positive | Deficit | No |\n| Deficit | Positive | Yes, to the date |\n| Deficit | Deficit | No dividend |\n\nThe classic trap is case (a). The two pools add up to a negative number, so candidates answer \"no dividend.\" The total does not matter when this year is positive.",
+          "text": "Current and accumulated E&P are two separate pools, and a deficit in one is treated differently from a deficit in the other.\n\n**(a) Good year, bad past.** Current E&P is positive and accumulated E&P is a deficit. A distribution is a dividend up to **current** E&P. This year's profit does not have to fill the old hole first. The idea is simple: the company earned something this year and paid it out this year.\n\n**(b) Bad year, good past.** Accumulated E&P is positive and current E&P is a deficit. Now the two are netted, but only up to the day of the distribution. If the loss builds evenly, half of it has arisen by midyear. When the company knows its actual loss to that date, it uses that figure and does not prorate. Whatever is still positive after netting can be a dividend.\n\n**Both negative.** There are no profits to share, so nothing is a dividend. The payment first reduces stock basis and is then capital gain.\n\nA way to keep them straight:\n\n| Current | Accumulated | Do you net? |\n|---|---|---|\n| Positive | Deficit | No |\n| Deficit | Positive | Yes, to the date |\n| Deficit | Deficit | No dividend |\n\nA trap to watch for is case (a). The two pools add up to a negative number, so candidates answer \"no dividend.\" The total does not matter when this year is positive.",
           "followups": [
             "How is a distribution above the dividend part taxed?",
             "What balance does accumulated E&P start with next year?",
@@ -1102,7 +1102,7 @@
         "tcp-c-corporations.ep-deficits.card-plain": 1,
         "tcp-c-corporations.ep-deficits.card-example": 2,
         "tcp-c-corporations.ep-deficits.card-matters": 2,
-        "tcp-c-corporations.ep-deficits.card-detail": 1
+        "tcp-c-corporations.ep-deficits.card-detail": 2
       }
     },
     {
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.related-shareholder-liquidation-losses.card-example.v3",
+          "id": "tcp-c-corporations.related-shareholder-liquidation-losses.card-example.v4",
           "preset": "card-example",
-          "text": "Grizzly Inc. is owned 60% by Ava and 40% by Ben, who are unrelated. It liquidates with $40,000 of cash and a machine it bought years ago. The machine has a basis of $90,000 and an FMV of $60,000, a $30,000 loss.\n\n1. **Machine to Ava, cash to Ben.** Each gets the right value: 60% and 40% of $100,000. But the machine is not shared, so the distribution of it is not pro rata, and Ava owns more than 50%. The $30,000 loss is **disallowed**.\n2. **Everything shared 60/40.** The machine goes to both as co-owners, so it is pro rata, and it was not recently contributed. The $30,000 loss is **allowed**.\n\n**Change one fact.** The machine is still shared 60/40, but Ava contributed it three years ago when it was worth $80,000 and had a basis of $90,000. The 5-year rule now reaches Ava's share: 60% × $30,000 = **$18,000** is disallowed. That includes Ava's share of the drop from $80,000 to $60,000, which happened while Grizzly owned the machine.",
+          "text": "Grizzly Inc. is owned 60% by Ava and 40% by Ben, who are unrelated. It liquidates with $40,000 of cash and a machine it bought years ago. The machine has a basis of $90,000 and an FMV of $60,000, a $30,000 loss.\n\n1. **Machine to Ava, cash to Ben.** Each gets the right value: 60% and 40% of $100,000. But the machine is not shared, so the distribution of it is not pro rata, and Ava owns more than 50%. The $30,000 loss is **disallowed**.\n2. **Everything shared 60/40.** The machine goes to both as co-owners, so it is pro rata, and it was not recently contributed. The $30,000 loss is **allowed**.\n\n**Change one fact.** The machine is still shared 60/40, but Ava contributed it three years ago, when it was worth at least its basis. The 5-year rule now reaches Ava's share: 60% × $30,000 = **$18,000** is disallowed. That is so even though the whole drop in value happened while Grizzly owned the machine.",
           "followups": [
             "What if the machine went to Ben alone?",
             "What if Ava owned exactly 50%?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "tcp-c-corporations.related-shareholder-liquidation-losses.card-plain": 1,
-        "tcp-c-corporations.related-shareholder-liquidation-losses.card-example": 3,
+        "tcp-c-corporations.related-shareholder-liquidation-losses.card-example": 4,
         "tcp-c-corporations.related-shareholder-liquidation-losses.card-matters": 2,
         "tcp-c-corporations.related-shareholder-liquidation-losses.card-detail": 1
       }
@@ -1710,9 +1710,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.worthless-shareholder-loan.card-matters.v3",
+          "id": "tcp-c-corporations.worthless-shareholder-loan.card-matters.v4",
           "preset": "card-matters",
-          "text": "An owner who puts $100,000 into a struggling company often picks between stock and a loan without thinking of failure. If the company does fail, that choice decides how much of the loss is ever useful.\n\nSuppose Dana, a single shareholder, lends Polar Inc. $100,000 to keep it alive. Polar closes, and Dana has no capital gains.\n\n- **What Dana expects:** a $100,000 deduction against a good salary earned elsewhere.\n- **What Dana gets:** a short-term capital loss, used at $3,000 a year. Using all of it would take 34 years.\n\nIf Dana had bought qualifying small business stock with the same money, Section 1244 might have made up to $50,000 of the loss ordinary in the first year. The loan was not wrong in itself, since a lender stands ahead of shareholders if anything is left. But Dana gave up one benefit without knowing it.\n\nReporting it as an ordinary loss is the usual error. At a 24% rate, it cuts Dana's tax by about $24,000 in one year, where the law allows about $720. The IRS will ask for the difference with interest.\n\nClaiming to have lent to protect a job does not rescue the deduction either, because employees cannot use it now.",
+          "text": "An owner who puts $100,000 into a struggling company often picks between stock and a loan without thinking of failure. If the company does fail, that choice decides how much of the loss is ever useful.\n\nSuppose Dana, a single shareholder, lends Polar Inc. $100,000 to keep it alive. Polar closes, and Dana has no capital gains.\n\n- **What Dana expects:** a $100,000 deduction against a good salary earned elsewhere.\n- **What Dana gets:** a short-term capital loss, used at $3,000 a year. Using all of it would take 34 years.\n\nIf Dana had bought qualifying small business stock with the same money, Section 1244 might have made up to $50,000 of the loss ordinary in the first year. The loan was not wrong in itself, since a lender stands ahead of shareholders if anything is left. But Dana gave up one benefit without knowing it.\n\nReporting it as an ordinary loss is an error to watch for. At a 24% rate, it cuts Dana's tax by about $24,000 in one year, where the law allows about $720. The IRS will ask for the difference with interest.\n\nClaiming to have lent to protect a job does not rescue the deduction either, because employees cannot use it now.",
           "followups": [
             "How does a court decide which motive was dominant?",
             "What if the lender were a corporation?",
@@ -1725,7 +1725,7 @@
       "versions": {
         "tcp-c-corporations.worthless-shareholder-loan.card-plain": 2,
         "tcp-c-corporations.worthless-shareholder-loan.card-example": 2,
-        "tcp-c-corporations.worthless-shareholder-loan.card-matters": 3,
+        "tcp-c-corporations.worthless-shareholder-loan.card-matters": 4,
         "tcp-c-corporations.worthless-shareholder-loan.card-detail": 1
       }
     },
@@ -2118,9 +2118,9 @@
       "hash": "3092349ccace",
       "answers": [
         {
-          "id": "tcp-c-corporations.cfc-definition.card-detail.v1",
+          "id": "tcp-c-corporations.cfc-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test has two steps, and the order matters. First decide which owners count. Then add up only their stakes.\n\n**Step 1: who counts.** A U.S. shareholder is a U.S. person who owns at least 10% of the vote or value. Exactly 10% is enough. A U.S. owner with 8% is left out, and so are all foreign owners. The 10% line exists because a small holder has little influence and may not be able to get the records.\n\n**Step 2: how much they own together.** The total must be **more than** 50%. Exactly 50% is not enough. The owners do not have to be related or act together.\n\n**Vote or value.** Either one is enough at both steps. A company that issues different classes of stock can be a CFC by value even when foreigners hold most of the votes.\n\n**What follows.** Each U.S. shareholder reports a share of two kinds of income in the year the CFC earns it: Subpart F income and net CFC tested income. No dividend is needed. When the money is paid out later, it is not taxed a second time.\n\n**Why the rules exist.** Americans who control a foreign company could otherwise leave its profits there and never pay U.S. tax.\n\nThe common trap is to add up every American owner. A company can be mostly owned by Americans and still not be a CFC.",
+          "text": "The test has two steps, and the order matters. First decide which owners count. Then add up only their stakes.\n\n**Step 1: who counts.** A U.S. shareholder is a U.S. person who owns at least 10% of the vote or value. Exactly 10% is enough. A U.S. owner with 8% is left out, and so are all foreign owners. The 10% line exists because a small holder has little influence and may not be able to get the records.\n\n**Step 2: how much they own together.** The total must be **more than** 50%. Exactly 50% is not enough. The owners do not have to be related or act together.\n\n**Vote or value.** Either one is enough at both steps. A company that issues different classes of stock can be a CFC by value even when foreigners hold most of the votes.\n\n**What follows.** Each U.S. shareholder reports a share of two kinds of income in the year the CFC earns it: Subpart F income and net CFC tested income. No dividend is needed. When the money is paid out later, it is not taxed a second time.\n\n**Why the rules exist.** Americans who control a foreign company could otherwise leave its profits there and never pay U.S. tax.\n\nA trap to watch for is to add up every American owner. A company can be mostly owned by Americans and still not be a CFC.",
           "followups": [
             "What income counts as Subpart F income?",
             "Which deduction applies to net CFC tested income?",
@@ -2158,7 +2158,7 @@
         "tcp-c-corporations.cfc-definition.card-plain": 1,
         "tcp-c-corporations.cfc-definition.card-example": 2,
         "tcp-c-corporations.cfc-definition.card-matters": 3,
-        "tcp-c-corporations.cfc-definition.card-detail": 1
+        "tcp-c-corporations.cfc-definition.card-detail": 2
       }
     },
     {
@@ -2226,9 +2226,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-c-corporations.net-cfc-tested-income.card-steps.v2",
+          "id": "tcp-c-corporations.net-cfc-tested-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Include the income.** Bear Co. reports the $500,000 this year, though the CFC paid no dividend.\n2. **Compute the deduction.** A C corporation deducts 40% of the inclusion: 40% × $500,000 = $200,000.\n3. **Find what is taxed.** $500,000 - $200,000 = $300,000.\n4. **Apply the rate.** 21% × $300,000 = **$63,000**. No foreign tax was paid, so there is no gross-up and no credit.\n5. **Check the effective rate.** $63,000 ÷ $500,000 = 12.6%, which matches 21% × 60%.\n\nThe mistake that gives a wrong amount most often is using the pre-2026 deduction of 50%: 21% × $250,000 = $52,500, which is $10,500 too low. Skipping the deduction altogether gives 21% × $500,000 = $105,000, the tax on ordinary domestic income or on Subpart F income. A third slip is to report nothing because no cash came home.",
+          "text": "1. **Include the income.** Bear Co. reports the $500,000 this year, though the CFC paid no dividend.\n2. **Compute the deduction.** A C corporation deducts 40% of the inclusion: 40% × $500,000 = $200,000.\n3. **Find what is taxed.** $500,000 - $200,000 = $300,000.\n4. **Apply the rate.** 21% × $300,000 = **$63,000**. No foreign tax was paid, so there is no gross-up and no credit.\n5. **Check the effective rate.** $63,000 ÷ $500,000 = 12.6%, which matches 21% × 60%.\n\nAn easy mistake is using the pre-2026 deduction of 50%: 21% × $250,000 = $52,500, which is $10,500 too low. Skipping the deduction altogether gives 21% × $500,000 = $105,000, the tax on ordinary domestic income or on Subpart F income. A third slip is to report nothing because no cash came home.",
           "followups": [
             "What if Bear Co. owned only 80% of the CFC?",
             "What if $100,000 of the income were interest?",
@@ -2252,7 +2252,7 @@
       ],
       "versions": {
         "tcp-c-corporations.net-cfc-tested-income.card-plain": 2,
-        "tcp-c-corporations.net-cfc-tested-income.card-steps": 2,
+        "tcp-c-corporations.net-cfc-tested-income.card-steps": 3,
         "tcp-c-corporations.net-cfc-tested-income.card-matters": 2,
         "tcp-c-corporations.net-cfc-tested-income.card-detail": 1
       }

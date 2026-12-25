@@ -1,9 +1,9 @@
 {
   "question": "TBS-AUD-00019",
-  "hash": "40396068435b",
+  "hash": "b52669253c8a",
   "answers": [
     {
-      "id": "TBS-AUD-00019.tbs-concept.v4",
+      "id": "TBS-AUD-00019.tbs-concept.v5",
       "preset": "tbs-concept",
       "text": "An auditor may lean on other people's work, but the opinion stays the auditor's own. So every time, the auditor asks whether the person can be trusted for this task, whether the work is good enough, and whether the task may be handed over at all.\n\n- **Work that internal audit has already done.** The function has to be objective, competent, and systematic. If so, the auditor may use its work after testing it, which includes reperforming some of it. The higher the risk and the more judgment involved, the more the auditor does directly.\n- **Direct assistance.** Here individual internal auditors work under the auditor's direction, supervision, and review. A written acknowledgment from the entity, that it will not intervene in the work, comes first. Some work is off limits: procedures that need significant judgment, and areas where the person was involved in work that internal audit has reported. Someone who faces a significant threat to objectivity cannot be used either. Supervision does not remove these limits.\n- **Specialists.** Management's specialist helps prepare the statements, so the auditor evaluates that work as evidence from the client's side. The auditor's own specialist helps gather evidence, so the two agree on the scope, and the auditor then tests the findings, assumptions, and source data against other evidence.\n- **IT auditors.** How the auditor treats them depends on whose staff they are.\n- **The report.** A reference to the auditor's specialist belongs only in a modified report, where it helps to explain the modification. Anywhere else, readers could take it as a hint of shared responsibility.\n\nFor each Thornlea matter, settle two facts first: who engaged the person, and how much judgment the task takes. For the internal auditors, look at each person's own history as well as the function's. See [The Auditor's Responsibility Cannot Be Delegated](/aud/audit-evidence-and-procedures/using-the-work-of-others#the-auditors-responsibility-cannot-be-delegated).",
       "followups": [
@@ -15,7 +15,7 @@
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00019.tbs-steps.v3",
+      "id": "TBS-AUD-00019.tbs-steps.v4",
       "preset": "tbs-steps",
       "text": "1. **P-1, tests of the three-way match (B2).** The Internal Audit Profile supports all three conditions. The director reports to the audit committee, the staff are qualified, and the function follows a written methodology. The control is routine, the risk is moderate, and the team will reperform a sample: **Appropriate as proposed**. Skipping the reperformance would not be allowed, however good the function is.\n2. **P-2, Dana Whitcomb (B3).** She was Thornlea's accounts receivable supervisor until she moved in July, Year 2, so she would be checking balances and credit memos from her own time in charge. She also led the credit memo review that internal audit reported in October. **Not appropriate, because of the threats to her objectivity in receivables work**. Her CIA shows competence, not objectivity, and supervision does not cure the threat.\n3. **P-3, the impairment assumptions (B4).** Judging the assumptions takes significant judgment, and the team assessed the area as a significant risk: **Not appropriate, because the work requires significant judgments about a significant risk**. Reviewing the internal auditors' conclusions afterward is not enough, because the auditor has to make those judgments.\n4. **P-4, vouching fuel expense (B5).** The team selects the items, the work takes little judgment, and nothing in the profile threatens the objectivity of Omar Reyes or Lin Patel on fuel. But Thornlea has not yet been asked to acknowledge in writing that it will not intervene: **Appropriate, once Thornlea gives the written acknowledgment that direct assistance requires**.\n5. **S-1, the actuary (B6).** Thornlea engaged Ostley, so it is management's specialist: **Evaluate the actuary's competence, capabilities and objectivity, understand the work, and evaluate it as audit evidence**. Agreeing on the scope in writing is for the auditor's own specialist. Credentials alone never settle the matter.\n6. **S-2, the appraiser's projections (B7).** The draft uses Year 1 throughput, but the largest customer left in March, Year 2, and throughput has fallen 35%. The source data does not fit the other evidence: **Ask the appraiser to update the projections for current throughput, or perform additional procedures, before using the findings**. A scope limitation arises only if the problem cannot be resolved.\n7. **S-3, the sentence in the report (B8).** The opinion is unmodified, so **Remove the reference to the appraiser**. Responsibility is not shared with a specialist, even one the firm engaged.\n8. **S-4, the IT auditors (B9).** They come from the firm's own IT assurance group: **Direct, supervise and review their work as members of the engagement team**.",
       "followups": [
@@ -27,7 +27,7 @@
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00019.tbs-exhibits.v3",
+      "id": "TBS-AUD-00019.tbs-exhibits.v4",
       "preset": "tbs-exhibits",
       "text": "**Internal Audit Profile.** This is for the four matters marked P. Read it once for the function as a whole and once for each person.\n\n- **Status.** Use it to judge objectivity: who the director reports to, who controls the budget and the director's pay, and whether the function runs any operations.\n- **Approach.** Use it to judge whether the function works in a systematic and disciplined way.\n- **Staff.** For each person proposed for direct assistance, compare what they did before with the area they would now test. Note the dates.\n- **Year 2 work.** Check who led each project and whether it was reported to the audit committee. The food safety review changes no answer.\n- **The last line, on the written acknowledgment.** Decide which kind of help needs it.\n\n**Planning Memo Excerpt.** Each row holds the facts that decide one answer.\n\n- **P-1.** Compare what the team plans to do before it uses the work with what the standard asks for. Note the assessed risk.\n- **P-2.** Read it together with the staff notes in the profile.\n- **P-3 and P-4.** Compare the two tasks: how much judgment each one takes, and how high the risk is.\n- **S-1 and S-2.** Find who engaged each specialist. That sets the auditor's duties. The amount of the pension obligation changes no answer.\n- **The draft in S-2.** Compare the data the appraiser used with what has happened at Riverside since.\n- **S-3.** Note the type of opinion in the draft report.\n- **S-4.** Note whose employees the IT auditors are.",
       "followups": [
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00019.tbs-concept": 4,
-    "TBS-AUD-00019.tbs-steps": 3,
-    "TBS-AUD-00019.tbs-exhibits": 3
+    "TBS-AUD-00019.tbs-concept": 5,
+    "TBS-AUD-00019.tbs-steps": 4,
+    "TBS-AUD-00019.tbs-exhibits": 4
   }
 }

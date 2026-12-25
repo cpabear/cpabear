@@ -246,9 +246,9 @@
       "hash": "a9bb3239bed1",
       "answers": [
         {
-          "id": "isc-security-testing.training-completion-rate.card-detail.v1",
+          "id": "isc-security-testing.training-completion-rate.card-detail.v2",
           "preset": "card-detail",
-          "text": "The policy decides who belongs in the denominator, not the training system. The system can only count people someone entered into it, so its rate answers a narrower question than the one the CPA is asking.\n\n**What the 95% measures.** Of the 400 people enrolled, 380 finished. That is correct, and it shows 20 people who need a reminder.\n\n**What it leaves out.** The policy covers employees and contractors, 475 in all, so 75 were never enrolled. They have not been trained, yet the report does not call them late, because it has no line for them.\n\n**How to get the right number.** Take an independent list of everyone the policy covers. That is usually HR's roster of active employees plus the contractor list kept by procurement or vendor management. Compare it name by name with the training system. Then make two adjustments:\n\n- Anyone on the required list who is not enrolled counts as untrained.\n- Anyone enrolled who has left the entity drops out of the count.\n\nThe distinction the exam may draw is between a rate that is wrong and a rate that is right about the wrong group. The system's arithmetic is fine here. Its population is incomplete, and a perfect calculation cannot repair that.\n\nA clue in the question is a policy that mentions contractors, or a roster larger than the enrollment. Either one means that the system's own percentage is too high.",
+          "text": "The policy decides who belongs in the denominator, not the training system. The system can only count people someone entered into it, so its rate answers a narrower question than the one the CPA is asking.\n\n**What the 95% measures.** Of the 400 people enrolled, 380 finished. That is correct, and it shows 20 people who need a reminder.\n\n**What it leaves out.** The policy covers employees and contractors, 475 in all, so 75 were never enrolled. They have not been trained, yet the report does not call them late, because it has no line for them.\n\n**How to get the right number.** Take an independent list of everyone the policy covers. That is usually HR's roster of active employees plus the contractor list kept by procurement or vendor management. Compare it name by name with the training system. Then make two adjustments:\n\n- Anyone on the required list who is not enrolled counts as untrained.\n- Anyone enrolled who has left the entity drops out of the count.\n\nThe distinction the exam may draw is between a rate that is wrong and a rate that is right about the wrong group. The system's arithmetic is fine here. Its population is incomplete, and a perfect calculation cannot repair that.\n\nA clue in the question is a policy that mentions contractors, or a roster larger than the enrollment. Either one suggests that the system's own percentage is too high.",
           "followups": [
             "How might 75 people have been left out?",
             "Which deficiency does this finding illustrate?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-security-testing.training-completion-rate.card-steps.v3",
+          "id": "isc-security-testing.training-completion-rate.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Count everyone the policy requires to be trained.** 420 employees + 55 contractors = 475. This is the denominator, because the policy sets who must take the course.\n2. **Count those who completed it.** The system shows 380. Before using that number, confirm that all 380 are still current, since people who have left do not count.\n3. **Divide.** 380 ÷ 475 = 0.80, so the completion rate is **80%**.\n4. **Find the people without training.** 475 - 380 = 95. Of these, 475 - 400 = 75 were never enrolled, and 400 - 380 = 20 were enrolled and did not finish. The two groups need different fixes: enrollment for the 75 and a reminder for the 20.\n\nThe common mistake is to divide by the number enrolled: 380 ÷ 400 = 95%. That figure matches the system's report, which makes it look confirmed, but it leaves out the 75 people nobody entered.\n\nAnother mistake is to forget the contractors: 380 ÷ 420 is about 90%. The policy covers them, so they belong in the count.",
+          "text": "1. **Count everyone the policy requires to be trained.** 420 employees + 55 contractors = 475. This is the denominator, because the policy sets who must take the course.\n2. **Count those who completed it.** The system shows 380. Before using that number, confirm that all 380 are still current, since people who have left do not count.\n3. **Divide.** 380 ÷ 475 = 0.80, so the completion rate is **80%**.\n4. **Find the people without training.** 475 - 380 = 95. Of these, 475 - 400 = 75 were never enrolled, and 400 - 380 = 20 were enrolled and did not finish. The two groups need different fixes: enrollment for the 75 and a reminder for the 20.\n\nAn easy mistake is to divide by the number enrolled: 380 ÷ 400 = 95%. That figure matches the system's report, which makes it look confirmed, but it leaves out the 75 people nobody entered.\n\nAnother mistake is to forget the contractors: 380 ÷ 420 is about 90%. The policy covers them, so they belong in the count.",
           "followups": [
             "What if some enrolled people had already left?",
             "Where does a CPA get the list of contractors?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "isc-security-testing.training-completion-rate.card-plain": 1,
-        "isc-security-testing.training-completion-rate.card-steps": 3,
+        "isc-security-testing.training-completion-rate.card-steps": 4,
         "isc-security-testing.training-completion-rate.card-matters": 2,
-        "isc-security-testing.training-completion-rate.card-detail": 1
+        "isc-security-testing.training-completion-rate.card-detail": 2
       }
     },
     {
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-security-testing.finding-element-matching.card-matters.v2",
+          "id": "isc-security-testing.finding-element-matching.card-matters.v3",
           "preset": "card-matters",
-          "text": "Mixing up condition and cause leads to the wrong fix, and the wrong fix often looks successful.\n\nSuppose the finding at Polar Inc. is written this way: \"Cause: no backup test was run for five weeks. Recommendation: run the test.\" The technician runs it that afternoon. It passes, and the finding is closed.\n\nThe task still has no owner. Another seven weeks go by without a test. During that time, a configuration change stops the nightly backup from including the customer order database. A weekly test would have shown the problem within days.\n\nThen the server fails. Polar restores its last good backup and finds that seven weeks of orders are gone. Customers wait for goods that the company does not know they bought, and the sales team spends a month rebuilding records from emails.\n\nThe assessor had the right fact in hand, \"no task owner,\" but it was never labeled as the reason. Correct labels do practical work. The condition tells the entity what to clean up today, and the cause tells it what to change so that the same finding does not return.",
+          "text": "Mixing up condition and cause leads to the wrong fix, and the wrong fix often looks successful.\n\nSuppose the finding at Polar Inc. is written this way: \"Cause: no backup test was run for five weeks. Recommendation: run the test.\" The technician runs it that afternoon. It passes, and the finding is closed.\n\nThe task still has no owner. Another seven weeks go by without a test. Just after that one test, a configuration change stops the nightly backup from including the customer order database. A weekly test would have shown the problem within days.\n\nThen the server fails. Polar restores its last good backup and finds that seven weeks of orders are gone. Customers wait for goods that the company does not know they bought, and the sales team spends a month rebuilding records from emails.\n\nThe assessor had the right fact in hand, \"no task owner,\" but it was never labeled as the reason. Correct labels do practical work. The condition tells the entity what to clean up today, and the cause tells it what to change so that the same finding does not return.",
           "followups": [
             "What is a repeat finding?",
             "Why should a task be assigned to a role?",
@@ -525,7 +525,7 @@
       "versions": {
         "isc-security-testing.finding-element-matching.card-plain": 1,
         "isc-security-testing.finding-element-matching.card-example": 3,
-        "isc-security-testing.finding-element-matching.card-matters": 2,
+        "isc-security-testing.finding-element-matching.card-matters": 3,
         "isc-security-testing.finding-element-matching.card-detail": 1
       }
     },
@@ -582,9 +582,9 @@
       "hash": "329ac166c5ad",
       "answers": [
         {
-          "id": "isc-security-testing.risk-rating-likelihood-impact.card-detail.v1",
+          "id": "isc-security-testing.risk-rating-likelihood-impact.card-detail.v2",
           "preset": "card-detail",
-          "text": "A rating combines two separate judgments. Likelihood asks how probable it is that the weakness will be exploited or cause harm. Impact asks how much harm would follow. Multiplying the scores means that a finding needs a good deal of both to rate high.\n\n**What moves likelihood.** Facts around the weakness count here. A flaw on a system that anyone on the internet can reach is more likely to be exploited than the same flaw on an isolated machine. A **compensating control**, one that makes up for a weakness elsewhere, lowers it too. Monitoring that would catch misuse quickly is the card's example, which is why the first score falls from 4 to 2.\n\n**What moves impact.** This depends on the data, systems, and processes exposed. Monitoring does not make payroll data any less sensitive, so the 4 stays. Impact would fall if the entity moved the sensitive data to another system.\n\n**Why the same flaw can rate differently.** The rating measures risk, not the flaw itself. A default password on an isolated lab server with test data can be low, while on a payroll server open to the internet it is critical.\n\nThe scale and its bands belong to the organization, so use the ones the question gives. On the exam, first check which score the new fact changes. The common trap is to lower impact because a control was added, or to lower both.",
+          "text": "A rating combines two separate judgments. Likelihood asks how probable it is that the weakness will be exploited or cause harm. Impact asks how much harm would follow. Multiplying the scores means that a finding needs a good deal of both to rate high.\n\n**What moves likelihood.** Facts around the weakness count here. A flaw on a system that anyone on the internet can reach is more likely to be exploited than the same flaw on an isolated machine. A **compensating control**, one that makes up for a weakness elsewhere, lowers it too. Monitoring that would catch misuse quickly is the card's example, which is why the first score falls from 4 to 2.\n\n**What moves impact.** This depends on the data, systems, and processes exposed. Monitoring does not make payroll data any less sensitive, so the 4 stays. Impact would fall if the entity moved the sensitive data to another system.\n\n**Why the same flaw can rate differently.** The rating measures risk, not the flaw itself. A default password on an isolated lab server with test data can be low, while on a payroll server open to the internet it is critical.\n\nThe scale and its bands belong to the organization, so use the ones the question gives. On the exam, first check which score the new fact changes. A trap to watch for is to lower impact because a control was added, or to lower both.",
           "followups": [
             "What is a heat map?",
             "What do critical, high, medium, and low usually mean?",
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-security-testing.risk-rating-likelihood-impact.card-steps.v3",
+          "id": "isc-security-testing.risk-rating-likelihood-impact.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Rate the finding as first scored.** Likelihood 4 × impact 4 = 16. This is the starting point, before any credit for other controls.\n2. **Find the band.** 16 falls between 10 and 16, so the rating is **high**.\n3. **Decide which score monitoring changes.** Monitoring that would catch misuse quickly makes successful harm less likely, so likelihood falls to 2. The same data and systems are still at stake, so impact stays at 4.\n4. **Multiply again.** 2 × 4 = 8.\n5. **Find the new band.** 8 falls between 5 and 9, so the rating is **medium**.\n\nThe common mistake is to lower both scores because a control was added: 2 × 2 = 4. That falls below the medium band and makes the finding look minor. It is wrong because monitoring does nothing to the value of what is exposed.\n\nA second slip is to misread the edge of a band. A product of 16 is still high here, since critical starts at 20.",
+          "text": "1. **Rate the finding as first scored.** Likelihood 4 × impact 4 = 16. This is the starting point, before any credit for other controls.\n2. **Find the band.** 16 falls between 10 and 16, so the rating is **high**.\n3. **Decide which score monitoring changes.** Monitoring that would catch misuse quickly makes successful harm less likely, so likelihood falls to 2. The same data and systems are still at stake, so impact stays at 4.\n4. **Multiply again.** 2 × 4 = 8.\n5. **Find the new band.** 8 falls between 5 and 9, so the rating is **medium**.\n\nAn easy mistake is to lower both scores because a control was added: 2 × 2 = 4. That falls below the medium band and makes the finding look minor. It is wrong because monitoring does nothing to the value of what is exposed.\n\nA second slip is to misread the edge of a band. A product of 16 is still high here, since critical starts at 20.",
           "followups": [
             "What would the rating be if impact were 5?",
             "What kind of change would lower the impact score?",
@@ -620,9 +620,9 @@
       ],
       "versions": {
         "isc-security-testing.risk-rating-likelihood-impact.card-plain": 1,
-        "isc-security-testing.risk-rating-likelihood-impact.card-steps": 3,
+        "isc-security-testing.risk-rating-likelihood-impact.card-steps": 4,
         "isc-security-testing.risk-rating-likelihood-impact.card-matters": 2,
-        "isc-security-testing.risk-rating-likelihood-impact.card-detail": 1
+        "isc-security-testing.risk-rating-likelihood-impact.card-detail": 2
       }
     },
     {

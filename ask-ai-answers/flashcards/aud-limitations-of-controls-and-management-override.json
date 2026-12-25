@@ -150,9 +150,9 @@
       "hash": "6968139c17be",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-detail.v1",
+          "id": "aud-limitations-of-controls-and-management-override.level-of-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test is whether you can name what might be wrong. If you can point to an account and a kind of error, the risk is at the assertion level. If almost anything could be wrong, it is at the financial statement level.\n\n**Weak tone at the top.** Leaders who dismiss controls or ethics influence how everyone works. Inventory counts, estimates, revenue, and disclosures could all suffer. The control environment supports every other component of internal control, so a weak one undermines them all. That makes the risk pervasive.\n\n**Poor segregation in the revenue cycle.** One person can record a sale and also approve a credit. You can say what might happen: recorded sales that did not occur, or receivables written off to hide a theft. The risk belongs to particular assertions.\n\nThe levels call for different responses:\n\n- At the **financial statement level**, the auditor changes the whole engagement: more experienced staff, closer supervision, more skepticism, and less predictable work.\n- At the **assertion level**, the auditor designs procedures for that assertion, such as tracing recorded sales to shipping documents.\n\nIn judging how much a weakness matters, the auditor also considers whether a compensating control exists, how likely a misstatement is, and whether the weakness opens a door to fraud.\n\nA frequent wrong choice places management override at the assertion level only. It can reach many accounts at once, though it often shows up in particular ones.",
+          "text": "The test is whether you can name what might be wrong. If you can point to an account and a kind of error, the risk is at the assertion level. If almost anything could be wrong, it is at the financial statement level.\n\n**Weak tone at the top.** Leaders who dismiss controls or ethics influence how everyone works. Inventory counts, estimates, revenue, and disclosures could all suffer. The control environment supports every other component of internal control, so a weak one undermines them all. That makes the risk pervasive.\n\n**Poor segregation in the revenue cycle.** One person can record a sale and also approve a credit. You can say what might happen: recorded sales that did not occur, or receivables written off to hide a theft. The risk belongs to particular assertions.\n\nThe levels call for different responses:\n\n- At the **financial statement level**, the auditor changes the whole engagement: more experienced staff, closer supervision, more skepticism, and less predictable work.\n- At the **assertion level**, the auditor designs procedures for that assertion, such as tracing recorded sales to shipping documents.\n\nIn judging how much a weakness matters, the auditor also considers whether a compensating control exists, how likely a misstatement is, and whether the weakness opens a door to fraud.\n\nA wrong choice to watch for places management override at the assertion level only. It can reach many accounts at once, though it often shows up in particular ones.",
           "followups": [
             "What is a compensating control?",
             "What makes a control environment weak?",
@@ -190,7 +190,7 @@
         "aud-limitations-of-controls-and-management-override.level-of-risk.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.level-of-risk.card-example": 2,
         "aud-limitations-of-controls-and-management-override.level-of-risk.card-matters": 3,
-        "aud-limitations-of-controls-and-management-override.level-of-risk.card-detail": 1
+        "aud-limitations-of-controls-and-management-override.level-of-risk.card-detail": 2
       }
     },
     {
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.override-methods.card-example.v2",
+          "id": "aud-limitations-of-controls-and-management-override.override-methods.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. is $900,000 short of its profit goal in December. Three things happen, and the auditor names each method.\n\n1. **Expected product returns are cut from 5% to 3%** with no new data, which adds $300,000 to income. A judgment was bent: **biased estimate**.\n2. **An accountant is told to move $250,000 of advertising into equipment.** No equipment was bought, so an entry was recorded with nothing behind it: **inappropriate journal entry**.\n3. **An idle lot is sold to a company owned by the president's daughter** for $350,000 more than it is worth. A real contract exists, but the terms make no sense: **significant unusual transaction**.\n\nTogether they add $300,000 + $250,000 + $350,000 = $900,000, exactly the gap. A team that tested only journal entries would have found $250,000.\n\n**Change one fact.** Grizzly's returns really did fall to 3% all year because it fixed a faulty product. The new estimate then rests on evidence, and lowering it is not bias. The other two items still need answers.",
+          "text": "Grizzly Inc. is $900,000 short of its profit goal in December. Three things happen, and the auditor names each method.\n\n1. **Expected product returns are cut from 5% to 3%** with no new data, which adds $300,000 to income. A judgment was bent: **biased estimate**.\n2. **An accountant is told to move $250,000 of advertising into equipment.** No equipment was bought, so an entry was recorded with nothing behind it: **inappropriate journal entry**.\n3. **An idle lot is sold to a company owned by the president's daughter** for $350,000 more than its carrying amount, which is about what it is worth. A real contract exists, but the terms make no sense: **significant unusual transaction**.\n\nTogether they add $300,000 + $250,000 + $350,000 = $900,000, exactly the gap. A team that tested only journal entries would have found $250,000.\n\n**Change one fact.** Grizzly's returns really did fall to 3% all year because it fixed a faulty product. The new estimate then rests on evidence, and lowering it is not bias. The other two items still need answers.",
           "followups": [
             "How would the auditor test the 3% returns estimate?",
             "Why does the buyer's family link matter?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.override-methods.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.override-methods.card-example": 2,
+        "aud-limitations-of-controls-and-management-override.override-methods.card-example": 3,
         "aud-limitations-of-controls-and-management-override.override-methods.card-matters": 2,
         "aud-limitations-of-controls-and-management-override.override-methods.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "74263e6cd589",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-detail.v1",
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-detail.v2",
           "preset": "card-detail",
-          "text": "The wording separates a fixed duty from a decision.\n\n**Must select.** On every audit, some entries and adjustments made at the end of the reporting period are tested. By then, management knows how far results are from the target, and few people will review what is recorded. This is when a false entry is most useful and least noticed. End of the period includes entries recorded after year-end but dated within the year, while the books are being closed, and adjustments made to draft statements.\n\n**Must consider.** For the rest of the year, the auditor has to think about whether testing is needed and reach a conclusion. The answer can be no. What is not allowed is failing to ask.\n\nSeveral facts point toward testing the whole year:\n\n- results reported each quarter, or bonuses paid on them;\n- odd movements in an account during the year;\n- weak controls over who can post entries; or\n- a higher assessed risk of override.\n\nA patient manager may prefer small false entries spread over twelve months, since each is harder to notice.\n\nTwo wrong answers appear on the exam. One requires testing entries throughout the year on every audit, which turns \"consider\" into \"must\". The other limits the work to year-end only, which leaves out the decision. The auditor documents the reasoning as well as the entries tested.",
+          "text": "The wording separates a fixed duty from a decision.\n\n**Must select.** On every audit, some entries and adjustments made at the end of the reporting period are tested. By then, management knows how far results are from the target, and few people will review what is recorded. This is when a false entry is most useful and least noticed. End of the period includes entries recorded after year-end but dated within the year, while the books are being closed, and adjustments made to draft statements.\n\n**Must consider.** For the rest of the year, the auditor has to think about whether testing is needed and reach a conclusion. The answer can be no. What is not allowed is failing to ask.\n\nSeveral facts point toward testing the whole year:\n\n- results reported each quarter, or bonuses paid on them;\n- odd movements in an account during the year;\n- weak controls over who can post entries; or\n- a higher assessed risk of override.\n\nA patient manager may prefer small false entries spread over twelve months, since each is harder to notice.\n\nOn the exam, watch for two wrong answers. One requires testing entries throughout the year on every audit, which turns \"consider\" into \"must\". The other limits the work to year-end only, which leaves out the decision. The auditor documents the reasoning as well as the entries tested.",
           "followups": [
             "What characteristics help choose among year-end entries?",
             "How does the auditor know that the listing is complete?",
@@ -670,7 +670,7 @@
         "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-example": 2,
         "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-matters": 2,
-        "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-detail": 1
+        "aud-limitations-of-controls-and-management-override.journal-entry-timing.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example.v2",
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example.v3",
           "preset": "card-example",
-          "text": "For three years, Panda Industries' auditor has tested entries above $50,000 and those posted on weekends. The controller, who supplies the listing, knows both filters.\n\n1. **Keep the required work.** The team still selects entries at year-end.\n2. **Add a filter near the old limit.** It pulls every entry between $45,000 and $50,000.\n3. **Add a filter by preparer.** It pulls entries made by anyone who posted fewer than five all year.\n4. **Look at what comes up.** The first new filter finds six entries between $48,500 and $49,900, all crediting revenue, all in December. They total $296,000. The controller made them.\n\nThe old filters would have passed over all six.\n\n**Change one fact.** The six entries turn out to be monthly billings to one customer under a contract with a fixed price near $49,000, all supported. The filter found nothing wrong. It still did its job, because the auditor now knows that no one is using the limit as a hiding place.",
+          "text": "For three years, Panda Industries' auditor has tested entries above $50,000 and those posted on weekends. The controller, who supplies the listing, knows both filters.\n\n1. **Keep the required work.** The team still selects entries at year-end.\n2. **Add a filter near the old limit.** It pulls every entry between $45,000 and $50,000.\n3. **Add a filter by preparer.** It pulls entries made by anyone who posted fewer than five all year.\n4. **Look at what comes up.** The first new filter finds six entries between $48,500 and $49,900, all crediting revenue, all in December. They total $296,000. The controller made them.\n\nThe old filters would have passed over all six.\n\n**Change one fact.** The six entries turn out to be December billings to six customers under contracts with a monthly price near $49,000, all supported. The filter found nothing wrong. It still did its job, because the auditor now knows that no one is using the limit as a hiding place.",
           "followups": [
             "What would the auditor do next about the six entries?",
             "Would analytics make this kind of filter practical?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example": 2,
+        "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-example": 3,
         "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-matters": 3,
         "aud-limitations-of-controls-and-management-override.journal-entry-unpredictability.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps.v3",
+          "id": "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance: $500,000.** Agree it to last year's audited closing balance, so that the test begins from a figure already supported.\n2. **Add the listed activity.** $500,000 + $2,300,000 = $2,800,000. This is the balance the listing can explain.\n3. **Compare with the trial balance.** $2,950,000 - $2,800,000 = **$150,000**. The account moved by $150,000 more than the entries the auditor was given.\n4. **Read the direction.** The trial balance is higher, so the listing is probably missing entries that increased the account. It could instead contain decreases that never posted.\n5. **Resolve it before selecting.** Ask how the listing was extracted, obtain what is missing, and roll the account forward again until the difference is zero. Then choose entries to test.\n\nThe usual mistake is to compare the listed activity with the closing balance and forget the opening one: $2,950,000 - $2,300,000 = $650,000. That overstates the gap by the $500,000 the account already held.",
+          "text": "1. **Start with the opening balance: $500,000.** Agree it to last year's audited closing balance, so that the test begins from a figure already supported.\n2. **Add the listed activity.** $500,000 + $2,300,000 = $2,800,000. This is the balance the listing can explain.\n3. **Compare with the trial balance.** $2,950,000 - $2,800,000 = **$150,000**. The account moved by $150,000 more than the entries the auditor was given.\n4. **Read the direction.** The trial balance is higher, so the listing is probably missing entries that increased the account. It could instead contain decreases that never posted.\n5. **Resolve it before selecting.** Ask how the listing was extracted, obtain what is missing, and roll the account forward again until the difference is zero. Then choose entries to test.\n\nA mistake to avoid is comparing the listed activity with the closing balance and forgetting the opening one: $2,950,000 - $2,300,000 = $650,000. That overstates the gap by the $500,000 the account already held.",
           "followups": [
             "What if the trial balance had been lower than $2,800,000?",
             "Which of the missing entries would the auditor test?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-plain": 1,
-        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps": 3,
+        "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-steps": 4,
         "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-matters": 2,
         "aud-limitations-of-controls-and-management-override.journal-entry-roll-forward.card-detail": 1
       }
@@ -1014,9 +1014,9 @@
       "hash": "9bdc08b8123c",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-detail.v1",
+          "id": "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-detail.v2",
           "preset": "card-detail",
-          "text": "Management's explanation comes from the people who benefit from the result, so the auditor checks it against evidence they do not fully control.\n\n1. **Read the documentation.** The contract, side letters, and board minutes show the actual terms. The auditor asks whether they fit what management said. A right to return the plant, or a price that depends on resale, could change the accounting.\n2. **Check authorization and approval.** The entity's own policy says who must approve a deal of this size. A sale that skipped the board may be management override.\n3. **Evaluate the buyer's financial capability.** Bear received a promise, not cash, so the value of the sale rests on whether the buyer can keep it. The third procedure applies when the entity depends on the other party: to pay a significant receivable, honor a guarantee, or perform under a loan or supply arrangement. If Bear had been paid in full in cash, it would matter far less.\n\nSubstance is what the third step protects. If the buyer can pay only with money from Bear, or by reselling the plant, then the risks of owning the plant may never have left Bear, and the gain may not be real.\n\nPCAOB AS 2401 spells out these procedures for audits of issuers, and the same work supports the evaluation in nonissuer audits. The exam's weakest choice is always the one that stops at inquiry.",
+          "text": "Management's explanation comes from the people who benefit from the result, so the auditor checks it against evidence they do not fully control.\n\n1. **Read the documentation.** The contract, side letters, and board minutes show the actual terms. The auditor asks whether they fit what management said. A right to return the plant, or a price that depends on resale, could change the accounting.\n2. **Check authorization and approval.** The entity's own policy says who must approve a deal of this size. A sale that skipped the board may be management override.\n3. **Evaluate the buyer's financial capability.** Bear received a promise, not cash, so the value of the sale rests on whether the buyer can keep it. The third procedure applies when the entity depends on the other party: to pay a significant receivable, honor a guarantee, or perform under a loan or supply arrangement. If Bear had been paid in full in cash, it would matter far less.\n\nSubstance is what the third step protects. If the buyer can pay only with money from Bear, or by reselling the plant, then the risks of owning the plant may never have left Bear, and the gain may not be real.\n\nPCAOB AS 2401 spells out these procedures for audits of issuers, and the same work supports the evaluation in nonissuer audits. On the exam, be wary of a choice that stops at inquiry.",
           "followups": [
             "What are the warning signs of a sham sale?",
             "What should the auditor do if the board never approved it?",
@@ -1054,7 +1054,7 @@
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-plain": 2,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-example": 2,
         "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-matters": 3,
-        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-detail": 1
+        "aud-limitations-of-controls-and-management-override.unusual-transaction-procedures.card-detail": 2
       }
     },
     {
@@ -1110,9 +1110,9 @@
       "hash": "097a90950816",
       "answers": [
         {
-          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-detail.v1",
+          "id": "aud-limitations-of-controls-and-management-override.heightened-override-response.card-detail.v2",
           "preset": "card-detail",
-          "text": "Override comes from the people who produce much of the entity's evidence. So the response is not simply more work. It is work that those people cannot steer.\n\n**Nature: what kind of evidence.**\n- Replies from customers and banks do not pass through management.\n- If controls can be overridden, relying on them gives less comfort, so the auditor leans more on substantive procedures.\n- Testing an account or a location that management would not expect makes concealment harder.\n\n**Timing: when the work is done.**\n- Override is most likely near year-end, so tests done in October miss it. The auditor moves work to year-end or close to it.\n- Some work, such as an inventory count, may be done without notice.\n\n**Extent: how much is examined.**\n- Samples are larger, and journal entry testing covers more accounts, locations, or periods.\n\nNature is usually the strongest of the three. A larger pile of documents prepared by management is still a pile of documents prepared by management.\n\nThese changes come on top of the three required procedures, which are the minimum on any audit.\n\nOn the exam, sort each choice by the question it answers: what, when, or how much. \"Confirm terms directly with customers\" is nature. \"Test receivables at December 31 instead of October 31\" is timing. \"Select 60 entries instead of 25\" is extent. The most common wrong choice increases reliance on controls.",
+          "text": "Override comes from the people who produce much of the entity's evidence. So the response is not simply more work. It is work that those people cannot steer.\n\n**Nature: what kind of evidence.**\n- Replies from customers and banks do not pass through management.\n- If controls can be overridden, relying on them gives less comfort, so the auditor leans more on substantive procedures.\n- Testing an account or a location that management would not expect makes concealment harder.\n\n**Timing: when the work is done.**\n- Override is most likely near year-end, so tests done in October miss it. The auditor moves work to year-end or close to it.\n- Some work, such as an inventory count, may be done without notice.\n\n**Extent: how much is examined.**\n- Samples are larger, and journal entry testing covers more accounts, locations, or periods.\n\nNature is usually the strongest of the three. A larger pile of documents prepared by management is still a pile of documents prepared by management.\n\nThese changes come on top of the three required procedures, which are the minimum on any audit.\n\nOn the exam, sort each choice by the question it answers: what, when, or how much. \"Confirm terms directly with customers\" is nature. \"Test receivables at December 31 instead of October 31\" is timing. \"Select 60 entries instead of 25\" is extent. A wrong choice may increase reliance on controls.",
           "followups": [
             "What raises override risk above the usual level?",
             "What are examples of unpredictable procedures?",
@@ -1150,7 +1150,7 @@
         "aud-limitations-of-controls-and-management-override.heightened-override-response.card-plain": 1,
         "aud-limitations-of-controls-and-management-override.heightened-override-response.card-example": 2,
         "aud-limitations-of-controls-and-management-override.heightened-override-response.card-matters": 3,
-        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-detail": 1
+        "aud-limitations-of-controls-and-management-override.heightened-override-response.card-detail": 2
       }
     },
     {

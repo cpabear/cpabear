@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-steps.v2",
+          "id": "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write the equation.** Beginning + additions - disposals = ending. The unknown is disposals.\n2. **Add up what the company could have had.** $800,000 + $150,000 = $950,000.\n3. **Subtract what is left.** $950,000 - $870,000 = **$80,000** of original cost was removed.\n4. **Check it.** $800,000 + $150,000 - $80,000 = $870,000, which is the ending balance.\n\nThe most common mistake is to compare only the two balances: $870,000 - $800,000 = $70,000. That is the net increase for the year, not the disposals, because it leaves out the additions.\n\nThe second mistake is to treat the $80,000 as carrying amount. If the equipment had $60,000 of accumulated depreciation, its carrying amount was $80,000 - $60,000 = $20,000, but the equipment account still falls by the full $80,000. The $60,000 comes out of accumulated depreciation, in its own rollforward.",
+          "text": "1. **Write the equation.** Beginning + additions - disposals = ending. The unknown is disposals.\n2. **Add up what the company could have had.** $800,000 + $150,000 = $950,000.\n3. **Subtract what is left.** $950,000 - $870,000 = **$80,000** of original cost was removed.\n4. **Check it.** $800,000 + $150,000 - $80,000 = $870,000, which is the ending balance.\n\nAn easy mistake is to compare only the two balances: $870,000 - $800,000 = $70,000. That is the net increase for the year, not the disposals, because it leaves out the additions.\n\nAnother mistake is to treat the $80,000 as carrying amount. If the equipment had $60,000 of accumulated depreciation, its carrying amount was $80,000 - $60,000 = $20,000, but the equipment account still falls by the full $80,000. The $60,000 comes out of accumulated depreciation, in its own rollforward.",
           "followups": [
             "What gain results if this equipment sold for $25,000?",
             "What if the unknown were additions instead?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-plain": 1,
-        "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-steps": 2,
+        "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-steps": 3,
         "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-matters": 2,
         "aud-auditing-property-plant-and-equipment.ppe-rollforward-disposals.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-steps.v2",
+          "id": "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out what no longer depreciates.** $1,000,000 - $200,000 = $800,000. The fully depreciated assets have no cost left to charge.\n2. **Depreciate the rest for the full year.** $800,000 ÷ 10 = $80,000.\n3. **Prorate the addition.** It was in service from July through December, 6 months: $120,000 ÷ 10 × 6/12 = $6,000.\n4. **Add them.** $80,000 + $6,000 = **$86,000**.\n\nThe most common mistake is to leave the fully depreciated assets in: $1,000,000 ÷ 10 = $100,000, plus $6,000, gives $106,000, which is $20,000 too high. The second is to take a full year on the addition: $80,000 + $12,000 = $92,000. Making both mistakes gives $1,120,000 ÷ 10 = $112,000.\n\nThese wrong answers are useful to know. If the client recorded one of them, the auditor can guess what it did and go straight to the cause.",
+          "text": "1. **Take out what no longer depreciates.** $1,000,000 - $200,000 = $800,000. The fully depreciated assets have no cost left to charge.\n2. **Depreciate the rest for the full year.** $800,000 ÷ 10 = $80,000.\n3. **Prorate the addition.** It was in service from July through December, 6 months: $120,000 ÷ 10 × 6/12 = $6,000.\n4. **Add them.** $80,000 + $6,000 = **$86,000**.\n\nAn easy mistake is to leave the fully depreciated assets in: $1,000,000 ÷ 10 = $100,000, plus $6,000, gives $106,000, which is $20,000 too high. The second is to take a full year on the addition: $80,000 + $12,000 = $92,000. Making both mistakes gives $1,120,000 ÷ 10 = $112,000.\n\nThese wrong answers are useful to know. If the client recorded one of them, the auditor can guess what it did and go straight to the cause.",
           "followups": [
             "What if the addition had been bought on October 1?",
             "What if $50,000 of equipment were sold on March 31?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-plain": 1,
-        "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-steps": 2,
+        "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-steps": 3,
         "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-matters": 2,
         "aud-auditing-property-plant-and-equipment.depreciation-expectation.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-steps.v2",
+          "id": "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test recoverability.** Carrying amount of $600,000 against undiscounted cash flows of $500,000. The carrying amount is larger, so the group is not recoverable, and a loss is required.\n2. **Measure the loss with fair value.** $600,000 - $420,000 = $180,000.\n3. **See what Grizzly did.** $600,000 - $500,000 = $100,000. It used the undiscounted cash flows.\n4. **Find the adjustment.** $180,000 - $100,000 = **$80,000** more:\n\n```journal\nDr. Impairment loss[lo] 80,000\nCr. Equipment[a] 80,000\n```\n\n5. **Check the result.** $600,000 - $180,000 = $420,000, which is fair value.\n\nThe most common mistake is Grizzly's own: accepting $100,000 as the loss, so that no adjustment seems necessary. The next is to answer $180,000. That is the total loss, and the question asks for the adjustment to what was already recorded.",
+          "text": "1. **Test recoverability.** Carrying amount of $600,000 against undiscounted cash flows of $500,000. The carrying amount is larger, so the group is not recoverable, and a loss is required.\n2. **Measure the loss with fair value.** $600,000 - $420,000 = $180,000.\n3. **See what Grizzly did.** $600,000 - $500,000 = $100,000. It used the undiscounted cash flows.\n4. **Find the adjustment.** $180,000 - $100,000 = **$80,000** more:\n\n```journal\nDr. Impairment loss[lo] 80,000\nCr. Equipment[a] 80,000\n```\n\n5. **Check the result.** $600,000 - $180,000 = $420,000, which is fair value.\n\nAn easy mistake is Grizzly's own: accepting $100,000 as the loss, so that no adjustment seems necessary. The next is to answer $180,000. That is the total loss, and the question asks for the adjustment to what was already recorded.",
           "followups": [
             "What if undiscounted cash flows had been $650,000?",
             "What if Grizzly had recorded no loss at all?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-plain": 1,
-        "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-steps": 2,
+        "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-steps": 3,
         "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-matters": 2,
         "aud-auditing-property-plant-and-equipment.impairment-loss-adjustment.card-detail": 1
       }

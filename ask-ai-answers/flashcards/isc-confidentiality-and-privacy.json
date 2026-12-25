@@ -6,9 +6,9 @@
       "hash": "6b4b152fa230",
       "answers": [
         {
-          "id": "isc-confidentiality-and-privacy.encryption-terms.card-detail.v1",
+          "id": "isc-confidentiality-and-privacy.encryption-terms.card-detail.v2",
           "preset": "card-detail",
-          "text": "Encryption takes data that anyone could read and makes it useless without a secret. The three terms name what goes in, what comes out, and what controls the change.\n\n- **Plaintext** is not limited to text. A payroll file, a photo, or a whole database is plaintext as long as anyone who opens it can read it.\n- **Ciphertext** is what gets stored or sent. Someone who copies it has the file but not its contents. Decryption turns it back into plaintext, and that takes the right key.\n- **The key** is a secret value fed into the algorithm. The same file encrypted with a different key gives different ciphertext, so holding some other key is no help.\n\nThe algorithm, the method of scrambling, is usually public. That is a strength. Experts have tried for years to break the well-known algorithms, while a homemade secret one has had no such test. A combination lock works the same way: everyone knows how it opens, and it still keeps out anyone who does not know the numbers.\n\nSo encryption can fail in two ways. A weak or obsolete algorithm may be broken without the key. Or a strong algorithm is undone because the key was copied, guessed, or left beside the data.\n\nAn exam question may describe the second failure. A case names a strong algorithm, then mentions where the key is kept. If the wrong people can reach the key, the strong algorithm does not save the data.",
+          "text": "Encryption takes data that anyone could read and makes it useless without a secret. The three terms name what goes in, what comes out, and what controls the change.\n\n- **Plaintext** is not limited to text. A payroll file, a photo, or a whole database is plaintext as long as anyone who opens it can read it.\n- **Ciphertext** is what gets stored or sent. Someone who copies it has the file but not its contents. Decryption turns it back into plaintext, and that takes the right key.\n- **The key** is a secret value fed into the algorithm. The same file encrypted with a different key gives different ciphertext, so holding some other key is no help.\n\nThe algorithm, the method of scrambling, is usually public. That is a strength. Experts have tried for years to break the well-known algorithms, while a homemade secret one has had no such test. A combination lock works the same way: everyone knows how it opens, and it still keeps out anyone who does not know the numbers.\n\nSo encryption can fail in two ways. A weak or obsolete algorithm may be broken without the key. Or a strong algorithm is undone because the key was copied, guessed, or left beside the data.\n\nAn exam question may describe the second failure. Such a case names a strong algorithm, then mentions where the key is kept. If the wrong people can reach the key, the strong algorithm does not save the data.",
           "followups": [
             "What happens to the data if the key is lost?",
             "Where should a company keep its keys?",
@@ -46,7 +46,7 @@
         "isc-confidentiality-and-privacy.encryption-terms.card-plain": 1,
         "isc-confidentiality-and-privacy.encryption-terms.card-example": 2,
         "isc-confidentiality-and-privacy.encryption-terms.card-matters": 2,
-        "isc-confidentiality-and-privacy.encryption-terms.card-detail": 1
+        "isc-confidentiality-and-privacy.encryption-terms.card-detail": 2
       }
     },
     {
@@ -198,9 +198,9 @@
       "hash": "06bcb5f430f3",
       "answers": [
         {
-          "id": "isc-confidentiality-and-privacy.signing-a-message.card-detail.v1",
+          "id": "isc-confidentiality-and-privacy.signing-a-message.card-detail.v2",
           "preset": "card-detail",
-          "text": "A signature needs two properties: only the signer could have made it, and everyone else can check it. The key pair supplies both. Only the sender holds the private key, so only the sender can sign. Everyone may hold the public key, so anyone can verify.\n\nEncrypting a confidential message needs the opposite: anyone may write, and only one person may read. That is why the owner of the keys changes.\n\n| Purpose | First step | Second step | Whose keys |\n|---|---|---|---|\n| Confidentiality | Encrypt with the public key | Decrypt with the private key | Recipient's |\n| Signature | Sign with the private key | Verify with the public key | Sender's |\n\nWhen a signature verifies, it shows two things. The message was signed with the private key that matches this public key, and it has not changed since. If someone alters even one character, the check fails.\n\nThe check has limits. It ties the message to a key, so it is only as good as the sender's control of that key. It also depends on knowing whose public key it is, which is what a digital certificate vouches for.\n\nThe most common wrong choice signs with the recipient's public key. Everyone has that key, so anyone could have made such a \"signature,\" and it would prove nothing. Ask which act must belong to one person alone. For a signature, it is the making.",
+          "text": "A signature needs two properties: only the signer could have made it, and everyone else can check it. The key pair supplies both. Only the sender holds the private key, so only the sender can sign. Everyone may hold the public key, so anyone can verify.\n\nEncrypting a confidential message needs the opposite: anyone may write, and only one person may read. That is why the owner of the keys changes.\n\n| Purpose | First step | Second step | Whose keys |\n|---|---|---|---|\n| Confidentiality | Encrypt with the public key | Decrypt with the private key | Recipient's |\n| Signature | Sign with the private key | Verify with the public key | Sender's |\n\nWhen a signature verifies, it shows two things. The message was signed with the private key that matches this public key, and it has not changed since. If someone alters even one character, the check fails.\n\nThe check has limits. It ties the message to a key, so it is only as good as the sender's control of that key. It also depends on knowing whose public key it is, which is what a digital certificate vouches for.\n\nThe wrong choice to watch for signs with the recipient's public key. Everyone has that key, so anyone could have made such a \"signature,\" and it would prove nothing. Ask which act must belong to one person alone. For a signature, it is the making.",
           "followups": [
             "Does a signature hide what the message says?",
             "Who issues the certificate for a public key?",
@@ -238,7 +238,7 @@
         "isc-confidentiality-and-privacy.signing-a-message.card-plain": 1,
         "isc-confidentiality-and-privacy.signing-a-message.card-example": 2,
         "isc-confidentiality-and-privacy.signing-a-message.card-matters": 2,
-        "isc-confidentiality-and-privacy.signing-a-message.card-detail": 1
+        "isc-confidentiality-and-privacy.signing-a-message.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "0e6e79987af6",
       "answers": [
         {
-          "id": "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-detail.v1",
+          "id": "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-detail.v2",
           "preset": "card-detail",
-          "text": "A hash is useful as an integrity check only if nobody can make two different files that share one. Two inputs with the same hash are called a **collision**. For MD5 and SHA-1, attackers have learned how to create collisions on purpose, and that is what \"broken\" means here.\n\nThe attack works in three steps. Someone prepares two files with the same hash, one harmless and one harmful. They get the harmless one approved, and its hash is recorded. Then they swap in the harmful one, and the comparison still says \"match.\"\n\n| Algorithm | Output | Status |\n|---|---:|---|\n| MD5 | 128 bits | Broken |\n| SHA-1 | 160 bits | Broken |\n| SHA-256 | 256 bits | Current |\n| SHA-3 | 224 to 512 bits | Current |\n\nSHA-256 is one member of the SHA-2 family. SHA-3 is newer, but it did not make SHA-256 obsolete. It is built on a different design, so a weakness found in one would probably not affect the other. Both are acceptable.\n\nTwo traps are common. The first treats SHA-1 as a safe step up from MD5 because its output is longer. It is broken for the same reason. The second says that \"SHA\" is fine in general. The name alone does not settle it: SHA-1 and SHA-256 belong to the same line of names and have opposite answers.",
+          "text": "A hash is useful as an integrity check only if nobody can make two different files that share one. Two inputs with the same hash are called a **collision**. For MD5 and SHA-1, attackers have learned how to create collisions on purpose, and that is what \"broken\" means here.\n\nThe attack works in three steps. Someone prepares two files with the same hash, one harmless and one harmful. They get the harmless one approved, and its hash is recorded. Then they swap in the harmful one, and the comparison still says \"match.\"\n\n| Algorithm | Output | Status |\n|---|---:|---|\n| MD5 | 128 bits | Broken |\n| SHA-1 | 160 bits | Broken |\n| SHA-256 | 256 bits | Current |\n| SHA-3 | 224 to 512 bits | Current |\n\nSHA-256 is one member of the SHA-2 family. SHA-3 is newer, but it did not make SHA-256 obsolete. It is built on a different design, so a weakness found in one would probably not affect the other. Both are acceptable.\n\nWatch for two traps. The first treats SHA-1 as a safe step up from MD5 because its output is longer. It is broken for the same reason. The second says that \"SHA\" is fine in general. The name alone does not settle it: SHA-1 and SHA-256 belong to the same line of names and have opposite answers.",
           "followups": [
             "What is hashing used for besides checking files?",
             "Which hash functions suit passwords?",
@@ -382,7 +382,7 @@
         "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-plain": 1,
         "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-example": 2,
         "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-matters": 2,
-        "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-detail": 1
+        "isc-confidentiality-and-privacy.acceptable-hash-algorithms.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "67fd5799b9d8",
       "answers": [
         {
-          "id": "isc-confidentiality-and-privacy.pki-roles.card-detail.v1",
+          "id": "isc-confidentiality-and-privacy.pki-roles.card-detail.v2",
           "preset": "card-detail",
-          "text": "Public key infrastructure answers one question: does this public key really belong to the person or website it claims to? Anyone can publish a key and say that it is a bank's. Somebody trusted has to vouch for it.\n\n- **Digital certificate.** An electronic document that ties a public key to a name. It works like a passport, which ties a photo to a name. It holds the public key only. The private key stays with its owner.\n- **Certificate authority (CA).** Checks the identity, then signs the certificate. Its signature lets everyone who trusts the CA trust the certificate, and it shows if the certificate was altered.\n- **Registration authority (RA).** Does the identity check when the CA relies on it to. It does not sign the certificate. That is the difference between the two, and a favorite wrong choice.\n- **Certificate revocation list (CRL).** Names certificates that should no longer be trusted, for example because the private key was stolen.\n\nRevoked and expired are not the same. Every certificate has an end date, and it lapses then on its own. Revocation ends it early, and a system learns of that only by checking.\n\nNote what a certificate does not promise. It says who owns the key. It does not say that the owner is honest, or that the site's own databases are secure.\n\nThe order is easy to remember: the RA may check, the CA signs, the certificate is used, and the CRL takes it back.",
+          "text": "Public key infrastructure answers one question: does this public key really belong to the person or website it claims to? Anyone can publish a key and say that it is a bank's. Somebody trusted has to vouch for it.\n\n- **Digital certificate.** An electronic document that ties a public key to a name. It works like a passport, which ties a photo to a name. It holds the public key only. The private key stays with its owner.\n- **Certificate authority (CA).** Checks the identity, then signs the certificate. Its signature lets everyone who trusts the CA trust the certificate, and it shows if the certificate was altered.\n- **Registration authority (RA).** Does the identity check when the CA relies on it to. It does not sign the certificate. That is the difference between the two, and a wrong choice to watch for.\n- **Certificate revocation list (CRL).** Names certificates that should no longer be trusted, for example because the private key was stolen.\n\nRevoked and expired are not the same. Every certificate has an end date, and it lapses then on its own. Revocation ends it early, and a system learns of that only by checking.\n\nNote what a certificate does not promise. It says who owns the key. It does not say that the owner is honest, or that the site's own databases are secure.\n\nThe order is easy to remember: the RA may check, the CA signs, the certificate is used, and the CRL takes it back.",
           "followups": [
             "How does a certificate help start a TLS session?",
             "Why does asymmetric encryption need certificates?",
@@ -526,7 +526,7 @@
         "isc-confidentiality-and-privacy.pki-roles.card-plain": 1,
         "isc-confidentiality-and-privacy.pki-roles.card-example": 2,
         "isc-confidentiality-and-privacy.pki-roles.card-matters": 2,
-        "isc-confidentiality-and-privacy.pki-roles.card-detail": 1
+        "isc-confidentiality-and-privacy.pki-roles.card-detail": 2
       }
     },
     {
@@ -798,9 +798,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-matters.v2",
+          "id": "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-matters.v3",
           "preset": "card-matters",
-          "text": "A security team can report that nothing leaked, and be right, while the company breaks its promises to every customer. If the two ideas are treated as one, nobody is assigned the second set of duties.\n\nSuppose Panda Industries runs a fitness app. Its data is encrypted and closely guarded, and management takes that to mean that privacy is covered. Meanwhile, the app uses members' health readings to set prices for an insurance product, which its privacy notice never mentions.\n\n- **Members** pay more because of information they gave for another purpose, and nobody told them.\n- **Panda** faces complaints, a regulator, and possible fines. Under the GDPR, these can reach 4% of worldwide annual turnover.\n- **Its financial statements** may need a liability for a claim that management never saw coming.\n\nThe difference also decides what a SOC 2® report is worth to its reader. A clinic that hands over patients' data and reads a report on confidentiality alone has learned how well the data is guarded. It has learned nothing about notice, consent, or whether patients can see their own records. If those matter to the clinic, it needs a report that includes the privacy category.",
+          "text": "A security team can report that nothing leaked, and be right, while the company breaks its promises to every customer. If the two ideas are treated as one, nobody is assigned the second set of duties.\n\nSuppose Panda Industries runs a fitness app. Its data is encrypted and closely guarded, and management takes that to mean that privacy is covered. Meanwhile, the app uses members' health readings to set prices for an insurance product, which its privacy notice never mentions.\n\n- **Members** pay more because of information they gave for another purpose, and nobody told them.\n- **Panda** faces complaints, a regulator, and possible fines. Under the GDPR, these can reach 20 million euros or 4% of worldwide annual turnover, whichever is higher.\n- **Its financial statements** may need a liability for a claim that management never saw coming.\n\nThe difference also decides what a SOC 2® report is worth to its reader. A clinic that hands over patients' data and reads a report on confidentiality alone has learned how well the data is guarded. It has learned nothing about notice, consent, or whether patients can see their own records. If those matter to the clinic, it needs a report that includes the privacy category.",
           "followups": [
             "When should a company add privacy to its SOC 2®?",
             "What should an auditor look for in a privacy walkthrough?",
@@ -813,7 +813,7 @@
       "versions": {
         "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-plain": 1,
         "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-example": 2,
-        "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-matters": 2,
+        "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-matters": 3,
         "isc-confidentiality-and-privacy.confidentiality-vs-privacy.card-detail": 1
       }
     },
@@ -822,9 +822,9 @@
       "hash": "31ab08d3c513",
       "answers": [
         {
-          "id": "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-detail.v1",
+          "id": "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two questions sort most cases.\n\n**1. Is the information about an identifiable person?** If not, it cannot be a privacy problem. Merger plans describe a deal, so (a) is confidentiality and nothing more.\n\n**2. If it is about a person, what went wrong?**\n\n- Someone saw it who should not have. That is a confidentiality failure and usually a privacy failure as well.\n- The company itself used it, kept it, or refused to correct it in a way it had not promised. That is a privacy failure, even with perfect security.\n\nCase (b) is the second kind. The addresses stayed inside the company, so nothing leaked. What broke was the statement in the privacy notice. Customers gave their addresses for one purpose, and the company used them for another.\n\nPeople often expect an outsider in every case, because \"privacy breach\" sounds like a leak. An exam question may use that. It describes a company with strong access controls and no intrusion, then asks which category is affected. Look for words such as \"beyond the stated purpose,\" \"without notice,\" or \"kept longer than needed.\" They point to privacy.\n\nThe nature of the data comes first, though. A leaked price list is not a privacy issue, however serious the leak. And a plan that names people, such as a list of employees to be laid off after a merger, brings privacy in, because it now describes identifiable people.",
+          "text": "Two questions sort most cases.\n\n**1. Is the information about an identifiable person?** If not, it cannot be a privacy problem. Merger plans describe a deal, so (a) is confidentiality and nothing more.\n\n**2. If it is about a person, what went wrong?**\n\n- Someone saw it who should not have. That is a confidentiality failure and usually a privacy failure as well.\n- The company itself used it, kept it, or refused to correct it in a way it had not promised. That is a privacy failure, even with perfect security.\n\nCase (b) is the second kind. The addresses stayed inside the company, so nothing leaked. What broke was the statement in the privacy notice. Customers gave their addresses for one purpose, and the company used them for another.\n\nPeople often expect an outsider in every case, because \"privacy breach\" sounds like a leak. An exam question may use that. It might describe a company with strong access controls and no intrusion, then ask which category is affected. Look for words such as \"beyond the stated purpose,\" \"without notice,\" or \"kept longer than needed.\" They point to privacy.\n\nThe nature of the data comes first, though. A leaked price list is not a privacy issue, however serious the leak. And a plan that names people, such as a list of employees to be laid off after a merger, brings privacy in, because it now describes identifiable people.",
           "followups": [
             "Which privacy criterion covers misuse of the emails?",
             "Can a SOC 2® report cover only one of the two?",
@@ -862,7 +862,7 @@
         "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-plain": 1,
         "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-example": 2,
         "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-matters": 2,
-        "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-detail": 1
+        "isc-confidentiality-and-privacy.confidentiality-or-privacy.card-detail": 2
       }
     },
     {
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-steps.v2",
+          "id": "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss from one breach (SLE).** The database is worth $600,000, but one breach destroys only 25% of its value. $600,000 × 25% = **$150,000**.\n2. **Turn the frequency into a yearly rate (ARO).** The breach is expected once every five years, so divide one event by five years: 1 ÷ 5 = **0.2** a year.\n3. **Find the average yearly loss (ALE).** Multiply the loss from one breach by the number of breaches a year. $150,000 × 0.2 = **$30,000 a year**.\n4. **Check the result.** Five average years should equal one breach: $30,000 × 5 = $150,000. It does.\n\nThe most common mistake is to multiply by 5 instead of 0.2. That gives $150,000 × 5 = $750,000 a year, more than the whole database is worth. If an event happens less than once a year, the yearly loss has to be smaller than the single loss.\n\nA second mistake skips the 25%. That gives $600,000 × 0.2 = $120,000, which treats every breach as a total loss.",
+          "text": "1. **Find the loss from one breach (SLE).** The database is worth $600,000, but one breach destroys only 25% of its value. $600,000 × 25% = **$150,000**.\n2. **Turn the frequency into a yearly rate (ARO).** The breach is expected once every five years, so divide one event by five years: 1 ÷ 5 = **0.2** a year.\n3. **Find the average yearly loss (ALE).** Multiply the loss from one breach by the number of breaches a year. $150,000 × 0.2 = **$30,000 a year**.\n4. **Check the result.** Five average years should equal one breach: $30,000 × 5 = $150,000. It does.\n\nAn easy mistake is to multiply by 5 instead of 0.2. That gives $150,000 × 5 = $750,000 a year, more than the whole database is worth. If an event happens less than once a year, the yearly loss has to be smaller than the single loss.\n\nA second mistake skips the 25%. That gives $600,000 × 0.2 = $120,000, which treats every breach as a total loss.",
           "followups": [
             "What if a breach were expected twice a year?",
             "What would halving the exposure factor do?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-plain": 1,
-        "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-steps": 2,
+        "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-steps": 3,
         "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-matters": 2,
         "isc-confidentiality-and-privacy.annualized-loss-expectancy.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-confidentiality-and-privacy.value-of-a-control.card-steps.v2",
+          "id": "isc-confidentiality-and-privacy.value-of-a-control.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss that the control removes.** Compare the expected yearly loss before and after: $90,000 - $25,000 = **$65,000 a year**. This is the control's whole benefit.\n2. **Subtract what the control costs.** $65,000 - $40,000 = **$25,000 a year**.\n3. **Decide.** The value is positive, so the company should adopt the control. It could pay up to $65,000 a year before the value reached zero.\n\nTwo different amounts happen to be $25,000 here: the loss that remains and the value of the control. Keep them apart.\n\nThe most common mistake leaves out the loss that remains. $90,000 - $40,000 = $50,000, which overstates the value by $25,000, because it assumes that the control stops every loss.\n\nAnother mistake compares the $40,000 cost with the $25,000 of loss left over and rejects the control for costing more. The cost has to be compared with the loss it takes away. At a cost of $70,000 a year, the control really would fail, because $70,000 is more than the $65,000 it saves.",
+          "text": "1. **Find the loss that the control removes.** Compare the expected yearly loss before and after: $90,000 - $25,000 = **$65,000 a year**. This is the control's whole benefit.\n2. **Subtract what the control costs.** $65,000 - $40,000 = **$25,000 a year**.\n3. **Decide.** The value is positive, so the company should adopt the control. It could pay up to $65,000 a year before the value reached zero.\n\nTwo different amounts happen to be $25,000 here: the loss that remains and the value of the control. Keep them apart.\n\nAn easy mistake leaves out the loss that remains. $90,000 - $40,000 = $50,000, which overstates the value by $25,000, because it assumes that the control stops every loss.\n\nAnother mistake compares the $40,000 cost with the $25,000 of loss left over and rejects the control for costing more. The cost has to be compared with the loss it takes away. At a cost of $70,000 a year, the control really would fail, because $70,000 is more than the $65,000 it saves.",
           "followups": [
             "What if the control lowered only the frequency of breaches?",
             "Can encryption lower the loss from one breach?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "isc-confidentiality-and-privacy.value-of-a-control.card-plain": 1,
-        "isc-confidentiality-and-privacy.value-of-a-control.card-steps": 2,
+        "isc-confidentiality-and-privacy.value-of-a-control.card-steps": 3,
         "isc-confidentiality-and-privacy.value-of-a-control.card-matters": 2,
         "isc-confidentiality-and-privacy.value-of-a-control.card-detail": 1
       }
@@ -1878,9 +1878,9 @@
       "hash": "a5dbf1055514",
       "answers": [
         {
-          "id": "isc-confidentiality-and-privacy.privacy-criteria-matching.card-detail.v1",
+          "id": "isc-confidentiality-and-privacy.privacy-criteria-matching.card-detail.v2",
           "preset": "card-detail",
-          "text": "Read each finding as something a person was denied, and the criterion follows.\n\n**(a) No way to fix wrong records.** People cannot get at their own information to correct it. That is access, P5. It is tempting to pick P7, quality, because the records are wrong. But the finding says that people have no route to a correction, not that the company fails to check its data.\n\n**(b) Breach never reported to victims.** Something happened to the data, and the people affected were not told. That is notification, which P6 covers together with disclosure to third parties.\n\n**(c) No privacy notice.** People were never told what would be collected or why. That is notice, P1.\n\nFindings (b) and (c) both sound like \"failing to tell people.\" Timing separates them. Notice comes before the data is collected and explains the plan. Notification comes afterward, when something has gone wrong.\n\nP3 is the choice left over. It would fit a finding about what is collected, such as a form that asks for a passport number no stated purpose needs. None of the three findings says that too much was taken.\n\nThe method works for any list like this. Ignore the general topic and find the verb: was the person not told, not asked, not able to see or correct, or not informed of a breach? One finding may touch two criteria, but an exam question may give enough detail to make one the best fit.",
+          "text": "Read each finding as something a person was denied, and the criterion follows.\n\n**(a) No way to fix wrong records.** People cannot get at their own information to correct it. That is access, P5. It is tempting to pick P7, quality, because the records are wrong. But the finding says that people have no route to a correction, not that the company fails to check its data.\n\n**(b) Breach never reported to victims.** Something happened to the data, and the people affected were not told. That is notification, which P6 covers together with disclosure to third parties.\n\n**(c) No privacy notice.** People were never told what would be collected or why. That is notice, P1.\n\nFindings (b) and (c) both sound like \"failing to tell people.\" Timing separates them. Notice comes before the data is collected and explains the plan. Notification comes afterward, when something has gone wrong.\n\nP3 is the choice left over. It would fit a finding about what is collected, such as a form that asks for a passport number no stated purpose needs. None of the three findings says that too much was taken.\n\nThe method works for any list like this. Ignore the general topic and find the verb: was the person not told, not asked, not able to see or correct, or not informed of a breach? One finding may touch two criteria, but look for the detail in an exam question that makes one the best fit.",
           "followups": [
             "Which criterion covers a missing consent form?",
             "Which criterion covers data kept too long?",
@@ -1918,7 +1918,7 @@
         "isc-confidentiality-and-privacy.privacy-criteria-matching.card-plain": 1,
         "isc-confidentiality-and-privacy.privacy-criteria-matching.card-example": 2,
         "isc-confidentiality-and-privacy.privacy-criteria-matching.card-matters": 2,
-        "isc-confidentiality-and-privacy.privacy-criteria-matching.card-detail": 1
+        "isc-confidentiality-and-privacy.privacy-criteria-matching.card-detail": 2
       }
     },
     {

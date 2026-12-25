@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-accounting-estimates.warranty-recalculation.card-steps.v2",
+          "id": "aud-auditing-accounting-estimates.warranty-recalculation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the number of claims expected.** Only some of the units will come back: 40,000 units × 2% = 800 claims.\n2. **Put a cost on them.** 800 claims × $50 = $40,000. This is the total warranty cost of the units sold.\n3. **Take off claims already settled.** None has been paid, so the reserve needed at year-end is $40,000 - $0 = $40,000.\n4. **Compare it with the books.** $40,000 needed - $30,000 recorded = $10,000. The books are lower, so the reserve is **understated by $10,000**.\n\nThe correction raises the expense and the liability together:\n\n```journal\nDr. Warranty expense[x] 10,000\nCr. Warranty liability[l] 10,000\n```\n\nThe most common mistake is to stop at step 2 and give $40,000 as the misstatement. That is the balance the reserve should have, not the amount by which it is wrong. The other slip is to answer \"overstated\" because the correct figure is the larger one. The label describes the recorded amount, which is too small.",
+          "text": "1. **Find the number of claims expected.** Only some of the units will come back: 40,000 units × 2% = 800 claims.\n2. **Put a cost on them.** 800 claims × $50 = $40,000. This is the total warranty cost of the units sold.\n3. **Take off claims already settled.** None has been paid, so the reserve needed at year-end is $40,000 - $0 = $40,000.\n4. **Compare it with the books.** $40,000 needed - $30,000 recorded = $10,000. The books are lower, so the reserve is **understated by $10,000**.\n\nThe correction raises the expense and the liability together:\n\n```journal\nDr. Warranty expense[x] 10,000\nCr. Warranty liability[l] 10,000\n```\n\nAn easy mistake is to stop at step 2 and give $40,000 as the misstatement. That is the balance the reserve should have, not the amount by which it is wrong. Another slip is to answer \"overstated\" because the correct figure is the larger one. The label describes the recorded amount, which is too small.",
           "followups": [
             "What if past records showed a 3% claim rate?",
             "How would the entry change if some claims had been paid?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "aud-auditing-accounting-estimates.warranty-recalculation.card-plain": 1,
-        "aud-auditing-accounting-estimates.warranty-recalculation.card-steps": 2,
+        "aud-auditing-accounting-estimates.warranty-recalculation.card-steps": 3,
         "aud-auditing-accounting-estimates.warranty-recalculation.card-matters": 2,
         "aud-auditing-accounting-estimates.warranty-recalculation.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-accounting-estimates.outside-the-range.card-steps.v2",
+          "id": "aud-auditing-accounting-estimates.outside-the-range.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether there is a misstatement.** Management's $210,000 is below the low end of the range, $240,000. No amount in the range would explain it, so the allowance is misstated.\n2. **Find the nearest end.** The two distances are $240,000 - $210,000 = $30,000 and $300,000 - $210,000 = $90,000. The low end is nearer.\n3. **Measure to that end.** $240,000 - $210,000 = $30,000.\n4. **Give the direction.** The recorded allowance is too small, so it is **understated by at least $30,000**. Credit loss expense is understated by the same amount, and net receivables are overstated by it.\n\nThe most common mistake is to measure to the midpoint. The midpoint is ($240,000 + $300,000) ÷ 2 = $270,000, and $270,000 - $210,000 = $60,000, twice the right answer. It treats the middle of the range as the only correct amount, when every amount in the range is acceptable. Measuring to the far end gives $90,000, for the same wrong reason.",
+          "text": "1. **Decide whether there is a misstatement.** Management's $210,000 is below the low end of the range, $240,000. No amount in the range would explain it, so the allowance is misstated.\n2. **Find the nearest end.** The two distances are $240,000 - $210,000 = $30,000 and $300,000 - $210,000 = $90,000. The low end is nearer.\n3. **Measure to that end.** $240,000 - $210,000 = $30,000.\n4. **Give the direction.** The recorded allowance is too small, so it is **understated by at least $30,000**. Credit loss expense is understated by the same amount, and net receivables are overstated by it.\n\nAn easy mistake is to measure to the midpoint. The midpoint is ($240,000 + $300,000) ÷ 2 = $270,000, and $270,000 - $210,000 = $60,000, twice the right answer. It treats the middle of the range as the only correct amount, when every amount in the range is acceptable. Measuring to the far end gives $90,000, for the same wrong reason.",
           "followups": [
             "What if management had recorded $330,000?",
             "What if the evidence supported exactly $270,000?",
@@ -318,9 +318,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-accounting-estimates.outside-the-range.card-matters.v2",
+          "id": "aud-auditing-accounting-estimates.outside-the-range.card-matters.v3",
           "preset": "card-matters",
-          "text": "The amount of a misstatement decides what happens next. It joins the others on the summary, and the total is compared with materiality. An error in measuring it leads to an error in the opinion.\n\nSuppose Polar Inc.'s auditor has set materiality at $100,000. The summary already holds $75,000 of other overstatements of income. The allowance is $210,000, and the supported range is $240,000 to $300,000.\n\n- **Measured correctly:** $75,000 + $30,000 = $105,000. The total is above materiality, so Polar has to correct something before it can have an unmodified opinion.\n- **Left off, as \"only an estimate\":** the total stays at $75,000. The auditor signs, and receivables and profit are overstated by more than readers can be expected to tolerate. A bank lends more than it would have.\n- **Measured to the midpoint:** $75,000 + $60,000 = $135,000. The auditor demands more than the evidence supports. When management asks why $240,000 was not good enough, there is no answer.\n\nThe nearest-end rule gives an amount that both sides can defend. Management cannot call it a matter of opinion, since every supportable estimate is at least that far away. The auditor cannot be accused of replacing management's judgment with a preferred figure.",
+          "text": "The amount of a misstatement decides what happens next. It joins the others on the summary, and the total is compared with materiality. An error in measuring it leads to an error in the opinion.\n\nSuppose Polar Inc.'s auditor has set materiality at $100,000. The summary already holds $75,000 of other overstatements of income. The allowance is $210,000, and the supported range is $240,000 to $300,000.\n\n- **Measured correctly:** $75,000 + $30,000 = $105,000. The total is above materiality, so Polar has to correct something before it can have an unmodified opinion.\n- **Left off, as \"only an estimate\":** the total stays at $75,000. The auditor signs, and profit is overstated by more than readers can be expected to tolerate. A bank lends more than it would have.\n- **Measured to the midpoint:** $75,000 + $60,000 = $135,000. The auditor demands more than the evidence supports. When management asks why $240,000 was not good enough, there is no answer.\n\nThe nearest-end rule gives an amount that both sides can defend. Management cannot call it a matter of opinion, since every supportable estimate is at least that far away. The auditor cannot be accused of replacing management's judgment with a preferred figure.",
           "followups": [
             "What is the difference between judgmental and factual misstatements?",
             "What would correcting only the allowance do to the total?",
@@ -332,8 +332,8 @@
       ],
       "versions": {
         "aud-auditing-accounting-estimates.outside-the-range.card-plain": 1,
-        "aud-auditing-accounting-estimates.outside-the-range.card-steps": 2,
-        "aud-auditing-accounting-estimates.outside-the-range.card-matters": 2,
+        "aud-auditing-accounting-estimates.outside-the-range.card-steps": 3,
+        "aud-auditing-accounting-estimates.outside-the-range.card-matters": 3,
         "aud-auditing-accounting-estimates.outside-the-range.card-detail": 1
       }
     },
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-accounting-estimates.outside-a-point-estimate.card-steps.v2",
+          "id": "aud-auditing-accounting-estimates.outside-a-point-estimate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **See what the evidence supports.** It is one amount, $175,000, not a range. So there is no nearest end to look for, and every dollar of difference counts.\n2. **Take the difference.** $175,000 - $150,000 = $25,000.\n3. **Give the direction.** Management recorded less than the evidence supports, so the warranty reserve is **understated by $25,000**.\n4. **Follow it through.** Warranty expense is too low by the same amount, so income before tax is overstated by $25,000. The correction is:\n\n```journal\nDr. Warranty expense[x] 25,000\nCr. Warranty liability[l] 25,000\n```\n\nThe most common mistake is to borrow the rule for ranges and allow a margin around the point estimate. If you treat $175,000 as if it meant $165,000 to $185,000, you get $165,000 - $150,000 = $15,000, which is $10,000 too low. No such margin exists unless the evidence itself supports a range.",
+          "text": "1. **See what the evidence supports.** It is one amount, $175,000, not a range. So there is no nearest end to look for, and every dollar of difference counts.\n2. **Take the difference.** $175,000 - $150,000 = $25,000.\n3. **Give the direction.** Management recorded less than the evidence supports, so the warranty reserve is **understated by $25,000**.\n4. **Follow it through.** Warranty expense is too low by the same amount, so income before tax is overstated by $25,000. The correction is:\n\n```journal\nDr. Warranty expense[x] 25,000\nCr. Warranty liability[l] 25,000\n```\n\nAn easy mistake is to borrow the rule for ranges and allow a margin around the point estimate. If you treat $175,000 as if it meant $165,000 to $185,000, you get $165,000 - $150,000 = $15,000, which is $10,000 too low. No such margin exists unless the evidence itself supports a range.",
           "followups": [
             "What if management had recorded $190,000?",
             "What if the auditor could support only a range?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "aud-auditing-accounting-estimates.outside-a-point-estimate.card-plain": 1,
-        "aud-auditing-accounting-estimates.outside-a-point-estimate.card-steps": 2,
+        "aud-auditing-accounting-estimates.outside-a-point-estimate.card-steps": 3,
         "aud-auditing-accounting-estimates.outside-a-point-estimate.card-matters": 2,
         "aud-auditing-accounting-estimates.outside-a-point-estimate.card-detail": 1
       }

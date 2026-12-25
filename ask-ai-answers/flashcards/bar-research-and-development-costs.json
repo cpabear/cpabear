@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-research-and-development-costs.rd-equipment-computation.card-steps.v2",
+          "id": "bar-research-and-development-costs.rd-equipment-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the first machine.** It serves the current project only, so it has no alternative future use. Expense the full cost: **$120,000**.\n2. **Test the second machine.** Later projects can use it, so it does have one. Capitalize the $200,000.\n3. **Compute its depreciation.** Bought in January, so a full year counts: $200,000 ÷ 5 = **$40,000**. It is R&D expense, because the machine is used in R&D.\n4. **Add the two:** $120,000 + $40,000 = **$160,000**.\n\nThe usual mistake is to depreciate both machines: $120,000 ÷ 4 = $30,000, and $30,000 + $40,000 = $70,000. That understates R&D expense by $90,000. The first machine's life should never enter the calculation.\n\nThe opposite mistake is to expense both because \"R&D is expensed as incurred\": $120,000 + $200,000 = $320,000. That ignores the second machine's later uses and overstates the expense by $160,000.",
+          "text": "1. **Test the first machine.** It serves the current project only, so it has no alternative future use. Expense the full cost: **$120,000**.\n2. **Test the second machine.** Later projects can use it, so it does have one. Capitalize the $200,000.\n3. **Compute its depreciation.** Bought in January, so a full year counts: $200,000 ÷ 5 = **$40,000**. It is R&D expense, because the machine is used in R&D.\n4. **Add the two:** $120,000 + $40,000 = **$160,000**.\n\nAn easy mistake is to depreciate both machines: $120,000 ÷ 4 = $30,000, and $30,000 + $40,000 = $70,000. That understates R&D expense by $90,000. The first machine's life should never enter the calculation.\n\nThe opposite mistake is to expense both because \"R&D is expensed as incurred\": $120,000 + $200,000 = $320,000. That ignores the second machine's later uses and overstates the expense by $160,000.",
           "followups": [
             "What entry records the first machine's purchase?",
             "What if the second machine had a $20,000 residual value?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-research-and-development-costs.rd-equipment-computation.card-plain": 1,
-        "bar-research-and-development-costs.rd-equipment-computation.card-steps": 2,
+        "bar-research-and-development-costs.rd-equipment-computation.card-steps": 3,
         "bar-research-and-development-costs.rd-equipment-computation.card-matters": 3,
         "bar-research-and-development-costs.rd-equipment-computation.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-research-and-development-costs.rd-expense-computation.card-steps.v2",
+          "id": "bar-research-and-development-costs.rd-expense-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the costs.** Lab salaries, materials used in experiments, and an outside lab's tests on the company's own project are R&D. Market research is a selling and marketing cost.\n2. **Add the R&D items:** $200,000 + $50,000 + $30,000 = **$280,000**.\n3. **Place what is left.** The $40,000 is expensed as marketing. Total expense for the year is $280,000 + $40,000 = $320,000.\n4. **Check the count.** Four costs were given, three went in, and one stayed out for a reason you can state.\n\nThe usual mistake is to include market research and answer $320,000. It is the total of all four costs, so it feels complete. The word \"research\" makes it worse, but the subject of that research is the customer, not the product.\n\nA second mistake is to leave out the outside lab, because the company's employees did not do the work: $200,000 + $50,000 = $250,000. The fee belongs in, because the project is the company's own.",
+          "text": "1. **Sort the costs.** Lab salaries, materials used in experiments, and an outside lab's tests on the company's own project are R&D. Market research is a selling and marketing cost.\n2. **Add the R&D items:** $200,000 + $50,000 + $30,000 = **$280,000**.\n3. **Place what is left.** The $40,000 is expensed as marketing. Total expense for the year is $280,000 + $40,000 = $320,000.\n4. **Check the count.** Four costs were given, three went in, and one stayed out for a reason you can state.\n\nAn easy mistake is to include market research and answer $320,000. It is the total of all four costs, so it feels complete. The word \"research\" makes it worse, but the subject of that research is the customer, not the product.\n\nA second mistake is to leave out the outside lab, because the company's employees did not do the work: $200,000 + $50,000 = $250,000. The fee belongs in, because the project is the company's own.",
           "followups": [
             "What if $60,000 of single-use equipment were added?",
             "What if the outside lab's work were for a client's project?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-research-and-development-costs.rd-expense-computation.card-plain": 1,
-        "bar-research-and-development-costs.rd-expense-computation.card-steps": 2,
+        "bar-research-and-development-costs.rd-expense-computation.card-steps": 3,
         "bar-research-and-development-costs.rd-expense-computation.card-matters": 2,
         "bar-research-and-development-costs.rd-expense-computation.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "b6b37dde5241",
       "answers": [
         {
-          "id": "bar-research-and-development-costs.iprd-asset-acquisition.card-detail.v1",
+          "id": "bar-research-and-development-costs.iprd-asset-acquisition.card-detail.v2",
           "preset": "card-detail",
-          "text": "Here the buyer gets a project, not a company. A formula or a set of test results comes without the employees and processes that would make it a business. That is much like buying supplies for the lab, so the lab's own rule applies: does the item have an alternative future use?\n\n**No other use.** The project's value depends on an outcome that nobody can predict. The cost is R&D expense on the purchase date, even if the price was high and the project looks excellent.\n\n**Another use.** The buyer can use it in other research or in its regular operations. It is worth something even if this project fails, so it is capitalized and amortized over its useful life.\n\n**Why this differs from a business combination.** There, the project is an asset at fair value whether or not it has another use, and it is indefinite-lived until completed or abandoned. In an asset acquisition there is no such category. The project is expensed, or it is amortized.\n\n**The order of questions.**\n\n1. Did the buyer acquire a **business**? If substantially all of the value sits in one asset, the deal is not a business.\n2. If not, does the project have an **alternative future use**?\n\n**Transaction costs.** In an asset acquisition, legal and similar fees are part of the cost. So they are expensed or capitalized with the project.\n\nThe usual trap is to apply the business combination rule because the project is described as \"in-process R&D\".",
+          "text": "Here the buyer gets a project, not a company. A formula or a set of test results comes without the employees and processes that would make it a business. That is much like buying supplies for the lab, so the lab's own rule applies: does the item have an alternative future use?\n\n**No other use.** The project's value depends on an outcome that nobody can predict. The cost is R&D expense on the purchase date, even if the price was high and the project looks excellent.\n\n**Another use.** The buyer can use it in other research or in its regular operations. It is worth something even if this project fails, so it is capitalized and amortized over its useful life.\n\n**Why this differs from a business combination.** There, the project is an asset at fair value whether or not it has another use, and it is indefinite-lived until completed or abandoned. In an asset acquisition there is no such category. The project is expensed, or it is amortized.\n\n**The order of questions.**\n\n1. Did the buyer acquire a **business**? If substantially all of the value sits in one asset, the deal is not a business.\n2. If not, does the project have an **alternative future use**?\n\n**Transaction costs.** In an asset acquisition, legal and similar fees are part of the cost. So they are expensed or capitalized with the project.\n\nA trap to watch for is to apply the business combination rule because the project is described as \"in-process R&D\".",
           "followups": [
             "How is the cost split when other assets are included?",
             "Can goodwill arise in an asset acquisition?",
@@ -862,7 +862,7 @@
         "bar-research-and-development-costs.iprd-asset-acquisition.card-plain": 1,
         "bar-research-and-development-costs.iprd-asset-acquisition.card-example": 2,
         "bar-research-and-development-costs.iprd-asset-acquisition.card-matters": 2,
-        "bar-research-and-development-costs.iprd-asset-acquisition.card-detail": 1
+        "bar-research-and-development-costs.iprd-asset-acquisition.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-research-and-development-costs.iprd-completed-or-abandoned.card-steps.v2",
+          "id": "bar-research-and-development-costs.iprd-completed-or-abandoned.card-steps.v3",
           "preset": "card-steps",
-          "text": "**If the project is completed**\n\n1. **Change the classification.** The asset is now finite-lived, so amortization starts at completion.\n2. **Compute it:** $600,000 ÷ 12 = **$50,000** a year. If the project is finished partway through a year, the first year gets only its share. Completion on October 1 gives $50,000 × 3/12 = $12,500.\n\n**If it is abandoned**\n\n3. **Find what is left to benefit from.** Nothing is, so the full carrying amount is written off at once: **$600,000**.\n\nThe usual mistake is to start amortization on the acquisition date. Suppose development takes two more years. Someone who amortizes from the start records $50,000 × 2 = $100,000 too early, and the asset is down to $500,000 on the day of completion, when it should still be $600,000.\n\nAnother mistake is to spread the abandoned project over 12 years. That would report a $50,000 loss this year in place of $600,000.",
+          "text": "**If the project is completed**\n\n1. **Change the classification.** The asset is now finite-lived, so amortization starts at completion.\n2. **Compute it:** $600,000 ÷ 12 = **$50,000** a year. If the project is finished partway through a year, the first year gets only its share. Completion on October 1 gives $50,000 × 3/12 = $12,500.\n\n**If it is abandoned**\n\n3. **Find what is left to benefit from.** Nothing is, so the full carrying amount is written off at once: **$600,000**.\n\nAn easy mistake is to start amortization on the acquisition date. Suppose development takes two more years. Someone who amortizes from the start records $50,000 × 2 = $100,000 too early, and the asset is down to $500,000 on the day of completion, when it should still be $600,000.\n\nAnother mistake is to spread the abandoned project over 12 years. That would report a $50,000 loss this year in place of $600,000.",
           "followups": [
             "What entry records the write-off?",
             "What if fair value had already fallen to $480,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-research-and-development-costs.iprd-completed-or-abandoned.card-plain": 1,
-        "bar-research-and-development-costs.iprd-completed-or-abandoned.card-steps": 2,
+        "bar-research-and-development-costs.iprd-completed-or-abandoned.card-steps": 3,
         "bar-research-and-development-costs.iprd-completed-or-abandoned.card-matters": 2,
         "bar-research-and-development-costs.iprd-completed-or-abandoned.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-steps.v2",
+          "id": "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Expense the work done.** The $150,000 spent on completing the project is **R&D expense**. The carrying amount stays at $700,000.\n2. **Compare carrying amount with fair value,** the only step in the test: $700,000 - $620,000 = **$80,000** impairment loss.\n3. **Find the new carrying amount:** $700,000 - $80,000 = $620,000.\n4. **Total the effect on income:** $150,000 + $80,000 = $230,000, on two separate lines.\n\nThe usual mistake is to use the undiscounted cash flows. Because $900,000 is more than $700,000, no loss is recorded, and the asset is left $80,000 too high. That recoverability step belongs to finite-lived assets.\n\nThe other mistake is to add the $150,000 to the asset. The carrying amount becomes $850,000, and the test gives $850,000 - $620,000 = $230,000 of impairment and no R&D expense. The total happens to be the same, but both lines are wrong. If fair value were higher, part of the spending would escape expense altogether.",
+          "text": "1. **Expense the work done.** The $150,000 spent on completing the project is **R&D expense**. The carrying amount stays at $700,000.\n2. **Compare carrying amount with fair value,** the only step in the test: $700,000 - $620,000 = **$80,000** impairment loss.\n3. **Find the new carrying amount:** $700,000 - $80,000 = $620,000.\n4. **Total the effect on income:** $150,000 + $80,000 = $230,000, on two separate lines.\n\nAn easy mistake is to use the undiscounted cash flows. Because $900,000 is more than $700,000, no loss is recorded, and the asset is left $80,000 too high. That recoverability step belongs to finite-lived assets.\n\nAnother mistake is to add the $150,000 to the asset. The carrying amount becomes $850,000, and the test gives $850,000 - $620,000 = $230,000 of impairment and no R&D expense. The total happens to be the same, but both lines are wrong. If fair value were higher, part of the spending would escape expense altogether.",
           "followups": [
             "What entry records the impairment loss?",
             "What if fair value were $750,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-plain": 1,
-        "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-steps": 2,
+        "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-steps": 3,
         "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-matters": 2,
         "bar-research-and-development-costs.iprd-later-costs-and-impairment.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-research-and-development-costs.iprd-asset-group.card-steps.v2",
+          "id": "bar-research-and-development-costs.iprd-asset-group.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total cost,** with the legal fees: $520,000 + $30,000 = $550,000.\n2. **Add the fair values:** $200,000 + $300,000 = $500,000.\n3. **Find the shares.** Equipment: $200,000 ÷ $500,000 = 40%. Research: $300,000 ÷ $500,000 = 60%.\n4. **Allocate the cost.** Equipment: 40% × $550,000 = **$220,000**. Research: 60% × $550,000 = **$330,000**.\n5. **Classify each share.** The equipment is an asset. The research has no alternative future use, so its $330,000 is R&D expense now.\n6. **Check:** $220,000 + $330,000 = $550,000, the cash paid.\n\nThe usual mistake is to account for it as a business combination: equipment at $200,000, research at $300,000, legal expense of $30,000, and goodwill of $520,000 - $500,000 = $20,000. Goodwill cannot arise here. The equipment would be $20,000 too low, R&D expense would be $30,000 too low, and the legal fees would sit on the wrong line.",
+          "text": "1. **Find the total cost,** with the legal fees: $520,000 + $30,000 = $550,000.\n2. **Add the fair values:** $200,000 + $300,000 = $500,000.\n3. **Find the shares.** Equipment: $200,000 ÷ $500,000 = 40%. Research: $300,000 ÷ $500,000 = 60%.\n4. **Allocate the cost.** Equipment: 40% × $550,000 = **$220,000**. Research: 60% × $550,000 = **$330,000**.\n5. **Classify each share.** The equipment is an asset. The research has no alternative future use, so its $330,000 is R&D expense now.\n6. **Check:** $220,000 + $330,000 = $550,000, the cash paid.\n\nAn easy mistake is to account for it as a business combination: equipment at $200,000, research at $300,000, legal expense of $30,000, and goodwill of $520,000 - $500,000 = $20,000. Goodwill cannot arise here. The equipment would be $20,000 too low, the research would be a $300,000 asset instead of a $330,000 expense, and the legal fees would sit on the wrong line.",
           "followups": [
             "What if a patent were part of the package?",
             "What if there were no legal fees?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-research-and-development-costs.iprd-asset-group.card-plain": 1,
-        "bar-research-and-development-costs.iprd-asset-group.card-steps": 2,
+        "bar-research-and-development-costs.iprd-asset-group.card-steps": 3,
         "bar-research-and-development-costs.iprd-asset-group.card-matters": 3,
         "bar-research-and-development-costs.iprd-asset-group.card-detail": 1
       }

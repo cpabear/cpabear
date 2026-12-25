@@ -54,9 +54,9 @@
       "hash": "7a59aa57281f",
       "answers": [
         {
-          "id": "reg-federal-tax-procedures.math-error-notice.card-detail.v1",
+          "id": "reg-federal-tax-procedures.math-error-notice.card-detail.v2",
           "preset": "card-detail",
-          "text": "Normally the IRS may not assess more income tax until it has sent a notice of deficiency and given the taxpayer a chance to go to the Tax Court. Plain mistakes are an exception. When a return has a mathematical or clerical error, the IRS corrects it, assesses the tax at once, and sends a notice.\n\nThe 60-day request puts the taxpayer back on the normal path. The IRS must **abate**, or cancel, the assessment. If it still wants the tax, it has to use the ordinary steps, including a notice of deficiency that can be taken to the Tax Court before paying. The taxpayer does not have to win the argument to get this. Asking in time is what counts.\n\nIf the 60 days pass in silence, the assessment stands. The taxpayer would generally have to pay and claim a refund.\n\n**What counts as an error.** The Code lists the errors, and the list goes beyond arithmetic. Leaving off a required identification number has long been on it, such as a child's number on a child tax credit claim. Recent law added missing or incorrect Social Security numbers for several newer deductions and credits.\n\nThree deadlines are easy to mix up:\n\n- **30 days:** to ask for Appeals after proposed audit changes\n- **60 days:** to ask for abatement of a math error assessment\n- **90 days:** to petition the Tax Court after a notice of deficiency\n\nThe usual trap sends the taxpayer straight from the math error notice to the Tax Court. The notice is not a notice of deficiency, so the request for abatement comes first.",
+          "text": "Normally the IRS may not assess more income tax until it has sent a notice of deficiency and given the taxpayer a chance to go to the Tax Court. Plain mistakes are an exception. When a return has a mathematical or clerical error, the IRS corrects it, assesses the tax at once, and sends a notice.\n\nThe 60-day request puts the taxpayer back on the normal path. The IRS must **abate**, or cancel, the assessment. If it still wants the tax, it has to use the ordinary steps, including a notice of deficiency that can be taken to the Tax Court before paying. The taxpayer does not have to win the argument to get this. Asking in time is what counts.\n\nIf the 60 days pass in silence, the assessment stands. The taxpayer would generally have to pay and claim a refund.\n\n**What counts as an error.** The Code lists the errors, and the list goes beyond arithmetic. Leaving off a required identification number has long been on it, such as a child's number on a child tax credit claim. Recent law added missing or incorrect Social Security numbers for several newer deductions and credits.\n\nThree deadlines are easy to mix up:\n\n- **30 days:** to ask for Appeals after proposed audit changes\n- **60 days:** to ask for abatement of a math error assessment\n- **90 days:** to petition the Tax Court after a notice of deficiency\n\nThe trap to watch for sends the taxpayer straight from the math error notice to the Tax Court. The notice is not a notice of deficiency, so the request for abatement comes first.",
           "followups": [
             "What must the IRS include in a math error notice?",
             "Is a math error notice a kind of audit?",
@@ -94,7 +94,7 @@
         "reg-federal-tax-procedures.math-error-notice.card-plain": 1,
         "reg-federal-tax-procedures.math-error-notice.card-example": 2,
         "reg-federal-tax-procedures.math-error-notice.card-matters": 3,
-        "reg-federal-tax-procedures.math-error-notice.card-detail": 1
+        "reg-federal-tax-procedures.math-error-notice.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "b68f76fa0e59",
       "answers": [
         {
-          "id": "reg-federal-tax-procedures.assessment-periods.card-detail.v1",
+          "id": "reg-federal-tax-procedures.assessment-periods.card-detail.v2",
           "preset": "card-detail",
-          "text": "The length of the period depends on how hard the problem is for the IRS to find, and on whether the taxpayer was honest.\n\n- **3 years.** The normal case. The count starts at the later of the return's due date or the date it was filed.\n- **6 years.** The return leaves out **more than** 25% of the gross income it states. An omission is harder to spot than a deduction, which is at least there on the page, so the IRS gets twice as long. Exactly 25% is not enough. An item that the return adequately discloses is not counted as omitted.\n- **No limit.** A fraudulent return, or no return. Someone who lies does not get the protection of a deadline, and with no return there is nothing to start the count.\n\nThe taxpayer and the IRS may also agree in writing to extend the period, often to finish an audit without a rushed ending.\n\n**The 10 years are a different clock.** The first three periods limit how long the IRS has to **assess**, meaning to record formally that more tax is owed. After that, the 10 years limit how long it may **collect**. They run one after the other, not together.\n\nTwo traps are common. Overstating a deduction, however large, does not trigger the 6 years, because nothing was left out of income. And filing without paying still starts the 3 years, because the period depends on the return, not on the money.",
+          "text": "The length of the period depends on how hard the problem is for the IRS to find, and on whether the taxpayer was honest.\n\n- **3 years.** The normal case. The count starts at the later of the return's due date or the date it was filed.\n- **6 years.** The return leaves out **more than** 25% of the gross income it states. An omission is harder to spot than a deduction, which is at least there on the page, so the IRS gets twice as long. Exactly 25% is not enough. An item that the return adequately discloses is not counted as omitted.\n- **No limit.** A fraudulent return, or no return. Someone who lies does not get the protection of a deadline, and with no return there is nothing to start the count.\n\nThe taxpayer and the IRS may also agree in writing to extend the period, often to finish an audit without a rushed ending.\n\n**The 10 years are a different clock.** The first three periods limit how long the IRS has to **assess**, meaning to record formally that more tax is owed. After that, the 10 years limit how long it may **collect**. They run one after the other, not together.\n\nWatch for two traps. Overstating a deduction, however large, does not trigger the 6 years, because nothing was left out of income. And filing without paying still starts the 3 years, because the period depends on the return, not on the money.",
           "followups": [
             "How is gross income measured for a business in this test?",
             "What if the return was filed before the due date?",
@@ -478,7 +478,7 @@
         "reg-federal-tax-procedures.assessment-periods.card-plain": 1,
         "reg-federal-tax-procedures.assessment-periods.card-example": 2,
         "reg-federal-tax-procedures.assessment-periods.card-matters": 2,
-        "reg-federal-tax-procedures.assessment-periods.card-detail": 1
+        "reg-federal-tax-procedures.assessment-periods.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.omitted-income-base.card-steps.v2",
+          "id": "reg-federal-tax-procedures.omitted-income-base.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Build the base from the return.** Use gross receipts and add other gross income: $900,000 + $100,000 = $1,000,000. Cost of goods sold stays out of it.\n2. **Find the line.** 25% × $1,000,000 = $250,000. The omission has to be **more** than this to give the IRS 6 years.\n3. **Compare the omission.** $200,000 is less than $250,000. As a percentage, $200,000 ÷ $1,000,000 = 20%.\n4. **Conclude.** The omission is under the line, so the **3-year** period applies.\n\nThe mistake that most often gives the wrong answer is subtracting cost of goods sold in step 1. That gives $900,000 - $600,000 + $100,000 = $400,000, and 25% × $400,000 = $100,000. The $200,000 omission would look like 50% of the base, and the answer would wrongly be 6 years.\n\nA second slip is adding the omitted sales to the base, for $1,200,000 and a line of $300,000. The conclusion happens to be the same here, but on closer facts it would not be.",
+          "text": "1. **Build the base from the return.** Use gross receipts and add other gross income: $900,000 + $100,000 = $1,000,000. Cost of goods sold stays out of it.\n2. **Find the line.** 25% × $1,000,000 = $250,000. The omission has to be **more** than this to give the IRS 6 years.\n3. **Compare the omission.** $200,000 is less than $250,000. As a percentage, $200,000 ÷ $1,000,000 = 20%.\n4. **Conclude.** The omission is under the line, so the **3-year** period applies.\n\nAn easy mistake is subtracting cost of goods sold in step 1. That gives $900,000 - $600,000 + $100,000 = $400,000, and 25% × $400,000 = $100,000. The $200,000 omission would look like 50% of the base, and the answer would wrongly be 6 years.\n\nA second slip is adding the omitted sales to the base, for $1,200,000 and a line of $300,000. The conclusion happens to be the same here, but on closer facts it would not be.",
           "followups": [
             "What if the omitted sales had been $260,000?",
             "What if the return had disclosed the $200,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.omitted-income-base.card-plain": 1,
-        "reg-federal-tax-procedures.omitted-income-base.card-steps": 2,
+        "reg-federal-tax-procedures.omitted-income-base.card-steps": 3,
         "reg-federal-tax-procedures.omitted-income-base.card-matters": 2,
         "reg-federal-tax-procedures.omitted-income-base.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.substantiation-thresholds.card-example.v2",
+          "id": "reg-federal-tax-procedures.substantiation-thresholds.card-example.v3",
           "preset": "card-example",
-          "text": "Ava is self-employed and checks five items before filing.\n\n1. **A $60 taxi on a business trip.** Under $75, so no receipt. Ava still needs a record of the amount, date, place, and purpose.\n2. **A $60 motel room on the same trip.** It is lodging, so a receipt is needed at any amount.\n3. **A $90 box of supplies.** At least $75, so a receipt is needed.\n4. **A $400 check to a food bank.** At least $250. The canceled check is not enough, and Ava needs the food bank's written acknowledgment.\n5. **An $8,000 painting given to a museum.** Noncash and over $5,000. Ava needs an acknowledgment and, in most cases, a qualified appraisal.\n\n**Change one fact.** Ava gives the food bank two separate checks of $200 on different days instead of one for $400. Each gift is tested by itself, and neither reaches $250, so the canceled checks can serve as the record. The food bank receives the same $400. The paper Ava needs is different.",
+          "text": "Ava is self-employed and checks five items before filing.\n\n1. **A $60 taxi on a business trip.** Under $75, so no receipt. Ava still needs a record of the amount, date, place, and purpose.\n2. **A $60 motel room on the same trip.** It is lodging, so a receipt is needed at any amount.\n3. **A $90 dinner on the same trip.** At least $75, so a receipt is needed.\n4. **A $400 check to a food bank.** At least $250. The canceled check is not enough, and Ava needs the food bank's written acknowledgment.\n5. **An $8,000 painting given to a museum.** Noncash and over $5,000. Ava needs an acknowledgment and, in most cases, a qualified appraisal.\n\n**Change one fact.** Ava gives the food bank two separate checks of $200 on different days instead of one for $400. Each gift is tested by itself, and neither reaches $250, so the canceled checks can serve as the record. The food bank receives the same $400. The paper Ava needs is different.",
           "followups": [
             "What if the museum never sent an acknowledgment?",
             "What penalty can follow an inflated appraisal?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.substantiation-thresholds.card-plain": 1,
-        "reg-federal-tax-procedures.substantiation-thresholds.card-example": 2,
+        "reg-federal-tax-procedures.substantiation-thresholds.card-example": 3,
         "reg-federal-tax-procedures.substantiation-thresholds.card-matters": 2,
         "reg-federal-tax-procedures.substantiation-thresholds.card-detail": 1
       }
@@ -870,9 +870,9 @@
       "hash": "1bc2b0cfd25d",
       "answers": [
         {
-          "id": "reg-federal-tax-procedures.burden-of-proof-shift.card-detail.v1",
+          "id": "reg-federal-tax-procedures.burden-of-proof-shift.card-detail.v2",
           "preset": "card-detail",
-          "text": "Normally the taxpayer must prove that the return is right. If the judge is left unsure, the taxpayer loses. This rule, §7491, can turn that around, so that doubt counts against the IRS.\n\nIt is narrow, and each limit matters:\n\n- **Court only.** It does not apply during the audit or at Appeals.\n- **Questions of fact only.** Whether wages were paid is a fact. Whether a rule allows the deduction is law, and the judge decides that without a burden on either side.\n- **Credible evidence first.** The taxpayer must put believable evidence on the issue before the judge.\n\nThen come the conditions on the card. The first two reward good behavior: proper substantiation, required records, and cooperation with reasonable requests for documents, witnesses, and interviews. Cooperation is judged from the start of the dispute, so it can be lost long before anyone reaches a court.\n\nThe net worth limit keeps the benefit for smaller organizations. It covers corporations, partnerships, and trusts. Individuals qualify whatever they own.\n\nTwo related rules do not depend on these conditions. The IRS bears the burden if it reconstructs an individual's income solely from statistics about unrelated taxpayers. And in a court case over an **individual's** penalty, the IRS must first produce evidence that the penalty applies.\n\nA frequent exam trap applies the $7 million limit to a wealthy individual. Another gives a perfect set of records and one ignored IRS request, which is enough to keep the burden on the taxpayer.",
+          "text": "Normally the taxpayer must prove that the return is right. If the judge is left unsure, the taxpayer loses. This rule, §7491, can turn that around, so that doubt counts against the IRS.\n\nIt is narrow, and each limit matters:\n\n- **Court only.** It does not apply during the audit or at Appeals.\n- **Questions of fact only.** Whether wages were paid is a fact. Whether a rule allows the deduction is law, and the judge decides that without a burden on either side.\n- **Credible evidence first.** The taxpayer must put believable evidence on the issue before the judge.\n\nThen come the conditions on the card. The first two reward good behavior: proper substantiation, required records, and cooperation with reasonable requests for documents, witnesses, and interviews. Cooperation is judged from the start of the dispute, so it can be lost long before anyone reaches a court.\n\nThe net worth limit keeps the benefit for smaller organizations. It covers corporations, partnerships, and trusts. Individuals qualify whatever they own.\n\nTwo related rules do not depend on these conditions. The IRS bears the burden if it reconstructs an individual's income solely from statistics about unrelated taxpayers. And in a court case over an **individual's** penalty, the IRS must first produce evidence that the penalty applies.\n\nOne exam trap applies the $7 million limit to a wealthy individual. Another gives a perfect set of records and one ignored IRS request, which is enough to keep the burden on the taxpayer.",
           "followups": [
             "What are the substantiation rules for business expenses?",
             "Who must prove fraud, and by what standard?",
@@ -910,7 +910,7 @@
         "reg-federal-tax-procedures.burden-of-proof-shift.card-plain": 1,
         "reg-federal-tax-procedures.burden-of-proof-shift.card-example": 2,
         "reg-federal-tax-procedures.burden-of-proof-shift.card-matters": 2,
-        "reg-federal-tax-procedures.burden-of-proof-shift.card-detail": 1
+        "reg-federal-tax-procedures.burden-of-proof-shift.card-detail": 2
       }
     },
     {
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.late-penalty-rates.card-example.v2",
+          "id": "reg-federal-tax-procedures.late-penalty-rates.card-example.v3",
           "preset": "card-example",
-          "text": "Ben owes $10,000 and cannot pay it until three months after the due date. Compare two choices.\n\n1. **File on time, pay 3 months late.** Only the payment penalty applies: 0.5% × 3 × $10,000 = **$150**.\n2. **File and pay 3 months late.** The payment penalty is still $150. The filing penalty is (5% - 0.5%) × 3 × $10,000 = $1,350. Together they come to **$1,500**.\n\nThe money arrives on the same day in both cases. Keeping back the form cost Ben $1,350. Interest is added either way, and is the same in both.\n\n**Change one fact.** Ben files and pays 3 months and 1 day late. The extra day starts a fourth month, and part of a month counts as a whole one. The total becomes 5% × 4 × $10,000 = **$2,000**. One day cost $500. Someone who is close to a new month should send in what is ready.",
+          "text": "Ben owes $10,000 and cannot pay it until three months after the due date. Compare two choices.\n\n1. **File on time, pay 3 months late.** Only the payment penalty applies: 0.5% × 3 × $10,000 = **$150**.\n2. **File and pay 3 months late.** The payment penalty is still $150. The filing penalty is (5% - 0.5%) × 3 × $10,000 = $1,350. Together they come to **$1,500**.\n\nThe money arrives on the same day in both cases. Keeping back the form cost Ben $1,350. Interest on the $10,000 is added either way, and is the same in both.\n\n**Change one fact.** Ben files and pays 3 months and 1 day late. The extra day starts a fourth month, and part of a month counts as a whole one. The total becomes 5% × 4 × $10,000 = **$2,000**. One day cost $500. Someone who is close to a new month should send in what is ready.",
           "followups": [
             "What if Ben had filed for an extension?",
             "What if Ben sets up an installment agreement?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.late-penalty-rates.card-plain": 1,
-        "reg-federal-tax-procedures.late-penalty-rates.card-example": 2,
+        "reg-federal-tax-procedures.late-penalty-rates.card-example": 3,
         "reg-federal-tax-procedures.late-penalty-rates.card-matters": 2,
         "reg-federal-tax-procedures.late-penalty-rates.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.late-filing-and-payment.card-steps.v2",
+          "id": "reg-federal-tax-procedures.late-filing-and-payment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the months.** Both the return and the payment were 4 months late. Part of a month would have counted as a whole one.\n2. **Failure to pay.** 0.5% × 4 × $20,000 = $400. Find this first, because it reduces the other one.\n3. **Reduce the filing rate.** Both penalties apply in all four months, so the filing rate falls to 5% - 0.5% = 4.5% a month.\n4. **Failure to file.** 4.5% × 4 × $20,000 = $3,600. The 4 months at 4.5% come to 18%, so the cap of 25% is not reached.\n5. **Add them.** $400 + $3,600 = **$4,000**.\n\nCheck the total with the combined rate: 5% × 4 × $20,000 = $4,000.\n\nThe mistake that comes up most is skipping step 3. Charging the full 5% for filing gives 5% × 4 × $20,000 = $4,000 for that penalty alone, and $4,000 + $400 = $4,400 in all. Another is to leave out the payment penalty entirely because the total already looks like $4,000. The question asks for each penalty, and the split is $400 and $3,600.",
+          "text": "1. **Count the months.** Both the return and the payment were 4 months late. Part of a month would have counted as a whole one.\n2. **Failure to pay.** 0.5% × 4 × $20,000 = $400. Find this first, because it reduces the other one.\n3. **Reduce the filing rate.** Both penalties apply in all four months, so the filing rate falls to 5% - 0.5% = 4.5% a month.\n4. **Failure to file.** 4.5% × 4 × $20,000 = $3,600. The 4 months at 4.5% come to 18%, so the cap of 25% is not reached.\n5. **Add them.** $400 + $3,600 = **$4,000**.\n\nCheck the total with the combined rate: 5% × 4 × $20,000 = $4,000.\n\nAn easy mistake is skipping step 3. Charging the full 5% for filing gives 5% × 4 × $20,000 = $4,000 for that penalty alone, and $4,000 + $400 = $4,400 in all. Another is to leave out the payment penalty entirely because the total already looks like $4,000. The question asks for each penalty, and the split is $400 and $3,600.",
           "followups": [
             "What if the return were seven months late?",
             "What if $12,000 had been paid on time?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.late-filing-and-payment.card-plain": 1,
-        "reg-federal-tax-procedures.late-filing-and-payment.card-steps": 2,
+        "reg-federal-tax-procedures.late-filing-and-payment.card-steps": 3,
         "reg-federal-tax-procedures.late-filing-and-payment.card-matters": 2,
         "reg-federal-tax-procedures.late-filing-and-payment.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.extension-and-payment.card-steps.v2",
+          "id": "reg-federal-tax-procedures.extension-and-payment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the filing penalty.** The return came in by the extended due date, so there is none.\n2. **Find the share paid on time.** $46,000 ÷ $50,000 = 92%. That is at least 90%, so the first test is met. In dollars, the line was 90% × $50,000 = $45,000.\n3. **Check the balance.** $50,000 - $46,000 = $4,000, paid with the return. The second test is met, so reasonable cause is presumed and no failure-to-pay penalty applies.\n4. **Find what is left.** Interest on the **$4,000**, from the original due date until it was paid. The presumption does not touch interest, which is not a penalty.\n\nThe most common mistake is to charge the payment penalty anyway. If the $4,000 was paid 6 months after the original due date, that would give 0.5% × 6 × $4,000 = $120, an amount this taxpayer does not owe.\n\nThe opposite mistake is to start the interest at the extended due date, which gives $0. The extension moved the filing deadline and nothing else.",
+          "text": "1. **Check the filing penalty.** The return came in by the extended due date, so there is none.\n2. **Find the share paid on time.** $46,000 ÷ $50,000 = 92%. That is at least 90%, so the first test is met. In dollars, the line was 90% × $50,000 = $45,000.\n3. **Check the balance.** $50,000 - $46,000 = $4,000, paid with the return. The second test is met, so reasonable cause is presumed and no failure-to-pay penalty applies.\n4. **Find what is left.** Interest on the **$4,000**, from the original due date until it was paid. The presumption does not touch interest, which is not a penalty.\n\nAn easy mistake is to charge the payment penalty anyway. If the $4,000 was paid 6 months after the original due date, that would give 0.5% × 6 × $4,000 = $120, an amount this taxpayer does not owe.\n\nThe opposite mistake is to start the interest at the extended due date, which gives $0. The extension moved the filing deadline and nothing else.",
           "followups": [
             "What if only $44,000 had been paid on time?",
             "Does tax withheld from wages count as paid on time?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.extension-and-payment.card-plain": 1,
-        "reg-federal-tax-procedures.extension-and-payment.card-steps": 2,
+        "reg-federal-tax-procedures.extension-and-payment.card-steps": 3,
         "reg-federal-tax-procedures.extension-and-payment.card-matters": 2,
         "reg-federal-tax-procedures.extension-and-payment.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.substantial-understatement.card-steps.v2",
+          "id": "reg-federal-tax-procedures.substantial-understatement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the understatement.** Correct tax less reported tax: $80,000 - $70,000 = $10,000.\n2. **Remove protected items.** There was no authority and no disclosure, so nothing comes out. The figure stays at $10,000.\n3. **Find the threshold.** 10% × $80,000 = $8,000. That is more than $5,000, so use $8,000.\n4. **Compare.** $10,000 is more than $8,000, so the understatement is substantial.\n5. **Apply the rate to all of it.** 20% × $10,000 = **$2,000**.\n\nThe most common mistake comes in step 5. Someone subtracts the threshold first, $10,000 - $8,000 = $2,000, and charges 20% × $2,000 = $400. The threshold only decides **whether** the penalty applies. It is not an amount that the taxpayer gets free.\n\nA second mistake is taking 10% of the $70,000 reported, for a line of $7,000. The answer happens to be the same here. With an understatement of $7,500, and so a correct tax of $77,500, it would find a penalty where there is none, because the real line is $7,750.",
+          "text": "1. **Find the understatement.** Correct tax less reported tax: $80,000 - $70,000 = $10,000.\n2. **Remove protected items.** There was no authority and no disclosure, so nothing comes out. The figure stays at $10,000.\n3. **Find the threshold.** 10% × $80,000 = $8,000. That is more than $5,000, so use $8,000.\n4. **Compare.** $10,000 is more than $8,000, so the understatement is substantial.\n5. **Apply the rate to all of it.** 20% × $10,000 = **$2,000**.\n\nAn easy mistake comes in step 5. Someone subtracts the threshold first, $10,000 - $8,000 = $2,000, and charges 20% × $2,000 = $400. The threshold only decides **whether** the penalty applies. It is not an amount that the taxpayer gets free.\n\nA second mistake is taking 10% of the $70,000 reported, for a line of $7,000. The answer happens to be the same here. With an understatement of $7,500, and so a correct tax of $77,500, it would find a penalty where there is none, because the real line is $7,750.",
           "followups": [
             "What if the taxpayer had claimed the QBI deduction?",
             "Could negligence apply below the $8,000 line?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.substantial-understatement.card-plain": 1,
-        "reg-federal-tax-procedures.substantial-understatement.card-steps": 2,
+        "reg-federal-tax-procedures.substantial-understatement.card-steps": 3,
         "reg-federal-tax-procedures.substantial-understatement.card-matters": 2,
         "reg-federal-tax-procedures.substantial-understatement.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.valuation-misstatement.card-steps.v2",
+          "id": "reg-federal-tax-procedures.valuation-misstatement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set up the ratio.** Divide the value claimed by the correct value. The correct value of $200,000 is always the bottom number.\n2. **Test the first claim.** $320,000 ÷ $200,000 = 160%. That is at least 150% and under 200%, so it is a substantial misstatement. The rate is **20%**.\n3. **Test the second claim.** $420,000 ÷ $200,000 = 210%. That is at least 200%, so it is a gross misstatement. The rate is **40%**.\n4. **Check in dollars.** For this property, the lines are 150% × $200,000 = $300,000 and 200% × $200,000 = $400,000. The first claim is between them, and the second is above both.\n\nThe usual mistake is to measure the overstatement instead of the whole claim. $320,000 - $200,000 = $120,000, and $120,000 ÷ $200,000 = 60%, which looks far below 150%. The same slip on the second claim gives $220,000 ÷ $200,000 = 110%. Someone who does this finds no penalty for either one. The right rates are 20% and 40%.",
+          "text": "1. **Set up the ratio.** Divide the value claimed by the correct value. The correct value of $200,000 is always the bottom number.\n2. **Test the first claim.** $320,000 ÷ $200,000 = 160%. That is at least 150% and under 200%, so it is a substantial misstatement. The rate is **20%**.\n3. **Test the second claim.** $420,000 ÷ $200,000 = 210%. That is at least 200%, so it is a gross misstatement. The rate is **40%**.\n4. **Check in dollars.** For this property, the lines are 150% × $200,000 = $300,000 and 200% × $200,000 = $400,000. The first claim is between them, and the second is above both.\n\nAn easy mistake is to measure the overstatement instead of the whole claim. $320,000 - $200,000 = $120,000, and $120,000 ÷ $200,000 = 60%, which looks far below 150%. The same slip on the second claim gives $220,000 ÷ $200,000 = 110%. Someone who does this finds no penalty for either one. The right rates are 20% and 40%.",
           "followups": [
             "What if the claim were exactly $300,000?",
             "What amount are the 20% and 40% applied to?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.valuation-misstatement.card-plain": 1,
-        "reg-federal-tax-procedures.valuation-misstatement.card-steps": 2,
+        "reg-federal-tax-procedures.valuation-misstatement.card-steps": 3,
         "reg-federal-tax-procedures.valuation-misstatement.card-matters": 2,
         "reg-federal-tax-procedures.valuation-misstatement.card-detail": 1
       }
@@ -1350,9 +1350,9 @@
       "hash": "18df02246253",
       "answers": [
         {
-          "id": "reg-federal-tax-procedures.partial-fraud.card-detail.v1",
+          "id": "reg-federal-tax-procedures.partial-fraud.card-detail.v2",
           "preset": "card-detail",
-          "text": "The burden of proof moves here, and it moves to the taxpayer.\n\n**First, the IRS must prove something.** It has to show by clear and convincing evidence that **some** part of the underpayment is due to fraud. If it cannot, there is no fraud penalty at all.\n\n**Then the law makes an assumption.** Once any part is proved, the whole $50,000 is treated as fraud. That is reasonable, because the person who lied is the one who knows which of the mistakes were honest.\n\n**The taxpayer can take parts out.** The standard is lower for this: a preponderance of the evidence, meaning more likely than not. This taxpayer met it for $10,000, so $40,000 is left at 75%.\n\n**What becomes of the $10,000.** It is still owed as tax, and it may carry the ordinary 20% penalty if one of those grounds fits, such as negligence. It may also carry nothing, if the taxpayer had reasonable cause for it.\n\nThe two penalties never overlap. Each dollar of underpayment can carry the 75% or the 20%, but not both.\n\nNotice who proves what, because the exam does:\n\n| | Who proves | Standard |\n|---|---|---|\n| Some part is fraud | The IRS | Clear and convincing |\n| A part is not fraud | The taxpayer | Preponderance |\n\nThe usual trap makes the IRS prove fraud for each dollar. It does not have to. Another charges 75% on the full $50,000, and ignores what the taxpayer proved.",
+          "text": "The burden of proof moves here, and it moves to the taxpayer.\n\n**First, the IRS must prove something.** It has to show by clear and convincing evidence that **some** part of the underpayment is due to fraud. If it cannot, there is no fraud penalty at all.\n\n**Then the law makes an assumption.** Once any part is proved, the whole $50,000 is treated as fraud. That is reasonable, because the person who lied is the one who knows which of the mistakes were honest.\n\n**The taxpayer can take parts out.** The standard is lower for this: a preponderance of the evidence, meaning more likely than not. This taxpayer met it for $10,000, so $40,000 is left at 75%.\n\n**What becomes of the $10,000.** It is still owed as tax, and it may carry the ordinary 20% penalty if one of those grounds fits, such as negligence. It may also carry nothing, if the taxpayer had reasonable cause for it.\n\nThe two penalties never overlap. Each dollar of underpayment can carry the 75% or the 20%, but not both.\n\nNotice who proves what, because the exam does:\n\n| | Who proves | Standard |\n|---|---|---|\n| Some part is fraud | The IRS | Clear and convincing |\n| A part is not fraud | The taxpayer | Preponderance |\n\nThe trap to watch for makes the IRS prove fraud for each dollar. It does not have to. Another charges 75% on the full $50,000, and ignores what the taxpayer proved.",
           "followups": [
             "How does civil fraud differ from criminal evasion?",
             "What is the time limit for assessing tax after fraud?",
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.partial-fraud.card-steps.v2",
+          "id": "reg-federal-tax-procedures.partial-fraud.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with all of it.** The IRS proved that part of the underpayment is fraud, so the whole $50,000 is treated as fraud.\n2. **Take out what the taxpayer proves is not.** $50,000 - $10,000 = $40,000.\n3. **Apply the fraud rate.** 75% × $40,000 = **$30,000**. This is the answer to the question asked.\n4. **Look at the rest separately.** Suppose the other $10,000 came from negligence. The accuracy-related penalty would be 20% × $10,000 = $2,000, for total penalties of $30,000 + $2,000 = $32,000.\n\nThe most common mistake is to stop after step 1 and charge 75% × $50,000 = $37,500. That gives the taxpayer no credit for what they proved, and is $7,500 too much.\n\nAnother is to add the 20% to the fraudulent part: 75% + 20% = 95%, and 95% × $40,000 = $38,000. Only one of the two penalties can apply to any dollar, so the $40,000 carries 75% and nothing more.",
+          "text": "1. **Start with all of it.** The IRS proved that part of the underpayment is fraud, so the whole $50,000 is treated as fraud.\n2. **Take out what the taxpayer proves is not.** $50,000 - $10,000 = $40,000.\n3. **Apply the fraud rate.** 75% × $40,000 = **$30,000**. This is the answer to the question asked.\n4. **Look at the rest separately.** Suppose the other $10,000 came from negligence. The accuracy-related penalty would be 20% × $10,000 = $2,000, for total penalties of $30,000 + $2,000 = $32,000.\n\nAn easy mistake is to stop after step 1 and charge 75% × $50,000 = $37,500. That gives the taxpayer no credit for what they proved, and is $7,500 too much.\n\nAnother is to add the 20% to the fraudulent part: 75% + 20% = 95%, and 95% × $40,000 = $38,000. Only one of the two penalties can apply to any dollar, so the $40,000 carries 75% and nothing more.",
           "followups": [
             "What if the taxpayer could prove nothing?",
             "Could the $10,000 escape both penalties?",
@@ -1388,9 +1388,9 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.partial-fraud.card-plain": 1,
-        "reg-federal-tax-procedures.partial-fraud.card-steps": 2,
+        "reg-federal-tax-procedures.partial-fraud.card-steps": 3,
         "reg-federal-tax-procedures.partial-fraud.card-matters": 2,
-        "reg-federal-tax-procedures.partial-fraud.card-detail": 1
+        "reg-federal-tax-procedures.partial-fraud.card-detail": 2
       }
     },
     {
@@ -1938,9 +1938,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-federal-tax-procedures.fbar-threshold.card-steps.v2",
+          "id": "reg-federal-tax-procedures.fbar-threshold.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the person.** A U.S. citizen is a U.S. person, so the rule applies.\n2. **Check the accounts.** All three are foreign, so all three go into the total. None is left out for being small.\n3. **Add the balances.** $4,000 + $4,500 + $3,000 = **$11,500**, all on the same day.\n4. **Compare the total with the threshold.** $11,500 - $10,000 = $1,500 over. An FBAR is **required**, and it reports all three accounts.\n\nThe most common mistake is to test each account separately. The largest is $4,500, which is under $10,000, so the answer comes out as \"no FBAR.\" The threshold was never meant for a single account.\n\nA second mistake is to look only at the year-end balances. Suppose the three accounts had fallen to $6,000 in total by December 31. That would look safe, but the total was over $10,000 on an earlier day, and the test covers the whole year.",
+          "text": "1. **Check the person.** A U.S. citizen is a U.S. person, so the rule applies.\n2. **Check the accounts.** All three are foreign, so all three go into the total. None is left out for being small.\n3. **Add the balances.** $4,000 + $4,500 + $3,000 = **$11,500**, all on the same day.\n4. **Compare the total with the threshold.** $11,500 - $10,000 = $1,500 over. An FBAR is **required**, and it reports all three accounts.\n\nAn easy mistake is to test each account separately. The largest is $4,500, which is under $10,000, so the answer comes out as \"no FBAR.\" The threshold was never meant for a single account.\n\nA second mistake is to look only at the year-end balances. Suppose the three accounts had fallen to $6,000 in total by December 31. That would look safe, but the total was over $10,000 on an earlier day, and the test covers the whole year.",
           "followups": [
             "What if the third account were at a bank in Ohio?",
             "Would a fourth account with only virtual currency count?",
@@ -1964,7 +1964,7 @@
       ],
       "versions": {
         "reg-federal-tax-procedures.fbar-threshold.card-plain": 1,
-        "reg-federal-tax-procedures.fbar-threshold.card-steps": 2,
+        "reg-federal-tax-procedures.fbar-threshold.card-steps": 3,
         "reg-federal-tax-procedures.fbar-threshold.card-matters": 2,
         "reg-federal-tax-procedures.fbar-threshold.card-detail": 1
       }

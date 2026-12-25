@@ -6,9 +6,9 @@
       "hash": "87e7081c4b07",
       "answers": [
         {
-          "id": "far-public-company-reporting.three-sec-forms.card-detail.v1",
+          "id": "far-public-company-reporting.three-sec-forms.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three forms split one duty, keeping investors informed, by timing and by how much checking stands behind the numbers. The Securities Exchange Act of 1934 requires periodic reports from companies whose securities trade publicly, and each form has its own job.\n\n- **10-K.** Filed once a year. It covers the business and its risks, management's discussion of the results, and a full set of statements with notes. The statements are audited, so an independent auditor gives an opinion on them.\n- **10-Q.** Filed after each of the first three quarters. The statements are condensed, and the discussion centers on what has changed since the last annual report. The auditor's review consists mainly of questions and comparisons, so it gives less assurance than an audit.\n- **8-K.** Filed because something happened, not because a period ended. It is generally due within 4 business days of the event. It usually holds no regular set of statements, except that a significant acquisition brings in the statements of the business acquired.\n\nTo choose the right form in a question, ask what sets off the report. If it is an event, the answer is the 8-K. If it is the end of a period, ask whether the period is a year or a quarter.\n\nTwo traps come up often. The fourth quarter gets no 10-Q, because the 10-K covers it. And \"unaudited\" does not mean unchecked: the statements in a 10-Q have been reviewed.",
+          "text": "The three forms split one duty, keeping investors informed, by timing and by how much checking stands behind the numbers. The Securities Exchange Act of 1934 requires periodic reports from companies whose securities trade publicly, and each form has its own job.\n\n- **10-K.** Filed once a year. It covers the business and its risks, management's discussion of the results, and a full set of statements with notes. The statements are audited, so an independent auditor gives an opinion on them.\n- **10-Q.** Filed after each of the first three quarters. The statements are condensed, and the discussion centers on what has changed since the last annual report. The auditor's review consists mainly of questions and comparisons, so it gives less assurance than an audit.\n- **8-K.** Filed because something happened, not because a period ended. It is generally due within 4 business days of the event. It usually holds no regular set of statements, except that a significant acquisition brings in the statements of the business acquired.\n\nTo choose the right form in a question, ask what sets off the report. If it is an event, the answer is the 8-K. If it is the end of a period, ask whether the period is a year or a quarter.\n\nWatch for two traps. The fourth quarter gets no 10-Q, because the 10-K covers it. And \"unaudited\" does not mean unchecked: the statements in a 10-Q have been reviewed.",
           "followups": [
             "Which items in the 10-K does FAR focus on?",
             "How long does a company have to file each form?",
@@ -46,7 +46,7 @@
         "far-public-company-reporting.three-sec-forms.card-plain": 1,
         "far-public-company-reporting.three-sec-forms.card-example": 2,
         "far-public-company-reporting.three-sec-forms.card-matters": 2,
-        "far-public-company-reporting.three-sec-forms.card-detail": 1
+        "far-public-company-reporting.three-sec-forms.card-detail": 2
       }
     },
     {
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.filer-categories.card-example.v2",
+          "id": "far-public-company-reporting.filer-categories.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co. has a December 31 year-end and 50 million common shares. Its founders, who run the company, hold 10 million. On the last business day of June, the shares trade at $16.\n\n1. **Remove the affiliates' shares.** 50 million - 10 million = 40 million.\n2. **Multiply by the June price.** 40 million × $16 = $640 million.\n3. **Find the range.** $640 million is at least $75 million and under $700 million, so Kodiak is an **accelerated filer**. Its 10-K is due 75 days after year-end.\n\nCounting all 50 million shares would give $800 million and put Kodiak in the wrong category.\n\nBy December the price has climbed to $25. The 10-K deadline does not move, because the measurement day has passed.\n\n**Change one fact.** The June price is $18 instead of $16. The float is 40 million × $18 = $720 million, which passes the $700 million line. Kodiak is now a large accelerated filer, and its 10-K is due in 60 days. A $2 difference on a single day took 15 days off its deadline.",
+          "text": "Kodiak Co. has a December 31 year-end, annual revenue of $500 million, and 50 million common shares. Its founders, who run the company, hold 10 million. On the last business day of June, the shares trade at $16.\n\n1. **Remove the affiliates' shares.** 50 million - 10 million = 40 million.\n2. **Multiply by the June price.** 40 million × $16 = $640 million.\n3. **Find the range.** $640 million is at least $75 million and under $700 million, so Kodiak is an **accelerated filer**. Its 10-K is due 75 days after year-end.\n\nCounting all 50 million shares would give $800 million and put Kodiak in the wrong category.\n\nBy December the price has climbed to $25. The 10-K deadline does not move, because the measurement day has passed.\n\n**Change one fact.** The June price is $18 instead of $16. The float is 40 million × $18 = $720 million, which passes the $700 million line. Kodiak is now a large accelerated filer, and its 10-K is due in 60 days. A $2 difference on a single day took 15 days off its deadline.",
           "followups": [
             "Would Kodiak's 10-Q deadline change as well?",
             "Does Kodiak need an auditor's report on internal control?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "far-public-company-reporting.filer-categories.card-plain": 1,
-        "far-public-company-reporting.filer-categories.card-example": 2,
+        "far-public-company-reporting.filer-categories.card-example": 3,
         "far-public-company-reporting.filer-categories.card-matters": 3,
         "far-public-company-reporting.filer-categories.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.icfr-reports.card-example.v2",
+          "id": "far-public-company-reporting.icfr-reports.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. has been public for ten years. Its public float was $300 million at midyear, its annual revenue is $900 million, and it is not an emerging growth company.\n\n1. **Management's report?** Bear is not in its first 10-K, so management must assess the controls and report. **Required.**\n2. **Bear's filer category?** $300 million falls between $75 million and $700 million, so Bear is an accelerated filer.\n3. **Auditor's attestation?** Accelerated filers need it, and no exemption applies. **Required.**\n\nBear's 10-K therefore carries two reports on internal control, as well as the auditor's opinion on the financial statements.\n\n**Change one fact.** Bear's float was $60 million. It is now a non-accelerated filer. Management still reports, because that duty does not depend on size. The auditor's attestation drops away, but the financial statements are still audited.\n\n**Change a different fact.** Bear keeps its $300 million float but went public this year and is filing its first 10-K. Neither report on internal control is required yet. Management's report is due in the second 10-K.",
+          "text": "Bear Co. has been public for ten years. Its public float was $300 million at midyear, its annual revenue is $900 million, and it is not an emerging growth company.\n\n1. **Management's report?** Bear is not in its first 10-K, so management must assess the controls and report. **Required.**\n2. **Bear's filer category?** $300 million falls between $75 million and $700 million, so Bear is an accelerated filer.\n3. **Auditor's attestation?** Accelerated filers need it, and no exemption applies. **Required.**\n\nBear's 10-K therefore carries two reports on internal control, as well as the auditor's opinion on the financial statements.\n\n**Change one fact.** Bear's float was $50 million. It is now a non-accelerated filer. Management still reports, because that duty does not depend on size. The auditor's attestation drops away, but the financial statements are still audited.\n\n**Change a different fact.** Bear keeps its $300 million float but went public this year and is filing its first 10-K. Neither report on internal control is required yet. Management's report is due in the second 10-K.",
           "followups": [
             "What if Bear were an emerging growth company?",
             "Which day's share price sets Bear's float?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "far-public-company-reporting.icfr-reports.card-plain": 1,
-        "far-public-company-reporting.icfr-reports.card-example": 2,
+        "far-public-company-reporting.icfr-reports.card-example": 3,
         "far-public-company-reporting.icfr-reports.card-matters": 2,
         "far-public-company-reporting.icfr-reports.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "2e0cec1d67c4",
       "answers": [
         {
-          "id": "far-public-company-reporting.form-10-k-deadlines.card-detail.v1",
+          "id": "far-public-company-reporting.form-10-k-deadlines.card-detail.v2",
           "preset": "card-detail",
-          "text": "The deadline shortens as a company grows, which looks backward at first. The largest companies have the most to add up, but they also have the biggest finance teams, the best systems, and the most investors waiting. The SEC expects them to be quick.\n\n**How the days run.** They are calendar days, counted from the end of the fiscal year. For a December 31 year-end, when the next February has 28 days, the dates are:\n\n- Large accelerated, 60 days: March 1\n- Accelerated, 75 days: March 16\n- Non-accelerated, 90 days: March 31\n\n**How the category is set.** By public float, the market value of common equity held by nonaffiliates, on the last business day of the second fiscal quarter. The lines are $75 million and $700 million. The category can change from one year to the next, and the deadline changes with it.\n\n**What not to confuse it with.** The 10-Q has only two deadlines, 40 days and 45, and there the two larger groups share the shorter one. The 8-K is generally due in 4 **business** days, counted from an event.\n\nA simple way to remember the 10-K is to start at 60 for the largest and add 15 days for each step down in size. Wrong choices usually reverse the order and give the largest companies 90 days, or put a 10-Q deadline in a question about the annual report.",
+          "text": "The deadline shortens as a company grows, which looks backward at first. The largest companies have the most to add up, but they also have the biggest finance teams, the best systems, and the most investors waiting. The SEC expects them to be quick.\n\n**How the days run.** They are calendar days, counted from the end of the fiscal year. For a December 31 year-end, when the next February has 28 days, the dates are:\n\n- Large accelerated, 60 days: March 1\n- Accelerated, 75 days: March 16\n- Non-accelerated, 90 days: March 31\n\n**How the category is set.** By public float, the market value of common equity held by nonaffiliates, on the last business day of the second fiscal quarter. The lines are $75 million and $700 million. The category can change from one year to the next, and the deadline changes with it.\n\n**What not to confuse it with.** The 10-Q has only two deadlines, 40 days and 45, and there the two larger groups share the shorter one. The 8-K is generally due in 4 **business** days, counted from an event.\n\nA simple way to remember the 10-K is to start at 60 for the largest and add 15 days for each step down in size. Wrong choices may reverse the order and give the largest companies 90 days, or put a 10-Q deadline in a question about the annual report.",
           "followups": [
             "How do low revenues affect a company's filer category?",
             "Which 10-Q deadline applies to accelerated filers?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.form-10-k-deadlines.card-example.v2",
+          "id": "far-public-company-reporting.form-10-k-deadlines.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Co. has a June 30 fiscal year-end. On the last business day of December, its second quarter-end, its public float was $750 million.\n\n1. **Find the category.** $750 million is at least $700 million, so Bear is a large accelerated filer.\n2. **Find the days.** Large accelerated filers have 60.\n3. **Count from year-end.** July has 31 days, which leaves 29. The 10-K is due **August 29**.\n\nThe December year-end dates that most examples use, such as March 1, do not apply here. The count starts at Bear's own year-end.\n\n**Change one fact.** Bear's float was $500 million, so it is an accelerated filer with 75 days. July and August use 62, which leaves 13: the 10-K is due **September 13**.\n\nWith a float of $50 million, Bear would be non-accelerated and have 90 days. July and August use 62, which leaves 28, so the date would be September 28. The three deadlines cover 30 days in all, from the largest company to the smallest.",
+          "text": "Bear Co. has a June 30 fiscal year-end and annual revenue of $2 billion. On the last business day of December, its second quarter-end, its public float was $750 million.\n\n1. **Find the category.** $750 million is at least $700 million, so Bear is a large accelerated filer.\n2. **Find the days.** Large accelerated filers have 60.\n3. **Count from year-end.** July has 31 days, which leaves 29. The 10-K is due **August 29**.\n\nThe December year-end dates that most examples use, such as March 1, do not apply here. The count starts at Bear's own year-end.\n\n**Change one fact.** Bear's float was $500 million, so it is an accelerated filer with 75 days. July and August use 62, which leaves 13: the 10-K is due **September 13**.\n\nWith a float of $50 million, Bear would be non-accelerated and have 90 days. July and August use 62, which leaves 28, so the date would be September 28. The three deadlines cover 30 days in all, from the largest company to the smallest.",
           "followups": [
             "When would Bear's first-quarter 10-Q be due?",
             "Does the float at June 30 matter for this 10-K?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "far-public-company-reporting.form-10-k-deadlines.card-plain": 1,
-        "far-public-company-reporting.form-10-k-deadlines.card-example": 2,
+        "far-public-company-reporting.form-10-k-deadlines.card-example": 3,
         "far-public-company-reporting.form-10-k-deadlines.card-matters": 2,
-        "far-public-company-reporting.form-10-k-deadlines.card-detail": 1
+        "far-public-company-reporting.form-10-k-deadlines.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "48e870c1f01c",
       "answers": [
         {
-          "id": "far-public-company-reporting.form-10-q-items.card-detail.v1",
+          "id": "far-public-company-reporting.form-10-q-items.card-detail.v2",
           "preset": "card-detail",
-          "text": "Part I of the 10-Q repeats the core of the annual report in a shorter form, and its theme is what has changed.\n\n- **Item 1, financial statements.** A balance sheet, an income statement, a statement of comprehensive income, a statement of cash flows, and an analysis of changes in stockholders' equity. \"Condensed\" means fewer lines and shorter notes than in the 10-K. The statements are reviewed, not audited, and shown beside a comparative period.\n- **Item 2, MD&A.** Management explains the period's results and financial condition, with the focus on material changes since the last annual report. It does not repeat everything in the 10-K.\n- **Item 3, market risk.** Material changes since the last 10-K in the exposure to interest rates, currencies, and prices.\n\nPart II holds other information, such as legal proceedings and material changes to risk factors.\n\n**Why it is an update.** A 10-Q assumes that the reader has the last 10-K at hand. Repeating every policy and risk three times a year would bury the news.\n\n**Keep the numbers apart.** The same three subjects are Items 8, 7, and 7A in the 10-K. In the 10-Q the statements come first, so they are Item 1. A favorite wrong choice pairs the right content with the wrong form, such as \"Item 7 of Form 10-Q\". Another says that a full set of audited statements appears in Item 1.",
+          "text": "Part I of the 10-Q repeats the core of the annual report in a shorter form, and its theme is what has changed.\n\n- **Item 1, financial statements.** A balance sheet, an income statement, a statement of comprehensive income, a statement of cash flows, and an analysis of changes in stockholders' equity. \"Condensed\" means fewer lines and shorter notes than in the 10-K. The statements are reviewed, not audited, and shown beside a comparative period.\n- **Item 2, MD&A.** Management explains the period's results and financial condition, with the focus on material changes since the last annual report. It does not repeat everything in the 10-K.\n- **Item 3, market risk.** Material changes since the last 10-K in the exposure to interest rates, currencies, and prices.\n\nPart II holds other information, such as legal proceedings and material changes to risk factors.\n\n**Why it is an update.** A 10-Q assumes that the reader has the last 10-K at hand. Repeating every policy and risk three times a year would bury the news.\n\n**Keep the numbers apart.** The same three subjects are Items 8, 7, and 7A in the 10-K. In the 10-Q the statements come first, so they are Item 1. A wrong choice to watch for pairs the right content with the wrong form, such as \"Item 7 of Form 10-Q\". Another says that a full set of audited statements appears in Item 1.",
           "followups": [
             "Which periods does each statement in Item 1 cover?",
             "When is a third balance sheet date added?",
@@ -382,7 +382,7 @@
         "far-public-company-reporting.form-10-q-items.card-plain": 1,
         "far-public-company-reporting.form-10-q-items.card-example": 2,
         "far-public-company-reporting.form-10-q-items.card-matters": 2,
-        "far-public-company-reporting.form-10-q-items.card-detail": 1
+        "far-public-company-reporting.form-10-q-items.card-detail": 2
       }
     },
     {
@@ -582,9 +582,9 @@
       "hash": "f0c62752a370",
       "answers": [
         {
-          "id": "far-public-company-reporting.complex-capital-structure.card-detail.v1",
+          "id": "far-public-company-reporting.complex-capital-structure.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"Complex\" has a narrow meaning here. It does not describe how many kinds of stock or debt a company has. It means that someone holds a right that could turn into new common shares.\n\nThe four kinds of rights are:\n\n- **Options and warrants.** The holder may buy common shares at a fixed price.\n- **Convertible bonds.** The lender may give up the debt for shares.\n- **Convertible preferred stock.** The holder may exchange it for common.\n- **Contingent shares.** The company will issue them if a condition is met, such as reaching a profit target after an acquisition.\n\n**Why two figures.** Basic EPS uses the shares that were actually outstanding. Diluted EPS asks what EPS would have been if every dilutive security had become common stock. More shares usually means a smaller amount for each one, so a reader needs to see both. Equal prominence keeps a company from featuring the higher figure and burying the other.\n\n**What does not make a structure complex.** Nonconvertible preferred stock has a claim on dividends, but it can never become common. It lowers the numerator of basic EPS and adds no potential shares. Ordinary bonds do not count either.\n\n**The usual trap.** Nothing has to be converted or exercised. The right alone makes the structure complex. That is a different question from whether a security actually lowers EPS. If all of them would raise it, they are left out, and diluted EPS equals basic.",
+          "text": "\"Complex\" has a narrow meaning here. It does not describe how many kinds of stock or debt a company has. It means that someone holds a right that could turn into new common shares.\n\nThe four kinds of rights are:\n\n- **Options and warrants.** The holder may buy common shares at a fixed price.\n- **Convertible bonds.** The lender may give up the debt for shares.\n- **Convertible preferred stock.** The holder may exchange it for common.\n- **Contingent shares.** The company will issue them if a condition is met, such as reaching a profit target after an acquisition.\n\n**Why two figures.** Basic EPS uses the shares that were actually outstanding. Diluted EPS asks what EPS would have been if every dilutive security had become common stock. More shares usually means a smaller amount for each one, so a reader needs to see both. Equal prominence keeps a company from featuring the higher figure and burying the other.\n\n**What does not make a structure complex.** Nonconvertible preferred stock has a claim on dividends, but it can never become common. It lowers the numerator of basic EPS and adds no potential shares. Ordinary bonds do not count either.\n\n**The trap to watch for.** Nothing has to be converted or exercised. The right alone makes the structure complex. That is a different question from whether a security actually lowers EPS. If all of them would raise it, they are left out, and diluted EPS equals basic.",
           "followups": [
             "Which method applies to options, and which to convertible bonds?",
             "When are contingently issuable shares included?",
@@ -622,7 +622,7 @@
         "far-public-company-reporting.complex-capital-structure.card-plain": 1,
         "far-public-company-reporting.complex-capital-structure.card-example": 2,
         "far-public-company-reporting.complex-capital-structure.card-matters": 3,
-        "far-public-company-reporting.complex-capital-structure.card-detail": 1
+        "far-public-company-reporting.complex-capital-structure.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "1776a4f412ee",
       "answers": [
         {
-          "id": "far-public-company-reporting.basic-eps-formula.card-detail.v1",
+          "id": "far-public-company-reporting.basic-eps-formula.card-detail.v2",
           "preset": "card-detail",
-          "text": "Basic EPS says how much of the period's profit belongs to each common share. The formula works because the top and the bottom describe the same people: the common shareholders.\n\n**The numerator.** Net income already has interest and taxes taken out, but not dividends, since a dividend is not an expense. Preferred shareholders come ahead of common ones, so their dividend for the period has to be removed before the rest can be divided. If the company has discontinued operations, the preferred dividend is also subtracted from income from continuing operations, because EPS is reported on that line too.\n\n**Why common dividends stay in.** They are paid out of the amount that already belongs to the common shareholders. A company that earns $4.00 a share has earned it whether it pays out the whole amount or keeps every dollar.\n\n**The denominator.** Shares are weighted by the part of the year they were outstanding, because the money raised by an issue in December did little to earn the year's profit. Stock splits and stock dividends are different. They bring in no resources, so they are counted as if they had always been there.\n\nWrong choices usually come from one of three slips: forgetting the preferred dividend, subtracting the common dividend, or using the year-end share count. Read the question for facts that only tempt you. A stated common dividend is nearly always one of them.",
+          "text": "Basic EPS says how much of the period's profit belongs to each common share. The formula works because the top and the bottom describe the same people: the common shareholders.\n\n**The numerator.** Net income already has interest and taxes taken out, but not dividends, since a dividend is not an expense. Preferred shareholders come ahead of common ones, so their dividend for the period has to be removed before the rest can be divided. If the company has discontinued operations, the preferred dividend is also subtracted from income from continuing operations, because EPS is reported on that line too.\n\n**Why common dividends stay in.** They are paid out of the amount that already belongs to the common shareholders. A company that earns $4.00 a share has earned it whether it pays out the whole amount or keeps every dollar.\n\n**The denominator.** Shares are weighted by the part of the year they were outstanding, because the money raised by an issue in December did little to earn the year's profit. Stock splits and stock dividends are different. They bring in no resources, so they are counted as if they had always been there.\n\nWrong choices may come from one of three slips: forgetting the preferred dividend, subtracting the common dividend, or using the year-end share count. Read the question for facts that only tempt you. A stated common dividend is nearly always one of them.",
           "followups": [
             "When is an undeclared preferred dividend subtracted?",
             "How is the formula different in a loss year?",
@@ -670,7 +670,7 @@
         "far-public-company-reporting.basic-eps-formula.card-plain": 1,
         "far-public-company-reporting.basic-eps-formula.card-example": 2,
         "far-public-company-reporting.basic-eps-formula.card-matters": 2,
-        "far-public-company-reporting.basic-eps-formula.card-detail": 1
+        "far-public-company-reporting.basic-eps-formula.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.loss-per-share.card-steps.v2",
+          "id": "far-public-company-reporting.loss-per-share.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write the loss as a negative number:** -$190,000. This keeps the signs right in the steps that follow.\n2. **Decide whether the preferred dividend counts.** It is cumulative, so the year's $10,000 counts even though it was not declared.\n3. **Subtract it, as in any other year.** -$190,000 - $10,000 = -$200,000. This is the loss that falls on the common shareholders.\n4. **Divide by the weighted-average shares.** -$200,000 ÷ 100,000 = -$2.00, a loss of **$2.00** per share.\n\nOf the $2.00, the net loss accounts for $1.90 and the preferred dividend for $0.10.\n\nThe most common mistake is to drop the minus sign and treat the loss like income: $190,000 - $10,000 = $180,000, or $1.80 a share. That has a payment owed to other people making the common shareholders better off. The other wrong answer is $1.90, from ignoring the dividend because the board did not declare it.",
+          "text": "1. **Write the loss as a negative number:** -$190,000. This keeps the signs right in the steps that follow.\n2. **Decide whether the preferred dividend counts.** It is cumulative, so the year's $10,000 counts even though it was not declared.\n3. **Subtract it, as in any other year.** -$190,000 - $10,000 = -$200,000. This is the loss that falls on the common shareholders.\n4. **Divide by the weighted-average shares.** -$200,000 ÷ 100,000 = -$2.00, a loss of **$2.00** per share.\n\nOf the $2.00, the net loss accounts for $1.90 and the preferred dividend for $0.10.\n\nAn easy mistake is to drop the minus sign and treat the loss like income: $190,000 - $10,000 = $180,000, or $1.80 a share. That has a payment owed to other people making the common shareholders better off. Another wrong answer is $1.90, from ignoring the dividend because the board did not declare it.",
           "followups": [
             "What if a $500,000 gain on discontinued operations were added?",
             "What if the preferred stock were noncumulative?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-public-company-reporting.loss-per-share.card-plain": 1,
-        "far-public-company-reporting.loss-per-share.card-steps": 2,
+        "far-public-company-reporting.loss-per-share.card-steps": 3,
         "far-public-company-reporting.loss-per-share.card-matters": 2,
         "far-public-company-reporting.loss-per-share.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.weighted-average-shares.card-steps.v3",
+          "id": "far-public-company-reporting.weighted-average-shares.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Start with the opening shares.** They were outstanding all year: 200,000 × 12/12 = 200,000.\n2. **Add the new shares for the months they existed.** March through December is 10 months: 60,000 × 10/12 = 50,000.\n3. **Take off the buyback for the months the shares were gone.** September through December is 4 months: 30,000 × 4/12 = 10,000.\n4. **Combine.** 200,000 + 50,000 - 10,000 = **240,000**.\n\nTo check, go through the year by period. There were 200,000 shares for 2 months, 260,000 for 6, and 230,000 for 4. That is 400,000 + 1,560,000 + 920,000 = 2,880,000 share-months, and 2,880,000 ÷ 12 = 240,000.\n\nThe usual mistake is in step 3: using the 8 months before the buyback. That takes off 30,000 × 8/12 = 20,000 and gives 230,000. The opening 200,000 already counts those shares for the full year, so only the months after September 1 have to come out.",
+          "text": "1. **Start with the opening shares.** They were outstanding all year: 200,000 × 12/12 = 200,000.\n2. **Add the new shares for the months they existed.** March through December is 10 months: 60,000 × 10/12 = 50,000.\n3. **Take off the buyback for the months the shares were gone.** September through December is 4 months: 30,000 × 4/12 = 10,000.\n4. **Combine.** 200,000 + 50,000 - 10,000 = **240,000**.\n\nTo check, go through the year by period. There were 200,000 shares for 2 months, 260,000 for 6, and 230,000 for 4. That is 400,000 + 1,560,000 + 920,000 = 2,880,000 share-months, and 2,880,000 ÷ 12 = 240,000.\n\nAn easy mistake is in step 3: using the 8 months before the buyback. That takes off 30,000 × 8/12 = 20,000 and gives 230,000. The opening 200,000 already counts those shares for the full year, so only the months after September 1 have to come out.",
           "followups": [
             "What if the buyback had happened on December 1?",
             "What is basic EPS if income to common is $960,000?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-public-company-reporting.weighted-average-shares.card-plain": 1,
-        "far-public-company-reporting.weighted-average-shares.card-steps": 3,
+        "far-public-company-reporting.weighted-average-shares.card-steps": 4,
         "far-public-company-reporting.weighted-average-shares.card-matters": 3,
         "far-public-company-reporting.weighted-average-shares.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.if-converted-bonds.card-steps.v2",
+          "id": "far-public-company-reporting.if-converted-bonds.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the year's interest expense.** The bonds were issued at face, so there is no discount or premium to amortize: $500,000 × 8% = $40,000.\n2. **Take off the tax the interest was saving.** $40,000 × 25% = $10,000, and $40,000 - $10,000 = **$30,000** added to the numerator. In one step, $40,000 × 75%.\n3. **Add the shares.** The bonds were outstanding all year, so all of them count: 20,000 × 12/12 = **20,000** added to the denominator.\n4. **Test for dilution.** $30,000 ÷ 20,000 = $1.50 a share. The bonds go in only if EPS without them is above $1.50.\n\nThe usual mistake is to skip step 2 and add back the full $40,000. That makes the incremental figure $2.00 and leaves the numerator $10,000 too high. A company that saves its interest also loses the tax deduction.",
+          "text": "1. **Find the year's interest expense.** The bonds were issued at face, so there is no discount or premium to amortize: $500,000 × 8% = $40,000.\n2. **Take off the tax the interest was saving.** $40,000 × 25% = $10,000, and $40,000 - $10,000 = **$30,000** added to the numerator. In one step, $40,000 × 75%.\n3. **Add the shares.** The bonds were outstanding all year, so all of them count: 20,000 × 12/12 = **20,000** added to the denominator.\n4. **Test for dilution.** $30,000 ÷ 20,000 = $1.50 a share. The bonds go in only if EPS without them is above $1.50.\n\nAn easy mistake is to skip step 2 and add back the full $40,000. That makes the incremental figure $2.00 and leaves the numerator $10,000 too high. A company that saves its interest also loses the tax deduction.",
           "followups": [
             "What if basic EPS were $1.20?",
             "What if the bonds were issued on July 1?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "far-public-company-reporting.if-converted-bonds.card-plain": 1,
-        "far-public-company-reporting.if-converted-bonds.card-steps": 2,
+        "far-public-company-reporting.if-converted-bonds.card-steps": 3,
         "far-public-company-reporting.if-converted-bonds.card-matters": 2,
         "far-public-company-reporting.if-converted-bonds.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.if-converted-preferred.card-steps.v2",
+          "id": "far-public-company-reporting.if-converted-preferred.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the preferred dividend for the year.** 5,000 × $4 = **$20,000**. It was subtracted to reach income available to common shareholders, so the assumed conversion puts it back.\n2. **Leave the tax rate alone.** Preferred dividends are not deductible, so there is no tax effect to remove.\n3. **Find the new common shares.** Each preferred share becomes 3 common shares: 5,000 × 3 = **15,000**. The stock was outstanding all year, so no weighting is needed.\n4. **Test for dilution.** $20,000 ÷ 15,000 = $1.33 a share. The preferred goes into diluted EPS only if EPS without it is above $1.33.\n\nThe mistake to avoid is treating the dividend like bond interest: $20,000 × 75% = $15,000. That leaves the numerator $5,000 too low and makes the incremental figure $1.00 instead of $1.33. A smaller slip is to add 5,000 shares, the number of preferred shares given up, instead of the 15,000 common shares received.",
+          "text": "1. **Find the preferred dividend for the year.** 5,000 × $4 = **$20,000**. It was subtracted to reach income available to common shareholders, so the assumed conversion puts it back.\n2. **Leave the tax rate alone.** Preferred dividends are not deductible, so there is no tax effect to remove.\n3. **Find the new common shares.** Each preferred share becomes 3 common shares: 5,000 × 3 = **15,000**. Nothing says the stock was issued during the year, so no weighting is needed.\n4. **Test for dilution.** $20,000 ÷ 15,000 = $1.33 a share. The preferred goes into diluted EPS only if EPS without it is above $1.33.\n\nThe mistake to avoid is treating the dividend like bond interest: $20,000 × 75% = $15,000. That leaves the numerator $5,000 too low and makes the incremental figure $1.00 instead of $1.33. A smaller slip is to add 5,000 shares, the number of preferred shares given up, instead of the 15,000 common shares received.",
           "followups": [
             "What if the preferred had been issued on April 1?",
             "What if basic EPS were $1.00?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-public-company-reporting.if-converted-preferred.card-plain": 1,
-        "far-public-company-reporting.if-converted-preferred.card-steps": 2,
+        "far-public-company-reporting.if-converted-preferred.card-steps": 3,
         "far-public-company-reporting.if-converted-preferred.card-matters": 2,
         "far-public-company-reporting.if-converted-preferred.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.diluted-eps-with-bonds.card-steps.v2",
+          "id": "far-public-company-reporting.diluted-eps-with-bonds.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find basic EPS.** It is the figure to test against: $400,000 ÷ 100,000 = $4.00.\n2. **Find what the bonds bring in for each new share.** $20,000 ÷ 20,000 = $1.00. That is below $4.00, so the bonds are dilutive and go in.\n3. **Adjust the numerator.** Without the bonds there would be no interest: $400,000 + $20,000 = $420,000. The interest is already after tax, so add it as given.\n4. **Adjust the denominator.** The holders would own common shares instead: 100,000 + 20,000 = 120,000.\n5. **Divide.** $420,000 ÷ 120,000 = **$3.50**.\n\nCompare the result with step 1. It is below $4.00, as a dilutive security requires.\n\nThe usual mistake is to add the shares and forget the interest: $400,000 ÷ 120,000 = $3.33. That assumes the bonds became stock and yet still cost the company interest.",
+          "text": "1. **Find basic EPS.** It is the figure to test against: $400,000 ÷ 100,000 = $4.00.\n2. **Find what the bonds bring in for each new share.** $20,000 ÷ 20,000 = $1.00. That is below $4.00, so the bonds are dilutive and go in.\n3. **Adjust the numerator.** Without the bonds there would be no interest: $400,000 + $20,000 = $420,000. The interest is already after tax, so add it as given.\n4. **Adjust the denominator.** The holders would own common shares instead: 100,000 + 20,000 = 120,000.\n5. **Divide.** $420,000 ÷ 120,000 = **$3.50**.\n\nCompare the result with step 1. It is below $4.00, as a dilutive security requires.\n\nAn easy mistake is to add the shares and forget the interest: $400,000 ÷ 120,000 = $3.33. That assumes the bonds became stock and yet still cost the company interest.",
           "followups": [
             "What if the $20,000 were interest before tax at 25%?",
             "What if the bonds convert into only 4,000 shares?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-public-company-reporting.diluted-eps-with-bonds.card-plain": 1,
-        "far-public-company-reporting.diluted-eps-with-bonds.card-steps": 2,
+        "far-public-company-reporting.diluted-eps-with-bonds.card-steps": 3,
         "far-public-company-reporting.diluted-eps-with-bonds.card-matters": 2,
         "far-public-company-reporting.diluted-eps-with-bonds.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.treasury-stock-method.card-steps.v2",
+          "id": "far-public-company-reporting.treasury-stock-method.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that the options are in the money.** The exercise price of $30 is below the average market price of $40, so they are dilutive and the calculation is worth doing.\n2. **Count the shares issued.** All options are assumed exercised: 12,000.\n3. **Find the cash received.** 12,000 × $30 = $360,000.\n4. **Find the shares that cash buys back.** $360,000 ÷ $40 = 9,000.\n5. **Keep the difference.** 12,000 - 9,000 = **3,000** shares added to the denominator. Nothing is added to the numerator.\n\nA shortcut gives the same result: 12,000 × ($40 - $30) ÷ $40 = 3,000.\n\nThe most common mistake is to stop at step 2 and add all 12,000 shares, as if the holders paid nothing. Another is to add the 9,000 shares bought back instead of the 3,000 left over. Swapping the two prices gives 16,000 shares bought back, more than were issued, which is a sign that something is upside down.",
+          "text": "1. **Check that the options are in the money.** The exercise price of $30 is below the average market price of $40, so they are dilutive and the calculation is worth doing.\n2. **Count the shares issued.** All options are assumed exercised: 12,000.\n3. **Find the cash received.** 12,000 × $30 = $360,000.\n4. **Find the shares that cash buys back.** $360,000 ÷ $40 = 9,000.\n5. **Keep the difference.** 12,000 - 9,000 = **3,000** shares added to the denominator. Nothing is added to the numerator.\n\nA shortcut gives the same result: 12,000 × ($40 - $30) ÷ $40 = 3,000.\n\nAn easy mistake is to stop at step 2 and add all 12,000 shares, as if the holders paid nothing. Another is to add the 9,000 shares bought back instead of the 3,000 left over. Swapping the two prices gives 16,000 shares bought back, more than were issued, which is a sign that something is upside down.",
           "followups": [
             "What if the average market price were $60?",
             "What if the exercise price were $45?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "far-public-company-reporting.treasury-stock-method.card-plain": 1,
-        "far-public-company-reporting.treasury-stock-method.card-steps": 2,
+        "far-public-company-reporting.treasury-stock-method.card-steps": 3,
         "far-public-company-reporting.treasury-stock-method.card-matters": 2,
         "far-public-company-reporting.treasury-stock-method.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-public-company-reporting.antidilution-test.card-steps.v2",
+          "id": "far-public-company-reporting.antidilution-test.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the incremental EPS.** This is what each new share would bring with it: $40,000 ÷ 10,000 = $4.00.\n2. **Compare it with EPS so far.** The existing shares earn $3.00. Adding shares that bring $4.00 would raise the average, so the security is antidilutive.\n3. **Leave it out completely.** Neither the $40,000 nor the 10,000 shares are used.\n4. **State the result.** Nothing else is waiting to be tested, so diluted EPS equals basic EPS: **$3.00**.\n\nTo see why step 2 works, suppose the $3.00 came from $300,000 and 100,000 shares. Including the security gives $340,000 ÷ 110,000 = $3.09.\n\nThat $3.09 is the usual wrong answer. It comes from including every convertible security because it could be converted. The first question is always which way it moves EPS. A diluted figure above basic EPS is a sure sign that something was included that should not have been.",
+          "text": "1. **Find the incremental EPS.** This is what each new share would bring with it: $40,000 ÷ 10,000 = $4.00.\n2. **Compare it with EPS so far.** The existing shares earn $3.00. Adding shares that bring $4.00 would raise the average, so the security is antidilutive.\n3. **Leave it out completely.** Neither the $40,000 nor the 10,000 shares are used.\n4. **State the result.** Nothing else is waiting to be tested, so diluted EPS equals basic EPS: **$3.00**.\n\nTo see why step 2 works, suppose the $3.00 came from $300,000 and 100,000 shares. Including the security gives $340,000 ÷ 110,000 = $3.09.\n\nThat $3.09 is a wrong answer to watch for. It comes from including every convertible security because it could be converted. The first question is always which way it moves EPS. A diluted figure above basic EPS is a sure sign that something was included that should not have been.",
           "followups": [
             "What if the security added 20,000 shares instead?",
             "What if basic EPS were $5.00?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-public-company-reporting.antidilution-test.card-plain": 1,
-        "far-public-company-reporting.antidilution-test.card-steps": 2,
+        "far-public-company-reporting.antidilution-test.card-steps": 3,
         "far-public-company-reporting.antidilution-test.card-matters": 2,
         "far-public-company-reporting.antidilution-test.card-detail": 1
       }

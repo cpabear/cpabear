@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.capital-gain-loss-netting.card-steps.v2",
+          "id": "reg-loss-limitations.capital-gain-loss-netting.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net the short-term group.** $2,000 gain - $9,000 loss = a **$7,000 net short-term loss**. Short-term items meet each other first because they share the same tax treatment.\n2. **Net the long-term group.** $10,000 gain - $4,000 loss = a **$6,000 net long-term gain**.\n3. **Decide whether to combine them.** One group is a loss and the other a gain, so they offset. If both had been losses or both gains, you would stop here and keep two figures.\n4. **Offset.** $7,000 loss - $6,000 gain = a **$1,000 net loss**.\n5. **Name the term.** The short-term loss was the larger figure, so what is left of it is **short-term**.\n\nA quick check adds everything at once: gains of $12,000 against losses of $13,000 leave a $1,000 loss. The total agrees, but it cannot tell you the term.\n\nThe most common mistake is to stop after step 2, tax the $6,000 as a long-term gain, and treat the $7,000 as a separate loss with only $3,000 deductible. That reports $6,000 of gain and a $3,000 deduction. The right result is no gain at all and a $1,000 deduction.",
+          "text": "1. **Net the short-term group.** $2,000 gain - $9,000 loss = a **$7,000 net short-term loss**. Short-term items meet each other first because they share the same tax treatment.\n2. **Net the long-term group.** $10,000 gain - $4,000 loss = a **$6,000 net long-term gain**.\n3. **Decide whether to combine them.** One group is a loss and the other a gain, so they offset. If both had been losses or both gains, you would stop here and keep two figures.\n4. **Offset.** $7,000 loss - $6,000 gain = a **$1,000 net loss**.\n5. **Name the term.** The short-term loss was the larger figure, so what is left of it is **short-term**.\n\nA quick check adds everything at once: gains of $12,000 against losses of $13,000 leave a $1,000 loss. The total agrees, but it cannot tell you the term.\n\nAn easy mistake is to stop after step 2, tax the $6,000 as a long-term gain, and treat the $7,000 as a separate loss with only $3,000 deductible. That reports $6,000 of gain and a $3,000 deduction. The right result is no gain at all and a $1,000 deduction.",
           "followups": [
             "What if the long-term gain had been $15,000?",
             "What if both groups had ended in losses?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "reg-loss-limitations.capital-gain-loss-netting.card-plain": 1,
-        "reg-loss-limitations.capital-gain-loss-netting.card-steps": 2,
+        "reg-loss-limitations.capital-gain-loss-netting.card-steps": 3,
         "reg-loss-limitations.capital-gain-loss-netting.card-matters": 2,
         "reg-loss-limitations.capital-gain-loss-netting.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.capital-loss-carryforward.card-steps.v2",
+          "id": "reg-loss-limitations.capital-loss-carryforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check for offsetting.** Both groups ended in a loss, so neither can absorb the other. Total net capital loss: $5,000 + $4,000 = **$9,000**.\n2. **Apply the annual limit.** A single filer may deduct **$3,000** against ordinary income.\n3. **Take it from the short-term loss first.** $5,000 - $3,000 = **$2,000 short-term** left to carry.\n4. **Leave the long-term loss alone.** The limit was used up in step 3, so all **$4,000 long-term** carries forward.\n\nThe pieces must add back to the total: $3,000 deducted + $2,000 + $4,000 = $9,000.\n\nIf the short-term loss had been only $1,000, the deduction would have used all of it and then $2,000 of the long-term loss.\n\nThe usual mistake is to take the $3,000 from the long-term loss, which leaves $5,000 short-term and $1,000 long-term. The total carryforward of $6,000 is right, so the error is easy to miss. It surfaces later, when the wrong amounts meet that year's short-term and long-term gains.",
+          "text": "1. **Check for offsetting.** Both groups ended in a loss, so neither can absorb the other. Total net capital loss: $5,000 + $4,000 = **$9,000**.\n2. **Apply the annual limit.** A single filer may deduct **$3,000** against ordinary income.\n3. **Take it from the short-term loss first.** $5,000 - $3,000 = **$2,000 short-term** left to carry.\n4. **Leave the long-term loss alone.** The limit was used up in step 3, so all **$4,000 long-term** carries forward.\n\nThe pieces must add back to the total: $3,000 deducted + $2,000 + $4,000 = $9,000.\n\nIf the short-term loss had been only $1,000, the deduction would have used all of it and then $2,000 of the long-term loss.\n\nAn easy mistake is to take the $3,000 from the long-term loss, which leaves $5,000 short-term and $1,000 long-term. The total carryforward of $6,000 is right, so the error is easy to miss. It surfaces later, when the wrong amounts meet that year's short-term and long-term gains.",
           "followups": [
             "How would married filing separately change these amounts?",
             "What happens next year with a $7,000 long-term gain?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-loss-limitations.capital-loss-carryforward.card-plain": 1,
-        "reg-loss-limitations.capital-loss-carryforward.card-steps": 2,
+        "reg-loss-limitations.capital-loss-carryforward.card-steps": 3,
         "reg-loss-limitations.capital-loss-carryforward.card-matters": 2,
         "reg-loss-limitations.capital-loss-carryforward.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.three-limits-in-order.card-steps.v2",
+          "id": "reg-loss-limitations.three-limits-in-order.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Basis.** A loss cannot exceed the partner's tax investment. Of the $60,000, only $50,000 passes. Stopped: $60,000 - $50,000 = **$10,000**.\n2. **At risk.** Test the $50,000 that passed, not the original $60,000. Only $35,000 passes. Stopped: $50,000 - $35,000 = **$15,000**.\n3. **Passive activity.** Test the $35,000 that is left against the partner's other passive income of $20,000. Stopped: $35,000 - $20,000 = **$15,000**.\n4. **Deduct what survives: $20,000.** It is far below the excess business loss threshold, so the fourth limit stops nothing.\n5. **Check that nothing was lost.** $10,000 + $15,000 + $15,000 + $20,000 = $60,000.\n\nThe most common mistake is to test the full loss at every limit. That gives $60,000 - $35,000 = $25,000 stopped at risk and $60,000 - $20,000 = $40,000 stopped as passive. With the $10,000 at basis, the suspended amounts add up to $75,000, more than the whole loss. The check in step 5 catches it.",
+          "text": "1. **Basis.** A loss cannot exceed the partner's tax investment. Of the $60,000, only $50,000 passes. Stopped: $60,000 - $50,000 = **$10,000**.\n2. **At risk.** Test the $50,000 that passed, not the original $60,000. Only $35,000 passes. Stopped: $50,000 - $35,000 = **$15,000**.\n3. **Passive activity.** Test the $35,000 that is left against the partner's other passive income of $20,000. Stopped: $35,000 - $20,000 = **$15,000**.\n4. **Deduct what survives: $20,000.** It is far below the excess business loss threshold, so the fourth limit stops nothing.\n5. **Check that nothing was lost.** $10,000 + $15,000 + $15,000 + $20,000 = $60,000.\n\nAn easy mistake is to test the full loss at every limit. That gives $60,000 - $35,000 = $25,000 stopped at risk and $60,000 - $20,000 = $40,000 stopped as passive. With the $10,000 at basis, the suspended amounts add up to $75,000, more than the whole loss. The check in step 5 catches it.",
           "followups": [
             "What if the amount at risk were larger than basis?",
             "What if the partner contributed $10,000 next year?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-loss-limitations.three-limits-in-order.card-plain": 1,
-        "reg-loss-limitations.three-limits-in-order.card-steps": 2,
+        "reg-loss-limitations.three-limits-in-order.card-steps": 3,
         "reg-loss-limitations.three-limits-in-order.card-matters": 2,
         "reg-loss-limitations.three-limits-in-order.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps.v2",
+          "id": "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with stock basis: $30,000.** This is the shareholder's own investment in the stock, adjusted over the years.\n2. **Add debt basis: $5,000.** It counts because the shareholder lent it directly to the corporation. $30,000 + $5,000 = **$35,000**.\n3. **Test the bank loan: $0.** The $40,000 is the corporation's debt to the bank. The guarantee is only a promise, so nothing is added.\n4. **Compare with the loss.** The $50,000 loss share is more than $35,000, so **$35,000** clears the basis limit.\n5. **Suspend the rest.** $50,000 - $35,000 = **$15,000**, carried forward until there is new basis.\n\nAfter the loss, stock basis and debt basis are both $0. Basis never goes below zero.\n\nThe most common mistake is to add the guaranteed loan: $30,000 + $5,000 + $40,000 = $75,000, which would let the whole $50,000 through. That is the partnership rule used on an S corporation. A second mistake is to ignore the shareholder's own loan and stop at $30,000, which suspends $5,000 too much.",
+          "text": "1. **Start with stock basis: $30,000.** This is the shareholder's own investment in the stock, adjusted over the years.\n2. **Add debt basis: $5,000.** It counts because the shareholder lent it directly to the corporation. $30,000 + $5,000 = **$35,000**.\n3. **Test the bank loan: $0.** The $40,000 is the corporation's debt to the bank. The guarantee is only a promise, so nothing is added.\n4. **Compare with the loss.** The $50,000 loss share is more than $35,000, so **$35,000** clears the basis limit.\n5. **Suspend the rest.** $50,000 - $35,000 = **$15,000**, carried forward until there is new basis.\n\nAfter the loss, stock basis and debt basis are both $0. Basis never goes below zero.\n\nAn easy mistake is to add the guaranteed loan: $30,000 + $5,000 + $40,000 = $75,000, which would let the whole $50,000 through. That is the partnership rule used on an S corporation. A second mistake is to ignore the shareholder's own loan and stop at $30,000, which suspends $5,000 too much.",
           "followups": [
             "What if the shareholder had made the $40,000 loan instead?",
             "How would a partner's answer differ on these facts?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-loss-limitations.s-corporation-loss-basis-limit.card-plain": 1,
-        "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps": 2,
+        "reg-loss-limitations.s-corporation-loss-basis-limit.card-steps": 3,
         "reg-loss-limitations.s-corporation-loss-basis-limit.card-matters": 3,
         "reg-loss-limitations.s-corporation-loss-basis-limit.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.basis-vs-at-risk.card-steps.v2",
+          "id": "reg-loss-limitations.basis-vs-at-risk.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute basis.** Include a share of all partnership debt: $20,000 cash + $30,000 share of the loan = **$50,000**.\n2. **Apply the basis limit.** The $35,000 loss is less than $50,000, so **all $35,000 clears** and nothing is suspended here.\n3. **Compute the amount at risk.** The cash counts: $20,000. The loan is nonrecourse and buys equipment, not real estate, so it adds $0. Amount at risk: **$20,000**.\n4. **Apply the at-risk limit** to the $35,000 that passed step 2. Only **$20,000 clears**.\n5. **Suspend the rest.** $35,000 - $20,000 = **$15,000**, waiting for a larger amount at risk.\n\nThe $20,000 now goes to the passive activity limit, which these facts do not settle.\n\nThe most common mistake is to stop after basis. With $50,000 of basis, the loss looks fully deductible, and the return claims $35,000, which is $15,000 too much. The reverse mistake is to leave the loan out of basis as well. That suspends the $15,000 at the wrong limit, and the partner then waits for the wrong event to free it.",
+          "text": "1. **Compute basis.** Include a share of all partnership debt: $20,000 cash + $30,000 share of the loan = **$50,000**.\n2. **Apply the basis limit.** The $35,000 loss is less than $50,000, so **all $35,000 clears** and nothing is suspended here.\n3. **Compute the amount at risk.** The cash counts: $20,000. The loan is nonrecourse and buys equipment, not real estate, so it adds $0. Amount at risk: **$20,000**.\n4. **Apply the at-risk limit** to the $35,000 that passed step 2. Only **$20,000 clears**.\n5. **Suspend the rest.** $35,000 - $20,000 = **$15,000**, waiting for a larger amount at risk.\n\nThe $20,000 now goes to the passive activity limit, which these facts do not settle.\n\nAn easy mistake is to stop after basis. With $50,000 of basis, the loss looks fully deductible, and the return claims $35,000, which is $15,000 too much. The reverse mistake is to leave the loan out of basis as well. That suspends the $15,000 at the wrong limit, and the partner then waits for the wrong event to free it.",
           "followups": [
             "What is the partner's basis after this year?",
             "What if the partner were personally liable for the loan?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "reg-loss-limitations.basis-vs-at-risk.card-plain": 1,
-        "reg-loss-limitations.basis-vs-at-risk.card-steps": 2,
+        "reg-loss-limitations.basis-vs-at-risk.card-steps": 3,
         "reg-loss-limitations.basis-vs-at-risk.card-matters": 2,
         "reg-loss-limitations.basis-vs-at-risk.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.rental-allowance-phase-out.card-steps.v2",
+          "id": "reg-loss-limitations.rental-allowance-phase-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the income over the line.** $136,000 - $100,000 = **$36,000**. Only the part above $100,000 reduces the allowance.\n2. **Compute the reduction.** 50% × $36,000 = **$18,000**.\n3. **Find the allowance that is left.** $25,000 - $18,000 = **$7,000**. Always start from $25,000, whatever the size of the loss.\n4. **Deduct the smaller of the loss and the allowance.** The loss is $20,000 and the allowance is $7,000, so the deduction is **$7,000**.\n5. **Suspend the rest.** $20,000 - $7,000 = **$13,000**, carried forward as a passive loss.\n\nStep 1 comes after a check for passive income. There is none here. If there had been $4,000, it would have absorbed $4,000 of the loss, and the allowance would then have covered $7,000 of the remaining $16,000.\n\nThe most common mistake is to take the reduction off the loss instead of the allowance: $20,000 - $18,000 = $2,000. Another is to forget the 50% and subtract the whole $36,000, which wipes out the allowance and gives $0.",
+          "text": "1. **Find the income over the line.** $136,000 - $100,000 = **$36,000**. Only the part above $100,000 reduces the allowance.\n2. **Compute the reduction.** 50% × $36,000 = **$18,000**.\n3. **Find the allowance that is left.** $25,000 - $18,000 = **$7,000**. Always start from $25,000, whatever the size of the loss.\n4. **Deduct the smaller of the loss and the allowance.** The loss is $20,000 and the allowance is $7,000, so the deduction is **$7,000**.\n5. **Suspend the rest.** $20,000 - $7,000 = **$13,000**, carried forward as a passive loss.\n\nStep 1 comes after a check for passive income. There is none here. If there had been $4,000, it would have absorbed $4,000 of the loss, and the allowance would then have covered $7,000 of the remaining $16,000.\n\nAn easy mistake is to take the reduction off the loss instead of the allowance: $20,000 - $18,000 = $2,000. Another is to forget the 50% and subtract the whole $36,000, which wipes out the allowance and gives $0.",
           "followups": [
             "What if the loss were only $5,000?",
             "What if modified AGI were $155,000?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "reg-loss-limitations.rental-allowance-phase-out.card-plain": 1,
-        "reg-loss-limitations.rental-allowance-phase-out.card-steps": 2,
+        "reg-loss-limitations.rental-allowance-phase-out.card-steps": 3,
         "reg-loss-limitations.rental-allowance-phase-out.card-matters": 3,
         "reg-loss-limitations.rental-allowance-phase-out.card-detail": 1
       }
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.passive-disposition-release.card-matters.v3",
+          "id": "reg-loss-limitations.passive-disposition-release.card-matters.v4",
           "preset": "card-matters",
-          "text": "Suspended losses can build up for ten or twenty years, and the terms of one sale decide what they are worth. Owners who do not know the conditions give the losses away in the negotiation.\n\nSuppose Sam has $60,000 of suspended losses from a rental building and is ready to sell. A clean sale to an outsider would release all of it, worth 24% × $60,000 = $14,400.\n\n- **Sam keeps 5%** \"for old times' sake.\" The interest is not entirely sold, so the release does not happen.\n- **Sam sells to a daughter** at full market price. The losses wait until the daughter sells to an outsider, which may be decades away.\n\nSam had planned to use the $14,400 to help pay the tax on the sale. Now that cash has to come from somewhere else.\n\nThe other failure is on the return. Sam does everything right, but the new preparer reports the gain and never asks about old losses. Nothing on the closing papers mentions them. Sam overpays by up to $14,400, and the mistake can be corrected only while the return is still open to amendment. A seller should ask for the total of suspended losses before signing.",
+          "text": "Suspended losses can build up for ten or twenty years, and the terms of one sale decide what they are worth. Owners who do not know the conditions give the losses away in the negotiation.\n\nSuppose Sam has $60,000 of suspended losses from a rental building and is ready to sell. A clean sale to an outsider would release all of it, worth 24% × $60,000 = $14,400.\n\n- **Sam keeps 5%** \"for old times' sake.\" The interest is not entirely sold, so the release does not happen.\n- **Sam sells to a daughter** at full market price. The losses wait until the daughter sells to an outsider, which may be decades away.\n\nIn both cases, the losses can offset only passive income, such as a gain on this sale. Sam had planned to use the rest against wages, and now cannot.\n\nThe other failure is on the return. Sam does everything right, but the new preparer reports the gain and never asks about old losses. Nothing on the closing papers mentions them. Sam overpays by up to $14,400, and the mistake can be corrected only while the return is still open to amendment. A seller should ask for the total of suspended losses before signing.",
           "followups": [
             "Can the released losses offset wages?",
             "Who counts as a related party here?",
@@ -621,7 +621,7 @@
       "versions": {
         "reg-loss-limitations.passive-disposition-release.card-plain": 1,
         "reg-loss-limitations.passive-disposition-release.card-example": 2,
-        "reg-loss-limitations.passive-disposition-release.card-matters": 3,
+        "reg-loss-limitations.passive-disposition-release.card-matters": 4,
         "reg-loss-limitations.passive-disposition-release.card-detail": 1
       }
     },
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.passive-loss-offset.card-steps.v2",
+          "id": "reg-loss-limitations.passive-loss-offset.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the income into baskets.** Wages of $50,000 are active. Dividends of $10,000 are portfolio income. The $5,000 from another passive activity is passive.\n2. **Match the loss to the passive basket only.** The loss is $20,000 and passive income is $5,000. The deduction is the smaller amount, **$5,000**.\n3. **Suspend the rest.** $20,000 - $5,000 = **$15,000**, carried forward to later years.\n\nOn the return, the $5,000 of passive income is fully absorbed. The partner is still taxed on all of the other income: $50,000 + $10,000 = $60,000.\n\nThese steps assume that the loss has already cleared the basis and at-risk limits. A loss stopped at either one never reaches this test.\n\nThe most common mistake is to add the dividends to the passive income because nobody worked for them: $5,000 + $10,000 = $15,000 deducted. That is $10,000 too much. The larger mistake is to deduct all $20,000 against wages, which treats the partner as if they worked in the business.",
+          "text": "1. **Sort the income into baskets.** Wages of $50,000 are active. Dividends of $10,000 are portfolio income. The $5,000 from another passive activity is passive.\n2. **Match the loss to the passive basket only.** The loss is $20,000 and passive income is $5,000. The deduction is the smaller amount, **$5,000**.\n3. **Suspend the rest.** $20,000 - $5,000 = **$15,000**, carried forward to later years.\n\nOn the return, the $5,000 of passive income is fully absorbed. The partner is still taxed on all of the other income: $50,000 + $10,000 = $60,000.\n\nThese steps assume that the loss has already cleared the basis and at-risk limits. A loss stopped at either one never reaches this test.\n\nAn easy mistake is to add the dividends to the passive income because nobody worked for them: $5,000 + $10,000 = $15,000 deducted. That is $10,000 too much. The larger mistake is to deduct all $20,000 against wages, which treats the partner as if they worked in the business.",
           "followups": [
             "What if the $5,000 were interest instead?",
             "What if the partner sold the whole interest this year?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "reg-loss-limitations.passive-loss-offset.card-plain": 1,
-        "reg-loss-limitations.passive-loss-offset.card-steps": 2,
+        "reg-loss-limitations.passive-loss-offset.card-steps": 3,
         "reg-loss-limitations.passive-loss-offset.card-matters": 2,
         "reg-loss-limitations.passive-loss-offset.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.excess-business-loss.card-steps.v2",
+          "id": "reg-loss-limitations.excess-business-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the net business loss.** Combine every business of both spouses and leave the wages out: **$600,000**. This amount must already have cleared the basis, at-risk, and passive limits.\n2. **Compare with the threshold for a joint return.** $600,000 - $520,000 = **$80,000** excess business loss.\n3. **Deduct the part under the threshold.** $600,000 - $80,000 = **$520,000** this year, against wages and other income.\n4. **Carry the excess forward.** The **$80,000** becomes part of the couple's net operating loss.\n\nIf one spouse also had a second business with a $50,000 profit, step 1 would give $550,000, and the excess would be only $30,000. Business profits count. Wages do not.\n\nThe most common mistake is to net the wages first: $600,000 - $100,000 = $500,000. That is under $520,000, so there seems to be no excess at all, and the return deducts the full $600,000. Another is to use the threshold for a single filer, which is half as large, and compute an excess of $600,000 - $260,000 = $340,000.",
+          "text": "1. **Find the net business loss.** Combine every business of both spouses and leave the wages out: **$600,000**. This amount must already have cleared the basis, at-risk, and passive limits.\n2. **Compare with the threshold for a joint return.** $600,000 - $520,000 = **$80,000** excess business loss.\n3. **Deduct the part under the threshold.** $600,000 - $80,000 = **$520,000** this year, against wages and other income.\n4. **Carry the excess forward.** The **$80,000** becomes part of the couple's net operating loss.\n\nIf one spouse also had a second business with a $50,000 profit, step 1 would give $550,000, and the excess would be only $30,000. Business profits count. Wages do not.\n\nAn easy mistake is to net the wages first: $600,000 - $100,000 = $500,000. That is under $520,000, so there seems to be no excess at all, and the return deducts the full $600,000. Another is to use the threshold for a single filer, which is half as large, and compute an excess of $600,000 - $260,000 = $340,000.",
           "followups": [
             "What would the excess be with a $450,000 loss?",
             "How much of the $80,000 can be used next year?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "reg-loss-limitations.excess-business-loss.card-plain": 1,
-        "reg-loss-limitations.excess-business-loss.card-steps": 2,
+        "reg-loss-limitations.excess-business-loss.card-steps": 3,
         "reg-loss-limitations.excess-business-loss.card-matters": 3,
         "reg-loss-limitations.excess-business-loss.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.hobby-income-computation.card-steps.v2",
+          "id": "reg-loss-limitations.hobby-income-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find gross income.** Cost of goods sold reduces receipts before anything is called income: $6,000 - $2,000 = **$4,000**.\n2. **Look at the other expenses.** The $5,000 of booth fees, repairs, and similar costs is not deductible for a hobby: **$0**.\n3. **Find the effect on taxable income.** $4,000 - $0 = **$4,000** added. It goes on Schedule 1 as other income.\n4. **Compare with the cash.** The potter took in $6,000 and spent $2,000 + $5,000 = $7,000, so the year ended $1,000 behind. The return shows income anyway.\n\nThe most common mistake is to deduct expenses up to the hobby's income, which would use $4,000 of the $5,000 and report **$0**. That was close to the rule before 2018, but only for people who itemized. A second mistake is to treat cost of goods sold as one more lost expense and report the full **$6,000**.\n\nIf the pottery were a business, step 2 would allow the whole $5,000, and the result would be a $1,000 loss.",
+          "text": "1. **Find gross income.** Cost of goods sold reduces receipts before anything is called income: $6,000 - $2,000 = **$4,000**.\n2. **Look at the other expenses.** The $5,000 of booth fees, repairs, and similar costs is not deductible for a hobby: **$0**.\n3. **Find the effect on taxable income.** $4,000 - $0 = **$4,000** added. It goes on Schedule 1 as other income.\n4. **Compare with the cash.** The potter took in $6,000 and spent $2,000 + $5,000 = $7,000, so the year ended $1,000 behind. The return shows income anyway.\n\nAn easy mistake is to deduct expenses up to the hobby's income, which would use $4,000 of the $5,000 and report **$0**. That was close to the rule before 2018, but only for people who itemized. A second mistake is to treat cost of goods sold as one more lost expense and report the full **$6,000**.\n\nIf the pottery were a business, step 2 would allow the whole $5,000, and the result would be a $1,000 loss.",
           "followups": [
             "What if the potter sold lessons instead of pots?",
             "Does itemizing change the $0 in step 2?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "reg-loss-limitations.hobby-income-computation.card-plain": 1,
-        "reg-loss-limitations.hobby-income-computation.card-steps": 2,
+        "reg-loss-limitations.hobby-income-computation.card-steps": 3,
         "reg-loss-limitations.hobby-income-computation.card-matters": 2,
         "reg-loss-limitations.hobby-income-computation.card-detail": 1
       }
@@ -1038,9 +1038,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.vacation-home-short-rental.card-matters.v2",
+          "id": "reg-loss-limitations.vacation-home-short-rental.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rule saves people from reporting a small, one-time rental. It also creates a cliff, and owners who do not see it can step over by accident.\n\nSuppose Riley rents a lake house for 14 days at $500 a day. All $7,000 is tax free. A guest asks to stay one more night. Riley agrees, and the house has now been rented for 15 days.\n\n- **Rent reported:** 15 × $500 = $7,500, not $500.\n- **Tax at 24%:** up to $1,800, less whatever the expenses for the rental days save.\n\nThe extra night brought in $500 and may have cost more than twice that.\n\nMistakes on the return go both ways. An owner who has never heard of the rule reports $7,000 of rent that was not taxable and pays $1,680 for nothing. Another leaves the rent out but deducts the $900 cleaning bill against other rental income. That understates income, and the IRS can collect the tax with interest.\n\nBefore a big local event, a homeowner should count the days already rented that year. All rentals in the year are added together, so two one-week bookings use up the whole 14 days.",
+          "text": "The rule saves people from reporting a small, one-time rental. It also creates a cliff, and owners who do not see it can step over by accident.\n\nSuppose Riley spends the summer at a lake house Riley owns and rents it out for 14 days at $500 a day. All $7,000 is tax free. A guest asks to stay one more night. Riley agrees, and the house has now been rented for 15 days.\n\n- **Rent reported:** 15 × $500 = $7,500, not $500.\n- **Tax at 24%:** up to $1,800, less whatever the expenses for the rental days save.\n\nThe extra night brought in $500 and may have cost more than twice that.\n\nMistakes on the return go both ways. An owner who has never heard of the rule reports $7,000 of rent that was not taxable and pays $1,680 for nothing. Another leaves the rent out but deducts the $900 cleaning bill against other rental income. That understates income, and the IRS can collect the tax with interest.\n\nBefore a big local event, a homeowner should count the days already rented that year. All rentals in the year are added together, so two one-week bookings use up the whole 14 days.",
           "followups": [
             "When is a vacation home treated as a residence?",
             "Can expenses above the rent be carried forward?",
@@ -1053,7 +1053,7 @@
       "versions": {
         "reg-loss-limitations.vacation-home-short-rental.card-plain": 1,
         "reg-loss-limitations.vacation-home-short-rental.card-example": 2,
-        "reg-loss-limitations.vacation-home-short-rental.card-matters": 2,
+        "reg-loss-limitations.vacation-home-short-rental.card-matters": 3,
         "reg-loss-limitations.vacation-home-short-rental.card-detail": 1
       }
     },
@@ -1062,9 +1062,9 @@
       "hash": "142dd52547ae",
       "answers": [
         {
-          "id": "reg-loss-limitations.nol-80-percent-limit.card-detail.v1",
+          "id": "reg-loss-limitations.nol-80-percent-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "Business results rise and fall, and a tax on each year alone would treat an uneven business worse than a steady one with the same total profit. The net operating loss deduction evens this out by letting a loss year reduce the tax on later years. Since 2018 it has limits.\n\n- **80% of taxable income.** The ceiling is measured on taxable income before the NOL deduction. At least 20% of a profitable year is always taxed, however large the old losses are.\n- **Forward only.** Losses that arose after 2017 generally cannot be carried back, so they bring no refund of earlier tax. Farming losses are a limited exception.\n- **No expiration.** What is not used this year waits as long as it takes.\n\nThe deduction is the smaller of the carryforward and the ceiling. Here the ceiling of $80,000 is smaller than $90,000, so it controls.\n\nLosses from tax years that began before 2018 are different. They are not subject to the 80% limit, and they are used first. An exam question that gives the year of the loss is probably testing this.\n\nAn excess business loss from an earlier year is part of the same carryforward, so it meets the same ceiling. A capital loss is not. It has its own carryforward and its own $3,000 limit.\n\nThe percentage applies to the *income*, not to the loss. Mixing up the two is the most common wrong answer.",
+          "text": "Business results rise and fall, and a tax on each year alone would treat an uneven business worse than a steady one with the same total profit. The net operating loss deduction evens this out by letting a loss year reduce the tax on later years. Since 2018 it has limits.\n\n- **80% of taxable income.** The ceiling is measured on taxable income before the NOL deduction. At least 20% of a profitable year is always taxed, however large the old losses are.\n- **Forward only.** Losses that arose after 2017 generally cannot be carried back, so they bring no refund of earlier tax. Farming losses are a limited exception.\n- **No expiration.** What is not used this year waits as long as it takes.\n\nThe deduction is the smaller of the carryforward and the ceiling. Here the ceiling of $80,000 is smaller than $90,000, so it controls.\n\nLosses from tax years that began before 2018 are different. They are not subject to the 80% limit, and they are used first. An exam question that gives the year of the loss is probably testing this.\n\nAn excess business loss from an earlier year is part of the same carryforward, so it meets the same ceiling. A capital loss is not. It has its own carryforward and its own $3,000 limit.\n\nThe percentage applies to the *income*, not to the loss. Mixing up the two is a wrong answer to watch for.",
           "followups": [
             "How is an individual's NOL computed?",
             "What if part of the NOL arose before 2018?",
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.nol-80-percent-limit.card-steps.v2",
+          "id": "reg-loss-limitations.nol-80-percent-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take taxable income before the NOL deduction: $100,000.** The ceiling is measured on this amount.\n2. **Compute the ceiling.** 80% × $100,000 = **$80,000**.\n3. **Compare with the carryforward.** The $90,000 available is more than the ceiling, so the deduction is **$80,000**.\n4. **Carry the rest forward.** $90,000 - $80,000 = **$10,000**, with no expiration.\n5. **Find what is still taxed.** $100,000 - $80,000 = $20,000, which is 20% of the income, as the rule intends.\n\nIf the carryforward had been $70,000, it would be under the ceiling. All of it would be deductible, taxable income would be $30,000, and nothing would carry forward.\n\nThe most common mistake is to apply the percentage to the loss: 80% × $90,000 = $72,000, which is $8,000 too low. The other is to skip the ceiling and deduct the full $90,000, which leaves only $10,000 of taxable income and understates it by $10,000.",
+          "text": "1. **Take taxable income before the NOL deduction: $100,000.** The ceiling is measured on this amount.\n2. **Compute the ceiling.** 80% × $100,000 = **$80,000**.\n3. **Compare with the carryforward.** The $90,000 available is more than the ceiling, so the deduction is **$80,000**.\n4. **Carry the rest forward.** $90,000 - $80,000 = **$10,000**, with no expiration.\n5. **Find what is still taxed.** $100,000 - $80,000 = $20,000, which is 20% of the income, as the rule intends.\n\nIf the carryforward had been $70,000, it would be under the ceiling. All of it would be deductible, taxable income would be $30,000, and nothing would carry forward.\n\nAn easy mistake is to apply the percentage to the loss: 80% × $90,000 = $72,000, which is $8,000 too low. Another is to skip the ceiling and deduct the full $90,000, which leaves only $10,000 of taxable income and understates it by $10,000.",
           "followups": [
             "What if next year's taxable income is $5,000?",
             "Can the loss be carried back instead?",
@@ -1100,9 +1100,9 @@
       ],
       "versions": {
         "reg-loss-limitations.nol-80-percent-limit.card-plain": 1,
-        "reg-loss-limitations.nol-80-percent-limit.card-steps": 2,
+        "reg-loss-limitations.nol-80-percent-limit.card-steps": 3,
         "reg-loss-limitations.nol-80-percent-limit.card-matters": 2,
-        "reg-loss-limitations.nol-80-percent-limit.card-detail": 1
+        "reg-loss-limitations.nol-80-percent-limit.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-loss-limitations.individual-nol-computation.card-steps.v2",
+          "id": "reg-loss-limitations.individual-nol-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute taxable income as usual.** $15,000 + $2,000 - $50,000 - $16,000 = **-$49,000**.\n2. **Compare nonbusiness deductions with nonbusiness income.** The standard deduction is $16,000 and the interest is $2,000. Only **$2,000** of the deduction counts.\n3. **Add back the excess.** $16,000 - $2,000 = **$14,000**.\n4. **Find the NOL.** -$49,000 + $14,000 = -$35,000, an NOL of **$35,000**.\n5. **Check with the short way.** Business loss less wages: $50,000 - $15,000 = $35,000. The interest and $2,000 of the standard deduction cancel, so they drop out.\n\nThe short way works only when nonbusiness deductions are at least as large as nonbusiness income, as they are here. If they were smaller, the extra income would reduce the NOL.\n\nThe most common mistake is to stop at step 1 and carry forward **$49,000**, which is $14,000 too much. The second is to ignore the wages because the excess business loss rule does, which gives **$50,000**.",
+          "text": "1. **Compute taxable income as usual.** $15,000 + $2,000 - $50,000 - $16,000 = **-$49,000**.\n2. **Compare nonbusiness deductions with nonbusiness income.** The standard deduction is $16,000 and the interest is $2,000. Only **$2,000** of the deduction counts.\n3. **Add back the excess.** $16,000 - $2,000 = **$14,000**.\n4. **Find the NOL.** -$49,000 + $14,000 = -$35,000, an NOL of **$35,000**.\n5. **Check with the short way.** Business loss less wages: $50,000 - $15,000 = $35,000. The interest and $2,000 of the standard deduction cancel, so they drop out.\n\nThe short way works only when nonbusiness deductions are at least as large as nonbusiness income, as they are here. If they were smaller, the extra income would reduce the NOL.\n\nAn easy mistake is to stop at step 1 and carry forward **$49,000**, which is $14,000 too much. The second is to ignore the wages because the excess business loss rule does, which gives **$50,000**.",
           "followups": [
             "What if interest income were $20,000?",
             "What if there were also a net capital loss?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "reg-loss-limitations.individual-nol-computation.card-plain": 1,
-        "reg-loss-limitations.individual-nol-computation.card-steps": 2,
+        "reg-loss-limitations.individual-nol-computation.card-steps": 3,
         "reg-loss-limitations.individual-nol-computation.card-matters": 2,
         "reg-loss-limitations.individual-nol-computation.card-detail": 1
       }

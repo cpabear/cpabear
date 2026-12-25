@@ -78,7 +78,7 @@ Gwen is an eligible educator, so she deducts \$350 as an adjustment to income, a
 
 ## Student Loan Interest {/* #student-loan-interest */}
 
-A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range. It is not available to a taxpayer who files MFS or who can be claimed as someone else's dependent.
+A taxpayer may deduct up to **\$2,500** a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The \$2,500 is fixed by statute, but the deduction phases out over an indexed MAGI range. It is not available to a taxpayer who files MFS or who is claimed as someone else's dependent.
 
 > **Example:** Marcus pays \$3,200 of interest on his federal student loans. His MAGI is below the phase-out range, so he deducts the \$2,500 maximum.
 
@@ -95,7 +95,7 @@ Marcus and Jill are married and file separate returns for 2026. Marcus pays \$3,
 - \$3,000
   > This deducts all of the interest. The deduction is capped at \$2,500, and in any case Marcus cannot claim it on a separate return.
 
-The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI (modified AGI, adjusted gross income with certain excluded foreign income added back), but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who can be claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
+The deduction for interest on qualified education loans is limited to \$2,500 and phases out at higher MAGI (modified AGI, adjusted gross income with certain excluded foreign income added back), but two taxpayers cannot claim it at all: a married taxpayer filing separately and a taxpayer who is claimed as someone else's dependent. Marcus files separately, so his deduction is \$0. On a joint return with Jill he could deduct up to \$2,500, subject to the phase-out based on their joint MAGI.
 
 </MultipleChoice>
 

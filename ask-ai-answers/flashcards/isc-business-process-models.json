@@ -198,9 +198,9 @@
       "hash": "d05c1c71cf45",
       "answers": [
         {
-          "id": "isc-business-process-models.dfd-elements.card-detail.v1",
+          "id": "isc-business-process-models.dfd-elements.card-detail.v2",
           "preset": "card-detail",
-          "text": "A data flow diagram (DFD) follows data and nothing else, which is why four elements are enough.\n\n- **External entity.** Someone or something outside the process that sends data to it or receives data from it. \"Outside\" is measured from the process, not from the company. A vendor is external, and so is the Purchasing department when the diagram covers only invoice approval. It is drawn as a rectangle.\n- **Process.** Work that changes data: recording, matching, calculating. Each is numbered (1, 2, 3) and named with a verb. The number identifies it. It does not give the order.\n- **Data store.** Data at rest, whether a table, a file, or a spreadsheet. It is drawn as two parallel lines and labeled D1, D2, and so on.\n- **Data flow.** An arrow labeled with the data that moves, such as \"Invoice.\" Every flow must start or end at a process.\n\n**What is missing tells you what the diagram cannot do.** There is no symbol for a decision, a person, a document, or time. So a DFD cannot show whether something was approved, who did it, or when.\n\nDrawing styles differ. Some draw a process as a rounded rectangle and others as a circle, and the meaning is the same.\n\nOn the exam, the external entity is an easy element to misplace. A clerk who records the invoice is not one, because the clerk is doing the process. The vendor who sends the invoice is. Watch as well for a \"decision\" or a \"lane\" offered as a DFD element. Those belong to flowcharts and BPMN.",
+          "text": "A data flow diagram (DFD) follows data and nothing else, which is why four elements are enough.\n\n- **External entity.** Someone or something outside the process that sends data to it or receives data from it. \"Outside\" is measured from the process, not from the company. A vendor is external, and so is the Purchasing department when the diagram covers only invoice approval. It is drawn as a rectangle.\n- **Process.** Work that changes data: recording, matching, calculating. Each is numbered (1, 2, 3) and named with a verb. The number identifies it. It does not give the order.\n- **Data store.** Data at rest, whether a table, a file, or a spreadsheet. It is drawn as two parallel lines and labeled D1, D2, and so on.\n- **Data flow.** An arrow labeled with the data that moves, such as \"Invoice.\" Every flow must start or end at a process.\n\n**What is missing tells you what the diagram cannot do.** There is no symbol for a decision, for the person who does the work, for a document, or for time. So a DFD cannot show whether something was approved, who did it, or when.\n\nDrawing styles differ. Some draw a process as a rounded rectangle and others as a circle, and the meaning is the same.\n\nOn the exam, the external entity is an easy element to misplace. A clerk who records the invoice is not one, because the clerk is doing the process. The vendor who sends the invoice is. Watch as well for a \"decision\" or a \"lane\" offered as a DFD element. Those belong to flowcharts and BPMN.",
           "followups": [
             "What makes a data flow invalid?",
             "What does a context diagram show?",
@@ -238,7 +238,7 @@
         "isc-business-process-models.dfd-elements.card-plain": 1,
         "isc-business-process-models.dfd-elements.card-example": 2,
         "isc-business-process-models.dfd-elements.card-matters": 2,
-        "isc-business-process-models.dfd-elements.card-detail": 1
+        "isc-business-process-models.dfd-elements.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "d73601a4d37a",
       "answers": [
         {
-          "id": "isc-business-process-models.parallel-path-time.card-detail.v1",
+          "id": "isc-business-process-models.parallel-path-time.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both activities start at the same moment, so their times overlap. During the first 2 hours, both are under way. Then the shorter one is finished, and the longer one needs 3 more. The merge opens at hour 5.\n\n**The rule.** After a parallel gateway (+), the time to the merge is the time of the **longest** path. If a path has several activities one after another, add those first, and then compare the paths.\n\n**Why the merge has to wait.** A parallel merge lets the flow continue only when every path has arrived. The 2-hour activity waits 3 hours for the other, and that waiting cannot be avoided by hurrying the short one.\n\n**Elapsed time is not effort.** The two activities still use 5 + 2 = 7 hours of work. That figure matters for cost and staffing, and it is why 7 is a tempting answer. The rule also assumes that different people do the two activities. If the same person has to do both, they happen one after the other, whatever the diagram says.\n\n**If the gateway were different.** With an exclusive gateway (X), an item takes only one path, so it needs 5 hours or 2, never both.\n\nOn the exam, look for the + or for words such as \"at the same time\" and \"both must be complete.\" Then find the longest path. A follow-up question often asks what shortens the process, and the answer is only the activity on the longest path. Speeding up the 2-hour activity changes nothing.",
+          "text": "Both activities start at the same moment, so their times overlap. During the first 2 hours, both are under way. Then the shorter one is finished, and the longer one needs 3 more. The merge opens at hour 5.\n\n**The rule.** After a parallel gateway (+), the time to the merge is the time of the **longest** path. If a path has several activities one after another, add those first, and then compare the paths.\n\n**Why the merge has to wait.** A parallel merge lets the flow continue only when every path has arrived. The 2-hour activity waits 3 hours for the other, and that waiting cannot be avoided by hurrying the short one.\n\n**Elapsed time is not effort.** The two activities still use 5 + 2 = 7 hours of work. That figure matters for cost and staffing, and it is why 7 is a tempting answer. The rule also assumes that different people do the two activities. If the same person has to do both, they happen one after the other, whatever the diagram says.\n\n**If the gateway were different.** With an exclusive gateway (X), an item takes only one path, so it needs 5 hours or 2, never both.\n\nOn the exam, look for the + or for words such as \"at the same time\" and \"both must be complete.\" Then find the longest path. A follow-up question may ask what shortens the process, and the answer is only the activity on the longest path. Speeding up the 2-hour activity changes nothing.",
           "followups": [
             "How do I recognize a parallel gateway?",
             "How does this affect the cycle time of a process?",
@@ -814,7 +814,7 @@
         "isc-business-process-models.parallel-path-time.card-plain": 1,
         "isc-business-process-models.parallel-path-time.card-example": 2,
         "isc-business-process-models.parallel-path-time.card-matters": 3,
-        "isc-business-process-models.parallel-path-time.card-detail": 1
+        "isc-business-process-models.parallel-path-time.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-business-process-models.duties-in-one-lane.card-example.v2",
+          "id": "isc-business-process-models.duties-in-one-lane.card-example.v3",
           "preset": "card-example",
-          "text": "Cub Co.'s BPMN diagram has a lane for the storekeeper with three activities. Sort them by duty.\n\n1. \"Hold spare parts\" is **custody**.\n2. \"Record parts used\" is **recording**.\n3. \"Approve write-offs\" is **authorization**.\n\nAll three are in one lane. The storekeeper could take a $2,000 motor home, approve writing it off as damaged, and record the write-off. The books would agree perfectly with the shelf, so even a count of the parts would find nothing.\n\nCub moves \"Approve write-offs\" to the plant manager, who asks to see the damaged part before approving. It also moves the recording to accounting, so the storekeeper keeps only custody.\n\n**Change one fact.** Cub redraws the diagram and forgets the system. Three months later an auditor lists the access rights and finds that the storekeeper's sign-in can still approve write-offs. The diagram shows three separate roles, and the motor could still go home in the same way. The duties are split only when IT removes that right.",
+          "text": "Cub Co.'s BPMN diagram has a lane for the storekeeper with three activities. Sort them by duty.\n\n1. \"Hold spare parts\" is **custody**.\n2. \"Record parts used\" is **recording**.\n3. \"Approve write-offs\" is **authorization**.\n\nAll three are in one lane. The storekeeper could steal a $2,000 motor, approve writing it off as damaged, and record the write-off. The books would agree perfectly with the shelf, so even a count of the parts would find nothing.\n\nCub moves \"Approve write-offs\" to the plant manager, who asks to see the damaged part before approving. It also moves the recording to accounting, so the storekeeper keeps only custody.\n\n**Change one fact.** Cub redraws the diagram and forgets the system. Three months later an auditor lists the access rights and finds that the storekeeper's sign-in can still approve write-offs. The diagram shows three separate roles, and the motor could still go home in the same way. The duties are split only when IT removes that right.",
           "followups": [
             "Who should count the spare parts?",
             "How would a flowchart with columns show this?",
@@ -1038,9 +1038,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-business-process-models.duties-in-one-lane.card-matters.v2",
+          "id": "isc-business-process-models.duties-in-one-lane.card-matters.v3",
           "preset": "card-matters",
-          "text": "Most employee theft is not clever. A trusted person has access to everything, and there is no one in a position to notice.\n\nSuppose the bookkeeper at Sloth Bear Co. approves vendor payments, records them, and sends them. For three years, one payment a month goes to the bookkeeper's own account and is recorded as repairs. At $2,500 each, 36 × $2,500 = $90,000 disappears. The bank statement agrees with the books every month, because the same person wrote both. The owner finds out when the bookkeeper is ill and someone else opens the mail.\n\nRepairs expense was overstated in all three years, so profit was understated. The owner may have turned down an expansion that the business could have afforded, or accepted a low price for a share of it.\n\nThe auditor pays a price too. Records kept by someone who could also take the assets cannot be trusted to reveal a loss, so more has to be tested, and the company pays for the extra work.\n\nSeparation protects the honest as well. When cash is short and one clerk holds every duty, that clerk is the only suspect. With the duties divided, the records can show what happened.",
+          "text": "Most employee theft is not clever. A trusted person has access to everything, and there is no one in a position to notice.\n\nSuppose the bookkeeper at Sloth Bear Co. approves vendor payments, records them, and sends them. For three years, one payment a month goes to the bookkeeper's own account and is recorded as repairs. At $2,500 each, 36 × $2,500 = $90,000 disappears. The bank statement agrees with the books every month, because the same person wrote both. The owner finds out when the bookkeeper is ill and someone else opens the mail.\n\nRepairs expense was overstated in all three years, and it hid a theft loss, so the business looked less profitable than it was. The owner may have turned down an expansion that the business could have afforded, or accepted a low price for a share of it.\n\nThe auditor pays a price too. Records kept by someone who could also take the assets cannot be trusted to reveal a loss, so more has to be tested, and the company pays for the extra work.\n\nSeparation protects the honest as well. When cash is short and one clerk holds every duty, that clerk is the only suspect. With the duties divided, the records can show what happened.",
           "followups": [
             "What are the fixes for one clerk running payroll?",
             "How do I check that system access matches the diagram?",
@@ -1052,8 +1052,8 @@
       ],
       "versions": {
         "isc-business-process-models.duties-in-one-lane.card-plain": 1,
-        "isc-business-process-models.duties-in-one-lane.card-example": 2,
-        "isc-business-process-models.duties-in-one-lane.card-matters": 2,
+        "isc-business-process-models.duties-in-one-lane.card-example": 3,
+        "isc-business-process-models.duties-in-one-lane.card-matters": 3,
         "isc-business-process-models.duties-in-one-lane.card-detail": 1
       }
     },
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-business-process-models.cycle-time-efficiency.card-steps.v3",
+          "id": "isc-business-process-models.cycle-time-efficiency.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the cycle time in minutes.** The item spends 4 working days in the process, and each has 8 hours: 4 × 8 = 32 hours, and 32 × 60 = 1,920 minutes. Minutes are needed because the work is given in minutes.\n2. **Find the touch time.** 48 minutes of actual work.\n3. **Divide touch time by cycle time.** 48 ÷ 1,920 = 0.025, or **2.5%**.\n4. **Find the waiting.** 1,920 - 48 = 1,872 minutes, or 97.5% of the cycle. That is why removing waits shortens the process most.\n\nThe usual mistake is to use 24-hour days: 4 × 24 × 60 = 5,760 minutes, and 48 ÷ 5,760 = 0.8%. The problem says working days of 8 hours, so nights do not count.\n\nA second mistake mixes units. Dividing 48 minutes by 32 hours gives 1.5, or 150%, which is impossible, because touch time cannot be longer than the cycle it is part of. A result over 100% is a sign to check the units.",
+          "text": "1. **Find the cycle time in minutes.** The item spends 4 working days in the process, and each has 8 hours: 4 × 8 = 32 hours, and 32 × 60 = 1,920 minutes. Minutes are needed because the work is given in minutes.\n2. **Find the touch time.** 48 minutes of actual work.\n3. **Divide touch time by cycle time.** 48 ÷ 1,920 = 0.025, or **2.5%**.\n4. **Find the waiting.** 1,920 - 48 = 1,872 minutes, or 97.5% of the cycle. That is why removing waits shortens the process most.\n\nAn easy mistake is to use 24-hour days: 4 × 24 × 60 = 5,760 minutes, and 48 ÷ 5,760 = 0.8%. The problem says working days of 8 hours, so nights do not count.\n\nA second mistake mixes units. Dividing 48 minutes by 32 hours gives 1.5, or 150%, which is impossible, because touch time cannot be longer than the cycle it is part of. A result over 100% is a sign to check the units.",
           "followups": [
             "What would the efficiency be if waiting were halved?",
             "Is a low percentage normal in office work?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "isc-business-process-models.cycle-time-efficiency.card-plain": 1,
-        "isc-business-process-models.cycle-time-efficiency.card-steps": 3,
+        "isc-business-process-models.cycle-time-efficiency.card-steps": 4,
         "isc-business-process-models.cycle-time-efficiency.card-matters": 2,
         "isc-business-process-models.cycle-time-efficiency.card-detail": 1
       }
@@ -1206,9 +1206,9 @@
       "hash": "f681bebe7e1b",
       "answers": [
         {
-          "id": "isc-business-process-models.process-bottleneck.card-detail.v1",
+          "id": "isc-business-process-models.process-bottleneck.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every order has to pass through all three steps, so the slowest one sets the pace for the whole line. Entry can take in 100 an hour, but only 40 come out of approval, so 40 is what the customer sees.\n\n**What happens upstream.** Work does not disappear. It piles up in front of the bottleneck. If entry and checking ran at 70 an hour while approval did 40, the queue would grow by 30 orders every hour. That is why more staff at entry only makes the pile grow faster.\n\n**What happens when you fix it.** Raising approval to 85 removes that limit, and the next slowest step takes over. Checking can do 70, so the process does 70, not 85. The gain is 70 - 40 = 30 an hour. Approval's last 15 cannot be used unless checking improves as well.\n\nSo improving a process is a repeated search: find the lowest capacity, raise it, and look again.\n\n**What capacity does not tell you.** It says how many items get through in an hour, not how long one item takes. That is cycle time. The two are linked, because a queue adds waiting.\n\nOn the exam, take the **minimum** of the capacities, never the average (70 here, which happens to be a tempting choice) or the total. For the second part, replace the improved figure and take the minimum again. The most common wrong answer is the new capacity of the improved step.",
+          "text": "Every order has to pass through all three steps, so the slowest one sets the pace for the whole line. Entry can take in 100 an hour, but only 40 come out of approval, so 40 is what the customer sees.\n\n**What happens upstream.** Work does not disappear. It piles up in front of the bottleneck. If entry and checking ran at 70 an hour while approval did 40, the queue would grow by 30 orders every hour. That is why more staff at entry only makes the pile grow faster.\n\n**What happens when you fix it.** Raising approval to 85 removes that limit, and the next slowest step takes over. Checking can do 70, so the process does 70, not 85. The gain is 70 - 40 = 30 an hour. Approval's last 15 cannot be used unless checking improves as well.\n\nSo improving a process is a repeated search: find the lowest capacity, raise it, and look again.\n\n**What capacity does not tell you.** It says how many items get through in an hour, not how long one item takes. That is cycle time. The two are linked, because a queue adds waiting.\n\nOn the exam, take the **minimum** of the capacities, never the average (70 here, which happens to be a tempting choice) or the total. For the second part, replace the improved figure and take the minimum again. A wrong answer to watch for is the new capacity of the improved step.",
           "followups": [
             "What should be improved after checking?",
             "How does a bottleneck look on a diagram?",
@@ -1246,7 +1246,7 @@
         "isc-business-process-models.process-bottleneck.card-plain": 1,
         "isc-business-process-models.process-bottleneck.card-example": 2,
         "isc-business-process-models.process-bottleneck.card-matters": 2,
-        "isc-business-process-models.process-bottleneck.card-detail": 1
+        "isc-business-process-models.process-bottleneck.card-detail": 2
       }
     },
     {

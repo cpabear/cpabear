@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.performance-condition-catch-up.card-steps.v2",
+          "id": "bar-stock-compensation.performance-condition-catch-up.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total cost.** The units are settled in shares, so use the grant-date price: 3,000 × $20 = $60,000.\n2. **Check whether the target is probable now.** In Year 2 it is, so cost must be recognized for the service already given.\n3. **Find the cumulative cost at the end of Year 2.** Two of the three service years are complete: $60,000 × 2/3 = $40,000.\n4. **Subtract what was recognized before.** The target was not probable in Year 1, so that is $0: $40,000 - $0 = **$40,000**.\n\nAs a check, Year 3 takes the remaining $60,000 - $40,000 = $20,000, which is one normal year of cost.\n\nThe most common mistake is to record only one year's share, $60,000 ÷ 3 = $20,000. That leaves Year 1's service uncharged, and only $40,000 would be recognized by the vesting date. Another is to spread the $60,000 over the two years that remain, for $30,000 in Year 2. The change in assessment is a catch-up for service already performed, not a new start.",
+          "text": "1. **Find the total cost.** The units are settled in shares, so use the grant-date price: 3,000 × $20 = $60,000.\n2. **Check whether the target is probable now.** In Year 2 it is, so cost must be recognized for the service already given.\n3. **Find the cumulative cost at the end of Year 2.** Two of the three service years are complete: $60,000 × 2/3 = $40,000.\n4. **Subtract what was recognized before.** The target was not probable in Year 1, so that is $0: $40,000 - $0 = **$40,000**.\n\nAs a check, Year 3 takes the remaining $60,000 - $40,000 = $20,000, which is one normal year of cost.\n\nAn easy mistake is to record only one year's share, $60,000 ÷ 3 = $20,000. That leaves Year 1's service uncharged, and only $40,000 would be recognized by the vesting date. Another is to spread the $60,000 over the two years that remain, for $30,000 in Year 2. The change in assessment is a catch-up for service already performed, not a new start.",
           "followups": [
             "What entry records the Year 2 expense?",
             "What if the target became improbable again in Year 3?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-stock-compensation.performance-condition-catch-up.card-plain": 1,
-        "bar-stock-compensation.performance-condition-catch-up.card-steps": 2,
+        "bar-stock-compensation.performance-condition-catch-up.card-steps": 3,
         "bar-stock-compensation.performance-condition-catch-up.card-matters": 3,
         "bar-stock-compensation.performance-condition-catch-up.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.purchase-plan-discount.card-steps.v2",
+          "id": "bar-stock-compensation.purchase-plan-discount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the discount per share.** It is 10% × $50 = $5, so employees pay $50 - $5 = $45.\n2. **Test the plan.** The discount is above 5%, and avoided issuance costs do not justify it. The plan is compensatory. This step comes before any computation, because a plan that passes has no cost at all.\n3. **Compute the cost on the whole discount.** 4,000 × $5 = **$20,000**.\n4. **Recognize it over the offering period,** since employees earn the benefit by staying in the plan until the purchase.\n\nAs a check, the shares are worth 4,000 × $50 = $200,000. Employees pay 4,000 × $45 = $180,000, and the $20,000 of cost is the difference.\n\nThe usual mistake is to treat the first 5% as free and charge only the excess: 5% × $50 = $2.50 a share, or 4,000 × $2.50 = $10,000. That is half the right amount. The 5% decides whether the plan passes, and once it has failed, no part of the discount is exempt.",
+          "text": "1. **Find the discount per share.** It is 10% × $50 = $5, so employees pay $50 - $5 = $45.\n2. **Test the plan.** The discount is above 5%, and avoided issuance costs do not justify it. The plan is compensatory. This step comes before any computation, because a plan that passes has no cost at all.\n3. **Compute the cost on the whole discount.** 4,000 × $5 = **$20,000**.\n4. **Recognize it over the offering period,** since employees earn the benefit by staying in the plan until the purchase.\n\nAs a check, the shares are worth 4,000 × $50 = $200,000. Employees pay 4,000 × $45 = $180,000, and the $20,000 of cost is the difference.\n\nAn easy mistake is to treat the first 5% as free and charge only the excess: 5% × $50 = $2.50 a share, or 4,000 × $2.50 = $10,000. That is half the right amount. The 5% decides whether the plan passes, and once it has failed, no part of the discount is exempt.",
           "followups": [
             "What would the cost be at a 5% discount?",
             "What if avoided issuance costs did justify the 10%?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-stock-compensation.purchase-plan-discount.card-plain": 1,
-        "bar-stock-compensation.purchase-plan-discount.card-steps": 2,
+        "bar-stock-compensation.purchase-plan-discount.card-steps": 3,
         "bar-stock-compensation.purchase-plan-discount.card-matters": 2,
         "bar-stock-compensation.purchase-plan-discount.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.option-expense-entry.card-steps.v2",
+          "id": "bar-stock-compensation.option-expense-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the award.** Options settled in shares are equity, so the grant-date value is used and stays fixed. That rules out the $14.\n2. **Measure the total cost.** 6,000 × $9 = $54,000.\n3. **Spread it over the service period.** Three-year cliff vesting gives three equal parts: $54,000 ÷ 3 = **$18,000** a year.\n4. **Record Year 1.** The work received is an expense, and the shares promised in return are equity:\n\n```journal\nDr. Compensation expense[x] 18,000\nCr. Additional paid-in capital (stock options)[e] 18,000\n```\n\nAfter three such entries, the option account holds $54,000, which stays there until the options are exercised or expire.\n\nThe mistake that most often gives a wrong amount is to use the year-end value: 6,000 × $14 ÷ 3 = $28,000. That is the method for cash-settled awards. A second mistake is to credit a liability. The amount would be right, but liabilities would be overstated by $18,000, although the company never has to pay cash.",
+          "text": "1. **Classify the award.** Options settled in shares are equity, so the grant-date value is used and stays fixed. That rules out the $14.\n2. **Measure the total cost.** 6,000 × $9 = $54,000.\n3. **Spread it over the service period.** Three-year cliff vesting gives three equal parts: $54,000 ÷ 3 = **$18,000** a year.\n4. **Record Year 1.** The work received is an expense, and the shares promised in return are equity:\n\n```journal\nDr. Compensation expense[x] 18,000\nCr. Additional paid-in capital (stock options)[e] 18,000\n```\n\nAfter three such entries, the option account holds $54,000, which stays there until the options are exercised or expire.\n\nAn easy mistake is to use the year-end value: 6,000 × $14 ÷ 3 = $28,000. That is the method for cash-settled awards. A second mistake is to credit a liability. The amount would be right, but liabilities would be overstated by $18,000, although the company never has to pay cash.",
           "followups": [
             "What would the entry be if the award were cash-settled?",
             "What deferred tax entry goes with this expense?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-stock-compensation.option-expense-entry.card-plain": 1,
-        "bar-stock-compensation.option-expense-entry.card-steps": 2,
+        "bar-stock-compensation.option-expense-entry.card-steps": 3,
         "bar-stock-compensation.option-expense-entry.card-matters": 3,
         "bar-stock-compensation.option-expense-entry.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "67233774455a",
       "answers": [
         {
-          "id": "bar-stock-compensation.option-exercise-entry.card-detail.v1",
+          "id": "bar-stock-compensation.option-exercise-entry.card-detail.v2",
           "preset": "card-detail",
-          "text": "The company records the shares at $26 each because that is what it has received for them: $6 of employee service, already recorded, and $20 of cash on the exercise date.\n\n- **Cash, $20,000.** Employees pay the exercise price.\n- **Option account, $6,000.** This balance built up as compensation was recognized over the vesting period. The options no longer exist, so the account is closed.\n- **Common stock, $1,000.** Only the par value of the shares goes here.\n- **Additional paid-in capital, $25,000.** Everything received above par.\n\n**Why the $35 is left out.** The options were equity awards, measured once at the grant date. The $15 a share that employees gain comes from the market and is borne by the other shareholders through dilution. The company does not pay it, so there is no loss or extra expense at exercise.\n\n**What happens to equity.** Total equity rises by $20,000, the cash received. The $6,000 only moves from one equity account to another.\n\nThe share price does matter somewhere else. For nonqualified options, the employer's tax deduction is the intrinsic value at exercise, here ($35 - $20) × 1,000 = $15,000. That affects income taxes, in an entry of its own.\n\nOn the exam, a current share price in an exercise question is usually there to tempt you. It would be used in settling cash-settled stock appreciation rights, where it decides how much cash is paid.",
+          "text": "The company records the shares at $26 each because that is what it has received for them: $6 of employee service, already recorded, and $20 of cash on the exercise date.\n\n- **Cash, $20,000.** Employees pay the exercise price.\n- **Option account, $6,000.** This balance built up as compensation was recognized over the vesting period. The options no longer exist, so the account is closed.\n- **Common stock, $1,000.** Only the par value of the shares goes here.\n- **Additional paid-in capital, $25,000.** Everything received above par.\n\n**Why the $35 is left out.** The options were equity awards, measured once at the grant date. The $15 a share that employees gain comes from the market and is borne by the other shareholders through dilution. The company does not pay it, so there is no loss or extra expense at exercise.\n\n**What happens to equity.** Total equity rises by $20,000, the cash received. The $6,000 only moves from one equity account to another.\n\nThe share price does matter somewhere else. For nonqualified options, the employer's tax deduction is the intrinsic value at exercise, here ($35 - $20) × 1,000 = $15,000. That affects income taxes, in an entry of its own.\n\nOn the exam, a current share price in an exercise question may be there to tempt you. It would be used in settling cash-settled stock appreciation rights, where it decides how much cash is paid.",
           "followups": [
             "What if the options had expired instead?",
             "How is the excess tax benefit at exercise computed?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.option-exercise-entry.card-steps.v2",
+          "id": "bar-stock-compensation.option-exercise-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash received.** Employees pay the exercise price: 1,000 × $20 = $20,000.\n2. **Close the option account.** It holds the cost recognized during vesting: 1,000 × $6 = $6,000. It must be debited because the options are gone.\n3. **Credit common stock at par.** 1,000 × $1 = $1,000.\n4. **Credit the rest to additional paid-in capital.** $20,000 + $6,000 - $1,000 = **$25,000**.\n\n```journal\nDr. Cash[a] 20,000\nDr. Additional paid-in capital (stock options)[e] 6,000\nCr. Common stock[e] 1,000\nCr. Additional paid-in capital[e] 25,000\n```\n\nThe debits and the credits both total $26,000.\n\nThe most common mistake is to forget the option account. Additional paid-in capital is then credited for only $20,000 - $1,000 = $19,000, and $6,000 stays in an account for options that no longer exist. The other is to issue the shares at their market value of $35,000 and record a $9,000 loss to make the entry balance. The cost of the options was already charged to income, so no loss exists.",
+          "text": "1. **Find the cash received.** Employees pay the exercise price: 1,000 × $20 = $20,000.\n2. **Close the option account.** It holds the cost recognized during vesting: 1,000 × $6 = $6,000. It must be debited because the options are gone.\n3. **Credit common stock at par.** 1,000 × $1 = $1,000.\n4. **Credit the rest to additional paid-in capital.** $20,000 + $6,000 - $1,000 = **$25,000**.\n\n```journal\nDr. Cash[a] 20,000\nDr. Additional paid-in capital (stock options)[e] 6,000\nCr. Common stock[e] 1,000\nCr. Additional paid-in capital[e] 25,000\n```\n\nThe debits and the credits both total $26,000.\n\nAn easy mistake is to forget the option account. Additional paid-in capital is then credited for only $20,000 - $1,000 = $19,000, and $6,000 stays in an account for options that no longer exist. Another is to issue the shares at their market value of $35,000 and record a $9,000 loss to make the entry balance. The cost of the options was already charged to income, so no loss exists.",
           "followups": [
             "What if only 600 of the options were exercised?",
             "What if the stock had a $5 par value?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "bar-stock-compensation.option-exercise-entry.card-plain": 1,
-        "bar-stock-compensation.option-exercise-entry.card-steps": 2,
+        "bar-stock-compensation.option-exercise-entry.card-steps": 3,
         "bar-stock-compensation.option-exercise-entry.card-matters": 2,
-        "bar-stock-compensation.option-exercise-entry.card-detail": 1
+        "bar-stock-compensation.option-exercise-entry.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.restricted-stock-units.card-steps.v2",
+          "id": "bar-stock-compensation.restricted-stock-units.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the award.** The units are settled in shares, so they are equity and are measured once, on the grant date. This tells you to use the $30, not the $45.\n2. **Value one unit.** There is no exercise price to subtract, so the fair value is the share price, $30.\n3. **Find the total cost.** 2,000 × $30 = **$60,000**.\n4. **Spread it over the service period.** $60,000 ÷ 3 years = $20,000 a year, because all the units vest at the end of Year 3.\n\nEach year's entry is:\n\n```journal\nDr. Compensation expense[x] 20,000\nCr. Additional paid-in capital (RSUs)[e] 20,000\n```\n\nThe usual mistake is to use the price on the vesting date: 2,000 × $45 = $90,000, or $30,000 a year. That is what employees receive, not what the company agreed to give. If the units were payable in cash, the $45 would be right, because the company would then owe the current value.",
+          "text": "1. **Classify the award.** The units are settled in shares, so they are equity and are measured once, on the grant date. This tells you to use the $30, not the $45.\n2. **Value one unit.** There is no exercise price to subtract, so the fair value is the share price, $30.\n3. **Find the total cost.** 2,000 × $30 = **$60,000**.\n4. **Spread it over the service period.** $60,000 ÷ 3 years = $20,000 a year, because all the units vest at the end of Year 3.\n\nEach year's entry is:\n\n```journal\nDr. Compensation expense[x] 20,000\nCr. Additional paid-in capital (RSUs)[e] 20,000\n```\n\nAn easy mistake is to use the price on the vesting date: 2,000 × $45 = $90,000, or $30,000 a year. That is what employees receive, not what the company agreed to give. If the units were payable in cash, the $45 would be right, because the company would then owe the current value.",
           "followups": [
             "What entry issues the shares at vesting?",
             "What if 200 units are forfeited in Year 2?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-stock-compensation.restricted-stock-units.card-plain": 1,
-        "bar-stock-compensation.restricted-stock-units.card-steps": 2,
+        "bar-stock-compensation.restricted-stock-units.card-steps": 3,
         "bar-stock-compensation.restricted-stock-units.card-matters": 3,
         "bar-stock-compensation.restricted-stock-units.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.rsu-vesting-entry.card-steps.v2",
+          "id": "bar-stock-compensation.rsu-vesting-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the balance to close.** The cost built up over the service period is 2,000 × $30 = $60,000, at the grant-date price.\n2. **Find the par value of the shares issued.** 2,000 × $1 = $2,000.\n3. **Credit the rest to additional paid-in capital.** $60,000 - $2,000 = **$58,000**.\n4. **Record the issue.** No cash line is needed, because a unit has no exercise price:\n\n```journal\nDr. Additional paid-in capital (RSUs)[e] 60,000\nCr. Common stock[e] 2,000\nCr. Additional paid-in capital[e] 58,000\n```\n\nEvery line is an equity account, which confirms that total equity does not move.\n\nThe mistake that most often gives a wrong amount is to use the current price: 2,000 × $45 = $90,000. Additional paid-in capital would then be $90,000 - $2,000 = $88,000, and $30,000 of expense would be added to make the entry balance. That expense does not exist. The units were fully paid for with service that is already recorded at $30 each.",
+          "text": "1. **Find the balance to close.** The cost built up over the service period is 2,000 × $30 = $60,000, at the grant-date price.\n2. **Find the par value of the shares issued.** 2,000 × $1 = $2,000.\n3. **Credit the rest to additional paid-in capital.** $60,000 - $2,000 = **$58,000**.\n4. **Record the issue.** No cash line is needed, because a unit has no exercise price:\n\n```journal\nDr. Additional paid-in capital (RSUs)[e] 60,000\nCr. Common stock[e] 2,000\nCr. Additional paid-in capital[e] 58,000\n```\n\nEvery line is an equity account, which confirms that total equity does not move.\n\nAn easy mistake is to use the current price: 2,000 × $45 = $90,000. Additional paid-in capital would then be $90,000 - $2,000 = $88,000, and $30,000 of expense would be added to make the entry balance. That expense does not exist. The units were fully paid for with service that is already recorded at $30 each.",
           "followups": [
             "What if the stock had no par value?",
             "How would the entry change if options were exercised?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-stock-compensation.rsu-vesting-entry.card-plain": 1,
-        "bar-stock-compensation.rsu-vesting-entry.card-steps": 2,
+        "bar-stock-compensation.rsu-vesting-entry.card-steps": 3,
         "bar-stock-compensation.rsu-vesting-entry.card-matters": 2,
         "bar-stock-compensation.rsu-vesting-entry.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.graded-vesting.card-steps.v2",
+          "id": "bar-stock-compensation.graded-vesting.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Straight-line:**\n\n1. Spread the whole award over the total service period: $80,000 ÷ 2 = **$40,000** in Year 1.\n2. Check the floor. Cumulative cost must at least equal what has vested, $80,000 × 1/2 = $40,000. It does.\n\n**Graded:**\n\n1. Split the award into its two tranches: $40,000 each.\n2. Tranche 1 is earned in one year, so all $40,000 falls in Year 1.\n3. Tranche 2 is earned over two years, so $40,000 ÷ 2 = $20,000 falls in Year 1.\n4. Add them: $40,000 + $20,000 = **$60,000**.\n\nAs a check, Year 2 is $40,000 under straight-line and $20,000 under graded, the second half of tranche 2. Each method totals $80,000.\n\nThe usual mistake under the graded method is to expense only the tranche that vested, $40,000. That ignores the first year of work toward the second tranche. It is easy to miss here, because the wrong answer happens to equal the straight-line amount.",
+          "text": "**Straight-line:**\n\n1. Spread the whole award over the total service period: $80,000 ÷ 2 = **$40,000** in Year 1.\n2. Check the floor. Cumulative cost must at least equal what has vested, $80,000 × 1/2 = $40,000. It does.\n\n**Graded:**\n\n1. Split the award into its two tranches: $40,000 each.\n2. Tranche 1 is earned in one year, so all $40,000 falls in Year 1.\n3. Tranche 2 is earned over two years, so $40,000 ÷ 2 = $20,000 falls in Year 1.\n4. Add them: $40,000 + $20,000 = **$60,000**.\n\nAs a check, Year 2 is $40,000 under straight-line and $20,000 under graded, the second half of tranche 2. Each method totals $80,000.\n\nAn easy mistake under the graded method is to expense only the tranche that vested, $40,000. That ignores the first year of work toward the second tranche. It is easy to miss here, because the wrong answer happens to equal the straight-line amount.",
           "followups": [
             "What if the award vested in thirds over three years?",
             "When would straight-line fall below the floor?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-stock-compensation.graded-vesting.card-plain": 1,
-        "bar-stock-compensation.graded-vesting.card-steps": 2,
+        "bar-stock-compensation.graded-vesting.card-steps": 3,
         "bar-stock-compensation.graded-vesting.card-matters": 2,
         "bar-stock-compensation.graded-vesting.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.option-deferred-tax-entry.card-steps.v2",
+          "id": "bar-stock-compensation.option-deferred-tax-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that a deduction is expected.** These are nonqualified options, so the employer will deduct their intrinsic value at exercise. With incentive stock options, you would stop here with no entry.\n2. **Find the temporary difference.** The cost in the books is $40,000, and the deduction so far is $0, so the difference is $40,000.\n3. **Multiply by the tax rate.** $40,000 × 25% = **$10,000**.\n4. **Record the future saving** and the lower tax expense it brings this year:\n\n```journal\nDr. Deferred tax asset[a] 10,000\nCr. Income tax benefit[cx] 10,000\n```\n\nAfter tax, the options reduce net income by $40,000 - $10,000 = $30,000.\n\nThe usual mistake is to use the options' intrinsic value. If the options were, say, $70,000 in the money at year-end, that would give $70,000 × 25% = $17,500. The asset follows the cost recognized, so the share price has no part in this entry.",
+          "text": "1. **Check that a deduction is expected.** These are nonqualified options, so the employer will deduct their intrinsic value at exercise. With incentive stock options, you would stop here with no entry.\n2. **Find the temporary difference.** The cost in the books is $40,000, and the deduction so far is $0, so the difference is $40,000.\n3. **Multiply by the tax rate.** $40,000 × 25% = **$10,000**.\n4. **Record the future saving** and the lower tax expense it brings this year:\n\n```journal\nDr. Deferred tax asset[a] 10,000\nCr. Income tax benefit[cx] 10,000\n```\n\nAfter tax, the options reduce net income by $40,000 - $10,000 = $30,000.\n\nAn easy mistake is to use the options' intrinsic value. If the options were, say, $70,000 in the money at year-end, that would give $70,000 × 25% = $17,500. The asset follows the cost recognized, so the share price has no part in this entry.",
           "followups": [
             "What is the balance after a second year of $40,000?",
             "What entry records the compensation cost itself?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-stock-compensation.option-deferred-tax-entry.card-plain": 1,
-        "bar-stock-compensation.option-deferred-tax-entry.card-steps": 2,
+        "bar-stock-compensation.option-deferred-tax-entry.card-steps": 3,
         "bar-stock-compensation.option-deferred-tax-entry.card-matters": 2,
         "bar-stock-compensation.option-deferred-tax-entry.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.excess-tax-benefit.card-steps.v2",
+          "id": "bar-stock-compensation.excess-tax-benefit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the extra deduction.** The tax return deducts more than the books recognized: $160,000 - $100,000 = $60,000.\n2. **Multiply by the tax rate.** $60,000 × 25% = **$15,000**.\n3. **Check it against the deferred tax asset.** The deduction saves $160,000 × 25% = $40,000 in all. The asset built up during vesting is $100,000 × 25% = $25,000. The new benefit is $40,000 - $25,000 = $15,000.\n4. **Record the year of exercise.** The excess reduces income tax expense:\n\n```journal\nDr. Income tax payable[l] 40,000\nCr. Deferred tax asset[a] 25,000\nCr. Income tax expense[x] 15,000\n```\n\nThe usual mistake is to report the full $40,000 as this year's benefit. That counts $25,000 twice, because it already lowered tax expense while the options were being earned. Another is to stop at $60,000, which is the extra deduction and not the tax it saves.",
+          "text": "1. **Find the extra deduction.** The tax return deducts more than the books recognized: $160,000 - $100,000 = $60,000.\n2. **Multiply by the tax rate.** $60,000 × 25% = **$15,000**.\n3. **Check it against the deferred tax asset.** The deduction saves $160,000 × 25% = $40,000 in all. The asset built up during vesting is $100,000 × 25% = $25,000. The new benefit is $40,000 - $25,000 = $15,000.\n4. **Record the year of exercise.** The excess reduces income tax expense:\n\n```journal\nDr. Income tax payable[l] 40,000\nCr. Deferred tax asset[a] 25,000\nCr. Income tax expense[x] 15,000\n```\n\nAn easy mistake is to report the full $40,000 as this year's benefit. That counts $25,000 twice, because it already lowered tax expense while the options were being earned. Another is to stop at $60,000, which is the extra deduction and not the tax it saves.",
           "followups": [
             "What if the deduction were only $70,000?",
             "What if the options had expired unexercised?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "bar-stock-compensation.excess-tax-benefit.card-plain": 1,
-        "bar-stock-compensation.excess-tax-benefit.card-steps": 2,
+        "bar-stock-compensation.excess-tax-benefit.card-steps": 3,
         "bar-stock-compensation.excess-tax-benefit.card-matters": 3,
         "bar-stock-compensation.excess-tax-benefit.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.sar-first-year-entry.card-steps.v2",
+          "id": "bar-stock-compensation.sar-first-year-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the award.** Cash settlement makes it a liability, so use the current fair value of $10, not the $8 at the grant.\n2. **Value the whole award.** 2,000 × $10 = $20,000.\n3. **Count only the service completed.** One of four years is done: $20,000 × 1/4 = **$5,000**.\n4. **Subtract the opening liability.** This is the first year, so it is $0, and all $5,000 is expense.\n5. **Record it:**\n\n```journal\nDr. Compensation expense[x] 5,000\nCr. SAR liability[l] 5,000\n```\n\nKeep step 4 in the routine even though it changes nothing here. In Year 2, the opening balance will be $5,000, and skipping the subtraction would overstate the expense by that much.\n\nThe usual mistake is to treat the rights like stock options: 2,000 × $8 ÷ 4 = $4,000, credited to additional paid-in capital. The amount is $1,000 too low, and a debt has been left out of liabilities.",
+          "text": "1. **Classify the award.** Cash settlement makes it a liability, so use the current fair value of $10, not the $8 at the grant.\n2. **Value the whole award.** 2,000 × $10 = $20,000.\n3. **Count only the service completed.** One of four years is done: $20,000 × 1/4 = **$5,000**.\n4. **Subtract the opening liability.** This is the first year, so it is $0, and all $5,000 is expense.\n5. **Record it:**\n\n```journal\nDr. Compensation expense[x] 5,000\nCr. SAR liability[l] 5,000\n```\n\nKeep step 4 in the routine even though it changes nothing here. In Year 2, the opening balance will be $5,000, and skipping the subtraction would overstate the expense by that much.\n\nAn easy mistake is to treat the rights like stock options: 2,000 × $8 ÷ 4 = $4,000, credited to additional paid-in capital. The amount is $1,000 too low, and a debt has been left out of liabilities.",
           "followups": [
             "What would Year 2 expense be at a value of $13?",
             "What if the rights were settled in shares?",
@@ -990,9 +990,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.sar-first-year-entry.card-matters.v2",
+          "id": "bar-stock-compensation.sar-first-year-entry.card-matters.v3",
           "preset": "card-matters",
-          "text": "Using the current value from the first year keeps a small difference from growing into a large one. Here, the wrong method gives $4,000 instead of $5,000, and it would be easy to let that pass.\n\nSuppose Polar Inc. grants these 2,000 rights and freezes the $8 value. It records $4,000 a year, or $16,000 by the end of Year 4. The shares have done well, and each right is worth $22 at vesting, when employees exercise and are paid that amount.\n\n- **Cash paid:** 2,000 × $22 = $44,000.\n- **Liability recorded:** $16,000.\n- **Missing cost:** $28,000, all charged on the day of payment.\n\nFor four years, liabilities were too low and pretax income was too high. Then Year 4 takes a charge that belongs partly to the earlier years, and nobody reading the statements could have seen it coming. If Polar had made a large grant, a lender who had renewed a loan on the Year 3 balance sheet would learn that the company owed far more than it had reported.\n\nWith yearly remeasurement, the same $44,000 would build up as the shares rose, and the last payment would bring no new cost.",
+          "text": "Using the current value from the first year keeps a small difference from growing into a large one. Here, the wrong method gives $4,000 instead of $5,000, and it would be easy to let that pass.\n\nSuppose Polar Inc. grants these 2,000 rights and freezes the $8 value. It records $4,000 a year, or $16,000 by the end of Year 4. The shares have done well, and each right is worth $22 at vesting, when employees exercise and are paid that amount.\n\n- **Cash paid:** 2,000 × $22 = $44,000.\n- **Liability recorded:** $16,000.\n- **Missing cost:** $28,000, all charged on the day of payment.\n\nFor three years, liabilities were too low and pretax income was too high. Then Year 4 takes a charge that belongs partly to the earlier years, and nobody reading the statements could have seen it coming. If Polar had made a large grant, a lender who had renewed a loan on the Year 3 balance sheet would learn that the company owed far more than it had reported.\n\nWith yearly remeasurement, the same $44,000 would build up as the shares rose, and the last payment would bring no new cost.",
           "followups": [
             "Can expense in a later year be negative?",
             "Why do stock options not have this problem?",
@@ -1004,8 +1004,8 @@
       ],
       "versions": {
         "bar-stock-compensation.sar-first-year-entry.card-plain": 1,
-        "bar-stock-compensation.sar-first-year-entry.card-steps": 2,
-        "bar-stock-compensation.sar-first-year-entry.card-matters": 2,
+        "bar-stock-compensation.sar-first-year-entry.card-steps": 3,
+        "bar-stock-compensation.sar-first-year-entry.card-matters": 3,
         "bar-stock-compensation.sar-first-year-entry.card-detail": 1
       }
     },
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.vested-sar-decline.card-steps.v2",
+          "id": "bar-stock-compensation.vested-sar-decline.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the opening liability.** The rights vested last year, so their full value counts, with no service fraction: 2,000 × $12 = $24,000.\n2. **Find the liability now.** 2,000 × $9 = $18,000.\n3. **Take the change.** $24,000 - $18,000 = **$6,000**, a decrease.\n4. **Record it.** The debt goes down, and so does the cost that built it up:\n\n```journal\nDr. SAR liability[l] 6,000\nCr. Compensation expense[x] 6,000\n```\n\nAfter the entry, the liability stands at $18,000, the current value of what the company owes.\n\nThe usual mistake is to make no entry, on the thinking that the amount was settled at vesting. That leaves the liability at $24,000, which is $6,000 too high, and compensation expense too high by the same amount. Another mistake is to put a service fraction back in. If the plan had a three-year vesting period, someone might take 2/3 or 1/3 of the $6,000. The service is complete, so the whole change counts.",
+          "text": "1. **Find the opening liability.** The rights vested last year, so their full value counts, with no service fraction: 2,000 × $12 = $24,000.\n2. **Find the liability now.** 2,000 × $9 = $18,000.\n3. **Take the change.** $24,000 - $18,000 = **$6,000**, a decrease.\n4. **Record it.** The debt goes down, and so does the cost that built it up:\n\n```journal\nDr. SAR liability[l] 6,000\nCr. Compensation expense[x] 6,000\n```\n\nAfter the entry, the liability stands at $18,000, the current value of what the company owes.\n\nAn easy mistake is to make no entry, on the thinking that the amount was settled at vesting. That leaves the liability at $24,000, which is $6,000 too high, and compensation expense too high by the same amount. Another mistake is to put a service fraction back in. If the plan had a three-year vesting period, someone might take 2/3 or 1/3 of the $6,000. The service is complete, so the whole change counts.",
           "followups": [
             "What if the fair value rose to $13 instead?",
             "What if employees had exercised half of the rights?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-stock-compensation.vested-sar-decline.card-plain": 1,
-        "bar-stock-compensation.vested-sar-decline.card-steps": 2,
+        "bar-stock-compensation.vested-sar-decline.card-steps": 3,
         "bar-stock-compensation.vested-sar-decline.card-matters": 2,
         "bar-stock-compensation.vested-sar-decline.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-stock-compensation.forfeiture-true-up.card-steps.v2",
+          "id": "bar-stock-compensation.forfeiture-true-up.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cumulative cost at the end of Year 2,** using the new estimate: 4,000 × $6 × 2/3 = $16,000. This is the total that should be in the books by now.\n2. **Find what was recognized in Year 1,** using the estimate made then: 4,500 × $6 × 1/3 = $9,000.\n3. **Take the difference.** $16,000 - $9,000 = **$7,000**.\n\nYou can check it in two parts:\n\n- One normal year for 4,000 options is 4,000 × $6 ÷ 3 = $8,000.\n- Year 1 charged too much for 500 options: 500 × $6 × 1/3 = $1,000.\n- $8,000 - $1,000 = $7,000.\n\nThe usual mistake is to stop at $8,000. That uses the new estimate for Year 2 but leaves Year 1's extra $1,000 in place, so the total after Year 3 would be $25,000 instead of $24,000. Another is to report the cumulative $16,000 as the year's expense, which counts Year 1 again.",
+          "text": "1. **Find the cumulative cost at the end of Year 2,** using the new estimate: 4,000 × $6 × 2/3 = $16,000. This is the total that should be in the books by now.\n2. **Find what was recognized in Year 1,** using the estimate made then: 4,500 × $6 × 1/3 = $9,000.\n3. **Take the difference.** $16,000 - $9,000 = **$7,000**.\n\nYou can check it in two parts:\n\n- One normal year for 4,000 options is 4,000 × $6 ÷ 3 = $8,000.\n- Year 1 charged too much for 500 options: 500 × $6 × 1/3 = $1,000.\n- $8,000 - $1,000 = $7,000.\n\nAn easy mistake is to stop at $8,000. That uses the new estimate for Year 2 but leaves Year 1's extra $1,000 in place, so the total after Year 3 would be $25,000 instead of $24,000. Another is to report the cumulative $16,000 as the year's expense, which counts Year 1 again.",
           "followups": [
             "What is Year 3 expense if 4,000 options vest?",
             "What if 4,200 options finally vest?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-stock-compensation.forfeiture-true-up.card-plain": 1,
-        "bar-stock-compensation.forfeiture-true-up.card-steps": 2,
+        "bar-stock-compensation.forfeiture-true-up.card-steps": 3,
         "bar-stock-compensation.forfeiture-true-up.card-matters": 3,
         "bar-stock-compensation.forfeiture-true-up.card-detail": 1
       }

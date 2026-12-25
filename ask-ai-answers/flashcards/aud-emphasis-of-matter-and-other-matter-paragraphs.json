@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters.v2",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each test prevents a different misuse, and in both cases the reader of the report is the one protected.\n\nWithout the **first test**, the paragraph could cover for a missing note. Suppose Panda Industries refuses to disclose a $4,000,000 lawsuit. The auditor mentions the suit in an emphasis-of-matter paragraph and gives an unmodified opinion. A bank that receives only the statements learns nothing about the suit. A bank that reads the report is told that statements with a missing disclosure are fairly presented. It lends $2,000,000 on terms meant for a borrower with no such threat, and the loss of the case in the next year leaves Panda unable to repay.\n\nThe right outcome was a disclosure by management or, failing that, a modified opinion that the bank could not overlook.\n\nWithout the **second test**, paragraphs would multiply. A report that emphasizes a new copier lease, an office move, and a change of bank buries the paragraph about the fire that destroyed the only factory. An investor in a hurry passes over all four.\n\nThe paragraph has value because it is rare and because it is reliable. Readers can assume that the note is there, and that it is worth reading first.",
+          "text": "Each test prevents a different misuse, and in both cases the reader of the report is the one protected.\n\nWithout the **first test**, the paragraph could cover for a missing note. Suppose Panda Industries refuses to disclose a $4,000,000 lawsuit. The auditor mentions the suit in an emphasis-of-matter paragraph and gives an unmodified opinion. A bank that receives only the statements learns nothing about the suit. A bank that reads the report is told that statements with a missing disclosure are fairly presented. The first bank lends $2,000,000 on terms meant for a borrower with no such threat, and the loss of the case in the next year leaves Panda unable to repay.\n\nThe right outcome was a disclosure by management or, failing that, a modified opinion that the bank could not overlook.\n\nWithout the **second test**, paragraphs would multiply. A report that emphasizes a new copier lease, an office move, and a change of bank buries the paragraph about the fire that destroyed the only factory. An investor in a hurry passes over all four.\n\nThe paragraph has value because it is rare and because it is reliable. Readers can assume that the note is there, and that it is worth reading first.",
           "followups": [
             "What should an auditor do about an undisclosed lawsuit?",
             "Can a qualified report also emphasize something?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-plain": 1,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-example": 2,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters": 2,
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-matters": 3,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-of-matter-test.card-detail": 1
       }
     },
@@ -150,9 +150,9 @@
       "hash": "2e9854099040",
       "answers": [
         {
-          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-detail.v1",
+          "id": "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-detail.v2",
           "preset": "card-detail",
-          "text": "In each case, a reader who makes a normal assumption about the statements would be wrong, so the standards take the choice away from the auditor.\n\n1. **Change in accounting principle.** Readers assume that two years were measured in the same way. After a change from LIFO to FIFO, for example, they were not. The requirement applies when the effect is **material**.\n2. **Correction of a material misstatement.** Readers assume that last year's figures are still the ones they saw. After a restatement, the earlier statements should no longer be used.\n3. **Special-purpose framework.** Readers assume GAAP. Cash-basis or tax-basis statements follow different rules, and the paragraph says so and points to the note that explains the basis.\n\nIn all three, the statements are properly presented and the matter is disclosed. The opinion is not modified. If the change were unjustified or the disclosure inadequate, the auditor would need a modified opinion instead.\n\n**Going concern** is the favorite wrong answer. It used to be on this list. Under current AICPA standards, substantial doubt is reported in its **own section** with its own heading.\n\nLarge lawsuits, disasters, and related party transactions are the other traps. They may be emphasized, at the auditor's choice, however large they are.\n\nThe list applies to nonissuers. For issuers, PCAOB standards require explanatory paragraphs in their own list of situations.",
+          "text": "In each case, a reader who makes a normal assumption about the statements would be wrong, so the standards take the choice away from the auditor.\n\n1. **Change in accounting principle.** Readers assume that two years were measured in the same way. After a change from LIFO to FIFO, for example, they were not. The requirement applies when the effect is **material**.\n2. **Correction of a material misstatement.** Readers assume that last year's figures are still the ones they saw. After a restatement, the earlier statements should no longer be used.\n3. **Special-purpose framework.** Readers assume GAAP. Cash-basis or tax-basis statements follow different rules, and the paragraph says so and points to the note that explains the basis.\n\nIn all three, the statements are properly presented and the matter is disclosed. The opinion is not modified. If the change were unjustified or the disclosure inadequate, the auditor would need a modified opinion instead.\n\n**Going concern** is a wrong answer to watch for. It used to be on this list. Under current AICPA standards, substantial doubt is reported in its **own section** with its own heading.\n\nLarge lawsuits, disasters, and related party transactions are the other traps. They may be emphasized, at the auditor's choice, however large they are.\n\nThe list applies to nonissuers. For issuers, PCAOB standards require explanatory paragraphs in their own list of situations.",
           "followups": [
             "Which situations require explanatory language for issuers?",
             "What does the paragraph about a restatement refer to?",
@@ -190,7 +190,7 @@
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-plain": 1,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-example": 2,
         "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-matters": 2,
-        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-detail": 1
+        "aud-emphasis-of-matter-and-other-matter-paragraphs.emphasis-required.card-detail": 2
       }
     },
     {

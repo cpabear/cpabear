@@ -6,9 +6,9 @@
       "hash": "44dcc258aaf1",
       "answers": [
         {
-          "id": "bar-costing-methods.product-vs-period-costs.card-detail.v1",
+          "id": "bar-costing-methods.product-vs-period-costs.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test is where the money was spent. A cost of **making** the goods is a product cost, and a cost of **selling them or running the company** is a period cost.\n\n**Why product costs wait.** Wood, labor, and factory rent turn into something the company still owns: a finished chair. Until the chair is sold, its cost is an asset. When it is sold, the cost moves to cost of goods sold in the same period as the sale it helped to earn.\n\n**Why period costs do not.** A salesperson's pay or an office lease leaves nothing on a shelf to attach the cost to, so it is an expense when incurred.\n\n**The three product costs:**\n\n- **Direct materials** that can be traced to the product\n- **Direct labor** of the people who work on it\n- **Manufacturing overhead**, which is every other factory cost: glue, supervisors, factory rent, power, and depreciation of factory equipment\n\n**The same kind of cost can be either one.** Depreciation on a factory saw is overhead, and depreciation on an office computer is a period cost. So is insurance: a policy on the plant goes into inventory, and one on the sales office does not.\n\n**The usual trap** is to think that depreciation, rent, or salaries are always expensed at once. Ask first whether the factory or the office used them. Shipping goods to customers is a selling cost, so it is a period cost even though it involves the product.",
+          "text": "The test is where the money was spent. A cost of **making** the goods is a product cost, and a cost of **selling them or running the company** is a period cost.\n\n**Why product costs wait.** Wood, labor, and factory rent turn into something the company still owns: a finished chair. Until the chair is sold, its cost is an asset. When it is sold, the cost moves to cost of goods sold in the same period as the sale it helped to earn.\n\n**Why period costs do not.** A salesperson's pay or an office lease leaves nothing on a shelf to attach the cost to, so it is an expense when incurred.\n\n**The three product costs:**\n\n- **Direct materials** that can be traced to the product\n- **Direct labor** of the people who work on it\n- **Manufacturing overhead**, which is every other factory cost: glue, supervisors, factory rent, power, and depreciation of factory equipment\n\n**The same kind of cost can be either one.** Depreciation on a factory saw is overhead, and depreciation on an office computer is a period cost. So is insurance: a policy on the plant goes into inventory, and one on the sales office does not.\n\n**The trap to watch for** is to think that depreciation, rent, or salaries are always expensed at once. Ask first whether the factory or the office used them. Shipping goods to customers is a selling cost, so it is a period cost even though it involves the product.",
           "followups": [
             "How do product costs move through the inventory accounts?",
             "Is a factory supervisor's pay direct labor?",
@@ -46,7 +46,7 @@
         "bar-costing-methods.product-vs-period-costs.card-plain": 2,
         "bar-costing-methods.product-vs-period-costs.card-example": 2,
         "bar-costing-methods.product-vs-period-costs.card-matters": 2,
-        "bar-costing-methods.product-vs-period-costs.card-detail": 1
+        "bar-costing-methods.product-vs-period-costs.card-detail": 2
       }
     },
     {
@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.prime-vs-conversion-cost.card-matters.v2",
+          "id": "bar-costing-methods.prime-vs-conversion-cost.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each figure answers a different question, and using one for the other leads to a wrong price or a wrong judgment.\n\n**A wrong price.** Suppose Kodiak Co. makes a tool with $40 of materials, $25 of labor, and $15 of overhead. It costs $80. A new analyst sees prime cost of $65 and conversion cost of $40 in a report and adds them: $105. With a 10% markup, Kodiak quotes $115.50 when it could have quoted $88. A competitor with the same costs wins a 5,000-unit order at $90. Kodiak loses about $50,000 of profit, 5,000 × $10, because it charged for the same labor twice.\n\n**A wrong judgment.** Now suppose the price of steel rises and materials go from $40 to $50. Prime cost jumps from $65 to $75. An owner who judges the plant manager on prime cost sees costs up 15% and wants someone replaced. Conversion cost is still $40. The plant is run as well as before, and the problem is in the steel market.\n\nConversion cost shows what the factory itself controls. Prime cost shows what goes straight into each unit. Only materials, labor, and overhead, each counted once, show what the product cost.",
+          "text": "Each figure answers a different question, and using one for the other leads to a wrong price or a wrong judgment.\n\n**A wrong price.** Suppose Kodiak Co. makes a tool with $40 of materials, $25 of labor, and $15 of overhead. It costs $80. A new analyst sees prime cost of $65 and conversion cost of $40 in a report and adds them: $105. With a 10% markup, Kodiak quotes $115.50 when it could have quoted $88. A competitor with the same costs wins a 5,000-unit order at $90. Kodiak loses the $40,000 of profit it would have made at $88, 5,000 × $8, because it charged for the same labor twice.\n\n**A wrong judgment.** Now suppose the price of steel rises and materials go from $40 to $50. Prime cost jumps from $65 to $75. An owner who judges the plant manager on prime cost sees costs up 15% and wants someone replaced. Conversion cost is still $40. The plant is run as well as before, and the problem is in the steel market.\n\nConversion cost shows what the factory itself controls. Prime cost shows what goes straight into each unit. Only materials, labor, and overhead, each counted once, show what the product cost.",
           "followups": [
             "What makes conversion cost per unit rise?",
             "Why does process costing count materials separately?",
@@ -93,7 +93,7 @@
       "versions": {
         "bar-costing-methods.prime-vs-conversion-cost.card-plain": 1,
         "bar-costing-methods.prime-vs-conversion-cost.card-example": 2,
-        "bar-costing-methods.prime-vs-conversion-cost.card-matters": 2,
+        "bar-costing-methods.prime-vs-conversion-cost.card-matters": 3,
         "bar-costing-methods.prime-vs-conversion-cost.card-detail": 1
       }
     },
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.cost-of-goods-manufactured.card-steps.v2",
+          "id": "bar-costing-methods.cost-of-goods-manufactured.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the costs put in this period.** $100,000 + $80,000 + $60,000 = $240,000. All three product costs go into Work in Process.\n2. **Add the cost already there at the start.** $40,000 + $240,000 = $280,000. This is the cost of everything the factory worked on.\n3. **Take out what is still unfinished.** $280,000 - $50,000 = **$230,000**, the cost of goods manufactured.\n4. **Check with the change in inventory.** Work in Process grew by $50,000 - $40,000 = $10,000, so the answer has to be $10,000 less than the $240,000 added. It is.\n\nThe mistake that most often gives a wrong amount is swapping the two balances: $50,000 + $240,000 - $40,000 = **$250,000**. The check in step 4 catches it, because a growing balance must make the answer smaller than the costs added. Another is stopping at step 2 with $280,000, which counts half-built goods as finished.",
+          "text": "1. **Add the costs put in this period.** $100,000 + $80,000 + $60,000 = $240,000. All three product costs go into Work in Process.\n2. **Add the cost already there at the start.** $40,000 + $240,000 = $280,000. This is the cost of everything the factory worked on.\n3. **Take out what is still unfinished.** $280,000 - $50,000 = **$230,000**, the cost of goods manufactured.\n4. **Check with the change in inventory.** Work in Process grew by $50,000 - $40,000 = $10,000, so the answer has to be $10,000 less than the $240,000 added. It is.\n\nAn easy mistake is swapping the two balances: $50,000 + $240,000 - $40,000 = **$250,000**. The check in step 4 catches it, because a growing balance must make the answer smaller than the costs added. Another is stopping at step 2 with $280,000, which counts half-built goods as finished.",
           "followups": [
             "What if ending work in process were $30,000?",
             "What if the problem also gave actual overhead of $65,000?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-costing-methods.cost-of-goods-manufactured.card-plain": 1,
-        "bar-costing-methods.cost-of-goods-manufactured.card-steps": 2,
+        "bar-costing-methods.cost-of-goods-manufactured.card-steps": 3,
         "bar-costing-methods.cost-of-goods-manufactured.card-matters": 2,
         "bar-costing-methods.cost-of-goods-manufactured.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-steps.v2",
+          "id": "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the goods available for sale.** Start with what was on hand and add what the factory finished: $60,000 + $500,000 = $560,000.\n2. **Take out what was not sold.** $560,000 - $80,000 = **$480,000**, the cost of goods sold.\n3. **Check with the change in inventory.** Finished Goods grew by $80,000 - $60,000 = $20,000. Those goods were made but not sold, so the answer must be $20,000 less than $500,000. It is.\n4. **Know the entry.** As goods are delivered, debit Cost of Goods Sold and credit Finished Goods, $480,000 in all.\n\nThe mistake that most often gives a wrong amount is moving the $20,000 the wrong way: $500,000 + $20,000 = **$520,000**. It comes from swapping the beginning and ending balances. When the stock grows, the cost of what was sold has to be the smaller number. Another is stopping at the $560,000 available, which treats every unit as sold.",
+          "text": "1. **Find the goods available for sale.** Start with what was on hand and add what the factory finished: $60,000 + $500,000 = $560,000.\n2. **Take out what was not sold.** $560,000 - $80,000 = **$480,000**, the cost of goods sold.\n3. **Check with the change in inventory.** Finished Goods grew by $80,000 - $60,000 = $20,000. Those goods were made but not sold, so the answer must be $20,000 less than $500,000. It is.\n4. **Know the entry.** As goods are delivered, debit Cost of Goods Sold and credit Finished Goods, $480,000 in all.\n\nAn easy mistake is moving the $20,000 the wrong way: $500,000 + $20,000 = **$520,000**. It comes from swapping the beginning and ending balances. When the stock grows, the cost of what was sold has to be the smaller number. Another is stopping at the $560,000 available, which treats every unit as sold.",
           "followups": [
             "What if finished goods had fallen to $30,000?",
             "How would $5,000 of underapplied overhead change the answer?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-plain": 1,
-        "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-steps": 2,
+        "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-steps": 3,
         "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-matters": 2,
         "bar-costing-methods.cost-of-goods-sold-from-manufactured.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.job-cost-with-applied-overhead.card-steps.v2",
+          "id": "bar-costing-methods.job-cost-with-applied-overhead.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Apply the overhead.** The rate is a percentage of direct labor cost, so multiply it by the job's labor: 75% × $4,000 = $3,000.\n2. **Add the three product costs.** $5,000 + $4,000 + $3,000 = **$12,000**.\n3. **Spread the total over the units.** $12,000 ÷ 100 = **$120 a unit**.\n4. **Check by parts.** Per unit, materials are $50, labor $40, and overhead $30. Together, $120.\n\nThe mistake that most often gives a wrong amount is applying the 75% to materials and labor together: 75% × $9,000 = $6,750, for a job cost of **$15,750** and $157.50 a unit. The rate was built on labor cost alone, so the materials must stay out of it. The other is leaving overhead out, which gives $9,000, or $90 a unit. That is prime cost, not the cost of the job.",
+          "text": "1. **Apply the overhead.** The rate is a percentage of direct labor cost, so multiply it by the job's labor: 75% × $4,000 = $3,000.\n2. **Add the three product costs.** $5,000 + $4,000 + $3,000 = **$12,000**.\n3. **Spread the total over the units.** $12,000 ÷ 100 = **$120 a unit**.\n4. **Check by parts.** Per unit, materials are $50, labor $40, and overhead $30. Together, $120.\n\nAn easy mistake is applying the 75% to materials and labor together: 75% × $9,000 = $6,750, for a job cost of **$15,750** and $157.50 a unit. The rate was built on labor cost alone, so the materials must stay out of it. The other is leaving overhead out, which gives $9,000, or $90 a unit. That is prime cost, not the cost of the job.",
           "followups": [
             "What if the rate were $18 per labor hour?",
             "What if the job had $1,000 of overtime premium?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-costing-methods.job-cost-with-applied-overhead.card-plain": 1,
-        "bar-costing-methods.job-cost-with-applied-overhead.card-steps": 2,
+        "bar-costing-methods.job-cost-with-applied-overhead.card-steps": 3,
         "bar-costing-methods.job-cost-with-applied-overhead.card-matters": 2,
         "bar-costing-methods.job-cost-with-applied-overhead.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.materials-requisition-entry.card-steps.v2",
+          "id": "bar-costing-methods.materials-requisition-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what left the storeroom.** $50,000 + $4,000 = $54,000. Raw Materials holds both kinds, so credit it for the total.\n2. **Charge the direct materials to jobs.** $50,000 is a debit to Work in Process.\n3. **Send the supplies to overhead.** The $4,000 cannot be traced to a job, so it is a debit to Manufacturing Overhead.\n\n```journal\nDr. Work in Process[a] 50,000\nDr. Manufacturing Overhead[clr] 4,000\nCr. Raw Materials[a] 54,000\n```\n\n4. **Check.** Debits of $50,000 + $4,000 equal the $54,000 credit.\n\nThe mistake that most often gives a wrong amount is debiting Work in Process for all **$54,000**. The overhead rate already covers supplies, so the jobs would pay for the glue twice: here, and again when overhead is applied. Another is crediting Raw Materials for only $50,000, which leaves $4,000 of used glue on the books as if it were still in the storeroom.",
+          "text": "1. **Find what left the storeroom.** $50,000 + $4,000 = $54,000. Raw Materials holds both kinds, so credit it for the total.\n2. **Charge the direct materials to jobs.** $50,000 is a debit to Work in Process.\n3. **Send the supplies to overhead.** The $4,000 cannot be traced to a job, so it is a debit to Manufacturing Overhead.\n\n```journal\nDr. Work in Process[a] 50,000\nDr. Manufacturing Overhead[clr] 4,000\nCr. Raw Materials[a] 54,000\n```\n\n4. **Check.** Debits of $50,000 + $4,000 equal the $54,000 credit.\n\nAn easy mistake is debiting Work in Process for all **$54,000**. The overhead rate already covers supplies, so the jobs would pay for the glue twice: here, and again when overhead is applied. Another is crediting Raw Materials for only $50,000, which leaves $4,000 of used glue on the books as if it were still in the storeroom.",
           "followups": [
             "What if $2,000 of direct materials were returned?",
             "When do the jobs get charged for the glue?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-costing-methods.materials-requisition-entry.card-plain": 1,
-        "bar-costing-methods.materials-requisition-entry.card-steps": 2,
+        "bar-costing-methods.materials-requisition-entry.card-steps": 3,
         "bar-costing-methods.materials-requisition-entry.card-matters": 3,
         "bar-costing-methods.materials-requisition-entry.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.over-or-underapplied.card-steps.v2",
+          "id": "bar-costing-methods.over-or-underapplied.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the rate from the two estimates.** $500,000 ÷ 25,000 hours = $20 a machine hour.\n2. **Apply it to the actual hours.** 26,000 × $20 = $520,000. This is what the jobs were charged.\n3. **Compare with what was spent.** $530,000 - $520,000 = $10,000. More was spent than applied, so overhead is **underapplied by $10,000**.\n4. **Check from the plan.** Spending ran $30,000 over the estimate. The extra 1,000 hours charged jobs 1,000 × $20 = $20,000 more. $30,000 - $20,000 = $10,000.\n\nThe mistake that most often gives a wrong amount is comparing actual overhead with the estimate: $530,000 - $500,000 = **$30,000**. That ignores the 1,000 extra hours. Another is building the rate from actual hours, $500,000 ÷ 26,000, and multiplying by the same hours. That always gives back the $500,000 estimate and the same wrong $30,000.",
+          "text": "1. **Set the rate from the two estimates.** $500,000 ÷ 25,000 hours = $20 a machine hour.\n2. **Apply it to the actual hours.** 26,000 × $20 = $520,000. This is what the jobs were charged.\n3. **Compare with what was spent.** $530,000 - $520,000 = $10,000. More was spent than applied, so overhead is **underapplied by $10,000**.\n4. **Check from the plan.** Spending ran $30,000 over the estimate. The extra 1,000 hours charged jobs 1,000 × $20 = $20,000 more. $30,000 - $20,000 = $10,000.\n\nAn easy mistake is comparing actual overhead with the estimate: $530,000 - $500,000 = **$30,000**. That ignores the 1,000 extra hours. Another is building the rate from actual hours, $500,000 ÷ 26,000, and multiplying by the same hours. That always gives back the $500,000 estimate and the same wrong $30,000.",
           "followups": [
             "What if actual hours had been 27,000?",
             "What if actual overhead had been $510,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-costing-methods.over-or-underapplied.card-plain": 1,
-        "bar-costing-methods.over-or-underapplied.card-steps": 2,
+        "bar-costing-methods.over-or-underapplied.card-steps": 3,
         "bar-costing-methods.over-or-underapplied.card-matters": 2,
         "bar-costing-methods.over-or-underapplied.card-detail": 1
       }
@@ -582,9 +582,9 @@
       "hash": "34f4b5688e78",
       "answers": [
         {
-          "id": "bar-costing-methods.prorating-overapplied-overhead.card-detail.v1",
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-detail.v2",
           "preset": "card-detail",
-          "text": "**Overapplied** means that the jobs were charged $30,000 more overhead than the factory incurred. They are overcosted, so the entry takes cost **out** of the accounts where they now sit.\n\n**Why the overhead account is debited.** It was credited with applied overhead and debited with actual overhead. Applied was larger, so a $30,000 credit is left. A debit clears it.\n\n**Why three accounts share it.** The amount is material, and the overcharged jobs are in three places. Applied overhead shows how the overcharge is spread: 10% is in unfinished jobs, 20% in finished jobs on hand, and 70% in jobs already sold.\n\n**What each credit does:**\n\n- **Work in Process, $3,000,** and **Finished Goods, $6,000:** inventory falls by $9,000. This is not a loss. The goods were carried too high.\n- **Cost of Goods Sold, $21,000:** the expense falls, so income before tax rises by $21,000.\n\n**For underapplied overhead,** the entry is reversed. Debit the three accounts and credit Manufacturing Overhead, and income falls.\n\n**If the $30,000 were immaterial,** all of it would be credited to Cost of Goods Sold, and income would rise by the full amount.\n\nTwo traps appear in exam choices. One keeps the right amounts and reverses the sides. The other gives a share to Raw Materials, which never received any overhead. A quick test settles the first: jobs that cost too much have to come **down**, and an asset or expense comes down with a credit.",
+          "text": "**Overapplied** means that the jobs were charged $30,000 more overhead than the factory incurred. They are overcosted, so the entry takes cost **out** of the accounts where they now sit.\n\n**Why the overhead account is debited.** It was credited with applied overhead and debited with actual overhead. Applied was larger, so a $30,000 credit is left. A debit clears it.\n\n**Why three accounts share it.** The amount is material, and the overcharged jobs are in three places. Applied overhead shows how the overcharge is spread: 10% is in unfinished jobs, 20% in finished jobs on hand, and 70% in jobs already sold.\n\n**What each credit does:**\n\n- **Work in Process, $3,000,** and **Finished Goods, $6,000:** inventory falls by $9,000. This is not a loss. The goods were carried too high.\n- **Cost of Goods Sold, $21,000:** the expense falls, so income before tax rises by $21,000.\n\n**For underapplied overhead,** the entry is reversed. Debit the three accounts and credit Manufacturing Overhead, and income falls.\n\n**If the $30,000 were immaterial,** all of it would be credited to Cost of Goods Sold, and income would rise by the full amount.\n\nOn the exam, watch for two traps. One keeps the right amounts and reverses the sides. The other gives a share to Raw Materials, which never received any overhead. A quick test settles the first: jobs that cost too much have to come **down**, and an asset or expense comes down with a credit.",
           "followups": [
             "What makes overhead overapplied in the first place?",
             "What if the shares came from total balances instead?",
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.prorating-overapplied-overhead.card-steps.v3",
+          "id": "bar-costing-methods.prorating-overapplied-overhead.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Decide the direction.** Overapplied means that jobs were overcharged. Debit Manufacturing Overhead for its $30,000 credit balance, and credit the accounts that hold the jobs.\n2. **Split by applied overhead:**\n   - Work in Process: 10% × $30,000 = $3,000\n   - Finished Goods: 20% × $30,000 = $6,000\n   - Cost of Goods Sold: 70% × $30,000 = $21,000\n3. **Check the total.** $3,000 + $6,000 + $21,000 = $30,000.\n\n```journal\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 3,000\nCr. Finished Goods[a] 6,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nThe mistake that most often gives a wrong result is reversing the entry, with debits to the three accounts. That is the entry for **underapplied** overhead. It would leave a **$60,000** credit balance in overhead and lower income by $21,000 when it should rise by that much.",
+          "text": "1. **Decide the direction.** Overapplied means that jobs were overcharged. Debit Manufacturing Overhead for its $30,000 credit balance, and credit the accounts that hold the jobs.\n2. **Split by applied overhead:**\n   - Work in Process: 10% × $30,000 = $3,000\n   - Finished Goods: 20% × $30,000 = $6,000\n   - Cost of Goods Sold: 70% × $30,000 = $21,000\n3. **Check the total.** $3,000 + $6,000 + $21,000 = $30,000.\n\n```journal\nDr. Manufacturing Overhead[clr] 30,000\nCr. Work in Process[a] 3,000\nCr. Finished Goods[a] 6,000\nCr. Cost of Goods Sold[x] 21,000\n```\n\nAn easy mistake is reversing the entry, with debits to the three accounts. That is the entry for **underapplied** overhead. It would leave a **$60,000** credit balance in overhead and lower income by $21,000 when it should rise by that much.",
           "followups": [
             "What if the $30,000 were immaterial?",
             "What if only the accounts' total balances were given?",
@@ -620,9 +620,9 @@
       ],
       "versions": {
         "bar-costing-methods.prorating-overapplied-overhead.card-plain": 1,
-        "bar-costing-methods.prorating-overapplied-overhead.card-steps": 3,
+        "bar-costing-methods.prorating-overapplied-overhead.card-steps": 4,
         "bar-costing-methods.prorating-overapplied-overhead.card-matters": 3,
-        "bar-costing-methods.prorating-overapplied-overhead.card-detail": 1
+        "bar-costing-methods.prorating-overapplied-overhead.card-detail": 2
       }
     },
     {
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.direct-vs-step-down.card-steps.v2",
+          "id": "bar-costing-methods.direct-vs-step-down.card-steps.v3",
           "preset": "card-steps",
-          "text": "**Direct method**\n\n1. Count production hours only: 3,000 + 5,000 = 8,000. Service departments receive nothing.\n2. Machining's share is 3/8: $80,000 × 3/8 = **$30,000**. Assembly gets the other $50,000.\n\n**Step-down method**\n\n1. Count every department still to be served: 2,000 + 3,000 + 5,000 = 10,000 hours.\n2. Machining's share is 3/10: $80,000 × 3/10 = **$24,000**.\n3. Personnel gets $80,000 × 2/10 = $16,000 and Assembly $40,000. Check: $24,000 + $16,000 + $40,000 = $80,000.\n4. Personnel then allocates its own costs plus the $16,000 to Machining and Assembly. None goes back to Maintenance.\n\nThe mistake that most often gives a wrong amount is using 10,000 hours under the direct method. Machining gets **$24,000** and Assembly $40,000, so only $64,000 is allocated. The other $16,000 is left with Personnel and never reaches a product.",
+          "text": "**Direct method**\n\n1. Count production hours only: 3,000 + 5,000 = 8,000. Service departments receive nothing.\n2. Machining's share is 3/8: $80,000 × 3/8 = **$30,000**. Assembly gets the other $50,000.\n\n**Step-down method**\n\n1. Count every department still to be served: 2,000 + 3,000 + 5,000 = 10,000 hours.\n2. Machining's share is 3/10: $80,000 × 3/10 = **$24,000**.\n3. Personnel gets $80,000 × 2/10 = $16,000 and Assembly $40,000. Check: $24,000 + $16,000 + $40,000 = $80,000.\n4. Personnel then allocates its own costs plus the $16,000 to Machining and Assembly. None goes back to Maintenance.\n\nAn easy mistake is using 10,000 hours under the direct method. Machining gets **$24,000** and Assembly $40,000, so only $64,000 is allocated. The other $16,000 is left with Personnel and never reaches a product.",
           "followups": [
             "What if Personnel were allocated first?",
             "What if Personnel used no maintenance hours?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-costing-methods.direct-vs-step-down.card-plain": 1,
-        "bar-costing-methods.direct-vs-step-down.card-steps": 2,
+        "bar-costing-methods.direct-vs-step-down.card-steps": 3,
         "bar-costing-methods.direct-vs-step-down.card-matters": 2,
         "bar-costing-methods.direct-vs-step-down.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.units-started-and-completed.card-steps.v2",
+          "id": "bar-costing-methods.units-started-and-completed.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the units to account for.** 3,000 + 18,000 = 21,000. Every one is either finished or still in process.\n2. **Take out those still unfinished.** 21,000 - 4,000 = **17,000 completed**.\n3. **Take out those that were already in process at the start.** 17,000 - 3,000 = **14,000 started and completed**.\n4. **Check from the units started.** Of the 18,000 started, 4,000 are still here: 18,000 - 4,000 = 14,000.\n5. **Check the whole count.** 3,000 + 14,000 + 4,000 = 21,000.\n\nThe mistake that most often gives a wrong amount is using **17,000** as started and completed in a FIFO computation. The 3,000 beginning units would get a full unit of this period's work, though part of it was done last period, and the work to finish them might be added again on top. Another is subtracting both inventories from the units started, 18,000 - 3,000 - 4,000 = 11,000.",
+          "text": "1. **Count the units to account for.** 3,000 + 18,000 = 21,000. Every one is either finished or still in process.\n2. **Take out those still unfinished.** 21,000 - 4,000 = **17,000 completed**.\n3. **Take out those that were already in process at the start.** 17,000 - 3,000 = **14,000 started and completed**.\n4. **Check from the units started.** Of the 18,000 started, 4,000 are still here: 18,000 - 4,000 = 14,000.\n5. **Check the whole count.** 3,000 + 14,000 + 4,000 = 21,000.\n\nAn easy mistake is using **17,000** as started and completed in a FIFO computation. The 3,000 beginning units would get a full unit of this period's work, though part of it was done last period, and the work to finish them might be added again on top. Another is subtracting both inventories from the units started, 18,000 - 3,000 - 4,000 = 11,000.",
           "followups": [
             "What if 500 units had been spoiled?",
             "What if beginning work in process were zero?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "bar-costing-methods.units-started-and-completed.card-plain": 1,
-        "bar-costing-methods.units-started-and-completed.card-steps": 2,
+        "bar-costing-methods.units-started-and-completed.card-steps": 3,
         "bar-costing-methods.units-started-and-completed.card-matters": 3,
         "bar-costing-methods.units-started-and-completed.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.weighted-average-equivalent-units.card-steps.v2",
+          "id": "bar-costing-methods.weighted-average-equivalent-units.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the completed units.** They are finished in every respect, so 8,000 for materials and 8,000 for conversion.\n2. **Add the ending units for materials.** Materials went in at the start, so all 2,000 have them: 8,000 + 2,000 = **10,000**.\n3. **Add the ending units for conversion.** They are half converted: 2,000 × 50% = 1,000, and 8,000 + 1,000 = **9,000**.\n4. **Check.** Materials exceed conversion by the work still to be done on the ending units: 10,000 - 9,000 = 1,000, which is 2,000 × 50%.\n\nThe mistake that most often gives a wrong amount is using 50% for materials too, which gives **9,000** for both. Another is counting the ending units as whole for conversion, for 10,000. If a question also gives a percentage for beginning work in process, leave it alone here. It belongs to FIFO.",
+          "text": "1. **Count the completed units.** They are finished in every respect, so 8,000 for materials and 8,000 for conversion.\n2. **Add the ending units for materials.** Materials went in at the start, so all 2,000 have them: 8,000 + 2,000 = **10,000**.\n3. **Add the ending units for conversion.** They are half converted: 2,000 × 50% = 1,000, and 8,000 + 1,000 = **9,000**.\n4. **Check.** Materials exceed conversion by the work still to be done on the ending units: 10,000 - 9,000 = 1,000, which is 2,000 × 50%.\n\nAn easy mistake is using 50% for materials too, which gives **9,000** for both. Another is counting the ending units as whole for conversion, for 10,000. If a question also gives a percentage for beginning work in process, leave it alone here. It belongs to FIFO.",
           "followups": [
             "What if materials were added at the end?",
             "What if the ending units were 80% converted?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-costing-methods.weighted-average-equivalent-units.card-plain": 1,
-        "bar-costing-methods.weighted-average-equivalent-units.card-steps": 2,
+        "bar-costing-methods.weighted-average-equivalent-units.card-steps": 3,
         "bar-costing-methods.weighted-average-equivalent-units.card-matters": 2,
         "bar-costing-methods.weighted-average-equivalent-units.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.fifo-equivalent-units.card-steps.v2",
+          "id": "bar-costing-methods.fifo-equivalent-units.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Finish the beginning units.** They were 30% converted, so 70% was left: 1,000 × 70% = 700.\n2. **Count the units started and completed.** Of the 8,000 completed, 1,000 came from last period: 8,000 - 1,000 = 7,000.\n3. **Add the work on the ending units.** 2,000 × 50% = 1,000.\n4. **Total.** 700 + 7,000 + 1,000 = **8,700**.\n5. **Check from weighted average.** 8,000 + 1,000 = 9,000. Take out last period's work, 1,000 × 30% = 300, and you are back at 8,700.\n\nThe mistake that most often gives a wrong amount is using 30% in step 1: 300 + 7,000 + 1,000 = **8,300**. FIFO wants the work remaining on the beginning units, not the work already done. Another is using all 8,000 completed units in step 2, which gives 9,700.",
+          "text": "1. **Finish the beginning units.** They were 30% converted, so 70% was left: 1,000 × 70% = 700.\n2. **Count the units started and completed.** Of the 8,000 completed, 1,000 came from last period: 8,000 - 1,000 = 7,000.\n3. **Add the work on the ending units.** 2,000 × 50% = 1,000.\n4. **Total.** 700 + 7,000 + 1,000 = **8,700**.\n5. **Check from weighted average.** 8,000 + 1,000 = 9,000. Take out last period's work, 1,000 × 30% = 300, and you are back at 8,700.\n\nAn easy mistake is using 30% in step 1: 300 + 7,000 + 1,000 = **8,300**. FIFO wants the work remaining on the beginning units, not the work already done. Another is using all 8,000 completed units in step 2, which gives 9,700.",
           "followups": [
             "What if the 30% were the work remaining?",
             "What if the beginning units were 80% converted?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-costing-methods.fifo-equivalent-units.card-plain": 1,
-        "bar-costing-methods.fifo-equivalent-units.card-steps": 2,
+        "bar-costing-methods.fifo-equivalent-units.card-steps": 3,
         "bar-costing-methods.fifo-equivalent-units.card-matters": 2,
         "bar-costing-methods.fifo-equivalent-units.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.cost-per-equivalent-unit.card-steps.v2",
+          "id": "bar-costing-methods.cost-per-equivalent-unit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Weighted average: pool the costs.** $12,000 + $88,000 = $100,000. Its equivalent units include last period's work, so the cost of that work belongs here.\n2. **Divide.** $100,000 ÷ 10,000 = **$10.00**.\n3. **FIFO: take this period's cost alone,** $88,000, because its equivalent units count only this period's work.\n4. **Divide.** $88,000 ÷ 8,000 = **$11.00**.\n5. **Check the blend.** Last period's 2,000 units' worth cost $6 each. 2,000 × $6 + 8,000 × $11 = $12,000 + $88,000 = $100,000, which is $10 on average.\n\nThe mistake that most often gives a wrong amount is putting all the cost over FIFO's units: $100,000 ÷ 8,000 = **$12.50**. That charges this period's work with last period's cost. The reverse mix, $88,000 ÷ 10,000 = $8.80, leaves the $12,000 out of the weighted average.",
+          "text": "1. **Weighted average: pool the costs.** $12,000 + $88,000 = $100,000. Its equivalent units include last period's work, so the cost of that work belongs here.\n2. **Divide.** $100,000 ÷ 10,000 = **$10.00**.\n3. **FIFO: take this period's cost alone,** $88,000, because its equivalent units count only this period's work.\n4. **Divide.** $88,000 ÷ 8,000 = **$11.00**.\n5. **Check the blend.** Last period's 2,000 units' worth cost $6 each. 2,000 × $6 + 8,000 × $11 = $12,000 + $88,000 = $100,000, which is $10 on average.\n\nAn easy mistake is putting all the cost over FIFO's units: $100,000 ÷ 8,000 = **$12.50**. That charges this period's work with last period's cost. The reverse mix, $88,000 ÷ 10,000 = $8.80, leaves the $12,000 out of the weighted average.",
           "followups": [
             "Where does the $12,000 go under FIFO?",
             "What if beginning conversion cost had been $30,000?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-costing-methods.cost-per-equivalent-unit.card-plain": 1,
-        "bar-costing-methods.cost-per-equivalent-unit.card-steps": 2,
+        "bar-costing-methods.cost-per-equivalent-unit.card-steps": 3,
         "bar-costing-methods.cost-per-equivalent-unit.card-matters": 2,
         "bar-costing-methods.cost-per-equivalent-unit.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.spoilage-entry.card-steps.v2",
+          "id": "bar-costing-methods.spoilage-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the spoiled units.** 10,500 - 10,000 = 500.\n2. **Split them.** Normal is 3% × 10,000 = 300, so abnormal is 500 - 300 = 200.\n3. **Cost the good units with their normal spoilage.** (10,000 + 300) × $10 = $103,000 to Finished Goods.\n4. **Cost the abnormal units.** 200 × $10 = $2,000, a loss.\n5. **Clear Work in Process.** 10,500 × $10 = $105,000, which equals $103,000 + $2,000.\n\n```journal\nDr. Finished Goods[a] 103,000\nDr. Loss from Abnormal Spoilage[lo] 2,000\nCr. Work in Process[a] 105,000\n```\n\nThe mistake that most often gives a wrong amount is taking 3% of the 10,500 inspected. That gives 315 normal units, **$103,150** in Finished Goods, and a loss of $1,850. The rate is on good units. Another is charging all 500 spoiled units to the loss, for $5,000.",
+          "text": "1. **Count the spoiled units.** 10,500 - 10,000 = 500.\n2. **Split them.** Normal is 3% × 10,000 = 300, so abnormal is 500 - 300 = 200.\n3. **Cost the good units with their normal spoilage.** (10,000 + 300) × $10 = $103,000 to Finished Goods.\n4. **Cost the abnormal units.** 200 × $10 = $2,000, a loss.\n5. **Clear Work in Process.** 10,500 × $10 = $105,000, which equals $103,000 + $2,000.\n\n```journal\nDr. Finished Goods[a] 103,000\nDr. Loss from Abnormal Spoilage[lo] 2,000\nCr. Work in Process[a] 105,000\n```\n\nAn easy mistake is taking 3% of the 10,500 inspected. That gives 315 normal units, **$103,150** in Finished Goods, and a loss of $1,850. The rate is on good units. Another is charging all 500 spoiled units to the loss, for $5,000.",
           "followups": [
             "What if normal spoilage were 5%?",
             "What if units were inspected halfway through?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-costing-methods.spoilage-entry.card-plain": 1,
-        "bar-costing-methods.spoilage-entry.card-steps": 2,
+        "bar-costing-methods.spoilage-entry.card-steps": 3,
         "bar-costing-methods.spoilage-entry.card-matters": 2,
         "bar-costing-methods.spoilage-entry.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-steps.v2",
+          "id": "bar-costing-methods.joint-cost-nrv-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find each product's net realizable value.** A: $100,000 - $20,000 = $80,000. B sells at split-off with no further cost: $40,000.\n2. **Add them.** $80,000 + $40,000 = $120,000.\n3. **Share the joint cost in that proportion.**\n   - A: $90,000 × 80/120 = **$60,000**\n   - B: $90,000 × 40/120 = **$30,000**\n4. **Check.** $60,000 + $30,000 = $90,000. Each share is 75% of the product's value.\n\nThe mistake that most often gives a wrong amount is comparing selling prices, $100,000 and $40,000. That gives A $90,000 × 100/140, or about **$64,286**. It is too much, because $20,000 of A's price only pays for the work done after split-off. Another is adding the $20,000 to the joint cost and sharing $110,000. That cost is A's alone.",
+          "text": "1. **Find each product's net realizable value.** A: $100,000 - $20,000 = $80,000. B sells at split-off with no further cost: $40,000.\n2. **Add them.** $80,000 + $40,000 = $120,000.\n3. **Share the joint cost in that proportion.**\n   - A: $90,000 × 80/120 = **$60,000**\n   - B: $90,000 × 40/120 = **$30,000**\n4. **Check.** $60,000 + $30,000 = $90,000. Each share is 75% of the product's value.\n\nAn easy mistake is comparing selling prices, $100,000 and $40,000. That gives A $90,000 × 100/140, or about **$64,286**. It is too much, because $20,000 of A's price only pays for the work done after split-off. Another is adding the $20,000 to the joint cost and sharing $110,000. That cost is A's alone.",
           "followups": [
             "What is A's gross profit after both costs?",
             "What if A needed $40,000 more processing?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-costing-methods.joint-cost-nrv-allocation.card-plain": 1,
-        "bar-costing-methods.joint-cost-nrv-allocation.card-steps": 2,
+        "bar-costing-methods.joint-cost-nrv-allocation.card-steps": 3,
         "bar-costing-methods.joint-cost-nrv-allocation.card-matters": 3,
         "bar-costing-methods.joint-cost-nrv-allocation.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.sell-or-process-further.card-steps.v2",
+          "id": "bar-costing-methods.sell-or-process-further.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the added revenue.** $68,000 - $50,000 = $18,000. The $50,000 is available today without more work.\n2. **Take off the separable cost.** $18,000 - $15,000 = **$3,000**.\n3. **Decide.** The result is positive, so **process further**. Profit rises by $3,000.\n4. **Check with totals,** using the joint cost on both sides:\n   - Sell now: $50,000 - $40,000 = $10,000\n   - Process further: $68,000 - $15,000 - $40,000 = $13,000\n   - Difference: $3,000\n\nThe mistake that most often gives a wrong answer is charging the $40,000 to one side only. Processing further then seems to bring in **$13,000** against $50,000 for selling now, and a step that pays is turned down. Another is comparing the $15,000 with the full $68,000, which makes the gain look like $53,000 because it forgets the sale given up.",
+          "text": "1. **Find the added revenue.** $68,000 - $50,000 = $18,000. The $50,000 is available today without more work.\n2. **Take off the separable cost.** $18,000 - $15,000 = **$3,000**.\n3. **Decide.** The result is positive, so **process further**. Profit rises by $3,000.\n4. **Check with totals,** using the joint cost on both sides:\n   - Sell now: $50,000 - $40,000 = $10,000\n   - Process further: $68,000 - $15,000 - $40,000 = $13,000\n   - Difference: $3,000\n\nAn easy mistake is charging the $40,000 to one side only. Processing further then seems to bring in **$13,000** against $50,000 for selling now, and a step that pays is turned down. Another is comparing the $15,000 with the full $68,000, which makes the gain look like $53,000 because it forgets the sale given up.",
           "followups": [
             "At what processing cost would the answer change?",
             "What if the joint cost had been $70,000?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-costing-methods.sell-or-process-further.card-plain": 1,
-        "bar-costing-methods.sell-or-process-further.card-steps": 2,
+        "bar-costing-methods.sell-or-process-further.card-steps": 3,
         "bar-costing-methods.sell-or-process-further.card-matters": 2,
         "bar-costing-methods.sell-or-process-further.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.fifo-materials-equivalent-units.card-steps.v2",
+          "id": "bar-costing-methods.fifo-materials-equivalent-units.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the ending units.** 2,000 + 10,000 - 10,500 = 1,500.\n2. **Beginning units.** They had all of their materials already: 2,000 × 0% = 0.\n3. **Started and completed.** 10,500 - 2,000 = 8,500, all with this month's materials.\n4. **Ending units.** Materials went in at the start, so all 1,500 count.\n5. **Total.** 0 + 8,500 + 1,500 = **10,000**, which matches the units started.\n6. **Check from weighted average.** 10,500 + 1,500 = 12,000, less the 2,000 supplied last month, is 10,000.\n\nThe mistake that most often gives a wrong amount is counting the beginning units, which gives **12,000**, the weighted average figure. Another is using their unfinished conversion percentage. If they were 40% converted, adding 2,000 × 60% = 1,200 gives 11,200. That percentage is about labor and overhead, not materials.",
+          "text": "1. **Find the ending units.** 2,000 + 10,000 - 10,500 = 1,500.\n2. **Beginning units.** They had all of their materials already: 2,000 × 0% = 0.\n3. **Started and completed.** 10,500 - 2,000 = 8,500, all with this month's materials.\n4. **Ending units.** Materials went in at the start, so all 1,500 count.\n5. **Total.** 0 + 8,500 + 1,500 = **10,000**, which matches the units started.\n6. **Check from weighted average.** 10,500 + 1,500 = 12,000, less the 2,000 supplied last month, is 10,000.\n\nAn easy mistake is counting the beginning units, which gives **12,000**, the weighted average figure. Another is using their unfinished conversion percentage. If they were 40% converted, adding 2,000 × 60% = 1,200 gives 11,200. That percentage is about labor and overhead, not materials.",
           "followups": [
             "What if materials were added at the end?",
             "What if there had been no beginning units?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "bar-costing-methods.fifo-materials-equivalent-units.card-plain": 1,
-        "bar-costing-methods.fifo-materials-equivalent-units.card-steps": 2,
+        "bar-costing-methods.fifo-materials-equivalent-units.card-steps": 3,
         "bar-costing-methods.fifo-materials-equivalent-units.card-matters": 2,
         "bar-costing-methods.fifo-materials-equivalent-units.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-costing-methods.conversion-cost-in-ending-wip.card-steps.v2",
+          "id": "bar-costing-methods.conversion-cost-in-ending-wip.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost of one equivalent unit.** $54,000 ÷ 10,800 = $5.00. FIFO uses only the cost added this period.\n2. **Turn the ending units into equivalent units.** 1,500 × 60% = 900. This is the conversion work they hold.\n3. **Multiply.** 900 × $5.00 = **$4,500**.\n4. **Check with what is left.** The other 10,800 - 900 = 9,900 equivalent units carry 9,900 × $5.00 = $49,500, and $49,500 + $4,500 = $54,000.\n\nThe mistake that most often gives a wrong amount is multiplying all 1,500 units by $5.00, which gives **$7,500** and charges the units for work not yet done. Another is using the 40% that remains: 600 × $5.00 = $3,000. For ending units, the percentage that counts is the part already done.",
+          "text": "1. **Find the cost of one equivalent unit.** $54,000 ÷ 10,800 = $5.00. FIFO uses only the cost added this period.\n2. **Turn the ending units into equivalent units.** 1,500 × 60% = 900. This is the conversion work they hold.\n3. **Multiply.** 900 × $5.00 = **$4,500**.\n4. **Check with what is left.** The other 10,800 - 900 = 9,900 equivalent units carry 9,900 × $5.00 = $49,500, and $49,500 + $4,500 = $54,000.\n\nAn easy mistake is multiplying all 1,500 units by $5.00, which gives **$7,500** and charges the units for work not yet done. Another is using the 40% that remains: 600 × $5.00 = $3,000. For ending units, the percentage that counts is the part already done.",
           "followups": [
             "What if the units were 40% converted?",
             "What if beginning conversion cost were also given?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-costing-methods.conversion-cost-in-ending-wip.card-plain": 1,
-        "bar-costing-methods.conversion-cost-in-ending-wip.card-steps": 2,
+        "bar-costing-methods.conversion-cost-in-ending-wip.card-steps": 3,
         "bar-costing-methods.conversion-cost-in-ending-wip.card-matters": 2,
         "bar-costing-methods.conversion-cost-in-ending-wip.card-detail": 1
       }

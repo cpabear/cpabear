@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.classify-by-present-value.card-steps.v2",
+          "id": "bar-leases.classify-by-present-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check ownership and any purchase option.** The card says there is neither, so those two criteria are not met.\n2. **Check the lease term.** 6 ÷ 10 = 60% of the asset's life. That is below the 75% benchmark for a major part. Not met.\n3. **Check the present value.** The payments are worth 92% of fair value. That is above the 90% benchmark for substantially all. **Met.**\n4. **Stop.** Any one of the five criteria is enough, so the lease is **sales-type**. Whether the asset is specialized no longer matters, and the direct financing test is never reached.\n5. **Say what follows.** The lessor removes the asset, records a net investment in the lease, and recognizes any selling profit at commencement if collection is probable.\n\nThe most common mistake is to stop at step 2, see 60% against 75%, and answer \"operating\". Failing one criterion says nothing about the others. The other mistake is to average or weigh the two results. The criteria are alternatives, so a strong pass on one is not offset by a clear failure on another.",
+          "text": "1. **Check ownership and any purchase option.** The card says there is neither, so those two criteria are not met.\n2. **Check the lease term.** 6 ÷ 10 = 60% of the asset's life. That is below the 75% benchmark for a major part. Not met.\n3. **Check the present value.** The payments are worth 92% of fair value. That is above the 90% benchmark for substantially all. **Met.**\n4. **Stop.** Any one of the five criteria is enough, so the lease is **sales-type**. Whether the asset is specialized no longer matters, and the direct financing test is never reached.\n5. **Say what follows.** The lessor removes the asset, records a net investment in the lease, and recognizes any selling profit at commencement if collection is probable.\n\nAn easy mistake is to stop at step 2, see 60% against 75%, and answer \"operating\". Failing one criterion says nothing about the others. Another mistake is to average or weigh the two results. The criteria are alternatives, so a strong pass on one is not offset by a clear failure on another.",
           "followups": [
             "What if a third party's guarantee made up part of the 92%?",
             "What if the lease term were 8 years?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-leases.classify-by-present-value.card-plain": 1,
-        "bar-leases.classify-by-present-value.card-steps": 2,
+        "bar-leases.classify-by-present-value.card-steps": 3,
         "bar-leases.classify-by-present-value.card-matters": 3,
         "bar-leases.classify-by-present-value.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.sales-type-entry-no-residual.card-steps.v2",
+          "id": "bar-leases.sales-type-entry-no-residual.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the net investment.** The payments have a present value of $75,000, and there is no residual to add, so it is $75,000.\n2. **Find revenue.** Fair value and the receivable are both $75,000, so revenue is $75,000.\n3. **Find cost of goods sold.** The carrying amount is $60,000, and there is no unguaranteed residual to subtract.\n4. **Find selling profit.** $75,000 - $60,000 = **$15,000**, recognized at commencement.\n5. **Record it.** A dealer would show it gross:\n\n```journal\nDr. Net Investment in Lease[a] 75,000\nDr. Cost of Goods Sold[x] 60,000\nCr. Sales Revenue[r] 75,000\nCr. Machinery Inventory[a] 60,000\n```\n\nThe most common mistake is to record the total payments instead of their present value. If the customer will pay $88,000 in all, that gives a profit of $88,000 - $60,000 = $28,000. The extra $13,000 is interest that has not been earned yet. The opposite mistake is to record no profit and call the lease a rental, which leaves a sold machine on the books at $60,000.",
+          "text": "1. **Find the net investment.** The payments have a present value of $75,000, and there is no residual to add, so it is $75,000.\n2. **Find revenue.** Fair value and the receivable are both $75,000, so revenue is $75,000.\n3. **Find cost of goods sold.** The carrying amount is $60,000, and there is no unguaranteed residual to subtract.\n4. **Find selling profit.** $75,000 - $60,000 = **$15,000**, recognized at commencement.\n5. **Record it.** A dealer would show it gross:\n\n```journal\nDr. Net Investment in Lease[a] 75,000\nDr. Cost of Goods Sold[x] 60,000\nCr. Sales Revenue[r] 75,000\nCr. Machinery Inventory[a] 60,000\n```\n\nAn easy mistake is to record the total payments instead of their present value. If the customer will pay $88,000 in all, that gives a profit of $88,000 - $60,000 = $28,000. The extra $13,000 is interest that has not been earned yet. The opposite mistake is to record no profit and call the lease a rental, which leaves a sold machine on the books at $60,000.",
           "followups": [
             "How much interest would be earned if payments total $88,000?",
             "What if the machine's fair value were below its cost?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-leases.sales-type-entry-no-residual.card-plain": 1,
-        "bar-leases.sales-type-entry-no-residual.card-steps": 2,
+        "bar-leases.sales-type-entry-no-residual.card-steps": 3,
         "bar-leases.sales-type-entry-no-residual.card-matters": 2,
         "bar-leases.sales-type-entry-no-residual.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.lessor-payment-entry.card-steps.v2",
+          "id": "bar-leases.lessor-payment-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interest for the year.** Use the balance at the start: $100,000 × 6% = $6,000. The payment comes at year-end, so the full $100,000 was outstanding all year.\n2. **Find the reduction of the net investment.** It is the rest of the payment: $24,000 - $6,000 = $18,000.\n3. **Record the entry.** Debit cash for the $24,000 received, credit interest income for $6,000, and credit the net investment for $18,000.\n4. **Find the new balance.** $100,000 - $18,000 = **$82,000**. Year 2 starts from here.\n\nAlways compute interest first. The rest of the split depends on it, and an error in Year 1 carries into every later year.\n\nThe most common mistake is to credit the whole $24,000 to income, which overstates Year 1 income by $18,000. Another is to reduce the balance first and then take interest: ($100,000 - $24,000) × 6% = $4,560. That would be right only if the payment had come at the start of the year.",
+          "text": "1. **Find the interest for the year.** Use the balance at the start: $100,000 × 6% = $6,000. The payment comes at year-end, so the full $100,000 was outstanding all year.\n2. **Find the reduction of the net investment.** It is the rest of the payment: $24,000 - $6,000 = $18,000.\n3. **Record the entry.** Debit cash for the $24,000 received, credit interest income for $6,000, and credit the net investment for $18,000.\n4. **Find the new balance.** $100,000 - $18,000 = **$82,000**. Year 2 starts from here.\n\nAlways compute interest first. The rest of the split depends on it, and an error in Year 1 carries into every later year.\n\nAn easy mistake is to credit the whole $24,000 to income, which overstates Year 1 income by $18,000. Another is to reduce the balance first and then take interest: ($100,000 - $24,000) × 6% = $4,560. That would be right only if the payment had come at the start of the year.",
           "followups": [
             "What is the entry in Year 2?",
             "What if the implicit rate were 5%?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-leases.lessor-payment-entry.card-plain": 1,
-        "bar-leases.lessor-payment-entry.card-steps": 2,
+        "bar-leases.lessor-payment-entry.card-steps": 3,
         "bar-leases.lessor-payment-entry.card-matters": 2,
         "bar-leases.lessor-payment-entry.card-detail": 1
       }
@@ -534,9 +534,9 @@
       "hash": "d388ecd920f7",
       "answers": [
         {
-          "id": "bar-leases.lessor-second-year-interest.card-detail.v1",
+          "id": "bar-leases.lessor-second-year-interest.card-detail.v2",
           "preset": "card-detail",
-          "text": "Interest is charged on what the customer still owes, and after the first payment it owes less. The lease began with a net investment of $100,000. The first payment covered $6,000 of interest and paid off $18,000 of the balance, so Year 2's 6% applies to $82,000.\n\nEach year repeats the same three moves: interest on the opening balance, payment less interest to find the reduction, and a lower balance to start the next year.\n\nThat produces a pattern worth knowing:\n\n- **The payment is level,** $24,000 every year.\n- **Interest falls,** from $6,000 to $4,920 and lower after that.\n- **The reduction rises,** from $18,000 to $19,080, because less of each payment is used up by interest.\n\nA mortgage behaves the same way. Early payments are mostly interest on a large balance, and later ones are mostly principal.\n\nThe rate does not change. It is the rate implicit in the lease at commencement, and the lessor keeps using it even if market rates move.\n\nThe lessee's side has the same shape. If it uses the same rate, its interest expense on the lease liability falls from year to year just as the lessor's income does.\n\nExam questions about a second or third year are testing whether you can carry the balance forward. The wrong choices usually come from repeating Year 1's interest or from reducing the balance by the whole payment.",
+          "text": "Interest is charged on what the customer still owes, and after the first payment it owes less. The lease began with a net investment of $100,000. The first payment covered $6,000 of interest and paid off $18,000 of the balance, so Year 2's 6% applies to $82,000.\n\nEach year repeats the same three moves: interest on the opening balance, payment less interest to find the reduction, and a lower balance to start the next year.\n\nThat produces a pattern worth knowing:\n\n- **The payment is level,** $24,000 every year.\n- **Interest falls,** from $6,000 to $4,920 and lower after that.\n- **The reduction rises,** from $18,000 to $19,080, because less of each payment is used up by interest.\n\nA mortgage behaves the same way. Early payments are mostly interest on a large balance, and later ones are mostly principal.\n\nThe rate does not change. It is the rate implicit in the lease at commencement, and the lessor keeps using it even if market rates move.\n\nThe lessee's side has the same shape. If it uses the same rate, its interest expense on the lease liability falls from year to year just as the lessor's income does.\n\nExam questions about a second or third year are testing whether you can carry the balance forward. The wrong choices may come from repeating Year 1's interest or from reducing the balance by the whole payment.",
           "followups": [
             "How much interest is earned in Year 3?",
             "What if payments were due at the start of each year?",
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.lessor-second-year-interest.card-steps.v2",
+          "id": "bar-leases.lessor-second-year-interest.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Year 1's interest.** $100,000 × 6% = $6,000. You need it to split the first payment.\n2. **Find Year 1's reduction.** $24,000 - $6,000 = $18,000. Only this part lowers the balance.\n3. **Find the balance at the start of Year 2.** $100,000 - $18,000 = $82,000.\n4. **Find Year 2's interest.** $82,000 × 6% = **$4,920**.\n5. **Check the direction.** The balance fell by $18,000, so interest should fall by $18,000 × 6% = $1,080. And $6,000 - $1,080 = $4,920.\n\nThe most common mistake is to subtract the whole payment from the balance: ($100,000 - $24,000) × 6% = $76,000 × 6% = $4,560. That forgets that $6,000 of the first payment was interest and paid off nothing. The other is to repeat $6,000, which ignores the first payment altogether.",
+          "text": "1. **Find Year 1's interest.** $100,000 × 6% = $6,000. You need it to split the first payment.\n2. **Find Year 1's reduction.** $24,000 - $6,000 = $18,000. Only this part lowers the balance.\n3. **Find the balance at the start of Year 2.** $100,000 - $18,000 = $82,000.\n4. **Find Year 2's interest.** $82,000 × 6% = **$4,920**.\n5. **Check the direction.** The balance fell by $18,000, so interest should fall by $18,000 × 6% = $1,080. And $6,000 - $1,080 = $4,920.\n\nAn easy mistake is to subtract the whole payment from the balance: ($100,000 - $24,000) × 6% = $76,000 × 6% = $4,560. That forgets that $6,000 of the first payment was interest and paid off nothing. Another is to repeat $6,000, which ignores the first payment altogether.",
           "followups": [
             "What balance remains after the second payment?",
             "What entry records the Year 2 payment?",
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "bar-leases.lessor-second-year-interest.card-plain": 1,
-        "bar-leases.lessor-second-year-interest.card-steps": 2,
+        "bar-leases.lessor-second-year-interest.card-steps": 3,
         "bar-leases.lessor-second-year-interest.card-matters": 2,
-        "bar-leases.lessor-second-year-interest.card-detail": 1
+        "bar-leases.lessor-second-year-interest.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.total-interest-income.card-steps.v2",
+          "id": "bar-leases.total-interest-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the cash coming in.** 5 × $20,000 = $100,000. There is no residual, so nothing else is expected.\n2. **Take the initial net investment.** $86,000, which is the present value of those payments and what the lessor has invested in the lease.\n3. **Subtract.** $100,000 - $86,000 = **$14,000**.\n4. **Use it as a check.** If you build the full schedule at the implicit rate, the five yearly interest amounts must add up to $14,000, apart from rounding, and the balance must end at zero.\n\nThe most common mistake is to subtract the machine's carrying amount instead of the net investment. If the machine had cost $70,000, that would give $100,000 - $70,000 = $30,000. The extra $16,000 is selling profit, not interest. Another slip is to multiply the opening balance by the rate and then by five years. That ignores the falling balance and gives far too much.",
+          "text": "1. **Add up the cash coming in.** 5 × $20,000 = $100,000. There is no residual, so nothing else is expected.\n2. **Take the initial net investment.** $86,000, which is the present value of those payments and what the lessor has invested in the lease.\n3. **Subtract.** $100,000 - $86,000 = **$14,000**.\n4. **Use it as a check.** If you build the full schedule at the implicit rate, the five yearly interest amounts must add up to $14,000, apart from rounding, and the balance must end at zero.\n\nAn easy mistake is to subtract the machine's carrying amount instead of the net investment. If the machine had cost $70,000, that would give $100,000 - $70,000 = $30,000. The extra $16,000 is selling profit, not interest. Another slip is to multiply the opening balance by the rate and then by five years. That ignores the falling balance and gives far too much.",
           "followups": [
             "What if the lessor also expected a $10,000 residual?",
             "How is Year 1's interest computed?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-leases.total-interest-income.card-plain": 1,
-        "bar-leases.total-interest-income.card-steps": 2,
+        "bar-leases.total-interest-income.card-steps": 3,
         "bar-leases.total-interest-income.card-matters": 2,
         "bar-leases.total-interest-income.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.sales-type-commencement-entry.card-steps.v3",
+          "id": "bar-leases.sales-type-commencement-entry.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find revenue.** Take the lower of fair value ($90,000) and the lease receivable ($80,000): $80,000.\n2. **Find cost of goods sold.** Take the unguaranteed residual out of the carrying amount: $65,000 - $10,000 = $55,000. That part has not been sold.\n3. **Find selling profit.** $80,000 - $55,000 = **$25,000**.\n4. **Check it.** Fair value less carrying amount is $90,000 - $65,000 = $25,000.\n5. **Balance the entry.** Debits are $80,000 + $10,000 + $55,000 = $145,000. Credits are $80,000 + $65,000 = $145,000.\n\nThe most common mistake is to charge the full $65,000 to cost of goods sold, which shows a profit of $80,000 - $65,000 = $15,000. That is $10,000 too low, because the residual was treated as sold for nothing. The other mistake takes revenue at the $90,000 fair value while cost stays at $55,000, which gives $35,000, too high by the same amount.",
+          "text": "1. **Find revenue.** Take the lower of fair value ($90,000) and the lease receivable ($80,000): $80,000.\n2. **Find cost of goods sold.** Take the unguaranteed residual out of the carrying amount: $65,000 - $10,000 = $55,000. That part has not been sold.\n3. **Find selling profit.** $80,000 - $55,000 = **$25,000**.\n4. **Check it.** Fair value less carrying amount is $90,000 - $65,000 = $25,000.\n5. **Balance the entry.** Debits are $80,000 + $10,000 + $55,000 = $145,000. Credits are $80,000 + $65,000 = $145,000.\n\nAn easy mistake is to charge the full $65,000 to cost of goods sold, which shows a profit of $80,000 - $65,000 = $15,000. That is $10,000 too low, because the residual was treated as sold for nothing. Another mistake takes revenue at the $90,000 fair value while cost stays at $55,000, which gives $35,000, too high by the same amount.",
           "followups": [
             "What if the lessee guaranteed the $10,000?",
             "What is Year 1 interest at a 5% rate?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-leases.sales-type-commencement-entry.card-plain": 1,
-        "bar-leases.sales-type-commencement-entry.card-steps": 3,
+        "bar-leases.sales-type-commencement-entry.card-steps": 4,
         "bar-leases.sales-type-commencement-entry.card-matters": 2,
         "bar-leases.sales-type-commencement-entry.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.direct-financing-profit-or-loss.card-example.v2",
+          "id": "bar-leases.direct-financing-profit-or-loss.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. enters a direct financing lease of equipment with a fair value of $60,000. The lessee pays $14,244 at the end of each of 5 years, which is worth $60,000 at 6%.\n\n**The carrying amount is $54,000.**\n\n1. **Selling profit:** $60,000 - $54,000 = $6,000. Koala records none of it now.\n2. **Net investment:** it starts at $54,000.\n3. **Income over the lease:** total payments are 5 × $14,244 = $71,220, so interest is $71,220 - $54,000 = $17,220. The effective rate is about 10%, not 6%, because the $6,000 is folded in.\n\n**Change one fact.** The carrying amount is $63,000. Now there is a selling loss of $63,000 - $60,000 = $3,000. Koala recognizes all of it at commencement, and the net investment starts at $60,000. Interest is $71,220 - $60,000 = $11,220, earned at 6%.\n\nHad the first lease been sales-type, the $6,000 would have been income on the first day, with the same $11,220 of interest after it.",
+          "text": "Koala Co. enters a direct financing lease of equipment with a fair value of $60,000. The lessee pays $14,244 at the end of each of the first 4 years of a 5-year term, and an unrelated insurer guarantees a residual of $14,244 at the end of Year 5. Together they are worth $60,000 at 6%, and the lessee's payments alone only 82% of that.\n\n**The carrying amount is $54,000.**\n\n1. **Selling profit:** $60,000 - $54,000 = $6,000. Koala records none of it now.\n2. **Net investment:** it starts at $54,000.\n3. **Income over the lease:** the payments and the residual come to 5 × $14,244 = $71,220, so interest is $71,220 - $54,000 = $17,220. The effective rate is about 10%, not 6%, because the $6,000 is folded in.\n\n**Change one fact.** The carrying amount is $63,000. Now there is a selling loss of $63,000 - $60,000 = $3,000. Koala recognizes all of it at commencement, and the net investment starts at $60,000. Interest is $71,220 - $60,000 = $11,220, earned at 6%.\n\nHad the first lease been sales-type, the $6,000 would have been income on the first day, with the same $11,220 of interest after it.",
           "followups": [
             "What entry records the $3,000 loss?",
             "How does the first lease's Year 1 interest compare?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-leases.direct-financing-profit-or-loss.card-plain": 1,
-        "bar-leases.direct-financing-profit-or-loss.card-example": 2,
+        "bar-leases.direct-financing-profit-or-loss.card-example": 3,
         "bar-leases.direct-financing-profit-or-loss.card-matters": 2,
         "bar-leases.direct-financing-profit-or-loss.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.payment-at-commencement-interest.card-steps.v2",
+          "id": "bar-leases.payment-at-commencement-interest.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Apply the first payment.** It arrives at commencement, before any interest builds up, so all of it reduces the balance: $100,000 - $20,000 = $80,000.\n2. **Find Year 1's interest.** $80,000 × 5% = **$4,000**.\n3. **Find the balance at the end of Year 1.** The interest has been earned but not paid, so add it: $80,000 + $4,000 = $84,000.\n4. **Apply the second payment.** It comes at the start of Year 2: $84,000 - $20,000 = $64,000.\n5. **Find Year 2's interest.** $64,000 × 5% = $3,200.\n\nThe most common mistake is to ignore the timing and compute $100,000 × 5% = $5,000, as if the payment came at year-end. That is $1,000 too high, exactly the 5% on the $20,000 that the lessor already had in hand. Look for the payment date before you touch the rate.",
+          "text": "1. **Apply the first payment.** It arrives at commencement, before any interest builds up, so all of it reduces the balance: $100,000 - $20,000 = $80,000.\n2. **Find Year 1's interest.** $80,000 × 5% = **$4,000**.\n3. **Find the balance at the end of Year 1.** The interest has been earned but not paid, so add it: $80,000 + $4,000 = $84,000.\n4. **Apply the second payment.** It comes at the start of Year 2: $84,000 - $20,000 = $64,000.\n5. **Find Year 2's interest.** $64,000 × 5% = $3,200.\n\nAn easy mistake is to ignore the timing and compute $100,000 × 5% = $5,000, as if the payment came at year-end. That is $1,000 too high, exactly the 5% on the $20,000 that the lessor already had in hand. Look for the payment date before you touch the rate.",
           "followups": [
             "What is Year 3's interest?",
             "What would Year 1 interest be with year-end payments?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "bar-leases.payment-at-commencement-interest.card-plain": 1,
-        "bar-leases.payment-at-commencement-interest.card-steps": 2,
+        "bar-leases.payment-at-commencement-interest.card-steps": 3,
         "bar-leases.payment-at-commencement-interest.card-matters": 2,
         "bar-leases.payment-at-commencement-interest.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.direct-financing-entries.card-steps.v2",
+          "id": "bar-leases.direct-financing-entries.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check for selling profit.** Fair value less carrying amount is $50,000 - $50,000 = $0, so nothing is deferred and nothing is lost.\n2. **Record commencement.** Debit the net investment for $50,000 and credit the truck for $50,000. The truck leaves the books.\n3. **Find Year 1's interest.** $50,000 × 4% = $2,000. The payment comes at year-end, so the full balance earned interest all year.\n4. **Split the payment.** $10,000 - $2,000 = $8,000 reduces the net investment.\n5. **Find the new balance.** $50,000 - $8,000 = **$42,000**. Year 2's interest will be $42,000 × 4% = $1,680.\n\nThe most common mistake is to use operating lease accounting: keep the truck, record $10,000 of rent, and depreciate the truck. That reports five times the $2,000 of income earned and an asset that is no longer the lessor's to show. Another slip is to credit the payment to the net investment in full, which records no income at all.",
+          "text": "1. **Check for selling profit.** Fair value less carrying amount is $50,000 - $50,000 = $0, so nothing is deferred and nothing is lost.\n2. **Record commencement.** Debit the net investment for $50,000 and credit the truck for $50,000. The truck leaves the books.\n3. **Find Year 1's interest.** $50,000 × 4% = $2,000. The payment comes at year-end, so the full balance earned interest all year.\n4. **Split the payment.** $10,000 - $2,000 = $8,000 reduces the net investment.\n5. **Find the new balance.** $50,000 - $8,000 = **$42,000**. Year 2's interest will be $42,000 × 4% = $1,680.\n\nAn easy mistake is to use operating lease accounting: keep the truck, record $10,000 of rent, and depreciate the truck. That reports five times the $2,000 of income earned and an asset that is no longer the lessor's to show. Another slip is to credit the payment to the net investment in full, which records no income at all.",
           "followups": [
             "What if the first payment came at commencement?",
             "What entry records the Year 2 payment?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-leases.direct-financing-entries.card-plain": 1,
-        "bar-leases.direct-financing-entries.card-steps": 2,
+        "bar-leases.direct-financing-entries.card-steps": 3,
         "bar-leases.direct-financing-entries.card-matters": 2,
         "bar-leases.direct-financing-entries.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.operating-lease-margin.card-steps.v2",
+          "id": "bar-leases.operating-lease-margin.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find lease income.** The rent is level, so straight-line income equals the yearly payment: 5 × $45,000 ÷ 5 = $45,000.\n2. **Find depreciation.** The building stays on the lessor's books and is spread over its useful life. There is no salvage value, so it is $500,000 ÷ 25 = $20,000.\n3. **Subtract.** $45,000 - $20,000 = **$25,000** a year.\n4. **Check it over the lease.** Five years of rent are $225,000, and five years of depreciation are $100,000. $225,000 - $100,000 = $125,000, which is 5 × $25,000.\n\nThe most common mistake is to depreciate over the lease term: $500,000 ÷ 5 = $100,000 a year. That turns a $25,000 margin into a loss of $100,000 - $45,000 = $55,000. The other is to stop at the $45,000 of rent, as if the building cost nothing to use.",
+          "text": "1. **Find lease income.** The rent is level, so straight-line income equals the yearly payment: 5 × $45,000 ÷ 5 = $45,000.\n2. **Find depreciation.** The building stays on the lessor's books and is spread over its useful life. There is no salvage value, so it is $500,000 ÷ 25 = $20,000.\n3. **Subtract.** $45,000 - $20,000 = **$25,000** a year.\n4. **Check it over the lease.** Five years of rent are $225,000, and five years of depreciation are $100,000. $225,000 - $100,000 = $125,000, which is 5 × $25,000.\n\nAn easy mistake is to depreciate over the lease term: $500,000 ÷ 5 = $100,000 a year. That turns a $25,000 margin into a loss of $100,000 - $45,000 = $55,000. Another is to stop at the $45,000 of rent, as if the building cost nothing to use.",
           "followups": [
             "What if the first year were rent-free?",
             "What if the lessor paid a $10,000 commission to find the tenant?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-leases.operating-lease-margin.card-plain": 1,
-        "bar-leases.operating-lease-margin.card-steps": 2,
+        "bar-leases.operating-lease-margin.card-steps": 3,
         "bar-leases.operating-lease-margin.card-matters": 3,
         "bar-leases.operating-lease-margin.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.operating-lease-income-computation.card-steps.v2",
+          "id": "bar-leases.operating-lease-income-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the fixed rent.** $40,000 + $50,000 + $60,000 = $150,000. The sales rent is left out because it is not a lease payment.\n2. **Find each year's straight-line share.** $150,000 ÷ 3 = $50,000, whatever is paid that year.\n3. **Find the sales above the threshold.** $700,000 - $500,000 = $200,000. Only this part carries the 5%.\n4. **Find the variable rent.** 5% × $200,000 = $10,000. The sales were made in Year 1, so it is Year 1 income.\n5. **Add.** $50,000 + $10,000 = **$60,000**.\n\nThe most common mistake is to use the cash rent for the year: $40,000 + $10,000 = $50,000, which is $10,000 too low. Another is to take 5% of all the sales: 5% × $700,000 = $35,000, for a total of $85,000. The contract charges only on sales above $500,000.",
+          "text": "1. **Add up the fixed rent.** $40,000 + $50,000 + $60,000 = $150,000. The sales rent is left out because it is not a lease payment.\n2. **Find each year's straight-line share.** $150,000 ÷ 3 = $50,000, whatever is paid that year.\n3. **Find the sales above the threshold.** $700,000 - $500,000 = $200,000. Only this part carries the 5%.\n4. **Find the variable rent.** 5% × $200,000 = $10,000. The sales were made in Year 1, so it is Year 1 income.\n5. **Add.** $50,000 + $10,000 = **$60,000**.\n\nAn easy mistake is to use the cash rent for the year: $40,000 + $10,000 = $50,000, which is $10,000 too low. Another is to take 5% of all the sales: 5% × $700,000 = $35,000, for a total of $85,000. The contract charges only on sales above $500,000.",
           "followups": [
             "What is Year 3's income if sales are $600,000?",
             "What entry records Year 1's fixed rent?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-leases.operating-lease-income-computation.card-plain": 1,
-        "bar-leases.operating-lease-income-computation.card-steps": 2,
+        "bar-leases.operating-lease-income-computation.card-steps": 3,
         "bar-leases.operating-lease-income-computation.card-matters": 2,
         "bar-leases.operating-lease-income-computation.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.leaseback-gain-at-fair-value.card-steps.v3",
+          "id": "bar-leases.leaseback-gain-at-fair-value.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Compare price with fair value.** Both are $650,000, so no off-market adjustment is needed.\n2. **Find the gain.** $650,000 - $500,000 = **$150,000**. The transfer is a sale, so all of it is recognized now.\n3. **Record the sale.** Debit cash for $650,000, credit the building for $500,000, and credit the gain for $150,000.\n4. **Record the leaseback.** Debit the right-of-use asset and credit the lease liability for $280,000, the present value of the payments.\n5. **Check the balance sheet.** Assets rise by $650,000 - $500,000 + $280,000 = $430,000. Liabilities rise by $280,000 and equity by $150,000, which is also $430,000.\n\nThe most common mistake is to net the two entries. Someone subtracts the lease liability from the gain, or records the right-of-use asset as if part of the building had been kept. Another is to spread the $150,000 over the leaseback, so that Year 1 shows only a slice of it.",
+          "text": "1. **Compare price with fair value.** Both are $650,000, so no off-market adjustment is needed.\n2. **Find the gain.** $650,000 - $500,000 = **$150,000**. The transfer is a sale, so all of it is recognized now.\n3. **Record the sale.** Debit cash for $650,000, credit the building for $500,000, and credit the gain for $150,000.\n4. **Record the leaseback.** Debit the right-of-use asset and credit the lease liability for $280,000, the present value of the payments.\n5. **Check the balance sheet.** Assets rise by $650,000 - $500,000 + $280,000 = $430,000. Liabilities rise by $280,000 and equity by $150,000, which is also $430,000.\n\nAn easy mistake is to net the two entries. Someone subtracts the lease liability from the gain, or records the right-of-use asset as if part of the building had been kept. Another is to spread the $150,000 over the leaseback, so that Year 1 shows only a slice of it.",
           "followups": [
             "What if the price were $700,000 with the same fair value?",
             "What is Year 1's entry for the leaseback?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "bar-leases.leaseback-gain-at-fair-value.card-plain": 1,
-        "bar-leases.leaseback-gain-at-fair-value.card-steps": 3,
+        "bar-leases.leaseback-gain-at-fair-value.card-steps": 4,
         "bar-leases.leaseback-gain-at-fair-value.card-matters": 3,
         "bar-leases.leaseback-gain-at-fair-value.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.leaseback-price-above-fair-value.card-steps.v2",
+          "id": "bar-leases.leaseback-price-above-fair-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare price with fair value.** $700,000 - $650,000 = $50,000 above market.\n2. **Find the gain from fair value.** $650,000 - $500,000 = **$150,000**. The building was sold for what it is worth, not for what the contract says.\n3. **Classify the excess.** The $50,000 is additional financing from the buyer-lessor, so it is a financial liability.\n4. **Check the entry.** Credits are $500,000 + $150,000 + $50,000 = $700,000, which equals the cash received.\n5. **Record the leaseback separately.** Its liability includes only the payments for the lease, not the part that repays the $50,000.\n\nThe most common mistake is to compute the gain from the price: $700,000 - $500,000 = $200,000. That reports $50,000 of borrowed money as profit and leaves a debt off the balance sheet. Whenever price and fair value differ, fair value sets the gain.",
+          "text": "1. **Compare price with fair value.** $700,000 - $650,000 = $50,000 above market.\n2. **Find the gain from fair value.** $650,000 - $500,000 = **$150,000**. The building was sold for what it is worth, not for what the contract says.\n3. **Classify the excess.** The $50,000 is additional financing from the buyer-lessor, so it is a financial liability.\n4. **Check the entry.** Credits are $500,000 + $150,000 + $50,000 = $700,000, which equals the cash received.\n5. **Record the leaseback separately.** Its liability includes only the payments for the lease, not the part that repays the $50,000.\n\nAn easy mistake is to compute the gain from the price: $700,000 - $500,000 = $200,000. That reports $50,000 of borrowed money as profit and leaves a debt off the balance sheet. Whenever price and fair value differ, fair value sets the gain.",
           "followups": [
             "What if the rent, not the price, were above market?",
             "Does the higher price make this a failed sale?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "bar-leases.leaseback-price-above-fair-value.card-plain": 1,
-        "bar-leases.leaseback-price-above-fair-value.card-steps": 2,
+        "bar-leases.leaseback-price-above-fair-value.card-steps": 3,
         "bar-leases.leaseback-price-above-fair-value.card-matters": 2,
         "bar-leases.leaseback-price-above-fair-value.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.leaseback-price-below-fair-value.card-steps.v2",
+          "id": "bar-leases.leaseback-price-below-fair-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare price with fair value.** $400,000 - $380,000 = $20,000 below market.\n2. **Find the gain from fair value.** $400,000 - $300,000 = **$100,000**.\n3. **Classify the shortfall.** The $20,000 is prepaid rent, added to the right-of-use asset.\n4. **Record the sale.** Debits of $380,000 + $20,000 equal credits of $300,000 + $100,000, or $400,000 on each side:\n\n```journal\nDr. Cash[a] 380,000\nDr. Right-of-Use Asset[a] 20,000\nCr. Building[a] 300,000\nCr. Gain on Sale of Building[g] 100,000\n```\n\n5. **Record the leaseback separately.** The present value of the payments goes to the lease liability and to the right-of-use asset, which then holds that amount plus the $20,000.\n\nThe most common mistake is to compute the gain from the price: $380,000 - $300,000 = $80,000. That is $20,000 too low and leaves the prepaid rent off the balance sheet.",
+          "text": "1. **Compare price with fair value.** $400,000 - $380,000 = $20,000 below market.\n2. **Find the gain from fair value.** $400,000 - $300,000 = **$100,000**.\n3. **Classify the shortfall.** The $20,000 is prepaid rent, added to the right-of-use asset.\n4. **Record the sale.** Debits of $380,000 + $20,000 equal credits of $300,000 + $100,000, or $400,000 on each side:\n\n```journal\nDr. Cash[a] 380,000\nDr. Right-of-Use Asset[a] 20,000\nCr. Building[a] 300,000\nCr. Gain on Sale of Building[g] 100,000\n```\n\n5. **Record the leaseback separately.** The present value of the payments goes to the lease liability and to the right-of-use asset, which then holds that amount plus the $20,000.\n\nAn easy mistake is to compute the gain from the price: $380,000 - $300,000 = $80,000. That is $20,000 too low and leaves the prepaid rent off the balance sheet.",
           "followups": [
             "How large is the right-of-use asset if the payments are worth $150,000?",
             "What if the building's carrying amount were $390,000?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "bar-leases.leaseback-price-below-fair-value.card-plain": 1,
-        "bar-leases.leaseback-price-below-fair-value.card-steps": 2,
+        "bar-leases.leaseback-price-below-fair-value.card-steps": 3,
         "bar-leases.leaseback-price-below-fair-value.card-matters": 3,
         "bar-leases.leaseback-price-below-fair-value.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.failed-sale-entries.card-steps.v2",
+          "id": "bar-leases.failed-sale-entries.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether there is a sale.** The card says it failed, so there is no gain, and the building stays on the books.\n2. **Record the cash.** Debit cash and credit a financial liability for the full $600,000.\n3. **Find Year 1's interest.** $600,000 × 6% = $36,000. The payment comes at year-end, so the whole amount was owed all year.\n4. **Find the repayment.** $70,000 - $36,000 = $34,000 reduces the liability.\n5. **Find the new balance.** $600,000 - $34,000 = **$566,000**. Year 2's interest is $566,000 × 6% = $33,960.\n\nThe most common mistake is to debit $70,000 of rent expense because the contract is written as a lease. Compared with the correct $36,000 of interest, that overstates this expense by $34,000 and leaves the liability at $600,000. The other mistake is to forget the building's depreciation, which continues because the company still has it.",
+          "text": "1. **Decide whether there is a sale.** The card says it failed, so there is no gain, and the building stays on the books.\n2. **Record the cash.** Debit cash and credit a financial liability for the full $600,000.\n3. **Find Year 1's interest.** $600,000 × 6% = $36,000. The payment comes at year-end, so the whole amount was owed all year.\n4. **Find the repayment.** $70,000 - $36,000 = $34,000 reduces the liability.\n5. **Find the new balance.** $600,000 - $34,000 = **$566,000**. Year 2's interest is $566,000 × 6% = $33,960.\n\nAn easy mistake is to debit $70,000 of rent expense because the contract is written as a lease. Compared with the correct $36,000 of interest, that overstates this expense by $34,000 and leaves the liability at $600,000. Another mistake is to forget the building's depreciation, which continues because the company still has it.",
           "followups": [
             "What would the entries be if it were a sale?",
             "What is the Year 2 payment entry?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "bar-leases.failed-sale-entries.card-plain": 1,
-        "bar-leases.failed-sale-entries.card-steps": 2,
+        "bar-leases.failed-sale-entries.card-steps": 3,
         "bar-leases.failed-sale-entries.card-matters": 2,
         "bar-leases.failed-sale-entries.card-detail": 1
       }
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.buyer-lessor-above-fair-value.card-steps.v2",
+          "id": "bar-leases.buyer-lessor-above-fair-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the price with fair value.** $700,000 - $650,000 = $50,000 above market.\n2. **Record the building at fair value.** **$650,000**, the amount an unrelated buyer would pay.\n3. **Record the excess as a loan.** **$50,000** is financing given to the seller-lessee, so it is a receivable.\n4. **Check the entry.** $650,000 + $50,000 = $700,000, the cash paid:\n\n```journal\nDr. Building[a] 650,000\nDr. Loan Receivable[a] 50,000\nCr. Cash[a] 700,000\n```\n\n5. **Plan the later receipts.** Split each one between the loan and the rent.\n\nThe most common mistake is to record the building at the $700,000 paid, as in an ordinary purchase. That overstates the building by $50,000 and leaves out the loan. Expensing the $50,000 as a bad bargain is wrong too, because the buyer expects to collect it.",
+          "text": "1. **Compare the price with fair value.** $700,000 - $650,000 = $50,000 above market.\n2. **Record the building at fair value.** **$650,000**, the amount an unrelated buyer would pay.\n3. **Record the excess as a loan.** **$50,000** is financing given to the seller-lessee, so it is a receivable.\n4. **Check the entry.** $650,000 + $50,000 = $700,000, the cash paid:\n\n```journal\nDr. Building[a] 650,000\nDr. Loan Receivable[a] 50,000\nCr. Cash[a] 700,000\n```\n\n5. **Plan the later receipts.** Split each one between the loan and the rent.\n\nAn easy mistake is to record the building at the $700,000 paid, as in an ordinary purchase. That overstates the building by $50,000 and leaves out the loan. Expensing the $50,000 as a bad bargain is wrong too, because the buyer expects to collect it.",
           "followups": [
             "What does the seller-lessee record?",
             "What if the building were worth $710,000?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "bar-leases.buyer-lessor-above-fair-value.card-plain": 1,
-        "bar-leases.buyer-lessor-above-fair-value.card-steps": 2,
+        "bar-leases.buyer-lessor-above-fair-value.card-steps": 3,
         "bar-leases.buyer-lessor-above-fair-value.card-matters": 2,
         "bar-leases.buyer-lessor-above-fair-value.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.allocating-lease-components.card-steps.v2",
+          "id": "bar-leases.allocating-lease-components.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the standalone prices.** $90,000 + $30,000 = $120,000. This is what the two parts would cost separately.\n2. **Find the machine's share.** $90,000 ÷ $120,000 = 75%.\n3. **Apply it to the contract price.** 75% × $100,000 = **$75,000** a year. This is the lease payment.\n4. **Find the maintenance share.** 25% × $100,000 = $25,000 a year, expensed as the service is received.\n5. **Check.** $75,000 + $25,000 = $100,000, so the whole price has been used once.\n\nThe most common mistake is to use the machine's $90,000 standalone price as the lease payment. That is more than its share of what is paid and leaves only $10,000 for maintenance worth $30,000. The other is to subtract the maintenance price: $100,000 - $30,000 = $70,000. That gives the machine the whole $20,000 discount and overstates the cost of the service.",
+          "text": "1. **Add the standalone prices.** $90,000 + $30,000 = $120,000. This is what the two parts would cost separately.\n2. **Find the machine's share.** $90,000 ÷ $120,000 = 75%.\n3. **Apply it to the contract price.** 75% × $100,000 = **$75,000** a year. This is the lease payment.\n4. **Find the maintenance share.** 25% × $100,000 = $25,000 a year, expensed as the service is received.\n5. **Check.** $75,000 + $25,000 = $100,000, so the whole price has been used once.\n\nAn easy mistake is to use the machine's $90,000 standalone price as the lease payment. That is more than its share of what is paid and leaves only $10,000 for maintenance worth $30,000. Another is to subtract the maintenance price: $100,000 - $30,000 = $70,000. That gives the machine the whole $20,000 discount and overstates the cost of the service.",
           "followups": [
             "What if the standalone prices were $100,000 and $25,000?",
             "What is the lease payment if the lessee does not separate?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "bar-leases.allocating-lease-components.card-plain": 1,
-        "bar-leases.allocating-lease-components.card-steps": 2,
+        "bar-leases.allocating-lease-components.card-steps": 3,
         "bar-leases.allocating-lease-components.card-matters": 2,
         "bar-leases.allocating-lease-components.card-detail": 1
       }
@@ -1890,9 +1890,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.finance-lease-first-year.card-steps.v2",
+          "id": "bar-leases.finance-lease-first-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interest.** Payments come at year-end, so the full liability is outstanding all year: $100,000 × 7% = $7,000.\n2. **Choose the amortization period.** The machine is returned, so use the shorter of the 10-year term and the 12-year life: 10 years.\n3. **Find the amortization.** $100,000 ÷ 10 = $10,000.\n4. **Add them.** $7,000 + $10,000 = **$17,000**.\n\nThe most common mistake is to amortize over the machine's 12-year life: $100,000 ÷ 12 = $8,333, for a total of $15,333. That would be right only if the company were going to keep the machine. Another is to report the yearly payment as the expense. A liability of $100,000 at 7% over 10 years takes payments of about $14,238, which is the cash paid and not the cost for Year 1.",
+          "text": "1. **Find the interest.** Payments come at year-end, so the full liability is outstanding all year: $100,000 × 7% = $7,000.\n2. **Choose the amortization period.** The machine is returned, so use the shorter of the 10-year term and the 12-year life: 10 years.\n3. **Find the amortization.** $100,000 ÷ 10 = $10,000.\n4. **Add them.** $7,000 + $10,000 = **$17,000**.\n\nAn easy mistake is to amortize over the machine's 12-year life: $100,000 ÷ 12 = $8,333, for a total of $15,333. That would be right only if the company were going to keep the machine. Another is to report the yearly payment as the expense. A liability of $100,000 at 7% over 10 years takes payments of about $14,238, which is the cash paid and not the cost for Year 1.",
           "followups": [
             "What are the entries at the end of Year 1?",
             "What if title passed to the lessee at the end?",
@@ -1916,7 +1916,7 @@
       ],
       "versions": {
         "bar-leases.finance-lease-first-year.card-plain": 1,
-        "bar-leases.finance-lease-first-year.card-steps": 2,
+        "bar-leases.finance-lease-first-year.card-steps": 3,
         "bar-leases.finance-lease-first-year.card-matters": 2,
         "bar-leases.finance-lease-first-year.card-detail": 1
       }
@@ -2034,9 +2034,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps.v3",
+          "id": "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Lessor.** Include the full guaranteed amount, **$40,000**. It will receive that much from the machine and the lessee together.\n2. **Lessee.** Find the expected shortfall: $40,000 - $28,000 = **$12,000**. The machine is expected to cover the rest.\n3. **Check the difference.** $40,000 - $12,000 = $28,000, the machine's expected value.\n4. **Discount.** Each party takes the present value of its amount from the end of the lease and adds the present value of the rent. At 6% for 5 years, for example, $1 is worth 0.747258, so $12,000 becomes $8,967.\n5. **Classify separately.** For the 90% test, the lessee goes back to the full $40,000.\n\nThe most common mistake is to put $40,000 in the lessee's liability, which overstates it by $28,000 before discounting. Another is to give the lessee $28,000, the machine's expected value. That is the part it will **not** have to pay in cash.",
+          "text": "1. **Lessor.** Include the full guaranteed amount, **$40,000**. It will receive that much from the machine and the lessee together.\n2. **Lessee.** Find the expected shortfall: $40,000 - $28,000 = **$12,000**. The machine is expected to cover the rest.\n3. **Check the difference.** $40,000 - $12,000 = $28,000, the machine's expected value.\n4. **Discount.** Each party takes the present value of its amount from the end of the lease and adds the present value of the rent. At 6% for 5 years, for example, $1 is worth 0.747258, so $12,000 becomes $8,967.\n5. **Classify separately.** For the 90% test, the lessee goes back to the full $40,000.\n\nAn easy mistake is to put $40,000 in the lessee's liability, which overstates it by $28,000 before discounting. Another is to give the lessee $28,000, the machine's expected value. That is the part it will **not** have to pay in cash.",
           "followups": [
             "What if the machine is expected to be worth $45,000?",
             "What does the lessor's receivable come to at 6%?",
@@ -2060,7 +2060,7 @@
       ],
       "versions": {
         "bar-leases.residual-guarantee-lessee-vs-lessor.card-plain": 1,
-        "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps": 3,
+        "bar-leases.residual-guarantee-lessee-vs-lessor.card-steps": 4,
         "bar-leases.residual-guarantee-lessee-vs-lessor.card-matters": 2,
         "bar-leases.residual-guarantee-lessee-vs-lessor.card-detail": 1
       }

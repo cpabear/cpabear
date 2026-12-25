@@ -6,9 +6,9 @@
       "hash": "35aba449483f",
       "answers": [
         {
-          "id": "far-inventory.costs-in-inventory.card-detail.v1",
+          "id": "far-inventory.costs-in-inventory.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test is whether a cost was needed to get the goods ready to sell and into place. If it was, it belongs to the goods and stays in inventory until they are sold, when it becomes cost of goods sold. If it was not, it is an expense now.\n\n**Costs that pass the test**\n\n- **Purchase price, less discounts.** A discount taken lowers what the goods cost. It is not income.\n- **Freight-in and insurance in transit.** The goods cannot be sold from the supplier's dock.\n- **Direct labor and overhead,** for a manufacturer. Workers and the factory turn materials into something a customer will buy.\n\n**Costs that fail it**\n\n- **Selling costs and freight-out.** The goods were already finished and in place. These costs help to sell or deliver them.\n- **Abnormal waste and idle capacity.** Some scrap is a normal part of making things, and that part stays in the cost of the goods. Waste far beyond the usual amount adds nothing to what the finished goods are worth.\n\nTwo distinctions cause most of the wrong answers. The first is freight: the direction decides, so freight-in is part of inventory and freight-out is a selling cost. The second is the word \"abnormal\". The same kind of cost, such as spoiled lumber, is in inventory at the normal level and expensed above it. Read the question for that word before you add anything up.",
+          "text": "The test is whether a cost was needed to get the goods ready to sell and into place. If it was, it belongs to the goods and stays in inventory until they are sold, when it becomes cost of goods sold. If it was not, it is an expense now.\n\n**Costs that pass the test**\n\n- **Purchase price, less discounts.** A discount taken lowers what the goods cost. It is not income.\n- **Freight-in and insurance in transit.** The goods cannot be sold from the supplier's dock.\n- **Direct labor and overhead,** for a manufacturer. Workers and the factory turn materials into something a customer will buy.\n\n**Costs that fail it**\n\n- **Selling costs and freight-out.** The goods were already finished and in place. These costs help to sell or deliver them.\n- **Abnormal waste and idle capacity.** Some scrap is a normal part of making things, and that part stays in the cost of the goods. Waste far beyond the usual amount adds nothing to what the finished goods are worth.\n\nTwo distinctions can lead to wrong answers. The first is freight: the direction decides, so freight-in is part of inventory and freight-out is a selling cost. The second is the word \"abnormal\". The same kind of cost, such as spoiled lumber, is in inventory at the normal level and expensed above it. Read the question for that word before you add anything up.",
           "followups": [
             "What happens when a company misses a purchase discount?",
             "How is fixed factory overhead assigned to units?",
@@ -46,7 +46,7 @@
         "far-inventory.costs-in-inventory.card-plain": 1,
         "far-inventory.costs-in-inventory.card-example": 2,
         "far-inventory.costs-in-inventory.card-matters": 3,
-        "far-inventory.costs-in-inventory.card-detail": 1
+        "far-inventory.costs-in-inventory.card-detail": 2
       }
     },
     {
@@ -54,9 +54,9 @@
       "hash": "f9c91b32fd97",
       "answers": [
         {
-          "id": "far-inventory.fixed-overhead-normal-capacity.card-detail.v1",
+          "id": "far-inventory.fixed-overhead-normal-capacity.card-detail.v2",
           "preset": "card-detail",
-          "text": "Fixed overhead, such as factory rent and depreciation, is about the same in a busy year and a slow one. The question is how much of it each unit should carry.\n\n**Normal capacity** is the production a company expects over a number of periods under ordinary conditions, allowing for planned maintenance. Dividing fixed overhead by that number gives a steady rate for each unit.\n\n**When production is abnormally low.** A strike or a long shutdown leaves the factory idle. The units that were made are no better than usual, so they carry the normal rate. The overhead left over is the cost of idle time, not of the goods, and it is expensed in the period. If the rate were raised to absorb it, each unit would look more valuable only because fewer were made.\n\n**When production is abnormally high.** The normal rate, applied to so many units, would assign more overhead than the company paid. The rate is lowered until the total equals the actual cost, because inventory may not be carried above cost.\n\nSo the rule is not symmetrical. The rate can go down but never up.\n\nTwo points keep the rule in its place. Small swings in output from year to year are normal and call for no adjustment. And the rule concerns fixed overhead only: variable overhead rises and falls with production, so it follows the actual use of the plant.\n\nThe usual wrong answer divides the whole amount of overhead by the low number of units produced.",
+          "text": "Fixed overhead, such as factory rent and depreciation, is about the same in a busy year and a slow one. The question is how much of it each unit should carry.\n\n**Normal capacity** is the production a company expects over a number of periods under ordinary conditions, allowing for planned maintenance. Dividing fixed overhead by that number gives a steady rate for each unit.\n\n**When production is abnormally low.** A strike or a long shutdown leaves the factory idle. The units that were made are no better than usual, so they carry the normal rate. The overhead left over is the cost of idle time, not of the goods, and it is expensed in the period. If the rate were raised to absorb it, each unit would look more valuable only because fewer were made.\n\n**When production is abnormally high.** The normal rate, applied to so many units, would assign more overhead than the company paid. The rate is lowered until the total equals the actual cost, because inventory may not be carried above cost.\n\nSo the rule is not symmetrical. The rate can go down but never up.\n\nTwo points keep the rule in its place. Small swings in output from year to year are normal and call for no adjustment. And the rule concerns fixed overhead only: variable overhead rises and falls with production, so it follows the actual use of the plant.\n\nA tempting wrong answer divides the whole amount of overhead by the low number of units produced.",
           "followups": [
             "What other factory costs are expensed instead of added to inventory?",
             "What costs go into finished goods besides overhead?",
@@ -94,7 +94,7 @@
         "far-inventory.fixed-overhead-normal-capacity.card-plain": 1,
         "far-inventory.fixed-overhead-normal-capacity.card-example": 2,
         "far-inventory.fixed-overhead-normal-capacity.card-matters": 2,
-        "far-inventory.fixed-overhead-normal-capacity.card-detail": 1
+        "far-inventory.fixed-overhead-normal-capacity.card-detail": 2
       }
     },
     {
@@ -102,9 +102,9 @@
       "hash": "335bbf2a00ca",
       "answers": [
         {
-          "id": "far-inventory.fob-shipping-point.card-detail.v1",
+          "id": "far-inventory.fob-shipping-point.card-detail.v2",
           "preset": "card-detail",
-          "text": "FOB (free on board) terms name the place where ownership changes hands. The shipping point is the seller's end, so title passes when the carrier takes the goods. From then on they are the buyer's, wherever the truck happens to be.\n\n**What the buyer does.** It records the purchase on the shipping date: inventory and an account payable. Any freight it pays to bring the goods in is part of their cost. At year-end, it has to add these goods to its count, because they are not in the building.\n\n**What the seller does.** It has made its sale. It records the revenue and takes the goods out of inventory on the same date. If some of them are still sitting on its dock at year-end, waiting for the carrier, they have not shipped, so those are still the seller's.\n\n**What does not matter.** The invoice date, the payment date, and the arrival date do not decide ownership. Nor does the location of the goods on December 31.\n\nSometimes a question names a city instead. If the seller is in Denver, \"FOB Denver\" means FOB shipping point. Work out whose end the city is, and the answer follows.\n\nThe usual trap is to decide by possession. The buyer does not have the goods yet, which makes \"the seller's\" feel right. Ownership follows title, and here the terms passed title at the start of the trip.",
+          "text": "FOB (free on board) terms name the place where ownership changes hands. The shipping point is the seller's end, so title passes when the carrier takes the goods. From then on they are the buyer's, wherever the truck happens to be.\n\n**What the buyer does.** It records the purchase on the shipping date: inventory and an account payable. Any freight it pays to bring the goods in is part of their cost. At year-end, it has to add these goods to its count, because they are not in the building.\n\n**What the seller does.** It has made its sale. It records the revenue and takes the goods out of inventory on the same date. If some of them are still sitting on its dock at year-end, waiting for the carrier, they have not shipped, so those are still the seller's.\n\n**What does not matter.** The invoice date, the payment date, and the arrival date do not decide ownership. Nor does the location of the goods on December 31.\n\nSometimes a question names a city instead. If the seller is in Denver, \"FOB Denver\" means FOB shipping point. Work out whose end the city is, and the answer follows.\n\nA trap to watch for is to decide by possession. The buyer does not have the goods yet, which makes \"the seller's\" feel right. Ownership follows title, and here the terms passed title at the start of the trip.",
           "followups": [
             "What if the terms were FOB destination?",
             "Who owns goods sent to a store on consignment?",
@@ -142,7 +142,7 @@
         "far-inventory.fob-shipping-point.card-plain": 1,
         "far-inventory.fob-shipping-point.card-example": 2,
         "far-inventory.fob-shipping-point.card-matters": 2,
-        "far-inventory.fob-shipping-point.card-detail": 1
+        "far-inventory.fob-shipping-point.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.goods-in-year-end-inventory.card-steps.v2",
+          "id": "far-inventory.goods-in-year-end-inventory.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the count: $100,000.** It includes everything in the building, whoever owns it.\n2. **Take out what belongs to others.** The goods held on consignment are the consignor's, and they were counted: $100,000 - $8,000 = $92,000.\n3. **Add what is owned but was not counted.** The $5,000 purchase shipped FOB shipping point became the buyer's when the carrier took it: $92,000 + $5,000 = **$97,000**.\n4. **Leave the $7,000 alone.** Shipped FOB destination, it is the seller's until it arrives. It is not in the count, so there is nothing to subtract either.\n\nThe usual mistake is to treat both shipments alike. Adding both gives $92,000 + $12,000 = **$104,000**, which includes goods the company does not own. Adding neither gives $92,000. Subtracting the $7,000 gives $90,000, as if it had been counted. Each shipment needs its own decision, and the shipping terms make it.",
+          "text": "1. **Start with the count: $100,000.** It includes everything in the building, whoever owns it.\n2. **Take out what belongs to others.** The goods held on consignment are the consignor's, and they were counted: $100,000 - $8,000 = $92,000.\n3. **Add what is owned but was not counted.** The $5,000 purchase shipped FOB shipping point became the buyer's when the carrier took it: $92,000 + $5,000 = **$97,000**.\n4. **Leave the $7,000 alone.** Shipped FOB destination, it is the seller's until it arrives. It is not in the count, so there is nothing to subtract either.\n\nAn easy mistake is to treat both shipments alike. Adding both gives $92,000 + $12,000 = **$104,000**, which includes goods the company does not own. Adding neither gives $92,000. Subtracting the $7,000 gives $90,000, as if it had been counted. Each shipment needs its own decision, and the shipping terms make it.",
           "followups": [
             "What if both purchases were FOB destination?",
             "What if these shipments were sales instead of purchases?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-inventory.goods-in-year-end-inventory.card-plain": 1,
-        "far-inventory.goods-in-year-end-inventory.card-steps": 2,
+        "far-inventory.goods-in-year-end-inventory.card-steps": 3,
         "far-inventory.goods-in-year-end-inventory.card-matters": 2,
         "far-inventory.goods-in-year-end-inventory.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.buyback-at-higher-price.card-steps.v2",
+          "id": "far-inventory.buyback-at-higher-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the prices.** The $83,000 buyback price is at least the $80,000 selling price, so this is a financing. This decides every step after it.\n2. **Leave the goods in inventory at cost: $60,000.** Control never passed, so there is no sale and no cost of goods sold.\n3. **Record the cash as a debt:** a liability of $80,000 on December 1.\n4. **Find the interest.** $83,000 - $80,000 = $3,000 for three months, or $3,000 ÷ 3 = $1,000 a month.\n5. **Accrue one month to December 31:**\n\n```journal\nDr. Interest expense[x] 1,000\nCr. Liability to repurchase goods[l] 1,000\n```\n\n6. **Find the balance:** $80,000 + $1,000 = **$81,000**.\n\nThe most common mistake is to record a sale. That gives $80,000 of revenue, **$20,000** of gross profit, no inventory, and no liability, when the right gross profit is zero. A smaller one is to report the liability at $83,000, which counts interest for January and February before it accrues.",
+          "text": "1. **Compare the prices.** The $83,000 buyback price is at least the $80,000 selling price, so this is a financing. This decides every step after it.\n2. **Leave the goods in inventory at cost: $60,000.** Control never passed, so there is no sale and no cost of goods sold.\n3. **Record the cash as a debt:** a liability of $80,000 on December 1.\n4. **Find the interest.** $83,000 - $80,000 = $3,000 for three months, or $3,000 ÷ 3 = $1,000 a month.\n5. **Accrue one month to December 31:**\n\n```journal\nDr. Interest expense[x] 1,000\nCr. Liability to repurchase goods[l] 1,000\n```\n\n6. **Find the balance:** $80,000 + $1,000 = **$81,000**.\n\nAn easy mistake is to record a sale. That gives $80,000 of revenue, **$20,000** of gross profit, no inventory, and no liability, when the right gross profit is zero. A smaller one is to report the liability at $83,000, which counts interest for January and February before it accrues.",
           "followups": [
             "What would the liability be on January 31?",
             "What entry is made when the goods are bought back?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "far-inventory.buyback-at-higher-price.card-plain": 1,
-        "far-inventory.buyback-at-higher-price.card-steps": 2,
+        "far-inventory.buyback-at-higher-price.card-steps": 3,
         "far-inventory.buyback-at-higher-price.card-matters": 3,
         "far-inventory.buyback-at-higher-price.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.moving-average.card-steps.v2",
+          "id": "far-inventory.moving-average.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the first purchase:** 100 units × $10 = $1,000. The average is $10.\n2. **Take out the sale.** 60 units × $10 = $600 goes to cost of goods sold. That leaves 40 units × $10 = $400. The average is still $10, because a sale removes units at the average.\n3. **Add the new purchase:** 40 units × $15 = $600.\n4. **Total what is on hand:** 40 + 40 = 80 units, costing $400 + $600 = $1,000.\n5. **Divide:** $1,000 ÷ 80 = **$12.50**, the cost each unit carries into the next sale.\n\nThe most common mistake is to include the 60 units already sold. That gives ($1,000 + $600) ÷ (100 + 40) = $1,600 ÷ 140 = **$11.43**, the periodic weighted average. Those 60 units left at $10 each, and a later purchase cannot change what they cost.",
+          "text": "1. **Start with the first purchase:** 100 units × $10 = $1,000. The average is $10.\n2. **Take out the sale.** 60 units × $10 = $600 goes to cost of goods sold. That leaves 40 units × $10 = $400. The average is still $10, because a sale removes units at the average.\n3. **Add the new purchase:** 40 units × $15 = $600.\n4. **Total what is on hand:** 40 + 40 = 80 units, costing $400 + $600 = $1,000.\n5. **Divide:** $1,000 ÷ 80 = **$12.50**, the cost each unit carries into the next sale.\n\nAn easy mistake is to include the 60 units already sold. That gives ($1,000 + $600) ÷ (100 + 40) = $1,600 ÷ 140 = **$11.43**, the periodic weighted average. Those 60 units left at $10 each, and a later purchase cannot change what they cost.",
           "followups": [
             "What if another 20 units were bought at $20?",
             "What is ending inventory if 30 more units are sold?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-inventory.moving-average.card-plain": 1,
-        "far-inventory.moving-average.card-steps": 2,
+        "far-inventory.moving-average.card-steps": 3,
         "far-inventory.moving-average.card-matters": 3,
         "far-inventory.moving-average.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.perpetual-lifo.card-steps.v2",
+          "id": "far-inventory.perpetual-lifo.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Perpetual: see what was on hand at the sale.** Only the first purchase, 100 units at $10. All 70 units sold carry that cost: 70 × $10 = **$700**.\n2. **Perpetual ending inventory.** What remains is 30 × $10 + 50 × $14 = $300 + $700 = $1,000.\n3. **Periodic: pool all 150 units and take the newest first.** 50 × $14 = $700.\n4. **Periodic: take the rest from the older purchase.** 70 - 50 = 20 units, and 20 × $10 = $200.\n5. **Periodic cost of goods sold.** $700 + $200 = **$900**, leaving 80 × $10 = $800 in inventory.\n6. **Check both against goods available.** $1,000 + $700 = $1,700. Perpetual: $700 + $1,000 = $1,700. Periodic: $900 + $800 = $1,700.\n\nThe usual mistake is to answer **$900** for the perpetual system, by charging the $14 units to a sale made before they were bought. Cross out any purchase dated after the sale before you cost it.",
+          "text": "1. **Perpetual: see what was on hand at the sale.** Only the first purchase, 100 units at $10. All 70 units sold carry that cost: 70 × $10 = **$700**.\n2. **Perpetual ending inventory.** What remains is 30 × $10 + 50 × $14 = $300 + $700 = $1,000.\n3. **Periodic: pool all 150 units and take the newest first.** 50 × $14 = $700.\n4. **Periodic: take the rest from the older purchase.** 70 - 50 = 20 units, and 20 × $10 = $200.\n5. **Periodic cost of goods sold.** $700 + $200 = **$900**, leaving 80 × $10 = $800 in inventory.\n6. **Check both against goods available.** $1,000 + $700 = $1,700. Perpetual: $700 + $1,000 = $1,700. Periodic: $900 + $800 = $1,700.\n\nAn easy mistake is to answer **$900** for the perpetual system, by charging the $14 units to a sale made before they were bought. Cross out any purchase dated after the sale before you cost it.",
           "followups": [
             "What if the $14 units had been bought before the sale?",
             "How would FIFO cost this sale?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-inventory.perpetual-lifo.card-plain": 1,
-        "far-inventory.perpetual-lifo.card-steps": 2,
+        "far-inventory.perpetual-lifo.card-steps": 3,
         "far-inventory.perpetual-lifo.card-matters": 2,
         "far-inventory.perpetual-lifo.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "d699c51dc6cd",
       "answers": [
         {
-          "id": "far-inventory.rising-prices-ranking.card-detail.v1",
+          "id": "far-inventory.rising-prices-ranking.card-detail.v2",
           "preset": "card-detail",
-          "text": "All three methods start with the same total cost of goods available. They only divide it differently between cost of goods sold and ending inventory, so whatever makes one larger makes the other smaller.\n\n**FIFO.** The oldest costs leave first. When prices rise, those are the lowest, so cost of goods sold is low and income is high. The newest, highest costs stay in inventory.\n\n**LIFO.** The newest costs leave first. Those are the highest, so cost of goods sold is high and income is low. Inventory keeps the oldest, lowest costs.\n\n**Weighted average.** Every unit carries the same blended cost, so both amounts fall in between.\n\n\"LIFO means lowest\" covers net income and ending inventory, and income tax too, since lower income means a lower tax bill. It does not cover cost of goods sold, which is **highest** under LIFO. That is the most common trap: a question asks for the highest cost of goods sold, and the reader answers FIFO out of habit.\n\nThe ranking has two conditions:\n\n- **Prices are rising.** With falling prices, it reverses. With steady prices, the methods agree.\n- **LIFO is not using up old layers.** If a company sells far more than it buys, very old, low costs reach cost of goods sold, and LIFO income can jump.\n\nNothing about the goods, the customers, or the cash collected from them changes with the method.",
+          "text": "All three methods start with the same total cost of goods available. They only divide it differently between cost of goods sold and ending inventory, so whatever makes one larger makes the other smaller.\n\n**FIFO.** The oldest costs leave first. When prices rise, those are the lowest, so cost of goods sold is low and income is high. The newest, highest costs stay in inventory.\n\n**LIFO.** The newest costs leave first. Those are the highest, so cost of goods sold is high and income is low. Inventory keeps the oldest, lowest costs.\n\n**Weighted average.** Every unit carries the same blended cost, so both amounts fall in between.\n\n\"LIFO means lowest\" covers net income and ending inventory, and income tax too, since lower income means a lower tax bill. It does not cover cost of goods sold, which is **highest** under LIFO. That is an easy trap: a question asks for the highest cost of goods sold, and the reader answers FIFO out of habit.\n\nThe ranking has two conditions:\n\n- **Prices are rising.** With falling prices, it reverses. With steady prices, the methods agree.\n- **LIFO is not using up old layers.** If a company sells far more than it buys, very old, low costs reach cost of goods sold, and LIFO income can jump.\n\nNothing about the goods, the customers, or the cash collected from them changes with the method.",
           "followups": [
             "What are LIFO layers?",
             "Why would a company choose the method with lower income?",
@@ -526,7 +526,7 @@
         "far-inventory.rising-prices-ranking.card-plain": 1,
         "far-inventory.rising-prices-ranking.card-example": 2,
         "far-inventory.rising-prices-ranking.card-matters": 2,
-        "far-inventory.rising-prices-ranking.card-detail": 1
+        "far-inventory.rising-prices-ranking.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.fifo-ending-inventory.card-steps.v2",
+          "id": "far-inventory.fifo-ending-inventory.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the units left.** 100 + 100 + 100 = 300 bought, and 300 - 180 = 120 remain.\n2. **Cost them from the newest purchase back.** All 100 of the last batch: 100 × $14 = $1,400. Then 20 of the batch before: 20 × $12 = $240.\n3. **Add them.** $1,400 + $240 = **$1,640** of ending inventory.\n4. **Find the cost of goods available.** $1,000 + $1,200 + $1,400 = $3,600. Everything bought is either sold or still here.\n5. **Subtract.** $3,600 - $1,640 = **$1,960** of cost of goods sold.\n6. **Check it directly.** The 180 units sold carry the oldest costs: 100 × $10 + 80 × $12 = $1,000 + $960 = $1,960.\n\nThe usual mistake is to give the 120 units left the first costs: 100 × $10 + 20 × $12 = **$1,240**. That is the LIFO answer, and it makes cost of goods sold $2,360 instead of $1,960.",
+          "text": "1. **Find the units left.** 100 + 100 + 100 = 300 bought, and 300 - 180 = 120 remain.\n2. **Cost them from the newest purchase back.** All 100 of the last batch: 100 × $14 = $1,400. Then 20 of the batch before: 20 × $12 = $240.\n3. **Add them.** $1,400 + $240 = **$1,640** of ending inventory.\n4. **Find the cost of goods available.** $1,000 + $1,200 + $1,400 = $3,600. Everything bought is either sold or still here.\n5. **Subtract.** $3,600 - $1,640 = **$1,960** of cost of goods sold.\n6. **Check it directly.** The 180 units sold carry the oldest costs: 100 × $10 + 80 × $12 = $1,000 + $960 = $1,960.\n\nAn easy mistake is to give the 120 units left the first costs: 100 × $10 + 20 × $12 = **$1,240**. That is the LIFO answer, and it makes cost of goods sold $2,360 instead of $1,960.",
           "followups": [
             "What if 220 units had been sold?",
             "What if the last purchase had cost $9 a unit?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-inventory.fifo-ending-inventory.card-plain": 1,
-        "far-inventory.fifo-ending-inventory.card-steps": 2,
+        "far-inventory.fifo-ending-inventory.card-steps": 3,
         "far-inventory.fifo-ending-inventory.card-matters": 2,
         "far-inventory.fifo-ending-inventory.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.lifo-ending-inventory.card-steps.v2",
+          "id": "far-inventory.lifo-ending-inventory.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the units left.** 300 bought - 180 sold = 120.\n2. **Cost them from the oldest purchase forward.** All 100 of the first batch: 100 × $10 = $1,000. Then 20 of the second: 20 × $12 = $240.\n3. **Add them.** $1,000 + $240 = **$1,240** of ending inventory.\n4. **Find the cost of goods available.** $1,000 + $1,200 + $1,400 = $3,600.\n5. **Subtract.** $3,600 - $1,240 = **$2,360** of cost of goods sold.\n6. **Check it directly.** The 180 units sold carry the newest costs: 100 × $14 + 80 × $12 = $1,400 + $960 = $2,360.\n\nThe usual mistake is to cost the units left at the newest prices: 100 × $14 + 20 × $12 = **$1,640**, with $1,960 of cost of goods sold. That is the FIFO answer. \"Last-in, first-out\" describes what goes to cost of goods sold, so what stays is the first in.",
+          "text": "1. **Find the units left.** 300 bought - 180 sold = 120.\n2. **Cost them from the oldest purchase forward.** All 100 of the first batch: 100 × $10 = $1,000. Then 20 of the second: 20 × $12 = $240.\n3. **Add them.** $1,000 + $240 = **$1,240** of ending inventory.\n4. **Find the cost of goods available.** $1,000 + $1,200 + $1,400 = $3,600.\n5. **Subtract.** $3,600 - $1,240 = **$2,360** of cost of goods sold.\n6. **Check it directly.** The 180 units sold carry the newest costs: 100 × $14 + 80 × $12 = $1,400 + $960 = $2,360.\n\nAn easy mistake is to cost the units left at the newest prices: 100 × $14 + 20 × $12 = **$1,640**, with $1,960 of cost of goods sold. That is the FIFO answer. \"Last-in, first-out\" describes what goes to cost of goods sold, so what stays is the first in.",
           "followups": [
             "What would the LIFO reserve be here?",
             "What if only 90 units were left?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-inventory.lifo-ending-inventory.card-plain": 1,
-        "far-inventory.lifo-ending-inventory.card-steps": 2,
+        "far-inventory.lifo-ending-inventory.card-steps": 3,
         "far-inventory.lifo-ending-inventory.card-matters": 2,
         "far-inventory.lifo-ending-inventory.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "883d41fe8b86",
       "answers": [
         {
-          "id": "far-inventory.lifo-liquidation.card-detail.v1",
+          "id": "far-inventory.lifo-liquidation.card-detail.v2",
           "preset": "card-detail",
-          "text": "LIFO builds inventory in layers, one for each year in which the company bought more than it sold. Each layer keeps the prices of its year. As long as purchases keep up with sales, the old layers stay untouched.\n\nA liquidation happens when sales outrun purchases. The company uses up everything it bought this year, then the most recent layer, then the ones before it. Those old costs move into cost of goods sold beside today's selling prices.\n\n**Why income rises.** Prices have usually been going up, so old layers are cheap. The boost is the number of units taken from the layer times the gap between the current cost and the old cost. If prices had been falling, the old layers would be dear, and a liquidation would lower income instead.\n\n**What the boost is not.**\n\n- **It is not better performance.** The company did not raise its prices or cut its costs.\n- **It is not repeatable.** A layer can be used only once, and it does not come back when the company restocks.\n- **It is not extra cash.** Customers paid the usual price. If the company also uses LIFO for tax, the higher income means a higher tax bill.\n\nThe cause may be innocent, such as a supplier's strike, or deliberate, such as holding back orders in December. On the exam, watch for units sold above units bought in a year, and for a question about the effect on gross profit. The usual wrong answer says that LIFO always gives the lower income.",
+          "text": "LIFO builds inventory in layers, one for each year in which the company bought more than it sold. Each layer keeps the prices of its year. As long as purchases keep up with sales, the old layers stay untouched.\n\nA liquidation happens when sales outrun purchases. The company uses up everything it bought this year, then the most recent layer, then the ones before it. Those old costs move into cost of goods sold beside today's selling prices.\n\n**Why income rises.** Prices have usually been going up, so old layers are cheap. The boost is the number of units taken from the layer times the gap between the current cost and the old cost. If prices had been falling, the old layers would be dear, and a liquidation would lower income instead.\n\n**What the boost is not.**\n\n- **It is not better performance.** The company did not raise its prices or cut its costs.\n- **It is not repeatable.** A layer can be used only once, and it does not come back when the company restocks.\n- **It is not extra cash.** Customers paid the usual price. If the company also uses LIFO for tax, the higher income means a higher tax bill.\n\nThe cause may be innocent, such as a supplier's strike, or deliberate, such as holding back orders in December. On the exam, watch for units sold above units bought in a year, and for a question about the effect on gross profit. A tempting wrong answer says that LIFO always gives the lower income.",
           "followups": [
             "How does dollar-value LIFO handle a decrease in inventory?",
             "What happens to the LIFO reserve in a liquidation?",
@@ -718,7 +718,7 @@
         "far-inventory.lifo-liquidation.card-plain": 1,
         "far-inventory.lifo-liquidation.card-example": 2,
         "far-inventory.lifo-liquidation.card-matters": 2,
-        "far-inventory.lifo-liquidation.card-detail": 1
+        "far-inventory.lifo-liquidation.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.lifo-to-fifo.card-steps.v2",
+          "id": "far-inventory.lifo-to-fifo.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Restate ending inventory.** Add the ending reserve, the gap at year-end: $200,000 + $45,000 = **$245,000**.\n2. **See how beginning inventory changes.** FIFO beginning inventory is $30,000 higher. More opening stock means more cost of goods sold: + $30,000.\n3. **See how ending inventory changes.** It is $45,000 higher. More goods left means less cost of goods sold: - $45,000.\n4. **Combine them.** $30,000 - $45,000 = -$15,000. Purchases are the same under both methods, so nothing else moves.\n5. **Restate cost of goods sold.** $900,000 - $15,000 = **$885,000**.\n\nThe most common mistake is to subtract the whole ending reserve: $900,000 - $45,000 = **$855,000**. That charges this year with $30,000 that belongs to earlier years. The other is to add the increase, which gives $915,000. When the reserve rises, FIFO cost of goods sold has to come out lower than LIFO.",
+          "text": "1. **Restate ending inventory.** Add the ending reserve, the gap at year-end: $200,000 + $45,000 = **$245,000**.\n2. **See how beginning inventory changes.** FIFO beginning inventory is $30,000 higher. More opening stock means more cost of goods sold: + $30,000.\n3. **See how ending inventory changes.** It is $45,000 higher. More goods left means less cost of goods sold: - $45,000.\n4. **Combine them.** $30,000 - $45,000 = -$15,000. Purchases are the same under both methods, so nothing else moves.\n5. **Restate cost of goods sold.** $900,000 - $15,000 = **$885,000**.\n\nAn easy mistake is to subtract the whole ending reserve: $900,000 - $45,000 = **$855,000**. That gives this year credit for $30,000 that belongs to earlier years. Another is to add the increase, which gives $915,000. When the reserve rises, FIFO cost of goods sold has to come out lower than LIFO.",
           "followups": [
             "What if the reserve had fallen by $10,000?",
             "What is FIFO beginning inventory if LIFO's was $180,000?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-inventory.lifo-to-fifo.card-plain": 1,
-        "far-inventory.lifo-to-fifo.card-steps": 2,
+        "far-inventory.lifo-to-fifo.card-steps": 3,
         "far-inventory.lifo-to-fifo.card-matters": 2,
         "far-inventory.lifo-to-fifo.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.dollar-value-lifo-steps.card-steps.v2",
+          "id": "far-inventory.dollar-value-lifo-steps.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the price increase.** $132,000 ÷ 1.10 = $120,000. This is year-end inventory at base-year prices, so it can be compared with the $100,000.\n2. **Find the real growth.** $120,000 - $100,000 = $20,000. This is the Year 1 layer, still at base-year prices.\n3. **Price the base layer.** $100,000 × 1.00 = $100,000. Old goods keep their old index.\n4. **Price the new layer.** $20,000 × 1.10 = $22,000. These goods were added at Year 1 prices.\n5. **Add the layers.** $100,000 + $22,000 = **$122,000**.\n6. **Account for the difference.** $132,000 - $122,000 = $10,000, which is the 10% price rise on the original $100,000. LIFO keeps that out of inventory.\n\nThe most common mistake is to stop after step 1 and report **$120,000**, which prices the new layer at base-year prices. Another is to multiply the whole $120,000 by 1.10, which only brings back the $132,000 you started with.",
+          "text": "1. **Remove the price increase.** $132,000 ÷ 1.10 = $120,000. This is year-end inventory at base-year prices, so it can be compared with the $100,000.\n2. **Find the real growth.** $120,000 - $100,000 = $20,000. This is the Year 1 layer, still at base-year prices.\n3. **Price the base layer.** $100,000 × 1.00 = $100,000. Old goods keep their old index.\n4. **Price the new layer.** $20,000 × 1.10 = $22,000. These goods were added at Year 1 prices.\n5. **Add the layers.** $100,000 + $22,000 = **$122,000**.\n6. **Account for the difference.** $132,000 - $122,000 = $10,000, which is the 10% price rise on the original $100,000. LIFO keeps that out of inventory.\n\nAn easy mistake is to stop after step 1 and report **$120,000**, which prices the new layer at base-year prices. Another is to multiply the whole $120,000 by 1.10, which only brings back the $132,000 you started with.",
           "followups": [
             "What if the index had been 1.20 instead?",
             "What if inventory at base-year prices had dropped to $90,000?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-inventory.dollar-value-lifo-steps.card-plain": 1,
-        "far-inventory.dollar-value-lifo-steps.card-steps": 2,
+        "far-inventory.dollar-value-lifo-steps.card-steps": 3,
         "far-inventory.dollar-value-lifo-steps.card-matters": 2,
         "far-inventory.dollar-value-lifo-steps.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.write-down-entry.card-steps.v2",
+          "id": "far-inventory.write-down-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the selling price: $45,000.** This is what customers are expected to pay.\n2. **Take off the costs still to come.** $45,000 - $2,000 - $1,500 = $41,500. This is net realizable value, the most the company can expect to keep.\n3. **Compare it with cost.** $41,500 is below $48,000, so a write-down is needed. Had it been higher, there would be no entry.\n4. **Measure the loss.** $48,000 - $41,500 = **$6,500**.\n5. **Record it.** Debit the loss and credit Inventory for $6,500.\n6. **Check the balance.** $48,000 - $6,500 = $41,500, which agrees with step 2.\n\nThe most common mistake is to compare cost with the selling price alone, which gives a loss of only $48,000 - $45,000 = **$3,000**. The $3,500 of completion and selling costs has to be paid before the company keeps anything, so it is part of the loss too.",
+          "text": "1. **Start with the selling price: $45,000.** This is what customers are expected to pay.\n2. **Take off the costs still to come.** $45,000 - $2,000 - $1,500 = $41,500. This is net realizable value, the most the company can expect to keep.\n3. **Compare it with cost.** $41,500 is below $48,000, so a write-down is needed. Had it been higher, there would be no entry.\n4. **Measure the loss.** $48,000 - $41,500 = **$6,500**.\n5. **Record it.** Debit the loss and credit Inventory for $6,500.\n6. **Check the balance.** $48,000 - $6,500 = $41,500, which agrees with step 2.\n\nAn easy mistake is to compare cost with the selling price alone, which gives a loss of only $48,000 - $45,000 = **$3,000**. The $3,500 of completion and selling costs has to be paid before the company keeps anything, so it is part of the loss too.",
           "followups": [
             "What if the selling price were $53,000?",
             "Would a LIFO company reach the same amount?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "far-inventory.write-down-entry.card-plain": 1,
-        "far-inventory.write-down-entry.card-steps": 2,
+        "far-inventory.write-down-entry.card-steps": 3,
         "far-inventory.write-down-entry.card-matters": 2,
         "far-inventory.write-down-entry.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.item-by-item-write-down.card-steps.v2",
+          "id": "far-inventory.item-by-item-write-down.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the test.** The company uses FIFO, so compare cost with net realizable value (NRV).\n2. **Test item A.** Cost is $50 and NRV is $42. The lower is **$42**, so record a loss of $8.\n3. **Test item B.** Cost is $30 and NRV is $38. The lower is **$30**, so record nothing. The $8 of profit waits for a sale.\n4. **Add the lower amounts.** $42 + $30 = **$72**.\n5. **Check against cost.** Total cost is $50 + $30 = $80, and $80 - $72 = $8, which is A's loss and nothing else.\n\nThe most common mistake is to compare totals. Cost is $80, and total NRV is $42 + $38 = $80, so there seems to be no write-down, and the answer becomes **$80**. The equal totals come from B's gain covering A's loss, which an item-by-item test does not allow. The other error is to report both at NRV, which also gives $80 and carries B above its cost.",
+          "text": "1. **Choose the test.** The company uses FIFO, so compare cost with net realizable value (NRV).\n2. **Test item A.** Cost is $50 and NRV is $42. The lower is **$42**, so record a loss of $8.\n3. **Test item B.** Cost is $30 and NRV is $38. The lower is **$30**, so record nothing. The $8 of profit waits for a sale.\n4. **Add the lower amounts.** $42 + $30 = **$72**.\n5. **Check against cost.** Total cost is $50 + $30 = $80, and $80 - $72 = $8, which is A's loss and nothing else.\n\nAn easy mistake is to compare totals. Cost is $80, and total NRV is $42 + $38 = $80, so there seems to be no write-down, and the answer becomes **$80**. The equal totals come from B's gain covering A's loss, which an item-by-item test does not allow. Another error is to report both at NRV, which also gives $80 and carries B above its cost.",
           "followups": [
             "What if B's net realizable value fell to $28?",
             "What more would you need if the company used LIFO?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-inventory.item-by-item-write-down.card-plain": 1,
-        "far-inventory.item-by-item-write-down.card-steps": 2,
+        "far-inventory.item-by-item-write-down.card-steps": 3,
         "far-inventory.item-by-item-write-down.card-matters": 2,
         "far-inventory.item-by-item-write-down.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "d3745ece1557",
       "answers": [
         {
-          "id": "far-inventory.lcm-ceiling-floor.card-detail.v1",
+          "id": "far-inventory.lcm-ceiling-floor.card-detail.v2",
           "preset": "card-detail",
-          "text": "The test starts from replacement cost, what it would cost to buy or make the goods again today. A drop there is often a sign that the goods have lost value. But suppliers' prices and customers' prices do not always move together, so the rule holds replacement cost inside a range based on what the goods will sell for.\n\n**Ceiling: net realizable value (NRV).** This is the selling price less the costs to complete and sell. Goods should never be carried for more than the company can get out of them.\n\n**Floor: NRV minus a normal profit.** At this amount, the goods will earn the usual profit when they sell. Writing them down further would only build an oversized profit into next year.\n\n**Market.** If replacement cost is between the two, use it. If it is above the ceiling, use the ceiling. If it is below the floor, use the floor. That is always the middle of the three values.\n\n**Then compare market with cost.** Report whichever is lower.\n\nTwo mistakes account for most wrong answers. One is to pick the lowest number in the question. The other is to put cost among the three values. Cost plays no part in finding market. It comes in only at the last step.\n\nThe test applies to LIFO and the retail method. For other methods, NRV alone is compared with cost.",
+          "text": "The test starts from replacement cost, what it would cost to buy or make the goods again today. A drop there is often a sign that the goods have lost value. But suppliers' prices and customers' prices do not always move together, so the rule holds replacement cost inside a range based on what the goods will sell for.\n\n**Ceiling: net realizable value (NRV).** This is the selling price less the costs to complete and sell. Goods should never be carried for more than the company can get out of them.\n\n**Floor: NRV minus a normal profit.** At this amount, the goods will earn the usual profit when they sell. Writing them down further would only build an oversized profit into next year.\n\n**Market.** If replacement cost is between the two, use it. If it is above the ceiling, use the ceiling. If it is below the floor, use the floor. That is always the middle of the three values.\n\n**Then compare market with cost.** Report whichever is lower.\n\nTwo mistakes lead to wrong answers. One is to pick the lowest number in the question. The other is to put cost among the three values. Cost plays no part in finding market. It comes in only at the last step.\n\nThe test applies to LIFO and the retail method. For other methods, NRV alone is compared with cost.",
           "followups": [
             "When does replacement cost fall below the floor?",
             "Can a write-down to market be reversed later?",
@@ -1150,7 +1150,7 @@
         "far-inventory.lcm-ceiling-floor.card-plain": 1,
         "far-inventory.lcm-ceiling-floor.card-example": 2,
         "far-inventory.lcm-ceiling-floor.card-matters": 2,
-        "far-inventory.lcm-ceiling-floor.card-detail": 1
+        "far-inventory.lcm-ceiling-floor.card-detail": 2
       }
     },
     {
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.lcm-example.card-steps.v2",
+          "id": "far-inventory.lcm-example.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the ceiling.** What the sale will bring in: $110 - $20 = $90. This is net realizable value.\n2. **Find the floor.** Take off the normal profit: $90 - $15 = $75.\n3. **Place replacement cost.** $70 is below the floor of $75.\n4. **Set market.** Below the floor, market is the floor: $75. It is also the middle of $70, $75, and $90.\n5. **Compare market with cost.** $75 is lower than $100, so report **$75**.\n6. **Find the write-down.** $100 - $75 = $25.\n\nThe most common mistake is to report **$70**, a write-down of $30, because it is the lowest number in sight. \"Lower\" compares only two things, cost and market, and market has to be settled first. The other is to stop at the ceiling and report $90, which is what a FIFO company would report, since its test does not use a floor.",
+          "text": "1. **Find the ceiling.** What the sale will bring in: $110 - $20 = $90. This is net realizable value.\n2. **Find the floor.** Take off the normal profit: $90 - $15 = $75.\n3. **Place replacement cost.** $70 is below the floor of $75.\n4. **Set market.** Below the floor, market is the floor: $75. It is also the middle of $70, $75, and $90.\n5. **Compare market with cost.** $75 is lower than $100, so report **$75**.\n6. **Find the write-down.** $100 - $75 = $25.\n\nAn easy mistake is to report **$70**, a write-down of $30, because it is the lowest number in sight. \"Lower\" compares only two things, cost and market, and market has to be settled first. Another is to stop at the ceiling and report $90, which is what a FIFO company would report, since its test does not use a floor.",
           "followups": [
             "What if the item had cost $72?",
             "What if costs to sell rose to $30?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-inventory.lcm-example.card-plain": 1,
-        "far-inventory.lcm-example.card-steps": 2,
+        "far-inventory.lcm-example.card-steps": 3,
         "far-inventory.lcm-example.card-matters": 2,
         "far-inventory.lcm-example.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.lcm-market-is-middle.card-steps.v2",
+          "id": "far-inventory.lcm-market-is-middle.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the ceiling.** Net realizable value, $47. It is given, so there is nothing to subtract from it.\n2. **Set the floor.** $47 - $8 = $39.\n3. **Place replacement cost.** $44 is between $39 and $47, so it needs no limit, and market is **$44**.\n4. **Compare market with cost.** $44 is lower than $50, so report **$44**, a write-down of $50 - $44 = $6.\n5. **Do the FIFO version.** Compare $50 with $47 only. Report $47, a write-down of $3.\n\nThe most common mistake is to report **$47** for the LIFO item, by using the FIFO test. For a LIFO company, net realizable value is only the upper limit, and it would be market only if replacement cost were $47 or more. The other is to report the floor of $39, as if the lowest figure always won. The floor applies only when replacement cost is below it.",
+          "text": "1. **Set the ceiling.** Net realizable value, $47. It is given, so there is nothing to subtract from it.\n2. **Set the floor.** $47 - $8 = $39.\n3. **Place replacement cost.** $44 is between $39 and $47, so it needs no limit, and market is **$44**.\n4. **Compare market with cost.** $44 is lower than $50, so report **$44**, a write-down of $50 - $44 = $6.\n5. **Do the FIFO version.** Compare $50 with $47 only. Report $47, a write-down of $3.\n\nAn easy mistake is to report **$47** for the LIFO item, by using the FIFO test. For a LIFO company, net realizable value is only the upper limit, and it would be market only if replacement cost were $47 or more. Another is to report the floor of $39, as if the lowest figure always won. The floor applies only when replacement cost is below it.",
           "followups": [
             "What if replacement cost were $36?",
             "What if the item had cost $43?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "far-inventory.lcm-market-is-middle.card-plain": 2,
-        "far-inventory.lcm-market-is-middle.card-steps": 2,
+        "far-inventory.lcm-market-is-middle.card-steps": 3,
         "far-inventory.lcm-market-is-middle.card-matters": 2,
         "far-inventory.lcm-market-is-middle.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.purchase-commitment-loss.card-steps.v2",
+          "id": "far-inventory.purchase-commitment-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that the loss counts.** The commitment is noncancelable, and nothing says the goods are covered by firm sales contracts.\n2. **Measure it.** Contract price less market value: $90,000 - $74,000 = **$16,000**.\n3. **Record it in the period the price fell.** Debit the estimated loss and credit the estimated liability for $16,000.\n4. **At delivery, split the payment.** $90,000 - $16,000 = $74,000 is the cost of the goods, and the $16,000 clears the liability:\n\n```journal\nDr. Inventory[a] 74,000\nDr. Estimated liability on purchase commitment[l] 16,000\nCr. Cash[a] 90,000\n```\n\nThe most common mistake is to wait for the goods and record inventory at the contract price of **$90,000**. That reports a loss of zero in the period of the decline, and carries the goods at $16,000 more than they could be bought for. The loss would then slip into a later period's cost of goods sold.",
+          "text": "1. **Check that the loss counts.** The commitment is noncancelable, and nothing says the goods are covered by firm sales contracts.\n2. **Measure it.** Contract price less market value: $90,000 - $74,000 = **$16,000**.\n3. **Record it in the period the price fell.** Debit the estimated loss and credit the estimated liability for $16,000.\n4. **At delivery, split the payment.** $90,000 - $16,000 = $74,000 is the cost of the goods, and the $16,000 clears the liability:\n\n```journal\nDr. Inventory[a] 74,000\nDr. Estimated liability on purchase commitment[l] 16,000\nCr. Cash[a] 90,000\n```\n\nAn easy mistake is to wait for the goods and record inventory at the contract price of **$90,000**. That reports a loss of zero in the period of the decline, and carries the goods at $16,000 more than they could be bought for. The loss would then slip into a later period's cost of goods sold.",
           "followups": [
             "What if the market value were $70,000 at delivery?",
             "How would a firm sales contract change step 1?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "far-inventory.purchase-commitment-loss.card-plain": 1,
-        "far-inventory.purchase-commitment-loss.card-steps": 2,
+        "far-inventory.purchase-commitment-loss.card-steps": 3,
         "far-inventory.purchase-commitment-loss.card-matters": 2,
         "far-inventory.purchase-commitment-loss.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.gross-profit-method.card-steps.v2",
+          "id": "far-inventory.gross-profit-method.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the profit percentage into a cost percentage.** 100% - 40% = 60%. Goods available are at cost, so what you subtract must be at cost too.\n2. **Estimate cost of goods sold.** $275,000 × 60% = $165,000.\n3. **Subtract it from goods available.** $250,000 - $165,000 = **$85,000**. What was not sold should still be on hand.\n4. **Check the profit.** $275,000 - $165,000 = $110,000, and $110,000 ÷ $275,000 = 40%, which matches the rate given.\n\nThe most common mistake is to multiply sales by 40% and subtract that: $250,000 - $110,000 = **$140,000**. The $110,000 is the estimated profit, not the cost of the goods that left. Another is to subtract sales directly. That gives $250,000 - $275,000, a negative inventory of $25,000, which is a sign that a selling price has been taken from a cost.",
+          "text": "1. **Turn the profit percentage into a cost percentage.** 100% - 40% = 60%. Goods available are at cost, so what you subtract must be at cost too.\n2. **Estimate cost of goods sold.** $275,000 × 60% = $165,000.\n3. **Subtract it from goods available.** $250,000 - $165,000 = **$85,000**. What was not sold should still be on hand.\n4. **Check the profit.** $275,000 - $165,000 = $110,000, and $110,000 ÷ $275,000 = 40%, which matches the rate given.\n\nAn easy mistake is to multiply sales by 40% and subtract that: $250,000 - $110,000 = **$140,000**. The $110,000 is the estimated profit, not the cost of the goods that left. Another is to subtract sales directly. That gives $250,000 - $275,000, a negative inventory of $25,000, which is a sign that a selling price has been taken from a cost.",
           "followups": [
             "What if some of the sales had been returned?",
             "What if $10,000 of goods survived a fire?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "far-inventory.gross-profit-method.card-plain": 1,
-        "far-inventory.gross-profit-method.card-steps": 2,
+        "far-inventory.gross-profit-method.card-steps": 3,
         "far-inventory.gross-profit-method.card-matters": 3,
         "far-inventory.gross-profit-method.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.markup-to-gross-profit.card-steps.v2",
+          "id": "far-inventory.markup-to-gross-profit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick an easy cost: $100.** The percentage does not depend on the amount, so a round number is safest.\n2. **Find the profit.** The markup is on cost: 25% × $100 = $25.\n3. **Find the selling price.** $100 + $25 = $125.\n4. **Divide profit by the selling price.** $25 ÷ $125 = **20%**. Gross profit is measured against sales, so sales goes on the bottom.\n5. **Find the cost percentage.** $100 ÷ $125 = 80%, which is what you multiply sales by to estimate cost of goods sold.\n\nThe card's formula is the same work with cost set at 1: 0.25 ÷ 1.25 = 0.20.\n\nThe most common mistake is to use **25%** as the gross profit on sales. On sales of $125,000, that puts cost of goods sold at 75%, or $93,750, when it is really 80%, or $100,000. Another is to divide by 1 - 0.25, which gives 33 1/3%. That formula goes the other way, from gross profit to markup.",
+          "text": "1. **Pick an easy cost: $100.** The percentage does not depend on the amount, so a round number is safest.\n2. **Find the profit.** The markup is on cost: 25% × $100 = $25.\n3. **Find the selling price.** $100 + $25 = $125.\n4. **Divide profit by the selling price.** $25 ÷ $125 = **20%**. Gross profit is measured against sales, so sales goes on the bottom.\n5. **Find the cost percentage.** $100 ÷ $125 = 80%, which is what you multiply sales by to estimate cost of goods sold.\n\nThe card's formula is the same work with cost set at 1: 0.25 ÷ 1.25 = 0.20.\n\nAn easy mistake is to use **25%** as the gross profit on sales. On sales of $125,000, that puts cost of goods sold at 75%, or $93,750, when it is really 80%, or $100,000. Another is to divide by 1 - 0.25, which gives 33 1/3%. That formula goes the other way, from gross profit to markup.",
           "followups": [
             "What markup gives a 40% gross profit?",
             "What gross profit goes with a 60% markup?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "far-inventory.markup-to-gross-profit.card-plain": 1,
-        "far-inventory.markup-to-gross-profit.card-steps": 2,
+        "far-inventory.markup-to-gross-profit.card-steps": 3,
         "far-inventory.markup-to-gross-profit.card-matters": 3,
         "far-inventory.markup-to-gross-profit.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.retail-method-computation.card-steps.v2",
+          "id": "far-inventory.retail-method-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the ratio.** Cost over retail, with markups in and markdowns out: $150,000 ÷ $250,000 = 60%. Each dollar of price stands for 60 cents of cost.\n2. **Take the markdowns off retail.** $250,000 - $10,000 = $240,000. They were left out of the ratio, but the tags on the shelves are lower because of them.\n3. **Take off sales.** $240,000 - $210,000 = $30,000. This is what should be on hand at retail.\n4. **Convert to cost.** $30,000 × 60% = **$18,000**.\n\nTwo mistakes are common. Putting the markdowns into the ratio gives $150,000 ÷ $240,000 = 62.5% and **$18,750**, which is the average cost version. Forgetting them in step 2 leaves $40,000 at retail and gives **$24,000**. To avoid both, write the ratio before you subtract anything, then subtract the markdowns first.",
+          "text": "1. **Find the ratio.** Cost over retail, with markups in and markdowns out: $150,000 ÷ $250,000 = 60%. Each dollar of price stands for 60 cents of cost.\n2. **Take the markdowns off retail.** $250,000 - $10,000 = $240,000. They were left out of the ratio, but the tags on the shelves are lower because of them.\n3. **Take off sales.** $240,000 - $210,000 = $30,000. This is what should be on hand at retail.\n4. **Convert to cost.** $30,000 × 60% = **$18,000**.\n\nWatch for two mistakes. Putting the markdowns into the ratio gives $150,000 ÷ $240,000 = 62.5% and **$18,750**, which is the average cost version. Forgetting them in step 2 leaves $40,000 at retail and gives **$24,000**. To avoid both, write the ratio before you subtract anything, then subtract the markdowns first.",
           "followups": [
             "What is cost of goods sold here?",
             "What if there were also $2,000 of normal shrinkage?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "far-inventory.retail-method-computation.card-plain": 1,
-        "far-inventory.retail-method-computation.card-steps": 2,
+        "far-inventory.retail-method-computation.card-steps": 3,
         "far-inventory.retail-method-computation.card-matters": 2,
         "far-inventory.retail-method-computation.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-inventory.shrinkage-entry.card-steps.v2",
+          "id": "far-inventory.shrinkage-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the difference.** $52,000 - $50,500 = $1,500. The books show more than the shelves hold.\n2. **Look for errors.** Check for goods in transit, sales or purchases not yet recorded, and pricing mistakes. Here there are none, so all of it is shrinkage.\n3. **Write it off.** Debit Cost of Goods Sold and credit Inventory for **$1,500**. The cost of the missing goods joins the cost of those that were sold.\n4. **Check the balance.** $52,000 - $1,500 = $50,500, which agrees with the count.\n\nThe most common mistake is to skip step 2 and write off the whole gap. Suppose $1,000 of it were goods bought FOB shipping point, already recorded, and still on a truck. They belong in inventory. Writing off **$1,500** would remove $1,000 of goods the company owns. Shrinkage would be only $500, and inventory should be $51,500.",
+          "text": "1. **Find the difference.** $52,000 - $50,500 = $1,500. The books show more than the shelves hold.\n2. **Look for errors.** Check for goods in transit, sales or purchases not yet recorded, and pricing mistakes. Here there are none, so all of it is shrinkage.\n3. **Write it off.** Debit Cost of Goods Sold and credit Inventory for **$1,500**. The cost of the missing goods joins the cost of those that were sold.\n4. **Check the balance.** $52,000 - $1,500 = $50,500, which agrees with the count.\n\nAn easy mistake is to skip step 2 and write off the whole gap. Suppose $1,000 of it were goods bought FOB shipping point, already recorded, and still on a truck. They belong in inventory. Writing off **$1,500** would remove $1,000 of goods the company owns. Shrinkage would be only $500, and inventory should be $51,500.",
           "followups": [
             "What if a sale had been recorded without its cost?",
             "What if $400 of consigned goods had been counted?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "far-inventory.shrinkage-entry.card-plain": 1,
-        "far-inventory.shrinkage-entry.card-steps": 2,
+        "far-inventory.shrinkage-entry.card-steps": 3,
         "far-inventory.shrinkage-entry.card-matters": 2,
         "far-inventory.shrinkage-entry.card-detail": 1
       }

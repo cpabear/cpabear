@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the expected inflows, which are debits.** $900,000 + $60,000 = $960,000. The transfer in is debited to Estimated Other Financing Sources, apart from Estimated Revenues.\n2. **Total the authorized outflows, which are credits.** $950,000 + $40,000 = $990,000. The transfer out is credited to Estimated Other Financing Uses, apart from Appropriations.\n3. **Compare the two.** $960,000 - $990,000 = -$30,000. Outflows are larger, so the plan is a deficit.\n4. **Balance the entry.** The debits are $30,000 short of the credits, so debit Budgetary Fund Balance for **$30,000**. Both sides are then $990,000.\n\nThe usual mistake is to leave the transfers out, because they feel like something other than the budget. That gives $950,000 - $900,000 = $50,000, a deficit that is $20,000 too large. The $20,000 is the net transfer in, $60,000 - $40,000. Another slip is to credit the $30,000. A planned deficit is always a debit here.",
+          "text": "1. **Total the expected inflows, which are debits.** $900,000 + $60,000 = $960,000. The transfer in is debited to Estimated Other Financing Sources, apart from Estimated Revenues.\n2. **Total the authorized outflows, which are credits.** $950,000 + $40,000 = $990,000. The transfer out is credited to Estimated Other Financing Uses, apart from Appropriations.\n3. **Compare the two.** $960,000 - $990,000 = -$30,000. Outflows are larger, so the plan is a deficit.\n4. **Balance the entry.** The debits are $30,000 short of the credits, so debit Budgetary Fund Balance for **$30,000**. Both sides are then $990,000.\n\nAn easy mistake is to leave the transfers out, because they feel like something other than the budget. That gives $950,000 - $900,000 = $50,000, a deficit that is $20,000 too large. The $20,000 is the net transfer in, $60,000 - $40,000. Another slip is to credit the $30,000. A planned deficit is always a debit here.",
           "followups": [
             "What if $80,000 of bond proceeds were also expected?",
             "What if appropriations were raised by $25,000 midyear?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps": 2,
+        "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-steps": 3,
         "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-matters": 2,
         "bar-budgetary-accounting-and-encumbrances.budget-entry-with-transfers.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record the added inflows.** Estimated Revenues has a debit balance, so the increase is a debit of $40,000.\n2. **Record the added authority.** Appropriations has a credit balance, so the increase is a credit of $70,000.\n3. **Find the net effect on the plan.** $40,000 - $70,000 = -$30,000. More was authorized than is expected to come in, so the plan is worse.\n4. **Balance the entry.** Debit Budgetary Fund Balance for **$30,000**. Debits of $40,000 + $30,000 equal the credit of $70,000.\n\nTo find the final plan, add this to the original. A planned surplus of $100,000 becomes $100,000 - $30,000 = $70,000. A planned deficit of $20,000 becomes $20,000 + $30,000 = $50,000.\n\nThe usual mistake is to enter the new totals. Suppose the original budget had estimated revenues of $1,000,000, now $1,040,000. Debiting the whole $1,040,000 on top of the first entry leaves $2,040,000 in the account, which counts the original budget twice.",
+          "text": "1. **Record the added inflows.** Estimated Revenues has a debit balance, so the increase is a debit of $40,000.\n2. **Record the added authority.** Appropriations has a credit balance, so the increase is a credit of $70,000.\n3. **Find the net effect on the plan.** $40,000 - $70,000 = -$30,000. More was authorized than is expected to come in, so the plan is worse.\n4. **Balance the entry.** Debit Budgetary Fund Balance for **$30,000**. Debits of $40,000 + $30,000 equal the credit of $70,000.\n\nTo find the final plan, add this to the original. A planned surplus of $100,000 becomes $100,000 - $30,000 = $70,000. A planned deficit of $20,000 becomes $20,000 + $30,000 = $50,000.\n\nAn easy mistake is to enter the new totals. Suppose the original budget had estimated revenues of $1,000,000, now $1,040,000. Debiting the whole $1,040,000 on top of the first entry leaves $2,040,000 in the account, which counts the original budget twice.",
           "followups": [
             "What if only appropriations had risen by $70,000?",
             "What would the year-end closing entry include?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps": 2,
+        "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-steps": 3,
         "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-matters": 2,
         "bar-budgetary-accounting-and-encumbrances.budget-amendment-entry.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the authority granted.** $500,000 of appropriations, including any amendments so far.\n2. **Subtract what has been used.** Expenditures are recorded when goods or services are received: $500,000 - $310,000 = $190,000.\n3. **Subtract what has been promised.** Open orders have a claim on what is left: $190,000 - $45,000 = **$145,000**.\n\nYou can check the answer by adding the three parts back: $310,000 + $45,000 + $145,000 = $500,000. Every dollar of the appropriation is either spent, promised, or free.\n\nThe common mistake is to stop at $190,000, because the $45,000 is not owed yet. A department that commits the full $190,000 would end with $310,000 + $45,000 + $190,000 = $545,000 of spending against a limit of $500,000. A second mistake is to add the encumbrances back, as if they were unspent money. That gives $235,000, which counts the orders in the wrong direction.",
+          "text": "1. **Start with the authority granted.** $500,000 of appropriations, including any amendments so far.\n2. **Subtract what has been used.** Expenditures are recorded when goods or services are received: $500,000 - $310,000 = $190,000.\n3. **Subtract what has been promised.** Open orders have a claim on what is left: $190,000 - $45,000 = **$145,000**.\n\nYou can check the answer by adding the three parts back: $310,000 + $45,000 + $145,000 = $500,000. Every dollar of the appropriation is either spent, promised, or free.\n\nAn easy mistake is to stop at $190,000, because the $45,000 is not owed yet. A department that commits the full $190,000 would end with $310,000 + $45,000 + $190,000 = $545,000 of spending against a limit of $500,000. A second mistake is to add the encumbrances back, as if they were unspent money. That gives $235,000, which counts the orders in the wrong direction.",
           "followups": [
             "What if the council raises appropriations by $30,000?",
             "What if a $20,000 open order is canceled?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps": 2,
+        "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-steps": 3,
         "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-matters": 2,
         "bar-budgetary-accounting-and-encumbrances.available-appropriation.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "7544e871edb8",
       "answers": [
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-detail.v1",
+          "id": "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two entries do different jobs, so they use different amounts.\n\n**The first removes a promise.** The order was recorded at $60,000, an estimate, and it is no longer outstanding. Reversing the same $60,000 brings both budgetary accounts back to zero for this order. The invoice price has no place here, because it was never in these accounts.\n\n**The second records what happened.** The city received goods and owes $61,500. That is the actual cost, so it is the expenditure and the payable.\n\n**The $1,500 difference needs no entry of its own.** It is not a loss, and it does not call for a budget amendment. It shows up in available appropriation. The order had set aside $60,000 and used $61,500, so the department has $1,500 less for other things. If the invoice had been lower than the estimate, the difference would have been freed.\n\nOne limit applies. If the department had less than $1,500 of authority left, the higher price would push it over its appropriation, and that would be an overexpenditure.\n\nThe same method covers a partial delivery. Reverse the **estimated** cost of the part received, record the **actual** invoice, and leave the rest of the order open.\n\nA simple way to keep them straight on the exam: encumbrances always go out at the amount they went in, and expenditures are always what the vendor billed. The typical wrong choice uses $61,500 in both entries, or $60,000 in both.",
+          "text": "The two entries do different jobs, so they use different amounts.\n\n**The first removes a promise.** The order was recorded at $60,000, an estimate, and it is no longer outstanding. Reversing the same $60,000 brings both budgetary accounts back to zero for this order. The invoice price has no place here, because it was never in these accounts.\n\n**The second records what happened.** The city received goods and owes $61,500. That is the actual cost, so it is the expenditure and the payable.\n\n**The $1,500 difference needs no entry of its own.** It is not a loss, and it does not call for a budget amendment. It shows up in available appropriation. The order had set aside $60,000 and used $61,500, so the department has $1,500 less for other things. If the invoice had been lower than the estimate, the difference would have been freed.\n\nOne limit applies. If the department had less than $1,500 of authority left, the higher price would push it over its appropriation, and that would be an overexpenditure.\n\nThe same method covers a partial delivery. Reverse the **estimated** cost of the part received, record the **actual** invoice, and leave the rest of the order open.\n\nA simple way to keep them straight on the exam: encumbrances always go out at the amount they went in, and expenditures are always what the vendor billed. A wrong choice to watch for uses $61,500 in both entries, or $60,000 in both.",
           "followups": [
             "What if the invoice had been $58,000?",
             "What happens if the order is canceled instead?",
@@ -526,7 +526,7 @@
         "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-plain": 1,
         "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-example": 2,
         "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-matters": 2,
-        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-detail": 1
+        "bar-budgetary-accounting-and-encumbrances.goods-received-entries.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps.v2",
+          "id": "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the planned result in the final budget.** $2,000,000 - $2,080,000 = -$80,000, a deficit. It is sitting in Budgetary Fund Balance as a debit.\n2. **Clear Appropriations.** Its balance is a credit of $2,080,000, so debit it for the full amount.\n3. **Clear Estimated Revenues.** Its balance is a debit of $2,000,000, so credit it for the full amount.\n4. **Clear the planned deficit.** Credit Budgetary Fund Balance for **$80,000**. Credits of $2,000,000 + $80,000 equal the debit of $2,080,000.\n\nAfter the entry, all three accounts are at zero, which is the test of whether it is right.\n\nThe usual mistake is to reverse the original budget and forget the amendments. Suppose the last $80,000 of appropriations was added in midyear and the original budget was balanced at $2,000,000. Reversing only the original leaves $80,000 of authority in Appropriations and an $80,000 debit in Budgetary Fund Balance, both carried into a year they do not belong to.",
+          "text": "1. **Find the planned result in the final budget.** $2,000,000 - $2,080,000 = -$80,000, a deficit. It is sitting in Budgetary Fund Balance as a debit.\n2. **Clear Appropriations.** Its balance is a credit of $2,080,000, so debit it for the full amount.\n3. **Clear Estimated Revenues.** Its balance is a debit of $2,000,000, so credit it for the full amount.\n4. **Clear the planned deficit.** Credit Budgetary Fund Balance for **$80,000**. Credits of $2,000,000 + $80,000 equal the debit of $2,080,000.\n\nAfter the entry, all three accounts are at zero, which is the test of whether it is right.\n\nAn easy mistake is to reverse the original budget and forget the amendments. Suppose the last $80,000 of appropriations was added in midyear and the original budget was balanced at $2,000,000. Reversing only the original leaves $80,000 of authority in Appropriations and an $80,000 debit in Budgetary Fund Balance, both carried into a year they do not belong to.",
           "followups": [
             "What would the entry be with a $50,000 planned surplus?",
             "How would an estimated transfer in be closed?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-plain": 1,
-        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps": 2,
+        "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-steps": 3,
         "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-matters": 2,
         "bar-budgetary-accounting-and-encumbrances.closing-budgetary-accounts.card-detail": 1
       }

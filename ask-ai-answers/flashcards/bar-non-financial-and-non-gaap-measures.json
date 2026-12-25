@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Locate the starting number.** Operating income of $400,000 comes before interest and income taxes, so neither has been deducted.\n2. **Add back what has been deducted.** Depreciation and amortization is inside operating expenses: $400,000 + $120,000 = **$520,000**.\n3. **Find net income, to check.** $400,000 - $50,000 - $80,000 = $270,000.\n4. **Work back up from there.** Now all of the items have been deducted, so all of them return: $270,000 + $50,000 + $80,000 + $120,000 = $520,000. The two routes agree.\n\nThe usual mistake is to add everything to operating income, which gives $400,000 + $50,000 + $80,000 + $120,000 = $650,000. That is too high by $130,000, the interest and taxes that were never taken out. The opposite mistake is to stop at $400,000, which is EBIT here, because depreciation and amortization still have to be added.",
+          "text": "1. **Locate the starting number.** Operating income of $400,000 comes before interest and income taxes, so neither has been deducted.\n2. **Add back what has been deducted.** Depreciation and amortization is inside operating expenses: $400,000 + $120,000 = **$520,000**.\n3. **Find net income, to check.** $400,000 - $50,000 - $80,000 = $270,000.\n4. **Work back up from there.** Now all of the items have been deducted, so all of them return: $270,000 + $50,000 + $80,000 + $120,000 = $520,000. The two routes agree.\n\nAn easy mistake is to add everything to operating income, which gives $400,000 + $50,000 + $80,000 + $120,000 = $650,000. That is too high by $130,000, the interest and taxes that were never taken out. The opposite mistake is to stop at $400,000, which is EBIT here, because depreciation and amortization still have to be added.",
           "followups": [
             "What would Adjusted EBITDA be with $30,000 of restructuring?",
             "What is debt-to-EBITDA on $1,560,000 of debt?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-matters": 3,
         "bar-non-financial-and-non-gaap-measures.ebitda-from-operating-income.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from net income:** $150,000. Every cost in the question has already been deducted from it.\n2. **Add back the items in the name.** There is no amortization: $150,000 + $20,000 + $50,000 + $80,000 = **$300,000**. This is EBITDA.\n3. **Add back what management excludes.** $300,000 + $40,000 + $10,000 = **$350,000**. This is Adjusted EBITDA.\n4. **Check the gap.** $350,000 - $300,000 = $50,000, which matches the two exclusions, $40,000 and $10,000.\n\nThe usual mistake is to report $350,000 as \"EBITDA\". The restructuring and the stock pay are not in the acronym. Another is to add management's exclusions straight to net income: $150,000 + $40,000 + $10,000 = $200,000. That skips interest, taxes, and depreciation, although Adjusted EBITDA is built on EBITDA.",
+          "text": "1. **Start from net income:** $150,000. Every cost in the question has already been deducted from it.\n2. **Add back the items in the name.** There is no amortization: $150,000 + $20,000 + $50,000 + $80,000 = **$300,000**. This is EBITDA.\n3. **Add back what management excludes.** $300,000 + $40,000 + $10,000 = **$350,000**. This is Adjusted EBITDA.\n4. **Check the gap.** $350,000 - $300,000 = $50,000, which matches the two exclusions, $40,000 and $10,000.\n\nAn easy mistake is to report $350,000 as \"EBITDA\". The restructuring and the stock pay are not in the acronym. Another is to add management's exclusions straight to net income: $150,000 + $40,000 + $10,000 = $200,000. That skips interest, taxes, and depreciation, although Adjusted EBITDA is built on EBITDA.",
           "followups": [
             "What if one of the excluded items were a $25,000 gain?",
             "What is debt-to-EBITDA on $900,000 of debt?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.adjusted-ebitda-computation.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take cash flow from operations:** $700,000.\n2. **Subtract capital expenditures.** $700,000 - $250,000 = **$450,000**. This is free cash flow.\n3. **Leave the dividends out.** They are a use of free cash flow, not a cost of producing it.\n4. **Use the result to test them.** $450,000 ÷ $100,000 = 4.5, so free cash flow covers the dividend four and a half times. After paying it, the company has $350,000 left for debt, buybacks, or savings.\n\nThe usual mistake is to subtract the dividends too and answer $350,000. That figure cannot show whether the dividend is affordable, because the dividend has already been taken out of it. Another is to add depreciation to the $700,000. That is a step for EBITDA, which starts from net income. Depreciation uses no cash, so cash flow from operations is already free of it.",
+          "text": "1. **Take cash flow from operations:** $700,000.\n2. **Subtract capital expenditures.** $700,000 - $250,000 = **$450,000**. This is free cash flow.\n3. **Leave the dividends out.** They are a use of free cash flow, not a cost of producing it.\n4. **Use the result to test them.** $450,000 ÷ $100,000 = 4.5, so free cash flow covers the dividend four and a half times. After paying it, the company has $350,000 left for debt, buybacks, or savings.\n\nAn easy mistake is to subtract the dividends too and answer $350,000. That figure cannot show whether the dividend is affordable, because the dividend has already been taken out of it. Another is to add depreciation to the $700,000. That is a step for EBITDA, which starts from net income. Depreciation uses no cash, so cash flow from operations is already free of it.",
           "followups": [
             "What if capital expenditures rose to $650,000?",
             "Which GAAP measure does this reconcile to?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.free-cash-flow.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "4bf70177540a",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-detail.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-detail.v2",
           "preset": "card-detail",
-          "text": "Adjusted net income tries to show the bottom line of an ordinary year, as if the gain and the charge had never happened. That comes to $184,000.\n\n**Why the amounts are after tax.** Net income is what is left after taxes, so whatever is added to it or taken from it has to be after taxes too. The $50,000 gain did not raise net income by $50,000. The government took 20%, and only $40,000 reached the bottom line. The charge cost $30,000 but saved $6,000 of tax, so it lowered net income by $24,000.\n\n**Why the signs are reversed.** You are undoing each item. The gain pushed net income up, so it comes out. The charge pushed it down, so it goes back in.\n\n**Why both items are removed.** Taking out only the charge would report $224,000 and make management look better than the facts. A measure that removes bad news and keeps good news of the same kind can be misleading, even if every adjustment is disclosed.\n\n**How it differs from its neighbors.** Core earnings remove much the same items. EBITDA goes further up the income statement, removing taxes and interest altogether, so adjustments to EBITDA are made **before** tax.\n\nThat last point is a favorite trap. Before adjusting, look at the starting number. If it is net income, use after-tax amounts. If it is operating income or EBITDA, use pretax amounts. If the question already says \"net of tax\", do not apply the rate again.",
+          "text": "Adjusted net income tries to show the bottom line of an ordinary year, as if the gain and the charge had never happened. That comes to $184,000.\n\n**Why the amounts are after tax.** Net income is what is left after taxes, so whatever is added to it or taken from it has to be after taxes too. The $50,000 gain did not raise net income by $50,000. The government took 20%, and only $40,000 reached the bottom line. The charge cost $30,000 but saved $6,000 of tax, so it lowered net income by $24,000.\n\n**Why the signs are reversed.** You are undoing each item. The gain pushed net income up, so it comes out. The charge pushed it down, so it goes back in.\n\n**Why both items are removed.** Taking out only the charge would report $224,000 and make management look better than the facts. A measure that removes bad news and keeps good news of the same kind can be misleading, even if every adjustment is disclosed.\n\n**How it differs from its neighbors.** Core earnings remove much the same items. EBITDA goes further up the income statement, removing taxes and interest altogether, so adjustments to EBITDA are made **before** tax.\n\nThat last point is a trap to watch for. Before adjusting, look at the starting number. If it is net income, use after-tax amounts. If it is operating income or EBITDA, use pretax amounts. If the question already says \"net of tax\", do not apply the rate again.",
           "followups": [
             "How do core earnings and adjusted net income compare?",
             "When may an item not be called nonrecurring?",
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the gain after tax.** The company kept 80% of it: $50,000 × 80% = $40,000.\n2. **Take the charge after tax.** The tax saving paid for 20% of it: $30,000 × 80% = $24,000.\n3. **Remove the gain.** It raised net income: $200,000 - $40,000 = $160,000.\n4. **Put back the charge.** It lowered net income: $160,000 + $24,000 = **$184,000**.\n\nThe usual mistake is to use the pretax amounts: $200,000 - $50,000 + $30,000 = $180,000. That ignores the tax that came with each item.\n\nThe other is to reverse the signs, which gives $200,000 + $40,000 - $24,000 = $216,000. If you are unsure, ask what the item did to net income, and then do the opposite. The gain was the larger of the two, so the answer has to be below $200,000.",
+          "text": "1. **Take the gain after tax.** The company kept 80% of it: $50,000 × 80% = $40,000.\n2. **Take the charge after tax.** The tax saving paid for 20% of it: $30,000 × 80% = $24,000.\n3. **Remove the gain.** It raised net income: $200,000 - $40,000 = $160,000.\n4. **Put back the charge.** It lowered net income: $160,000 + $24,000 = **$184,000**.\n\nAn easy mistake is to use the pretax amounts: $200,000 - $50,000 + $30,000 = $180,000. That ignores the tax that came with each item.\n\nAnother is to reverse the signs, which gives $200,000 + $40,000 - $24,000 = $216,000. If you are unsure, ask what the item did to net income, and then do the opposite. The gain was the larger of the two, so the answer has to be below $200,000.",
           "followups": [
             "What if the tax rate were 25%?",
             "What if only the charge were nonrecurring?",
@@ -332,9 +332,9 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-matters": 3,
-        "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-detail": 1
+        "bar-non-financial-and-non-gaap-measures.adjusted-net-income.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.same-store-sales.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.same-store-sales.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the new stores from this year.** They have no sales last year to compare with: $9.4 million - $1.0 million = $8.4 million.\n2. **Find the increase at existing stores.** $8.4 million - $8.0 million = $0.4 million.\n3. **Divide by last year's sales from those stores.** $0.4 million ÷ $8.0 million = **5%**.\n4. **Compare with total growth.** The total rose by $1.4 million, and $1.4 million ÷ $8.0 million = 17.5%. New stores account for $1.0 million of that.\n\nThe usual mistake is to answer 17.5%, as if existing stores had earned all of the increase. Another is to divide by this year's $8.4 million, which gives about 4.8%. Growth is always measured against where you started.",
+          "text": "1. **Remove the new stores from this year.** They have no sales last year to compare with: $9.4 million - $1.0 million = $8.4 million.\n2. **Find the increase at existing stores.** $8.4 million - $8.0 million = $0.4 million.\n3. **Divide by last year's sales from those stores.** $0.4 million ÷ $8.0 million = **5%**.\n4. **Compare with total growth.** The total rose by $1.4 million, and $1.4 million ÷ $8.0 million = 17.5%. New stores account for $1.0 million of that.\n\nAn easy mistake is to answer 17.5%, as if existing stores had earned all of the increase. Another is to divide by this year's $8.4 million, which gives about 4.8%. Growth is always measured against where you started.",
           "followups": [
             "What if a store with $0.5 million of sales closed?",
             "What if new stores had sold $1.6 million?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.same-store-sales.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.same-store-sales.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.same-store-sales.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.same-store-sales.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.same-store-sales.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "a32cfa9022f4",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-detail.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-detail.v2",
           "preset": "card-detail",
-          "text": "A liquidity measure tells investors whether a company can pay its way in cash, so in an SEC filing it may not leave out charges that were paid in cash or will have to be.\n\n**What the ban covers.** Both past and future payments count. A lawsuit settlement paid this year is out, and so is a restructuring charge that will be paid next year. A noncash charge, such as depreciation, is not covered by the ban.\n\n**Why EBIT and EBITDA are excepted.** They leave out interest and taxes, which are paid in cash, so a strict reading would prohibit them. The rule names them as exceptions. \"Adjusted EBITDA\" is not on that list, so further cash charges removed from a liquidity measure are not protected by the exception.\n\n**Why no per-share figure.** \"Free cash flow per share\" looks like earnings per share and suggests that each share has a claim to that cash. Lenders come first. A liquidity measure must be shown in total.\n\n**Performance measures have a different test.** Adjusted net income, for example, may be shown without a cash charge. What it may not do is call an item nonrecurring if something similar happened in the last two years or is likely in the next two.\n\nSo the first step in a question is to decide which kind of measure it is. If the measure is about cash or the ability to pay, use the cash settlement rule. If it is about profit, use the two-year rule.",
+          "text": "A liquidity measure tells investors whether a company can pay its way in cash, so in an SEC filing it may not leave out charges that were paid in cash or will have to be.\n\n**What the ban covers.** Both past and future payments count. A lawsuit settlement paid this year may not be left out, and neither may a restructuring charge that will be paid next year. A noncash charge, such as depreciation, is not covered by the ban.\n\n**Why EBIT and EBITDA are excepted.** They leave out interest and taxes, which are paid in cash, so a strict reading would prohibit them. The rule names them as exceptions. \"Adjusted EBITDA\" is not on that list, so further cash charges removed from a liquidity measure are not protected by the exception.\n\n**Why no per-share figure.** \"Free cash flow per share\" looks like earnings per share and suggests that each share has a claim to that cash. Lenders come first. A liquidity measure must be shown in total.\n\n**Performance measures have a different test.** Adjusted net income, for example, may be shown without a cash charge. What it may not do is call an item nonrecurring if something similar happened in the last two years or is likely in the next two.\n\nSo the first step in a question is to decide which kind of measure it is. If the measure is about cash or the ability to pay, use the cash settlement rule. If it is about profit, use the two-year rule.",
           "followups": [
             "What GAAP measure does free cash flow reconcile to?",
             "What disclosures must accompany a liquidity measure?",
@@ -526,7 +526,7 @@
         "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-example": 2,
         "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-matters": 2,
-        "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-detail": 1
+        "bar-non-financial-and-non-gaap-measures.liquidity-measure-limits.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "b00d2c9b2819",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-detail.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-detail.v2",
           "preset": "card-detail",
-          "text": "Management removed the unusual item that hurt and kept the unusual item that helped. The $15 million is therefore neither the actual result nor a normal year. It is higher than both.\n\n**The principle is even treatment.** If the purpose is to show what the business earns without rare events, a rare gain is just as much a distraction as a rare charge. Remove both, and the figure is $11 million. Remove neither, and it is the $12 million that GAAP reports. Either is consistent.\n\n**Why disclosure is not a cure.** Regulation G bars a misleading measure outright. A reconciliation can list the charge, label it clearly, and still not mention that a gain of the same kind was left in. A reader has no way to miss what is not shown. So meeting the reconciliation, prominence, and purpose requirements is necessary and may not be enough.\n\n**Related problems.** The SEC staff describes others:\n\n- **Inconsistency over time.** Excluding a kind of charge this year that was included last year, without disclosing the change and the reason.\n- **Individually tailored accounting.** Changing how an amount is recognized or measured, such as counting revenue when customers are billed although GAAP spreads it over time.\n\nOn the exam, a scenario with both a gain and a charge is almost always testing this point. Check that both are nonrecurring. If the gain is expected every year, it belongs in ordinary results, and keeping it in is not one-sided.",
+          "text": "Management removed the unusual item that hurt and kept the unusual item that helped. The $15 million is therefore neither the actual result nor a normal year. It is higher than both.\n\n**The principle is even treatment.** If the purpose is to show what the business earns without rare events, a rare gain is just as much a distraction as a rare charge. Remove both, and the figure is $11 million. Remove neither, and it is the $12 million that GAAP reports. Either is consistent.\n\n**Why disclosure is not a cure.** Regulation G bars a misleading measure outright. A reconciliation can list the charge, label it clearly, and still not mention that a gain of the same kind was left in. A reader has no way to miss what is not shown. So meeting the reconciliation, prominence, and purpose requirements is necessary and may not be enough.\n\n**Related problems.** The SEC staff describes others:\n\n- **Inconsistency over time.** Excluding a kind of charge this year that was included last year, without disclosing the change and the reason.\n- **Individually tailored accounting.** Changing how an amount is recognized or measured, such as counting revenue when customers are billed although GAAP spreads it over time.\n\nOn the exam, a scenario with both a gain and a charge may be testing this point. Check that both are nonrecurring. If the gain is expected every year, it belongs in ordinary results, and keeping it in is not one-sided.",
           "followups": [
             "What if the company changes its adjustments next year?",
             "What are other examples of tailored accounting?",
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **See what each item did.** The gain raised operating income by $4 million. The charge lowered it by $3 million.\n2. **Rebuild management's figure.** $12 million + $3 million = $15 million. Only the charge was undone.\n3. **Undo the gain as well.** $15 million - $4 million = **$11 million**.\n4. **Check it from the start.** $12 million - $4 million + $3 million = $11 million.\n5. **Measure the problem.** The reported figure is too high by $4 million, exactly the gain that was left in.\n\nThe usual mistake is to add both items, as if every adjustment were an add-back: $12 million + $4 million + $3 million = $19 million. A gain has already been added into operating income, so removing it means subtracting. Because the gain was larger than the charge, the fair figure has to be **below** the $12 million that was reported under GAAP.",
+          "text": "1. **See what each item did.** The gain raised operating income by $4 million. The charge lowered it by $3 million.\n2. **Rebuild management's figure.** $12 million + $3 million = $15 million. Only the charge was undone.\n3. **Undo the gain as well.** $15 million - $4 million = **$11 million**.\n4. **Check it from the start.** $12 million - $4 million + $3 million = $11 million.\n5. **Measure the problem.** The reported figure is too high by $4 million, exactly the gain that was left in.\n\nAn easy mistake is to add both items, as if every adjustment were an add-back: $12 million + $4 million + $3 million = $19 million. A gain has already been added into operating income, so removing it means subtracting. Because the gain was larger than the charge, the fair figure has to be **below** the $12 million that was reported under GAAP.",
           "followups": [
             "What if the $4 million gain happens every year?",
             "What if the charge were $6 million?",
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-matters": 2,
-        "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-detail": 1
+        "bar-non-financial-and-non-gaap-measures.one-sided-adjustments.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "aee865a8c79a",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-detail.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-detail.v2",
           "preset": "card-detail",
-          "text": "A performance indicator in MD&A should come with three explanations: what it is, why investors should care, and what management does with it.\n\n1. **Definition.** A name such as \"active users\" can mean almost anything. The company says what is counted, when, and how. If estimates or assumptions are involved, it should consider describing them too.\n2. **Usefulness.** The company says what the metric tells investors that the financial statements do not. A subscriber count may point to next quarter's revenue, for example.\n3. **Use by management.** If managers set budgets or judge performance with it, investors learn how the business is run. If nobody inside uses it, readers may wonder why it was chosen.\n\n**Which rules these are.** Metrics such as same-store sales, subscriber counts, and retention rates are not non-GAAP financial measures, so Regulation G and Item 10(e) do not apply, and there is no reconciliation. The three disclosures come from SEC guidance on MD&A issued in 2020.\n\n**When the metric changes.** If the company calculates it in a new way, it should consider disclosing, to the extent material, how the method differs, why it changed, and what effect that has on this period and earlier ones. A significant change may call for recasting the earlier figures.\n\nA favorite wrong choice says that a KPI must be reconciled to the nearest GAAP measure. Another says that it needs no explanation, since it is not a non-GAAP measure.",
+          "text": "A performance indicator in MD&A should come with three explanations: what it is, why investors should care, and what management does with it.\n\n1. **Definition.** A name such as \"active users\" can mean almost anything. The company says what is counted, when, and how. If estimates or assumptions are involved, it should consider describing them too.\n2. **Usefulness.** The company says what the metric tells investors that the financial statements do not. A subscriber count may point to next quarter's revenue, for example.\n3. **Use by management.** If managers set budgets or judge performance with it, investors learn how the business is run. If nobody inside uses it, readers may wonder why it was chosen.\n\n**Which rules these are.** Metrics such as same-store sales, subscriber counts, and retention rates are not non-GAAP financial measures, so Regulation G and Item 10(e) do not apply, and there is no reconciliation. The three disclosures come from SEC guidance on MD&A issued in 2020.\n\n**When the metric changes.** If the company calculates it in a new way, it should consider disclosing, to the extent material, how the method differs, why it changed, and what effect that has on this period and earlier ones. A significant change may call for recasting the earlier figures.\n\nA wrong choice to watch for says that a KPI must be reconciled to the nearest GAAP measure. Another says that it needs no explanation, since it is not a non-GAAP measure.",
           "followups": [
             "Do disclosure controls cover these metrics?",
             "Why is same-store sales not a non-GAAP measure?",
@@ -766,7 +766,7 @@
         "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-example": 2,
         "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-matters": 2,
-        "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-detail": 1
+        "bar-non-financial-and-non-gaap-measures.kpi-disclosures.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the new customers out of the ending count.** 1,050 - 200 = 850. These are the original customers who are still here.\n2. **Divide by the starting count.** 850 ÷ 1,000 = 0.85, or **85%**.\n3. **Check it by counting who left.** 1,000 - 850 = 150 customers left, and 150 ÷ 1,000 = 15%. Together, 85% and 15% make the whole starting group.\n\nThe most common mistake is to skip step 1: 1,050 ÷ 1,000 = 1.05, or 105%. A retention rate above 100% is impossible, so that answer gives itself away.\n\nThe other is to divide by the ending count: 850 ÷ 1,050 is about 81%. It compares survivors of one group with a total that includes strangers to it. If a question gives you customers lost and not customers gained, go straight to step 3 and subtract the loss from 100%.",
+          "text": "1. **Take the new customers out of the ending count.** 1,050 - 200 = 850. These are the original customers who are still here.\n2. **Divide by the starting count.** 850 ÷ 1,000 = 0.85, or **85%**.\n3. **Check it by counting who left.** 1,000 - 850 = 150 customers left, and 150 ÷ 1,000 = 15%. Together, 85% and 15% make the whole starting group.\n\nAn easy mistake is to skip step 1: 1,050 ÷ 1,000 = 1.05, or 105%. A retention rate above 100% is impossible, so that answer gives itself away.\n\nAnother is to divide by the ending count: 850 ÷ 1,050 is about 81%. It compares survivors of one group with a total that includes strangers to it. If a question gives you customers lost and not customers gained, go straight to step 3 and subtract the loss from 100%.",
           "followups": [
             "What if 300 customers had been gained instead?",
             "What if no new customers had joined?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.customer-retention-rate.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the average headcount.** (190 + 210) ÷ 2 = 200.\n2. **Divide separations by it.** 30 ÷ 200 = 0.15, or **15%**.\n3. **Check the period.** The headcounts are for the start and the end of the year, so this is a yearly rate. If the 30 people had left in one quarter, the yearly pace would be roughly 60%.\n\nTwo mistakes are common.\n\n- **Using the change in headcount:** 210 - 190 = 20, and 20 ÷ 200 = 10%. That measures how much the company grew, not who left.\n- **Dividing by the ending headcount:** 30 ÷ 210 is about 14.3%. In a growing company, that makes turnover look a little lower than it is. Dividing by the starting count, 30 ÷ 190, gives about 15.8% and errs in the other direction.",
+          "text": "1. **Find the average headcount.** (190 + 210) ÷ 2 = 200.\n2. **Divide separations by it.** 30 ÷ 200 = 0.15, or **15%**.\n3. **Check the period.** The headcounts are for the start and the end of the year, so this is a yearly rate. If the 30 people had left in one quarter, the yearly pace would be roughly 60%.\n\nWatch for two mistakes.\n\n- **Using the change in headcount:** 210 - 190 = 20, and 20 ÷ 200 = 10%. That measures how much the company grew, not who left.\n- **Dividing by the ending headcount:** 30 ÷ 210 is about 14.3%. In a growing company, that makes turnover look a little lower than it is. Dividing by the starting count, 30 ÷ 190, gives about 15.8% and errs in the other direction.",
           "followups": [
             "How many people did the company hire?",
             "What would the rate be with 50 separations?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-matters": 3,
         "bar-non-financial-and-non-gaap-measures.employee-turnover-rate.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Labor productivity.** Output over the hours that made it: 60,000 ÷ 24,000 = **2.5 units an hour**.\n2. **Defect rate.** Defective units over everything produced: 900 ÷ 60,000 = 0.015, or **1.5%**.\n3. **Combine them, if you want useful output.** 60,000 - 900 = 59,100 good units, and 59,100 ÷ 24,000 is about 2.46 good units an hour.\n\nThe usual mistake is to turn the first ratio over: 24,000 ÷ 60,000 = 0.4. That is hours per unit, and it falls when productivity rises.\n\nFor the second ratio, the mistake is to divide by the good units only: 900 ÷ 59,100 is about 1.52%. The difference is small here, but it grows with the defect rate, and the definition uses all units produced. Dividing defects by labor hours, 900 ÷ 24,000 = 3.75%, mixes the two measures and means nothing.",
+          "text": "1. **Labor productivity.** Output over the hours that made it: 60,000 ÷ 24,000 = **2.5 units an hour**.\n2. **Defect rate.** Defective units over everything produced: 900 ÷ 60,000 = 0.015, or **1.5%**.\n3. **Combine them, if you want useful output.** 60,000 - 900 = 59,100 good units, and 59,100 ÷ 24,000 is about 2.46 good units an hour.\n\nAn easy mistake is to turn the first ratio over: 24,000 ÷ 60,000 = 0.4. That is hours per unit, and it falls when productivity rises.\n\nFor the second ratio, the mistake is to divide by the good units only: 900 ÷ 59,100 is about 1.52%. The difference is small here, but it grows with the defect rate, and the definition uses all units produced. Dividing defects by labor hours, 900 ÷ 24,000 = 3.75%, mixes the two measures and means nothing.",
           "followups": [
             "What would a 1.0% defect rate mean in units?",
             "What if the same output took 20,000 hours?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.labor-productivity-and-defects.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check that the groups cover everyone.** 55% + 30% + 15% = 100%. If a question leaves one group out, this step finds it.\n2. **Pick the two that count.** Promoters are 55%, and detractors are 15%.\n3. **Subtract.** 55 - 15 = **40**.\n4. **Leave the neutral 30% alone.** It is neither added nor subtracted.\n\nThe usual mistake is to treat the neutral group as satisfied customers: 55 + 30 - 15 = 70. Someone in the middle of the scale is not recommending you to anybody.\n\nReporting the 55 by itself is another, because it hides the critics. A third is to subtract the neutral group along with the detractors: 55 - 30 - 15 = 10. If your answer falls outside the range from -100 to 100, a group has been counted twice.",
+          "text": "1. **Check that the groups cover everyone.** 55% + 30% + 15% = 100%. If a question leaves one group out, this step finds it.\n2. **Pick the two that count.** Promoters are 55%, and detractors are 15%.\n3. **Subtract.** 55 - 15 = **40**.\n4. **Leave the neutral 30% alone.** It is neither added nor subtracted.\n\nAn easy mistake is to treat the neutral group as satisfied customers: 55 + 30 - 15 = 70. Someone in the middle of the scale is not recommending you to anybody.\n\nReporting the 55 by itself is another, because it hides the critics. A third is to subtract the neutral group along with the detractors: 55 - 30 - 15 = 10. If your answer falls outside the range from -100 to 100, a group has been counted twice.",
           "followups": [
             "What if 5 points moved from detractor to neutral?",
             "What if promoters and detractors were equal?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-plain": 1,
-        "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.net-promoter-score.card-detail": 1
       }
@@ -1302,9 +1302,9 @@
       "hash": "956cb4b22b33",
       "answers": [
         {
-          "id": "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-detail.v1",
+          "id": "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-detail.v2",
           "preset": "card-detail",
-          "text": "Take out differences in accounting policies, business models, and geographic mix first, so that whatever gap remains says something about performance.\n\n**Accounting policies** decide how the same events are counted. One company depreciates a machine over 5 years, and another over 10. One recognizes revenue as time passes, and another at delivery. Their margins differ even if their factories are identical.\n\n**Business models** decide what is being counted. A chain that owns its stores has depreciation and interest, and one that rents them has lease cost. A manufacturer that buys its parts needs fewer workers than one that makes them.\n\n**Geographic mix** decides the prices around each company. Wages, rents, and customers' incomes differ between a large city and a small town, and between countries.\n\n**How it is done.** Normalizing is the third step in a competitor analysis, after choosing the measures and gathering the data, and before identifying the gaps. An analyst might restate one company to the other's depreciation life, compare EBITDA to remove the effect of depreciation and financing, or add back operating lease cost to compare owners with renters.\n\n**What not to remove.** A difference in skill, quality, or efficiency is what you are looking for. If Bear Co. has more defects than its peers, that is not something to adjust away.\n\nA frequent wrong choice says to normalize company size alone. Ratios and margins already deal with much of that. Policies, models, and locations are the differences that ratios leave in.",
+          "text": "Take out differences in accounting policies, business models, and geographic mix first, so that whatever gap remains says something about performance.\n\n**Accounting policies** decide how the same events are counted. One company depreciates a machine over 5 years, and another over 10. One recognizes revenue as time passes, and another at delivery. Their margins differ even if their factories are identical.\n\n**Business models** decide what is being counted. A chain that owns its stores has depreciation and interest, and one that rents them has lease cost. A manufacturer that buys its parts needs fewer workers than one that makes them.\n\n**Geographic mix** decides the prices around each company. Wages, rents, and customers' incomes differ between a large city and a small town, and between countries.\n\n**How it is done.** Normalizing is the third step in a competitor analysis, after choosing the measures and gathering the data, and before identifying the gaps. An analyst might restate one company to the other's depreciation life, compare EBITDA to remove the effect of depreciation and financing, or add back operating lease cost to compare owners with renters.\n\n**What not to remove.** A difference in skill, quality, or efficiency is what you are looking for. If Bear Co. has more defects than its peers, that is not something to adjust away.\n\nA wrong choice to watch for says to normalize company size alone. Ratios and margins already deal with much of that. Policies, models, and locations are the differences that ratios leave in.",
           "followups": [
             "How do operating leases distort EBITDA comparisons?",
             "What are the steps after normalizing?",
@@ -1342,7 +1342,7 @@
         "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-plain": 1,
         "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-example": 2,
         "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-matters": 2,
-        "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-detail": 1
+        "bar-non-financial-and-non-gaap-measures.normalizing-before-benchmarking.card-detail": 2
       }
     },
     {
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-non-financial-and-non-gaap-measures.ebitdar.card-steps.v2",
+          "id": "bar-non-financial-and-non-gaap-measures.ebitdar.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **EBITDA margin, for reference.** $300,000 ÷ $1,500,000 = 20%.\n2. **Add back the operating lease cost.** It was deducted as an operating expense: $300,000 + $90,000 = $390,000. This is EBITDAR.\n3. **Divide by revenue.** $390,000 ÷ $1,500,000 = **26%**.\n4. **Check the difference.** Rent is $90,000 ÷ $1,500,000 = 6% of revenue, and 20% + 6% = 26%.\n\nThe usual mistake is to subtract the lease cost, as if EBITDA had left it out: $300,000 - $90,000 = $210,000, or 14%. EBITDA has already absorbed the rent, so taking it off again counts it twice.\n\nIf the $90,000 had come from **finance** leases, nothing would be added. Their amortization and interest are already excluded from EBITDA, and the EBITDAR margin would be 20%, the same as the EBITDA margin.",
+          "text": "1. **EBITDA margin, for reference.** $300,000 ÷ $1,500,000 = 20%.\n2. **Add back the operating lease cost.** It was deducted as an operating expense: $300,000 + $90,000 = $390,000. This is EBITDAR.\n3. **Divide by revenue.** $390,000 ÷ $1,500,000 = **26%**.\n4. **Check the difference.** Rent is $90,000 ÷ $1,500,000 = 6% of revenue, and 20% + 6% = 26%.\n\nAn easy mistake is to subtract the lease cost, as if EBITDA had left it out: $300,000 - $90,000 = $210,000, or 14%. EBITDA has already absorbed the rent, so taking it off again counts it twice.\n\nIf the $90,000 had come from **finance** leases, nothing would be added. Their amortization and interest are already excluded from EBITDA, and the EBITDAR margin would be 20%, the same as the EBITDA margin.",
           "followups": [
             "What if half of the $90,000 were finance leases?",
             "What is EBITDAR if Polar buys its stores?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "bar-non-financial-and-non-gaap-measures.ebitdar.card-plain": 2,
-        "bar-non-financial-and-non-gaap-measures.ebitdar.card-steps": 2,
+        "bar-non-financial-and-non-gaap-measures.ebitdar.card-steps": 3,
         "bar-non-financial-and-non-gaap-measures.ebitdar.card-matters": 2,
         "bar-non-financial-and-non-gaap-measures.ebitdar.card-detail": 1
       }

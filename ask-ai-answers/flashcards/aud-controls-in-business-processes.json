@@ -342,9 +342,9 @@
       "hash": "f142c5188024",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.opening-the-mail.card-detail.v1",
+          "id": "aud-controls-in-business-processes.opening-the-mail.card-detail.v2",
           "preset": "card-detail",
-          "text": "The first record of a check has to be made by someone who cannot change the books. Until that record exists, only the person who opened the envelope knows that the check came.\n\n**The remittance list.** Each check is listed as it comes out of the envelope, with the customer and the amount. The list becomes the starting point for everything later. The deposit should equal its total, and the postings to customer accounts should match it name by name.\n\n**The restrictive endorsement.** Stamping \"for deposit only\" on each check at once means that it can go into the company's account and nowhere else. The list makes a theft visible. The endorsement makes the check harder to turn into cash.\n\n**No access to the records.** The opener has custody for a few minutes. If the opener could also credit the customer's account or write off the balance, a missing check could be covered. Without that access, a stolen check leaves a customer whose payment was never credited, and that customer will complain.\n\nOne weakness remains. If the opener takes a check and leaves it off the list, the list agrees with the deposit. Customer statements are the control that catches this, because the customer knows that it paid.\n\nA common wrong answer gives the mail to the receivables clerk, because the clerk knows the customers. That is the person who should never handle the checks.",
+          "text": "The first record of a check has to be made by someone who cannot change the books. Until that record exists, only the person who opened the envelope knows that the check came.\n\n**The remittance list.** Each check is listed as it comes out of the envelope, with the customer and the amount. The list becomes the starting point for everything later. The deposit should equal its total, and the postings to customer accounts should match it name by name.\n\n**The restrictive endorsement.** Stamping \"for deposit only\" on each check at once means that it can go into the company's account and nowhere else. The list makes a theft visible. The endorsement makes the check harder to turn into cash.\n\n**No access to the records.** The opener has custody for a few minutes. If the opener could also credit the customer's account or write off the balance, a missing check could be covered. Without that access, a stolen check leaves a customer whose payment was never credited, and that customer will complain.\n\nOne weakness remains. If the opener takes a check and leaves it off the list, the list agrees with the deposit. Customer statements are the control that catches this, because the customer knows that it paid.\n\nA tempting wrong answer gives the mail to the receivables clerk, because the clerk knows the customers. That is the person who should never handle the checks.",
           "followups": [
             "Where do the checks and advices go after listing?",
             "Who should compare the list with the deposit?",
@@ -382,7 +382,7 @@
         "aud-controls-in-business-processes.opening-the-mail.card-plain": 1,
         "aud-controls-in-business-processes.opening-the-mail.card-example": 2,
         "aud-controls-in-business-processes.opening-the-mail.card-matters": 3,
-        "aud-controls-in-business-processes.opening-the-mail.card-detail": 1
+        "aud-controls-in-business-processes.opening-the-mail.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "f9f8c4655eb4",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.checks-and-remittance-advices.card-detail.v1",
+          "id": "aud-controls-in-business-processes.checks-and-remittance-advices.card-detail.v2",
           "preset": "card-detail",
-          "text": "The envelope holds money and information, and the control works by sending them to different desks. The check is the money. The remittance advice is the slip that says who paid and which invoice the payment covers.\n\n**The cashier has the money and no say over the accounts.** If a check goes missing, the cashier cannot mark the customer as paid.\n\n**Receivables has the accounts and never sees the money.** The clerk can credit customers but has nothing to steal. The advice gives the clerk everything needed to post, so no one has to pass the check along \"for reference.\"\n\nBecause the two desks work from separate documents, their results can be compared. The day's postings should equal the day's deposit, and both should equal the remittance list made when the mail was opened. Someone independent of both desks makes that comparison.\n\n\"Intact\" means that the cashier deposits everything received, with nothing held back or spent first. Otherwise the deposit would not equal the list, and the comparison would lose its meaning.\n\nIf a customer sends a check with no slip, the person opening the mail can prepare a substitute that shows the customer and the amount. The check itself still goes only to the cashier.\n\nThe usual wrong answer reverses the two, or sends the checks to receivables so that the clerk can \"match them to invoices.\"",
+          "text": "The envelope holds money and information, and the control works by sending them to different desks. The check is the money. The remittance advice is the slip that says who paid and which invoice the payment covers.\n\n**The cashier has the money and no say over the accounts.** If a check goes missing, the cashier cannot mark the customer as paid.\n\n**Receivables has the accounts and never sees the money.** The clerk can credit customers but has nothing to steal. The advice gives the clerk everything needed to post, so no one has to pass the check along \"for reference.\"\n\nBecause the two desks work from separate documents, their results can be compared. The day's postings should equal the day's deposit, and both should equal the remittance list made when the mail was opened. Someone independent of both desks makes that comparison.\n\n\"Intact\" means that the cashier deposits everything received, with nothing held back or spent first. Otherwise the deposit would not equal the list, and the comparison would lose its meaning.\n\nIf a customer sends a check with no slip, the person opening the mail can prepare a substitute that shows the customer and the amount. The check itself still goes only to the cashier.\n\nA wrong answer may reverse the two, or send the checks to receivables so that the clerk can \"match them to invoices.\"",
           "followups": [
             "What is a remittance list, and who prepares it?",
             "Who should reconcile the bank account in this design?",
@@ -430,7 +430,7 @@
         "aud-controls-in-business-processes.checks-and-remittance-advices.card-plain": 1,
         "aud-controls-in-business-processes.checks-and-remittance-advices.card-example": 2,
         "aud-controls-in-business-processes.checks-and-remittance-advices.card-matters": 2,
-        "aud-controls-in-business-processes.checks-and-remittance-advices.card-detail": 1
+        "aud-controls-in-business-processes.checks-and-remittance-advices.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "a4a73b964325",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.payroll-functions.card-detail.v1",
+          "id": "aud-controls-in-business-processes.payroll-functions.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every paycheck depends on four facts, and the design gives each fact to a different group.\n\n- **Personnel (human resources)** decides who is on the payroll and at what rate. It alone can change the employee master file.\n- **Timekeeping (employees and supervisors)** establishes the hours. Employees record them, and supervisors, who know who was there, approve them.\n- **Payroll preparation (payroll department)** calculates the pay from approved hours and master-file rates. It cannot change either one.\n- **Payment (treasury)** releases the net pay transfer and follows up on pay that nobody claims.\n\nThe split means that no single group can create a payment and see it through. To pay someone who does not exist, a person would need a name on the file, approved hours, a calculation, and a transfer.\n\nThe most dangerous combination is personnel with payroll preparation. Whoever can add an employee and also run the pay has most of what a false payment needs. Combining preparation with payment is nearly as bad, because the person who computes the amount also sends it.\n\nExam questions may give payroll one duty too many: it adds new hires, changes a rate \"to save time,\" or releases the transfer. The fix is to move that duty, not to train the person. Supervisors are the other favorite. A supervisor approves hours but should not hand out or hold employees' pay.",
+          "text": "Every paycheck depends on four facts, and the design gives each fact to a different group.\n\n- **Personnel (human resources)** decides who is on the payroll and at what rate. It alone can change the employee master file.\n- **Timekeeping (employees and supervisors)** establishes the hours. Employees record them, and supervisors, who know who was there, approve them.\n- **Payroll preparation (payroll department)** calculates the pay from approved hours and master-file rates. It cannot change either one.\n- **Payment (treasury)** releases the net pay transfer and follows up on pay that nobody claims.\n\nThe split means that no single group can create a payment and see it through. To pay someone who does not exist, a person would need a name on the file, approved hours, a calculation, and a transfer.\n\nThe most dangerous combination is personnel with payroll preparation. Whoever can add an employee and also run the pay has most of what a false payment needs. Combining preparation with payment is nearly as bad, because the person who computes the amount also sends it.\n\nExam questions may give payroll one duty too many: it adds new hires, changes a rate \"to save time,\" or releases the transfer. The fix is to move that duty, not to train the person. A question may also give a supervisor too much. A supervisor approves hours but should not hand out or hold employees' pay.",
           "followups": [
             "What two risks drive most of the payroll design?",
             "Who should review changes to the master file?",
@@ -670,7 +670,7 @@
         "aud-controls-in-business-processes.payroll-functions.card-plain": 1,
         "aud-controls-in-business-processes.payroll-functions.card-example": 2,
         "aud-controls-in-business-processes.payroll-functions.card-matters": 3,
-        "aud-controls-in-business-processes.payroll-functions.card-detail": 1
+        "aud-controls-in-business-processes.payroll-functions.card-detail": 2
       }
     },
     {
@@ -870,9 +870,9 @@
       "hash": "1809c5596e68",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.move-tickets.card-detail.v1",
+          "id": "aud-controls-in-business-processes.move-tickets.card-detail.v2",
           "preset": "card-detail",
-          "text": "A move ticket records the transfer of completed units from the factory floor to the finished goods warehouse. The control has three parts, and each does something the others cannot.\n\n1. **The number.** Tickets are printed or generated in sequence, so every transfer uses one. A missing number is evidence that something happened and was not reported.\n2. **The warehouse's acknowledgment.** The warehouse confirms what it received. Now two departments agree on the quantity, and production cannot claim units that never arrived.\n3. **Accounting's check of the sequence.** Someone has to account for every number. Prenumbered tickets that nobody checks give no protection at all.\n\nThe risk is one of **completeness**, meaning that real units are missing from the records. This kind of error is hard to find, because looking through the recorded transfers will never show the one that is absent. The sequence gives the reviewer something to look for.\n\nA gap is a question and not yet an error. The ticket may have been spoiled and voided, in which case it should be kept and marked. Or the goods may have moved without being recorded.\n\nOn the exam, prenumbered documents almost always point to completeness. Contrast that with existence: to test whether recorded finished goods are real, start with the records and go to the shelf. To test whether all completed units were recorded, start with the tickets or the goods.",
+          "text": "A move ticket records the transfer of completed units from the factory floor to the finished goods warehouse. The control has three parts, and each does something the others cannot.\n\n1. **The number.** Tickets are printed or generated in sequence, so every transfer uses one. A missing number is evidence that something happened and was not reported.\n2. **The warehouse's acknowledgment.** The warehouse confirms what it received. Now two departments agree on the quantity, and production cannot claim units that never arrived.\n3. **Accounting's check of the sequence.** Someone has to account for every number. Prenumbered tickets that nobody checks give no protection at all.\n\nThe risk is one of **completeness**, meaning that real units are missing from the records. This kind of error is hard to find, because looking through the recorded transfers will never show the one that is absent. The sequence gives the reviewer something to look for.\n\nA gap is a question and not yet an error. The ticket may have been spoiled and voided, in which case it should be kept and marked. Or the goods may have moved without being recorded.\n\nOn the exam, connect prenumbered documents with completeness. Contrast that with existence: to test whether recorded finished goods are real, start with the records and go to the shelf. To test whether all completed units were recorded, start with the tickets or the goods.",
           "followups": [
             "What document controls materials going into production?",
             "Can scans do the job of numbered tickets?",
@@ -910,7 +910,7 @@
         "aud-controls-in-business-processes.move-tickets.card-plain": 1,
         "aud-controls-in-business-processes.move-tickets.card-example": 2,
         "aud-controls-in-business-processes.move-tickets.card-matters": 2,
-        "aud-controls-in-business-processes.move-tickets.card-detail": 1
+        "aud-controls-in-business-processes.move-tickets.card-detail": 2
       }
     },
     {
@@ -1158,9 +1158,9 @@
       "hash": "9dff35897c58",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.design-vs-operating.card-detail.v1",
+          "id": "aud-controls-in-business-processes.design-vs-operating.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two ideas separate a good plan from a good record.\n\n**Design and implementation** looks at the control itself. Could it catch a material misstatement if performed as intended? And does the company actually use it? One transaction, or one occurrence of a periodic control, can answer that, usually in a walkthrough. Inquiry alone is not enough. The auditor also observes, inspects, or reperforms.\n\n**Operating effectiveness** looks at performance over time. Was it done every time it should have been? Was it done properly, by someone with the competence and authority? Those questions need a sample across the period.\n\nThey differ in when they are required, too:\n\n- Design and implementation must be evaluated in **every audit** for the controls the auditor identifies.\n- Operating effectiveness is tested when the auditor plans to **rely** on the control, when substantive procedures alone cannot give enough evidence, and in an integrated audit.\n\nThe order matters. A control that could never work is not worth testing, because perfect performance of a bad design proves nothing.\n\nThere is one overlap. An automated control behaves the same way every time, so if the general IT controls behind it are effective, seeing it work once may support both conclusions. Exam questions may describe a walkthrough of a **manual** control and then ask what it proves. The answer is design and implementation only.",
+          "text": "The two ideas separate a good plan from a good record.\n\n**Design and implementation** looks at the control itself. Could it catch a material misstatement if performed as intended? And does the company actually use it? One transaction, or one occurrence of a periodic control, can answer that, usually in a walkthrough. Inquiry alone is not enough. The auditor also observes, inspects, or reperforms.\n\n**Operating effectiveness** looks at performance over time. Was it done every time it should have been? Was it done properly, by someone with the competence and authority? Those questions need a sample across the period.\n\nThey differ in when they are required, too:\n\n- Design and implementation must be evaluated in **every audit** for the controls the auditor identifies.\n- Operating effectiveness is tested when the auditor plans to **rely** on the control, when substantive procedures alone cannot give enough evidence, and in an integrated audit.\n\nThe order matters. A control that could never work is not worth testing, because perfect performance of a bad design proves nothing.\n\nThere is one overlap. An automated control behaves the same way every time, so if the general IT controls behind it are effective, seeing it work once may support both conclusions. Exam questions may describe a walkthrough of a **manual** control and then ask what it proves. Under AICPA standards, the answer is design and implementation only.",
           "followups": [
             "What happens to control risk if operation is not tested?",
             "What seven questions test a control's design?",
@@ -1198,7 +1198,7 @@
         "aud-controls-in-business-processes.design-vs-operating.card-plain": 1,
         "aud-controls-in-business-processes.design-vs-operating.card-example": 2,
         "aud-controls-in-business-processes.design-vs-operating.card-matters": 2,
-        "aud-controls-in-business-processes.design-vs-operating.card-detail": 1
+        "aud-controls-in-business-processes.design-vs-operating.card-detail": 2
       }
     },
     {
@@ -1638,9 +1638,9 @@
       "hash": "6b40e2f936a8",
       "answers": [
         {
-          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-detail.v1",
+          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-detail.v2",
           "preset": "card-detail",
-          "text": "Someone who was not there should be able to read the conclusion, see what it rests on, and know what happens next. Each part serves that reader.\n\n1. **The control, its risk, and its assertion.** Without the risk, nobody can judge whether the control was worth evaluating. \"The billing supervisor's daily review of unbilled shipments, which addresses completeness of revenue\" is enough.\n2. **The procedures and documents.** State what was done, and identify the items: the invoice number, the date of the report, the setting that was inspected. \"Discussed with client\" shows only inquiry, which is not sufficient alone.\n3. **The conclusion on design and on implementation.** These are two separate answers. A control may be well designed and not in use, or in use and badly designed, and each result leads somewhere different.\n4. **The effect on the audit plan.** Will the auditor test operation and rely on the control? Or will control risk stay at the maximum, with more substantive work?\n\nThe standards require the auditor to document the evaluation of design and the determination of implementation for each identified control, so this is not optional tidiness.\n\nWatch the wording. \"Effectively designed and implemented\" is as far as a walkthrough goes for a manual control. Writing \"operating effectively\" claims evidence for the whole period that the auditor does not have.",
+          "text": "Someone who was not there should be able to read the conclusion, see what it rests on, and know what happens next. Each part serves that reader.\n\n1. **The control, its risk, and its assertion.** Without the risk, nobody can judge whether the control was worth evaluating. \"The billing supervisor's daily review of unbilled shipments, which addresses completeness of revenue\" is enough.\n2. **The procedures and documents.** State what was done, and identify the items: the invoice number, the date of the report, the setting that was inspected. \"Discussed with client\" shows only inquiry, which is not sufficient alone.\n3. **The conclusion on design and on implementation.** These are two separate answers. A control may be well designed and not in use, or in use and badly designed, and each result leads somewhere different.\n4. **The effect on the audit plan.** Will the auditor test operation and rely on the control? Or will control risk stay at the maximum, with more substantive work?\n\nThe standards require the auditor to document the evaluation of design and the determination of implementation for each identified control, so this is not optional tidiness.\n\nWatch the wording. \"Effectively designed and implemented\" is usually as far as a walkthrough goes for a manual control. Writing \"operating effectively\" claims evidence for the whole period that the auditor does not have.",
           "followups": [
             "What exception applies to automated controls?",
             "Where are these conclusions kept for each risk?",
@@ -1662,9 +1662,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-matters.v2",
+          "id": "aud-controls-in-business-processes.documenting-the-conclusion.card-matters.v3",
           "preset": "card-matters",
-          "text": "A conclusion that nobody can follow might as well not have been reached. \"Control looks good\" tells the reviewing partner nothing about what was examined, and next year's team starts from nothing.\n\nThe missing link to the plan does the most damage. Suppose the team auditing Sloth Bear Co. learns in October that nobody approves credit memos. The memo in the file says, \"Control not operating. Noted.\" It does not say what to do. In January, different staff arrive and test the same 15 credit memos as last year, because the audit program was never changed.\n\nFalse credits came to $190,000 for the year. The sample of 15 missed them. Net revenue and receivables are understated, and the firm had known since October where the problem was.\n\nOne sentence in the October memo would have prevented it: \"Control risk at the maximum for occurrence and accuracy of credit memos; analyze all credits by clerk and customer.\"\n\nIf the work is later questioned, by an inspector or in court, the file is what shows that the auditor saw the risk and responded to it. This one would show only the first half.",
+          "text": "A conclusion that nobody can follow might as well not have been reached. \"Control looks good\" tells the reviewing partner nothing about what was examined, and next year's team starts from nothing.\n\nThe missing link to the plan does the most damage. Suppose the team auditing Sloth Bear Co. learns in October that nobody approves credit memos. The memo in the file says, \"Control not operating. Noted.\" It does not say what to do. In January, different staff arrive and test 15 credit memos, just as last year, because the audit program was never changed.\n\nFalse credits came to $190,000 for the year. The sample of 15 missed them. Net revenue and receivables are understated, and the firm had known since October where the problem was.\n\nOne sentence in the October memo would have prevented it: \"Control risk at the maximum for occurrence and accuracy of credit memos; analyze all credits by clerk and customer.\"\n\nIf the work is later questioned, by an inspector or in court, the file is what shows that the auditor saw the risk and responded to it. This one would show only the first half.",
           "followups": [
             "What should follow a conclusion that a control failed?",
             "Which assertion do unapproved credits affect?",
@@ -1677,8 +1677,8 @@
       "versions": {
         "aud-controls-in-business-processes.documenting-the-conclusion.card-plain": 1,
         "aud-controls-in-business-processes.documenting-the-conclusion.card-example": 2,
-        "aud-controls-in-business-processes.documenting-the-conclusion.card-matters": 2,
-        "aud-controls-in-business-processes.documenting-the-conclusion.card-detail": 1
+        "aud-controls-in-business-processes.documenting-the-conclusion.card-matters": 3,
+        "aud-controls-in-business-processes.documenting-the-conclusion.card-detail": 2
       }
     },
     {

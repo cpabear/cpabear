@@ -54,9 +54,9 @@
       "hash": "e4bff923b8a9",
       "answers": [
         {
-          "id": "bar-economic-and-market-influences.surplus-vs-shortage.card-detail.v1",
+          "id": "bar-economic-and-market-influences.surplus-vs-shortage.card-detail.v2",
           "preset": "card-detail",
-          "text": "Buyers and producers respond to the same price in opposite ways. A higher price makes producers offer more and buyers take less. Only one price, the equilibrium, brings the two amounts together.\n\n**Above equilibrium: a surplus.** Producers find the price attractive and make a lot. Buyers hold back. The goods left over are the surplus.\n\n**Below equilibrium: a shortage.** Buyers want many, but fewer producers find it worth their while. The unmet demand is the shortage.\n\n**The market pushes back.** Sellers with unsold stock cut their prices, and buyers competing for scarce goods let sellers raise them. In either case, the price moves toward equilibrium, unless something holds it, such as a legal limit. A price ceiling set below equilibrium keeps a shortage in place, and a price floor set above it keeps a surplus in place.\n\n**What actually sells** is the smaller of the two amounts. In a surplus, buyers decide. In a shortage, producers do.\n\nTwo traps are common. First, candidates match \"high price\" with \"shortage,\" because expensive things seem scarce. It is the reverse. Second, a surplus is not the same as an increase in supply. The curves have not moved. Only the price is out of place. When a curve does shift, the old price becomes a wrong price for a while, and a temporary surplus or shortage is what drives it to the new equilibrium.",
+          "text": "Buyers and producers respond to the same price in opposite ways. A higher price makes producers offer more and buyers take less. Only one price, the equilibrium, brings the two amounts together.\n\n**Above equilibrium: a surplus.** Producers find the price attractive and make a lot. Buyers hold back. The goods left over are the surplus.\n\n**Below equilibrium: a shortage.** Buyers want many, but fewer producers find it worth their while. The unmet demand is the shortage.\n\n**The market pushes back.** Sellers with unsold stock cut their prices, and buyers competing for scarce goods let sellers raise them. In either case, the price moves toward equilibrium, unless something holds it, such as a legal limit. A price ceiling set below equilibrium keeps a shortage in place, and a price floor set above it keeps a surplus in place.\n\n**What actually sells** is the smaller of the two amounts. In a surplus, buyers decide. In a shortage, producers do.\n\nWatch for two traps. First, candidates match \"high price\" with \"shortage,\" because expensive things seem scarce. It is the reverse. Second, a surplus is not the same as an increase in supply. The curves have not moved. Only the price is out of place. When a curve does shift, the old price becomes a wrong price for a while, and a temporary surplus or shortage is what drives it to the new equilibrium.",
           "followups": [
             "What shifts the equilibrium price itself?",
             "Why does quantity supplied rise as price rises?",
@@ -94,7 +94,7 @@
         "bar-economic-and-market-influences.surplus-vs-shortage.card-plain": 1,
         "bar-economic-and-market-influences.surplus-vs-shortage.card-example": 2,
         "bar-economic-and-market-influences.surplus-vs-shortage.card-matters": 2,
-        "bar-economic-and-market-influences.surplus-vs-shortage.card-detail": 1
+        "bar-economic-and-market-influences.surplus-vs-shortage.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.price-elasticity-computation.card-steps.v2",
+          "id": "bar-economic-and-market-influences.price-elasticity-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Percentage change in quantity.** It is the response, so it goes on top: -4%.\n2. **Percentage change in price.** It is the cause, so it goes on the bottom: +10%.\n3. **Divide.** -4% ÷ 10% = **-0.4**.\n4. **Classify it.** Drop the sign and compare with 1. Since 0.4 is less than 1, demand is **inelastic**.\n5. **Check with the percentages.** Quantity moved less than price did (4% against 10%), and that is what inelastic means.\n\nThe usual mistake is to turn the fraction over: 10% ÷ -4% = -2.5. That does more than miss the number. It changes the conclusion to elastic, and with it the advice on pricing. Step 5 catches this at once, because an elastic result cannot come from a quantity that moved less than the price.\n\nA smaller slip is to compare -0.4 itself with 1. Every normal elasticity is below 1 if the sign is left on, so everything would look inelastic.",
+          "text": "1. **Percentage change in quantity.** It is the response, so it goes on top: -4%.\n2. **Percentage change in price.** It is the cause, so it goes on the bottom: +10%.\n3. **Divide.** -4% ÷ 10% = **-0.4**.\n4. **Classify it.** Drop the sign and compare with 1. Since 0.4 is less than 1, demand is **inelastic**.\n5. **Check with the percentages.** Quantity moved less than price did (4% against 10%), and that is what inelastic means.\n\nAn easy mistake is to turn the fraction over: 10% ÷ -4% = -2.5. That does more than miss the number. It changes the conclusion to elastic, and with it the advice on pricing. Step 5 catches this at once, because an elastic result cannot come from a quantity that moved less than the price.\n\nA smaller slip is to compare -0.4 itself with 1. Every normal elasticity is below 1 if the sign is left on, so everything would look inelastic.",
           "followups": [
             "What if quantity had fallen exactly 10%?",
             "How would the midpoint method change this?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.price-elasticity-computation.card-plain": 1,
-        "bar-economic-and-market-influences.price-elasticity-computation.card-steps": 2,
+        "bar-economic-and-market-influences.price-elasticity-computation.card-steps": 3,
         "bar-economic-and-market-influences.price-elasticity-computation.card-matters": 2,
         "bar-economic-and-market-influences.price-elasticity-computation.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.revenue-after-price-increase.card-steps.v2",
+          "id": "bar-economic-and-market-influences.revenue-after-price-increase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **How far quantity falls.** Elasticity times the price change: -1.5 × 10% = -15%.\n2. **The new quantity.** 85% of the units remain: 1,000 × 0.85 = 850 units.\n3. **The new price.** $10 × 1.10 = $11.\n4. **New revenue.** 850 × $11 = **$9,350**.\n5. **Compare.** Old revenue was 1,000 × $10 = $10,000, so revenue fell by $650.\n6. **Check the direction.** The absolute value of the elasticity is above 1, so a price increase should lower revenue. It did.\n\nThe usual mistake is to raise the price and leave the quantity at 1,000, which gives $11,000 and points the wrong way. Another is to net the two percentages, +10% and -15%, and take 5% off revenue, which gives $9,500. One percentage belongs to the price and the other to the quantity. Apply each to its own number, then multiply.",
+          "text": "1. **How far quantity falls.** Elasticity times the price change: -1.5 × 10% = -15%.\n2. **The new quantity.** 85% of the units remain: 1,000 × 0.85 = 850 units.\n3. **The new price.** $10 × 1.10 = $11.\n4. **New revenue.** 850 × $11 = **$9,350**.\n5. **Compare.** Old revenue was 1,000 × $10 = $10,000, so revenue fell by $650.\n6. **Check the direction.** The absolute value of the elasticity is above 1, so a price increase should lower revenue. It did.\n\nAn easy mistake is to raise the price and leave the quantity at 1,000, which gives $11,000 and points the wrong way. Another is to net the two percentages, +10% and -15%, and take 5% off revenue, which gives $9,500. One percentage belongs to the price and the other to the quantity. Apply each to its own number, then multiply.",
           "followups": [
             "What happens to revenue if the price falls 10%?",
             "What would the result be at an elasticity of -0.5?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.revenue-after-price-increase.card-plain": 1,
-        "bar-economic-and-market-influences.revenue-after-price-increase.card-steps": 2,
+        "bar-economic-and-market-influences.revenue-after-price-increase.card-steps": 3,
         "bar-economic-and-market-influences.revenue-after-price-increase.card-matters": 2,
         "bar-economic-and-market-influences.revenue-after-price-increase.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-steps.v2",
+          "id": "bar-economic-and-market-influences.midpoint-elasticity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Average the quantities.** (120 + 80) ÷ 2 = 100. This is the base for the quantity change.\n2. **Percentage change in quantity.** 80 - 120 = -40, and -40 ÷ 100 = -40%.\n3. **Average the prices.** ($9 + $11) ÷ 2 = $10.\n4. **Percentage change in price.** $11 - $9 = $2, and $2 ÷ $10 = 20%.\n5. **Divide.** -40% ÷ 20% = **-2.0**. The absolute value is above 1, so demand is elastic.\n6. **Check with revenue.** It went from $9 × 120 = $1,080 to $11 × 80 = $880. A price increase lowered revenue, as elastic demand says it should.\n\nThe usual mistake is to divide by the starting values out of habit. Quantity then falls by 40 ÷ 120 = 33.3%, and price rises by $2 ÷ $9 = 22.2%, for an elasticity of about -1.5. That is the right answer under the other method, so it will probably be among the choices. Look for the word \"midpoint\" before you choose a base.",
+          "text": "1. **Average the quantities.** (120 + 80) ÷ 2 = 100. This is the base for the quantity change.\n2. **Percentage change in quantity.** 80 - 120 = -40, and -40 ÷ 100 = -40%.\n3. **Average the prices.** ($9 + $11) ÷ 2 = $10.\n4. **Percentage change in price.** $11 - $9 = $2, and $2 ÷ $10 = 20%.\n5. **Divide.** -40% ÷ 20% = **-2.0**. The absolute value is above 1, so demand is elastic.\n6. **Check with revenue.** It went from $9 × 120 = $1,080 to $11 × 80 = $880. A price increase lowered revenue, as elastic demand says it should.\n\nAn easy mistake is to divide by the starting values out of habit. Quantity then falls by 40 ÷ 120 = 33.3%, and price rises by $2 ÷ $9 = 22.2%, for an elasticity of about -1.5. That is the right answer under the other method, so it will probably be among the choices. Look for the word \"midpoint\" before you choose a base.",
           "followups": [
             "What if the price fell from $11 to $9?",
             "Why do the two methods give different numbers?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.midpoint-elasticity.card-plain": 1,
-        "bar-economic-and-market-influences.midpoint-elasticity.card-steps": 2,
+        "bar-economic-and-market-influences.midpoint-elasticity.card-steps": 3,
         "bar-economic-and-market-influences.midpoint-elasticity.card-matters": 3,
         "bar-economic-and-market-influences.midpoint-elasticity.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.income-elasticity-types.card-steps.v2",
+          "id": "bar-economic-and-market-influences.income-elasticity-types.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Put the response on top.** Quantity demanded rose by 2%.\n2. **Put the cause on the bottom.** Income rose by 5%.\n3. **Divide.** 2% ÷ 5% = **0.4**.\n4. **Read the sign.** It is positive, so buyers want more as they earn more. This is a normal good.\n5. **Read the size.** It is below 1, so demand grows more slowly than income. The product is a **necessity**.\n6. **Use it.** If incomes fell by 5%, sales would fall by about 0.4 × 5% = 2%.\n\nThe usual mistake is to divide the other way, 5% ÷ 2% = 2.5, which labels the product a luxury. That is the opposite conclusion, and the forecast in step 6 becomes a 12.5% drop. Check against the facts: demand moved by less than income, so the answer has to be below 1. Another slip is to answer \"inelastic,\" which describes the reaction to the product's own price.",
+          "text": "1. **Put the response on top.** Quantity demanded rose by 2%.\n2. **Put the cause on the bottom.** Income rose by 5%.\n3. **Divide.** 2% ÷ 5% = **0.4**.\n4. **Read the sign.** It is positive, so buyers want more as they earn more. This is a normal good.\n5. **Read the size.** It is below 1, so demand grows more slowly than income. The product is a **necessity**.\n6. **Use it.** If incomes fell by 5%, sales would fall by about 0.4 × 5% = 2%.\n\nAn easy mistake is to divide the other way, 5% ÷ 2% = 2.5, which labels the product a luxury. That is the opposite conclusion, and the forecast in step 6 becomes a 12.5% drop. Check against the facts: demand moved by less than income, so the answer has to be below 1. Another slip is to answer \"inelastic,\" which describes the reaction to the product's own price.",
           "followups": [
             "What if demand had fallen 2% as incomes rose?",
             "What if income elasticity were exactly 1?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.income-elasticity-types.card-plain": 1,
-        "bar-economic-and-market-influences.income-elasticity-types.card-steps": 2,
+        "bar-economic-and-market-influences.income-elasticity-types.card-steps": 3,
         "bar-economic-and-market-influences.income-elasticity-types.card-matters": 2,
         "bar-economic-and-market-influences.income-elasticity-types.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.real-price.card-steps.v2",
+          "id": "bar-economic-and-market-influences.real-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove inflation from today's price.** Divide by the index: $90 ÷ 1.20 = **$75** in base-year dollars.\n2. **Put the old price on the same basis.** The index in the base year is 1.00: $80 ÷ 1.00 = $80.\n3. **Compare.** $75 - $80 = -$5, so the real price **fell** by $5.\n4. **Check another way.** To keep pace with inflation, the price would have to be $80 × 1.20 = $96. At $90, it lagged behind.\n\nThe usual mistake is to multiply by the index instead of dividing, $90 × 1.20 = $108. That carries today's price forward as if inflation were still to come, and it suggests that the product became more expensive. In the check, multiplying is right, because there you start from the base year and go forward.\n\nAnother slip is to compare $90 with $80 and report an increase of $10. Those are dollars of two different sizes.",
+          "text": "1. **Remove inflation from today's price.** Divide by the index: $90 ÷ 1.20 = **$75** in base-year dollars.\n2. **Put the old price on the same basis.** The index in the base year is 1.00: $80 ÷ 1.00 = $80.\n3. **Compare.** $75 - $80 = -$5, so the real price **fell** by $5.\n4. **Check another way.** To keep pace with inflation, the price would have to be $80 × 1.20 = $96. At $90, it lagged behind.\n\nAn easy mistake is to multiply by the index instead of dividing, $90 × 1.20 = $108. That carries today's price forward as if inflation were still to come, and it suggests that the product became more expensive. In the check, multiplying is right, because there you start from the base year and go forward.\n\nAnother slip is to compare $90 with $80 and report an increase of $10. Those are dollars of two different sizes.",
           "followups": [
             "By what percentage did the real price fall?",
             "What if the index were 1.10?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.real-price.card-plain": 1,
-        "bar-economic-and-market-influences.real-price.card-steps": 2,
+        "bar-economic-and-market-influences.real-price.card-steps": 3,
         "bar-economic-and-market-influences.real-price.card-matters": 3,
         "bar-economic-and-market-influences.real-price.card-detail": 1
       }
@@ -630,9 +630,9 @@
       "hash": "b90586361cc9",
       "answers": [
         {
-          "id": "bar-economic-and-market-influences.real-rate-of-return.card-detail.v1",
+          "id": "bar-economic-and-market-influences.real-rate-of-return.card-detail.v2",
           "preset": "card-detail",
-          "text": "A return has to do two jobs. First it makes up for the buying power that inflation took. Only what is left is a gain.\n\n**In dollars.** Invest $100, and you get $109.20. The things that cost $100 at the start now cost $104. Your money buys $109.20 ÷ $104 = 1.05 times as much as before, so you are really 5% ahead.\n\n**Why subtracting comes close.** 9.2% - 4% = 5.2%. It is a little too high, because it forgets that the gain is also paid in smaller dollars. The $5.20 left after inflation is worth $5.20 ÷ 1.04 = $5.00 at the starting prices.\n\n**The Fisher equation** states the exact relationship: (1 + nominal rate) = (1 + real rate) × (1 + inflation rate). The two rates compound, and they do not simply add.\n\n**When the difference matters.** At low inflation, the approximation is good enough for most purposes. As inflation rises, the gap grows. With a nominal return of 50% and inflation of 40%, subtracting gives 10%, and the exact real rate is 1.50 ÷ 1.40 - 1 = 7.1%.\n\n**A real return can be negative.** If inflation is higher than the nominal return, the investor ends the year with more dollars and less buying power.\n\nOn the exam, \"approximate\" means subtract. \"Exact\" or \"Fisher equation\" means divide. Both answers are usually among the choices.",
+          "text": "A return has to do two jobs. First it makes up for the buying power that inflation took. Only what is left is a gain.\n\n**In dollars.** Invest $100, and you get $109.20. The things that cost $100 at the start now cost $104. Your money buys $109.20 ÷ $104 = 1.05 times as much as before, so you are really 5% ahead.\n\n**Why subtracting comes close.** 9.2% - 4% = 5.2%. It is a little too high, because it forgets that the gain is also paid in smaller dollars. The $5.20 left after inflation is worth $5.20 ÷ 1.04 = $5.00 at the starting prices.\n\n**The Fisher equation** states the exact relationship: (1 + nominal rate) = (1 + real rate) × (1 + inflation rate). The two rates compound, and they do not simply add.\n\n**When the difference matters.** At low inflation, the approximation is good enough for most purposes. As inflation rises, the gap grows. With a nominal return of 50% and inflation of 40%, subtracting gives 10%, and the exact real rate is 1.50 ÷ 1.40 - 1 = 7.1%.\n\n**A real return can be negative.** If inflation is higher than the nominal return, the investor ends the year with more dollars and less buying power.\n\nOn the exam, \"approximate\" means subtract. \"Exact\" or \"Fisher equation\" means divide. Both answers may be among the choices.",
           "followups": [
             "How do I find the nominal rate from the real rate?",
             "Which index is used for the inflation rate?",
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.real-rate-of-return.card-steps.v2",
+          "id": "bar-economic-and-market-influences.real-rate-of-return.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Approximate.** Subtract inflation from the nominal return: 9.2% - 4% = **5.2%**.\n2. **Set up the exact version.** The nominal return compounds the real return and inflation: 1.092 = (1 + real rate) × 1.04.\n3. **Solve.** 1.092 ÷ 1.04 = 1.05.\n4. **Take away the 1.** 1.05 - 1 = 0.05, or **5.0%**.\n5. **Check.** 1.05 × 1.04 = 1.092, which is the nominal return.\n\nThe usual mistake is to report 5.2% when the question asks for the exact rate. It is 0.2 points too high. On $1,000,000, that is $2,000 a year of buying power that does not exist.\n\nA second slip is to divide the rates themselves: 9.2% ÷ 4% = 2.3. That number has no meaning here. The equation works with one plus each rate, because an investment returns the original amount as well as the gain. Forgetting to subtract the 1 at the end, and answering 105%, comes from the same confusion.",
+          "text": "1. **Approximate.** Subtract inflation from the nominal return: 9.2% - 4% = **5.2%**.\n2. **Set up the exact version.** The nominal return compounds the real return and inflation: 1.092 = (1 + real rate) × 1.04.\n3. **Solve.** 1.092 ÷ 1.04 = 1.05.\n4. **Take away the 1.** 1.05 - 1 = 0.05, or **5.0%**.\n5. **Check.** 1.05 × 1.04 = 1.092, which is the nominal return.\n\nAn easy mistake is to report 5.2% when the question asks for the exact rate. It is 0.2 points too high. On $1,000,000, that is $2,000 a year of buying power that does not exist.\n\nA second slip is to divide the rates themselves: 9.2% ÷ 4% = 2.3. That number has no meaning here. The equation works with one plus each rate, because an investment returns the original amount as well as the gain. Forgetting to subtract the 1 at the end, and answering 105%, comes from the same confusion.",
           "followups": [
             "What if inflation were 10% instead?",
             "Why does the gap grow with inflation?",
@@ -668,9 +668,9 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.real-rate-of-return.card-plain": 1,
-        "bar-economic-and-market-influences.real-rate-of-return.card-steps": 2,
+        "bar-economic-and-market-influences.real-rate-of-return.card-steps": 3,
         "bar-economic-and-market-influences.real-rate-of-return.card-matters": 2,
-        "bar-economic-and-market-influences.real-rate-of-return.card-detail": 1
+        "bar-economic-and-market-influences.real-rate-of-return.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.projecting-expense-with-inflation.card-steps.v2",
+          "id": "bar-economic-and-market-influences.projecting-expense-with-inflation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1.** $100,000 × 1.04 = $104,000.\n2. **Year 2.** The new increase applies to the higher amount: $104,000 × 1.04 = $108,160.\n3. **Year 3.** $108,160 × 1.04 = **$112,486** (rounded from $112,486.40).\n4. **Check with one factor.** 1.04 × 1.04 × 1.04 = 1.124864, and $100,000 × 1.124864 = $112,486.\n\nOn a basic calculator, enter 100,000 and multiply by 1.04 three times. There is no need to write down the steps in between, but count them.\n\nThe usual mistake is to add the rates: 3 × 4% = 12%, which gives $112,000. That is $486 too low, because it leaves out the increase on earlier increases.\n\nThe other slip is in the count. Stopping after two years gives $108,160. That is the cost two years from now, and it is $4,326 too low for the question asked.",
+          "text": "1. **Year 1.** $100,000 × 1.04 = $104,000.\n2. **Year 2.** The new increase applies to the higher amount: $104,000 × 1.04 = $108,160.\n3. **Year 3.** $108,160 × 1.04 = **$112,486** (rounded from $112,486.40).\n4. **Check with one factor.** 1.04 × 1.04 × 1.04 = 1.124864, and $100,000 × 1.124864 = $112,486.\n\nOn a basic calculator, enter 100,000 and multiply by 1.04 three times. There is no need to write down the steps in between, but count them.\n\nAn easy mistake is to add the rates: 3 × 4% = 12%, which gives $112,000. That is $486 too low, because it leaves out the increase on earlier increases.\n\nAnother slip is in the count. Stopping after two years gives $108,160. That is the cost two years from now, and it is $4,326 too low for the question asked.",
           "followups": [
             "What would the cost be after five years?",
             "What if inflation were 4%, then 5%, then 3%?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.projecting-expense-with-inflation.card-plain": 1,
-        "bar-economic-and-market-influences.projecting-expense-with-inflation.card-steps": 2,
+        "bar-economic-and-market-influences.projecting-expense-with-inflation.card-steps": 3,
         "bar-economic-and-market-influences.projecting-expense-with-inflation.card-matters": 2,
         "bar-economic-and-market-influences.projecting-expense-with-inflation.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.net-monetary-position.card-steps.v2",
+          "id": "bar-economic-and-market-influences.net-monetary-position.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check which items are monetary.** Both amounts are given as monetary, so all of each counts.\n2. **Net position.** Liabilities minus assets: $500,000 - $1,500,000 = -$1,000,000. The negative sign means net monetary **assets**.\n3. **Apply inflation.** -$1,000,000 × 5% = **-$50,000**, a loss of purchasing power.\n4. **Check each side.** The assets lose $1,500,000 × 5% = $75,000. The liabilities gain $500,000 × 5% = $25,000. The net is $25,000 - $75,000 = -$50,000.\n5. **Check the direction.** The company mostly holds dollars, and dollars are losing value, so a loss makes sense.\n\nThe usual mistake is to subtract in the familiar order, assets minus liabilities, and report a $50,000 **gain**. The amount is right, which makes the error hard to see, so step 5 is worth doing. A second slip is to apply the 5% to the assets alone. That gives a $75,000 loss and ignores the help that comes from owing money.",
+          "text": "1. **Check which items are monetary.** Both amounts are given as monetary, so all of each counts.\n2. **Net position.** Liabilities minus assets: $500,000 - $1,500,000 = -$1,000,000. The negative sign means net monetary **assets**.\n3. **Apply inflation.** -$1,000,000 × 5% = **-$50,000**, a loss of purchasing power.\n4. **Check each side.** The assets lose $1,500,000 × 5% = $75,000. The liabilities gain $500,000 × 5% = $25,000. The net is $25,000 - $75,000 = -$50,000.\n5. **Check the direction.** The company mostly holds dollars, and dollars are losing value, so a loss makes sense.\n\nAn easy mistake is to subtract in the familiar order, assets minus liabilities, and report a $50,000 **gain**. The amount is right, which makes the error hard to see, so step 5 is worth doing. A second slip is to apply the 5% to the assets alone. That gives a $75,000 loss and ignores the help that comes from owing money.",
           "followups": [
             "What if the liabilities were $2,500,000 instead?",
             "What if prices fell by 5%?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.net-monetary-position.card-plain": 1,
-        "bar-economic-and-market-influences.net-monetary-position.card-steps": 2,
+        "bar-economic-and-market-influences.net-monetary-position.card-steps": 3,
         "bar-economic-and-market-influences.net-monetary-position.card-matters": 3,
         "bar-economic-and-market-influences.net-monetary-position.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.duration-price-change.card-steps.v2",
+          "id": "bar-economic-and-market-influences.duration-price-change.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Say the direction first.** Rates fell, so bond prices rose. The answer must be a gain.\n2. **Write the rate change as a signed decimal.** A fall of 1 percentage point is -0.01.\n3. **Multiply by negative duration.** -5 × (-0.01) = +0.05, a price increase of about 5%.\n4. **Apply it to the portfolio.** 0.05 × $1,000,000 = **$50,000 gain**.\n5. **Check the size.** Five years of duration and a 1-point move should give about 5%, and $50,000 is 5% of $1,000,000.\n\nThe usual mistake is to lose one of the two negatives, one from the formula and one from the falling rate. That turns the answer into a $50,000 **loss**. Step 1 catches it.\n\nAnother is the size of the decimal. One percentage point is 0.01, not 1 or 0.1. Using 0.1 would give a gain of $500,000, half of the whole portfolio, which cannot be right for a move of that size.",
+          "text": "1. **Say the direction first.** Rates fell, so bond prices rose. The answer must be a gain.\n2. **Write the rate change as a signed decimal.** A fall of 1 percentage point is -0.01.\n3. **Multiply by negative duration.** -5 × (-0.01) = +0.05, a price increase of about 5%.\n4. **Apply it to the portfolio.** 0.05 × $1,000,000 = **$50,000 gain**.\n5. **Check the size.** Five years of duration and a 1-point move should give about 5%, and $50,000 is 5% of $1,000,000.\n\nAn easy mistake is to lose one of the two negatives, one from the formula and one from the falling rate. That turns the answer into a $50,000 **loss**. Step 1 catches it.\n\nAnother is the size of the decimal. One percentage point is 0.01, not 1 or 0.1. Using 0.1 would give a gain of $500,000, half of the whole portfolio, which cannot be right for a move of that size.",
           "followups": [
             "What would a duration of 8 give?",
             "What if rates fell by only 0.25 points?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.duration-price-change.card-plain": 1,
-        "bar-economic-and-market-influences.duration-price-change.card-steps": 2,
+        "bar-economic-and-market-influences.duration-price-change.card-steps": 3,
         "bar-economic-and-market-influences.duration-price-change.card-matters": 2,
         "bar-economic-and-market-influences.duration-price-change.card-detail": 1
       }
@@ -942,9 +942,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.what-lengthens-duration.card-matters.v2",
+          "id": "bar-economic-and-market-influences.what-lengthens-duration.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two bonds from the same reliable issuer can carry very different risks, and a buyer can tell from their terms alone.\n\nSuppose the treasurer of Kodiak Co. has $4,000,000 to invest for two years and compares two government bonds.\n\n- **Bond A** matures in 3 years and pays a 6% coupon. Its duration is a little under 3 years.\n- **Bond B** matures in 20 years and pays a 1% coupon. It sells well below face, so it looks like a bargain. Its duration is about 17 years.\n\nBoth are certain to be repaid at maturity, so the treasurer sees no difference in safety and buys Bond B. A year later, rates have risen by 1 percentage point. Bond B is down by roughly 17%, or $4,000,000 × 17% = $680,000. Bond A would have lost about 3%, or $120,000.\n\nWhen Kodiak needs the cash, it has to sell at that price. The $560,000 difference had been planned for equipment and wages.\n\nThe three features would have warned the treasurer. Bond B has the longer maturity and the lower coupon, and both lengthen duration. Someone who wants less interest rate risk chooses shorter maturities and higher coupons, or hedges the bond with an interest rate swap.",
+          "text": "Two bonds from the same reliable issuer can carry very different risks, and a buyer can tell from their terms alone.\n\nSuppose the treasurer of Kodiak Co. has $4,000,000 to invest for two years and compares two government bonds.\n\n- **Bond A** matures in 3 years and pays a 6% coupon. Its duration is a little under 3 years.\n- **Bond B** matures in 20 years and pays a 1% coupon. It sells well below face, so it looks like a bargain. Its duration is about 17 years.\n\nBoth are certain to be repaid at maturity, so the treasurer sees no difference in safety and buys Bond B. Soon after, rates rise by 1 percentage point. Bond B is down by roughly 17%, or $4,000,000 × 17% = $680,000. Bond A would have lost about 3%, or $120,000.\n\nWhen Kodiak needs the cash, it has to sell at that price. The $560,000 difference had been planned for equipment and wages.\n\nThe three features would have warned the treasurer. Bond B has the longer maturity and the lower coupon, and both lengthen duration. Someone who wants less interest rate risk chooses shorter maturities and higher coupons, or hedges the bond with an interest rate swap.",
           "followups": [
             "How do derivatives reduce interest rate risk?",
             "Why does a low yield also lengthen duration?",
@@ -957,7 +957,7 @@
       "versions": {
         "bar-economic-and-market-influences.what-lengthens-duration.card-plain": 1,
         "bar-economic-and-market-influences.what-lengthens-duration.card-example": 2,
-        "bar-economic-and-market-influences.what-lengthens-duration.card-matters": 2,
+        "bar-economic-and-market-influences.what-lengthens-duration.card-matters": 3,
         "bar-economic-and-market-influences.what-lengthens-duration.card-detail": 1
       }
     },
@@ -990,9 +990,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.currency-exposure-types.card-matters.v2",
+          "id": "bar-economic-and-market-influences.currency-exposure-types.card-matters.v3",
           "preset": "card-matters",
-          "text": "Each exposure needs its own response, and a company that treats them as one can feel protected when it is not.\n\nSuppose Grizzly Inc. sells $20,000,000 of tools a year in Europe. Its treasurer sells every euro invoice forward and reports to the board that \"currency risk is fully hedged.\" The dollar then rises by 15% and stays there for four years.\n\n- **Invoices already sent** are covered. Grizzly collects the dollars it expected.\n- **New sales** are not. Its tools now cost European buyers more, and a German rival's do not. Sales fall to $15,000,000 a year.\n- **The loss of $5,000,000 a year of sales** is economic exposure, and no forward on an invoice brings it back.\n\nThe board believed the report, so it did not consider moving some production to Europe until most of the customers had gone.\n\nThe reverse mistake wastes money. A company pays real cash for derivatives to steady a translation adjustment that is only a change in reported numbers, while the invoices that do affect cash go uncovered. When the currency moves, it has to explain a cash loss that it could have prevented for less.\n\nNaming the exposure comes first. The right tool, and whether one is needed at all, follows from the name.",
+          "text": "Each exposure needs its own response, and a company that treats them as one can feel protected when it is not.\n\nSuppose Grizzly Inc. sells $20,000,000 of tools a year in Europe. Its treasurer sells every euro invoice forward and reports to the board that \"currency risk is fully hedged.\" The dollar then rises by 15% and stays there for four years.\n\n- **Invoices already sent** are covered. Grizzly collects the dollars it expected.\n- **New sales** are not. To earn the same dollars, Grizzly has to raise its euro prices, and a German rival does not. Sales fall to $15,000,000 a year.\n- **The loss of $5,000,000 a year of sales** is economic exposure, and no forward on an invoice brings it back.\n\nThe board believed the report, so it did not consider moving some production to Europe until most of the customers had gone.\n\nThe reverse mistake wastes money. A company pays real cash for derivatives to steady a translation adjustment that is only a change in reported numbers, while the invoices that do affect cash go uncovered. When the currency moves, it has to explain a cash loss that it could have prevented for less.\n\nNaming the exposure comes first. The right tool, and whether one is needed at all, follows from the name.",
           "followups": [
             "Can a purely domestic company have economic exposure?",
             "Why does translation go to other comprehensive income?",
@@ -1005,7 +1005,7 @@
       "versions": {
         "bar-economic-and-market-influences.currency-exposure-types.card-plain": 1,
         "bar-economic-and-market-influences.currency-exposure-types.card-example": 2,
-        "bar-economic-and-market-influences.currency-exposure-types.card-matters": 2,
+        "bar-economic-and-market-influences.currency-exposure-types.card-matters": 3,
         "bar-economic-and-market-influences.currency-exposure-types.card-detail": 1
       }
     },
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.forward-contract-outcome.card-steps.v2",
+          "id": "bar-economic-and-market-influences.forward-contract-outcome.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Dollars received.** The forward rate applies whatever the market does: 200,000 × $1.12 = **$224,000**.\n2. **Unhedged result.** Use the rate on the settlement date: 200,000 × $1.20 = $240,000.\n3. **Gain given up.** $240,000 - $224,000 = **$16,000**.\n4. **Check from the rates alone.** The difference is $1.20 - $1.12 = $0.08 per euro, and 200,000 × $0.08 = $16,000.\n5. **Check the direction.** The euro ended above the forward rate, so a seller of euros would have done better without the contract. Had it ended below $1.12, the hedge would have helped.\n\nThe usual mistake is to answer $240,000 for the cash received. That is what the euros are worth in the market at settlement, but the company has already promised them at $1.12. Another is to call the $16,000 a cash loss and subtract it from the $224,000, which gives $208,000. The $224,000 already reflects it.",
+          "text": "1. **Dollars received.** The forward rate applies whatever the market does: 200,000 × $1.12 = **$224,000**.\n2. **Unhedged result.** Use the rate on the settlement date: 200,000 × $1.20 = $240,000.\n3. **Gain given up.** $240,000 - $224,000 = **$16,000**.\n4. **Check from the rates alone.** The difference is $1.20 - $1.12 = $0.08 per euro, and 200,000 × $0.08 = $16,000.\n5. **Check the direction.** The euro ended above the forward rate, so a seller of euros would have done better without the contract. Had it ended below $1.12, the hedge would have helped.\n\nAn easy mistake is to answer $240,000 for the cash received. That is what the euros are worth in the market at settlement, but the company has already promised them at $1.12. Another is to call the $16,000 a cash loss and subtract it from the $224,000, which gives $208,000. The $224,000 already reflects it.",
           "followups": [
             "At what settlement rate does the hedge cost nothing?",
             "What if only half the receivable was hedged?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.forward-contract-outcome.card-plain": 1,
-        "bar-economic-and-market-influences.forward-contract-outcome.card-steps": 2,
+        "bar-economic-and-market-influences.forward-contract-outcome.card-steps": 3,
         "bar-economic-and-market-influences.forward-contract-outcome.card-matters": 2,
         "bar-economic-and-market-influences.forward-contract-outcome.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.net-currency-exposure.card-steps.v2",
+          "id": "bar-economic-and-market-influences.net-currency-exposure.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net exposure, in euros.** Assets minus liabilities: 800,000 - 1,100,000 = -300,000, a net liability.\n2. **Change in the rate.** The euro strengthens by $0.10, so the change is +$0.10.\n3. **Multiply.** -300,000 × $0.10 = **-$30,000**, a loss.\n4. **Check each side.**\n   - Receivables gain 800,000 × $0.10 = $80,000.\n   - Payables cost 1,100,000 × $0.10 = $110,000 more.\n   - Net: $80,000 - $110,000 = -$30,000.\n5. **Check the direction.** The company has to buy euros, and they became more expensive. A loss makes sense.\n\nThe usual mistake is to hear \"the euro strengthens\" and answer that the company gains $30,000. That is right only for a company that is owed more euros than it owes, so settle which side is larger first. Another is to use only one side and answer an $80,000 gain or a $110,000 loss. Each ignores the offset from the other.",
+          "text": "1. **Net exposure, in euros.** Assets minus liabilities: 800,000 - 1,100,000 = -300,000, a net liability.\n2. **Change in the rate.** The euro strengthens by $0.10, so the change is +$0.10.\n3. **Multiply.** -300,000 × $0.10 = **-$30,000**, a loss.\n4. **Check each side.**\n   - Receivables gain 800,000 × $0.10 = $80,000.\n   - Payables cost 1,100,000 × $0.10 = $110,000 more.\n   - Net: $80,000 - $110,000 = -$30,000.\n5. **Check the direction.** The company has to buy euros, and they became more expensive. A loss makes sense.\n\nAn easy mistake is to hear \"the euro strengthens\" and answer that the company gains $30,000. That is right only for a company that is owed more euros than it owes, so settle which side is larger first. Another is to use only one side and answer an $80,000 gain or a $110,000 loss. Each ignores the offset from the other.",
           "followups": [
             "How many euros should the company buy forward?",
             "What if the payables were in a different currency?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.net-currency-exposure.card-plain": 1,
-        "bar-economic-and-market-influences.net-currency-exposure.card-steps": 2,
+        "bar-economic-and-market-influences.net-currency-exposure.card-steps": 3,
         "bar-economic-and-market-influences.net-currency-exposure.card-matters": 2,
         "bar-economic-and-market-influences.net-currency-exposure.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.opportunity-cost.card-steps.v2",
+          "id": "bar-economic-and-market-influences.opportunity-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the option chosen.** Without A, what remains is B at $40,000 and C at $25,000.\n2. **Pick the best of what remains.** B is larger, so the opportunity cost of A is **$40,000**.\n3. **Compare.** A earns $50,000 - $40,000 = $10,000 more than its opportunity cost, so A is the right choice.\n4. **Check by reversing it.** If the company picked B, it would give up A's $50,000 and be $50,000 - $40,000 = $10,000 worse off. The two views agree.\n\nThe usual mistake is to add the alternatives: $40,000 + $25,000 = $65,000. That makes A look $65,000 - $50,000 = $15,000 worse than passing it up, when it is the best of the three. With enough alternatives on the list, every project would fail such a test.\n\nThe other wrong turn is to use the $10,000 difference as the opportunity cost. That is the advantage of A, not what was given up.",
+          "text": "1. **Take out the option chosen.** Without A, what remains is B at $40,000 and C at $25,000.\n2. **Pick the best of what remains.** B is larger, so the opportunity cost of A is **$40,000**.\n3. **Compare.** A earns $50,000 - $40,000 = $10,000 more than its opportunity cost, so A is the right choice.\n4. **Check by reversing it.** If the company picked B, it would give up A's $50,000 and be $50,000 - $40,000 = $10,000 worse off. The two views agree.\n\nAn easy mistake is to add the alternatives: $40,000 + $25,000 = $65,000. That makes A look $65,000 - $50,000 = $15,000 worse than passing it up, when it is the best of the three. With enough alternatives on the list, every project would fail such a test.\n\nThe other wrong turn is to use the $10,000 difference as the opportunity cost. That is the advantage of A, not what was given up.",
           "followups": [
             "What is the opportunity cost of picking C?",
             "How would the answer change if C earned $45,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.opportunity-cost.card-plain": 1,
-        "bar-economic-and-market-influences.opportunity-cost.card-steps": 2,
+        "bar-economic-and-market-influences.opportunity-cost.card-steps": 3,
         "bar-economic-and-market-influences.opportunity-cost.card-matters": 2,
         "bar-economic-and-market-influences.opportunity-cost.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-steps.v2",
+          "id": "bar-economic-and-market-influences.special-order-idle-capacity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check capacity.** It is idle, so no regular sales are lost and there is no opportunity cost.\n2. **Find what each unit adds.** Price minus variable cost: $11 - $9 = $2.\n3. **Multiply by the order.** 10,000 × $2 = $20,000.\n4. **Subtract the costs the order causes.** $20,000 - $5,000 setup = **$15,000 increase** in operating income.\n5. **Leave out what stays the same.** The $3 of fixed overhead is paid with or without the order.\n6. **Check with totals.** The order brings in 10,000 × $11 = $110,000 and causes $90,000 + $5,000 = $95,000 of cost. The difference is $15,000.\n\nThe usual mistake is to compare the $11 price with the full unit cost of $12. That shows a loss of $1 a unit, or $10,000, and $15,000 with the setup, so the company would refuse an order that adds $15,000. A smaller slip is to leave out the setup because it is fixed, and answer $20,000.",
+          "text": "1. **Check capacity.** It is idle, so no regular sales are lost and there is no opportunity cost.\n2. **Find what each unit adds.** Price minus variable cost: $11 - $9 = $2.\n3. **Multiply by the order.** 10,000 × $2 = $20,000.\n4. **Subtract the costs the order causes.** $20,000 - $5,000 setup = **$15,000 increase** in operating income.\n5. **Leave out what stays the same.** The $3 of fixed overhead is paid with or without the order.\n6. **Check with totals.** The order brings in 10,000 × $11 = $110,000 and causes $90,000 + $5,000 = $95,000 of cost. The difference is $15,000.\n\nAn easy mistake is to compare the $11 price with the full unit cost of $12. That shows a loss of $1 a unit, or $10,000, and $15,000 with the setup, so the company would refuse an order that adds $15,000. A smaller slip is to leave out the setup because it is fixed, and answer $20,000.",
           "followups": [
             "How many units are needed to cover the setup?",
             "What if fixed overhead rose by $8,000 for this order?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.special-order-idle-capacity.card-plain": 1,
-        "bar-economic-and-market-influences.special-order-idle-capacity.card-steps": 2,
+        "bar-economic-and-market-influences.special-order-idle-capacity.card-steps": 3,
         "bar-economic-and-market-influences.special-order-idle-capacity.card-matters": 3,
         "bar-economic-and-market-influences.special-order-idle-capacity.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.special-order-full-capacity.card-steps.v2",
+          "id": "bar-economic-and-market-influences.special-order-full-capacity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check capacity.** It is full, so each special unit replaces a regular sale.\n2. **Incremental cost of a special unit.** Variable cost plus packaging: $9 + $1 = $10.\n3. **Contribution margin lost.** Regular price minus variable cost: $20 - $9 = $11.\n4. **Add them.** $10 + $11 = **$21** minimum price.\n5. **Check it.** At $21, a special unit earns $21 - $10 = $11, the same as the sale it replaces. The company is no better and no worse off.\n\nThe usual mistake is to stop at $10, the answer for a plant with idle capacity. At that price, the company would give up $11 on every unit. Another is to answer $20, the regular price, which forgets that the packaging adds $1. A third is to add the full $20 price to the $10 cost and get $30. The lost amount is the margin of $11, because the $9 of variable cost on the regular unit is saved when that unit is not made.",
+          "text": "1. **Check capacity.** It is full, so each special unit replaces a regular sale.\n2. **Incremental cost of a special unit.** Variable cost plus packaging: $9 + $1 = $10.\n3. **Contribution margin lost.** Regular price minus variable cost: $20 - $9 = $11.\n4. **Add them.** $10 + $11 = **$21** minimum price.\n5. **Check it.** At $21, a special unit earns $21 - $10 = $11, the same as the sale it replaces. The company is no better and no worse off.\n\nAn easy mistake is to stop at $10, the answer for a plant with idle capacity. At that price, the company would give up $11 on every unit. Another is to answer $20, the regular price, which forgets that the packaging adds $1. A third is to add the full $20 price to the $10 cost and get $30. The lost amount is the margin of $11, because the $9 of variable cost on the regular unit is saved when that unit is not made.",
           "followups": [
             "What if half of the order used idle capacity?",
             "How would a $4,000 setup cost change the minimum?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.special-order-full-capacity.card-plain": 1,
-        "bar-economic-and-market-influences.special-order-full-capacity.card-steps": 2,
+        "bar-economic-and-market-influences.special-order-full-capacity.card-steps": 3,
         "bar-economic-and-market-influences.special-order-full-capacity.card-matters": 2,
         "bar-economic-and-market-influences.special-order-full-capacity.card-detail": 1
       }
@@ -1302,9 +1302,9 @@
       "hash": "afef1d911cd3",
       "answers": [
         {
-          "id": "bar-economic-and-market-influences.diversification-and-integration.card-detail.v1",
+          "id": "bar-economic-and-market-influences.diversification-and-integration.card-detail.v2",
           "preset": "card-detail",
-          "text": "The labels depend on how the new business relates to what the company already does.\n\n**Related diversification.** The new product is close to the current one. It may use the same customers, skills, or stores. The company can use what it knows, and combining the two often saves money. The risk is spread only partly, because both products may suffer in the same downturn.\n\n**Unrelated diversification.** The new business is in another industry, such as a food company that buys a technology firm. One may do well when the other does badly, so earnings are steadier. The price is that managers have to run something they do not know, and there is little to combine.\n\n**Backward vertical integration.** The company buys a supplier. It is not a new product for customers but an earlier step in making the current one. It secures supply, and it ties up capital in one more business that depends on the same final customers.\n\n**Horizontal, vertical, or neither.** Diversification moves sideways, into other products. Vertical integration moves up or down the same supply chain. \"Backward\" is toward raw materials, and \"forward\" is toward the customer, such as a maker that opens its own stores.\n\nThe common trap is a supplier in a different industry. A bakery that buys a farm seems to be entering an unrelated business, but if the farm grows its wheat, an exam question may call it backward integration. Ask first whether the company buys from it, and only then how similar the products are.",
+          "text": "The labels depend on how the new business relates to what the company already does.\n\n**Related diversification.** The new product is close to the current one. It may use the same customers, skills, or stores. The company can use what it knows, and combining the two often saves money. The risk is spread only partly, because both products may suffer in the same downturn.\n\n**Unrelated diversification.** The new business is in another industry, such as a food company that buys a technology firm. One may do well when the other does badly, so earnings are steadier. The price is that managers have to run something they do not know, and there is little to combine.\n\n**Backward vertical integration.** The company buys a supplier. It is not a new product for customers but an earlier step in making the current one. It secures supply, and it ties up capital in one more business that depends on the same final customers.\n\n**Horizontal, vertical, or neither.** Diversification moves sideways, into other products. Vertical integration moves up or down the same supply chain. \"Backward\" is toward raw materials, and \"forward\" is toward the customer, such as a maker that opens its own stores.\n\nA trap to watch for is a supplier in a different industry. A bakery that buys a farm seems to be entering an unrelated business, but if the farm grows its wheat, an exam question may call it backward integration. Ask first whether the company buys from it, and only then how similar the products are.",
           "followups": [
             "Why might a company want an unrelated business?",
             "What are the risks of relying on one supplier?",
@@ -1342,7 +1342,7 @@
         "bar-economic-and-market-influences.diversification-and-integration.card-plain": 1,
         "bar-economic-and-market-influences.diversification-and-integration.card-example": 2,
         "bar-economic-and-market-influences.diversification-and-integration.card-matters": 2,
-        "bar-economic-and-market-influences.diversification-and-integration.card-detail": 1
+        "bar-economic-and-market-influences.diversification-and-integration.card-detail": 2
       }
     },
     {
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.equity-value-from-multiple.card-steps.v2",
+          "id": "bar-economic-and-market-influences.equity-value-from-multiple.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Enterprise value.** EBITDA times the peers' multiple: $3,000,000 × 6 = $18,000,000. This belongs to lenders and owners together.\n2. **Subtract the debt.** Lenders are paid first: $18,000,000 - $4,000,000 = $14,000,000.\n3. **Add the cash.** The buyer gets it with the company: $14,000,000 + $500,000 = **$14,500,000** equity value.\n4. **Check by going back.** Equity plus debt minus cash: $14,500,000 + $4,000,000 - $500,000 = $18,000,000, the enterprise value.\n\nThe usual mistake is to stop after step 1 and call $18,000,000 the value of the shares, which is $3,500,000 too high. Another is to reverse the signs, adding the debt and subtracting the cash: $18,000,000 + $4,000,000 - $500,000 = $21,500,000. Those signs are right in step 4, where you go from equity to enterprise value, so make sure which way you are going.",
+          "text": "1. **Enterprise value.** EBITDA times the peers' multiple: $3,000,000 × 6 = $18,000,000. This belongs to lenders and owners together.\n2. **Subtract the debt.** Lenders are paid first: $18,000,000 - $4,000,000 = $14,000,000.\n3. **Add the cash.** The buyer gets it with the company: $14,000,000 + $500,000 = **$14,500,000** equity value.\n4. **Check by going back.** Equity plus debt minus cash: $14,500,000 + $4,000,000 - $500,000 = $18,000,000, the enterprise value.\n\nAn easy mistake is to stop after step 1 and call $18,000,000 the value of the shares, which is $3,500,000 too high. Another is to reverse the signs, adding the debt and subtracting the cash: $18,000,000 + $4,000,000 - $500,000 = $21,500,000. Those signs are right in step 4, where you go from equity to enterprise value, so make sure which way you are going.",
           "followups": [
             "What if peers traded at 7 times EBITDA?",
             "How would I find the value per share?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.equity-value-from-multiple.card-plain": 1,
-        "bar-economic-and-market-influences.equity-value-from-multiple.card-steps": 2,
+        "bar-economic-and-market-influences.equity-value-from-multiple.card-steps": 3,
         "bar-economic-and-market-influences.equity-value-from-multiple.card-matters": 2,
         "bar-economic-and-market-influences.equity-value-from-multiple.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-steps.v2",
+          "id": "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Premium.** Asking price minus standalone value: $36 million - $30 million = $6 million.\n2. **Compare it with the synergies.** They are worth $4 million, less than the premium, so the answer is **no**.\n3. **The most to pay.** Standalone value plus realistic synergies: $30 million + $4 million = **$34 million**.\n4. **Overpayment at the asking price.** $36 million - $34 million = $2 million. It equals the premium minus the synergies, $6 million - $4 million, so the two views agree.\n5. **Test the estimate.** If only half the synergies appear, the most to pay falls to $30 million + $2 million = $32 million, and the overpayment rises to $4 million.\n\nThe usual mistake is to see that synergies exist and approve the deal. They have to be larger than the premium. Another is to compare the $4 million with the whole $36 million price, which would rule out almost any acquisition. The target's own value pays for the first $30 million.",
+          "text": "1. **Premium.** Asking price minus standalone value: $36 million - $30 million = $6 million.\n2. **Compare it with the synergies.** They are worth $4 million, less than the premium, so the answer is **no**.\n3. **The most to pay.** Standalone value plus realistic synergies: $30 million + $4 million = **$34 million**.\n4. **Overpayment at the asking price.** $36 million - $34 million = $2 million. It equals the premium minus the synergies, $6 million - $4 million, so the two views agree.\n5. **Test the estimate.** If only half the synergies appear, the most to pay falls to $30 million + $2 million = $32 million, and the overpayment rises to $4 million.\n\nAn easy mistake is to see that synergies exist and approve the deal. They have to be larger than the premium. Another is to compare the $4 million with the whole $36 million price, which would rule out almost any acquisition. The target's own value pays for the first $30 million.",
           "followups": [
             "What price would split the synergies evenly?",
             "How large must synergies be at $36 million?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-plain": 1,
-        "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-steps": 2,
+        "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-steps": 3,
         "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-matters": 2,
         "bar-economic-and-market-influences.acquisition-premium-and-synergies.card-detail": 1
       }

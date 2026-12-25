@@ -54,9 +54,9 @@
       "hash": "e99d2d3a9bd4",
       "answers": [
         {
-          "id": "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-detail.v1",
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three rules work as a set, and each one leads to the next.\n\n1. **No amortization.** Amortization spreads a cost over a useful life. With no foreseeable end to that life, there is nothing to spread it over, so the asset stays at its recorded amount.\n2. **A test at least once a year.** Without amortization, something else has to notice when the value is gone. The annual test does that for each asset or reporting unit. It is required even in a good year. An event such as a lost customer or a new competitor calls for another test in between, without waiting for the annual date.\n3. **No reversal.** After a loss, the lower amount is the asset's new basis. Later tests start from there. A recovery is not recorded, just as an increase above cost is never recorded.\n\nSo the carrying amount can only stay level or fall. That is true even of a brand whose fair value rises every year.\n\n**Goodwill and other intangibles differ** in how the test is run. Goodwill is tested as part of a reporting unit, and its loss is capped at the goodwill balance. A trademark is tested by itself.\n\n**Private companies** may elect an alternative for goodwill, with amortization over 10 years or less and tests only when something triggers one. The alternative covers goodwill, not their indefinite-lived trademarks. Look for \"public\" or \"private\" before you apply rule 1.",
+          "text": "The three rules work as a set, and each one leads to the next.\n\n1. **No amortization.** Amortization spreads a cost over a useful life. With no foreseeable end to that life, there is nothing to spread it over, so the asset stays at its recorded amount.\n2. **A test at least once a year.** Without amortization, something else has to notice when the value is gone. The annual test does that for each asset or reporting unit. It is required even in a good year. An event such as a lost customer or a new competitor calls for another test in between if it makes an impairment more likely than not, without waiting for the annual date.\n3. **No reversal.** After a loss, the lower amount is the asset's new basis. Later tests start from there. A recovery is not recorded, just as an increase above cost is never recorded.\n\nSo the carrying amount can only stay level or fall. That is true even of a brand whose fair value rises every year.\n\n**Goodwill and other intangibles differ** in how the test is run. Goodwill is tested as part of a reporting unit, and its loss is capped at the goodwill balance. A trademark is tested by itself.\n\n**Private companies** may elect an alternative for goodwill, with amortization over 10 years or less and tests only when something triggers one. The alternative covers goodwill, not their indefinite-lived trademarks. Look for \"public\" or \"private\" before you apply rule 1.",
           "followups": [
             "What events call for a test between annual dates?",
             "Which intangible assets have an indefinite life?",
@@ -94,7 +94,7 @@
         "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-example": 2,
         "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-matters": 2,
-        "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-detail": 1
+        "bar-indefinite-lived-intangible-assets.indefinite-lived-rules.card-detail": 2
       }
     },
     {
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure the asset.** Use what market participants would pay for the name. Bear's plan to retire it does not lower that amount: $360,000.\n2. **Set the useful life.** For a defensive asset, it is the period over which fair value is expected to diminish: 4 years.\n3. **Amortize over that life.** $360,000 ÷ 4 = **$90,000 a year**.\n\n```journal\nDr. Amortization Expense[x] 90,000\nCr. Accumulated Amortization[ca] 90,000\n```\n\n4. **Check the balance.** After one year, the name is carried at $360,000 - $90,000 = $270,000, and it reaches zero at the end of year 4.\n\nThe most common mistake is to treat the name like an active brand and leave it unamortized. It would then still be carried at $360,000 after 4 years, when it protects nothing. The other is to record it at zero because Bear will not use it, which leaves $360,000 of the purchase price unexplained.",
+          "text": "1. **Measure the asset.** Use what market participants would pay for the name. Bear's plan to retire it does not lower that amount: $360,000.\n2. **Set the useful life.** For a defensive asset, it is the period over which fair value is expected to diminish: 4 years.\n3. **Amortize over that life.** $360,000 ÷ 4 = **$90,000 a year**.\n\n```journal\nDr. Amortization Expense[x] 90,000\nCr. Accumulated Amortization[ca] 90,000\n```\n\n4. **Check the balance.** After one year, the name is carried at $360,000 - $90,000 = $270,000, and it reaches zero at the end of year 4.\n\nAn easy mistake is to treat the name like an active brand and leave it unamortized. It would then still be carried at $360,000 after 4 years, when it protects nothing. Another is to record it at zero because Bear will not use it, which leaves $360,000 of the purchase price unexplained.",
           "followups": [
             "What if a buyer planned to keep using the name?",
             "What if Bear bought the whole rival business?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.defensive-intangible.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.defensive-intangible.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.defensive-intangible.card-matters": 3,
         "bar-indefinite-lived-intangible-assets.defensive-intangible.card-detail": 1
       }
@@ -150,9 +150,9 @@
       "hash": "63b7d5667153",
       "answers": [
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-definition.card-detail.v1",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "Goodwill is a leftover. A buyer pays one price for a whole business. Everything that can be identified and measured is recorded first: receivables, buildings, debts, customer relationships, trade names. Whatever part of the price remains is goodwill.\n\n**What it stands for.** A running business is worth more than its parts. The staff is already trained, the buyer expects savings from combining operations, and future customers will come who have not signed anything yet. These things have value, but none can be sold separately or measured as an asset of its own. An assembled workforce is the example to remember, because it is never recorded as a separate intangible.\n\n**Why only in a business combination.** The purchase supplies a price that two parties agreed on. A company that builds its own reputation has nothing like that, only its own opinion of what the reputation is worth. So internally generated goodwill is never recognized, however real it may be.\n\nTwo limits follow:\n\n- Buying **assets that are not a business**, such as a machine or a building, creates no goodwill.\n- If the price is **less** than the net assets' fair value, there is no negative goodwill. The buyer rechecks its measurements, and any remaining excess is a bargain purchase gain in earnings.\n\nThe usual trap is a list that mixes in items such as a customer contract or a patent. Those are identifiable, so they reduce goodwill.",
+          "text": "Goodwill is a leftover. A buyer pays one price for a whole business. Everything that can be identified and measured is recorded first: receivables, buildings, debts, customer relationships, trade names. Whatever part of the price remains is goodwill.\n\n**What it stands for.** A running business is worth more than its parts. The staff is already trained, the buyer expects savings from combining operations, and future customers will come who have not signed anything yet. These things have value, but none can be sold separately or measured as an asset of its own. An assembled workforce is the example to remember, because it is never recorded as a separate intangible.\n\n**Why only in a business combination.** The purchase supplies a price that two parties agreed on. A company that builds its own reputation has nothing like that, only its own opinion of what the reputation is worth. So internally generated goodwill is never recognized, however real it may be.\n\nTwo limits follow:\n\n- Buying **assets that are not a business**, such as a machine or a building, creates no goodwill.\n- If the price is **less** than the net assets' fair value, there is no negative goodwill. The buyer rechecks its measurements, and any remaining excess is a bargain purchase gain in earnings.\n\nA trap to watch for is a list that mixes in items such as a customer contract or a patent. Those are identifiable, so they reduce goodwill.",
           "followups": [
             "How does a noncontrolling interest enter the computation?",
             "How is goodwill accounted for in later years?",
@@ -190,7 +190,7 @@
         "bar-indefinite-lived-intangible-assets.goodwill-definition.card-plain": 1,
         "bar-indefinite-lived-intangible-assets.goodwill-definition.card-example": 2,
         "bar-indefinite-lived-intangible-assets.goodwill-definition.card-matters": 2,
-        "bar-indefinite-lived-intangible-assets.goodwill-definition.card-detail": 1
+        "bar-indefinite-lived-intangible-assets.goodwill-definition.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-formula.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-formula.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the price paid today.** This is the consideration for the 70%: $630,000.\n2. **Add the other owners' share.** U.S. GAAP uses the noncontrolling interest's fair value: $630,000 + $170,000 = $800,000.\n3. **Add the stake already held.** It is part of the whole company, at its fair value now: $800,000 + $90,000 = $890,000.\n4. **Subtract the identifiable net assets,** at fair value for the whole company: $890,000 - $700,000 = **$190,000**.\n\nThe most common mistake is to leave out the 10% already owned, because no cash changed hands for it today. That gives $800,000 - $700,000 = $100,000. Measuring the noncontrolling interest as 20% × $700,000 = $140,000 gives $160,000 instead, a method that IFRS allows and U.S. GAAP does not.",
+          "text": "1. **Start with the price paid today.** This is the consideration for the 70%: $630,000.\n2. **Add the other owners' share.** U.S. GAAP uses the noncontrolling interest's fair value: $630,000 + $170,000 = $800,000.\n3. **Add the stake already held.** It is part of the whole company, at its fair value now: $800,000 + $90,000 = $890,000.\n4. **Subtract the identifiable net assets,** at fair value for the whole company: $890,000 - $700,000 = **$190,000**.\n\nAn easy mistake is to leave out the 10% already owned, because no cash changed hands for it today. That gives $800,000 - $700,000 = $100,000. Measuring the noncontrolling interest as 20% × $700,000 = $140,000 gives $160,000 instead, a method that IFRS allows and U.S. GAAP does not.",
           "followups": [
             "What if the old stake had been carried at $75,000?",
             "What if the net assets included an overlooked patent?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.goodwill-formula.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.goodwill-formula.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.goodwill-formula.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.goodwill-formula.card-matters": 2,
         "bar-indefinite-lived-intangible-assets.goodwill-formula.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "5bd83c6c566c",
       "answers": [
         {
-          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-detail.v1",
+          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-detail.v2",
           "preset": "card-detail",
-          "text": "The way the trademark is acquired decides how it is measured.\n\n**Bought on its own: cost.** The company agreed to a price for this one asset, so the price is good evidence of its value. Costs needed to acquire it are added. The $6,000 of legal fees secured the rights, just as freight brings a machine to the factory. The total is $246,000.\n\n**Acquired with a business: fair value.** Here the buyer paid one sum for everything, and no part of the price belongs to the trademark. So it is recorded at its fair value on the acquisition date. The legal fees of the deal are not added to it. In a business combination, acquisition-related costs are expensed.\n\nThe difference changes other numbers too. In a business combination, a higher fair value for the trademark means more identifiable net assets and less goodwill. In a separate purchase there is never any goodwill.\n\nAfter the first day, the two cases come together. If the trademark can be renewed at little cost and the company intends to renew it, its life is indefinite. It is then not amortized, and it is tested for impairment at least annually, whatever way it was acquired. A later loss compares fair value with the recorded amount, so the first entry matters for a long time.\n\nA question may give both a price and an appraised fair value for a single purchase. Use the cost.",
+          "text": "The way the trademark is acquired decides how it is measured.\n\n**Bought on its own: cost.** The company agreed to a price for this one asset, so the price is good evidence of its value. Costs needed to acquire it are added. The $6,000 of legal fees secured the rights, just as freight brings a machine to the factory. The total is $246,000.\n\n**Acquired with a business: fair value.** Here the buyer paid one sum for everything, and no separate price was set for the trademark. So it is recorded at its fair value on the acquisition date. The legal fees of the deal are not added to it. In a business combination, acquisition-related costs are expensed.\n\nThe difference changes other numbers too. In a business combination, a higher fair value for the trademark means more identifiable net assets and less goodwill. In a separate purchase there is never any goodwill.\n\nAfter the first day, the two cases come together. If the trademark can be renewed at little cost and the company intends to renew it, its life is indefinite. It is then not amortized, and it is tested for impairment at least annually, whatever way it was acquired. A later loss compares fair value with the recorded amount, so the first entry matters for a long time.\n\nA question may give both a price and an appraised fair value for a single purchase. Use the cost.",
           "followups": [
             "How does a higher trademark value change goodwill?",
             "What would the first impairment test compare?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Identify the kind of purchase.** The trademark was bought on its own, so the basis is cost.\n2. **Start with the price.** $240,000.\n3. **Add the costs needed to acquire it.** The legal fees secured the rights: $240,000 + $6,000 = **$246,000**.\n\n```journal\nDr. Trademark[a] 246,000\nCr. Cash[a] 246,000\n```\n\n4. **Answer the second question.** In a business combination, record the trademark at its **fair value** on the acquisition date. The deal's legal fees are expensed. The $246,000 has no role there.\n\nThe most common mistake is to expense the $6,000 on the single purchase. The trademark is then recorded at $240,000, and this year's income is $6,000 too low. The mirror image is to add legal fees to a trademark that came with a business, which puts it $6,000 above its fair value.",
+          "text": "1. **Identify the kind of purchase.** The trademark was bought on its own, so the basis is cost.\n2. **Start with the price.** $240,000.\n3. **Add the costs needed to acquire it.** The legal fees secured the rights: $240,000 + $6,000 = **$246,000**.\n\n```journal\nDr. Trademark[a] 246,000\nCr. Cash[a] 246,000\n```\n\n4. **Answer the second question.** In a business combination, record the trademark at its **fair value** on the acquisition date. The deal's legal fees are expensed. The $246,000 has no role there.\n\nAn easy mistake is to expense the $6,000 on the single purchase. The trademark is then recorded at $240,000, and this year's income is $6,000 too low. The mirror image is to add legal fees to a trademark that came with a business, which puts it $6,000 above its fair value.",
           "followups": [
             "What if the trademark had a 10-year life?",
             "What if fair value fell to $200,000 next year?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-matters": 2,
-        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-detail": 1
+        "bar-indefinite-lived-intangible-assets.intangible-initial-measurement.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the test.** The trademark is indefinite-lived, so compare fair value directly with the carrying amount. The undiscounted cash flows play no part.\n2. **Compare.** Fair value of $340,000 is below the carrying amount of $400,000, so there is a loss.\n3. **Measure the loss.** $400,000 - $340,000 = **$60,000**. Debit an impairment loss and credit the trademark directly.\n4. **Reset the asset.** Its new carrying amount is $400,000 - $60,000 = $340,000. Next year's test starts there.\n\nThe most common mistake is to run the two-step test for finite-lived assets. The $450,000 of undiscounted cash flows is more than $400,000, so the trademark would seem recoverable, and the loss would be $0. Another is to subtract fair value from the cash flows, $450,000 - $340,000 = $110,000, which compares two amounts that no test puts together.",
+          "text": "1. **Pick the test.** The trademark is indefinite-lived, so compare fair value directly with the carrying amount. The undiscounted cash flows play no part.\n2. **Compare.** Fair value of $340,000 is below the carrying amount of $400,000, so there is a loss.\n3. **Measure the loss.** $400,000 - $340,000 = **$60,000**. Debit an impairment loss and credit the trademark directly.\n4. **Reset the asset.** Its new carrying amount is $400,000 - $60,000 = $340,000. Next year's test starts there.\n\nAn easy mistake is to run the two-step test for finite-lived assets. The $450,000 of undiscounted cash flows is more than $400,000, so the trademark would seem recoverable, and the loss would be $0. Another is to subtract fair value from the cash flows, $450,000 - $340,000 = $110,000, which compares two amounts that no test puts together.",
           "followups": [
             "What if fair value were $420,000?",
             "How would the loss appear in the income statement?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-matters": 2,
         "bar-indefinite-lived-intangible-assets.one-step-asset-test.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the unit's full carrying amount.** Fair value covers the whole business, so the carrying amount must too: $1,900,000 + $500,000 = $2,400,000.\n2. **Find the shortfall.** $2,400,000 - $2,250,000 = $150,000. Fair value is lower, so there is an impairment.\n3. **Check the cap.** The loss cannot be more than the unit's goodwill. $150,000 is below $500,000, so the full **$150,000** is recorded.\n4. **Update goodwill.** $500,000 - $150,000 = $350,000. Next year's test starts from this balance.\n\nThe most common mistake is to compare fair value with the identifiable net assets alone. $2,250,000 is above $1,900,000, so the unit seems to pass with $350,000 to spare, and the loss is reported as $0. Another is to write goodwill down **to** $150,000 instead of **by** $150,000, which gives a loss of $350,000.",
+          "text": "1. **Find the unit's full carrying amount.** Fair value covers the whole business, so the carrying amount must too: $1,900,000 + $500,000 = $2,400,000.\n2. **Find the shortfall.** $2,400,000 - $2,250,000 = $150,000. Fair value is lower, so there is an impairment.\n3. **Check the cap.** The loss cannot be more than the unit's goodwill. $150,000 is below $500,000, so the full **$150,000** is recorded.\n4. **Update goodwill.** $500,000 - $150,000 = $350,000. Next year's test starts from this balance.\n\nAn easy mistake is to compare fair value with the identifiable net assets alone. $2,250,000 is above $1,900,000, so the unit seems to pass with $350,000 to spare, and the loss is reported as $0. Another is to write goodwill down **to** $150,000 instead of **by** $150,000, which gives a loss of $350,000.",
           "followups": [
             "What if fair value were $1,800,000?",
             "How is the loss presented in the income statement?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-matters": 3,
         "bar-indefinite-lived-intangible-assets.goodwill-partial-impairment.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "a0ae7bc30b49",
       "answers": [
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-detail.v1",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-detail.v2",
           "preset": "card-detail",
-          "text": "This test is allowed to touch one asset, goodwill, and there is only $150,000 of it. Once goodwill is zero, the test has done all it can. A larger loss would leave a negative goodwill balance, and that cannot exist.\n\n**What the other $50,000 means.** After the loss, the unit is carried at $900,000, still $50,000 above its fair value. The gap is a hint that some other asset, perhaps equipment or a trade name, may be carried too high. The goodwill test does not guess which one. Each has its own rule:\n\n- **Other indefinite-lived intangibles:** fair value against carrying amount, asset by asset.\n- **Finite-lived and other long-lived assets:** the two-step test, which first asks whether undiscounted cash flows recover the carrying amount.\n\nWhen any of these are due at the same time as goodwill, they are tested **first**, and their losses lower the unit's carrying amount before the goodwill test.\n\n**It is possible that nothing else is impaired.** Equipment may recover its carrying amount through use even though the business as a whole would sell for less. In that case the $50,000 is never recorded.\n\nThe cap matters only when the shortfall is larger than goodwill. Make it the last check in every goodwill problem. Wrong answers usually include the full shortfall, here $200,000.",
+          "text": "This test is allowed to touch one asset, goodwill, and there is only $150,000 of it. Once goodwill is zero, the test has done all it can. A larger loss would leave a negative goodwill balance, and that cannot exist.\n\n**What the other $50,000 means.** After the loss, the unit is carried at $900,000, still $50,000 above its fair value. The gap is a hint that some other asset, perhaps equipment or a trade name, may be carried too high. The goodwill test does not guess which one. Each has its own rule:\n\n- **Other indefinite-lived intangibles:** fair value against carrying amount, asset by asset.\n- **Finite-lived and other long-lived assets:** the two-step test, which first asks whether undiscounted cash flows recover the carrying amount.\n\nWhen any of these are due at the same time as goodwill, they are tested **first**, and their losses lower the unit's carrying amount before the goodwill test.\n\n**It is possible that nothing else is impaired.** Equipment may recover its carrying amount through use even though the business as a whole would sell for less. In that case the $50,000 is never recorded.\n\nThe cap matters only when the shortfall is larger than goodwill. Make it the last check in every goodwill problem. Wrong answers may include the full shortfall, here $200,000.",
           "followups": [
             "What is tested next year if goodwill is zero?",
             "Does a private company's loss have the same cap?",
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the full carrying amount.** Include goodwill: $900,000 + $150,000 = $1,050,000.\n2. **Find the shortfall.** $1,050,000 - $850,000 = $200,000. Fair value is lower, so there is an impairment.\n3. **Apply the cap.** The loss is the smaller of the shortfall and the unit's goodwill. $150,000 is less than $200,000, so the loss is **$150,000**.\n\n```journal\nDr. Goodwill Impairment Loss[lo] 150,000\nCr. Goodwill[a] 150,000\n```\n\n4. **See what is left.** Goodwill is zero. The unit is carried at $900,000, which is $50,000 above its fair value. That $50,000 is not recorded here.\n\nThe most common mistake is to record the full $200,000. It would push goodwill to negative $50,000, or write down other assets without testing them. Comparing fair value with identifiable net assets alone gives $900,000 - $850,000 = $50,000, which is wrong as well.",
+          "text": "1. **Find the full carrying amount.** Include goodwill: $900,000 + $150,000 = $1,050,000.\n2. **Find the shortfall.** $1,050,000 - $850,000 = $200,000. Fair value is lower, so there is an impairment.\n3. **Apply the cap.** The loss is the smaller of the shortfall and the unit's goodwill. $150,000 is less than $200,000, so the loss is **$150,000**.\n\n```journal\nDr. Goodwill Impairment Loss[lo] 150,000\nCr. Goodwill[a] 150,000\n```\n\n4. **See what is left.** Goodwill is zero. The unit is carried at $900,000, which is $50,000 above its fair value. That $50,000 is not recorded here.\n\nAn easy mistake is to record the full $200,000. It would push goodwill to negative $50,000, or write down other assets without testing them. Comparing fair value with identifiable net assets alone gives $900,000 - $850,000 = $50,000, which is wrong as well.",
           "followups": [
             "What if fair value were $1,000,000 instead?",
             "What if the unit's equipment were found to be impaired first?",
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-matters": 2,
-        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-detail": 1
+        "bar-indefinite-lived-intangible-assets.goodwill-loss-cap.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the trade name first.** Compare its fair value with its own carrying amount: $200,000 - $140,000 = $60,000 loss.\n2. **Lower the unit's carrying amount.** The trade name is part of the unit: $1,000,000 - $60,000 = $940,000.\n3. **Test goodwill.** Compare the updated carrying amount with the unit's fair value: $940,000 - $900,000 = $40,000 shortfall.\n4. **Check the cap.** $40,000 is below the $300,000 of goodwill, so the goodwill loss is **$40,000**.\n5. **Check the total.** $60,000 + $40,000 = $100,000, exactly the gap between the unit's original carrying amount and its fair value.\n\nThe most common mistake is to test goodwill first, with the unit still at $1,000,000. That gives a goodwill loss of $100,000. The trade name's $60,000 then comes on top, for $160,000 in all, and its decline has been counted twice.",
+          "text": "1. **Test the trade name first.** Compare its fair value with its own carrying amount: $200,000 - $140,000 = $60,000 loss.\n2. **Lower the unit's carrying amount.** The trade name is part of the unit: $1,000,000 - $60,000 = $940,000.\n3. **Test goodwill.** Compare the updated carrying amount with the unit's fair value: $940,000 - $900,000 = $40,000 shortfall.\n4. **Check the cap.** $40,000 is below the $300,000 of goodwill, so the goodwill loss is **$40,000**.\n5. **Check the total.** $60,000 + $40,000 = $100,000, exactly the gap between the unit's original carrying amount and its fair value.\n\nAn easy mistake is to test goodwill first, with the unit still at $1,000,000. That gives a goodwill loss of $100,000. The trade name's $60,000 then comes on top, for $160,000 in all, and its decline has been counted twice.",
           "followups": [
             "What is goodwill after the test?",
             "What if the unit's equipment were impaired too?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.impairment-test-order.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.impairment-test-order.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.impairment-test-order.card-matters": 3,
         "bar-indefinite-lived-intangible-assets.impairment-test-order.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the yearly amortization.** Straight-line over 10 years: $500,000 ÷ 10 = $50,000.\n2. **Bring goodwill up to date.** Three years have passed before the trigger: $500,000 - (3 × $50,000) = $350,000.\n3. **Find the shortfall.** Compare the entity's carrying amount with its fair value: $2,000,000 - $1,900,000 = $100,000.\n4. **Check the cap.** The loss cannot be more than current goodwill. $100,000 is less than $350,000, so all of it is recorded.\n5. **Update goodwill.** $350,000 - $100,000 = **$250,000**.\n6. **Look ahead.** Spread the rest over the 7 years left: $250,000 ÷ 7 is about $35,714 a year.\n\nThe most common mistake is to skip the amortization and take the loss from the original balance: $500,000 - $100,000 = $400,000. The opposite slip is to subtract $150,000 again from the $2,000,000, which gives $1,850,000. That is below fair value, so the loss would be missed.",
+          "text": "1. **Find the yearly amortization.** Straight-line over 10 years: $500,000 ÷ 10 = $50,000.\n2. **Bring goodwill up to date.** Three years have passed before the trigger: $500,000 - (3 × $50,000) = $350,000.\n3. **Find the shortfall.** Compare the entity's carrying amount with its fair value: $2,000,000 - $1,900,000 = $100,000.\n4. **Check the cap.** The loss cannot be more than current goodwill. $100,000 is less than $350,000, so all of it is recorded.\n5. **Update goodwill.** $350,000 - $100,000 = **$250,000**.\n6. **Look ahead.** Spread the rest over the 7 years left: $250,000 ÷ 7 is about $35,714 a year.\n\nAn easy mistake is to skip the amortization and take the loss from the original balance: $500,000 - $100,000 = $400,000. The opposite slip is to subtract $150,000 again from the $2,000,000, which gives $1,850,000. That is below fair value, so the loss would be missed.",
           "followups": [
             "Why is the life not reset to 10 years?",
             "What entry records the impairment loss?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-matters": 3,
         "bar-indefinite-lived-intangible-assets.private-goodwill-impairment-computation.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the original yearly amount.** $600,000 ÷ 10 = $60,000.\n2. **Find the carrying amount now.** Four years have been amortized: $600,000 - (4 × $60,000) = $360,000. Only this amount can still be spread.\n3. **Check the 10-year limit.** 4 years used + 3 more = 7 years in total, so the new life is allowed.\n4. **Spread it over the new remaining life.** $360,000 ÷ 3 = **$120,000 a year**.\n5. **Check the total.** 4 × $60,000 + 3 × $120,000 = $600,000, the original goodwill.\n\nThe most common mistake is to start again from the original cost: $600,000 ÷ 3 = $200,000 a year. Dividing by the new total life, $600,000 ÷ 7 = $85,714, is wrong for the same reason. It would require going back to change the first four years. There is no catch-up entry for them.",
+          "text": "1. **Find the original yearly amount.** $600,000 ÷ 10 = $60,000.\n2. **Find the carrying amount now.** Four years have been amortized: $600,000 - (4 × $60,000) = $360,000. Only this amount can still be spread.\n3. **Check the 10-year limit.** 4 years used + 3 more = 7 years in total, so the new life is allowed.\n4. **Spread it over the new remaining life.** $360,000 ÷ 3 = **$120,000 a year**.\n5. **Check the total.** 4 × $60,000 + 3 × $120,000 = $600,000, the original goodwill.\n\nAn easy mistake is to start again from the original cost: $600,000 ÷ 3 = $200,000 a year. Dividing by the new total life, $600,000 ÷ 7 = $85,714, is wrong for the same reason. It would require going back to change the first four years. There is no catch-up entry for them.",
           "followups": [
             "What if the remaining life were raised to 6 years?",
             "What if an impairment were found at the same time?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-matters": 2,
         "bar-indefinite-lived-intangible-assets.revised-goodwill-life.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test for impairment first.** The asset has been indefinite-lived until now, so compare fair value with the carrying amount: $300,000 - $260,000 = **$40,000** loss.\n\n```journal\nDr. Impairment Loss[lo] 40,000\nCr. Trademark[a] 40,000\n```\n\n2. **Set the new basis.** $300,000 - $40,000 = $260,000.\n3. **Amortize it over the remaining life.** $260,000 ÷ 5 = **$52,000 a year**.\n\n```journal\nDr. Amortization Expense[x] 52,000\nCr. Accumulated Amortization[ca] 52,000\n```\n\n4. **Check the total.** $40,000 + 5 × $52,000 = $300,000, so the whole carrying amount reaches income.\n\nThe most common mistake is to skip the test and amortize the old balance: $300,000 ÷ 5 = $60,000 a year, with no loss now. Another is to use undiscounted cash flows in step 1. That test belongs to finite-lived assets, and it could let the $40,000 loss go unrecorded.",
+          "text": "1. **Test for impairment first.** The asset has been indefinite-lived until now, so compare fair value with the carrying amount: $300,000 - $260,000 = **$40,000** loss.\n\n```journal\nDr. Impairment Loss[lo] 40,000\nCr. Trademark[a] 40,000\n```\n\n2. **Set the new basis.** $300,000 - $40,000 = $260,000.\n3. **Amortize it over the remaining life.** $260,000 ÷ 5 = **$52,000 a year**.\n\n```journal\nDr. Amortization Expense[x] 52,000\nCr. Accumulated Amortization[ca] 52,000\n```\n\n4. **Check the total.** $40,000 + 5 × $52,000 = $300,000, so the whole carrying amount reaches income.\n\nAn easy mistake is to skip the test and amortize the old balance: $300,000 ÷ 5 = $60,000 a year, with no loss now. Another is to use undiscounted cash flows in step 1. That test belongs to finite-lived assets, and it could let the $40,000 loss go unrecorded.",
           "followups": [
             "What is the carrying amount after two years?",
             "What if fair value had been $320,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-matters": 2,
         "bar-indefinite-lived-intangible-assets.indefinite-to-finite.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-steps.v2",
+          "id": "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Allocate goodwill to the business sold.** It holds 25% of the unit's fair value: $400,000 × 25% = $100,000.\n2. **Find the total carrying amount sold.** Add the net assets and the goodwill: $520,000 + $100,000 = $620,000.\n3. **Find the gain.** $700,000 - $620,000 = **$80,000**.\n\n```journal\nDr. Cash[a] 700,000\nCr. Net Assets of Business Sold[a] 520,000\nCr. Goodwill[a] 100,000\nCr. Gain on Disposal[g] 80,000\n```\n\n4. **Find what stays.** $400,000 - $100,000 = $300,000 of goodwill remains with the unit and is tested for impairment.\n\nThe most common mistake is to leave out the goodwill: $700,000 - $520,000 = $180,000, more than twice the correct gain. The opposite one is to remove all $400,000 of goodwill. The amount given up is then $520,000 + $400,000 = $920,000, and the gain turns into a loss: $920,000 - $700,000 = $220,000.",
+          "text": "1. **Allocate goodwill to the business sold.** It holds 25% of the unit's fair value: $400,000 × 25% = $100,000.\n2. **Find the total carrying amount sold.** Add the net assets and the goodwill: $520,000 + $100,000 = $620,000.\n3. **Find the gain.** $700,000 - $620,000 = **$80,000**.\n\n```journal\nDr. Cash[a] 700,000\nCr. Net Assets of Business Sold[a] 520,000\nCr. Goodwill[a] 100,000\nCr. Gain on Disposal[g] 80,000\n```\n\n4. **Find what stays.** $400,000 - $100,000 = $300,000 of goodwill remains with the unit and is tested for impairment.\n\nAn easy mistake is to leave out the goodwill: $700,000 - $520,000 = $180,000, more than twice the correct gain. The opposite one is to remove all $400,000 of goodwill. The amount given up is then $520,000 + $400,000 = $920,000, and the gain turns into a loss: $920,000 - $700,000 = $220,000.",
           "followups": [
             "What if the price had been $600,000?",
             "What if the unit's goodwill had been impaired before the sale?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-plain": 1,
-        "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-steps": 2,
+        "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-steps": 3,
         "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-matters": 2,
         "bar-indefinite-lived-intangible-assets.disposal-relative-fair-value.card-detail": 1
       }

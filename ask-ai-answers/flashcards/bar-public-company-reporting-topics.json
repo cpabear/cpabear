@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.form-10-q-assurance.card-matters.v2",
+          "id": "bar-public-company-reporting-topics.form-10-q-assurance.card-matters.v3",
           "preset": "card-matters",
-          "text": "Investors trade on quarterly numbers, so it matters how much checking stands behind them. Two mistakes are possible, one about trusting too much and one about checking too little.\n\n**Trusting too much.** Suppose Panda Industries reports $4,000,000 of inventory at June 30, but a quarter of it was sold for scrap and never written off. A review may not find this, because nobody goes to the warehouse. An investor who treats the 10-Q as audited gives the $4,000,000 more weight than it has earned. The error, $1,000,000 of overstated assets and profit, may last until the auditor observes inventory at year-end.\n\n**Checking too little.** With no review at all, a plain mistake made in March, such as a week of April sales counted early, could run through three quarterly reports. People who bought shares in the summer would have paid a price based on profits that were not earned. A reviewer who asks why margins jumped in one month has a good chance of catching it while it can still be fixed.\n\nThe rule is a compromise between speed and certainty. It works only if readers know which one they are getting, and that is why the statements are labeled unaudited.",
+          "text": "Investors trade on quarterly numbers, so it matters how much checking stands behind them. Two mistakes are possible, one about trusting too much and one about checking too little.\n\n**Trusting too much.** Suppose Panda Industries reports $4,000,000 of inventory at June 30, but a quarter of it was sold for scrap and never written off. A review may not find this, because nobody goes to the warehouse. An investor who treats the 10-Q as audited gives the $4,000,000 more weight than it has earned. The error, $1,000,000 of overstated assets and profit, may last until the auditor observes inventory at year-end.\n\n**Checking too little.** With no review at all, a plain mistake made in March, such as a week of sales counted twice, could run through three quarterly reports. People who bought shares in the summer would have paid a price based on profits that were not earned. A reviewer who asks why margins jumped in one month has a good chance of catching it while it can still be fixed.\n\nThe rule is a compromise between speed and certainty. It works only if readers know which one they are getting, and that is why the statements are labeled unaudited.",
           "followups": [
             "How do Article 10 and ASC 270 divide the work?",
             "What does \"condensed\" allow a company to combine?",
@@ -141,7 +141,7 @@
       "versions": {
         "bar-public-company-reporting-topics.form-10-q-assurance.card-plain": 1,
         "bar-public-company-reporting-topics.form-10-q-assurance.card-example": 2,
-        "bar-public-company-reporting-topics.form-10-q-assurance.card-matters": 2,
+        "bar-public-company-reporting-topics.form-10-q-assurance.card-matters": 3,
         "bar-public-company-reporting-topics.form-10-q-assurance.card-detail": 1
       }
     },
@@ -198,9 +198,9 @@
       "hash": "ec2ca4b4bb83",
       "answers": [
         {
-          "id": "bar-public-company-reporting-topics.form-10-q-flow-statements.card-detail.v1",
+          "id": "bar-public-company-reporting-topics.form-10-q-flow-statements.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both statements cover a span of time, but the SEC asks for different spans.\n\n**Income statement: two views.** Readers want to know how the latest quarter went and how the year is going. So the statement shows the most recent quarter and the year to date. The statement of comprehensive income follows the same pattern.\n\n**Statement of cash flows: one view.** It runs from the first day of the fiscal year to the end of the quarter. It begins with the cash balance at the last fiscal year-end, which is the comparative date on the balance sheet, so the two statements connect. No quarter-only column is required.\n\n**The comparative periods.** Each period is shown with the **same** period of the preceding year. A summer quarter is compared with last summer, not with the spring before it, because many businesses are seasonal.\n\nFor a second-quarter report, that makes four columns on the income statement: three months and six months, for two years. The cash flow statement has two columns, both for six months.\n\n**The traps.** The most common wrong choice gives the cash flow statement a three-month column. Another compares the quarter with the one just before it. A third mixes in the balance sheet's rule, under which the comparative is the last fiscal year-end. Keep the three apart: quarter and year to date for income, year to date for cash flows, and the last year-end for the balance sheet.",
+          "text": "Both statements cover a span of time, but the SEC asks for different spans.\n\n**Income statement: two views.** Readers want to know how the latest quarter went and how the year is going. So the statement shows the most recent quarter and the year to date. The statement of comprehensive income follows the same pattern.\n\n**Statement of cash flows: one view.** It runs from the first day of the fiscal year to the end of the quarter. It begins with the cash balance at the last fiscal year-end, which is the comparative date on the balance sheet, so the two statements connect. No quarter-only column is required.\n\n**The comparative periods.** Each period is shown with the **same** period of the preceding year. A summer quarter is compared with last summer, not with the spring before it, because many businesses are seasonal.\n\nFor a second-quarter report, that makes four columns on the income statement: three months and six months, for two years. The cash flow statement has two columns, both for six months.\n\n**The traps.** A wrong choice to watch for gives the cash flow statement a three-month column. Another compares the quarter with the one just before it. A third mixes in the balance sheet's rule, under which the comparative is the last fiscal year-end. Keep the three apart: quarter and year to date for income, year to date for cash flows, and the last year-end for the balance sheet.",
           "followups": [
             "How can I find one quarter's cash flow?",
             "Which balance sheet dates go with these statements?",
@@ -238,7 +238,7 @@
         "bar-public-company-reporting-topics.form-10-q-flow-statements.card-plain": 1,
         "bar-public-company-reporting-topics.form-10-q-flow-statements.card-example": 2,
         "bar-public-company-reporting-topics.form-10-q-flow-statements.card-matters": 2,
-        "bar-public-company-reporting-topics.form-10-q-flow-statements.card-detail": 1
+        "bar-public-company-reporting-topics.form-10-q-flow-statements.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "3ad011ae10a6",
       "answers": [
         {
-          "id": "bar-public-company-reporting-topics.critical-accounting-estimates.card-detail.v1",
+          "id": "bar-public-company-reporting-topics.critical-accounting-estimates.card-detail.v2",
           "preset": "card-detail",
-          "text": "Many amounts in the statements are counted, and others are estimated. A critical estimate is one that is both shaky and important: it could easily have come out differently, and if it had, the results would look different too.\n\n**Both features are needed.**\n\n- **Significant uncertainty without a material effect:** a rough guess about something small. No reader's decision would change.\n- **Material effect without uncertainty:** a large amount that is known for certain, such as cash in the bank or the face amount of a loan. There is nothing to estimate.\n\n**What has to be said.** For each critical estimate, MD&A explains why it is uncertain and how sensitive the reported amount is to the assumptions behind it. Useful disclosure puts a size on the doubt, such as the change in a reserve if loss rates rose by one point.\n\n**How it differs from the accounting policies note.** The note describes the method, such as how goodwill is tested. MD&A discusses the judgment inside the method and what would happen if it were wrong. Repeating the note does not meet the requirement.\n\n**Likely candidates.** Goodwill impairment, the allowance for credit losses, warranty liabilities, and the valuation allowance on deferred tax assets often qualify. None is critical automatically. The same estimate can be critical for one company and trivial for another.\n\nA typical wrong choice names only one of the two features, or says that the company must predict what the actual amount will turn out to be.",
+          "text": "Many amounts in the statements are counted, and others are estimated. A critical estimate is one that is both shaky and important: it could easily have come out differently, and if it had, the results would look different too.\n\n**Both features are needed.**\n\n- **Significant uncertainty without a material effect:** a rough guess about something small. No reader's decision would change.\n- **Material effect without uncertainty:** a large amount that is known for certain, such as cash in the bank or the face amount of a loan. There is nothing to estimate.\n\n**What has to be said.** For each critical estimate, MD&A explains why it is uncertain and how sensitive the reported amount is to the assumptions behind it. Useful disclosure puts a size on the doubt, such as the change in a reserve if loss rates rose by one point.\n\n**How it differs from the accounting policies note.** The note describes the method, such as how goodwill is tested. MD&A discusses the judgment inside the method and what would happen if it were wrong. Repeating the note does not meet the requirement.\n\n**Likely candidates.** Goodwill impairment, the allowance for credit losses, warranty liabilities, and the valuation allowance on deferred tax assets often qualify. None is critical automatically. The same estimate can be critical for one company and trivial for another.\n\nOne wrong choice names only one of the two features, or says that the company must predict what the actual amount will turn out to be.",
           "followups": [
             "Which other areas does MD&A cover?",
             "Does the auditor examine the estimates themselves?",
@@ -382,7 +382,7 @@
         "bar-public-company-reporting-topics.critical-accounting-estimates.card-plain": 1,
         "bar-public-company-reporting-topics.critical-accounting-estimates.card-example": 2,
         "bar-public-company-reporting-topics.critical-accounting-estimates.card-matters": 2,
-        "bar-public-company-reporting-topics.critical-accounting-estimates.card-detail": 1
+        "bar-public-company-reporting-topics.critical-accounting-estimates.card-detail": 2
       }
     },
     {
@@ -630,9 +630,9 @@
       "hash": "e602485b5108",
       "answers": [
         {
-          "id": "bar-public-company-reporting-topics.codm.card-detail.v1",
+          "id": "bar-public-company-reporting-topics.codm.card-detail.v2",
           "preset": "card-detail",
-          "text": "Find whoever decides which parts of the company get money and judges how each one is doing. That person or group is the CODM.\n\n**A function, not a title.** Nobody needs to have \"chief operating decision maker\" on a business card, and the chief operating officer is not automatically the one. Often it is the chief executive officer. It can also be a committee that meets each month to review results and set budgets.\n\n**Why segments depend on the CODM.** Segment reporting uses the management approach, which shows the company the way its management sees it. The CODM's view is that view. An operating segment is a component whose results the CODM regularly reviews. The expenses disclosed are ones regularly provided to the CODM. The profit measure is the one the CODM uses. If the CODM is identified wrongly, all three can be wrong.\n\n**What to look at.** Follow the reports and the decisions. Who receives the monthly results for each division? Who approves the budgets? Who acts when a division falls short?\n\n**What is disclosed.** The CODM's title and position, though not the person's name, and an explanation of how the CODM uses the reported measures to assess performance and allocate resources. ASU 2023-07 added these.\n\nThe usual wrong choices are the board of directors, whose role is oversight, and the manager of a segment. A segment manager normally reports **to** the CODM and runs one part, while the CODM decides among the parts.",
+          "text": "Find whoever decides which parts of the company get money and judges how each one is doing. That person or group is the CODM.\n\n**A function, not a title.** Nobody needs to have \"chief operating decision maker\" on a business card, and the chief operating officer is not automatically the one. Often it is the chief executive officer. It can also be a committee that meets each month to review results and set budgets.\n\n**Why segments depend on the CODM.** Segment reporting uses the management approach, which shows the company the way its management sees it. The CODM's view is that view. An operating segment is a component whose results the CODM regularly reviews. The expenses disclosed are ones regularly provided to the CODM. The profit measure is the one the CODM uses. If the CODM is identified wrongly, all three can be wrong.\n\n**What to look at.** Follow the reports and the decisions. Who receives the monthly results for each division? Who approves the budgets? Who acts when a division falls short?\n\n**What is disclosed.** The CODM's title and position, though not the person's name, and an explanation of how the CODM uses the reported measures to assess performance and allocate resources. ASU 2023-07 added these.\n\nThe wrong choices to watch for are the board of directors, whose role is oversight, and the manager of a segment. A segment manager normally reports **to** the CODM and runs one part, while the CODM decides among the parts.",
           "followups": [
             "What are the three characteristics of an operating segment?",
             "What if the CODM uses more than one profit measure?",
@@ -670,7 +670,7 @@
         "bar-public-company-reporting-topics.codm.card-plain": 1,
         "bar-public-company-reporting-topics.codm.card-example": 2,
         "bar-public-company-reporting-topics.codm.card-matters": 2,
-        "bar-public-company-reporting-topics.codm.card-detail": 1
+        "bar-public-company-reporting-topics.codm.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.segment-revenue-test-computation.card-steps.v2",
+          "id": "bar-public-company-reporting-topics.segment-revenue-test-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the segment's revenue.** Sales to outsiders and to other segments both count: $70,000 + $35,000 = $105,000.\n2. **Find the combined revenue of all segments.** Consolidated revenue leaves out intersegment sales, so add them back: $900,000 + $100,000 = $1,000,000.\n3. **Compute the threshold:** 10% × $1,000,000 = $100,000.\n4. **Compare.** $105,000 is at least $100,000, so the test is **met**, and the segment is reportable whatever the other two tests show.\n\nThe usual mistake is to use outside sales only: $70,000 against 10% × $900,000 = $90,000. That fails, and the segment would wrongly be left out. A half-correct version compares $70,000 with $100,000, which fails too.\n\nComparing $105,000 with $90,000 gives the right answer here, but only by luck. The two amounts are not measured the same way, and a segment with $95,000 of total revenue would pass that comparison and fail the real test.",
+          "text": "1. **Find the segment's revenue.** Sales to outsiders and to other segments both count: $70,000 + $35,000 = $105,000.\n2. **Find the combined revenue of all segments.** Consolidated revenue leaves out intersegment sales, so add them back: $900,000 + $100,000 = $1,000,000.\n3. **Compute the threshold:** 10% × $1,000,000 = $100,000.\n4. **Compare.** $105,000 is at least $100,000, so the test is **met**, and the segment is reportable whatever the other two tests show.\n\nAn easy mistake is to use outside sales only: $70,000 against 10% × $900,000 = $90,000. That fails, and the segment would wrongly be left out. A half-correct version compares $70,000 with $100,000, which fails too.\n\nComparing $105,000 with $90,000 gives the right answer here, but only by luck. The two amounts are not measured the same way, and a segment with $95,000 of total revenue would pass that comparison and fail the real test.",
           "followups": [
             "What if the segment had sold only $25,000 inside?",
             "What if intersegment sales for the company were $200,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-public-company-reporting-topics.segment-revenue-test-computation.card-plain": 1,
-        "bar-public-company-reporting-topics.segment-revenue-test-computation.card-steps": 2,
+        "bar-public-company-reporting-topics.segment-revenue-test-computation.card-steps": 3,
         "bar-public-company-reporting-topics.segment-revenue-test-computation.card-matters": 2,
         "bar-public-company-reporting-topics.segment-revenue-test-computation.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.segment-profit-test-computation.card-steps.v2",
+          "id": "bar-public-company-reporting-topics.segment-profit-test-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the profits** of the segments that earned one: $300,000 + $100,000 = $400,000.\n2. **Total the losses** of the segments that lost money, as positive amounts: $450,000 + $42,000 = $492,000.\n3. **Take the greater total** as the base: $492,000.\n4. **Compute the threshold:** 10% × $492,000 = **$49,200**.\n5. **Compare the segment's result by size.** $42,000 is less than $49,200, so this test is **not met**. Check revenue and assets before calling the segment not reportable.\n\nThe usual mistake is to net the two piles: $492,000 - $400,000 = $92,000, for a threshold of $9,200. Then $42,000 passes easily, and the answer is wrong.\n\nA quieter mistake is to use profits by habit, without comparing the totals: 10% × $400,000 = $40,000. The $42,000 segment passes that too. The numbers here are set so that both shortcuts lead to \"yes\" when the right answer is \"no\".",
+          "text": "1. **Total the profits** of the segments that earned one: $300,000 + $100,000 = $400,000.\n2. **Total the losses** of the segments that lost money, as positive amounts: $450,000 + $42,000 = $492,000.\n3. **Take the greater total** as the base: $492,000.\n4. **Compute the threshold:** 10% × $492,000 = **$49,200**.\n5. **Compare the segment's result by size.** $42,000 is less than $49,200, so this test is **not met**. Check revenue and assets before calling the segment not reportable.\n\nAn easy mistake is to net the two piles: $492,000 - $400,000 = $92,000, for a threshold of $9,200. Then $42,000 passes easily, and the answer is wrong.\n\nA quieter mistake is to use profits by habit, without comparing the totals: 10% × $400,000 = $40,000. The $42,000 segment passes that too. The numbers here are set so that both shortcuts lead to \"yes\" when the right answer is \"no\".",
           "followups": [
             "What if the $450,000 had been a $380,000 loss?",
             "Do the other three segments pass this test?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-public-company-reporting-topics.segment-profit-test-computation.card-plain": 1,
-        "bar-public-company-reporting-topics.segment-profit-test-computation.card-steps": 2,
+        "bar-public-company-reporting-topics.segment-profit-test-computation.card-steps": 3,
         "bar-public-company-reporting-topics.segment-profit-test-computation.card-matters": 2,
         "bar-public-company-reporting-topics.segment-profit-test-computation.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.seventy-five-percent-computation.card-steps.v2",
+          "id": "bar-public-company-reporting-topics.seventy-five-percent-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the right sales.** Only external revenue counts, so use $580,000 and leave out the $60,000 of intersegment sales.\n2. **Pick the right base:** consolidated revenue of $800,000, which already excludes sales between segments.\n3. **Compute coverage:** $580,000 ÷ $800,000 = **72.5%**, which is below 75%.\n4. **Find the shortfall in dollars.** The threshold is 75% × $800,000 = $600,000, so the company needs $600,000 - $580,000 = $20,000 more. One added segment with at least that much external revenue is enough.\n\nThe usual mistake is to add in the intersegment sales: ($580,000 + $60,000) ÷ $800,000 = 80%. That looks like a pass and leaves the note at least one segment short.\n\nAdding the $60,000 to both parts does not fix it: $640,000 ÷ $860,000 = 74.4%. It happens to give the right verdict here, but the percentage is wrong, and with other numbers the verdict could be wrong too.",
+          "text": "1. **Pick the right sales.** Only external revenue counts, so use $580,000 and leave out the $60,000 of intersegment sales.\n2. **Pick the right base:** consolidated revenue of $800,000, which already excludes sales between segments.\n3. **Compute coverage:** $580,000 ÷ $800,000 = **72.5%**, which is below 75%.\n4. **Find the shortfall in dollars.** The threshold is 75% × $800,000 = $600,000, so the company needs $600,000 - $580,000 = $20,000 more. One added segment with at least that much external revenue is enough.\n\nAn easy mistake is to add in the intersegment sales: ($580,000 + $60,000) ÷ $800,000 = 80%. That looks like a pass and leaves the note at least one segment short.\n\nAdding the $60,000 to both parts does not fix it: $640,000 ÷ $860,000 = 74.4%. It happens to give the right verdict here, but the percentage is wrong, and with other numbers the verdict could be wrong too.",
           "followups": [
             "What if the next segment sells only $15,000 outside?",
             "What if external sales had been exactly $600,000?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-public-company-reporting-topics.seventy-five-percent-computation.card-plain": 1,
-        "bar-public-company-reporting-topics.seventy-five-percent-computation.card-steps": 2,
+        "bar-public-company-reporting-topics.seventy-five-percent-computation.card-steps": 3,
         "bar-public-company-reporting-topics.seventy-five-percent-computation.card-matters": 2,
         "bar-public-company-reporting-topics.seventy-five-percent-computation.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "77cd44c0eb79",
       "answers": [
         {
-          "id": "bar-public-company-reporting-topics.combining-small-segments.card-detail.v1",
+          "id": "bar-public-company-reporting-topics.combining-small-segments.card-detail.v2",
           "preset": "card-detail",
-          "text": "Small operating segments that pass no 10% test would normally disappear into \"all other\". The rules offer them another way to be seen: two or more may join and be shown as one reportable segment.\n\n**The conditions.**\n\n1. Each segment falls below **all** of the 10% thresholds. One pass on any test closes this route for that segment.\n2. They have **similar economic characteristics**, such as long-term gross margins.\n3. They share a **majority** of the five aggregation criteria: products and services, production processes, customers, distribution methods, and regulatory environment.\n\n**Why the bar is lower here.** For large segments, the alternative to combining is to show each one, which gives the reader more. For small ones, the alternative is a catch-all line that tells the reader very little. An imperfect group is better than that.\n\n**The order of the steps.** Ordinary aggregation comes first and needs all five areas to be similar. Then come the 10% tests. Only the segments that failed all of them are considered here.\n\n**It is optional.** The company may also report a small segment by itself, if management believes it would be useful, or leave it in \"all other\".\n\nThe usual trap is a question that gives three matching areas and asks whether two segments may be combined. The answer depends on a fact that is easy to skip: whether either one meets a 10% test. If one does, similarity in all five is needed.",
+          "text": "Small operating segments that pass no 10% test would normally disappear into \"all other\". The rules offer them another way to be seen: two or more may join and be shown as one reportable segment.\n\n**The conditions.**\n\n1. Each segment falls below **all** of the 10% thresholds. One pass on any test closes this route for that segment.\n2. They have **similar economic characteristics**, such as long-term gross margins.\n3. They share a **majority** of the five aggregation criteria: products and services, production processes, customers, distribution methods, and regulatory environment.\n\n**Why the bar is lower here.** For large segments, the alternative to combining is to show each one, which gives the reader more. For small ones, the alternative is a catch-all line that tells the reader very little. An imperfect group is better than that.\n\n**The order of the steps.** Ordinary aggregation comes first and needs all five areas to be similar. Then come the 10% tests. Only the segments that failed all of them are considered here.\n\n**It is optional.** The company may also report a small segment by itself, if management believes it would be useful, or leave it in \"all other\".\n\nA trap to watch for is a question that gives three matching areas and asks whether two segments may be combined. The answer depends on a fact that is easy to skip: whether either one meets a 10% test. If one does, similarity in all five is needed.",
           "followups": [
             "Can a combined segment help meet the 75% test?",
             "What does the company say about \"all other\"?",
@@ -1102,7 +1102,7 @@
         "bar-public-company-reporting-topics.combining-small-segments.card-plain": 1,
         "bar-public-company-reporting-topics.combining-small-segments.card-example": 2,
         "bar-public-company-reporting-topics.combining-small-segments.card-matters": 3,
-        "bar-public-company-reporting-topics.combining-small-segments.card-detail": 1
+        "bar-public-company-reporting-topics.combining-small-segments.card-detail": 2
       }
     },
     {
@@ -1155,10 +1155,10 @@
     },
     {
       "question": "bar-public-company-reporting-topics.newly-reportable-segment",
-      "hash": "9f3cf063ab42",
+      "hash": "97bf342dd086",
       "answers": [
         {
-          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-detail.v1",
+          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-detail.v2",
           "preset": "card-detail",
           "text": "A segment that gets its own line for the first time would have nothing beside it to compare with. So the company goes back to the earlier years presented, takes the segment's figures out of \"all other\", and shows them separately there as well.\n\n**\"Restate\" does not mean that a mistake was found.** The earlier totals were right, and they do not change. Consolidated revenue, income, and assets stay exactly as they were. Only the way they are divided among the segments is different. Nothing here is an error correction.\n\n**Why past size does not matter.** The purpose is comparison. That the segment met no test in Year 1 explains why it was not shown then. It is no reason to leave a gap in this year's report.\n\n**How far back.** The company restates the prior-period segment data it presents for comparison. A public company that shows three years of income statements shows the segment for all three.\n\n**The exception.** Restating is not required if it is impracticable, meaning that the information is not available **and** the cost to develop it would be excessive. Inconvenience is not enough.\n\n**What it is confused with.**\n\n- A segment that **drops below** the tests may stay on its own line, if management judges it to be of continuing significance.\n- A **reorganization** that changes the makeup of the segments also calls for recasting earlier periods, and has its own disclosures when that is impracticable.",
           "followups": [
@@ -1170,7 +1170,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-example.v2",
+          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-example.v3",
           "preset": "card-example",
           "text": "Koala Co.'s Pet Food segment passes the 10% revenue test for the first time in Year 3, with sales of $300,000. In earlier years it was part of \"all other\".\n\nIts sales were $150,000 in Year 2, when \"all other\" was reported as $400,000. The Year 3 report shows Year 2 again:\n\n| Year 2 revenue | As first reported | As restated |\n|---|---:|---:|\n| Pet Food | | $150,000 |\n| All other | $400,000 | $250,000 |\n| Total of the two | $400,000 | $400,000 |\n\nKoala does the same for Year 1. Total revenue for each year is the same as before, and a reader can now see that Pet Food doubled in a year.\n\n**Change one fact.** In Year 1, Pet Food was run inside a larger unit that kept no separate records for it, and rebuilding them would be excessively expensive. Restating Year 1 is impracticable. Koala still restates Year 2, for which it has the figures, and leaves Year 1 as it was.",
           "followups": [
@@ -1182,7 +1182,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-matters.v2",
+          "id": "bar-public-company-reporting-topics.newly-reportable-segment.card-matters.v3",
           "preset": "card-matters",
           "text": "The most useful fact about a new segment is how it got here, and one year of figures cannot show that.\n\nSuppose Grizzly Inc.'s Electric Bikes segment appears for the first time this year with revenue of $20,000,000, and the earlier years are left alone. A reader cannot tell whether it grew from $2,000,000 last year or shrank from $25,000,000. The other line misleads too. \"All other\" falls from $50,000,000 to $31,000,000, and an investor may think that some business was sold or has failed. In fact, sales in that group rose. They are just counted in two places now.\n\nSomeone who values Grizzly on this note could mistake a fast-growing business for a new purchase, or pay less because of a decline that never happened.\n\nWith the earlier years divided in the same way, both lines tell the truth. If Electric Bikes had $17,000,000 last year, then \"all other\" had $33,000,000 without it, and both changes are plain.\n\nThe wording deserves care. Shareholders who see \"restated\" may assume that the company corrected an error, and lose confidence. A short explanation in the note, that the segment became large enough to show separately, avoids a scare over what may be good news.",
           "followups": [
@@ -1196,9 +1196,9 @@
       ],
       "versions": {
         "bar-public-company-reporting-topics.newly-reportable-segment.card-plain": 1,
-        "bar-public-company-reporting-topics.newly-reportable-segment.card-example": 2,
-        "bar-public-company-reporting-topics.newly-reportable-segment.card-matters": 2,
-        "bar-public-company-reporting-topics.newly-reportable-segment.card-detail": 1
+        "bar-public-company-reporting-topics.newly-reportable-segment.card-example": 3,
+        "bar-public-company-reporting-topics.newly-reportable-segment.card-matters": 3,
+        "bar-public-company-reporting-topics.newly-reportable-segment.card-detail": 2
       }
     },
     {
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-public-company-reporting-topics.other-segment-items-computation.card-steps.v2",
+          "id": "bar-public-company-reporting-topics.other-segment-items-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find all costs in the segment.** Revenue less segment profit: $700,000 - $180,000 = $520,000. Everything between the two has to be explained.\n2. **Add the named costs,** the significant expenses the CODM regularly sees: $300,000 + $140,000 = $440,000.\n3. **Take the difference:** $520,000 - $440,000 = **$80,000** of other segment items.\n4. **Check by walking down the note:** $700,000 - $300,000 - $140,000 - $80,000 = $180,000, which is the segment's profit.\n\nThe usual mistake is to stop after subtracting the two named costs: $700,000 - $300,000 - $140,000 = $260,000. That is what remains **before** the other items, so it still includes the $180,000 of profit. The line has to bridge the gap down to segment profit, not down to zero.\n\nAnother mistake is to report the whole $520,000 as other segment items, which hides the two costs the rule was written to show.",
+          "text": "1. **Find all costs in the segment.** Revenue less segment profit: $700,000 - $180,000 = $520,000. Everything between the two has to be explained.\n2. **Add the named costs,** the significant expenses the CODM regularly sees: $300,000 + $140,000 = $440,000.\n3. **Take the difference:** $520,000 - $440,000 = **$80,000** of other segment items.\n4. **Check by walking down the note:** $700,000 - $300,000 - $140,000 - $80,000 = $180,000, which is the segment's profit.\n\nAn easy mistake is to stop after subtracting the two named costs: $700,000 - $300,000 - $140,000 = $260,000. That is what remains **before** the other items, so it still includes the $180,000 of profit. The line has to bridge the gap down to segment profit, not down to zero.\n\nAnother mistake is to report the whole $520,000 as other segment items, which hides the two costs the rule was written to show.",
           "followups": [
             "What if segment profit were $150,000 instead?",
             "What if freight were not regularly given to the CODM?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "bar-public-company-reporting-topics.other-segment-items-computation.card-plain": 1,
-        "bar-public-company-reporting-topics.other-segment-items-computation.card-steps": 2,
+        "bar-public-company-reporting-topics.other-segment-items-computation.card-steps": 3,
         "bar-public-company-reporting-topics.other-segment-items-computation.card-matters": 2,
         "bar-public-company-reporting-topics.other-segment-items-computation.card-detail": 1
       }

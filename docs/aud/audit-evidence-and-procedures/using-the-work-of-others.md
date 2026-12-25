@@ -11,7 +11,7 @@ Few audits are performed by the engagement team alone. Internal auditors know th
 |---|---|---|
 | **Internal audit function** | AU-C 610 | AS 2605 (AS 2201 in an integrated audit) |
 | **Auditor's specialist** | AU-C 620 | AS 1210 (specialist engaged by the firm); AS 1201 (specialist employed by the firm) |
-| **Management's specialist** | AU-C 500 | AS 1105 |
+| **Management's specialist** | AU-C 501 | AS 1105 |
 | **Component auditors and referred-to auditors** | AU-C 600 (as revised by SAS 149) | AS 1201 (supervising other auditors); AS 1206 (dividing responsibility) |
 
 ---
@@ -153,13 +153,13 @@ Polar Inc., a nonissuer, engages an independent actuarial firm to measure its pe
 - Agree with the actuary on the nature, scope, and objectives of the work
   > Agreeing on the work to be performed is required for an auditor's specialist, whom the auditor engages. Polar's actuary works for management, so the auditor does not set its scope.
 - [o] Evaluate the actuary's competence, capabilities, and objectivity
-  > For a management's specialist, AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
+  > For a management's specialist, AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, understand the work, and evaluate whether it is appropriate evidence for the assertion.
 - Refer to the actuary's work in the auditor's report
   > The auditor does not refer to a specialist in an unmodified report, because readers might take it as a qualification or a division of responsibility.
 - Direct, supervise, and review the actuary as a member of the team
   > Direction, supervision, and review apply to engagement team members, such as the firm's IT auditors. A management's specialist works for the entity, not the auditor.
 
-The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 500 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it does not mention the specialist in an unmodified report.
+The actuary is a management's specialist: an expert in a field other than accounting or auditing whose work the entity uses to prepare its statements. AU-C 501 requires the auditor to evaluate the specialist's competence, capabilities, and objectivity, obtain an understanding of the work, and evaluate whether it is appropriate evidence for the relevant assertion. Agreeing on the scope of work belongs to an auditor's specialist under AU-C 620. If the auditor needs actuarial expertise to evaluate the obligation, it may also engage an auditor's specialist, and either way it does not mention the specialist in an unmodified report.
 
 </MultipleChoice>
 
@@ -439,13 +439,13 @@ Honeycomb & Hollow LLP is auditing Grizzly Inc., a nonissuer with significant oi
 - A Honeycomb partner who is an expert in revenue recognition for energy contracts
   > Revenue recognition is accounting. A specialist has expertise in a field other than accounting or auditing, so this partner is a member of the engagement team with specialized accounting expertise.
 - A petroleum engineer whom Grizzly hires to estimate its proved reserves
-  > An expert whose work the entity uses to prepare its statements is a management's specialist. The auditor evaluates that work under AU-C 500 but did not engage the engineer.
+  > An expert whose work the entity uses to prepare its statements is a management's specialist. The auditor evaluates that work under AU-C 501 but did not engage the engineer.
 - [o] A geologist whom Honeycomb engages to evaluate Grizzly's reserve estimates
   > The geologist has expertise in a field other than accounting or auditing and works for the auditor, helping it obtain evidence, so the geologist is an auditor's specialist under AU-C 620.
 - A Grizzly internal auditor who tests the controls over reserve reporting
   > Internal auditors are evaluated under AU-C 610 and may provide direct assistance, but auditing is their field, so they are not specialists.
 
-A specialist is an individual or organization with expertise in a field other than accounting or auditing, such as engineering or geology. Who engaged the specialist decides the type: one engaged or employed by the auditor to help it obtain evidence is an auditor's specialist under AU-C 620, and one whose work the entity uses to prepare its statements is a management's specialist under AU-C 500. Accounting experts on the team and internal auditors are not specialists at all.
+A specialist is an individual or organization with expertise in a field other than accounting or auditing, such as engineering or geology. Who engaged the specialist decides the type: one engaged or employed by the auditor to help it obtain evidence is an auditor's specialist under AU-C 620, and one whose work the entity uses to prepare its statements is a management's specialist under AU-C 501. Accounting experts on the team and internal auditors are not specialists at all.
 
 </MultipleChoice>
 

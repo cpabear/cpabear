@@ -243,12 +243,12 @@
     },
     {
       "question": "reg-licensing-and-disciplinary-systems.firm-permit",
-      "hash": "45928c8113f0",
+      "hash": "19cb708a9bf7",
       "answers": [
         {
-          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-detail.v1",
+          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-detail.v2",
           "preset": "card-detail",
-          "text": "A license belongs to a person, and a permit belongs to a firm. Whether a firm needs a state's permit depends first on whether it has an office there.\n\n**With an office in the state,** the firm needs a permit if it does **either** of these:\n\n- Performs attest services\n- Uses the title \"CPA\" or \"CPA firm\"\n\nSo a firm that only prepares tax returns still needs a permit if its sign says \"CPAs.\"\n\n**Without an office in the state,** the firm can do a good deal of work with no permit, including tax returns and consulting. It needs one only to perform audits and certain other attest engagements for a client whose **home office** is in the state.\n\n**Why the line is drawn there.** People in that state, such as lenders and owners, will rely on the report. The state wants some control over who issues it. The permit brings the ownership rules and peer review along with it. A tax return does not carry the same reliance by outsiders.\n\n**What decides the state.** The client's home office, not where the auditor sits or where a branch happens to be.\n\nOn the exam, sort the facts in this order: is there an office in the state, is the service attest work, and where is the client's home office? A question that stresses the firm's good standing in its own state is testing whether you know that an audit may need a second permit anyway.",
+          "text": "A license belongs to a person, and a permit belongs to a firm. Whether a firm needs a state's permit depends first on whether it has an office there.\n\n**With an office in the state,** the firm needs a permit if it does **either** of these:\n\n- Performs attest services\n- Uses the title \"CPA\" or \"CPA firm\"\n\nSo a firm that only prepares tax returns still needs a permit if its sign says \"CPAs.\"\n\n**Without an office in the state,** the firm can do a good deal of work with no permit, including tax returns and consulting. For attest services such as an audit, it needs one unless it meets the UAA's **firm mobility** conditions: the ownership rules, peer review, and a CPA with practice privileges doing the work.\n\n**Why the line is drawn there.** People in that state, such as lenders and owners, will rely on the report. The state wants to know that the firm meets the ownership rules and has peer review, through a permit or through the mobility conditions. A tax return does not carry the same reliance by outsiders.\n\n**States differ.** Some have not adopted firm mobility, and still require a permit to audit a client whose home office is there.\n\nOn the exam, sort the facts in this order: is there an office in the state, is the service attest work, and does the firm meet the mobility conditions? A firm with no peer review, for example, needs a permit before it audits there, even if it is in good standing in its own state.",
           "followups": [
             "What ownership rules must a permit holder meet?",
             "Does each CPA on the engagement need a second license?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-example.v2",
+          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak CPAs has its only office in State A and a State A permit. It is offered work by two companies whose home offices are in State B.\n\n1. **Panda Industries wants its tax returns prepared.** Kodiak has no office in State B, and tax returns are not attest work. **No State B permit is needed.**\n2. **Cub Co. wants an audit.** Kodiak has no office in State B, but an audit is attest work for a client based there. Kodiak **needs a State B permit** before it takes the job.\n\n**Change one fact.** Kodiak opens an office in State B under the name Kodiak CPAs, and serves only tax clients from it. Now it has an office in the state and uses the CPA title there, so it needs a State B permit, although it does no attest work at all. The tax work that needed no permit from a distance needs one once the firm sets up a door with \"CPA\" on it.",
+          "text": "Kodiak CPAs has its only office in State A and a State A permit. It is offered work by two companies whose home offices are in State B.\n\n1. **Panda Industries wants its tax returns prepared.** Kodiak has no office in State B, and tax returns are not attest work. **No State B permit is needed.**\n2. **Cub Co. wants an audit.** An audit is attest work, and Kodiak has never had a peer review, so it does not meet the mobility conditions. Kodiak **needs a State B permit** before it takes the job.\n\n**Change one fact.** Kodiak opens an office in State B under the name Kodiak CPAs, and serves only tax clients from it. Now it has an office in the state and uses the CPA title there, so it needs a State B permit, although it does no attest work at all. The tax work that needed no permit from a distance needs one once the firm sets up a door with \"CPA\" on it.",
           "followups": [
             "What if Cub's home office were in State A?",
             "How do Kodiak's individual CPAs qualify to work in State B?",
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-matters.v2",
+          "id": "reg-licensing-and-disciplinary-systems.firm-permit.card-matters.v3",
           "preset": "card-matters",
-          "text": "A lender reading an audit report has no way to check the work behind it. The permit gives the client's own state a hold on the firm: its ownership, its peer review, and its conduct.\n\nFirms usually go wrong by growing. Suppose Grizzly CPAs, based in State A, has prepared tax returns for a State B manufacturer for years. The manufacturer needs an audit for a $1,000,000 loan, and Grizzly agrees at once. Nobody checks State B's rules, because the client is an old one.\n\n- The bank's lawyer looks for Grizzly in State B's list of permits and does not find it.\n- The bank refuses the report. The manufacturer has paid $25,000 for it.\n- A second firm must do the audit again, and the loan is delayed by two months.\n- State B's board can discipline Grizzly for practicing without a permit, and State A's board can act on that discipline.\n\nThe audit itself may have been excellent. The harm came from a missing permission that Grizzly could have asked for before it started.\n\nThe useful habit is to check permits whenever the *service* changes, not only when the client is new. Moving from tax work to an audit is what changed the answer here.",
+          "text": "A lender reading an audit report has no way to check the work behind it. The permit gives the client's own state a hold on the firm: its ownership, its peer review, and its conduct.\n\nFirms usually go wrong by growing. Suppose Grizzly CPAs, based in State A, has prepared tax returns for a State B manufacturer for years and has never had a peer review. The manufacturer needs an audit for a $1,000,000 loan, and Grizzly agrees at once. Nobody checks State B's rules, because the client is an old one.\n\n- The bank's lawyer looks for Grizzly in State B's list of permits and does not find it.\n- The bank refuses the report. The manufacturer has paid $25,000 for it.\n- A second firm must do the audit again, and the loan is delayed by two months.\n- State B's board can discipline Grizzly for practicing without a permit, and State A's board can act on that discipline.\n\nThe audit itself may have been excellent. The harm came from a missing permission that Grizzly could have asked for before it started.\n\nThe useful habit is to check permits whenever the *service* changes, not only when the client is new. Moving from tax work to an audit is what changed the answer here.",
           "followups": [
             "How often is peer review required?",
             "Can a firm use mobility the way an individual can?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "reg-licensing-and-disciplinary-systems.firm-permit.card-plain": 1,
-        "reg-licensing-and-disciplinary-systems.firm-permit.card-example": 2,
-        "reg-licensing-and-disciplinary-systems.firm-permit.card-matters": 2,
-        "reg-licensing-and-disciplinary-systems.firm-permit.card-detail": 1
+        "reg-licensing-and-disciplinary-systems.firm-permit.card-example": 3,
+        "reg-licensing-and-disciplinary-systems.firm-permit.card-matters": 3,
+        "reg-licensing-and-disciplinary-systems.firm-permit.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "14f19b70358d",
       "answers": [
         {
-          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-detail.v1",
+          "id": "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-detail.v2",
           "preset": "card-detail",
-          "text": "\"CPA\" tells the public that a person is licensed *now*. It is not a record of what someone has studied or passed. So the title depends on one fact: does this person hold a current license, or a right to practice based on one?\n\n**Who may use it:**\n\n- An individual with an active license from a board\n- A CPA from another state who is practicing under the mobility privilege, which itself rests on a current license\n\n**Who may not:**\n\n- A candidate who has passed all four sections but has no license yet. The exam is one of three requirements, along with education and experience. Even someone who has met all three must wait for the board to act.\n- A person whose license has lapsed, even after twenty years as a CPA.\n- A person whose license was revoked.\n\n**Where the rule applies.** Anywhere the letters could be read: a business card, a website, an email signature, a signed letter.\n\n**Firms have their own rule.** A firm generally needs a permit to call itself a CPA firm. One licensed person in the office is not enough.\n\n**What happens to someone who breaks it.** A board can act even against a person it never licensed, for example by asking a court for an injunction. In many states, unlicensed use of the title is also a crime.\n\nOn the exam, \"has passed the examination\" and \"expects to receive a license next month\" are the usual distractors. Look for the license itself.",
+          "text": "\"CPA\" tells the public that a person is licensed *now*. It is not a record of what someone has studied or passed. So the title depends on one fact: does this person hold a current license, or a right to practice based on one?\n\n**Who may use it:**\n\n- An individual with an active license from a board\n- A CPA from another state who is practicing under the mobility privilege, which itself rests on a current license\n\n**Who may not:**\n\n- A candidate who has passed all four sections but has no license yet. The exam is one of three requirements, along with education and experience. Even someone who has met all three must wait for the board to act.\n- A person whose license has lapsed, even after twenty years as a CPA.\n- A person whose license was revoked.\n\n**Where the rule applies.** Anywhere the letters could be read: a business card, a website, an email signature, a signed letter.\n\n**Firms have their own rule.** A firm generally needs a permit to call itself a CPA firm. One licensed person in the office is not enough.\n\n**What happens to someone who breaks it.** A board can act even against a person it never licensed, for example by asking a court for an injunction. In many states, unlicensed use of the title is also a crime.\n\nOn the exam, \"has passed the examination\" and \"expects to receive a license next month\" are wrong choices to watch for. Look for the license itself.",
           "followups": [
             "What work can an unlicensed accountant do for clients?",
             "What must a CPA do to keep a license active?",
@@ -382,7 +382,7 @@
         "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-plain": 1,
         "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-example": 2,
         "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-matters": 3,
-        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-detail": 1
+        "reg-licensing-and-disciplinary-systems.using-the-cpa-title.card-detail": 2
       }
     },
     {
@@ -678,9 +678,9 @@
       "hash": "6681c870ff47",
       "answers": [
         {
-          "id": "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-detail.v1",
+          "id": "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-detail.v2",
           "preset": "card-detail",
-          "text": "Mobility is a trade. A CPA gets to serve clients in other states without collecting a license in each one. In return, the CPA accepts the authority of every state where the work is done.\n\n**What the CPA gets.** Under the UAA approach that most states follow, no second license, no notice, and no fee. Two conditions apply: the license must be in good standing, and the CPA's qualifications must meet the model's standards.\n\n**What the CPA gives.** Consent to the jurisdiction of the visited state's board. It comes automatically with the privilege. Nobody signs a form, which is why it is easy to overlook.\n\n**What each board can do:**\n\n- **State A,** the home state, issued the license. It keeps full authority, including suspension and revocation.\n- **State B,** the visited state, can investigate the work done there and end the CPA's privilege to practice in State B. It cannot revoke a State A license. But its discipline is a ground for State A to act.\n\n**Limits of mobility.** It belongs to the individual. A firm that performs attest work for a client based in State B generally needs a State B permit. It also does not cover the state where the CPA has the principal place of business.\n\nOn the exam, tempting wrong answers name only one board. \"The home state only\" forgets the consent, and \"the state where the work was done only\" forgets who issued the license.",
+          "text": "Mobility is a trade. A CPA gets to serve clients in other states without collecting a license in each one. In return, the CPA accepts the authority of every state where the work is done.\n\n**What the CPA gets.** Under the UAA approach that most states follow, no second license, no notice, and no fee. Two conditions apply: the license must be in good standing, and the CPA's qualifications must meet the model's standards.\n\n**What the CPA gives.** Consent to the jurisdiction of the visited state's board. It comes automatically with the privilege. Nobody signs a form, which is why it is easy to overlook.\n\n**What each board can do:**\n\n- **State A,** the home state, issued the license. It keeps full authority, including suspension and revocation.\n- **State B,** the visited state, can investigate the work done there and end the CPA's privilege to practice in State B. It cannot revoke a State A license. But its discipline is a ground for State A to act.\n\n**Limits of mobility.** It belongs to the individual. A firm that performs attest work in State B needs a State B permit unless it meets the UAA's ownership and peer review conditions. It also does not cover the state where the CPA has the principal place of business.\n\nOn the exam, tempting wrong answers name only one board. \"The home state only\" forgets the consent, and \"the state where the work was done only\" forgets who issued the license.",
           "followups": [
             "What did the 2025 model legislation change about mobility?",
             "When does a CPA need a second license after all?",
@@ -718,7 +718,7 @@
         "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-plain": 1,
         "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-example": 2,
         "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-matters": 2,
-        "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-detail": 1
+        "reg-licensing-and-disciplinary-systems.mobility-jurisdiction.card-detail": 2
       }
     },
     {

@@ -342,9 +342,9 @@
       "hash": "b7441cb0deaa",
       "answers": [
         {
-          "id": "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-detail.v1",
+          "id": "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-detail.v2",
           "preset": "card-detail",
-          "text": "A modified opinion tells readers that something is wrong with the statements or that the auditor could not get enough evidence. A reference to another auditor says neither. The whole group was audited, but by two firms, and the report says which firm answers for which part.\n\n**What the report includes.** It states that the component's statements were audited by other auditors and how much of the group they represent, usually as percentages of total assets and revenues. The size matters because \"part of the group\" could mean 2% or 60%, and readers may weigh the two very differently.\n\n**What it leaves out.** The other firm is normally not named. It may be named only if it agrees and its report is presented together with the group auditor's report.\n\n**What the group auditor still must do.** Before making reference, it confirms that the other firm is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS or PCAOB standards. If those are not met, making reference is not an option.\n\n**What would modify the opinion.** Only the usual causes: a material misstatement in the group statements or a lack of sufficient evidence.\n\nAn exam question may offer \"qualified, because the auditor did not audit 20%\" as a tempting wrong answer. The words that mark a qualification are \"except for\". A statement that other auditors audited a component is not an exception to anything.",
+          "text": "A modified opinion tells readers that something is wrong with the statements or that the auditor could not get enough evidence. A reference to another auditor says neither. The whole group was audited, but by two firms, and the report says which firm answers for which part.\n\n**What the report includes.** It states that the component's statements were audited by other auditors and how much of the group they represent, usually as percentages of total assets and revenues. The size matters because \"part of the group\" could mean 2% or 60%, and readers may weigh the two very differently.\n\n**What it leaves out.** In a nonissuer's report, the other firm is normally not named. It may be named only if it agrees and its report is presented together with the group auditor's report.\n\n**What the group auditor still must do.** Before making reference, it confirms that the other firm is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS or PCAOB standards. If those are not met, making reference is not an option.\n\n**What would modify the opinion.** Only the usual causes: a material misstatement in the group statements or a lack of sufficient evidence.\n\nAn exam question may offer \"qualified, because the auditor did not audit 20%\" as a tempting wrong answer. The words that mark a qualification are \"except for\". A statement that other auditors audited a component is not an exception to anything.",
           "followups": [
             "What is a component auditor, by contrast?",
             "What does an issuer's report say when responsibility is divided?",
@@ -382,17 +382,17 @@
         "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-plain": 1,
         "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-example": 2,
         "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-matters": 2,
-        "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-detail": 1
+        "aud-forming-an-opinion-and-reporting.reference-and-the-opinion.card-detail": 2
       }
     },
     {
       "question": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility",
-      "hash": "92ac5f71f6a2",
+      "hash": "b84a1faa4033",
       "answers": [
         {
-          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-detail.v1",
+          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-detail.v2",
           "preset": "card-detail",
-          "text": "When another firm audits part of an issuer, the lead auditor has two routes, and a separate PCAOB standard covers each.\n\n- **Supervise the other firm's work (AS 1201).** The lead auditor plans and oversees it, takes responsibility for it, and does not refer to the firm in the report.\n- **Divide responsibility (AS 1206).** The lead auditor does not take responsibility for the other firm's part. The other firm is a referred-to auditor, and the report has to make the split clear.\n\n**Why both statements are needed.** The first tells the reader that responsibility is divided at all. The second tells the reader how much is on the other side of the line, usually as amounts or percentages of total assets and revenues. Without the size, a reader could not tell a small branch from half of the company.\n\n**What it does not do.** Dividing responsibility does not modify the opinion. The statements are still fairly presented, or not, on the evidence obtained by both firms.\n\n**What comes first.** The engagement partner has to determine whether the firm audits enough of what matters to serve as lead auditor. If most of the assets and risks are in the hands of others, a sentence about divided responsibility does not cure that.\n\nOn the exam, a tempting wrong choice adds a third required statement, such as an apology for not auditing the component or a claim that the lead auditor takes responsibility for the other firm's work. The second would contradict the division itself.",
+          "text": "When another firm audits part of an issuer, the lead auditor has two routes, and a separate PCAOB standard covers each.\n\n- **Supervise the other firm's work (AS 1201).** The lead auditor plans and oversees it, takes responsibility for it, and does not refer to the firm in the report.\n- **Divide responsibility (AS 1206).** The lead auditor does not take responsibility for the other firm's part. The other firm is a referred-to auditor. The report has to name it and make the split clear.\n\n**Why each statement is needed.** The division tells the reader that another firm answers for part of the audit. The name says which firm. The magnitude tells the reader how much is on the other side of the line, usually as amounts or percentages of total assets and revenues. Without the size, a reader could not tell a small branch from half of the company.\n\n**What it does not do.** Dividing responsibility does not modify the opinion. The statements are still fairly presented, or not, on the evidence obtained by both firms.\n\n**What comes first.** The engagement partner has to determine whether the firm audits enough of what matters to serve as lead auditor. If most of the assets and risks are in the hands of others, a sentence about divided responsibility does not cure that.\n\nOn the exam, a tempting wrong choice adds a statement that is not required, such as an apology for not auditing the component or a claim that the lead auditor takes responsibility for the other firm's work. The second would contradict the division itself.",
           "followups": [
             "How does a private group's report handle this?",
             "What does supervising the other firm involve?",
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-example.v2",
+          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc. is an issuer with $800,000,000 of total assets and $500,000,000 of revenue. Another firm audits its Canadian subsidiary, which has $120,000,000 of the assets and $100,000,000 of the revenue. Honeycomb & Hollow LLP is the lead auditor and decides to divide responsibility.\n\n1. **Work out the magnitude.** $120,000,000 ÷ $800,000,000 = 15% of assets, and $100,000,000 ÷ $500,000,000 = 20% of revenue.\n2. **State the division.** The report says that other auditors audited the subsidiary and that the lead auditor's opinion rests on their report for those amounts.\n3. **State the magnitude.** It gives the 15% and 20%.\n\nThe opinion itself is unqualified, since nothing is wrong with the statements.\n\n**Change one fact.** Honeycomb & Hollow planned the Canadian firm's procedures and reviewed its workpapers. Now it is supervising the work and takes responsibility for it. The report makes no reference to the other firm and gives no percentages. The size of the subsidiary did not change. What changed is who answers for it.",
+          "text": "Polar Inc. is an issuer with $800,000,000 of total assets and $500,000,000 of revenue. Another firm audits its Canadian subsidiary, which has $120,000,000 of the assets and $100,000,000 of the revenue. Honeycomb & Hollow LLP is the lead auditor and decides to divide responsibility.\n\n1. **Work out the magnitude.** $120,000,000 ÷ $800,000,000 = 15% of assets, and $100,000,000 ÷ $500,000,000 = 20% of revenue.\n2. **State the division.** The report names the other firm. It says that this firm audited the subsidiary and that the lead auditor's opinion rests on its report for those amounts.\n3. **State the magnitude.** It gives the 15% and 20%.\n\nThe opinion itself is unqualified, since nothing is wrong with the statements.\n\n**Change one fact.** Honeycomb & Hollow planned the Canadian firm's procedures and reviewed its workpapers. Now it is supervising the work and takes responsibility for it. The report makes no reference to the other firm and gives no percentages. The size of the subsidiary did not change. What changed is who answers for it.",
           "followups": [
             "What if the other firm audited 70% of the assets?",
             "What is the audit committee told about the other firm?",
@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-matters.v2",
+          "id": "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-matters.v3",
           "preset": "card-matters",
-          "text": "Investors in a global company tend to assume that the firm whose name is on the report looked at everything. The two statements correct that assumption where it is wrong.\n\nSuppose Panda Industries, an issuer, reports $900,000,000 of revenue. Its Asian subsidiary, with $360,000,000, is audited by a different firm. The lead auditor uses that firm's report but writes only that \"other auditors participated in the audit\".\n\n- Investors cannot tell that 40% of revenue ($360,000,000 ÷ $900,000,000) was checked by someone else.\n- When $80,000,000 of the subsidiary's sales prove false, they learn that the lead auditor never examined them and never said so clearly.\n- Those who paid for Panda's growth in Asia had relied on the wrong firm's reputation.\n\nHad the report stated the 40%, investors could have asked who the other firm was and how much to trust it.\n\nStating the size also puts pressure on the lead auditor at the right moment. If the figure is going to be very large, the partner has to ask whether the firm is doing enough of the audit to lead it. The audit committee can ask as well. That is a far better conversation to have during planning than after the opinion has been issued.",
+          "text": "Investors in a global company tend to assume that the firm whose name is on the report looked at everything. These statements correct that assumption where it is wrong.\n\nSuppose Panda Industries, an issuer, reports $900,000,000 of revenue. Its Asian subsidiary, with $360,000,000, is audited by a different firm. The lead auditor uses that firm's report but writes only that \"other auditors participated in the audit\".\n\n- Investors cannot tell that 40% of revenue ($360,000,000 ÷ $900,000,000) was checked by someone else.\n- When $80,000,000 of the subsidiary's sales prove false, they learn that the lead auditor never examined them and never said so clearly.\n- Those who paid for Panda's growth in Asia had relied on the wrong firm's reputation.\n\nHad the report named the other firm and stated the 40%, investors could have asked how much to trust it.\n\nStating the size also puts pressure on the lead auditor at the right moment. If the figure is going to be very large, the partner has to ask whether the firm is doing enough of the audit to lead it. The audit committee can ask as well. That is a far better conversation to have during planning than after the opinion has been issued.",
           "followups": [
             "Which PCAOB standards cover the two approaches?",
             "Does dividing responsibility change the opinion?",
@@ -428,9 +428,9 @@
       ],
       "versions": {
         "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-plain": 1,
-        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-example": 2,
-        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-matters": 2,
-        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-detail": 1
+        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-example": 3,
+        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-matters": 3,
+        "aud-forming-an-opinion-and-reporting.issuer-divided-responsibility.card-detail": 2
       }
     }
   ]

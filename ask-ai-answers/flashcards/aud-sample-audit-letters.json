@@ -246,9 +246,9 @@
       "hash": "b681ae62288b",
       "answers": [
         {
-          "id": "aud-sample-audit-letters.dates-on-the-letters.card-detail.v1",
+          "id": "aud-sample-audit-letters.dates-on-the-letters.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each date follows from what the letter is for.\n\n**Representation letter: the same date as the report.** Management confirms what it told the auditor, and that has to cover everything up to the day the auditor forms its opinion. Earlier, there would be a gap. Later, the report would have been dated before the evidence existed.\n\n**Lawyer's response: close to the report date.** A lawsuit can change in a week, so the answer should be fresh. The inquiry letter asks for an *effective date* near the end of the work. The chapter's sample asks for a date no more than about two weeks before the report. If the response is much older, the auditor gets an **update**.\n\n**Internal control letter: a deadline, not a matching date.** This letter is not evidence for the opinion. It tells management and those charged with governance about significant deficiencies and material weaknesses. For a nonissuer, it is due **no later than 60 days after the report release date**, and is best sent by the release date.\n\n**Two dates that look alike.** The **report date** is when the evidence was complete. The **release date** is when the client may use the report, often some days later. The first governs the representation letter, and the second starts the 60 days.\n\n**Issuers differ on the last one.** The control letter must go out **before the auditor's report is issued**.\n\nOn the exam, a balance sheet date on any of these letters is almost always the planted error.",
+          "text": "Each date follows from what the letter is for.\n\n**Representation letter: the same date as the report.** Management confirms what it told the auditor, and that has to cover everything up to the day the auditor forms its opinion. Earlier, there would be a gap. Later, the report would have been dated before the evidence existed.\n\n**Lawyer's response: close to the report date.** A lawsuit can change in a week, so the answer should be fresh. The inquiry letter asks for an *effective date* near the end of the work. The chapter's sample asks for a date no more than about two weeks before the report. If the response is much older, the auditor gets an **update**.\n\n**Internal control letter: a deadline, not a matching date.** This letter is not evidence for the opinion. It tells management and those charged with governance about significant deficiencies and material weaknesses. For a nonissuer, it is due **no later than 60 days after the report release date**, and is best sent by the release date.\n\n**Two dates that look alike.** The **report date** is when the evidence was complete. The **release date** is when the client may use the report, often some days later. The first governs the representation letter, and the second starts the 60 days.\n\n**Issuers differ on the last one.** The control letter must go out **before the auditor's report is issued**.\n\nOn the exam, a balance sheet date on any of these letters is probably the planted error.",
           "followups": [
             "What if the lawyer's response is dated too early?",
             "What if management signs its letter late?",
@@ -286,7 +286,7 @@
         "aud-sample-audit-letters.dates-on-the-letters.card-plain": 1,
         "aud-sample-audit-letters.dates-on-the-letters.card-example": 2,
         "aud-sample-audit-letters.dates-on-the-letters.card-matters": 2,
-        "aud-sample-audit-letters.dates-on-the-letters.card-detail": 1
+        "aud-sample-audit-letters.dates-on-the-letters.card-detail": 2
       }
     }
   ]

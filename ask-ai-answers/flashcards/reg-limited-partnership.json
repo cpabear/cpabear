@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-limited-partnership.liability-by-partner-type.card-matters.v2",
+          "id": "reg-limited-partnership.liability-by-partner-type.card-matters.v3",
           "preset": "card-matters",
-          "text": "The arrangement exists so that people with money and no time can back people with skill and no money. It only works if everyone knows which role they have, because the consequences are personal.\n\nSuppose Riley joins Grizzly Lofts LP as a second general partner. The business is called a *limited* partnership, so Riley assumes the risk is limited to the $25,000 invested. Grizzly defaults on a $600,000 construction loan that all general partners stand behind. The lender may collect from Riley's house and savings, though Riley never took part in the borrowing.\n\nThe same confusion spoils the tax return. Several results depend on a partner's status:\n\n- **Basis.** Recourse debt is usually shared by the general partners. Put $200,000 of it on a limited partner's K-1, and that partner's basis is overstated by $200,000.\n- **Losses.** A limited partner's losses are generally passive.\n- **Self-employment tax.** A general partner's share of business income is subject to it. A limited partner's generally is not.\n\nOne wrong label can therefore let one partner deduct losses too early and leave another underpaying self-employment tax. The partnership agreement says who is which, so it is the first document to read.",
+          "text": "The arrangement exists so that people with money and no time can back people with skill and no money. It only works if everyone knows which role they have, because the consequences are personal.\n\nSuppose Riley joins Grizzly Lofts LP as a second general partner. The business is called a *limited* partnership, so Riley assumes the risk is limited to the $25,000 invested. Grizzly then takes out a $600,000 construction loan that its general partners stand behind, and defaults. The lender may collect from Riley's house and savings, though Riley never took part in the borrowing.\n\nThe same confusion spoils the tax return. Several results depend on a partner's status:\n\n- **Basis.** Recourse debt is usually shared by the general partners. Put $200,000 of it on a limited partner's K-1, and that partner's basis is overstated by $200,000.\n- **Losses.** A limited partner's losses are generally passive.\n- **Self-employment tax.** A general partner's share of business income is subject to it. A limited partner's generally is not.\n\nOne wrong label can therefore let one partner deduct losses too early and leave another underpaying self-employment tax. The partnership agreement says who is which, so it is the first document to read.",
           "followups": [
             "How is nonrecourse debt shared among the partners?",
             "Can a limited partner ever materially participate?",
@@ -45,7 +45,7 @@
       "versions": {
         "reg-limited-partnership.liability-by-partner-type.card-plain": 1,
         "reg-limited-partnership.liability-by-partner-type.card-example": 2,
-        "reg-limited-partnership.liability-by-partner-type.card-matters": 2,
+        "reg-limited-partnership.liability-by-partner-type.card-matters": 3,
         "reg-limited-partnership.liability-by-partner-type.card-detail": 1
       }
     },
@@ -54,9 +54,9 @@
       "hash": "c94e0c35c580",
       "answers": [
         {
-          "id": "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-detail.v1",
+          "id": "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every partner's outside basis includes a share of the partnership's debt. To divide the debt, ask who would have to pay if the business could not.\n\n**Recourse debt.** The lender can collect from a person. That person bears the economic risk of loss, so the debt is counted as that partner's. In a limited partnership this usually means the general partners, since limited partners are not personally liable. Profit shares do not matter here. A general partner with 5% of the profits can carry all of the recourse debt.\n\n**Nonrecourse debt.** The lender can take only the property pledged for the loan. No partner would pay out of pocket, so there is no natural owner of the debt. It will be repaid from the partnership's profits, which belong to everyone, so it is generally shared in proportion to profit shares. Limited partners take part.\n\nThe word \"usually\" covers one common case. A limited partner who personally guarantees a recourse loan may be the one who bears the risk of loss, and the share follows the risk.\n\nTwo traps appear on the exam. One is to divide all debt by profit percentages. The other is to give limited partners no debt at all because their liability is limited. A related mistake is to stop here. Adding to basis is the first test for a loss, and nonrecourse debt often fails the next one, the at-risk limit.",
+          "text": "Every partner's outside basis includes a share of the partnership's debt. To divide the debt, ask who would have to pay if the business could not.\n\n**Recourse debt.** The lender can collect from a person. That person bears the economic risk of loss, so the debt is counted as that partner's. In a limited partnership this usually means the general partners, since limited partners are not personally liable. Profit shares do not matter here. A general partner with 5% of the profits can carry all of the recourse debt.\n\n**Nonrecourse debt.** The lender can take only the property pledged for the loan. No partner would pay out of pocket, so there is no natural owner of the debt. It will be repaid from the partnership's profits, which belong to everyone, so it is generally shared in proportion to profit shares. Limited partners take part.\n\nThe word \"usually\" covers one common case. A limited partner who personally guarantees a recourse loan may be the one who bears the risk of loss, and the share follows the risk.\n\nOn the exam, watch for two traps. One is to divide all debt by profit percentages. The other is to give limited partners no debt at all because their liability is limited. A related mistake is to stop here. Adding to basis is the first test for a loss, and nonrecourse debt often fails the next one, the at-risk limit.",
           "followups": [
             "When is a share of nonrecourse debt also at risk?",
             "What happens to basis when a debt is repaid?",
@@ -94,7 +94,7 @@
         "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-plain": 1,
         "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-example": 2,
         "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-matters": 2,
-        "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-detail": 1
+        "reg-limited-partnership.recourse-vs-nonrecourse-sharing.card-detail": 2
       }
     },
     {
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-limited-partnership.limited-partner-basis.card-steps.v2",
+          "id": "reg-limited-partnership.limited-partner-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Cash contributed: $30,000.** This is the partner's own investment and the starting point.\n2. **Share of the recourse debt: $0.** Ask who must repay the $100,000 if the partnership cannot. The general partner must, so the limited partner gets none of it. The 20% profit share plays no part in this step.\n3. **Share of the nonrecourse debt: 20% × $200,000 = $40,000.** Nobody is personally liable, so all partners share the loan in proportion to profits.\n4. **Outside basis: $30,000 + $0 + $40,000 = $70,000.**\n\nAs a check, more of this partner's basis comes from debt than from cash. That is common in a leveraged partnership and is no sign of a mistake.\n\nThe most common error is to take 20% of all the debt: 20% × $300,000 = $60,000, for a basis of $90,000. That is $20,000 too high, which is exactly 20% of the recourse loan. The opposite error is to treat the partner like a shareholder, whose basis ignores the entity's debt, and stop at **$30,000**.",
+          "text": "1. **Cash contributed: $30,000.** This is the partner's own investment and the starting point.\n2. **Share of the recourse debt: $0.** Ask who must repay the $100,000 if the partnership cannot. The general partner must, so the limited partner gets none of it. The 20% profit share plays no part in this step.\n3. **Share of the nonrecourse debt: 20% × $200,000 = $40,000.** Nobody is personally liable, so all partners share the loan in proportion to profits.\n4. **Outside basis: $30,000 + $0 + $40,000 = $70,000.**\n\nAs a check, more of this partner's basis comes from debt than from cash. That is common in a leveraged partnership and is no sign of a mistake.\n\nAn easy error is to take 20% of all the debt: 20% × $300,000 = $60,000, for a basis of $90,000. That is $20,000 too high, which is exactly 20% of the recourse loan. The opposite error is to treat the partner like a shareholder, whose basis ignores the entity's debt, and stop at **$30,000**.",
           "followups": [
             "What would the general partner's share of the debt be?",
             "What if this partner had contributed land?",
@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-limited-partnership.limited-partner-basis.card-matters.v2",
+          "id": "reg-limited-partnership.limited-partner-basis.card-matters.v3",
           "preset": "card-matters",
-          "text": "Basis works in both directions. It limits the losses a partner may deduct, and it protects distributions from tax. An error in either direction therefore costs somebody.\n\n**Too low.** The partnership refinances and distributes $50,000 of cash to this partner. With $70,000 of basis, none of it is taxed, and basis falls to $20,000. A preparer who left out the nonrecourse loan sees only $30,000 of basis and reports $50,000 - $30,000 = $20,000 of gain. At a 15% rate, the partner pays $3,000 of tax that was never owed.\n\n**Too high.** A preparer who gives the partner 20% of both loans reports $90,000. If the partner's share of losses over two years reaches $85,000, all of it seems to pass the basis test. Only $70,000 does. The other $15,000 is deducted too early and comes back on examination with interest.\n\nA high basis can mislead investors as well. This partner has $70,000 of basis but only $30,000 of cash in the deal. If the $200,000 is an ordinary nonrecourse loan, losses above $30,000 are suspended at the at-risk step, whatever the promoter said about large deductions.",
+          "text": "Basis works in both directions. It limits the losses a partner may deduct, and it protects distributions from tax. An error in either direction therefore costs somebody.\n\n**Too low.** The partnership distributes $50,000 of cash to this partner. With $70,000 of basis, none of it is taxed, and basis falls to $20,000. A preparer who left out the nonrecourse loan sees only $30,000 of basis and reports $50,000 - $30,000 = $20,000 of gain. At a 15% rate, the partner pays $3,000 of tax that was never owed.\n\n**Too high.** A preparer who gives the partner 20% of both loans reports $90,000. If the partner's share of losses over two years reaches $85,000, all of it seems to pass the basis test. Only $70,000 does. The other $15,000 is deducted too early and comes back on examination with interest.\n\nA high basis can mislead investors as well. This partner has $70,000 of basis but only $30,000 of cash in the deal. If the $200,000 is an ordinary nonrecourse loan, losses above $30,000 are suspended at the at-risk step, whatever the promoter said about large deductions.",
           "followups": [
             "What increases a partner's amount at risk?",
             "What are the loss limits, in order?",
@@ -140,8 +140,8 @@
       ],
       "versions": {
         "reg-limited-partnership.limited-partner-basis.card-plain": 1,
-        "reg-limited-partnership.limited-partner-basis.card-steps": 2,
-        "reg-limited-partnership.limited-partner-basis.card-matters": 2,
+        "reg-limited-partnership.limited-partner-basis.card-steps": 3,
+        "reg-limited-partnership.limited-partner-basis.card-matters": 3,
         "reg-limited-partnership.limited-partner-basis.card-detail": 1
       }
     },

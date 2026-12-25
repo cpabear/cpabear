@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.capacity-and-consideration.card-example.v2",
+          "id": "reg-agency.capacity-and-consideration.card-example.v3",
           "preset": "card-example",
-          "text": "The owner of Polar Inc. sends Kai, who is 16, to buy $800 of lumber on Polar's account. Kai is a neighbor doing a favor and is not paid. Kai signs as Polar's agent.\n\n1. **Is Kai an agent?** Yes. Kai agreed to act for Polar under its direction. The lack of pay does not matter.\n2. **Does Kai's age matter?** No. The contract is between Polar and the lumber yard, and Kai is not a party to it.\n3. **Who owes the money?** Polar owes the $800, and it cannot cancel because its agent was a minor.\n\n**Change one fact.** Reverse the roles. Kai asks Dana, an adult, to buy an $800 motorbike in Kai's name. Now the contract belongs to a minor. Kai can avoid it, just as if Kai had signed in person, and Dana's age does not help the seller. The same two people and the same amount give the opposite result, because the principal has changed.",
+          "text": "The owner of Polar Inc. sends Kai, who is 16, to buy $800 of lumber on Polar's account. Kai is a neighbor doing a favor and is not paid. Kai signs as Polar's agent.\n\n1. **Is Kai an agent?** Yes. Kai agreed to act for Polar under its direction. The lack of pay does not matter.\n2. **Does Kai's age matter?** No. The contract is between Polar and the lumber yard, and Kai is not a party to it.\n3. **Who owes the money?** Polar owes the $800, and it cannot cancel because its agent was a minor.\n\n**Change one fact.** Reverse the roles. Kai asks Dana, an adult, to buy an $800 motorbike in Kai's name. Now the contract belongs to a minor. Kai can avoid it, just as if Kai had signed in person, and Dana's age does not help the seller. The amount is the same and a minor is involved both times, but the result is the opposite, because the minor is now the principal.",
           "followups": [
             "Would Dana be liable if the seller never heard of Kai?",
             "What must Polar repay if Kai spent money on delivery?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-agency.capacity-and-consideration.card-plain": 1,
-        "reg-agency.capacity-and-consideration.card-example": 2,
+        "reg-agency.capacity-and-consideration.card-example": 3,
         "reg-agency.capacity-and-consideration.card-matters": 2,
         "reg-agency.capacity-and-consideration.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-agency.amount-owed-to-agent.card-steps.v3",
+          "id": "reg-agency.amount-owed-to-agent.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Classify the $12,000.** The agent signed an authorized contract for a principal the third party did not know about. That made the agent personally liable, and the third party collected. The loss came from an authorized act, so the principal must **indemnify** it: $12,000.\n2. **Classify the $700.** It is an expense of carrying out the agency, and it was authorized. The principal must **reimburse** it: $700.\n3. **Classify the $200.** It is a fine for the agent's own violation. Neither duty covers it, so the principal owes $0.\n4. **Add what the principal owes.** $12,000 + $700 = **$12,700**.\n5. **Check the total.** The agent paid $12,000 + $700 + $200 = $12,900 and gets back $12,700. The $200 difference is the ticket, which is what the agent should bear.\n\nThe most common mistake is to include the ticket because it happened during authorized travel, which gives $12,900. Another is to say that the contract was the agent's own problem, since the agent signed it, and to pay only the $700.",
+          "text": "1. **Classify the $12,000.** The agent signed an authorized contract for a principal the third party did not know about. That made the agent personally liable, and the third party collected. The loss came from an authorized act, so the principal must **indemnify** it: $12,000.\n2. **Classify the $700.** It is an expense of carrying out the agency, and it was authorized. The principal must **reimburse** it: $700.\n3. **Classify the $200.** It is a fine for the agent's own violation. Neither duty covers it, so the principal owes $0.\n4. **Add what the principal owes.** $12,000 + $700 = **$12,700**.\n5. **Check the total.** The agent paid $12,000 + $700 + $200 = $12,900 and gets back $12,700. The $200 difference is the ticket, which is what the agent should bear.\n\nAn easy mistake is to include the ticket because it happened during authorized travel, which gives $12,900. Another is to say that the contract was the agent's own problem, since the agent signed it, and to pay only the $700.",
           "followups": [
             "What if the $700 of travel had not been approved?",
             "Could the third party have collected from the principal?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "reg-agency.amount-owed-to-agent.card-plain": 1,
-        "reg-agency.amount-owed-to-agent.card-steps": 3,
+        "reg-agency.amount-owed-to-agent.card-steps": 4,
         "reg-agency.amount-owed-to-agent.card-matters": 2,
         "reg-agency.amount-owed-to-agent.card-detail": 1
       }
@@ -1014,9 +1014,9 @@
       "hash": "996ccc502923",
       "answers": [
         {
-          "id": "reg-agency.automatic-termination.card-detail.v1",
+          "id": "reg-agency.automatic-termination.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each of these events removes something an agency cannot exist without, so the authority stops at that moment, and nobody has to decide or announce anything.\n\n- **Death of either party.** An agent acts in place of the principal. With no living principal, there is no one to act for. If the agent dies, no one holds the authority, which is personal and does not pass to heirs.\n- **Incapacity of either party.** A principal who could no longer make the contract personally cannot make it through an agent.\n- **Bankruptcy of the principal.** The principal loses control of its property, so its agent does too. Note the wording: the list says the bankruptcy of the **principal**.\n- **Destruction of the subject matter.** If the house to be sold burns down, there is nothing left to do.\n- **Illegality.** If a change in law makes the task unlawful, no one can be authorized to do it.\n\n**Why no notice is needed.** When a principal fires an agent, the principal could have warned people, so its silence counts against it. Here the event ends the authority by itself, and even apparent authority ends with it.\n\nThe exception is an agency coupled with an interest, which survives the principal's death or incapacity.\n\nOn the exam, first sort the ending. If a party chose it, look for notice. If the law did it, the authority is gone at once, even if the third party had no way to know.",
+          "text": "Each of these events removes something an agency cannot exist without, so the authority stops at that moment, and nobody has to decide or announce anything.\n\n- **Death of either party.** An agent acts in place of the principal. With no living principal, there is no one to act for. If the agent dies, no one holds the authority, which is personal and does not pass to heirs.\n- **Incapacity of either party.** A principal who could no longer make the contract personally cannot make it through an agent.\n- **Bankruptcy of the principal.** The principal loses control of its property, so its agent does too. Note the wording: the list says the bankruptcy of the **principal**.\n- **Destruction of the subject matter.** If the house to be sold burns down, there is nothing left to do.\n- **Illegality.** If a change in law makes the task unlawful, no one can be authorized to do it.\n\n**Why no notice is needed.** When a principal fires an agent, the principal could have warned people, so its silence counts against it. Here the event ends the authority by itself, and even apparent authority ends with it.\n\nOne exception is an agency coupled with an interest, which survives the principal's death or incapacity. Another is a durable power of attorney, which survives incapacity but not death.\n\nOn the exam, first sort the ending. If a party chose it, look for notice. If the law did it, the authority is gone at once, even if the third party had no way to know.",
           "followups": [
             "What notice is needed after a principal revokes?",
             "What makes an agency coupled with an interest different?",
@@ -1054,7 +1054,7 @@
         "reg-agency.automatic-termination.card-plain": 1,
         "reg-agency.automatic-termination.card-example": 2,
         "reg-agency.automatic-termination.card-matters": 2,
-        "reg-agency.automatic-termination.card-detail": 1
+        "reg-agency.automatic-termination.card-detail": 2
       }
     },
     {

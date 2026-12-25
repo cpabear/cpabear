@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.three-nfp-statements.card-matters.v2",
+          "id": "far-not-for-profit-accounting.three-nfp-statements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Donors, grantors, and lenders cannot ask an NFP for its earnings per share. They want to know what it has, what donors have restricted, and how the year went. The three statements are built around those questions, and a reader who expects a company's statements can misread them.\n\nThe usual mistake is to treat the change in net assets as profit. Suppose Grizzly Wildlife Fund reports an increase of $300,000, and $280,000 of it is a gift that must be invested forever. Only $20,000 came from everything else. A board member who reads the $300,000 as profit may vote for a new program that the fund has no money to run.\n\nLeaving out a statement hides something too. Without the statement of cash flows, a bank could not tell whether the increase came in as cash or as pledges due next year. The bank might lend on the strength of money that has not arrived. If those donors pay late, the loan payment comes due first, and the fund has to cut services to meet it.",
+          "text": "Donors, grantors, and lenders cannot ask an NFP for its earnings per share. They want to know what it has, what donors have restricted, and how the year went. The three statements are built around those questions, and a reader who expects a company's statements can misread them.\n\nAn easy mistake is to treat the change in net assets as profit. Suppose Grizzly Wildlife Fund reports an increase of $300,000, and $280,000 of it is a gift that must be invested forever. Only $20,000 came from everything else. A board member who reads the $300,000 as profit may vote for a new program that the fund has no money to run.\n\nLeaving out a statement hides something too. Without the statement of cash flows, a bank could not tell whether the increase came in as cash or as pledges due next year. The bank might lend on the strength of money that has not arrived. If those donors pay late, the loan payment comes due first, and the fund has to cut services to meet it.",
           "followups": [
             "Where would the $280,000 gift appear in net assets?",
             "Where does the cash flow statement show an endowment gift?",
@@ -45,7 +45,7 @@
       "versions": {
         "far-not-for-profit-accounting.three-nfp-statements.card-plain": 1,
         "far-not-for-profit-accounting.three-nfp-statements.card-example": 2,
-        "far-not-for-profit-accounting.three-nfp-statements.card-matters": 2,
+        "far-not-for-profit-accounting.three-nfp-statements.card-matters": 3,
         "far-not-for-profit-accounting.three-nfp-statements.card-detail": 1
       }
     },
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.nfp-cash-flow-sort.card-steps.v2",
+          "id": "far-not-for-profit-accounting.nfp-cash-flow-sort.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Operating.** Add the cash tied to running the NFP. Neither amount carries a long-term limit from a donor: $50,000 of unrestricted gifts + $20,000 of service fees = **$70,000**.\n2. **Investing.** Selling investments brought in **$30,000**. All of the proceeds go here, whatever gain or loss was made, because this statement follows the cash.\n3. **Financing.** Donors restricted $100,000 to the endowment, which must be kept, so it is a financing inflow of **$100,000**.\n4. **Check the total.** $70,000 + $30,000 + $100,000 = $200,000. That equals all the cash received ($50,000 + $20,000 + $100,000 + $30,000), so nothing was left out or counted twice.\n\nThe most common mistake is to put every gift in operating because all contributions are revenue. That gives $50,000 + $20,000 + $100,000 = $170,000 of operating cash, which is $100,000 too high, and leaves financing at zero. The check in step 4 will not catch it, since the total is still $200,000. Look at each gift and ask whether a donor tied it to an endowment or a long-lived asset.",
+          "text": "1. **Operating.** Add the cash tied to running the NFP. Neither amount carries a long-term limit from a donor: $50,000 of unrestricted gifts + $20,000 of service fees = **$70,000**.\n2. **Investing.** Selling investments brought in **$30,000**. All of the proceeds go here, whatever gain or loss was made, because this statement follows the cash.\n3. **Financing.** Donors restricted $100,000 to the endowment, which must be kept, so it is a financing inflow of **$100,000**.\n4. **Check the total.** $70,000 + $30,000 + $100,000 = $200,000. That equals all the cash received ($50,000 + $20,000 + $100,000 + $30,000), so nothing was left out or counted twice.\n\nAn easy mistake is to put every gift in operating because all contributions are revenue. That gives $50,000 + $20,000 + $100,000 = $170,000 of operating cash, which is $100,000 too high, and leaves financing at zero. The check in step 4 will not catch it, since the total is still $200,000. Look at each gift and ask whether a donor tied it to an endowment or a long-lived asset.",
           "followups": [
             "What if the investments were sold at a gain?",
             "Would a bank loan go in the same section?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.nfp-cash-flow-sort.card-plain": 1,
-        "far-not-for-profit-accounting.nfp-cash-flow-sort.card-steps": 2,
+        "far-not-for-profit-accounting.nfp-cash-flow-sort.card-steps": 3,
         "far-not-for-profit-accounting.nfp-cash-flow-sort.card-matters": 2,
         "far-not-for-profit-accounting.nfp-cash-flow-sort.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.indirect-method-nfp.card-steps.v2",
+          "id": "far-not-for-profit-accounting.indirect-method-nfp.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the change in total net assets**, both classes together: $500,000. It is the NFP's counterpart to net income.\n2. **Add back depreciation.** It reduced net assets without using cash: $500,000 + $80,000 = $580,000.\n3. **Subtract the unrealized gains.** They raised net assets, but nothing was sold and no cash came in: $580,000 - $30,000 = $550,000.\n4. **Subtract the endowment gifts.** The cash is real, but donors restricted it to a long-term purpose, so it is reported in financing activities: $550,000 - $200,000 = **$350,000**.\n\nThe most common mistake is to stop at step 3, because the endowment cash did arrive. That gives **$550,000**, which is $200,000 too high. If the gifts are also listed in financing, the same cash is counted twice and the three sections no longer add up to the change in cash.\n\nA sign error on the gains is the other one to watch. Adding the $30,000 instead of subtracting it gives $410,000, which is $60,000 too high.",
+          "text": "1. **Start with the change in total net assets**, both classes together: $500,000. It is the NFP's counterpart to net income.\n2. **Add back depreciation.** It reduced net assets without using cash: $500,000 + $80,000 = $580,000.\n3. **Subtract the unrealized gains.** They raised net assets, but nothing was sold and no cash came in: $580,000 - $30,000 = $550,000.\n4. **Subtract the endowment gifts.** The cash is real, but donors restricted it to a long-term purpose, so it is reported in financing activities: $550,000 - $200,000 = **$350,000**.\n\nAn easy mistake is to stop at step 3, because the endowment cash did arrive. That gives **$550,000**, which is $200,000 too high. If the gifts are also listed in financing, the same cash is counted twice and the three sections no longer add up to the change in cash.\n\nA sign error on the gains is another one to watch. Adding the $30,000 instead of subtracting it gives $410,000, which is $60,000 too high.",
           "followups": [
             "Why start with total net assets, not one class?",
             "What if the gains had been realized?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.indirect-method-nfp.card-plain": 1,
-        "far-not-for-profit-accounting.indirect-method-nfp.card-steps": 2,
+        "far-not-for-profit-accounting.indirect-method-nfp.card-steps": 3,
         "far-not-for-profit-accounting.indirect-method-nfp.card-matters": 2,
         "far-not-for-profit-accounting.indirect-method-nfp.card-detail": 1
       }
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.conditional-promise-test.card-matters.v2",
+          "id": "far-not-for-profit-accounting.conditional-promise-test.card-matters.v3",
           "preset": "card-matters",
-          "text": "The test decides whether an NFP has an asset today or only a chance at one. Readers cannot tell the difference from the balance sheet unless the NFP gets it right first.\n\nSuppose a donor offers Kodiak Food Bank $500,000 if it raises an equal amount by December, and owes nothing if it does not. The food bank misses the condition and records a pledge. Receivables, revenue, and net assets are all overstated by $500,000. A bank lends $200,000 for a new warehouse, counting on that receivable. The campaign stalls at $300,000, the donor owes nothing, and the food bank has a loan with no gift behind it.\n\nNow take a firm $500,000 gift \"for scholarships\" that a college mistakes for a conditional one. It records nothing. Net assets with donor restrictions are $500,000 too low, and the donor, who signed a binding pledge, cannot find it in the statements. The college may turn away students because its budget shows no scholarship money.\n\nThe first error invents support, and the second hides it. The size of the gift and the warmth of the letter are no guide. Only the two features are.",
+          "text": "The test decides whether an NFP has an asset today or only a chance at one. Readers cannot tell the difference from the balance sheet unless the NFP gets it right first.\n\nSuppose a donor offers Kodiak Food Bank $500,000 if it raises an equal amount by December, and owes nothing if it does not. The food bank overlooks the condition and records a pledge. Receivables, revenue, and net assets are all overstated by $500,000. A bank lends $200,000 for a new warehouse, counting on that receivable. The campaign stalls at $300,000, the donor owes nothing, and the food bank has a loan with no gift behind it.\n\nNow take a firm $500,000 gift \"for scholarships\" that a college mistakes for a conditional one. It records nothing. Net assets with donor restrictions are $500,000 too low, and the donor, who signed a binding pledge, cannot find it in the statements. The college may turn away students because its budget shows no scholarship money.\n\nThe first error invents support, and the second hides it. The size of the gift and the warmth of the letter are no guide. Only the two features are.",
           "followups": [
             "Can a gift be both conditional and restricted?",
             "Do government grants follow the same test?",
@@ -621,7 +621,7 @@
       "versions": {
         "far-not-for-profit-accounting.conditional-promise-test.card-plain": 2,
         "far-not-for-profit-accounting.conditional-promise-test.card-example": 2,
-        "far-not-for-profit-accounting.conditional-promise-test.card-matters": 2,
+        "far-not-for-profit-accounting.conditional-promise-test.card-matters": 3,
         "far-not-for-profit-accounting.conditional-promise-test.card-detail": 1
       }
     },
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.pledge-due-next-year.card-steps.v2",
+          "id": "far-not-for-profit-accounting.pledge-due-next-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Record the full claim.** The pledge is unconditional, so the receivable is **$40,000** in December, Year 1, when the promise is made.\n2. **Estimate what will not be paid.** 5% × $40,000 = **$2,000**, credited to the allowance. The balance sheet then shows the pledge at the amount the NFP expects to collect.\n3. **Find the revenue.** Only the expected amount counts: $40,000 - $2,000 = **$38,000**.\n4. **Pick the class.** Payment is due in Year 2, so an implied time restriction applies and the revenue is with donor restrictions.\n5. **Check for a discount.** The cash is due in about four months, within a year, so no present value is needed.\n6. **Look ahead.** If the donor pays as expected in April, cash replaces the receivable, and $38,000 is released from restrictions.\n\nThe most common mistake is to recognize revenue of **$40,000** and a $2,000 bad debt expense, as a business would on a sale. The change in net assets comes out the same, but contribution revenue and expenses are each $2,000 too high. Reporting the $38,000 without donor restrictions is the other mistake to avoid.",
+          "text": "1. **Record the full claim.** The pledge is unconditional, so the receivable is **$40,000** in December, Year 1, when the promise is made.\n2. **Estimate what will not be paid.** 5% × $40,000 = **$2,000**, credited to the allowance. The balance sheet then shows the pledge at the amount the NFP expects to collect.\n3. **Find the revenue.** Only the expected amount counts: $40,000 - $2,000 = **$38,000**.\n4. **Pick the class.** Payment is due in Year 2, so an implied time restriction applies and the revenue is with donor restrictions.\n5. **Check for a discount.** The cash is due in about four months, within a year, so no present value is needed.\n6. **Look ahead.** If the donor pays as expected in April, cash replaces the receivable, and $38,000 is released from restrictions.\n\nAn easy mistake is to recognize revenue of **$40,000** and a $2,000 bad debt expense, as a business would on a sale. The change in net assets comes out the same, but contribution revenue and expenses are each $2,000 too high. Reporting the $38,000 without donor restrictions is another mistake.",
           "followups": [
             "What if the pledge were due in three years?",
             "How is the discount on a long-term pledge accreted?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.pledge-due-next-year.card-plain": 1,
-        "far-not-for-profit-accounting.pledge-due-next-year.card-steps": 2,
+        "far-not-for-profit-accounting.pledge-due-next-year.card-steps": 3,
         "far-not-for-profit-accounting.pledge-due-next-year.card-matters": 2,
         "far-not-for-profit-accounting.pledge-due-next-year.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.free-use-of-facilities.card-steps.v2",
+          "id": "far-not-for-profit-accounting.free-use-of-facilities.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly value.** Similar space rents for $2,500 a month. That is what the NFP is spared from paying, so it measures the gift.\n2. **Multiply by the months used.** $2,500 × 12 = **$30,000** for the year.\n3. **Record the gift.** Credit contribution revenue (contributed use of facilities) for $30,000. It goes on the gifts-in-kind line.\n4. **Record the use.** The space was used up over the year, so debit rent expense for the same $30,000.\n5. **Check the effect.** $30,000 of revenue - $30,000 of expense = $0. Net assets do not change, which makes sense, because nothing is left over at the end of the year.\n\nThe most common mistake is to use the donor's costs, which gives **$14,000**. That understates revenue and expense by $16,000 each. A second one adds the two amounts, $30,000 + $14,000 = $44,000, as if the NFP also received the donor's upkeep. The fair rent already covers everything the NFP gets. The third is to record nothing because no cash was paid.",
+          "text": "1. **Find the monthly value.** Similar space rents for $2,500 a month. That is what the NFP is spared from paying, so it measures the gift.\n2. **Multiply by the months used.** $2,500 × 12 = **$30,000** for the year.\n3. **Record the gift.** Credit contribution revenue (contributed use of facilities) for $30,000. It goes on the gifts-in-kind line.\n4. **Record the use.** The space was used up over the year, so debit rent expense for the same $30,000.\n5. **Check the effect.** $30,000 of revenue - $30,000 of expense = $0. Net assets do not change, which makes sense, because nothing is left over at the end of the year.\n\nAn easy mistake is to use the donor's costs, which gives **$14,000**. That understates revenue and expense by $16,000 each. A second one adds the two amounts, $30,000 + $14,000 = $44,000, as if the NFP also received the donor's upkeep. The fair rent already covers everything the NFP gets. The third is to record nothing because no cash was paid.",
           "followups": [
             "What if the space were used for only seven months?",
             "How would you split the rent among functions?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.free-use-of-facilities.card-plain": 1,
-        "far-not-for-profit-accounting.free-use-of-facilities.card-steps": 2,
+        "far-not-for-profit-accounting.free-use-of-facilities.card-steps": 3,
         "far-not-for-profit-accounting.free-use-of-facilities.card-matters": 2,
         "far-not-for-profit-accounting.free-use-of-facilities.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.placed-in-service-release.card-steps.v2",
+          "id": "far-not-for-profit-accounting.placed-in-service-release.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Year 1: record the gift.** The $60,000 is revenue with donor restrictions when it is received. No equipment is in service yet, so the release is **$0**.\n2. **Year 2: compare the gift with the cost.** The equipment cost $75,000, which is more than the gift, so the whole gift has been used as the donor asked.\n3. **Year 2: release it.** The equipment is in service, so the full **$60,000** moves from net assets with donor restrictions to net assets without.\n4. **Account for the rest.** $75,000 - $60,000 = $15,000 came from the NFP's other cash. It was never restricted, so there is nothing to release.\n5. **Later years.** Depreciation is taken on the full $75,000 in the column without donor restrictions. The release in those years is $0.\n\nThe most common mistake is to spread the release over the asset's life. With a ten-year life, that gives $60,000 ÷ 10 = **$6,000** a year, and $54,000 would still look restricted at the end of the first year of use. The other one is to release $75,000, the cost of the equipment, which is more than the donor ever gave.",
+          "text": "1. **Year 1: record the gift.** The $60,000 is revenue with donor restrictions when it is received. No equipment is in service yet, so the release is **$0**.\n2. **Year 2: compare the gift with the cost.** The equipment cost $75,000, which is more than the gift, so the whole gift has been used as the donor asked.\n3. **Year 2: release it.** The equipment is in service, so the full **$60,000** moves from net assets with donor restrictions to net assets without.\n4. **Account for the rest.** $75,000 - $60,000 = $15,000 came from the NFP's other cash. It was never restricted, so there is nothing to release.\n5. **Later years.** Depreciation is taken on the full $75,000 in the column without donor restrictions. The release in those years is $0.\n\nAn easy mistake is to spread the release over the asset's life. With a ten-year life, that gives $60,000 ÷ 10 = **$6,000** a year, and $54,000 would still look restricted at the end of the first year of use. Another is to release $75,000, the cost of the equipment, which is more than the donor ever gave.",
           "followups": [
             "What if the equipment had cost only $50,000?",
             "What is the journal entry for the release?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.placed-in-service-release.card-plain": 1,
-        "far-not-for-profit-accounting.placed-in-service-release.card-steps": 2,
+        "far-not-for-profit-accounting.placed-in-service-release.card-steps": 3,
         "far-not-for-profit-accounting.placed-in-service-release.card-matters": 2,
         "far-not-for-profit-accounting.placed-in-service-release.card-detail": 1
       }
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.fundraising-event-tickets.card-steps.v2",
+          "id": "far-not-for-profit-accounting.fundraising-event-tickets.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split one ticket at fair value.** The guest received a dinner worth $100, so the gift is $300 - $100 = $200.\n2. **Contribution revenue:** 200 tickets × $200 = **$40,000**.\n3. **Special event (exchange) revenue:** 200 × $100 = **$20,000**. This is what the guests paid for their dinners.\n4. **Check against the cash.** $40,000 + $20,000 = $60,000, and 200 × $300 = $60,000.\n5. **Cost of the dinners:** 200 × $70 = **$14,000**, reported as costs of direct benefits to donors, not as fundraising.\n6. **Net effect of the evening:** $60,000 - $14,000 = $46,000, before any cost of promoting it.\n\nThe most common mistake is to subtract the $70 cost instead of the $100 fair value in step 1. That gives contributions of 200 × $230 = **$46,000** and exchange revenue of $14,000. Each is off by $6,000. The check in step 4 will not catch it, because the total is still $60,000. And $46,000 looks right to anyone thinking of the net proceeds, which makes it a tempting choice.",
+          "text": "1. **Split one ticket at fair value.** The guest received a dinner worth $100, so the gift is $300 - $100 = $200.\n2. **Contribution revenue:** 200 tickets × $200 = **$40,000**.\n3. **Special event (exchange) revenue:** 200 × $100 = **$20,000**. This is what the guests paid for their dinners.\n4. **Check against the cash.** $40,000 + $20,000 = $60,000, and 200 × $300 = $60,000.\n5. **Cost of the dinners:** 200 × $70 = **$14,000**, reported as costs of direct benefits to donors, not as fundraising.\n6. **Net effect of the evening:** $60,000 - $14,000 = $46,000, before any cost of promoting it.\n\nAn easy mistake is to subtract the $70 cost instead of the $100 fair value in step 1. That gives contributions of 200 × $230 = **$46,000** and exchange revenue of $14,000. Each is off by $6,000. The check in step 4 will not catch it, because the total is still $60,000. And $46,000 looks right to anyone thinking of the net proceeds, which makes it a tempting choice.",
           "followups": [
             "What is the journal entry for one ticket?",
             "What if promoting the gala cost $5,000?",
@@ -1292,7 +1292,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.fundraising-event-tickets.card-plain": 1,
-        "far-not-for-profit-accounting.fundraising-event-tickets.card-steps": 2,
+        "far-not-for-profit-accounting.fundraising-event-tickets.card-steps": 3,
         "far-not-for-profit-accounting.fundraising-event-tickets.card-matters": 2,
         "far-not-for-profit-accounting.fundraising-event-tickets.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.underwater-endowment.card-steps.v2",
+          "id": "far-not-for-profit-accounting.underwater-endowment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test for underwater.** Compare fair value with the original gift: $370,000 is below $400,000, so the endowment is underwater.\n2. **Measure the loss.** $400,000 - $370,000 = **$30,000**. It is unrealized if nothing was sold, but an NFP reports it in the statement of activities either way.\n3. **Pick the class.** The investments belong to a donor-restricted fund, so the loss reduces **net assets with donor restrictions**, from $400,000 to $370,000.\n4. **Leave the other class alone.** Nothing moves over from net assets without donor restrictions, so the change there is $0.\n5. **Disclose the gap.** The notes report the $370,000 of fair value, the $400,000 gift, and the $30,000 shortfall.\n\nThe most common mistake is to charge the $30,000 to net assets without donor restrictions. The restricted class would still read **$400,000** with only $370,000 of investments behind it, and the unrestricted class would be $30,000 too low. Total net assets would be right, so the total gives no warning.",
+          "text": "1. **Test for underwater.** Compare fair value with the original gift: $370,000 is below $400,000, so the endowment is underwater.\n2. **Measure the loss.** $400,000 - $370,000 = **$30,000**. It is unrealized if nothing was sold, but an NFP reports it in the statement of activities either way.\n3. **Pick the class.** The investments belong to a donor-restricted fund, so the loss reduces **net assets with donor restrictions**, from $400,000 to $370,000.\n4. **Leave the other class alone.** Nothing moves over from net assets without donor restrictions, so the change there is $0.\n5. **Disclose the gap.** The notes report the $370,000 of fair value, the $400,000 gift, and the $30,000 shortfall.\n\nAn easy mistake is to charge the $30,000 to net assets without donor restrictions. The restricted class would still read **$400,000** with only $370,000 of investments behind it, and the unrestricted class would be $30,000 too low. Total net assets would be right, so the total gives no warning.",
           "followups": [
             "What if the donor required maintaining $420,000?",
             "What is the journal entry for the loss?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.underwater-endowment.card-plain": 1,
-        "far-not-for-profit-accounting.underwater-endowment.card-steps": 2,
+        "far-not-for-profit-accounting.underwater-endowment.card-steps": 3,
         "far-not-for-profit-accounting.underwater-endowment.card-matters": 3,
         "far-not-for-profit-accounting.underwater-endowment.card-detail": 1
       }
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.patient-service-revenue.card-steps.v2",
+          "id": "far-not-for-profit-accounting.patient-service-revenue.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with gross charges** at the hospital's list prices: $2,000,000. Few patients or insurers pay this amount.\n2. **Subtract the contractual adjustments.** Insurers agreed in advance to pay less: $2,000,000 - $500,000 = $1,500,000.\n3. **Subtract the implicit price concession.** This is what the hospital did not expect to collect when it gave the care: $1,500,000 - $100,000 = **$1,400,000**.\n4. **Check for bad debt expense.** Nothing in the facts says that any patient's ability to pay got worse after the service, so bad debt expense is $0.\n\nThe most common mistake is to stop at step 2, which gives revenue of **$1,500,000**, and record $100,000 of bad debt expense. The effect on net assets is the same, but revenue and expenses are each $100,000 too high. Another mistake starts from cash collected, which is a matter for the receivable, not for revenue.",
+          "text": "1. **Start with gross charges** at the hospital's list prices: $2,000,000. Few patients or insurers pay this amount.\n2. **Subtract the contractual adjustments.** Insurers agreed in advance to pay less: $2,000,000 - $500,000 = $1,500,000.\n3. **Subtract the implicit price concession.** This is what the hospital did not expect to collect when it gave the care: $1,500,000 - $100,000 = **$1,400,000**.\n4. **Check for bad debt expense.** Nothing in the facts says that any patient's ability to pay got worse after the service, so bad debt expense is $0.\n\nAn easy mistake is to stop at step 2, which gives revenue of **$1,500,000**, and record $100,000 of bad debt expense. The effect on net assets is the same, but revenue and expenses are each $100,000 too high. Another mistake starts from cash collected, which is a matter for the receivable, not for revenue.",
           "followups": [
             "What if a patient loses their job after treatment?",
             "How would charity care affect this computation?",
@@ -1580,7 +1580,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.patient-service-revenue.card-plain": 1,
-        "far-not-for-profit-accounting.patient-service-revenue.card-steps": 2,
+        "far-not-for-profit-accounting.patient-service-revenue.card-steps": 3,
         "far-not-for-profit-accounting.patient-service-revenue.card-matters": 2,
         "far-not-for-profit-accounting.patient-service-revenue.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-not-for-profit-accounting.change-in-each-class.card-steps.v2",
+          "id": "far-not-for-profit-accounting.change-in-each-class.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Without donor restrictions, resources in.** Add unrestricted gifts and releases: $500,000 + $90,000 = $590,000. The release counts here because those resources are now free of the donors' limits.\n2. **Subtract all of the expenses**, including those paid for by restricted gifts: $590,000 - $480,000 = **$110,000**.\n3. **With donor restrictions.** New gifts less releases: $150,000 - $90,000 = **$60,000**.\n4. **Add the classes.** $110,000 + $60,000 = $170,000.\n5. **Check without the release.** $500,000 + $150,000 - $480,000 = $170,000. The two agree, because the release nets to zero.\n\nThe most common mistake is to leave out the release. That gives $500,000 - $480,000 = **$20,000** for the class without donor restrictions, which is $90,000 too low, and $150,000 for the other, which is $90,000 too high. The total is still $170,000, so step 5 will not catch it. Look at each class alone and ask whether $90,000 left one and entered the other.",
+          "text": "1. **Without donor restrictions, resources in.** Add unrestricted gifts and releases: $500,000 + $90,000 = $590,000. The release counts here because those resources are now free of the donors' limits.\n2. **Subtract all of the expenses**, including those paid for by restricted gifts: $590,000 - $480,000 = **$110,000**.\n3. **With donor restrictions.** New gifts less releases: $150,000 - $90,000 = **$60,000**.\n4. **Add the classes.** $110,000 + $60,000 = $170,000.\n5. **Check without the release.** $500,000 + $150,000 - $480,000 = $170,000. The two agree, because the release nets to zero.\n\nAn easy mistake is to leave out the release. That gives $500,000 - $480,000 = **$20,000** for the class without donor restrictions, which is $90,000 too low, and $150,000 for the other, which is $90,000 too high. The total is still $170,000, so step 5 will not catch it. Look at each class alone and ask whether $90,000 left one and entered the other.",
           "followups": [
             "What if releases had been $150,000?",
             "Where would $20,000 of investment return go?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "far-not-for-profit-accounting.change-in-each-class.card-plain": 1,
-        "far-not-for-profit-accounting.change-in-each-class.card-steps": 2,
+        "far-not-for-profit-accounting.change-in-each-class.card-steps": 3,
         "far-not-for-profit-accounting.change-in-each-class.card-matters": 2,
         "far-not-for-profit-accounting.change-in-each-class.card-detail": 1
       }

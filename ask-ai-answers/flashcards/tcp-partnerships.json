@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.outside-basis-computation.card-steps.v2",
+          "id": "tcp-partnerships.outside-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the increases.** Tax-exempt interest raises basis even though it is not taxed: $40,000 + $5,000 = $45,000. Increases go first so that the cash and the loss are measured against all of the year's basis.\n2. **Subtract the distribution.** Cash is tested before losses: $45,000 - $25,000 = $20,000. Basis covers the cash, so there is no gain.\n3. **Limit the loss.** Only $20,000 of basis is left for a $30,000 loss, so **$20,000 is allowed**. Basis falls to $20,000 - $20,000 = **$0**.\n4. **Suspend the rest.** $30,000 - $20,000 = $10,000 carries forward until there is basis again.\n\nThe slip that most often gives a wrong amount is leaving out the tax-exempt interest because it is not income. That allows only $15,000. The other is taking the loss before the distribution. The full $30,000 is then deducted, leaving $15,000, and the $25,000 of cash seems to produce a $10,000 gain.",
+          "text": "1. **Add the increases.** Tax-exempt interest raises basis even though it is not taxed: $40,000 + $5,000 = $45,000. Increases go first so that the cash and the loss are measured against all of the year's basis.\n2. **Subtract the distribution.** Cash is tested before losses: $45,000 - $25,000 = $20,000. Basis covers the cash, so there is no gain.\n3. **Limit the loss.** Only $20,000 of basis is left for a $30,000 loss, so **$20,000 is allowed**. Basis falls to $20,000 - $20,000 = **$0**.\n4. **Suspend the rest.** $30,000 - $20,000 = $10,000 carries forward until there is basis again.\n\nAn easy slip is leaving out the tax-exempt interest because it is not income. That allows only $15,000. The other is taking the loss before the distribution. The full $30,000 is then deducted, leaving $15,000, and the $25,000 of cash seems to produce a $10,000 gain.",
           "followups": [
             "What happens if the partner earns $15,000 next year?",
             "What if the partner had contributed $10,000 before year-end?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-partnerships.outside-basis-computation.card-plain": 1,
-        "tcp-partnerships.outside-basis-computation.card-steps": 2,
+        "tcp-partnerships.outside-basis-computation.card-steps": 3,
         "tcp-partnerships.outside-basis-computation.card-matters": 2,
         "tcp-partnerships.outside-basis-computation.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "c98174809ea6",
       "answers": [
         {
-          "id": "tcp-partnerships.mortgaged-property-contribution.card-detail.v1",
+          "id": "tcp-partnerships.mortgaged-property-contribution.card-detail.v2",
           "preset": "card-detail",
-          "text": "Morgan's basis falls by the net debt relief, $45,000, not by the whole $60,000 mortgage. Two things happen at the same moment when a partnership takes over a partner's mortgage.\n\n- **Relief.** Morgan no longer owes the $60,000 as an individual. Being freed of a debt is treated as receiving cash, so it lowers basis.\n- **New share.** The debt is now a partnership liability, and Morgan bears 25% of the risk of loss on it. That $15,000 is treated as cash Morgan put in, so it raises basis.\n\nBecause the two are netted, there is no gain here. The $45,000 is less than Morgan's $80,000 basis, so it only reduces the investment. Gain appears when net relief is larger than basis, and then only for the excess.\n\nThe debt also touches other people. The other partners now bear 75% of the risk, so their outside bases rise by $45,000 in total, as if they had contributed cash. The partnership takes the land at Morgan's old $80,000 basis.\n\nTwo traps are common. The land's value plays no part in basis. And the partner's percentage of the debt follows who bears the risk on a recourse mortgage, which may differ from the percentage of profits. Look for the risk-sharing fact before you compute the share.",
+          "text": "Morgan's basis falls by the net debt relief, $45,000, not by the whole $60,000 mortgage. Two things happen at the same moment when a partnership takes over a partner's mortgage.\n\n- **Relief.** Morgan no longer owes the $60,000 as an individual. Being freed of a debt is treated as receiving cash, so it lowers basis.\n- **New share.** The debt is now a partnership liability, and Morgan bears 25% of the risk of loss on it. That $15,000 is treated as cash Morgan put in, so it raises basis.\n\nBecause the two are netted, there is no gain here. The $45,000 is less than Morgan's $80,000 basis, so it only reduces the investment. Gain appears when net relief is larger than basis, and then only for the excess.\n\nThe debt also touches other people. The other partners now bear 75% of the risk, so their outside bases rise by $45,000 in total, as if they had contributed cash. The partnership takes the land at Morgan's old $80,000 basis.\n\nWatch for two traps. The land's value plays no part in basis. And the partner's percentage of the debt follows who bears the risk on a recourse mortgage, which may differ from the percentage of profits. Look for the risk-sharing fact before you compute the share.",
           "followups": [
             "What if Morgan bore all of the risk?",
             "What if the land's basis were only $40,000?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.mortgaged-property-contribution.card-steps.v2",
+          "id": "tcp-partnerships.mortgaged-property-contribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the land's basis.** A contribution is not a sale, so the land's $80,000 basis carries into the interest.\n2. **Subtract the whole mortgage.** The partnership took it over, which counts as a cash distribution to Morgan: $80,000 - $60,000 = $20,000.\n3. **Add back Morgan's share.** The mortgage is recourse debt, so it is shared by risk of loss. Morgan's part counts as a cash contribution: 25% × $60,000 = $15,000.\n4. **Find outside basis.** $20,000 + $15,000 = **$35,000**.\n5. **Check for gain.** Net relief is $60,000 - $15,000 = $45,000. That is less than the $80,000 basis, so there is no gain.\n\nThe slip that most often gives a wrong amount is stopping after step 2 with $20,000. That treats Morgan like a shareholder, who gets no credit for a share of the corporation's debt. Leaving the mortgage out altogether gives $80,000, which is the partnership's basis in the land, not Morgan's basis in the interest.",
+          "text": "1. **Start with the land's basis.** A contribution is not a sale, so the land's $80,000 basis carries into the interest.\n2. **Subtract the whole mortgage.** The partnership took it over, which counts as a cash distribution to Morgan: $80,000 - $60,000 = $20,000.\n3. **Add back Morgan's share.** The mortgage is recourse debt, so it is shared by risk of loss. Morgan's part counts as a cash contribution: 25% × $60,000 = $15,000.\n4. **Find outside basis.** $20,000 + $15,000 = **$35,000**.\n5. **Check for gain.** Net relief is $60,000 - $15,000 = $45,000. That is less than the $80,000 basis, so there is no gain.\n\nAn easy slip is stopping after step 2 with $20,000. That treats Morgan like a shareholder, who gets no credit for a share of the corporation's debt. Leaving the mortgage out altogether gives $80,000, which is the partnership's basis in the land, not Morgan's basis in the interest.",
           "followups": [
             "What do the other partners add to their bases?",
             "What if the partnership pays off the mortgage next year?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "tcp-partnerships.mortgaged-property-contribution.card-plain": 1,
-        "tcp-partnerships.mortgaged-property-contribution.card-steps": 2,
+        "tcp-partnerships.mortgaged-property-contribution.card-steps": 3,
         "tcp-partnerships.mortgaged-property-contribution.card-matters": 2,
-        "tcp-partnerships.mortgaged-property-contribution.card-detail": 1
+        "tcp-partnerships.mortgaged-property-contribution.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.net-debt-relief-above-basis.card-steps.v2",
+          "id": "tcp-partnerships.net-debt-relief-above-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the partner's share of the debt.** Half the risk stays with the partner: 50% × $100,000 = $50,000.\n2. **Find the net relief.** The partnership assumed all of it, and the partner took back half: $100,000 - $50,000 = $50,000. This is the deemed cash distribution.\n3. **Compare it with basis.** Cash above basis is gain: $50,000 - $40,000 = **$10,000**.\n4. **Find the outside basis.** Start with $40,000, subtract the $50,000 of net relief, and add the $10,000 of gain: $40,000 + $10,000 - $50,000 = **$0**.\n\nThe slip that most often gives a wrong amount is testing the entire debt, $100,000 - $40,000 = $60,000. That is the Section 351 answer for a corporation. A partner gets credit for the share of debt they still bear. The $150,000 value is there to tempt you into $110,000 of gain, as if the land had been sold.",
+          "text": "1. **Find the partner's share of the debt.** Half the risk stays with the partner: 50% × $100,000 = $50,000.\n2. **Find the net relief.** The partnership assumed all of it, and the partner took back half: $100,000 - $50,000 = $50,000. This is the deemed cash distribution.\n3. **Compare it with basis.** Cash above basis is gain: $50,000 - $40,000 = **$10,000**.\n4. **Find the outside basis.** Start with $40,000, subtract the $50,000 of net relief, and add the $10,000 of gain: $40,000 + $10,000 - $50,000 = **$0**.\n\nAn easy slip is testing the entire debt, $100,000 - $40,000 = $60,000. That is the Section 351 answer for a corporation. A partner gets credit for the share of debt they still bear. The $150,000 value is there to tempt you into $110,000 of gain, as if the land had been sold.",
           "followups": [
             "What if the land's basis were $55,000?",
             "Would contributing extra cash reduce the gain?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-partnerships.net-debt-relief-above-basis.card-plain": 1,
-        "tcp-partnerships.net-debt-relief-above-basis.card-steps": 2,
+        "tcp-partnerships.net-debt-relief-above-basis.card-steps": 3,
         "tcp-partnerships.net-debt-relief-above-basis.card-matters": 2,
         "tcp-partnerships.net-debt-relief-above-basis.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.divided-holding-period.card-steps.v2",
+          "id": "tcp-partnerships.divided-holding-period.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the value of the whole interest.** The parts are measured by what Sam gave for them: $20,000 of cash + $80,000 of land = $100,000.\n2. **Find the part with the older holding period.** Section 1231 land held three years passes its holding period to the interest: $80,000 ÷ $100,000 = 80%.\n3. **Apply it to the gain.** Long-term: 80% × $30,000 = **$24,000**.\n4. **Classify the rest.** The cash part is only six months old, so it is short-term: 20% × $30,000 = $6,000. Check: $24,000 + $6,000 = $30,000.\n\nThis assumes the partnership has no hot assets. If it did, the ordinary part of the gain would come out before step 3.\n\nThe slip that most often gives a wrong amount is calling all $30,000 short-term because Sam held the interest for six months. The opposite slip, treating it all as long-term because of the land, overstates the long-term part by $6,000. Using the land's basis in step 2 gives a wrong percentage too.",
+          "text": "1. **Find the value of the whole interest.** The parts are measured by what Sam gave for them: $20,000 of cash + $80,000 of land = $100,000.\n2. **Find the part with the older holding period.** Section 1231 land held three years passes its holding period to the interest: $80,000 ÷ $100,000 = 80%.\n3. **Apply it to the gain.** Long-term: 80% × $30,000 = **$24,000**.\n4. **Classify the rest.** The cash part is only six months old, so it is short-term: 20% × $30,000 = $6,000. Check: $24,000 + $6,000 = $30,000.\n\nThis assumes the partnership has no hot assets. If it did, the ordinary part of the gain would come out before step 3.\n\nAn easy slip is calling all $30,000 short-term because Sam held the interest for six months. The opposite slip, treating it all as long-term because of the land, overstates the long-term part by $6,000. Using the land's basis in step 2 gives a wrong percentage too.",
           "followups": [
             "How would hot assets change the answer?",
             "What if Sam had held the land for eight months?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-partnerships.divided-holding-period.card-plain": 1,
-        "tcp-partnerships.divided-holding-period.card-steps": 2,
+        "tcp-partnerships.divided-holding-period.card-steps": 3,
         "tcp-partnerships.divided-holding-period.card-matters": 3,
         "tcp-partnerships.divided-holding-period.card-detail": 1
       }
@@ -390,9 +390,9 @@
       "hash": "a9e6be9faa50",
       "answers": [
         {
-          "id": "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-detail.v1",
+          "id": "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-detail.v2",
           "preset": "card-detail",
-          "text": "Partnership debt gives basis to the partners who would bear the loss if it went unpaid, or to everyone if no partner would. Basis follows risk where there is risk, and profits where there is none.\n\n**Recourse debt.** The lender can collect from one or more partners personally. Only those partners have economic risk of loss, so only they get basis. That is usually the general partner. A limited partner gets a share only by taking on the risk, for example by guaranteeing the loan. Because the partner's own money is exposed, the debt also counts as at risk.\n\n**Nonrecourse debt.** The lender can take only the property pledged for the loan. No partner would have to pay, so there is no one in particular to assign it to. It is expected to be repaid from profits, so it is generally shared in the profit ratio. Limited partners take part too.\n\n**The at-risk difference.** Nonrecourse debt gives basis but usually no at-risk amount, so a loss can pass the first limit and stop at the second. Qualified nonrecourse financing, a real estate exception, is shared like other nonrecourse debt but does count as at risk.\n\nOn the exam, read for two facts: who is liable, and how profits are split. If a question asks about the at-risk limit, also check whether the loan finances real estate.",
+          "text": "Partnership debt gives basis to the partners who would bear the loss if it went unpaid, or to everyone if no partner would. Basis follows risk where there is risk, and profits where there is none.\n\n**Recourse debt.** The lender can collect from one or more partners personally. Only those partners have economic risk of loss, so only they get basis. That is usually the general partner. A limited partner gets a share only by taking on the risk, for example by guaranteeing the loan with no right to be reimbursed by the general partner. Because the partner's own money is exposed, the debt also counts as at risk.\n\n**Nonrecourse debt.** The lender can take only the property pledged for the loan. No partner would have to pay, so there is no one in particular to assign it to. It is expected to be repaid from profits, so it is generally shared in the profit ratio. Limited partners take part too.\n\n**The at-risk difference.** Nonrecourse debt gives basis but usually no at-risk amount, so a loss can pass the first limit and stop at the second. Qualified nonrecourse financing, a real estate exception, is shared like other nonrecourse debt but does count as at risk.\n\nOn the exam, read for two facts: who is liable, and how profits are split. If a question asks about the at-risk limit, also check whether the loan finances real estate.",
           "followups": [
             "Can a limited partner lend money to the partnership?",
             "What happens to basis when the debt is repaid?",
@@ -430,7 +430,7 @@
         "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-plain": 1,
         "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-example": 2,
         "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-matters": 2,
-        "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-detail": 1
+        "tcp-partnerships.recourse-vs-nonrecourse-sharing.card-detail": 2
       }
     },
     {
@@ -438,9 +438,9 @@
       "hash": "51ec45173086",
       "answers": [
         {
-          "id": "tcp-partnerships.liability-shares.card-detail.v1",
+          "id": "tcp-partnerships.liability-shares.card-detail.v2",
           "preset": "card-detail",
-          "text": "Kim's share is larger than 60% of the total because the two loans are shared by different rules. Sort the debt before you use any percentage.\n\n**The $50,000 recourse loan.** Ask who would have to pay if the partnership could not. Kim is the general partner and is personally liable. Pat is a limited partner and is not. All of it goes to Kim, and the 60/40 profit split has nothing to do with it.\n\n**The $100,000 nonrecourse loan.** The lender can take only the property behind the loan, so neither partner bears the risk. Profits will repay it, so it generally follows the profit split: $60,000 to Kim and $40,000 to Pat.\n\nEach share is treated as cash the partner contributed. It raises outside basis on the day the partnership borrows, before anything is repaid.\n\nThe at-risk amounts are different. Kim's $50,000 of recourse debt is at risk. The nonrecourse shares are not, unless the loan is qualified nonrecourse financing on real estate. So Pat may have $40,000 more basis and still be unable to use a loss against it.\n\nTwo facts would change the shares. If Pat guaranteed part of the recourse loan, Pat would bear risk on that part and get basis for it. If Pat had made the loan personally, all of it would be Pat's.",
+          "text": "Kim's share is larger than 60% of the total because the two loans are shared by different rules. Sort the debt before you use any percentage.\n\n**The $50,000 recourse loan.** Ask who would have to pay if the partnership could not. Kim is the general partner and is personally liable. Pat is a limited partner and is not. All of it goes to Kim, and the 60/40 profit split has nothing to do with it.\n\n**The $100,000 nonrecourse loan.** The lender can take only the property behind the loan, so neither partner bears the risk. Profits will repay it, so it generally follows the profit split: $60,000 to Kim and $40,000 to Pat.\n\nEach share is treated as cash the partner contributed. It raises outside basis on the day the partnership borrows, before anything is repaid.\n\nThe at-risk amounts are different. Kim's $50,000 of recourse debt is at risk. The nonrecourse shares are not, unless the loan is qualified nonrecourse financing on real estate. So Pat may have $40,000 more basis and still be unable to use a loss against it.\n\nTwo facts would change the shares. If Pat guaranteed part of the nonrecourse loan, Pat would bear risk on that part and alone get basis for it. If Pat had made the loan personally, all of it would be Pat's.",
           "followups": [
             "What happens to these shares when the loans are repaid?",
             "What if the profit split changed next year?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.liability-shares.card-steps.v2",
+          "id": "tcp-partnerships.liability-shares.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the debt.** One loan is recourse to Kim and the other is nonrecourse. Each has its own sharing rule, so keep them apart.\n2. **Share the recourse loan by risk.** Only Kim, the general partner, would have to repay it. Kim: $50,000. Pat: $0.\n3. **Share the nonrecourse loan by profits.** No partner would have to repay it. Kim: 60% × $100,000 = $60,000. Pat: 40% × $100,000 = $40,000.\n4. **Add each partner's shares.** Kim: $50,000 + $60,000 = **$110,000**. Pat: $0 + $40,000 = **$40,000**.\n5. **Check the total.** $110,000 + $40,000 = $150,000, which is all of the partnership's debt. Every dollar should be assigned to someone, once.\n\nThe slip that most often gives a wrong amount is splitting all $150,000 by 60/40. That gives Kim $90,000 and Pat $60,000, so Pat gets $20,000 of basis for a loan Pat will never have to repay.",
+          "text": "1. **Sort the debt.** One loan is recourse to Kim and the other is nonrecourse. Each has its own sharing rule, so keep them apart.\n2. **Share the recourse loan by risk.** Only Kim, the general partner, would have to repay it. Kim: $50,000. Pat: $0.\n3. **Share the nonrecourse loan by profits.** No partner would have to repay it. Kim: 60% × $100,000 = $60,000. Pat: 40% × $100,000 = $40,000.\n4. **Add each partner's shares.** Kim: $50,000 + $60,000 = **$110,000**. Pat: $0 + $40,000 = **$40,000**.\n5. **Check the total.** $110,000 + $40,000 = $150,000, which is all of the partnership's debt. Every dollar should be assigned to someone, once.\n\nAn easy slip is splitting all $150,000 by 60/40. That gives Kim $90,000 and Pat $60,000, so Pat gets $20,000 of basis for a loan Pat will never have to repay.",
           "followups": [
             "What if Pat also lent the partnership $10,000?",
             "What if the recourse loan is repaid next year?",
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.liability-shares.card-matters.v3",
+          "id": "tcp-partnerships.liability-shares.card-matters.v4",
           "preset": "card-matters",
-          "text": "A partner's debt share decides how much loss they can use this year and how much deemed cash they receive when the loan is paid off. An error on the way in is therefore felt twice.\n\nSuppose Pat has $5,000 of basis from cash, and Pat's share of this year's loss is $60,000.\n\n- **Correct:** basis is $5,000 + $40,000 = $45,000, so $15,000 of the loss is suspended.\n- **With 40% of all the debt:** basis appears to be $5,000 + $60,000 = $65,000, so nothing is suspended.\n\nThe return deducts $15,000 too much. If the bank loan is later repaid, the wrong schedule also charges Pat with a $20,000 deemed distribution that never took place, because the share was never Pat's. That could show a gain that does not exist.\n\nKim has the opposite problem. A schedule that shows $90,000 instead of $110,000 suspends losses that Kim, who carries the real risk, was entitled to deduct.\n\nThe partnership reports each partner's share on the K-1, so the source of the mistake is usually the partnership's own worksheet. One wrong percentage there makes both partners' returns wrong.",
+          "text": "A partner's debt share decides how much loss they can use this year and how much deemed cash they receive when the loan is paid off. An error on the way in is therefore felt twice.\n\nSuppose Pat has $5,000 of basis from cash, and Pat's share of this year's loss is $60,000.\n\n- **Correct:** basis is $5,000 + $40,000 = $45,000, so $15,000 of the loss is suspended.\n- **With 40% of all the debt:** basis appears to be $5,000 + $60,000 = $65,000, so nothing is suspended.\n\nThe return deducts $15,000 too much. If the recourse loan is later repaid, the wrong schedule also charges Pat with a $20,000 deemed distribution that never took place, because the share was never Pat's. That could show a gain that does not exist.\n\nKim has the opposite problem. A schedule that shows $90,000 instead of $110,000 suspends losses that Kim, who carries the real risk, was entitled to deduct.\n\nThe partnership reports each partner's share on the K-1, so the source of the mistake is usually the partnership's own worksheet. One wrong percentage there makes both partners' returns wrong.",
           "followups": [
             "How does a deemed cash distribution create gain?",
             "How would an S corporation treat these loans?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "tcp-partnerships.liability-shares.card-plain": 1,
-        "tcp-partnerships.liability-shares.card-steps": 2,
-        "tcp-partnerships.liability-shares.card-matters": 3,
-        "tcp-partnerships.liability-shares.card-detail": 1
+        "tcp-partnerships.liability-shares.card-steps": 3,
+        "tcp-partnerships.liability-shares.card-matters": 4,
+        "tcp-partnerships.liability-shares.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.repaying-partnership-debt.card-steps.v2",
+          "id": "tcp-partnerships.repaying-partnership-debt.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the drop in this partner's share.** Two partners shared the debt equally: $60,000 ÷ 2 = $30,000. Only this partner's share counts, not the whole repayment.\n2. **Treat the drop as cash.** A smaller share of partnership debt is a deemed cash distribution, so the partner has received $30,000 for tax purposes.\n3. **Use up basis.** The first $20,000 is a tax-free return of investment: $20,000 - $20,000 = **$0** of basis left.\n4. **Recognize the excess.** Cash above basis is gain: $30,000 - $20,000 = **$10,000**.\n\nThe slip that most often gives a wrong amount is comparing the full $60,000 with the partner's basis, which gives a $40,000 gain. The other is reporting no gain because no check was written. That leaves basis at $20,000 as well, when it should be zero, so the error carries into later years.",
+          "text": "1. **Find the drop in this partner's share.** Two partners shared the debt equally: $60,000 ÷ 2 = $30,000. Only this partner's share counts, not the whole repayment.\n2. **Treat the drop as cash.** A smaller share of partnership debt is a deemed cash distribution, so the partner has received $30,000 for tax purposes.\n3. **Use up basis.** The first $20,000 is a tax-free return of investment: $20,000 - $20,000 = **$0** of basis left.\n4. **Recognize the excess.** Cash above basis is gain: $30,000 - $20,000 = **$10,000**.\n\nAn easy slip is comparing the full $60,000 with the partner's basis, which gives a $40,000 gain. The other is reporting no gain because no check was written. That leaves basis at $20,000 as well, when it should be zero, so the error carries into later years.",
           "followups": [
             "What if the partner had $12,000 of income this year?",
             "What if a new loan replaced the old one?",
@@ -524,19 +524,19 @@
       ],
       "versions": {
         "tcp-partnerships.repaying-partnership-debt.card-plain": 1,
-        "tcp-partnerships.repaying-partnership-debt.card-steps": 2,
+        "tcp-partnerships.repaying-partnership-debt.card-steps": 3,
         "tcp-partnerships.repaying-partnership-debt.card-matters": 2,
         "tcp-partnerships.repaying-partnership-debt.card-detail": 1
       }
     },
     {
       "question": "tcp-partnerships.partners-own-loan",
-      "hash": "847735318a7d",
+      "hash": "18ac2e7fb8bb",
       "answers": [
         {
-          "id": "tcp-partnerships.partners-own-loan.card-detail.v1",
+          "id": "tcp-partnerships.partners-own-loan.card-detail.v2",
           "preset": "card-detail",
-          "text": "Pat gets the whole $20,000 of basis because Pat is the only one who loses if the loan is not repaid. Partnership debt follows the person who bears the risk of loss, and a lender always bears the risk on their own loan.\n\nPat has two roles here. As a partner, Pat shares profits and has limited liability. As a lender, Pat has handed over $20,000 and is owed it back. The loan is judged by the second role.\n\nTwo facts look important and are not:\n\n- **Pat is a limited partner.** That matters for a bank loan, because the bank cannot collect from a limited partner. Here nobody needs to collect from Pat. The money already came out of Pat's pocket.\n- **Pat has 40% of profits.** Profit shares divide nonrecourse debt, where no partner bears the risk. A partner does bear the risk here, so the ratio is not used.\n\nThe other partners get no basis from the loan, even though the partnership as a whole owes the money. If the partnership fails, they lose nothing on it.\n\nWhen the partnership repays Pat, the liability is gone, and Pat's basis falls by the amount repaid. Getting the principal back is not income in itself. But if losses have already used up the basis from the loan, the drop is larger than the basis left, and the excess is gain.",
+          "text": "Pat gets the whole $20,000 of basis because Pat is the only one who loses if the loan is not repaid. Partnership debt follows the person who bears the risk of loss, and a partner who lends generally bears the risk on their own loan.\n\nPat has two roles here. As a partner, Pat shares profits and has limited liability. As a lender, Pat has handed over $20,000 and is owed it back. The loan is judged by the second role.\n\nTwo facts look important and are not:\n\n- **Pat is a limited partner.** That matters for a bank loan, because the bank cannot collect from a limited partner. Here nobody needs to collect from Pat. The money already came out of Pat's pocket. If the general partner were personally liable on Pat's loan, the general partner would bear the risk and get the basis.\n- **Pat has 40% of profits.** Profit shares divide nonrecourse debt, where no partner bears the risk. A partner does bear the risk here, so the ratio is not used.\n\nThe other partners get no basis from the loan, even though the partnership as a whole owes the money. If the partnership fails, they lose nothing on it.\n\nWhen the partnership repays Pat, the liability is gone, and Pat's basis falls by the amount repaid. Getting the principal back is not income in itself. But if losses have already used up the basis from the loan, the drop is larger than the basis left, and the excess is gain.",
           "followups": [
             "Does the loan also raise Pat's amount at risk?",
             "What if Pat contributed the $20,000 instead?",
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.partners-own-loan.card-example.v2",
+          "id": "tcp-partnerships.partners-own-loan.card-example.v3",
           "preset": "card-example",
-          "text": "Kai, a limited partner with 25% of profits, lends Grizzly Partners $40,000. A bank lends it another $40,000 on a nonrecourse mortgage.\n\n1. **Kai's own loan.** Kai bears the risk of loss, so all $40,000 goes to Kai.\n2. **The bank's loan.** No partner bears the risk, so it follows profits. Kai gets 25% × $40,000 = $10,000, and the others share $30,000.\n3. **Kai's outside basis** rises by $40,000 + $10,000 = **$50,000**.\n\nThe two loans are the same size, yet Kai gets four times as much basis from the first.\n\n**Change one fact.** Kai does not lend the first $40,000. Another bank does, and only the general partner is liable for it. Now that $40,000 goes to the general partner, and Kai's basis rises by just $10,000. Grizzly owes the same total either way. What changed is who would lose the money.",
+          "text": "Kai, a limited partner with 25% of profits, lends Grizzly Partners $40,000, and no other partner is liable for it. A bank lends it another $40,000 on a nonrecourse mortgage.\n\n1. **Kai's own loan.** Kai bears the risk of loss, so all $40,000 goes to Kai.\n2. **The bank's loan.** No partner bears the risk, so it follows profits. Kai gets 25% × $40,000 = $10,000, and the others share $30,000.\n3. **Kai's outside basis** rises by $40,000 + $10,000 = **$50,000**.\n\nThe two loans are the same size, yet Kai gets four times as much basis from the first.\n\n**Change one fact.** Kai does not lend the first $40,000. Another bank does, and only the general partner is liable for it. Now that $40,000 goes to the general partner, and Kai's basis rises by just $10,000. Grizzly owes the same total either way. What changed is who would lose the money.",
           "followups": [
             "What if Kai had guaranteed the second bank's loan?",
             "What happens to Kai's basis when Grizzly repays the loan?",
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.partners-own-loan.card-matters.v2",
+          "id": "tcp-partnerships.partners-own-loan.card-matters.v3",
           "preset": "card-matters",
-          "text": "A loan can create room for a loss that basis would otherwise block, without the partner giving up the right to be repaid. That makes it a common year-end step, and it only works if the basis goes to the right person.\n\nSuppose Sam, a 30% limited partner in Den Partners, has no basis left and a $25,000 share of this year's loss. In December, Sam lends the partnership $25,000.\n\n- **Correct:** all $25,000 of the loan is Sam's, so basis covers the whole loss.\n- **Split by profits:** Sam is given only 30% × $25,000 = $7,500, so $17,500 of the loss is suspended for no reason.\n\nAt a 32% rate, Sam pays $5,600 more this year than necessary. The other partners go wrong in the opposite direction. They are given $17,500 of basis that they do not have, and any loss they deduct against it can be disallowed.\n\nSam still has to pass the at-risk and passive activity limits. Sam should also remember that the basis is temporary: when Den Partners repays the loan, basis falls by the same $25,000.",
+          "text": "A loan can create room for a loss that basis would otherwise block, without the partner giving up the right to be repaid. That makes it a common year-end step, and it only works if the basis goes to the right person.\n\nSuppose Sam, a 30% limited partner in Den Partners, has no basis left and a $25,000 share of this year's loss. In December, Sam lends the partnership $25,000 on a note that no other partner is liable for.\n\n- **Correct:** all $25,000 of the loan is Sam's, so basis covers the whole loss.\n- **Split by profits:** Sam is given only 30% × $25,000 = $7,500, so $17,500 of the loss is suspended for no reason.\n\nAt a 32% rate, Sam pays $5,600 more this year than necessary. The other partners go wrong in the opposite direction. They are given $17,500 of basis that they do not have, and any loss they deduct against it can be disallowed.\n\nSam still has to pass the at-risk and passive activity limits. Sam should also remember that the basis is temporary: when Den Partners repays the loan, basis falls by the same $25,000.",
           "followups": [
             "How would an S corporation shareholder's loan compare?",
             "What if Den Partners cannot repay Sam?",
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "tcp-partnerships.partners-own-loan.card-plain": 1,
-        "tcp-partnerships.partners-own-loan.card-example": 2,
-        "tcp-partnerships.partners-own-loan.card-matters": 2,
-        "tcp-partnerships.partners-own-loan.card-detail": 1
+        "tcp-partnerships.partners-own-loan.card-example": 3,
+        "tcp-partnerships.partners-own-loan.card-matters": 3,
+        "tcp-partnerships.partners-own-loan.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.section-444-election.card-example.v2",
+          "id": "tcp-partnerships.section-444-election.card-example.v3",
           "preset": "card-example",
-          "text": "Bear Partners has only calendar-year partners, so its required year ends December 31. It would rather use another date.\n\n1. **It asks for September 30.** Income from October through December of Year 1 would be reported in Year 2, a deferral of three months. That is within the limit, so a **Section 444 election** works, with the required payment.\n2. **It asks for April 30.** Income from May through December, eight months, would be deferred. That is too long for the election.\n3. **It looks for a business purpose.** Bear Partners runs a ski lodge and regularly earns 40% of its receipts in March and April. That is above 25%, so it can ask for April 30 as its **natural business year**, with no payment.\n\n**Change one fact.** Only 20% of receipts come in March and April. The 25% test fails, and unless Bear Partners can show another business purpose, April 30 is not available. Its choices are December 31 or an election for a date from September 30 on.",
+          "text": "Bear Partners has only calendar-year partners, so its required year ends December 31. It would rather use another date.\n\n1. **It asks for September 30.** Income from October through December of Year 1 would be reported in Year 2, a deferral of three months. That is within the limit, so a **Section 444 election** works if Bear Partners makes it for its first year, with the required payment.\n2. **It asks for April 30.** Income from May through December, eight months, would be deferred. That is too long for the election.\n3. **It looks for a business purpose.** Bear Partners runs a ski lodge and regularly earns 40% of its receipts in March and April. That is above 25%, so it can ask for April 30 as its **natural business year**, with no payment.\n\n**Change one fact.** Only 20% of receipts come in March and April. The 25% test fails, and unless Bear Partners can show another business purpose, April 30 is not available. Its choices are December 31 or an election for a date from September 30 on.",
           "followups": [
             "Why is April 30 a deferral of eight months?",
             "When would partners report October's income under the election?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-partnerships.section-444-election.card-plain": 1,
-        "tcp-partnerships.section-444-election.card-example": 2,
+        "tcp-partnerships.section-444-election.card-example": 3,
         "tcp-partnerships.section-444-election.card-matters": 2,
         "tcp-partnerships.section-444-election.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.organization-cost-computation.card-steps.v3",
+          "id": "tcp-partnerships.organization-cost-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the excess over the threshold.** The $5,000 allowance shrinks once costs pass $50,000: $53,600 - $50,000 = $3,600.\n2. **Find the immediate deduction.** Reduce the allowance by the excess: $5,000 - $3,600 = $1,400.\n3. **Find what is left to amortize.** Only the part not deducted at once is spread: $53,600 - $1,400 = $52,200.\n4. **Find the monthly amount.** $52,200 ÷ 180 = $290.\n5. **Count the months.** Business began October 1, so the first year has October, November, and December: 3 × $290 = $870.\n6. **Add the two pieces.** $1,400 + $870 = **$2,270**.\n\nThe slip that most often gives a wrong amount is taking the full $5,000. That leaves $48,600 to amortize, at $270 a month, for a first-year total of $5,810. Another is amortizing for a full year, 12 × $290 = $3,480, which gives $4,880.",
+          "text": "1. **Find the excess over the threshold.** The $5,000 allowance shrinks once costs pass $50,000: $53,600 - $50,000 = $3,600.\n2. **Find the immediate deduction.** Reduce the allowance by the excess: $5,000 - $3,600 = $1,400.\n3. **Find what is left to amortize.** Only the part not deducted at once is spread: $53,600 - $1,400 = $52,200.\n4. **Find the monthly amount.** $52,200 ÷ 180 = $290.\n5. **Count the months.** Business began October 1, so the first year has October, November, and December: 3 × $290 = $870.\n6. **Add the two pieces.** $1,400 + $870 = **$2,270**.\n\nAn easy slip is taking the full $5,000. That leaves $48,600 to amortize, at $270 a month, for a first-year total of $5,810. Another is amortizing for a full year, 12 × $290 = $3,480, which gives $4,880.",
           "followups": [
             "What is the deduction in the second year?",
             "When does the amortization end?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "tcp-partnerships.organization-cost-computation.card-plain": 1,
-        "tcp-partnerships.organization-cost-computation.card-steps": 3,
+        "tcp-partnerships.organization-cost-computation.card-steps": 4,
         "tcp-partnerships.organization-cost-computation.card-matters": 3,
         "tcp-partnerships.organization-cost-computation.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.guaranteed-payment-creates-loss.card-steps.v2",
+          "id": "tcp-partnerships.guaranteed-payment-creates-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Deduct the payment first.** The partnership figures its income after the guaranteed payment: $50,000 - $30,000 = $20,000 ordinary loss.\n2. **Find Sam's share of the loss.** The payment does not change Sam's 40%: 40% × $20,000 = $8,000.\n3. **Combine Sam's two items.** Both are ordinary, so they net: $50,000 - $8,000 = **$42,000**.\n4. **Check with the other partners.** Their share of the loss is 60% × $20,000 = $12,000, and $42,000 - $12,000 = $30,000. That is what the partnership earned before the payment, so nothing was lost or counted twice.\n\nThe slip that most often gives a wrong amount is dividing the $30,000 before deducting the payment. Sam then gets 40% × $30,000 = $12,000 on top of the $50,000, for $62,000, as if the payment cost nothing. Stopping at $50,000 is the other slip. It forgets that Sam, as a partner, also bears part of the loss.",
+          "text": "1. **Deduct the payment first.** The partnership figures its income after the guaranteed payment: $50,000 - $30,000 = $20,000 ordinary loss.\n2. **Find Sam's share of the loss.** The payment does not change Sam's 40%: 40% × $20,000 = $8,000.\n3. **Combine Sam's two items.** Both are ordinary, so they net: $50,000 - $8,000 = **$42,000**.\n4. **Check with the other partners.** Their share of the loss is 60% × $20,000 = $12,000, and $42,000 - $12,000 = $30,000. That is what the partnership earned before the payment, so nothing was lost or counted twice.\n\nAn easy slip is dividing the $30,000 before deducting the payment. Sam then gets 40% × $30,000 = $12,000 on top of the $50,000, for $62,000, as if the payment cost nothing. Stopping at $50,000 is another slip. It forgets that Sam, as a partner, also bears part of the loss.",
           "followups": [
             "What if the partnership had earned $80,000 before the payment?",
             "How does the $8,000 change Sam's outside basis?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-partnerships.guaranteed-payment-creates-loss.card-plain": 1,
-        "tcp-partnerships.guaranteed-payment-creates-loss.card-steps": 2,
+        "tcp-partnerships.guaranteed-payment-creates-loss.card-steps": 3,
         "tcp-partnerships.guaranteed-payment-creates-loss.card-matters": 2,
         "tcp-partnerships.guaranteed-payment-creates-loss.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.minimum-guaranteed-amount.card-steps.v2",
+          "id": "tcp-partnerships.minimum-guaranteed-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Riley's share.** The agreement figures it before any guaranteed payment: 25% × $160,000 = $40,000. This is a distributive share.\n2. **Find the shortfall.** The minimum covers only what the share does not: $60,000 - $40,000 = **$20,000**. This is the guaranteed payment.\n3. **Deduct it.** The partnership's ordinary income becomes $160,000 - $20,000 = $140,000.\n4. **Find what the others report.** Riley's $40,000 share comes out of that: $140,000 - $40,000 = **$100,000**.\n5. **Check.** Riley has $40,000 + $20,000 = $60,000, the promised minimum, and $60,000 + $100,000 = $160,000.\n\nThe slip that most often gives a wrong amount is calling the full $60,000 a guaranteed payment and then giving Riley 25% of the $100,000 left. Riley would receive $85,000 and the others only $75,000. The agreement promised at least $60,000, not $60,000 plus a share.",
+          "text": "1. **Find Riley's share.** The agreement figures it before any guaranteed payment: 25% × $160,000 = $40,000. This is a distributive share.\n2. **Find the shortfall.** The minimum covers only what the share does not: $60,000 - $40,000 = **$20,000**. This is the guaranteed payment.\n3. **Deduct it.** The partnership's ordinary income becomes $160,000 - $20,000 = $140,000.\n4. **Find what the others report.** Riley's $40,000 share comes out of that: $140,000 - $40,000 = **$100,000**.\n5. **Check.** Riley has $40,000 + $20,000 = $60,000, the promised minimum, and $60,000 + $100,000 = $160,000.\n\nAn easy slip is calling the full $60,000 a guaranteed payment and then giving Riley 25% of the $100,000 left. Riley would receive $85,000 and the others only $75,000. The agreement promised at least $60,000, not $60,000 plus a share.",
           "followups": [
             "What if income were $300,000?",
             "What if income were only $100,000?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "tcp-partnerships.minimum-guaranteed-amount.card-plain": 1,
-        "tcp-partnerships.minimum-guaranteed-amount.card-steps": 2,
+        "tcp-partnerships.minimum-guaranteed-amount.card-steps": 3,
         "tcp-partnerships.minimum-guaranteed-amount.card-matters": 2,
         "tcp-partnerships.minimum-guaranteed-amount.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.cash-above-outside-basis.card-steps.v2",
+          "id": "tcp-partnerships.cash-above-outside-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the cash first.** Cash uses basis before any property does. It is more than the $30,000 of basis, so the excess is gain: $38,000 - $30,000 = **$8,000**.\n2. **Find the basis left.** The cash used all of it, so outside basis is $0.\n3. **Set the land's basis.** It is the lesser of the partnership's $20,000 or the partner's remaining $0, so it is **$0**. Property adds no gain.\n4. **Check that nothing escaped.** If the partner sells the land for $25,000, that gain is $25,000 - $0 = $25,000. In all, $8,000 + $25,000 = $33,000, which equals the $63,000 of value received less the $30,000 of basis.\n\nThe slip that most often gives a wrong amount is adding the land to the cash and reporting the whole $33,000 now. Using the land's inside basis, $38,000 + $20,000 - $30,000 = $28,000, is wrong for the same reason.",
+          "text": "1. **Take the cash first.** Cash uses basis before any property does. It is more than the $30,000 of basis, so the excess is gain: $38,000 - $30,000 = **$8,000**.\n2. **Find the basis left.** The cash used all of it, so outside basis is $0.\n3. **Set the land's basis.** It is the lesser of the partnership's $20,000 or the partner's remaining $0, so it is **$0**. Property adds no gain.\n4. **Check that nothing escaped.** If the partner sells the land for $25,000, that gain is $25,000 - $0 = $25,000. In all, $8,000 + $25,000 = $33,000, which equals the $63,000 of value received less the $30,000 of basis.\n\nAn easy slip is adding the land to the cash and reporting the whole $33,000 now. Using the land's inside basis, $38,000 + $20,000 - $30,000 = $28,000, is wrong for the same reason.",
           "followups": [
             "What if the cash had been $10,000?",
             "What if this distribution had ended the partner's interest?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "tcp-partnerships.cash-above-outside-basis.card-plain": 1,
-        "tcp-partnerships.cash-above-outside-basis.card-steps": 2,
+        "tcp-partnerships.cash-above-outside-basis.card-steps": 3,
         "tcp-partnerships.cash-above-outside-basis.card-matters": 2,
         "tcp-partnerships.cash-above-outside-basis.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.cash-and-property-distribution.card-steps.v2",
+          "id": "tcp-partnerships.cash-and-property-distribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the cash.** Cash uses basis first: $45,000 - $15,000 = $30,000. Basis is larger than the cash, so there is no gain.\n2. **Compare the two limits for the land.** The partnership's basis is $50,000, and the partner has $30,000 left. In a nonliquidating distribution, the land takes the lesser: **$30,000**.\n3. **Reduce outside basis.** The land's basis comes out of the interest: $30,000 - $30,000 = **$0**.\n4. **See where the difference goes.** If the partner sells the land for its $70,000 value, the gain is $70,000 - $30,000 = $40,000. The partnership's own gain would have been $20,000. The other $20,000 is the basis that could not come along.\n\nThe slip that most often gives a wrong amount is giving the land the partnership's $50,000 and calling the extra $20,000 a gain. Only cash can create gain. Skipping step 1 is another: the land would seem to take $45,000.",
+          "text": "1. **Subtract the cash.** Cash uses basis first: $45,000 - $15,000 = $30,000. Basis is larger than the cash, so there is no gain.\n2. **Compare the two limits for the land.** The partnership's basis is $50,000, and the partner has $30,000 left. In a nonliquidating distribution, the land takes the lesser: **$30,000**.\n3. **Reduce outside basis.** The land's basis comes out of the interest: $30,000 - $30,000 = **$0**.\n4. **See where the difference goes.** If the partner sells the land for its $70,000 value, the gain is $70,000 - $30,000 = $40,000. The partnership's own gain would have been $20,000. The other $20,000 is the basis that could not come along.\n\nAn easy slip is giving the land the partnership's $50,000 and calling the extra $20,000 a gain. Only cash can create gain. Skipping step 1 is another: the land would seem to take $45,000.",
           "followups": [
             "What if the cash had been $50,000?",
             "What would the partnership's election do with the $20,000?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "tcp-partnerships.cash-and-property-distribution.card-plain": 1,
-        "tcp-partnerships.cash-and-property-distribution.card-steps": 2,
+        "tcp-partnerships.cash-and-property-distribution.card-steps": 3,
         "tcp-partnerships.cash-and-property-distribution.card-matters": 2,
         "tcp-partnerships.cash-and-property-distribution.card-detail": 1
       }
@@ -1602,9 +1602,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.liquidating-loss-computation.card-steps.v2",
+          "id": "tcp-partnerships.liquidating-loss-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the cash.** Cash uses basis first: $80,000 - $25,000 = $55,000. The cash is less than basis, so there is no gain.\n2. **Give the inventory its basis.** It takes the partnership's **$35,000** and no more, because inventory cannot be stepped up: $55,000 - $35,000 = $20,000 left over.\n3. **Look for other property.** There is none to absorb the $20,000, so a loss is allowed.\n4. **Recognize the loss.** The **$20,000** is a capital loss, because it is a loss on the partnership interest.\n5. **Check.** $25,000 + $35,000 + $20,000 = $80,000. All of the outside basis is accounted for.\n\nThe slip that most often gives a wrong amount is using the inventory's $40,000 value. That gives $80,000 - $25,000 - $40,000 = $15,000. The other is giving the inventory all $55,000 and reporting no loss, which is the rule for land, not for inventory.",
+          "text": "1. **Subtract the cash.** Cash uses basis first: $80,000 - $25,000 = $55,000. The cash is less than basis, so there is no gain.\n2. **Give the inventory its basis.** It takes the partnership's **$35,000** and no more, because inventory cannot be stepped up: $55,000 - $35,000 = $20,000 left over.\n3. **Look for other property.** There is none to absorb the $20,000, so a loss is allowed.\n4. **Recognize the loss.** The **$20,000** is a capital loss, because it is a loss on the partnership interest.\n5. **Check.** $25,000 + $35,000 + $20,000 = $80,000. All of the outside basis is accounted for.\n\nAn easy slip is using the inventory's $40,000 value. That gives $80,000 - $25,000 - $40,000 = $15,000. The other is giving the inventory all $55,000 and reporting no loss, which is the rule for land, not for inventory.",
           "followups": [
             "What if a truck had been distributed too?",
             "What if the inventory's basis had been $60,000 to the partnership?",
@@ -1628,7 +1628,7 @@
       ],
       "versions": {
         "tcp-partnerships.liquidating-loss-computation.card-plain": 1,
-        "tcp-partnerships.liquidating-loss-computation.card-steps": 2,
+        "tcp-partnerships.liquidating-loss-computation.card-steps": 3,
         "tcp-partnerships.liquidating-loss-computation.card-matters": 2,
         "tcp-partnerships.liquidating-loss-computation.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.liquidating-distribution-basis.card-steps.v2",
+          "id": "tcp-partnerships.liquidating-distribution-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract the cash.** It uses basis first: $90,000 - $20,000 = $70,000. Basis covers the cash, so there is no gain.\n2. **Cover the inventory.** It takes the partnership's basis, $10,000, and cannot take more: $70,000 - $10,000 = $60,000.\n3. **Give the rest to the land.** The interest is ending, so no basis can stay in it. The land is the only other property and takes **$60,000**, although the partnership's basis was $40,000.\n4. **Check for a loss.** All $90,000 is placed: $20,000 + $10,000 + $60,000 = $90,000. Nothing is left over, so there is no loss.\n\nThe slip that most often gives a wrong amount is stopping the land at $40,000 and claiming the other $20,000 as a loss. That is the lesser-of rule, which applies to a partner who stays. Skipping the inventory is another. It gives the land $70,000.",
+          "text": "1. **Subtract the cash.** It uses basis first: $90,000 - $20,000 = $70,000. Basis covers the cash, so there is no gain.\n2. **Cover the inventory.** It takes the partnership's basis, $10,000, and cannot take more: $70,000 - $10,000 = $60,000.\n3. **Give the rest to the land.** The interest is ending, so no basis can stay in it. The land is the only other property and takes **$60,000**, although the partnership's basis was $40,000.\n4. **Check for a loss.** All $90,000 is placed: $20,000 + $10,000 + $60,000 = $90,000. Nothing is left over, so there is no loss.\n\nAn easy slip is stopping the land at $40,000 and claiming the other $20,000 as a loss. That is the lesser-of rule, which applies to a partner who stays. Skipping the inventory is another. It gives the land $70,000.",
           "followups": [
             "What if the distribution were nonliquidating?",
             "What if two parcels of land had been distributed?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "tcp-partnerships.liquidating-distribution-basis.card-plain": 1,
-        "tcp-partnerships.liquidating-distribution-basis.card-steps": 2,
+        "tcp-partnerships.liquidating-distribution-basis.card-steps": 3,
         "tcp-partnerships.liquidating-distribution-basis.card-matters": 2,
         "tcp-partnerships.liquidating-distribution-basis.card-detail": 1
       }
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.basis-decrease-among-properties.card-steps.v3",
+          "id": "tcp-partnerships.basis-decrease-among-properties.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the decrease.** The partnership's bases total $60,000 + $30,000 = $90,000, but the partner has only $60,000: $90,000 - $60,000 = $30,000.\n2. **Cut A to its value first.** It is the only parcel worth less than its basis: $60,000 - $45,000 = $15,000. A is now $45,000.\n3. **Find what is left to cut.** $30,000 - $15,000 = $15,000.\n4. **Share it by the reduced bases.** They total $45,000 + $30,000 = $75,000. A takes 45/75 × $15,000 = $9,000, and B takes 30/75 × $15,000 = $6,000.\n5. **Find the final bases.** A: $45,000 - $9,000 = **$36,000**. B: $30,000 - $6,000 = **$24,000**. Check: $36,000 + $24,000 = $60,000.\n\nThe slip that most often gives a wrong amount is using the original 60:30 ratio in step 4, which gives A $35,000 and B $25,000. Skipping step 2 and cutting everything by 60:30 gives $40,000 and $20,000.",
+          "text": "1. **Find the decrease.** The partnership's bases total $60,000 + $30,000 = $90,000, but the partner has only $60,000: $90,000 - $60,000 = $30,000.\n2. **Cut A to its value first.** It is the only parcel worth less than its basis: $60,000 - $45,000 = $15,000. A is now $45,000.\n3. **Find what is left to cut.** $30,000 - $15,000 = $15,000.\n4. **Share it by the reduced bases.** They total $45,000 + $30,000 = $75,000. A takes 45/75 × $15,000 = $9,000, and B takes 30/75 × $15,000 = $6,000.\n5. **Find the final bases.** A: $45,000 - $9,000 = **$36,000**. B: $30,000 - $6,000 = **$24,000**. Check: $36,000 + $24,000 = $60,000.\n\nAn easy slip is using the original 60:30 ratio in step 4, which gives A $35,000 and B $25,000. Skipping step 2 and cutting everything by 60:30 gives $40,000 and $20,000.",
           "followups": [
             "What if the partner's basis were $80,000?",
             "What gain results if both parcels are sold at value?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "tcp-partnerships.basis-decrease-among-properties.card-plain": 1,
-        "tcp-partnerships.basis-decrease-among-properties.card-steps": 3,
+        "tcp-partnerships.basis-decrease-among-properties.card-steps": 4,
         "tcp-partnerships.basis-decrease-among-properties.card-matters": 2,
         "tcp-partnerships.basis-decrease-among-properties.card-detail": 1
       }
@@ -1794,9 +1794,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.interim-closing-vs-proration.card-steps.v2",
+          "id": "tcp-partnerships.interim-closing-vs-proration.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the year at the sale.** With no agreement otherwise, the books close on June 30. The partnership earned $60,000 before and $100,000 after.\n2. **Find Alex's share.** Alex owned the interest for the first part only: 30% × $60,000 = **$18,000**.\n3. **Find Dana's share.** Dana owned it for the second part only: 30% × $100,000 = **$30,000**.\n4. **Check the total.** $18,000 + $30,000 = $48,000, which is 30% of the year's $160,000. The other 70% belongs to the other partners and is not affected.\n\nThe slip that most often gives a wrong amount is averaging the year when nobody agreed to it. Splitting the $48,000 in half gives $24,000 each. Counting days gives Alex $48,000 × 181/365, or about $23,800, and Dana about $24,200. The second figure is right only if the partners chose proration.",
+          "text": "1. **Split the year at the sale.** With no agreement otherwise, the books close on June 30. The partnership earned $60,000 before and $100,000 after.\n2. **Find Alex's share.** Alex owned the interest for the first part only: 30% × $60,000 = **$18,000**.\n3. **Find Dana's share.** Dana owned it for the second part only: 30% × $100,000 = **$30,000**.\n4. **Check the total.** $18,000 + $30,000 = $48,000, which is 30% of the year's $160,000. The other 70% belongs to the other partners and is not affected.\n\nAn easy slip is averaging the year when nobody agreed to it. Splitting the $48,000 in half gives $24,000 each. Counting days gives Alex $48,000 × 181/365, or about $23,800, and Dana about $24,200. The second figure is right only if the partners chose proration.",
           "followups": [
             "What if the partnership had lost money before June 30?",
             "When does Alex report the $18,000?",
@@ -1820,7 +1820,7 @@
       ],
       "versions": {
         "tcp-partnerships.interim-closing-vs-proration.card-plain": 1,
-        "tcp-partnerships.interim-closing-vs-proration.card-steps": 2,
+        "tcp-partnerships.interim-closing-vs-proration.card-steps": 3,
         "tcp-partnerships.interim-closing-vs-proration.card-matters": 3,
         "tcp-partnerships.interim-closing-vs-proration.card-detail": 1
       }
@@ -1842,9 +1842,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.retroactive-allocation.card-steps.v2",
+          "id": "tcp-partnerships.retroactive-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss after Pat joined.** Pat was not a partner before October 1, so only the later loss counts: $30,000.\n2. **Apply Pat's percentage.** 20% × $30,000 = **$6,000**.\n3. **Test the agreement's figure.** The full year's loss is $90,000 + $30,000 = $120,000, and 20% × $120,000 = $24,000. Of that, 20% × $90,000 = $18,000 arose before Pat joined.\n4. **Reject the excess.** $24,000 - $18,000 = $6,000, the same answer. The $18,000 goes back to the earlier partners.\n\nThe slip that most often gives a wrong amount is accepting $24,000 because every partner signed. If the partners had agreed to prorate by day, Pat would get 20% of $120,000 for 92 of 365 days, about $6,050. That is allowed, because it still counts only the days after Pat joined.",
+          "text": "1. **Find the loss after Pat joined.** Pat was not a partner before October 1, so only the later loss counts: $30,000.\n2. **Apply Pat's percentage.** 20% × $30,000 = **$6,000**.\n3. **Test the agreement's figure.** The full year's loss is $90,000 + $30,000 = $120,000, and 20% × $120,000 = $24,000. Of that, 20% × $90,000 = $18,000 arose before Pat joined.\n4. **Reject the excess.** $24,000 - $18,000 = $6,000, the same answer. The $18,000 goes back to the earlier partners.\n\nAn easy slip is accepting $24,000 because every partner signed. If the partners had agreed to prorate by day, Pat would get 20% of $120,000 for 92 of 365 days, about $6,050. That is allowed, because it still counts only the days after Pat joined.",
           "followups": [
             "What if Pat had joined on January 1?",
             "How does the $6,000 change Pat's outside basis?",
@@ -1868,7 +1868,7 @@
       ],
       "versions": {
         "tcp-partnerships.retroactive-allocation.card-plain": 1,
-        "tcp-partnerships.retroactive-allocation.card-steps": 2,
+        "tcp-partnerships.retroactive-allocation.card-steps": 3,
         "tcp-partnerships.retroactive-allocation.card-matters": 3,
         "tcp-partnerships.retroactive-allocation.card-detail": 1
       }
@@ -1890,9 +1890,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.price-plus-liabilities.card-steps.v2",
+          "id": "tcp-partnerships.price-plus-liabilities.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Dana's amount realized.** Relief from a debt share counts like cash: $70,000 + $15,000 = $85,000.\n2. **Subtract outside basis.** The $50,000 already includes Dana's share of the debt, so use it as given: $85,000 - $50,000 = **$35,000** of gain.\n3. **Find Pat's basis.** Pat pays the cash and takes on the same share of debt: $70,000 + $15,000 = **$85,000**.\n4. **Look for hot assets.** Any part of the $35,000 that comes from receivables, inventory, or depreciation recapture is ordinary. None is mentioned here, so the gain is capital.\n\nThe slip that most often gives a wrong amount is leaving out the debt. That gives $70,000 - $50,000 = $20,000 of gain and a $70,000 basis for Pat, both $15,000 too low. The debt is then counted in Dana's basis but not in the price.",
+          "text": "1. **Find Dana's amount realized.** Relief from a debt share counts like cash: $70,000 + $15,000 = $85,000.\n2. **Subtract outside basis.** The $50,000 already includes Dana's share of the debt, so use it as given: $85,000 - $50,000 = **$35,000** of gain.\n3. **Find Pat's basis.** Pat pays the cash and takes on the same share of debt: $70,000 + $15,000 = **$85,000**.\n4. **Look for hot assets.** Any part of the $35,000 that comes from receivables, inventory, or depreciation recapture is ordinary. None is mentioned here, so the gain is capital.\n\nAn easy slip is leaving out the debt. That gives $70,000 - $50,000 = $20,000 of gain and a $70,000 basis for Pat, both $15,000 too low. The debt is then counted in Dana's basis but not in the price.",
           "followups": [
             "How would a Section 754 election help Pat?",
             "What if $10,000 of the gain came from inventory?",
@@ -1916,7 +1916,7 @@
       ],
       "versions": {
         "tcp-partnerships.price-plus-liabilities.card-plain": 1,
-        "tcp-partnerships.price-plus-liabilities.card-steps": 2,
+        "tcp-partnerships.price-plus-liabilities.card-steps": 3,
         "tcp-partnerships.price-plus-liabilities.card-matters": 2,
         "tcp-partnerships.price-plus-liabilities.card-detail": 1
       }
@@ -1938,9 +1938,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.sale-after-part-year-income.card-steps.v2",
+          "id": "tcp-partnerships.sale-after-part-year-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Close the year for the seller.** The whole interest was sold, so the partner's year with the partnership ends June 30. The seller, not the buyer, reports the $15,000.\n2. **Bring basis up to the sale date.** Income raises outside basis: $60,000 + $15,000 = $75,000.\n3. **Find the amount realized.** There is no debt, so it is only the price, $100,000.\n4. **Compute the gain.** $100,000 - $75,000 = **$25,000**.\n5. **Check the total.** The partner is taxed on $15,000 + $25,000 = $40,000, which equals the full increase from the January 1 basis: $100,000 - $60,000 = $40,000.\n\nThe slip that most often gives a wrong amount is using the January 1 basis. It gives a $40,000 gain, and the $15,000 of income is reported as well, for $55,000 in all. The $15,000 is then taxed twice.",
+          "text": "1. **Close the year for the seller.** The whole interest was sold, so the partner's year with the partnership ends June 30. The seller, not the buyer, reports the $15,000.\n2. **Bring basis up to the sale date.** Income raises outside basis: $60,000 + $15,000 = $75,000.\n3. **Find the amount realized.** There is no debt, so it is only the price, $100,000.\n4. **Compute the gain.** $100,000 - $75,000 = **$25,000**.\n5. **Check the total.** The partner is taxed on $15,000 + $25,000 = $40,000, which equals the full increase from the January 1 basis: $100,000 - $60,000 = $40,000.\n\nAn easy slip is using the January 1 basis. It gives a $40,000 gain, and the $15,000 of income is reported as well, for $55,000 in all. The $15,000 is then taxed twice.",
           "followups": [
             "What if the partner's share had been a $15,000 loss?",
             "What if $5,000 of cash was distributed in May?",
@@ -1964,7 +1964,7 @@
       ],
       "versions": {
         "tcp-partnerships.sale-after-part-year-income.card-plain": 1,
-        "tcp-partnerships.sale-after-part-year-income.card-steps": 2,
+        "tcp-partnerships.sale-after-part-year-income.card-steps": 3,
         "tcp-partnerships.sale-after-part-year-income.card-matters": 2,
         "tcp-partnerships.sale-after-part-year-income.card-detail": 1
       }
@@ -1986,9 +1986,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-partnerships.section-743b-adjustment.card-steps.v2",
+          "id": "tcp-partnerships.section-743b-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Kim's outside basis.** A buyer's basis starts at the price plus any share of liabilities. There are none, so it is $110,000.\n2. **Find Kim's share of inside basis.** This is what the partnership's records give Kim: 20% × $400,000 = $80,000.\n3. **Take the difference.** Outside basis is larger, so the adjustment is an increase: $110,000 - $80,000 = **$30,000**, for Kim only.\n4. **Assign it to the assets.** Work out Kim's 20% share of the built-in gain or loss in each asset. Divide the $30,000 between ordinary income property and capital gain property, and then among the assets in each group.\n\nThe slip that most often gives a wrong amount is comparing Kim's price with the wrong figure. Using the full $400,000 gives a $290,000 decrease, which makes no sense for a buyer who paid a premium. Another slip is adding the $30,000 to the partnership's $400,000 for every partner, which would leave Kim only 20% × $30,000 = $6,000 of it.",
+          "text": "1. **Find Kim's outside basis.** A buyer's basis starts at the price plus any share of liabilities. There are none, so it is $110,000.\n2. **Find Kim's share of inside basis.** This is what the partnership's records give Kim: 20% × $400,000 = $80,000.\n3. **Take the difference.** Outside basis is larger, so the adjustment is an increase: $110,000 - $80,000 = **$30,000**, for Kim only.\n4. **Assign it to the assets.** Work out Kim's 20% share of the built-in gain or loss in each asset. Divide the $30,000 between ordinary income property and capital gain property, and then among the assets in each group.\n\nAn easy slip is comparing Kim's price with the wrong figure. Using the full $400,000 gives a $290,000 decrease, which makes no sense for a buyer who paid a premium. Another slip is adding the $30,000 to the partnership's $400,000 for every partner, which would leave Kim only 20% × $30,000 = $6,000 of it.",
           "followups": [
             "How is the $30,000 split between inventory and land?",
             "What if there were $50,000 of liabilities?",
@@ -2012,7 +2012,7 @@
       ],
       "versions": {
         "tcp-partnerships.section-743b-adjustment.card-plain": 1,
-        "tcp-partnerships.section-743b-adjustment.card-steps": 2,
+        "tcp-partnerships.section-743b-adjustment.card-steps": 3,
         "tcp-partnerships.section-743b-adjustment.card-matters": 2,
         "tcp-partnerships.section-743b-adjustment.card-detail": 1
       }

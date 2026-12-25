@@ -150,9 +150,9 @@
       "hash": "5232b2b8b735",
       "answers": [
         {
-          "id": "aud-audit-data-analytics.unmatched-shipments-query.card-detail.v1",
+          "id": "aud-audit-data-analytics.unmatched-shipments-query.card-detail.v2",
           "preset": "card-detail",
-          "text": "Goods left the building and no bill went out, so a real sale may be missing from the books. \"Missing\" is what completeness is about.\n\n**Direction decides the assertion.** The same two lists can answer two questions.\n\n- **Start with shipments, look for invoices.** Shipments are what really happened. An unmatched one points to a sale that was not recorded: **completeness**, with revenue understated.\n- **Start with invoices, look for shipments.** Invoices are what the books claim. An unmatched one points to a sale that may not have happened: **occurrence**, with revenue overstated.\n\nA quick check is to ask what would be wrong with the statements if the item turned out to be an error. Too little revenue means completeness. Too much means occurrence.\n\n**A match failure is not yet an error.** Free samples, goods moved to the company's own warehouse, and goods sent to be repaired all leave without a sale. A shipment on December 30 that was billed on January 3 is a **cutoff** matter. The auditor follows up each item.\n\n**What the query depends on.** The shipping records have to be complete themselves. A shipment that was never entered cannot show up as unmatched. The two tables also have to be joined on a real key, here the order number.\n\nThe usual wrong choice is occurrence, because the question mentions shipping records, and shipping records are also used to support recorded sales.",
+          "text": "Goods left the building and no bill went out, so a real sale may be missing from the books. \"Missing\" is what completeness is about.\n\n**Direction decides the assertion.** The same two lists can answer two questions.\n\n- **Start with shipments, look for invoices.** Shipments are what really happened. An unmatched one points to a sale that was not recorded: **completeness**, with revenue understated.\n- **Start with invoices, look for shipments.** Invoices are what the books claim. An unmatched one points to a sale that may not have happened: **occurrence**, with revenue overstated.\n\nA quick check is to ask what would be wrong with the statements if the item turned out to be an error. Too little revenue means completeness. Too much means occurrence.\n\n**A match failure is not yet an error.** Free samples, goods moved to the company's own warehouse, and goods sent to be repaired all leave without a sale. A shipment on December 30 that was billed on January 3 is a **cutoff** matter. The auditor follows up each item.\n\n**What the query depends on.** The shipping records have to be complete themselves. A shipment that was never entered cannot show up as unmatched. The two tables also have to be joined on a real key, such as the order number.\n\nA wrong choice to watch for is occurrence, because the question mentions shipping records, and shipping records are also used to support recorded sales.",
           "followups": [
             "How are the shipping and invoice tables linked?",
             "What steps follow when the query flags items?",
@@ -190,7 +190,7 @@
         "aud-audit-data-analytics.unmatched-shipments-query.card-plain": 1,
         "aud-audit-data-analytics.unmatched-shipments-query.card-example": 2,
         "aud-audit-data-analytics.unmatched-shipments-query.card-matters": 2,
-        "aud-audit-data-analytics.unmatched-shipments-query.card-detail": 1
+        "aud-audit-data-analytics.unmatched-shipments-query.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-audit-data-analytics.regression-expectation.card-steps.v2",
+          "id": "aud-audit-data-analytics.regression-expectation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the part that depends on units.** The coefficient applies to March's actual shipments: $30 × 10,000 = $300,000.\n2. **Add the fixed part.** The intercept is expected every month: $200,000 + $300,000 = $500,000. This is the **expectation**, the figure March should be near if nothing is unusual.\n3. **Compare with the books.** Recorded less expected: $560,000 - $500,000 = **$60,000 above** the expectation.\n4. **Judge the difference.** Compare it with the threshold set beforehand. If that is $50,000, the auditor investigates. If it is $75,000, the difference is accepted without further work.\n\nThe most common mistake is to leave out the fixed $200,000. That gives an expectation of $300,000 and a difference of $560,000 - $300,000 = $260,000. The auditor would then ask the client to explain $200,000 of revenue that the model fully expects.\n\nTo check yourself, test the formula on a different volume. At 12,000 units, the expectation is $200,000 + ($30 × 12,000) = $560,000. So March's recorded revenue would be normal for a month with 2,000 more units than were shipped, which is a useful way to put the question to management.",
+          "text": "1. **Find the part that depends on units.** The coefficient applies to March's actual shipments: $30 × 10,000 = $300,000.\n2. **Add the fixed part.** The intercept is expected every month: $200,000 + $300,000 = $500,000. This is the **expectation**, the figure March should be near if nothing is unusual.\n3. **Compare with the books.** Recorded less expected: $560,000 - $500,000 = **$60,000 above** the expectation.\n4. **Judge the difference.** Compare it with the threshold set beforehand. If that is $50,000, the auditor investigates. If it is $75,000, the difference is accepted without further work.\n\nAn easy mistake is to leave out the fixed $200,000. That gives an expectation of $300,000 and a difference of $560,000 - $300,000 = $260,000. The auditor would then ask the client to explain $200,000 of revenue that the model fully expects.\n\nTo check yourself, test the formula on a different volume. At 12,000 units, the expectation is $200,000 + ($30 × 12,000) = $560,000. So March's recorded revenue would be normal for a month with 2,000 more units than were shipped, which is a useful way to put the question to management.",
           "followups": [
             "What explanations could account for the extra $60,000?",
             "What evidence would support a price increase in March?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "aud-audit-data-analytics.regression-expectation.card-plain": 1,
-        "aud-audit-data-analytics.regression-expectation.card-steps": 2,
+        "aud-audit-data-analytics.regression-expectation.card-steps": 3,
         "aud-audit-data-analytics.regression-expectation.card-matters": 2,
         "aud-audit-data-analytics.regression-expectation.card-detail": 1
       }

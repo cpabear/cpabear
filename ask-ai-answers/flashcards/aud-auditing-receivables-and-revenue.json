@@ -198,9 +198,9 @@
       "hash": "e1e014d6b4c3",
       "answers": [
         {
-          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-detail.v1",
+          "id": "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-detail.v2",
           "preset": "card-detail",
-          "text": "A test can only find problems in the items it is able to select. That is why the starting point decides everything.\n\n**Where a fictitious sale lives.** It exists in one place, the accounting records. No customer placed an order, and nothing left the warehouse. Someone who starts with bills of lading will never meet it, because it has no bill of lading to pick.\n\n**Starting from the sales journal (vouching).** The auditor selects recorded sales and works back to the customer's order and the shipping document. An invented sale cannot produce them, or produces papers that do not agree. The question is whether each recorded sale really happened, which is the occurrence assertion.\n\n**Starting from bills of lading (tracing).** The auditor selects shipments and works forward to the journal. The question is whether every real shipment was recorded, which is completeness. An exception here means that revenue is understated.\n\nSo link the suspicion to the direction. Fear of overstatement calls for a start in the books. Fear of understatement calls for a start in documents outside the books.\n\nAn exam question may describe the test and leave out the word \"vouch\" or \"trace\". Ask where the sample came from. A choice that names the right documents in the wrong order is the usual wrong answer.\n\nVouching has a limit: a determined fraudster can forge support. Confirmation with the customer adds evidence from outside the company.",
+          "text": "A test can only find problems in the items it is able to select. That is why the starting point decides everything.\n\n**Where a fictitious sale lives.** It exists in one place, the accounting records. No customer placed an order, and nothing left the warehouse. Someone who starts with bills of lading will never meet it, because it has no bill of lading to pick.\n\n**Starting from the sales journal (vouching).** The auditor selects recorded sales and works back to the customer's order and the shipping document. An invented sale cannot produce them, or produces papers that do not agree. The question is whether each recorded sale really happened, which is the occurrence assertion.\n\n**Starting from bills of lading (tracing).** The auditor selects shipments and works forward to the journal. The question is whether every real shipment was recorded, which is completeness. An exception here means that revenue is understated.\n\nSo link the suspicion to the direction. Fear of overstatement calls for a start in the books. Fear of understatement calls for a start in documents outside the books.\n\nAn exam question may describe the test and leave out the word \"vouch\" or \"trace\". Ask where the sample came from. A choice that names the right documents in the wrong order is a wrong answer to watch for.\n\nVouching has a limit: a determined fraudster can forge support. Confirmation with the customer adds evidence from outside the company.",
           "followups": [
             "What does a confirmation prove about a recorded receivable?",
             "Which direction would the auditor use to test unrecorded shipments?",
@@ -238,7 +238,7 @@
         "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-plain": 1,
         "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-example": 2,
         "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-matters": 3,
-        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-detail": 1
+        "aud-auditing-receivables-and-revenue.sampling-for-fictitious-sales.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "7b0acaa8774c",
       "answers": [
         {
-          "id": "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-detail.v1",
+          "id": "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-detail.v2",
           "preset": "card-detail",
-          "text": "Leave a painting with a gallery and you have not sold it. The gallery pays you when someone buys it, and if nobody does, the painting comes home. A company that ships goods to a dealer on consignment is in the same position.\n\n**Why no sale has occurred.** The dealer (the consignee) does not have to pay until it sells the goods, and it can usually send back what does not sell. The risk of being left with them stays with the shipper (the consignor). Control has not passed, so there is no revenue under ASC 606, and the goods stay in the consignor's inventory wherever they are stored.\n\n**What the wrong entry does:**\n\n- **Revenue** is overstated, because nothing has been sold to an end customer.\n- **Receivables** are overstated, because the dealer owes nothing yet.\n- **Inventory** is understated and **cost of goods sold** overstated, because the cost was moved out as if the goods had been sold.\n\nIncome is overstated by the difference between the revenue and the cost removed, so the profit on the unsold goods.\n\n**The part that is right.** If the dealer sold some of the goods before year-end, the revenue on those is earned. The correction covers only the unsold share, for both the selling price and the cost.\n\nThe exam trap is the shipping term. FOB shipping point decides nothing here, because the terms of the consignment, not the shipment, determine control.",
+          "text": "Leave a painting with a gallery and you have not sold it. The gallery pays you when someone buys it, and if nobody does, the painting comes home. A company that ships goods to a dealer on consignment is in the same position.\n\n**Why no sale has occurred.** The dealer (the consignee) does not have to pay until it sells the goods, and it can usually send back what does not sell. The risk of being left with them stays with the shipper (the consignor). Control has not passed, so there is no revenue under ASC 606, and the goods stay in the consignor's inventory wherever they are stored.\n\n**What the wrong entry does:**\n\n- **Revenue** is overstated, because nothing has been sold to an end customer.\n- **Receivables** are overstated, because the dealer owes nothing yet.\n- **Inventory** is understated and **cost of goods sold** overstated, because the cost was moved out as if the goods had been sold.\n\nIncome is overstated by the difference between the revenue and the cost removed, which is the profit on the unsold goods.\n\n**The part that is right.** If the dealer sold some of the goods before year-end, the revenue on those is earned. The correction covers only the unsold share, for both the selling price and the cost.\n\nThe exam trap is the shipping term. FOB shipping point decides nothing here, because the terms of the consignment, not the shipment, determine control.",
           "followups": [
             "Which documents would show the auditor that these are consignment terms?",
             "Why does an ordinary cutoff test fail to catch this?",
@@ -382,7 +382,7 @@
         "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-plain": 1,
         "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-example": 2,
         "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-matters": 2,
-        "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-detail": 1
+        "aud-auditing-receivables-and-revenue.consignment-recorded-as-sale.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps.v2",
+          "id": "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with what was left from last year.** The allowance opened at $30,000.\n2. **Take off the write-offs.** They used up part of it: $30,000 - $25,000 = $5,000.\n3. **Add the recoveries.** Cash collected on accounts already written off goes back into the allowance: $5,000 + $4,000 = $9,000. This is the balance before any expense.\n4. **Find where the allowance must end.** Management's estimate of expected credit losses, which the auditor evaluates, is $40,000.\n5. **Fill the gap with expense.** $40,000 - $9,000 = **$31,000**.\n\nAs one equation, solved for expense: $40,000 - $30,000 + $25,000 - $4,000 = $31,000.\n\nThe most common mistake is to compare only the two balances: $40,000 - $30,000 = $10,000. That leaves out the activity during the year and understates expense by $31,000 - $10,000 = $21,000. Another is to add the recoveries instead of subtracting them, which gives $39,000. A recovery already refills the allowance, so less expense is needed, not more.",
+          "text": "1. **Start with what was left from last year.** The allowance opened at $30,000.\n2. **Take off the write-offs.** They used up part of it: $30,000 - $25,000 = $5,000.\n3. **Add the recoveries.** Cash collected on accounts already written off goes back into the allowance: $5,000 + $4,000 = $9,000. This is the balance before any expense.\n4. **Find where the allowance must end.** Management's estimate of expected credit losses, which the auditor evaluates, is $40,000.\n5. **Fill the gap with expense.** $40,000 - $9,000 = **$31,000**.\n\nAs one equation, solved for expense: $40,000 - $30,000 + $25,000 - $4,000 = $31,000.\n\nAn easy mistake is to compare only the two balances: $40,000 - $30,000 = $10,000. That leaves out the activity during the year and understates expense by $31,000 - $10,000 = $21,000. Another is to add the recoveries instead of subtracting them, which gives $39,000. A recovery already refills the allowance, so less expense is needed, not more.",
           "followups": [
             "What if write-offs had been larger than the opening allowance?",
             "What if the client's books show expense of $27,000?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-plain": 2,
-        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps": 2,
+        "aud-auditing-receivables-and-revenue.allowance-rollforward.card-steps": 3,
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-matters": 2,
         "aud-auditing-receivables-and-revenue.allowance-rollforward.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "2e2048420c19",
       "answers": [
         {
-          "id": "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-detail.v1",
+          "id": "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-detail.v2",
           "preset": "card-detail",
-          "text": "A customer may owe every dollar and be about to pay it. The rights assertion asks a different question: pay whom?\n\nThe terms on the card describe two kinds of arrangement:\n\n- **Factored or sold.** The company transfers receivables to a finance company for cash today. If the transfer is a true sale, the receivables no longer belong to the company and should leave its balance sheet.\n- **Pledged.** The company keeps the receivables but promises them as security for a loan. They stay on its balance sheet, and the notes tell readers that a lender has a claim on them.\n\nEither way, the claim is less free than the balance alone suggests. That is why the matter touches both **rights** (does the entity control the asset?) and **presentation and disclosure** (has the reader been told?).\n\nExistence is not the problem, and this is the usual trap. Customers can confirm balances that were sold months ago, because they still owe the money. A clean confirmation says nothing about who is entitled to it. The auditor finds out from loan agreements, bank correspondence, factoring contracts, and minutes that approve the financing.\n\nThe other disclosures on the card serve the same reader. Receivables from related parties may not have been agreed at arm's length. A concentration, such as half the balance owed by one customer, means that one failure could take much of the asset with it.",
+          "text": "A customer may owe every dollar and be about to pay it. The rights assertion asks a different question: pay whom?\n\nTwo kinds of arrangement raise it:\n\n- **Factored or sold.** The company transfers receivables to a finance company for cash today. If the transfer is a true sale, the receivables no longer belong to the company and should leave its balance sheet.\n- **Pledged.** The company keeps the receivables but promises them as security for a loan. They stay on its balance sheet, and the notes tell readers that a lender has a claim on them.\n\nEither way, the claim is less free than the balance alone suggests. That is why the matter touches both **rights** (does the entity control the asset?) and **presentation and disclosure** (has the reader been told?).\n\nExistence is not the problem, and this is a trap to watch for. Customers can confirm balances that were sold months ago, because they still owe the money. A clean confirmation says nothing about who is entitled to it. The auditor finds out from loan agreements, bank correspondence, factoring contracts, and minutes that approve the financing.\n\nThe other disclosures on the card serve the same reader. Receivables from related parties may not have been agreed at arm's length. A concentration, such as half the balance owed by one customer, means that one failure could take much of the asset with it.",
           "followups": [
             "What does ASC 606 require in the notes about revenue?",
             "How should large credit balances in customer accounts be reported?",
@@ -718,7 +718,7 @@
         "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-plain": 1,
         "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-example": 2,
         "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-matters": 2,
-        "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-detail": 1
+        "aud-auditing-receivables-and-revenue.pledged-or-factored-receivables.card-detail": 2
       }
     }
   ]

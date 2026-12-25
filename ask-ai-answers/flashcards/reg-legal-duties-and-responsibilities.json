@@ -126,9 +126,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.negligence-elements.card-matters.v3",
           "preset": "card-matters",
-          "text": "Most clients cannot tell good tax work from bad. They learn the difference when a notice arrives. Negligence law gives them a remedy even if the engagement letter said nothing about quality, because the duty of care comes with the job.\n\nThe four elements also stop the CPA from becoming an insurer of every result. Suppose two clients each lose $20,000 when the IRS disallows a deduction.\n\n- **Koala Co.'s CPA** researched the question, warned Koala in writing that the position might fail, and followed the firm's review steps. Koala chose to go ahead.\n- **Polar Inc.'s CPA** claimed the same deduction without reading the rule, and no one reviewed the return.\n\nThe loss is the same, and the outcomes are not. Koala cannot show a breach, so it bears the $20,000. Polar can probably recover. The difference is in the files.\n\nFor the CPA, that makes everyday habits worth money. Research notes, a completed checklist, and a letter to the client about risk are what a court looks at years later, when nobody remembers the conversation. A CPA who did careful work and kept no record of it may lose to a client who sounds more certain.",
+          "text": "Most clients cannot tell good tax work from bad. They learn the difference when a notice arrives. Negligence law gives them a remedy even if the engagement letter said nothing about quality, because the duty of care comes with the job.\n\nThe four elements also stop the CPA from becoming an insurer of every result. Suppose two clients each pay $20,000 of penalties when the IRS disallows a deduction.\n\n- **Koala Co.'s CPA** researched the question, warned Koala in writing that the position might fail, and followed the firm's review steps. Koala chose to go ahead.\n- **Polar Inc.'s CPA** claimed the same deduction without reading the rule, and no one reviewed the return.\n\nThe loss is the same, and the outcomes are not. Koala cannot show a breach, so it bears the $20,000. Polar can probably recover. The difference is in the files.\n\nFor the CPA, that makes everyday habits worth money. Research notes, a completed checklist, and a letter to the client about risk are what a court looks at years later, when nobody remembers the conversation. A CPA who did careful work and kept no record of it may lose to a client who sounds more certain.",
           "followups": [
             "What evidence helps show that a CPA breached the standard?",
             "Can contract terms limit damages for negligence?",
@@ -141,7 +141,7 @@
       "versions": {
         "reg-legal-duties-and-responsibilities.negligence-elements.card-plain": 1,
         "reg-legal-duties-and-responsibilities.negligence-elements.card-example": 2,
-        "reg-legal-duties-and-responsibilities.negligence-elements.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.negligence-elements.card-matters": 3,
         "reg-legal-duties-and-responsibilities.negligence-elements.card-detail": 1
       }
     },
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters.v3",
+          "id": "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters.v4",
           "preset": "card-matters",
-          "text": "It would be unfair for a client to hide a fact and then collect from the CPA for not finding it. The defense puts each part of the loss on the person who caused it.\n\nClients seldom see this coming. They expect that hiding something risks a larger tax bill. It can also cost them the right to recover for the CPA's own mistake, in some states all of it.\n\nFor the CPA, everything depends on proof. Suppose Polar Inc. loses $50,000 because rental income from a second building was left off its return. The CPA says, \"They never told me about the building.\" Polar's owner says, \"I mentioned it on the phone.\"\n\n- **The CPA has a signed questionnaire** in which Polar answered \"none\" to a question about other income. The defense is strong, and Polar may recover little or nothing.\n- **The CPA has only a memory of the call.** A court may believe the owner, and the CPA may pay the $50,000 for an omission the client made.\n\nThe facts could be identical. What differs is a form that takes the client ten minutes to fill in. That is why firms send questionnaires every year and will not start a return until they come back.",
+          "text": "It would be unfair for a client to hide a fact and then collect from the CPA for not finding it. The defense puts each part of the loss on the person who caused it.\n\nClients seldom see this coming. They expect that hiding something risks a larger tax bill. It can also cost them the right to recover for the CPA's own mistake, in some states all of it.\n\nFor the CPA, everything depends on proof. Suppose Polar Inc. pays $50,000 of penalties because rental income from a second building was left off its return. The CPA says, \"They never told me about the building.\" Polar's owner says, \"I mentioned it on the phone.\"\n\n- **The CPA has a signed questionnaire** in which Polar answered \"none\" to a question about other income. The defense is strong, and Polar may recover little or nothing.\n- **The CPA has only a memory of the call.** A court may believe the owner, and the CPA may pay the $50,000 for an omission the client made.\n\nThe facts could be identical. What differs is a form that takes the client ten minutes to fill in. That is why firms send questionnaires every year and will not start a return until they come back.",
           "followups": [
             "What other defenses does a CPA usually have?",
             "Is an engagement letter also useful as evidence?",
@@ -381,7 +381,7 @@
       "versions": {
         "reg-legal-duties-and-responsibilities.clients-own-fault.card-plain": 1,
         "reg-legal-duties-and-responsibilities.clients-own-fault.card-example": 2,
-        "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters": 3,
+        "reg-legal-duties-and-responsibilities.clients-own-fault.card-matters": 4,
         "reg-legal-duties-and-responsibilities.clients-own-fault.card-detail": 1
       }
     },
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters.v3",
           "preset": "card-matters",
-          "text": "A return or a set of statements can be copied to hundreds of people. If each could sue over a careless error, a $3,000 engagement could bring unlimited liability, and CPAs would raise their fees or refuse the work. If no outsider could sue, lenders would bear losses that a CPA caused. The three approaches are different answers to the same problem.\n\nThe answer decides who absorbs the loss. Suppose Koala Co. told its CPA that it would show its return to \"a bank or two.\" Kodiak Bank lent $400,000 on a return that overstated income through a careless error, and $150,000 was never repaid.\n\n- **Ultramares state:** the bank bears the $150,000.\n- **Restatement state:** the bank can sue, and the CPA may bear it.\n\nThe parties can shift that result before any money moves. A lender can write to the CPA to say that it will rely on the return for this loan. That gives it standing even in the strictest state. A CPA can ask at the start who will see the work, then price the job for that reader or limit its use in writing.\n\nA lender who assumes that it can always sue the borrower's CPA may find out too late which state it is in.",
+          "text": "A return or a set of statements can be copied to hundreds of people. If each could sue over a careless error, a $3,000 engagement could bring unlimited liability, and CPAs would raise their fees or refuse the work. If no outsider could sue, lenders would bear losses that a CPA caused. The three approaches are different answers to the same problem.\n\nThe answer decides who absorbs the loss. Suppose Koala Co. told its CPA that it would show its return to \"a bank or two.\" Kodiak Bank lent $400,000 on a return that overstated income through a careless error, and $150,000 was never repaid.\n\n- **Ultramares state:** the bank bears the $150,000.\n- **Restatement state:** the bank can sue, and the CPA may bear it.\n\nThe parties can shift that result before any money moves. A lender can write to the CPA to say that it will rely on the return for this loan. If the letter comes before the work is done, that helps it sue even in the strictest state. A CPA can ask at the start who will see the work, then price the job for that reader or limit its use in writing.\n\nA lender who assumes that it can always sue the borrower's CPA may find out too late which state it is in.",
           "followups": [
             "Must an outsider also prove that its reliance was reasonable?",
             "What changes if the CPA committed fraud?",
@@ -525,7 +525,7 @@
       "versions": {
         "reg-legal-duties-and-responsibilities.third-party-approaches.card-plain": 1,
         "reg-legal-duties-and-responsibilities.third-party-approaches.card-example": 2,
-        "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.third-party-approaches.card-matters": 3,
         "reg-legal-duties-and-responsibilities.third-party-approaches.card-detail": 1
       }
     },
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters.v3",
           "preset": "card-matters",
-          "text": "One sentence in a planning meeting can decide who bears a loan loss. In a Restatement state, a client's remark that it will \"show this to a bank\" brings that bank inside the CPA's responsibility.\n\nCPAs often let such remarks pass. Suppose Sloth Bear Co. tells its CPA in January, \"We'll use this return to get a loan somewhere.\" The CPA charges $2,500, works quickly, and misses an error that overstates income by $120,000. A bank lends $500,000 on the strength of the return, and Sloth Bear defaults with $200,000 unpaid.\n\n- In a Restatement state, the bank can sue. The CPA faces a claim of up to $200,000 on a $2,500 job.\n- In an Ultramares state, the bank cannot sue for negligence, and it writes off the $200,000.\n\nEach side could have protected itself. The CPA, hearing about the loan, could have checked the work with a lender in mind, set a different fee, or declined. The bank could have told the CPA its name and its purpose before lending, which would have met even the strict test.\n\nWaiting until the borrower defaults is too late for both. What counts is what the CPA knew while doing the work.",
+          "text": "One sentence in a planning meeting can decide who bears a loan loss. In a Restatement state, a client's remark that it will \"show this to a bank\" brings that bank inside the CPA's responsibility.\n\nCPAs often let such remarks pass. Suppose Sloth Bear Co. tells its CPA in January, \"We'll use this return to get a loan somewhere.\" The CPA charges $2,500, works quickly, and misses an error that overstates income by $120,000. A bank lends $500,000 on the strength of the return, and Sloth Bear defaults with $200,000 unpaid.\n\n- In a Restatement state, the bank can sue. The CPA faces a claim of up to $200,000 on a $2,500 job.\n- In an Ultramares state, the bank cannot sue for negligence, and it writes off the $200,000.\n\nEach side could have protected itself. The CPA, hearing about the loan, could have checked the work with a lender in mind, set a different fee, or declined. The bank could have told the CPA its name and its purpose before the return was prepared, which might have met even the strict test.\n\nWaiting until the borrower defaults is too late for both. What counts is what the CPA knew while doing the work.",
           "followups": [
             "How does fraud change the lender's position?",
             "Can the borrower sue the CPA over the same error?",
@@ -573,7 +573,7 @@
       "versions": {
         "reg-legal-duties-and-responsibilities.unnamed-lender.card-plain": 1,
         "reg-legal-duties-and-responsibilities.unnamed-lender.card-example": 2,
-        "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters": 2,
+        "reg-legal-duties-and-responsibilities.unnamed-lender.card-matters": 3,
         "reg-legal-duties-and-responsibilities.unnamed-lender.card-detail": 1
       }
     },
@@ -627,12 +627,12 @@
     },
     {
       "question": "reg-legal-duties-and-responsibilities.disclosure-without-consent",
-      "hash": "4da51e73b144",
+      "hash": "5ea3268023b6",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-detail.v1",
+          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-detail.v2",
           "preset": "card-detail",
-          "text": "The starting rule is that a preparer may not disclose *or use* a client's return information without written consent. The exceptions are the cases where sharing is part of the job or the law requires it.\n\n- **Filing the return.** The client hired the CPA to send it to the IRS.\n- **A court order, or a valid subpoena or summons.** The client's wishes cannot override a legal command.\n- **Others in the firm who work on the return.** They are bound by the same duty. A colleague with no role in the work is not covered.\n- **An ethics investigation or peer review.** The profession has to be able to check a CPA's work. This one comes from the AICPA Code.\n\n**Consent must be in writing.** A phone call or a nod is not enough, even when the client plainly wants the information sent.\n\n**\"Use\" is covered as well as disclosure.** A preparer who studies return data to sell the client an investment has used it, though nothing left the office. That needs written consent too.\n\n**The penalties.** An improper disclosure or use brings a civil penalty under Section 6713 and can be a crime under Section 7216.\n\nOn the exam, the tempting wrong answer is a request that seems helpful: a lender, a family member, or the client's new accountant. Good motives are not an exception. Ask whether the disclosure is on the list, and if not, whether there is a signature.",
+          "text": "The starting rule is that a preparer may not disclose *or use* a client's return information without written consent. The exceptions are the cases where sharing is part of the job or the law requires it.\n\n- **Filing the return.** The client hired the CPA to send it to the IRS.\n- **A court order, or a valid subpoena or summons.** The client's wishes cannot override a legal command.\n- **Others in the firm who work on the return.** They are bound by the same duty. A colleague with no role in the work is not covered.\n- **An ethics investigation or peer review.** The profession has to be able to check a CPA's work. The AICPA Code and the tax regulations both allow this one.\n\n**Consent must be in writing.** A phone call or a nod is not enough, even when the client plainly wants the information sent.\n\n**\"Use\" is covered as well as disclosure.** A preparer who studies return data to sell the client an investment has used it, though nothing left the office. That needs written consent too.\n\n**The penalties.** An improper disclosure or use brings a civil penalty under Section 6713 and can be a crime under Section 7216.\n\nOn the exam, the tempting wrong answer is a request that seems helpful: a lender, a family member, or the client's new accountant. Good motives are not an exception. Ask whether the disclosure is on the list, and if not, whether there is a signature.",
           "followups": [
             "Who owns the CPA's working papers?",
             "What else must a preparer do to protect client data?",
@@ -642,7 +642,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example.v2",
+          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example.v3",
           "preset": "card-example",
           "text": "Three requests about Mira's return reach the CPA in one week.\n\n1. **A mortgage lender phones to confirm Mira's income.** Mira has said on the phone that this is fine. **Not allowed yet.** A lender is not on the list of exceptions, and consent must be written.\n2. **A staff accountant who is preparing the return asks for Mira's brokerage statements.** **Allowed.** This is sharing within the firm with someone working on the return.\n3. **A court orders the CPA to produce the return.** **Allowed**, whether or not Mira agrees.\n\nThe friendliest request is the one that has to wait.\n\n**Change one fact.** The staff accountant works in the firm's wealth management group and wants the statements to pitch Mira an investment account. It is the same firm and the same documents, but this person is not working on the return, and the purpose is sales. The firm needs Mira's written consent first.",
           "followups": [
@@ -654,7 +654,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters.v2",
+          "id": "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters.v3",
           "preset": "card-matters",
           "text": "A tax return shows what a person earns, owes, and owns, and often details of health and family. People give all of it to a preparer because they must. If they could not trust that it stays there, many would hold back facts, and returns would be wrong.\n\nA slip can hurt the client in ways money does not fix. Suppose a CPA gets a friendly call from someone who claims to be helping Dana with a loan. The CPA reads out Dana's income and bank interest. The caller works for a former spouse who is suing for more support.\n\n- Dana loses control of the facts in the middle of a court case.\n- The CPA has disclosed return information without written consent, which brings a civil penalty and can be prosecuted as a crime.\n- Dana may also sue, and may complain to the state board.\n\n\"I was trying to help\" appears nowhere on the list of exceptions.\n\nThe safe habit costs a few minutes. The CPA tells the caller that a signed form is needed, then contacts Dana directly. A real lender will understand, because it hears the same answer from every preparer. Someone with no right to the information usually does not call back.",
           "followups": [
@@ -668,9 +668,9 @@
       ],
       "versions": {
         "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-plain": 1,
-        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example": 2,
-        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters": 2,
-        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-detail": 1
+        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-example": 3,
+        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-matters": 3,
+        "reg-legal-duties-and-responsibilities.disclosure-without-consent.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "3859f5666390",
       "answers": [
         {
-          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-detail.v1",
+          "id": "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-detail.v2",
           "preset": "card-detail",
-          "text": "A privilege lets a client refuse to reveal a communication, even in a legal proceeding. Clients have long had one with their attorneys. Section 7525 lends part of it to tax advice from other federally authorized practitioners, so that asking a CPA a tax question is about as safe as asking a lawyer the same thing.\n\n**Whose advice.** A CPA, an enrolled agent, or an attorney. An unlicensed preparer is not on the list, so talks with one are not protected.\n\n**What kind of communication.** Tax *advice*, to the same extent it would be protected if it came from an attorney. Work on the return itself is not advice.\n\n**Which matters.** Both of these must fit:\n\n- The matter is **noncriminal**.\n- It is a tax matter before the IRS, such as an examination, or a federal tax case in federal court.\n\n**Where it does not reach.** State courts, business lawsuits, divorces, and any criminal case. The same email can be protected in an IRS examination and open to the other side in a contract suit.\n\n**Whose right it is.** The privilege protects the client, so the client decides whether to claim it.\n\nOn the exam, check three things in order: was it advice, is the matter a federal tax matter, and is it civil? A single \"no\" ends the protection. The most common distractor changes only the last one, by turning an examination into a criminal investigation.",
+          "text": "A privilege lets a client refuse to reveal a communication, even in a legal proceeding. Clients have long had one with their attorneys. Section 7525 lends part of it to tax advice from other federally authorized practitioners, so that asking a CPA a tax question is about as safe as asking a lawyer the same thing.\n\n**Whose advice.** A CPA, an enrolled agent, or an attorney. An unlicensed preparer is not on the list, so talks with one are not protected.\n\n**What kind of communication.** Tax *advice*, to the same extent it would be protected if it came from an attorney. Work on the return itself is not advice.\n\n**Which matters.** Both of these must fit:\n\n- The matter is **noncriminal**.\n- It is a tax matter before the IRS, such as an examination, or a federal tax case in federal court.\n\n**Where it does not reach.** State courts, business lawsuits, divorces, and any criminal case. The same email can be protected in an IRS examination and open to the other side in a contract suit.\n\n**Whose right it is.** The privilege protects the client, so the client decides whether to claim it.\n\nOn the exam, check three things in order: was it advice, is the matter a federal tax matter, and is it civil? A single \"no\" ends the protection. The wrong choice to watch for changes only the last one, by turning an examination into a criminal investigation.",
           "followups": [
             "Which tax communications does this privilege leave out?",
             "How does the attorney-client privilege go further?",
@@ -766,7 +766,7 @@
         "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-plain": 1,
         "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-example": 2,
         "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-matters": 2,
-        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-detail": 1
+        "reg-legal-duties-and-responsibilities.privilege-where-it-applies.card-detail": 2
       }
     },
     {

@@ -438,9 +438,9 @@
       "hash": "83d4fc4bf61e",
       "answers": [
         {
-          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-detail.v1",
+          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ending retained earnings are $374,000 because each movement joins the balance at the rate of its own time, and the opening balance is already in dollars.\n\n- **The $300,000** is last year's finished answer. It needs no exchange rate, and giving it one would change what earlier years reported.\n- **The €100,000 of income** came in over the whole year, so the $1.10 average suits it. It is the same $110,000 that the translated income statement shows, so the two statements agree.\n- **The €30,000 of dividends** were declared on one day, when the euro was worth $1.20. That takes away $36,000. What the euro was worth on the payment date does not matter here, because the amount was set aside for the owners when it was declared.\n\n**What this leads to.** Retained earnings and stock together are the part of equity that does not follow the current rate. Set them against translated net assets, and the gap is the cumulative translation adjustment. The $374,000 is one input to that step.\n\n**A sensible check.** In euros, the subsidiary kept €70,000 of the year's profit. In dollars, retained earnings rose by $74,000, or about $1.06 for each euro. That looks strange, since the euro was never that low. It happens because the dividend left at a higher rate than the profit came in.\n\nOn the exam, two extra facts may be given: the year-end rate and the opening balance in euros. Neither is needed for this question.",
+          "text": "Ending retained earnings are $374,000 because each movement joins the balance at the rate of its own time, and the opening balance is already in dollars.\n\n- **The $300,000** is last year's finished answer. It needs no exchange rate, and giving it one would change what earlier years reported.\n- **The €100,000 of income** came in over the whole year, so the $1.10 average suits it. It is the same $110,000 that the translated income statement shows, so the two statements agree.\n- **The €30,000 of dividends** were declared on one day, when the euro was worth $1.20. That takes away $36,000. What the euro was worth on the payment date does not matter here, because the amount was set aside for the owners when it was declared.\n\n**What this leads to.** Retained earnings and stock together are the part of equity that does not follow the current rate. Set them against translated net assets, and the gap is the cumulative translation adjustment. The $374,000 is one input to that step.\n\n**A sensible check.** In euros, the subsidiary kept €70,000 of the year's profit. In dollars, retained earnings rose by $74,000, or about $1.06 for each euro. That looks strange, since both of the rates used are higher. It happens because the dividend left at a higher rate than the profit came in.\n\nOn the exam, two extra facts may be given: the year-end rate and the opening balance in euros. Neither is needed for this question.",
           "followups": [
             "How does the $374,000 enter the CTA computation?",
             "What if the subsidiary had a loss this year?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-steps.v2",
+          "id": "bar-foreign-currency-translation.translated-retained-earnings-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the opening balance in dollars.** It comes straight from last year's translated statements: $300,000. Do not translate it again.\n2. **Translate income at the average rate.** It was earned all year: €100,000 × $1.10 = $110,000.\n3. **Translate dividends at the declaration-date rate.** They belong to one day: €30,000 × $1.20 = $36,000.\n4. **Roll the balance forward.** $300,000 + $110,000 - $36,000 = **$374,000**.\n\nThe most common mistake is to use the average rate for the dividend as well: €30,000 × $1.10 = $33,000, which gives $377,000. That is $3,000 too high, because the euros left when each was worth $0.10 more than the average.\n\nA second mistake is to net the year in euros first: €100,000 - €30,000 = €70,000, and €70,000 × $1.10 = $77,000. It leads to the same wrong $377,000.",
+          "text": "1. **Take the opening balance in dollars.** It comes straight from last year's translated statements: $300,000. Do not translate it again.\n2. **Translate income at the average rate.** It was earned all year: €100,000 × $1.10 = $110,000.\n3. **Translate dividends at the declaration-date rate.** They belong to one day: €30,000 × $1.20 = $36,000.\n4. **Roll the balance forward.** $300,000 + $110,000 - $36,000 = **$374,000**.\n\nAn easy mistake is to use the average rate for the dividend as well: €30,000 × $1.10 = $33,000, which gives $377,000. That is $3,000 too high, because the euros left when each was worth $0.10 more than the average.\n\nA second mistake is to net the year in euros first: €100,000 - €30,000 = €70,000, and €70,000 × $1.10 = $77,000. It leads to the same wrong $377,000.",
           "followups": [
             "What if half the dividend were declared at $1.05?",
             "What if I translated the ending balance at year-end?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.translated-retained-earnings-computation.card-plain": 1,
-        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-steps": 2,
+        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-steps": 3,
         "bar-foreign-currency-translation.translated-retained-earnings-computation.card-matters": 2,
-        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-detail": 1
+        "bar-foreign-currency-translation.translated-retained-earnings-computation.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "550d1b5586b5",
       "answers": [
         {
-          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-detail.v1",
+          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two measures of the same business disagree by $30,000, and exchange rates are the reason. Net assets at today's rate come to $550,000. Stock and retained earnings, at the rates when they arose, come to $580,000.\n\n**The balance and the change.** The $30,000 has built up over all the years since the parent has owned the subsidiary. Of that, $12,000 was there when the year began. So this year's exchange loss is the other $18,000.\n\n- The **$30,000 debit** is a balance. It belongs in AOCI, on the balance sheet.\n- The **$18,000 loss** is this year's movement. It belongs in OCI, in the statement of comprehensive income.\n\n**Reading the sign.** If net assets are below stock and retained earnings, the missing amount is a debit, an accumulated loss. If they are above, it is a credit, an accumulated gain.\n\n**Opening balances on the other side.** With an opening **credit** of $12,000, the CTA would have moved from +$12,000 to -$30,000, and the year's loss would be $42,000. Put the balances on a number line if you are unsure.\n\n**The weakness of a plug.** It balances whatever you did. A wrong rate on any asset or on dividends goes into it unseen, so check the $18,000 by the direct method.\n\nOn the exam, a question asks for either the balance or the year's amount, and both figures are always among the choices. Look for \"AOCI at year-end\" or \"OCI for the year.\"",
+          "text": "Two measures of the same business disagree by $30,000, and exchange rates are the reason. Net assets at today's rate come to $550,000. Stock and retained earnings, at the rates when they arose, come to $580,000.\n\n**The balance and the change.** The $30,000 has built up over all the years since the parent has owned the subsidiary. Of that, $12,000 was there when the year began. So this year's exchange loss is the other $18,000.\n\n- The **$30,000 debit** is a balance. It belongs in AOCI, on the balance sheet.\n- The **$18,000 loss** is this year's movement. It belongs in OCI, in the statement of comprehensive income.\n\n**Reading the sign.** If net assets are below stock and retained earnings, the missing amount is a debit, an accumulated loss. If they are above, it is a credit, an accumulated gain.\n\n**Opening balances on the other side.** With an opening **credit** of $12,000, the CTA would have moved from +$12,000 to -$30,000, and the year's loss would be $42,000. Put the balances on a number line if you are unsure.\n\n**The weakness of a plug.** It balances whatever you did. A wrong rate on any asset or on dividends goes into it unseen, so check the $18,000 by the direct method.\n\nOn the exam, a question asks for either the balance or the year's amount, and both figures may be among the choices. Look for \"AOCI at year-end\" or \"OCI for the year.\"",
           "followups": [
             "How does the direct method work?",
             "What if part of the subsidiary belongs to others?",
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-steps.v2",
+          "id": "bar-foreign-currency-translation.translation-adjustment-plug.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the equity accounts.** Stock and retained earnings carry their own dollar amounts: $300,000 + $280,000 = $580,000.\n2. **Compare them with net assets.** The two sides must be equal once the CTA is included: $580,000 - $550,000 = $30,000. Equity is too high, so the CTA is a **$30,000 debit**.\n3. **Take out what was already there.** The CTA started the year as a $12,000 debit, so only the increase is new: $30,000 - $12,000 = **$18,000 loss** in OCI.\n4. **Check.** $300,000 + $280,000 - $30,000 = $550,000, which equals net assets.\n\nThe most common mistake is to stop at step 2 and report $30,000 in OCI. That counts $12,000 of earlier years' losses again. A second mistake is to add the opening balance and report $42,000, which would be right only if the CTA had started as a $12,000 credit.",
+          "text": "1. **Add the equity accounts.** Stock and retained earnings carry their own dollar amounts: $300,000 + $280,000 = $580,000.\n2. **Compare them with net assets.** The two sides must be equal once the CTA is included: $580,000 - $550,000 = $30,000. Equity is too high, so the CTA is a **$30,000 debit**.\n3. **Take out what was already there.** The CTA started the year as a $12,000 debit, so only the increase is new: $30,000 - $12,000 = **$18,000 loss** in OCI.\n4. **Check.** $300,000 + $280,000 - $30,000 = $550,000, which equals net assets.\n\nAn easy mistake is to stop at step 2 and report $30,000 in OCI. That counts $12,000 of earlier years' losses again. A second mistake is to add the opening balance and report $42,000, which would be right only if the CTA had started as a $12,000 credit.",
           "followups": [
             "What if net assets had been $600,000?",
             "How were the $280,000 of retained earnings found?",
@@ -524,9 +524,9 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.translation-adjustment-plug.card-plain": 1,
-        "bar-foreign-currency-translation.translation-adjustment-plug.card-steps": 2,
+        "bar-foreign-currency-translation.translation-adjustment-plug.card-steps": 3,
         "bar-foreign-currency-translation.translation-adjustment-plug.card-matters": 2,
-        "bar-foreign-currency-translation.translation-adjustment-plug.card-detail": 1
+        "bar-foreign-currency-translation.translation-adjustment-plug.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "6deae3a75270",
       "answers": [
         {
-          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-detail.v1",
+          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every euro in the business gains from the day it arrives until year-end, and the $15,800 is the total of those gains.\n\n**The opening €300,000** was there for the whole rise, from $1.10 to $1.15, so each euro gained $0.05.\n\n**The €40,000 of income** arrived during the year. It is recorded at $1.13, the average, so it could gain only the last $0.02.\n\n**Dividends work backward.** Euros paid out are no longer there to gain or lose. If the subsidiary had declared €10,000 when the euro was worth $1.12, those euros would have missed the rise from $1.12 to $1.15. The gain would be €10,000 × $0.03 = $300 smaller.\n\n**Only equity movements count.** Buying a machine, collecting from a customer, or repaying a loan does not change net assets, so none of them appears. New stock issued during the year would appear, from its own date.\n\n**Why it matches the plug.** The plug compares year-end net assets with what each layer was recorded at. This method measures the same gap one layer at a time. If the two results differ, a rate has been misapplied somewhere.\n\nOn the exam, this may be the faster route. When a question gives net assets, income, dividends, and rates, but no stock or retained earnings in dollars, it is the only one. The usual wrong choice applies the full year's change to ending net assets.",
+          "text": "Every euro in the business gains from the day it arrives until year-end, and the $15,800 is the total of those gains.\n\n**The opening €300,000** was there for the whole rise, from $1.10 to $1.15, so each euro gained $0.05.\n\n**The €40,000 of income** arrived during the year. It is recorded at $1.13, the average, so it could gain only the last $0.02.\n\n**Dividends work backward.** Euros paid out are no longer there to gain or lose. If the subsidiary had declared €10,000 when the euro was worth $1.12, those euros would have missed the rise from $1.12 to $1.15. The gain would be €10,000 × $0.03 = $300 smaller.\n\n**Only equity movements count.** Buying a machine, collecting from a customer, or repaying a loan does not change net assets, so none of them appears. New stock issued during the year would appear, from its own date.\n\n**Why it matches the plug.** The plug compares year-end net assets with what each layer was recorded at. This method measures the same gap one layer at a time. If the two results differ, a rate has been misapplied somewhere.\n\nOn the exam, this may be the faster route. When a question gives net assets, income, dividends, and rates, but no stock or retained earnings in dollars, it is the only one. The wrong choice to watch for applies the full year's change to ending net assets.",
           "followups": [
             "What does this gain do to the opening CTA?",
             "What if the subsidiary issued stock during the year?",
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-steps.v2",
+          "id": "bar-foreign-currency-translation.translation-adjustment-direct.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the opening net assets.** They were held for the whole rise: €300,000 × ($1.15 - $1.10) = $15,000.\n2. **Take the year's income.** It was recorded at the average, so it caught only the rest of the rise: €40,000 × ($1.15 - $1.13) = $800.\n3. **Add them.** The euro strengthened, so both are gains: $15,000 + $800 = **$15,800 gain** in OCI.\n4. **Check with the totals.** Ending net assets are €340,000 × $1.15 = $391,000. They were recorded at $330,000 + €40,000 × $1.13, which is $330,000 + $45,200 = $375,200. The difference is $391,000 - $375,200 = $15,800.\n\nThe most common mistake is to give all €340,000 the full $0.05, which makes $17,000. That is $1,200 too much: the €40,000 of income was not there for the first $0.03 of the rise.",
+          "text": "1. **Take the opening net assets.** They were held for the whole rise: €300,000 × ($1.15 - $1.10) = $15,000.\n2. **Take the year's income.** It was recorded at the average, so it caught only the rest of the rise: €40,000 × ($1.15 - $1.13) = $800.\n3. **Add them.** The euro strengthened, so both are gains: $15,000 + $800 = **$15,800 gain** in OCI.\n4. **Check with the totals.** Ending net assets are €340,000 × $1.15 = $391,000. They were recorded at $330,000 + €40,000 × $1.13, which is $330,000 + $45,200 = $375,200. The difference is $391,000 - $375,200 = $15,800.\n\nAn easy mistake is to give all €340,000 the full $0.05, which makes $17,000. That is $1,200 too much: the €40,000 of income was not there for the first $0.03 of the rise.",
           "followups": [
             "What if €10,000 of dividends had been declared?",
             "What entry records the gain in consolidation?",
@@ -572,9 +572,9 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.translation-adjustment-direct.card-plain": 1,
-        "bar-foreign-currency-translation.translation-adjustment-direct.card-steps": 2,
+        "bar-foreign-currency-translation.translation-adjustment-direct.card-steps": 3,
         "bar-foreign-currency-translation.translation-adjustment-direct.card-matters": 2,
-        "bar-foreign-currency-translation.translation-adjustment-direct.card-detail": 1
+        "bar-foreign-currency-translation.translation-adjustment-direct.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.single-date-gain-rate.card-steps.v2",
+          "id": "bar-foreign-currency-translation.single-date-gain-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Ask when the item was recognized.** The gain arose on the day the land was sold, when the euro was worth $1.15. It did not build up over the year.\n2. **Multiply by that day's rate.** €20,000 × $1.15 = **$23,000**.\n3. **Test the other two rates.** They should be rejected for a reason and not just because they are smaller. The average, €20,000 × $1.10 = $22,000, is for items spread over the year. The year-end rate, €20,000 × $1.08 = $21,600, is for assets and liabilities.\n4. **Add it to the rest of income.** The $23,000 joins the income that was translated at the average.\n\nThe most common mistake is to add the €20,000 to the year's other income and translate the total at $1.10. That gives $22,000 for the gain, which is $1,000 too low. The $1,000 turns up in the translation adjustment instead.",
+          "text": "1. **Ask when the item was recognized.** The gain arose on the day the land was sold, when the euro was worth $1.15. It did not build up over the year.\n2. **Multiply by that day's rate.** €20,000 × $1.15 = **$23,000**.\n3. **Test the other two rates.** They should be rejected for a reason and not just because they are smaller. The average, €20,000 × $1.10 = $22,000, is for items spread over the year. The year-end rate, €20,000 × $1.08 = $21,600, is for assets and liabilities.\n4. **Add it to the rest of income.** The $23,000 joins the income that was translated at the average.\n\nAn easy mistake is to add the €20,000 to the year's other income and translate the total at $1.10. That gives $22,000 for the gain, which is $1,000 too low. The $1,000 turns up in the translation adjustment instead.",
           "followups": [
             "How would a loss on the same date be translated?",
             "What if the land had been sold at year-end?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.single-date-gain-rate.card-plain": 1,
-        "bar-foreign-currency-translation.single-date-gain-rate.card-steps": 2,
+        "bar-foreign-currency-translation.single-date-gain-rate.card-steps": 3,
         "bar-foreign-currency-translation.single-date-gain-rate.card-matters": 2,
         "bar-foreign-currency-translation.single-date-gain-rate.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.indirect-exchange-quote.card-steps.v2",
+          "id": "bar-foreign-currency-translation.indirect-exchange-quote.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the units.** \"£0.80 per dollar\" gives pounds for one dollar, so the quote is indirect.\n2. **Divide.** Each 80 pence is worth one dollar, so count how many there are: £1,000 ÷ 0.80 = **$1,250**.\n3. **Check with the direct rate.** One pound is worth 1 ÷ 0.80 = $1.25, and £1,000 × $1.25 = $1,250.\n4. **Check that it makes sense.** A dollar costs less than a pound, so a pound is worth more than a dollar. The answer should be more than 1,000, and it is.\n\nThe most common mistake is to multiply: £1,000 × 0.80 = $800. Step 4 catches it, since $800 for £1,000 would make a pound worth less than a dollar. The answer is too low by $450, more than a third of the right amount.",
+          "text": "1. **Read the units.** \"£0.80 per dollar\" gives pounds for one dollar, so the quote is indirect.\n2. **Divide.** Each 80 pence is worth one dollar, so count how many there are: £1,000 ÷ 0.80 = **$1,250**.\n3. **Check with the direct rate.** One pound is worth 1 ÷ 0.80 = $1.25, and £1,000 × $1.25 = $1,250.\n4. **Check that it makes sense.** A dollar costs less than a pound, so a pound is worth more than a dollar. The answer should be more than 1,000, and it is.\n\nAn easy mistake is to multiply: £1,000 × 0.80 = $800. Step 4 catches it, since $800 for £1,000 would make a pound worth less than a dollar. The answer is too low by $450, more than a third of the right amount.",
           "followups": [
             "What if the quote were £1.25 per dollar?",
             "What if the quote fell to £0.75 per dollar?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.indirect-exchange-quote.card-plain": 1,
-        "bar-foreign-currency-translation.indirect-exchange-quote.card-steps": 2,
+        "bar-foreign-currency-translation.indirect-exchange-quote.card-steps": 3,
         "bar-foreign-currency-translation.indirect-exchange-quote.card-matters": 2,
         "bar-foreign-currency-translation.indirect-exchange-quote.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "529d1fe8afa6",
       "answers": [
         {
-          "id": "bar-foreign-currency-translation.translation-adjustment-presentation.card-detail.v1",
+          "id": "bar-foreign-currency-translation.translation-adjustment-presentation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The rule is about being seen: the year's currency effect has to appear where readers look at the year's results, right after net income.\n\n**Two formats are allowed:**\n\n- **One continuous statement.** It runs from revenue down to net income, then OCI, and then comprehensive income.\n- **Two statements, back to back.** The income statement ends with net income. The statement of comprehensive income starts from it and follows at once.\n\nThe statement of changes in equity will show the amounts too, but it cannot be the only place.\n\n**Tax has two forms as well.** Show the adjustment after tax, or show it before tax with the tax effect on its own line. Often there is no tax effect. A parent that intends to reinvest the subsidiary's earnings indefinitely records no deferred taxes on its investment.\n\n**What goes where:**\n\n- The **year's adjustment** is in OCI.\n- The **cumulative balance** is in AOCI, in equity on the balance sheet.\n- The **notes** carry the CTA from its opening to its closing balance, with the year's adjustment, its taxes, and any amounts moved to net income.\n\n**With outside owners,** OCI shows the full adjustment. The statement then divides net income and comprehensive income between the parent and the noncontrolling interest.\n\nOn the exam, the classic wrong choices are \"in net income,\" \"directly in retained earnings,\" and \"only in the statement of changes in equity.\"",
+          "text": "The rule is about being seen: the year's currency effect has to appear where readers look at the year's results, right after net income.\n\n**Two formats are allowed:**\n\n- **One continuous statement.** It runs from revenue down to net income, then OCI, and then comprehensive income.\n- **Two statements, back to back.** The income statement ends with net income. The statement of comprehensive income starts from it and follows at once.\n\nThe statement of changes in equity will show the amounts too, but it cannot be the only place.\n\n**Tax has two forms as well.** Show the adjustment after tax, or show it before tax with the tax effect on its own line. Often there is no tax effect. A parent that intends to reinvest the subsidiary's earnings indefinitely records no deferred taxes on its investment.\n\n**What goes where:**\n\n- The **year's adjustment** is in OCI.\n- The **cumulative balance** is in AOCI, in equity on the balance sheet.\n- The **notes** carry the CTA from its opening to its closing balance, with the year's adjustment, its taxes, and any amounts moved to net income.\n\n**With outside owners,** OCI shows the full adjustment. The statement then divides net income and comprehensive income between the parent and the noncontrolling interest.\n\nOn the exam, the wrong choices to watch for are \"in net income,\" \"directly in retained earnings,\" and \"only in the statement of changes in equity.\"",
           "followups": [
             "Where does a hedge of the investment appear?",
             "What happens to this line when the subsidiary is sold?",
@@ -718,7 +718,7 @@
         "bar-foreign-currency-translation.translation-adjustment-presentation.card-plain": 1,
         "bar-foreign-currency-translation.translation-adjustment-presentation.card-example": 2,
         "bar-foreign-currency-translation.translation-adjustment-presentation.card-matters": 2,
-        "bar-foreign-currency-translation.translation-adjustment-presentation.card-detail": 1
+        "bar-foreign-currency-translation.translation-adjustment-presentation.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.nci-share-of-translation.card-steps.v2",
+          "id": "bar-foreign-currency-translation.nci-share-of-translation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the outside owners' share.** The parent owns 75%, so they own 100% - 75% = 25%.\n2. **Take their share of income.** 25% × $100,000 = $25,000.\n3. **Take their share of the translation loss.** They bear the exchange effect too: 25% × $20,000 = $5,000.\n4. **Combine the two.** $25,000 - $5,000 = **$20,000**, their comprehensive income. As a check, the subsidiary's own is $100,000 - $20,000 = $80,000, and 25% of $80,000 is $20,000.\n5. **Report OCI in full.** The whole subsidiary is consolidated, so consolidated OCI shows the **full $20,000** loss.\n\nThe most common mistake is to put only the parent's part in consolidated OCI: 75% × $20,000 = $15,000. That leaves $5,000 of the loss out of the group's comprehensive income, although the assets that lost the value are all in the group's balance sheet.",
+          "text": "1. **Find the outside owners' share.** The parent owns 75%, so they own 100% - 75% = 25%.\n2. **Take their share of income.** 25% × $100,000 = $25,000.\n3. **Take their share of the translation loss.** They bear the exchange effect too: 25% × $20,000 = $5,000.\n4. **Combine the two.** $25,000 - $5,000 = **$20,000**, their comprehensive income. As a check, the subsidiary's own is $100,000 - $20,000 = $80,000, and 25% of $80,000 is $20,000.\n5. **Report OCI in full.** The whole subsidiary is consolidated, so consolidated OCI shows the **full $20,000** loss.\n\nAn easy mistake is to put only the parent's part in consolidated OCI: 75% × $20,000 = $15,000. That leaves $5,000 of the loss out of the group's comprehensive income, although the assets that lost the value are all in the group's balance sheet.",
           "followups": [
             "What if the subsidiary had a translation gain?",
             "What amount goes to the parent's AOCI?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.nci-share-of-translation.card-plain": 1,
-        "bar-foreign-currency-translation.nci-share-of-translation.card-steps": 2,
+        "bar-foreign-currency-translation.nci-share-of-translation.card-steps": 3,
         "bar-foreign-currency-translation.nci-share-of-translation.card-matters": 2,
         "bar-foreign-currency-translation.nci-share-of-translation.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps.v2",
+          "id": "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take Bear's share of the subsidiary's income.** Outsiders own 25%, so Bear gets 75% × $200,000 = $150,000.\n2. **Add Bear's own income.** It is not shared with anyone: $600,000 + $150,000 = $750,000. This is net income attributable to Bear.\n3. **Take Bear's share of the translation loss.** 75% × $40,000 = $30,000.\n4. **Combine them.** $750,000 - $30,000 = **$720,000**, comprehensive income attributable to Bear.\n5. **Check from the top.** The group has $600,000 + $200,000 - $40,000 = $760,000. The outsiders have 25% × ($200,000 - $40,000) = $40,000. What is left for Bear is $760,000 - $40,000 = $720,000.\n\nThe most common mistake is to share the income but charge Bear with the whole loss: $750,000 - $40,000 = $710,000. That is $10,000 too low, the part of the loss that the outsiders bear.",
+          "text": "1. **Take Bear's share of the subsidiary's income.** Outsiders own 25%, so Bear gets 75% × $200,000 = $150,000.\n2. **Add Bear's own income.** It is not shared with anyone: $600,000 + $150,000 = $750,000. This is net income attributable to Bear.\n3. **Take Bear's share of the translation loss.** 75% × $40,000 = $30,000.\n4. **Combine them.** $750,000 - $30,000 = **$720,000**, comprehensive income attributable to Bear.\n5. **Check from the top.** The group has $600,000 + $200,000 - $40,000 = $760,000. The outsiders have 25% × ($200,000 - $40,000) = $40,000. What is left for Bear is $760,000 - $40,000 = $720,000.\n\nAn easy mistake is to share the income but charge Bear with the whole loss: $750,000 - $40,000 = $710,000. That is $10,000 too low, the part of the loss that the outsiders bear.",
           "followups": [
             "What if the adjustment had been a $40,000 gain?",
             "What if Bear owned 100% of the subsidiary?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-plain": 1,
-        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps": 2,
+        "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-steps": 3,
         "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-matters": 3,
         "bar-foreign-currency-translation.parent-share-of-comprehensive-income.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.net-investment-hedge-entry.card-steps.v2",
+          "id": "bar-foreign-currency-translation.net-investment-hedge-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the loan at the start.** €200,000 × $1.20 = $240,000. This is the amount on the books.\n2. **Value it at year-end.** €200,000 × $1.15 = $230,000. A debt in euros takes the current rate.\n3. **Find the change.** $240,000 - $230,000 = $10,000. The company owes less, so it is a **gain**.\n4. **Record it.** Debit the loan to bring it down to $230,000. Credit OCI, because the loan is designated as a hedge of the net investment:\n\n```journal\nDr. Loan Payable[l] 10,000\nCr. OCI: Translation Adjustment[oci] 10,000\n```\n\nThe most common mistake is to credit a transaction gain in net income. That is right for an ordinary euro loan, but here it would overstate net income by $10,000 and leave the subsidiary's translation loss alone in OCI. A second mistake is to translate the loan at the average rate. It is a balance at year-end, so only $1.15 fits.",
+          "text": "1. **Value the loan at the start.** €200,000 × $1.20 = $240,000. This is the amount on the books.\n2. **Value it at year-end.** €200,000 × $1.15 = $230,000. A debt in euros takes the current rate.\n3. **Find the change.** $240,000 - $230,000 = $10,000. The company owes less, so it is a **gain**.\n4. **Record it.** Debit the loan to bring it down to $230,000. Credit OCI, because the loan is designated as a hedge of the net investment:\n\n```journal\nDr. Loan Payable[l] 10,000\nCr. OCI: Translation Adjustment[oci] 10,000\n```\n\nAn easy mistake is to credit a transaction gain in net income. That is right for an ordinary euro loan, but here it would overstate net income by $10,000 and leave the subsidiary's translation loss alone in OCI. A second mistake is to translate the loan at the average rate. It is a balance at year-end, so only $1.15 fits.",
           "followups": [
             "What if only half the loan were designated?",
             "What is the entry if the euro had risen?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.net-investment-hedge-entry.card-plain": 1,
-        "bar-foreign-currency-translation.net-investment-hedge-entry.card-steps": 2,
+        "bar-foreign-currency-translation.net-investment-hedge-entry.card-steps": 3,
         "bar-foreign-currency-translation.net-investment-hedge-entry.card-matters": 2,
         "bar-foreign-currency-translation.net-investment-hedge-entry.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps.v2",
+          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from dollars.** The investee's statements are already translated: income of $120,000 and a translation gain of $40,000.\n2. **Take the share of income.** 25% × $120,000 = $30,000. Credit equity in earnings, which is part of net income.\n3. **Take the share of the translation gain.** 25% × $40,000 = $10,000. Credit OCI, where the investee reports it too.\n4. **Raise the investment.** Both shares increase the stake: $30,000 + $10,000 = **$40,000**. This is the debit, and it equals the two credits.\n\nThe most common mistake is to put everything in earnings: 25% × ($120,000 + $40,000) = $40,000 of income, which overstates net income by $10,000. Another is to leave the translation gain out because the investee is not consolidated. The investment and OCI would then both be $10,000 too low.",
+          "text": "1. **Start from dollars.** The investee's statements are already translated: income of $120,000 and a translation gain of $40,000.\n2. **Take the share of income.** 25% × $120,000 = $30,000. Credit equity in earnings, which is part of net income.\n3. **Take the share of the translation gain.** 25% × $40,000 = $10,000. Credit OCI, where the investee reports it too.\n4. **Raise the investment.** Both shares increase the stake: $30,000 + $10,000 = **$40,000**. This is the debit, and it equals the two credits.\n\nAn easy mistake is to put everything in earnings: 25% × ($120,000 + $40,000) = $40,000 of income, which overstates net income by $10,000. Another is to leave the translation gain out because the investee is not consolidated. The investment and OCI would then both be $10,000 too low.",
           "followups": [
             "What if the $40,000 had been a loss?",
             "How is a dividend in euros recorded?",
@@ -990,9 +990,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters.v3",
+          "id": "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters.v4",
           "preset": "card-matters",
-          "text": "An investor in a foreign partner needs to know whether the partner is doing well or only its currency. One entry has to keep the two apart.\n\nSuppose Grizzly Inc. owns this 25% stake, carried at $300,000.\n\n- **Recorded correctly,** the stake earned $30,000, a return of 10%, and gained $10,000 more from the currency, in OCI.\n- **With all $40,000 in earnings,** the return looks like 13%. Grizzly's managers may put more money into the partner for a performance that came from the exchange rate. If the currency falls next year, the same managers will see a drop in \"earnings\" from a partner that did nothing wrong.\n- **With the $10,000 left out,** the investment is carried at $330,000 instead of $340,000. When Grizzly sells, the extra $10,000 appears as a gain on the sale, in a year when it did not arise.\n\nShareholders are misled in both cases, once about how good the partner is and once about when the value was gained.\n\nA foreign partner is also easy to overlook. Its amounts are on one line of the balance sheet and one line of the income statement, and Grizzly does not keep its books. Somebody has to ask the partner each year for its statements in enough detail to separate its income from the effect of exchange rates.",
+          "text": "An investor in a foreign partner needs to know whether the partner is doing well or only its currency. One entry has to keep the two apart.\n\nSuppose Grizzly Inc. owns this 25% stake, carried at $300,000.\n\n- **Recorded correctly,** the stake earned $30,000, a return of 10%, and gained $10,000 more from the currency, in OCI.\n- **With all $40,000 in earnings,** the return looks like 13%. Grizzly's managers may put more money into the partner for a performance that came from the exchange rate. If the currency falls next year, the same managers will see a drop in \"earnings\" from a partner that did nothing wrong.\n- **With the $10,000 left out,** the investment is carried at $330,000 instead of $340,000. When Grizzly sells, the extra $10,000 enters comprehensive income for the first time, in a year when it did not arise.\n\nShareholders are misled in both cases, once about how good the partner is and once about when the value was gained.\n\nA foreign partner is also easy to overlook. Its amounts are on one line of the balance sheet and one line of the income statement, and Grizzly does not keep its books. Somebody has to ask the partner each year for its statements in enough detail to separate its income from the effect of exchange rates.",
           "followups": [
             "When does the $10,000 reach net income?",
             "How do dividends change the investment account?",
@@ -1004,8 +1004,8 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.foreign-equity-method-investee.card-plain": 1,
-        "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps": 2,
-        "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters": 3,
+        "bar-foreign-currency-translation.foreign-equity-method-investee.card-steps": 3,
+        "bar-foreign-currency-translation.foreign-equity-method-investee.card-matters": 4,
         "bar-foreign-currency-translation.foreign-equity-method-investee.card-detail": 1
       }
     },
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.exchange-effect-on-cash.card-steps.v2",
+          "id": "bar-foreign-currency-translation.exchange-effect-on-cash.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Translate opening cash.** It takes the rate on that date: €50,000 × $1.20 = $60,000.\n2. **Translate closing cash.** It takes the year-end rate: €70,000 × $1.10 = $77,000.\n3. **Find the change in dollars.** $77,000 - $60,000 = $17,000 increase.\n4. **Translate the cash that came in.** Operations brought in €20,000 over the year, so use the average: €20,000 × $1.15 = $23,000.\n5. **Take the difference.** Cash rose by less than what came in: $23,000 - $17,000 = **$6,000 decrease**.\n6. **Check it directly.** €50,000 × $0.10 = $5,000, and €20,000 × $0.05 = $1,000. Together, they make $6,000.\n\nThe most common mistake is to report the $17,000 change as operating cash flow and leave out the separate line. That is $6,000 too low, and it blames the business for what the currency did.",
+          "text": "1. **Translate opening cash.** It takes the rate on that date: €50,000 × $1.20 = $60,000.\n2. **Translate closing cash.** It takes the year-end rate: €70,000 × $1.10 = $77,000.\n3. **Find the change in dollars.** $77,000 - $60,000 = $17,000 increase.\n4. **Translate the cash that came in.** Operations brought in €20,000 over the year, so use the average: €20,000 × $1.15 = $23,000.\n5. **Take the difference.** Cash rose by less than what came in: $23,000 - $17,000 = **$6,000 decrease**.\n6. **Check it directly.** €50,000 × $0.10 = $5,000, and €20,000 × $0.05 = $1,000. Together, they make $6,000.\n\nAn easy mistake is to report the $17,000 change as operating cash flow and leave out the separate line. That is $6,000 too low, and it blames the business for what the currency did.",
           "followups": [
             "What if the euro had risen to $1.30?",
             "What if operations had used up €20,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.exchange-effect-on-cash.card-plain": 1,
-        "bar-foreign-currency-translation.exchange-effect-on-cash.card-steps": 2,
+        "bar-foreign-currency-translation.exchange-effect-on-cash.card-steps": 3,
         "bar-foreign-currency-translation.exchange-effect-on-cash.card-matters": 2,
         "bar-foreign-currency-translation.exchange-effect-on-cash.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-steps.v2",
+          "id": "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare the price with the carrying amount.** $900,000 - $850,000 = $50,000 ahead.\n2. **Release the CTA.** It is a debit, so it stands for accumulated losses. Credit AOCI for $70,000 to clear it, and take the loss into net income.\n3. **Combine the two.** The currency losses are larger than the $50,000: $70,000 - $50,000 = **$20,000 loss**.\n4. **Write the entry and check it.** Debits are $900,000 + $20,000 = $920,000. Credits are $850,000 + $70,000 = $920,000.\n\nThe most common mistake is to stop at step 1 and report a $50,000 gain. That leaves $70,000 in AOCI for a business that Polar no longer owns. The second is to read the debit as a gain and add it: $50,000 + $70,000 = $120,000. The entry would not balance with AOCI credited, which is a sign that the direction is wrong.",
+          "text": "1. **Compare the price with the carrying amount.** $900,000 - $850,000 = $50,000 ahead.\n2. **Release the CTA.** It is a debit, so it stands for accumulated losses. Credit AOCI for $70,000 to clear it, and take the loss into net income.\n3. **Combine the two.** The currency losses are larger than the $50,000: $70,000 - $50,000 = **$20,000 loss**.\n4. **Write the entry and check it.** Debits are $900,000 + $20,000 = $920,000. Credits are $850,000 + $70,000 = $920,000.\n\nAn easy mistake is to stop at step 1 and report a $50,000 gain. That leaves $70,000 in AOCI for a business that Polar no longer owns. The second is to read the debit as a gain and add it: $50,000 + $70,000 = $120,000. The entry would not balance with AOCI credited, which is a sign that the direction is wrong.",
           "followups": [
             "What does OCI show in the year of the sale?",
             "What if the price had been $950,000?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-plain": 1,
-        "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-steps": 2,
+        "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-steps": 3,
         "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-matters": 2,
         "bar-foreign-currency-translation.selling-foreign-subsidiary-entry.card-detail": 1
       }

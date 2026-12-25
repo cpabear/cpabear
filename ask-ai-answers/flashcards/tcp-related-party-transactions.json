@@ -246,9 +246,9 @@
       "hash": "0480036d6518",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-detail.v1",
+          "id": "tcp-related-party-transactions.family-vs-entity-attribution.card-detail.v2",
           "preset": "card-detail",
-          "text": "Constructive ownership counts shares that are not in your name but that you are thought to influence. How much counts depends on who holds them.\n\n**Family: add in full.** If your parent, sibling, spouse, child, or grandchild owns 10%, all 10% counts as yours. The law assumes that close relatives act together, so there is no reason to count only part.\n\n**Entity: count your slice.** If you own 80% of a corporation that owns 70% of another, you are treated as owning 80% × 70% = 56% of the second. The other 20% of the first company belongs to somebody else, and so does that part of what it holds. This applies to corporations, partnerships, estates, and trusts, in proportion to your interest.\n\n**Longer chains.** Keep multiplying, one step for each entity. A 50% interest in a company that owns 60% of a company that owns 40% gives 50% × 60% × 40% = 12%.\n\n**Putting them together.** Add three things: shares you own directly, relatives' shares in full, and your slice of entities' shares. Compare the total with 50%.\n\n**Partners.** Someone who owns stock directly or through an entity is also treated as owning stock held by their partners.\n\nThe usual error is to swap the methods: multiplying a relative's shares by something, or taking all of an entity's holding because you control the entity. Control of the entity does not matter here. The percentage does.",
+          "text": "Constructive ownership counts shares that are not in your name but that you are thought to influence. How much counts depends on who holds them.\n\n**Family: add in full.** If your parent, sibling, spouse, child, or grandchild owns 10%, all 10% counts as yours. The law assumes that close relatives act together, so there is no reason to count only part.\n\n**Entity: count your slice.** If you own 80% of a corporation that owns 70% of another, you are treated as owning 80% × 70% = 56% of the second. The other 20% of the first company belongs to somebody else, and so does that part of what it holds. This applies to corporations, partnerships, estates, and trusts, in proportion to your interest.\n\n**Longer chains.** Keep multiplying, one step for each entity. A 50% interest in a company that owns 60% of a company that owns 40% gives 50% × 60% × 40% = 12%.\n\n**Putting them together.** Add three things: shares you own directly, relatives' shares in full, and your slice of entities' shares. Compare the total with 50%.\n\n**Partners.** Someone who owns stock directly or through an entity is also treated as owning stock held by their partners.\n\nAn easy error is to swap the methods: multiplying a relative's shares by something, or taking all of an entity's holding because you control the entity. Control of the entity does not matter here. The percentage does.",
           "followups": [
             "What stops family attribution from going on forever?",
             "Do the redemption rules count shares in the same way?",
@@ -286,7 +286,7 @@
         "tcp-related-party-transactions.family-vs-entity-attribution.card-plain": 1,
         "tcp-related-party-transactions.family-vs-entity-attribution.card-example": 2,
         "tcp-related-party-transactions.family-vs-entity-attribution.card-matters": 2,
-        "tcp-related-party-transactions.family-vs-entity-attribution.card-detail": 1
+        "tcp-related-party-transactions.family-vs-entity-attribution.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.ownership-chain-computation.card-steps.v2",
+          "id": "tcp-related-party-transactions.ownership-chain-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Direct shares.** Robin owns none: 0%.\n2. **Shares through Cub.** An entity's stock counts in proportion to the owner's interest, so multiply: 60% × 50% = 30%.\n3. **Shares through family.** A parent's stock counts in full, so take all of it: 25%.\n4. **Add the sources.** 0% + 30% + 25% = **55%**.\n5. **Compare with the line.** 55% is more than 50%, so Robin and Sloth are **related**.\n\nThe mistake that most often gives a wrong amount is counting all of Cub's 50% because Robin controls Cub. That gives 50% + 25% = 75%. The conclusion happens to be right here, but it would not be if the mother owned 5%: the correct total would be 35%, and the wrong method would say 55%. The other slip is to stop at 0%, because Robin's name is not on Sloth's share register.",
+          "text": "1. **Direct shares.** Robin owns none: 0%.\n2. **Shares through Cub.** An entity's stock counts in proportion to the owner's interest, so multiply: 60% × 50% = 30%.\n3. **Shares through family.** A parent's stock counts in full, so take all of it: 25%.\n4. **Add the sources.** 0% + 30% + 25% = **55%**.\n5. **Compare with the line.** 55% is more than 50%, so Robin and Sloth are **related**.\n\nAn easy mistake is counting all of Cub's 50% because Robin controls Cub. That gives 50% + 25% = 75%. The conclusion happens to be right here, but it would not be if the mother owned 5%: the correct total would be 35%, and the wrong method would say 55%. Another slip is to stop at 0%, because Robin's name is not on Sloth's share register.",
           "followups": [
             "What if Robin owned 50% of Cub?",
             "What if the mother owned 20%?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.ownership-chain-computation.card-plain": 1,
-        "tcp-related-party-transactions.ownership-chain-computation.card-steps": 2,
+        "tcp-related-party-transactions.ownership-chain-computation.card-steps": 3,
         "tcp-related-party-transactions.ownership-chain-computation.card-matters": 2,
         "tcp-related-party-transactions.ownership-chain-computation.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "86ebe60dd600",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.later-sale-large-gain.card-detail.v1",
+          "id": "tcp-related-party-transactions.later-sale-large-gain.card-detail.v2",
           "preset": "card-detail",
-          "text": "Alex's $20,000 loss was refused, but the law does not ignore it completely. It lets the related buyer use it to shrink a gain when the property finally leaves the family.\n\n**Blake's basis is cost.** Blake paid $60,000, so that is the basis. The $20,000 is not added to it. It is kept to one side and applied only if there is a gain.\n\n**The offset.** Blake's realized gain is $35,000. The disallowed loss takes off up to its own amount, so $15,000 is recognized. Because the whole $20,000 was used, the two siblings together are taxed on exactly what they made: $95,000 at the end less Alex's $80,000 at the start.\n\n**The conditions:**\n\n- The seller's loss was disallowed under the related party rule.\n- The later buyer is **unrelated**.\n- The person selling is the **original** related buyer. Someone who received the land from Blake as a gift gets nothing from Alex's loss.\n- There is a gain. The offset can bring it down to zero and no further.\n\n**What does not come along.** Blake's holding period starts on the day Blake bought the land. If Blake resells within a year, the $15,000 is short-term, however long Alex had owned it.\n\nA tempting wrong answer is $35,000, which forgets the disallowed loss. It also gives facts about Alex's long ownership, which have no effect on Blake's sale.",
+          "text": "Alex's $20,000 loss was refused, but the law does not ignore it completely. It lets the related buyer use it to shrink a gain when the property finally leaves the family.\n\n**Blake's basis is cost.** Blake paid $60,000, so that is the basis. The $20,000 is not added to it. It is kept to one side and applied only if there is a gain.\n\n**The offset.** Blake's realized gain is $35,000. The disallowed loss takes off up to its own amount, so $15,000 is recognized. Because the whole $20,000 was used, the two siblings together are taxed on exactly what they made: $95,000 at the end less Alex's $80,000 at the start.\n\n**The conditions:**\n\n- The seller's loss was disallowed under the related party rule.\n- The later buyer is **unrelated**.\n- The person selling is the **original** related buyer. Someone who received the land from Blake as a gift gets nothing from Alex's loss.\n- There is a gain. The offset can bring it down to zero and no further.\n\n**What does not come along.** Blake's holding period starts on the day Blake bought the land. If Blake resells within a year, the $15,000 is short-term, however long Alex had owned it.\n\nA tempting wrong answer is $35,000, which forgets the disallowed loss. A question may also give facts about Alex's long ownership, which have no effect on Blake's sale.",
           "followups": [
             "What happens if Blake's gain is smaller than $20,000?",
             "Does Alex report anything when Blake resells?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-large-gain.card-steps.v2",
+          "id": "tcp-related-party-transactions.later-sale-large-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Alex's disallowed loss.** $80,000 - $60,000 = $20,000. Siblings are related, so Alex cannot deduct it.\n2. **Find Blake's basis.** It is Blake's cost, $60,000. The disallowed loss does not change it.\n3. **Find Blake's realized gain.** $95,000 - $60,000 = $35,000.\n4. **Apply the disallowed loss.** The buyer is an outsider, so Blake may use it: $35,000 - $20,000 = **$15,000**.\n5. **Check it.** When the whole loss is used, the taxed gain equals the last price less the first owner's basis: $95,000 - $80,000 = $15,000.\n\nThe most common wrong amount is $35,000, from skipping step 4. A second mistake reaches the right number for the wrong reason: giving Blake an $80,000 basis. It works here, but if Blake had sold for $70,000, it would show a $10,000 loss, when the correct result is no gain and no loss.",
+          "text": "1. **Find Alex's disallowed loss.** $80,000 - $60,000 = $20,000. Siblings are related, so Alex cannot deduct it.\n2. **Find Blake's basis.** It is Blake's cost, $60,000. The disallowed loss does not change it.\n3. **Find Blake's realized gain.** $95,000 - $60,000 = $35,000.\n4. **Apply the disallowed loss.** The buyer is an outsider, so Blake may use it: $35,000 - $20,000 = **$15,000**.\n5. **Check it.** When the whole loss is used, the taxed gain equals the last price less the first owner's basis: $95,000 - $80,000 = $15,000.\n\nA wrong amount to watch for is $35,000, from skipping step 4. A second mistake reaches the right number for the wrong reason: giving Blake an $80,000 basis. It works here, but if Blake had sold for $70,000, it would show a $10,000 loss, when the correct result is no gain and no loss.",
           "followups": [
             "What if Blake sold for exactly $80,000?",
             "What if Blake paid $5,000 of selling costs?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-large-gain.card-plain": 1,
-        "tcp-related-party-transactions.later-sale-large-gain.card-steps": 2,
+        "tcp-related-party-transactions.later-sale-large-gain.card-steps": 3,
         "tcp-related-party-transactions.later-sale-large-gain.card-matters": 2,
-        "tcp-related-party-transactions.later-sale-large-gain.card-detail": 1
+        "tcp-related-party-transactions.later-sale-large-gain.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-small-gain.card-steps.v2",
+          "id": "tcp-related-party-transactions.later-sale-small-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the disallowed loss.** The shareholder sold at $100,000 - $75,000 = $25,000 below basis. A sole shareholder and the corporation are related, so the loss is not deductible.\n2. **Find Kodiak's basis.** It is the $75,000 cost.\n3. **Find Kodiak's realized gain.** $90,000 - $75,000 = $15,000.\n4. **Apply the disallowed loss, only up to the gain.** $15,000 of the $25,000 is used, and $15,000 - $15,000 = **$0** is recognized.\n5. **Find what is wasted.** $25,000 - $15,000 = $10,000. It is gone for good.\n\nThe mistake that most often gives a wrong amount is subtracting the full $25,000, which shows a $10,000 loss. The disallowed loss cannot go past zero. The other is to report the $15,000 gain and forget that the land came from the shareholder. Carrying the unused $10,000 to a later year is also wrong.",
+          "text": "1. **Find the disallowed loss.** The shareholder sold at $100,000 - $75,000 = $25,000 below basis. A sole shareholder and the corporation are related, so the loss is not deductible.\n2. **Find Kodiak's basis.** It is the $75,000 cost.\n3. **Find Kodiak's realized gain.** $90,000 - $75,000 = $15,000.\n4. **Apply the disallowed loss, only up to the gain.** $15,000 of the $25,000 is used, and $15,000 - $15,000 = **$0** is recognized.\n5. **Find what is wasted.** $25,000 - $15,000 = $10,000. It is gone for good.\n\nAn easy mistake is subtracting the full $25,000, which shows a $10,000 loss. The disallowed loss cannot go past zero. Another is to report the $15,000 gain and forget that the land came from the shareholder. Carrying the unused $10,000 to a later year is also wrong.",
           "followups": [
             "What if Kodiak sold for $110,000?",
             "What if Kodiak sold for exactly $75,000?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-small-gain.card-plain": 1,
-        "tcp-related-party-transactions.later-sale-small-gain.card-steps": 2,
+        "tcp-related-party-transactions.later-sale-small-gain.card-steps": 3,
         "tcp-related-party-transactions.later-sale-small-gain.card-matters": 3,
         "tcp-related-party-transactions.later-sale-small-gain.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.later-sale-loss.card-steps.v2",
+          "id": "tcp-related-party-transactions.later-sale-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find Kai's loss and test it.** $50,000 - $38,000 = $12,000. A daughter is a lineal descendant, so the loss is disallowed.\n2. **Find the daughter's basis.** She bought the stock, so it is her cost, $38,000.\n3. **Compare it with her sale price.** $38,000 - $30,000 = $8,000 loss.\n4. **Test her buyer.** An outsider is unrelated, so the **$8,000** is allowed. It is a capital loss, subject to the usual limits.\n5. **Ask whether Kai's loss can be used.** It can only reduce a gain, and there is none. It adds nothing.\n\nThe mistake that most often gives a wrong amount is a $20,000 loss. It comes from using Kai's $50,000 basis or from adding the $12,000 to the daughter's $8,000. Both give the same number, and both put back a loss the law has refused.",
+          "text": "1. **Find Kai's loss and test it.** $50,000 - $38,000 = $12,000. A daughter is a lineal descendant, so the loss is disallowed.\n2. **Find the daughter's basis.** She bought the stock, so it is her cost, $38,000.\n3. **Compare it with her sale price.** $38,000 - $30,000 = $8,000 loss.\n4. **Test her buyer.** An outsider is unrelated, so the **$8,000** is allowed. It is a capital loss, subject to the usual limits.\n5. **Ask whether Kai's loss can be used.** It can only reduce a gain, and there is none. It adds nothing.\n\nAn easy mistake is a $20,000 loss. It comes from using Kai's $50,000 basis or from adding the $12,000 to the daughter's $8,000. Both give the same number, and both put back a loss the law has refused.",
           "followups": [
             "What if she sold the stock for $42,000?",
             "What if she sold to Kai's sibling instead?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.later-sale-loss.card-plain": 1,
-        "tcp-related-party-transactions.later-sale-loss.card-steps": 2,
+        "tcp-related-party-transactions.later-sale-loss.card-steps": 3,
         "tcp-related-party-transactions.later-sale-loss.card-matters": 2,
         "tcp-related-party-transactions.later-sale-loss.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.sale-between-spouses.card-steps.v2",
+          "id": "tcp-related-party-transactions.sale-between-spouses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Dana's sale.** On paper, $40,000 - $28,000 = $12,000 of loss. None is recognized on a transfer to a spouse: **$0**.\n2. **The spouse's basis.** It carries over in full, $40,000. The price paid and the lower value are both ignored.\n3. **The later sale.** $40,000 - $25,000 = **$15,000 loss**. The buyer is an outsider, so the spouse deducts it, subject to the capital loss limits.\n4. **Compare a sibling.** Dana's $12,000 would be disallowed. The sibling's basis would be the $28,000 cost, and the sibling would deduct only $28,000 - $25,000 = $3,000.\n\nThe mistake that most often gives a wrong amount is using the $28,000 price as the spouse's basis. That gives a $3,000 loss and drops $12,000 the couple may deduct. It is the sibling's answer, not the spouse's.",
+          "text": "1. **Dana's sale.** On paper, $40,000 - $28,000 = $12,000 of loss. None is recognized on a transfer to a spouse: **$0**.\n2. **The spouse's basis.** It carries over in full, $40,000. The price paid and the lower value are both ignored.\n3. **The later sale.** $40,000 - $25,000 = **$15,000 loss**. The buyer is an outsider, so the spouse deducts it, subject to the capital loss limits.\n4. **Compare a sibling.** Dana's $12,000 would be disallowed. The sibling's basis would be the $28,000 cost, and the sibling would deduct only $28,000 - $25,000 = $3,000.\n\nAn easy mistake is using the $28,000 price as the spouse's basis. That gives a $3,000 loss and drops $12,000 the couple may deduct. It is the sibling's answer, not the spouse's.",
           "followups": [
             "What if the spouse sold for $45,000?",
             "Is the spouse's loss long-term?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.sale-between-spouses.card-plain": 1,
-        "tcp-related-party-transactions.sale-between-spouses.card-steps": 2,
+        "tcp-related-party-transactions.sale-between-spouses.card-steps": 3,
         "tcp-related-party-transactions.sale-between-spouses.card-matters": 2,
         "tcp-related-party-transactions.sale-between-spouses.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps.v3",
+          "id": "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the gain.** $400,000 - $280,000 = $120,000. The rule applies only when there is one.\n2. **Test the buyer.** Quinn owns 100% of the corporation, more than 50%, so it is a controlled entity.\n3. **Test the property.** The corporation will depreciate the building, so it is depreciable in the buyer's hands.\n4. **Set the character.** All three conditions are met, so all **$120,000** is ordinary income under Section 1239.\n\nThe mistake that most often gives a wrong amount is stopping at depreciation recapture. A building depreciated by the straight-line method has no ordinary recapture for an individual seller. That reasoning reports $0 of ordinary income and taxes the gain as Section 1231 gain. It would be right for a sale to a stranger. Here Section 1239 turns the full gain into ordinary income, whatever depreciation was taken.",
+          "text": "1. **Find the gain.** $400,000 - $280,000 = $120,000. The rule applies only when there is one.\n2. **Test the buyer.** Quinn owns 100% of the corporation, more than 50%, so it is a controlled entity.\n3. **Test the property.** The corporation will depreciate the building, so it is depreciable in the buyer's hands.\n4. **Set the character.** All three conditions are met, so all **$120,000** is ordinary income under Section 1239.\n\nAn easy mistake is stopping at depreciation recapture. A building depreciated by the straight-line method has no ordinary recapture for an individual seller. That reasoning reports $0 of ordinary income and taxes the gain as Section 1231 gain. It would be right for a sale to a stranger. Here Section 1239 turns the full gain into ordinary income, whatever depreciation was taken.",
           "followups": [
             "What if $50,000 of the gain came from the land?",
             "What if Quinn had sold for $250,000?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.depreciable-property-controlled-entity.card-plain": 1,
-        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps": 3,
+        "tcp-related-party-transactions.depreciable-property-controlled-entity.card-steps": 4,
         "tcp-related-party-transactions.depreciable-property-controlled-entity.card-matters": 2,
         "tcp-related-party-transactions.depreciable-property-controlled-entity.card-detail": 1
       }
@@ -870,9 +870,9 @@
       "hash": "5a75e101921b",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-detail.v1",
+          "id": "tcp-related-party-transactions.shareholder-lends-to-corporation.card-detail.v2",
           "preset": "card-detail",
-          "text": "This time the favor runs from the owner to the company, so the first deemed step has a different name. An owner who lets the company use money for free has, in effect, put more into the business.\n\n**Step 1: a contribution to capital.** The shareholder is treated as contributing the forgone interest. It is not a gift, because the reason is the ownership. It is not income to the corporation, and it adds to the shareholder's investment in the stock.\n\n**Step 2: interest paid back.** The corporation is treated as paying the same amount to the shareholder as interest. The shareholder reports it as ordinary interest income. The corporation has interest expense, deductible under the usual rules.\n\n**The uncomfortable part.** The shareholder is taxed on interest that never arrived. The only thing given in return is a higher investment in the company, which helps only when the stock is sold or the company is wound up.\n\n**Compare the other direction.** When the corporation lends to the shareholder, step 1 is a dividend. The corporation has the interest income then. The lender is always the one with interest income, whichever way the loan runs.\n\nThe $10,000 exception for small loans between a corporation and a shareholder applies here too, unless avoiding tax is a principal purpose.\n\nA frequent wrong choice says that nothing happens, because \"no one was favored but the company.\" The rule does not depend on who benefits.",
+          "text": "This time the favor runs from the owner to the company, so the first deemed step has a different name. An owner who lets the company use money for free has, in effect, put more into the business.\n\n**Step 1: a contribution to capital.** The shareholder is treated as contributing the forgone interest. It is not a gift, because the reason is the ownership. It is not income to the corporation, and it adds to the shareholder's investment in the stock.\n\n**Step 2: interest paid back.** The corporation is treated as paying the same amount to the shareholder as interest. The shareholder reports it as ordinary interest income. The corporation has interest expense, deductible under the usual rules.\n\n**The uncomfortable part.** The shareholder is taxed on interest that never arrived. The only thing given in return is a higher investment in the company, which helps only when the stock is sold or the company is wound up.\n\n**Compare the other direction.** When the corporation lends to the shareholder, step 1 is a dividend. The corporation has the interest income then. The lender is always the one with interest income, whichever way the loan runs.\n\nThe $10,000 exception for small loans between a corporation and a shareholder applies here too, unless avoiding tax is a principal purpose.\n\nA wrong choice to watch for says that nothing happens, because \"no one was favored but the company.\" The rule does not depend on who benefits.",
           "followups": [
             "What rate would avoid imputed interest?",
             "How is the amount figured on a demand loan?",
@@ -910,7 +910,7 @@
         "tcp-related-party-transactions.shareholder-lends-to-corporation.card-plain": 1,
         "tcp-related-party-transactions.shareholder-lends-to-corporation.card-example": 2,
         "tcp-related-party-transactions.shareholder-lends-to-corporation.card-matters": 2,
-        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-detail": 1
+        "tcp-related-party-transactions.shareholder-lends-to-corporation.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.gift-demand-loan.card-steps.v2",
+          "id": "tcp-related-party-transactions.gift-demand-loan.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the rate gap.** 5% - 2% = 3%. Only the part below the federal rate is imputed.\n2. **Find the imputed interest.** $150,000 × 3% = **$4,500**. The same amount is the deemed gift.\n3. **Find the interest actually received.** $150,000 × 2% = $3,000.\n4. **Add the two for the parent's income.** $3,000 + $4,500 = **$7,500**.\n5. **Check it.** At the full federal rate, the loan would earn $150,000 × 5% = $7,500.\n\nThe mistake that most often gives a wrong amount is reporting only the $4,500 as the parent's income and leaving out the $3,000 the child really paid. The opposite slip is calling the whole $7,500 imputed, or a gift. That ignores the interest the parent did charge. The gift is only what the parent gave up.",
+          "text": "1. **Find the rate gap.** 5% - 2% = 3%. Only the part below the federal rate is imputed.\n2. **Find the imputed interest.** $150,000 × 3% = **$4,500**. The same amount is the deemed gift.\n3. **Find the interest actually received.** $150,000 × 2% = $3,000.\n4. **Add the two for the parent's income.** $3,000 + $4,500 = **$7,500**.\n5. **Check it.** At the full federal rate, the loan would earn $150,000 × 5% = $7,500.\n\nAn easy mistake is reporting only the $4,500 as the parent's income and leaving out the $3,000 the child really paid. The opposite slip is calling the whole $7,500 imputed, or a gift. That ignores the interest the parent did charge. The gift is only what the parent gave up.",
           "followups": [
             "What if the loan were outstanding for only six months?",
             "What if the loan were $90,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.gift-demand-loan.card-plain": 1,
-        "tcp-related-party-transactions.gift-demand-loan.card-steps": 2,
+        "tcp-related-party-transactions.gift-demand-loan.card-steps": 3,
         "tcp-related-party-transactions.gift-demand-loan.card-matters": 3,
         "tcp-related-party-transactions.gift-demand-loan.card-detail": 1
       }
@@ -966,9 +966,9 @@
       "hash": "78535c2b172b",
       "answers": [
         {
-          "id": "tcp-related-party-transactions.employee-loan-effect.card-detail.v1",
+          "id": "tcp-related-party-transactions.employee-loan-effect.card-detail.v2",
           "preset": "card-detail",
-          "text": "A free loan is a perk, and perks are pay. The law treats Bear as giving the employee $8,000 of wages and the employee as handing it back as interest.\n\n**Bear's side cancels.** Compensation is deductible, so Bear has an $8,000 deduction. The interest is income, so Bear has $8,000 of that too. The net change is zero, but both amounts belong on the return.\n\n**The employee's side does not cancel.** The $8,000 of compensation is taxable. The $8,000 of interest would offset it only if it were deductible, and interest on personal debts is not. So the employee's income rises by the full amount.\n\n**What could change that:**\n\n- **How the money is used.** If the loan bought investments or a qualifying home, some or all of the interest might be deductible, and the employee could come closer to even.\n- **The size of the loan.** Loans totaling $10,000 or less between the two are generally exempt, unless tax avoidance is a principal purpose.\n- **Who the borrower is.** If the loan was made because the borrower is a shareholder, the first step is a dividend, not compensation. Bear would then have income with no deduction.\n\n**Demand loan.** The amount is figured each year on the balance outstanding, at the short-term federal rate.\n\nA typical wrong choice says that neither side is affected, because the two amounts are equal. That is true for the employer only.",
+          "text": "A free loan is a perk, and perks are pay. The law treats Bear as giving the employee $8,000 of wages and the employee as handing it back as interest.\n\n**Bear's side cancels.** Compensation is deductible, so Bear has an $8,000 deduction. The interest is income, so Bear has $8,000 of that too. The net change is zero, but both amounts belong on the return.\n\n**The employee's side does not cancel.** The $8,000 of compensation is taxable. The $8,000 of interest would offset it only if it were deductible, and interest on personal debts is not. So the employee's income rises by the full amount.\n\n**What could change that:**\n\n- **How the money is used.** If the loan bought investments or a qualifying home, some or all of the interest might be deductible, and the employee could come closer to even.\n- **The size of the loan.** Loans totaling $10,000 or less between the two are generally exempt, unless tax avoidance is a principal purpose.\n- **Who the borrower is.** If the loan was made because the borrower is a shareholder, the first step is a dividend, not compensation. Bear would then have income with no deduction.\n\n**Demand loan.** The amount is figured each year on the balance outstanding, at the short-term federal rate.\n\nOne wrong choice says that neither side is affected, because the two amounts are equal. That is true for the employer only.",
           "followups": [
             "Why is personal interest not deductible?",
             "What if the employee also owns Bear stock?",
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.employee-loan-effect.card-steps.v2",
+          "id": "tcp-related-party-transactions.employee-loan-effect.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the forgone interest.** The loan charges nothing, so the whole 4% is missing: $200,000 × 4% = $8,000 for a full year.\n2. **Work out Bear's side.** It deducts $8,000 of compensation and reports $8,000 of interest income: $8,000 - $8,000 = **$0** change.\n3. **Work out the employee's side.** Compensation adds $8,000. The money paid personal debts, so the deemed interest is personal interest and the deduction is $0. Taxable income rises by **$8,000**.\n\nThe mistake that most often gives a wrong amount is $0 for the employee, on the idea that the same two amounts pass through both sides. They do, but only one of them counts on the employee's return. Another is to show Bear with $8,000 of income, which forgets the compensation deduction. That would be the result for a loan to a shareholder.",
+          "text": "1. **Find the forgone interest.** The loan charges nothing, so the whole 4% is missing: $200,000 × 4% = $8,000 for a full year.\n2. **Work out Bear's side.** It deducts $8,000 of compensation and reports $8,000 of interest income: $8,000 - $8,000 = **$0** change.\n3. **Work out the employee's side.** Compensation adds $8,000. The money paid personal debts, so the deemed interest is personal interest and the deduction is $0. Taxable income rises by **$8,000**.\n\nAn easy mistake is $0 for the employee, on the idea that the same two amounts pass through both sides. They do, but only one of them counts on the employee's return. Another is to show Bear with $8,000 of income, which forgets the compensation deduction. That would be the result for a loan to a shareholder.",
           "followups": [
             "What if the loan charged 1%?",
             "What if the employee invested the money?",
@@ -1004,9 +1004,9 @@
       ],
       "versions": {
         "tcp-related-party-transactions.employee-loan-effect.card-plain": 1,
-        "tcp-related-party-transactions.employee-loan-effect.card-steps": 2,
+        "tcp-related-party-transactions.employee-loan-effect.card-steps": 3,
         "tcp-related-party-transactions.employee-loan-effect.card-matters": 2,
-        "tcp-related-party-transactions.employee-loan-effect.card-detail": 1
+        "tcp-related-party-transactions.employee-loan-effect.card-detail": 2
       }
     },
     {
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps.v2",
+          "id": "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the total of the loans.** $80,000 is more than $10,000, so the small-loan exception is out. It is not more than $100,000, so the cap can apply.\n2. **Take the forgone interest.** $3,200, which is $3,200 ÷ $80,000 = 4% of the loan. This is what would be imputed with no cap.\n3. **Find the cap.** The child's net investment income is $900. That is $1,000 or less, so it is treated as $0.\n4. **Use the smaller amount.** The smaller of $3,200 and $0 is **$0** for income tax.\n5. **Keep the gift separate.** For gift tax, the amount is still the full **$3,200**.\n\nThe most common wrong amount is $900, from using the child's actual income as the cap and missing the $1,000 threshold. The other is $3,200, from applying the general rule without checking the child's income at all.",
+          "text": "1. **Check the total of the loans.** $80,000 is more than $10,000, so the small-loan exception is out. It is not more than $100,000, so the cap can apply.\n2. **Take the forgone interest.** $3,200, which is $3,200 ÷ $80,000 = 4% of the loan. This is what would be imputed with no cap.\n3. **Find the cap.** The child's net investment income is $900. That is $1,000 or less, so it is treated as $0.\n4. **Use the smaller amount.** The smaller of $3,200 and $0 is **$0** for income tax.\n5. **Keep the gift separate.** For gift tax, the amount is still the full **$3,200**.\n\nA wrong amount to watch for is $900, from using the child's actual income as the cap and missing the $1,000 threshold. Another is $3,200, from applying the general rule without checking the child's income at all.",
           "followups": [
             "What if the child's investment income were $5,000?",
             "What if the loan were $120,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.gift-loan-investment-income-cap.card-plain": 1,
-        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps": 2,
+        "tcp-related-party-transactions.gift-loan-investment-income-cap.card-steps": 3,
         "tcp-related-party-transactions.gift-loan-investment-income-cap.card-matters": 3,
         "tcp-related-party-transactions.gift-loan-investment-income-cap.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.seller-financed-discount.card-steps.v2",
+          "id": "tcp-related-party-transactions.seller-financed-discount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the amount realized.** The note charges no interest, less than the federal rate, so the price is cut to the present value: $330,000.\n2. **Find the gain.** $330,000 - $150,000 = **$180,000**.\n3. **Find the interest.** $400,000 - $330,000 = **$70,000** of original issue discount, reported over the four years as it accrues.\n4. **Set the buyer's basis.** It matches the seller's amount realized: $330,000.\n5. **Check the total.** $180,000 + $70,000 = $250,000, which equals $400,000 - $150,000. Nothing has been lost or counted twice.\n\nThe mistake that most often gives a wrong amount is a gain of $400,000 - $150,000 = $250,000 with no interest. The total is right, but $70,000 of it has the wrong character and the wrong timing. A second mistake is to keep the $250,000 gain **and** add $70,000 of interest, which taxes the discount twice.",
+          "text": "1. **Find the amount realized.** The note charges no interest, less than the federal rate, so the price is cut to the present value: $330,000.\n2. **Find the gain.** $330,000 - $150,000 = **$180,000**.\n3. **Find the interest.** $400,000 - $330,000 = **$70,000** of original issue discount, reported over the four years as it accrues.\n4. **Set the buyer's basis.** It matches the seller's amount realized: $330,000.\n5. **Check the total.** $180,000 + $70,000 = $250,000, which equals $400,000 - $150,000. Nothing has been lost or counted twice.\n\nAn easy mistake is a gain of $400,000 - $150,000 = $250,000 with no interest. The total is right, but $70,000 of it has the wrong character and the wrong timing. A second mistake is to keep the $250,000 gain **and** add $70,000 of interest, which taxes the discount twice.",
           "followups": [
             "How is the $330,000 computed?",
             "What if the basis were $350,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.seller-financed-discount.card-plain": 1,
-        "tcp-related-party-transactions.seller-financed-discount.card-steps": 2,
+        "tcp-related-party-transactions.seller-financed-discount.card-steps": 3,
         "tcp-related-party-transactions.seller-financed-discount.card-matters": 2,
         "tcp-related-party-transactions.seller-financed-discount.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-related-party-transactions.family-bargain-sale.card-steps.v3",
+          "id": "tcp-related-party-transactions.family-bargain-sale.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the parent's gain.** Use the entire basis: $100,000 - $70,000 = **$30,000**.\n2. **Find the gift.** It is the value not paid for: $160,000 - $100,000 = **$60,000**.\n3. **Find the child's basis.** Take the greater of the price, $100,000, or the parent's basis, $70,000. No gift tax was paid, so nothing is added: **$100,000**.\n4. **Check it.** The land has grown by $160,000 - $70,000 = $90,000. The parent is taxed on $30,000, and the other $60,000 waits in the child's hands: $160,000 - $100,000 = $60,000.\n\nThe mistake that most often gives a wrong amount is dividing the basis as for a charity. The part sold would be $100,000 ÷ $160,000 = 62.5%, so the basis used would be 62.5% × $70,000 = $43,750, and the gain would be $56,250. That overstates the parent's gain by $26,250.",
+          "text": "1. **Find the parent's gain.** Use the entire basis: $100,000 - $70,000 = **$30,000**.\n2. **Find the gift.** It is the value not paid for: $160,000 - $100,000 = **$60,000**.\n3. **Find the child's basis.** Take the greater of the price, $100,000, or the parent's basis, $70,000. No gift tax was paid, so nothing is added: **$100,000**.\n4. **Check it.** The land has grown by $160,000 - $70,000 = $90,000. The parent is taxed on $30,000, and the other $60,000 waits in the child's hands: $160,000 - $100,000 = $60,000.\n\nAn easy mistake is dividing the basis as for a charity. The part sold would be $100,000 ÷ $160,000 = 62.5%, so the basis used would be 62.5% × $70,000 = $43,750, and the gain would be $56,250. That overstates the parent's gain by $26,250.",
           "followups": [
             "What if the parent's basis were $120,000?",
             "What if gift tax had been paid?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "tcp-related-party-transactions.family-bargain-sale.card-plain": 1,
-        "tcp-related-party-transactions.family-bargain-sale.card-steps": 3,
+        "tcp-related-party-transactions.family-bargain-sale.card-steps": 4,
         "tcp-related-party-transactions.family-bargain-sale.card-matters": 3,
         "tcp-related-party-transactions.family-bargain-sale.card-detail": 1
       }

@@ -45,6 +45,26 @@ This page lists the changes worth knowing about, newest first. Small corrections
   - When Section 351 fails, a transferor who owns more than half of the stock cannot deduct a loss on the exchange.
   - A payment for a retiring partner's share of partnership property usually brings capital gain or loss, but the hot asset rules can make part of it ordinary.
   - Only a health FSA has to make the full year's election available on the first day. A dependent care FSA generally pays only what the employee has contributed so far.
+- **Corrected: unpaid fees, conflicts of interest, and other rules.** We read every flashcard's Ask AI answers a second time, and checked what looked doubtful against the standards, the Code, and the AICPA's ethics rules. The chapters had these wrong, incomplete, or out of date:
+  - Under the AICPA Code, significant fees unpaid for more than a year impair independence only if the firm applies no safeguards that bring the threat down, such as a payment schedule. Two practice questions now ask about the threat.
+  - A member discloses a conflict of interest to the affected clients and obtains their consent even when the threat is at an acceptable level.
+  - A loan can also be kept when it was obtained before the borrower became a covered member. The \$10,000 limit covers all of a member's consumer loans from the client together, not only credit cards.
+  - The Department of Labor's independence rules reach every partner in the firm, wherever the partner works. The PCAOB's EI 1000 covers reckless misstatements of fact as well as knowing ones.
+  - A newly public company's management first reports on internal control in its second annual report.
+  - When the auditor of an issuer divides responsibility, its report names the other firm.
+  - In an issuer's audit report, the matter behind a qualified opinion is explained in a paragraph right after the opinion.
+  - The requirements for a management's specialist are in AU-C 501, not AU-C 500.
+  - In a financial statement audit, tests of controls are also required when substantive procedures alone are not enough.
+  - A CPA firm with no office in a state may do attest work there without a permit if it meets the ownership and peer review requirements, in a state that has adopted firm mobility. One practice question has new facts.
+  - Form 1040 now has a box to check for a qualified charitable distribution.
+  - A separate structure used for the business, such as a detached studio, can qualify as a home office.
+  - The student loan interest deduction is lost when someone else claims the taxpayer as a dependent, not merely when someone could.
+  - The limit on the general business credit no longer mentions the tentative minimum tax, which does not enter into it for a corporation.
+  - A durable power of attorney survives the principal's incapacity, but not the principal's death.
+  - A partner's own loan to the partnership goes entirely to that partner's basis only if no other partner is liable on it.
+  - The election to reduce the basis of the stock instead of the property, when loss property goes into a corporation, is made by the shareholder and the corporation together.
+  - Cash restricted to buy or build a long-term asset is noncurrent even if it will be spent within a year.
+  - NIST released version 1.1 of its Privacy Framework in December 2026. The 2027 Blueprint still uses the names in version 1.0.
 - **Corrected: where an audit report covers supplementary information, and three other AUD rules.** Writing longer Ask AI answers turned up four things the AUD chapters, questions, flashcards, or simulations had wrong:
   - In a nonissuer's audit report, required supplementary information and supplementary information each have a section of their own, not an other-matter paragraph. The other-matter paragraph was the rule before SAS 140. Two practice questions are replaced.
   - Treasury releases the net pay, so someone outside payroll and treasury reconciles the payroll bank account.

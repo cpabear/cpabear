@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.contract-criteria.card-example.v2",
+          "id": "bar-revenue-recognition.contract-criteria.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc. signs the same $50,000 supply agreement with two customers, for deliveries over the next year.\n\n1. **Cub Co.** pays its bills on time. Both sides have signed, the goods and the price are clear, the deal is a real sale, and collection is probable. All five criteria are met, so Grizzly applies the revenue model as it delivers.\n2. **Koala Co.** has stopped paying its other suppliers, and Grizzly does not think it will collect. The signature, rights, and payment terms are just as clear, but the fifth criterion fails.\n\nFor revenue purposes, Grizzly has no contract with Koala. If Koala sends a $5,000 deposit while Grizzly still owes it goods, the $5,000 is a liability, not revenue.\n\n**Change one fact.** In March, Koala's parent company guarantees payment, and collection becomes probable. The fifth criterion is now met. From that date, Grizzly applies the five-step model to the Koala agreement, just as it does with Cub. It does not go back and treat the earlier months as if a contract had existed all along.",
+          "text": "Grizzly Inc. signs the same $50,000 supply agreement with two customers, for deliveries over the next year.\n\n1. **Cub Co.** pays its bills on time. Both sides have signed, the goods and the price are clear, the deal is a real sale, and collection is probable. All five criteria are met, so Grizzly applies the revenue model as it delivers.\n2. **Koala Co.** has stopped paying its other suppliers, and Grizzly does not think it will collect. The signature, rights, and payment terms are just as clear, but the fifth criterion fails.\n\nFor revenue purposes, Grizzly has no contract with Koala. If Koala sends a $5,000 deposit while Grizzly still owes it goods, the $5,000 is a liability, not revenue.\n\n**Change one fact.** In March, Koala's parent company guarantees payment, and collection becomes probable. The fifth criterion is now met. From that date, Grizzly applies the five-step model to the Koala agreement, just as it does with Cub. It does not restate the earlier months.",
           "followups": [
             "When could Grizzly keep Koala's $5,000 as revenue without a guarantee?",
             "What if Cub's finances collapse halfway through the year?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.contract-criteria.card-plain": 1,
-        "bar-revenue-recognition.contract-criteria.card-example": 2,
+        "bar-revenue-recognition.contract-criteria.card-example": 3,
         "bar-revenue-recognition.contract-criteria.card-matters": 2,
         "bar-revenue-recognition.contract-criteria.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.volume-rebate-catch-up.card-steps.v2",
+          "id": "bar-revenue-recognition.volume-rebate-catch-up.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the first quarter recorded.** The lower price was not expected: 300 × $50 = $15,000.\n2. **Price the second quarter's units** at the amount now expected: 400 × $45 = $18,000.\n3. **Catch up the earlier units.** Each was recorded at $5 too much: 300 × $5 = $1,500.\n4. **Find second-quarter revenue:** $18,000 - $1,500 = **$16,500**.\n5. **Check with the running total.** All 700 units belong at $45, so 700 × $45 = $31,500. Take off the $15,000 already recognized: $31,500 - $15,000 = $16,500.\n6. **Find the refund liability.** The customer has been invoiced 700 × $50 = $35,000, and $35,000 - $31,500 = $3,500 is expected to go back.\n\nThe most common wrong answer is **$18,000**. It prices the new units correctly but forgets that the first quarter's units get the lower price too. Another is 400 × $50 = $20,000, which is the amount invoiced, not the amount the seller expects to keep.",
+          "text": "1. **Find what the first quarter recorded.** The lower price was not expected: 300 × $50 = $15,000.\n2. **Price the second quarter's units** at the amount now expected: 400 × $45 = $18,000.\n3. **Catch up the earlier units.** Each was recorded at $5 too much: 300 × $5 = $1,500.\n4. **Find second-quarter revenue:** $18,000 - $1,500 = **$16,500**.\n5. **Check with the running total.** All 700 units belong at $45, so 700 × $45 = $31,500. Take off the $15,000 already recognized: $31,500 - $15,000 = $16,500.\n6. **Find the refund liability.** The customer has been invoiced 700 × $50 = $35,000, and $35,000 - $31,500 = $3,500 is expected to go back.\n\nA wrong answer to watch for is **$18,000**. It prices the new units correctly but forgets that the first quarter's units get the lower price too. Another is 400 × $50 = $20,000, which is the amount invoiced, not the amount the seller expects to keep.",
           "followups": [
             "What revenue follows for 500 units in the third quarter?",
             "When is the $3,500 liability settled?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.volume-rebate-catch-up.card-plain": 1,
-        "bar-revenue-recognition.volume-rebate-catch-up.card-steps": 2,
+        "bar-revenue-recognition.volume-rebate-catch-up.card-steps": 3,
         "bar-revenue-recognition.volume-rebate-catch-up.card-matters": 2,
         "bar-revenue-recognition.volume-rebate-catch-up.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.bonus-most-likely-amount.card-steps.v2",
+          "id": "bar-revenue-recognition.bonus-most-likely-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the possible outcomes.** The bonus is $40,000 or $0. Two outcomes call for the most likely amount.\n2. **Pick the likelier one.** On-time completion is 80% likely, so the estimate is $40,000.\n3. **Apply the constraint.** Ask whether it is probable that a significant reversal will not occur. The facts say the constraint is satisfied, so the full bonus stays in.\n4. **Add it to the fixed price:** $300,000 + $40,000 = **$340,000**.\n\nThe most common wrong answer is **$332,000**. It comes from weighting the bonus, 80% × $40,000 = $32,000, and adding that to $300,000. If the job finishes on time, that price is $8,000 too low. If it finishes late, the price is $32,000 too high. It cannot be right in either case.\n\nLeaving the bonus out until the money arrives gives **$300,000**. That is the answer only when the constraint is **not** satisfied, so the sentence about the constraint decides between $300,000 and $340,000.",
+          "text": "1. **Count the possible outcomes.** The bonus is $40,000 or $0. Two outcomes call for the most likely amount.\n2. **Pick the likelier one.** On-time completion is 80% likely, so the estimate is $40,000.\n3. **Apply the constraint.** Ask whether it is probable that a significant reversal will not occur. The facts say the constraint is satisfied, so the full bonus stays in.\n4. **Add it to the fixed price:** $300,000 + $40,000 = **$340,000**.\n\nA wrong answer to watch for is **$332,000**. It comes from weighting the bonus, 80% × $40,000 = $32,000, and adding that to $300,000. If the job finishes on time, that price is $8,000 too low. If it finishes late, the price is $32,000 too high. It cannot be right in either case.\n\nLeaving the bonus out until the money arrives gives **$300,000**. That is the answer only when the constraint is **not** satisfied, so the sentence about the constraint decides between $300,000 and $340,000.",
           "followups": [
             "When is the $40,000 recognized as revenue?",
             "What if 60 similar contracts each carried this bonus?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.bonus-most-likely-amount.card-plain": 1,
-        "bar-revenue-recognition.bonus-most-likely-amount.card-steps": 2,
+        "bar-revenue-recognition.bonus-most-likely-amount.card-steps": 3,
         "bar-revenue-recognition.bonus-most-likely-amount.card-matters": 2,
         "bar-revenue-recognition.bonus-most-likely-amount.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.wasted-costs.card-steps.v2",
+          "id": "bar-revenue-recognition.wasted-costs.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take out the waste.** Only costs that move the work forward count as progress: $230,000 - $30,000 = $200,000.\n2. **Check the denominator.** The $800,000 estimate already excludes the waste, so it needs no change. The top and bottom of the fraction now describe the same work.\n3. **Measure progress:** $200,000 ÷ $800,000 = 25%.\n4. **Apply it to the price:** 25% × $1,000,000 = **$250,000** of revenue.\n5. **Expense all the costs.** The waste is left out of the measure, not out of the income statement. The whole $230,000 is an expense, so gross profit to date is $250,000 - $230,000 = $20,000.\n\nThe usual mistake is to leave the waste in: $230,000 ÷ $800,000 = 28.75%, which gives **$287,500**. That is $37,500 of revenue earned by making a mistake. Gross profit would look like $57,500, almost three times the true figure.",
+          "text": "1. **Take out the waste.** Only costs that move the work forward count as progress: $230,000 - $30,000 = $200,000.\n2. **Check the denominator.** The $800,000 estimate already excludes the waste, so it needs no change. The top and bottom of the fraction now describe the same work.\n3. **Measure progress:** $200,000 ÷ $800,000 = 25%.\n4. **Apply it to the price:** 25% × $1,000,000 = **$250,000** of revenue.\n5. **Expense all the costs.** The waste is left out of the measure, not out of the income statement. The whole $230,000 is an expense, so gross profit to date is $250,000 - $230,000 = $20,000.\n\nAn easy mistake is to leave the waste in: $230,000 ÷ $800,000 = 28.75%, which gives **$287,500**. That is $37,500 of revenue earned by making a mistake. Gross profit would look like $57,500, almost three times the true figure.",
           "followups": [
             "What would gross profit be if nothing had been wasted?",
             "What revenue follows if next year's useful costs are $600,000?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.wasted-costs.card-plain": 1,
-        "bar-revenue-recognition.wasted-costs.card-steps": 2,
+        "bar-revenue-recognition.wasted-costs.card-steps": 3,
         "bar-revenue-recognition.wasted-costs.card-matters": 2,
         "bar-revenue-recognition.wasted-costs.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.uninstalled-materials-computation.card-steps.v2",
+          "id": "bar-revenue-recognition.uninstalled-materials-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Set the elevators apart.** The customer controls them, but they are not installed, so their revenue equals their cost: $600,000.\n2. **Find the price left for the other work:** $2,000,000 - $600,000 = $1,400,000.\n3. **Find the costs left for the other work:** $1,600,000 - $600,000 = $1,000,000.\n4. **Measure progress on that part only:** $250,000 ÷ $1,000,000 = 25%.\n5. **Find its revenue:** 25% × $1,400,000 = $350,000.\n6. **Add the two:** $600,000 + $350,000 = **$950,000**.\n\nAs a check, costs to date are $850,000, so gross profit is $950,000 - $850,000 = $100,000. That is 25% of the contract's $400,000 profit, which matches the progress on the work itself.\n\nThe usual mistake runs everything through cost-to-cost: $850,000 ÷ $1,600,000 = 53.125%, which gives **$1,062,500** and books profit on elevators nobody has installed. Another takes the 25% of the full $2,000,000 price, which gives $500,000 and ignores the elevators already delivered.",
+          "text": "1. **Set the elevators apart.** The customer controls them, but they are not installed, so their revenue equals their cost: $600,000.\n2. **Find the price left for the other work:** $2,000,000 - $600,000 = $1,400,000.\n3. **Find the costs left for the other work:** $1,600,000 - $600,000 = $1,000,000.\n4. **Measure progress on that part only:** $250,000 ÷ $1,000,000 = 25%.\n5. **Find its revenue:** 25% × $1,400,000 = $350,000.\n6. **Add the two:** $600,000 + $350,000 = **$950,000**.\n\nAs a check, costs to date are $850,000, so gross profit is $950,000 - $850,000 = $100,000. That is 25% of the contract's $400,000 profit, which matches the progress on the work itself.\n\nAn easy mistake runs everything through cost-to-cost: $850,000 ÷ $1,600,000 = 53.125%, which gives **$1,062,500** and books profit on elevators nobody has installed. Another takes the 25% of the full $2,000,000 price, which gives $500,000 and ignores the elevators already delivered.",
           "followups": [
             "What is total revenue once the elevators are installed and work ends?",
             "What if the elevators arrive next year instead?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.uninstalled-materials-computation.card-plain": 1,
-        "bar-revenue-recognition.uninstalled-materials-computation.card-steps": 2,
+        "bar-revenue-recognition.uninstalled-materials-computation.card-steps": 3,
         "bar-revenue-recognition.uninstalled-materials-computation.card-matters": 3,
         "bar-revenue-recognition.uninstalled-materials-computation.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "7891039a0349",
       "answers": [
         {
-          "id": "bar-revenue-recognition.cost-to-cost-second-year.card-detail.v1",
+          "id": "bar-revenue-recognition.cost-to-cost-second-year.card-detail.v2",
           "preset": "card-detail",
-          "text": "Cost-to-cost always measures from the start of the contract. By the end of Year 2 the job is 75% done, so 75% of the price has been earned **in total**. Year 1 already reported 25%. Year 2 gets the difference.\n\nWorking from the running total has a practical advantage. Estimates change on almost every long job, and the running total absorbs the change without any extra step.\n\nSuppose the total cost estimate had risen to $1,920,000 at the end of Year 2:\n\n- Progress to date is $1,200,000 ÷ $1,920,000 = 62.5%.\n- Revenue to date is 62.5% × $2,000,000 = $1,250,000.\n- Year 2 revenue is $1,250,000 - $500,000 = $750,000.\n\nYear 2 bears the whole effect, including the part that belongs to work done in Year 1. That is a cumulative catch-up. Year 1 is not restated, because its estimate was reasonable at the time.\n\nYear 2's own costs do not enter the revenue figure. They matter for gross profit, which is Year 2 revenue less the $800,000 spent in Year 2, or $200,000 in the original case.\n\nBillings do not matter either. What the contractor has invoiced decides whether it shows a contract asset or a contract liability, not how much revenue it has earned.\n\nIn a multiyear table, check whether the costs given are cumulative or for each year. Reading one as the other is the easiest way to miss the question.",
+          "text": "Cost-to-cost always measures from the start of the contract. By the end of Year 2 the job is 75% done, so 75% of the price has been earned **in total**. Year 1 already reported 25%. Year 2 gets the difference.\n\nWorking from the running total has a practical advantage. Estimates change on almost every long job, and the running total absorbs the change without any extra step.\n\nSuppose the total cost estimate had risen to $1,920,000 at the end of Year 2:\n\n- Progress to date is $1,200,000 ÷ $1,920,000 = 62.5%.\n- Revenue to date is 62.5% × $2,000,000 = $1,250,000.\n- Year 2 revenue is $1,250,000 - $500,000 = $750,000.\n\nYear 2 bears the whole effect, including the part that belongs to work done in Year 1. That is a cumulative catch-up. Year 1 is not restated, because its estimate was reasonable at the time.\n\nYear 2's own costs enter the revenue figure only as part of the running total. On their own, they matter for gross profit, which is Year 2 revenue less the $800,000 spent in Year 2, or $200,000 in the original case.\n\nBillings do not matter either. What the contractor has invoiced decides whether it shows a contract asset or a contract liability, not how much revenue it has earned.\n\nIn a multiyear table, check whether the costs given are cumulative or for each year. Reading one as the other is the easiest way to miss the question.",
           "followups": [
             "What if revised costs exceed the contract price?",
             "How is revenue recorded before the customer is billed?",
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.cost-to-cost-second-year.card-steps.v2",
+          "id": "bar-revenue-recognition.cost-to-cost-second-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure progress at the end of Year 2.** Use costs since the start of the job: $1,200,000 ÷ $1,600,000 = 75%.\n2. **Find revenue earned to date:** 75% × $2,000,000 = $1,500,000. This covers both years.\n3. **Find what Year 1 already recognized.** Progress was $400,000 ÷ $1,600,000 = 25%, and 25% × $2,000,000 = $500,000.\n4. **Take the difference:** $1,500,000 - $500,000 = **$1,000,000** for Year 2.\n5. **Check what remains.** Year 3 has $2,000,000 - $1,500,000 = $500,000 left, which matches the last 25% of the work.\n\nThe most common wrong answer is **$1,500,000**, from stopping at step 2.\n\nA shortcut deserves a warning. Dividing Year 2's own costs, $800,000, by $1,600,000 gives 50% and the right $1,000,000 here. It works only because the cost estimate did not change. When the estimate changes, the shortcut fails, and only the running total gives the right figure.",
+          "text": "1. **Measure progress at the end of Year 2.** Use costs since the start of the job: $1,200,000 ÷ $1,600,000 = 75%.\n2. **Find revenue earned to date:** 75% × $2,000,000 = $1,500,000. This covers both years.\n3. **Find what Year 1 already recognized.** Progress was $400,000 ÷ $1,600,000 = 25%, and 25% × $2,000,000 = $500,000.\n4. **Take the difference:** $1,500,000 - $500,000 = **$1,000,000** for Year 2.\n5. **Check what remains.** Year 3 has $2,000,000 - $1,500,000 = $500,000 left, which matches the last 25% of the work.\n\nA wrong answer to watch for is **$1,500,000**, from stopping at step 2.\n\nA shortcut deserves a warning. Dividing Year 2's own costs, $800,000, by $1,600,000 gives 50% and the right $1,000,000 here. It works only because the cost estimate did not change. When the estimate changes, the shortcut fails, and only the running total gives the right figure.",
           "followups": [
             "What is the contract's total gross profit?",
             "What if $80,000 of the Year 2 costs were wasted?",
@@ -1148,9 +1148,9 @@
       ],
       "versions": {
         "bar-revenue-recognition.cost-to-cost-second-year.card-plain": 1,
-        "bar-revenue-recognition.cost-to-cost-second-year.card-steps": 2,
+        "bar-revenue-recognition.cost-to-cost-second-year.card-steps": 3,
         "bar-revenue-recognition.cost-to-cost-second-year.card-matters": 3,
-        "bar-revenue-recognition.cost-to-cost-second-year.card-detail": 1
+        "bar-revenue-recognition.cost-to-cost-second-year.card-detail": 2
       }
     },
     {
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.loss-contract.card-steps.v2",
+          "id": "bar-revenue-recognition.loss-contract.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss on the whole contract.** Compare total expected costs with the price: $1,080,000 - $1,000,000 = $80,000. All of it is recognized now, whatever the percentage complete.\n2. **Find where the books stand.** Year 1 recorded a gross profit of $50,000, so the contract currently shows a gain.\n3. **Move from one to the other.** Remove the profit and record the loss: $50,000 + $80,000 = **$130,000** gross loss in Year 2.\n4. **Check the running total.** The Year 2 loss less the Year 1 profit is $130,000 - $50,000 = $80,000, which is exactly the loss expected on the contract. Nothing is left to recognize if the estimate holds.\n\nThe most common wrong answer is **$80,000**. It leaves Year 1's profit in place, so the books would show a total loss of only $80,000 - $50,000 = $30,000 on a job that will lose $80,000. A second mistake multiplies the $80,000 by the percentage complete, as you would a profit, and pushes the rest of the loss into later years.",
+          "text": "1. **Find the loss on the whole contract.** Compare total expected costs with the price: $1,080,000 - $1,000,000 = $80,000. All of it is recognized now, whatever the percentage complete.\n2. **Find where the books stand.** Year 1 recorded a gross profit of $50,000, so the contract currently shows a gain.\n3. **Move from one to the other.** Remove the profit and record the loss: $50,000 + $80,000 = **$130,000** gross loss in Year 2.\n4. **Check the running total.** The Year 2 loss less the Year 1 profit is $130,000 - $50,000 = $80,000, which is exactly the loss expected on the contract. Nothing is left to recognize if the estimate holds.\n\nA wrong answer to watch for is **$80,000**. It leaves Year 1's profit in place, so the books would show a total loss of only $80,000 - $50,000 = $30,000 on a job that will lose $80,000. A second mistake multiplies the $80,000 by the percentage complete, as you would a profit, and pushes the rest of the loss into later years.",
           "followups": [
             "What if Year 1 had shown no gross profit?",
             "What gross profit does Year 3 report if estimates hold?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.loss-contract.card-plain": 1,
-        "bar-revenue-recognition.loss-contract.card-steps": 2,
+        "bar-revenue-recognition.loss-contract.card-steps": 3,
         "bar-revenue-recognition.loss-contract.card-matters": 2,
         "bar-revenue-recognition.loss-contract.card-detail": 1
       }
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.later-change-in-price.card-steps.v2",
+          "id": "bar-revenue-recognition.later-change-in-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the bonus on the original basis.** It relates to both promises. Equipment: 70% × $30,000 = $21,000. Service: 30% × $30,000 = $9,000.\n2. **Recognize the equipment's share.** The equipment has been delivered, so nothing is left to do for the $21,000. All of it is revenue now.\n3. **Recognize the part of the service share already earned.** One of three years has been performed: $9,000 × 1/3 = $3,000.\n4. **Add them:** $21,000 + $3,000 = **$24,000**.\n5. **Place the rest.** $30,000 - $24,000 = $6,000 belongs to service not yet given, so Years 2 and 3 take $3,000 each.\n\nThe most common wrong answer is **$30,000**, from recognizing the bonus in full because it is now safe to count. Being safe to count settles how much goes into the price, not when it is earned. Another is **$21,000**, which forgets that a year of service has already been performed.",
+          "text": "1. **Split the bonus on the original basis.** It relates to both promises. Equipment: 70% × $30,000 = $21,000. Service: 30% × $30,000 = $9,000.\n2. **Recognize the equipment's share.** The equipment has been delivered, so nothing is left to do for the $21,000. All of it is revenue now.\n3. **Recognize the part of the service share already earned.** One of three years has been performed: $9,000 × 1/3 = $3,000.\n4. **Add them:** $21,000 + $3,000 = **$24,000**.\n5. **Place the rest.** $30,000 - $24,000 = $6,000 belongs to service not yet given, so Years 2 and 3 take $3,000 each.\n\nA wrong answer to watch for is **$30,000**, from recognizing the bonus in full because it is now safe to count. Being safe to count settles how much goes into the price, not when it is earned. Another is **$21,000**, which forgets that a year of service has already been performed.",
           "followups": [
             "What if the bonus became safe at the end of Year 2?",
             "What if the bonus related only to the service?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.later-change-in-price.card-plain": 1,
-        "bar-revenue-recognition.later-change-in-price.card-steps": 2,
+        "bar-revenue-recognition.later-change-in-price.card-steps": 3,
         "bar-revenue-recognition.later-change-in-price.card-matters": 2,
         "bar-revenue-recognition.later-change-in-price.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.modification-blended-price.card-steps.v2",
+          "id": "bar-revenue-recognition.modification-blended-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether the addition is a separate contract.** The price is $24 and the standalone price is $30, so it is not.\n2. **Decide how to account for it.** The remaining units are distinct from those delivered, so the change is prospective. Leave the 120 delivered units alone.\n3. **Count the units left:** 200 - 120 = 80 from the original order, plus 40 new ones, is 120.\n4. **Add up the money left:** 80 × $30 = $2,400 and 40 × $24 = $960, for $2,400 + $960 = $3,360.\n5. **Divide:** $3,360 ÷ 120 = **$28** a unit.\n\nThe common wrong answer is **$29**. It brings in the delivered units: (200 × $30 + 40 × $24) ÷ 240 = $29. Those 120 units are finished, and averaging them in would reopen revenue that is already settled. Another mistake averages the two prices without weights, ($30 + $24) ÷ 2 = $27, although there are twice as many old units as new ones.",
+          "text": "1. **Decide whether the addition is a separate contract.** The price is $24 and the standalone price is $30, so it is not.\n2. **Decide how to account for it.** The remaining units are distinct from those delivered, so the change is prospective. Leave the 120 delivered units alone.\n3. **Count the units left:** 200 - 120 = 80 from the original order, plus 40 new ones, is 120.\n4. **Add up the money left:** 80 × $30 = $2,400 and 40 × $24 = $960, for $2,400 + $960 = $3,360.\n5. **Divide:** $3,360 ÷ 120 = **$28** a unit.\n\nA wrong answer to watch for is **$29**. It brings in the delivered units: (200 × $30 + 40 × $24) ÷ 240 = $29. Those 120 units are finished, and averaging them in would reopen revenue that is already settled. Another mistake averages the two prices without weights, ($30 + $24) ÷ 2 = $27, although there are twice as many old units as new ones.",
           "followups": [
             "What is total revenue on all 240 units?",
             "What if 160 units had been delivered before the change?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.modification-blended-price.card-plain": 1,
-        "bar-revenue-recognition.modification-blended-price.card-steps": 2,
+        "bar-revenue-recognition.modification-blended-price.card-steps": 3,
         "bar-revenue-recognition.modification-blended-price.card-matters": 2,
         "bar-revenue-recognition.modification-blended-price.card-detail": 1
       }
@@ -1494,9 +1494,9 @@
       "hash": "85b95c89188e",
       "answers": [
         {
-          "id": "bar-revenue-recognition.functional-vs-symbolic.card-detail.v1",
+          "id": "bar-revenue-recognition.functional-vs-symbolic.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask what the customer would have if the licensor closed its doors tomorrow.\n\n**Functional property still works.** A finished film can be shown, a drug formula can be used, and software runs. The licensor has given the customer everything it needs, so the license is a **right to use** the property as it exists when granted. Revenue comes at the point the customer can first use it, whatever the length of the license.\n\n**Symbolic property fades.** A logo has no function of its own. It has value because the company or team behind it keeps performing, advertising, and protecting its name. The customer is buying **access** to something the licensor keeps alive, so revenue is spread over the license period.\n\nSome limits apply:\n\n- **Functional property over time** is rare. The licensor's activities must be expected to change the property's functionality substantively, **and** the customer must be required to use the updated version. Promised updates are usually a separate obligation instead.\n- **The license must be distinct.** Software the customer can use only with the seller's online service is combined with that service and follows the general timing criteria.\n- **Renewals** bring no revenue before the renewal period begins.\n- **Royalties** based on sales or usage have their own rule.\n\nThe usual trap is a long license term on functional property. The term limits the customer's use. It does not mean that the licensor is still performing.",
+          "text": "Ask what the customer would have if the licensor closed its doors tomorrow.\n\n**Functional property still works.** A finished film can be shown, a drug formula can be used, and software runs. The licensor has given the customer everything it needs, so the license is a **right to use** the property as it exists when granted. Revenue comes at the point the customer can first use it, whatever the length of the license.\n\n**Symbolic property fades.** A logo has no function of its own. It has value because the company or team behind it keeps performing, advertising, and protecting its name. The customer is buying **access** to something the licensor keeps alive, so revenue is spread over the license period.\n\nSome limits apply:\n\n- **Functional property over time** is rare. The licensor's activities must be expected to change the property's functionality substantively, **and** the customer must be required to use the updated version. Promised updates are usually a separate obligation instead.\n- **The license must be distinct.** Software the customer can use only with the seller's online service is combined with that service and follows the general timing criteria.\n- **Renewals** bring no revenue before the renewal period begins.\n- **Royalties** based on sales or usage have their own rule.\n\nA trap to watch for is a long license term on functional property. The term limits the customer's use. It does not mean that the licensor is still performing.",
           "followups": [
             "When is a sales-based royalty recognized?",
             "How are promised software updates accounted for?",
@@ -1534,7 +1534,7 @@
         "bar-revenue-recognition.functional-vs-symbolic.card-plain": 1,
         "bar-revenue-recognition.functional-vs-symbolic.card-example": 2,
         "bar-revenue-recognition.functional-vs-symbolic.card-matters": 2,
-        "bar-revenue-recognition.functional-vs-symbolic.card-detail": 1
+        "bar-revenue-recognition.functional-vs-symbolic.card-detail": 2
       }
     },
     {
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.agent-with-brief-possession.card-steps.v2",
+          "id": "bar-revenue-recognition.agent-with-brief-possession.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide Koala's role.** The suppliers are responsible for fulfillment, bear the inventory risk through returns, and set the prices. All three signs of control point to them, so Koala is an agent.\n2. **Set the possession aside.** Holding goods for a day gives Koala no say over them, so it does not change step 1.\n3. **Compute the fee.** An agent's revenue is what it keeps: 15% × $200,000 = **$30,000**.\n4. **Account for the rest.** The other $200,000 - $30,000 = $170,000 belongs to the suppliers. It is neither revenue nor cost of sales for Koala.\n\nThe usual mistake is to see goods in the warehouse and report **$200,000** of revenue with $170,000 of cost of sales. Profit is still $30,000, so nothing looks wrong at the bottom of the statement. But $200,000 ÷ $30,000 is about 6.7, so sales are shown at nearly seven times the right amount.",
+          "text": "1. **Decide Koala's role.** The suppliers are responsible for fulfillment, bear the inventory risk through returns, and set the prices. All three signs of control point to them, so Koala is an agent.\n2. **Set the possession aside.** Holding goods for a day gives Koala no say over them, so it does not change step 1.\n3. **Compute the fee.** An agent's revenue is what it keeps: 15% × $200,000 = **$30,000**.\n4. **Account for the rest.** The other $200,000 - $30,000 = $170,000 belongs to the suppliers. It is neither revenue nor cost of sales for Koala.\n\nAn easy mistake is to see goods in the warehouse and report **$200,000** of revenue with $170,000 of cost of sales. Profit is still $30,000, so nothing looks wrong at the bottom of the statement. But $200,000 ÷ $30,000 is about 6.7, so sales are shown at nearly seven times the right amount.",
           "followups": [
             "What if Koala's fee were a fixed $2 for each item?",
             "What would Koala's gross margin be under each presentation?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.agent-with-brief-possession.card-plain": 1,
-        "bar-revenue-recognition.agent-with-brief-possession.card-steps": 2,
+        "bar-revenue-recognition.agent-with-brief-possession.card-steps": 3,
         "bar-revenue-recognition.agent-with-brief-possession.card-matters": 2,
         "bar-revenue-recognition.agent-with-brief-possession.card-detail": 1
       }
@@ -1746,9 +1746,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.setup-fee-computation.card-steps.v2",
+          "id": "bar-revenue-recognition.setup-fee-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Ask what the fee pays for.** Setup transfers nothing to the customer, so the fee is an advance payment for the service.\n2. **Find the period it covers.** There is no renewal option, so it covers the contract: 3 × 12 = 36 months.\n3. **Spread it:** $36,000 ÷ 36 = $1,000 a month.\n4. **Add the monthly charge:** $2,000 + $1,000 = $3,000 of revenue a month.\n5. **Count the months in Year 1.** October, November, and December make 3: 3 × $3,000 = **$9,000**.\n6. **Find what is left.** The fee earned so far is 3 × $1,000 = $3,000, so $36,000 - $3,000 = $33,000 is a contract liability at year-end.\n\nThe most common wrong answer is **$42,000**: the whole $36,000 at signing plus 3 × $2,000 = $6,000. A second is **$6,000**, which counts the monthly charges and forgets that part of the fee is earned each month. A third spreads the fee over 12 months, which gives 3 × ($2,000 + $3,000) = **$15,000**.",
+          "text": "1. **Ask what the fee pays for.** Setup transfers nothing to the customer, so the fee is an advance payment for the service.\n2. **Find the period it covers.** There is no renewal option, so it covers the contract: 3 × 12 = 36 months.\n3. **Spread it:** $36,000 ÷ 36 = $1,000 a month.\n4. **Add the monthly charge:** $2,000 + $1,000 = $3,000 of revenue a month.\n5. **Count the months in Year 1.** October, November, and December make 3: 3 × $3,000 = **$9,000**.\n6. **Find what is left.** The fee earned so far is 3 × $1,000 = $3,000, so $36,000 - $3,000 = $33,000 is a contract liability at year-end.\n\nA wrong answer to watch for is **$42,000**: the whole $36,000 at signing plus 3 × $2,000 = $6,000. A second is **$6,000**, which counts the monthly charges and forgets that part of the fee is earned each month. A third spreads the fee over 12 months, which gives 3 × ($2,000 + $3,000) = **$15,000**.",
           "followups": [
             "What if the customer were expected to renew for two years?",
             "What entry moves $1,000 from liability to revenue?",
@@ -1772,7 +1772,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.setup-fee-computation.card-plain": 1,
-        "bar-revenue-recognition.setup-fee-computation.card-steps": 2,
+        "bar-revenue-recognition.setup-fee-computation.card-steps": 3,
         "bar-revenue-recognition.setup-fee-computation.card-matters": 2,
         "bar-revenue-recognition.setup-fee-computation.card-detail": 1
       }
@@ -1842,9 +1842,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.dso-computation.card-steps.v2",
+          "id": "bar-revenue-recognition.dso-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Match the period.** The revenue covers one quarter, so use the quarter's 91 days.\n2. **Find what share of the quarter's sales is unpaid:** $600,000 ÷ $1,300,000 = about 46.15%.\n3. **Turn the share into days:** 46.15% × 91 = **42 days**. On average, that is how much revenue is still waiting to be collected.\n4. **Compare it with something.** Look at earlier quarters and at the credit terms. If customers have 30 days to pay and used to take 33, then 42 deserves a question. If they have 45 days, it does not.\n\nThe usual mistake is to use 365 days with a quarter's revenue: $600,000 ÷ $1,300,000 × 365 = about **168 days**, four times too high. It would make a healthy company look as if customers had stopped paying. Turning the fraction upside down is another: $1,300,000 ÷ $600,000 is about 2.17, which is how many times receivables turned over in the quarter, not days.",
+          "text": "1. **Match the period.** The revenue covers one quarter, so use the quarter's 91 days.\n2. **Find what share of the quarter's sales is unpaid:** $600,000 ÷ $1,300,000 = about 46.15%.\n3. **Turn the share into days:** 46.15% × 91 = **42 days**. On average, that is how much revenue is still waiting to be collected.\n4. **Compare it with something.** Look at earlier quarters and at the credit terms. If customers have 30 days to pay and used to take 33, then 42 deserves a question. If they have 45 days, it does not.\n\nAn easy mistake is to use 365 days with a quarter's revenue: $600,000 ÷ $1,300,000 × 365 = about **168 days**, four times too high. It would make a healthy company look as if customers had stopped paying. Turning the fraction upside down is another: $1,300,000 ÷ $600,000 is about 2.17, which is how many times receivables turned over in the quarter, not days.",
           "followups": [
             "What would DSO be if receivables were $900,000?",
             "What if annual revenue were $5,200,000 with the same receivables?",
@@ -1868,7 +1868,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.dso-computation.card-plain": 1,
-        "bar-revenue-recognition.dso-computation.card-steps": 2,
+        "bar-revenue-recognition.dso-computation.card-steps": 3,
         "bar-revenue-recognition.dso-computation.card-matters": 2,
         "bar-revenue-recognition.dso-computation.card-detail": 1
       }
@@ -1890,9 +1890,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.contract-liability-rollforward.card-steps.v2",
+          "id": "bar-revenue-recognition.contract-liability-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** Customers had been billed for $300,000 of work not yet done.\n2. **Add the year's advance billings:** $300,000 + $500,000 = $800,000. This is the most that could be earned from the liability this year.\n3. **Subtract what is still owed at year-end:** $800,000 - $250,000 = **$550,000**. Whatever is no longer owed must have been earned.\n4. **Check the direction.** The liability fell by $300,000 - $250,000 = $50,000, and revenue is above billings by $550,000 - $500,000 = $50,000. The two match, as they must.\n\nThe usual mistake is to get the sign wrong and subtract the decrease from billings: $500,000 - $50,000 = **$450,000**. A falling liability means that more was earned than billed, so any answer below $500,000 cannot be right. Reporting the billings themselves, **$500,000**, is right only when the balance does not change.",
+          "text": "1. **Start with the opening balance.** Customers had been billed for $300,000 of work not yet done.\n2. **Add the year's advance billings:** $300,000 + $500,000 = $800,000. This is the most that could be earned from the liability this year.\n3. **Subtract what is still owed at year-end:** $800,000 - $250,000 = **$550,000**. Whatever is no longer owed must have been earned.\n4. **Check the direction.** The liability fell by $300,000 - $250,000 = $50,000, and revenue is above billings by $550,000 - $500,000 = $50,000. The two match, as they must.\n\nAn easy mistake is to get the sign wrong and subtract the decrease from billings: $500,000 - $50,000 = **$450,000**. A falling liability means that more was earned than billed, so any answer below $500,000 cannot be right. Reporting the billings themselves, **$500,000**, is right only when the balance does not change.",
           "followups": [
             "What would revenue be if the ending balance were $360,000?",
             "What if $20,000 had been refunded to customers?",
@@ -1902,9 +1902,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.contract-liability-rollforward.card-matters.v2",
+          "id": "bar-revenue-recognition.contract-liability-rollforward.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company that bills in advance has a pool of future revenue on its balance sheet. When a quarter falls short, that pool is the easiest place to find more, and the rollforward is the easiest way to notice.\n\nSuppose Panda Industries sells annual software support. It starts the year with a contract liability of $1,200,000 and bills $3,000,000. Support given during the year supports an ending balance of $1,300,000, so revenue should be $1,200,000 + $3,000,000 - $1,300,000 = $2,900,000.\n\nIn December someone moves another $400,000 into revenue.\n\n- **Revenue** becomes $3,300,000, overstated by $400,000.\n- **The contract liability** falls to $900,000, though customers are still owed $1,300,000 of support.\n\nA lender sees growing revenue and shrinking obligations, the best combination there is. In fact Panda has to pay its support staff next year to deliver $400,000 of work that will bring in no revenue and no cash.\n\nThe pieces have to fit, and here they do not. Billings rose while the liability dropped by a quarter, so someone should be able to show an unusual amount of support work in December. If nobody can, the $400,000 goes back. Without that check, next year starts with a hole that Panda will be tempted to fill the same way.",
+          "text": "A company that bills in advance has a pool of future revenue on its balance sheet. When a quarter falls short, that pool is the easiest place to find more, and the rollforward is the easiest way to notice.\n\nSuppose Panda Industries sells annual software support. It starts the year with a contract liability of $1,200,000 and bills $3,000,000. Support given during the year supports an ending balance of $1,300,000, so revenue should be $1,200,000 + $3,000,000 - $1,300,000 = $2,900,000.\n\nIn December someone moves another $400,000 into revenue.\n\n- **Revenue** becomes $3,300,000, overstated by $400,000.\n- **The contract liability** falls to $900,000, though customers are still owed $1,300,000 of support.\n\nA lender sees growing revenue and shrinking obligations, the best combination there is. In fact Panda has to pay its support staff next year to deliver $400,000 of work that will bring in no revenue and no cash.\n\nThe pieces have to fit, and here they do not. The liability dropped by a quarter, so someone should be able to show an unusual amount of support work in December. If nobody can, the $400,000 goes back. Without that check, next year starts with a hole that Panda will be tempted to fill the same way.",
           "followups": [
             "How would Panda's correction entry look?",
             "What would DSO show in this case?",
@@ -1916,8 +1916,8 @@
       ],
       "versions": {
         "bar-revenue-recognition.contract-liability-rollforward.card-plain": 1,
-        "bar-revenue-recognition.contract-liability-rollforward.card-steps": 2,
-        "bar-revenue-recognition.contract-liability-rollforward.card-matters": 2,
+        "bar-revenue-recognition.contract-liability-rollforward.card-steps": 3,
+        "bar-revenue-recognition.contract-liability-rollforward.card-matters": 3,
         "bar-revenue-recognition.contract-liability-rollforward.card-detail": 1
       }
     },
@@ -2226,9 +2226,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-revenue-recognition.bonus-allocation-computation.card-steps.v2",
+          "id": "bar-revenue-recognition.bonus-allocation-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Separate the two parts of the price.** The fixed $400,000 pays for everything. The $50,000 bonus pays only for the equipment's results.\n2. **Allocate the fixed price by standalone share:** 60% × $400,000 = $240,000 to the equipment.\n3. **Allocate the bonus.** It relates only to the equipment, so all $50,000 goes there.\n4. **Add them:** $240,000 + $50,000 = **$290,000**.\n5. **Check the total.** The other items get 40% × $400,000 = $160,000. Then $290,000 + $160,000 = $450,000, which is the full transaction price.\n\nThe common wrong answer is **$270,000**. It combines the two parts first and then splits them: 60% × $450,000 = $270,000. That gives 40% × $50,000 = $20,000 of the bonus to items that cannot affect whether it is earned. Another wrong answer is **$240,000**, which allocates the fixed price correctly and leaves the bonus out. That is right only while the constraint keeps the bonus out of the price.",
+          "text": "1. **Separate the two parts of the price.** The fixed $400,000 pays for everything. The $50,000 bonus pays only for the equipment's results.\n2. **Allocate the fixed price by standalone share:** 60% × $400,000 = $240,000 to the equipment.\n3. **Allocate the bonus.** It relates only to the equipment, so all $50,000 goes there.\n4. **Add them:** $240,000 + $50,000 = **$290,000**.\n5. **Check the total.** The other items get 40% × $400,000 = $160,000. Then $290,000 + $160,000 = $450,000, which is the full transaction price.\n\nA wrong answer to watch for is **$270,000**. It combines the two parts first and then splits them: 60% × $450,000 = $270,000. That gives 40% × $50,000 = $20,000 of the bonus to items that cannot affect whether it is earned. Another wrong answer is **$240,000**, which allocates the fixed price correctly and leaves the bonus out. That is right only while the constraint keeps the bonus out of the price.",
           "followups": [
             "What if the bonus is later reduced to $30,000?",
             "What if the equipment were 75% of the standalone prices?",
@@ -2252,7 +2252,7 @@
       ],
       "versions": {
         "bar-revenue-recognition.bonus-allocation-computation.card-plain": 1,
-        "bar-revenue-recognition.bonus-allocation-computation.card-steps": 2,
+        "bar-revenue-recognition.bonus-allocation-computation.card-steps": 3,
         "bar-revenue-recognition.bonus-allocation-computation.card-matters": 3,
         "bar-revenue-recognition.bonus-allocation-computation.card-detail": 1
       }

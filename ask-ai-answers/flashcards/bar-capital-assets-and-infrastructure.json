@@ -54,9 +54,9 @@
       "hash": "acf8e6a4f5b2",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-detail.v1",
+          "id": "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-detail.v2",
           "preset": "card-detail",
-          "text": "What a statement reports depends on what it measures. Governmental funds, such as the General Fund and capital projects funds, measure current financial resources: cash and things that will soon become cash. A fire station pays no bills, so it has no place on their balance sheet. The fund reports only that money was spent, as an expenditure. With no asset, there is nothing to depreciate, so governmental funds report no depreciation either.\n\nThe other statements measure economic resources, which means everything the government or fund has and owes:\n\n- **Government-wide statements** report the capital assets of the whole primary government, in a column for governmental activities and one for business-type activities.\n- **Proprietary funds** (enterprise and internal service funds) are run much like businesses, so they carry their own plants, pipes, and vehicles and charge depreciation.\n- **Fiduciary funds** hold resources for others. Most have no capital assets, but one that does reports and depreciates them. These assets are left out of the government-wide statements, because they do not belong to the government.\n\nAn asset bought by a governmental fund therefore reaches the government-wide statements only through a conversion entry, which removes the expenditure and adds the asset.\n\nOn the exam, find the fund first and the asset second. \"The city bought a truck\" has no single answer. The usual trap is an asset or depreciation expense in the General Fund.",
+          "text": "What a statement reports depends on what it measures. Governmental funds, such as the General Fund and capital projects funds, measure current financial resources: cash and things that will soon become cash. A fire station pays no bills, so it has no place on their balance sheet. The fund reports only that money was spent, as an expenditure. With no asset, there is nothing to depreciate, so governmental funds report no depreciation either.\n\nThe other statements measure economic resources, which means everything the government or fund has and owes:\n\n- **Government-wide statements** report the capital assets of the whole primary government, in a column for governmental activities and one for business-type activities.\n- **Proprietary funds** (enterprise and internal service funds) are run much like businesses, so they carry their own plants, pipes, and vehicles and charge depreciation.\n- **Fiduciary funds** hold resources for others. Most have no capital assets, but one that does reports and depreciates them. These assets are left out of the government-wide statements, because they do not belong to the government.\n\nAn asset bought by a governmental fund therefore reaches the government-wide statements only through a conversion entry, which removes the expenditure and adds the asset.\n\nOn the exam, find the fund first and the asset second. \"The city bought a truck\" has no single answer. A trap to watch for is an asset or depreciation expense in the General Fund.",
           "followups": [
             "What is the conversion entry for a General Fund purchase?",
             "Which column shows an enterprise fund's assets?",
@@ -94,7 +94,7 @@
         "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-plain": 1,
         "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-example": 2,
         "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-matters": 2,
-        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-detail": 1
+        "bar-capital-assets-and-infrastructure.where-capital-assets-reported.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps.v2",
+          "id": "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the lease liability:** $200,000. It is the present value of the payments still to be made, and usually the largest part of the cost.\n2. **Add the payment made at commencement.** It is part of the price of the right, but it was paid on day one, so the liability leaves it out: $200,000 + $15,000 = $215,000.\n3. **Add the initial direct costs.** The county had to spend them to place the asset into service: $215,000 + $5,000 = $220,000.\n4. **Subtract the incentive received,** because it lowers what the right cost: $220,000 - $10,000 = **$210,000**.\n5. **Check the entry.** Debit the lease asset for $210,000 and credit the lease liability for $200,000. The $10,000 difference is the net cash paid: $15,000 + $5,000 - $10,000 = $10,000. The entry balances.\n\nThe mistake seen most often is to set the asset equal to the liability, **$200,000**, since many examples have no other costs. Adding the incentive instead of subtracting it is the next: $220,000 + $10,000 = $230,000.",
+          "text": "1. **Start with the lease liability:** $200,000. It is the present value of the payments still to be made, and usually the largest part of the cost.\n2. **Add the payment made at commencement.** It is part of the price of the right, but it was paid on day one, so the liability leaves it out: $200,000 + $15,000 = $215,000.\n3. **Add the initial direct costs.** The county had to spend them to place the asset into service: $215,000 + $5,000 = $220,000.\n4. **Subtract the incentive received,** because it lowers what the right cost: $220,000 - $10,000 = **$210,000**.\n5. **Check the entry.** Debit the lease asset for $210,000 and credit the lease liability for $200,000. The $10,000 difference is the net cash paid: $15,000 + $5,000 - $10,000 = $10,000. The entry balances.\n\nAn easy mistake is to set the asset equal to the liability, **$200,000**, since many examples have no other costs. Adding the incentive instead of subtracting it is the next: $220,000 + $10,000 = $230,000.",
           "followups": [
             "How would a governmental fund record this lease at commencement?",
             "What if the lease term were only 12 months?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-plain": 2,
-        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps": 2,
+        "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-steps": 3,
         "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-matters": 2,
         "bar-capital-assets-and-infrastructure.lease-asset-measurement.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "813f483c7efc",
       "answers": [
         {
-          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-detail.v1",
+          "id": "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-detail.v2",
           "preset": "card-detail",
-          "text": "Economically, a four-year lease is a loan used to buy four years of equipment use. The General Fund records it in those terms, as two events on the same day:\n\n- **Borrowing.** The lessor's financing is an other financing source of $150,000. It is not revenue, because it has to be paid back.\n- **Spending.** The right to the equipment is a capital outlay expenditure of $150,000.\n\nThe two amounts are equal, so fund balance does not change, and no cash has moved. The entry exists to show the size of the commitment in the year the government made it.\n\nNeither the lease asset nor the lease liability goes on the General Fund's balance sheet. Governmental funds report current financial resources. The equipment cannot be spent, and most of the debt is not due for years. Both appear government-wide, where the asset is amortized over the shorter of the lease term or the equipment's useful life.\n\nLater payments in the General Fund are debt service expenditures, part principal and part interest, as on a bond.\n\nTwo limits matter. A short-term lease, with a maximum possible term of 12 months or less, skips all of this, and the payments are simply reported as they are made. And the rule belongs to **governmental** funds. An enterprise fund that signs the same lease records the asset and the liability itself, with no other financing source.\n\nThe common trap is an entry that debits a lease asset in the General Fund.",
+          "text": "Economically, a four-year lease is a loan used to buy four years of equipment use. The General Fund records it in those terms, as two events on the same day:\n\n- **Borrowing.** The lessor's financing is an other financing source of $150,000. It is not revenue, because it has to be paid back.\n- **Spending.** The right to the equipment is a capital outlay expenditure of $150,000.\n\nThe two amounts are equal, so fund balance does not change, and no cash has moved. The entry exists to show the size of the commitment in the year the government made it.\n\nNeither the lease asset nor the lease liability goes on the General Fund's balance sheet. Governmental funds report current financial resources. The equipment cannot be spent, and most of the debt is not due for years. Both appear government-wide, where the asset is amortized over the shorter of the lease term or the equipment's useful life.\n\nLater payments in the General Fund are debt service expenditures, part principal and part interest, as on a bond.\n\nTwo limits matter. A short-term lease, with a maximum possible term of 12 months or less, skips all of this, and the payments are simply reported as they are made. And the rule belongs to **governmental** funds. An enterprise fund that signs the same lease records the asset and the liability itself, with no other financing source.\n\nA trap to watch for is an entry that debits a lease asset in the General Fund.",
           "followups": [
             "Do software subscriptions follow the same pattern?",
             "How does a bond-financed purchase compare with this entry?",
@@ -286,7 +286,7 @@
         "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-plain": 1,
         "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-example": 2,
         "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-matters": 2,
-        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-detail": 1
+        "bar-capital-assets-and-infrastructure.lease-in-governmental-fund.card-detail": 2
       }
     },
     {
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps.v2",
+          "id": "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the cost of every class.** Capital assets are recorded at historical cost, and that includes the classes with no depreciation: $400,000 land + $300,000 construction in progress + $7,200,000 other = $7,900,000.\n2. **Subtract accumulated depreciation.** This is the cost already charged to past years: $7,900,000 - $2,150,000 = **$5,750,000**.\n3. **Check it by group.** Depreciation belongs only to the $7,200,000 of other assets, so their net amount is $7,200,000 - $2,150,000 = $5,050,000. Add the two classes that stay at full cost: $5,050,000 + $400,000 + $300,000 = $5,750,000. The two routes agree.\n\nThe mistake that most often gives a wrong amount is leaving out construction in progress because the project is not finished. That gives $5,750,000 - $300,000 = **$5,450,000**. The government has already spent the $300,000, and what it bought is a capital asset from the start. Leaving out land as well, on the idea that only depreciable assets count, gives $5,050,000.",
+          "text": "1. **Add the cost of every class.** Capital assets are recorded at historical cost, and that includes the classes with no depreciation: $400,000 land + $300,000 construction in progress + $7,200,000 other = $7,900,000.\n2. **Subtract accumulated depreciation.** This is the cost already charged to past years: $7,900,000 - $2,150,000 = **$5,750,000**.\n3. **Check it by group.** Depreciation belongs only to the $7,200,000 of other assets, so their net amount is $7,200,000 - $2,150,000 = $5,050,000. Add the two classes that stay at full cost: $5,050,000 + $400,000 + $300,000 = $5,750,000. The two routes agree.\n\nAn easy mistake is leaving out construction in progress because the project is not finished. That gives $5,750,000 - $300,000 = **$5,450,000**. The government has already spent the $300,000, and what it bought is a capital asset from the start. Leaving out land as well, on the idea that only depreciable assets count, gives $5,050,000.",
           "followups": [
             "How would a $210,000 lease asset change this computation?",
             "What would another year of depreciation do to the total?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.net-capital-assets.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps": 2,
+        "bar-capital-assets-and-infrastructure.net-capital-assets.card-steps": 3,
         "bar-capital-assets-and-infrastructure.net-capital-assets.card-matters": 2,
         "bar-capital-assets-and-infrastructure.net-capital-assets.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps.v2",
+          "id": "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the share of the building that was lost.** Compare two amounts at today's prices, so that the price level cancels: $900,000 restoration ÷ $6,000,000 replacement = 15%.\n2. **Apply the share to the carrying amount.** This states the loss in the same historical-cost terms as the building: 15% × $5,000,000 = **$750,000**.\n3. **Find the new carrying amount,** which later depreciation is based on: $5,000,000 - $750,000 = $4,250,000.\n\nThe mistake that most often gives a wrong amount is reporting the repair cost itself, **$900,000**. That is $150,000 too much, because it sets a cost in today's prices against a building recorded at older ones.\n\nAnother slip is dividing by the wrong base. $900,000 ÷ $5,000,000 = 18% puts a current cost over a historical one, and 18% × $5,000,000 leads right back to $900,000. The replacement cost must be the denominator, and the carrying amount comes in only at step 2.",
+          "text": "1. **Find the share of the building that was lost.** Compare two amounts at today's prices, so that the price level cancels: $900,000 restoration ÷ $6,000,000 replacement = 15%.\n2. **Apply the share to the carrying amount.** This states the loss in the same historical-cost terms as the building: 15% × $5,000,000 = **$750,000**.\n3. **Find the new carrying amount,** which later depreciation is based on: $5,000,000 - $750,000 = $4,250,000.\n\nAn easy mistake is reporting the repair cost itself, **$900,000**. That is $150,000 too much, because it sets a cost in today's prices against a building recorded at older ones.\n\nAnother slip is dividing by the wrong base. $900,000 ÷ $5,000,000 = 18% puts a current cost over a historical one, and 18% × $5,000,000 leads right back to $900,000. The replacement cost must be the denominator, and the carrying amount comes in only at step 2.",
           "followups": [
             "What if the county received insurance money in the same year?",
             "What if a new law, not a storm, had caused the loss?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-plain": 1,
-        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps": 2,
+        "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-steps": 3,
         "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-matters": 2,
         "bar-capital-assets-and-infrastructure.restoration-cost-approach.card-detail": 1
       }

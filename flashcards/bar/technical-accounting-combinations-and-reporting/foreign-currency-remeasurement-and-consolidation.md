@@ -168,7 +168,7 @@ Subsidiary in a highly inflationary economy: conversion method
 
 ???
 
-They are **remeasured** under the temporal method, as if the reporting currency were its functional currency, whatever the indicators say. The gain or loss goes to **net income**.
+Its statements are **remeasured** under the temporal method, as if the reporting currency were its functional currency, whatever the indicators say. The gain or loss goes to **net income**.
 
 Translating at current rates would make its fixed assets shrink away.
 

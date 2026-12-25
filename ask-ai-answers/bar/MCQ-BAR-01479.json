@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01479.mcq-concept.v3",
+      "id": "MCQ-BAR-01479.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests the timing rule for internal-use software. A project starts as an idea, becomes an asset once the company is committed to building it, and stops adding to the asset once it works.\n\nASC 350-40 divides the project into three stages:\n\n1. **Preliminary project stage:** conceptual formulation, evaluating alternatives, choosing the technology, selecting vendors. Expensed.\n2. **Application development stage:** designing the chosen path, coding, installing hardware, and testing, including parallel processing. Qualifying costs are capitalized.\n3. **Post-implementation and operation stage:** training, maintenance, minor bug fixes. Expensed.\n\nCapitalization begins when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software used as intended. It stops when the software is substantially complete and ready for its intended use, meaning all substantial testing is done.\n\nFor Grizzly, the preliminary stage ended February 28, but the funding commitment came on May 1, so that is the start. All substantial testing ended November 1, so that is the end. The working model does not matter, because technological feasibility is the ASC 985-20 milestone, and the December 1 in-service date does not matter, because readiness, not use, ends capitalization.\n\nSee [The Three Stages](/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages).",
+      "text": "The question tests the timing rule for internal-use software. A project starts as an idea, becomes an asset once the company is committed to building it, and stops adding to the asset once it works.\n\nASC 350-40 divides the project into three stages:\n\n1. **Preliminary project stage:** conceptual formulation, evaluating alternatives, choosing the technology, selecting vendors. Expensed.\n2. **Application development stage:** designing the chosen path, coding, installing the software on hardware, and testing, including parallel processing. Qualifying costs are capitalized.\n3. **Post-implementation and operation stage:** training, maintenance, minor bug fixes. Expensed.\n\nCapitalization begins when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software used as intended. It stops when the software is substantially complete and ready for its intended use, meaning all substantial testing is done.\n\nFor Grizzly, the preliminary stage ended February 28, but the funding commitment came on May 1, so that is the start. All substantial testing ended November 1, so that is the end. The working model does not matter, because technological feasibility is the ASC 985-20 milestone, and the December 1 in-service date does not matter, because readiness, not use, ends capitalization.\n\nSee [The Three Stages](/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages).",
       "followups": [
         "Is parallel processing part of application development?",
         "What happens to costs if management never commits funding?",
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-BAR-01479.mcq-explain-choices": 3,
-    "MCQ-BAR-01479.mcq-concept": 3
+    "MCQ-BAR-01479.mcq-concept": 4
   }
 }

@@ -6,9 +6,9 @@
       "hash": "439ded4fce5d",
       "answers": [
         {
-          "id": "aud-tests-of-controls.ranking-control-tests.card-detail.v1",
+          "id": "aud-tests-of-controls.ranking-control-tests.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each step up the list moves the auditor further from what people say and closer to the control itself.\n\n1. **Inquiry** gives the client's description. It is useful for learning how a control works and what happens to exceptions, but the person answering may be mistaken, hopeful, or covering up. That is why it is always combined with something else.\n2. **Observation** lets the auditor see the control work. The evidence is real but covers only that moment, and people take more care when someone is watching.\n3. **Inspection** reaches back over the whole period, because each signature or electronic approval was left at the time. It shows that somebody signed. It does not show that the person checked anything first.\n4. **Reperformance** closes that gap. The auditor carries out the control independently and sees whether it gives the right result.\n\nThe strongest test is not always the right one. Some controls cannot be reperformed: an auditor cannot stand in for a guard at the gate. Reperformance also takes the most time, so it goes to controls that carry the most weight, and to calculations, reconciliations, and automated controls.\n\nTwo traps are common. \"Detailed inquiry of several employees\" is still inquiry, however many people agree. And \"observed on several occasions\" is better than once, but it still says little about the days in between.",
+          "text": "Each step up the list moves the auditor further from what people say and closer to the control itself.\n\n1. **Inquiry** gives the client's description. It is useful for learning how a control works and what happens to exceptions, but the person answering may be mistaken, hopeful, or covering up. That is why it is always combined with something else.\n2. **Observation** lets the auditor see the control work. The evidence is real but covers only that moment, and people take more care when someone is watching.\n3. **Inspection** reaches back over the whole period, because each signature or electronic approval was left at the time. It shows that somebody signed. It does not show that the person checked anything first.\n4. **Reperformance** closes that gap. The auditor carries out the control independently and sees whether it gives the right result.\n\nThe strongest test is not always the right one. Some controls cannot be reperformed: an auditor cannot stand in for a guard at the gate. Reperformance also takes the most time, so it goes to controls that carry the most weight, and to calculations, reconciliations, and automated controls.\n\nWatch for two traps. \"Detailed inquiry of several employees\" is still inquiry, however many people agree. And \"observed on several occasions\" is better than once, but it still says little about the days in between.",
           "followups": [
             "Which procedure suits an online approval?",
             "How does the auditor test a manager's review?",
@@ -46,7 +46,7 @@
         "aud-tests-of-controls.ranking-control-tests.card-plain": 1,
         "aud-tests-of-controls.ranking-control-tests.card-example": 2,
         "aud-tests-of-controls.ranking-control-tests.card-matters": 2,
-        "aud-tests-of-controls.ranking-control-tests.card-detail": 1
+        "aud-tests-of-controls.ranking-control-tests.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "9f4683cb912a",
       "answers": [
         {
-          "id": "aud-tests-of-controls.review-sign-off.card-detail.v1",
+          "id": "aud-tests-of-controls.review-sign-off.card-detail.v2",
           "preset": "card-detail",
-          "text": "A review control works only if the reviewer would notice a problem and do something about it. Initials say nothing about either.\n\nThe auditor looks for evidence of the review doing its job.\n\n1. **What makes the reviewer act?** There should be a clear trigger, such as any variance over $50,000.\n2. **What happened when the trigger was met?** The auditor selects items that met it and inspects notes, emails, and corrections.\n3. **Is the review precise enough?** The trigger is compared with **materiality**. A reviewer who follows up only on differences larger than materiality can miss a material misstatement, however careful the work is.\n4. **Is the report reliable?** Most reviews start from a system report. If the report leaves items out, the reviewer can never question them. So the auditor considers whether it needs evidence that the report is complete and accurate. Controls over the report, such as IT general controls, are called indirect controls.\n\nCompare this with an approval of a single transaction. There, the electronic approval is itself what the control requires, so inspecting it fits. A review asks for judgment, and a signature does not show judgment.\n\nOn the exam, \"inspected the controller's initials on all 12 monthly reports\" is the tempting answer. It covers every month, and it still does not show how even one variance was handled.",
+          "text": "A review control works only if the reviewer would notice a problem and do something about it. Initials say nothing about either.\n\nThe auditor looks for evidence of the review doing its job.\n\n1. **What makes the reviewer act?** There should be a clear trigger, such as any variance over $50,000.\n2. **What happened when the trigger was met?** The auditor selects items that met it and inspects notes, emails, and corrections.\n3. **Is the review precise enough?** The trigger is compared with **materiality**. A reviewer who follows up only on differences larger than materiality can miss a material misstatement, however careful the work is.\n4. **Is the report reliable?** Most reviews start from a system report. If the report leaves items out, the reviewer can never question them. So the auditor considers whether it needs evidence that the report is complete and accurate. Controls over the report, such as IT general controls, are called indirect controls.\n\nCompare this with an approval of a single transaction. There, the electronic approval is itself what the control requires, so inspecting it fits. A review asks for judgment, and a signature does not show judgment.\n\nOn the exam, \"inspected the controller's initials on all 12 monthly reports\" would be a tempting wrong answer. It covers every month, and it still does not show how even one variance was handled.",
           "followups": [
             "What if the reviewer's threshold is larger than materiality?",
             "What are indirect controls?",
@@ -190,7 +190,7 @@
         "aud-tests-of-controls.review-sign-off.card-plain": 1,
         "aud-tests-of-controls.review-sign-off.card-example": 2,
         "aud-tests-of-controls.review-sign-off.card-matters": 2,
-        "aud-tests-of-controls.review-sign-off.card-detail": 1
+        "aud-tests-of-controls.review-sign-off.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-tests-of-controls.deviation-rate-computation.card-steps.v3",
+          "id": "aud-tests-of-controls.deviation-rate-computation.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Count the deviations.** Four disbursements lacked approval. Each counts as one, whatever its amount, because the test asks how often the control failed.\n2. **Find the sample deviation rate.** 4 ÷ 50 = 0.08 = **8%**. This is the best estimate of how often approval was skipped among all disbursements.\n3. **Compare it with the tolerable rate.** 8% is greater than 6%. In a sample of 50, the limit of 6% equals 50 × 6% = 3 deviations, and there were 4.\n4. **Consider sampling risk.** The true rate could be higher or lower than 8%. Because the sample rate is already over the limit, allowing for this risk only makes the case against reliance stronger.\n5. **Conclude.** The auditor does **not** rely on the control as planned. Control risk goes up, and substantive testing expands.\n\nThe most common mistake is to leave out the four because they were small, or to count only the ones above some dollar amount. That gives 0 ÷ 50 = 0% and the opposite conclusion. A second mistake is to work with dollars, dividing the four small payments by the total paid. The result might be well under 1%, but it is not a deviation rate at all.",
+          "text": "1. **Count the deviations.** Four disbursements lacked approval. Each counts as one, whatever its amount, because the test asks how often the control failed.\n2. **Find the sample deviation rate.** 4 ÷ 50 = 0.08 = **8%**. This is the best estimate of how often approval was skipped among all disbursements.\n3. **Compare it with the tolerable rate.** 8% is greater than 6%. In a sample of 50, the limit of 6% equals 50 × 6% = 3 deviations, and there were 4.\n4. **Consider sampling risk.** The true rate could be higher or lower than 8%. Because the sample rate is already over the limit, allowing for this risk only makes the case against reliance stronger.\n5. **Conclude.** The auditor does **not** rely on the control as planned. Control risk goes up, and substantive testing expands.\n\nOne mistake is to leave out the four because they were small, or to count only the ones above some dollar amount. That gives 0 ÷ 50 = 0% and the opposite conclusion. A second mistake is to work with dollars, dividing the four small payments by the total paid. The result might be well under 1%, but it is not a deviation rate at all.",
           "followups": [
             "What would the auditor conclude with only 1 deviation?",
             "Why does the auditor look into the cause as well?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "aud-tests-of-controls.deviation-rate-computation.card-plain": 1,
-        "aud-tests-of-controls.deviation-rate-computation.card-steps": 3,
+        "aud-tests-of-controls.deviation-rate-computation.card-steps": 4,
         "aud-tests-of-controls.deviation-rate-computation.card-matters": 2,
         "aud-tests-of-controls.deviation-rate-computation.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "a9fafb024a4e",
       "answers": [
         {
-          "id": "aud-tests-of-controls.rolling-forward-interim-tests.card-detail.v1",
+          "id": "aud-tests-of-controls.rolling-forward-interim-tests.card-detail.v2",
           "preset": "card-detail",
-          "text": "An interim test supports the months it covered. The auditor usually relies on the control for the whole year, so something must connect the interim date with year-end. Doing nothing is not allowed, even if the interim results were perfect.\n\n**Step 1 asks whether it is still the same control.** The people, the system, and the rules may have changed. If the control changed significantly, the interim results say nothing about the new version. It is a different control and must be tested for the time it operated.\n\n**Step 2 asks how much more is needed.** No fixed amount applies. More evidence is needed when:\n\n- the assessed risk is more significant;\n- the interim tests showed problems;\n- the remaining period is long;\n- the auditor plans a large reduction in substantive procedures; or\n- the control environment is weak.\n\nAt one end, a short period at a well-run company may need inquiry, a look at the change records, and a few extra items. At the other, the auditor may test a full sample of the later months.\n\nDo not confuse this with rolling forward **substantive** work, where the auditor extends a tested balance to year-end with more work on the amounts. Here the subject is whether the control kept working.\n\nThe usual wrong choices are \"no further work, because no deviations were found\" and \"repeat all of the interim tests at year-end.\"",
+          "text": "An interim test supports the months it covered. The auditor usually relies on the control for the whole year, so something must connect the interim date with year-end. Doing nothing is not allowed, even if the interim results were perfect.\n\n**Step 1 asks whether it is still the same control.** The people, the system, and the rules may have changed. If the control changed significantly, the interim results say nothing about the new version. It is a different control and must be tested for the time it operated.\n\n**Step 2 asks how much more is needed.** No fixed amount applies. More evidence is needed when:\n\n- the assessed risk is more significant;\n- the interim tests showed problems;\n- the remaining period is long;\n- the auditor plans a large reduction in substantive procedures; or\n- the control environment is weak.\n\nAt one end, a short period at a well-run company may need inquiry, a look at the change records, and a few extra items. At the other, the auditor may test a full sample of the later months.\n\nDo not confuse this with rolling forward **substantive** work, where the auditor extends a tested balance to year-end with more work on the amounts. Here the subject is whether the control kept working.\n\nWrong choices to expect are \"no further work, because no deviations were found\" and \"repeat all of the interim tests at year-end.\"",
           "followups": [
             "What if the control was replaced in November?",
             "How far does a prior audit's evidence reach?",
@@ -286,7 +286,7 @@
         "aud-tests-of-controls.rolling-forward-interim-tests.card-plain": 1,
         "aud-tests-of-controls.rolling-forward-interim-tests.card-example": 2,
         "aud-tests-of-controls.rolling-forward-interim-tests.card-matters": 2,
-        "aud-tests-of-controls.rolling-forward-interim-tests.card-detail": 1
+        "aud-tests-of-controls.rolling-forward-interim-tests.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "b4473bdac7ae",
       "answers": [
         {
-          "id": "aud-tests-of-controls.benchmarking-conditions.card-detail.v1",
+          "id": "aud-tests-of-controls.benchmarking-conditions.card-detail.v2",
           "preset": "card-detail",
-          "text": "A program does the same thing every time until someone changes it. If the auditor has tested the control once and can show that nothing has changed, testing it again would only repeat the answer. The two conditions supply that proof.\n\n**Condition 1: effective IT general controls, tested this year.** If anyone could change a program without approval, \"it has not changed\" would be a guess. Controls over program changes, access, and computer operations are what make the claim believable. They must be tested in the current year, not carried forward.\n\n**Condition 2: no change to this program.** The auditor verifies this directly, often from a production report that lists the date each program was last put into use.\n\nSo the auditor does obtain evidence every year. It comes from the general controls and the check for changes instead of from repeating the test. That is why benchmarking fits PCAOB standards, which allow no three-year rotation.\n\nIt works best for stable software, especially purchased software whose code the company cannot alter. If the control uses data such as a table of rates, a change in the table matters too.\n\nTwo limits are tested. **Manual controls never qualify**, because people can fail without any change to the procedure. And the baseline **ages**. After a period that depends on the circumstances, the auditor tests the control again to set a new one.",
+          "text": "A program does the same thing every time until someone changes it. If the auditor has tested the control once and can show that nothing has changed, testing it again would only repeat the answer. The two conditions supply that proof.\n\n**Condition 1: effective IT general controls, tested this year.** If anyone could change a program without approval, \"it has not changed\" would be a guess. Controls over program changes, access, and computer operations are what make the claim believable. They must be tested in the current year, not carried forward.\n\n**Condition 2: no change to this program.** The auditor verifies this directly, often from a production report that lists the date each program was last put into use.\n\nSo the auditor does obtain evidence every year. It comes from the general controls and the check for changes instead of from repeating the test. That is why benchmarking fits PCAOB standards, which allow no three-year rotation.\n\nIt works best for stable software, especially purchased software whose code the company cannot alter. If the control uses data such as a table of rates, a change in the table matters too.\n\nTwo limits matter. **Manual controls never qualify**, because people can fail without any change to the procedure. And the baseline **ages**. After a period that depends on the circumstances, the auditor tests the control again to set a new one.",
           "followups": [
             "What if the IT general controls turn out to be deficient?",
             "What decides how long a baseline can be used?",
@@ -430,7 +430,7 @@
         "aud-tests-of-controls.benchmarking-conditions.card-plain": 2,
         "aud-tests-of-controls.benchmarking-conditions.card-example": 2,
         "aud-tests-of-controls.benchmarking-conditions.card-matters": 3,
-        "aud-tests-of-controls.benchmarking-conditions.card-detail": 1
+        "aud-tests-of-controls.benchmarking-conditions.card-detail": 2
       }
     },
     {

@@ -150,9 +150,9 @@
       "hash": "52750692418b",
       "answers": [
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-detail.v1",
+          "id": "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-detail.v2",
           "preset": "card-detail",
-          "text": "Goods keep moving after a count, and the accounting records are finished weeks later. The auditor needs to know exactly where the count fell in that stream of goods. Prenumbered documents give the answer.\n\nIf the last receiving report before the count is #512, then the goods on #512 and earlier had arrived and should be in the count. The goods on #513 and later had not. The last shipping document works the same way for goods that had left.\n\n**How the numbers are used later:**\n\n- **Purchases.** Receipts up to the last number should be in inventory with the payable recorded. Later ones should be in neither, unless the goods were in transit to the client under FOB shipping point.\n- **Sales.** Goods shipped up to the last number should be out of inventory. The sale should be recorded according to its shipping terms.\n\n**Why note them on the day.** Dates in the records can be entered late or changed. A number that the auditor wrote down while standing in the warehouse cannot. If it is not recorded then, there is no way to recover it.\n\nA halt in shipping and receiving during the count supports the same purpose, because goods that move while teams are counting can be counted twice or missed.\n\nThis is a **cutoff** test. On the exam, do not confuse it with accounting for prenumbered inventory **tags**, which checks that the final listing is complete and that nothing was added.",
+          "text": "Goods keep moving after a count, and the accounting records are finished weeks later. The auditor needs to know exactly where the count fell in that stream of goods. Prenumbered documents give the answer.\n\nIf the last receiving report before the count is #512, then the goods on #512 and earlier had arrived and should be in the count. The goods on #513 and later had not. The last shipping document works the same way for goods that had left.\n\n**How the numbers are used later:**\n\n- **Purchases.** Receipts up to the last number should be in inventory with the payable recorded. Later ones should be in neither, unless the goods were in transit to the client under FOB shipping point.\n- **Sales.** Goods shipped up to the last number should be out of inventory, unless they were in transit to the customer under FOB destination. The sale should be recorded according to its shipping terms.\n\n**Why note them on the day.** Dates in the records can be entered late or changed. A number that the auditor wrote down while standing in the warehouse cannot. If it is not recorded then, there is no way to recover it.\n\nA halt in shipping and receiving during the count supports the same purpose, because goods that move while teams are counting can be counted twice or missed.\n\nThis is a **cutoff** test. On the exam, do not confuse it with accounting for prenumbered inventory **tags**, which checks that the final listing is complete and that nothing was added.",
           "followups": [
             "What happens to goods in transit at year-end?",
             "What if the client's documents are not prenumbered?",
@@ -190,7 +190,7 @@
         "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-plain": 1,
         "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-example": 2,
         "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-matters": 2,
-        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-detail": 1
+        "aud-auditing-inventory-and-cost-of-sales.last-document-numbers.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps.v2",
+          "id": "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the sales into cost.** Inventory is carried at cost, so the goods that left must be too. With a 30% gross margin, cost is 100% - 30% = 70% of sales: $300,000 × 70% = $210,000.\n2. **Add December's purchases to the count.** These goods arrived after November 30: $500,000 + $200,000 = $700,000 available.\n3. **Subtract the cost of the goods shipped.** $700,000 - $210,000 = **$490,000**.\n4. **Check the direction.** Purchases of $200,000 were a little less than the $210,000 that left, so inventory should fall slightly from $500,000. It does.\n\nThe most common mistake is to subtract the sales themselves: $700,000 - $300,000 = $400,000. That is too low by $90,000, which is exactly the gross profit (30% × $300,000). The other slip is to use 30% as the cost: $300,000 × 30% = $90,000, and $700,000 - $90,000 = $610,000. Step 4 catches both, because neither answer is close to $500,000.",
+          "text": "1. **Turn the sales into cost.** Inventory is carried at cost, so the goods that left must be too. With a 30% gross margin, cost is 100% - 30% = 70% of sales: $300,000 × 70% = $210,000.\n2. **Add December's purchases to the count.** These goods arrived after November 30: $500,000 + $200,000 = $700,000 available.\n3. **Subtract the cost of the goods shipped.** $700,000 - $210,000 = **$490,000**.\n4. **Check the direction.** Purchases of $200,000 were a little less than the $210,000 that left, so inventory should fall slightly from $500,000. It does.\n\nAn easy mistake is to subtract the sales themselves: $700,000 - $300,000 = $400,000. That is too low by $90,000, which is exactly the gross profit (30% × $300,000). Another slip is to use 30% as the cost: $300,000 × 30% = $90,000, and $700,000 - $90,000 = $610,000. Step 4 catches both, because neither answer is close to $500,000.",
           "followups": [
             "What if 30% were the markup on cost instead?",
             "What if $20,000 of the purchases arrived on January 2?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-plain": 1,
-        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps": 2,
+        "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-steps": 3,
         "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-matters": 3,
         "aud-auditing-inventory-and-cost-of-sales.count-rollforward.card-detail": 1
       }

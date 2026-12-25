@@ -150,9 +150,9 @@
       "hash": "7e81219aa58f",
       "answers": [
         {
-          "id": "reg-c-corporation.covered-employee-pay.card-detail.v1",
+          "id": "reg-c-corporation.covered-employee-pay.card-detail.v2",
           "preset": "card-detail",
-          "text": "Congress did not forbid large pay packages at public companies. It decided only that the tax deduction stops at $1,000,000 a year for each covered employee. The other $700,000 of the CFO's pay is still owed, still paid, and still taxed to the CFO. It just does not reduce the corporation's taxable income.\n\n**Three things must be true for the limit to apply:**\n\n- **A publicly held corporation.** A private corporation faces only the general rule that pay must be reasonable.\n- **A covered employee.** That is the CEO, the CFO, and the three other highest-paid **officers**, plus anyone who was a covered employee in any year after 2016. Someone who joins the group stays in it after stepping down or retiring.\n- **More than $1,000,000 for the year.** Every kind of pay counts, including bonuses tied to performance. Starting in 2026, pay from any member of the corporation's controlled group counts too.\n\n**What is coming.** For tax years beginning after 2026, the next five highest-paid **employees** are added, whether or not they are officers. That change is expected to be tested from July 1, 2027.\n\nThe usual traps are an older rule that exempted performance pay, a very highly paid person who is not covered, and a CFO left off the list. The CFO is always on it.\n\nThe lost deduction is a permanent difference. No later year brings it back.",
+          "text": "Congress did not forbid large pay packages at public companies. It decided only that the tax deduction stops at $1,000,000 a year for each covered employee. The other $700,000 of the CFO's pay is still owed, still paid, and still taxed to the CFO. It just does not reduce the corporation's taxable income.\n\n**Three things must be true for the limit to apply:**\n\n- **A publicly held corporation.** A private corporation faces only the general rule that pay must be reasonable.\n- **A covered employee.** That is the CEO, the CFO, and the three other highest-paid **officers**, plus anyone who was a covered employee in any year after 2016. Someone who joins the group stays in it after stepping down or retiring.\n- **More than $1,000,000 for the year.** Every kind of pay counts, including bonuses tied to performance. Starting in 2026, pay from any member of the corporation's controlled group counts too.\n\n**What is coming.** For tax years beginning after 2026, the next five highest-paid **employees** are added, whether or not they are officers. That change is expected to be tested from July 1, 2027.\n\nThe traps to watch for are an older rule that exempted performance pay, a very highly paid person who is not covered, and a CFO left off the list. The CFO is always on it.\n\nThe lost deduction is a permanent difference. No later year brings it back.",
           "followups": [
             "What if the $1,700,000 were unreasonably high for the job?",
             "When is an accrued bonus to the CFO deductible?",
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.covered-employee-pay.card-matters.v2",
+          "id": "reg-c-corporation.covered-employee-pay.card-matters.v3",
           "preset": "card-matters",
-          "text": "Public company pay is set by a board that spends the shareholders' money. The limit does not cap the pay, but it stops the tax system from sharing the cost of the part above $1,000,000.\n\nThe list of covered people never gets shorter, and that is where mistakes happen. Suppose Grizzly Inc., a public company, had a CEO who retired in 2019. In 2026 it pays the former CEO $3,000,000 of deferred pay. The preparer sees a payment to someone who is not an officer and deducts it all.\n\n- **Correct deduction:** $1,000,000, because anyone covered in a year after 2016 stays covered.\n- **Error:** $2,000,000 too much, so tax is understated by 21% × $2,000,000 = $420,000.\n\nGrizzly will owe that amount later with interest. Its shareholders bear it, and its reported tax expense was too low as well.\n\nA board can make a similar mistake before the money is paid. If it budgets a $4,000,000 package as fully deductible, it understates the cost by 21% × $3,000,000 = $630,000.\n\nA public company therefore needs a permanent list of everyone who has been covered in any year after 2016, and someone who checks each payment against it.",
+          "text": "Public company pay is set by a board that spends the shareholders' money. The limit does not cap the pay, but it stops the tax system from sharing the cost of the part above $1,000,000.\n\nThe CEO, the CFO, and the other covered officers never come off the list, and that is where mistakes happen. Suppose Grizzly Inc., a public company, had a CEO who retired in 2019. In 2026 it pays the former CEO $3,000,000 of deferred pay. The preparer sees a payment to someone who is not an officer and deducts it all.\n\n- **Correct deduction:** $1,000,000, because anyone covered in a year after 2016 stays covered.\n- **Error:** $2,000,000 too much, so tax is understated by 21% × $2,000,000 = $420,000.\n\nGrizzly will owe that amount later with interest. Its shareholders bear it, and its reported tax expense was too low as well.\n\nA board can make a similar mistake before the money is paid. If it budgets a $4,000,000 package as fully deductible, it understates the cost by 21% × $3,000,000 = $630,000.\n\nA public company therefore needs a permanent list of everyone who has been covered in any year after 2016, and someone who checks each payment against it.",
           "followups": [
             "Which officers does the limit cover each year?",
             "Who is added for years beginning after 2026?",
@@ -189,8 +189,8 @@
       "versions": {
         "reg-c-corporation.covered-employee-pay.card-plain": 1,
         "reg-c-corporation.covered-employee-pay.card-example": 2,
-        "reg-c-corporation.covered-employee-pay.card-matters": 2,
-        "reg-c-corporation.covered-employee-pay.card-detail": 1
+        "reg-c-corporation.covered-employee-pay.card-matters": 3,
+        "reg-c-corporation.covered-employee-pay.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.business-interest-limit.card-steps.v2",
+          "id": "reg-c-corporation.business-interest-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest income.** The limit starts with business interest income. There is none, so this part is $0.\n2. **30% of adjusted taxable income.** This is the part that depends on earnings: 30% × $1,000,000 = $300,000.\n3. **Limit.** Add the two parts: $0 + $300,000 = $300,000.\n4. **Deduction.** Take the lesser of the $400,000 paid or the $300,000 limit. The deduction is **$300,000**.\n5. **Carryforward.** The rest waits for a later year, with no expiration: $400,000 - $300,000 = **$100,000**.\n\nIf the corporation had earned $50,000 of business interest, the limit would have been $50,000 + $300,000 = $350,000, and only $50,000 would carry forward.\n\nThe most common slip is to take 30% of the interest: 30% × $400,000 = $120,000. That is $180,000 too low. The 30% applies to earnings and sets a ceiling for the interest.\n\nOne check comes before all of this. If the corporation meets the gross receipts test, there is no limit, and all $400,000 is deductible.",
+          "text": "1. **Interest income.** The limit starts with business interest income. There is none, so this part is $0.\n2. **30% of adjusted taxable income.** This is the part that depends on earnings: 30% × $1,000,000 = $300,000.\n3. **Limit.** Add the two parts: $0 + $300,000 = $300,000.\n4. **Deduction.** Take the lesser of the $400,000 paid or the $300,000 limit. The deduction is **$300,000**.\n5. **Carryforward.** The rest waits for a later year, with no expiration: $400,000 - $300,000 = **$100,000**.\n\nIf the corporation had earned $50,000 of business interest, the limit would have been $50,000 + $300,000 = $350,000, and only $50,000 would carry forward.\n\nAn easy slip is to take 30% of the interest: 30% × $400,000 = $120,000. That is $180,000 too low. The 30% applies to earnings and sets a ceiling for the interest.\n\nOne check comes before all of this. If the corporation meets the gross receipts test, there is no limit, and all $400,000 is deductible.",
           "followups": [
             "What if next year's limit is $450,000?",
             "What if the corporation also had $200,000 of depreciation?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "reg-c-corporation.business-interest-limit.card-plain": 1,
-        "reg-c-corporation.business-interest-limit.card-steps": 2,
+        "reg-c-corporation.business-interest-limit.card-steps": 3,
         "reg-c-corporation.business-interest-limit.card-matters": 2,
         "reg-c-corporation.business-interest-limit.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.adjusted-taxable-income.card-steps.v2",
+          "id": "reg-c-corporation.adjusted-taxable-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check what is already out.** The $700,000 is before business interest and NOLs. The definition leaves both out, so they need no adjustment.\n2. **Check what is still in.** The $300,000 of depreciation was subtracted to reach $700,000. ATI is figured before depreciation, so it has to come back.\n3. **Add it back.** $700,000 + $300,000 = **$1,000,000**.\n4. **See what it is for.** The interest limit is 30% × $1,000,000 = $300,000, plus any business interest income.\n\nIf the corporation also had $50,000 of amortization inside the $700,000, that would be added back too, for ATI of $1,050,000.\n\nThe most common mistake is to stop at $700,000. The interest limit would then be 30% × $700,000 = $210,000, which is $90,000 too low.\n\nThe opposite mistake is to subtract the depreciation again: $700,000 - $300,000 = $400,000. That happens when the reader takes \"after depreciation\" to mean that depreciation still has to come off. It means that it already has.",
+          "text": "1. **Check what is already out.** The $700,000 is before business interest and NOLs. The definition leaves both out, so they need no adjustment.\n2. **Check what is still in.** The $300,000 of depreciation was subtracted to reach $700,000. ATI is figured before depreciation, so it has to come back.\n3. **Add it back.** $700,000 + $300,000 = **$1,000,000**.\n4. **See what it is for.** The interest limit is 30% × $1,000,000 = $300,000, plus any business interest income.\n\nIf the corporation also had $50,000 of amortization inside the $700,000, that would be added back too, for ATI of $1,050,000.\n\nAn easy mistake is to stop at $700,000. The interest limit would then be 30% × $700,000 = $210,000, which is $90,000 too low.\n\nThe opposite mistake is to subtract the depreciation again: $700,000 - $300,000 = $400,000. That happens when the reader takes \"after depreciation\" to mean that depreciation still has to come off. It means that it already has.",
           "followups": [
             "What if the $700,000 were before depreciation?",
             "What if the corporation also earned business interest income?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "reg-c-corporation.adjusted-taxable-income.card-plain": 1,
-        "reg-c-corporation.adjusted-taxable-income.card-steps": 2,
+        "reg-c-corporation.adjusted-taxable-income.card-steps": 3,
         "reg-c-corporation.adjusted-taxable-income.card-matters": 2,
         "reg-c-corporation.adjusted-taxable-income.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.charitable-floor-and-cap.card-steps.v2",
+          "id": "reg-c-corporation.charitable-floor-and-cap.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Floor.** The first 1% of modified taxable income earns nothing: 1% × $500,000 = $5,000.\n2. **Cap.** Nothing above 10% counts this year: 10% × $500,000 = $50,000.\n3. **Place the gift.** The $30,000 is above the floor and below the cap, so everything over the floor is deductible: $30,000 - $5,000 = **$25,000**.\n4. **Carryforward.** Nothing is above the cap. The $5,000 under the floor carries forward only from a year in which the cap was exceeded, and it was not. The carryforward is **$0**.\n\nCheck: $25,000 deducted + $5,000 lost = $30,000 given.\n\nIf the gift had been $4,000, it would not have reached the floor, and the deduction would be $0.\n\nThe most common mistake is to use the rule from before 2026. It compares the gift only with the cap, finds $30,000 below $50,000, and deducts all $30,000, which is $5,000 too much. The second is to list the $5,000 as a carryforward out of habit. Next year's deduction would then be wrong as well.",
+          "text": "1. **Floor.** The first 1% of modified taxable income earns nothing: 1% × $500,000 = $5,000.\n2. **Cap.** Nothing above 10% counts this year: 10% × $500,000 = $50,000.\n3. **Place the gift.** The $30,000 is above the floor and below the cap, so everything over the floor is deductible: $30,000 - $5,000 = **$25,000**.\n4. **Carryforward.** Nothing is above the cap. The $5,000 under the floor carries forward only from a year in which the cap was exceeded, and it was not. The carryforward is **$0**.\n\nCheck: $25,000 deducted + $5,000 lost = $30,000 given.\n\nIf the gift had been $4,000, it would not have reached the floor, and the deduction would be $0.\n\nAn easy mistake is to use the rule from before 2026. It compares the gift only with the cap, finds $30,000 below $50,000, and deducts all $30,000, which is $5,000 too much. The second is to list the $5,000 as a carryforward out of habit. Next year's deduction would then be wrong as well.",
           "followups": [
             "What if modified taxable income were only $200,000?",
             "What kind of book-tax difference is the $5,000?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "reg-c-corporation.charitable-floor-and-cap.card-plain": 1,
-        "reg-c-corporation.charitable-floor-and-cap.card-steps": 2,
+        "reg-c-corporation.charitable-floor-and-cap.card-steps": 3,
         "reg-c-corporation.charitable-floor-and-cap.card-matters": 2,
         "reg-c-corporation.charitable-floor-and-cap.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.charitable-over-cap.card-steps.v2",
+          "id": "reg-c-corporation.charitable-over-cap.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Floor and cap.** These set the deductible range: 1% × $500,000 = $5,000, and 10% × $500,000 = $50,000.\n2. **Deduction.** The $60,000 gift is above the cap, so the whole range is used: $50,000 - $5,000 = **$45,000**.\n3. **Over the cap.** This part always waits: $60,000 - $50,000 = $10,000.\n4. **Under the floor.** The cap was exceeded this year, so the $5,000 waits as well.\n5. **Total carryforward.** $10,000 + $5,000 = **$15,000**, good for 5 years.\n\nCheck: $45,000 deducted + $15,000 carried forward = $60,000 given.\n\nThe most common mistake is to deduct the full 10%, or $50,000, and carry forward $10,000. The total still comes to $60,000, so the check does not catch it. The deduction is $5,000 too high because the floor was forgotten.\n\nThe other mistake is to get the $45,000 right and carry forward only the $10,000 above the cap. Then $45,000 + $10,000 = $55,000, and the check shows that $5,000 is missing.",
+          "text": "1. **Floor and cap.** These set the deductible range: 1% × $500,000 = $5,000, and 10% × $500,000 = $50,000.\n2. **Deduction.** The $60,000 gift is above the cap, so the whole range is used: $50,000 - $5,000 = **$45,000**.\n3. **Over the cap.** This part always waits: $60,000 - $50,000 = $10,000.\n4. **Under the floor.** The cap was exceeded this year, so the $5,000 waits as well.\n5. **Total carryforward.** $10,000 + $5,000 = **$15,000**, good for 5 years.\n\nCheck: $45,000 deducted + $15,000 carried forward = $60,000 given.\n\nAn easy mistake is to deduct the full 10%, or $50,000, and carry forward $10,000. The total still comes to $60,000, so the check does not catch it. The deduction is $5,000 too high because the floor was forgotten.\n\nAnother mistake is to get the $45,000 right and carry forward only the $10,000 above the cap. Then $45,000 + $10,000 = $55,000, and the check shows that $5,000 is missing.",
           "followups": [
             "What if the gift had been exactly $50,000?",
             "What if there were a $100,000 NOL carryforward?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-c-corporation.charitable-over-cap.card-plain": 1,
-        "reg-c-corporation.charitable-over-cap.card-steps": 2,
+        "reg-c-corporation.charitable-over-cap.card-steps": 3,
         "reg-c-corporation.charitable-over-cap.card-matters": 2,
         "reg-c-corporation.charitable-over-cap.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "8f1646385fb2",
       "answers": [
         {
-          "id": "reg-c-corporation.corporate-capital-loss.card-detail.v1",
+          "id": "reg-c-corporation.corporate-capital-loss.card-detail.v2",
           "preset": "card-detail",
-          "text": "A corporation's investment losses can meet only investment gains. An individual may take $3,000 of a net capital loss against wages and other income. A corporation gets no such allowance, so a net capital loss does nothing for the year it occurs.\n\nWhat it gets instead is time in both directions:\n\n- **Back 3 years.** The loss is applied to the net capital gains of the three years before it, oldest first. The corporation recovers tax it already paid on those gains.\n- **Forward 5 years.** Whatever is left offsets later gains. After the fifth year, it expires.\n- **Always short-term.** Any loss carried to another year becomes a short-term capital loss, however long the asset was held. Because a corporation pays 21% on every kind of gain, the label seldom changes its tax.\n\n**The carryback is mandatory.** A corporation cannot save the loss for the future. If there were gains in the earlier years, the loss is treated as used against them, even if nobody claimed the refund.\n\n**Keep it apart from an NOL.** A post-2017 net operating loss has no carryback, never expires, and is limited to 80% of taxable income. A net capital loss has a carryback, expires after five years, and never enters the NOL.\n\nCompare the individual rule on the exam: $3,000 a year, no carryback, and no expiration. Wrong choices usually borrow one of those features.",
+          "text": "A corporation's investment losses can meet only investment gains. An individual may take $3,000 of a net capital loss against wages and other income. A corporation gets no such allowance, so a net capital loss does nothing for the year it occurs.\n\nWhat it gets instead is time in both directions:\n\n- **Back 3 years.** The loss is applied to the net capital gains of the three years before it, oldest first. The corporation recovers tax it already paid on those gains.\n- **Forward 5 years.** Whatever is left offsets later gains. After the fifth year, it expires.\n- **Always short-term.** Any loss carried to another year becomes a short-term capital loss, however long the asset was held. Because a corporation pays 21% on every kind of gain, the label seldom changes its tax.\n\n**The carryback is mandatory.** A corporation cannot save the loss for the future. If there were gains in the earlier years, the loss is treated as used against them, even if nobody claimed the refund.\n\n**Keep it apart from an NOL.** A post-2017 net operating loss has no carryback, never expires, and is limited to 80% of taxable income. A net capital loss has a carryback, expires after five years, and never enters the NOL.\n\nCompare the individual rule on the exam: $3,000 a year, no carryback, and no expiration. Wrong choices may borrow one of those features.",
           "followups": [
             "What happens to worthless stock held as an investment?",
             "Does a net capital loss carryforward reduce the charitable base?",
@@ -766,7 +766,7 @@
         "reg-c-corporation.corporate-capital-loss.card-plain": 1,
         "reg-c-corporation.corporate-capital-loss.card-example": 2,
         "reg-c-corporation.corporate-capital-loss.card-matters": 2,
-        "reg-c-corporation.corporate-capital-loss.card-detail": 1
+        "reg-c-corporation.corporate-capital-loss.card-detail": 2
       }
     },
     {
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.corporate-capital-loss-computation.card-steps.v2",
+          "id": "reg-c-corporation.corporate-capital-loss-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net the capital items.** Losses of $25,000 less gains of $10,000 leave a net capital loss of $15,000. This shows which way the limit works.\n2. **Apply the limit.** A corporation deducts capital losses only up to its capital gains, so $10,000 of the losses is used and $15,000 is not.\n3. **Compute taxable income.** $200,000 + $10,000 - $10,000 = **$200,000**.\n4. **Send the rest to other years.** The $15,000 goes back 3 years, to the oldest first, and then forward 5.\n\nThe most common mistake is to subtract the whole net loss: $200,000 - $15,000 = $185,000. That understates tax by 21% × $15,000 = $3,150.\n\nThe second is to use the individual rule and deduct $3,000, for $197,000. A corporation has no such allowance.\n\nA third is to tax the gains and set all the losses aside, for $210,000. Losses are always allowed up to the amount of the gains.",
+          "text": "1. **Net the capital items.** Losses of $25,000 less gains of $10,000 leave a net capital loss of $15,000. This shows which way the limit works.\n2. **Apply the limit.** A corporation deducts capital losses only up to its capital gains, so $10,000 of the losses is used and $15,000 is not.\n3. **Compute taxable income.** $200,000 + $10,000 - $10,000 = **$200,000**.\n4. **Send the rest to other years.** The $15,000 goes back 3 years, to the oldest first, and then forward 5.\n\nAn easy mistake is to subtract the whole net loss: $200,000 - $15,000 = $185,000. That understates tax by 21% × $15,000 = $3,150.\n\nThe second is to use the individual rule and deduct $3,000, for $197,000. A corporation has no such allowance.\n\nA third is to tax the gains and set all the losses aside, for $210,000. Losses are always allowed up to the amount of the gains.",
           "followups": [
             "What if the gains had been $40,000?",
             "Which earlier year gets the $15,000 first?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "reg-c-corporation.corporate-capital-loss-computation.card-plain": 1,
-        "reg-c-corporation.corporate-capital-loss-computation.card-steps": 2,
+        "reg-c-corporation.corporate-capital-loss-computation.card-steps": 3,
         "reg-c-corporation.corporate-capital-loss-computation.card-matters": 2,
         "reg-c-corporation.corporate-capital-loss-computation.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "5ed7747d9692",
       "answers": [
         {
-          "id": "reg-c-corporation.drd-percentages.card-detail.v1",
+          "id": "reg-c-corporation.drd-percentages.card-detail.v2",
           "preset": "card-detail",
-          "text": "The percentage rises with ownership because the more of the paying corporation you own, the more its profit looks like your own.\n\n**The problem it solves.** The paying corporation has already paid tax on the profit it distributes. Without the DRD, the receiving corporation would pay full tax on the same profit, and its own shareholders would pay again when it paid them. The dividends-received deduction (DRD) reduces the tax in the middle.\n\n**Reading the table:**\n\n- **50%** is for a small investment.\n- **65%** begins at exactly 20%. The lower end of the range is included and the upper end is not.\n- **100%** begins at 80%, for members of an affiliated group. Moving cash within the group is then not taxed at all.\n\nThe percentage applies to the **dividends received**, not to the corporation's income. For the 50% and 65% levels, a second limit applies the same percentage to taxable income, unless the full DRD creates or increases a net operating loss.\n\n**Who gets it.** Only C corporations. An individual has no DRD, and pays a lower rate on qualified dividends instead.\n\n**What qualifies.** The payer must be a domestic corporation that pays corporate tax, and the stock must be held more than 45 days around the ex-dividend date. REIT dividends never qualify.\n\nThe usual traps are 70% and 80%, which were the percentages before 2018.",
+          "text": "The percentage rises with ownership because the more of the paying corporation you own, the more its profit looks like your own.\n\n**The problem it solves.** The paying corporation has already paid tax on the profit it distributes. Without the DRD, the receiving corporation would pay full tax on the same profit, and its own shareholders would pay again when it paid them. The dividends-received deduction (DRD) reduces the tax in the middle.\n\n**Reading the table:**\n\n- **50%** is for a small investment.\n- **65%** begins at exactly 20%. The lower end of the range is included and the upper end is not.\n- **100%** begins at 80%, for members of an affiliated group. Moving cash within the group is then not taxed at all.\n\nThe percentage applies to the **dividends received**, not to the corporation's income. For the 50% and 65% levels, a second limit applies the same percentage to taxable income, unless the full DRD creates or increases a net operating loss.\n\n**Who gets it.** Only C corporations. An individual has no DRD, and pays a lower rate on qualified dividends instead.\n\n**What qualifies.** The payer must be a domestic corporation that pays corporate tax, and the stock must be held more than 45 days around the ex-dividend date. REIT dividends never qualify.\n\nThe traps to watch for are 70% and 80%, which were the percentages before 2018.",
           "followups": [
             "When does the taxable income limit not apply?",
             "How are dividends from a mutual fund treated?",
@@ -862,7 +862,7 @@
         "reg-c-corporation.drd-percentages.card-plain": 1,
         "reg-c-corporation.drd-percentages.card-example": 2,
         "reg-c-corporation.drd-percentages.card-matters": 2,
-        "reg-c-corporation.drd-percentages.card-detail": 1
+        "reg-c-corporation.drd-percentages.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.drd-taxable-income-limit.card-steps.v2",
+          "id": "reg-c-corporation.drd-taxable-income-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Full DRD.** At 40% ownership the rate is 65%: 65% × $100,000 = $65,000.\n2. **Test for a loss.** This decides whether the limit applies at all: $90,000 - $65,000 = $25,000. Income stays positive, so it does.\n3. **Taxable income limit.** The same percentage, applied to income: 65% × $90,000 = $58,500.\n4. **Take the lesser.** $58,500 is below $65,000, so the DRD is **$58,500**.\n5. **Taxable income.** $90,000 - $58,500 = $31,500.\n\nThe most common mistake is to stop at step 1 and deduct $65,000. That is $6,500 too much, and it understates tax by 21% × $6,500 = $1,365.\n\nAnother is to compare the $65,000 with the $90,000 itself. Since $65,000 is smaller, the limit seems harmless. But the limit is 65% **of** the $90,000, not the $90,000.\n\nIf taxable income had been $60,000, step 2 would have shown a loss of $5,000, and the answer would be the full $65,000.",
+          "text": "1. **Full DRD.** At 40% ownership the rate is 65%: 65% × $100,000 = $65,000.\n2. **Test for a loss.** This decides whether the limit applies at all: $90,000 - $65,000 = $25,000. Income stays positive, so it does.\n3. **Taxable income limit.** The same percentage, applied to income: 65% × $90,000 = $58,500.\n4. **Take the lesser.** $58,500 is below $65,000, so the DRD is **$58,500**.\n5. **Taxable income.** $90,000 - $58,500 = $31,500.\n\nAn easy mistake is to stop at step 1 and deduct $65,000. That is $6,500 too much, and it understates tax by 21% × $6,500 = $1,365.\n\nAnother is to compare the $65,000 with the $90,000 itself. Since $65,000 is smaller, the limit seems harmless. But the limit is 65% **of** the $90,000, not the $90,000.\n\nIf taxable income had been $60,000, step 2 would have shown a loss of $5,000, and the answer would be the full $65,000.",
           "followups": [
             "What if the corporation owned 85% of the payer?",
             "What if taxable income were exactly $100,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "reg-c-corporation.drd-taxable-income-limit.card-plain": 1,
-        "reg-c-corporation.drd-taxable-income-limit.card-steps": 2,
+        "reg-c-corporation.drd-taxable-income-limit.card-steps": 3,
         "reg-c-corporation.drd-taxable-income-limit.card-matters": 2,
         "reg-c-corporation.drd-taxable-income-limit.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.drd-nol-exception.card-steps.v2",
+          "id": "reg-c-corporation.drd-nol-exception.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Full DRD.** At 30% ownership the rate is 65%: 65% × $200,000 = $130,000.\n2. **Test for a loss.** The $130,000 is larger than the $120,000 of income: $130,000 - $120,000 = $10,000 of net operating loss. This step decides which rule applies.\n3. **Apply the exception.** The full DRD creates an NOL, so the taxable income limit does not apply. The DRD is **$130,000**.\n4. **Result for the year.** Taxable income is zero, the tax is $0, and $10,000 carries forward.\n\nThe most common mistake is to apply the limit by reflex: 65% × $120,000 = $78,000. That would leave $120,000 - $78,000 = $42,000 of taxable income and 21% × $42,000 = $8,820 of tax that the corporation does not owe. The $10,000 loss would disappear as well.\n\nAnother mistake is to stop the deduction at $120,000, so that income comes out at exactly zero. Nothing in the rule does that. The DRD is either the full amount or the limited amount.",
+          "text": "1. **Full DRD.** At 30% ownership the rate is 65%: 65% × $200,000 = $130,000.\n2. **Test for a loss.** The $130,000 is larger than the $120,000 of income: $130,000 - $120,000 = $10,000 of net operating loss. This step decides which rule applies.\n3. **Apply the exception.** The full DRD creates an NOL, so the taxable income limit does not apply. The DRD is **$130,000**.\n4. **Result for the year.** Taxable income is zero, the tax is $0, and $10,000 carries forward.\n\nAn easy mistake is to apply the limit by reflex: 65% × $120,000 = $78,000. That would leave $120,000 - $78,000 = $42,000 of taxable income and 21% × $42,000 = $8,820 of tax that the corporation does not owe. The $10,000 loss would disappear as well.\n\nAnother mistake is to stop the deduction at $120,000, so that income comes out at exactly zero. Nothing in the rule does that. The DRD is either the full amount or the limited amount.",
           "followups": [
             "What if income before the DRD were $150,000?",
             "Can the $10,000 loss be carried back?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-c-corporation.drd-nol-exception.card-plain": 1,
-        "reg-c-corporation.drd-nol-exception.card-steps": 2,
+        "reg-c-corporation.drd-nol-exception.card-steps": 3,
         "reg-c-corporation.drd-nol-exception.card-matters": 3,
         "reg-c-corporation.drd-nol-exception.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.corporate-casualty-loss.card-steps.v2",
+          "id": "reg-c-corporation.corporate-casualty-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Read the damage.** The machine is completely destroyed business property, so the starting point is adjusted basis, $30,000. The $20,000 market value is not used.\n2. **Subtract the insurance.** The corporation did not lose what it was paid back: $30,000 - $12,000 = **$18,000**.\n3. **Stop there.** The $100 floor and the 10%-of-AGI limit are for individuals' personal losses. The $18,000 is an ordinary loss and saves up to 21% × $18,000 = $3,780.\n\nThe most common mistake is to start with the lower number: $20,000 - $12,000 = $8,000. That is $10,000 too low. \"Lesser of\" belongs to property that is only **damaged**.\n\nFor comparison, suppose the machine had been damaged and its value had dropped from $20,000 to $5,000. The decline is $15,000, which is less than the $30,000 basis, so the loss would be $15,000 - $12,000 = $3,000.",
+          "text": "1. **Read the damage.** The machine is completely destroyed business property, so the starting point is adjusted basis, $30,000. The $20,000 market value is not used.\n2. **Subtract the insurance.** The corporation did not lose what it was paid back: $30,000 - $12,000 = **$18,000**.\n3. **Stop there.** The $100 floor and the 10%-of-AGI limit are for individuals' personal losses. The $18,000 is an ordinary loss and saves up to 21% × $18,000 = $3,780.\n\nAn easy mistake is to start with the lower number: $20,000 - $12,000 = $8,000. That is $10,000 too low. \"Lesser of\" belongs to property that is only **damaged**.\n\nFor comparison, suppose the machine had been damaged and its value had dropped from $20,000 to $5,000. The decline is $15,000, which is less than the $30,000 basis, so the loss would be $15,000 - $12,000 = $3,000.",
           "followups": [
             "What if the machine had been fully depreciated?",
             "What if the insurer had paid nothing?",
@@ -1086,9 +1086,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.corporate-casualty-loss.card-matters.v2",
+          "id": "reg-c-corporation.corporate-casualty-loss.card-matters.v3",
           "preset": "card-matters",
-          "text": "The loss arrives in a bad year, when the corporation also has to replace what it lost. Getting it right puts cash back at the moment it is needed.\n\nStarting from market value is the usual error, because old equipment is often worth less than its remaining basis. In the card's facts, it cuts the loss from $18,000 to $8,000. The corporation pays 21% × $10,000 = $2,100 too much, and nobody will tell it.\n\nThe surprise can also run the other way. Suppose Koala Co. bought a delivery van for $50,000 last year and deducted the whole cost with bonus depreciation. The van's basis is now zero. It burns, and the insurer pays $40,000.\n\n- **What the owner expects:** a deduction for a van worth $40,000.\n- **What the return shows:** no loss, since the cost was already deducted, and a **gain** of $40,000 - $0 = $40,000. The tax would be 21% × $40,000 = $8,400.\n\nIf the owner spends all $40,000 on something else, the tax bill comes as a shock. Buying a replacement van under the involuntary conversion rules can postpone it, so the time to ask is before the insurance money is spent.",
+          "text": "The loss arrives in a bad year, when the corporation also has to replace what it lost. Getting it right puts cash back at the moment it is needed.\n\nStarting from market value is an error to watch for, because old equipment is often worth less than its remaining basis. In the card's facts, it cuts the loss from $18,000 to $8,000. The corporation pays 21% × $10,000 = $2,100 too much, and nobody will tell it.\n\nThe surprise can also run the other way. Suppose Koala Co. bought a delivery van for $50,000 last year and deducted the whole cost with bonus depreciation. The van's basis is now zero. It burns, and the insurer pays $40,000.\n\n- **What the owner expects:** a deduction for a van worth $40,000.\n- **What the return shows:** no loss, since the cost was already deducted, and a **gain** of $40,000 - $0 = $40,000. The tax would be 21% × $40,000 = $8,400.\n\nIf the owner spends all $40,000 on something else, the tax bill comes as a shock. Buying a replacement van under the involuntary conversion rules can postpone it, so the time to ask is before the insurance money is spent.",
           "followups": [
             "What limits apply to an individual's personal casualty loss?",
             "How is a partly damaged van measured?",
@@ -1100,8 +1100,8 @@
       ],
       "versions": {
         "reg-c-corporation.corporate-casualty-loss.card-plain": 1,
-        "reg-c-corporation.corporate-casualty-loss.card-steps": 2,
-        "reg-c-corporation.corporate-casualty-loss.card-matters": 2,
+        "reg-c-corporation.corporate-casualty-loss.card-steps": 3,
+        "reg-c-corporation.corporate-casualty-loss.card-matters": 3,
         "reg-c-corporation.corporate-casualty-loss.card-detail": 1
       }
     },
@@ -1158,9 +1158,9 @@
       "hash": "0e3bed5b1ad2",
       "answers": [
         {
-          "id": "reg-c-corporation.nol-carryforward-computation.card-detail.v1",
+          "id": "reg-c-corporation.nol-carryforward-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The corporation has more old losses than income, but losses from after 2017 can cover only 80% of a year's income. A fifth of the $300,000, or $60,000, is taxed however large the carryforward is.\n\n**Two questions settle the deduction:**\n\n1. How much may be used? 80% of taxable income before the NOL deduction, or $240,000.\n2. How much is there? $400,000.\n\nThe answer is always the lesser. Here the limit is lower, so it controls. With a carryforward of only $200,000, the whole $200,000 would be deducted and the limit would not matter.\n\n**What stays behind.** The unused $160,000 keeps its character as a post-2017 loss. It has no expiration and faces the 80% limit again in each later year.\n\n**What the $300,000 should already reflect.** The charitable deduction and the dividends-received deduction come off before the NOL, so the 80% is taken on what is left after them. If a stem gives income before those items, work through them first.\n\n**If the loss came from before 2018,** the answer changes completely. It could offset 100% of income, taxable income would be $0, and $100,000 would carry forward within its 20 years.\n\nSo the year the loss arose is the first fact to find in the stem. The usual wrong choices are $0 of taxable income (the old rule) and an amount based on 80% of the loss.",
+          "text": "The corporation has more old losses than income, but losses from after 2017 can cover only 80% of a year's income. A fifth of the $300,000, or $60,000, is taxed however large the carryforward is.\n\n**Two questions settle the deduction:**\n\n1. How much may be used? 80% of taxable income before the NOL deduction, or $240,000.\n2. How much is there? $400,000.\n\nThe answer is always the lesser. Here the limit is lower, so it controls. With a carryforward of only $200,000, the whole $200,000 would be deducted and the limit would not matter.\n\n**What stays behind.** The unused $160,000 keeps its character as a post-2017 loss. It has no expiration and faces the 80% limit again in each later year.\n\n**What the $300,000 should already reflect.** The charitable deduction and the dividends-received deduction come off before the NOL, so the 80% is taken on what is left after them. If a stem gives income before those items, work through them first.\n\n**If the loss came from before 2018,** the answer changes completely. It could offset 100% of income, taxable income would be $0, and $100,000 would carry forward within its 20 years.\n\nSo the year the loss arose is the first fact to find in the stem. The wrong choices to watch for are $0 of taxable income (the old rule) and an amount based on 80% of the loss.",
           "followups": [
             "What if part of the carryforward came from 2016?",
             "What tax does the corporation owe on the $60,000?",
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.nol-carryforward-computation.card-steps.v2",
+          "id": "reg-c-corporation.nol-carryforward-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the limit.** Losses from after 2017 can offset at most 80% of income: 80% × $300,000 = $240,000.\n2. **Take the lesser** of the limit or the carryforward. $240,000 is less than $400,000, so the deduction is $240,000.\n3. **Taxable income.** $300,000 - $240,000 = **$60,000**. The tax is 21% × $60,000 = $12,600.\n4. **NOL left.** Subtract only what was used: $400,000 - $240,000 = **$160,000**.\n\nThe most common mistake is to deduct the full $300,000. That gives taxable income of $0 and a carryforward of $100,000, which is the rule for losses from before 2018.\n\nThe second is to take 80% of the loss: 80% × $400,000 = $320,000. That is more than the year's income, which shows that the percentage was applied to the wrong number. The 80% is always a share of income.\n\nA quick check: when the limit binds, taxable income is exactly 20% of the starting income, and 20% × $300,000 = $60,000.",
+          "text": "1. **Find the limit.** Losses from after 2017 can offset at most 80% of income: 80% × $300,000 = $240,000.\n2. **Take the lesser** of the limit or the carryforward. $240,000 is less than $400,000, so the deduction is $240,000.\n3. **Taxable income.** $300,000 - $240,000 = **$60,000**. The tax is 21% × $60,000 = $12,600.\n4. **NOL left.** Subtract only what was used: $400,000 - $240,000 = **$160,000**.\n\nAn easy mistake is to deduct the full $300,000. That gives taxable income of $0 and a carryforward of $100,000, which is the rule for losses from before 2018.\n\nThe second is to take 80% of the loss: 80% × $400,000 = $320,000. That is more than the year's income, which shows that the percentage was applied to the wrong number. The 80% is always a share of income.\n\nA quick check: when the limit binds, taxable income is exactly 20% of the starting income, and 20% × $300,000 = $60,000.",
           "followups": [
             "What if the carryforward were only $200,000?",
             "What if next year's income is $150,000?",
@@ -1196,9 +1196,9 @@
       ],
       "versions": {
         "reg-c-corporation.nol-carryforward-computation.card-plain": 1,
-        "reg-c-corporation.nol-carryforward-computation.card-steps": 2,
+        "reg-c-corporation.nol-carryforward-computation.card-steps": 3,
         "reg-c-corporation.nol-carryforward-computation.card-matters": 2,
-        "reg-c-corporation.nol-carryforward-computation.card-detail": 1
+        "reg-c-corporation.nol-carryforward-computation.card-detail": 2
       }
     },
     {
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.nol-items-left-out.card-steps.v2",
+          "id": "reg-c-corporation.nol-items-left-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Operating result.** Ordinary deductions exceed income: $540,000 - $500,000 = **$40,000** loss.\n2. **Net capital loss.** Capital losses offset only capital gains, and there are no gains left to meet it. None of the $20,000 goes into the NOL. It carries back 3 years, then forward 5.\n3. **Charitable gift.** The cap is 10% of taxable income before the gift. That income is negative, so the cap is $0. The $5,000 carries forward 5 years.\n4. **NOL.** **$40,000**, carried forward with no expiration.\n\nThe most common mistake is to add everything together: $40,000 + $20,000 + $5,000 = $65,000. That overstates the NOL by $25,000. It also turns a capital loss that expires into an ordinary loss that does not.\n\nAnother is to leave the gift out but keep the capital loss, for $60,000. Both have their own carryover rules, and neither belongs here.",
+          "text": "1. **Operating result.** Ordinary deductions exceed income: $540,000 - $500,000 = **$40,000** loss.\n2. **Net capital loss.** Capital losses offset only capital gains, and there are no gains left to meet it. None of the $20,000 goes into the NOL. It carries back 3 years, then forward 5.\n3. **Charitable gift.** The cap is 10% of taxable income before the gift. That income is negative, so the cap is $0. The $5,000 carries forward 5 years.\n4. **NOL.** **$40,000**, carried forward with no expiration.\n\nAn easy mistake is to add everything together: $40,000 + $20,000 + $5,000 = $65,000. That overstates the NOL by $25,000. It also turns a capital loss that expires into an ordinary loss that does not.\n\nAnother is to leave the gift out but keep the capital loss, for $60,000. Both have their own carryover rules, and neither belongs here.",
           "followups": [
             "Which earlier year gets the capital loss first?",
             "What if the gift had been made in a profitable year?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "reg-c-corporation.nol-items-left-out.card-plain": 1,
-        "reg-c-corporation.nol-items-left-out.card-steps": 2,
+        "reg-c-corporation.nol-items-left-out.card-steps": 3,
         "reg-c-corporation.nol-items-left-out.card-matters": 3,
         "reg-c-corporation.nol-items-left-out.card-detail": 1
       }
@@ -1278,9 +1278,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.deduction-order.card-matters.v3",
+          "id": "reg-c-corporation.deduction-order.card-matters.v4",
           "preset": "card-matters",
-          "text": "Knowing each rule is not enough. In the wrong order, correct rules give a wrong answer, and nothing about the result looks strange.\n\nSuppose Koala Co. has $200,000 of income in 2026, and dividends from a 30%-owned corporation also total $200,000, because its other income and expenses cancel out. It gives $20,000 to charity.\n\n- **Right order.** Gifts come first: $20,000 - $2,000 = $18,000, which leaves $182,000. The full DRD of $130,000 would leave income, so the limit applies: 65% × $182,000 = $118,300. Taxable income is $63,700.\n- **DRD limit tested before the gifts.** The limit is 65% × $200,000 = $130,000, so the full DRD seems fine. Taxable income comes out at $200,000 - $130,000 - $18,000 = $52,000.\n\nThe second return is $11,700 too low, and Koala underpays 21% × $11,700 = $2,457. Interest follows when it is found.\n\nLeaving a loss carryforward out of the charitable base is another error of the same kind. It lets too much of the gift through.\n\nCorporations with all three items are often in transition, with old losses, holdings in other companies, and enough success to give again. Last year's worksheet probably did not need every step, so it is safer to rebuild it than to copy it.",
+          "text": "Knowing each rule is not enough. In the wrong order, correct rules give a wrong answer, and nothing about the result looks strange.\n\nSuppose Koala Co. has $200,000 of income in 2026, and dividends from a 30%-owned corporation also total $200,000, because its other income and expenses cancel out. It gives $20,000 to charity.\n\n- **Right order.** Gifts come first: $20,000 - $2,000 = $18,000, which leaves $182,000. The full DRD of $130,000 would leave income, so the limit applies: 65% × $182,000 = $118,300. Taxable income is $63,700.\n- **DRD limit tested before the gifts.** The limit is 65% × $200,000 = $130,000, so the full DRD seems fine. Taxable income comes out at $200,000 - $130,000 - $18,000 = $52,000.\n\nThe second return is $11,700 too low, and Koala underpays 21% × $11,700 = $2,457. Interest follows when it is found.\n\nLeaving a loss carryforward out of the charitable base is another error of the same kind. It sets the cap too high, so too much of a large gift gets through.\n\nCorporations with all three items are often in transition, with old losses, holdings in other companies, and enough success to give again. Last year's worksheet probably did not need every step, so it is safer to rebuild it than to copy it.",
           "followups": [
             "What happens if both the NOL and charitable limits bind?",
             "Why are the DRD and NOL called special deductions?",
@@ -1293,7 +1293,7 @@
       "versions": {
         "reg-c-corporation.deduction-order.card-plain": 1,
         "reg-c-corporation.deduction-order.card-example": 2,
-        "reg-c-corporation.deduction-order.card-matters": 3,
+        "reg-c-corporation.deduction-order.card-matters": 4,
         "reg-c-corporation.deduction-order.card-detail": 1
       }
     },
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.taxable-income-computation.card-steps.v2",
+          "id": "reg-c-corporation.taxable-income-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Floor and cap.** Measured on $400,000, before both deductions: 1% is $4,000 and 10% is $40,000.\n2. **Charitable deduction.** The $50,000 gift is above the cap, so take the whole range: $40,000 - $4,000 = $36,000.\n3. **Income after gifts.** The DRD limit needs this figure: $400,000 - $36,000 = $364,000.\n4. **DRD.** At 15% ownership: 50% × $100,000 = $50,000. The limit is 50% × $364,000 = $182,000, so the full $50,000 is allowed.\n5. **Taxable income.** $364,000 - $50,000 = **$314,000**.\n\nThe most common mistake is to take the DRD first and measure the gifts on $350,000. The range is then $35,000 - $3,500 = $31,500, which is $4,500 too low, and taxable income comes out at $318,500.\n\nAnother is to add the $100,000 of dividends to the $400,000. The dividends are already in it, so every later figure would be too high.",
+          "text": "1. **Floor and cap.** Measured on $400,000, before both deductions: 1% is $4,000 and 10% is $40,000.\n2. **Charitable deduction.** The $50,000 gift is above the cap, so take the whole range: $40,000 - $4,000 = $36,000.\n3. **Income after gifts.** The DRD limit needs this figure: $400,000 - $36,000 = $364,000.\n4. **DRD.** At 15% ownership: 50% × $100,000 = $50,000. The limit is 50% × $364,000 = $182,000, so the full $50,000 is allowed.\n5. **Taxable income.** $364,000 - $50,000 = **$314,000**.\n\nAn easy mistake is to take the DRD first and measure the gifts on $350,000. The range is then $35,000 - $3,500 = $31,500, which is $4,500 too low, and taxable income comes out at $318,500.\n\nAnother is to add the $100,000 of dividends to the $400,000. The dividends are already in it, so every later figure would be too high.",
           "followups": [
             "What does the corporation carry forward?",
             "What if the gift had been $30,000?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "reg-c-corporation.taxable-income-computation.card-plain": 1,
-        "reg-c-corporation.taxable-income-computation.card-steps": 2,
+        "reg-c-corporation.taxable-income-computation.card-steps": 3,
         "reg-c-corporation.taxable-income-computation.card-matters": 2,
         "reg-c-corporation.taxable-income-computation.card-detail": 1
       }
@@ -1398,9 +1398,9 @@
       "hash": "abce0bbae888",
       "answers": [
         {
-          "id": "reg-c-corporation.general-business-credit-limit.card-detail.v1",
+          "id": "reg-c-corporation.general-business-credit-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "A profitable corporation cannot use business credits to wipe out its whole tax. The law lets credits cover the first $25,000 of tax in full, and then only three quarters of the rest. Here, 25% of the $100,000 above that line, or $25,000, must still be paid.\n\n**The terms in the formula:**\n\n- **Net income tax** is the tax after certain other credits, such as the foreign tax credit. It is the starting point.\n- **Net regular tax liability** is the regular tax after the same credits. For an ordinary corporation, the two are the same number.\n- **Tentative minimum tax** replaces the 25% amount if it is larger. That is rare outside the largest corporations, and the card rules it out.\n\n**What the limit covers.** The general business credit is an umbrella over many credits: research, work opportunity, low-income housing, child care, and paid family leave. They are added together, and one limit applies to the total. The foreign tax credit is not part of it and has a limit of its own.\n\n**Unused credit** goes back 1 year first and then forward 20.\n\nTwo numbers in this problem are both $25,000 by chance. The first is fixed in the law. The second is 25% of $100,000 and would change with the tax. On the exam, an easy error is to forget the fixed one and take 25% of the entire tax.",
+          "text": "A profitable corporation cannot use business credits to wipe out its whole tax. The law lets credits cover the first $25,000 of tax in full, and then only three quarters of the rest. Here, 25% of the $100,000 above that line, or $25,000, must still be paid.\n\n**The terms in the formula:**\n\n- **Net income tax** is the tax after certain other credits, such as the foreign tax credit. It is the starting point.\n- **Net regular tax liability** is the regular tax after the same credits. For an ordinary corporation, the two are the same number.\n- **Minimum tax** matters only for the largest corporations, and the card rules it out. The comparison with a tentative minimum tax applies to individuals, not to corporations.\n\n**What the limit covers.** The general business credit is an umbrella over many credits: research, work opportunity, low-income housing, child care, and paid family leave. They are added together, and one limit applies to the total. The foreign tax credit is not part of it and has a limit of its own.\n\n**Unused credit** goes back 1 year first and then forward 20.\n\nTwo numbers in this problem are both $25,000 by chance. The first is fixed in the law. The second is 25% of $100,000 and would change with the tax. On the exam, an easy error is to forget the fixed one and take 25% of the entire tax.",
           "followups": [
             "How is the research credit computed?",
             "How long does an excess foreign tax credit last?",
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.general-business-credit-limit.card-steps.v2",
+          "id": "reg-c-corporation.general-business-credit-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Tax above $25,000.** Credits can cover the first $25,000 completely, so only the rest is restricted: $125,000 - $25,000 = $100,000.\n2. **The part that must be paid.** 25% × $100,000 = $25,000.\n3. **Limit.** Everything else can be offset: $125,000 - $25,000 = **$100,000**.\n4. **Tax left if credits reach the limit.** $125,000 - $100,000 = $25,000.\n\nWith $130,000 of credits available, the corporation would use $100,000 this year. The other $30,000 would carry back 1 year and then forward 20.\n\nThe most common mistake is to take 25% of the whole tax: 25% × $125,000 = $31,250, for a limit of $125,000 - $31,250 = $93,750. That is $6,250 too low, because the first $25,000 was not removed.\n\nAnother is to stop at step 1 or 2 and answer $25,000. That is the part credits **cannot** offset, not the part they can.",
+          "text": "1. **Tax above $25,000.** Credits can cover the first $25,000 completely, so only the rest is restricted: $125,000 - $25,000 = $100,000.\n2. **The part that must be paid.** 25% × $100,000 = $25,000.\n3. **Limit.** Everything else can be offset: $125,000 - $25,000 = **$100,000**.\n4. **Tax left if credits reach the limit.** $125,000 - $100,000 = $25,000.\n\nWith $130,000 of credits available, the corporation would use $100,000 this year. The other $30,000 would carry back 1 year and then forward 20.\n\nAn easy mistake is to take 25% of the whole tax: 25% × $125,000 = $31,250, for a limit of $125,000 - $31,250 = $93,750. That is $6,250 too low, because the first $25,000 was not removed.\n\nAnother is to stop at step 1 or 2 and answer $25,000. That is the part credits **cannot** offset, not the part they can.",
           "followups": [
             "What if the tax were only $20,000?",
             "What if the tax were $225,000?",
@@ -1436,9 +1436,9 @@
       ],
       "versions": {
         "reg-c-corporation.general-business-credit-limit.card-plain": 1,
-        "reg-c-corporation.general-business-credit-limit.card-steps": 2,
+        "reg-c-corporation.general-business-credit-limit.card-steps": 3,
         "reg-c-corporation.general-business-credit-limit.card-matters": 2,
-        "reg-c-corporation.general-business-credit-limit.card-detail": 1
+        "reg-c-corporation.general-business-credit-limit.card-detail": 2
       }
     },
     {
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.alternative-simplified-credit.card-steps.v2",
+          "id": "reg-c-corporation.alternative-simplified-credit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Average of the three prior years.** This is the corporation's usual level: ($150,000 + $200,000 + $250,000) ÷ 3 = $200,000.\n2. **Base.** Only half of the average is held against it: 50% × $200,000 = $100,000.\n3. **Excess.** The credit rewards spending above the base: $300,000 - $100,000 = $200,000.\n4. **Credit.** 14% × $200,000 = **$28,000**.\n\nThe most common mistake is to skip step 2 and compare with the full average: 14% × ($300,000 - $200,000) = $14,000, only half of the right credit.\n\nAnother is to put this year into the average. The three years are the ones **before** the current year.\n\nIf one of the prior years had been $0, there would be no base. The credit would be 6% × $300,000 = $18,000, even though a zero year would have lowered the average.",
+          "text": "1. **Average of the three prior years.** This is the corporation's usual level: ($150,000 + $200,000 + $250,000) ÷ 3 = $200,000.\n2. **Base.** Only half of the average is held against it: 50% × $200,000 = $100,000.\n3. **Excess.** The credit rewards spending above the base: $300,000 - $100,000 = $200,000.\n4. **Credit.** 14% × $200,000 = **$28,000**.\n\nAn easy mistake is to skip step 2 and compare with the full average: 14% × ($300,000 - $200,000) = $14,000, only half of the right credit.\n\nAnother is to put this year into the average. The three years are the ones **before** the current year.\n\nIf one of the prior years had been $0, there would be no base. The credit would be 6% × $300,000 = $18,000, even though a zero year would have lowered the average.",
           "followups": [
             "What if next year's expenses are $400,000?",
             "How much of the $28,000 can be used this year?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "reg-c-corporation.alternative-simplified-credit.card-plain": 1,
-        "reg-c-corporation.alternative-simplified-credit.card-steps": 2,
+        "reg-c-corporation.alternative-simplified-credit.card-steps": 3,
         "reg-c-corporation.alternative-simplified-credit.card-matters": 2,
         "reg-c-corporation.alternative-simplified-credit.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-c-corporation.foreign-tax-credit-limit.card-steps.v2",
+          "id": "reg-c-corporation.foreign-tax-credit-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Foreign share of income.** This decides how much of the U.S. tax belongs to foreign income: $200,000 ÷ $1,000,000 = 20%.\n2. **Limit.** 20% × $210,000 = $42,000.\n3. **Credit.** Take the lesser of the $50,000 paid or the limit: **$42,000**.\n4. **Excess.** $50,000 - $42,000 = $8,000, carried back 1 year and then forward 10.\n5. **U.S. tax due.** $210,000 - $42,000 = $168,000, which is 21% of the $800,000 earned at home.\n\nThe most common mistake is to credit all $50,000. That leaves U.S. tax of $160,000, which is $8,000 too low.\n\nA quick check works for any C corporation with a single category of income. The limit is 21% of the foreign income: 21% × $200,000 = $42,000. The foreign tax here is $50,000 ÷ $200,000 = 25%, which is above 21%, so there has to be an excess.",
+          "text": "1. **Foreign share of income.** This decides how much of the U.S. tax belongs to foreign income: $200,000 ÷ $1,000,000 = 20%.\n2. **Limit.** 20% × $210,000 = $42,000.\n3. **Credit.** Take the lesser of the $50,000 paid or the limit: **$42,000**.\n4. **Excess.** $50,000 - $42,000 = $8,000, carried back 1 year and then forward 10.\n5. **U.S. tax due.** $210,000 - $42,000 = $168,000, which is 21% of the $800,000 earned at home.\n\nAn easy mistake is to credit all $50,000. That leaves U.S. tax of $160,000, which is $8,000 too low.\n\nA quick check works for any C corporation with a single category of income. The limit is 21% of the foreign income: 21% × $200,000 = $42,000. The foreign tax here is $50,000 ÷ $200,000 = 25%, which is above 21%, so there has to be an excess.",
           "followups": [
             "What if foreign income were $400,000?",
             "What if the foreign tax rate were 15%?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "reg-c-corporation.foreign-tax-credit-limit.card-plain": 1,
-        "reg-c-corporation.foreign-tax-credit-limit.card-steps": 2,
+        "reg-c-corporation.foreign-tax-credit-limit.card-steps": 3,
         "reg-c-corporation.foreign-tax-credit-limit.card-matters": 3,
         "reg-c-corporation.foreign-tax-credit-limit.card-detail": 1
       }

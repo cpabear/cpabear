@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-steps.v2",
+          "id": "far-comprehensive-income.tax-on-an-oci-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the tax.** The gain will be taxed when the bonds are sold: $40,000 × 25% = **$10,000**.\n2. **Choose the credit.** No sale has taken place, so no tax is due now. Credit **Deferred tax liability** for $10,000.\n3. **Choose the debit.** The gain was credited to OCI, so its tax goes to the same place. Debit **OCI** for $10,000.\n4. **Find the net effect.** OCI gets $40,000 - $10,000 = **$30,000**, and that is what reaches equity through accumulated OCI.\n5. **Check it against the balance sheet.** Assets rose by $40,000, the bonds' gain. Liabilities rose by $10,000 and equity by $30,000, so the two sides match.\n\nThe most common mistake is to debit Income tax expense. Net income would be $10,000 too low, and OCI would show $40,000 instead of $30,000. Another is to credit Income taxes payable, which reports a bill the government has not sent. An unrealized gain points to deferred tax.",
+          "text": "1. **Compute the tax.** The gain will be taxed when the bonds are sold: $40,000 × 25% = **$10,000**.\n2. **Choose the credit.** No sale has taken place, so no tax is due now. Credit **Deferred tax liability** for $10,000.\n3. **Choose the debit.** The gain was credited to OCI, so its tax goes to the same place. Debit **OCI** for $10,000.\n4. **Find the net effect.** OCI gets $40,000 - $10,000 = **$30,000**, and that is what reaches equity through accumulated OCI.\n5. **Check it against the balance sheet.** Assets rose by $40,000, the bonds' gain. Liabilities rose by $10,000 and equity by $30,000, so the two sides match.\n\nAn easy mistake is to debit Income tax expense. Net income would be $10,000 too low, and OCI would show $40,000 instead of $30,000. Another is to credit Income taxes payable, which reports a bill the government has not sent. An unrealized gain points to deferred tax.",
           "followups": [
             "What would the entry be for a $40,000 loss?",
             "What if the tax rate were 30%?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-comprehensive-income.tax-on-an-oci-gain.card-plain": 1,
-        "far-comprehensive-income.tax-on-an-oci-gain.card-steps": 2,
+        "far-comprehensive-income.tax-on-an-oci-gain.card-steps": 3,
         "far-comprehensive-income.tax-on-an-oci-gain.card-matters": 2,
         "far-comprehensive-income.tax-on-an-oci-gain.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.investee-oci-entry.card-steps.v2",
+          "id": "far-comprehensive-income.investee-oci-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the share of net income.** 40% × $100,000 = **$40,000**. Credit Equity in earnings of Koala, which is part of Kodiak's net income.\n2. **Take the share of OCI.** 40% × $20,000 = **$8,000**. Credit Kodiak's own OCI, because the item keeps its character.\n3. **Add them for the investment.** Both raised Koala's equity: $40,000 + $8,000 = **$48,000**. Debit Investment in Koala.\n4. **Look for dividends.** The question gives none. A dividend would reduce the investment and would not touch either credit.\n5. **Check with comprehensive income.** Koala's is $120,000, and 40% × $120,000 = $48,000, which agrees with the debit.\n\nThe most common mistake is to credit all $48,000 to earnings, because it all comes from one company. Net income would then be $8,000 too high. The other is to stop after step 1 and debit only $40,000. The investment and accumulated OCI would both be $8,000 too low.",
+          "text": "1. **Take the share of net income.** 40% × $100,000 = **$40,000**. Credit Equity in earnings of Koala, which is part of Kodiak's net income.\n2. **Take the share of OCI.** 40% × $20,000 = **$8,000**. Credit Kodiak's own OCI, because the item keeps its character.\n3. **Add them for the investment.** Both raised Koala's equity: $40,000 + $8,000 = **$48,000**. Debit Investment in Koala.\n4. **Look for dividends.** The question gives none. A dividend would reduce the investment and would not touch either credit.\n5. **Check with comprehensive income.** Koala's is $120,000, and 40% × $120,000 = $48,000, which agrees with the debit.\n\nAn easy mistake is to credit all $48,000 to earnings, because it all comes from one company. Net income would then be $8,000 too high. Another is to stop after step 1 and debit only $40,000. The investment and accumulated OCI would both be $8,000 too low.",
           "followups": [
             "What if Koala had an OCI loss of $20,000?",
             "What if Koala also paid dividends of $30,000?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-comprehensive-income.investee-oci-entry.card-plain": 1,
-        "far-comprehensive-income.investee-oci-entry.card-steps": 2,
+        "far-comprehensive-income.investee-oci-entry.card-steps": 3,
         "far-comprehensive-income.investee-oci-entry.card-matters": 2,
         "far-comprehensive-income.investee-oci-entry.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.aoci-rollforward.card-steps.v2",
+          "id": "far-comprehensive-income.aoci-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the opening balance.** $30,000 credit, which means net gains so far.\n2. **Bring in this year's new amounts.** A $12,000 loss reduces the balance: $30,000 - $12,000 = $18,000.\n3. **Take out what was reclassified.** The $5,000 gain is now in net income, so it leaves: $18,000 - $5,000 = **$13,000 credit**.\n4. **Check with OCI for the year.** The statement shows -$12,000 - $5,000 = -$17,000, and $30,000 - $17,000 = $13,000.\n\nThe most common mistake is to add the $5,000 because it is a gain, which gives $23,000. That treats an amount on its way out as if it were coming in. Ask where the item is going: to net income means out of AOCI. If the $5,000 had been a loss, moving it out would have raised the balance to $23,000, so read the word \"gain\" or \"loss\" before choosing a sign.",
+          "text": "1. **Start with the opening balance.** $30,000 credit, which means net gains so far.\n2. **Bring in this year's new amounts.** A $12,000 loss reduces the balance: $30,000 - $12,000 = $18,000.\n3. **Take out what was reclassified.** The $5,000 gain is now in net income, so it leaves: $18,000 - $5,000 = **$13,000 credit**.\n4. **Check with OCI for the year.** The statement shows -$12,000 - $5,000 = -$17,000, and $30,000 - $17,000 = $13,000.\n\nAn easy mistake is to add the $5,000 because it is a gain, which gives $23,000. That treats an amount on its way out as if it were coming in. Ask where the item is going: to net income means out of AOCI. If the $5,000 had been a loss, moving it out would have raised the balance to $23,000, so read the word \"gain\" or \"loss\" before choosing a sign.",
           "followups": [
             "What if AOCI had started with a debit balance?",
             "What if the figures were before tax at 25%?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-comprehensive-income.aoci-rollforward.card-plain": 1,
-        "far-comprehensive-income.aoci-rollforward.card-steps": 2,
+        "far-comprehensive-income.aoci-rollforward.card-steps": 3,
         "far-comprehensive-income.aoci-rollforward.card-matters": 3,
         "far-comprehensive-income.aoci-rollforward.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-steps.v2",
+          "id": "far-comprehensive-income.comprehensive-income-from-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the change in total equity.** $500,000 - $400,000 = **$100,000** increase.\n2. **Subtract what owners put in.** The stock issue raised equity but was not earned: $100,000 - $60,000 = $40,000.\n3. **Add back treasury stock.** Buying it lowered equity, so the business earned that much more than the change shows: $40,000 + $10,000 = $50,000.\n4. **Add back cash dividends** for the same reason: $50,000 + $30,000 = **$80,000**.\n5. **Check it forward.** $400,000 + $80,000 + $60,000 - $10,000 - $30,000 = $500,000, the ending equity.\n\nThe most common mistake is in the signs. Subtracting the treasury stock and the dividends along with the stock issue gives $100,000 - $60,000 - $10,000 - $30,000 = $0. If you are not sure of a sign, ask what the item did to equity and then do the opposite. You are removing its effect, not recording it again.",
+          "text": "1. **Find the change in total equity.** $500,000 - $400,000 = **$100,000** increase.\n2. **Subtract what owners put in.** The stock issue raised equity but was not earned: $100,000 - $60,000 = $40,000.\n3. **Add back treasury stock.** Buying it lowered equity, so the business earned that much more than the change shows: $40,000 + $10,000 = $50,000.\n4. **Add back cash dividends** for the same reason: $50,000 + $30,000 = **$80,000**.\n5. **Check it forward.** $400,000 + $80,000 + $60,000 - $10,000 - $30,000 = $500,000, the ending equity.\n\nAn easy mistake is in the signs. Subtracting the treasury stock and the dividends along with the stock issue gives $100,000 - $60,000 - $10,000 - $30,000 = $0. If you are not sure of a sign, ask what the item did to equity and then do the opposite. You are removing its effect, not recording it again.",
           "followups": [
             "What is OCI if net income was $95,000?",
             "What if equity had fallen to $350,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-comprehensive-income.comprehensive-income-from-equity.card-plain": 1,
-        "far-comprehensive-income.comprehensive-income-from-equity.card-steps": 2,
+        "far-comprehensive-income.comprehensive-income-from-equity.card-steps": 3,
         "far-comprehensive-income.comprehensive-income-from-equity.card-matters": 3,
         "far-comprehensive-income.comprehensive-income-from-equity.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps.v2",
+          "id": "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the outside percentage.** Bear owns 75%, so others own 100% - 75% = **25%**.\n2. **Find Grizzly's comprehensive income.** Both parts belong to its shareholders: $80,000 + $20,000 = $100,000.\n3. **Multiply.** 25% × $100,000 = **$25,000**.\n4. **Split it if asked.** 25% × $80,000 = $20,000 of net income, and 25% × $20,000 = $5,000 of OCI.\n5. **Leave out Bear's $30,000.** The outside shareholders hold no shares in Bear.\n\nThe most common mistake is to apply 25% to all the OCI in the group, Bear's included: 25% × ($20,000 + $30,000) = $12,500, for a total of $32,500. That gives the outsiders $7,500 of a gain that belongs to Bear's shareholders. The other is to stop at net income, which gives $20,000 and forgets that OCI is shared too.",
+          "text": "1. **Find the outside percentage.** Bear owns 75%, so others own 100% - 75% = **25%**.\n2. **Find Grizzly's comprehensive income.** Both parts belong to its shareholders: $80,000 + $20,000 = $100,000.\n3. **Multiply.** 25% × $100,000 = **$25,000**.\n4. **Split it if asked.** 25% × $80,000 = $20,000 of net income, and 25% × $20,000 = $5,000 of OCI.\n5. **Leave out Bear's $30,000.** The outside shareholders hold no shares in Bear.\n\nAn easy mistake is to apply 25% to all the OCI in the group, Bear's included: 25% × ($20,000 + $30,000) = $12,500, for a total of $32,500. That gives the outsiders $7,500 of a gain that belongs to Bear's shareholders. Another is to stop at net income, which gives $20,000 and forgets that OCI is shared too.",
           "followups": [
             "What if Grizzly had an OCI loss of $20,000?",
             "What is total consolidated OCI?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-comprehensive-income.nci-share-of-comprehensive-income.card-plain": 1,
-        "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps": 2,
+        "far-comprehensive-income.nci-share-of-comprehensive-income.card-steps": 3,
         "far-comprehensive-income.nci-share-of-comprehensive-income.card-matters": 3,
         "far-comprehensive-income.nci-share-of-comprehensive-income.card-detail": 1
       }
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-comprehensive-income.afs-sale-reclassification.card-matters.v2",
+          "id": "far-comprehensive-income.afs-sale-reclassification.card-matters.v3",
           "preset": "card-matters",
-          "text": "A sale does not create a gain that built up over years. It only decides when that gain reaches net income. The reclassification shows the reader which of the two happened.\n\nSuppose Koala Co. sells bonds and records the $80,000 realized gain, but nobody makes the reclassification entry.\n\n- **Net income** is right.\n- **Accumulated OCI** still shows $80,000 for bonds that belong to someone else, so equity is **overstated** by $80,000.\n- **Assets** are overstated by $80,000 too, because the fair value adjustment is still on the books.\n- **Comprehensive income** for the year is $80,000 too high.\n\nThe balance sheet balances, so no alarm goes off. A lender with a limit on debt compared with equity lets Koala borrow more than the real equity supports.\n\nThe mistake grows if it is repeated. After several years of sales, Koala could show a large balance of \"unrealized gains\" with no securities behind it. When an auditor finally asks which bonds the balance refers to, it has to be written off in one year, and the lenders and shareholders who relied on the old figures bear the shock.",
+          "text": "A sale does not create a gain that built up over years. It only decides when that gain reaches net income. The reclassification shows the reader which of the two happened.\n\nSuppose Koala Co. sells bonds and records the $80,000 realized gain, but nobody makes the reclassification entry.\n\n- **Net income** is right.\n- **Accumulated OCI** still shows $80,000 for bonds that belong to someone else, so equity is **overstated** by $80,000.\n- **Assets** are overstated by $80,000 too, because the fair value adjustment is still on the books.\n- **Comprehensive income** for the year is $80,000 too high.\n\nThe balance sheet balances, so no alarm goes off. A lender with a limit on debt compared with equity lets Koala borrow more than the real equity supports.\n\nThe mistake grows if it is repeated. After several years of sales, Koala could show a large balance of \"unrealized gains\" with no securities behind it. When an auditor finally asks which bonds the balance refers to, it has to come out of equity all at once, and the lenders and shareholders who relied on the old figures bear the shock.",
           "followups": [
             "How does the sale affect comprehensive income when recorded correctly?",
             "What must a company disclose about the reclassified amount?",
@@ -669,7 +669,7 @@
       "versions": {
         "far-comprehensive-income.afs-sale-reclassification.card-plain": 1,
         "far-comprehensive-income.afs-sale-reclassification.card-example": 2,
-        "far-comprehensive-income.afs-sale-reclassification.card-matters": 2,
+        "far-comprehensive-income.afs-sale-reclassification.card-matters": 3,
         "far-comprehensive-income.afs-sale-reclassification.card-detail": 1
       }
     }

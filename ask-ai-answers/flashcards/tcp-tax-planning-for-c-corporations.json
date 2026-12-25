@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps.v3",
+          "id": "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the most the NOL can offset.** A post-2017 loss is limited to 80% of taxable income before the NOL: 80% × $500,000 = $400,000.\n2. **Compare it with the loss available.** The carryforward is $900,000, which is more, so the deduction is the full $400,000.\n3. **Turn the deduction into tax.** 21% × $400,000 = **$84,000** saved.\n4. **Find what is still taxed.** $500,000 - $400,000 = $100,000, and the tax on it is 21% × $100,000 = $21,000.\n5. **Carry the rest forward.** $900,000 - $400,000 = $500,000.\n\nCheck: without any loss, the tax would be 21% × $500,000 = $105,000. After the NOL it is $21,000, and the difference is $84,000.\n\nThe most common mistake is to let the loss wipe out all of the income, which gives a saving of $105,000. The other is to take 80% of the loss instead of the income: 80% × $900,000 = $720,000, which is more than the corporation even earned.",
+          "text": "1. **Find the most the NOL can offset.** A post-2017 loss is limited to 80% of taxable income before the NOL: 80% × $500,000 = $400,000.\n2. **Compare it with the loss available.** The carryforward is $900,000, which is more, so the deduction is the full $400,000.\n3. **Turn the deduction into tax.** 21% × $400,000 = **$84,000** saved.\n4. **Find what is still taxed.** $500,000 - $400,000 = $100,000, and the tax on it is 21% × $100,000 = $21,000.\n5. **Carry the rest forward.** $900,000 - $400,000 = $500,000.\n\nCheck: without any loss, the tax would be 21% × $500,000 = $105,000. After the NOL it is $21,000, and the difference is $84,000.\n\nAn easy mistake is to let the loss wipe out all of the income, which gives a saving of $105,000. Another is to take 80% of the loss instead of the income: 80% × $900,000 = $720,000, which is more than the corporation even earned.",
           "followups": [
             "How much income would use up the remaining $500,000?",
             "What would accelerating $100,000 of income do?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps": 3,
+        "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-steps": 4,
         "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.nol-tax-savings.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Apply the income limit.** Post-2017 losses can offset at most 80% × $160,000 = $128,000.\n2. **Take the ownership-change limit.** The Section 382 limitation is given as $150,000.\n3. **Deduct the smaller.** $128,000 is less than $150,000, so the deduction is **$128,000**, assuming at least that much old loss is left.\n4. **Find taxable income.** $160,000 - $128,000 = $32,000, which is 20% of the income, as the 80% limit requires.\n5. **Find the tax saved.** 21% × $128,000 = $26,880.\n\nThe most common mistake is to stop at $150,000, because it is less than the $160,000 of income. That leaves taxable income of only $10,000. Another is to combine the two limits: 80% × $150,000 = $120,000. They are separate tests, so each is computed by itself and then compared.",
+          "text": "1. **Apply the income limit.** Post-2017 losses can offset at most 80% × $160,000 = $128,000.\n2. **Take the ownership-change limit.** The Section 382 limitation is given as $150,000.\n3. **Deduct the smaller.** $128,000 is less than $150,000, so the deduction is **$128,000**, assuming at least that much old loss is left.\n4. **Find taxable income.** $160,000 - $128,000 = $32,000, which is 20% of the income, as the 80% limit requires.\n5. **Find the tax saved.** 21% × $128,000 = $26,880.\n\nAn easy mistake is to stop at $150,000, because it is less than the $160,000 of income. That leaves taxable income of only $10,000. Another is to combine the two limits: 80% × $150,000 = $120,000. They are separate tests, so each is computed by itself and then compared.",
           "followups": [
             "What would the deduction be with $400,000 of income?",
             "What if only $90,000 of old loss were left?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.smaller-of-two-nol-limits.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the yearly limit on the old losses.** Stock value times the long-term tax-exempt rate: $4,000,000 × 3% = $120,000.\n2. **Check that enough loss is available.** The $3,000,000 of NOLs is far more than $120,000, so the limit controls.\n3. **Turn the deduction into tax.** 21% × $120,000 = **$25,200** a year at most.\n4. **See how long it lasts.** $3,000,000 ÷ $120,000 = 25 years to use every dollar.\n\nFor the full $120,000 to be deductible, income must be at least $120,000 ÷ 80% = $150,000, because of the 80% limit.\n\nThe most common mistake is to ignore the limitation and apply the tax rate to all of the losses: 21% × $3,000,000 = $630,000. Another is to take 3% of the losses instead of the stock's value: 3% × $3,000,000 = $90,000, which gives a yearly saving of only $18,900.",
+          "text": "1. **Find the yearly limit on the old losses.** Stock value times the long-term tax-exempt rate: $4,000,000 × 3% = $120,000.\n2. **Check that enough loss is available.** The $3,000,000 of NOLs is far more than $120,000, so the limit controls.\n3. **Turn the deduction into tax.** 21% × $120,000 = **$25,200** a year at most.\n4. **See how long it lasts.** $3,000,000 ÷ $120,000 = 25 years to use every dollar.\n\nFor the full $120,000 to be deductible, income must be at least $120,000 ÷ 80% = $150,000, because of the 80% limit.\n\nAn easy mistake is to ignore the limitation and apply the tax rate to all of the losses: 21% × $3,000,000 = $630,000. Another is to take 3% of the losses instead of the stock's value: 3% × $3,000,000 = $90,000, which gives a yearly saving of only $18,900.",
           "followups": [
             "What if the stock were worth $10,000,000?",
             "What if the tax-exempt rate were 4%?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.valuing-acquired-nols.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps.v3",
+          "id": "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the amount about to expire.** $90,000 of capital loss, usable only against capital gain, and only through this year.\n2. **Compare it with the gain available.** The stock has $150,000 of unrealized gain, which is more than enough.\n3. **Recognize only what the loss can absorb.** That is $90,000 of gain. If every share has the same basis, the corporation sells $90,000 ÷ $150,000 = 60% of the stock.\n4. **Compute this year's tax on the sale.** $90,000 of gain - $90,000 of loss = $0, so there is none.\n5. **Measure the saving.** 21% × $90,000 = **$18,900**, the tax a later sale would have cost.\n\nThe most common mistake is to apply the rate to all the gain: 21% × $150,000 = $31,500. The loss shelters only $90,000. Selling all the stock would in fact add tax of 21% × $60,000 = $12,600 this year.",
+          "text": "1. **Find the amount about to expire.** $90,000 of capital loss, usable only against capital gain, and only through this year.\n2. **Compare it with the gain available.** The stock has $150,000 of unrealized gain, which is more than enough.\n3. **Recognize only what the loss can absorb.** That is $90,000 of gain. If every share has the same basis, the corporation sells $90,000 ÷ $150,000 = 60% of the stock.\n4. **Compute this year's tax on the sale.** $90,000 of gain - $90,000 of loss = $0, so there is none.\n5. **Measure the saving.** 21% × $90,000 = **$18,900**, the tax a later sale would have cost.\n\nAn easy mistake is to apply the rate to all the gain: 21% × $150,000 = $31,500. The loss shelters only $90,000. Selling all the stock would in fact add tax of 21% × $60,000 = $12,600 this year.",
           "followups": [
             "What if the stock's gain were only $50,000?",
             "What basis would repurchased shares have?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps": 3,
+        "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-steps": 4,
         "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.capital-loss-carryover-savings.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps.v3",
+          "id": "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Three-factor formula.** Add the three percentages and divide by three: (20% + 70% + 60%) ÷ 3 = 150% ÷ 3 = **50%**.\n2. **Single sales factor.** Payroll and property are ignored, so the share is the sales percentage: **20%**.\n3. **Put it in dollars.** On $1,000,000 of apportionable income, State A taxes $500,000 under the first formula and $200,000 under the second.\n4. **Test a move.** Suppose the company shifts part of its staff so that State A's payroll falls from 70% to 40%. The three-factor share becomes (20% + 40% + 60%) ÷ 3 = 40%. The single-factor share is still 20%.\n\nThe most common mistake is to leave out the division and treat the factors as if they added up to the share. Another is to lower the single-factor share when payroll moves. In step 4, that would show a tax saving that does not exist.",
+          "text": "1. **Three-factor formula.** Add the three percentages and divide by three: (20% + 70% + 60%) ÷ 3 = 150% ÷ 3 = **50%**.\n2. **Single sales factor.** Payroll and property are ignored, so the share is the sales percentage: **20%**.\n3. **Put it in dollars.** On $1,000,000 of apportionable income, State A taxes $500,000 under the first formula and $200,000 under the second.\n4. **Test a move.** Suppose the company shifts part of its staff so that State A's payroll falls from 70% to 40%. The three-factor share becomes (20% + 40% + 60%) ÷ 3 = 40%. The single-factor share is still 20%.\n\nAn easy mistake is to leave out the division and treat the factors as if they added up to the share. Another is to lower the single-factor share when payroll moves. In step 4, that would show a tax saving that does not exist.",
           "followups": [
             "What if property moved out of State A as well?",
             "What if State A's share of sales rose to 50%?",
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-matters.v2",
+          "id": "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-matters.v3",
           "preset": "card-matters",
-          "text": "Decisions about where to hire and build last for decades, and state tax is one of the few costs that can be computed in advance. The formula tells a company whether a move changes the tax at all.\n\nSuppose this company has $1,000,000 of income and State A's rate is 10%. Its managers believe that payroll drives the tax, so they plan to move a third of the staff to a state with no income tax, at a cost of $80,000.\n\n- **If State A uses three factors,** payroll falls from 70% to 40%, the share falls from 50% to 40%, and the tax falls by $10,000 a year.\n- **If State A uses the single sales factor,** the tax was $20,000 before the move and is $20,000 after it. The company spends $80,000, disrupts its employees' lives, and saves nothing.\n\nThe rule can also surprise a company in the other direction. One that opens a sales campaign in State A, without a single employee there, raises its tax under the single factor, because more of its customers are now in the state.\n\nSo the first step in any such plan is one phone call or one line of research: which formula does the state use?",
+          "text": "Decisions about where to hire and build last for decades, and state tax is one of the few costs that can be computed in advance. The formula tells a company whether a move changes the tax at all.\n\nSuppose this company has $1,000,000 of income and State A's rate is 10%. Its managers believe that payroll drives the tax, so they plan to move staff with 30% of the company's payroll to a state with no income tax, at a cost of $80,000.\n\n- **If State A uses three factors,** payroll falls from 70% to 40%, the share falls from 50% to 40%, and the tax falls by $10,000 a year.\n- **If State A uses the single sales factor,** the tax was $20,000 before the move and is $20,000 after it. The company spends $80,000, disrupts its employees' lives, and saves nothing.\n\nThe rule can also surprise a company in the other direction. One that opens a sales campaign in State A, without a single employee there, raises its tax under the single factor, because more of its customers are now in the state.\n\nSo the first step in any such plan is one phone call or one line of research: which formula does the state use?",
           "followups": [
             "How do throwout rules change the sales factor?",
             "How are sales of services sourced?",
@@ -284,8 +284,8 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps": 3,
-        "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-matters": 2,
+        "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-steps": 4,
+        "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-matters": 3,
         "tcp-tax-planning-for-c-corporations.moving-payroll-between-states.card-detail": 1
       }
     },
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the sales.** $400,000 + $400,000 + $200,000 = $1,000,000.\n2. **Compute the factor with neither rule.** Only sales delivered in State A are in its numerator: $400,000 ÷ $1,000,000 = 40%.\n3. **Apply throwback.** The $200,000 that no state can tax joins the numerator: ($400,000 + $200,000) ÷ $1,000,000 = **60%**.\n4. **Apply throwout instead.** The $200,000 leaves the denominator: $400,000 ÷ ($1,000,000 - $200,000) = **50%**.\n\nOn $1,000,000 of income, State A would tax $400,000, $600,000, or $500,000.\n\nThe most common mistake is to make both changes at once: $600,000 ÷ $800,000 = 75%. A sale is either added to the top or removed from the bottom. Another is to throw back the $400,000 shipped to states that can tax the seller, which gives 100% if the $200,000 is thrown back too.",
+          "text": "1. **Total the sales.** $400,000 + $400,000 + $200,000 = $1,000,000.\n2. **Compute the factor with neither rule.** Only sales delivered in State A are in its numerator: $400,000 ÷ $1,000,000 = 40%.\n3. **Apply throwback.** The $200,000 that no state can tax joins the numerator: ($400,000 + $200,000) ÷ $1,000,000 = **60%**.\n4. **Apply throwout instead.** The $200,000 leaves the denominator: $400,000 ÷ ($1,000,000 - $200,000) = **50%**.\n\nOn $1,000,000 of income, State A would tax $400,000, $600,000, or $500,000.\n\nAn easy mistake is to make both changes at once: $600,000 ÷ $800,000 = 75%. A sale is either added to the top or removed from the bottom. Another is to throw back the $400,000 shipped to states that can tax the seller, which gives 100% if the $200,000 is thrown back too.",
           "followups": [
             "What if the seller became taxable in the third state?",
             "What if all the out-of-state sales went to taxing states?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.throwback-vs-throwout.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the change in the rate.** 25% - 21% = 4%.\n2. **Move the income into this year.** It is taxed at 21% instead of 25%: $200,000 × 4% = $8,000 saved.\n3. **Move the expenses into next year.** Each deduction saves 25% instead of 21%: $100,000 × 4% = $4,000 saved.\n4. **Add the two.** $8,000 + $4,000 = **$12,000**.\n\nCheck with the full tax. Moving both raises this year's taxable income by $300,000, which costs 21% × $300,000 = $63,000. It lowers next year's by $300,000, which saves 25% × $300,000 = $75,000. The net saving is $75,000 - $63,000 = $12,000.\n\nThe most common mistake is to subtract the expenses' saving, as if delaying a deduction must cost money: $8,000 - $4,000 = $4,000. Another is to use a full rate, such as 25% × $200,000 = $50,000, although the income is taxed in either year.",
+          "text": "1. **Find the change in the rate.** 25% - 21% = 4%.\n2. **Move the income into this year.** It is taxed at 21% instead of 25%: $200,000 × 4% = $8,000 saved.\n3. **Move the expenses into next year.** Each deduction saves 25% instead of 21%: $100,000 × 4% = $4,000 saved.\n4. **Add the two.** $8,000 + $4,000 = **$12,000**.\n\nCheck with the full tax. Moving both raises this year's taxable income by $300,000, which costs 21% × $300,000 = $63,000. It lowers next year's by $300,000, which saves 25% × $300,000 = $75,000. The net saving is $75,000 - $63,000 = $12,000.\n\nAn easy mistake is to subtract the expenses' saving, as if delaying a deduction must cost money: $8,000 - $4,000 = $4,000. Another is to use a full rate, such as 25% × $200,000 = $50,000, although the income is taxed in either year.",
           "followups": [
             "What if only the income could be moved?",
             "What if the rate were falling to 18% instead?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.timing-before-a-rate-increase.card-detail": 1
       }
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-matters.v2",
+          "id": "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rule stops a company and its owner from using one bonus to lower tax in one year without raising it anywhere in the same year. It also makes December the only month in which the owner's deduction can be saved.\n\nSuppose Grizzly Inc. accrues a $200,000 bonus to its 60% owner on December 31, Year 1, pays it on March 1, and deducts it on the Year 1 return along with everyone else's.\n\n- **Year 1 tax** is too low by 21% × $200,000 = $42,000.\n- **When the IRS finds it,** Grizzly pays the $42,000 with interest and possibly a penalty.\n- **The deduction** belongs on the Year 2 return, which Grizzly must amend to get its money back.\n\nThe preparer saw one list of bonuses and one payment date, and nothing on the list said who owned the stock.\n\nGrizzly could have paid the owner on December 31 and kept the deduction in Year 1. There are also years when waiting is better. If the rate is about to rise from 21% to 25%, paying the owner in January makes the same bonus worth $50,000 instead of $42,000.",
+          "text": "The rule stops a company and its owner from using one bonus to lower tax in one year without raising it anywhere in the same year. It also makes December 31 the last day to pay the owner and keep the deduction in that year.\n\nSuppose Grizzly Inc. accrues a $200,000 bonus to its 60% owner on December 31, Year 1, pays it on March 1, and deducts it on the Year 1 return along with everyone else's.\n\n- **Year 1 tax** is too low by 21% × $200,000 = $42,000.\n- **When the IRS finds it,** Grizzly pays the $42,000 with interest and possibly a penalty.\n- **The deduction** belongs on the Year 2 return, which Grizzly must amend to get its money back.\n\nThe preparer saw one list of bonuses and one payment date, and nothing on the list said who owned the stock.\n\nGrizzly could have paid the owner on December 31 and kept the deduction in Year 1. There are also years when waiting is better. If the rate is about to rise from 21% to 25%, paying the owner in January makes the same bonus worth $50,000 instead of $42,000.",
           "followups": [
             "Which other expenses can be moved between years?",
             "How would the smaller deduction affect Grizzly's estimated payments?",
@@ -525,7 +525,7 @@
       "versions": {
         "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-plain": 1,
         "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-example": 2,
-        "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-matters": 2,
+        "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-matters": 3,
         "tcp-tax-planning-for-c-corporations.accrued-bonuses.card-detail": 1
       }
     },
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain taxed this year either way.** 20% × $500,000 = $100,000. It is taxed at 21% under both choices, so set it aside.\n2. **Find the gain that would wait.** $500,000 - $100,000 = $400,000.\n3. **Find the change in the rate.** 25% - 21% = 4%.\n4. **Multiply.** 4% × $400,000 = **$16,000** saved by electing out.\n\nCheck with the full tax. The installment method costs $21,000 this year and 25% × $400,000 = $100,000 later, for a total of $121,000. Electing out costs 21% × $500,000 = $105,000. The difference is $16,000.\n\nThe most common mistake is to apply the 4% to the entire gain: 4% × $500,000 = $20,000. That counts $100,000 of gain that was never going to be delayed. Another is to report $84,000, which is 21% × $400,000. That is the extra tax paid *now*, not the amount saved.",
+          "text": "1. **Find the gain taxed this year either way.** 20% × $500,000 = $100,000. It is taxed at 21% under both choices, so set it aside.\n2. **Find the gain that would wait.** $500,000 - $100,000 = $400,000.\n3. **Find the change in the rate.** 25% - 21% = 4%.\n4. **Multiply.** 4% × $400,000 = **$16,000** saved by electing out.\n\nCheck with the full tax. The installment method costs $21,000 this year and 25% × $400,000 = $100,000 later, for a total of $121,000. Electing out costs 21% × $500,000 = $105,000. The difference is $16,000.\n\nAn easy mistake is to apply the 4% to the entire gain: 4% × $500,000 = $20,000. That counts $100,000 of gain that was never going to be delayed. Another is to report $84,000, which is 21% × $400,000. That is the extra tax paid *now*, not the amount saved.",
           "followups": [
             "What if 40% of the price were collected this year?",
             "What if the rate rose to 28% instead?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-plain": 2,
-        "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.electing-out-of-installment-method.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the floor.** 1% × $1,000,000 = $10,000 a year.\n2. **Find the cap.** 10% × $1,000,000 = $100,000 a year. The largest gift is $60,000, so the cap does not matter.\n3. **Deduct two smaller gifts.** Each year: $30,000 - $10,000 = $20,000. Over two years: 2 × $20,000 = $40,000.\n4. **Deduct one large gift.** $60,000 - $10,000 = $50,000. The other year has no gift and no deduction.\n5. **Compare.** $50,000 - $40,000 = **$10,000** more.\n\nAt 21%, that saves $2,100 of tax without giving a dollar more to charity.\n\nThe most common mistake is to forget the floor and say that both plans deduct $60,000, for no difference. Another is to take 1% of the gift: 1% × $60,000 = $600. The floor is measured on taxable income.",
+          "text": "1. **Find the floor.** 1% × $1,000,000 = $10,000 a year.\n2. **Find the cap.** 10% × $1,000,000 = $100,000 a year. The largest gift is $60,000, so the cap does not matter.\n3. **Deduct two smaller gifts.** Each year: $30,000 - $10,000 = $20,000. Over two years: 2 × $20,000 = $40,000.\n4. **Deduct one large gift.** $60,000 - $10,000 = $50,000. The other year has no gift and no deduction.\n5. **Compare.** $50,000 - $40,000 = **$10,000** more.\n\nAt 21%, that saves $2,100 of tax without giving a dollar more to charity.\n\nAn easy mistake is to forget the floor and say that both plans deduct $60,000, for no difference. Another is to take 1% of the gift: 1% × $60,000 = $600. The floor is measured on taxable income.",
           "followups": [
             "What if income were only $500,000 in the gift year?",
             "What if the two gifts were $8,000 each?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.bunching-corporate-gifts.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "52c39dbf2bfb",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-detail.v1",
+          "id": "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-detail.v2",
           "preset": "card-detail",
-          "text": "A large corporation has to pay on this year's income as it goes, with one short break at the start of the year.\n\n**Who is large.** A corporation with taxable income of $1,000,000 or more in *any* of the 3 preceding years. One good year is enough, and it counts even if the last two years were poor.\n\n**Why it loses the prior-year choice.** A small company whose profit jumps can pay on last year's tax and settle the rest in April of the next year. For a large company, that delay could involve millions of dollars, so the law does not allow it.\n\n**Why the first installment is different.** On April 15, the corporation has barely finished last year's books and knows little about this year. It may use last year's tax for that one payment.\n\n**Why the second is so large.** The break is a delay, not a discount. By June 15, the corporation must have paid what it would have owed without it: 50% of this year's tax, or $160,000. It has paid $50,000, so $110,000 is due.\n\n**When not to use it.** If this year's tax will be lower than last year's, 25% of this year's figure is smaller, and nothing has to be made up.\n\nOn the exam, a second installment equal to the first, or one without the makeup amount, is the usual wrong answer.",
+          "text": "A large corporation has to pay on this year's income as it goes, with one short break at the start of the year.\n\n**Who is large.** A corporation with taxable income of $1,000,000 or more in *any* of the 3 preceding years. One good year is enough, and it counts even if the last two years were poor.\n\n**Why it loses the prior-year choice.** A small company whose profit jumps can pay on last year's tax and settle the rest in April of the next year. For a large company, that delay could involve millions of dollars, so the law does not allow it.\n\n**Why the first installment is different.** On April 15, the corporation has barely finished last year's books and knows little about this year. It may use last year's tax for that one payment.\n\n**Why the second is so large.** The break is a delay, not a discount. By June 15, the corporation must have paid what it would have owed without it: 50% of this year's tax, or $160,000. It has paid $50,000, so $110,000 is due.\n\n**When not to use it.** If this year's tax will be lower than last year's, 25% of this year's figure is smaller, and nothing has to be made up.\n\nOn the exam, a second installment equal to the first, or one without the makeup amount, is a wrong answer to watch for.",
           "followups": [
             "Can a large corporation use the annualized method?",
             "What if last year's tax were $400,000?",
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **First installment, on last year's tax.** 25% × $200,000 = **$50,000**.\n2. **Regular installment on this year's tax.** 25% × $320,000 = $80,000.\n3. **Amount the first one fell short.** $80,000 - $50,000 = $30,000.\n4. **Second installment.** $80,000 + $30,000 = **$110,000**.\n5. **Third and fourth.** $80,000 each. The prior year no longer plays a part.\n\nCheck: $50,000 + $110,000 + $80,000 + $80,000 = $320,000, which is all of this year's tax.\n\nThe most common mistake is to pay $80,000 in June and forget to make up April's shortfall. That leaves the corporation $30,000 behind for the rest of the year. The other is to pay $50,000 again, as a company that is not large could. That leaves it $60,000 behind.",
+          "text": "1. **First installment, on last year's tax.** 25% × $200,000 = **$50,000**.\n2. **Regular installment on this year's tax.** 25% × $320,000 = $80,000.\n3. **Amount the first one fell short.** $80,000 - $50,000 = $30,000.\n4. **Second installment.** $80,000 + $30,000 = **$110,000**.\n5. **Third and fourth.** $80,000 each. The prior year no longer plays a part.\n\nCheck: $50,000 + $110,000 + $80,000 + $80,000 = $320,000, which is all of this year's tax.\n\nAn easy mistake is to pay $80,000 in June and forget to make up April's shortfall. That leaves the corporation $30,000 behind for the rest of the year. Another is to pay $50,000 again, as a company that is not large could. That leaves it $60,000 behind.",
           "followups": [
             "What if this year's tax were only $160,000?",
             "What if the corporation annualized its income instead?",
@@ -860,9 +860,9 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-matters": 2,
-        "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-detail": 1
+        "tcp-tax-planning-for-c-corporations.large-corporation-installments.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the corporation's gain.** It is taxed as if it sold the land at FMV: $200,000 - $100,000 = $100,000.\n2. **Find the corporation's tax.** 21% × $100,000 = $21,000.\n3. **Find the dividend.** Earnings and profits are ample, so the full FMV of $200,000 is a dividend.\n4. **Find the shareholder's tax.** 20% × $200,000 = $40,000.\n5. **Add the two.** $21,000 + $40,000 = **$61,000**, which is 30.5% of the land's value.\n\nThe most common mistake is to tax the shareholder on the gain instead of the value: 20% × $100,000 = $20,000, for a total of $41,000. The gain belongs to the corporation, and the shareholder is taxed on what was received. The other mistake is to leave out the corporation's tax because it was paid nothing. That gives $40,000.",
+          "text": "1. **Find the corporation's gain.** It is taxed as if it sold the land at FMV: $200,000 - $100,000 = $100,000.\n2. **Find the corporation's tax.** 21% × $100,000 = $21,000.\n3. **Find the dividend.** Earnings and profits are ample, so the full FMV of $200,000 is a dividend.\n4. **Find the shareholder's tax.** 20% × $200,000 = $40,000.\n5. **Add the two.** $21,000 + $40,000 = **$61,000**, which is 30.5% of the land's value.\n\nAn easy mistake is to tax the shareholder on the gain instead of the value: 20% × $100,000 = $20,000, for a total of $41,000. The gain belongs to the corporation, and the shareholder is taxed on what was received. Another mistake is to leave out the corporation's tax because it was paid nothing. That gives $40,000.",
           "followups": [
             "What if the shareholder's rate were 23.8%?",
             "What if the land's basis were $230,000?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.cost-of-distributing-property.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total loss.** The basis is $40,000 + $10,000 = $50,000, and the stock is worth nothing. The loss is $50,000.\n2. **Find the Section 1244 part of the basis.** $40,000 ÷ $50,000 = 80%.\n3. **Split the loss.** 80% × $50,000 = **$40,000 ordinary**. The other 20% × $50,000 = **$10,000 is capital**.\n4. **Check the yearly limit.** Morgan is single, so the limit is $50,000. The $40,000 fits.\n\nThe most common mistake is to go straight to step 4 and call the entire $50,000 ordinary, because it is exactly the limit. The limit is a ceiling on losses that already qualify. It does not make a loss qualify. The opposite mistake is to say that the later contribution spoils the original shares and treat all $50,000 as capital.",
+          "text": "1. **Find the total loss.** The basis is $40,000 + $10,000 = $50,000, and the stock is worth nothing. The loss is $50,000.\n2. **Find the Section 1244 part of the basis.** $40,000 ÷ $50,000 = 80%.\n3. **Split the loss.** 80% × $50,000 = **$40,000 ordinary**. The other 20% × $50,000 = **$10,000 is capital**.\n4. **Check the yearly limit.** Morgan is single, so the limit is $50,000. The $40,000 fits.\n\nAn easy mistake is to go straight to step 4 and call the entire $50,000 ordinary, because it is exactly the limit. The limit is a ceiling on losses that already qualify. It does not make a loss qualify. The opposite mistake is to say that the later contribution spoils the original shares and treat all $50,000 as capital.",
           "followups": [
             "What if the contribution had been $40,000?",
             "What if Morgan had received new shares for the $10,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-matters": 3,
         "tcp-tax-planning-for-c-corporations.capital-contribution-and-section-1244.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-steps.v2",
+          "id": "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Percentage before.** 50 ÷ 100 = 50%.\n2. **Shares left.** Alex has 50 - 20 = 30. The corporation has 100 - 20 = 80 outstanding.\n3. **Percentage after.** 30 ÷ 80 = 37.5%.\n4. **First test.** 37.5% is less than 50%, so it is met.\n5. **Second test.** 80% × 50% = 40%, and 37.5% is less than 40%, so it is met.\n6. **Result.** Both are met, so the redemption is an **exchange**.\n\nThe most common mistake is to divide by the original 100 shares. It gives 30% here, which happens to lead to the same answer. With 15 shares redeemed, it would not. Alex would really own 35 ÷ 85 = 41.2% and fail the second test, while 35 ÷ 100 = 35% seems to pass. Another mistake is to compare 37.5% with a flat 80% instead of 80% of 50%.",
+          "text": "1. **Percentage before.** 50 ÷ 100 = 50%.\n2. **Shares left.** Alex has 50 - 20 = 30. The corporation has 100 - 20 = 80 outstanding.\n3. **Percentage after.** 30 ÷ 80 = 37.5%.\n4. **First test.** 37.5% is less than 50%, so it is met.\n5. **Second test.** 80% × 50% = 40%, and 37.5% is less than 40%, so it is met.\n6. **Result.** Both are met, so the redemption is an **exchange**.\n\nAn easy mistake is to divide by the original 100 shares. It gives 30% here, which happens to lead to the same answer. With 15 shares redeemed, it would not. Alex would really own 35 ÷ 85 = 41.2% and fail the second test, while 35 ÷ 100 = 35% seems to pass. Another mistake is to compare 37.5% with a flat 80% instead of 80% of 50%.",
           "followups": [
             "What if Alex had started with 80 of the 100 shares?",
             "What if the company also redeemed 20 of the investor's shares?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-plain": 1,
-        "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-steps": 2,
+        "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-steps": 3,
         "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-matters": 2,
         "tcp-tax-planning-for-c-corporations.substantially-disproportionate-redemption.card-detail": 1
       }

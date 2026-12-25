@@ -102,9 +102,9 @@
       "hash": "befebb905f3c",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-detail.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-detail.v2",
           "preset": "card-detail",
-          "text": "The decision flips where NPV is exactly zero. Above that point the project earns more than the required return, and below it, less. So the question becomes: what annual cash flow has a present value equal to the investment?\n\n**Work backward from the NPV formula.** Normally you multiply the annual cash flow by the annuity factor and subtract the investment. Here the NPV is known, zero, and the cash flow is not. Dividing the investment by the factor gives $100,000.\n\n**What the $100,000 means.** At that level the company recovers its $379,079 and earns its required return, nothing more. It is not the same as getting the money back. Getting back $379,079 over five years would take only about $75,816 a year, and at that level the NPV would be well below zero.\n\n**Why it helps.** The NPV at the estimate is $94,769. Most people cannot say whether that is a safe number. But a manager can judge whether this business is likely to bring in $100,000 a year. The 20% cushion can be compared with how far past forecasts have missed.\n\nThe same idea works for any assumption: volume, price, the investment, or the discount rate. Set the NPV to zero and solve for the one you want.\n\nTwo traps come up. One is to measure the drop from the flip point instead of from the estimate. The other is to confuse this with accounting breakeven, where operating income is zero. That point ignores the return the money could earn elsewhere, so it is lower.",
+          "text": "The decision flips where NPV is exactly zero. Above that point the project earns more than the required return, and below it, less. So the question becomes: what annual cash flow has a present value equal to the investment?\n\n**Work backward from the NPV formula.** Normally you multiply the annual cash flow by the annuity factor and subtract the investment. Here the NPV is known, zero, and the cash flow is not. Dividing the investment by the factor gives $100,000.\n\n**What the $100,000 means.** At that level the company recovers its $379,079 and earns its required return, nothing more. It is not the same as getting the money back. Getting back $379,079 over five years would take only about $75,816 a year, and at that level the NPV would be well below zero.\n\n**Why it helps.** The NPV at the estimate is $94,769. Most people cannot say whether that is a safe number. But a manager can judge whether this business is likely to bring in $100,000 a year. The 20% cushion can be compared with how far past forecasts have missed.\n\nThe same idea works for any assumption: volume, price, the investment, or the discount rate. Set the NPV to zero and solve for the one you want.\n\nWatch for two traps. One is to measure the drop from the flip point instead of from the estimate. The other is to confuse this with accounting breakeven, where operating income is zero. That point ignores the return the money could earn elsewhere, so it is lower.",
           "followups": [
             "What is the flip value for the discount rate called?",
             "What if cash flow falls in only one year?",
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps.v3",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Say what flips the decision.** NPV is zero when the present value of the cash flows equals the investment of $379,079.\n2. **Solve for the annual cash flow.** $379,079 ÷ 3.790787 = **$100,000**.\n3. **Find the cushion in dollars.** $125,000 - $100,000 = $25,000 a year.\n4. **Turn it into a percentage of the estimate.** $25,000 ÷ $125,000 = **20%**.\n5. **Check it.** At $125,000 a year, the present value is $125,000 × 3.790787 = $473,848, so the NPV is $473,848 - $379,079 = $94,769. It is positive, as it should be above the flip point.\n\nThe usual mistake is in step 4: dividing by the flip point, $25,000 ÷ $100,000 = **25%**. That overstates the cushion, because cash flow falls **from** the estimate. Another is to divide the investment by 5 years, which gives about **$75,816**. It leaves out the return on the money, so it makes the project look far safer than it is.",
+          "text": "1. **Say what flips the decision.** NPV is zero when the present value of the cash flows equals the investment of $379,079.\n2. **Solve for the annual cash flow.** $379,079 ÷ 3.790787 = **$100,000**.\n3. **Find the cushion in dollars.** $125,000 - $100,000 = $25,000 a year.\n4. **Turn it into a percentage of the estimate.** $25,000 ÷ $125,000 = **20%**.\n5. **Check it.** At $125,000 a year, the present value is $125,000 × 3.790787 = $473,848, so the NPV is $473,848 - $379,079 = $94,769. It is positive, as it should be above the flip point.\n\nAn easy mistake is in step 4: dividing by the flip point, $25,000 ÷ $100,000 = **25%**. That overstates the cushion, because cash flow falls **from** the estimate. Another is to divide the investment by 5 years, which gives about **$75,816**. It leaves out the return on the money, so it makes the project look far safer than it is.",
           "followups": [
             "What if the required return were higher?",
             "What NPV would $90,000 a year give?",
@@ -140,9 +140,9 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps": 3,
+        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-steps": 4,
         "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-matters": 2,
-        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-detail": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.decision-flip-value.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the probabilities.** 30% + 50% + 20% = 100%, so no outcome is missing.\n2. **Weight each NPV by its probability.**\n   - Worst: 30% × -$100,000 = -$30,000\n   - Base: 50% × $40,000 = $20,000\n   - Best: 20% × $150,000 = $30,000\n3. **Add the results, keeping the signs.** -$30,000 + $20,000 + $30,000 = **$20,000**.\n4. **Interpret it.** On average the project adds value, but the -$100,000 outcome will happen about three times in ten.\n\nThe most common mistake is to drop the minus sign on the worst case. That gives $30,000 + $20,000 + $30,000 = **$80,000**, four times the right answer. Another is a plain average: (-$100,000 + $40,000 + $150,000) ÷ 3 = $90,000 ÷ 3 = **$30,000**. It treats a 20% chance and a 50% chance as if they were equally likely.",
+          "text": "1. **Check the probabilities.** 30% + 50% + 20% = 100%, so no outcome is missing.\n2. **Weight each NPV by its probability.**\n   - Worst: 30% × -$100,000 = -$30,000\n   - Base: 50% × $40,000 = $20,000\n   - Best: 20% × $150,000 = $30,000\n3. **Add the results, keeping the signs.** -$30,000 + $20,000 + $30,000 = **$20,000**.\n4. **Interpret it.** On average the project adds value, but the -$100,000 outcome will happen about three times in ten.\n\nAn easy mistake is to drop the minus sign on the worst case. That gives $30,000 + $20,000 + $30,000 = **$80,000**, four times the right answer. Another is a plain average: (-$100,000 + $40,000 + $150,000) ÷ 3 = $90,000 ÷ 3 = **$30,000**. It treats a 20% chance and a 50% chance as if they were equally likely.",
           "followups": [
             "What if the worst case were 40% likely and the base 40%?",
             "What worst-case NPV would make the expected value zero?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-steps": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-matters": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.expected-npv.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Write the ratio.** Coefficient of variation = standard deviation ÷ expected NPV.\n2. **Compute it for A.** $100,000 ÷ $200,000 = **0.50**.\n3. **Compute it for B.** $40,000 ÷ $50,000 = **0.80**.\n4. **Compare.** A lower ratio means less risk for each dollar of expected NPV, so **Project A** has less relative risk.\n\nA quick check: if B had A's ratio, its standard deviation would be 0.50 × $50,000 = $25,000. It is $40,000, so B carries more risk than its size explains.\n\nThe most common mistake is to stop at the standard deviations and pick **B**, because $40,000 is less than $100,000. That compares dollars, not dollars for size. Another is to turn the fraction over. Expected NPV ÷ standard deviation gives **2.0** for A and **1.25** for B. Picking the lower of those two leads to B, the wrong project, because in that form the higher figure is the better one.",
+          "text": "1. **Write the ratio.** Coefficient of variation = standard deviation ÷ expected NPV.\n2. **Compute it for A.** $100,000 ÷ $200,000 = **0.50**.\n3. **Compute it for B.** $40,000 ÷ $50,000 = **0.80**.\n4. **Compare.** A lower ratio means less risk for each dollar of expected NPV, so **Project A** has less relative risk.\n\nA quick check: if B had A's ratio, its standard deviation would be 0.50 × $50,000 = $25,000. It is $40,000, so B carries more risk than its size explains.\n\nAn easy mistake is to stop at the standard deviations and pick **B**, because $40,000 is less than $100,000. That compares dollars, not dollars for size. Another is to turn the fraction over. Expected NPV ÷ standard deviation gives **2.0** for A and **1.25** for B. Picking the lower of those two leads to B, the wrong project, because in that form the higher figure is the better one.",
           "followups": [
             "What if B's expected NPV were $100,000?",
             "What standard deviation would make A and B equal?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-steps": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-matters": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.coefficient-of-variation.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "a9cdc7267af9",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-detail.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-detail.v2",
           "preset": "card-detail",
-          "text": "You cannot judge today's choice until you know what it leads to. So start at the ends of the tree, where the payoffs are, and move back to the first decision, replacing each point with one number as you go.\n\n**At an uncertain point,** nobody chooses. Demand may be strong or weak, and the company takes what comes. Multiply each outcome by its probability and add. The sum stands for the whole branch.\n\n**At a decision point,** the company chooses, so it takes the branch with the highest expected value. The others are dropped. Averaging them would make no sense, because a company does not choose its worse option half the time.\n\n**Why backward?** A later decision affects the value of an earlier one. If the company can stop after a poor trial, the trial is worth more than it would be without that right. Working forward, you would have to guess at that value.\n\n**Practical points:**\n\n- The probabilities at each uncertain point must add to 100%.\n- Include the cost of each choice, such as a trial, on its own branch.\n- The tree compares averages. It does not show whether the company can bear the worst outcome.\n\nThe most common mistake is to treat the two kinds of points alike, usually by taking the best outcome at an uncertain point. That assumes that luck will always be good. The other is to forget the choice of doing nothing, which is normally a branch with a value of $0.",
+          "text": "You cannot judge today's choice until you know what it leads to. So start at the ends of the tree, where the payoffs are, and move back to the first decision, replacing each point with one number as you go.\n\n**At an uncertain point,** nobody chooses. Demand may be strong or weak, and the company takes what comes. Multiply each outcome by its probability and add. The sum stands for the whole branch.\n\n**At a decision point,** the company chooses, so it takes the branch with the highest expected value. The others are dropped. Averaging them would make no sense, because a company does not choose its worse option half the time.\n\n**Why backward?** A later decision affects the value of an earlier one. If the company can stop after a poor trial, the trial is worth more than it would be without that right. Working forward, you would have to guess at that value.\n\n**Practical points:**\n\n- The probabilities at each uncertain point must add to 100%.\n- Include the cost of each choice, such as a trial, on its own branch.\n- The tree compares averages. It does not show whether the company can bear the worst outcome.\n\nAn easy mistake is to treat the two kinds of points alike, usually by taking the best outcome at an uncertain point. That assumes that luck will always be good. Another is to forget the choice of doing nothing, which is normally a branch with a value of $0.",
           "followups": [
             "How does a tree show what information is worth?",
             "Where do the probabilities on the branches come from?",
@@ -334,7 +334,7 @@
         "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-example": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-matters": 2,
-        "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-detail": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.solving-a-decision-tree.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "e113d7534ad3",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-detail.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-detail.v2",
           "preset": "card-detail",
-          "text": "Information is worth what it adds to the decision you would have made without it. So the calculation has two halves, and the answer is the difference between them.\n\n**Without information,** the company picks the better option on average. Launching is worth $100,000 and not launching is worth $0, so it would launch.\n\n**With perfect information,** it learns the outcome first and then chooses. Half the time the news is good, and it launches for $300,000. Half the time the news is bad, and it stays out for $0. The average is $150,000.\n\nThe forecast does not improve the good outcome, which the company would have had anyway. All it does is remove the loss of $100,000 that would have come half the time. That is worth $50,000.\n\n**Why it is a ceiling.** Real research can be wrong. A study that is right most of the time prevents only some of the losses, so it is worth less than $50,000. If the price is above the ceiling, the company can refuse without asking how good the study is.\n\n**When it is zero.** If no news could change the decision, information has no value. Suppose that even the worst outcome were a gain of $20,000. The company would launch whatever the forecast said, so it should pay nothing.\n\nThe usual trap is to answer $150,000, the expected value **with** the information. Another is to answer $100,000, either the value of launching now or the size of the possible loss. Neither has been compared with what the company would do anyway.",
+          "text": "Information is worth what it adds to the decision you would have made without it. So the calculation has two halves, and the answer is the difference between them.\n\n**Without information,** the company picks the better option on average. Launching is worth $100,000 and not launching is worth $0, so it would launch.\n\n**With perfect information,** it learns the outcome first and then chooses. Half the time the news is good, and it launches for $300,000. Half the time the news is bad, and it stays out for $0. The average is $150,000.\n\nThe forecast does not improve the good outcome, which the company would have had anyway. All it does is remove the loss of $100,000 that would have come half the time. That is worth $50,000.\n\n**Why it is a ceiling.** Real research can be wrong. A study that is right most of the time prevents only some of the losses, so it is worth less than $50,000. If the price is above the ceiling, the company can refuse without asking how good the study is.\n\n**When it is zero.** If no news could change the decision, information has no value. Suppose that even the worst outcome were a gain of $20,000. The company would launch whatever the forecast said, so it should pay nothing.\n\nA trap to watch for is to answer $150,000, the expected value **with** the information. Another is to answer $100,000, either the value of launching now or the size of the possible loss. Neither has been compared with what the company would do anyway.",
           "followups": [
             "How does this calculation fit into a decision tree?",
             "What if launching now had a negative expected value?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-steps.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the decision without information.** Launch: 50% × $300,000 + 50% × -$100,000 = $150,000 - $50,000 = $100,000. That beats $0, so the company would launch.\n2. **Value the decision with perfect information.** It launches only after good news: 50% × $300,000 + 50% × $0 = $150,000.\n3. **Subtract.** $150,000 - $100,000 = **$50,000**.\n4. **Check with the loss avoided.** The information saves the company from a $100,000 loss half the time: 50% × $100,000 = $50,000.\n\nThe check in step 4 works because the company would have launched without information. If its best choice had been to stay out, the value of the information would be the expected **gain** it finds instead.\n\nThe usual mistake is to stop at step 2 and answer **$150,000**. Most of that amount is available without paying for anything. Another is to leave out the probability and answer **$100,000**, the full loss, although it would happen only half the time.",
+          "text": "1. **Value the decision without information.** Launch: 50% × $300,000 + 50% × -$100,000 = $150,000 - $50,000 = $100,000. That beats $0, so the company would launch.\n2. **Value the decision with perfect information.** It launches only after good news: 50% × $300,000 + 50% × $0 = $150,000.\n3. **Subtract.** $150,000 - $100,000 = **$50,000**.\n4. **Check with the loss avoided.** The information saves the company from a $100,000 loss half the time: 50% × $100,000 = $50,000.\n\nThe check in step 4 works because the company would have launched without information. If its best choice had been to stay out, the value of the information would be the expected **gain** it finds instead.\n\nAn easy mistake is to stop at step 2 and answer **$150,000**. Most of that amount is available without paying for anything. Another is to leave out the probability and answer **$100,000**, the full loss, although it would happen only half the time.",
           "followups": [
             "What if the chance of success were only 20%?",
             "What if a perfect test cost $15,000?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-steps": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-steps": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-matters": 2,
-        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-detail": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.value-of-perfect-information.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-steps.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Put each input in the model's units.** Dealers: 10. Advertising is in thousands of dollars, so $20,000 is entered as 20.\n2. **Multiply each by its coefficient.** Dealers: 12 × 10 = 120 units. Advertising: 5 × 20 = 100 units.\n3. **Start from the intercept and add.** 40 + 120 + 100 = **260 units**.\n4. **Check that it is reasonable.** The dealers account for 120 units and the advertising for 100, so neither driver swamps the other.\n\nThe most common mistake is in step 1. Entering 20,000 gives 5 × 20,000 = 100,000 units from advertising and a total of **100,160**. A number that size should send you back to the column heading.\n\nTwo quieter mistakes give answers that look sensible. Leaving out the intercept gives 120 + 100 = **220**. Swapping the coefficients gives 40 + (5 × 10) + (12 × 20) = **330**. Neither fails step 4, so write the equation out before you fill in the numbers.",
+          "text": "1. **Put each input in the model's units.** Dealers: 10. Advertising is in thousands of dollars, so $20,000 is entered as 20.\n2. **Multiply each by its coefficient.** Dealers: 12 × 10 = 120 units. Advertising: 5 × 20 = 100 units.\n3. **Start from the intercept and add.** 40 + 120 + 100 = **260 units**.\n4. **Check that it is reasonable.** The dealers account for 120 units and the advertising for 100, so neither driver swamps the other.\n\nAn easy mistake is in step 1. Entering 20,000 gives 5 × 20,000 = 100,000 units from advertising and a total of **100,160**. A number that size should send you back to the column heading.\n\nTwo quieter mistakes give answers that look sensible. Leaving out the intercept gives 120 + 100 = **220**. Swapping the coefficients gives 40 + (5 × 10) + (12 × 20) = **330**. Neither fails step 4, so write the equation out before you fill in the numbers.",
           "followups": [
             "What would 12 dealers and $15,000 give?",
             "What does one more dealer add to the prediction?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-steps": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-steps": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-matters": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.regression-prediction.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "c127642c90e9",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-detail.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-detail.v2",
           "preset": "card-detail",
-          "text": "A prediction of 500 really means \"around 500\", and the standard error of the estimate says how wide \"around\" is. This model's predictions have typically missed by about 20 units.\n\n**Why two standard errors.** Misses are usually small and seldom large. About two thirds of actual results fall within one standard error of the prediction, and about 95% within two. So the range that holds about 95% is 500 plus or minus 40.\n\n**What makes it large or small.** The standard error is in the same units as the outcome. Twenty units is a small miss for a prediction of 500 and a serious one for a prediction of 50. Always compare it with the size of the prediction, and with how much a miss would cost.\n\n**Two standard errors that sound alike:**\n\n- The **standard error of the estimate** belongs to the whole model. It measures how far predictions miss, and it appears once, with the regression statistics.\n- The **standard error of a coefficient** appears beside each driver. It measures how well that driver's effect is known, and it is used for the t statistic.\n\n**What the range assumes.** It is a rough guide, for cases like the ones in the data. If the inputs lie outside the range the model was fitted on, the true miss may be far larger than 40.\n\nOn the exam, check the level of confidence asked for. The range of one standard error, 480 to 520, is usually among the choices, and it leaves out about a third of the results.",
+          "text": "A prediction of 500 really means \"around 500\", and the standard error of the estimate says how wide \"around\" is. This model's predictions have typically missed by about 20 units.\n\n**Why two standard errors.** Misses are usually small and seldom large. About two thirds of actual results fall within one standard error of the prediction, and about 95% within two. So the range that holds about 95% is 500 plus or minus 40.\n\n**What makes it large or small.** The standard error is in the same units as the outcome. Twenty units is a small miss for a prediction of 500 and a serious one for a prediction of 50. Always compare it with the size of the prediction, and with how much a miss would cost.\n\n**Two standard errors that sound alike:**\n\n- The **standard error of the estimate** belongs to the whole model. It measures how far predictions miss, and it appears once, with the regression statistics.\n- The **standard error of a coefficient** appears beside each driver. It measures how well that driver's effect is known, and it is used for the t statistic.\n\n**What the range assumes.** It is a rough guide, for cases like the ones in the data. If the inputs lie outside the range the model was fitted on, the true miss may be far larger than 40.\n\nOn the exam, check the level of confidence asked for. The range of one standard error, 480 to 520, may be among the choices, and it leaves out about a third of the results.",
           "followups": [
             "How does this range help judge a flip point?",
             "What does R Square say that this measure does not?",
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-steps.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the right standard error.** The one for the estimate, 20 units, measures how far predictions miss.\n2. **Find the distance that covers about 95% of results.** It is two standard errors: 2 × 20 = 40 units.\n3. **Find the low end.** 500 - 40 = **460**.\n4. **Find the high end.** 500 + 40 = **540**.\n5. **State it in words.** Roughly 19 times out of 20, actual sales should land between 460 and 540 units.\n\nThe usual mistake is to go only one standard error each way, which gives **480 to 520**. That is the range for a typical miss, and about one result in three falls outside it.\n\nAnother is to treat 40 as the full width of the range and split it, going 20 up and 20 down. It leads to the same wrong answer. The two standard errors apply on **each** side, so the whole range is 80 units wide.",
+          "text": "1. **Pick the right standard error.** The one for the estimate, 20 units, measures how far predictions miss.\n2. **Find the distance that covers about 95% of results.** It is two standard errors: 2 × 20 = 40 units.\n3. **Find the low end.** 500 - 40 = **460**.\n4. **Find the high end.** 500 + 40 = **540**.\n5. **State it in words.** Roughly 19 times out of 20, actual sales should land between 460 and 540 units.\n\nAn easy mistake is to go only one standard error each way, which gives **480 to 520**. That is the range for a typical miss, and about one result in three falls outside it.\n\nAnother is to treat 40 as the full width of the range and split it, going 20 up and 20 down. It leads to the same wrong answer. The two standard errors apply on **each** side, so the whole range is 80 units wide.",
           "followups": [
             "What if the standard error were 60?",
             "What range would hold about two thirds of results?",
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-steps": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-steps": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-matters": 2,
-        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-detail": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.standard-error-of-estimate.card-detail": 2
       }
     },
     {
@@ -726,9 +726,9 @@
       "hash": "248897684670",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-detail.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-detail.v2",
           "preset": "card-detail",
-          "text": "The t statistic compares an estimate with its own uncertainty. Here the estimate is -8, and its standard error is 10, so the estimate is smaller than the amount by which it could easily be off.\n\n**What that means.** The true effect could be -8, zero, or +5, and the data would look much the same. The model has not found that this driver lowers the result. It has found nothing.\n\n**The two usual tests:**\n\n- **t above about 2 in size.** Ignore the sign when you compare. A t of -4 passes, because its size is 4.\n- **p-value below 0.05.** The p-value is the chance of seeing a t this large if the true coefficient were zero. A small one says that chance is a poor explanation.\n\nThey normally lead to the same conclusion. A large t goes with a small p-value.\n\n**What to do with a driver that fails.** Do not interpret its size or its sign. Consider dropping it, and see whether adjusted R Square rises. One caution: if it moves closely with another driver, both may look weak though together they matter.\n\n**What passing does not prove.** A significant driver is related to the result. It may not cause it, and the effect may be too small to matter in practice.\n\nThe favorite wrong answer says, \"The effect is not significant, but it is negative.\" If the data cannot tell the coefficient from zero, they cannot tell its direction either. Another compares -0.8 with 0.05, which mixes up the t statistic and the p-value.",
+          "text": "The t statistic compares an estimate with its own uncertainty. Here the estimate is -8, and its standard error is 10, so the estimate is smaller than the amount by which it could easily be off.\n\n**What that means.** The true effect could be -8, zero, or +5, and the data would look much the same. The model has not found that this driver lowers the result. It has found nothing.\n\n**The two usual tests:**\n\n- **t above about 2 in size.** Ignore the sign when you compare. A t of -4 passes, because its size is 4.\n- **p-value below 0.05.** The p-value is the chance of seeing a t this large if the true coefficient were zero. A small one says that chance is a poor explanation.\n\nThey normally lead to the same conclusion. A large t goes with a small p-value.\n\n**What to do with a driver that fails.** Do not interpret its size or its sign. Consider dropping it, and see whether adjusted R Square rises. One caution: if it moves closely with another driver, both may look weak though together they matter.\n\n**What passing does not prove.** A significant driver is related to the result. It may not cause it, and the effect may be too small to matter in practice.\n\nA wrong answer to watch for says, \"The effect is not significant, but it is negative.\" If the data cannot tell the coefficient from zero, they cannot tell its direction either. Another compares -0.8 with 0.05, which mixes up the t statistic and the p-value.",
           "followups": [
             "Why can two related drivers both look insignificant?",
             "What does dropping a weak driver do to R Square?",
@@ -766,7 +766,7 @@
         "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-steps": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-matters": 3,
-        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-detail": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.testing-a-coefficient.card-detail": 2
       }
     },
     {
@@ -846,9 +846,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-matters.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-matters.v3",
           "preset": "card-matters",
-          "text": "The danger is that the model is good at one thing and useless at another, and nothing on the output page says which is which. It predicts well, so people trust the rest of it.\n\nSuppose Kodiak Co. models sales by territory with two drivers: sales staff and advertising. Kodiak has always given each territory $10,000 of advertising for every salesperson. The output shows a strong R Square and a coefficient of -4 for staff. The chief executive reads it as a finding: more staff means lower sales. Kodiak cuts 40 salespeople and leaves the advertising alone.\n\n- **Sales** drop by $5,000,000, because the staff had been doing much of the work.\n- **The model** had predicted a small increase.\n- **The people** who lost their jobs lost them to a number the model was never able to work out.\n\nThe forecast had been right for years only because staff and advertising moved together. The first time Kodiak moved one of them alone, it asked a question the data could not answer.\n\nThe opposite mistake is quieter. A manager sees two low t statistics, decides that neither driver matters, and cuts both.\n\nA trial in a few territories, with staff reduced and advertising unchanged, would have cost little and shown what the staff were worth.",
+          "text": "The danger is that the model is good at one thing and useless at another, and nothing on the output page says which is which. It predicts well, so people trust the rest of it.\n\nSuppose Kodiak Co. models sales by territory with two drivers: sales staff and advertising. Kodiak has always given each territory close to $10,000 of advertising for every salesperson. The output shows a strong R Square and a coefficient of -4 for staff. The chief executive reads it as a finding: more staff means lower sales. Kodiak cuts 40 salespeople and leaves the advertising alone.\n\n- **Sales** drop by $5,000,000, because the staff had been doing much of the work.\n- **The model** had predicted a small increase.\n- **The people** who lost their jobs lost them to a number the model was never able to work out.\n\nThe forecast had been right for years only because staff and advertising moved together. The first time Kodiak moved one of them alone, it asked a question the data could not answer.\n\nThe opposite mistake is quieter. A manager sees two low t statistics, decides that neither driver matters, and cuts both.\n\nA trial in a few territories, with staff reduced and advertising unchanged, would have cost little and shown what the staff were worth.",
           "followups": [
             "How do I check whether two drivers move together?",
             "Why do the coefficients swing when data are added?",
@@ -861,7 +861,7 @@
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-example": 2,
-        "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-matters": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-matters": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.multicollinearity-symptoms.card-detail": 1
       }
     },
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps.v2",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Fill in the missing counts.**\n   - Flagged and paid: 40 - 30 = 10.\n   - Not flagged and paid: 160 - 20 = 140.\n   - All defaults: 30 + 20 = 50.\n2. **Accuracy:** correct calls over everyone. (30 + 140) ÷ 200 = 170 ÷ 200 = **85%**.\n3. **Precision:** real defaults among those flagged. 30 ÷ 40 = **75%**.\n4. **Recall:** flagged among the real defaults. 30 ÷ 50 = **60%**.\n5. **Check the counts.** 30 + 10 + 20 + 140 = 200, so every customer is placed once.\n\nPrecision and recall both have 30 on top, so they are easy to swap, giving **60%** for precision and **75%** for recall. Before you divide, ask what group the question starts from: those flagged, or those who defaulted.\n\nThe other common mistake is to leave the 140 out of accuracy, which gives 30 ÷ 200 = **15%**. A correct decision not to flag someone counts as much as a correct flag.",
+          "text": "1. **Fill in the missing counts.**\n   - Flagged and paid: 40 - 30 = 10.\n   - Not flagged and paid: 160 - 20 = 140.\n   - All defaults: 30 + 20 = 50.\n2. **Accuracy:** correct calls over everyone. (30 + 140) ÷ 200 = 170 ÷ 200 = **85%**.\n3. **Precision:** real defaults among those flagged. 30 ÷ 40 = **75%**.\n4. **Recall:** flagged among the real defaults. 30 ÷ 50 = **60%**.\n5. **Check the counts.** 30 + 10 + 20 + 140 = 200, so every customer is placed once.\n\nPrecision and recall both have 30 on top, so they are easy to swap, giving **60%** for precision and **75%** for recall. Before you divide, ask what group the question starts from: those flagged, or those who defaulted.\n\nAnother easy mistake is to leave the 140 out of accuracy, which gives 30 ÷ 200 = **15%**. A correct decision not to flag someone counts as much as a correct flag.",
           "followups": [
             "What accuracy would flagging no one give?",
             "What if five more defaults had been flagged?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-plain": 1,
-        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps": 2,
+        "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-steps": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-matters": 3,
         "bar-sensitivity-scenarios-and-predictive-analytics.accuracy-precision-recall.card-detail": 1
       }
@@ -966,9 +966,9 @@
       "hash": "f38015d53529",
       "answers": [
         {
-          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-detail.v1",
+          "id": "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-detail.v2",
           "preset": "card-detail",
-          "text": "A \"positive\" is a flag, and \"true\" or \"false\" says whether the flag, or its absence, was right.\n\n- **True positive:** flagged, and the borrower would have defaulted.\n- **False positive:** flagged, but the borrower would have paid. It is a false alarm.\n- **True negative:** not flagged, and the borrower pays.\n- **False negative:** not flagged, and the borrower defaults. It is a miss.\n\n\"Positive\" does not mean good news. In a default model, a positive is a warning.\n\n**What each error costs.** A false positive costs a review, or the profit on a good loan that was refused. A false negative can cost most of the loan.\n\n**How they connect to the measures.** False positives lower **precision**, because they are flags that were wrong. False negatives lower **recall**, because they are defaults that were missed.\n\n**Why the cutoff matters.** The model gives each borrower a score, and the cutoff decides who is flagged. A lower cutoff flags more people. There are fewer misses and more false alarms. A higher one does the reverse. No cutoff removes both errors.\n\nSo choose it by cost. Add the cost of acting on every flag to the cost of every miss, and pick the cutoff with the lowest total. If a miss costs 40 times as much as a review, a few dozen false alarms are a fair price for one default caught.\n\nThe usual trap is to reverse the two terms. Read the second word first: \"negative\" means that no flag was raised. Then \"false\" says that this was a mistake.",
+          "text": "A \"positive\" is a flag, and \"true\" or \"false\" says whether the flag, or its absence, was right.\n\n- **True positive:** flagged, and the borrower would have defaulted.\n- **False positive:** flagged, but the borrower would have paid. It is a false alarm.\n- **True negative:** not flagged, and the borrower pays.\n- **False negative:** not flagged, and the borrower defaults. It is a miss.\n\n\"Positive\" does not mean good news. In a default model, a positive is a warning.\n\n**What each error costs.** A false positive costs a review, or the profit on a good loan that was refused. A false negative can cost most of the loan.\n\n**How they connect to the measures.** False positives lower **precision**, because they are flags that were wrong. False negatives lower **recall**, because they are defaults that were missed.\n\n**Why the cutoff matters.** The model gives each borrower a score, and the cutoff decides who is flagged. A lower cutoff flags more people. There are fewer misses and more false alarms. A higher one does the reverse. No cutoff removes both errors.\n\nSo choose it by cost. Add the cost of acting on every flag to the cost of every miss, and pick the cutoff with the lowest total. If a miss costs 40 times as much as a review, a few dozen false alarms are a fair price for one default caught.\n\nA trap to watch for is to reverse the two terms. Read the second word first: \"negative\" means that no flag was raised. Then \"false\" says that this was a mistake.",
           "followups": [
             "When would a higher cutoff be better?",
             "How is the total cost of a cutoff computed?",
@@ -1006,7 +1006,7 @@
         "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-plain": 1,
         "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-example": 2,
         "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-matters": 3,
-        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-detail": 1
+        "bar-sensitivity-scenarios-and-predictive-analytics.false-positive-vs-false-negative.card-detail": 2
       }
     },
     {

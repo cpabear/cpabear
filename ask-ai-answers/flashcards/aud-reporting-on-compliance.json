@@ -6,9 +6,9 @@
       "hash": "ad5b573f0588",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.three-compliance-settings.card-detail.v1",
+          "id": "aud-reporting-on-compliance.three-compliance-settings.card-detail.v2",
           "preset": "card-detail",
-          "text": "The setting depends on whether compliance is a side question or the main one. That decides how much work the CPA plans, and so how strong the report can be.\n\n- **With an audit (AU-C 806).** Compliance is **incidental**. The CPA has just audited the financial statements, and a lender asks whether anything suggests a broken covenant. The CPA answers from evidence already in the audit file and plans no separate compliance tests. That supports only negative assurance: nothing came to the auditor's attention.\n- **Attestation (AT-C 315).** Compliance is the **principal** objective. Someone, often a regulator, wants a CPA to look at specified rules. An examination aims procedures at those rules and supports an opinion. Agreed-upon procedures lead to a list of findings with no opinion or conclusion.\n- **Government programs (AU-C 935).** Compliance is again a principal objective, but a governmental audit requirement calls for the work. The usual case is a single audit of an entity that spends federal awards. The auditor also follows Government Auditing Standards (GAGAS) and the Uniform Guidance, and gives a separate opinion on each major program.\n\nOn the exam, look for what the CPA was hired to do. \"After completing the audit, the lender asks\" points to AU-C 806. \"A regulator requires an examination of compliance\" points to AT-C 315. \"The nonprofit expended federal awards\" points to AU-C 935. The wrong choices usually pair a setting with another setting's result, such as an opinion on covenants under AU-C 806.",
+          "text": "The setting depends on whether compliance is a side question or the main one. That decides how much work the CPA plans, and so how strong the report can be.\n\n- **With an audit (AU-C 806).** Compliance is **incidental**. The CPA has just audited the financial statements, and a lender asks whether anything suggests a broken covenant. The CPA answers from evidence already in the audit file and plans no separate compliance tests. That supports only negative assurance: nothing came to the auditor's attention.\n- **Attestation (AT-C 315).** Compliance is the **principal** objective. Someone, often a regulator, wants a CPA to look at specified rules. An examination aims procedures at those rules and supports an opinion. Agreed-upon procedures lead to a list of findings with no opinion or conclusion.\n- **Government programs (AU-C 935).** Compliance is again a principal objective, but a governmental audit requirement calls for the work. The usual case is a single audit of an entity that spends federal awards. The auditor also follows Government Auditing Standards (GAGAS) and the Uniform Guidance, and gives a separate opinion on each major program.\n\nOn the exam, look for what the CPA was hired to do. \"After completing the audit, the lender asks\" points to AU-C 806. \"A regulator requires an examination of compliance\" points to AT-C 315. \"The nonprofit expended federal awards\" points to AU-C 935. The wrong choices may pair a setting with another setting's result, such as an opinion on covenants under AU-C 806.",
           "followups": [
             "When is a single audit required?",
             "What conditions apply before negative assurance can be given?",
@@ -46,7 +46,7 @@
         "aud-reporting-on-compliance.three-compliance-settings.card-plain": 1,
         "aud-reporting-on-compliance.three-compliance-settings.card-example": 3,
         "aud-reporting-on-compliance.three-compliance-settings.card-matters": 3,
-        "aud-reporting-on-compliance.three-compliance-settings.card-detail": 1
+        "aud-reporting-on-compliance.three-compliance-settings.card-detail": 2
       }
     },
     {
@@ -198,9 +198,9 @@
       "hash": "81a794261a8b",
       "answers": [
         {
-          "id": "aud-reporting-on-compliance.covenant-broken-report.card-detail.v1",
+          "id": "aud-reporting-on-compliance.covenant-broken-report.card-detail.v2",
           "preset": "card-detail",
-          "text": "Negative assurance is true only when nothing has come to the auditor's attention. Once the audit shows a broken covenant, that sentence would be false for the covenant in question, so the report describes what happened instead. The auditor does not soften this because the client expects the bank to forgive the breach.\n\nThe breach also reaches the financial statements themselves:\n\n- **Debt classification.** If the violation makes long-term debt callable at the balance sheet date, the debt is a **current liability**. It stays noncurrent if the lender waives or loses its right to demand repayment for more than one year from the balance sheet date. It can also stay noncurrent if the agreement gives a grace period and a cure within it is probable.\n- **Disclosure.** Readers need to know about the violation and any waiver.\n- **Going concern.** Debt that can be called at once may be more than the company can pay, so the auditor considers whether there is substantial doubt.\n\nIf the client will not correct the classification, the audit opinion is modified. If it becomes **adverse**, negative assurance is lost for every covenant, and an AU-C 806 report can only describe the noncompliance.\n\nTwo traps come up often. A banker's remark that the bank does not plan to call the loan is not a waiver. And a waiver fixes the classification, not the compliance report: the covenant was still broken, so the report still describes it.",
+          "text": "Negative assurance is true only when nothing has come to the auditor's attention. Once the audit shows a broken covenant, that sentence would be false for the covenant in question, so the report describes what happened instead. The auditor does not soften this because the client expects the bank to forgive the breach.\n\nThe breach also reaches the financial statements themselves:\n\n- **Debt classification.** If the violation makes long-term debt callable at the balance sheet date, the debt is a **current liability**. It stays noncurrent if the lender waives or loses its right to demand repayment for more than one year from the balance sheet date. It can also stay noncurrent if the agreement gives a grace period and a cure within it is probable.\n- **Disclosure.** Readers need to know about the violation and any waiver.\n- **Going concern.** Debt that can be called at once may be more than the company can pay, so the auditor considers whether there is substantial doubt.\n\nIf the client will not correct the classification, the audit opinion is modified. If it becomes **adverse**, negative assurance is lost for every covenant, and an AU-C 806 report can only describe the noncompliance.\n\nWatch for two traps. A banker's remark that the bank does not plan to call the loan is not a waiver. And a waiver fixes the classification, not the compliance report: the covenant was still broken, so the report still describes it.",
           "followups": [
             "What if the lender waives the right for only six months?",
             "Which covenants can still get negative assurance?",
@@ -238,7 +238,7 @@
         "aud-reporting-on-compliance.covenant-broken-report.card-plain": 2,
         "aud-reporting-on-compliance.covenant-broken-report.card-example": 3,
         "aud-reporting-on-compliance.covenant-broken-report.card-matters": 3,
-        "aud-reporting-on-compliance.covenant-broken-report.card-detail": 1
+        "aud-reporting-on-compliance.covenant-broken-report.card-detail": 2
       }
     },
     {

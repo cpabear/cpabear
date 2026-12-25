@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters.v3",
+          "id": "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters.v4",
           "preset": "card-matters",
-          "text": "Share prices react to quarterly results within minutes. If nobody outside looked at those results until the annual audit, a mistake in the first quarter could mislead investors for most of a year.\n\nSuppose Grizzly Inc. records $20,000,000 of first-quarter sales on goods that customers have not agreed to buy.\n\n- **With no review,** the figure goes out in May. Investors buy at the higher price. The annual audit finds the problem in February, and Grizzly restates three quarters. Those who bought in May and sold in January at a lower price do not get their money back.\n- **With a review first,** the accountant sees receivables jump while cash collections stay flat. It asks why, does not accept an answer that conflicts with what it knows, and reads the contracts. The sales come out before anyone has relied on them.\n\nA review can miss things, because it does little checking with outsiders. But it puts someone who knows the company between the draft and the market.\n\nIt also helps the company. A disagreement over an accounting method comes up in April, when only one quarter is affected. Without the review, it would come up at year-end, after three quarters had been published on the wrong basis.",
+          "text": "Share prices react to quarterly results within minutes. If nobody outside looked at those results until the annual audit, a mistake in the first quarter could mislead investors for most of a year.\n\nSuppose Grizzly Inc. records $20,000,000 of first-quarter sales on goods that customers have not agreed to buy.\n\n- **With no review,** the figure goes out in May. Investors buy at the higher price. The annual audit finds the problem in February, and Grizzly restates three quarters. The price falls, and those who bought in May do not get back what they overpaid.\n- **With a review first,** the accountant sees receivables jump while cash collections stay flat. It asks why, does not accept an answer that conflicts with what it knows, and reads the contracts. The sales come out before anyone has relied on them.\n\nA review can miss things, because it does little checking with outsiders. But it puts someone who knows the company between the draft and the market.\n\nIt also helps the company. A disagreement over an accounting method comes up in April, when only one quarter is affected. Without the review, it would come up at year-end, after three quarters had been published on the wrong basis.",
           "followups": [
             "How do quarterly reviews feed into the annual audit?",
             "What kinds of misstatements can a review miss?",
@@ -45,7 +45,7 @@
       "versions": {
         "aud-review-of-interim-financial-information.form-10-q-review-timing.card-plain": 1,
         "aud-review-of-interim-financial-information.form-10-q-review-timing.card-example": 2,
-        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters": 3,
+        "aud-review-of-interim-financial-information.form-10-q-review-timing.card-matters": 4,
         "aud-review-of-interim-financial-information.form-10-q-review-timing.card-detail": 1
       }
     },

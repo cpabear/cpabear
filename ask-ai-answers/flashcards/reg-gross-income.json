@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.pay-in-property.card-steps.v2",
+          "id": "reg-gross-income.pay-in-property.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure the pay.** Property received for services is income at its fair market value on the day it is received. The stock was worth $4,000, so **$4,000** is compensation in that year, taxed at ordinary rates.\n2. **Set the basis.** Basis equals the amount already taxed as pay, so it is $4,000. This step protects the employee from paying tax twice on the same value.\n3. **Find the gain on the sale.** Amount realized less basis: $5,500 - $4,000 = **$1,500**.\n4. **Find its character.** The holding period starts when the employee receives the shares. A year and a half is more than one year, so the $1,500 is long-term.\n5. **Check the total.** The employee paid nothing and ended with $5,500 in cash. The two amounts taxed add up to it: $4,000 + $1,500 = $5,500.\n\nThe most common mistake is to use a basis of zero, because the employee paid no cash for the shares. That gives a gain of $5,500 on top of $4,000 of wages, or $9,500 of income from stock that brought in only $5,500.",
+          "text": "1. **Measure the pay.** Property received for services is income at its fair market value on the day it is received. The stock was worth $4,000, so **$4,000** is compensation in that year, taxed at ordinary rates.\n2. **Set the basis.** Basis equals the amount already taxed as pay, so it is $4,000. This step protects the employee from paying tax twice on the same value.\n3. **Find the gain on the sale.** Amount realized less basis: $5,500 - $4,000 = **$1,500**.\n4. **Find its character.** The holding period starts when the employee receives the shares. A year and a half is more than one year, so the $1,500 is long-term.\n5. **Check the total.** The employee paid nothing and ended with $5,500 in cash. The two amounts taxed add up to it: $4,000 + $1,500 = $5,500.\n\nAn easy mistake is to use a basis of zero, because the employee paid no cash for the shares. That gives a gain of $5,500 on top of $4,000 of wages, or $9,500 of income from stock that brought in only $5,500.",
           "followups": [
             "What if the employee sold the stock the same day?",
             "How would a sale for $3,200 be reported?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-gross-income.pay-in-property.card-plain": 1,
-        "reg-gross-income.pay-in-property.card-steps": 2,
+        "reg-gross-income.pay-in-property.card-steps": 3,
         "reg-gross-income.pay-in-property.card-matters": 2,
         "reg-gross-income.pay-in-property.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.group-term-life-inclusion.card-steps.v2",
+          "id": "reg-gross-income.group-term-life-inclusion.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the coverage above the tax-free amount.** The cost of the first $50,000 is excluded: $130,000 - $50,000 = $80,000.\n2. **Turn it into units of $1,000.** The table states its rate that way: $80,000 ÷ $1,000 = 80 units.\n3. **Find the monthly cost.** Apply the Table I rate to the units: 80 × $0.10 = $8.\n4. **Multiply by the months of coverage.** The coverage lasted all year: $8 × 12 = $96.\n5. **Subtract what the employee paid with after-tax dollars.** The employee paid nothing, so **$96** is added to wages. A $40 contribution would have cut it to $56.\n\nThe most common mistake is to skip step 1 and price all $130,000. That gives 130 × $0.10 × 12 = $156, which taxes the $50,000 the law protects. The next is to stop at step 3 and report $8, forgetting that the rate is for one month. A question may also give the employer's actual premium. It is there to tempt you, because no step uses it.",
+          "text": "1. **Find the coverage above the tax-free amount.** The cost of the first $50,000 is excluded: $130,000 - $50,000 = $80,000.\n2. **Turn it into units of $1,000.** The table states its rate that way: $80,000 ÷ $1,000 = 80 units.\n3. **Find the monthly cost.** Apply the Table I rate to the units: 80 × $0.10 = $8.\n4. **Multiply by the months of coverage.** The coverage lasted all year: $8 × 12 = $96.\n5. **Subtract what the employee paid with after-tax dollars.** The employee paid nothing, so **$96** is added to wages. A $40 contribution would have cut it to $56.\n\nAn easy mistake is to skip step 1 and price all $130,000. That gives 130 × $0.10 × 12 = $156, which taxes the $50,000 the law protects. The next is to stop at step 3 and report $8, forgetting that the rate is for one month. A question may also give the employer's actual premium. It is there to tempt you, because no step uses it.",
           "followups": [
             "Which age decides the rate in the table?",
             "Where does the amount appear on Form W-2?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "reg-gross-income.group-term-life-inclusion.card-plain": 1,
-        "reg-gross-income.group-term-life-inclusion.card-steps": 2,
+        "reg-gross-income.group-term-life-inclusion.card-steps": 3,
         "reg-gross-income.group-term-life-inclusion.card-matters": 2,
         "reg-gross-income.group-term-life-inclusion.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.employee-discount-limit.card-steps.v2",
+          "id": "reg-gross-income.employee-discount-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the discount received.** Customer price less what the employee paid: $500 - $200 = $300.\n2. **Find the most that can be excluded.** These are goods, so apply the gross profit percentage to the customer price: 40% × $500 = $200.\n3. **Tax the excess.** $300 - $200 = **$100** of wages.\n4. **Check against cost.** The item cost the store $500 - $200 = $300. The employee paid $200, so they bought it for $100 less than cost. The two methods agree.\n\nThe most common mistake is to apply the 40% to the $200 the employee paid. That gives a limit of $80 and $300 - $80 = $220 of wages, which is far too much. Another is to use the 20% limit that belongs to services: 20% × $500 = $100, which leaves $200 of wages.\n\nSome candidates go the other way and exclude the full $300, because a staff discount feels like a perk that nobody taxes. It is one only down to the store's cost.",
+          "text": "1. **Find the discount received.** Customer price less what the employee paid: $500 - $200 = $300.\n2. **Find the most that can be excluded.** These are goods, so apply the gross profit percentage to the customer price: 40% × $500 = $200.\n3. **Tax the excess.** $300 - $200 = **$100** of wages.\n4. **Check against cost.** The item cost the store $500 - $200 = $300. The employee paid $200, so they bought it for $100 less than cost. The two methods agree.\n\nAn easy mistake is to apply the 40% to the $200 the employee paid. That gives a limit of $80 and $300 - $80 = $220 of wages, which is far too much. Another is to use the 20% limit that belongs to services: 20% × $500 = $100, which leaves $200 of wages.\n\nSome candidates go the other way and exclude the full $300, because a staff discount feels like a perk that nobody taxes. It is one only down to the store's cost.",
           "followups": [
             "What if the employee had paid $320?",
             "What if this were a $500 service instead?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-gross-income.employee-discount-limit.card-plain": 1,
-        "reg-gross-income.employee-discount-limit.card-steps": 2,
+        "reg-gross-income.employee-discount-limit.card-steps": 3,
         "reg-gross-income.employee-discount-limit.card-matters": 2,
         "reg-gross-income.employee-discount-limit.card-detail": 1
       }
@@ -342,9 +342,9 @@
       "hash": "4e0f08a912c4",
       "answers": [
         {
-          "id": "reg-gross-income.municipal-vs-treasury-interest.card-detail.v1",
+          "id": "reg-gross-income.municipal-vs-treasury-interest.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each kind of bond gets a break from the *other* level of government. Federal tax leaves out the interest that states and cities pay, and state income tax leaves out the interest that the U.S. Treasury pays.\n\n| | Federal return | State return |\n|---|---|---|\n| Municipal bond interest | Excluded | Depends on the state's own law |\n| Treasury interest | Taxable | Exempt |\n| Corporate bond interest | Taxable | Taxable |\n\n**Why the municipal exclusion exists.** Investors accept a lower rate on interest they can keep, so states, cities, and school districts can borrow more cheaply.\n\n**The catch for some municipal bonds.** A private activity bond is issued by a government but pays for a project that mainly benefits a private business. Its interest can be a preference item for the alternative minimum tax (AMT), although it stays out of regular gross income.\n\n**What \"tax-exempt\" does not cover.** Only the interest is excluded. A gain from selling a municipal bond for more than its basis is taxable like any other capital gain. The interest also counts in provisional income, so it can cause Social Security benefits to be taxed.\n\nOn the exam, an easy error is to call Treasury interest exempt because it comes from the federal government. Read which return the question asks about. On Form 1040, Treasury interest is always in and municipal interest is out.",
+          "text": "Each kind of bond gets a break from the *other* level of government. Federal tax leaves out the interest that states and cities pay, and state income tax leaves out the interest that the U.S. Treasury pays.\n\n| | Federal return | State return |\n|---|---|---|\n| Municipal bond interest | Excluded | Depends on the state's own law |\n| Treasury interest | Taxable | Exempt |\n| Corporate bond interest | Taxable | Taxable |\n\n**Why the municipal exclusion exists.** Investors accept a lower rate on interest they can keep, so states, cities, and school districts can borrow more cheaply.\n\n**The catch for some municipal bonds.** A private activity bond is issued by a government but pays for a project that mainly benefits a private business. Its interest can be a preference item for the alternative minimum tax (AMT), although it stays out of regular gross income.\n\n**What \"tax-exempt\" does not cover.** Only the interest is excluded. A gain from selling a municipal bond for more than its basis is taxable like any other capital gain. The interest also counts in provisional income, so it can cause Social Security benefits to be taxed.\n\nOn the exam, an easy error is to call Treasury interest exempt because it comes from the federal government. Read which return the question asks about. In federal gross income, interest on Treasury bills, notes, and bonds is in and municipal interest is out.",
           "followups": [
             "How is interest on bank deposits taxed?",
             "How does tax-exempt interest affect Social Security benefits?",
@@ -382,7 +382,7 @@
         "reg-gross-income.municipal-vs-treasury-interest.card-plain": 1,
         "reg-gross-income.municipal-vs-treasury-interest.card-example": 2,
         "reg-gross-income.municipal-vs-treasury-interest.card-matters": 2,
-        "reg-gross-income.municipal-vs-treasury-interest.card-detail": 1
+        "reg-gross-income.municipal-vs-treasury-interest.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.bond-between-interest-dates.card-steps.v2",
+          "id": "reg-gross-income.bond-between-interest-dates.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the accrued interest.** A full year's interest is 8% × $50,000 = $4,000. January through March is three months: $4,000 × 3/12 = $1,000. That is what the seller earned and Juniper paid for.\n2. **Take what Juniper collected during the year.** Both payments came to Juniper: $4,000.\n3. **Subtract the accrued interest paid.** $4,000 - $1,000 = **$3,000** of interest income.\n4. **Check it by time.** Juniper held the bond from April through December, nine months: $4,000 × 9/12 = $3,000. It matches.\n5. **Set the basis.** Use the price of the bond alone: **$50,000**.\n\nThe most common mistake is to report the whole $4,000, because that is the figure on Form 1099-INT. It is often paired with a basis of $50,000 + $1,000 = $51,000, as if the accrued interest were part of the cost. The seller's $1,000 and Juniper's $3,000 together make up the year's $4,000, so if Juniper reports $4,000 as well, $1,000 is taxed twice.",
+          "text": "1. **Check the accrued interest.** A full year's interest is 8% × $50,000 = $4,000. January through March is three months: $4,000 × 3/12 = $1,000. That is what the seller earned and Juniper paid for.\n2. **Take what Juniper collected during the year.** Both payments came to Juniper: $4,000.\n3. **Subtract the accrued interest paid.** $4,000 - $1,000 = **$3,000** of interest income.\n4. **Check it by time.** Juniper held the bond from April through December, nine months: $4,000 × 9/12 = $3,000. It matches.\n5. **Set the basis.** Use the price of the bond alone: **$50,000**.\n\nAn easy mistake is to report the whole $4,000, because that is the figure on Form 1099-INT. It is often paired with a basis of $50,000 + $1,000 = $51,000, as if the accrued interest were part of the cost. The seller's $1,000 and Juniper's $3,000 together make up the year's $4,000, so if Juniper reports $4,000 as well, $1,000 is taxed twice.",
           "followups": [
             "What if Juniper had bought the bond on July 1?",
             "What if only one interest payment came by year-end?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "reg-gross-income.bond-between-interest-dates.card-plain": 1,
-        "reg-gross-income.bond-between-interest-dates.card-steps": 2,
+        "reg-gross-income.bond-between-interest-dates.card-steps": 3,
         "reg-gross-income.bond-between-interest-dates.card-matters": 2,
         "reg-gross-income.bond-between-interest-dates.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.advance-rent-and-deposits.card-steps.v2",
+          "id": "reg-gross-income.advance-rent-and-deposits.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **December's rent.** Earned and received in Year 1: $2,000 of income.\n2. **Rent for the last month of the lease.** It covers a later year, but advance rent is taxed when it is received: another $2,000.\n3. **Refundable deposit.** The landlord must return it if the tenant keeps the terms of the lease, so nothing is included: $0.\n4. **Add the income.** $2,000 + $2,000 + $0 = **$4,000**.\n\nThe most common mistake is to let the word \"accrual\" push the last month's rent into the year it covers, which gives $2,000. Advance rent ignores the accounting method, so that word changes nothing. The other mistake is to count every dollar that came in, $2,000 × 3 = $6,000, which taxes the tenant's own deposit.\n\nIt helps to follow the same money into later years. When the last month arrives, the landlord reports nothing for it, because it was taxed in Year 1. If the landlord then keeps $500 of the deposit for a broken door, that $500 is income in that later year.",
+          "text": "1. **December's rent.** Earned and received in Year 1: $2,000 of income.\n2. **Rent for the last month of the lease.** It covers a later year, but advance rent is taxed when it is received: another $2,000.\n3. **Refundable deposit.** The landlord must return it if the tenant keeps the terms of the lease, so nothing is included: $0.\n4. **Add the income.** $2,000 + $2,000 + $0 = **$4,000**.\n\nAn easy mistake is to let the word \"accrual\" push the last month's rent into the year it covers, which gives $2,000. Advance rent ignores the accounting method, so that word changes nothing. Another mistake is to count every dollar that came in, $2,000 × 3 = $6,000, which taxes the tenant's own deposit.\n\nIt helps to follow the same money into later years. When the last month arrives, the landlord reports nothing for it, because it was taxed in Year 1. If the landlord then keeps $500 of the deposit for a broken door, that $500 is income in that later year.",
           "followups": [
             "What if the deposit were for the final month's rent?",
             "What if the tenant had also paid a repair bill?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "reg-gross-income.advance-rent-and-deposits.card-plain": 1,
-        "reg-gross-income.advance-rent-and-deposits.card-steps": 2,
+        "reg-gross-income.advance-rent-and-deposits.card-steps": 3,
         "reg-gross-income.advance-rent-and-deposits.card-matters": 3,
         "reg-gross-income.advance-rent-and-deposits.card-detail": 1
       }
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.qualified-roth-distribution.card-matters.v2",
+          "id": "reg-gross-income.qualified-roth-distribution.card-matters.v3",
           "preset": "card-matters",
-          "text": "The promise of tax-free growth is the reason to choose a Roth, so failing a condition gives up the benefit the owner paid for. The owner has already paid tax on the contributions. Taxing the earnings too leaves them with no advantage over an ordinary account for that money.\n\nOlder savers are the ones most likely to trip. Suppose Morgan opens a first Roth IRA at age 60 with $100,000, watches it grow to $118,000, and closes it at 63 to buy a boat. Morgan believes that anyone over 59½ withdraws tax-free.\n\n- Earnings withdrawn too early: $18,000.\n- Income tax at 24%: $4,320.\n- Tax if Morgan had waited two more years: $0.\n\nIf Morgan reports nothing, the return understates income by $18,000, and the bill arrives later with interest.\n\nNothing on the withdrawal request would have warned Morgan, because the account company sees a customer over 59½. The preparer has to ask two questions: when the first contribution was made, and why the money came out. Morgan could also have taken only part of the $100,000 of contributions now, tax-free, and left the earnings until the five years were up.",
+          "text": "The promise of tax-free growth is the reason to choose a Roth, so failing a condition gives up the benefit the owner paid for. The owner has already paid tax on the contributions. Taxing the earnings too leaves them with no advantage over an ordinary account for that money.\n\nOlder savers are the ones most likely to trip. Suppose Morgan opens a first Roth IRA at age 60 by converting $100,000 of a traditional IRA and paying the tax on it. Morgan watches it grow to $118,000 and closes it at 63 to buy a boat. Morgan believes that anyone over 59½ withdraws tax-free.\n\n- Earnings withdrawn too early: $18,000.\n- Income tax at 24%: $4,320.\n- Tax if Morgan had waited two more years: $0.\n\nIf Morgan reports nothing, the return understates income by $18,000, and the bill arrives later with interest.\n\nNothing on the withdrawal request would have warned Morgan, because the account company sees a customer over 59½. The preparer has to ask two questions: when the first contribution was made, and why the money came out. Morgan could also have taken only part of the $100,000 already taxed, tax-free, and left the earnings until the five years were up.",
           "followups": [
             "What are the tax effects of withdrawing from a 401(k)?",
             "Does a Roth 401(k) follow the same rules?",
@@ -621,7 +621,7 @@
       "versions": {
         "reg-gross-income.qualified-roth-distribution.card-plain": 1,
         "reg-gross-income.qualified-roth-distribution.card-example": 2,
-        "reg-gross-income.qualified-roth-distribution.card-matters": 2,
+        "reg-gross-income.qualified-roth-distribution.card-matters": 3,
         "reg-gross-income.qualified-roth-distribution.card-detail": 1
       }
     },
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.taxable-social-security.card-steps.v2",
+          "id": "reg-gross-income.taxable-social-security.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find provisional income.** Add the pension, the tax-exempt interest, and half of the benefits: $20,000 + $3,000 + (50% × $12,000) = $29,000. This total decides which range applies.\n2. **Place it.** $29,000 is above $25,000 and below $34,000, so the middle range applies.\n3. **Find the first limit.** Half of the benefits: 50% × $12,000 = $6,000.\n4. **Find the second limit.** Half of the excess over the first base amount: 50% × ($29,000 - $25,000) = $2,000.\n5. **Take the lesser.** $2,000 is below $6,000, so **$2,000** of the benefits is taxable.\n\nThe most common mistake is to stop at step 3 and tax $6,000, reading \"up to 50%\" as \"50%.\" That is three times the right amount.\n\nThe next is to leave out the tax-exempt interest in step 1. The total would be $26,000, and step 4 would give 50% × $1,000 = $500. Adding all $12,000 of benefits instead of half is the third: it gives $35,000 and puts the retiree in the wrong range.",
+          "text": "1. **Find provisional income.** Add the pension, the tax-exempt interest, and half of the benefits: $20,000 + $3,000 + (50% × $12,000) = $29,000. This total decides which range applies.\n2. **Place it.** $29,000 is above $25,000 and below $34,000, so the middle range applies.\n3. **Find the first limit.** Half of the benefits: 50% × $12,000 = $6,000.\n4. **Find the second limit.** Half of the excess over the first base amount: 50% × ($29,000 - $25,000) = $2,000.\n5. **Take the lesser.** $2,000 is below $6,000, so **$2,000** of the benefits is taxable.\n\nAn easy mistake is to stop at step 3 and tax $6,000, reading \"up to 50%\" as \"50%.\" That is three times the right amount.\n\nThe next is to leave out the tax-exempt interest in step 1. The total would be $26,000, and step 4 would give 50% × $1,000 = $500. Adding all $12,000 of benefits instead of half is the third: it gives $35,000 and puts the retiree in the wrong range.",
           "followups": [
             "What if the pension were $40,000?",
             "What if the taxpayer filed a joint return?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "reg-gross-income.taxable-social-security.card-plain": 1,
-        "reg-gross-income.taxable-social-security.card-steps": 2,
+        "reg-gross-income.taxable-social-security.card-steps": 3,
         "reg-gross-income.taxable-social-security.card-matters": 2,
         "reg-gross-income.taxable-social-security.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.annuity-exclusion-ratio.card-steps.v2",
+          "id": "reg-gross-income.annuity-exclusion-ratio.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find a year's payments.** $500 × 12 = $6,000.\n2. **Find the expected return.** Multiply by the life expectancy: $6,000 × 20 = $120,000. This is the total the buyer can expect to receive.\n3. **Find the exclusion ratio.** Investment ÷ expected return: $60,000 ÷ $120,000 = 50%.\n4. **Find the tax-free part of the year.** 50% × $6,000 = $3,000. This is the buyer's own money coming back.\n5. **Tax the rest.** $6,000 - $3,000 = **$3,000**.\n6. **Check it.** Excluding $3,000 a year for 20 years recovers $3,000 × 20 = $60,000, exactly what the buyer paid.\n\nThe most common mistake is to treat the first $60,000 received as all return of capital. That gives $0 of income for the first ten years and $6,000 a year after that. The ratio spreads the recovery evenly instead. Another is to mix monthly and yearly figures: $500 × 20 = $10,000 is not the expected return, and it would give a ratio above 100%.",
+          "text": "1. **Find a year's payments.** $500 × 12 = $6,000.\n2. **Find the expected return.** Multiply by the life expectancy: $6,000 × 20 = $120,000. This is the total the buyer can expect to receive.\n3. **Find the exclusion ratio.** Investment ÷ expected return: $60,000 ÷ $120,000 = 50%.\n4. **Find the tax-free part of the year.** 50% × $6,000 = $3,000. This is the buyer's own money coming back.\n5. **Tax the rest.** $6,000 - $3,000 = **$3,000**.\n6. **Check it.** Excluding $3,000 a year for 20 years recovers $3,000 × 20 = $60,000, exactly what the buyer paid.\n\nAn easy mistake is to treat the first $60,000 received as all return of capital. That gives $0 of income for the first ten years and $6,000 a year after that. The ratio spreads the recovery evenly instead. Another is to mix monthly and yearly figures: $500 × 20 = $10,000 is not the expected return, and it would give a ratio above 100%.",
           "followups": [
             "What if payments began on July 1?",
             "What is taxable in year 21?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "reg-gross-income.annuity-exclusion-ratio.card-plain": 1,
-        "reg-gross-income.annuity-exclusion-ratio.card-steps": 2,
+        "reg-gross-income.annuity-exclusion-ratio.card-steps": 3,
         "reg-gross-income.annuity-exclusion-ratio.card-matters": 2,
         "reg-gross-income.annuity-exclusion-ratio.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.taxable-damages.card-steps.v2",
+          "id": "reg-gross-income.taxable-damages.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Sort the $200,000.** It compensates for a broken back, a physical injury, so it is excluded: $0.\n2. **Sort the $90,000.** Punitive damages punish the wrongdoer and compensate for nothing. They are always taxable: $90,000.\n3. **Sort the $40,000.** Back pay stands in for wages, which would have been taxed: $40,000.\n4. **Add the taxable amounts.** $90,000 + $40,000 = **$130,000**.\n5. **Check the total.** The excluded and taxable parts should equal the whole award: $200,000 + $130,000 = $330,000, which matches $200,000 + $90,000 + $40,000.\n\nThe most common mistake is to exclude the punitive damages along with the injury award, because both came from the same case. That leaves only the back pay, $40,000, and understates income by $90,000. The exclusion reaches only amounts that *compensate* for the injury.\n\nTwo other wrong totals come up. Excluding everything gives $0, and taxing everything gives $330,000. Each treats the award as one lump instead of three amounts with three purposes.",
+          "text": "1. **Sort the $200,000.** It compensates for a broken back, a physical injury, so it is excluded: $0.\n2. **Sort the $90,000.** Punitive damages punish the wrongdoer and compensate for nothing. They are always taxable: $90,000.\n3. **Sort the $40,000.** Back pay stands in for wages, which would have been taxed: $40,000.\n4. **Add the taxable amounts.** $90,000 + $40,000 = **$130,000**.\n5. **Check the total.** The excluded and taxable parts should equal the whole award: $200,000 + $130,000 = $330,000, which matches $200,000 + $90,000 + $40,000.\n\nAn easy mistake is to exclude the punitive damages along with the injury award, because both came from the same case. That leaves only the back pay, $40,000, and understates income by $90,000. The exclusion reaches only amounts that *compensate* for the injury.\n\nTwo other wrong totals come up. Excluding everything gives $0, and taxing everything gives $330,000. Each treats the award as one lump instead of three amounts with three purposes.",
           "followups": [
             "What if $30,000 were for distress caused by the injury?",
             "What if the $200,000 were for a damaged reputation?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "reg-gross-income.taxable-damages.card-plain": 1,
-        "reg-gross-income.taxable-damages.card-steps": 2,
+        "reg-gross-income.taxable-damages.card-steps": 3,
         "reg-gross-income.taxable-damages.card-matters": 2,
         "reg-gross-income.taxable-damages.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.canceled-debt-insolvency.card-steps.v2",
+          "id": "reg-gross-income.canceled-debt-insolvency.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure insolvency just before the cancellation.** Liabilities less assets: $330,000 - $300,000 = $30,000.\n2. **Find the exclusion.** It is the smaller of the canceled debt and the insolvency. $30,000 is less than $50,000, so $30,000 is excluded.\n3. **Include the rest.** $50,000 - $30,000 = **$20,000** of gross income.\n4. **Check it from the other side.** After the cancellation, liabilities are $330,000 - $50,000 = $280,000, against assets of $300,000. The taxpayer is now solvent by $20,000, which is exactly the income.\n\nThe most common mistake is to exclude all $50,000 because the taxpayer was insolvent, which gives $0 of income. That treats insolvency like a Title 11 bankruptcy, where the full amount is excluded.\n\nThe other is to switch the two figures and report the $30,000 of insolvency as income. The insolvency is the part that is *left out*. A third is to use the balances after the cancellation in step 1. They show a solvent taxpayer, which would wrongly make all $50,000 taxable.",
+          "text": "1. **Measure insolvency just before the cancellation.** Liabilities less assets: $330,000 - $300,000 = $30,000.\n2. **Find the exclusion.** It is the smaller of the canceled debt and the insolvency. $30,000 is less than $50,000, so $30,000 is excluded.\n3. **Include the rest.** $50,000 - $30,000 = **$20,000** of gross income.\n4. **Check it from the other side.** After the cancellation, liabilities are $330,000 - $50,000 = $280,000, against assets of $300,000. The taxpayer is now solvent by $20,000, which is exactly the income.\n\nAn easy mistake is to exclude all $50,000 because the taxpayer was insolvent, which gives $0 of income. That treats insolvency like a Title 11 bankruptcy, where the full amount is excluded.\n\nAnother is to switch the two figures and report the $30,000 of insolvency as income. The insolvency is the part that is *left out*. A third is to use the balances after the cancellation in step 1. They show a solvent taxpayer, which would wrongly make all $50,000 taxable.",
           "followups": [
             "What if insolvency had been $60,000?",
             "What if the taxpayer had been solvent by $10,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "reg-gross-income.canceled-debt-insolvency.card-plain": 1,
-        "reg-gross-income.canceled-debt-insolvency.card-steps": 2,
+        "reg-gross-income.canceled-debt-insolvency.card-steps": 3,
         "reg-gross-income.canceled-debt-insolvency.card-matters": 2,
         "reg-gross-income.canceled-debt-insolvency.card-detail": 1
       }
@@ -1182,9 +1182,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.life-insurance-at-death.card-matters.v2",
+          "id": "reg-gross-income.life-insurance-at-death.card-matters.v3",
           "preset": "card-matters",
-          "text": "Taxing a family on the money that replaces a parent's income would take part of the support the parent paid for. Taxing an investor's profit keeps the exclusion from turning into a business of buying policies on strangers' lives.\n\nA family that does not know the rule can hurt itself. Suppose Alex receives $250,000 after a spouse's death, assumes that so large a sum must be income, and reports it.\n\n- At rates that average 25%, the tax is about $62,500.\n- The correct tax on it is $0.\n- Nobody is likely to point out the error, because the IRS looks mainly for income that is missing.\n\nEven an heir who does not report it may set aside $62,500 for a tax that never comes, and go without it in a hard year.\n\nThe buyer's mistake runs the other way. Grizzly Inc. buys a policy for $90,000, pays $20,000 of premiums, and collects $200,000. If it treats the proceeds as tax-free insurance, it leaves out $200,000 - $110,000 = $90,000 of income, and $18,900 of tax at 21%.\n\nWhoever buys a policy needs records of the price and of every premium. Without them, it cannot prove its cost, and more of the proceeds could be taxed.",
+          "text": "Taxing a family on the money that replaces a parent's income would take part of the support the parent paid for. Taxing an investor's profit keeps the exclusion from turning into a business of buying policies on strangers' lives.\n\nA family that does not know the rule can hurt itself. Suppose Alex receives $250,000 after a spouse's death, assumes that so large a sum must be income, and reports it.\n\n- At rates that average 25%, the tax is about $62,500.\n- The correct tax on it is $0.\n- Nobody is likely to point out the error, because the IRS looks mainly for income that is missing.\n\nEven an heir who does not report it may set aside $62,500 for a tax that never comes, and go without it in a hard year.\n\nThe buyer's mistake runs the other way. Grizzly Inc. buys a policy on an unrelated person's life for $90,000, pays $20,000 of premiums, and collects $200,000. If it treats the proceeds as tax-free insurance, it leaves out $200,000 - $110,000 = $90,000 of income, and $18,900 of tax at 21%.\n\nWhoever buys a policy needs records of the price and of every premium. Without them, it cannot prove its cost, and more of the proceeds could be taxed.",
           "followups": [
             "What counts as a buyer's cost?",
             "Is a lump sum taxed differently from installments?",
@@ -1197,7 +1197,7 @@
       "versions": {
         "reg-gross-income.life-insurance-at-death.card-plain": 1,
         "reg-gross-income.life-insurance-at-death.card-example": 2,
-        "reg-gross-income.life-insurance-at-death.card-matters": 2,
+        "reg-gross-income.life-insurance-at-death.card-matters": 3,
         "reg-gross-income.life-insurance-at-death.card-detail": 1
       }
     },
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.life-insurance-installments.card-steps.v2",
+          "id": "reg-gross-income.life-insurance-installments.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the amount payable at death.** This is what the law protects: $100,000.\n2. **Spread it evenly over the payments.** $100,000 ÷ 10 = $10,000 excluded from each one.\n3. **Tax the rest of each payment.** $12,000 - $10,000 = **$2,000** of interest.\n4. **Check the total.** The payments come to $12,000 × 10 = $120,000, which is $20,000 more than the benefit. Taxing $2,000 for ten years also gives $20,000, so every dollar is accounted for.\n\nThe most common mistake is to exclude all $12,000 because life insurance is tax-free. That gives $0 a year and leaves $20,000 of interest untaxed over the ten years.\n\nAnother is to exclude payments until $100,000 has come in and tax only what follows. After eight payments, $96,000 has been received, so only $4,000 of the ninth would be excluded, $8,000 of it would be taxed, and so would the whole tenth check. The total is the same $20,000, but every year is wrong.",
+          "text": "1. **Find the amount payable at death.** This is what the law protects: $100,000.\n2. **Spread it evenly over the payments.** $100,000 ÷ 10 = $10,000 excluded from each one.\n3. **Tax the rest of each payment.** $12,000 - $10,000 = **$2,000** of interest.\n4. **Check the total.** The payments come to $12,000 × 10 = $120,000, which is $20,000 more than the benefit. Taxing $2,000 for ten years also gives $20,000, so every dollar is accounted for.\n\nAn easy mistake is to exclude all $12,000 because life insurance is tax-free. That gives $0 a year and leaves $20,000 of interest untaxed over the ten years.\n\nAnother is to exclude payments until $100,000 has come in and tax only what follows. After eight payments, $96,000 has been received, so only $4,000 of the ninth would be excluded, $8,000 of it would be taxed, and so would the whole tenth check. The total is the same $20,000, but every year is wrong.",
           "followups": [
             "What if there were 20 installments of $7,000?",
             "What if each installment were $11,000?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "reg-gross-income.life-insurance-installments.card-plain": 1,
-        "reg-gross-income.life-insurance-installments.card-steps": 2,
+        "reg-gross-income.life-insurance-installments.card-steps": 3,
         "reg-gross-income.life-insurance-installments.card-matters": 2,
         "reg-gross-income.life-insurance-installments.card-detail": 1
       }
@@ -1446,9 +1446,9 @@
       "hash": "de819e053de5",
       "answers": [
         {
-          "id": "reg-gross-income.assignment-of-income.card-detail.v1",
+          "id": "reg-gross-income.assignment-of-income.card-detail.v2",
           "preset": "card-detail",
-          "text": "The consultant did the work, so the $10,000 is the consultant's income. Telling the client to pay the son is a choice about how to *use* the money, made after it was earned. The tax law sees two steps: the client pays the consultant, and the consultant gives $10,000 to the son.\n\nThe Supreme Court described the idea in *Lucas v. Earl* with a tree and its fruit. Income is taxed to the tree on which it grew. The owner may hand the fruit to anyone, but cannot claim that it grew on someone else's tree.\n\n**What follows from the rule:**\n\n- The consultant reports $10,000 of self-employment income, though none of it passed through the consultant's hands.\n- The son has received a gift, which is not income to him.\n- It does not matter that the arrangement was made before the work was done, or that it was put in a contract.\n\n**Income from property works differently.** There, the property is the tree. A person who gives away only the next dividend is still taxed on it. A person who gives away the *stock* has given away the tree, and later dividends are taxed to the new owner. Nobody can give away the ability to work in the same manner.\n\nOn the exam, ask who performed the services, or who owned the property when the income arose. The name on the check does not decide.",
+          "text": "The consultant did the work, so the $10,000 is the consultant's income. Telling the client to pay the son is only a choice about how to *use* the money. The tax law sees two steps: the client pays the consultant, and the consultant gives $10,000 to the son.\n\nThe Supreme Court described the idea in *Lucas v. Earl* with a tree and its fruit. Income is taxed to the tree on which it grew. The owner may hand the fruit to anyone, but cannot claim that it grew on someone else's tree.\n\n**What follows from the rule:**\n\n- The consultant reports $10,000 of self-employment income, though none of it passed through the consultant's hands.\n- The son has received a gift, which is not income to him.\n- It does not matter that the arrangement was made before the work was done, or that it was put in a contract.\n\n**Income from property works differently.** There, the property is the tree. A person who gives away only the next dividend is still taxed on it. A person who gives away the *stock* has given away the tree, and later dividends are taxed to the new owner. Nobody can give away the ability to work in the same manner.\n\nOn the exam, ask who performed the services, or who owned the property when the income arose. The name on the check does not decide.",
           "followups": [
             "What if the son had done part of the work?",
             "What basis would the son take in gifted stock?",
@@ -1486,7 +1486,7 @@
         "reg-gross-income.assignment-of-income.card-plain": 1,
         "reg-gross-income.assignment-of-income.card-example": 2,
         "reg-gross-income.assignment-of-income.card-matters": 3,
-        "reg-gross-income.assignment-of-income.card-detail": 1
+        "reg-gross-income.assignment-of-income.card-detail": 2
       }
     },
     {
@@ -1518,9 +1518,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-gross-income.community-income.card-matters.v2",
+          "id": "reg-gross-income.community-income.card-matters.v3",
           "preset": "card-matters",
-          "text": "The federal system taxes income to its owner. If it ignored state property law, it would tax one spouse on money that the other legally owns.\n\nCouples who are separating are the ones most often caught. They stop sharing information, file separately, and each copies their own Form W-2. Suppose Mira earned $150,000 and Kai earned $20,000 while they were married and living together in California.\n\n- **What they file:** Mira $150,000, Kai $20,000.\n- **What the law requires:** $170,000 ÷ 2 = $85,000 each.\n- **The result:** Mira has overstated income by $65,000 and overpaid. Kai has understated income by $65,000.\n\nKai may first hear of it from the IRS, and owe tax, interest, and perhaps a penalty on money Mira never shared. Half of Mira's withholding belongs on Kai's return, which softens the blow, but only if someone knows to claim it.\n\nThe preparer usually meets only one of them. So with a married client who files separately, the first question is which state they lived in during the year. In nine states, a return built from one spouse's Form W-2 alone is wrong, even though it matches the form perfectly.",
+          "text": "The federal system taxes income to its owner. If it ignored state property law, it would tax one spouse on money that the other legally owns.\n\nCouples who are separating are the ones most often caught. They stop sharing information, file separately, and each copies their own Form W-2. Suppose Mira earned $150,000 and Kai earned $20,000 while they were married and living together in California.\n\n- **What they file:** Mira $150,000, Kai $20,000.\n- **What the law requires:** $170,000 ÷ 2 = $85,000 each.\n- **The result:** Mira has overstated income by $65,000 and overpaid. Kai has understated income by $65,000.\n\nKai may first hear of it from the IRS, and owe tax, interest, and perhaps a penalty on money Mira never shared. Half of Mira's withholding belongs on Kai's return, which softens the blow, but only if someone knows to claim it.\n\nThe preparer usually meets only one of them. So with a married client who files separately, the first question is which state they lived in during the year. In nine states, a return built from one spouse's Form W-2 alone is usually wrong, even though it matches the form perfectly.",
           "followups": [
             "Which states follow community property law?",
             "Does a joint return avoid the problem?",
@@ -1533,7 +1533,7 @@
       "versions": {
         "reg-gross-income.community-income.card-plain": 1,
         "reg-gross-income.community-income.card-example": 2,
-        "reg-gross-income.community-income.card-matters": 2,
+        "reg-gross-income.community-income.card-matters": 3,
         "reg-gross-income.community-income.card-detail": 1
       }
     },

@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.relevant-range.card-example.v2",
+          "id": "bar-managerial-and-cost-accounting.relevant-range.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co.'s bakery has one oven that can bake up to 20,000 loaves a month. Fixed costs are $9,000 a month, and variable cost is $2 a loaf. It has always made between 10,000 and 20,000 loaves.\n\n1. **At 12,000 loaves:** $9,000 + ($2 × 12,000) = $33,000. Sound, because it is inside the range.\n2. **At 19,000 loaves:** $9,000 + ($2 × 19,000) = $47,000. Also sound.\n3. **At 26,000 loaves:** the same formula gives $9,000 + ($2 × 26,000) = $61,000. This one is wrong. One oven cannot make that many. A second oven raises fixed costs to $15,000, so the cost is $15,000 + $52,000 = $67,000.\n\n**Change one fact.** Koala runs a night shift with the same oven and pays bakers 25 cents a loaf extra for the 6,000 loaves above 20,000. Rent and ovens stay the same, so fixed cost is still $9,000. Now the **variable** cost leaves its range: the extra loaves cost $2.25 each, and the total is $61,000 + $1,500 = $62,500.",
+          "text": "Koala Co.'s bakery has one oven that can bake up to 20,000 loaves a month. Fixed costs are $9,000 a month, and variable cost is $2 a loaf. It has always made between 10,000 and 20,000 loaves.\n\n1. **At 12,000 loaves:** $9,000 + ($2 × 12,000) = $33,000. Sound, because it is inside the range.\n2. **At 19,000 loaves:** $9,000 + ($2 × 19,000) = $47,000. Also sound.\n3. **At 26,000 loaves:** the same formula gives $9,000 + ($2 × 26,000) = $61,000. This one is wrong. One oven cannot make that many. A second oven raises fixed costs to $15,000, so the cost is $15,000 + $52,000 = $67,000.\n\n**Change one fact.** The 20,000 limit is for the day shift only, so Koala runs a night shift with the same oven and pays bakers 25 cents a loaf extra for the 6,000 loaves above 20,000. Rent and ovens stay the same, so fixed cost is still $9,000. Now the **variable** cost leaves its range: the extra loaves cost $2.25 each, and the total is $61,000 + $1,500 = $62,500.",
           "followups": [
             "Which way of expanding is cheaper at 30,000 loaves?",
             "How would I compute breakeven with the second oven?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.relevant-range.card-plain": 1,
-        "bar-managerial-and-cost-accounting.relevant-range.card-example": 2,
+        "bar-managerial-and-cost-accounting.relevant-range.card-example": 3,
         "bar-managerial-and-cost-accounting.relevant-range.card-matters": 2,
         "bar-managerial-and-cost-accounting.relevant-range.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the fixed cost back into a total.** It was spread over 10,000 units, so 10,000 × $5 = $50,000. This amount does not change with volume.\n2. **Find variable cost at the new volume.** 12,500 × $8 = $100,000. The rate per unit does not change.\n3. **Add them.** $100,000 + $50,000 = **$150,000**.\n4. **Divide by the new volume.** $150,000 ÷ 12,500 = **$12**, which is $8 variable and $4 fixed.\n5. **Check with the change.** The old total was 10,000 × $13 = $130,000. The 2,500 extra units add 2,500 × $8 = $20,000, and $130,000 + $20,000 = $150,000.\n\nThe most common mistake is to multiply the new volume by the old unit cost: 12,500 × $13 = $162,500. That is $12,500 too high, because it charges each of the 2,500 extra units $5 of fixed cost that will never be spent.",
+          "text": "1. **Turn the fixed cost back into a total.** It was spread over 10,000 units, so 10,000 × $5 = $50,000. This amount does not change with volume.\n2. **Find variable cost at the new volume.** 12,500 × $8 = $100,000. The rate per unit does not change.\n3. **Add them.** $100,000 + $50,000 = **$150,000**.\n4. **Divide by the new volume.** $150,000 ÷ 12,500 = **$12**, which is $8 variable and $4 fixed.\n5. **Check with the change.** The old total was 10,000 × $13 = $130,000. The 2,500 extra units add 2,500 × $8 = $20,000, and $130,000 + $20,000 = $150,000.\n\nAn easy mistake is to multiply the new volume by the old unit cost: 12,500 × $13 = $162,500. That is $12,500 too high, because it charges each of the 2,500 extra units $5 of fixed cost that will never be spent.",
           "followups": [
             "What are total and unit cost at 5,000 units?",
             "What if 12,500 units needed a $25,000 supervisor?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-plain": 1,
-        "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-steps": 2,
+        "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-steps": 3,
         "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-matters": 2,
         "bar-managerial-and-cost-accounting.unit-cost-at-new-volume.card-detail": 1
       }
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.classify-cost-behavior.card-matters.v2",
+          "id": "bar-managerial-and-cost-accounting.classify-cost-behavior.card-matters.v3",
           "preset": "card-matters",
-          "text": "A cost in the wrong group makes every forecast built on it wrong, and the wrong person often gets the blame.\n\nSuppose Panda Industries plans for 12,000 units with the costs on this card. The accountant treats inspectors as a fixed cost, because two of them have been on the payroll all year. At one inspector per 5,000 units, 12,000 units need three. The budget pays for two, at $50,000 each.\n\nIn March, production passes 10,000 units, and the plant manager hires the third. The report shows the inspection department $50,000 over budget. The manager is asked to explain, and may be told to cut somewhere else, though the cost did exactly what it always does. The plan was wrong, not the spending.\n\nThe price may have been set from the same plan. If Panda agreed to a contract at a small profit per unit, the missing $50,000 may turn it into a loss.\n\nTreating the copier as wholly variable causes a smaller error of the same kind. In a slow month, the budget is too low, because the $300 is due anyway.\n\nGetting the behavior right costs one question per cost, asked before the budget is approved: what happens to this if volume rises by a fifth?",
+          "text": "A cost in the wrong group makes every forecast built on it wrong, and the wrong person often gets the blame.\n\nSuppose Panda Industries plans for 12,000 units with the costs on this card. The accountant treats inspectors as a fixed cost, because two of them have been on the payroll all year. At one inspector per 5,000 units, 12,000 units need three. The budget pays for two, at $50,000 each.\n\nIn January, the plant manager hires the third, because the work needs one. The report shows the inspection department $50,000 over budget. The manager is asked to explain, and may be told to cut somewhere else, though the cost did exactly what it always does. The plan was wrong, not the spending.\n\nThe price may have been set from the same plan. If Panda agreed to a contract at a small profit per unit, the missing $50,000 may turn it into a loss.\n\nTreating the copier as wholly variable causes a smaller error of the same kind. In a slow month, the budget is too low, because the $300 is due anyway.\n\nGetting the behavior right costs one question per cost, asked before the budget is approved: what happens to this if volume rises by a fifth?",
           "followups": [
             "What is the relevant range for a step-fixed cost?",
             "How does regression help classify a cost?",
@@ -189,7 +189,7 @@
       "versions": {
         "bar-managerial-and-cost-accounting.classify-cost-behavior.card-plain": 1,
         "bar-managerial-and-cost-accounting.classify-cost-behavior.card-example": 2,
-        "bar-managerial-and-cost-accounting.classify-cost-behavior.card-matters": 2,
+        "bar-managerial-and-cost-accounting.classify-cost-behavior.card-matters": 3,
         "bar-managerial-and-cost-accounting.classify-cost-behavior.card-detail": 1
       }
     },
@@ -246,9 +246,9 @@
       "hash": "274e95fb8e2c",
       "answers": [
         {
-          "id": "bar-managerial-and-cost-accounting.relevant-cost.card-detail.v1",
+          "id": "bar-managerial-and-cost-accounting.relevant-cost.card-detail.v2",
           "preset": "card-detail",
-          "text": "A decision is a choice between futures, so only costs that would be different in those futures can help. To find them, write down what each option would cost and cross out everything that is the same.\n\n**What gets crossed out:**\n\n- **Sunk costs.** The money is spent, and no choice brings it back. The price paid for an old machine is the usual example, and so is its remaining book value.\n- **Costs that continue either way.** Rent that is due whether or not an order is accepted does not differ, though it has not been paid yet.\n\n**What is left** may include some surprises:\n\n- **A fixed cost** is relevant if one option avoids it. A supervisor who would be let go under one plan is an example.\n- **A variable cost** is irrelevant if both options need the same amount of it.\n- **An opportunity cost** is relevant. If using a machine for one job means giving up rent from another company, that lost rent is a cost of the job, though no bill arrives.\n\nSo \"relevant\" is not the same as \"variable\", and \"irrelevant\" is not the same as \"fixed\". Both must be judged for the decision at hand.\n\nAn exam question may give a long list of costs with at least one sunk cost among them. A large historical cost, stated precisely, is usually there to tempt you.",
+          "text": "A decision is a choice between futures, so only costs that would be different in those futures can help. To find them, write down what each option would cost and cross out everything that is the same.\n\n**What gets crossed out:**\n\n- **Sunk costs.** The money is spent, and no choice brings it back. The price paid for an old machine is the usual example, and so is its remaining book value.\n- **Costs that continue either way.** Rent that is due whether or not an order is accepted does not differ, though it has not been paid yet.\n\n**What is left** may include some surprises:\n\n- **A fixed cost** is relevant if one option avoids it. A supervisor who would be let go under one plan is an example.\n- **A variable cost** is irrelevant if both options need the same amount of it.\n- **An opportunity cost** is relevant. If using a machine for one job means giving up rent from another company, that lost rent is a cost of the job, though no bill arrives.\n\nSo \"relevant\" is not the same as \"variable\", and \"irrelevant\" is not the same as \"fixed\". Both must be judged for the decision at hand.\n\nAn exam question may give a long list of costs with at least one sunk cost among them. A large historical cost, stated precisely, may be there to tempt you.",
           "followups": [
             "How do I apply this to a make-or-buy decision?",
             "Is depreciation on an old machine relevant?",
@@ -286,7 +286,7 @@
         "bar-managerial-and-cost-accounting.relevant-cost.card-plain": 1,
         "bar-managerial-and-cost-accounting.relevant-cost.card-example": 2,
         "bar-managerial-and-cost-accounting.relevant-cost.card-matters": 2,
-        "bar-managerial-and-cost-accounting.relevant-cost.card-detail": 1
+        "bar-managerial-and-cost-accounting.relevant-cost.card-detail": 2
       }
     },
     {
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.segment-margin.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.segment-margin.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find contribution margin.** Sales less variable costs: $300,000 - $180,000 = $120,000.\n2. **Subtract the fixed costs that the segment causes.** $120,000 - $70,000 = **$50,000**. This is the segment margin.\n3. **Stop.** The $60,000 is allocated from costs that support other segments too, so it is not part of this measure.\n4. **Test the answer.** Suppose the line is dropped. The company loses $120,000 and saves at most $70,000, so its income falls by at least $50,000, the same as the segment margin.\n\nThe most common mistake is to go one step too far: $50,000 - $60,000 = -$10,000. That turns a line that helps to pay for headquarters into one that seems to lose money. The other is to stop too early and report the $120,000 of contribution margin, which forgets that the line has fixed costs of its own.",
+          "text": "1. **Find contribution margin.** Sales less variable costs: $300,000 - $180,000 = $120,000.\n2. **Subtract the fixed costs that the segment causes.** $120,000 - $70,000 = **$50,000**. This is the segment margin.\n3. **Stop.** The $60,000 is allocated from costs that support other segments too, so it is not part of this measure.\n4. **Test the answer.** Suppose the line is dropped. The company loses $120,000 and saves at most $70,000, so its income falls by at least $50,000, the same as the segment margin.\n\nAn easy mistake is to go one step too far: $50,000 - $60,000 = -$10,000. That turns a line that helps to pay for headquarters into one that seems to lose money. Another is to stop too early and report the $120,000 of contribution margin, which forgets that the line has fixed costs of its own.",
           "followups": [
             "What if $20,000 of the traceable cost is unavoidable?",
             "What sales would bring the segment margin to zero?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.segment-margin.card-plain": 1,
-        "bar-managerial-and-cost-accounting.segment-margin.card-steps": 2,
+        "bar-managerial-and-cost-accounting.segment-margin.card-steps": 3,
         "bar-managerial-and-cost-accounting.segment-margin.card-matters": 2,
         "bar-managerial-and-cost-accounting.segment-margin.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what dropping the line gives up.** The contribution margin of $50,000.\n2. **Find what it saves.** Take the sunk depreciation out of the traceable fixed costs: $70,000 - $30,000 = $40,000.\n3. **Compare the two.** $40,000 - $50,000 = **-$10,000**. Income would fall by $10,000, so keep the line.\n4. **Confirm from the other side.** With the line, the company has $50,000 of contribution less $40,000 of costs that it could avoid, a benefit of $10,000 a year. Without it, that benefit is gone.\n\nThe most common mistake is to use the segment margin: $50,000 - $70,000 = -$20,000. That suggests that income would **rise** by $20,000 if the line were dropped, because it counts $30,000 of savings that will never happen. The answer has the wrong sign as well as the wrong size.",
+          "text": "1. **Find what dropping the line gives up.** The contribution margin of $50,000.\n2. **Find what it saves.** Take the sunk depreciation out of the traceable fixed costs: $70,000 - $30,000 = $40,000.\n3. **Compare the two.** $40,000 - $50,000 = **-$10,000**. Income would fall by $10,000, so keep the line.\n4. **Confirm from the other side.** With the line, the company has $50,000 of contribution less $40,000 of costs that it could avoid, a benefit of $10,000 a year. Without it, that benefit is gone.\n\nAn easy mistake is to use the segment margin: $50,000 - $70,000 = -$20,000. That suggests that income would **rise** by $20,000 if the line were dropped, because it counts $30,000 of savings that will never happen. The answer has the wrong sign as well as the wrong size.",
           "followups": [
             "What contribution margin would make the two choices equal?",
             "What if all $70,000 could be avoided?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-plain": 1,
-        "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-steps": 2,
+        "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-steps": 3,
         "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-matters": 2,
         "bar-managerial-and-cost-accounting.keep-or-drop-computation.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.high-low-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the differences.** Cost: $25,000 - $19,000 = $6,000. Hours: 8,000 - 5,000 = 3,000.\n2. **Find the variable rate.** $6,000 ÷ 3,000 = $2 an hour. Only the variable part can explain the difference.\n3. **Find the fixed cost.** From the high month: $25,000 - ($2 × 8,000) = $9,000. From the low month: $19,000 - ($2 × 5,000) = $9,000. They agree.\n4. **Budget for 6,000 hours.** $9,000 + ($2 × 6,000) = $9,000 + $12,000 = **$21,000**.\n5. **Check that it is sensible.** 6,000 hours lie between the two months, and $21,000 lies between $19,000 and $25,000.\n\nThe most common mistake is to use the high month's average: $25,000 ÷ 8,000 = $3.125 an hour, and 6,000 × $3.125 = $18,750. That is $2,250 too low, because it shrinks the fixed cost along with the hours. It even falls below the cost of the 5,000-hour month.",
+          "text": "1. **Find the differences.** Cost: $25,000 - $19,000 = $6,000. Hours: 8,000 - 5,000 = 3,000.\n2. **Find the variable rate.** $6,000 ÷ 3,000 = $2 an hour. Only the variable part can explain the difference.\n3. **Find the fixed cost.** From the high month: $25,000 - ($2 × 8,000) = $9,000. From the low month: $19,000 - ($2 × 5,000) = $9,000. They agree.\n4. **Budget for 6,000 hours.** $9,000 + ($2 × 6,000) = $9,000 + $12,000 = **$21,000**.\n5. **Check that it is sensible.** 6,000 hours lie between the two months, and $21,000 lies between $19,000 and $25,000.\n\nAn easy mistake is to use the high month's average: $25,000 ÷ 8,000 = $3.125 an hour, and 6,000 × $3.125 = $18,750. That is $2,250 too low, because it shrinks the fixed cost along with the hours. It even falls below the cost of the 5,000-hour month.",
           "followups": [
             "What would be budgeted for 7,000 hours?",
             "What if the high month had cost $28,000?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.high-low-computation.card-plain": 1,
-        "bar-managerial-and-cost-accounting.high-low-computation.card-steps": 2,
+        "bar-managerial-and-cost-accounting.high-low-computation.card-steps": 3,
         "bar-managerial-and-cost-accounting.high-low-computation.card-matters": 3,
         "bar-managerial-and-cost-accounting.high-low-computation.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.high-low-average-costs.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.high-low-average-costs.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the averages into totals.** $30 × 1,000 = $30,000, and $18 × 2,500 = $45,000.\n2. **Find the differences.** $45,000 - $30,000 = $15,000 of cost, and 2,500 - 1,000 = 1,500 units.\n3. **Find the variable cost per unit.** $15,000 ÷ 1,500 = **$10**.\n4. **Find the fixed cost.** $30,000 - ($10 × 1,000) = **$20,000**. The other month agrees: $45,000 - ($10 × 2,500) = $20,000.\n\nThe most common mistake is to subtract the averages: $30 - $18 = $12. That is not the variable cost or any other useful figure. Used as a rate, it gives a fixed cost of $30,000 - ($12 × 1,000) = $18,000 from one month and $45,000 - ($12 × 2,500) = $15,000 from the other. The two should be equal, so the check in step 4 would catch it.",
+          "text": "1. **Turn the averages into totals.** $30 × 1,000 = $30,000, and $18 × 2,500 = $45,000.\n2. **Find the differences.** $45,000 - $30,000 = $15,000 of cost, and 2,500 - 1,000 = 1,500 units.\n3. **Find the variable cost per unit.** $15,000 ÷ 1,500 = **$10**.\n4. **Find the fixed cost.** $30,000 - ($10 × 1,000) = **$20,000**. The other month agrees: $45,000 - ($10 × 2,500) = $20,000.\n\nAn easy mistake is to subtract the averages: $30 - $18 = $12. That is not the variable cost or any other useful figure. Used as a rate, it gives a fixed cost of $30,000 - ($12 × 1,000) = $18,000 from one month and $45,000 - ($12 × 2,500) = $15,000 from the other. The two should be equal, so the check in step 4 would catch it.",
           "followups": [
             "What is the total cost of 1,500 units?",
             "What if the averages were given per machine-hour?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.high-low-average-costs.card-plain": 1,
-        "bar-managerial-and-cost-accounting.high-low-average-costs.card-steps": 2,
+        "bar-managerial-and-cost-accounting.high-low-average-costs.card-steps": 3,
         "bar-managerial-and-cost-accounting.high-low-average-costs.card-matters": 2,
         "bar-managerial-and-cost-accounting.high-low-average-costs.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the contribution margin per unit.** $80 - $52 = **$28**.\n2. **Find the ratio.** Divide by the price: $28 ÷ $80 = **35%**.\n3. **Use the per-unit amount.** Suppose fixed costs are $70,000. Breakeven is $70,000 ÷ $28 = 2,500 units.\n4. **Use the ratio.** Breakeven is $70,000 ÷ 35% = $200,000 of sales.\n5. **Check that they agree.** 2,500 × $80 = $200,000.\n\nThe most common mistake is to divide by the variable cost: $28 ÷ $52 = 54%. That is the markup on cost. Used as the ratio, it would put breakeven at about $130,000 ($70,000 ÷ 54%), when sales of $200,000 are needed. Another is to divide the fixed costs by the price, which gives 875 units and treats the units as if they cost nothing.",
+          "text": "1. **Find the contribution margin per unit.** $80 - $52 = **$28**.\n2. **Find the ratio.** Divide by the price: $28 ÷ $80 = **35%**.\n3. **Use the per-unit amount.** Suppose fixed costs are $70,000. Breakeven is $70,000 ÷ $28 = 2,500 units.\n4. **Use the ratio.** Breakeven is $70,000 ÷ 35% = $200,000 of sales.\n5. **Check that they agree.** 2,500 × $80 = $200,000.\n\nAn easy mistake is to divide by the variable cost: $28 ÷ $52 = 54%. That is the markup on cost. Used as the ratio, it would put breakeven at about $130,000 ($70,000 ÷ 54%), when sales of $200,000 are needed. Another is to divide the fixed costs by the price, which gives 875 units and treats the units as if they cost nothing.",
           "followups": [
             "What if the price rose to $90?",
             "How many units would earn a $14,000 profit?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-plain": 1,
-        "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-steps": 2,
+        "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-steps": 3,
         "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-matters": 2,
         "bar-managerial-and-cost-accounting.contribution-margin-ratio.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.breakeven-point.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.breakeven-point.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what each unit contributes.** $40 - $24 = $16.\n2. **Find breakeven in units.** $80,000 ÷ $16 = **5,000 units**.\n3. **Find the contribution margin ratio.** $16 ÷ $40 = 40%.\n4. **Find breakeven in dollars.** $80,000 ÷ 40% = **$200,000**.\n5. **Check.** 5,000 × $40 = $200,000 of sales. Variable costs are 5,000 × $24 = $120,000. That leaves $80,000, exactly the fixed costs, so income is zero.\n\nThe most common mistake is to divide fixed costs by the price: $80,000 ÷ $40 = 2,000 units. That treats the units as if they cost nothing to make. At 2,000 units, contribution margin is only $32,000, and the company would lose $80,000 - $32,000 = $48,000. Dividing by the variable cost of $24 is another slip and means nothing at all.",
+          "text": "1. **Find what each unit contributes.** $40 - $24 = $16.\n2. **Find breakeven in units.** $80,000 ÷ $16 = **5,000 units**.\n3. **Find the contribution margin ratio.** $16 ÷ $40 = 40%.\n4. **Find breakeven in dollars.** $80,000 ÷ 40% = **$200,000**.\n5. **Check.** 5,000 × $40 = $200,000 of sales. Variable costs are 5,000 × $24 = $120,000. That leaves $80,000, exactly the fixed costs, so income is zero.\n\nAn easy mistake is to divide fixed costs by the price: $80,000 ÷ $40 = 2,000 units. That treats the units as if they cost nothing to make. At 2,000 units, contribution margin is only $32,000, and the company would lose $80,000 - $32,000 = $48,000. Dividing by the variable cost of $24 is another slip and means nothing at all.",
           "followups": [
             "How many units would earn $40,000?",
             "What if fixed costs rose by $16,000?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.breakeven-point.card-plain": 1,
-        "bar-managerial-and-cost-accounting.breakeven-point.card-steps": 2,
+        "bar-managerial-and-cost-accounting.breakeven-point.card-steps": 3,
         "bar-managerial-and-cost-accounting.breakeven-point.card-matters": 2,
         "bar-managerial-and-cost-accounting.breakeven-point.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the old contribution margin.** $50 - $30 = $20 a unit.\n2. **Find the old breakeven.** $160,000 ÷ $20 = **8,000 units**.\n3. **Find the new contribution margin.** Variable cost is now $34, and $50 - $34 = $16 a unit.\n4. **Find the new breakeven.** $160,000 ÷ $16 = **10,000 units**.\n5. **Compare the changes.** Contribution margin fell by $4 ÷ $20 = 20%. Breakeven rose by 2,000 ÷ 8,000 = 25%.\n6. **Check.** 10,000 × $16 = $160,000, so fixed costs are exactly covered.\n\nThe most common mistake is to raise breakeven by the same 20%, which gives 9,600 units. At 9,600 units, contribution margin is 9,600 × $16 = $153,600, and the company would lose $6,400. Another is to divide the fixed costs by the $4 change, which measures nothing.",
+          "text": "1. **Find the old contribution margin.** $50 - $30 = $20 a unit.\n2. **Find the old breakeven.** $160,000 ÷ $20 = **8,000 units**.\n3. **Find the new contribution margin.** Variable cost is now $34, and $50 - $34 = $16 a unit.\n4. **Find the new breakeven.** $160,000 ÷ $16 = **10,000 units**.\n5. **Compare the changes.** Contribution margin fell by $4 ÷ $20 = 20%. Breakeven rose by 2,000 ÷ 8,000 = 25%.\n6. **Check.** 10,000 × $16 = $160,000, so fixed costs are exactly covered.\n\nAn easy mistake is to raise breakeven by the same 20%, which gives 9,600 units. At 9,600 units, contribution margin is 9,600 × $16 = $153,600, and the company would lose $6,400. Another is to divide the fixed costs by the $4 change, which measures nothing.",
           "followups": [
             "What if the price rose by $4 as well?",
             "What is breakeven after a $4 cost decrease?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-plain": 1,
-        "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-steps": 2,
+        "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-steps": 3,
         "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-matters": 2,
         "bar-managerial-and-cost-accounting.breakeven-after-cost-increase.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.target-profit-units.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.target-profit-units.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up what contribution margin has to cover.** Fixed costs plus the target: $90,000 + $60,000 = $150,000.\n2. **Divide by what each unit brings.** $150,000 ÷ $15 = **10,000 units**.\n3. **Check with an income statement.** 10,000 × $15 = $150,000 of contribution margin, less $90,000 of fixed costs, leaves $60,000.\n4. **Check against breakeven.** Breakeven is $90,000 ÷ $15 = 6,000 units, and the answer must be higher than that.\n\nThe most common mistake is to divide only the profit: $60,000 ÷ $15 = 4,000 units. That skips the fixed costs. At 4,000 units, contribution margin is $60,000, and the company **loses** $30,000. Stopping at the 6,000 units of breakeven is the other one, and it earns nothing at all. The target must be added to fixed costs before dividing.",
+          "text": "1. **Add up what contribution margin has to cover.** Fixed costs plus the target: $90,000 + $60,000 = $150,000.\n2. **Divide by what each unit brings.** $150,000 ÷ $15 = **10,000 units**.\n3. **Check with an income statement.** 10,000 × $15 = $150,000 of contribution margin, less $90,000 of fixed costs, leaves $60,000.\n4. **Check against breakeven.** Breakeven is $90,000 ÷ $15 = 6,000 units, and the answer must be higher than that.\n\nAn easy mistake is to divide only the profit: $60,000 ÷ $15 = 4,000 units. That skips the fixed costs. At 4,000 units, contribution margin is $60,000, and the company **loses** $30,000. Stopping at the 6,000 units of breakeven is another, and it earns nothing at all. The target must be added to fixed costs before dividing.",
           "followups": [
             "What would 11,000 units earn?",
             "What if fixed costs rose to $105,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.target-profit-units.card-plain": 1,
-        "bar-managerial-and-cost-accounting.target-profit-units.card-steps": 2,
+        "bar-managerial-and-cost-accounting.target-profit-units.card-steps": 3,
         "bar-managerial-and-cost-accounting.target-profit-units.card-matters": 2,
         "bar-managerial-and-cost-accounting.target-profit-units.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total to be covered.** $120,000 + $80,000 = $200,000 of contribution margin.\n2. **Find the sales that produce it.** Each sales dollar leaves 40 cents: $200,000 ÷ 40% = **$500,000**.\n3. **Check.** 40% × $500,000 = $200,000, less $120,000 of fixed costs, leaves $80,000.\n4. **Compare with breakeven.** $120,000 ÷ 40% = $300,000. The other $200,000 of sales earns the profit: 40% × $200,000 = $80,000.\n\nThe most common mistake is to add the profit to breakeven sales: $300,000 + $80,000 = $380,000. The last $80,000 of sales has variable costs too, so it leaves only 40% × $80,000 = $32,000 of income. The target must be divided by the ratio along with the fixed costs. Multiplying by 40%, which gives $80,000 of sales, is a slip that the check in step 3 would catch.",
+          "text": "1. **Find the total to be covered.** $120,000 + $80,000 = $200,000 of contribution margin.\n2. **Find the sales that produce it.** Each sales dollar leaves 40 cents: $200,000 ÷ 40% = **$500,000**.\n3. **Check.** 40% × $500,000 = $200,000, less $120,000 of fixed costs, leaves $80,000.\n4. **Compare with breakeven.** $120,000 ÷ 40% = $300,000. The other $200,000 of sales earns the profit: 40% × $200,000 = $80,000.\n\nAn easy mistake is to add the profit to breakeven sales: $300,000 + $80,000 = $380,000. The last $80,000 of sales has variable costs too, so it leaves only 40% × $80,000 = $32,000 of income. The target must be divided by the ratio along with the fixed costs. Multiplying by 40%, which gives $80,000 of sales, is a slip that the check in step 3 would catch.",
           "followups": [
             "What sales would earn $100,000?",
             "What if the ratio dropped to 32%?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-plain": 1,
-        "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-steps": 2,
+        "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-steps": 3,
         "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-matters": 3,
         "bar-managerial-and-cost-accounting.target-profit-sales-dollars.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.income-above-breakeven.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.income-above-breakeven.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the sales past breakeven.** $400,000 - $300,000 = $100,000.\n2. **Find what those sales add.** 30% × $100,000 = **$30,000**. The fixed costs are already covered, so all of it is income.\n3. **Check the long way.** Fixed costs equal contribution margin at breakeven: 30% × $300,000 = $90,000. Total contribution margin is 30% × $400,000 = $120,000. And $120,000 - $90,000 = $30,000.\n\nThe most common mistake is to treat the whole $100,000 as income. These sales have variable costs of 70% × $100,000 = $70,000, so only $30,000 is left. The other is to apply 30% to all of the sales: 30% × $400,000 = $120,000. That is total contribution margin, before any fixed costs are paid, and it overstates income by exactly the $90,000 of fixed costs.",
+          "text": "1. **Find the sales past breakeven.** $400,000 - $300,000 = $100,000.\n2. **Find what those sales add.** 30% × $100,000 = **$30,000**. The fixed costs are already covered, so all of it is income.\n3. **Check the long way.** Fixed costs equal contribution margin at breakeven: 30% × $300,000 = $90,000. Total contribution margin is 30% × $400,000 = $120,000. And $120,000 - $90,000 = $30,000.\n\nAn easy mistake is to treat the whole $100,000 as income. These sales have variable costs of 70% × $100,000 = $70,000, so only $30,000 is left. Another is to apply 30% to all of the sales: 30% × $400,000 = $120,000. That is total contribution margin, before any fixed costs are paid, and it overstates income by exactly the $90,000 of fixed costs.",
           "followups": [
             "What would income be at $500,000 of sales?",
             "What if sales had been only $280,000?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.income-above-breakeven.card-plain": 1,
-        "bar-managerial-and-cost-accounting.income-above-breakeven.card-steps": 2,
+        "bar-managerial-and-cost-accounting.income-above-breakeven.card-steps": 3,
         "bar-managerial-and-cost-accounting.income-above-breakeven.card-matters": 2,
         "bar-managerial-and-cost-accounting.income-above-breakeven.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.margin-of-safety.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the distance to breakeven.** $600,000 - $450,000 = **$150,000**.\n2. **Express it as a share of budgeted sales.** $150,000 ÷ $600,000 = **25%**.\n3. **Check by letting sales fall.** A 25% drop takes away 25% × $600,000 = $150,000 and leaves $450,000, which is breakeven.\n4. **Say what it means.** Sales could come in a quarter below budget before the company has a loss.\n\nThe most common mistake is to divide by breakeven sales: $150,000 ÷ $450,000 = 33%. Test it the same way. If sales really fell by a third, they would be $400,000. That is $50,000 below breakeven, so the company would be losing money while its report said that it was safe. Whichever base makes the check in step 3 work is the right one.",
+          "text": "1. **Find the distance to breakeven.** $600,000 - $450,000 = **$150,000**.\n2. **Express it as a share of budgeted sales.** $150,000 ÷ $600,000 = **25%**.\n3. **Check by letting sales fall.** A 25% drop takes away 25% × $600,000 = $150,000 and leaves $450,000, which is breakeven.\n4. **Say what it means.** Sales could come in a quarter below budget before the company has a loss.\n\nAn easy mistake is to divide by breakeven sales: $150,000 ÷ $450,000 = 33%. Test it the same way. If sales really fell by a third, they would be $400,000. That is $50,000 below breakeven, so the company would be losing money while its report said that it was safe. Whichever base makes the check in step 3 work is the right one.",
           "followups": [
             "What if fixed costs rise and breakeven becomes $500,000?",
             "What is budgeted income if the ratio is 40%?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.margin-of-safety.card-plain": 1,
-        "bar-managerial-and-cost-accounting.margin-of-safety.card-steps": 2,
+        "bar-managerial-and-cost-accounting.margin-of-safety.card-steps": 3,
         "bar-managerial-and-cost-accounting.margin-of-safety.card-matters": 3,
         "bar-managerial-and-cost-accounting.margin-of-safety.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find manufacturing cost.** Variable and fixed: $180,000 + $70,000 = $250,000.\n2. **Find gross margin.** $400,000 - $250,000 = **$150,000**.\n3. **Find variable cost.** Manufacturing and selling: $180,000 + $20,000 = $200,000.\n4. **Find contribution margin.** $400,000 - $200,000 = **$200,000**.\n5. **Check with operating income.** From gross margin, take off all selling cost: $150,000 - $20,000 - $50,000 = $80,000. From contribution margin, take off all fixed cost: $200,000 - $70,000 - $50,000 = $80,000.\n\nThe most common mistake is to leave the $20,000 of variable selling cost out of contribution margin because it is not a product cost: $400,000 - $180,000 = $220,000. It moves with sales, so it belongs there. The check in step 5 finds the error, because $220,000 less the fixed costs gives $100,000 and not $80,000.",
+          "text": "1. **Find manufacturing cost.** Variable and fixed: $180,000 + $70,000 = $250,000.\n2. **Find gross margin.** $400,000 - $250,000 = **$150,000**.\n3. **Find variable cost.** Manufacturing and selling: $180,000 + $20,000 = $200,000.\n4. **Find contribution margin.** $400,000 - $200,000 = **$200,000**.\n5. **Check with operating income.** From gross margin, take off all selling cost: $150,000 - $20,000 - $50,000 = $80,000. From contribution margin, take off all fixed cost: $200,000 - $70,000 - $50,000 = $80,000.\n\nAn easy mistake is to leave the $20,000 of variable selling cost out of contribution margin because it is not a product cost: $400,000 - $180,000 = $220,000. It moves with sales, so it belongs there. The check in step 5 finds the error, because $220,000 less the fixed costs gives $100,000 and not $80,000.",
           "followups": [
             "What are the two margin ratios here?",
             "What would income be if sales rose by $50,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-plain": 1,
-        "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-steps": 2,
+        "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-steps": 3,
         "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-matters": 2,
         "bar-managerial-and-cost-accounting.gross-vs-contribution-margin.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the ratio that follows volume.** Contribution margin subtracts every variable cost and no fixed cost, so use 35%, not 45%.\n2. **Apply it to the change in sales.** 35% × $100,000 = **$35,000**.\n3. **Check from the cost side.** Variable cost is 65% of sales, and 65% × $100,000 = $65,000. Sales of $100,000 less $65,000 leaves $35,000. Fixed costs do not change.\n4. **Check the assumptions.** The price, the variable cost rate, and total fixed costs stay the same, and the new volume is within the relevant range.\n\nThe most common mistake is to use the gross margin ratio: 45% × $100,000 = $45,000, which is $10,000 too high. Another is to use operating income as a percentage of sales. That spreads the fixed costs over the new sales as if they would rise too, so it gives too low a figure.",
+          "text": "1. **Choose the ratio that follows volume.** Contribution margin subtracts every variable cost and no fixed cost, so use 35%, not 45%.\n2. **Apply it to the change in sales.** 35% × $100,000 = **$35,000**.\n3. **Check from the cost side.** Variable cost is 65% of sales, and 65% × $100,000 = $65,000. Sales of $100,000 less $65,000 leaves $35,000. Fixed costs do not change.\n4. **Check the assumptions.** The price, the variable cost rate, and total fixed costs stay the same, and the new volume is within the relevant range.\n\nAn easy mistake is to use the gross margin ratio: 45% × $100,000 = $45,000, which is $10,000 too high. Another is to use operating income as a percentage of sales. That spreads the fixed costs over the new sales as if they would rise too, so it gives too low a figure.",
           "followups": [
             "What if fixed costs rose by $20,000 as well?",
             "How large a sales increase would add $70,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-plain": 1,
-        "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-steps": 2,
+        "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-steps": 3,
         "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-matters": 2,
         "bar-managerial-and-cost-accounting.income-effect-of-added-sales.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-steps.v2",
+          "id": "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Try the lower level of fixed costs.** ($70,000 + $20,000) ÷ $10 = 9,000 units.\n2. **Test the answer against its range.** The $70,000 applies only up to 8,000 units. 9,000 is outside, so reject it.\n3. **Try the higher level.** ($100,000 + $20,000) ÷ $10 = **12,000 units**.\n4. **Test it.** 12,000 is above 8,000, where fixed costs are $100,000, so it holds.\n5. **Check the profit.** 12,000 × $10 = $120,000, less $100,000, leaves $20,000.\n\nThe most common mistake is to stop at 9,000 units. At that volume, fixed costs are $100,000, and the company would earn 9,000 × $10 - $100,000 = -$10,000. It would report a loss of $10,000 and not a profit of $20,000. The arithmetic in step 1 was right, and skipping step 2 made it useless.",
+          "text": "1. **Try the lower level of fixed costs.** ($70,000 + $20,000) ÷ $10 = 9,000 units.\n2. **Test the answer against its range.** The $70,000 applies only up to 8,000 units. 9,000 is outside, so reject it.\n3. **Try the higher level.** ($100,000 + $20,000) ÷ $10 = **12,000 units**.\n4. **Test it.** 12,000 is above 8,000, where fixed costs are $100,000, so it holds.\n5. **Check the profit.** 12,000 × $10 = $120,000, less $100,000, leaves $20,000.\n\nAn easy mistake is to stop at 9,000 units. At that volume, fixed costs are $100,000, and the company would earn 9,000 × $10 - $100,000 = -$10,000. It would report a loss of $10,000 and not a profit of $20,000. The arithmetic in step 1 was right, and skipping step 2 made it useless.",
           "followups": [
             "What if the target were only $8,000?",
             "What profit does 10,000 units give?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-plain": 1,
-        "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-steps": 2,
+        "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-steps": 3,
         "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-matters": 3,
         "bar-managerial-and-cost-accounting.step-fixed-target-profit.card-detail": 1
       }

@@ -542,7 +542,7 @@ Credits reduce the tax dollar for dollar:
 | **Research credit** | 20% of qualified research expenses above a base amount, or 14% under the alternative simplified method |
 | **Foreign tax credit** | Credit for foreign income taxes, limited to the U.S. tax on foreign-source income; excess credits carry back 1 year and forward 10 |
 
-The general business credit for a year cannot exceed the corporation's net income tax minus 25% of the part of its net regular tax liability above \$25,000 (or minus its tentative minimum tax, if that is larger, which is rare outside the largest corporations).
+The general business credit for a year cannot exceed the corporation's net income tax minus 25% of the part of that tax above \$25,000.
 
 > **Example:** Panda Industries' \$420,000 tax allows up to \$420,000 - 25% × (\$420,000 - \$25,000) = \$420,000 - \$98,750 = **\$321,250** of general business credits this year. Any excess carries back 1 year and forward 20.
 
@@ -559,7 +559,7 @@ Polar Co., a calendar-year C corporation, has 2026 taxable income of \$500,000 a
 - [o] \$85,000
   > The limit is \$105,000 - 25% × (\$105,000 - \$25,000) = \$105,000 - \$20,000 = \$85,000, which is less than the \$90,000 available.
 
-The general business credit cannot exceed net income tax minus 25% of the net regular tax liability above \$25,000: \$105,000 - 25% × \$80,000 = \$85,000. Polar uses \$85,000 of its \$90,000 of credits, leaving \$20,000 of tax due, and carries the other \$5,000 back 1 year and then forward up to 20 years.
+The general business credit cannot exceed net income tax minus 25% of the part of that tax above \$25,000: \$105,000 - 25% × \$80,000 = \$85,000. Polar uses \$85,000 of its \$90,000 of credits, leaving \$20,000 of tax due, and carries the other \$5,000 back 1 year and then forward up to 20 years.
 
 </MultipleChoice>
 

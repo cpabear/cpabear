@@ -102,9 +102,9 @@
       "hash": "8155494c5431",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.machine-cost.card-detail.v1",
+          "id": "far-property-plant-and-equipment.machine-cost.card-detail.v2",
           "preset": "card-detail",
-          "text": "Five amounts are on the list, and each has to answer the same question: did the company need to spend this to end up with a working machine?\n\n- **The invoice, less the discount: yes, $49,000.** The company never paid the other $1,000, so it cannot be part of the cost. The $50,000 is only the seller's starting price.\n- **Freight, $1,500: yes.** A machine at the seller's factory is no use to the buyer.\n- **Installation, $2,000: yes.** It has to be set up before it can run.\n- **Damage in unloading, $800: no.** With more care, the company would have had the same machine without this bill. It bought no extra ability or life, so it is an expense now.\n- **Insurance for the first year, $600: no.** This protects a machine that is already working, in the same way that electricity runs it. It becomes an expense over the year it covers.\n\nThe total is $52,500. Expect the exam to offer $50,000, the bare invoice, and $53,900, all the bills together, as wrong choices. One leaves out too much, and the other keeps out nothing.\n\n**What would change the answer?** Insurance while the machine was being shipped, before it was ready, would be needed to get it there, so it could be included. Timing matters as much as the kind of cost. Ask what the money paid for, and whether the machine was ready by then.",
+          "text": "Five amounts are on the list, and each has to answer the same question: did the company need to spend this to end up with a working machine?\n\n- **The invoice, less the discount: yes, $49,000.** The company never paid the other $1,000, so it cannot be part of the cost. The $50,000 is only the seller's starting price.\n- **Freight, $1,500: yes.** A machine at the seller's factory is no use to the buyer.\n- **Installation, $2,000: yes.** It has to be set up before it can run.\n- **Damage in unloading, $800: no.** With more care, the company would have had the same machine without this bill. It bought no extra ability or life, so it is an expense now.\n- **Insurance for the first year, $600: no.** This protects a machine that is already working, in the same way that electricity runs it. It becomes an expense over the year it covers.\n\nThe total is $52,500. An exam question may offer $50,000, the bare invoice, and $53,900, all the bills together, as wrong choices. One leaves out too much, and the other keeps out nothing.\n\n**What would change the answer?** Insurance while the machine was being shipped, before it was ready, would be needed to get it there, so it could be included. Timing matters as much as the kind of cost. Ask what the money paid for, and whether the machine was ready by then.",
           "followups": [
             "Are testing costs added to the machine?",
             "What if the machine came with a two-year note?",
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.machine-cost.card-steps.v2",
+          "id": "far-property-plant-and-equipment.machine-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the price really paid.** The discount is $50,000 × 2% = $1,000, so the price is $50,000 - $1,000 = $49,000. The company took the discount, so it never gave up the other $1,000.\n2. **Add the freight.** The machine has to arrive: $49,000 + $1,500 = $50,500.\n3. **Add the installation.** It has to be set up: $50,500 + $2,000 = **$52,500**.\n4. **Leave out the damage.** The $800 was avoidable and made the machine no better, so it is an expense.\n5. **Leave out the insurance.** The $600 covers a machine already in use, so it is a cost of running it.\n6. **Check.** All the bills come to $53,900. Less $800 and $600, that is $52,500.\n\nThe most common mistake is to add every bill, which gives **$53,900**. Another is to start from the full $50,000 invoice, which gives **$53,500** and treats a discount as if it had been paid.",
+          "text": "1. **Find the price really paid.** The discount is $50,000 × 2% = $1,000, so the price is $50,000 - $1,000 = $49,000. The company took the discount, so it never gave up the other $1,000.\n2. **Add the freight.** The machine has to arrive: $49,000 + $1,500 = $50,500.\n3. **Add the installation.** It has to be set up: $50,500 + $2,000 = **$52,500**.\n4. **Leave out the damage.** The $800 was avoidable and made the machine no better, so it is an expense.\n5. **Leave out the insurance.** The $600 covers a machine already in use, so it is a cost of running it.\n6. **Check.** All the bills come to $53,900. Less $800 and $600, that is $52,500.\n\nAn easy mistake is to add every bill, which gives **$53,900**. Another is to start from the full $50,000 invoice, which gives **$53,500** and treats a discount as if it had been paid.",
           "followups": [
             "What is the journal entry for this purchase?",
             "What is straight-line depreciation over five years?",
@@ -140,9 +140,9 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.machine-cost.card-plain": 1,
-        "far-property-plant-and-equipment.machine-cost.card-steps": 2,
+        "far-property-plant-and-equipment.machine-cost.card-steps": 3,
         "far-property-plant-and-equipment.machine-cost.card-matters": 2,
-        "far-property-plant-and-equipment.machine-cost.card-detail": 1
+        "far-property-plant-and-equipment.machine-cost.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.cost-of-land.card-steps.v2",
+          "id": "far-property-plant-and-equipment.cost-of-land.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the purchase.** Price plus closing costs: $400,000 + $6,000 = $406,000.\n2. **Add the back taxes.** The buyer took on the seller's debt to get the land: $406,000 + $4,000 = $410,000.\n3. **Find the net cost of clearing.** The scrap gives back part of the demolition: $20,000 - $5,000 = $15,000.\n4. **Add it.** $410,000 + $15,000 = **$425,000**.\n5. **Send the fence elsewhere.** Its $15,000 goes to land improvements, because it wears out and has to be depreciated.\n\nThe most common mistake is to include the fence, which gives **$440,000**. Another is to charge the demolition to the new building, which leaves the land at only $410,000. A third is to record the $5,000 of scrap as income, which leaves the land at $430,000.\n\nThe two amounts of $15,000 are easy to mix up. One is the net cost of clearing and belongs in the land. The other is the fence and does not.",
+          "text": "1. **Start with the purchase.** Price plus closing costs: $400,000 + $6,000 = $406,000.\n2. **Add the back taxes.** The buyer took on the seller's debt to get the land: $406,000 + $4,000 = $410,000.\n3. **Find the net cost of clearing.** The scrap gives back part of the demolition: $20,000 - $5,000 = $15,000.\n4. **Add it.** $410,000 + $15,000 = **$425,000**.\n5. **Send the fence elsewhere.** Its $15,000 goes to land improvements, because it wears out and has to be depreciated.\n\nAn easy mistake is to include the fence, which gives **$440,000**. Another is to charge the demolition to the new building, which leaves the land at only $410,000. A third is to record the $5,000 of scrap as income, which leaves the land at $430,000.\n\nThe two amounts of $15,000 are easy to mix up. One is the net cost of clearing and belongs in the land. The other is the fence and does not.",
           "followups": [
             "What entry records the fence?",
             "What if grading had cost $8,000?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.cost-of-land.card-plain": 1,
-        "far-property-plant-and-equipment.cost-of-land.card-steps": 2,
+        "far-property-plant-and-equipment.cost-of-land.card-steps": 3,
         "far-property-plant-and-equipment.cost-of-land.card-matters": 2,
         "far-property-plant-and-equipment.cost-of-land.card-detail": 1
       }
@@ -198,9 +198,9 @@
       "hash": "70fc2c228203",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.basket-purchase.card-detail.v1",
+          "id": "far-property-plant-and-equipment.basket-purchase.card-detail.v2",
           "preset": "card-detail",
-          "text": "One price bought two things, and the seller did not say how much was for each. The books need two amounts, so the price has to be divided in some fair way. The rule uses the proportions of the fair values.\n\n**What the numbers say.** Bought separately, the land and building would be worth $800,000. The company paid $600,000 for both, which is 75 cents for each dollar of value. So each is recorded at 75% of its appraisal, $150,000 and $450,000. Both share the bargain equally, and the two amounts add up to what was paid.\n\n**Why not just use the appraisals?** Because the recorded cost would then be $800,000, and the company gave up only $600,000. The appraisals set the **shares**. The price sets the **total**.\n\n**When the price is higher than the total value,** the method is the same. Each asset is recorded at a little more than its appraisal.\n\n**Why the split matters at all.** Land is never depreciated and the building is, so every dollar given to one instead of the other changes future expense.\n\nA seller's own book values are no help here. They reflect what the seller once paid and how it depreciated the assets, not what they are worth now. Exam questions sometimes give those book values, or the assessed values for property tax, next to the appraisals. Look for the best measure of fair value, and leave the others out.",
+          "text": "One price bought two things, and the seller did not say how much was for each. The books need two amounts, so the price has to be divided in some fair way. The rule uses the proportions of the fair values.\n\n**What the numbers say.** Bought separately, the land and building would be worth $800,000. The company paid $600,000 for both, which is 75 cents for each dollar of value. So each is recorded at 75% of its appraisal, $150,000 and $450,000. Both share the bargain equally, and the two amounts add up to what was paid.\n\n**Why not just use the appraisals?** Because the recorded cost would then be $800,000, and the company gave up only $600,000. The appraisals set the **shares**. The price sets the **total**.\n\n**When the price is higher than the total value,** the method is the same. Each asset is recorded at a little more than its appraisal.\n\n**Why the split matters at all.** Land is never depreciated and the building is, so every dollar given to one instead of the other changes future expense.\n\nA seller's own book values are no help here. They reflect what the seller once paid and how it depreciated the assets, not what they are worth now. An exam question may give those book values, or the assessed values for property tax, next to the appraisals. Look for the best measure of fair value, and leave the others out.",
           "followups": [
             "What if equipment came with the building?",
             "What happens to the building's cost after the purchase?",
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.basket-purchase.card-steps.v2",
+          "id": "far-property-plant-and-equipment.basket-purchase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the fair values.** $200,000 + $600,000 = $800,000. This is the base for the shares.\n2. **Find each share.** Land: $200,000 ÷ $800,000 = 25%. Building: $600,000 ÷ $800,000 = 75%.\n3. **Apply the shares to the price.** Land: $600,000 × 25% = **$150,000**. Building: $600,000 × 75% = **$450,000**.\n4. **Check the total.** $150,000 + $450,000 = $600,000, which is what was paid.\n5. **Record it:**\n\n```journal\nDr. Land[a] 150,000\nDr. Building[a] 450,000\nCr. Cash[a] 600,000\n```\n\nThe most common mistake is to give one asset its full appraisal and the other what is left: land **$200,000** and building **$400,000**. That hands the whole $200,000 discount to the building. Here there is another trap, because the building's appraisal happens to equal the price. Recording it at $600,000 would leave nothing for the land.",
+          "text": "1. **Add the fair values.** $200,000 + $600,000 = $800,000. This is the base for the shares.\n2. **Find each share.** Land: $200,000 ÷ $800,000 = 25%. Building: $600,000 ÷ $800,000 = 75%.\n3. **Apply the shares to the price.** Land: $600,000 × 25% = **$150,000**. Building: $600,000 × 75% = **$450,000**.\n4. **Check the total.** $150,000 + $450,000 = $600,000, which is what was paid.\n5. **Record it:**\n\n```journal\nDr. Land[a] 150,000\nDr. Building[a] 450,000\nCr. Cash[a] 600,000\n```\n\nAn easy mistake is to give one asset its full appraisal and the other what is left: land **$200,000** and building **$400,000**. That hands the whole $200,000 discount to the building. Here there is another trap, because the building's appraisal happens to equal the price. Recording it at $600,000 would leave nothing for the land.",
           "followups": [
             "What if the price had been $1,000,000?",
             "How is the building depreciated from here?",
@@ -236,9 +236,9 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.basket-purchase.card-plain": 1,
-        "far-property-plant-and-equipment.basket-purchase.card-steps": 2,
+        "far-property-plant-and-equipment.basket-purchase.card-steps": 3,
         "far-property-plant-and-equipment.basket-purchase.card-matters": 2,
-        "far-property-plant-and-equipment.basket-purchase.card-detail": 1
+        "far-property-plant-and-equipment.basket-purchase.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "0d2f9cc85e66",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.avoidable-interest-steps.card-detail.v1",
+          "id": "far-property-plant-and-equipment.avoidable-interest-steps.card-detail.v2",
           "preset": "card-detail",
-          "text": "How much interest would the company have saved by not building this asset? All three steps work toward that number, which is why it is called **avoidable interest**.\n\n**Step 1: how much money was tied up, and for how long?** Spending in January costs a full year of interest. Spending in October costs three months. Weighting each payment by its part of the year turns them all into one yearly amount.\n\n**Step 2: what did that money cost?** Start with the construction loan. It exists only because of the project, so without the project the company would not have paid it. If the project tied up more than the loan, the rest came from money that could have paid down other debts. It is priced at their average rate.\n\nIf WAAE is **less** than the construction loan, the specific rate applies to WAAE alone. The unspent part of the loan did not go into the asset.\n\n**Step 3: is that possible?** Nobody can save more interest than they really paid. The cap matters when a company builds mostly with its owners' money, since then step 2 prices money that cost no interest.\n\nWhatever is not capitalized is interest expense for the year.\n\nThe order is what an exam question may test. Weight first, use the specific rate first, and test the cap last. Two amounts often appear as traps: total spending in place of WAAE, and one blended rate for everything.",
+          "text": "How much interest would the company have saved by not building this asset? All three steps work toward that number, which is why it is called **avoidable interest**.\n\n**Step 1: how much money was tied up, and for how long?** Spending in January costs a full year of interest. Spending in October costs three months. Weighting each payment by its part of the year turns them all into one yearly amount.\n\n**Step 2: what did that money cost?** Start with the construction loan. It exists only because of the project, so without the project the company would not have paid it. If the project tied up more than the loan, the rest came from money that could have paid down other debts. It is priced at their average rate.\n\nIf WAAE is **less** than the construction loan, the specific rate applies to WAAE alone. The unspent part of the loan did not go into the asset.\n\n**Step 3: is that possible?** Nobody can save more interest than they really paid. The cap matters when a company builds mostly with its owners' money, since then step 2 prices money that cost no interest.\n\nWhatever is not capitalized is interest expense for the year.\n\nThe order is what an exam question may test. Weight first, use the specific rate first, and test the cap last. Two amounts may appear as traps: total spending in place of WAAE, and one blended rate for everything.",
           "followups": [
             "How do I compute the weighted-average expenditures?",
             "Which debts go into the weighted-average rate?",
@@ -382,7 +382,7 @@
         "far-property-plant-and-equipment.avoidable-interest-steps.card-plain": 1,
         "far-property-plant-and-equipment.avoidable-interest-steps.card-example": 2,
         "far-property-plant-and-equipment.avoidable-interest-steps.card-matters": 2,
-        "far-property-plant-and-equipment.avoidable-interest-steps.card-detail": 1
+        "far-property-plant-and-equipment.avoidable-interest-steps.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.avoidable-interest-computation.card-steps.v2",
+          "id": "far-property-plant-and-equipment.avoidable-interest-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the spending by source.** The loan covers $300,000 of the $500,000. The excess is $500,000 - $300,000 = $200,000.\n2. **Price the loan's part at its own rate.** $300,000 × 10% = $30,000.\n3. **Price the excess at the other debts' rate.** $200,000 × 8% = $16,000.\n4. **Add them.** $30,000 + $16,000 = **$46,000** of avoidable interest.\n5. **Test the cap.** $46,000 is less than the $90,000 incurred, so all of it is capitalized.\n6. **Expense the rest.** $90,000 - $46,000 = $44,000.\n\n```journal\nDr. Building under construction[a] 46,000\nDr. Interest expense[x] 44,000\nCr. Interest payable[l] 90,000\n```\n\nThe most common mistake is to apply 10% to the whole $500,000, which gives **$50,000**. The loan's rate reaches only as far as the loan. Using 8% on everything gives $40,000 and forgets that the loan was taken out for this project.",
+          "text": "1. **Split the spending by source.** The loan covers $300,000 of the $500,000. The excess is $500,000 - $300,000 = $200,000.\n2. **Price the loan's part at its own rate.** $300,000 × 10% = $30,000.\n3. **Price the excess at the other debts' rate.** $200,000 × 8% = $16,000.\n4. **Add them.** $30,000 + $16,000 = **$46,000** of avoidable interest.\n5. **Test the cap.** $46,000 is less than the $90,000 incurred, so all of it is capitalized.\n6. **Expense the rest.** $90,000 - $46,000 = $44,000.\n\n```journal\nDr. Building under construction[a] 46,000\nDr. Interest expense[x] 44,000\nCr. Interest payable[l] 90,000\n```\n\nAn easy mistake is to apply 10% to the whole $500,000, which gives **$50,000**. The loan's rate reaches only as far as the loan. Using 8% on everything gives $40,000 and forgets that the loan was taken out for this project.",
           "followups": [
             "How would the $500,000 have been computed?",
             "What if interest incurred were only $40,000?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.avoidable-interest-computation.card-plain": 1,
-        "far-property-plant-and-equipment.avoidable-interest-computation.card-steps": 2,
+        "far-property-plant-and-equipment.avoidable-interest-computation.card-steps": 3,
         "far-property-plant-and-equipment.avoidable-interest-computation.card-matters": 2,
         "far-property-plant-and-equipment.avoidable-interest-computation.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.waae-computation.card-steps.v2",
+          "id": "far-property-plant-and-equipment.waae-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Weight January's payment.** It was outstanding from January 1 to December 31, the whole year: $400,000 × 12/12 = $400,000.\n2. **Weight July's payment.** It was outstanding from July 1 to December 31, six months: $200,000 × 6/12 = $100,000.\n3. **Add them.** $400,000 + $100,000 = **$500,000**.\n4. **Check that it makes sense.** The average has to be at least $400,000, which was there all year, and less than the $600,000 spent in all. $500,000 is between them.\n\nThe most common mistake is to use the **$600,000** total, which treats July's money as if it had been spent in January. The other is to count the months before a payment instead of the months after it. July happens to hide that error, because there are six months on each side. With an October 1 payment it would show at once: 9/12 instead of the right 3/12.",
+          "text": "1. **Weight January's payment.** It was outstanding from January 1 to December 31, the whole year: $400,000 × 12/12 = $400,000.\n2. **Weight July's payment.** It was outstanding from July 1 to December 31, six months: $200,000 × 6/12 = $100,000.\n3. **Add them.** $400,000 + $100,000 = **$500,000**.\n4. **Check that it makes sense.** The average has to be at least $400,000, which was there all year, and less than the $600,000 spent in all. $500,000 is between them.\n\nAn easy mistake is to use the **$600,000** total, which treats July's money as if it had been spent in January. Another is to count the months before a payment instead of the months after it. July happens to hide that error, because there are six months on each side. With an October 1 payment it would show at once: 9/12 instead of the right 3/12.",
           "followups": [
             "What if there were a third payment on December 1?",
             "Which interest rate applies to the $500,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.waae-computation.card-plain": 1,
-        "far-property-plant-and-equipment.waae-computation.card-steps": 2,
+        "far-property-plant-and-equipment.waae-computation.card-steps": 3,
         "far-property-plant-and-equipment.waae-computation.card-matters": 2,
         "far-property-plant-and-equipment.waae-computation.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.unspent-loan-proceeds.card-example.v2",
+          "id": "far-property-plant-and-equipment.unspent-loan-proceeds.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. borrows to build a clinic. For the year it incurs $95,000 of interest, of which $70,000 is avoidable interest on the clinic. It also earns $12,000 on loan money that it has not spent yet.\n\n1. **Capitalize the avoidable interest.** $70,000 is below the $95,000 cap, so **$70,000** goes into the clinic.\n2. **Expense the rest.** $95,000 - $70,000 = $25,000 of interest expense.\n3. **Report the earnings.** $12,000 of investment income.\n\nThe effect on this year's pretax income is $12,000 - $25,000 = -$13,000.\n\nSubtracting the earnings from the capitalized amount would put only $58,000 into the clinic, a figure that a wrong answer choice is likely to show.\n\n**Change one fact.** Koala has already spent the whole loan by January, so nothing is left to invest. The investment income disappears. More money has been tied up in the clinic for longer, so avoidable interest would be higher. The two amounts move for different reasons, which is why they are reported apart.",
+          "text": "Koala Co. borrows to build a clinic. For the year it incurs $95,000 of interest, of which $70,000 is avoidable interest on the clinic. It also earns $12,000 on loan money that it has not spent yet.\n\n1. **Capitalize the avoidable interest.** $70,000 is below the $95,000 cap, so **$70,000** goes into the clinic.\n2. **Expense the rest.** $95,000 - $70,000 = $25,000 of interest expense.\n3. **Report the earnings.** $12,000 of investment income.\n\nThe effect on this year's pretax income is $12,000 - $25,000 = -$13,000.\n\nSubtracting the earnings from the capitalized amount would put only $58,000 into the clinic, a figure that a wrong answer choice may show.\n\n**Change one fact.** Koala has already spent the whole loan by January, so nothing is left to invest. The investment income disappears. More money has been tied up in the clinic for longer, so avoidable interest would be higher. The two amounts move for different reasons, which is why they are reported apart.",
           "followups": [
             "What entry records Koala's interest for the year?",
             "When would Koala stop capitalizing interest?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.unspent-loan-proceeds.card-plain": 1,
-        "far-property-plant-and-equipment.unspent-loan-proceeds.card-example": 2,
+        "far-property-plant-and-equipment.unspent-loan-proceeds.card-example": 3,
         "far-property-plant-and-equipment.unspent-loan-proceeds.card-matters": 2,
         "far-property-plant-and-equipment.unspent-loan-proceeds.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps.v2",
+          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Value the equipment.** There is no clearer cash price, so use the note's present value: **$41,000**.\n2. **Record the promise.** Notes payable is credited for the full amount that must be paid: $50,000.\n3. **Find the interest hidden in the price.** $50,000 - $41,000 = **$9,000**, debited to Discount on Notes Payable.\n4. **Check the entry.** Debits are $41,000 + $9,000 = $50,000, equal to the credit.\n5. **Check the debt.** The note's net amount on the first day is $50,000 - $9,000 = $41,000, the same as the equipment. That makes sense, because the company borrowed exactly what the equipment was worth.\n\nThe most common mistake is to record the equipment at **$50,000**, which makes two years of interest part of the equipment's cost. Another is to expense the $9,000 on the first day. No time has passed yet, so none of the interest has been incurred.",
+          "text": "1. **Value the equipment.** There is no clearer cash price, so use the note's present value: **$41,000**.\n2. **Record the promise.** Notes payable is credited for the full amount that must be paid: $50,000.\n3. **Find the interest hidden in the price.** $50,000 - $41,000 = **$9,000**, debited to Discount on Notes Payable.\n4. **Check the entry.** Debits are $41,000 + $9,000 = $50,000, equal to the credit.\n5. **Check the debt.** The note's net amount on the first day is $50,000 - $9,000 = $41,000, the same as the equipment. That makes sense, because the company borrowed exactly what the equipment was worth.\n\nAn easy mistake is to record the equipment at **$50,000**, which makes two years of interest part of the equipment's cost. Another is to expense the $9,000 on the first day. No time has passed yet, so none of the interest has been incurred.",
           "followups": [
             "What happens to the $9,000 over two years?",
             "What entry is made when the note is paid?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.noninterest-bearing-purchase.card-plain": 1,
-        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps": 2,
+        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps": 3,
         "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters": 3,
         "far-property-plant-and-equipment.noninterest-bearing-purchase.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.syd-depreciation.card-steps.v2",
+          "id": "far-property-plant-and-equipment.syd-depreciation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the depreciable base.** Cost less salvage value: $66,000 - $6,000 = $60,000. The $6,000 will come back when the asset is sold, so it is not used up.\n2. **Find the denominator.** 3 × 4 ÷ 2 = 6, the same as 3 + 2 + 1.\n3. **Find the numerator.** At the start of Year 2, two of the three years remain, so it is 2.\n4. **Multiply.** $60,000 × 2/6 = **$20,000**.\n5. **Check all three years.** $30,000 + $20,000 + $10,000 = $60,000, which is the whole base.\n\nThe most common mistake is to forget the salvage value: $66,000 × 2/6 = **$22,000**. Another is to apply the fraction to book value, as double-declining-balance would. Book value after Year 1 is $66,000 - $30,000 = $36,000, and 2/6 of that is only $12,000.",
+          "text": "1. **Find the depreciable base.** Cost less salvage value: $66,000 - $6,000 = $60,000. The $6,000 will come back when the asset is sold, so it is not used up.\n2. **Find the denominator.** 3 × 4 ÷ 2 = 6, the same as 3 + 2 + 1.\n3. **Find the numerator.** At the start of Year 2, two of the three years remain, so it is 2.\n4. **Multiply.** $60,000 × 2/6 = **$20,000**.\n5. **Check all three years.** $30,000 + $20,000 + $10,000 = $60,000, which is the whole base.\n\nAn easy mistake is to forget the salvage value: $66,000 × 2/6 = **$22,000**. Another is to apply the fraction to book value, as double-declining-balance would. Book value after Year 1 is $66,000 - $30,000 = $36,000, and 2/6 of that is only $12,000.",
           "followups": [
             "What is book value at the end of Year 2?",
             "What would straight-line charge in Year 2?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.syd-depreciation.card-plain": 1,
-        "far-property-plant-and-equipment.syd-depreciation.card-steps": 2,
+        "far-property-plant-and-equipment.syd-depreciation.card-steps": 3,
         "far-property-plant-and-equipment.syd-depreciation.card-matters": 2,
         "far-property-plant-and-equipment.syd-depreciation.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.ddb-depreciation.card-steps.v2",
+          "id": "far-property-plant-and-equipment.ddb-depreciation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the rate.** Straight-line is 1/4 a year, or 25%. Double it: 2 × 25% = 50%.\n2. **Year 1.** Apply the rate to the full cost, since nothing has been depreciated yet: $50,000 × 50% = **$25,000**.\n3. **Update book value.** $50,000 - $25,000 = $25,000.\n4. **Year 2.** Apply the same rate to what is left: $25,000 × 50% = **$12,500**.\n5. **Check the floor.** Book value is now $25,000 - $12,500 = $12,500. That is above the $5,000 salvage value, so neither charge has to be cut back.\n\nThe most common mistake is to subtract the salvage value first. $45,000 × 50% = **$22,500** for Year 1, which mixes this method with the straight-line base. Another is to apply 50% to the original cost again in Year 2. That charges another $25,000 and would write off the whole machine in two years.",
+          "text": "1. **Find the rate.** Straight-line is 1/4 a year, or 25%. Double it: 2 × 25% = 50%.\n2. **Year 1.** Apply the rate to the full cost, since nothing has been depreciated yet: $50,000 × 50% = **$25,000**.\n3. **Update book value.** $50,000 - $25,000 = $25,000.\n4. **Year 2.** Apply the same rate to what is left: $25,000 × 50% = **$12,500**.\n5. **Check the floor.** Book value is now $25,000 - $12,500 = $12,500. That is above the $5,000 salvage value, so neither charge has to be cut back.\n\nAn easy mistake is to subtract the salvage value first. $45,000 × 50% = **$22,500** for Year 1, which mixes this method with the straight-line base. Another is to apply 50% to the original cost again in Year 2. That charges another $25,000 and would write off the whole machine in two years.",
           "followups": [
             "What is depreciation in Years 3 and 4?",
             "What would sum-of-the-years'-digits give for Year 1?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.ddb-depreciation.card-plain": 1,
-        "far-property-plant-and-equipment.ddb-depreciation.card-steps": 2,
+        "far-property-plant-and-equipment.ddb-depreciation.card-steps": 3,
         "far-property-plant-and-equipment.ddb-depreciation.card-matters": 2,
         "far-property-plant-and-equipment.ddb-depreciation.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.units-of-production.card-steps.v2",
+          "id": "far-property-plant-and-equipment.units-of-production.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost to be used up.** Cost less salvage value: $55,000 - $5,000 = $50,000.\n2. **Find the charge for each unit.** $50,000 ÷ 100,000 units = **$0.50**.\n3. **Multiply by the year's output.** 12,000 × $0.50 = **$6,000**.\n4. **Check it as a share.** 12,000 of 100,000 units is 12% of the machine's working life, and 12% of $50,000 is $6,000.\n5. **Update book value.** $55,000 - $6,000 = $49,000.\n\nThe most common mistake is to skip the salvage value. $55,000 ÷ 100,000 is $0.55 a unit, or **$6,600** for the year. Over all 100,000 units, that would also write off the $5,000 the company expects to get back. Another mistake is to look for a life in years. The question gives none, because the method does not use one.",
+          "text": "1. **Find the cost to be used up.** Cost less salvage value: $55,000 - $5,000 = $50,000.\n2. **Find the charge for each unit.** $50,000 ÷ 100,000 units = **$0.50**.\n3. **Multiply by the year's output.** 12,000 × $0.50 = **$6,000**.\n4. **Check it as a share.** 12,000 of 100,000 units is 12% of the machine's working life, and 12% of $50,000 is $6,000.\n5. **Update book value.** $55,000 - $6,000 = $49,000.\n\nAn easy mistake is to skip the salvage value. $55,000 ÷ 100,000 is $0.55 a unit, or **$6,600** for the year. Over all 100,000 units, that would also write off the $5,000 the company expects to get back. Another mistake is to look for a life in years. The question gives none, because the method does not use one.",
           "followups": [
             "What if Year 2 output is 30,000 units?",
             "What is book value after 60,000 units?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.units-of-production.card-plain": 1,
-        "far-property-plant-and-equipment.units-of-production.card-steps": 2,
+        "far-property-plant-and-equipment.units-of-production.card-steps": 3,
         "far-property-plant-and-equipment.units-of-production.card-matters": 2,
         "far-property-plant-and-equipment.units-of-production.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.ddb-partial-year.card-steps.v2",
+          "id": "far-property-plant-and-equipment.ddb-partial-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the rate.** Double the straight-line rate: 2 × 1/5 = 40%.\n2. **Work out a full first year.** $80,000 × 40% = $32,000.\n3. **Prorate it.** April 1 to December 31 is nine months: $32,000 × 9/12 = **$24,000**.\n4. **Update book value.** $80,000 - $24,000 = $56,000.\n5. **Take a full year at the same rate.** $56,000 × 40% = **$22,400** for Year 2.\n6. **Check book value.** $56,000 - $22,400 = $33,600, which is where Year 3 starts.\n\nThe most common mistake is to prorate Year 2 as well: $22,400 × 9/12 = **$16,800**. The company had the machine for all of Year 2. Another is to use the balance that a full first year would have left: $48,000 × 40% = **$19,200**. A third is to apply 40% to the $80,000 cost again, which gives $32,000.",
+          "text": "1. **Find the rate.** Double the straight-line rate: 2 × 1/5 = 40%.\n2. **Work out a full first year.** $80,000 × 40% = $32,000.\n3. **Prorate it.** April 1 to December 31 is nine months: $32,000 × 9/12 = **$24,000**.\n4. **Update book value.** $80,000 - $24,000 = $56,000.\n5. **Take a full year at the same rate.** $56,000 × 40% = **$22,400** for Year 2.\n6. **Check book value.** $56,000 - $22,400 = $33,600, which is where Year 3 starts.\n\nAn easy mistake is to prorate Year 2 as well: $22,400 × 9/12 = **$16,800**. The company had the machine for all of Year 2. Another is to use the balance that a full first year would have left: $48,000 × 40% = **$19,200**. A third is to apply 40% to the $80,000 cost again, which gives $32,000.",
           "followups": [
             "What is depreciation in Year 3?",
             "What if there were a $10,000 salvage value?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.ddb-partial-year.card-plain": 1,
-        "far-property-plant-and-equipment.ddb-partial-year.card-steps": 2,
+        "far-property-plant-and-equipment.ddb-partial-year.card-steps": 3,
         "far-property-plant-and-equipment.ddb-partial-year.card-matters": 2,
         "far-property-plant-and-equipment.ddb-partial-year.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.straight-line-partial-year.card-steps.v2",
+          "id": "far-property-plant-and-equipment.straight-line-partial-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the depreciable base.** Cost less salvage value: $66,000 - $6,000 = $60,000.\n2. **Find a full year's charge.** $60,000 ÷ 5 = $12,000.\n3. **Count the months in service.** October, November, and December: 3 of 12.\n4. **Prorate.** $12,000 × 3/12 = **$3,000**.\n5. **Update book value.** $66,000 - $3,000 = $63,000 at year-end.\n\nThe most common mistake is to count the months before the purchase. January through September is nine months, and $12,000 × 9/12 = **$9,000** is the charge for the time the company did **not** have the machine. Another is to forget the salvage value: $66,000 ÷ 5 = $13,200 a year, or **$3,300** for three months. Taking the full $12,000 ignores the date altogether.",
+          "text": "1. **Find the depreciable base.** Cost less salvage value: $66,000 - $6,000 = $60,000.\n2. **Find a full year's charge.** $60,000 ÷ 5 = $12,000.\n3. **Count the months in service.** October, November, and December: 3 of 12.\n4. **Prorate.** $12,000 × 3/12 = **$3,000**.\n5. **Update book value.** $66,000 - $3,000 = $63,000 at year-end.\n\nAn easy mistake is to count the months before the purchase. January through September is nine months, and $12,000 × 9/12 = **$9,000** is the charge for the time the company did **not** have the machine. Another is to forget the salvage value: $66,000 ÷ 5 = $13,200 a year, or **$3,300** for three months. Taking the full $12,000 ignores the date altogether.",
           "followups": [
             "What is book value after the second year?",
             "What entry records the $3,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.straight-line-partial-year.card-plain": 1,
-        "far-property-plant-and-equipment.straight-line-partial-year.card-steps": 2,
+        "far-property-plant-and-equipment.straight-line-partial-year.card-steps": 3,
         "far-property-plant-and-equipment.straight-line-partial-year.card-matters": 2,
         "far-property-plant-and-equipment.straight-line-partial-year.card-detail": 1
       }
@@ -918,9 +918,9 @@
       "hash": "90a65058dccf",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-detail.v1",
+          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-detail.v2",
           "preset": "card-detail",
-          "text": "Depreciation is an expense, so the method that charges more this year leaves less income this year. In the first year, the order is easy to see.\n\n**Year 1.** Straight-line takes an equal slice. Double-declining-balance takes twice the straight-line rate, and it applies that to the full cost without subtracting salvage. Its charge is the larger, so its income is the lower.\n\n**Later years.** Double-declining-balance is working on a balance that has already shrunk, so at some point its charge falls below straight-line's. From then on, its yearly income is the higher one.\n\n**Over the whole life.** Neither method can charge more than cost less salvage value. What one takes early, it cannot take again. The totals are equal, and only the timing differs.\n\n**Where the third method falls.** Sum-of-the-years'-digits is also accelerated. In the chapter's comparison, a $100,000 machine with a five-year life has Year 1 charges of $18,000 under straight-line, $30,000 under sum-of-the-years'-digits, and $40,000 under double-declining-balance. Income runs in the opposite order.\n\n**What else moves with it.** Book value follows income. In Year 1, straight-line shows the higher income and the higher asset.\n\nWatch what the question asks to rank. \"Highest depreciation\" and \"highest net income\" have opposite answers, and switching one for the other is the most common mistake.",
+          "text": "Depreciation is an expense, so the method that charges more this year leaves less income this year. In the first year, the order is easy to see.\n\n**Year 1.** Straight-line takes an equal slice. Double-declining-balance takes twice the straight-line rate, and it applies that to the full cost without subtracting salvage. Its charge is the larger, so its income is the lower.\n\n**Later years.** Double-declining-balance is working on a balance that has already shrunk, so at some point its charge falls below straight-line's. From then on, its yearly income is the higher one.\n\n**Over the whole life.** Neither method can charge more than cost less salvage value. What one takes early, it cannot take again. The totals are equal, and only the timing differs.\n\n**Where the third method falls.** Sum-of-the-years'-digits is also accelerated. In the chapter's comparison, a $100,000 machine with a five-year life has Year 1 charges of $18,000 under straight-line, $30,000 under sum-of-the-years'-digits, and $40,000 under double-declining-balance. Income runs in the opposite order.\n\n**What else moves with it.** Book value follows income. In Year 1, straight-line shows the higher income and the higher asset.\n\nWatch what the question asks to rank. \"Highest depreciation\" and \"highest net income\" have opposite answers, and switching one for the other is an easy mistake.",
           "followups": [
             "In which year does the ranking reverse?",
             "How does the method affect a gain on a later sale?",
@@ -958,7 +958,7 @@
         "far-property-plant-and-equipment.first-year-method-ranking.card-plain": 1,
         "far-property-plant-and-equipment.first-year-method-ranking.card-example": 2,
         "far-property-plant-and-equipment.first-year-method-ranking.card-matters": 3,
-        "far-property-plant-and-equipment.first-year-method-ranking.card-detail": 1
+        "far-property-plant-and-equipment.first-year-method-ranking.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "08e759ad0900",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.composite-retirement.card-detail.v1",
+          "id": "far-property-plant-and-equipment.composite-retirement.card-detail.v2",
           "preset": "card-detail",
-          "text": "A company with hundreds of similar items, such as laptops or utility poles, may depreciate them all as one pool at an average rate. That average already expects some items to fail early and others to last longer. When one leaves the pool, nothing surprising has happened.\n\n**Why there is no gain or loss.** Two reasons support it:\n\n- **It cannot be measured.** The pool never kept accumulated depreciation for each item, so no one knows the book value of the one that left.\n- **It would mislead.** The early failures would show losses and the long-lived items gains, though the pool as a whole is wearing out as planned.\n\n**Why the difference goes to accumulated depreciation.** The method assumes that an item that leaves has been depreciated down to whatever was received for it. So the debit is cost less proceeds, whatever the item's age.\n\n**The two formulas.** The composite **rate** is total annual depreciation divided by total cost. The composite **life** is the total depreciable base divided by total annual depreciation. The rate uses cost, and the life uses cost less salvage value, and that difference is often tested.\n\n**Do not confuse it with component depreciation.** That goes the other way and splits one asset into parts, each with its own life.\n\nOn the exam, the words \"composite\" or \"group\" settle the question. If you see them, any answer with a gain or loss is wrong.",
+          "text": "A company with hundreds of similar items, such as laptops or utility poles, may depreciate them all as one pool at an average rate. That average already expects some items to fail early and others to last longer. When one leaves the pool, nothing surprising has happened.\n\n**Why there is no gain or loss.** Two reasons support it:\n\n- **It cannot be measured.** The pool never kept accumulated depreciation for each item, so no one knows the book value of the one that left.\n- **It would mislead.** The early failures would show losses and the long-lived items gains, though the pool as a whole is wearing out as planned.\n\n**Why the difference goes to accumulated depreciation.** The method assumes that an item that leaves has been depreciated down to whatever was received for it. So the debit is cost less proceeds, whatever the item's age.\n\n**The two formulas.** The composite **rate** is total annual depreciation divided by total cost. The composite **life** is the total depreciable base divided by total annual depreciation. The rate uses cost, and the life uses cost less salvage value, and a question may test that difference.\n\n**Do not confuse it with component depreciation.** That goes the other way and splits one asset into parts, each with its own life.\n\nOn the exam, the words \"composite\" or \"group\" settle the question. If you see them, any answer with a gain or loss is wrong.",
           "followups": [
             "How are the composite rate and life computed?",
             "Does GAAP require component depreciation?",
@@ -1006,7 +1006,7 @@
         "far-property-plant-and-equipment.composite-retirement.card-plain": 1,
         "far-property-plant-and-equipment.composite-retirement.card-example": 2,
         "far-property-plant-and-equipment.composite-retirement.card-matters": 2,
-        "far-property-plant-and-equipment.composite-retirement.card-detail": 1
+        "far-property-plant-and-equipment.composite-retirement.card-detail": 2
       }
     },
     {
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.depletion-per-unit.card-steps.v2",
+          "id": "far-property-plant-and-equipment.depletion-per-unit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the mine and its development.** $3,000,000 + $400,000 = $3,400,000.\n2. **Add restoration at its present value.** The company takes on this duty along with the mine: $3,400,000 + $200,000 = $3,600,000.\n3. **Subtract the residual value.** The company expects to get this back: $3,600,000 - $100,000 = $3,500,000.\n4. **Divide by the tons expected.** $3,500,000 ÷ 1,000,000 = **$3.50 a ton**.\n\nThe most common mistake is to leave restoration out because it has not been paid yet: $3,300,000 ÷ 1,000,000 = **$3.30**. Another is to forget the residual value, which gives $3.60. Adding it instead of subtracting it gives $3.70.\n\nOne more mistake comes a step later. If 250,000 tons are mined and only 200,000 are sold, depletion is $875,000, but cost of goods sold carries only $700,000 of it. The other $175,000 stays in inventory.",
+          "text": "1. **Start with the mine and its development.** $3,000,000 + $400,000 = $3,400,000.\n2. **Add restoration at its present value.** The company takes on this duty along with the mine: $3,400,000 + $200,000 = $3,600,000.\n3. **Subtract the residual value.** The company expects to get this back: $3,600,000 - $100,000 = $3,500,000.\n4. **Divide by the tons expected.** $3,500,000 ÷ 1,000,000 = **$3.50 a ton**.\n\nAn easy mistake is to leave restoration out because it has not been paid yet: $3,300,000 ÷ 1,000,000 = **$3.30**. Another is to forget the residual value, which gives $3.60. Adding it instead of subtracting it gives $3.70.\n\nOne more mistake comes a step later. If 250,000 tons are mined and only 200,000 are sold, depletion is $875,000, but cost of goods sold carries only $700,000 of it. The other $175,000 stays in inventory.",
           "followups": [
             "What entry records the year's depletion?",
             "What if there were no residual value?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.depletion-per-unit.card-plain": 1,
-        "far-property-plant-and-equipment.depletion-per-unit.card-steps": 2,
+        "far-property-plant-and-equipment.depletion-per-unit.card-steps": 3,
         "far-property-plant-and-equipment.depletion-per-unit.card-matters": 2,
         "far-property-plant-and-equipment.depletion-per-unit.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "d71c8a3d073c",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.impairment-two-steps.card-detail.v1",
+          "id": "far-property-plant-and-equipment.impairment-two-steps.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two steps answer two different questions, and each needs its own yardstick.\n\n**Step 1: will the asset earn back what the books say?** Add up all the cash that the company expects from using and finally disposing of it. Do not discount it. If the total is at least the carrying amount, stop. The asset stays as it is, even if its market price has fallen.\n\n**Step 2: if not, what is it worth now?** Write it down to fair value. The loss is the carrying amount less fair value.\n\n**Why leave out discounting in Step 1?** It makes the hurdle a low one on purpose. The company is keeping the asset, so a dip in its market price is not a loss that it will really suffer. Only an asset that cannot even return its carrying amount in plain dollars has a clear problem.\n\n**Why use fair value in Step 2?** The asset now needs an amount that makes sense today. Cash that will arrive over ten years is worth less than its total, so the undiscounted figure would be too high.\n\n**What it is not.** Costs to sell do not count, because the asset is being kept. And the write-down is permanent for an asset held for use.\n\nA question often gives all three numbers. Compare the first pair to decide **whether**, and only then use fair value to decide **how much**. Skipping Step 1 is the classic error.",
+          "text": "The two steps answer two different questions, and each needs its own yardstick.\n\n**Step 1: will the asset earn back what the books say?** Add up all the cash that the company expects from using and finally disposing of it. Do not discount it. If the total is at least the carrying amount, stop. The asset stays as it is, even if its market price has fallen.\n\n**Step 2: if not, what is it worth now?** Write it down to fair value. The loss is the carrying amount less fair value.\n\n**Why leave out discounting in Step 1?** It makes the hurdle a low one on purpose. The company is keeping the asset, so a dip in its market price is not a loss that it will really suffer. Only an asset that cannot even return its carrying amount in plain dollars has a clear problem.\n\n**Why use fair value in Step 2?** The asset now needs an amount that makes sense today. Cash that will arrive over ten years is worth less than its total, so the undiscounted figure would be too high.\n\n**What it is not.** Costs to sell do not count, because the asset is being kept. And the write-down is permanent for an asset held for use.\n\nA question often gives all three numbers. Compare the first pair to decide **whether**, and only then use fair value to decide **how much**. Skipping Step 1 is an error to watch for.",
           "followups": [
             "What starts the test in the first place?",
             "What if an asset has no cash flows of its own?",
@@ -1150,7 +1150,7 @@
         "far-property-plant-and-equipment.impairment-two-steps.card-plain": 1,
         "far-property-plant-and-equipment.impairment-two-steps.card-example": 2,
         "far-property-plant-and-equipment.impairment-two-steps.card-matters": 2,
-        "far-property-plant-and-equipment.impairment-two-steps.card-detail": 1
+        "far-property-plant-and-equipment.impairment-two-steps.card-detail": 2
       }
     },
     {
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.impairment-loss-measured.card-steps.v2",
+          "id": "far-property-plant-and-equipment.impairment-loss-measured.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test recoverability.** Compare the undiscounted cash flows with the carrying amount: $600,000 is less than $800,000. The asset fails, so there is a loss to measure.\n2. **Measure it against fair value.** $800,000 - $500,000 = **$300,000**.\n3. **Leave out the costs to sell.** The $20,000 counts only for an asset held for sale.\n4. **Record it.** Debit the loss and reduce the asset:\n\n```journal\nDr. Impairment loss[lo] 300,000\nCr. Accumulated depreciation[ca] 300,000\n```\n\n5. **Check.** The new carrying amount is $800,000 - $300,000 = $500,000, which equals fair value.\n\nThe most common mistake is to measure the loss with Step 1's number: $800,000 - $600,000 = **$200,000**. The other is to deduct the selling costs: $800,000 - $480,000 = **$320,000**. The first uses the right model and the wrong yardstick. The second uses the model for assets held for sale.",
+          "text": "1. **Test recoverability.** Compare the undiscounted cash flows with the carrying amount: $600,000 is less than $800,000. The asset fails, so there is a loss to measure.\n2. **Measure it against fair value.** $800,000 - $500,000 = **$300,000**.\n3. **Leave out the costs to sell.** The $20,000 counts only for an asset held for sale.\n4. **Record it.** Debit the loss and reduce the asset:\n\n```journal\nDr. Impairment loss[lo] 300,000\nCr. Accumulated depreciation[ca] 300,000\n```\n\n5. **Check.** The new carrying amount is $800,000 - $300,000 = $500,000, which equals fair value.\n\nAn easy mistake is to measure the loss with Step 1's number: $800,000 - $600,000 = **$200,000**. Another is to deduct the selling costs: $800,000 - $480,000 = **$320,000**. The first uses the right model and the wrong yardstick. The second uses the model for assets held for sale.",
           "followups": [
             "What if undiscounted cash flows were $850,000?",
             "What if fair value recovers next year?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.impairment-loss-measured.card-plain": 1,
-        "far-property-plant-and-equipment.impairment-loss-measured.card-steps": 2,
+        "far-property-plant-and-equipment.impairment-loss-measured.card-steps": 3,
         "far-property-plant-and-equipment.impairment-loss-measured.card-matters": 2,
         "far-property-plant-and-equipment.impairment-loss-measured.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps.v2",
+          "id": "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the right pair.** For an asset held for use, Step 1 compares the carrying amount with the **undiscounted** cash flows: $500,000 against $520,000.\n2. **Compare.** $520,000 - $500,000 = $20,000. The cash flows are higher, so the carrying amount is recoverable.\n3. **Stop.** Only an asset that fails Step 1 reaches the measurement step. The impairment loss is **$0**.\n4. **Carry on as before.** The asset stays at $500,000. No entry is made, and depreciation continues on the same basis.\n\nThe most common mistake is to go straight to fair value and report $500,000 - $430,000 = **$70,000**. That would be the right loss if the cash flows had come in below $500,000. As it is, fair value never enters the computation. Another is to report a gain of $20,000 because the cash flows are higher. The test can lead to a loss or to nothing, never to a gain.",
+          "text": "1. **Pick the right pair.** For an asset held for use, Step 1 compares the carrying amount with the **undiscounted** cash flows: $500,000 against $520,000.\n2. **Compare.** $520,000 - $500,000 = $20,000. The cash flows are higher, so the carrying amount is recoverable.\n3. **Stop.** Only an asset that fails Step 1 reaches the measurement step. The impairment loss is **$0**.\n4. **Carry on as before.** The asset stays at $500,000. No entry is made, and depreciation continues on the same basis.\n\nAn easy mistake is to go straight to fair value and report $500,000 - $430,000 = **$70,000**. That would be the right loss if the cash flows had come in below $500,000. As it is, fair value never enters the computation. Another is to report a gain of $20,000 because the cash flows are higher. The test can lead to a loss or to nothing, never to a gain.",
           "followups": [
             "What if cash flows exactly equal the carrying amount?",
             "What entry would a $70,000 loss need?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.impairment-recoverable-asset.card-plain": 1,
-        "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps": 2,
+        "far-property-plant-and-equipment.impairment-recoverable-asset.card-steps": 3,
         "far-property-plant-and-equipment.impairment-recoverable-asset.card-matters": 3,
         "far-property-plant-and-equipment.impairment-recoverable-asset.card-detail": 1
       }
@@ -1254,9 +1254,9 @@
       "hash": "3ce68de0173b",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-detail.v1",
+          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-detail.v2",
           "preset": "card-detail",
-          "text": "Once the asset is written down, the books start over. It is as if the company bought the asset today for $500,000 and expects to use it for five more years. Spread evenly, that is $100,000 a year.\n\n**What no longer matters.** The original cost, the depreciation taken so far, and the $800,000 carrying amount all belong to the past. Two numbers carry forward: the new cost basis and the years that remain. Salvage value would come off as usual, but here there is none.\n\n**Take a fresh look at the estimates.** An event that cuts an asset's value may also shorten its life. If the company now expects only four more years, the charge would be $500,000 ÷ 4 = $125,000.\n\n**Why a recovery is ignored.** The $500,000 is now treated as cost. A company does not raise the cost of a building because property prices went up, and the same logic applies here. If fair value climbs back to $600,000 next year, nothing is recorded, and depreciation stays at $100,000.\n\n**Compare an asset held for sale.** It is not depreciated at all, and its earlier write-down can be recovered, up to a limit. A question that mixes the two is testing whether you noticed which one it describes.\n\nThe usual wrong choices come from the old carrying amount or from the asset's original life. Ask what is left, and for how long.",
+          "text": "Once the asset is written down, the books start over. It is as if the company bought the asset today for $500,000 and expects to use it for five more years. Spread evenly, that is $100,000 a year.\n\n**What no longer matters.** The original cost, the depreciation taken so far, and the $800,000 carrying amount all belong to the past. Two numbers carry forward: the new cost basis and the years that remain. Salvage value would come off as usual, but here there is none.\n\n**Take a fresh look at the estimates.** An event that cuts an asset's value may also shorten its life. If the company now expects only four more years, the charge would be $500,000 ÷ 4 = $125,000.\n\n**Why a recovery is ignored.** The $500,000 is now treated as cost. A company does not raise the cost of a building because property prices went up, and the same logic applies here. If fair value climbs back to $600,000 next year, nothing is recorded, and depreciation stays at $100,000.\n\n**Compare an asset held for sale.** It is not depreciated at all, and its earlier write-down can be recovered, up to a limit. A question that mixes the two is testing whether you noticed which one it describes.\n\nWrong choices may come from the old carrying amount or from the asset's original life. Ask what is left, and for how long.",
           "followups": [
             "How was the write-down itself measured?",
             "What if the asset later becomes held for sale?",
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-steps.v2",
+          "id": "far-property-plant-and-equipment.depreciation-after-impairment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the new cost basis.** After the write-down it is fair value, **$500,000**.\n2. **Subtract salvage value.** It is zero, so all $500,000 is to be depreciated.\n3. **Use the years that are left.** Five, not the asset's original life.\n4. **Divide.** $500,000 ÷ 5 = **$100,000 a year**.\n5. **Check.** Five charges of $100,000 bring the asset to zero on its last day.\n\nThe most common mistake is to go on charging the old amount. Before the write-down, the same five years would have cost $800,000 ÷ 5 = **$160,000** a year. At that rate, the $500,000 would be gone after a little more than three years, while the asset was still in use.\n\nAnother mistake is to take the $300,000 loss off next year's charge, as if it were depreciation paid in advance. The loss and the depreciation are separate expenses, and each belongs to its own year.",
+          "text": "1. **Find the new cost basis.** After the write-down it is fair value, **$500,000**.\n2. **Subtract salvage value.** It is zero, so all $500,000 is to be depreciated.\n3. **Use the years that are left.** Five, not the asset's original life.\n4. **Divide.** $500,000 ÷ 5 = **$100,000 a year**.\n5. **Check.** Five charges of $100,000 bring the asset to zero on its last day.\n\nAn easy mistake is to go on charging the old amount. Before the write-down, the same five years would have cost $800,000 ÷ 5 = **$160,000** a year. At that rate, the $500,000 would be gone after a little more than three years, while the asset was still in use.\n\nAnother mistake is to take the $300,000 loss off next year's charge, as if it were depreciation paid in advance. The loss and the depreciation are separate expenses, and each belongs to its own year.",
           "followups": [
             "What is the carrying amount after two years?",
             "What if the remaining life were only four years?",
@@ -1292,9 +1292,9 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.depreciation-after-impairment.card-plain": 1,
-        "far-property-plant-and-equipment.depreciation-after-impairment.card-steps": 2,
+        "far-property-plant-and-equipment.depreciation-after-impairment.card-steps": 3,
         "far-property-plant-and-equipment.depreciation-after-impairment.card-matters": 2,
-        "far-property-plant-and-equipment.depreciation-after-impairment.card-detail": 1
+        "far-property-plant-and-equipment.depreciation-after-impairment.card-detail": 2
       }
     },
     {
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps.v2",
+          "id": "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide who shares.** Only the long-lived assets: $400,000 + $200,000 = $600,000. The inventory is out.\n2. **Split by carrying amount.** A: $90,000 × 400/600 = $60,000. B: $90,000 × 200/600 = $30,000.\n3. **Test B against its fair value.** B can lose at most $200,000 - $180,000 = **$20,000**.\n4. **Move the excess.** $30,000 - $20,000 = $10,000 goes to A: $60,000 + $10,000 = **$70,000**.\n5. **Check.** $70,000 + $20,000 = $90,000, the whole loss. The new carrying amounts are $330,000 for A and $180,000 for B.\n\nThe most common mistake is to stop at step 2, with **$60,000 and $30,000**, which leaves B at $170,000, below its known value. Another is to put the inventory in the total and divide by $650,000, which gives A about $55,385. A third is to cut B to $20,000 and forget the $10,000, so that only $80,000 is recorded.",
+          "text": "1. **Decide who shares.** Only the long-lived assets: $400,000 + $200,000 = $600,000. The inventory is out.\n2. **Split by carrying amount.** A: $90,000 × 400/600 = $60,000. B: $90,000 × 200/600 = $30,000.\n3. **Test B against its fair value.** B can lose at most $200,000 - $180,000 = **$20,000**.\n4. **Move the excess.** $30,000 - $20,000 = $10,000 goes to A: $60,000 + $10,000 = **$70,000**.\n5. **Check.** $70,000 + $20,000 = $90,000, the whole loss. The new carrying amounts are $330,000 for A and $180,000 for B.\n\nAn easy mistake is to stop at step 2, with **$60,000 and $30,000**, which leaves B at $170,000, below its known value. Another is to put the inventory in the total and divide by $650,000, which gives A about $55,385. A third is to cut B to $20,000 and forget the $10,000, so that only $80,000 is recorded.",
           "followups": [
             "What is the entry for this loss?",
             "What if B's fair value were $165,000?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.asset-group-loss-allocation.card-plain": 1,
-        "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps": 2,
+        "far-property-plant-and-equipment.asset-group-loss-allocation.card-steps": 3,
         "far-property-plant-and-equipment.asset-group-loss-allocation.card-matters": 2,
         "far-property-plant-and-equipment.asset-group-loss-allocation.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-steps.v2",
+          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what a sale would leave.** Fair value less costs to sell: $290,000 - $15,000 = $275,000.\n2. **Compare and take the lower.** $275,000 is less than the $300,000 carrying amount, so the asset is reported at **$275,000**.\n3. **Find the loss.** $300,000 - $275,000 = **$25,000**.\n4. **Record it:**\n\n```journal\nDr. Loss on write-down of asset held for sale[lo] 25,000\nCr. Building held for sale[a] 25,000\n```\n\n5. **Stop depreciation** from the date the asset became held for sale.\n\nThe most common mistake is to stop at the $290,000 fair value, for a loss of only **$10,000**. That is where the write-down of an asset held for use would end. Another is to compare $300,000 with $290,000 plus the costs, or $305,000, and conclude that there is no loss. Costs to sell reduce what the company receives. They never add to it.",
+          "text": "1. **Find what a sale would leave.** Fair value less costs to sell: $290,000 - $15,000 = $275,000.\n2. **Compare and take the lower.** $275,000 is less than the $300,000 carrying amount, so the asset is reported at **$275,000**.\n3. **Find the loss.** $300,000 - $275,000 = **$25,000**.\n4. **Record it:**\n\n```journal\nDr. Loss on write-down of asset held for sale[lo] 25,000\nCr. Building held for sale[a] 25,000\n```\n\n5. **Stop depreciation** from the date the asset became held for sale.\n\nAn easy mistake is to stop at the $290,000 fair value, for a loss of only **$10,000**. That is where the write-down of an asset held for use would end. Another is to compare $300,000 with $290,000 plus the costs, or $305,000, and conclude that there is no loss. Costs to sell reduce what the company receives. They never add to it.",
           "followups": [
             "What if fair value less costs were $310,000?",
             "What if value recovers to $285,000 net?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.held-for-sale-measurement.card-plain": 1,
-        "far-property-plant-and-equipment.held-for-sale-measurement.card-steps": 2,
+        "far-property-plant-and-equipment.held-for-sale-measurement.card-steps": 3,
         "far-property-plant-and-equipment.held-for-sale-measurement.card-matters": 3,
         "far-property-plant-and-equipment.held-for-sale-measurement.card-detail": 1
       }
@@ -1542,9 +1542,9 @@
       "hash": "a9e228ad335d",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-detail.v1",
+          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "When the company put the building up for sale, it expected to walk away with $375,000, so it reported a $35,000 loss. Things have improved, and it may now take that loss back. That is all it may do: undo its own earlier bad news.\n\n**Why the first $35,000 counts.** The loss was an estimate, and a better estimate has replaced it. Leaving the building at $375,000 would report a loss that the company no longer expects.\n\n**Why the last $10,000 does not.** It would lift the building above the $410,000 at which it entered this category. That is not a correction. It is a profit, and no buyer has agreed to pay it yet. It is recorded if and when the sale closes.\n\n**The ceiling is the total of the losses.** If the building had been written down twice, by $35,000 and then by $5,000, up to $40,000 could come back. Gains already recorded use up part of the room.\n\n**What the $410,000 does not include.** There is no depreciation to adjust for, because it stopped when the building became held for sale. So the ceiling stays the same however long the building waits.\n\nThe question gives three amounts, and an exam question may want you to test the rise against the earlier loss. Work out both, and take the smaller. If the new value had been $395,000, the smaller would have been the rise itself, $20,000.",
+          "text": "When the company put the building up for sale, it expected to walk away with $375,000, so it reported a $35,000 loss. Things have improved, and it may now take that loss back. That is all it may do: undo its own earlier bad news.\n\n**Why the first $35,000 counts.** The loss was an estimate, and a better estimate has replaced it. Leaving the building at $375,000 would report a loss that the company no longer expects.\n\n**Why the last $10,000 does not.** It would lift the building above the $410,000 at which it entered this category. That is not a correction. It is a profit, and no buyer has agreed to pay it yet. It is recorded if and when the sale closes.\n\n**The ceiling is the total of the losses.** If the building had been written down twice, by $35,000 and then by $5,000, up to $40,000 could come back. Gains already recorded use up part of the room.\n\n**What the $410,000 does not include.** There is no depreciation to adjust for, because it stopped when the building became held for sale. So the ceiling stays the same however long the building waits.\n\nThe question gives three amounts so that you will test the rise against the earlier loss. Work out both, and take the smaller. If the new value had been $395,000, the smaller would have been the rise itself, $20,000.",
           "followups": [
             "What if the company decides to keep the building?",
             "Would a held-for-use building get any gain?",
@@ -1554,9 +1554,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps.v2",
+          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the loss already taken.** $410,000 - $375,000 = **$35,000**. This is the most that can come back.\n2. **Find the rise in value.** $420,000 - $375,000 = $45,000.\n3. **Take the smaller.** $35,000 is less than $45,000, so the gain is **$35,000**.\n4. **Update the building.** $375,000 + $35,000 = $410,000, its amount on the day it became held for sale.\n5. **Account for the rest later.** If the building sells for $420,000 after costs, the gain on the sale is $420,000 - $410,000 = $10,000. Then $35,000 + $10,000 = $45,000, so nothing is lost. Part of it only waits.\n\nThe most common mistake is to report the full **$45,000** and carry the building at $420,000. Another is to report **$0**, by using the rule for an asset held for use, whose write-down is never reversed. A third is to report only the $10,000, which is the one part that has to wait.",
+          "text": "1. **Find the loss already taken.** $410,000 - $375,000 = **$35,000**. This is the most that can come back.\n2. **Find the rise in value.** $420,000 - $375,000 = $45,000.\n3. **Take the smaller.** $35,000 is less than $45,000, so the gain is **$35,000**.\n4. **Update the building.** $375,000 + $35,000 = $410,000, its amount on the day it became held for sale.\n5. **Account for the rest later.** If the building sells for $420,000 after costs, the gain on the sale is $420,000 - $410,000 = $10,000. Then $35,000 + $10,000 = $45,000, so nothing is lost. Part of it only waits.\n\nAn easy mistake is to report the full **$45,000** and carry the building at $420,000. Another is to report **$0**, by using the rule for an asset held for use, whose write-down is never reversed. A third is to report only the $10,000, which is the one part that has to wait.",
           "followups": [
             "What entry records the $35,000 gain?",
             "What if the value rose in two stages?",
@@ -1580,9 +1580,9 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-plain": 1,
-        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps": 2,
+        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps": 3,
         "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters": 3,
-        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-detail": 1
+        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-detail": 2
       }
     },
     {
@@ -1590,9 +1590,9 @@
       "hash": "e509b5d6c145",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-detail.v1",
+          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-detail.v2",
           "preset": "card-detail",
-          "text": "The company put an asset up for sale, stopped depreciating it, and then changed its mind. The books should now look as if the detour had never happened, with one safeguard.\n\n**The first amount undoes the detour.** Go back to the carrying amount before the asset was held for sale, and take off the depreciation that was skipped. The write-down to fair value less costs to sell drops out of this figure.\n\n**The second amount is the safeguard.** If the asset is worth less than that today, use today's fair value. The company should not bring an asset back at more than it is worth.\n\n**Costs to sell no longer count,** because nothing is being sold. That is why the second amount is plain fair value.\n\n**The adjustment can go either way.** The asset may go up from its held-for-sale amount or down. Either way, the difference goes to income from continuing operations in the period of the decision. Earlier periods are not changed.\n\n**Afterward,** the asset is held for use again. Depreciation starts again from the new amount, over the years that remain, and the two-step test applies if a warning sign appears.\n\nThe same steps apply if the company does not choose to keep the asset, but one of the six criteria stops being met. On the exam, the step that people forget is the skipped depreciation. The original carrying amount is almost always among the wrong choices.",
+          "text": "The company put an asset up for sale, stopped depreciating it, and then changed its mind. The books should now look as if the detour had never happened, with one safeguard.\n\n**The first amount undoes the detour.** Go back to the carrying amount before the asset was held for sale, and take off the depreciation that was skipped. The write-down to fair value less costs to sell drops out of this figure.\n\n**The second amount is the safeguard.** If the asset is worth less than that today, use today's fair value. The company should not bring an asset back at more than it is worth.\n\n**Costs to sell no longer count,** because nothing is being sold. That is why the second amount is plain fair value.\n\n**The adjustment can go either way.** The asset may go up from its held-for-sale amount or down. Either way, the difference goes to income from continuing operations in the period of the decision. Earlier periods are not changed.\n\n**Afterward,** the asset is held for use again. Depreciation starts again from the new amount, over the years that remain, and the two-step test applies if a warning sign appears.\n\nThe same steps apply if the company does not choose to keep the asset, but one of the six criteria stops being met. On the exam, the step that is easy to forget is the skipped depreciation. The original carrying amount may be among the wrong choices.",
           "followups": [
             "What are the criteria for held for sale?",
             "What if the asset had never been written down?",
@@ -1630,7 +1630,7 @@
         "far-property-plant-and-equipment.returned-to-held-for-use.card-plain": 1,
         "far-property-plant-and-equipment.returned-to-held-for-use.card-example": 2,
         "far-property-plant-and-equipment.returned-to-held-for-use.card-matters": 3,
-        "far-property-plant-and-equipment.returned-to-held-for-use.card-detail": 1
+        "far-property-plant-and-equipment.returned-to-held-for-use.card-detail": 2
       }
     },
     {
@@ -1638,9 +1638,9 @@
       "hash": "ad65f102c075",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-detail.v1",
+          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-detail.v2",
           "preset": "card-detail",
-          "text": "A gain or loss on a sale compares what the company got with what the item still stood at on the books **on the day it was sold**. The books here are six months behind.\n\n**Bring the books up to date first.** The company used the equipment from January to June. That half-year of use costs $6,000, the same as in any other half-year. It is ordinary depreciation, and it belongs to this year's operating expenses, not to the sale.\n\n**Then compare.** Accumulated depreciation is $56,000, so book value is $24,000. The buyer paid $20,000. The company is $4,000 short, and that is the loss.\n\n**What the loss means.** The equipment lost value faster than the depreciation estimates assumed. It does not mean that the sale was a bad deal. Selling for $20,000 may have been the best choice available.\n\n**What the entry has to do.** Both accounts for this equipment must be emptied: the full $80,000 of cost and the full $56,000 of accumulated depreciation. The loss is the amount that makes the two sides equal.\n\nWhen a question gives a sale in the middle of a year and a yearly depreciation amount, it is almost always testing this first step. The January 1 balance will be used in one of the wrong choices. Look for the date, count the months, and update before you compare.",
+          "text": "A gain or loss on a sale compares what the company got with what the item still stood at on the books **on the day it was sold**. The books here are six months behind.\n\n**Bring the books up to date first.** The company used the equipment from January to June. That half-year of use costs $6,000, the same as in any other half-year. It is ordinary depreciation, and it belongs to this year's operating expenses, not to the sale.\n\n**Then compare.** Accumulated depreciation is $56,000, so book value is $24,000. The buyer paid $20,000. The company is $4,000 short, and that is the loss.\n\n**What the loss means.** The equipment lost value faster than the depreciation estimates assumed. It does not mean that the sale was a bad deal. Selling for $20,000 may have been the best choice available.\n\n**What the entry has to do.** Both accounts for this equipment must be emptied: the full $80,000 of cost and the full $56,000 of accumulated depreciation. The loss is the amount that makes the two sides equal.\n\nWhen a question gives a sale in the middle of a year and a yearly depreciation amount, it is probably testing this first step. The January 1 balance may be used in one of the wrong choices. Look for the date, count the months, and update before you compare.",
           "followups": [
             "What if the equipment were scrapped for nothing?",
             "What if it had been fully depreciated?",
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-steps.v2",
+          "id": "far-property-plant-and-equipment.disposal-gain-or-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Depreciate to the sale date.** January 1 to July 1 is six months: $12,000 × 6/12 = $6,000.\n\n```journal\nDr. Depreciation expense[x] 6,000\nCr. Accumulated depreciation[ca] 6,000\n```\n\n2. **Update accumulated depreciation.** $50,000 + $6,000 = $56,000.\n3. **Find book value.** $80,000 - $56,000 = $24,000.\n4. **Compare with the proceeds.** $20,000 is $4,000 less than $24,000, so there is a **$4,000 loss**.\n5. **Check the sale entry.** Debits are $20,000 + $56,000 + $4,000 = $80,000, equal to the credit to Equipment.\n\nThe most common mistake is to use the January 1 balance. Book value would be $30,000 and the loss **$10,000**, because six months of ordinary depreciation got mixed into it. Another is to take a full year of depreciation. Book value would then be $18,000, and the sale would show a **$2,000 gain**.",
+          "text": "1. **Depreciate to the sale date.** January 1 to July 1 is six months: $12,000 × 6/12 = $6,000.\n\n```journal\nDr. Depreciation expense[x] 6,000\nCr. Accumulated depreciation[ca] 6,000\n```\n\n2. **Update accumulated depreciation.** $50,000 + $6,000 = $56,000.\n3. **Find book value.** $80,000 - $56,000 = $24,000.\n4. **Compare with the proceeds.** $20,000 is $4,000 less than $24,000, so there is a **$4,000 loss**.\n5. **Check the sale entry.** Debits are $20,000 + $56,000 + $4,000 = $80,000, equal to the credit to Equipment.\n\nAn easy mistake is to use the January 1 balance. Book value would be $30,000 and the loss **$10,000**, because six months of ordinary depreciation got mixed into it. Another is to take a full year of depreciation. Book value would then be $18,000, and the sale would show a **$2,000 gain**.",
           "followups": [
             "What if it had been sold on October 1?",
             "What if it had sold for $27,000?",
@@ -1676,9 +1676,9 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.disposal-gain-or-loss.card-plain": 1,
-        "far-property-plant-and-equipment.disposal-gain-or-loss.card-steps": 2,
+        "far-property-plant-and-equipment.disposal-gain-or-loss.card-steps": 3,
         "far-property-plant-and-equipment.disposal-gain-or-loss.card-matters": 2,
-        "far-property-plant-and-equipment.disposal-gain-or-loss.card-detail": 1
+        "far-property-plant-and-equipment.disposal-gain-or-loss.card-detail": 2
       }
     },
     {
@@ -1746,9 +1746,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.sale-at-a-gain.card-steps.v2",
+          "id": "far-property-plant-and-equipment.sale-at-a-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find book value.** $50,000 - $35,000 = $15,000.\n2. **Find the gain.** $20,000 - $15,000 = **$5,000**. The proceeds are higher, so it is a gain.\n3. **Debit what comes in.** Cash, $20,000.\n4. **Clear accumulated depreciation.** It has a credit balance, so debit the full $35,000.\n5. **Credit the equipment at its full cost,** $50,000, **and the gain,** $5,000.\n6. **Check.** Debits are $20,000 + $35,000 = $55,000. Credits are $50,000 + $5,000 = $55,000.\n\nThe most common mistake is to credit Equipment for its **$15,000** book value and leave accumulated depreciation out. The entry balances, but $35,000 of cost and $35,000 of accumulated depreciation stay behind for a machine that is gone. Another is to call the whole **$20,000** a gain, as if the equipment had stood at nothing. That is true only when it has been fully depreciated.",
+          "text": "1. **Find book value.** $50,000 - $35,000 = $15,000.\n2. **Find the gain.** $20,000 - $15,000 = **$5,000**. The proceeds are higher, so it is a gain.\n3. **Debit what comes in.** Cash, $20,000.\n4. **Clear accumulated depreciation.** It has a credit balance, so debit the full $35,000.\n5. **Credit the equipment at its full cost,** $50,000, **and the gain,** $5,000.\n6. **Check.** Debits are $20,000 + $35,000 = $55,000. Credits are $50,000 + $5,000 = $55,000.\n\nAn easy mistake is to credit Equipment for its **$15,000** book value and leave accumulated depreciation out. The entry balances, but $35,000 of cost and $35,000 of accumulated depreciation stay behind for a machine that is gone. Another is to call the whole **$20,000** a gain, as if the equipment had stood at nothing. That is true only when it has been fully depreciated.",
           "followups": [
             "What if the sale happened mid-year?",
             "How would the entry look with a loss?",
@@ -1772,7 +1772,7 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.sale-at-a-gain.card-plain": 1,
-        "far-property-plant-and-equipment.sale-at-a-gain.card-steps": 2,
+        "far-property-plant-and-equipment.sale-at-a-gain.card-steps": 3,
         "far-property-plant-and-equipment.sale-at-a-gain.card-matters": 2,
         "far-property-plant-and-equipment.sale-at-a-gain.card-detail": 1
       }
@@ -1830,9 +1830,9 @@
       "hash": "d6e440ebf5a2",
       "answers": [
         {
-          "id": "far-property-plant-and-equipment.ppe-rollforward.card-detail.v1",
+          "id": "far-property-plant-and-equipment.ppe-rollforward.card-detail.v2",
           "preset": "card-detail",
-          "text": "You know what was in the cupboard at the start of the week, what you bought, and what is there now. Whatever is missing must have been taken out. A rollforward finds disposals the same way, by working backward from the ending balance.\n\n**It has to be done twice,** because PP&E is kept in two accounts:\n\n- **Cost** goes up with purchases and down with disposals. $620,000 should have been there, and $570,000 is, so equipment that cost $50,000 has left.\n- **Accumulated depreciation** goes up with depreciation expense and down with disposals. $260,000 should have been there, and $225,000 is, so $35,000 left with the equipment.\n\n**Then subtract.** The equipment that left stood at $50,000 - $35,000 = $15,000.\n\n**What does not belong here.** Cash received and any gain or loss are in other accounts. If you also know one of them, you can find the other: proceeds are book value plus a gain, or less a loss.\n\n**Why the $25,000 rise is not the expense.** The account went up by $60,000 and down by $35,000. The change shows only the difference between the two.\n\nEach column has five parts, and an exam question can hide any one of them: the beginning balance, additions, expense, disposals, or the ending balance. Write the pattern down, fill in what you know, and solve for the gap.",
+          "text": "You know what was in the cupboard at the start of the week, what you bought, and what is there now. Whatever is missing must have been taken out. A rollforward finds disposals the same way, by working backward from the ending balance.\n\n**It has to be done twice,** because PP&E is kept in two accounts:\n\n- **Cost** goes up with purchases and down with disposals. $620,000 should have been there, and $570,000 is, so equipment that cost $50,000 has left.\n- **Accumulated depreciation** goes up with depreciation expense and down with disposals. $260,000 should have been there, and $225,000 is, so $35,000 left with the equipment.\n\n**Then subtract.** The equipment that left stood at $50,000 - $35,000 = $15,000.\n\n**What does not belong here.** Cash received and any gain or loss are in other accounts. If you also know one of them, you can find the other: proceeds are book value plus a gain, or less a loss.\n\n**Why the $25,000 rise is not the expense.** The account went up by $60,000 and down by $35,000. The change shows only the difference between the two.\n\nEach account has four parts, and an exam question can hide any one of them: the beginning balance, what was added (purchases or depreciation expense), disposals, or the ending balance. Write the pattern down, fill in what you know, and solve for the gap.",
           "followups": [
             "Can a rollforward be done on net amounts alone?",
             "Which records should the rollforward agree with?",
@@ -1842,9 +1842,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-property-plant-and-equipment.ppe-rollforward.card-steps.v2",
+          "id": "far-property-plant-and-equipment.ppe-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cost removed.** Beginning plus purchases less ending: $500,000 + $120,000 - $570,000 = **$50,000**.\n2. **Find the accumulated depreciation removed.** Beginning plus expense less ending: $200,000 + $60,000 - $225,000 = **$35,000**.\n3. **Find the book value removed.** $50,000 - $35,000 = **$15,000**.\n4. **Check with the net amounts.** Net PP&E began at $300,000 and ended at $345,000: $300,000 + $120,000 - $60,000 - $345,000 = $15,000.\n\nThe most common mistake is to stop after step 1 and answer **$50,000**, the original cost of what was sold. Another is to use the change in accumulated depreciation, $25,000, as the amount that left with the equipment. That gives $50,000 - $25,000 = **$25,000**. The account rose by only $25,000 because $60,000 was added and $35,000 was taken out.",
+          "text": "1. **Find the cost removed.** Beginning plus purchases less ending: $500,000 + $120,000 - $570,000 = **$50,000**.\n2. **Find the accumulated depreciation removed.** Beginning plus expense less ending: $200,000 + $60,000 - $225,000 = **$35,000**.\n3. **Find the book value removed.** $50,000 - $35,000 = **$15,000**.\n4. **Check with the net amounts.** Net PP&E began at $300,000 and ended at $345,000: $300,000 + $120,000 - $60,000 - $345,000 = $15,000.\n\nAn easy mistake is to stop after step 1 and answer **$50,000**, the original cost of what was sold. Another is to use the change in accumulated depreciation, $25,000, as the amount that left with the equipment. That gives $50,000 - $25,000 = **$25,000**. The account rose by only $25,000 because $60,000 was added and $35,000 was taken out.",
           "followups": [
             "What if the assets were sold for $18,000?",
             "What would the disposal entry look like?",
@@ -1868,9 +1868,9 @@
       ],
       "versions": {
         "far-property-plant-and-equipment.ppe-rollforward.card-plain": 1,
-        "far-property-plant-and-equipment.ppe-rollforward.card-steps": 2,
+        "far-property-plant-and-equipment.ppe-rollforward.card-steps": 3,
         "far-property-plant-and-equipment.ppe-rollforward.card-matters": 2,
-        "far-property-plant-and-equipment.ppe-rollforward.card-detail": 1
+        "far-property-plant-and-equipment.ppe-rollforward.card-detail": 2
       }
     }
   ]

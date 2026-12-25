@@ -6,9 +6,9 @@
       "hash": "3c796c5d9d02",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-detail.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-detail.v2",
           "preset": "card-detail",
-          "text": "A harvested loss is worth the tax rate on whatever it cancels. The loss itself saves nothing. So the first question is not how big the loss is, but what income it will meet.\n\nFrom most to least valuable:\n\n1. **Short-term gains.** These are taxed at ordinary rates, which run up to 37%, plus the 3.8% net investment income tax (NIIT) for clients above its threshold.\n2. **Long-term gains at 15% or 20%,** plus the NIIT if it applies: 18.8% or 23.8% in all.\n3. **Ordinary income,** at the client's bracket, but only $3,000 of it a year and only after all gains are used up.\n4. **Long-term gains in the 0% band.** Cancelling them saves nothing.\n\n**You cannot skip a line.** Losses must offset the year's gains first. A client whose gains fall in the 0% band cannot save the loss for a better year. It is used up against income that was free of tax anyway.\n\n**Part of the saving is a delay.** The client usually reinvests in something similar, at today's lower price. That lower basis means a larger gain later. The saving is permanent only to the extent that the later gain is taxed at a lower rate, or not at all.\n\nThe exam trap is to multiply the loss by the client's bracket. Match it to the gains first.",
+          "text": "A harvested loss is worth the tax rate on whatever it cancels. The loss itself saves nothing. So the first question is not how big the loss is, but what income it will meet.\n\nThere are four cases:\n\n1. **Short-term gains.** These are taxed at ordinary rates, which run up to 37%, plus the 3.8% net investment income tax (NIIT) for clients above its threshold.\n2. **Long-term gains at 15% or 20%,** plus the NIIT if it applies: 18.8% or 23.8% in all.\n3. **Ordinary income,** at the client's bracket, but only $3,000 of it a year and only after all gains are used up.\n4. **Long-term gains in the 0% band.** Cancelling them saves nothing.\n\n**You cannot skip a line.** Losses must offset the year's gains first. A client whose gains fall in the 0% band cannot save the loss for a better year. It is used up against income that was free of tax anyway.\n\n**Part of the saving is a delay.** The client usually reinvests in something similar, at today's lower price. That lower basis means a larger gain later. The saving is permanent only to the extent that the later gain is taxed at a lower rate, or not at all.\n\nThe exam trap is to multiply the loss by the client's bracket. Match it to the gains first.",
           "followups": [
             "How does the NIIT change the value of a loss?",
             "How do I avoid a wash sale when I reinvest?",
@@ -46,7 +46,7 @@
         "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-example": 2,
         "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-matters": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-detail": 1
+        "tcp-year-end-planning-for-investments-and-retirement.harvested-loss-value.card-detail": 2
       }
     },
     {
@@ -54,9 +54,9 @@
       "hash": "e64c2884489c",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-detail.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-detail.v2",
           "preset": "card-detail",
-          "text": "Capital losses can wipe out any amount of capital gain, but only $3,000 a year of other income. That is why the answer has two parts: what helps now and what waits.\n\n**Netting comes first.** Each kind of loss meets gains of its own kind. The long-term gain of $12,000 less the $8,000 loss leaves $4,000. Then the two sides are combined. The $11,000 short-term loss absorbs that $4,000 and leaves $7,000.\n\n**The limit applies only to what is left.** $3,000 comes off wages this year, saving tax at the ordinary rate.\n\n**The character survives.** The $7,000 came from the short-term side, because the long-term side ended in a gain. So the $4,000 carried forward is short-term. Next year, it meets short-term gains first, which are the most heavily taxed.\n\n**Why there is a limit at all.** Investors choose when to sell. Without a cap, they could sell their losing positions each year, keep the winners, and wipe out their salaries.\n\n**A planning point.** This client could realize up to $4,000 more gain before December 31 without any added tax, because it would only absorb the loss that is about to be carried forward.\n\nTwo wrong answers appear often: deducting all $7,000 against wages, and applying the $3,000 limit to each kind of loss separately.",
+          "text": "Capital losses can wipe out any amount of capital gain, but only $3,000 a year of other income. That is why the answer has two parts: what helps now and what waits.\n\n**Netting comes first.** Each kind of loss meets gains of its own kind. The long-term gain of $12,000 less the $8,000 loss leaves $4,000. Then the two sides are combined. The $11,000 short-term loss absorbs that $4,000 and leaves $7,000.\n\n**The limit applies only to what is left.** $3,000 comes off wages this year, saving tax at the ordinary rate.\n\n**The character survives.** The $7,000 came from the short-term side, because the long-term side ended in a gain. So the $4,000 carried forward is short-term. Next year, it meets short-term gains first, which are the most heavily taxed.\n\n**Why there is a limit at all.** Investors choose when to sell. Without a cap, they could sell their losing positions each year, keep the winners, and wipe out their salaries.\n\n**A planning point.** This client could realize up to $4,000 more gain before December 31 without any added tax, because it would only absorb the loss that is about to be carried forward.\n\nWatch for two wrong answers: deducting all $7,000 against wages, and applying the $3,000 limit to each kind of loss separately.",
           "followups": [
             "What if the client had no gains at all?",
             "Should the client sell another losing position this year?",
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net the long-term items with each other.** $12,000 - $8,000 = $4,000 net long-term gain.\n2. **Net the short-term items.** There is only the $11,000 loss, so the short-term side is an $11,000 loss.\n3. **Combine the two sides.** One is a gain and one is a loss, so they offset: $11,000 - $4,000 = $7,000 net loss, all short-term.\n4. **Deduct up to the limit.** **$3,000** comes off wages.\n5. **Carry forward the rest.** $7,000 - $3,000 = **$4,000**, still short-term.\n\nThe most common mistake is to add up only the losses, $8,000 + $11,000 = $19,000, deduct $3,000, and carry forward $16,000. That leaves the $12,000 gain to be taxed on its own. Gains and losses must be fully netted before the limit is applied, and here the netting uses up $12,000 of the losses.",
+          "text": "1. **Net the long-term items with each other.** $12,000 - $8,000 = $4,000 net long-term gain.\n2. **Net the short-term items.** There is only the $11,000 loss, so the short-term side is an $11,000 loss.\n3. **Combine the two sides.** One is a gain and one is a loss, so they offset: $11,000 - $4,000 = $7,000 net loss, all short-term.\n4. **Deduct up to the limit.** **$3,000** comes off wages.\n5. **Carry forward the rest.** $7,000 - $3,000 = **$4,000**, still short-term.\n\nAn easy mistake is to add up only the losses, $8,000 + $11,000 = $19,000, deduct $3,000, and carry forward $16,000. That leaves the $12,000 gain to be taxed on its own. Gains and losses must be fully netted before the limit is applied, and here the netting uses up $12,000 of the losses.",
           "followups": [
             "What if the $11,000 loss had been long-term?",
             "What if there were a $5,000 short-term gain too?",
@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters.v3",
           "preset": "card-matters",
-          "text": "The limit decides how far a December harvest can help. Beyond it, more selling only adds to next year's carryforward.\n\nOn the return, the usual error is to let the whole net loss through. Suppose a client in the 24% bracket deducts all $7,000 against wages. Taxable income is understated by $4,000 this year. The IRS bills $960 with interest. Worse, the client believes that the loss is used up and carries nothing forward, so next year's gain is taxed in full. One mistake makes two returns wrong, in opposite directions.\n\nThe other error is forgetting. A new preparer who does not ask for last year's return never learns about the $4,000. If the client has a $4,000 short-term gain taxed at 32%, leaving the loss out costs $1,280. Nothing on this year's brokerage forms shows a carryforward, so no one is reminded of it.\n\nAt year end, then, look in both directions: what last year left over, and what this year will leave behind.",
+          "text": "The limit decides how far a December harvest can help. Beyond it, more selling only adds to next year's carryforward.\n\nOn the return, an easy error is to let the whole net loss through. Suppose a client in the 24% bracket deducts all $7,000 against wages. Taxable income is understated by $4,000 this year. The IRS bills $960 with interest. Worse, the client believes that the loss is used up and carries nothing forward, so next year's gain is taxed in full. One mistake makes two returns wrong, in opposite directions.\n\nThe other error is forgetting. A new preparer who does not ask for last year's return never learns about the $4,000. If the client has a $4,000 short-term gain taxed at 32%, leaving the loss out costs $1,280. Nothing on this year's brokerage forms shows a carryforward, so no one is reminded of it.\n\nAt year end, then, look in both directions: what last year left over, and what this year will leave behind.",
           "followups": [
             "Does a carryforward help with the NIIT next year?",
             "Would harvesting a gain use up the extra loss?",
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-detail": 1
+        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-steps": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.net-capital-loss-deduction.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the end of the 0% band.** $100,000 of taxable income for this couple.\n2. **Fill it with ordinary income.** It always goes in first: $100,000 - $70,000 = $30,000 left.\n3. **Fill it with the qualified dividends.** They use the same band: $30,000 - $8,000 = **$22,000** left for gains.\n4. **Test the answer.** With a $22,000 gain, taxable income is $70,000 + $8,000 + $22,000 = $100,000, exactly at the end.\n5. **Check AGI.** The gain adds $22,000 to it. If a benefit phases out in that range, count what is lost before selling.\n\nThe most common mistake is $30,000, from forgetting the dividends. That sale would push $8,000 above the band and cost 15% × $8,000 = $1,200. Another is to answer $100,000 on the ground that gains have a band of their own. They do not. They share it with everything beneath them.",
+          "text": "1. **Find the end of the 0% band.** $100,000 of taxable income for this couple.\n2. **Fill it with ordinary income.** It always goes in first: $100,000 - $70,000 = $30,000 left.\n3. **Fill it with the qualified dividends.** They use the same band: $30,000 - $8,000 = **$22,000** left for gains.\n4. **Test the answer.** With a $22,000 gain, taxable income is $70,000 + $8,000 + $22,000 = $100,000, exactly at the end.\n5. **Check AGI.** The gain adds $22,000 to it. If a benefit phases out in that range, count what is lost before selling.\n\nAn easy mistake is $30,000, from forgetting the dividends. That sale would push $8,000 above the band and cost 15% × $8,000 = $1,200. Another is to answer $100,000 on the ground that gains have a band of their own. They do not. They share it with everything beneath them.",
           "followups": [
             "What if the couple had $5,000 more of deductions?",
             "What if they also have a $6,000 capital loss?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-matters": 2,
         "tcp-year-end-planning-for-investments-and-retirement.gain-harvesting-room.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess over the threshold.** $270,000 - $250,000 = $20,000 for a joint return.\n2. **Find the smaller amount.** $20,000 of excess is less than $40,000 of investment income, so the tax applies to $20,000.\n3. **Multiply.** 3.8% × $20,000 = **$760**.\n4. **Choose the move.** The excess is the smaller figure, so reduce MAGI. Each $1,000 less saves $38.\n5. **Know when to stop.** After $20,000 of reductions, MAGI is $250,000 and the tax is $0. More reductions save income tax but no more NIIT.\n\nThe most common mistake is 3.8% × $40,000 = $1,520, which taxes all of the investment income. Another is to use the single threshold: $270,000 - $200,000 = $70,000 is then the larger figure, and the answer is again $1,520. Check the filing status before you subtract.",
+          "text": "1. **Find the excess over the threshold.** $270,000 - $250,000 = $20,000 for a joint return.\n2. **Find the smaller amount.** $20,000 of excess is less than $40,000 of investment income, so the tax applies to $20,000.\n3. **Multiply.** 3.8% × $20,000 = **$760**.\n4. **Choose the move.** The excess is the smaller figure, so reduce MAGI. Each $1,000 less saves $38.\n5. **Know when to stop.** After $20,000 of reductions, MAGI is $250,000 and the tax is $0. More reductions save income tax but no more NIIT.\n\nAn easy mistake is 3.8% × $40,000 = $1,520, which taxes all of the investment income. Another is to use the single threshold: $270,000 - $200,000 = $70,000 is then the larger figure, and the answer is again $1,520. Check the filing status before you subtract.",
           "followups": [
             "What if the couple deferred a $25,000 invoice?",
             "What if investment income were only $12,000?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-matters": 2,
         "tcp-year-end-planning-for-investments-and-retirement.niit-smaller-amount.card-detail": 1
       }
@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two different mistakes come from this list: putting an item in the wrong column, and forgetting that an item in the \"no\" column still counts in MAGI.\n\n**The wrong column.** An S corporation's K-1 shows a $50,000 share of profit but does not say whether the owner works there. The preparer assumes that it is an investment and includes it. For an owner above the threshold who works there full time, the tax is overstated by 3.8% × $50,000 = $1,900. It can be repeated every year, because the K-1 looks the same each time.\n\n**The hidden effect.** A retired couple has MAGI of $240,000, including $35,000 of dividends. They owe no NIIT. They are told that IRA withdrawals are \"not investment income\" and take out $60,000 for a boat. MAGI rises to $300,000, which is $50,000 over the line, and all $35,000 of dividends are now taxed: 3.8% × $35,000 = $1,330. The advice was true and incomplete. Two withdrawals, one on each side of December 31, might have avoided much of it.",
+          "text": "Two different mistakes come from this list: putting an item in the wrong column, and forgetting that an item in the \"no\" column still counts in MAGI.\n\n**The wrong column.** An S corporation's K-1 shows a $50,000 share of profit but does not say whether the owner works there. The preparer assumes that it is an investment and includes it. For an owner above the threshold who works there full time, the tax is overstated by 3.8% × $50,000 = $1,900. It can be repeated every year, because the K-1 looks the same each time.\n\n**The hidden effect.** A retired couple has MAGI of $240,000, including $35,000 of dividends. They owe no NIIT. They are told that IRA withdrawals are \"not investment income\" and take out $60,000 for a boat. MAGI rises to $300,000, which is $50,000 over the line, and all $35,000 of dividends are now taxed: 3.8% × $35,000 = $1,330. The advice was true and incomplete. Money from savings, or a qualified Roth IRA withdrawal, would not have raised MAGI at all.",
           "followups": [
             "Why does the tax use the smaller of two amounts?",
             "What records prove that an owner participates?",
@@ -285,7 +285,7 @@
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-plain": 1,
         "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-example": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-matters": 3,
         "tcp-year-end-planning-for-investments-and-retirement.net-investment-income.card-detail": 1
       }
     },
@@ -342,9 +342,9 @@
       "hash": "6e79f9484698",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-detail.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two losses are the same size, but they do not meet the same gains. Each loss is netted first against gains of its own kind, and the two kinds are taxed at very different rates.\n\n**Short-term with short-term.** Gains on assets held a year or less are taxed like wages, at 32% here. A short-term loss removes that expensive gain: $3,200.\n\n**Long-term with long-term.** Gains on assets held longer are taxed at 15% here. A long-term loss removes the cheap gain: $1,500.\n\n**The crossover.** Only when losses exceed gains within one group does the extra move to the other. With $30,000 of long-term gains, a $10,000 long-term loss never gets that far.\n\n**When the choice does not matter.** If the client had no short-term gains, a short-term loss would cross over and offset long-term gains. Both losses would then save 15%. The short-term loss is worth more only as long as there are short-term gains for it to absorb.\n\n**The holding period belongs to the loss.** It is measured to the date of sale, so a position held for 11 months in November can become long-term, and less useful, by January.\n\nThe usual mistake is to assume that the taxpayer may choose which gain a loss offsets. The order is set by law. What the client chooses is which position to sell.",
+          "text": "The two losses are the same size, but they do not meet the same gains. Each loss is netted first against gains of its own kind, and the two kinds are taxed at very different rates.\n\n**Short-term with short-term.** Gains on assets held a year or less are taxed like wages, at 32% here. A short-term loss removes that expensive gain: $3,200.\n\n**Long-term with long-term.** Gains on assets held longer are taxed at 15% here. A long-term loss removes the cheap gain: $1,500.\n\n**The crossover.** Only when losses exceed gains within one group does the extra move to the other. With $30,000 of long-term gains, a $10,000 long-term loss never gets that far.\n\n**When the choice does not matter.** If the client had no short-term gains, a short-term loss would cross over and offset long-term gains. Both losses would then save 15%. The short-term loss is worth more only as long as there are short-term gains for it to absorb.\n\n**The holding period belongs to the loss.** It is measured to the date of sale, so a position held for 11 months in November can become long-term, and less useful, by January.\n\nAn easy mistake is to assume that the taxpayer may choose which gain a loss offsets. The order is set by law. What the client chooses is which position to sell.",
           "followups": [
             "What if both positions were sold this year?",
             "Does the NIIT change which loss is better?",
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps.v3",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find what each kind of loss meets.** Short-term gains are $10,000 and long-term gains are $30,000. Both are large enough to absorb a $10,000 loss of the same kind, so neither loss crosses over.\n2. **Value the short-term loss.** It removes gain taxed at the ordinary rate: 32% × $10,000 = **$3,200**.\n3. **Value the long-term loss.** It removes gain taxed at the long-term rate: 15% × $10,000 = **$1,500**.\n4. **Compare.** $3,200 - $1,500 = $1,700 more from the short-term loss.\n\nThe most common mistake is to multiply both losses by 32%, because losses \"offset ordinary income.\" They do so only after every gain is used up, and only up to $3,000 a year. The other is to value both at 15%, because long-term gains are the larger group. The kind of loss decides, not the size of the gains.",
+          "text": "1. **Find what each kind of loss meets.** Short-term gains are $10,000 and long-term gains are $30,000. Both are large enough to absorb a $10,000 loss of the same kind, so neither loss crosses over.\n2. **Value the short-term loss.** It removes gain taxed at the ordinary rate: 32% × $10,000 = **$3,200**.\n3. **Value the long-term loss.** It removes gain taxed at the long-term rate: 15% × $10,000 = **$1,500**.\n4. **Compare.** $3,200 - $1,500 = $1,700 more from the short-term loss.\n\nAn easy mistake is to multiply both losses by 32%, because losses \"offset ordinary income.\" They do so only after every gain is used up, and only up to $3,000 a year. Another is to value both at 15%, because long-term gains are the larger group. The kind of loss decides, not the size of the gains.",
           "followups": [
             "What if the short-term gain were only $4,000?",
             "What if there were no long-term gains?",
@@ -380,9 +380,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-plain": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-steps": 4,
         "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-matters": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-detail": 1
+        "tcp-year-end-planning-for-investments-and-retirement.which-loss-to-harvest.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the gift.** The parents recognize no gain when they give the shares. $18,000 is under the $19,000 annual exclusion for 2026.\n2. **Find the child's basis and holding period.** Both carry over: $4,000 and 3 years.\n3. **Compute the gain.** $18,000 - $4,000 = **$14,000**, long-term.\n4. **Apply the child's rate.** At 28, the kiddie tax does not apply, and the gain is inside the 0% band: 0% × $14,000 = **$0**.\n5. **Measure the saving.** The parents would have paid 15% + 3.8% = 18.8%: 18.8% × $14,000 = **$2,632**.\n\nThe most common mistake is a basis of $18,000, which gives no gain at all. The tax happens to be zero either way here, so the error is easy to miss. For a child in the 15% band, it would hide $14,000 of taxable gain. Another is to call the gain short-term because the child owned the shares for only a week.",
+          "text": "1. **Check the gift.** The parents recognize no gain when they give the shares. $18,000 is under the $19,000 annual exclusion for 2026.\n2. **Find the child's basis and holding period.** Both carry over: $4,000 and 3 years.\n3. **Compute the gain.** $18,000 - $4,000 = **$14,000**, long-term.\n4. **Apply the child's rate.** At 28, the kiddie tax does not apply, and the gain is inside the 0% band: 0% × $14,000 = **$0**.\n5. **Measure the saving.** The parents would have paid 15% + 3.8% = 18.8%: 18.8% × $14,000 = **$2,632**.\n\nAn easy mistake is a basis of $18,000, which gives no gain at all. The tax happens to be zero either way here, so the error is easy to miss. For a child in the 15% band, it would hide $14,000 of taxable gain. Another is to call the gain short-term because the child owned the shares for only a week.",
           "followups": [
             "What if the child already had $45,000 of taxable income?",
             "What if the shares were worth $30,000?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-matters": 3,
         "tcp-year-end-planning-for-investments-and-retirement.gift-shares-to-family.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Measure the excess MAGI.** $400,000 - $250,000 = $150,000. It is larger than any investment income figure below, so it never limits the tax.\n2. **Tax if the owner is passive.** Investment income is $80,000 + $10,000 = $90,000, and 3.8% × $90,000 = $3,420.\n3. **Tax if the owner materially participates.** Only the $10,000 counts: 3.8% × $10,000 = $380.\n4. **Subtract.** $3,420 - $380 = **$3,040**.\n5. **Check directly.** The $80,000 leaves the tax base: 3.8% × $80,000 = $3,040.\n\nThe most common mistake is to report $3,420 as the saving, as if participation removed the whole tax. The $10,000 of other investment income is still taxed. The second is to skip step 1. If MAGI were $300,000, the excess of $50,000 would cap the passive tax at 3.8% × $50,000 = $1,900, and the saving would be only $1,900 - $380 = $1,520.",
+          "text": "1. **Measure the excess MAGI.** $400,000 - $250,000 = $150,000. It is larger than any investment income figure below, so it never limits the tax.\n2. **Tax if the owner is passive.** Investment income is $80,000 + $10,000 = $90,000, and 3.8% × $90,000 = $3,420.\n3. **Tax if the owner materially participates.** Only the $10,000 counts: 3.8% × $10,000 = $380.\n4. **Subtract.** $3,420 - $380 = **$3,040**.\n5. **Check directly.** The $80,000 leaves the tax base: 3.8% × $80,000 = $3,040.\n\nAn easy mistake is to report $3,420 as the saving, as if participation removed the whole tax. The $10,000 of other investment income is still taxed. The second is to skip step 1. If MAGI were $300,000, the excess of $50,000 would cap the passive tax at 3.8% × $50,000 = $1,900, and the saving would be only $1,900 - $380 = $1,520.",
           "followups": [
             "What if the owner had only 450 hours in late November?",
             "What if the other investment income were $0?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-matters": 3,
         "tcp-year-end-planning-for-investments-and-retirement.material-participation-niit.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the days.** December 15 to January 5 is 21 days. The limit is 30, so the purchase makes this a wash sale.\n2. **Compute the loss.** $20,000 - $12,000 = $8,000, all disallowed because all of the shares were bought back. The deduction is **$0**.\n3. **Add it to the new cost.** $12,500 + $8,000 = **$20,500**.\n4. **Carry over the holding period.** Add the time that the old shares were held.\n5. **Check the result.** The new shares cost $500 more than the old ones sold for, and the new basis is $20,500 - $20,000 = $500 more than the old one. The seller is where they would have been by never selling and putting in another $500.\n\nThe most common mistake is a basis of $12,500, which loses the $8,000 forever. Another is to allow the loss because the purchase was in a new tax year.",
+          "text": "1. **Count the days.** December 15 to January 5 is 21 days. The limit is 30, so the purchase makes this a wash sale.\n2. **Compute the loss.** $20,000 - $12,000 = $8,000, all disallowed because all of the shares were bought back. The deduction is **$0**.\n3. **Add it to the new cost.** $12,500 + $8,000 = **$20,500**.\n4. **Carry over the holding period.** Add the time that the old shares were held.\n5. **Check the result.** The new shares cost $500 more than the old ones sold for, and the new basis is $20,500 - $20,000 = $500 more than the old one. The seller is where they would have been by never selling and putting in another $500.\n\nAn easy mistake is a basis of $12,500, which loses the $8,000 forever. Another is to allow the loss because the purchase was in a new tax year.",
           "followups": [
             "What if the shares had been bought on December 1?",
             "What if the replacement had cost $11,000?",
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters.v3",
           "preset": "card-matters",
-          "text": "A wash sale causes two problems, one on each return, and the second one may be years away.\n\n**This year.** The client sold to offset an $8,000 gain. The preparer sees a December sale at a loss and deducts it, since the January purchase is on next year's statement. Taxable income is understated by $8,000. At 24%, that is $1,920 to pay back with interest.\n\n**At the final sale.** Suppose the client sells the new shares two years later for $22,000. The right gain is $22,000 - $20,500 = $1,500. If nobody recorded the adjustment, the return shows $22,000 - $12,500 = $9,500. Income is overstated by $8,000, and at 15% the client pays $1,200 too much. The IRS does not question a gain that is too large.\n\nA broker adjusts the basis for repurchases in the same account. It cannot do so for a purchase at another broker or in a spouse's account. So the client's own records have to carry the $8,000, and the January purchases have to be checked before the December loss is claimed.",
+          "text": "A wash sale causes two problems, one on each return, and the second one may be years away.\n\n**This year.** The client sold to offset an $8,000 short-term gain. The preparer sees a December sale at a loss and deducts it, since the January purchase is on next year's statement. Taxable income is understated by $8,000. At 24%, that is $1,920 to pay back with interest.\n\n**At the final sale.** Suppose the client sells the new shares two years later for $22,000. The right gain is $22,000 - $20,500 = $1,500. If nobody recorded the adjustment, the return shows $22,000 - $12,500 = $9,500. Income is overstated by $8,000, and at 15% the client pays $1,200 too much. The IRS does not question a gain that is too large.\n\nA broker adjusts the basis for repurchases in the same account. It cannot do so for a purchase at another broker or in a spouse's account. So the client's own records have to carry the $8,000, and the January purchases have to be checked before the December loss is claimed.",
           "followups": [
             "How can the loss be kept without waiting 31 days?",
             "Why is the loss lost for good in an IRA?",
@@ -524,8 +524,8 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-steps": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-matters": 3,
         "tcp-year-end-planning-for-investments-and-retirement.wash-sale-replacement-basis.card-detail": 1
       }
     },
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compare wages with the wage base.** They are below it, so the full 7.65% of FICA applies to each dollar. This decides which payroll rate to use.\n2. **Add the rates.** 22% + 7.65% = 29.65%.\n3. **Multiply by the election.** 29.65% × $2,000 = **$593**.\n4. **Check by parts.** Income tax is 22% × $2,000 = $440, FICA is 7.65% × $2,000 = $153, and $440 + $153 = $593.\n5. **Confirm that the money is spent.** Only then is the whole $593 a gain.\n\nThe most common mistake is $440, from treating the election like a 401(k) deferral or an itemized deduction. Another is to use 15.3%, both halves of FICA, which gives $746. The employer saves its half as well, but the question asks what the employee saves. For someone far above the wage base, the answer would be (22% + 1.45%) × $2,000 = $469.",
+          "text": "1. **Compare wages with the wage base.** They are below it, so the full 7.65% of FICA applies to each dollar. This decides which payroll rate to use.\n2. **Add the rates.** 22% + 7.65% = 29.65%.\n3. **Multiply by the election.** 29.65% × $2,000 = **$593**.\n4. **Check by parts.** Income tax is 22% × $2,000 = $440, FICA is 7.65% × $2,000 = $153, and $440 + $153 = $593.\n5. **Confirm that the money is spent.** Only then is the whole $593 a gain.\n\nAn easy mistake is $440, from treating the election like a 401(k) deferral or an itemized deduction. Another is to use 15.3%, both halves of FICA, which gives $746. The employer saves its half as well, but the question asks what the employee saves. For someone far above the wage base, the answer would be (22% + 1.45%) × $2,000 = $469.",
           "followups": [
             "What if the employee were in the 12% bracket?",
             "What if the employee could carry over unspent money?",
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters.v3",
           "preset": "card-matters",
-          "text": "Most families have medical costs that they can predict. Paying for them from an FSA cuts the price by nearly 30% for this employee. The risk is that the election is a guess made before the year begins.\n\nSuppose an employee with the same rates hears \"it saves 29.65%\" and elects the full $3,400 for 2026 without adding up any bills. The tax saving is about $1,008. By December, only $1,900 has been spent. The plan carries over up to $680, so $3,400 - $1,900 - $680 = $820 is forfeited. Most of the saving is gone.\n\nAn election of $1,900 would have saved about $563 with nothing lost.\n\nThe other mistake is quoting the wrong rate. An adviser tells an employee earning $300,000 that an FSA saves the income tax rate \"plus 7.65%.\" Above the wage base, the 6.2% is not there to save. The promise is too high by $124 on $2,000. That will not hurt anyone much, but it is the same error that distorts a bigger projection.",
+          "text": "Most families have medical costs that they can predict. Paying for them from an FSA cuts the price by nearly 30% for this employee. The risk is that the election is a guess made before the year begins.\n\nSuppose an employee with the same rates hears \"it saves 29.65%\" and elects the full $3,400 for 2026 without adding up any bills. The tax saving is about $1,008. By December, only $1,900 has been spent. The plan carries over up to $680, so $3,400 - $1,900 - $680 = $820 is forfeited. Most of the saving is gone.\n\nAn election of $1,900 would have saved about $563 with nothing lost.\n\nThe other mistake is quoting the wrong rate. An adviser tells an employee earning $300,000 that an FSA saves the income tax rate \"plus 7.65%.\" Above the wage base, the 6.2% is not there to save. This employee saves 1.45% + 0.9% instead, so the promise is too high by 5.3%, or $106 on $2,000. That will not hurt anyone much, but it is the same error that distorts a bigger projection.",
           "followups": [
             "What should an employee check in December?",
             "How is an HSA different when money is left over?",
@@ -668,8 +668,8 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-steps": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-matters": 3,
         "tcp-year-end-planning-for-investments-and-retirement.fsa-savings-rate.card-detail": 1
       }
     },
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the coverage limit.** Family coverage all year: $9,000.\n2. **Add the catch-up.** Age 60 is 55 or older: $9,000 + $1,000 = $10,000.\n3. **Total what has gone in.** Employer money and employee money both count: $2,000 + $5,500 = $7,500.\n4. **Subtract.** $10,000 - $7,500 = **$2,500**.\n5. **Set the date.** It can be paid until April 15 of next year and still count for this year.\n\nThe most common mistake is to subtract only the employee's $5,500. That gives $10,000 - $5,500 = $4,500, and paying it would put $12,000 into an account with a $10,000 limit. If the catch-up is left out as well, the answer is $9,000 - $5,500 = $3,500, which is still $1,000 too much. Read the facts for \"employer\" before you subtract anything.",
+          "text": "1. **Start with the coverage limit.** Family coverage all year: $9,000.\n2. **Add the catch-up.** Age 60 is 55 or older: $9,000 + $1,000 = $10,000.\n3. **Total what has gone in.** Employer money and employee money both count: $2,000 + $5,500 = $7,500.\n4. **Subtract.** $10,000 - $7,500 = **$2,500**.\n5. **Set the date.** It can be paid until April 15 of next year and still count for this year.\n\nAn easy mistake is to subtract only the employee's $5,500. That gives $10,000 - $5,500 = $4,500, and paying it would put $12,000 into an account with a $10,000 limit. If the catch-up is left out as well, the answer is $9,000 - $5,500 = $3,500, which is still $1,000 too much. Read the facts for \"employer\" before you subtract anything.",
           "followups": [
             "What if the employer had contributed nothing?",
             "What if the owner turned 55 this year?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-matters": 2,
         "tcp-year-end-planning-for-investments-and-retirement.hsa-room-left.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Subtract what was withdrawn.** $40,000 - $10,000 = $30,000 is the shortfall.\n2. **Apply the general rate.** 25% × $30,000 = **$7,500**.\n3. **Check for the reduced rate.** If the owner withdraws the $30,000 and files Form 5329 within the correction window: 10% × $30,000 = **$3,000**.\n4. **Compare.** Correcting in time is worth $7,500 - $3,000 = $4,500.\n5. **Consider a waiver.** If there was a reasonable error and it is being fixed, ask the IRS to waive the rest.\n\nThe most common mistake is to use the whole $40,000. That gives $10,000 at 25% or $4,000 at 10% and ignores the money already taken. The other is to use 50%, the rate in older study materials, which gives $15,000. The rate is now 25%. If a question says that the missed amount was \"taken the following March and reported,\" look for the 10% answer.",
+          "text": "1. **Subtract what was withdrawn.** $40,000 - $10,000 = $30,000 is the shortfall.\n2. **Apply the general rate.** 25% × $30,000 = **$7,500**.\n3. **Check for the reduced rate.** If the owner withdraws the $30,000 and files Form 5329 within the correction window: 10% × $30,000 = **$3,000**.\n4. **Compare.** Correcting in time is worth $7,500 - $3,000 = $4,500.\n5. **Consider a waiver.** If there was a reasonable error and it is being fixed, ask the IRS to waive the rest.\n\nAn easy mistake is to use the whole $40,000. That gives $10,000 at 25% or $4,000 at 10% and ignores the money already taken. Another is to use 50%, the rate in older study materials, which gives $15,000. The rate is now 25%. If a question says that the missed amount was \"taken the following March and reported,\" look for the 10% answer.",
           "followups": [
             "What if the owner had taken $40,000 in January?",
             "What income tax is due on the $30,000?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-matters": 2,
         "tcp-year-end-planning-for-investments-and-retirement.missed-rmd-excise-tax.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the basis.** The $6,000 contribution was not deducted, so basis is $6,000.\n2. **Find the total.** The December 31 balance of all traditional, SEP, and SIMPLE IRAs, plus the year's conversion: $24,000 + $6,000 = $30,000.\n3. **Divide.** $6,000 ÷ $30,000 = 20% of every dollar is nontaxable.\n4. **Split the conversion.** 20% × $6,000 = $1,200 is nontaxable, and $6,000 - $1,200 = **$4,800** is taxable.\n5. **Carry the basis forward.** $6,000 - $1,200 = $4,800 remains for later years.\n\nThe most common mistake is $0, from looking only at the account that held the contribution. The next is to leave the conversion out of the bottom of the fraction: $6,000 ÷ $24,000 = 25%, which gives a taxable amount of $4,500. The balance at year end no longer includes the converted money, so it has to be added back.",
+          "text": "1. **Find the basis.** The $6,000 contribution was not deducted, so basis is $6,000.\n2. **Find the total.** The December 31 balance of all traditional, SEP, and SIMPLE IRAs, plus the year's conversion: $24,000 + $6,000 = $30,000.\n3. **Divide.** $6,000 ÷ $30,000 = 20% of every dollar is nontaxable.\n4. **Split the conversion.** 20% × $6,000 = $1,200 is nontaxable, and $6,000 - $1,200 = **$4,800** is taxable.\n5. **Carry the basis forward.** $6,000 - $1,200 = $4,800 remains for later years.\n\nAn easy mistake is $0, from looking only at the account that held the contribution. The next is to leave the conversion out of the bottom of the fraction: $6,000 ÷ $24,000 = 25%, which gives a taxable amount of $4,500. The balance at year end no longer includes the converted money, so it has to be added back.",
           "followups": [
             "What if the SEP-IRA held $114,000?",
             "What if the client's spouse owned the SEP-IRA?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-matters": 2,
         "tcp-year-end-planning-for-investments-and-retirement.backdoor-roth-pro-rata.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Divide the required payment into four.** $60,000 ÷ 4 = $15,000 for each installment.\n2. **Divide the withholding into four.** $40,000 ÷ 4 = $10,000 is treated as paid on each date.\n3. **Find each shortfall.** $15,000 - $10,000 = $5,000.\n4. **Multiply back.** 4 × $5,000 = **$20,000** of extra withholding, by December 31.\n5. **Test it.** $40,000 + $20,000 = $60,000, and $60,000 ÷ 4 = $15,000. Every installment is covered.\n\nThe most common mistake is to have the client send $20,000 on January 15. The total is right, but the April, June, and September installments are still short by $5,000 each, and each has its own penalty. The other is to withhold only $5,000, enough for the January installment. Extra withholding is spread over all four dates, so $5,000 would add only $1,250 to each.",
+          "text": "1. **Divide the required payment into four.** $60,000 ÷ 4 = $15,000 for each installment.\n2. **Divide the withholding into four.** $40,000 ÷ 4 = $10,000 is treated as paid on each date.\n3. **Find each shortfall.** $15,000 - $10,000 = $5,000.\n4. **Multiply back.** 4 × $5,000 = **$20,000** of extra withholding, by December 31.\n5. **Test it.** $40,000 + $20,000 = $60,000, and $60,000 ÷ 4 = $15,000. Every installment is covered.\n\nAn easy mistake is to have the client send $20,000 on January 15. The total is right, but the April, June, and September installments are still short by $5,000 each, and each has its own penalty. Another is to withhold only $5,000, enough for the January installment. Extra withholding is spread over all four dates, so $5,000 would add only $1,250 to each.",
           "followups": [
             "What if the client had paid a $5,000 estimate in April?",
             "What if this year's tax falls to $50,000?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps": 2,
+        "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-steps": 3,
         "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-matters": 2,
         "tcp-year-end-planning-for-investments-and-retirement.december-withholding-fix.card-detail": 1
       }
@@ -1110,9 +1110,9 @@
       "hash": "ce6c8f17c8a2",
       "answers": [
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-detail.v1",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-detail.v2",
           "preset": "card-detail",
-          "text": "Self-employment tax has the same rates every year, so moving income usually moves the tax and nothing more. The one thing that differs from year to year is whether earnings are above the Social Security wage base.\n\n**Two rates.** Below the base, net earnings bear 12.4% for Social Security and 2.9% for Medicare, 15.3% in all. Above it, only the 2.9% remains.\n\n**Four combinations.**\n\n- **Below in both years.** The income costs 15.3% either way. Deferral delays the tax.\n- **Above in both years.** It costs 2.9% either way.\n- **Above this year, below next year.** Deferral adds 12.4%.\n- **Below this year, above next year.** Deferral saves 12.4%.\n\n**Wages count first.** A client who also has a job uses up the base with wages. A sideline can be above the base even if its own profit is small.\n\n**Weigh it with income tax.** A lower bracket next year may save 2% or 10% of the deferred amount. A crossing of the wage base can cost more than that.\n\n**The base moves.** It is $184,500 for 2026 and $192,300 for 2027, so check the figure for each year.\n\nThe common wrong answer is that deferring income \"saves self-employment tax this year.\" It may lower this year's tax and raise next year's by the same amount. Compare the two years together.",
+          "text": "Self-employment tax has the same rates every year, so moving income usually moves the tax and nothing more. The one thing that differs from year to year is whether earnings are above the Social Security wage base.\n\n**Two rates.** Below the base, net earnings bear 12.4% for Social Security and 2.9% for Medicare, 15.3% in all. Above it, only the 2.9% remains.\n\n**Four combinations.**\n\n- **Below in both years.** The income costs 15.3% either way. Deferral delays the tax.\n- **Above in both years.** It costs 2.9% either way.\n- **Above this year, below next year.** Deferral adds 12.4%.\n- **Below this year, above next year.** Deferral saves 12.4%.\n\n**Wages count first.** A client who also has a job uses up the base with wages. A sideline can be above the base even if its own profit is small.\n\n**Weigh it with income tax.** A lower bracket next year may save 2% or 10% of the deferred amount. A crossing of the wage base can cost more than that.\n\n**The base moves.** It is $184,500 for 2026 and $192,300 for 2027, so check the figure for each year.\n\nA wrong answer to watch for is that deferring income \"saves self-employment tax this year.\" It may lower this year's tax and raise next year's by the same amount. Compare the two years together.",
           "followups": [
             "How do you price a deferral over two years?",
             "Who can defer income by invoicing later?",
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example.v3",
           "preset": "card-example",
-          "text": "Riley files jointly and is the couple's only earner. Net self-employment earnings are $120,000 this year and will be $205,000 next year. Suppose the Social Security wage base is $185,000 in both years. Riley can send a $30,000 invoice in December or in January.\n\n1. **If it moves to January, this year's tax falls** by 15.3% × $30,000 = $4,590, because this year is below the base.\n2. **Next year's tax rises** by 2.9% × $30,000 = $870, because next year is above it.\n3. **Net effect:** $4,590 - $870 = **$3,720 saved**, which is 12.4% × $30,000.\n\n**Change one fact.** Next year's earnings will be $100,000 instead. Both years are now below the base, even with the $30,000 added. This year's tax falls by $4,590, and next year's rises by $4,590. The total is unchanged, so Riley should decide by income tax brackets and by the risk of being paid late.",
+          "text": "Riley files jointly and is the couple's only earner. Net self-employment earnings are $120,000 this year and will be $205,000 next year. Suppose the Social Security wage base is $185,000 in both years. By billing in January, Riley can move $30,000 of this year's net earnings into next year.\n\n1. **If it moves to January, this year's tax falls** by 15.3% × $30,000 = $4,590, because this year is below the base.\n2. **Next year's tax rises** by 2.9% × $30,000 = $870, because next year is above it.\n3. **Net effect:** $4,590 - $870 = **$3,720 saved**, which is 12.4% × $30,000.\n\n**Change one fact.** Next year's earnings will be $100,000 instead. Both years are now below the base, even with the $30,000 added. This year's tax falls by $4,590, and next year's rises by $4,590. The total is unchanged, so Riley should decide by income tax brackets and by the risk of being paid late.",
           "followups": [
             "What if this year's earnings were $210,000?",
             "What if Riley also had $185,000 of wages?",
@@ -1134,9 +1134,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters.v2",
+          "id": "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters.v3",
           "preset": "card-matters",
-          "text": "Advisers compare income tax brackets by habit. For a self-employed client, the wage base can matter more than the bracket.\n\nSuppose a consultant will be in the 24% bracket this year and the 22% bracket next year. Earnings are far above the wage base this year and below it next year. The adviser suggests holding a $50,000 invoice until January. Income tax falls by 2% × $50,000 = $1,000. Self-employment tax rises by 12.4% × $50,000 = $6,200. The client is about **$5,200 worse off**, before counting the deduction for half of the added tax, and has also waited a month for the money.\n\nNobody made an error on either return. Both are correct, and the loss shows up only if someone adds the two years together.\n\nThe same comparison finds savings. A client who is below the base this year, and expects a very large contract next year, may gain 12.4% by *delaying* income into the year that is already over the base. In either case, the projection needs a line for self-employment tax in both years.",
+          "text": "Advisers compare income tax brackets by habit. For a self-employed client, the wage base can matter more than the bracket.\n\nSuppose a consultant will be in the 24% bracket this year and the 22% bracket next year. Earnings are far above the wage base this year and below it next year. The adviser suggests holding a $50,000 invoice until January. Income tax falls by 2% × $50,000 = $1,000. Self-employment tax rises by 12.4% × 92.35% × $50,000 = $5,726. The client is about **$4,700 worse off**, before counting the deduction for half of the added tax, and has also waited a month for the money.\n\nNobody made an error on either return. Both are correct, and the loss shows up only if someone adds the two years together.\n\nThe same comparison finds savings. A client who is below the base this year, and expects a very large contract next year, may gain 12.4% by *delaying* income into the year that is already over the base. In either case, the projection needs a line for self-employment tax in both years.",
           "followups": [
             "What risks come with holding back an invoice?",
             "How does the wage base change from 2026 to 2027?",
@@ -1148,9 +1148,9 @@
       ],
       "versions": {
         "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-plain": 1,
-        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters": 2,
-        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-detail": 1
+        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-example": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-matters": 3,
+        "tcp-year-end-planning-for-investments-and-retirement.self-employment-tax-timing.card-detail": 2
       }
     }
   ]

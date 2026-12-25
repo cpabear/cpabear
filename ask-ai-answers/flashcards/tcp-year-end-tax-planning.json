@@ -30,9 +30,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-matters.v3",
+          "id": "tcp-year-end-tax-planning.effective-marginal-rate.card-matters.v4",
           "preset": "card-matters",
-          "text": "A plan that uses the bracket rate can be right about direction and wrong about price, and sometimes it is wrong about both.\n\nSuppose a self-employed client files jointly, has two young children, and expects to be in the 24% bracket this year and next. The client can bill a $20,000 job in December or in January. \"Same bracket, so it hardly matters,\" says the preparer, and the invoice goes out in December.\n\nThis year's MAGI is $410,000. Above $400,000, the child tax credit falls by $50 for each $1,000. The $20,000 costs $1,000 of credit on top of the income tax, so this year's rate on it is 24% + 5% = 29%. Next year, MAGI will be well under $400,000, and the rate would have been 24%. The couple paid **$1,000** more than they had to.\n\nThe return is correct, so no one ever tells them. The only way to see it is to run this year's projection twice before the invoice is sent. After December 31, the choice is gone.",
+          "text": "A plan that uses the bracket rate can be right about direction and wrong about price, and sometimes it is wrong about both.\n\nSuppose a self-employed client files jointly, has two young children, and expects to be in the 24% bracket this year and next. The client can bill a $20,000 job in December or in January. \"Same bracket, so it hardly matters,\" says the preparer, and the invoice goes out in December.\n\nWithout the job, this year's MAGI is $410,000. Above $400,000, the child tax credit falls by $50 for each $1,000. The $20,000 costs $1,000 of credit on top of the income tax, so this year's rate on it is 24% + 5% = 29%. Next year, MAGI will be well under $400,000, and the rate would have been 24%. The couple paid **$1,000** more than they had to.\n\nThe return is correct, so no one ever tells them. The only way to see it is to run this year's projection twice before the invoice is sent. After December 31, the choice is gone.",
           "followups": [
             "Which benefits fall in steps instead of evenly?",
             "What data does the projection start from?",
@@ -45,7 +45,7 @@
       "versions": {
         "tcp-year-end-tax-planning.effective-marginal-rate.card-plain": 1,
         "tcp-year-end-tax-planning.effective-marginal-rate.card-example": 2,
-        "tcp-year-end-tax-planning.effective-marginal-rate.card-matters": 3,
+        "tcp-year-end-tax-planning.effective-marginal-rate.card-matters": 4,
         "tcp-year-end-tax-planning.effective-marginal-rate.card-detail": 1
       }
     },
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm that the zone applies.** The client itemizes, and state taxes are above a cap that is still falling. All three facts are given.\n2. **Find the lost deduction.** 30% × $10,000 = $3,000.\n3. **Find the change in taxable income.** The conversion and the lost deduction both raise it: $10,000 + $3,000 = $13,000.\n4. **Apply the bracket.** 32% × $13,000 = $4,160.\n5. **Divide by the income added.** $4,160 ÷ $10,000 = **41.6%**.\n\nThe most common mistake is to divide by $13,000 in step 5, which gives back 32% and hides the effect. The client added $10,000, so that is the base. Another is to treat the $3,000 as tax instead of a deduction. That gives $3,200 + $3,000 = $6,200, or 62%. A lost deduction costs only its tax value: 32% × $3,000 = $960.",
+          "text": "1. **Confirm that the zone applies.** The client itemizes, and state taxes are above a cap that is still falling. All three facts are given.\n2. **Find the lost deduction.** 30% × $10,000 = $3,000.\n3. **Find the change in taxable income.** The conversion and the lost deduction both raise it: $10,000 + $3,000 = $13,000.\n4. **Apply the bracket.** 32% × $13,000 = $4,160.\n5. **Divide by the income added.** $4,160 ÷ $10,000 = **41.6%**.\n\nAn easy mistake is to divide by $13,000 in step 5, which gives back 32% and hides the effect. The client added $10,000, so that is the base. Another is to treat the $3,000 as tax instead of a deduction. That gives $3,200 + $3,000 = $6,200, or 62%. A lost deduction costs only its tax value: 32% × $3,000 = $960.",
           "followups": [
             "What if the cap reached $10,000 halfway through?",
             "What if state taxes were $2,000 above the cap?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-plain": 1,
-        "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-steps": 2,
+        "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-steps": 3,
         "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-matters": 2,
         "tcp-year-end-tax-planning.salt-zone-marginal-rate.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.provisional-income.card-example.v2",
+          "id": "tcp-year-end-tax-planning.provisional-income.card-example.v3",
           "preset": "card-example",
-          "text": "Kim and Robin file jointly. They have $26,000 of pensions, $6,000 of municipal bond interest, and $40,000 of Social Security benefits.\n\n1. **Provisional income:** $26,000 + $6,000 + $20,000 = **$52,000**.\n2. **Between the base amounts:** 50% × ($44,000 - $32,000) = $6,000.\n3. **Above the second:** 85% × ($52,000 - $44,000) = $6,800.\n4. **Taxable benefits:** $6,000 + $6,800 = **$12,800**, well below the ceiling of 85% × $40,000 = $34,000.\n\n**Change one fact.** Instead of the bond interest, they take $6,000 a year from a Roth IRA. Provisional income is $46,000. The part above $44,000 is $2,000, and 85% × $2,000 = $1,700. Taxable benefits fall to $6,000 + $1,700 = **$7,700**. They have the same cash, but $12,800 - $7,700 = $5,100 less of their benefits is taxed. That is 85% of the $6,000 they moved. In the 12% bracket, the \"tax-exempt\" interest was costing them 12% × $5,100 = $612 a year.",
+          "text": "Kim and Robin file jointly. They have $26,000 of pensions, $6,000 of municipal bond interest, and $40,000 of Social Security benefits.\n\n1. **Provisional income:** $26,000 + $6,000 + $20,000 = **$52,000**.\n2. **Between the base amounts:** 50% × ($44,000 - $32,000) = $6,000.\n3. **Above the second:** 85% × ($52,000 - $44,000) = $6,800.\n4. **Taxable benefits:** $6,000 + $6,800 = **$12,800**, well below the ceiling of 85% × $40,000 = $34,000.\n\n**Change one fact.** Instead of the bond interest, they take $6,000 a year from a Roth IRA. Provisional income is $46,000. The part above $44,000 is $2,000, and 85% × $2,000 = $1,700. Taxable benefits fall to $6,000 + $1,700 = **$7,700**. They have the same cash, but $12,800 - $7,700 = $5,100 less of their benefits is taxed. That is 85% of the $6,000 they moved. For a couple in the 12% bracket, the same $5,100 would make the \"tax-exempt\" interest cost 12% × $5,100 = $612 a year.",
           "followups": [
             "What if they took $6,000 from a traditional IRA instead?",
             "What if their provisional income were $31,000?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.provisional-income.card-plain": 1,
-        "tcp-year-end-tax-planning.provisional-income.card-example": 2,
+        "tcp-year-end-tax-planning.provisional-income.card-example": 3,
         "tcp-year-end-tax-planning.provisional-income.card-matters": 2,
         "tcp-year-end-tax-planning.provisional-income.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the zone.** Provisional income is above the second base amount, and less than 85% of the benefits is taxable. So each new dollar brings in 85 cents of benefits.\n2. **Find the benefits brought in.** 85% × $2,000 = $1,700.\n3. **Add the withdrawal.** $2,000 + $1,700 = $3,700 more taxable income.\n4. **Apply the bracket.** 12% × $3,700 = **$444**.\n5. **Express it as a rate.** $444 ÷ $2,000 = 22.2%, which is 12% × 1.85.\n\nThe most common mistake is $240, the bracket times the withdrawal. It would be right only after 85% of the benefits had become taxable. Another is 12% × $1,700 = $204, which taxes the benefits and forgets the withdrawal itself. If the question says that the retiree is *between* the base amounts, use 50%: 12% × $3,000 = $360.",
+          "text": "1. **Check the zone.** Provisional income is above the second base amount, and less than 85% of the benefits is taxable. So each new dollar brings in 85 cents of benefits.\n2. **Find the benefits brought in.** 85% × $2,000 = $1,700.\n3. **Add the withdrawal.** $2,000 + $1,700 = $3,700 more taxable income.\n4. **Apply the bracket.** 12% × $3,700 = **$444**.\n5. **Express it as a rate.** $444 ÷ $2,000 = 22.2%, which is 12% × 1.85.\n\nAn easy mistake is $240, the bracket times the withdrawal. It would be right only after 85% of the benefits had become taxable. Another is 12% × $1,700 = $204, which taxes the benefits and forgets the withdrawal itself. If the question says that the retiree is *between* the base amounts, use 50%: 12% × $3,000 = $360.",
           "followups": [
             "What if the retiree were in the 22% bracket?",
             "What if the $2,000 came from a Roth IRA?",
@@ -174,9 +174,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-matters.v2",
+          "id": "tcp-year-end-tax-planning.social-security-85-zone.card-matters.v3",
           "preset": "card-matters",
-          "text": "Retirees plan withdrawals around the number they know, their bracket. In this zone, it is wrong by almost half.\n\nSuppose a retiree in the 12% bracket needs $8,000 for a new roof and takes it from a traditional IRA. The retiree has 12% withheld, $960, and considers the tax paid. The real cost is 22.2% × $8,000 = $1,776. In April, $816 is due, and the retiree thinks that the preparer made a mistake. The return shows the reason only indirectly: the line for taxable Social Security is $6,800 higher than last year, though the benefits barely changed.\n\nKnowing the rate in advance opens other ways to pay. The $8,000 could come from a Roth IRA or from savings and cost nothing.\n\nIt also raises the value of anything that *lowers* income. If the same retiree gives $3,000 a year to a church, sending it straight from the IRA instead of withdrawing it first can save up to 22.2% × $3,000 = $666, before counting the small deduction that a cash gift might earn. Every tool that reduces AGI is worth nearly twice its bracket here.",
+          "text": "Retirees plan withdrawals around the number they know, their bracket. In this zone, it is wrong by almost half.\n\nSuppose a retiree in the 12% bracket needs $8,000 for a new roof and takes it from a traditional IRA. The retiree has 12% withheld, $960, and considers the tax paid. The real cost is 22.2% × $8,000 = $1,776. In April, $816 is due, and the retiree thinks that the preparer made a mistake. The return shows the reason only indirectly: the line for taxable Social Security is $6,800 higher than last year, though the benefits barely changed.\n\nKnowing the rate in advance opens other ways to pay. The $8,000 could come from a Roth IRA or from savings and cost nothing.\n\nIt also raises the value of anything that *lowers* income. If the same retiree is 70½ or older and gives $3,000 a year to a church, sending it straight from the IRA instead of withdrawing it first can save up to 22.2% × $3,000 = $666, before counting the small deduction that a cash gift might earn. Every tool that reduces AGI is worth nearly twice its bracket here.",
           "followups": [
             "How does a gift from an IRA avoid AGI?",
             "Why does the extra layer stop at 85%?",
@@ -188,8 +188,8 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.social-security-85-zone.card-plain": 1,
-        "tcp-year-end-tax-planning.social-security-85-zone.card-steps": 2,
-        "tcp-year-end-tax-planning.social-security-85-zone.card-matters": 2,
+        "tcp-year-end-tax-planning.social-security-85-zone.card-steps": 3,
+        "tcp-year-end-tax-planning.social-security-85-zone.card-matters": 3,
         "tcp-year-end-tax-planning.social-security-85-zone.card-detail": 1
       }
     },
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the difference between the rates.** 32% - 24% = 8%. This is what one dollar in the right year is worth.\n2. **Put the bonus in the lower-rate year.** Next year: 8% × $25,000 = $2,000 saved.\n3. **Put the costs in the higher-rate year.** This year: 8% × $10,000 = $800 saved.\n4. **Add the two.** $2,000 + $800 = **$2,800**.\n5. **Check the direction.** Income went to 24% and deductions to 32%. If both went to the same year, one of them is in the wrong place.\n\nThe most common mistake is to net the two items first: $25,000 - $10,000 = $15,000, and 8% × $15,000 = $1,200. That would be right only if they had to move together. They go in opposite directions, so the savings add up. Another mistake is 32% × $10,000 = $3,200 for the costs, which ignores the 24% they would have saved next year.",
+          "text": "1. **Find the difference between the rates.** 32% - 24% = 8%. This is what one dollar in the right year is worth.\n2. **Put the bonus in the lower-rate year.** Next year: 8% × $25,000 = $2,000 saved.\n3. **Put the costs in the higher-rate year.** This year: 8% × $10,000 = $800 saved.\n4. **Add the two.** $2,000 + $800 = **$2,800**.\n5. **Check the direction.** Income went to 24% and deductions to 32%. If both went to the same year, one of them is in the wrong place.\n\nAn easy mistake is to net the two items first: $25,000 - $10,000 = $15,000, and 8% × $15,000 = $1,200. That would be right only if they had to move together. They go in opposite directions, so the savings add up. Another mistake is 32% × $10,000 = $3,200 for the costs, which ignores the 24% they would have saved next year.",
           "followups": [
             "What if the bonus could not be moved?",
             "What if the rates were 24% and 24%?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.tax-saved-by-timing.card-plain": 1,
-        "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps": 2,
+        "tcp-year-end-tax-planning.tax-saved-by-timing.card-steps": 3,
         "tcp-year-end-tax-planning.tax-saved-by-timing.card-matters": 3,
         "tcp-year-end-tax-planning.tax-saved-by-timing.card-detail": 1
       }
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-matters.v2",
+          "id": "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-matters.v3",
           "preset": "card-matters",
-          "text": "Payroll elections tend to stay where they were set years ago, so this chance usually passes without a decision.\n\nSuppose an employee has $8,000 left to defer this year in the 24% bracket and will have $8,000 to defer next year in the 32% bracket. Nobody mentions the choice. The employee leaves this year's deferral pretax and, after the raise, switches to Roth because \"I earn more now and can afford the tax.\"\n\nThat is the reverse of the best order. The pretax deferral saves 24% × $8,000 = $1,920. The Roth deferral costs 32% × $8,000 = $2,560. Doing it the other way around would cost $1,920 this year and save $2,560 next year. Compared over the two years, the employee pays $1,280 more tax for the same amounts in each kind of account.\n\nThere is no notice and no penalty, only a smaller result. The adviser has to raise it in the fall, because deferrals can be changed only for paychecks that have not been paid. Once the promotion takes effect, the 24% year is over.",
+          "text": "Payroll elections tend to stay where they were set years ago, so this chance usually passes without a decision.\n\nSuppose an employee has $8,000 left to defer this year in the 24% bracket and will have $8,000 to defer next year in the 32% bracket. Nobody mentions the choice. The employee leaves this year's deferral pretax and, after the raise, switches to Roth because \"I earn more now and can afford the tax.\"\n\nThat is the reverse of the best order. The pretax deferral saves 24% × $8,000 = $1,920. The Roth deferral costs 32% × $8,000 = $2,560. Doing it the other way around would cost $1,920 this year and save $2,560 next year. Compared over the two years, the employee pays $2,560 - $1,920 = $640 more tax for the same amounts in each kind of account.\n\nThere is no notice and no penalty, only a smaller result. The adviser has to raise it in the fall, because deferrals can be changed only for paychecks that have not been paid. Once the promotion takes effect, the 24% year is over.",
           "followups": [
             "What if the promotion is only a possibility?",
             "Do pretax deferrals help more in a phase-out?",
@@ -717,7 +717,7 @@
       "versions": {
         "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-plain": 1,
         "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-example": 2,
-        "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-matters": 2,
+        "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-matters": 3,
         "tcp-year-end-tax-planning.roth-deferrals-before-a-raise.card-detail": 1
       }
     },
@@ -822,9 +822,9 @@
       "hash": "bd463961bbda",
       "answers": [
         {
-          "id": "tcp-year-end-tax-planning.bunching-comparison.card-detail.v1",
+          "id": "tcp-year-end-tax-planning.bunching-comparison.card-detail.v2",
           "preset": "card-detail",
-          "text": "The gain comes from using the standard deduction in one year and the client's real deductions in the other. Without bunching, the client is stuck near the standard deduction in both, and most of the giving has no effect.\n\n**The two plans.**\n\n- **No bunching:** $30,000 + $2,000 each year. The $2,000 is the extra for cash gifts by couples who do not itemize.\n- **Bunching:** two years of gifts go into Year 1, so $41,000 is itemized. In Year 2, there are no gifts, and the couple takes the plain $30,000.\n\n**What bunching gives up.** The non-itemizer deduction, in both years. In Year 1, the couple itemizes. In Year 2, there is no cash gift to deduct.\n\n**The break-even point.** The itemized total must be more than $34,000 in Year 1, because $64,000 - $30,000 = $34,000. Beating the $30,000 standard deduction is not enough.\n\n**What makes it work.** Gifts can be moved from year to year. State taxes and mortgage interest mostly cannot. A donor-advised fund lets the client keep paying the charities evenly.\n\n**It is a comparison of deductions, not tax.** The $7,000 has to be multiplied by the rate. If the two years have different rates, the big year belongs where the rate is higher.\n\nLeaving $2,000 in Year 2 is the most common error in this comparison.",
+          "text": "The gain comes from using the standard deduction in one year and the client's real deductions in the other. Without bunching, the client is stuck near the standard deduction in both, and most of the giving has no effect.\n\n**The two plans.**\n\n- **No bunching:** $30,000 + $2,000 each year. The $2,000 is the extra for cash gifts by couples who do not itemize.\n- **Bunching:** two years of gifts go into Year 1, so $41,000 is itemized. In Year 2, there are no gifts, and the couple takes the plain $30,000.\n\n**What bunching gives up.** The non-itemizer deduction, in both years. In Year 1, the couple itemizes. In Year 2, there is no cash gift to deduct.\n\n**The break-even point.** The itemized total must be more than $34,000 in Year 1, because $64,000 - $30,000 = $34,000. Beating the $30,000 standard deduction is not enough.\n\n**What makes it work.** Gifts can be moved from year to year. State taxes and mortgage interest mostly cannot. A donor-advised fund lets the client keep paying the charities evenly.\n\n**It is a comparison of deductions, not tax.** The $7,000 has to be multiplied by the rate. If the two years have different rates, the big year belongs where the rate is higher.\n\nLeaving $2,000 in Year 2 is an easy error to make in this comparison.",
           "followups": [
             "How does the 0.5% floor reduce the itemized total?",
             "What if the couple kept giving $2,000 directly in Year 2?",
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.bunching-comparison.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.bunching-comparison.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total the usual plan.** ($30,000 + $2,000) × 2 = $64,000.\n2. **Total the bunched plan, Year 1.** The couple itemizes $41,000. The standard deduction and the $2,000 are both replaced.\n3. **Total the bunched plan, Year 2.** Standard deduction only: $30,000.\n4. **Add the two years.** $41,000 + $30,000 = $71,000.\n5. **Compare.** $71,000 - $64,000 = **$7,000**.\n\nThe most common mistake is to compare only Year 1: $41,000 - $32,000 = $9,000. It leaves out the $2,000 lost in Year 2. The second is to compare with the standard deduction alone, $71,000 - $60,000 = $11,000, which forgets that the usual plan earned the extra $2,000 in both years. The right answer sits below both of these. Write down four numbers, two years for each plan, before you subtract.",
+          "text": "1. **Total the usual plan.** ($30,000 + $2,000) × 2 = $64,000.\n2. **Total the bunched plan, Year 1.** The couple itemizes $41,000. The standard deduction and the $2,000 are both replaced.\n3. **Total the bunched plan, Year 2.** Standard deduction only: $30,000.\n4. **Add the two years.** $41,000 + $30,000 = $71,000.\n5. **Compare.** $71,000 - $64,000 = **$7,000**.\n\nAn easy mistake is to compare only Year 1: $41,000 - $32,000 = $9,000. It leaves out the $2,000 lost in Year 2. The second is to compare with the standard deduction alone, $71,000 - $60,000 = $11,000, which forgets that the usual plan earned the extra $2,000 in both years. The right answer sits below both of these. Write down four numbers, two years for each plan, before you subtract.",
           "followups": [
             "What if the itemized total were $36,000?",
             "What is the $7,000 worth at 24%?",
@@ -860,9 +860,9 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.bunching-comparison.card-plain": 1,
-        "tcp-year-end-tax-planning.bunching-comparison.card-steps": 2,
+        "tcp-year-end-tax-planning.bunching-comparison.card-steps": 3,
         "tcp-year-end-tax-planning.bunching-comparison.card-matters": 3,
-        "tcp-year-end-tax-planning.bunching-comparison.card-detail": 1
+        "tcp-year-end-tax-planning.bunching-comparison.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.medical-expense-bunching.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.medical-expense-bunching.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List what cannot move.** $5,000 this year and $3,000 next year.\n2. **Test December.** This year: $5,000 + $4,000 = $9,000, less the $6,000 floor = $3,000. Next year: $3,000 is under the floor, so $0. Two-year total: **$3,000**.\n3. **Test January.** This year: $5,000 is under the floor, so $0. Next year: $3,000 + $4,000 = $7,000, less $6,000 = $1,000. Two-year total: **$1,000**.\n4. **Choose.** December gives $3,000 - $1,000 = $2,000 more.\n5. **Finish in time.** The dentist must do the work, and the client must pay or charge it, by December 31.\n\nThe most common mistake is to add both years together and subtract one floor: $5,000 + $3,000 + $4,000 = $12,000, less $6,000 = $6,000. The floor applies to each year separately. Another is to deduct the whole $4,000, as if this year were already over the floor.",
+          "text": "1. **List what cannot move.** $5,000 this year and $3,000 next year.\n2. **Test December.** This year: $5,000 + $4,000 = $9,000, less the $6,000 floor = $3,000. Next year: $3,000 is under the floor, so $0. Two-year total: **$3,000**.\n3. **Test January.** This year: $5,000 is under the floor, so $0. Next year: $3,000 + $4,000 = $7,000, less $6,000 = $1,000. Two-year total: **$1,000**.\n4. **Choose.** December gives $3,000 - $1,000 = $2,000 more.\n5. **Finish in time.** The dentist must do the work, and the client must pay or charge it, by December 31.\n\nAn easy mistake is to add both years together and subtract one floor: $5,000 + $3,000 + $4,000 = $12,000, less $6,000 = $6,000. The floor applies to each year separately. Another is to deduct the whole $4,000, as if this year were already over the floor.",
           "followups": [
             "What if this year's costs were already $7,000?",
             "What if next year's AGI were only $40,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.medical-expense-bunching.card-plain": 1,
-        "tcp-year-end-tax-planning.medical-expense-bunching.card-steps": 2,
+        "tcp-year-end-tax-planning.medical-expense-bunching.card-steps": 3,
         "tcp-year-end-tax-planning.medical-expense-bunching.card-matters": 2,
         "tcp-year-end-tax-planning.medical-expense-bunching.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the SALT cap.** $14,000 is less than $40,400, so $14,000 counts.\n2. **Add the mortgage interest.** $14,000 + $6,000 = $20,000.\n3. **Compute the charitable floor.** 0.5% × $200,000 = $1,000.\n4. **Reduce the gift.** $20,000 - $1,000 = $19,000.\n5. **Add it.** $20,000 + $19,000 = **$39,000**.\n6. **Compare it with the alternative.** The 2026 standard deduction for a couple is $32,200, so they itemize.\n\nThe most common mistake is $40,000, with no floor. Another is to use 5% or 0.05% instead of 0.5%, which gives a floor of $10,000 or $100. Check the size: half of one percent of $200,000 is $1,000. A third mistake is to leave out the fund gift entirely, which gives $20,000 and points the couple to the standard deduction by error.",
+          "text": "1. **Test the SALT cap.** $14,000 is less than $40,400, so $14,000 counts.\n2. **Add the mortgage interest.** $14,000 + $6,000 = $20,000.\n3. **Compute the charitable floor.** 0.5% × $200,000 = $1,000.\n4. **Reduce the gift.** $20,000 - $1,000 = $19,000.\n5. **Add it.** $20,000 + $19,000 = **$39,000**.\n6. **Compare it with the alternative.** The 2026 standard deduction for a couple is $32,200, so they itemize.\n\nAn easy mistake is $40,000, with no floor. Another is to use 5% or 0.05% instead of 0.5%, which gives a floor of $10,000 or $100. Check the size: half of one percent of $200,000 is $1,000. A third mistake is to leave out the fund gift entirely, which gives $20,000 and points the couple to the standard deduction by error.",
           "followups": [
             "What if the couple had given $30,000?",
             "How much more is this than not bunching?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-plain": 1,
-        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps": 2,
+        "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-steps": 3,
         "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-matters": 3,
         "tcp-year-end-tax-planning.itemized-total-in-a-bunching-year.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-steps.v2",
+          "id": "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the itemized total.** $29,000. It already includes the gifts, so nothing is added to it.\n2. **Find the standard deduction.** $32,200 on a 2026 joint return.\n3. **Find the extra for cash gifts.** The lesser of the $10,000 given and the $2,000 limit: $2,000.\n4. **Add the second and third figures.** $32,200 + $2,000 = **$34,200**.\n5. **Compare.** $34,200 - $29,000 = $5,200 more than itemizing.\n\nThe most common mistake is to stop at $32,200. Another is to add the whole $10,000 of gifts to the standard deduction, which gives $42,200. The extra is limited to $2,000 for a couple. A third is to add $2,000 to the itemized total, which gives $31,000 and counts gifts twice. The two sides have to be kept apart until the last step.",
+          "text": "1. **Find the itemized total.** $29,000. It already includes the gifts, so nothing is added to it.\n2. **Find the standard deduction.** $32,200 on a 2026 joint return.\n3. **Find the extra for cash gifts.** The lesser of the $10,000 given and the $2,000 limit: $2,000.\n4. **Add the second and third figures.** $32,200 + $2,000 = **$34,200**.\n5. **Compare.** $34,200 - $29,000 = $5,200 more than itemizing.\n\nAn easy mistake is to stop at $32,200. Another is to add the whole $10,000 of gifts to the standard deduction, which gives $42,200. The extra is limited to $2,000 for a couple. A third is to add $2,000 to the itemized total, which gives $31,000 and counts gifts twice. The two sides have to be kept apart until the last step.",
           "followups": [
             "What if the itemized total were $33,500?",
             "What if all of the gifts had been stock?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-plain": 1,
-        "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-steps": 2,
+        "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-steps": 3,
         "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-matters": 2,
         "tcp-year-end-tax-planning.itemize-or-non-itemizer-deduction.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps.v3",
+          "id": "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps.v4",
           "preset": "card-steps",
-          "text": "Suppose the donor is in the 24% bracket and pays 15% on long-term gains plus the 3.8% NIIT. Leave out the 0.5% floor.\n\n1. **Give X.** Deduction: 24% × $30,000 = $7,200. Tax avoided on the gain: 18.8% × $25,000 = $4,700. Total: $7,200 + $4,700 = **$11,900**.\n2. **Give Y.** Deduction limited to basis: 24% × $20,000 = $4,800. Tax avoided on the short-term gain: 27.8% × $10,000 = $2,780. Total: $7,580.\n3. **Sell Z and give the cash.** Deduction: $7,200. The loss offsets other long-term gains: 18.8% × $15,000 = $2,820. Total: $10,020.\n4. **Compare.** X is worth the most.\n\nThe most common mistake is to choose Z and deduct its $45,000 basis. The deduction for Z is only $30,000, and giving it saves only $7,200, less than giving X or even Y.",
+          "text": "Suppose the donor is in the 24% bracket and pays 15% on long-term gains plus the 3.8% NIIT. Leave out the 0.5% floor.\n\n1. **Give X.** Deduction: 24% × $30,000 = $7,200. Tax avoided on the gain: 18.8% × $25,000 = $4,700. Total: $7,200 + $4,700 = **$11,900**.\n2. **Give Y.** Deduction limited to basis: 24% × $20,000 = $4,800. Tax avoided on the short-term gain: 27.8% × $10,000 = $2,780. Total: $7,580.\n3. **Sell Z and give the cash.** Deduction: $7,200. The loss offsets other long-term gains: 18.8% × $15,000 = $2,820. Total: $10,020.\n4. **Compare.** X is worth the most.\n\nAn easy mistake is to choose Z and deduct its $45,000 basis. The deduction for Z is only $30,000, and giving it saves only $7,200, less than giving X or even Y.",
           "followups": [
             "Could the donor give X and also sell Z?",
             "What if the donor's AGI were $80,000?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "tcp-year-end-tax-planning.choosing-stock-to-give.card-plain": 1,
-        "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps": 3,
+        "tcp-year-end-tax-planning.choosing-stock-to-give.card-steps": 4,
         "tcp-year-end-tax-planning.choosing-stock-to-give.card-matters": 3,
         "tcp-year-end-tax-planning.choosing-stock-to-give.card-detail": 1
       }

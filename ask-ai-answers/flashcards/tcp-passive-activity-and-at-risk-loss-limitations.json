@@ -6,9 +6,9 @@
       "hash": "dfdce0b79f39",
       "answers": [
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-detail.v1",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each limit asks a different question about the same loss, and a dollar of loss must satisfy all four before it reduces other income. The order matters because each limit sees only what the one before it let through.\n\n1. **Basis.** Does the owner have enough invested in the entity? For a partner, basis includes a share of all partnership debt. An S corporation shareholder counts stock and their own loans to the corporation.\n2. **At-risk.** How much could the owner really lose? Debt that no one must repay personally usually drops out here, so this limit is often tighter than basis.\n3. **Passive activity.** Did the owner take part in the business? If not, the loss can offset only passive income.\n4. **Excess business loss.** Is the total loss from all businesses above the annual threshold? This one looks at the whole return, not one activity.\n\nThe first two limits ask about money, the third about work, and the fourth about size.\n\nA loss stays under the limit that stopped it, and each limit has its own way out. The fourth is unusual: what it blocks becomes part of a net operating loss and does not return as a business loss.\n\nOn the exam, write down the amount that survives each step. The common error is to compare the original loss with every limit, which counts some dollars twice.",
+          "text": "Each limit asks a different question about the same loss, and a dollar of loss must satisfy all four before it reduces other income. The order matters because each limit sees only what the one before it let through.\n\n1. **Basis.** Does the owner have enough invested in the entity? For a partner, basis includes a share of all partnership debt. An S corporation shareholder counts stock and their own loans to the corporation.\n2. **At-risk.** How much could the owner really lose? Debt that no one must repay personally usually drops out here, so this limit is often tighter than basis.\n3. **Passive activity.** Did the owner take part in the business? If not, the loss can offset only passive income.\n4. **Excess business loss.** Is the total loss from all businesses above the annual threshold? This one looks at the whole return, not one activity.\n\nThe first two limits ask about money, the third about work, and the fourth about size.\n\nA loss stays under the limit that stopped it, and each limit has its own way out. The fourth is unusual: what it blocks becomes part of a net operating loss and does not return as a business loss.\n\nOn the exam, write down the amount that survives each step. An easy error is to compare the original loss with every limit, which counts some dollars twice.",
           "followups": [
             "What frees a loss stopped at each limit?",
             "Why is the amount at risk often lower than basis?",
@@ -46,7 +46,7 @@
         "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-plain": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-example": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-matters": 3,
-        "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-detail": 1
+        "tcp-passive-activity-and-at-risk-loss-limitations.order-of-loss-limits.card-detail": 2
       }
     },
     {
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Basis limit.** Compare the full loss with basis: $60,000 - $45,000 = **$15,000 suspended**. The $45,000 that clears moves on.\n2. **At-risk limit.** Test only what is left: $45,000 - $30,000 = **$15,000 suspended**. Now $30,000 moves on.\n3. **Passive limit.** The investor does not participate, so the loss is passive, and there is no passive income to absorb it. All **$30,000 is suspended**.\n4. **Check the total.** $15,000 + $15,000 + $30,000 = $60,000. Every dollar of the loss has one place, and the deduction is $0.\n\nThe slip that most often gives a wrong amount is comparing the original $60,000 with the amount at risk. That gives $60,000 - $30,000 = $30,000 suspended at the second limit, and the three amounts then add up to $75,000. The first $15,000 has been counted twice. Always carry forward the amount that cleared, not the amount you started with.",
+          "text": "1. **Basis limit.** Compare the full loss with basis: $60,000 - $45,000 = **$15,000 suspended**. The $45,000 that clears moves on.\n2. **At-risk limit.** Test only what is left: $45,000 - $30,000 = **$15,000 suspended**. Now $30,000 moves on.\n3. **Passive limit.** The investor does not participate, so the loss is passive, and there is no passive income to absorb it. All **$30,000 is suspended**.\n4. **Check the total.** $15,000 + $15,000 + $30,000 = $60,000. Every dollar of the loss has one place, and the deduction is $0.\n\nAn easy slip is comparing the original $60,000 with the amount at risk. That gives $60,000 - $30,000 = $30,000 suspended at the second limit, and the three amounts then add up to $75,000. The first $15,000 has been counted twice. Always carry forward the amount that cleared, not the amount you started with.",
           "followups": [
             "What if the investor worked 600 hours in the business?",
             "What if the amount at risk were $45,000 as well?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.one-loss-through-three-limits.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the cash.** The buyer could lose the down payment in either case: $100,000 at risk.\n2. **Ask whether the mortgage is recourse.** It is not, so it counts only if it is qualified nonrecourse financing.\n3. **Test the bank's loan.** It is secured by real property used in the activity and comes from an unrelated commercial lender, so it qualifies: $100,000 + $400,000 = **$500,000**.\n4. **Test the seller's loan.** The collateral is the same, but a nonrecourse loan from the person who sold the property never qualifies: $100,000 + $0 = **$100,000**.\n\nThe slip that most often gives a wrong amount is stopping at the word \"nonrecourse\" and leaving the bank's loan out, which gives $100,000 in both cases. That is right for most activities, but not for real estate. The opposite slip is counting both loans because both are mortgages on a building, which gives $500,000 for the seller's loan too.",
+          "text": "1. **Start with the cash.** The buyer could lose the down payment in either case: $100,000 at risk.\n2. **Ask whether the mortgage is recourse.** It is not, so it counts only if it is qualified nonrecourse financing.\n3. **Test the bank's loan.** It is secured by real property used in the activity and comes from an unrelated commercial lender, so it qualifies: $100,000 + $400,000 = **$500,000**.\n4. **Test the seller's loan.** The collateral is the same, but a nonrecourse loan from the person who sold the property never qualifies: $100,000 + $0 = **$100,000**.\n\nAn easy slip is stopping at the word \"nonrecourse\" and leaving the bank's loan out, which gives $100,000 in both cases. That is right for most activities, but not for real estate. The opposite slip is counting both loans because both are mortgages on a building, which gives $500,000 for the seller's loan too.",
           "followups": [
             "What if the buyer were personally liable to the seller?",
             "How much of a $120,000 loss would clear in each case?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.bank-vs-seller-mortgage.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute basis.** A partner counts a share of all partnership liabilities, nonrecourse included: $50,000 + $30,000 = $80,000.\n2. **Apply the basis limit.** The $70,000 loss is less than $80,000, so **all $70,000** clears.\n3. **Compute the amount at risk.** The nonrecourse debt is not qualified, so only the cash counts: $50,000.\n4. **Apply the at-risk limit.** Compare it with the loss that cleared basis: **$50,000** clears, and $70,000 - $50,000 = $20,000 is suspended.\n5. **Update both balances.** Basis falls to $80,000 - $70,000 = $10,000. The amount at risk falls to $50,000 - $50,000 = $0.\n\nThe slip that most often gives a wrong amount is counting the $30,000 of debt in step 3 because it counted in step 1. That puts $80,000 at risk and lets the whole $70,000 through. The reverse slip leaves the debt out of basis and suspends $20,000 at the first limit, under the wrong rule.",
+          "text": "1. **Compute basis.** A partner counts a share of all partnership liabilities, nonrecourse included: $50,000 + $30,000 = $80,000.\n2. **Apply the basis limit.** The $70,000 loss is less than $80,000, so **all $70,000** clears.\n3. **Compute the amount at risk.** The nonrecourse debt is not qualified, so only the cash counts: $50,000.\n4. **Apply the at-risk limit.** Compare it with the loss that cleared basis: **$50,000** clears, and $70,000 - $50,000 = $20,000 is suspended.\n5. **Update both balances.** Basis falls to $80,000 - $70,000 = $10,000. The amount at risk falls to $50,000 - $50,000 = $0.\n\nAn easy slip is counting the $30,000 of debt in step 3 because it counted in step 1. That puts $80,000 at risk and lets the whole $70,000 through. The reverse slip leaves the debt out of basis and suspends $20,000 at the first limit, under the wrong rule.",
           "followups": [
             "What happens to the $50,000 at the passive limit?",
             "How would personal liability for the debt change the answer?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-loss-computation.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the balance.** $5,000 is at risk after the earlier losses.\n2. **Add the year's result.** The activity breaks even, so the balance does not change.\n3. **Subtract the distribution.** Cash taken out is no longer exposed. It is larger than the balance: $12,000 - $5,000 = $7,000 below zero.\n4. **Check the cap.** The income cannot exceed the $40,000 of losses allowed before, so all **$7,000** is included in gross income.\n5. **Carry it forward.** The same $7,000 becomes a deduction from the activity next year, subject to the at-risk limit. The balance is back to $0.\n\nThe slip that most often gives a wrong amount is reporting the whole $12,000. The first $5,000 only used up the balance that was left, so it creates no income. The other slip is reporting nothing because the distribution was covered by basis. Basis is a separate test, and passing it does not settle this one.",
+          "text": "1. **Start with the balance.** $5,000 is at risk after the earlier losses.\n2. **Add the year's result.** The activity breaks even, so the balance does not change.\n3. **Subtract the distribution.** Cash taken out is no longer exposed. It is larger than the balance: $12,000 - $5,000 = $7,000 below zero.\n4. **Check the cap.** The income cannot exceed the $40,000 of losses allowed before, so all **$7,000** is included in gross income.\n5. **Carry it forward.** The same $7,000 becomes a deduction from the activity next year, subject to the at-risk limit. The balance is back to $0.\n\nAn easy slip is reporting the whole $12,000. The first $5,000 only used up the balance that was left, so it creates no income. Another slip is reporting nothing because the distribution was covered by basis. Basis is a separate test, and passing it does not settle this one.",
           "followups": [
             "What if the activity had earned $7,000 this year?",
             "What if only $4,000 of losses had been allowed before?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.at-risk-recapture.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-example.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-example.v3",
           "preset": "card-example",
-          "text": "Riley and Sam each own half of a small vending machine business. This year, Riley works 115 hours, Sam works 105, and a technician works 60. The business loses $20,000, so each owner's share is $10,000.\n\n1. **Riley.** 115 is more than 100, and no one worked more. Riley **passes**, and the $10,000 is nonpassive.\n2. **Sam.** 105 is more than 100, but Riley worked more. Sam **does not pass** this test, and no other test fits. Sam's $10,000 is passive.\n\nTwo equal owners, ten hours apart, get opposite results.\n\n**Change one fact.** The technician works 120 hours instead of 60. Now someone has worked more than Riley as well, so neither owner passes, and the whole $20,000 is passive. Riley's hours did not change. One extra week of the technician's time took the deduction away.",
+          "text": "Riley and Sam each own half of a small vending machine business. This year, Riley works 115 hours, Sam works 105, and a technician works 60. The business loses $20,000, so each owner's share is $10,000.\n\n1. **Riley.** 115 is more than 100, and no one worked more. Riley **passes**, and the $10,000 is nonpassive.\n2. **Sam.** 105 is more than 100, but Riley worked more. Sam **does not pass** this test, and no other test fits. Sam's $10,000 is passive.\n\nTwo equal owners, ten hours apart, get opposite results.\n\n**Change one fact.** The technician works 120 hours instead of 60. Now someone has worked more than Riley as well, so neither owner passes, and the whole $20,000 is passive. Riley's hours did not change. Sixty extra hours of the technician's time took the deduction away.",
           "followups": [
             "What if Riley and Sam were married?",
             "What if Riley worked exactly 120 hours too?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-example": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-example": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-matters": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.hundred-hour-test.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net all passive activities.** Losses are $30,000 + $10,000 = $40,000. A's income absorbs part of them: $40,000 - $20,000 = **$20,000 suspended**.\n2. **Find each loss activity's share.** Use this year's losses, before netting. B: $30,000 ÷ $40,000 = 75%. C: $10,000 ÷ $40,000 = 25%.\n3. **Apply the shares to the suspended amount.** B: 75% × $20,000 = **$15,000**. C: 25% × $20,000 = **$5,000**.\n4. **Check.** $15,000 + $5,000 = $20,000. A gets nothing, because it had income.\n\nThe slip that most often gives a wrong amount is splitting the $20,000 evenly, $10,000 to each. Another is using A's income against one loss at a time. Wiping out C's $10,000 first and then using the other $10,000 against B would leave B with $20,000 and C with none. A's income absorbs half of each loss instead: $15,000 of B's and $5,000 of C's.",
+          "text": "1. **Net all passive activities.** Losses are $30,000 + $10,000 = $40,000. A's income absorbs part of them: $40,000 - $20,000 = **$20,000 suspended**.\n2. **Find each loss activity's share.** Use this year's losses, before netting. B: $30,000 ÷ $40,000 = 75%. C: $10,000 ÷ $40,000 = 25%.\n3. **Apply the shares to the suspended amount.** B: 75% × $20,000 = **$15,000**. C: 25% × $20,000 = **$5,000**.\n4. **Check.** $15,000 + $5,000 = $20,000. A gets nothing, because it had income.\n\nAn easy slip is splitting the $20,000 evenly, $10,000 to each. Another is using A's income against one loss at a time. Wiping out C's $10,000 first and then using the other $10,000 against B would leave B with $20,000 and C with none. A's income absorbs half of each loss instead: $15,000 of B's and $5,000 of C's.",
           "followups": [
             "What if C also had suspended losses from last year?",
             "What if A's $20,000 were dividends?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.allocating-suspended-losses.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the $30,000.** The tenant is a corporation that Kim runs full time, so the net rent is **nonpassive**.\n2. **Add up the passive income.** Without that rent, it is $0, so no loss is used here.\n3. **Compute the rental allowance.** The reduction is 50% × ($200,000 - $100,000) = $50,000. That is more than $25,000, so the allowance is $0.\n4. **Total the loss used.** $0 + $0 = **$0**. The $45,000 is suspended, and the $30,000 of rent is taxed in full.\n\nThe slip that most often gives a wrong amount is netting the two rentals because they look alike. That uses **$30,000** of the loss, suspends $45,000 - $30,000 = $15,000, and reports no rental income at all. Another slip comes in step 3: allowing $25,000 of the loss without looking at MAGI.",
+          "text": "1. **Classify the $30,000.** The tenant is a corporation that Kim runs full time, so the net rent is **nonpassive**.\n2. **Add up the passive income.** Without that rent, it is $0, so no loss is used here.\n3. **Compute the rental allowance.** The reduction is 50% × ($200,000 - $100,000) = $50,000. That is more than $25,000, so the allowance is $0.\n4. **Total the loss used.** $0 + $0 = **$0**. The $45,000 is suspended, and the $30,000 of rent is taxed in full.\n\nAn easy slip is netting the two rentals because they look alike. That uses **$30,000** of the loss, suspends $45,000 - $30,000 = $15,000, and reports no rental income at all. Another slip comes in step 3: allowing $25,000 of the loss without looking at MAGI.",
           "followups": [
             "What if the building had a loss instead?",
             "What if Kim also had $10,000 of passive income?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.self-rental-computation.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the excess MAGI.** $130,000 - $100,000 = $30,000.\n2. **Compute the reduction.** 50% × $30,000 = $15,000.\n3. **Reduce the allowance.** $25,000 - $15,000 = $10,000.\n4. **Compare it with the net rental loss.** There is no passive income, so the loss is still $22,000. The deduction is the smaller of $10,000 and $22,000: **$10,000**.\n5. **Suspend the rest.** $22,000 - $10,000 = **$12,000**.\n\nThe slip that most often gives a wrong amount is subtracting the reduction from the loss: $22,000 - $15,000 = $7,000. The phase-out shrinks the $25,000 allowance and never touches the loss. A second slip is forgetting the 50%. That reduces the allowance by the full $30,000 and leaves nothing.",
+          "text": "1. **Find the excess MAGI.** $130,000 - $100,000 = $30,000.\n2. **Compute the reduction.** 50% × $30,000 = $15,000.\n3. **Reduce the allowance.** $25,000 - $15,000 = $10,000.\n4. **Compare it with the net rental loss.** There is no passive income, so the loss is still $22,000. The deduction is the smaller of $10,000 and $22,000: **$10,000**.\n5. **Suspend the rest.** $22,000 - $10,000 = **$12,000**.\n\nAn easy slip is subtracting the reduction from the loss: $22,000 - $15,000 = $7,000. The phase-out shrinks the $25,000 allowance and never touches the loss. A second slip is forgetting the 50%. That reduces the allowance by the full $30,000 and leaves nothing.",
           "followups": [
             "What if the loss were only $8,000?",
             "What if MAGI were $150,000?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.rental-allowance-phase-out.card-detail": 1
       }
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Apply the 750-hour test.** 800 is more than 750, so it is met.\n2. **Add all personal services.** 1,900 + 800 = 2,700 hours.\n3. **Find half.** 2,700 ÷ 2 = 1,350 hours.\n4. **Apply the more-than-half test.** 800 is less than 1,350, so it **fails**.\n5. **Conclude.** Both tests must be met. **Not a real estate professional.** The rentals stay passive.\n\nThe slip that most often gives a wrong answer is stopping after step 1. Another is to compare 800 with half of the engineering job alone: 1,900 ÷ 2 = 950. That happens to fail here too, but it is the wrong base. With 1,000 hours in the rentals, the short cut would pass, while the real test would not: total work is 2,900 hours, and half is 1,450.",
+          "text": "1. **Apply the 750-hour test.** 800 is more than 750, so it is met.\n2. **Add all personal services.** 1,900 + 800 = 2,700 hours.\n3. **Find half.** 2,700 ÷ 2 = 1,350 hours.\n4. **Apply the more-than-half test.** 800 is less than 1,350, so it **fails**.\n5. **Conclude.** Both tests must be met. **Not a real estate professional.** The rentals stay passive.\n\nAn easy slip is stopping after step 1. Another is to compare 800 with half of the engineering job alone: 1,900 ÷ 2 = 950. That happens to fail here too, but it is the wrong base. With 1,000 hours in the rentals, the short cut would pass, while the real test would not: total work is 2,900 hours, and half is 1,450.",
           "followups": [
             "What if the engineering job took only 700 hours?",
             "What if the 800 hours were split with a spouse?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-matters": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.real-estate-professional-with-a-job.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Net the passive items.** $35,000 - $12,000 = $23,000 net passive loss. The $12,000 of income is fully absorbed.\n2. **Apply the allowance to what is left.** The smaller of $23,000 and $20,000 is **$20,000**, used against nonpassive income.\n3. **Suspend the rest.** $23,000 - $20,000 = **$3,000**.\n4. **Add up the loss used.** $12,000 + $20,000 = **$32,000**. Check: $35,000 - $3,000 = $32,000.\n\nThe slip that most often gives a wrong amount is subtracting the passive income from the allowance: $20,000 - $12,000 = $8,000. That leaves $15,000 suspended and shows only $20,000 of loss used. The other slip is answering $20,000 because the allowance was the last figure computed. The question asks for the whole loss used, and the $12,000 absorbed in step 1 is part of it.",
+          "text": "1. **Net the passive items.** $35,000 - $12,000 = $23,000 net passive loss. The $12,000 of income is fully absorbed.\n2. **Apply the allowance to what is left.** The smaller of $23,000 and $20,000 is **$20,000**, used against nonpassive income.\n3. **Suspend the rest.** $23,000 - $20,000 = **$3,000**.\n4. **Add up the loss used.** $12,000 + $20,000 = **$32,000**. Check: $35,000 - $3,000 = $32,000.\n\nAn easy slip is subtracting the passive income from the allowance: $20,000 - $12,000 = $8,000. That leaves $15,000 suspended and shows only $20,000 of loss used. Another slip is answering $20,000 because the allowance was the last figure computed. The question asks for the whole loss used, and the $12,000 absorbed in step 1 is part of it.",
           "followups": [
             "What if passive income were $40,000?",
             "What if the other passive item were a loss?",
@@ -1422,9 +1422,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-matters.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-matters.v3",
           "preset": "card-matters",
-          "text": "The first layer works only if the $12,000 is truly passive, so classifying the income comes before any arithmetic. That is where returns go wrong.\n\nSuppose the $12,000 turns out to be rent from a building leased to the owner's own business. It looks like any other rent, and the preparer nets it.\n\n- **As filed:** $32,000 of the loss is used.\n- **Correct:** self-rental income is nonpassive, so it cannot absorb the loss. Only the $20,000 allowance is used, and $15,000 is suspended.\n- **Cost:** income is understated by $12,000, or $2,880 of tax at a 24% rate, plus interest.\n\nDividends or interest entered as \"investment income\" would cause the same error.\n\nWhen the income really is passive, the rule has a use in planning. This owner still has $3,000 of loss waiting. An investment that adds $3,000 of passive income would be fully covered by it, while $3,000 of bond interest would be taxed. There is a catch: any added income also raises MAGI, which takes away some of the allowance. So the owner should run both layers again with the new figures before deciding, not just the first.",
+          "text": "The first layer works only if the $12,000 is truly passive, so classifying the income comes before any arithmetic. That is where returns go wrong.\n\nSuppose the $12,000 turns out to be rent from a building leased to the owner's own business. It looks like any other rent, and the preparer nets it.\n\n- **As filed:** $32,000 of the loss is used.\n- **Correct:** self-rental income is nonpassive, so it cannot absorb the loss. It also raises MAGI by $12,000, so the allowance falls by $6,000, to $14,000. Only that is used, and $21,000 is suspended.\n- **Cost:** income is understated by $18,000, or $4,320 of tax at a 24% rate, plus interest.\n\nDividends or interest entered as \"investment income\" would cause the same error.\n\nWhen the income really is passive, the rule has a use in planning. This owner still has $3,000 of loss waiting. An investment that adds $3,000 of passive income would be fully covered by it, while $3,000 of bond interest would be taxed. There is another difference: the bond interest would also raise MAGI, which takes away some of the allowance, while passive income that the loss absorbs would not. So the owner should run both layers again with the new figures before deciding, not just the first.",
           "followups": [
             "How does higher MAGI change the allowance?",
             "What makes income passive rather than portfolio?",
@@ -1436,8 +1436,8 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-steps": 2,
-        "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-matters": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-steps": 3,
+        "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-matters": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.allowance-after-netting.card-detail": 1
       }
     },
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify this year's LLC income.** The owner materially participates, so the $15,000 is nonpassive.\n2. **Apply the special rule.** Old losses may offset the income of the activity that produced them: **$15,000** is used, and no LLC income is taxed.\n3. **Find what is left.** $40,000 - $15,000 = **$25,000**, still a passive loss.\n4. **Look for passive income.** The facts give none, so nothing more is used.\n5. **Leave the wages alone.** All $90,000 is taxed, and the $25,000 carries forward.\n\nThe slip that most often gives a wrong amount is treating all $40,000 as nonpassive once the owner starts working there. That deducts the other $25,000 from wages and shows $90,000 - $25,000 = $65,000 of taxable income. The opposite slip is to use nothing, because the $15,000 is \"nonpassive.\" That taxes $15,000 for no reason.",
+          "text": "1. **Classify this year's LLC income.** The owner materially participates, so the $15,000 is nonpassive.\n2. **Apply the special rule.** Old losses may offset the income of the activity that produced them: **$15,000** is used, and no LLC income is taxed.\n3. **Find what is left.** $40,000 - $15,000 = **$25,000**, still a passive loss.\n4. **Look for passive income.** The facts give none, so nothing more is used.\n5. **Leave the wages alone.** All $90,000 is taxed, and the $25,000 carries forward.\n\nAn easy slip is treating all $40,000 as nonpassive once the owner starts working there. That deducts the other $25,000 from wages and shows $90,000 - $25,000 = $65,000 of taxable income. The opposite slip is to use nothing, because the $15,000 is \"nonpassive.\" That taxes $15,000 for no reason.",
           "followups": [
             "What if the owner also had $6,000 of passive income?",
             "What if the LLC had earned $50,000?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-matters": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.former-passive-activity.card-detail": 1
       }
@@ -1506,9 +1506,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the loss that cleared the other limits.** All $650,000.\n2. **Offset business income and gains.** There are none. The wages are not business income, so the net business loss is $650,000.\n3. **Subtract the threshold.** $650,000 - $500,000 = **$150,000** excess business loss.\n4. **Use the allowed part.** $500,000 offsets wages: $800,000 - $500,000 = $300,000 still taxed.\n5. **Carry the excess forward.** The $150,000 becomes part of the net operating loss for next year.\n\nThe slip that most often gives a wrong amount is comparing the loss with the wages. $800,000 is more than $650,000, so the whole loss seems usable, and taxable wages come out at $150,000 instead of $300,000. A second slip adds the wages to the threshold as if they were business income. The limit then looks like $1,300,000, and no excess appears.",
+          "text": "1. **Start with the loss that cleared the other limits.** All $650,000.\n2. **Offset business income and gains.** There are none. The wages are not business income, so the net business loss is $650,000.\n3. **Subtract the threshold.** $650,000 - $500,000 = **$150,000** excess business loss.\n4. **Use the allowed part.** $500,000 offsets wages: $800,000 - $500,000 = $300,000 still taxed.\n5. **Carry the excess forward.** The $150,000 becomes part of the net operating loss for next year.\n\nAn easy slip is comparing the loss with the wages. $800,000 is more than $650,000, so the whole loss seems usable, and taxable wages come out at $150,000 instead of $300,000. A second slip adds the wages to the threshold as if they were business income. The limit then looks like $1,300,000, and no excess appears.",
           "followups": [
             "What if the couple had $100,000 of business income?",
             "What if $200,000 of the loss were passive and suspended?",
@@ -1532,7 +1532,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.excess-business-loss.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the conditions.** Entire interest, unrelated buyer, fully taxable. All **$60,000** is released.\n2. **Offset the gain.** $25,000 of the losses absorbs the $25,000 gain, so no gain is taxed.\n3. **Offset other passive income.** The facts give none.\n4. **Find what is left.** $60,000 - $25,000 = **$35,000**.\n5. **Change its character.** The $35,000 is now nonpassive and can be deducted against wages or any other income this year.\n\nThe slip that most often gives a wrong amount is stopping at step 2 and suspending the $35,000 again, as if the activity still existed. The deduction then looks like $25,000 instead of $60,000. The opposite slip is to deduct all $60,000 against wages and tax the $25,000 gain by itself. The gain comes first.",
+          "text": "1. **Check the conditions.** Entire interest, unrelated buyer, fully taxable. All **$60,000** is released.\n2. **Offset the gain.** $25,000 of the losses absorbs the $25,000 gain, so no gain is taxed.\n3. **Offset other passive income.** The facts give none.\n4. **Find what is left.** $60,000 - $25,000 = **$35,000**.\n5. **Change its character.** The $35,000 is now nonpassive and can be deducted against wages or any other income this year.\n\nAn easy slip is stopping at step 2 and suspending the $35,000 again, as if the activity still existed. The deduction then looks like $25,000 instead of $60,000. The opposite slip is to deduct all $60,000 against wages and tax the $25,000 gain by itself. The gain comes first.",
           "followups": [
             "What if the interest sold at a $10,000 loss?",
             "What if the owner sold only half?",
@@ -1676,7 +1676,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-plain": 2,
-        "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-matters": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.fully-taxable-disposition.card-detail": 1
       }
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find this year's share of the gain.** $50,000 ÷ $200,000 = 25%.\n2. **Apply it to the suspended losses.** 25% × $80,000 = **$20,000** released this year.\n3. **Find what is still suspended.** $80,000 - $20,000 = $60,000.\n4. **Check against the later years.** The other $200,000 - $50,000 = $150,000 of gain is 75% of the total, and 75% × $80,000 = $60,000.\n\nThe slip that most often gives a wrong amount is releasing all **$80,000** because the entire activity was sold. That is the rule for a sale whose gain is all recognized at once. The other slip is putting cash in the fraction. If the buyer paid $80,000 this year and $50,000 of it was gain, the numerator is still $50,000.",
+          "text": "1. **Find this year's share of the gain.** $50,000 ÷ $200,000 = 25%.\n2. **Apply it to the suspended losses.** 25% × $80,000 = **$20,000** released this year.\n3. **Find what is still suspended.** $80,000 - $20,000 = $60,000.\n4. **Check against the later years.** The other $200,000 - $50,000 = $150,000 of gain is 75% of the total, and 75% × $80,000 = $60,000.\n\nAn easy slip is releasing all **$80,000** because the entire activity was sold. That is the rule for a sale whose gain is all recognized at once. Another slip is putting cash in the fraction. If the buyer paid $80,000 this year and $50,000 of it was gain, the numerator is still $50,000.",
           "followups": [
             "What if next year's gain is $100,000?",
             "What if the buyer pays everything in the second year?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.installment-sale-of-a-passive-activity.card-detail": 1
       }
@@ -1794,9 +1794,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-steps.v2",
+          "id": "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the step-up in basis.** The heirs take the date-of-death value: $130,000 - $100,000 = $30,000.\n2. **Subtract it from the suspended losses.** $45,000 - $30,000 = **$15,000** deductible.\n3. **Put it in the right place.** It goes on the owner's final return and can offset any type of income.\n4. **Account for the rest.** The $30,000 matched by the step-up is lost. The heirs' basis is $130,000, with nothing added.\n\nThe slip that most often gives a wrong amount is deducting all **$45,000**, as if death were a taxable sale to a stranger. Another is answering **$30,000**, which is the step-up and the part that disappears. A third is deducting nothing, by mixing this up with the rule for a gift, where no one takes a deduction.",
+          "text": "1. **Find the step-up in basis.** The heirs take the date-of-death value: $130,000 - $100,000 = $30,000.\n2. **Subtract it from the suspended losses.** $45,000 - $30,000 = **$15,000** deductible.\n3. **Put it in the right place.** It goes on the owner's final return and can offset any type of income.\n4. **Account for the rest.** The $30,000 matched by the step-up is lost. The heirs' basis is $130,000, with nothing added.\n\nAn easy slip is deducting all **$45,000**, as if death were a taxable sale to a stranger. Another is answering **$30,000**, which is the step-up and the part that disappears. A third is deducting nothing, by mixing this up with the rule for a gift, where no one takes a deduction.",
           "followups": [
             "What if the step-up were $50,000?",
             "What if there were no step-up at all?",
@@ -1820,7 +1820,7 @@
       ],
       "versions": {
         "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-plain": 1,
-        "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-steps": 2,
+        "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-steps": 3,
         "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-matters": 2,
         "tcp-passive-activity-and-at-risk-loss-limitations.suspended-losses-at-death.card-detail": 1
       }

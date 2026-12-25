@@ -54,9 +54,9 @@
       "hash": "308c93b926c3",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-detail.v1",
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The computation has two parts that candidates often blend together: finding the tax, and then finding the deduction it produces.\n\n**The tax.** Net profit is first multiplied by 92.35%, because an employer would have deducted its half of these taxes. The 15.3% rate then covers Social Security (12.4%) and Medicare (2.9%). One combined rate works only because this owner's earnings are below the wage base and there are no wages from a job. If either fact changed, the two parts would have to be computed separately.\n\n**The deduction.** Half of the tax is an adjustment to income on Schedule 1. It matches the deduction an employer would take for its share. The owner gets it whether or not the owner itemizes, and it lowers AGI.\n\nThe deduction works in one direction only. It reduces income tax. It does not go back and reduce the net profit or the earnings that bear self-employment tax, so the $14,130 is final. It is also not a credit. The $7,065 reduces taxable income, and the tax saved depends on the owner's bracket.\n\nThe deduction is taken on Schedule 1 and not on Schedule C. The business profit stays at $100,000.\n\nOn the exam, check which amount is asked for. $14,130 is the tax, and $7,065 is the deduction. Both usually appear among the choices, along with $15,300, the result of forgetting the factor.",
+          "text": "The computation has two parts that candidates often blend together: finding the tax, and then finding the deduction it produces.\n\n**The tax.** Net profit is first multiplied by 92.35%, because an employer would have deducted its half of these taxes. The 15.3% rate then covers Social Security (12.4%) and Medicare (2.9%). One combined rate works only because this owner's earnings are below the wage base and there are no wages from a job. If either fact changed, the two parts would have to be computed separately.\n\n**The deduction.** Half of the tax is an adjustment to income on Schedule 1. It matches the deduction an employer would take for its share. The owner gets it whether or not the owner itemizes, and it lowers AGI.\n\nThe deduction works in one direction only. It reduces income tax. It does not go back and reduce the net profit or the earnings that bear self-employment tax, so the $14,130 is final. It is also not a credit. The $7,065 reduces taxable income, and the tax saved depends on the owner's bracket.\n\nThe deduction is taken on Schedule 1 and not on Schedule C. The business profit stays at $100,000.\n\nOn the exam, check which amount is asked for. $14,130 is the tax, and $7,065 is the deduction. Both may appear among the choices, along with $15,300, the result of forgetting the factor.",
           "followups": [
             "What if the owner had wages from a job too?",
             "Is the 0.9% Medicare tax also half deductible?",
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-steps.v2",
+          "id": "reg-other-individual-taxes.self-employment-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the earnings subject to the tax.** $100,000 × 92.35% = **$92,350**. The factor stands in for the deduction an employer gets for its half.\n2. **Check the wage base.** The owner is below it and has no wages, so both parts of the rate apply to the full amount.\n3. **Apply the combined rate.** $92,350 × 15.3% = $14,129.55, or **$14,130**.\n4. **Find the deduction.** Half is an adjustment to income: $14,130 × 50% = **$7,065**.\n5. **Stop there.** The $7,065 lowers AGI. It does not lower the $92,350, so the tax is not computed again.\n\nThe parts can be checked separately: 12.4% × $92,350 = $11,451 and 2.9% × $92,350 = $2,678, which add up to $14,130 after rounding.\n\nThe most common mistake is to skip step 1: 15.3% × $100,000 = **$15,300**, which is $1,170 too much. The next is to subtract the deduction from the profit and compute the tax on $92,935, treating the deduction as a business expense.",
+          "text": "1. **Find the earnings subject to the tax.** $100,000 × 92.35% = **$92,350**. The factor stands in for the deduction an employer gets for its half.\n2. **Check the wage base.** The owner is below it and has no wages, so both parts of the rate apply to the full amount.\n3. **Apply the combined rate.** $92,350 × 15.3% = $14,129.55, or **$14,130**.\n4. **Find the deduction.** Half is an adjustment to income: $14,130 × 50% = **$7,065**.\n5. **Stop there.** The $7,065 lowers AGI. It does not lower the $92,350, so the tax is not computed again.\n\nThe parts can be checked separately: 12.4% × $92,350 = $11,451 and 2.9% × $92,350 = $2,678, which add up to $14,130 after rounding.\n\nAn easy mistake is to skip step 1: 15.3% × $100,000 = **$15,300**, which is $1,170 too much. The next is to subtract the deduction from the profit and compute the tax on $92,935, treating the deduction as a business expense.",
           "followups": [
             "What if net profit were $250,000?",
             "Which schedule reports the tax, and which the deduction?",
@@ -92,9 +92,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.self-employment-tax-computation.card-plain": 1,
-        "reg-other-individual-taxes.self-employment-tax-computation.card-steps": 2,
+        "reg-other-individual-taxes.self-employment-tax-computation.card-steps": 3,
         "reg-other-individual-taxes.self-employment-tax-computation.card-matters": 2,
-        "reg-other-individual-taxes.self-employment-tax-computation.card-detail": 1
+        "reg-other-individual-taxes.self-employment-tax-computation.card-detail": 2
       }
     },
     {
@@ -102,9 +102,9 @@
       "hash": "5f69b6909056",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.wages-use-wage-base.card-detail.v1",
+          "id": "reg-other-individual-taxes.wages-use-wage-base.card-detail.v2",
           "preset": "card-detail",
-          "text": "The Social Security part of these taxes has a ceiling for each person for each year. Benefits are figured only on earnings up to that amount, so earnings above it bear no Social Security tax. The ceiling covers all of a person's earnings together, from every job and business.\n\n**Wages come first.** The employer has already withheld and matched Social Security tax on the $150,000 of wages. What is left under the $180,000 base is $30,000, so only that much of the business earnings bears the 12.4%. The other $20,000 is over the ceiling.\n\n**Medicare has no ceiling.** The full $50,000 bears the 2.9%.\n\nIf wages alone had reached $180,000, no self-employment earnings would bear the 12.4%, but the 2.9% would still apply to all of them.\n\nSome details decide exam questions:\n\n- **Use earnings after the 92.35% factor.** The $50,000 is already reduced. If a question gives net profit, multiply first and then compare with the room left.\n- **Each spouse has a separate wage base.** One spouse's wages do not use up the other's.\n- **The deduction follows.** Half of the smaller self-employment tax is the adjustment to income.\n\nThe typical wrong answer applies 15.3% to everything. That is right for someone with no job and modest profit. Once a W-2 appears in the facts, the two rates have to be applied separately.",
+          "text": "The Social Security part of these taxes has a ceiling for each person for each year. Benefits are figured only on earnings up to that amount, so earnings above it bear no Social Security tax. The ceiling covers all of a person's earnings together, from every job and business.\n\n**Wages come first.** The employer has already withheld and matched Social Security tax on the $150,000 of wages. What is left under the $180,000 base is $30,000, so only that much of the business earnings bears the 12.4%. The other $20,000 is over the ceiling.\n\n**Medicare has no ceiling.** The full $50,000 bears the 2.9%.\n\nIf wages alone had reached $180,000, no self-employment earnings would bear the 12.4%, but the 2.9% would still apply to all of them.\n\nSome details decide exam questions:\n\n- **Use earnings after the 92.35% factor.** The $50,000 is already reduced. If a question gives net profit, multiply first and then compare with the room left.\n- **Each spouse has a separate wage base.** One spouse's wages do not use up the other's.\n- **The deduction follows.** Half of the smaller self-employment tax is the adjustment to income.\n\nThe wrong answer to watch for applies 15.3% to everything. That is right for someone with no job and modest profit. Once a W-2 appears in the facts, the two rates have to be applied separately.",
           "followups": [
             "How does the 0.9% tax treat wages and business earnings?",
             "What if this person had two businesses?",
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.wages-use-wage-base.card-steps.v2",
+          "id": "reg-other-individual-taxes.wages-use-wage-base.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the room left under the wage base.** $180,000 - $150,000 = **$30,000**. The wages have already borne Social Security tax.\n2. **Social Security part.** Tax the smaller of the business earnings, $50,000, and the room, $30,000: $30,000 × 12.4% = **$3,720**.\n3. **Medicare part.** There is no cap, so tax all $50,000: $50,000 × 2.9% = **$1,450**.\n4. **Add them.** $3,720 + $1,450 = **$5,170** of self-employment tax.\n5. **Deduct half.** $5,170 × 50% = $2,585, an adjustment to income.\n\nThe $50,000 already includes the 92.35% factor, so do not apply it again.\n\nThe most common mistake is to apply 15.3% to the whole $50,000, which gives **$7,650**. That is $2,480 too much, exactly 12.4% of the $20,000 above the ceiling. The opposite mistake is to stop Medicare at the ceiling as well. That taxes only $30,000 at 15.3%, for $4,590, which is $580 too little.",
+          "text": "1. **Find the room left under the wage base.** $180,000 - $150,000 = **$30,000**. The wages have already borne Social Security tax.\n2. **Social Security part.** Tax the smaller of the business earnings, $50,000, and the room, $30,000: $30,000 × 12.4% = **$3,720**.\n3. **Medicare part.** There is no cap, so tax all $50,000: $50,000 × 2.9% = **$1,450**.\n4. **Add them.** $3,720 + $1,450 = **$5,170** of self-employment tax.\n5. **Deduct half.** $5,170 × 50% = $2,585, an adjustment to income.\n\nThe $50,000 already includes the 92.35% factor, so do not apply it again.\n\nAn easy mistake is to apply 15.3% to the whole $50,000, which gives **$7,650**. That is $2,480 too much, exactly 12.4% of the $20,000 above the ceiling. The opposite mistake is to stop Medicare at the ceiling as well. That taxes only $30,000 at 15.3%, for $4,590, which is $580 too little.",
           "followups": [
             "What would the tax be with no wages?",
             "What if wages had been $190,000?",
@@ -140,9 +140,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.wages-use-wage-base.card-plain": 1,
-        "reg-other-individual-taxes.wages-use-wage-base.card-steps": 2,
+        "reg-other-individual-taxes.wages-use-wage-base.card-steps": 3,
         "reg-other-individual-taxes.wages-use-wage-base.card-matters": 3,
-        "reg-other-individual-taxes.wages-use-wage-base.card-detail": 1
+        "reg-other-individual-taxes.wages-use-wage-base.card-detail": 2
       }
     },
     {
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.several-businesses-and-spouses.card-steps.v2",
+          "id": "reg-other-individual-taxes.several-businesses-and-spouses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Combine the first spouse's businesses.** Both belong to one person: $60,000 - $20,000 = **$40,000**.\n2. **Look at the second spouse alone.** A $15,000 loss means no self-employment tax for that spouse. It is not moved to the first spouse.\n3. **State the answer.** Net profit for self-employment tax is **$40,000**, all of it the first spouse's.\n4. **If the tax is needed,** apply the factor and the rate: $40,000 × 92.35% = $36,940, and $36,940 × 15.3% = $5,652. This assumes that the first spouse has no wages.\n5. **For income tax,** combine all three: $60,000 - $20,000 - $15,000 = $25,000 on the joint return.\n\nThe most common mistake is to use the $25,000 for both taxes. It gives a self-employment tax of $25,000 × 92.35% × 15.3% = **$3,532**, which is $2,120 too low. The reverse mistake is to tax the $60,000 business by itself, ignoring the same person's second business. That gives $8,478, too high by $2,826.",
+          "text": "1. **Combine the first spouse's businesses.** Both belong to one person: $60,000 - $20,000 = **$40,000**.\n2. **Look at the second spouse alone.** A $15,000 loss means no self-employment tax for that spouse. It is not moved to the first spouse.\n3. **State the answer.** Net profit for self-employment tax is **$40,000**, all of it the first spouse's.\n4. **If the tax is needed,** apply the factor and the rate: $40,000 × 92.35% = $36,940, and $36,940 × 15.3% = $5,652. This assumes that the first spouse has no wages.\n5. **For income tax,** combine all three: $60,000 - $20,000 - $15,000 = $25,000 on the joint return.\n\nAn easy mistake is to use the $25,000 for both taxes. It gives a self-employment tax of $25,000 × 92.35% × 15.3% = **$3,532**, which is $2,120 too low. The reverse mistake is to tax the $60,000 business by itself, ignoring the same person's second business. That gives $8,478, too high by $2,826.",
           "followups": [
             "What if one spouse owned all three businesses?",
             "What if the second spouse had a $15,000 profit?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-other-individual-taxes.several-businesses-and-spouses.card-plain": 1,
-        "reg-other-individual-taxes.several-businesses-and-spouses.card-steps": 2,
+        "reg-other-individual-taxes.several-businesses-and-spouses.card-steps": 3,
         "reg-other-individual-taxes.several-businesses-and-spouses.card-matters": 2,
         "reg-other-individual-taxes.several-businesses-and-spouses.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.additional-medicare-withholding.card-steps.v2",
+          "id": "reg-other-individual-taxes.additional-medicare-withholding.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Combine the wages.** On a joint return both spouses count: $180,000 + $180,000 = **$360,000**.\n2. **Subtract the joint threshold.** $360,000 - $250,000 = **$110,000**. Only the excess is taxed.\n3. **Apply the rate.** $110,000 × 0.9% = **$990** owed.\n4. **Check the withholding, one employer at a time.** Each withholds only on wages above $200,000. Each pays $180,000, so **$0** is withheld.\n5. **Find the balance.** $990 - $0 = **$990**, due with the return on Form 8959.\n\nThe most common mistake is to compare each spouse with $200,000 and answer that nothing is owed, $990 too little. Another is to give the couple two single thresholds: $360,000 - $400,000 leaves no excess, and again the answer is $0. A third is to use one $200,000 threshold for the couple: 0.9% × $160,000 = $1,440, which is $450 too much.",
+          "text": "1. **Combine the wages.** On a joint return both spouses count: $180,000 + $180,000 = **$360,000**.\n2. **Subtract the joint threshold.** $360,000 - $250,000 = **$110,000**. Only the excess is taxed.\n3. **Apply the rate.** $110,000 × 0.9% = **$990** owed.\n4. **Check the withholding, one employer at a time.** Each withholds only on wages above $200,000. Each pays $180,000, so **$0** is withheld.\n5. **Find the balance.** $990 - $0 = **$990**, due with the return on Form 8959.\n\nAn easy mistake is to compare each spouse with $200,000 and answer that nothing is owed, $990 too little. Another is to give the couple two single thresholds: $360,000 - $400,000 leaves no excess, and again the answer is $0. A third is to use one $200,000 threshold for the couple: 0.9% × $160,000 = $1,440, which is $450 too much.",
           "followups": [
             "What if one spouse earned $230,000 and the other nothing?",
             "What if one spouse also had a self-employment loss?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "reg-other-individual-taxes.additional-medicare-withholding.card-plain": 1,
-        "reg-other-individual-taxes.additional-medicare-withholding.card-steps": 2,
+        "reg-other-individual-taxes.additional-medicare-withholding.card-steps": 3,
         "reg-other-individual-taxes.additional-medicare-withholding.card-matters": 2,
         "reg-other-individual-taxes.additional-medicare-withholding.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.niit-computation.card-steps.v2",
+          "id": "reg-other-individual-taxes.niit-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the threshold.** Single: **$200,000**.\n2. **Find the excess of MAGI.** $230,000 - $200,000 = **$30,000**. This includes wages and every other kind of income in MAGI.\n3. **Compare with net investment income.** $50,000 against $30,000. The lesser is **$30,000**.\n4. **Apply the rate.** $30,000 × 3.8% = **$1,140**.\n\nThe comparison can come out the other way. If only $10,000 of the $230,000 were investment income, the tax would be on $10,000, or $380, even though MAGI is $30,000 over the line.\n\nThe most common mistake is to tax all of the investment income: $50,000 × 3.8% = **$1,900**, which is $760 too much. Another is to use the joint threshold of $250,000 for a single person. MAGI would then be under the line, and the answer would be **$0**.",
+          "text": "1. **Pick the threshold.** Single: **$200,000**.\n2. **Find the excess of MAGI.** $230,000 - $200,000 = **$30,000**. This includes wages and every other kind of income in MAGI.\n3. **Compare with net investment income.** $50,000 against $30,000. The lesser is **$30,000**.\n4. **Apply the rate.** $30,000 × 3.8% = **$1,140**.\n\nThe comparison can come out the other way. If only $10,000 of the $230,000 were investment income, the tax would be on $10,000, or $380, even though MAGI is $30,000 over the line.\n\nAn easy mistake is to tax all of the investment income: $50,000 × 3.8% = **$1,900**, which is $760 too much. Another is to use the joint threshold of $250,000 for a single person. MAGI would then be under the line, and the answer would be **$0**.",
           "followups": [
             "What if this were a joint return?",
             "What if MAGI rose to $260,000?",
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.niit-computation.card-matters.v2",
+          "id": "reg-other-individual-taxes.niit-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "Nobody withholds this tax, and brokers do not mention it, so it is usually discovered when the return is prepared.\n\nSuppose Sam, who is single with $180,000 of wages, sells stock at a $50,000 long-term gain. Sam reads that the rate on such gains is 15% and sets aside $7,500.\n\n- **MAGI** is $230,000, which is $30,000 over the threshold.\n- **The extra tax** is 3.8% × $30,000 = $1,140.\n\nSam is short by $1,140. If the preparer leaves out Form 8960, the return understates tax by the same amount, and the IRS can work it out from the information it already has.\n\nThe tax can also change what other income is worth. While Sam's MAGI is between $200,000 and $250,000, each extra $1,000 of wages brings another $1,000 of the gain into the tax and costs $38 more. The wages themselves do not bear the 3.8%, but they lift the gain over the line.\n\nSelling part of the stock in January rather than all of it in December might have kept both years under the threshold. That choice exists only for an investor who knows about the tax before the sale.",
+          "text": "Nobody withholds this tax, and brokers do not mention it, so it is usually discovered when the return is prepared.\n\nSuppose Sam, who is single with $180,000 of wages, sells stock at a $50,000 long-term gain. Sam reads that the rate on such gains is 15% and sets aside $7,500.\n\n- **MAGI** is $230,000, which is $30,000 over the threshold.\n- **The extra tax** is 3.8% × $30,000 = $1,140.\n\nSam is short by $1,140. If the preparer leaves out Form 8960, the return understates tax by the same amount, and the IRS can work it out from the information it already has.\n\nThe tax can also change what other income is worth. While Sam's MAGI is between $200,000 and $250,000, each extra $1,000 of wages brings another $1,000 of the gain into the tax and costs $38 more. The wages themselves do not bear the 3.8%, but they lift the gain over the line.\n\nSelling part of the stock in January rather than all of it in December could have saved most of the tax, because each year has its own $20,000 of room under the threshold. That choice exists only for an investor who knows about the tax before the sale.",
           "followups": [
             "Do IRA withdrawals raise this tax?",
             "Which business income counts as investment income?",
@@ -380,8 +380,8 @@
       ],
       "versions": {
         "reg-other-individual-taxes.niit-computation.card-plain": 1,
-        "reg-other-individual-taxes.niit-computation.card-steps": 2,
-        "reg-other-individual-taxes.niit-computation.card-matters": 2,
+        "reg-other-individual-taxes.niit-computation.card-steps": 3,
+        "reg-other-individual-taxes.niit-computation.card-matters": 3,
         "reg-other-individual-taxes.niit-computation.card-detail": 1
       }
     },
@@ -390,9 +390,9 @@
       "hash": "e204bcf107cc",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.total-tax-with-niit.card-detail.v1",
+          "id": "reg-other-individual-taxes.total-tax-with-niit.card-detail.v2",
           "preset": "card-detail",
-          "text": "An individual's total tax is built in layers, and the order decides what a credit can reach.\n\n1. **Regular income tax** is computed first. Here it is $45,000. The investment income is already taxed here once, at whatever rates apply to it.\n2. **Nonrefundable credits** come off that layer: $45,000 - $1,000 = $44,000. They can take it to zero but no lower.\n3. **Other taxes** are added afterward. These include self-employment tax, the 0.9% additional Medicare tax, and the 3.8% net investment income tax. A nonrefundable credit does not reduce them.\n\nFor the third layer, the 3.8% applies to the lesser of two amounts. This person has $60,000 of net investment income but is only $40,000 over the $200,000 threshold, so $40,000 is taxed. The other $20,000 lies under the line.\n\nTwo features of the facts matter. The filing status sets the threshold, so the same income on a joint return would be under $250,000 and owe none of the 3.8% tax. And the credit is nonrefundable, so it stays in the second layer.\n\nPayments are not part of total tax. Withholding and estimated payments are subtracted later, to find the balance due or the refund. An exam question that asks for \"total tax\" wants the figure before payments.\n\nThe usual wrong answers tax the whole $60,000, or stop after the credit.",
+          "text": "An individual's total tax is built in layers, and the order decides what a credit can reach.\n\n1. **Regular income tax** is computed first. Here it is $45,000. The investment income is already taxed here once, at whatever rates apply to it.\n2. **Nonrefundable credits** come off that layer: $45,000 - $1,000 = $44,000. They can take it to zero but no lower.\n3. **Other taxes** are added afterward. These include self-employment tax, the 0.9% additional Medicare tax, and the 3.8% net investment income tax. A nonrefundable credit does not reduce them.\n\nFor the third layer, the 3.8% applies to the lesser of two amounts. This person has $60,000 of net investment income but is only $40,000 over the $200,000 threshold, so $40,000 is taxed. The other $20,000 lies under the line.\n\nTwo features of the facts matter. The filing status sets the threshold, so the same income on a joint return would be under $250,000 and owe none of the 3.8% tax. And the credit is nonrefundable, so it stays in the second layer.\n\nPayments are not part of total tax. Withholding and estimated payments are subtracted later, to find the balance due or the refund. An exam question that asks for \"total tax\" wants the figure before payments.\n\nThe wrong answers to watch for tax the whole $60,000, or stop after the credit.",
           "followups": [
             "What if the credit were larger than the regular tax?",
             "Which figure is used for the estimated tax safe harbor?",
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.total-tax-with-niit.card-steps.v2",
+          "id": "reg-other-individual-taxes.total-tax-with-niit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the credit off the regular tax.** $45,000 - $1,000 = **$44,000**. A nonrefundable credit reduces this layer only.\n2. **Find MAGI above the threshold.** For a single filer, $240,000 - $200,000 = **$40,000**.\n3. **Choose the lesser.** Net investment income is $60,000 and the excess is $40,000, so use **$40,000**.\n4. **Compute the 3.8% tax.** $40,000 × 3.8% = **$1,520**.\n5. **Add the layers.** $44,000 + $1,520 = **$45,520**.\n\nThe order matters in step 1. If the credit were $46,000, regular tax would fall to $0 and the extra $1,000 of credit would not reach the $1,520.\n\nThe most common mistake is to tax all of the investment income. $60,000 × 3.8% = $2,280, for a total of **$46,280**, which is $760 too much. The other is to stop after step 1 and report **$44,000**, forgetting that more taxes are added after the credits.",
+          "text": "1. **Take the credit off the regular tax.** $45,000 - $1,000 = **$44,000**. A nonrefundable credit reduces this layer only.\n2. **Find MAGI above the threshold.** For a single filer, $240,000 - $200,000 = **$40,000**.\n3. **Choose the lesser.** Net investment income is $60,000 and the excess is $40,000, so use **$40,000**.\n4. **Compute the 3.8% tax.** $40,000 × 3.8% = **$1,520**.\n5. **Add the layers.** $44,000 + $1,520 = **$45,520**.\n\nThe order matters in step 1. If the credit were $46,000, regular tax would fall to $0 and the extra $1,000 of credit would not reach the $1,520.\n\nAn easy mistake is to tax all of the investment income. $60,000 × 3.8% = $2,280, for a total of **$46,280**, which is $760 too much. Another is to stop after step 1 and report **$44,000**, forgetting that more taxes are added after the credits.",
           "followups": [
             "What would the total be on a joint return?",
             "What if all of the income were wages?",
@@ -428,9 +428,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.total-tax-with-niit.card-plain": 1,
-        "reg-other-individual-taxes.total-tax-with-niit.card-steps": 2,
+        "reg-other-individual-taxes.total-tax-with-niit.card-steps": 3,
         "reg-other-individual-taxes.total-tax-with-niit.card-matters": 2,
-        "reg-other-individual-taxes.total-tax-with-niit.card-detail": 1
+        "reg-other-individual-taxes.total-tax-with-niit.card-detail": 2
       }
     },
     {
@@ -534,9 +534,9 @@
       "hash": "17231971e343",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-detail.v1",
+          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-detail.v2",
           "preset": "card-detail",
-          "text": "Parents in high brackets once put investments in their children's names so that the income would be taxed at a child's low rate. The kiddie tax removes that advantage by taxing the child's investment income above a small amount at the parents' rate. It covers a child for as long as the child is likely to live off the parents.\n\n- **Under 18.** Always covered. It makes no difference how much the child earns.\n- **Age 18.** Covered unless the child's earned income is more than half of the child's own support.\n- **19 through 23.** Covered only if the child is a full-time student, with the same earned income test. A 21-year-old who is not a student is outside the rule.\n- **24 and over.** Never covered.\n\nAge and student status are decided by the situation at the end of the year.\n\nThree more conditions apply to everyone. The child has unearned income above the threshold, has at least one living parent, and does not file a joint return.\n\nThe support test looks only at *earned* income, such as wages. A student who pays every bill from a trust fund or dividends has not met it. The comparison is with the child's support, not with the parents' income.\n\nThe rule does not depend on whether the parents claim the child as a dependent. On the exam, go through age, student status, and earned income in that order. The facts usually fail at only one of them.",
+          "text": "Parents in high brackets once put investments in their children's names so that the income would be taxed at a child's low rate. The kiddie tax removes that advantage by taxing the child's investment income above a small amount at the parents' rate. It covers a child for as long as the child is likely to live off the parents.\n\n- **Under 18.** Always covered. It makes no difference how much the child earns.\n- **Age 18.** Covered unless the child's earned income is more than half of the child's own support.\n- **19 through 23.** Covered only if the child is a full-time student, with the same earned income test. A 21-year-old who is not a student is outside the rule.\n- **24 and over.** Never covered.\n\nAge is tested at the end of the year. A full-time student is one enrolled full time during at least five calendar months of the year.\n\nThree more conditions apply to everyone. The child has unearned income above the threshold, has at least one living parent, and does not file a joint return.\n\nThe support test looks only at *earned* income, such as wages. A student who pays every bill from a trust fund or dividends has not met it. The comparison is with the child's support, not with the parents' income.\n\nThe rule does not depend on whether the parents claim the child as a dependent. On the exam, go through age, student status, and earned income in that order. The facts usually fail at only one of them.",
           "followups": [
             "How much unearned income is protected from the parents' rate?",
             "Are a covered child's wages taxed at the parents' rate?",
@@ -558,9 +558,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-matters.v3",
+          "id": "reg-other-individual-taxes.kiddie-tax-ages.card-matters.v4",
           "preset": "card-matters",
-          "text": "Families often give a college student stock that has gone up in value, expecting the student to sell it and pay little tax. The plan depends entirely on whether the student is covered.\n\nSuppose Dana's parents give Dana, a 21-year-old full-time student, stock with a $20,000 long-term gain. Dana earned $4,000 last summer and is supported by the family. Dana sells the stock.\n\n- **What they planned.** Tax at Dana's own rate, which could be zero on long-term gains.\n- **What the rule does.** With a base amount of $1,350, everything above $2,700 is taxed at the parents' rate: $20,000 - $2,700 = $17,300. At 15%, that is $2,595.\n\nIf the return is prepared with the ordinary tables, the family gets a bill later for the $2,595 plus interest.\n\nThe facts at year-end decide the matter, so timing can solve the problem honestly. If Dana sells in the year of turning 24, or in a year when Dana has finished school and works, the rule no longer applies. A family that asks \"how old, still a student, and earning how much?\" before the sale keeps the choice. After the sale, the year's result is fixed.",
+          "text": "Families often give a college student stock that has gone up in value, expecting the student to sell it and pay little tax. The plan depends entirely on whether the student is covered.\n\nSuppose Dana's parents give Dana, a 21-year-old full-time student, stock with a $20,000 long-term gain. Dana earned $4,000 last summer and is supported by the family. Dana sells the stock.\n\n- **What they planned.** Tax at Dana's own rate, which could be zero on long-term gains.\n- **What the rule does.** With a base amount of $1,350, everything above $2,700 is taxed at the parents' rate: $20,000 - $2,700 = $17,300. At 15%, that is $2,595.\n\nIf the return is prepared with the ordinary tables, the family gets a bill later for the $2,595 plus interest.\n\nThe facts of the year of sale decide the matter, so timing can solve the problem honestly. If Dana sells in the year of turning 24, or in a year after the one in which Dana finished school, the rule no longer applies. A family that asks \"how old, still a student, and earning how much?\" before the sale keeps the choice. After the sale, the year's result is fixed.",
           "followups": [
             "How do the three layers of the kiddie tax work?",
             "Does a job help a student under 18?",
@@ -573,8 +573,8 @@
       "versions": {
         "reg-other-individual-taxes.kiddie-tax-ages.card-plain": 1,
         "reg-other-individual-taxes.kiddie-tax-ages.card-example": 2,
-        "reg-other-individual-taxes.kiddie-tax-ages.card-matters": 3,
-        "reg-other-individual-taxes.kiddie-tax-ages.card-detail": 1
+        "reg-other-individual-taxes.kiddie-tax-ages.card-matters": 4,
+        "reg-other-individual-taxes.kiddie-tax-ages.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-steps.v2",
+          "id": "reg-other-individual-taxes.kiddie-tax-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **First layer: tax free.** The standard deduction covers $1,350. Left: $7,700 - $1,350 = $6,350.\n2. **Second layer: the child's own rate.** The next $1,350 is taxed as the child's. Left: $6,350 - $1,350 = **$5,000**.\n3. **Third layer: the parents' rate.** All of the remaining **$5,000**.\n\nA shorter way is to double the base amount and subtract once: $7,700 - (2 × $1,350) = $5,000.\n\nTo see the effect, suppose that all of the income is taxed at ordinary rates, 10% for the child and 32% for the parents. The tax is 10% × $1,350 = $135 plus 32% × $5,000 = $1,600, or $1,735. At the child's rate throughout, it would be 10% × $6,350 = $635.\n\nThe most common mistake is to subtract $1,350 only once and send **$6,350** to the parents' rate. That overstates the tax by (32% - 10%) × $1,350 = $297. The other is to tax the full **$7,700** at the parents' rate, leaving out both protected layers.",
+          "text": "1. **First layer: tax free.** The standard deduction covers $1,350. Left: $7,700 - $1,350 = $6,350.\n2. **Second layer: the child's own rate.** The next $1,350 is taxed as the child's. Left: $6,350 - $1,350 = **$5,000**.\n3. **Third layer: the parents' rate.** All of the remaining **$5,000**.\n\nA shorter way is to double the base amount and subtract once: $7,700 - (2 × $1,350) = $5,000.\n\nTo see the effect, suppose that all of the income is taxed at ordinary rates, 10% for the child and 32% for the parents. The tax is 10% × $1,350 = $135 plus 32% × $5,000 = $1,600, or $1,735. At the child's rate throughout, it would be 10% × $6,350 = $635.\n\nAn easy mistake is to subtract $1,350 only once and send **$6,350** to the parents' rate. That overstates the tax by (32% - 10%) × $1,350 = $297. Another is to tax the full **$7,700** at the parents' rate, leaving out both protected layers.",
           "followups": [
             "What if the child also had summer wages?",
             "What if the parents were in the 12% bracket?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "reg-other-individual-taxes.kiddie-tax-computation.card-plain": 1,
-        "reg-other-individual-taxes.kiddie-tax-computation.card-steps": 2,
+        "reg-other-individual-taxes.kiddie-tax-computation.card-steps": 3,
         "reg-other-individual-taxes.kiddie-tax-computation.card-matters": 3,
         "reg-other-individual-taxes.kiddie-tax-computation.card-detail": 1
       }
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.estimated-tax-due-dates.card-matters.v2",
+          "id": "reg-other-individual-taxes.estimated-tax-due-dates.card-matters.v3",
           "preset": "card-matters",
-          "text": "The government needs its money during the year, and so does a taxpayer's own budget. The four dates spread the load. Someone who does not know them faces a large bill at the worst time.\n\nTake Mira, who opened a shop this year and expects to owe $24,000. Mira plans to \"settle up in April.\"\n\n- **The penalty.** Four installments of $6,000 were due during the year and none was paid. The charge runs on each one from its own date, and it is not deductible.\n- **The cash.** On April 15 Mira owes the whole $24,000 for last year and also the first installment for this one. If the shop earns the same amount, that is another $6,000. The next $6,000 follows on June 15, two months later.\n\nIn all, $36,000 has to be found within 61 days. A shop can be profitable and still fail to manage that.\n\nThe other common slip is to save by calendar quarter. Mira would then have the June payment ready at the end of June, two weeks late, every year. Setting aside part of each week's receipts and marking the four actual dates avoids both problems.",
+          "text": "The government needs its money during the year, and so does a taxpayer's own budget. The four dates spread the load. Someone who does not know them faces a large bill at the worst time.\n\nTake Mira, who opened a shop this year and expects to owe $24,000. Mira plans to \"settle up in April.\"\n\n- **The penalty.** Four installments were due during the year and none was paid. The charge runs on each one from its own date, and it is not deductible.\n- **The cash.** On April 15 Mira owes the whole $24,000 for last year and also the first installment for this one. If the shop earns the same amount, that is another $6,000. The next $6,000 follows on June 15, two months later.\n\nIn all, $36,000 has to be found within 61 days. A shop can be profitable and still fail to manage that.\n\nAnother easy slip is to save by calendar quarter. Mira would then have the June payment ready at the end of June, two weeks late, every year. Setting aside part of each week's receipts and marking the four actual dates avoids both problems.",
           "followups": [
             "What target should Mira's payments aim for?",
             "How is the penalty rate set?",
@@ -669,7 +669,7 @@
       "versions": {
         "reg-other-individual-taxes.estimated-tax-due-dates.card-plain": 1,
         "reg-other-individual-taxes.estimated-tax-due-dates.card-example": 2,
-        "reg-other-individual-taxes.estimated-tax-due-dates.card-matters": 2,
+        "reg-other-individual-taxes.estimated-tax-due-dates.card-matters": 3,
         "reg-other-individual-taxes.estimated-tax-due-dates.card-detail": 1
       }
     },
@@ -678,9 +678,9 @@
       "hash": "28e217711564",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-detail.v1",
+          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-detail.v2",
           "preset": "card-detail",
-          "text": "Nobody knows this year's tax until the year is over, so the law does not ask for a perfect estimate. It sets two targets, and meeting the lower one is enough to avoid the penalty.\n\n- **Current year: 90% of this year's tax.** Useful when income is falling. The drawback is that the target moves as the year goes on.\n- **Prior year: 100% or 110% of last year's tax.** This amount is known from the start and never moves, so it is useful when income is rising. It is **110%** if last year's AGI was over $150,000 ($75,000 for married filing separately), and 100% otherwise.\n\nThis taxpayer's income is rising. Last year's AGI of $200,000 brings in the 110%, and $22,000 is less than $27,000.\n\nDetails that decide the answer:\n\n- The AGI test looks at **last year's** AGI, not this year's.\n- Last year must have been a full 12-month year, and a return must have been filed for it.\n- The payments must be on time, a quarter of the target at each date. Reaching $22,000 only in January is not enough.\n- Withholding counts toward the target, along with estimates.\n\nA safe harbor protects against the *penalty*, not the tax. The other $8,000 is still due with the return.\n\nOn the exam, compute both figures and take the lesser. The usual trap is an AGI over $150,000 hidden in the facts.",
+          "text": "Nobody knows this year's tax until the year is over, so the law does not ask for a perfect estimate. It sets two targets, and meeting the lower one is enough to avoid the penalty.\n\n- **Current year: 90% of this year's tax.** Useful when income is falling. The drawback is that the target moves as the year goes on.\n- **Prior year: 100% or 110% of last year's tax.** This amount is known from the start and never moves, so it is useful when income is rising. It is **110%** if last year's AGI was over $150,000 ($75,000 for married filing separately), and 100% otherwise.\n\nThis taxpayer's income is rising. Last year's AGI of $200,000 brings in the 110%, and $22,000 is less than $27,000.\n\nDetails that decide the answer:\n\n- The AGI test looks at **last year's** AGI, not this year's.\n- Last year must have been a full 12-month year, and a return must have been filed for it.\n- The payments must be on time, a quarter of the target at each date. Reaching $22,000 only in January is not enough.\n- Withholding counts toward the target, along with estimates.\n\nA safe harbor protects against the *penalty*, not the tax. The other $8,000 is still due with the return.\n\nOn the exam, compute both figures and take the lesser. A trap to watch for is an AGI over $150,000 hidden in the facts.",
           "followups": [
             "What if last year's AGI had been $140,000?",
             "Are there cases with no penalty and no safe harbor?",
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-steps.v2",
+          "id": "reg-other-individual-taxes.estimated-tax-safe-harbor.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Current-year target.** 90% × $30,000 = **$27,000**.\n2. **Choose the prior-year percentage.** Last year's AGI was $200,000, which is over $150,000, so use 110%.\n3. **Prior-year target.** 110% × $20,000 = **$22,000**.\n4. **Take the lesser.** $22,000 is less than $27,000, so the required annual payment is **$22,000**.\n5. **Divide by the four dates.** $22,000 ÷ 4 = $5,500 each, less any withholding.\n\nThe rest of the tax, $30,000 - $22,000 = $8,000, is due with the return and brings no penalty.\n\nIf this year's tax were going to fall to $18,000, step 1 would give $16,200 and become the lower target.\n\nThe most common mistake is to use 100% of last year's tax and pay **$20,000**. It misses both targets and leaves the taxpayer $2,000 short. Another is to aim at 90% because \"this year is what counts\" and pay **$27,000**. That brings no penalty, but it hands over $5,000 months earlier than necessary.",
+          "text": "1. **Current-year target.** 90% × $30,000 = **$27,000**.\n2. **Choose the prior-year percentage.** Last year's AGI was $200,000, which is over $150,000, so use 110%.\n3. **Prior-year target.** 110% × $20,000 = **$22,000**.\n4. **Take the lesser.** $22,000 is less than $27,000, so the required annual payment is **$22,000**.\n5. **Divide by the four dates.** $22,000 ÷ 4 = $5,500 each, less any withholding.\n\nThe rest of the tax, $30,000 - $22,000 = $8,000, is due with the return and brings no penalty.\n\nIf this year's tax were going to fall to $18,000, step 1 would give $16,200 and become the lower target.\n\nAn easy mistake is to use 100% of last year's tax and pay **$20,000**. It misses both targets and leaves the taxpayer $2,000 short. Another is to aim at 90% because \"this year is what counts\" and pay **$27,000**. That brings no penalty, but it hands over $5,000 months earlier than necessary.",
           "followups": [
             "What if withholding already covers $15,000?",
             "What if last year's return covered only six months?",
@@ -716,9 +716,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.estimated-tax-safe-harbor.card-plain": 1,
-        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-steps": 2,
+        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-steps": 3,
         "reg-other-individual-taxes.estimated-tax-safe-harbor.card-matters": 2,
-        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-detail": 1
+        "reg-other-individual-taxes.estimated-tax-safe-harbor.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "cf274c1e9ad1",
       "answers": [
         {
-          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-detail.v1",
+          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-detail.v2",
           "preset": "card-detail",
-          "text": "The penalty asks when tax was paid, and it asks separately for each of the four due dates. The two kinds of payment are dated in different ways.\n\n**Estimated payments count on the day they are made.** A payment in January cannot have been there in April, June, or September. However large it is, the shortfalls on those dates remain, and the penalty on them has been running all along.\n\n**Withholding is treated as paid evenly through the year.** The law assumes that a quarter of the year's total withholding arrived by each due date, whenever it really left the paycheck. So a large amount withheld in December is spread back over all four dates and fills the early gaps.\n\nThe rule saves everyone from tracking each payday. It also gives employees who are behind a legitimate way to catch up. A taxpayer may elect to use the actual dates instead, which helps someone whose withholding came mostly early in the year.\n\nLimits to keep in mind:\n\n- The withholding must happen by the last paycheck of the year.\n- The total must be large enough to cover the required amount on all four dates.\n- A person with no wages has nothing to withhold from.\n\nOn the exam, a taxpayer behind on payments late in the year is usually offered both choices. The large January estimate cures only the fourth installment.",
+          "text": "The penalty asks when tax was paid, and it asks separately for each of the four due dates. The two kinds of payment are dated in different ways.\n\n**Estimated payments count on the day they are made.** A payment in January cannot have been there in April, June, or September. However large it is, the shortfalls on those dates remain, and the penalty on them has been running all along.\n\n**Withholding is treated as paid evenly through the year.** The law assumes that a quarter of the year's total withholding arrived by each due date, whenever it really left the paycheck. So a large amount withheld in December is spread back over all four dates and fills the early gaps.\n\nThe rule saves everyone from tracking each payday. It also gives employees who are behind a legitimate way to catch up. A taxpayer may elect to use the actual dates instead, which helps someone whose withholding came mostly early in the year.\n\nLimits to keep in mind:\n\n- The withholding must happen by the last paycheck of the year.\n- The total must be large enough to cover the required amount on all four dates.\n- A person with no wages has nothing to withhold from.\n\nOn the exam, a taxpayer behind on payments late in the year may be offered both choices. The large January estimate cures only the fourth installment.",
           "followups": [
             "How is the penalty figured for each installment?",
             "What total does a taxpayer need to have paid in?",
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-example.v2",
+          "id": "reg-other-individual-taxes.late-withholding-vs-estimates.card-example.v3",
           "preset": "card-example",
-          "text": "Ben has a job and a side business. To be safe, Ben needs to have paid $3,000 by each of the four due dates, or $12,000 in all. By early December, Ben has paid nothing, and nothing has been withheld.\n\n1. **A January 15 estimate of $12,000.** It covers the fourth installment on time. The April, June, and September installments were each $3,000 short on their dates, so a penalty is owed on all three for the months they were late.\n2. **December withholding of $12,000.** Ben asks the employer to hold back that much extra by the last paycheck. It counts as $12,000 ÷ 4 = $3,000 on each date. Every installment is met, so there is **no penalty**.\n\n**Change one fact.** Ben can have only $8,000 withheld. That counts as $2,000 on each date, so each installment is still $1,000 short. A January estimate of $1,000 fixes the fourth. A penalty remains on $1,000 for each of the first three dates, about a third of what it would have been.",
+          "text": "Ben has a job and a side business. To be safe, Ben needs to have paid $3,000 by each of the four due dates, or $12,000 in all. By early December, Ben has paid nothing, and nothing has been withheld.\n\n1. **A January 15 estimate of $12,000.** It covers the fourth installment on time. The April, June, and September installments were each $3,000 short on their dates, so a penalty is owed on all three for the months they were late.\n2. **December withholding of $12,000.** Ben asks the employer to hold back that much extra by the last paycheck. It counts as $12,000 ÷ 4 = $3,000 on each date. Every installment is met, so there is **no penalty**.\n\n**Change one fact.** Ben can have only $8,000 withheld. That counts as $2,000 on each date, so each installment is still $1,000 short. A January estimate of $4,000 pays those three shortfalls late and the fourth on time. A penalty remains on $1,000 for each of the first three dates, about a third of what it would have been.",
           "followups": [
             "What if Ben had also paid one estimate in June?",
             "What are the four due dates?",
@@ -812,9 +812,9 @@
       ],
       "versions": {
         "reg-other-individual-taxes.late-withholding-vs-estimates.card-plain": 1,
-        "reg-other-individual-taxes.late-withholding-vs-estimates.card-example": 2,
+        "reg-other-individual-taxes.late-withholding-vs-estimates.card-example": 3,
         "reg-other-individual-taxes.late-withholding-vs-estimates.card-matters": 2,
-        "reg-other-individual-taxes.late-withholding-vs-estimates.card-detail": 1
+        "reg-other-individual-taxes.late-withholding-vs-estimates.card-detail": 2
       }
     }
   ]

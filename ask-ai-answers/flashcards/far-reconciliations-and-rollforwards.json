@@ -102,9 +102,9 @@
       "hash": "768648156dd3",
       "answers": [
         {
-          "id": "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-detail.v1",
+          "id": "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each of the five lines changes what customers owe. That is the test for whether an item belongs.\n\n**The increases.** A credit sale creates a new claim on a customer. A recovery reinstated brings back an old one: the customer pays after the account was written off, so the company first puts the debt back on the books, then records the payment.\n\n**The decreases.** Only one of the three brings in money.\n\n- **Collections on account.** The customer pays.\n- **Credit memos.** The company cancels part of the bill, for returned goods, damage, or a price adjustment. Revenue goes down as well.\n- **Write-offs.** The company gives up on collecting. The entry reduces the allowance and the receivable together, so it changes neither net receivables nor expense.\n\n**What does not belong.** Credit loss expense changes the allowance, not the amount customers owe. Cash sales never create a receivable. Both appear often in question data, and both are there to be left out.\n\n**When there are more than five lines.** Receivables can also leave because a customer signs a note for the balance, or because the company sells them to a factor. Each gets a line of its own.\n\nThe recovery is the line most often missed, because its two halves cancel. Total collections for the year already include the payment, so the reinstatement has to be shown too, or the schedule ends too low.",
+          "text": "Each of the five lines changes what customers owe. That is the test for whether an item belongs.\n\n**The increases.** A credit sale creates a new claim on a customer. A recovery reinstated brings back an old one: the customer pays after the account was written off, so the company first puts the debt back on the books, then records the payment.\n\n**The decreases.** Only one of the three brings in money.\n\n- **Collections on account.** The customer pays.\n- **Credit memos.** The company cancels part of the bill, for returned goods, damage, or a price adjustment. Revenue goes down as well.\n- **Write-offs.** The company gives up on collecting. The entry reduces the allowance and the receivable together, so it changes neither net receivables nor expense.\n\n**What does not belong.** Credit loss expense changes the allowance, not the amount customers owe. Cash sales never create a receivable. Both may appear in question data, and both should be left out.\n\n**When there are more than five lines.** Receivables can also leave because a customer signs a note for the balance, or because the company sells them to a factor. Each gets a line of its own.\n\nThe recovery is an easy line to miss, because its two halves cancel. Total collections for the year already include the payment, so the reinstatement has to be shown too, or the schedule ends too low.",
           "followups": [
             "What are the two entries for a recovery?",
             "How does the allowance roll forward over the same year?",
@@ -142,7 +142,7 @@
         "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-plain": 1,
         "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-example": 2,
         "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-matters": 2,
-        "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-detail": 1
+        "far-reconciliations-and-rollforwards.receivables-rollforward-lines.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "665f8d2afa36",
       "answers": [
         {
-          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-detail.v1",
+          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-detail.v2",
           "preset": "card-detail",
-          "text": "The cash receipts journal is organized by what came in, which is money. The receivables rollforward needs something narrower: money from customers who already owed it. The two match only when a company receives cash in no other way.\n\n**Why the $60,000 comes out.** A cash sale is paid for on the spot. The entry credits sales, not receivables, so no balance existed for the cash to reduce.\n\n**Why the $50,000 comes out.** A loan creates a liability. The bank sent the money, and the company now owes it back. Customers' balances are the same as before.\n\n**What else to look for.** The journal can also hold proceeds from selling a truck, interest or dividends received, a tax refund, and money from issuing stock. None of these passes through receivables.\n\n**What stays in.** Collections on an account that was written off earlier do count, as long as the account was reinstated first. The reinstatement appears as an increase in the rollforward, and the payment stays in collections.\n\n**The test to apply.** For each receipt, ask which account was credited. If it was accounts receivable, the receipt belongs in the line. If it was sales, notes payable, equipment, or anything else, it does not.\n\nQuestions often give the journal total first, because it looks like the figure you need. Treat it as a starting point. The words \"including\" and \"total\" are the signal that something has to come out.",
+          "text": "The cash receipts journal is organized by what came in, which is money. The receivables rollforward needs something narrower: money from customers who already owed it. The two match only when a company receives cash in no other way.\n\n**Why the $60,000 comes out.** A cash sale is paid for on the spot. The entry credits sales, not receivables, so no balance existed for the cash to reduce.\n\n**Why the $50,000 comes out.** A loan creates a liability. The bank sent the money, and the company now owes it back. Customers' balances are the same as before.\n\n**What else to look for.** The journal can also hold proceeds from selling a truck, interest or dividends received, a tax refund, and money from issuing stock. None of these passes through receivables.\n\n**What stays in.** Collections on an account that was written off earlier do count, as long as the account was reinstated first. The reinstatement appears as an increase in the rollforward, and the payment stays in collections.\n\n**The test to apply.** For each receipt, ask which account was credited. If it was accounts receivable, the receipt belongs in the line. If it was sales, notes payable, equipment, or anything else, it does not.\n\nA question may give the journal total first, because it looks like the figure you need. Treat it as a starting point. The words \"including\" and \"total\" are the signal that something has to come out.",
           "followups": [
             "Which journal gives the credit sales line?",
             "Why not solve for collections instead of sorting the journal?",
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-steps.v2",
+          "id": "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with all the cash received:** $700,000. The journal lists it whatever the reason.\n2. **Take out the cash sales.** Those customers paid at once and never owed a balance: $700,000 - $60,000 = $640,000.\n3. **Take out the loan.** It came from the bank and created a liability: $640,000 - $50,000 = **$590,000**.\n4. **Check what is left.** The $590,000 should be receipts credited to accounts receivable. Its total can be compared with the payments posted to customers' accounts in the subledger.\n\nYou can also add the items that do not belong and subtract once: $60,000 + $50,000 = $110,000, and $700,000 - $110,000 = $590,000.\n\nThe usual mistake is to use the full $700,000. That subtracts $110,000 too much, so the computed ending receivables are $110,000 too low, and a correct ledger seems overstated by the same amount. Taking out only one of the two items gives $640,000 or $650,000, which is a sign that the journal was not read to the end.",
+          "text": "1. **Start with all the cash received:** $700,000. The journal lists it whatever the reason.\n2. **Take out the cash sales.** Those customers paid at once and never owed a balance: $700,000 - $60,000 = $640,000.\n3. **Take out the loan.** It came from the bank and created a liability: $640,000 - $50,000 = **$590,000**.\n4. **Check what is left.** The $590,000 should be receipts credited to accounts receivable. Its total can be compared with the payments posted to customers' accounts in the subledger.\n\nYou can also add the items that do not belong and subtract once: $60,000 + $50,000 = $110,000, and $700,000 - $110,000 = $590,000.\n\nAn easy mistake is to use the full $700,000. That subtracts $110,000 too much, so the computed ending receivables are $110,000 too low, and a correct ledger seems overstated by the same amount. Taking out only one of the two items gives $640,000 or $650,000, which is a sign that the journal was not read to the end.",
           "followups": [
             "What if the journal also included $8,000 from selling a truck?",
             "Do collections on written-off accounts stay in?",
@@ -188,9 +188,9 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-plain": 1,
-        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-steps": 2,
+        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-steps": 3,
         "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-matters": 2,
-        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-detail": 1
+        "far-reconciliations-and-rollforwards.cash-receipts-journal-total.card-detail": 2
       }
     },
     {
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps.v2",
+          "id": "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Correct the ledger for what it missed.** A credit memo reduces a customer's balance: $83,000 - $2,000 = $81,000.\n2. **Correct the subledger for what it missed.** A credit sale increases a customer's balance: $80,000 + $1,000 = $81,000.\n3. **Compare.** Both sides reach **$81,000**, so the two items explain the whole $3,000 difference.\n4. **Record the ledger's correction only:**\n\n```journal\nDr. Sales returns and allowances[cr] 2,000\nCr. Accounts receivable[a] 2,000\n```\n\n5. **Fix the subledger without an entry.** Post the $1,000 invoice to the customer's account.\n\nThe common mistake is to treat the subledger as right and book the whole $3,000 difference. That brings the ledger to $80,000, which is $1,000 too low, and removes a sale that really happened. Correcting only the ledger's side and stopping leaves another gap: $81,000 against $80,000.",
+          "text": "1. **Correct the ledger for what it missed.** A credit memo reduces a customer's balance: $83,000 - $2,000 = $81,000.\n2. **Correct the subledger for what it missed.** A credit sale increases a customer's balance: $80,000 + $1,000 = $81,000.\n3. **Compare.** Both sides reach **$81,000**, so the two items explain the whole $3,000 difference.\n4. **Record the ledger's correction only:**\n\n```journal\nDr. Sales returns and allowances[cr] 2,000\nCr. Accounts receivable[a] 2,000\n```\n\n5. **Fix the subledger without an entry.** Post the $1,000 invoice to the customer's account.\n\nAn easy mistake is to treat the subledger as right and book the whole $3,000 difference. That brings the ledger to $80,000, which is $1,000 too low, and removes a sale that really happened. Correcting only the ledger's side and stopping leaves another gap: $81,000 against $80,000.",
           "followups": [
             "What if the subledger's missing sale were $5,000?",
             "Does the allowance need another look after this?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-plain": 1,
-        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps": 2,
+        "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-steps": 3,
         "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-matters": 3,
         "far-reconciliations-and-rollforwards.two-sided-subledger-reconciliation.card-detail": 1
       }
@@ -390,9 +390,9 @@
       "hash": "09144a874c60",
       "answers": [
         {
-          "id": "far-reconciliations-and-rollforwards.never-book-a-plug.card-detail.v1",
+          "id": "far-reconciliations-and-rollforwards.never-book-a-plug.card-detail.v2",
           "preset": "card-detail",
-          "text": "A plug is an entry whose only reason is to make two numbers agree. It changes the balance without anyone knowing what was wrong, so it removes the sign of a problem and leaves the problem.\n\n**Small does not mean harmless.** A difference is a net figure. Errors of $9,000 and $8,950 in opposite directions show up as $50. Until you know the cause, you do not know how large the errors are.\n\n**Cash is a special case.** Cash is easy to steal and is counted exactly, so an unexplained shortage may be a theft, whatever its size.\n\n**A pattern is worse than an amount.** A difference that returns or grows shows that some process fails every period. That is a control deficiency to report, not only an amount to clear.\n\n**When a write-off is allowed.** Many companies let a truly small residual go, with three conditions:\n\n1. Someone has investigated and found nothing.\n2. A supervisor has approved it.\n3. It is under a set threshold.\n\nAll three must hold. The threshold alone does not make a write-off acceptable, and neither does being below materiality for the statements.\n\n**A second kind of plug.** A rollforward line that is solved for instead of taken from a source does the same thing in another form. The schedule agrees, and the error has been given a name.\n\nOn the exam, \"charge the difference to miscellaneous expense\" is almost always the wrong choice.",
+          "text": "A plug is an entry whose only reason is to make two numbers agree. It changes the balance without anyone knowing what was wrong, so it removes the sign of a problem and leaves the problem.\n\n**Small does not mean harmless.** A difference is a net figure. Errors of $9,000 and $8,950 in opposite directions show up as $50. Until you know the cause, you do not know how large the errors are.\n\n**Cash is a special case.** Cash is easy to steal and is counted exactly, so an unexplained shortage may be a theft, whatever its size.\n\n**A pattern is worse than an amount.** A difference that returns or grows shows that some process fails every period. That is a control deficiency to report, not only an amount to clear.\n\n**When a write-off is allowed.** Many companies let a truly small residual go, with three conditions:\n\n1. Someone has investigated and found nothing.\n2. A supervisor has approved it.\n3. It is under a set threshold.\n\nAll three must hold. The threshold alone does not make a write-off acceptable, and neither does being below materiality for the statements.\n\n**A second kind of plug.** A rollforward line that is solved for instead of taken from a source does the same thing in another form. The schedule agrees, and the error has been given a name.\n\nOn the exam, do not choose \"charge the difference to miscellaneous expense\" unless the facts meet all three conditions.",
           "followups": [
             "What clues help explain a difference before giving up?",
             "Why does a growing difference signal a control problem?",
@@ -430,7 +430,7 @@
         "far-reconciliations-and-rollforwards.never-book-a-plug.card-plain": 1,
         "far-reconciliations-and-rollforwards.never-book-a-plug.card-example": 2,
         "far-reconciliations-and-rollforwards.never-book-a-plug.card-matters": 2,
-        "far-reconciliations-and-rollforwards.never-book-a-plug.card-detail": 1
+        "far-reconciliations-and-rollforwards.never-book-a-plug.card-detail": 2
       }
     },
     {
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps.v2",
+          "id": "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the beginning balance:** $80,000, agreed to last year's closing balance.\n2. **Add what raised customers' balances.** Credit sales and the reinstated account: $80,000 + $500,000 + $500 = $580,500.\n3. **Subtract collections.** $580,500 - $470,000 = $110,500.\n4. **Subtract credit memos.** They cancel part of what was billed: $110,500 - $6,000 = $104,500.\n5. **Subtract write-offs.** These accounts are given up: $104,500 - $3,000 = **$101,500**.\n\nAs a check, total increases are $500,500 and total decreases are $479,000, so the balance should rise by $21,500: $80,000 + $21,500 = $101,500.\n\nThe usual mistake is with the $500. Leaving it out gives $101,000. Treating it as a decrease, because the customer paid, gives $100,500. The payment is a decrease, but it is already inside the $470,000. The $500 listed here is the step before it, when the old balance went back on the books.",
+          "text": "1. **Start with the beginning balance:** $80,000, agreed to last year's closing balance.\n2. **Add what raised customers' balances.** Credit sales and the reinstated account: $80,000 + $500,000 + $500 = $580,500.\n3. **Subtract collections.** $580,500 - $470,000 = $110,500.\n4. **Subtract credit memos.** They cancel part of what was billed: $110,500 - $6,000 = $104,500.\n5. **Subtract write-offs.** These accounts are given up: $104,500 - $3,000 = **$101,500**.\n\nAs a check, total increases are $500,500 and total decreases are $479,000, so the balance should rise by $21,500: $80,000 + $21,500 = $101,500.\n\nAn easy mistake is with the $500. Leaving it out gives $101,000. Treating it as a decrease, because the customer paid, gives $100,500. The payment is a decrease, but it is already inside the $470,000. The $500 listed here is the step before it, when the old balance went back on the books.",
           "followups": [
             "What if write-offs were found to be $5,000?",
             "What are net receivables if the allowance is $4,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-plain": 1,
-        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps": 2,
+        "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-steps": 3,
         "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-matters": 3,
         "far-reconciliations-and-rollforwards.ending-receivables-from-rollforward.card-detail": 1
       }
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps.v3",
+          "id": "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Establish the right amount.** The check was written for $680, and the bank paid $680. The books say $860, so the books are wrong.\n2. **Measure the error.** $860 - $680 = $180.\n3. **Decide the direction.** The books removed more cash than was paid, so cash in the ledger is $180 too low. **Add $180** to the balance per books.\n4. **Find the other account.** The check paid a supplier, so the original entry debited accounts payable for $860 when only $680 was paid. Payables are $180 too low as well.\n5. **Record the correction:** debit cash $180, credit accounts payable $180.\n\nThe usual mistake is to subtract the $180 because checks reduce cash. The books are then $180 + $180 = $360 below the right balance, and the reconciliation shows a difference of twice the error. Another slip is to put the item on the bank side, where it does not belong, since the bank paid the correct amount.",
+          "text": "1. **Establish the right amount.** The check was written for $680, and the bank paid $680. The books say $860, so the books are wrong.\n2. **Measure the error.** $860 - $680 = $180.\n3. **Decide the direction.** The books removed more cash than was paid, so cash in the ledger is $180 too low. **Add $180** to the balance per books.\n4. **Find the other account.** The check paid a supplier, so the original entry debited accounts payable for $860 when only $680 was paid. Payables are $180 too low as well.\n5. **Record the correction:** debit cash $180, credit accounts payable $180.\n\nAn easy mistake is to subtract the $180 because checks reduce cash. The books are then $180 + $180 = $360 below the right balance, and the reconciliation shows a difference of twice the error. Another slip is to put the item on the bank side, where it does not belong, since the bank paid the correct amount.",
           "followups": [
             "What if the books had recorded the check twice?",
             "What if the check paid a utility bill directly?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.check-recorded-too-high.card-plain": 1,
-        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps": 3,
+        "far-reconciliations-and-rollforwards.check-recorded-too-high.card-steps": 4,
         "far-reconciliations-and-rollforwards.check-recorded-too-high.card-matters": 2,
         "far-reconciliations-and-rollforwards.check-recorded-too-high.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "9383585c8850",
       "answers": [
         {
-          "id": "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-detail.v1",
+          "id": "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-detail.v2",
           "preset": "card-detail",
-          "text": "An outstanding check is one the company has recorded and the bank has not yet deducted. Whether the payee has cashed it is only a sign of that, and for a certified check the sign is misleading.\n\n**What certification does.** The company asks the bank to guarantee the check. The bank takes the amount out of the account at once and holds it for the payee. From then on the balance per bank is already lower, whether the payee comes tomorrow or next year.\n\n**Why listing it is wrong.** The list of outstanding checks corrects the bank's balance for payments the bank has not made. This one has been made, as far as the account is concerned. Subtracting it again takes the same money out twice and makes the bank side too low by the full amount of the check.\n\n**On the books.** A certified check is recorded like any other, when it is issued. Certification itself needs no further entry for the amount. So both sides already agree about this check, and nothing appears on the reconciliation.\n\n**What the exam does with it.** A question lists several checks \"not yet cashed by the payees\" and mentions that one of them is certified. The total you need leaves that one out. The test for each check is the same: has the bank already deducted it?",
+          "text": "An outstanding check is one the company has recorded and the bank has not yet deducted. Whether the payee has cashed it is only a sign of that, and for a certified check the sign is misleading.\n\n**What certification does.** The company asks the bank to guarantee the check. The bank takes the amount out of the account at once and holds it for the payee. From then on the balance per bank is already lower, whether the payee comes tomorrow or next year.\n\n**Why listing it is wrong.** The list of outstanding checks corrects the bank's balance for payments the bank has not made. This one has been made, as far as the account is concerned. Subtracting it again takes the same money out twice and makes the bank side too low by the full amount of the check.\n\n**On the books.** A certified check is recorded like any other, when it is issued. Certification itself needs no further entry for the amount. So both sides already agree about this check, and nothing appears on the reconciliation.\n\n**How a question may use it.** It may list several checks \"not yet cashed by the payees\" and mention that one of them is certified. The total you need leaves that one out. The test for each check is the same: has the bank already deducted it?",
           "followups": [
             "What other checks on the list need a second look?",
             "When does the company record a certified check?",
@@ -814,7 +814,7 @@
         "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-plain": 1,
         "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-example": 2,
         "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-matters": 2,
-        "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-detail": 1
+        "far-reconciliations-and-rollforwards.certified-check-not-outstanding.card-detail": 2
       }
     },
     {
@@ -894,9 +894,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters.v2",
+          "id": "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters.v3",
           "preset": "card-matters",
-          "text": "Cash counted twice can make a company look able to pay when it is not, and the trick takes only one missing entry.\n\nSuppose Koala Co. has a loan that requires $100,000 of cash at year-end, and it has $70,000. On December 31 the controller moves $30,000 from one account to another, records the deposit that day, and records the withdrawal on January 2. The books show $100,000. Cash is **overstated** by $30,000, and Koala reports that it has met the loan's terms.\n\nThe lender takes no action. It goes on lending to a company that is short of cash, and it learns the truth later, when there is less to recover.\n\nThe two bank reconciliations may not raise a flag. In each one the transfer looks like an ordinary timing item, and each is usually checked on its own. The double count appears only when someone puts both sides of the transfer next to each other, with the dates from the books and from the banks.\n\nHonest mistakes do the same damage. A clerk who records January's bank activity in the order it arrives can split a transfer without meaning to. A list of every transfer in the last and first few days of the year, with its dates, catches both kinds.",
+          "text": "Cash counted twice can make a company look able to pay when it is not, and the trick takes only one missing entry.\n\nSuppose Koala Co. has a loan that requires $100,000 of cash at year-end, and it has $70,000. On December 31 the controller moves $30,000 from one account to another, records the deposit that day, and records the withdrawal on January 2. The books show $100,000. Cash is **overstated** by $30,000, and Koala reports that it has met the loan's terms.\n\nThe lender takes no action. It goes on lending to a company that is short of cash, and it learns the truth later, when there is less to recover.\n\nThe two bank reconciliations may not raise a flag. In the receiving account's, the transfer looks like an ordinary deposit in transit. In the paying account's it does not appear at all, because neither the books nor the bank has recorded the withdrawal. Each is usually checked on its own. The double count appears only when someone puts both sides of the transfer next to each other, with the dates from the books and from the banks.\n\nHonest mistakes do the same damage. A clerk who records January's bank activity in the order it arrives can split a transfer without meaning to. A list of every transfer in the last and first few days of the year, with its dates, catches both kinds.",
           "followups": [
             "Why is a transfer between own accounts not a receipt?",
             "What if the payment were recorded first instead?",
@@ -909,7 +909,7 @@
       "versions": {
         "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-plain": 1,
         "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-example": 2,
-        "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters": 2,
+        "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-matters": 3,
         "far-reconciliations-and-rollforwards.transfer-recorded-in-two-periods.card-detail": 1
       }
     },
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-steps.v2",
+          "id": "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from the adjusted balance:** $27,500. This is where the books end after all corrections.\n2. **Undo the note.** The adjustment added $2,000, so take it off: $27,500 - $2,000 = $25,500.\n3. **Undo the service charge.** The adjustment subtracted $30, so add it back: $25,500 + $30 = $25,530.\n4. **Undo the NSF check.** The adjustment subtracted $900, so add it back: $25,530 + $900 = **$26,430**.\n5. **Check it forward.** $26,430 + $2,000 - $30 - $900 = $27,500.\n\nThe usual mistake is to apply the adjustments in their normal direction: $27,500 + $2,000 - $30 - $900 = $28,570. That adjusts a balance that was already adjusted. Step 5 catches it, because $28,570 does not lead back to $27,500.\n\nAnother way to see it: the net adjustment is $2,000 - $30 - $900 = $1,070 upward, so the starting balance has to be $1,070 lower than $27,500.",
+          "text": "1. **Start from the adjusted balance:** $27,500. This is where the books end after all corrections.\n2. **Undo the note.** The adjustment added $2,000, so take it off: $27,500 - $2,000 = $25,500.\n3. **Undo the service charge.** The adjustment subtracted $30, so add it back: $25,500 + $30 = $25,530.\n4. **Undo the NSF check.** The adjustment subtracted $900, so add it back: $25,530 + $900 = **$26,430**.\n5. **Check it forward.** $26,430 + $2,000 - $30 - $900 = $27,500.\n\nAn easy mistake is to apply the adjustments in their normal direction: $27,500 + $2,000 - $30 - $900 = $28,570. That adjusts a balance that was already adjusted. Step 5 catches it, because $28,570 does not lead back to $27,500.\n\nAnother way to see it: the net adjustment is $2,000 - $30 - $900 = $1,070 upward, so the starting balance has to be $1,070 lower than $27,500.",
           "followups": [
             "What if $40 of interest were also unrecorded?",
             "What if a check had been recorded $90 too high?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-plain": 1,
-        "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-steps": 2,
+        "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-steps": 3,
         "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-matters": 2,
         "far-reconciliations-and-rollforwards.book-balance-before-adjustment.card-detail": 1
       }
@@ -1074,9 +1074,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-reconciliations-and-rollforwards.solve-for-collections.card-steps.v2",
+          "id": "far-reconciliations-and-rollforwards.solve-for-collections.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total that had to go somewhere.** $60,000 + $400,000 = $460,000.\n2. **Take out what customers still owe at year-end.** $460,000 - $70,000 = $390,000 left the account during the year.\n3. **Take out the write-offs.** $390,000 - $4,000 = $386,000.\n4. **Take out the account that became a note.** $386,000 - $10,000 = $376,000.\n5. **Take out the factored accounts at face.** $376,000 - $30,000 = **$346,000**.\n\nCheck it as a rollforward: $60,000 + $400,000 - $346,000 - $4,000 - $10,000 - $30,000 = $70,000.\n\nThe usual mistake is to use the $28,000 of cash for the factoring, which gives $376,000 - $28,000 = $348,000. The account was credited for the full $30,000. The $2,000 difference went to a loss or a holdback, not to a customer's payment. Stopping after step 3 gives $386,000, which counts the note and the factoring as cash from customers.",
+          "text": "1. **Find the total that had to go somewhere.** $60,000 + $400,000 = $460,000.\n2. **Take out what customers still owe at year-end.** $460,000 - $70,000 = $390,000 left the account during the year.\n3. **Take out the write-offs.** $390,000 - $4,000 = $386,000.\n4. **Take out the account that became a note.** $386,000 - $10,000 = $376,000.\n5. **Take out the factored accounts at face.** $376,000 - $30,000 = **$346,000**.\n\nCheck it as a rollforward: $60,000 + $400,000 - $346,000 - $4,000 - $10,000 - $30,000 = $70,000.\n\nAn easy mistake is to use the $28,000 of cash for the factoring, which gives $376,000 - $28,000 = $348,000. The account was credited for the full $30,000. The $2,000 difference went to a loss or a holdback, not to a customer's payment. Stopping after step 3 gives $386,000, which counts the note and the factoring as cash from customers.",
           "followups": [
             "What if the company also issued $5,000 of credit memos?",
             "What if the factoring were treated as a borrowing?",
@@ -1100,7 +1100,7 @@
       ],
       "versions": {
         "far-reconciliations-and-rollforwards.solve-for-collections.card-plain": 1,
-        "far-reconciliations-and-rollforwards.solve-for-collections.card-steps": 2,
+        "far-reconciliations-and-rollforwards.solve-for-collections.card-steps": 3,
         "far-reconciliations-and-rollforwards.solve-for-collections.card-matters": 2,
         "far-reconciliations-and-rollforwards.solve-for-collections.card-detail": 1
       }

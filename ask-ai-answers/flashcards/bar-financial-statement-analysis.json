@@ -6,9 +6,9 @@
       "hash": "6b9f790870b2",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-detail.v1",
+          "id": "bar-financial-statement-analysis.horizontal-vs-vertical.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two methods read the same statement in different directions. Horizontal analysis reads across the years, and vertical analysis reads down one year.\n\n**Horizontal** asks how an item has changed. Take the current amount less the prior amount, and divide by the **prior** amount. The result is a growth rate, such as rent up 20%. It shows speed and direction, but it says nothing about how large the item is compared with the rest of the statement.\n\n**Vertical** asks what the statement is made of. Divide each line by one base from the same period: net revenue on the income statement, total assets on the balance sheet. The result is a share, such as rent at 8% of revenue. It puts companies of different sizes on one scale, but it does not show whether the dollars are growing or shrinking.\n\nThey work best together. Growth in an expense means one thing when its share of revenue is falling and another when it is rising.\n\nTwo traps come up often:\n\n- **The wrong denominator.** A percentage change uses the prior period's amount, not the current one. A common-size percentage never uses another period's amount at all.\n- **Mixing up the two results.** If an expense moves from 20% to 24% of revenue, its share rose by 4 percentage points. That does not mean the expense grew 4%.\n\nNeither method explains why anything happened. Each one points to the line where an analyst should start asking.",
+          "text": "The two methods read the same statement in different directions. Horizontal analysis reads across the years, and vertical analysis reads down one year.\n\n**Horizontal** asks how an item has changed. Take the current amount less the prior amount, and divide by the **prior** amount. The result is a growth rate, such as rent up 20%. It shows speed and direction, but it says nothing about how large the item is compared with the rest of the statement.\n\n**Vertical** asks what the statement is made of. Divide each line by one base from the same period: net revenue on the income statement, total assets on the balance sheet. The result is a share, such as rent at 8% of revenue. It puts companies of different sizes on one scale, but it does not show whether the dollars are growing or shrinking.\n\nThey work best together. Growth in an expense means one thing when its share of revenue is falling and another when it is rising.\n\nWatch for two traps:\n\n- **The wrong denominator.** A percentage change uses the prior period's amount, not the current one. A common-size percentage never uses another period's amount at all.\n- **Mixing up the two results.** If an expense moves from 20% to 24% of revenue, its share rose by 4 percentage points. That does not mean the expense grew 4%.\n\nNeither method explains why anything happened. Each one points to the line where an analyst should start asking.",
           "followups": [
             "When is a trend index easier to read than yearly percentages?",
             "What does a slowing growth rate suggest?",
@@ -46,7 +46,7 @@
         "bar-financial-statement-analysis.horizontal-vs-vertical.card-plain": 2,
         "bar-financial-statement-analysis.horizontal-vs-vertical.card-example": 2,
         "bar-financial-statement-analysis.horizontal-vs-vertical.card-matters": 2,
-        "bar-financial-statement-analysis.horizontal-vs-vertical.card-detail": 1
+        "bar-financial-statement-analysis.horizontal-vs-vertical.card-detail": 2
       }
     },
     {
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.trend-index-vs-growth.card-steps.v2",
+          "id": "bar-financial-statement-analysis.trend-index-vs-growth.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the Year 2 index.** Compare Year 2 with the base year: $600,000 ÷ $500,000 × 100 = 120.\n2. **Find the Year 3 index.** Use the same base, not the prior year, because an index always goes back to where the series began: $660,000 ÷ $500,000 × 100 = **132**.\n3. **Find Year 3's dollar change.** Growth looks at one year only: $660,000 - $600,000 = $60,000.\n4. **Find Year 3's growth rate.** Divide by the year the growth started from: $60,000 ÷ $600,000 = **10%**.\n5. **Check one against the other.** Dividing the two indexes gives the same growth: 132 ÷ 120 = 1.10, which is 10%.\n\nThe most common mistake is to subtract the indexes, 132 - 120, and report 12% growth. Those 12 points are 12% of Year 1's revenue. The error comes from dividing the right increase, $60,000, by the wrong year: $60,000 ÷ $500,000 = 12%.",
+          "text": "1. **Find the Year 2 index.** Compare Year 2 with the base year: $600,000 ÷ $500,000 × 100 = 120.\n2. **Find the Year 3 index.** Use the same base, not the prior year, because an index always goes back to where the series began: $660,000 ÷ $500,000 × 100 = **132**.\n3. **Find Year 3's dollar change.** Growth looks at one year only: $660,000 - $600,000 = $60,000.\n4. **Find Year 3's growth rate.** Divide by the year the growth started from: $60,000 ÷ $600,000 = **10%**.\n5. **Check one against the other.** Dividing the two indexes gives the same growth: 132 ÷ 120 = 1.10, which is 10%.\n\nAn easy mistake is to subtract the indexes, 132 - 120, and report 12% growth. Those 12 points are 12% of Year 1's revenue. The error comes from dividing the right increase, $60,000, by the wrong year: $60,000 ÷ $500,000 = 12%.",
           "followups": [
             "What would Year 4's index be with 5% growth?",
             "Why can Year 2's index be read directly as growth?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.trend-index-vs-growth.card-plain": 1,
-        "bar-financial-statement-analysis.trend-index-vs-growth.card-steps": 2,
+        "bar-financial-statement-analysis.trend-index-vs-growth.card-steps": 3,
         "bar-financial-statement-analysis.trend-index-vs-growth.card-matters": 2,
         "bar-financial-statement-analysis.trend-index-vs-growth.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-steps.v2",
+          "id": "bar-financial-statement-analysis.current-and-quick-ratios.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up all current assets.** The current ratio counts every one: $50,000 + $100,000 + $150,000 + $20,000 = $320,000.\n2. **Compute the current ratio.** Divide by what is due within a year: $320,000 ÷ $160,000 = **2.0**.\n3. **Keep only the quick assets.** These are cash, short-term investments, and net receivables. There are no investments here, so $50,000 + $100,000 = $150,000.\n4. **Compute the quick ratio.** The denominator is the same: $150,000 ÷ $160,000 = 0.9375, or about **0.94**.\n5. **Check the difference.** What was left out is inventory and prepaids: $150,000 + $20,000 = $170,000, and $320,000 - $170,000 = $150,000.\n\nThe most common mistake is to subtract inventory from current assets and stop. That leaves the prepaids in: $170,000 ÷ $160,000 = 1.06. The answer looks reasonable, and it wrongly says that quick assets cover all of the bills.",
+          "text": "1. **Add up all current assets.** The current ratio counts every one: $50,000 + $100,000 + $150,000 + $20,000 = $320,000.\n2. **Compute the current ratio.** Divide by what is due within a year: $320,000 ÷ $160,000 = **2.0**.\n3. **Keep only the quick assets.** These are cash, short-term investments, and net receivables. There are no investments here, so $50,000 + $100,000 = $150,000.\n4. **Compute the quick ratio.** The denominator is the same: $150,000 ÷ $160,000 = 0.9375, or about **0.94**.\n5. **Check the difference.** What was left out is inventory and prepaids: $150,000 + $20,000 = $170,000, and $320,000 - $170,000 = $150,000.\n\nAn easy mistake is to subtract inventory from current assets and stop. That leaves the prepaids in: $170,000 ÷ $160,000 = 1.06. The answer looks reasonable, and it wrongly says that quick assets cover all of the bills.",
           "followups": [
             "What is the company's working capital?",
             "How would paying $60,000 of payables change both ratios?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.current-and-quick-ratios.card-plain": 2,
-        "bar-financial-statement-analysis.current-and-quick-ratios.card-steps": 2,
+        "bar-financial-statement-analysis.current-and-quick-ratios.card-steps": 3,
         "bar-financial-statement-analysis.current-and-quick-ratios.card-matters": 2,
         "bar-financial-statement-analysis.current-and-quick-ratios.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.times-interest-earned.card-steps.v2",
+          "id": "bar-financial-statement-analysis.times-interest-earned.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start from net income.** This is what was left after both tax and interest: $150,000.\n2. **Add back income tax.** This gives income before tax: $150,000 + $50,000 = $200,000.\n3. **Add back interest.** This gives EBIT, what the business earned before lenders took their share: $200,000 + $50,000 = $250,000.\n4. **Divide by interest expense.** This shows how many times the earnings cover the bill: $250,000 ÷ $50,000 = **5.0 times**.\n5. **Check it.** At 5.0 times, interest should be one fifth of EBIT, and $250,000 ÷ 5 = $50,000.\n\nThe most common mistake is to use net income: $150,000 ÷ $50,000 = 3.0. A second one stops at income before tax: $200,000 ÷ $50,000 = 4.0. Both are too low, because the interest has already been taken out of the numerator before it is compared with itself.",
+          "text": "1. **Start from net income.** This is what was left after both tax and interest: $150,000.\n2. **Add back income tax.** This gives income before tax: $150,000 + $50,000 = $200,000.\n3. **Add back interest.** This gives EBIT, what the business earned before lenders took their share: $200,000 + $50,000 = $250,000.\n4. **Divide by interest expense.** This shows how many times the earnings cover the bill: $250,000 ÷ $50,000 = **5.0 times**.\n5. **Check it.** At 5.0 times, interest should be one fifth of EBIT, and $250,000 ÷ 5 = $50,000.\n\nAn easy mistake is to use net income: $150,000 ÷ $50,000 = 3.0. A second one stops at income before tax: $200,000 ÷ $50,000 = 4.0. Both are too low, because the interest has already been taken out of the numerator before it is compared with itself.",
           "followups": [
             "What if the question gives operating income instead?",
             "How would doubling the interest expense change the answer?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.times-interest-earned.card-plain": 1,
-        "bar-financial-statement-analysis.times-interest-earned.card-steps": 2,
+        "bar-financial-statement-analysis.times-interest-earned.card-steps": 3,
         "bar-financial-statement-analysis.times-interest-earned.card-matters": 2,
         "bar-financial-statement-analysis.times-interest-earned.card-detail": 1
       }
@@ -438,9 +438,9 @@
       "hash": "af31c68258d1",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-detail.v1",
+          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-detail.v2",
           "preset": "card-detail",
-          "text": "The three ratios describe one fact in three ways: creditors financed $600,000 of this company's $1,000,000 of assets, and owners financed $400,000.\n\n- **Debt-to-assets, 0.60,** compares creditors with the whole. Out of every $1.00 of assets, 60 cents came from them. It can pass 1.0 only if liabilities are larger than assets.\n- **Debt-to-equity, 1.50,** compares creditors with owners. For each $1.00 that owners have in the company, creditors have $1.50. It has no upper limit.\n- **The equity multiplier, 2.50,** compares the whole with the owners. Each $1.00 of equity supports $2.50 of assets.\n\n**Why the multiplier is 1 + debt-to-equity.** Assets equal liabilities plus equity. For each dollar of equity there are $1.50 of liabilities, so there are $2.50 of assets. The 1 is the owners' own dollar.\n\nBecause all three rest on the same equation, any one gives the other two. From debt-to-assets of 0.60, equity must be 0.40 of assets, so debt-to-equity is 0.60 ÷ 0.40 = 1.50.\n\n\"Debt\" in these ratios means **total liabilities** here, including accounts payable, not only bonds and loans. Read the question in case it defines the ratio another way.\n\nExam questions may give one ratio and ask for another. The usual trap is an answer choice with the right number under the wrong name, such as 1.50 offered as the equity multiplier.",
+          "text": "The three ratios describe one fact in three ways: creditors financed $600,000 of this company's $1,000,000 of assets, and owners financed $400,000.\n\n- **Debt-to-assets, 0.60,** compares creditors with the whole. Out of every $1.00 of assets, 60 cents came from them. It can pass 1.0 only if liabilities are larger than assets.\n- **Debt-to-equity, 1.50,** compares creditors with owners. For each $1.00 that owners have in the company, creditors have $1.50. It has no upper limit.\n- **The equity multiplier, 2.50,** compares the whole with the owners. Each $1.00 of equity supports $2.50 of assets.\n\n**Why the multiplier is 1 + debt-to-equity.** Assets equal liabilities plus equity. For each dollar of equity there are $1.50 of liabilities, so there are $2.50 of assets. The 1 is the owners' own dollar.\n\nBecause all three rest on the same equation, any one gives the other two. From debt-to-assets of 0.60, equity must be 0.40 of assets, so debt-to-equity is 0.60 ÷ 0.40 = 1.50.\n\n\"Debt\" in these ratios means **total liabilities** here, including accounts payable, not only bonds and loans. Read the question in case it defines the ratio another way.\n\nExam questions may give one ratio and ask for another. A trap to watch for is an answer choice with the right number under the wrong name, such as 1.50 offered as the equity multiplier.",
           "followups": [
             "How is the equity multiplier used in DuPont analysis?",
             "What multiplier goes with a debt-to-equity ratio of 0.8?",
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-steps.v2",
+          "id": "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find equity.** The card gives assets and liabilities only, and two of the three ratios need equity. It is what is left after liabilities: $1,000,000 - $600,000 = $400,000.\n2. **Debt-to-assets.** This is the creditors' share of the whole: $600,000 ÷ $1,000,000 = **0.60**.\n3. **Debt-to-equity.** This sets creditors against owners: $600,000 ÷ $400,000 = **1.50**.\n4. **Equity multiplier.** This shows how many dollars of assets each dollar of equity supports: $1,000,000 ÷ $400,000 = **2.50**.\n5. **Check it.** 1 + 1.50 = 2.50, which agrees.\n\nThe most common mistake is to skip step 1 and use total assets as if it were equity, or to use 1.50 as the multiplier. The second one does real damage in DuPont. With a return on assets of 6%, a multiplier of 1.50 gives a return on equity of 9%, when the right answer is 6% × 2.50 = 15%.",
+          "text": "1. **Find equity.** The card gives assets and liabilities only, and two of the three ratios need equity. It is what is left after liabilities: $1,000,000 - $600,000 = $400,000.\n2. **Debt-to-assets.** This is the creditors' share of the whole: $600,000 ÷ $1,000,000 = **0.60**.\n3. **Debt-to-equity.** This sets creditors against owners: $600,000 ÷ $400,000 = **1.50**.\n4. **Equity multiplier.** This shows how many dollars of assets each dollar of equity supports: $1,000,000 ÷ $400,000 = **2.50**.\n5. **Check it.** 1 + 1.50 = 2.50, which agrees.\n\nAn easy mistake is to skip step 1 and use total assets as if it were equity, or to use 1.50 as the multiplier. The second one does real damage in DuPont. With a return on assets of 6%, a multiplier of 1.50 gives a return on equity of 9%, when the right answer is 6% × 2.50 = 15%.",
           "followups": [
             "How do I get debt-to-equity from the multiplier?",
             "How would issuing $100,000 of bonds change these ratios?",
@@ -476,9 +476,9 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-plain": 1,
-        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-steps": 2,
+        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-steps": 3,
         "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-matters": 2,
-        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-detail": 1
+        "bar-financial-statement-analysis.debt-to-assets-vs-debt-to-equity.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.receivables-turnover-and-days.card-steps.v2",
+          "id": "bar-financial-statement-analysis.receivables-turnover-and-days.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Average the receivables.** Sales cover a full year, so match them with a typical balance rather than one day's: ($450,000 + $550,000) ÷ 2 = $500,000.\n2. **Compute the turnover.** Divide net credit sales by that average to see how many times the balance was collected: $3,650,000 ÷ $500,000 = **7.3 times**.\n3. **Convert to days.** Spread the year over those cycles: 365 ÷ 7.3 = **50 days**.\n4. **Check with daily sales.** $3,650,000 ÷ 365 = $10,000 a day, and 50 days × $10,000 = $500,000, the average balance.\n\nThe most common mistake is to divide by the ending balance alone: $3,650,000 ÷ $550,000 = 6.6 times, or about 55 days. That makes customers look five days slower than they were, because receivables grew during the year. Use the ending balance only when no beginning balance is given.",
+          "text": "1. **Average the receivables.** Sales cover a full year, so match them with a typical balance rather than one day's: ($450,000 + $550,000) ÷ 2 = $500,000.\n2. **Compute the turnover.** Divide net credit sales by that average to see how many times the balance was collected: $3,650,000 ÷ $500,000 = **7.3 times**.\n3. **Convert to days.** Spread the year over those cycles: 365 ÷ 7.3 = **50 days**.\n4. **Check with daily sales.** $3,650,000 ÷ 365 = $10,000 a day, and 50 days × $10,000 = $500,000, the average balance.\n\nAn easy mistake is to divide by the ending balance alone: $3,650,000 ÷ $550,000 = 6.6 times, or about 55 days. That makes customers look five days slower than they were, because receivables grew during the year. Use the ending balance only when no beginning balance is given.",
           "followups": [
             "What if some of the sales were for cash?",
             "What would collecting in 40 days do to average receivables?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.receivables-turnover-and-days.card-plain": 1,
-        "bar-financial-statement-analysis.receivables-turnover-and-days.card-steps": 2,
+        "bar-financial-statement-analysis.receivables-turnover-and-days.card-steps": 3,
         "bar-financial-statement-analysis.receivables-turnover-and-days.card-matters": 2,
         "bar-financial-statement-analysis.receivables-turnover-and-days.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps.v2",
+          "id": "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the numerator.** Inventory is carried at cost, so use a flow that is also at cost: cost of goods sold of $1,200,000. The $2,000,000 of sales is there to tempt you.\n2. **Use average inventory.** The card gives it as $300,000. If it gave beginning and ending balances, you would average them first.\n3. **Compute the turnover.** This is how many times the stock was sold and replaced: $1,200,000 ÷ $300,000 = **4.0 times**.\n4. **Convert to days.** Spread the year over four cycles: 365 ÷ 4.0 = 91.25, or about **91 days**.\n5. **Check with daily cost.** $1,200,000 ÷ 365 is about $3,288 a day, and 91.25 days of that is $300,000.\n\nThe most common mistake is to use sales: $2,000,000 ÷ $300,000 = 6.7 times, or about 55 days. That makes the goods look as if they sell five weeks faster than they do.",
+          "text": "1. **Choose the numerator.** Inventory is carried at cost, so use a flow that is also at cost: cost of goods sold of $1,200,000. The $2,000,000 of sales is there to tempt you.\n2. **Use average inventory.** The card gives it as $300,000. If it gave beginning and ending balances, you would average them first.\n3. **Compute the turnover.** This is how many times the stock was sold and replaced: $1,200,000 ÷ $300,000 = **4.0 times**.\n4. **Convert to days.** Spread the year over four cycles: 365 ÷ 4.0 = 91.25, or about **91 days**.\n5. **Check with daily cost.** $1,200,000 ÷ 365 is about $3,288 a day, and 91.25 days of that is $300,000.\n\nAn easy mistake is to use sales: $2,000,000 ÷ $300,000 = 6.7 times, or about 55 days. That makes the goods look as if they sell five weeks faster than they do.",
           "followups": [
             "What if I am given beginning and ending inventory?",
             "What is the gross margin with these figures?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.inventory-turnover-and-days.card-plain": 1,
-        "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps": 2,
+        "bar-financial-statement-analysis.inventory-turnover-and-days.card-steps": 3,
         "bar-financial-statement-analysis.inventory-turnover-and-days.card-matters": 3,
         "bar-financial-statement-analysis.inventory-turnover-and-days.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps.v2",
+          "id": "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Restate inventory.** The balance sheet includes everything built up so far, so add the full year-end reserve: $400,000 + $70,000 = **$470,000**.\n2. **Find the year's change in the reserve.** This is the only part that belongs to this year's income: $70,000 - $50,000 = $20,000 increase.\n3. **Restate cost of goods sold.** The reserve grew because LIFO charged more to it than FIFO would have, so subtract the increase: $1,500,000 - $20,000 = **$1,480,000**.\n4. **Restate pretax income.** A lower cost raises income by the same amount: $300,000 + $20,000 = **$320,000**.\n\nThe most common mistake is to use the full reserve in step 3: $1,500,000 - $70,000 = $1,430,000, with pretax income of $370,000. That puts $50,000 of earlier years' income into this year. A quick guard is to ask which statement the amount is on. A balance takes the balance of the reserve, and a year's flow takes the year's change.",
+          "text": "1. **Restate inventory.** The balance sheet includes everything built up so far, so add the full year-end reserve: $400,000 + $70,000 = **$470,000**.\n2. **Find the year's change in the reserve.** This is the only part that belongs to this year's income: $70,000 - $50,000 = $20,000 increase.\n3. **Restate cost of goods sold.** The reserve grew because LIFO charged more to it than FIFO would have, so subtract the increase: $1,500,000 - $20,000 = **$1,480,000**.\n4. **Restate pretax income.** A lower cost raises income by the same amount: $300,000 + $20,000 = **$320,000**.\n\nAn easy mistake is to use the full reserve in step 3: $1,500,000 - $70,000 = $1,430,000, with pretax income of $370,000. That puts $50,000 of earlier years' income into this year. A quick guard is to ask which statement the amount is on. A balance takes the balance of the reserve, and a year's flow takes the year's change.",
           "followups": [
             "What if the reserve had fallen to $40,000?",
             "Is the restated current ratio higher or lower?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.restating-lifo-to-fifo.card-plain": 2,
-        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps": 2,
+        "bar-financial-statement-analysis.restating-lifo-to-fifo.card-steps": 3,
         "bar-financial-statement-analysis.restating-lifo-to-fifo.card-matters": 2,
         "bar-financial-statement-analysis.restating-lifo-to-fifo.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "22ac5959c7eb",
       "answers": [
         {
-          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-detail.v1",
+          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-detail.v2",
           "preset": "card-detail",
-          "text": "Follow one dollar of the owners' money. For each dollar they have in the company, creditors have supplied $1.50, so there are $2.50 of assets at work. A turnover of 1.0 means that those assets bring in $2.50 of sales. The company keeps 6% of its sales, which is 15 cents. Each owner's dollar has earned 15 cents.\n\n**Why you add 1.** The debt-to-equity ratio counts only what creditors put in. The equity multiplier needs all of the assets, and assets equal liabilities plus equity. Dividing that equation by equity gives debt-to-equity plus 1. The 1 is the owners' own dollar.\n\n**What the number says about risk.** The first two components give a return on assets of 6% × 1.0 = 6%. Leverage lifts it to 15%. With no liabilities at all, the multiplier would be 1.0, and ROE would be the same 6%.\n\n**Other ways a question may give leverage:**\n\n- **Debt-to-assets of 0.60.** Equity is 0.40 of assets, so the multiplier is 1 ÷ 0.40 = 2.5.\n- **Equity-to-assets of 0.40.** The multiplier is again 1 ÷ 0.40 = 2.5.\n- **Dollar amounts.** Divide average total assets by average equity.\n\nThe trap is to put the debt ratio straight into the formula. The 1.5 is a true ratio with the wrong meaning here, and the result, 9%, looks reasonable enough to be offered as an answer choice. Before multiplying, ask whether the leverage number is measured against assets or against equity.",
+          "text": "Follow one dollar of the owners' money. For each dollar they have in the company, creditors have supplied $1.50, so there are $2.50 of assets at work. A turnover of 1.0 means that those assets bring in $2.50 of sales. The company keeps 6% of its sales, which is 15 cents. Each owner's dollar has earned 15 cents.\n\n**Why you add 1.** The debt-to-equity ratio counts only what creditors put in. The equity multiplier needs all of the assets, and assets equal liabilities plus equity. Dividing that equation by equity gives debt-to-equity plus 1. The 1 is the owners' own dollar.\n\n**What the number says about risk.** The first two components give a return on assets of 6% × 1.0 = 6%. Leverage lifts it to 15%. With the same margin and turnover and a multiplier of 1.0, ROE would be only that 6%.\n\n**Other ways a question may give leverage:**\n\n- **Debt-to-assets of 0.60.** Equity is 0.40 of assets, so the multiplier is 1 ÷ 0.40 = 2.5.\n- **Equity-to-assets of 0.40.** The multiplier is again 1 ÷ 0.40 = 2.5.\n- **Dollar amounts.** Divide average total assets by average equity.\n\nThe trap is to put the debt ratio straight into the formula. The 1.5 is a true ratio with the wrong meaning here, and the result, 9%, looks reasonable enough to be offered as an answer choice. Before multiplying, ask whether the leverage number is measured against assets or against equity.",
           "followups": [
             "Does adding debt always raise return on equity?",
             "What multiplier goes with a debt-to-equity ratio of 0.8?",
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-steps.v2",
+          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn debt-to-equity into the equity multiplier.** DuPont needs total assets over equity, and the card gives liabilities over equity. For each $1.00 of equity there is $1.50 of liabilities, so assets are $2.50: 1 + 1.5 = 2.5.\n2. **Multiply margin by turnover.** This gives the return on assets, before leverage: 6% × 1.0 = 6%.\n3. **Multiply by the equity multiplier.** This shows what the return is on the owners' part alone: 6% × 2.5 = **15%**.\n4. **Check with dollars.** Suppose equity is $100. Assets are $250, sales are $250 × 1.0 = $250, and net income is $250 × 6% = $15. Then $15 ÷ $100 = 15%.\n\nThe most common mistake is to use 1.5 as the multiplier: 6% × 1.0 × 1.5 = 9%. That treats the creditors' part as if it were all of the assets and leaves out the owners' own dollar.",
+          "text": "1. **Turn debt-to-equity into the equity multiplier.** DuPont needs total assets over equity, and the card gives liabilities over equity. For each $1.00 of equity there is $1.50 of liabilities, so assets are $2.50: 1 + 1.5 = 2.5.\n2. **Multiply margin by turnover.** This gives the return on assets, before leverage: 6% × 1.0 = 6%.\n3. **Multiply by the equity multiplier.** This shows what the return is on the owners' part alone: 6% × 2.5 = **15%**.\n4. **Check with dollars.** Suppose equity is $100. Assets are $250, sales are $250 × 1.0 = $250, and net income is $250 × 6% = $15. Then $15 ÷ $100 = 15%.\n\nAn easy mistake is to use 1.5 as the multiplier: 6% × 1.0 × 1.5 = 9%. That treats the creditors' part as if it were all of the assets and leaves out the owners' own dollar.",
           "followups": [
             "What would ROE be with no liabilities?",
             "How would a turnover of 1.2 change the answer?",
@@ -798,9 +798,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-matters.v2",
+          "id": "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-matters.v3",
           "preset": "card-matters",
-          "text": "A wrong multiplier gives a wrong return, and people buy, sell, and reward managers on that return.\n\nSuppose an investor wants at least 12% and is looking at this company. Using 1.5 as the multiplier, the investor gets 9% and walks away from a company that is earning 15%. The seller may accept a lower price from the next buyer who makes the same slip.\n\nGetting the right answer is not the end, though. The breakdown shows where the 15% comes from:\n\n- 6 points are the return on assets, which the company would earn with no debt at all.\n- The other 9 points come from leverage.\n\nThat makes the return fragile. Suppose the margin falls from 6% to 2% in a weak year. Return on assets falls by 4 points, to 2%, while ROE falls by 10 points, from 15% to 2% × 1.0 × 2.5 = 5%. Interest is still due in full.\n\nAn investor who took the 15% as a sign of good management would be surprised by that drop. One who saw the 2.5 would compare the company with others that carry similar debt, ask how well it covers its interest, and pay a price that allows for the risk.",
+          "text": "A wrong multiplier gives a wrong return, and people buy, sell, and reward managers on that return.\n\nSuppose an investor wants at least 12% and is looking at this company. Using 1.5 as the multiplier, the investor gets 9% and walks away from a company that is earning 15%. The seller may accept a lower price from the next buyer who makes the same slip.\n\nGetting the right answer is not the end, though. The breakdown shows where the 15% comes from:\n\n- 6 points are the return on assets, what the same margin and turnover would give with a multiplier of 1.0.\n- The other 9 points come from leverage.\n\nThat makes the return fragile. Suppose the margin falls from 6% to 2% in a weak year. Return on assets falls by 4 points, to 2%, while ROE falls by 10 points, from 15% to 2% × 1.0 × 2.5 = 5%. Interest is still due in full.\n\nAn investor who took the 15% as a sign of good management would be surprised by that drop. One who saw the 2.5 would compare the company with others that carry similar debt, ask how well it covers its interest, and pay a price that allows for the risk.",
           "followups": [
             "How do I judge whether the company can cover its interest?",
             "What would paying down debt do to ROE?",
@@ -812,9 +812,9 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-plain": 1,
-        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-steps": 2,
-        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-matters": 2,
-        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-detail": 1
+        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-steps": 3,
+        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-matters": 3,
+        "bar-financial-statement-analysis.equity-multiplier-from-debt-ratio.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.tax-and-interest-burden.card-steps.v2",
+          "id": "bar-financial-statement-analysis.tax-and-interest-burden.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find income after interest.** EBT is what is left once lenders are paid: $200,000 - $40,000 = $160,000.\n2. **Compute the interest burden.** This is the share of operating profit that survives interest: $160,000 ÷ $200,000 = **0.80**.\n3. **Find income after tax.** Net income is $160,000 - $40,000 = $120,000.\n4. **Compute the tax burden.** This is the share of pretax income that survives tax, so the denominator is EBT and not EBIT: $120,000 ÷ $160,000 = **0.75**.\n5. **Check the product.** 0.80 × 0.75 = 0.60, and $120,000 ÷ $200,000 = 0.60.\n\nThe most common mistake is to report the share lost instead of the share kept: $40,000 ÷ $200,000 = 0.20 for interest. Another is to divide net income by EBIT for the tax burden, which gives 0.60. That figure is the two effects combined, not tax alone.",
+          "text": "1. **Find income after interest.** EBT is what is left once lenders are paid: $200,000 - $40,000 = $160,000.\n2. **Compute the interest burden.** This is the share of operating profit that survives interest: $160,000 ÷ $200,000 = **0.80**.\n3. **Find income after tax.** Net income is $160,000 - $40,000 = $120,000.\n4. **Compute the tax burden.** This is the share of pretax income that survives tax, so the denominator is EBT and not EBIT: $120,000 ÷ $160,000 = **0.75**.\n5. **Check the product.** 0.80 × 0.75 = 0.60, and $120,000 ÷ $200,000 = 0.60.\n\nAn easy mistake is to report the share lost instead of the share kept: $40,000 ÷ $200,000 = 0.20 for interest. Another is to divide net income by EBIT for the tax burden, which gives 0.60. That figure is the two effects combined, not tax alone.",
           "followups": [
             "What if the company had no interest expense?",
             "What is times interest earned with these numbers?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.tax-and-interest-burden.card-plain": 1,
-        "bar-financial-statement-analysis.tax-and-interest-burden.card-steps": 2,
+        "bar-financial-statement-analysis.tax-and-interest-burden.card-steps": 3,
         "bar-financial-statement-analysis.tax-and-interest-burden.card-matters": 2,
         "bar-financial-statement-analysis.tax-and-interest-burden.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.return-on-investment.card-steps.v2",
+          "id": "bar-financial-statement-analysis.return-on-investment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Compute the margin.** This shows how much of each sales dollar becomes operating income: $300,000 ÷ $3,000,000 = **10%**.\n2. **Compute the turnover.** This shows how many sales dollars each dollar of operating assets brings in: $3,000,000 ÷ $1,500,000 = **2.0**.\n3. **Multiply them.** 10% × 2.0 = **20%**.\n4. **Check with the direct route.** Sales cancels, so $300,000 ÷ $1,500,000 = 20%.\n\nThe most common mistake is to turn the turnover upside down: $1,500,000 ÷ $3,000,000 = 0.5, which gives an ROI of 10% × 0.5 = 5%. The check in step 4 catches it at once.\n\nA question may also give interest, taxes, or net income. Leave them out. If net income were $180,000, dividing it by the assets would give 12%, which mixes financing and tax decisions into a measure of how the division operates.",
+          "text": "1. **Compute the margin.** This shows how much of each sales dollar becomes operating income: $300,000 ÷ $3,000,000 = **10%**.\n2. **Compute the turnover.** This shows how many sales dollars each dollar of operating assets brings in: $3,000,000 ÷ $1,500,000 = **2.0**.\n3. **Multiply them.** 10% × 2.0 = **20%**.\n4. **Check with the direct route.** Sales cancels, so $300,000 ÷ $1,500,000 = 20%.\n\nAn easy mistake is to turn the turnover upside down: $1,500,000 ÷ $3,000,000 = 0.5, which gives an ROI of 10% × 0.5 = 5%. The check in step 4 catches it at once.\n\nA question may also give interest, taxes, or net income. Leave them out. If net income were $180,000, dividing it by the assets would give 12%, which mixes financing and tax decisions into a measure of how the division operates.",
           "followups": [
             "What if operating assets fell to $1,200,000?",
             "What is residual income at a 12% required return?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.return-on-investment.card-plain": 1,
-        "bar-financial-statement-analysis.return-on-investment.card-steps": 2,
+        "bar-financial-statement-analysis.return-on-investment.card-steps": 3,
         "bar-financial-statement-analysis.return-on-investment.card-matters": 2,
         "bar-financial-statement-analysis.return-on-investment.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.residual-income.card-steps.v2",
+          "id": "bar-financial-statement-analysis.residual-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the minimum acceptable income.** Apply the required return to the assets the division uses, because that is where the company's money is: 10% × $1,500,000 = $150,000.\n2. **Subtract it from operating income.** What is left was earned beyond the minimum: $250,000 - $150,000 = **$100,000**.\n3. **Check with ROI.** The division's ROI is $250,000 ÷ $1,500,000 = 16.67%, which is 6.67 points above the required 10%. Those points on $1,500,000 of assets come to about $100,000.\n\nThe most common mistake is to apply the 10% to income: 10% × $250,000 = $25,000, for residual income of $225,000. That charges the division almost nothing for $1,500,000 of the company's money.\n\nAnother slip is to stop at 6.67% and give the answer as a percentage. Residual income is an amount in dollars.",
+          "text": "1. **Find the minimum acceptable income.** Apply the required return to the assets the division uses, because that is where the company's money is: 10% × $1,500,000 = $150,000.\n2. **Subtract it from operating income.** What is left was earned beyond the minimum: $250,000 - $150,000 = **$100,000**.\n3. **Check with ROI.** The division's ROI is $250,000 ÷ $1,500,000 = 16.67%, which is 6.67 points above the required 10%. Those points on $1,500,000 of assets come to about $100,000.\n\nAn easy mistake is to apply the 10% to income: 10% × $250,000 = $25,000, for residual income of $225,000. That charges the division almost nothing for $1,500,000 of the company's money.\n\nAnother slip is to stop at 6.67% and give the answer as a percentage. Residual income is an amount in dollars.",
           "followups": [
             "What if average operating assets were $2,000,000?",
             "What return would make residual income zero?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.residual-income.card-plain": 1,
-        "bar-financial-statement-analysis.residual-income.card-steps": 2,
+        "bar-financial-statement-analysis.residual-income.card-steps": 3,
         "bar-financial-statement-analysis.residual-income.card-matters": 2,
         "bar-financial-statement-analysis.residual-income.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-financial-statement-analysis.bond-discount-entry.card-steps.v2",
+          "id": "bar-financial-statement-analysis.bond-discount-entry.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the price into dollars.** A quote of 96 means 96% of face value: 96% × $200,000 = $192,000. This is the cash received, so debit Cash.\n2. **Find the discount.** This is the part of the face amount that investors did not pay: $200,000 - $192,000 = $8,000. Debit Discount on Bonds Payable, a contra-liability.\n3. **Credit the bonds at face value.** Bonds Payable shows what must be repaid: $200,000.\n4. **Check the entry.** The debits are $192,000 + $8,000 = $200,000, equal to the credit.\n5. **Find the carrying amount.** Subtract the unamortized discount from the face amount: $200,000 - $8,000 = **$192,000**.\n\nThe most common mistake is in step 5. Adding the discount gives $208,000, which would be the carrying amount of bonds sold at a premium. A discount always puts the carrying amount below face value, and it should equal the cash received on the issue date.",
+          "text": "1. **Turn the price into dollars.** A quote of 96 means 96% of face value: 96% × $200,000 = $192,000. This is the cash received, so debit Cash.\n2. **Find the discount.** This is the part of the face amount that investors did not pay: $200,000 - $192,000 = $8,000. Debit Discount on Bonds Payable, a contra-liability.\n3. **Credit the bonds at face value.** Bonds Payable shows what must be repaid: $200,000.\n4. **Check the entry.** The debits are $192,000 + $8,000 = $200,000, equal to the credit.\n5. **Find the carrying amount.** Subtract the unamortized discount from the face amount: $200,000 - $8,000 = **$192,000**.\n\nAn easy mistake is in step 5. Adding the discount gives $208,000, which would be the carrying amount of bonds sold at a premium. A discount always puts the carrying amount below face value, and it should equal the cash received on the issue date.",
           "followups": [
             "What would the entry be at a price of 102?",
             "What is the carrying amount at maturity?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "bar-financial-statement-analysis.bond-discount-entry.card-plain": 2,
-        "bar-financial-statement-analysis.bond-discount-entry.card-steps": 2,
+        "bar-financial-statement-analysis.bond-discount-entry.card-steps": 3,
         "bar-financial-statement-analysis.bond-discount-entry.card-matters": 2,
         "bar-financial-statement-analysis.bond-discount-entry.card-detail": 1
       }

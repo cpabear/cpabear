@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.present-value-of-lump-sum.card-steps.v2",
+          "id": "bar-investment-alternatives.present-value-of-lump-sum.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Identify the cash flow.** There is one payment, at the end of Year 5. A single amount takes the factor for $1, not the annuity factor.\n2. **Match the factor to the facts.** The factor has to be for 8% and five periods. 0.680583 is.\n3. **Multiply.** $100,000 × 0.680583 = **$68,058** (rounded).\n4. **Check it by going forward.** Five years of growth at 8% multiplies an amount by 1.469328, and $68,058 × 1.469328 is about $100,000. The two amounts are the same value on two dates.\n5. **Check the size.** With a rate above zero, a later payment is always worth less than its face amount, so the answer must be below $100,000.\n\nThe most common mistake is to pick up the annuity factor: $100,000 × 3.992710 = $399,271. That is the value of $100,000 a year for five years, $500,000 in all. The size check catches it, because a single promise of $100,000 cannot be worth four times that much today.",
+          "text": "1. **Identify the cash flow.** There is one payment, at the end of Year 5. A single amount takes the factor for $1, not the annuity factor.\n2. **Match the factor to the facts.** The factor has to be for 8% and five periods. 0.680583 is.\n3. **Multiply.** $100,000 × 0.680583 = **$68,058** (rounded).\n4. **Check it by going forward.** Five years of growth at 8% multiplies an amount by 1.469328, and $68,058 × 1.469328 is about $100,000. The two amounts are the same value on two dates.\n5. **Check the size.** With a rate above zero, a later payment is always worth less than its face amount, so the answer must be below $100,000.\n\nAn easy mistake is to pick up the annuity factor: $100,000 × 3.992710 = $399,271. That is the value of $100,000 a year for five years, $500,000 in all. The size check catches it, because a single promise of $100,000 cannot be worth four times that much today.",
           "followups": [
             "When would the annuity factor be the right one?",
             "What if the payment came in ten years instead?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.present-value-of-lump-sum.card-plain": 1,
-        "bar-investment-alternatives.present-value-of-lump-sum.card-steps": 2,
+        "bar-investment-alternatives.present-value-of-lump-sum.card-steps": 3,
         "bar-investment-alternatives.present-value-of-lump-sum.card-matters": 2,
         "bar-investment-alternatives.present-value-of-lump-sum.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.annuity-due.card-steps.v2",
+          "id": "bar-investment-alternatives.annuity-due.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find when the first payment comes.** It comes today, so this is an annuity due.\n2. **Value the payments as if they came at year-end.** That is what the given factor does: $1,000 × 3.169865 = $3,170 (rounded).\n3. **Move every payment one year earlier.** Each is discounted one year less, so multiply by 1 + 10%: $1,000 × 3.169865 × 1.10 = **$3,487** (rounded).\n4. **Check it payment by payment.** Today's $1,000 is worth $1,000. The other three are worth $909 + $826 + $751 = $2,486, so the total is about $3,486. The $1 gap is rounding.\n\nThe most common mistake is to stop at step 2 and answer $3,170, which is $317 too low. That amount is right only if the first payment is a year away. The other slip is to adjust in the wrong direction: $3,170 ÷ 1.10 = $2,882. Payments that come sooner cannot be worth less, so an answer below $3,170 has to be wrong.",
+          "text": "1. **Find when the first payment comes.** It comes today, so this is an annuity due.\n2. **Value the payments as if they came at year-end.** That is what the given factor does: $1,000 × 3.169865 = $3,170 (rounded).\n3. **Move every payment one year earlier.** Each is discounted one year less, so multiply by 1 + 10%: $1,000 × 3.169865 × 1.10 = **$3,487** (rounded).\n4. **Check it payment by payment.** Today's $1,000 is worth $1,000. The other three are worth $909 + $826 + $751 = $2,486, so the total is about $3,486. The $1 gap is rounding.\n\nAn easy mistake is to stop at step 2 and answer $3,170, which is $317 too low. That amount is right only if the first payment is a year away. Another slip is to adjust in the wrong direction: $3,170 ÷ 1.10 = $2,882. Payments that come sooner cannot be worth less, so an answer below $3,170 has to be wrong.",
           "followups": [
             "What if the first payment were two years away?",
             "What would the factor be for five payments in advance?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.annuity-due.card-plain": 1,
-        "bar-investment-alternatives.annuity-due.card-steps": 2,
+        "bar-investment-alternatives.annuity-due.card-steps": 3,
         "bar-investment-alternatives.annuity-due.card-matters": 2,
         "bar-investment-alternatives.annuity-due.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.perpetuity-value.card-steps.v2",
+          "id": "bar-investment-alternatives.perpetuity-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Confirm the pattern.** The same $6,000 comes at the end of every year with no end date, so it is a perpetuity. No table factor is needed.\n2. **Write the rate as a decimal.** 8% is 0.08.\n3. **Divide the payment by the rate.** $6,000 ÷ 0.08 = **$75,000**.\n4. **Check it by working back.** $75,000 × 0.08 = $6,000 a year, exactly the payment, so the $75,000 could make it forever.\n5. **Check the size.** Dividing by 0.08 is the same as multiplying by 12.5, so the stream is worth 12.5 years of payments. That is a believable multiple at 8%.\n\nThe most common mistake is to multiply instead of divide: $6,000 × 0.08 = $480. Dividing by 8 rather than 0.08 gives $750. Both are less than a single year's payment, so neither can be the value of payments that go on forever.",
+          "text": "1. **Confirm the pattern.** The same $6,000 comes at the end of every year with no end date, so it is a perpetuity. No table factor is needed.\n2. **Write the rate as a decimal.** 8% is 0.08.\n3. **Divide the payment by the rate.** $6,000 ÷ 0.08 = **$75,000**.\n4. **Check it by working back.** $75,000 × 0.08 = $6,000 a year, exactly the payment, so the $75,000 could make it forever.\n5. **Check the size.** Dividing by 0.08 is the same as multiplying by 12.5, so the stream is worth 12.5 years of payments. That is a believable multiple at 8%.\n\nAn easy mistake is to multiply instead of divide: $6,000 × 0.08 = $480. Dividing by 8 rather than 0.08 gives $750. Both are less than a single year's payment, so neither can be the value of payments that go on forever.",
           "followups": [
             "What would the value be if the first payment came today?",
             "What if the payments stopped after 20 years?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.perpetuity-value.card-plain": 1,
-        "bar-investment-alternatives.perpetuity-value.card-steps": 2,
+        "bar-investment-alternatives.perpetuity-value.card-steps": 3,
         "bar-investment-alternatives.perpetuity-value.card-matters": 3,
         "bar-investment-alternatives.perpetuity-value.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.growing-perpetuity.card-steps.v2",
+          "id": "bar-investment-alternatives.growing-perpetuity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Grow the cash flow one year.** The formula needs the first payment in the stream, which is Year 5's: $200,000 × 1.02 = $204,000.\n2. **Net the rates.** 12% - 2% = 10%. Growth offsets part of the discounting.\n3. **Divide.** $204,000 ÷ 0.10 = **$2,040,000**.\n4. **Date the answer.** The first payment comes at the end of Year 5, so the value belongs one year earlier, at the **end of Year 4**.\n5. **Bring it to today when the question asks.** Four years at 12% has a factor of 0.635518: $2,040,000 × 0.635518 = $1,296,457.\n\nThe most common mistake is to use the Year 4 payment: $200,000 ÷ 0.10 = $2,000,000, which is $40,000 too low because it leaves out the first year of growth. A larger error is to add the full $2,040,000 to today's present values. That overstates the value by more than $740,000, because the amount is still four years away.",
+          "text": "1. **Grow the cash flow one year.** The formula needs the first payment in the stream, which is Year 5's: $200,000 × 1.02 = $204,000.\n2. **Net the rates.** 12% - 2% = 10%. Growth offsets part of the discounting.\n3. **Divide.** $204,000 ÷ 0.10 = **$2,040,000**.\n4. **Date the answer.** The first payment comes at the end of Year 5, so the value belongs one year earlier, at the **end of Year 4**.\n5. **Bring it to today when the question asks.** Four years at 12% has a factor of 0.635518: $2,040,000 × 0.635518 = $1,296,457.\n\nAn easy mistake is to use the Year 4 payment: $200,000 ÷ 0.10 = $2,000,000, which is $40,000 too low because it leaves out the first year of growth. A larger error is to add the full $2,040,000 to today's present values. That overstates the value by more than $740,000, because the amount is still four years away.",
           "followups": [
             "What is the terminal value with 4% growth?",
             "What if the forecast ran for six years instead?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.growing-perpetuity.card-plain": 1,
-        "bar-investment-alternatives.growing-perpetuity.card-steps": 2,
+        "bar-investment-alternatives.growing-perpetuity.card-steps": 3,
         "bar-investment-alternatives.growing-perpetuity.card-matters": 3,
         "bar-investment-alternatives.growing-perpetuity.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.npv-computation.card-steps.v2",
+          "id": "bar-investment-alternatives.npv-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Choose the factor.** The inflows are $10,000 at the end of each of five years, so one ordinary annuity factor covers them all: 3.790787 at 10%.\n2. **Bring the inflows to today.** $10,000 × 3.790787 = $37,908 (rounded). This is what the project's cash is worth now.\n3. **Subtract the cost.** It is paid today, so it needs no discounting: $37,908 - $35,000 = **$2,908**.\n4. **Decide.** NPV is positive, so the project earns more than the required 10%: **buy**.\n5. **Check with the factor.** The cost is $35,000 ÷ $10,000 = 3.5 years of inflows. At 10%, five years of inflows are worth 3.79 years' worth, which is more than 3.5, so a positive NPV makes sense.\n\nThe most common mistake is to skip the discounting: 5 × $10,000 - $35,000 = $15,000. That treats a dollar received in Year 5 as equal to a dollar today, and it would approve projects that earn far less than 10%.",
+          "text": "1. **Choose the factor.** The inflows are $10,000 at the end of each of five years, so one ordinary annuity factor covers them all: 3.790787 at 10%.\n2. **Bring the inflows to today.** $10,000 × 3.790787 = $37,908 (rounded). This is what the project's cash is worth now.\n3. **Subtract the cost.** It is paid today, so it needs no discounting: $37,908 - $35,000 = **$2,908**.\n4. **Decide.** NPV is positive, so the project earns more than the required 10%: **buy**.\n5. **Check with the factor.** The cost is $35,000 ÷ $10,000 = 3.5 years of inflows. At 10%, five years of inflows are worth 3.79 years' worth, which is more than 3.5, so a positive NPV makes sense.\n\nAn easy mistake is to skip the discounting: 5 × $10,000 - $35,000 = $15,000. That treats a dollar received in Year 5 as equal to a dollar today, and it would approve projects that earn far less than 10%.",
           "followups": [
             "What is the profitability index of this project?",
             "What is its simple payback period?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.npv-computation.card-plain": 1,
-        "bar-investment-alternatives.npv-computation.card-steps": 2,
+        "bar-investment-alternatives.npv-computation.card-steps": 3,
         "bar-investment-alternatives.npv-computation.card-matters": 3,
         "bar-investment-alternatives.npv-computation.card-detail": 1
       }
@@ -294,9 +294,9 @@
       "hash": "8758cf452374",
       "answers": [
         {
-          "id": "bar-investment-alternatives.npv-assumption-changes.card-detail.v1",
+          "id": "bar-investment-alternatives.npv-assumption-changes.card-detail.v2",
           "preset": "card-detail",
-          "text": "NPV is today's worth of the future cash less the price paid now. A change in an assumption moves NPV through one of three doors: how much cash comes in, when it comes, or how heavily it is discounted.\n\n- **Higher discount rate: NPV falls.** Investors want more for waiting, so every future dollar counts for less. The initial cost is paid today and does not shrink with it. The later the cash, the harder it is hit.\n- **Lower salvage value: NPV falls.** The project loses part of the cash expected at the end. Only the after-tax amount matters, and it is discounted from the last year, so a change in salvage often moves NPV less than its face amount suggests.\n- **Longer life, same annual inflows: NPV rises.** Extra years of cash come in for the same price. The condition matters: if a longer life came with higher repairs or a larger purchase price, the direction would not be certain.\n\nThe same test settles inputs that are not on the card. A larger working capital investment lowers NPV even though the money comes back, because it returns later and is worth less by then. Faster tax depreciation raises NPV because the tax savings come sooner.\n\nThe usual trap is to reason about income instead of cash. Depreciation does not lower NPV because it is an expense. It raises NPV through the tax it saves.",
+          "text": "NPV is today's worth of the future cash less the price paid now. A change in an assumption moves NPV through one of three doors: how much cash comes in, when it comes, or how heavily it is discounted.\n\n- **Higher discount rate: NPV falls.** Investors want more for waiting, so every future dollar counts for less. The initial cost is paid today and does not shrink with it. The later the cash, the harder it is hit.\n- **Lower salvage value: NPV falls.** The project loses part of the cash expected at the end. Only the after-tax amount matters, and it is discounted from the last year, so a change in salvage often moves NPV less than its face amount suggests.\n- **Longer life, same annual inflows: NPV rises.** Extra years of cash come in for the same price. The condition matters: if a longer life came with higher repairs or a larger purchase price, the direction would not be certain.\n\nThe same test settles inputs that are not on the card. A larger working capital investment lowers NPV even though the money comes back, because it returns later and is worth less by then. Faster tax depreciation raises NPV because the tax savings come sooner.\n\nA trap to watch for is to reason about income instead of cash. Depreciation does not lower NPV because it is an expense. It raises NPV through the tax it saves.",
           "followups": [
             "Which projects are most sensitive to the discount rate?",
             "How does a higher tax rate affect NPV?",
@@ -334,7 +334,7 @@
         "bar-investment-alternatives.npv-assumption-changes.card-plain": 1,
         "bar-investment-alternatives.npv-assumption-changes.card-example": 2,
         "bar-investment-alternatives.npv-assumption-changes.card-matters": 2,
-        "bar-investment-alternatives.npv-assumption-changes.card-detail": 1
+        "bar-investment-alternatives.npv-assumption-changes.card-detail": 2
       }
     },
     {
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.annual-after-tax-cash-flow.card-steps.v2",
+          "id": "bar-investment-alternatives.annual-after-tax-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the cash the operations earn.** $150,000 - $70,000 = $80,000. Leave depreciation out here, because no cash is paid for it.\n2. **Take off the tax.** $80,000 × (1 - 25%) = $60,000. This is what the company would keep if depreciation were not deductible.\n3. **Add the tax that depreciation saves.** $40,000 × 25% = $10,000. The deduction lowers the tax bill by this much.\n4. **Total.** $60,000 + $10,000 = **$70,000**.\n5. **Check it from the tax bill.** Taxable income is $80,000 - $40,000 = $40,000, and the tax is $10,000. Cash kept is $80,000 - $10,000 = $70,000.\n\nThe most common mistake is to stop at net income, $40,000 × 75% = $30,000. That treats depreciation as if it were paid in cash, and it is $40,000 too low. The opposite mistake adds the whole $40,000 to the $60,000 and gets $100,000, which is more than the project earns before tax.",
+          "text": "1. **Find the cash the operations earn.** $150,000 - $70,000 = $80,000. Leave depreciation out here, because no cash is paid for it.\n2. **Take off the tax.** $80,000 × (1 - 25%) = $60,000. This is what the company would keep if depreciation were not deductible.\n3. **Add the tax that depreciation saves.** $40,000 × 25% = $10,000. The deduction lowers the tax bill by this much.\n4. **Total.** $60,000 + $10,000 = **$70,000**.\n5. **Check it from the tax bill.** Taxable income is $80,000 - $40,000 = $40,000, and the tax is $10,000. Cash kept is $80,000 - $10,000 = $70,000.\n\nAn easy mistake is to stop at net income, $40,000 × 75% = $30,000. That treats depreciation as if it were paid in cash, and it is $40,000 too low. The opposite mistake adds the whole $40,000 to the $60,000 and gets $100,000, which is more than the project earns before tax.",
           "followups": [
             "How does working capital change the first year?",
             "How would I turn this into an NPV?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.annual-after-tax-cash-flow.card-plain": 1,
-        "bar-investment-alternatives.annual-after-tax-cash-flow.card-steps": 2,
+        "bar-investment-alternatives.annual-after-tax-cash-flow.card-steps": 3,
         "bar-investment-alternatives.annual-after-tax-cash-flow.card-matters": 2,
         "bar-investment-alternatives.annual-after-tax-cash-flow.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.replacement-initial-outlay.card-steps.v2",
+          "id": "bar-investment-alternatives.replacement-initial-outlay.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the full cost of the new machine.** $100,000 + $5,000 = $105,000. Installation is needed to put it to use.\n2. **Find the gain on the old one.** $20,000 - $12,000 = $8,000. Tax applies to the price above the tax basis.\n3. **Find the tax on that gain.** $8,000 × 25% = $2,000.\n4. **Find the cash kept from the sale.** $20,000 - $2,000 = $18,000.\n5. **Net the two sides.** $105,000 - $18,000 = **$87,000**.\n\nThe most common mistake is to subtract the full $20,000 sale price, which gives $85,000 and ignores the tax. Another is to tax all the proceeds instead of the gain: $20,000 × 75% = $15,000, for an outlay of $90,000. A third subtracts the $12,000 tax basis as if it were cash, which gives $93,000. The basis only measures the gain; nobody pays the company that amount.",
+          "text": "1. **Find the full cost of the new machine.** $100,000 + $5,000 = $105,000. Installation is needed to put it to use.\n2. **Find the gain on the old one.** $20,000 - $12,000 = $8,000. Tax applies to the price above the tax basis.\n3. **Find the tax on that gain.** $8,000 × 25% = $2,000.\n4. **Find the cash kept from the sale.** $20,000 - $2,000 = $18,000.\n5. **Net the two sides.** $105,000 - $18,000 = **$87,000**.\n\nAn easy mistake is to subtract the full $20,000 sale price, which gives $85,000 and ignores the tax. Another is to tax all the proceeds instead of the gain: $20,000 × 75% = $15,000, for an outlay of $90,000. A third subtracts the $12,000 tax basis as if it were cash, which gives $93,000. The basis only measures the gain; nobody pays the company that amount.",
           "followups": [
             "What if the old machine's tax basis were zero?",
             "What if the new machine needed $6,000 of extra inventory?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.replacement-initial-outlay.card-plain": 1,
-        "bar-investment-alternatives.replacement-initial-outlay.card-steps": 2,
+        "bar-investment-alternatives.replacement-initial-outlay.card-steps": 3,
         "bar-investment-alternatives.replacement-initial-outlay.card-matters": 2,
         "bar-investment-alternatives.replacement-initial-outlay.card-detail": 1
       }
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.terminal-cash-flow.card-steps.v2",
+          "id": "bar-investment-alternatives.terminal-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the taxable gain on the machine.** $20,000 - $0 = $20,000. The tax basis is zero, so the whole price is gain.\n2. **Find what the company keeps.** $20,000 × (1 - 25%) = $15,000. The other $5,000 goes to tax.\n3. **Take the working capital in full.** $15,000 comes back untaxed, because it was never deducted.\n4. **Add the two.** $15,000 + $15,000 = **$30,000**. The two amounts match only by coincidence: one is a sale after tax, and the other is money returned.\n5. **Discount it when finding NPV.** This cash arrives in the last year, so it takes that year's factor for $1.\n\nThe most common mistake is to tax everything: ($20,000 + $15,000) × 75% = $26,250, which is $3,750 too low. Another is to leave the working capital out as if it had been spent, which gives $15,000.",
+          "text": "1. **Find the taxable gain on the machine.** $20,000 - $0 = $20,000. The tax basis is zero, so the whole price is gain.\n2. **Find what the company keeps.** $20,000 × (1 - 25%) = $15,000. The other $5,000 goes to tax.\n3. **Take the working capital in full.** $15,000 comes back untaxed, because it was never deducted.\n4. **Add the two.** $15,000 + $15,000 = **$30,000**. The two amounts match only by coincidence: one is a sale after tax, and the other is money returned.\n5. **Discount it when finding NPV.** This cash arrives in the last year, so it takes that year's factor for $1.\n\nAn easy mistake is to tax everything: ($20,000 + $15,000) × 75% = $26,250, which is $3,750 too low. Another is to leave the working capital out as if it had been spent, which gives $15,000.",
           "followups": [
             "What if the machine's tax basis were $8,000?",
             "Does the last year's operating cash flow go here too?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.terminal-cash-flow.card-plain": 2,
-        "bar-investment-alternatives.terminal-cash-flow.card-steps": 2,
+        "bar-investment-alternatives.terminal-cash-flow.card-steps": 3,
         "bar-investment-alternatives.terminal-cash-flow.card-matters": 2,
         "bar-investment-alternatives.terminal-cash-flow.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-steps.v2",
+          "id": "bar-investment-alternatives.irr-from-annuity-factor.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Check the pattern.** The inflows are the same $10,000 every year for five years, so one annuity factor describes them.\n2. **Find the break-even factor.** $37,908 ÷ $10,000 = 3.7908. This is the factor that makes the inflows worth exactly what the project costs.\n3. **Match it to the five-year factors.** 3.7908 is the 10% factor, so the **IRR is 10%**.\n4. **Check it.** At 10%, the inflows are worth $10,000 × 3.7908 = $37,908, and $37,908 - $37,908 = $0.\n5. **Test the other rate.** At 12%, they are worth $10,000 × 3.6048 = $36,048, less than the cost, so NPV is negative and 12% is too high.\n\nThe most common mistake is to divide the inflow by the cost: $10,000 ÷ $37,908 = 26.4%. That ignores the project's five-year limit. Most of each $10,000 is the company's own money coming back, not a return on it. The 26.4% would be right only if the inflows went on forever.",
+          "text": "1. **Check the pattern.** The inflows are the same $10,000 every year for five years, so one annuity factor describes them.\n2. **Find the break-even factor.** $37,908 ÷ $10,000 = 3.7908. This is the factor that makes the inflows worth exactly what the project costs.\n3. **Match it to the five-year factors.** 3.7908 is the 10% factor, so the **IRR is 10%**.\n4. **Check it.** At 10%, the inflows are worth $10,000 × 3.7908 = $37,908, and $37,908 - $37,908 = $0.\n5. **Test the other rate.** At 12%, they are worth $10,000 × 3.6048 = $36,048, less than the cost, so NPV is negative and 12% is too high.\n\nAn easy mistake is to divide the inflow by the cost: $10,000 ÷ $37,908 = 26.4%. That ignores the project's five-year limit. Most of each $10,000 is the company's own money coming back, not a return on it. The 26.4% would be right only if the inflows went on forever.",
           "followups": [
             "What if the project cost $36,048 instead?",
             "What if the inflows lasted six years?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.irr-from-annuity-factor.card-plain": 1,
-        "bar-investment-alternatives.irr-from-annuity-factor.card-steps": 2,
+        "bar-investment-alternatives.irr-from-annuity-factor.card-steps": 3,
         "bar-investment-alternatives.irr-from-annuity-factor.card-matters": 3,
         "bar-investment-alternatives.irr-from-annuity-factor.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.equivalent-annual-annuity.card-steps.v2",
+          "id": "bar-investment-alternatives.equivalent-annual-annuity.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Notice that the lives differ.** Three years against six, for a job that goes on, so the NPVs cannot be compared directly.\n2. **Convert Machine A.** $25,000 ÷ 2.486852 = about $10,053 a year, using the three-year factor.\n3. **Convert Machine B.** $35,000 ÷ 4.355261 = about $8,036 a year, using the six-year factor.\n4. **Choose the higher.** Machine A adds about $2,017 more each year, so the answer is **Machine A**.\n5. **Check over six years.** Buy A now and again at the end of Year 3. The second round is worth $25,000 × 0.751315 = $18,783 today, so the total is $43,783, against B's $35,000.\n\nThe most common mistake is to stop at step 1's NPVs and pick B because $35,000 is larger. Another is to divide both NPVs by the same factor. With 4.355261 for both, A would show $5,740 a year and seem to lose, only because its value was spread over years it does not cover.",
+          "text": "1. **Notice that the lives differ.** Three years against six, for a job that goes on, so the NPVs cannot be compared directly.\n2. **Convert Machine A.** $25,000 ÷ 2.486852 = about $10,053 a year, using the three-year factor.\n3. **Convert Machine B.** $35,000 ÷ 4.355261 = about $8,036 a year, using the six-year factor.\n4. **Choose the higher.** Machine A adds about $2,017 more each year, so the answer is **Machine A**.\n5. **Check over six years.** Buy A now and again at the end of Year 3. The second round is worth $25,000 × 0.751315 = $18,783 today, so the total is $43,783, against B's $35,000.\n\nAn easy mistake is to stop at step 1's NPVs and pick B because $35,000 is larger. Another is to divide both NPVs by the same factor. With 4.355261 for both, A would show $5,740 a year and seem to lose, only because its value was spread over years it does not cover.",
           "followups": [
             "Where does the 0.751315 come from?",
             "What NPV would make Machine B the winner?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.equivalent-annual-annuity.card-plain": 1,
-        "bar-investment-alternatives.equivalent-annual-annuity.card-steps": 2,
+        "bar-investment-alternatives.equivalent-annual-annuity.card-steps": 3,
         "bar-investment-alternatives.equivalent-annual-annuity.card-matters": 2,
         "bar-investment-alternatives.equivalent-annual-annuity.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.payback-period-computation.card-steps.v2",
+          "id": "bar-investment-alternatives.payback-period-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the returns year by year.** After Year 1: $20,000. After Year 2: $40,000. After Year 3: $80,000. The $50,000 is passed during Year 3.\n2. **Count the full years before that.** Two years.\n3. **Find what is still missing at the end of Year 2.** $50,000 - $40,000 = $10,000.\n4. **Turn it into part of Year 3.** Divide by the cash that arrives in that year: $10,000 ÷ $40,000 = 0.25.\n5. **Add.** 2 + 0.25 = **2.25 years**.\n\nThe most common mistake is to average the returns first: $80,000 ÷ 3 = $26,667 a year, and $50,000 ÷ $26,667 = 1.875 years. That is impossible here, since only $40,000 has come back after two full years. Dividing the cost by a yearly inflow works only when every year brings the same amount. Another slip divides the $10,000 by the $50,000 cost and gives 2.2 years.",
+          "text": "1. **Add up the returns year by year.** After Year 1: $20,000. After Year 2: $40,000. After Year 3: $80,000. The $50,000 is passed during Year 3.\n2. **Count the full years before that.** Two years.\n3. **Find what is still missing at the end of Year 2.** $50,000 - $40,000 = $10,000.\n4. **Turn it into part of Year 3.** Divide by the cash that arrives in that year: $10,000 ÷ $40,000 = 0.25.\n5. **Add.** 2 + 0.25 = **2.25 years**.\n\nAn easy mistake is to average the returns first: $80,000 ÷ 3 = $26,667 a year, and $50,000 ÷ $26,667 = 1.875 years. That is impossible here, since only $40,000 has come back after two full years. Dividing the cost by a yearly inflow works only when every year brings the same amount. Another slip divides the $10,000 by the $50,000 cost and gives 2.2 years.",
           "followups": [
             "What if Year 3 returned only $10,000?",
             "How is payback found with equal yearly returns?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.payback-period-computation.card-plain": 1,
-        "bar-investment-alternatives.payback-period-computation.card-steps": 2,
+        "bar-investment-alternatives.payback-period-computation.card-steps": 3,
         "bar-investment-alternatives.payback-period-computation.card-matters": 2,
         "bar-investment-alternatives.payback-period-computation.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.accounting-rate-of-return.card-steps.v2",
+          "id": "bar-investment-alternatives.accounting-rate-of-return.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the starting and ending investment.** The equipment begins at its $90,000 cost and ends at its $10,000 salvage value.\n2. **Average the two.** ($90,000 + $10,000) ÷ 2 = $50,000. This is the typical amount tied up over the asset's life.\n3. **Use average annual net income.** The card gives it: $6,000. It is already after depreciation, so nothing needs adjusting.\n4. **Divide.** $6,000 ÷ $50,000 = **12%**.\n\nThe most common mistake is to subtract the salvage value: ($90,000 - $10,000) ÷ 2 = $40,000, and $6,000 ÷ $40,000 = 15%. A quick check catches it. The investment never falls below $10,000, so its average must be above half of the cost, $45,000. An average of $40,000 cannot be right.\n\nForgetting to average is the other slip. $6,000 ÷ $90,000 = 6.7% is the return on the initial investment, not on the average investment the card asks for.",
+          "text": "1. **Find the starting and ending investment.** The equipment begins at its $90,000 cost and ends at its $10,000 salvage value.\n2. **Average the two.** ($90,000 + $10,000) ÷ 2 = $50,000. This is the typical amount tied up over the asset's life.\n3. **Use average annual net income.** The card gives it: $6,000. It is already after depreciation, so nothing needs adjusting.\n4. **Divide.** $6,000 ÷ $50,000 = **12%**.\n\nAn easy mistake is to subtract the salvage value: ($90,000 - $10,000) ÷ 2 = $40,000, and $6,000 ÷ $40,000 = 15%. A quick check catches it. The investment never falls below $10,000, so its average must be above half of the cost, $45,000. An average of $40,000 cannot be right.\n\nForgetting to average is another slip. $6,000 ÷ $90,000 = 6.7% is the return on the initial investment, not on the average investment the card asks for.",
           "followups": [
             "What would a $20,000 salvage value do to the rate?",
             "What if net income differs from year to year?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.accounting-rate-of-return.card-plain": 1,
-        "bar-investment-alternatives.accounting-rate-of-return.card-steps": 2,
+        "bar-investment-alternatives.accounting-rate-of-return.card-steps": 3,
         "bar-investment-alternatives.accounting-rate-of-return.card-matters": 3,
         "bar-investment-alternatives.accounting-rate-of-return.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.profitability-index-from-npv.card-steps.v2",
+          "id": "bar-investment-alternatives.profitability-index-from-npv.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Recover the present value of the inflows.** NPV is that value less the cost, so add the cost back: $30,000 + $150,000 = $180,000.\n2. **Divide by the cost.** $180,000 ÷ $150,000 = **1.2**.\n3. **Check the direction.** NPV is positive, so the index has to be above 1.0. It is.\n4. **Check the amount.** The part above 1.0 is NPV per dollar invested: $30,000 ÷ $150,000 = 0.2. And 1.0 + 0.2 = 1.2.\n\nThe most common mistake is to stop with 0.2. Held against the 1.0 cutoff, it would reject a project that adds $30,000 of value. Another is to divide the other way, $150,000 ÷ $180,000 = 0.83, which also turns a good project into a bad one. If a positive NPV ever comes with an index below 1.0, the numerator or the order of the division is wrong.",
+          "text": "1. **Recover the present value of the inflows.** NPV is that value less the cost, so add the cost back: $30,000 + $150,000 = $180,000.\n2. **Divide by the cost.** $180,000 ÷ $150,000 = **1.2**.\n3. **Check the direction.** NPV is positive, so the index has to be above 1.0. It is.\n4. **Check the amount.** The part above 1.0 is NPV per dollar invested: $30,000 ÷ $150,000 = 0.2. And 1.0 + 0.2 = 1.2.\n\nAn easy mistake is to stop with 0.2. Held against the 1.0 cutoff, it would reject a project that adds $30,000 of value. Another is to divide the other way, $150,000 ÷ $180,000 = 0.83, which also turns a good project into a bad one. If a positive NPV ever comes with an index below 1.0, the numerator or the order of the division is wrong.",
           "followups": [
             "What would the index be with an NPV of -$15,000?",
             "What NPV would give an index of 1.5?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.profitability-index-from-npv.card-plain": 1,
-        "bar-investment-alternatives.profitability-index-from-npv.card-steps": 2,
+        "bar-investment-alternatives.profitability-index-from-npv.card-steps": 3,
         "bar-investment-alternatives.profitability-index-from-npv.card-matters": 2,
         "bar-investment-alternatives.profitability-index-from-npv.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.capital-rationing.card-steps.v2",
+          "id": "bar-investment-alternatives.capital-rationing.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the combinations that fit.** A and B cost $300,000 + $250,000 = $550,000, and so do A and C. Both are over budget. B and C cost $250,000 + $250,000 = $500,000, which fits exactly. Any one project alone also fits.\n2. **Total the NPV of each.**\n   - A alone: $90,000\n   - B and C: $60,000 + $55,000 = $115,000\n3. **Choose the largest total.** Fund **B and C**.\n4. **See why the index misleads.** A's index is ($300,000 + $90,000) ÷ $300,000 = 1.30. B's is $310,000 ÷ $250,000 = 1.24, and C's is $305,000 ÷ $250,000 = 1.22.\n\nThe most common mistake is to fund in index order. That takes A first, leaves $200,000 unused, and ends with $90,000 of value, which is $115,000 - $90,000 = $25,000 less than the best choice.",
+          "text": "1. **Find the combinations that fit.** A and B cost $300,000 + $250,000 = $550,000, and so do A and C. Both are over budget. B and C cost $250,000 + $250,000 = $500,000, which fits exactly. Any one project alone also fits.\n2. **Total the NPV of each.**\n   - A alone: $90,000\n   - B and C: $60,000 + $55,000 = $115,000\n3. **Choose the largest total.** Fund **B and C**.\n4. **See why the index misleads.** A's index is ($300,000 + $90,000) ÷ $300,000 = 1.30. B's is $310,000 ÷ $250,000 = 1.24, and C's is $305,000 ÷ $250,000 = 1.22.\n\nAn easy mistake is to fund in index order. That takes A first, leaves $200,000 unused, and ends with $90,000 of value, which is $115,000 - $90,000 = $25,000 less than the best choice.",
           "followups": [
             "What if A cost only $250,000?",
             "What if a fourth project cost $200,000 with a $30,000 NPV?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.capital-rationing.card-plain": 1,
-        "bar-investment-alternatives.capital-rationing.card-steps": 2,
+        "bar-investment-alternatives.capital-rationing.card-steps": 3,
         "bar-investment-alternatives.capital-rationing.card-matters": 2,
         "bar-investment-alternatives.capital-rationing.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.economic-value-added-computation.card-steps.v2",
+          "id": "bar-investment-alternatives.economic-value-added-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find operating profit after tax.** $800,000 × (1 - 25%) = $600,000. Start from operating income, before interest, because the charge in step 2 covers the lenders.\n2. **Find the capital charge.** 10% × $4,000,000 = $400,000. This is what all the suppliers of capital require for the year.\n3. **Subtract.** $600,000 - $400,000 = **$200,000**.\n4. **Check it as a return.** $600,000 ÷ $4,000,000 = 15% earned on capital, against a 10% cost. The 5% difference on $4,000,000 is $200,000.\n\nThe most common mistake is to deduct the interest first: ($800,000 - $100,000) × 75% = $525,000, and $525,000 - $400,000 = $125,000. That is $75,000 too low, the after-tax interest that was charged a second time. The other slip is to skip the tax: $800,000 - $400,000 = $400,000, twice the right answer.",
+          "text": "1. **Find operating profit after tax.** $800,000 × (1 - 25%) = $600,000. Start from operating income, before interest, because the charge in step 2 covers the lenders.\n2. **Find the capital charge.** 10% × $4,000,000 = $400,000. This is what all the suppliers of capital require for the year.\n3. **Subtract.** $600,000 - $400,000 = **$200,000**.\n4. **Check it as a return.** $600,000 ÷ $4,000,000 = 15% earned on capital, against a 10% cost. The 5% difference on $4,000,000 is $200,000.\n\nAn easy mistake is to deduct the interest first: ($800,000 - $100,000) × 75% = $525,000, and $525,000 - $400,000 = $125,000. That is $75,000 too low, the after-tax interest that was charged a second time. Another slip is to skip the tax: $800,000 - $400,000 = $400,000, twice the right answer.",
           "followups": [
             "What if the cost of capital rose to 15%?",
             "What operating income would give an EVA of zero?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.economic-value-added-computation.card-plain": 1,
-        "bar-investment-alternatives.economic-value-added-computation.card-steps": 2,
+        "bar-investment-alternatives.economic-value-added-computation.card-steps": 3,
         "bar-investment-alternatives.economic-value-added-computation.card-matters": 3,
         "bar-investment-alternatives.economic-value-added-computation.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.make-or-buy-relevant-cost.card-steps.v2",
+          "id": "bar-investment-alternatives.make-or-buy-relevant-cost.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add the variable costs.** $6 + $9 + $3 = $18. They stop if production stops.\n2. **Add the avoidable fixed cost.** $18 + $2 = $20. This is the relevant cost to make.\n3. **Leave out the rest of the fixed overhead.** $8 - $2 = $6 continues either way.\n4. **Compare with the price.** $20 to make against $21 to buy, so **make it** and save $1 a unit.\n5. **Check with full costs.** Making costs $20 + $6 = $26. Buying costs $21 + $6 = $27, because the $6 is still paid. The difference is $1 again.\n\nThe most common mistake is to compare $21 with $26 and buy, expecting to save $5 a unit. The company would end up paying $27 for a part it had for $26. The opposite slip is to leave out all the fixed overhead and use $18, which understates the cost of making by the $2 that really would stop.",
+          "text": "1. **Add the variable costs.** $6 + $9 + $3 = $18. They stop if production stops.\n2. **Add the avoidable fixed cost.** $18 + $2 = $20. This is the relevant cost to make.\n3. **Leave out the rest of the fixed overhead.** $8 - $2 = $6 continues either way.\n4. **Compare with the price.** $20 to make against $21 to buy, so **make it** and save $1 a unit.\n5. **Check with full costs.** Making costs $20 + $6 = $26. Buying costs $21 + $6 = $27, because the $6 is still paid. The difference is $1 again.\n\nAn easy mistake is to compare $21 with $26 and buy, expecting to save $5 a unit. The company would end up paying $27 for a part it had for $26. The opposite slip is to leave out all the fixed overhead and use $18, which understates the cost of making by the $2 that really would stop.",
           "followups": [
             "What if all the fixed overhead were avoidable?",
             "What if the freed space could be rented out?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.make-or-buy-relevant-cost.card-plain": 1,
-        "bar-investment-alternatives.make-or-buy-relevant-cost.card-steps": 2,
+        "bar-investment-alternatives.make-or-buy-relevant-cost.card-steps": 3,
         "bar-investment-alternatives.make-or-buy-relevant-cost.card-matters": 2,
         "bar-investment-alternatives.make-or-buy-relevant-cost.card-detail": 1
       }
@@ -1254,9 +1254,9 @@
       "hash": "60dffda6e9c9",
       "answers": [
         {
-          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-detail.v1",
+          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-detail.v2",
           "preset": "card-detail",
-          "text": "The highest price is the point where making and buying leave the company equally well off. Below it, buying wins. Above it, making wins.\n\nMaking the part costs the company two things:\n\n- **What it spends, $20 a unit.** These are the costs that would stop if it bought the part: variable costs and any avoidable fixed cost.\n- **What it gives up, $3 a unit.** Making the part uses space that a tenant would pay $30,000 a year for. No invoice shows this amount, but the company turns the money away to go on making the part. That is an **opportunity cost**, the benefit lost by choosing one option over another.\n\nTogether, each part really costs $23. A supplier's price of $23 replaces both.\n\nThe opportunity cost counts only if the other use is real. If nobody would rent the space and the company has no use for it, freeing it is worth nothing, and the limit drops back to $20. If the company could use the space for its own products, the profit from that work would take the place of the rent.\n\nYearly volume matters as well, because the rent is a fixed total. At 15,000 units, the $30,000 would be only $2 a unit, and the highest price would be $22.\n\nThe usual trap is the direction. Rent makes buying more attractive, so it raises the price the company can accept. It belongs on the \"make\" side as a cost, not on the \"buy\" side as another cost.",
+          "text": "The highest price is the point where making and buying leave the company equally well off. Below it, buying wins. Above it, making wins.\n\nMaking the part costs the company two things:\n\n- **What it spends, $20 a unit.** These are the costs that would stop if it bought the part: variable costs and any avoidable fixed cost.\n- **What it gives up, $3 a unit.** Making the part uses space that a tenant would pay $30,000 a year for. No invoice shows this amount, but the company turns the money away to go on making the part. That is an **opportunity cost**, the benefit lost by choosing one option over another.\n\nTogether, each part really costs $23. A supplier's price of $23 replaces both.\n\nThe opportunity cost counts only if the other use is real. If nobody would rent the space and the company has no use for it, freeing it is worth nothing, and the limit drops back to $20. If the company could use the space for its own products, the profit from that work would take the place of the rent.\n\nYearly volume matters as well, because the rent is a fixed total. At 15,000 units, the $30,000 would be only $2 a unit, and the highest price would be $22.\n\nA trap to watch for is the direction. Rent makes buying more attractive, so it raises the price the company can accept. It belongs on the \"make\" side as a cost, not on the \"buy\" side as another cost.",
           "followups": [
             "Which costs make up the $20?",
             "Is forgone rent a relevant cost even without a bill?",
@@ -1266,9 +1266,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-steps.v2",
+          "id": "bar-investment-alternatives.make-or-buy-highest-price.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Turn the rent into a cost per unit.** $30,000 ÷ 10,000 = $3. The other figures are per unit, so this one has to be too.\n2. **Add it to the relevant cost to make.** $20 + $3 = **$23**. Giving up the rent is a cost of making.\n3. **Check with yearly totals.**\n   - Make: 10,000 × $20 = $200,000, with no rent coming in.\n   - Buy at $23: 10,000 × $23 = $230,000, less $30,000 of rent, for a net cost of $200,000.\n\n   The two are equal, so $23 is the limit.\n\nThe most common mistake is to subtract the rent: $20 - $3 = $17. That treats the rent as a benefit of making, when the company gets it only by buying. The other is to leave the rent out and stop at $20, which would turn down any offer between $20 and $23, even though each of them would leave the company better off.",
+          "text": "1. **Turn the rent into a cost per unit.** $30,000 ÷ 10,000 = $3. The other figures are per unit, so this one has to be too.\n2. **Add it to the relevant cost to make.** $20 + $3 = **$23**. Giving up the rent is a cost of making.\n3. **Check with yearly totals.**\n   - Make: 10,000 × $20 = $200,000, with no rent coming in.\n   - Buy at $23: 10,000 × $23 = $230,000, less $30,000 of rent, for a net cost of $200,000.\n\n   The two are equal, so $23 is the limit.\n\nAn easy mistake is to subtract the rent: $20 - $3 = $17. That treats the rent as a benefit of making, when the company gets it only by buying. Another is to leave the rent out and stop at $20, which would turn down any offer between $20 and $23, even though each of them would leave the company better off.",
           "followups": [
             "What would the company gain at a $21 price?",
             "What if the yearly volume were 6,000 units?",
@@ -1292,9 +1292,9 @@
       ],
       "versions": {
         "bar-investment-alternatives.make-or-buy-highest-price.card-plain": 1,
-        "bar-investment-alternatives.make-or-buy-highest-price.card-steps": 2,
+        "bar-investment-alternatives.make-or-buy-highest-price.card-steps": 3,
         "bar-investment-alternatives.make-or-buy-highest-price.card-matters": 2,
-        "bar-investment-alternatives.make-or-buy-highest-price.card-detail": 1
+        "bar-investment-alternatives.make-or-buy-highest-price.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "8081e0353453",
       "answers": [
         {
-          "id": "bar-investment-alternatives.old-asset-book-value.card-detail.v1",
+          "id": "bar-investment-alternatives.old-asset-book-value.card-detail.v2",
           "preset": "card-detail",
-          "text": "Book value is what remains of an old price: the original cost less the depreciation recorded so far. The company spent that money years ago. It is gone whether the asset is kept or replaced, so it cannot favor either choice.\n\nTwo amounts connected with the old asset do count, because they depend on the decision:\n\n- **What it can be sold for now.** The company gets this cash only if it replaces the asset.\n- **The tax effect of the sale.** The tax law compares the price with the asset's remaining tax basis. A price above the basis creates a gain, and tax is owed. A price below it creates a loss, and tax is saved.\n\nThis is the only door through which the old number gets back in. Even then, only the tax counts, not the gain or loss itself. A $15,000 loss at a 25% rate is worth $3,750 of cash.\n\nIf the asset is kept, its remaining depreciation would go on saving tax. Selling it gives up those deductions, and a replacement analysis counts that in the yearly cash flows.\n\nQuestions often call the remaining amount \"book value\" and treat it as the tax basis too. If the two differ, use the tax basis for the tax and ignore the book value.\n\nA favorite wrong choice adds the old asset's book value, or the loss on its sale, to the cost of the new one. Neither is a cash outflow.",
+          "text": "Book value is what remains of an old price: the original cost less the depreciation recorded so far. The company spent that money years ago. It is gone whether the asset is kept or replaced, so it cannot favor either choice.\n\nTwo amounts connected with the old asset do count, because they depend on the decision:\n\n- **What it can be sold for now.** The company gets this cash only if it replaces the asset.\n- **The tax effect of the sale.** The tax law compares the price with the asset's remaining tax basis. A price above the basis creates a gain, and tax is owed. A price below it creates a loss, and tax is saved.\n\nThis is the only door through which the old number gets back in. Even then, only the tax counts, not the gain or loss itself. A $15,000 loss at a 25% rate is worth $3,750 of cash.\n\nIf the asset is kept, its remaining depreciation would go on saving tax. Selling it gives up those deductions, and a replacement analysis counts that in the yearly cash flows.\n\nQuestions often call the remaining amount \"book value\" and treat it as the tax basis too. If the two differ, use the tax basis for the tax and ignore the book value.\n\nA wrong choice to watch for adds the old asset's book value, or the loss on its sale, to the cost of the new one. Neither is a cash outflow.",
           "followups": [
             "What if the old asset is fully depreciated?",
             "Which other costs of the old asset are sunk?",
@@ -1342,7 +1342,7 @@
         "bar-investment-alternatives.old-asset-book-value.card-plain": 1,
         "bar-investment-alternatives.old-asset-book-value.card-example": 2,
         "bar-investment-alternatives.old-asset-book-value.card-matters": 2,
-        "bar-investment-alternatives.old-asset-book-value.card-detail": 1
+        "bar-investment-alternatives.old-asset-book-value.card-detail": 2
       }
     },
     {
@@ -1362,9 +1362,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.replacement-annual-cash-flow.card-steps.v2",
+          "id": "bar-investment-alternatives.replacement-annual-cash-flow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Keep the savings after tax.** $60,000 × (1 - 25%) = $45,000. Lower costs raise taxable income, so part of the savings goes to tax.\n2. **Find the extra depreciation.** $50,000 - $10,000 = $40,000. Selling the old machine ends its $10,000 deduction.\n3. **Turn it into tax saved.** $40,000 × 25% = $10,000.\n4. **Add.** $45,000 + $10,000 = **$55,000**.\n5. **Check it from the tax bill.** Extra taxable income is $60,000 - $40,000 = $20,000, and the extra tax is $5,000. So $60,000 - $5,000 = $55,000.\n\nThe most common mistake is to use the new machine's whole depreciation: $50,000 × 25% = $12,500, for a total of $57,500. That is $2,500 a year too high, the tax the old machine's deduction would have saved. A worse one adds the $40,000 itself rather than the tax on it, and reaches $85,000, which is more than the machine saves before tax.",
+          "text": "1. **Keep the savings after tax.** $60,000 × (1 - 25%) = $45,000. Lower costs raise taxable income, so part of the savings goes to tax.\n2. **Find the extra depreciation.** $50,000 - $10,000 = $40,000. Selling the old machine ends its $10,000 deduction.\n3. **Turn it into tax saved.** $40,000 × 25% = $10,000.\n4. **Add.** $45,000 + $10,000 = **$55,000**.\n5. **Check it from the tax bill.** Extra taxable income is $60,000 - $40,000 = $20,000, and the extra tax is $5,000. So $60,000 - $5,000 = $55,000.\n\nAn easy mistake is to use the new machine's whole depreciation: $50,000 × 25% = $12,500, for a total of $57,500. That is $2,500 a year too high, the tax the old machine's deduction would have saved. A worse one adds the $40,000 itself rather than the tax on it, and reaches $85,000, which is more than the machine saves before tax.",
           "followups": [
             "What if the old machine were fully depreciated?",
             "What if the savings were only $20,000 a year?",
@@ -1388,7 +1388,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.replacement-annual-cash-flow.card-plain": 1,
-        "bar-investment-alternatives.replacement-annual-cash-flow.card-steps": 2,
+        "bar-investment-alternatives.replacement-annual-cash-flow.card-steps": 3,
         "bar-investment-alternatives.replacement-annual-cash-flow.card-matters": 2,
         "bar-investment-alternatives.replacement-annual-cash-flow.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.lease-or-buy-rate.card-steps.v2",
+          "id": "bar-investment-alternatives.lease-or-buy-rate.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Pick the starting rate.** Leasing takes the place of borrowing, so start with the loan's 8%, not the company's overall cost of capital.\n2. **Find the tax saved on the interest.** 8% × 25% = 2%.\n3. **Take it off.** 8% - 2% = **6%**, the same as 8% × 75%.\n4. **Find the present value of leasing.** Take each payment after tax and discount it at 6%.\n5. **Find the present value of buying.** Take the purchase price and subtract the tax that depreciation saves, discounted at 6%.\n6. **Compare.** Both results are costs, so choose the **lower**.\n\nThe most common mistake is to use the pretax 8%. For a $10,000 after-tax payment over five years, the factor at 8% is 3.992710 and gives $39,927. The factor at 6% is 4.212364 and gives $42,124. The wrong rate makes the lease look about $2,200 cheaper than it is.",
+          "text": "1. **Pick the starting rate.** Leasing takes the place of borrowing, so start with the loan's 8%, not the company's overall cost of capital.\n2. **Find the tax saved on the interest.** 8% × 25% = 2%.\n3. **Take it off.** 8% - 2% = **6%**, the same as 8% × 75%.\n4. **Find the present value of leasing.** Take each payment after tax and discount it at 6%.\n5. **Find the present value of buying.** Take the purchase price and subtract the tax that depreciation saves, discounted at 6%.\n6. **Compare.** Both results are costs, so choose the **lower**.\n\nAn easy mistake is to use the pretax 8%. For a $10,000 after-tax payment over five years, the factor at 8% is 3.992710 and gives $39,927. The factor at 6% is 4.212364 and gives $42,124. The wrong rate makes the lease look about $2,200 cheaper than it is.",
           "followups": [
             "What if the tax rate were 40%?",
             "Why does buying start from the full cost?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.lease-or-buy-rate.card-plain": 1,
-        "bar-investment-alternatives.lease-or-buy-rate.card-steps": 2,
+        "bar-investment-alternatives.lease-or-buy-rate.card-steps": 3,
         "bar-investment-alternatives.lease-or-buy-rate.card-matters": 2,
         "bar-investment-alternatives.lease-or-buy-rate.card-detail": 1
       }
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.lease-present-value.card-steps.v2",
+          "id": "bar-investment-alternatives.lease-present-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the tax each payment saves.** $20,000 × 25% = $5,000.\n2. **Find the after-tax payment.** $20,000 - $5,000 = $15,000. This is what the lease really costs each year.\n3. **Confirm the factor.** Payments come at year-end for five years, and the rate is the after-tax 6%, so the ordinary annuity factor of 4.212364 fits.\n4. **Discount.** $15,000 × 4.212364 = **$63,185** (rounded).\n5. **Compare.** Set it against the present value of the cost of buying, and choose the lower.\n\nThe most common mistake is to discount the full payment: $20,000 × 4.212364 = $84,247. That makes leasing look a third more expensive than it is. The opposite slip multiplies by the 25% rate instead of 75%: $5,000 × 4.212364 = $21,062, which is the value of the tax savings, not the cost of the lease.",
+          "text": "1. **Find the tax each payment saves.** $20,000 × 25% = $5,000.\n2. **Find the after-tax payment.** $20,000 - $5,000 = $15,000. This is what the lease really costs each year.\n3. **Confirm the factor.** Payments come at year-end for five years, and the rate is the after-tax 6%, so the ordinary annuity factor of 4.212364 fits.\n4. **Discount.** $15,000 × 4.212364 = **$63,185** (rounded).\n5. **Compare.** Set it against the present value of the cost of buying, and choose the lower.\n\nAn easy mistake is to discount the full payment: $20,000 × 4.212364 = $84,247. That makes leasing look a third more expensive than it is. The opposite slip multiplies by the 25% rate instead of 75%: $5,000 × 4.212364 = $21,062, which is the value of the tax savings, not the cost of the lease.",
           "followups": [
             "What if buying costs $65,000 in present value?",
             "What if the lease ran for four years?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.lease-present-value.card-plain": 1,
-        "bar-investment-alternatives.lease-present-value.card-steps": 2,
+        "bar-investment-alternatives.lease-present-value.card-steps": 3,
         "bar-investment-alternatives.lease-present-value.card-matters": 3,
         "bar-investment-alternatives.lease-present-value.card-detail": 1
       }
@@ -1650,9 +1650,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-steps.v2",
+          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find intrinsic value now.** For a call, stock price less exercise price: $35 - $30 = **$5**. It is above zero, so the call is in the money.\n2. **Find time value now.** It is the rest of the option's price: $7 - $5 = **$2**.\n3. **Find intrinsic value at expiration.** The stock is still at $35, so it is again $35 - $30 = **$5**.\n4. **Find time value at expiration.** No time is left for the stock to move, so it is **$0**, and the option is worth $5.\n5. **See what the holder gained or lost.** Someone who paid $7 has an option worth $5, a loss of $2, though the stock never fell.\n\nThe most common mistake is to subtract the option's price from the stock's: $35 - $7 = $28, which means nothing. Another is to treat the full $7 as intrinsic value because the option is in the money. That leaves no time value and overstates what exercise would pay by $2.",
+          "text": "1. **Find intrinsic value now.** For a call, stock price less exercise price: $35 - $30 = **$5**. It is above zero, so the call is in the money.\n2. **Find time value now.** It is the rest of the option's price: $7 - $5 = **$2**.\n3. **Find intrinsic value at expiration.** The stock is still at $35, so it is again $35 - $30 = **$5**.\n4. **Find time value at expiration.** No time is left for the stock to move, so it is **$0**, and the option is worth $5.\n5. **See what the holder gained or lost.** Someone who paid $7 has an option worth $5, a loss of $2, though the stock never fell.\n\nAn easy mistake is to subtract the option's price from the stock's: $35 - $7 = $28, which means nothing. Another is to treat the full $7 as intrinsic value because the option is in the money. That leaves no time value and overstates what exercise would pay by $2.",
           "followups": [
             "What if the stock ends at $28?",
             "How high must the stock go for the holder to break even?",
@@ -1662,9 +1662,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-matters.v2",
+          "id": "bar-investment-alternatives.intrinsic-and-time-value.card-matters.v3",
           "preset": "card-matters",
-          "text": "A buyer of options can be right about a stock and still lose money. The split between the two values shows why.\n\nSuppose Bear Co. expects a customer's stock to stay strong and buys calls on 10,000 shares at $7, for $70,000. The stock is at $35, and the exercise price is $30. The treasurer tells the board that the calls are \"already $5 in the money\", which is true.\n\nBy expiration, the stock is still at $35. The calls are worth 10,000 × $5 = $50,000, so Bear has lost $20,000 on a stock that did just what it expected. The $20,000 was time value: 10,000 × $2. It was certain to disappear by a known date unless the stock moved. Bear needed a price above $37 only to get its money back.\n\nA treasurer who sees the split asks a better question before buying. Is a rise of more than $2 likely by that date, and not only \"will the stock stay strong\"?\n\nSellers of options stand on the other side. They collect the time value as payment for bearing the risk of a large move. If Bear does not know how much of the price it is, it does not know what it is paying the seller for.",
+          "text": "A buyer of options can be right about a stock and still lose money. The split between the two values shows why.\n\nSuppose Bear Co. expects a customer's stock to stay strong and buys calls on 10,000 shares at $7, for $70,000. The stock is at $35, and the exercise price is $30. The treasurer tells the board that the calls are \"already $5 in the money\", which is true.\n\nBy expiration, the stock is still at $35. The calls are worth 10,000 × $5 = $50,000, so Bear has lost $20,000 on a stock that did just what it expected. The $20,000 was time value: 10,000 × $2. It was certain to disappear by a known date, whatever the stock did. Bear needed a price of $37 only to get its money back.\n\nA treasurer who sees the split asks a better question before buying. Is a rise of more than $2 likely by that date, and not only \"will the stock stay strong\"?\n\nSellers of options stand on the other side. They collect the time value as payment for bearing the risk of a large move. If Bear does not know how much of the price it is, it does not know what it is paying the seller for.",
           "followups": [
             "Does higher volatility raise intrinsic value or time value?",
             "What is the most a call buyer can lose?",
@@ -1676,8 +1676,8 @@
       ],
       "versions": {
         "bar-investment-alternatives.intrinsic-and-time-value.card-plain": 1,
-        "bar-investment-alternatives.intrinsic-and-time-value.card-steps": 2,
-        "bar-investment-alternatives.intrinsic-and-time-value.card-matters": 2,
+        "bar-investment-alternatives.intrinsic-and-time-value.card-steps": 3,
+        "bar-investment-alternatives.intrinsic-and-time-value.card-matters": 3,
         "bar-investment-alternatives.intrinsic-and-time-value.card-detail": 1
       }
     },
@@ -1698,9 +1698,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-investment-alternatives.put-intrinsic-value.card-steps.v2",
+          "id": "bar-investment-alternatives.put-intrinsic-value.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide whether it is in the money.** A put pays when the stock is below the exercise price. $44 is below $50, so **yes**.\n2. **Find intrinsic value.** For a put, exercise price less stock price: $50 - $44 = **$6**.\n3. **Find time value.** It is the rest of the price: $8 - $6 = **$2**.\n4. **Check the total.** $6 + $2 = $8, the price given.\n\nThe most common mistake is to use the call's formula: $44 - $50 = -$6. That suggests the put is out of the money, with an intrinsic value of $0 and time value of the whole $8. A simple test avoids it. Would you be glad to sell for $50 what the market prices at $44? If so, a put has intrinsic value.\n\nA call with the same $50 exercise price would be the one out of the money, because nobody pays $50 for a share that costs $44.",
+          "text": "1. **Decide whether it is in the money.** A put pays when the stock is below the exercise price. $44 is below $50, so **yes**.\n2. **Find intrinsic value.** For a put, exercise price less stock price: $50 - $44 = **$6**.\n3. **Find time value.** It is the rest of the price: $8 - $6 = **$2**.\n4. **Check the total.** $6 + $2 = $8, the price given.\n\nAn easy mistake is to use the call's formula: $44 - $50 = -$6. That suggests the put is out of the money, with an intrinsic value of $0 and time value of the whole $8. A simple test avoids it. Would you be glad to sell for $50 what the market prices at $44? If so, a put has intrinsic value.\n\nA call with the same $50 exercise price would be the one out of the money, because nobody pays $50 for a share that costs $44.",
           "followups": [
             "What if the stock were at exactly $50?",
             "What is the put worth at expiration if the stock is $47?",
@@ -1724,7 +1724,7 @@
       ],
       "versions": {
         "bar-investment-alternatives.put-intrinsic-value.card-plain": 1,
-        "bar-investment-alternatives.put-intrinsic-value.card-steps": 2,
+        "bar-investment-alternatives.put-intrinsic-value.card-steps": 3,
         "bar-investment-alternatives.put-intrinsic-value.card-matters": 2,
         "bar-investment-alternatives.put-intrinsic-value.card-detail": 1
       }

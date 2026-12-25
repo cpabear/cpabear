@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.net-assets-computation.card-steps.v2",
+          "id": "bar-employee-benefit-plans.net-assets-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Total plan assets:** $5,250,000. This includes investments, receivables, and cash.\n2. **Total liabilities.** Unpaid fees and the amount owed to the broker: $30,000 + $120,000 = $150,000.\n3. **Subtract:** $5,250,000 - $150,000 = **$5,100,000** net assets available for benefits.\n4. **Set aside the accumulated benefits.** The $4,800,000 is benefit information, not a liability on this statement.\n5. **Check the meaning.** The answer should be a little less than total assets, because a plan's own bills are small.\n\nThe usual mistake is to subtract the $4,800,000 as well, which gives $300,000. That number is real, but it is the amount by which the plan is overfunded. Another is to leave out the $120,000 because the purchase has not settled, which gives $5,220,000. The securities bought are already in the $5,250,000, so the plan would be counting them without the debt.",
+          "text": "1. **Total plan assets:** $5,250,000. This includes investments, receivables, and cash.\n2. **Total liabilities.** Unpaid fees and the amount owed to the broker: $30,000 + $120,000 = $150,000.\n3. **Subtract:** $5,250,000 - $150,000 = **$5,100,000** net assets available for benefits.\n4. **Set aside the accumulated benefits.** The $4,800,000 is benefit information, not a liability on this statement.\n5. **Check the meaning.** The answer should be a little less than total assets, because a plan's own bills are small.\n\nAn easy mistake is to subtract the $4,800,000 as well, which gives $300,000. That number is real, but it is the amount by which the plan is overfunded. Another is to leave out the $120,000 because the purchase has not settled, which gives $5,220,000. The securities bought are already in the $5,250,000, so the plan would be counting them without the debt.",
           "followups": [
             "What if accrued expenses had been left out?",
             "What if the accumulated benefits were $5,600,000?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.net-assets-computation.card-plain": 1,
-        "bar-employee-benefit-plans.net-assets-computation.card-steps": 2,
+        "bar-employee-benefit-plans.net-assets-computation.card-steps": 3,
         "bar-employee-benefit-plans.net-assets-computation.card-matters": 3,
         "bar-employee-benefit-plans.net-assets-computation.card-detail": 1
       }
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-steps.v2",
+          "id": "bar-employee-benefit-plans.net-appreciation-definition.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Realized part.** Investments sold during the year gained $40,000.\n2. **Unrealized part.** Investments still held fell by $25,000. They are carried at fair value, so the loss counts this year.\n3. **Combine.** $40,000 - $25,000 = **$15,000** net appreciation, on one line among the additions.\n4. **Leave out other income.** Interest and dividends are reported on lines of their own.\n5. **Check the sign.** The gain is larger than the loss, so it is appreciation. If the loss had been $60,000, the result would be net **depreciation** of $60,000 - $40,000 = $20,000.\n\nThe usual mistake is to answer $40,000, because the loss \"has not happened yet.\" With investments at fair value, it has: the plan holds assets worth $25,000 less. Another is to add the two amounts, $40,000 + $25,000 = $65,000, as if an unrealized loss were another gain. Read each word before you combine.",
+          "text": "1. **Realized part.** Investments sold during the year gained $40,000.\n2. **Unrealized part.** Investments still held fell by $25,000. They are carried at fair value, so the loss counts this year.\n3. **Combine.** $40,000 - $25,000 = **$15,000** net appreciation, on one line among the additions.\n4. **Leave out other income.** Interest and dividends are reported on lines of their own.\n5. **Check the sign.** The gain is larger than the loss, so it is appreciation. If the loss had been $60,000, the result would be net **depreciation** of $60,000 - $40,000 = $20,000.\n\nAn easy mistake is to answer $40,000, because the loss \"has not happened yet.\" With investments at fair value, it has: the plan holds assets worth $25,000 less. Another is to add the two amounts, $40,000 + $25,000 = $65,000, as if an unrealized loss were another gain. Read each word before you combine.",
           "followups": [
             "What if the plan also earned $10,000 of dividends?",
             "How does this line affect ending net assets?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.net-appreciation-definition.card-plain": 1,
-        "bar-employee-benefit-plans.net-appreciation-definition.card-steps": 2,
+        "bar-employee-benefit-plans.net-appreciation-definition.card-steps": 3,
         "bar-employee-benefit-plans.net-appreciation-definition.card-matters": 3,
         "bar-employee-benefit-plans.net-appreciation-definition.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps.v2",
+          "id": "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Additions.** Interest, appreciation, and contributions: $300,000 + $500,000 + $600,000 = $1,400,000.\n2. **Deductions.** Benefits and expenses: $900,000 + $100,000 = $1,000,000.\n3. **Net change.** $1,400,000 - $1,000,000 = $400,000 increase.\n4. **Ending net assets.** $8,000,000 + $400,000 = **$8,400,000**.\n5. **Check by source.** Investments added $800,000. People took out more than they put in: $600,000 - $900,000 = -$300,000. Expenses took $100,000. The total is $800,000 - $300,000 - $100,000 = $400,000.\n\nThe usual mistake is to leave out the $500,000 of appreciation because nothing was sold. That gives $7,900,000 and turns a good year into a loss. Another is to stop at step 3 and answer $400,000. That is the net increase, and the question asks for the ending balance.",
+          "text": "1. **Additions.** Interest, appreciation, and contributions: $300,000 + $500,000 + $600,000 = $1,400,000.\n2. **Deductions.** Benefits and expenses: $900,000 + $100,000 = $1,000,000.\n3. **Net change.** $1,400,000 - $1,000,000 = $400,000 increase.\n4. **Ending net assets.** $8,000,000 + $400,000 = **$8,400,000**.\n5. **Check by source.** Investments added $800,000. People took out more than they put in: $600,000 - $900,000 = -$300,000. Expenses took $100,000. The total is $800,000 - $300,000 - $100,000 = $400,000.\n\nAn easy mistake is to leave out the $500,000 of appreciation because nothing was sold. That gives $7,900,000 and turns a good year into a loss. Another is to stop at step 3 and answer $400,000. That is the net increase, and the question asks for the ending balance.",
           "followups": [
             "How would I find benefits paid if they were missing?",
             "What if a $50,000 contribution was still receivable?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.changes-in-net-assets-computation.card-plain": 1,
-        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps": 2,
+        "bar-employee-benefit-plans.changes-in-net-assets-computation.card-steps": 3,
         "bar-employee-benefit-plans.changes-in-net-assets-computation.card-matters": 2,
         "bar-employee-benefit-plans.changes-in-net-assets-computation.card-detail": 1
       }
@@ -654,9 +654,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters.v2",
+          "id": "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters.v3",
           "preset": "card-matters",
-          "text": "Two plans can owe the same total and face very different years ahead. The categories are where a reader sees it.\n\nSuppose the Polar Inc. and Kodiak Co. pension plans each report accumulated benefits of $30,000,000 and net assets of $28,000,000.\n\n- **Polar's:** $27,000,000 is owed to people already receiving payments.\n- **Kodiak's:** $4,000,000 is, and most of the rest belongs to employees in their thirties and forties.\n\nBoth are short by $2,000,000. But Polar's plan must pay out large amounts every month. If the market falls by 20%, it has to sell investments at low prices to meet the payments, and little time is left to recover. Polar should hold safer assets and may need to contribute soon. Kodiak's plan has decades.\n\nIf the plans gave only the total, Polar's retirees would not know how exposed they are, and Polar's lenders would treat the two companies alike. A trustee could also copy Kodiak's portfolio of stocks, which suits a young group of employees, and lose money that is due next month.\n\nThe split between vested and nonvested tells participants something too: how much of the promise would survive if the company closed its doors tomorrow.",
+          "text": "Two plans can owe the same total and face very different years ahead. The categories are where a reader sees it.\n\nSuppose the Polar Inc. and Kodiak Co. pension plans each report accumulated benefits of $30,000,000 and net assets of $28,000,000.\n\n- **Polar's:** $27,000,000 is owed to people already receiving payments.\n- **Kodiak's:** $4,000,000 is, and most of the rest belongs to employees in their thirties and forties.\n\nBoth are short by $2,000,000. But Polar's plan must pay out large amounts every month. If the market falls by 20%, it has to sell investments at low prices to meet the payments, and little time is left to recover. Polar should hold safer assets and may need to contribute soon. Kodiak's plan has decades.\n\nIf the plans gave only the total, Polar's retirees would not know how exposed they are, and Polar's lenders would treat the two companies alike. A trustee could also copy Kodiak's portfolio of stocks, which suits a young group of employees, and lose money that is due next month.\n\nThe split between vested and nonvested tells participants something too: how much of the promise no longer depends on people staying in their jobs.",
           "followups": [
             "Who has first claim if a plan terminates?",
             "Where may the plan present these categories?",
@@ -669,7 +669,7 @@
       "versions": {
         "bar-employee-benefit-plans.accumulated-benefit-categories.card-plain": 1,
         "bar-employee-benefit-plans.accumulated-benefit-categories.card-example": 2,
-        "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters": 2,
+        "bar-employee-benefit-plans.accumulated-benefit-categories.card-matters": 3,
         "bar-employee-benefit-plans.accumulated-benefit-categories.card-detail": 1
       }
     },
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.plan-funded-status.card-steps.v2",
+          "id": "bar-employee-benefit-plans.plan-funded-status.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **What the plan has.** Net assets available for benefits: $5,100,000.\n2. **What it has promised.** Accumulated plan benefits at the same date: $5,600,000.\n3. **Compare.** $5,600,000 - $5,100,000 = $500,000. The promises are larger, so the plan is **underfunded by $500,000**.\n4. **Express it as a percentage, if asked.** $5,100,000 ÷ $5,600,000 = about 91%. The plan has about 91 cents for each dollar of benefits earned.\n5. **Check the dates.** Both amounts must be from the same day.\n\nThe usual mistake is in the direction. A candidate finds the $500,000 and calls the plan overfunded, because net assets sound like a surplus. Net assets are what is available **before** benefits, so they have to be larger than the benefits for the plan to be overfunded. Another is to use only the vested benefits, which makes the shortfall look smaller than it is.",
+          "text": "1. **What the plan has.** Net assets available for benefits: $5,100,000.\n2. **What it has promised.** Accumulated plan benefits at the same date: $5,600,000.\n3. **Compare.** $5,600,000 - $5,100,000 = $500,000. The promises are larger, so the plan is **underfunded by $500,000**.\n4. **Express it as a percentage, if asked.** $5,100,000 ÷ $5,600,000 = about 91%. The plan has about 91 cents for each dollar of benefits earned.\n5. **Check the dates.** Both amounts must be from the same day.\n\nAn easy mistake is in the direction. A candidate finds the $500,000 and calls the plan overfunded, because net assets sound like a surplus. Net assets are what is available **before** benefits, so they have to be larger than the benefits for the plan to be overfunded. Another is to use only the vested benefits, which makes the shortfall look smaller than it is.",
           "followups": [
             "What if the sponsor contributed $700,000 tomorrow?",
             "What if the $5,600,000 were from the start of the year?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.plan-funded-status.card-plain": 1,
-        "bar-employee-benefit-plans.plan-funded-status.card-steps": 2,
+        "bar-employee-benefit-plans.plan-funded-status.card-steps": 3,
         "bar-employee-benefit-plans.plan-funded-status.card-matters": 2,
         "bar-employee-benefit-plans.plan-funded-status.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "928d747c190c",
       "answers": [
         {
-          "id": "bar-employee-benefit-plans.participant-loan-default.card-detail.v1",
+          "id": "bar-employee-benefit-plans.participant-loan-default.card-detail.v2",
           "preset": "card-detail",
-          "text": "Once a participant stops repaying under the terms of the plan, the plan stops treating the balance as money it will get back. The participant has kept part of the account early, so the balance becomes a payment of benefits.\n\n**What the plan records.** Notes receivable from participants go down by the unpaid balance. Benefits paid, a deduction, go up by the same amount. No cash moves on that day, because the cash left when the loan was made.\n\n**Why net assets fall now and not then.** When the loan was made, the plan held a note in place of the cash. At default, the note is gone, and nothing replaces it.\n\n**The three events side by side:**\n\n- new loan: no effect on net assets;\n- repayment of principal: no effect;\n- default: a decrease.\n\n**Why it is not a bad debt.** A bad debt is a loss to a lender. Here the borrower and the owner of the account are the same person. The other participants lose nothing, and the plan has no credit loss to report.\n\n**A common name for it** is a **deemed distribution**. It often follows when an employee leaves, because payments were made through payroll deductions.\n\nOn the exam, a roll-forward of notes receivable is one form it can take: beginning balance, plus new loans, minus principal repaid, minus defaults. Interest is not part of it, unless some has accrued and is unpaid.",
+          "text": "Once a participant stops repaying under the terms of the plan, the plan stops treating the balance as money it will get back. The participant has kept part of the account early, so the balance becomes a payment of benefits.\n\n**What the plan records.** Notes receivable from participants go down by the unpaid balance. Benefits paid, a deduction, go up by the same amount. No cash moves on that day, because the cash left when the loan was made.\n\n**Why net assets fall now and not then.** When the loan was made, the plan held a note in place of the cash. At default, the note is gone, and nothing replaces it.\n\n**The three events side by side:**\n\n- new loan: no effect on net assets;\n- repayment of principal: no effect;\n- default: a decrease.\n\n**Why it is not a bad debt.** A bad debt is a loss to a lender. Here the borrower and the owner of the account are the same person. The other participants lose nothing, and the plan has no credit loss to report.\n\n**A common name for it** is a **deemed distribution**. It often follows when an employee leaves, because payments were made through payroll deductions.\n\nOn the exam, a question may ask for a roll-forward of notes receivable: beginning balance, plus new loans, minus principal repaid, minus defaults. Interest is not part of it, unless some has accrued and is unpaid.",
           "followups": [
             "How does a default differ from a forfeiture?",
             "What was the note worth just before the default?",
@@ -814,7 +814,7 @@
         "bar-employee-benefit-plans.participant-loan-default.card-plain": 1,
         "bar-employee-benefit-plans.participant-loan-default.card-example": 2,
         "bar-employee-benefit-plans.participant-loan-default.card-matters": 2,
-        "bar-employee-benefit-plans.participant-loan-default.card-detail": 1
+        "bar-employee-benefit-plans.participant-loan-default.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-employee-benefit-plans.forfeited-balance.card-steps.v2",
+          "id": "bar-employee-benefit-plans.forfeited-balance.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Vested balance.** $25,000. The participant is entitled to it.\n2. **Forfeited balance.** $40,000 - $25,000 = $15,000.\n3. **Deduction.** Only what is paid out counts: **$25,000** of benefits paid. Net assets fall by that amount.\n4. **Effect of the forfeiture.** The $15,000 stays in the plan: **no effect**.\n5. **Check with a total.** If the plan had net assets of $1,000,000, it now has $1,000,000 - $25,000 = $975,000. That includes the $15,000, which no longer belongs to any one participant's account.\n\nThe usual mistake is to deduct the full $40,000 because the account is closed. Net assets would come out $15,000 too low. The opposite mistake is to add the $15,000 as income to the plan, which gives a net deduction of only $10,000. The plan did not receive anything. The money was put in when the employer made its contributions, and it was counted then.",
+          "text": "1. **Vested balance.** $25,000. The participant is entitled to it.\n2. **Forfeited balance.** $40,000 - $25,000 = $15,000.\n3. **Deduction.** Only what is paid out counts: **$25,000** of benefits paid. Net assets fall by that amount.\n4. **Effect of the forfeiture.** The $15,000 stays in the plan: **no effect**.\n5. **Check with a total.** If the plan had net assets of $1,000,000, it now has $1,000,000 - $25,000 = $975,000. That includes the $15,000, which no longer belongs to any one participant's account.\n\nAn easy mistake is to deduct the full $40,000 because the account is closed. Net assets would come out $15,000 too low. The opposite mistake is to add the $15,000 as income to the plan, which gives a net deduction of only $10,000. The plan did not receive anything. The money was put in when the employer made its contributions, and it was counted then.",
           "followups": [
             "What if the $15,000 pays plan fees next year?",
             "What if $30,000 of the account had been vested?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "bar-employee-benefit-plans.forfeited-balance.card-plain": 1,
-        "bar-employee-benefit-plans.forfeited-balance.card-steps": 2,
+        "bar-employee-benefit-plans.forfeited-balance.card-steps": 3,
         "bar-employee-benefit-plans.forfeited-balance.card-matters": 2,
         "bar-employee-benefit-plans.forfeited-balance.card-detail": 1
       }

@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **List each difference on the conversion date.** Land +$100,000, equipment +$50,000, inventory -$20,000. Use values and bases on that day only, because the figure is fixed then.\n2. **Net them all.** $100,000 + $50,000 - $20,000 = **$130,000**. This is NUBIG.\n3. **Find the built-in gain that sales could bring out.** If the corporation sells the land in one year and the equipment in the next, it recognizes $100,000 + $50,000 = $150,000 of built-in gain.\n4. **Apply the ceiling.** Only $130,000 of that $150,000 can be taxed over the recognition period. The first sale uses $100,000 of it, so $130,000 - $100,000 = $30,000 is left for the second.\n5. **Find the most tax possible.** 21% × $130,000 = $27,300, before any C year carryforwards.\n\nThe usual mistake is to add only the gains and stop at $150,000, which gives a maximum tax of 21% × $150,000 = $31,500. The inventory lowers the ceiling even if it is never sold during the period.",
+          "text": "1. **List each difference on the conversion date.** Land +$100,000, equipment +$50,000, inventory -$20,000. Use values and bases on that day only, because the figure is fixed then.\n2. **Net them all.** $100,000 + $50,000 - $20,000 = **$130,000**. This is NUBIG.\n3. **Find the built-in gain that sales could bring out.** If the corporation sells the land in one year and the equipment in the next, it recognizes $100,000 + $50,000 = $150,000 of built-in gain.\n4. **Apply the ceiling.** Only $130,000 of that $150,000 can be taxed over the recognition period. The first sale uses $100,000 of it, so $130,000 - $100,000 = $30,000 is left for the second.\n5. **Find the most tax possible.** 21% × $130,000 = $27,300, before any C year carryforwards.\n\nAn easy mistake is to add only the gains and stop at $150,000, which gives a maximum tax of 21% × $150,000 = $31,500. The inventory lowers the ceiling even if it is never sold during the period.",
           "followups": [
             "What if inventory and land were sold in one year?",
             "How would a C year NOL change the maximum tax?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.net-unrealized-built-in-gain.card-detail": 1
       }
@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total gain.** $350,000 - $220,000 = $130,000. This is what the corporation recognizes and what passes through.\n2. **Find the built-in part.** $300,000 value at conversion - $220,000 basis = $80,000. This growth belongs to the C years.\n3. **Check the recognition period.** The third S year is inside the 5 years, so the tax applies.\n4. **Take the smaller amount.** $80,000 is less than $130,000, so $80,000 is recognized built-in gain, assuming taxable income and NUBIG are at least that high.\n5. **Apply the rate.** 21% × $80,000 = **$16,800**, paid by the corporation.\n6. **Pass the results through.** The shareholders report the $130,000 gain and a $16,800 loss, a net of $113,200.\n\nThe most common wrong answer is 21% × $130,000 = $27,300, which taxes the $50,000 of growth that came after conversion. Another is 21% × $50,000 = $10,500, which taxes the later growth and lets the built-in gain go.",
+          "text": "1. **Find the total gain.** $350,000 - $220,000 = $130,000. This is what the corporation recognizes and what passes through.\n2. **Find the built-in part.** $300,000 value at conversion - $220,000 basis = $80,000. This growth belongs to the C years.\n3. **Check the recognition period.** The third S year is inside the 5 years, so the tax applies.\n4. **Take the smaller amount.** $80,000 is less than $130,000, so $80,000 is recognized built-in gain, assuming taxable income and NUBIG are at least that high.\n5. **Apply the rate.** 21% × $80,000 = **$16,800**, paid by the corporation.\n6. **Pass the results through.** The shareholders report the $130,000 gain and a $16,800 loss, a net of $113,200.\n\nA wrong answer to watch for is 21% × $130,000 = $27,300, which taxes the $50,000 of growth that came after conversion. Another is 21% × $50,000 = $10,500, which taxes the later growth and lets the built-in gain go.",
           "followups": [
             "What if taxable income that year were only $50,000?",
             "What if the land were sold in the sixth S year?",
@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters.v3",
           "preset": "card-matters",
-          "text": "Without this tax, a C corporation about to sell appreciated property could elect S status one year, sell the next, and skip a whole level of tax. The 5-year window makes that plan expensive and leaves patient owners alone.\n\nFor the people who own the land, the date of the sale is worth real money. Suppose the board accepts an offer in the third S year and learns about the tax at the closing. The corporation owes $16,800 that nobody put in the price. The cash available for the owners is short by that amount, and it is too late to wait or to use a carryforward.\n\nThe value at conversion matters just as much. If the company has no appraisal, it may be unable to show that the land was worth only $300,000 that day. The IRS could then treat the later $50,000 as built-in gain too, for another 21% × $50,000 = $10,500. The return would have been right, and the owners would still pay, because the evidence was never kept.",
+          "text": "Without this tax, a C corporation about to sell appreciated property could elect S status one year, sell the next, and skip a whole level of tax. The 5-year window makes that plan expensive and leaves patient owners alone.\n\nFor the people who own the land, the date of the sale is worth real money. Suppose the board accepts an offer in the third S year and learns about the tax at the closing. The corporation owes $16,800 that nobody put in the price. The cash available for the owners is short by that amount, and it is too late to wait.\n\nThe value at conversion matters just as much. If the company has no appraisal, it may be unable to show that the land was worth only $300,000 that day. The IRS could then treat the later $50,000 as built-in gain too, for another 21% × $50,000 = $10,500. The return would have been right, and the owners would still pay, because the evidence was never kept.",
           "followups": [
             "What are the main ways to reduce this tax?",
             "How can a built-in loss asset lower the bill?",
@@ -92,8 +92,8 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps": 2,
-        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-steps": 3,
+        "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-matters": 3,
         "tcp-tax-planning-for-s-corporations.built-in-gains-tax-on-a-sale.card-detail": 1
       }
     },
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the recognized built-in gain.** $200,000, assuming the taxable income and NUBIG limits are at least that high. The NOL comes off this amount, so it has to be found first.\n2. **Take off the C year loss.** $200,000 - $50,000 = $150,000. The NOL works against the gain that is taxed, not against the tax.\n3. **Apply the corporate rate.** 21% × $150,000 = **$31,500**.\n4. **Check the saving.** Without the loss, the tax would be 21% × $200,000 = $42,000. The difference is $42,000 - $31,500 = $10,500, which equals 21% × $50,000.\n\nThe most common slip is to ignore the NOL, on the thought that C year losses die with the election, and answer $42,000. The other is to subtract the loss from the tax: $42,000 is less than $50,000, so the tax would seem to vanish. Only business credits from C years come off the tax itself.",
+          "text": "1. **Start with the recognized built-in gain.** $200,000, assuming the taxable income and NUBIG limits are at least that high. The NOL comes off this amount, so it has to be found first.\n2. **Take off the C year loss.** $200,000 - $50,000 = $150,000. The NOL works against the gain that is taxed, not against the tax.\n3. **Apply the corporate rate.** 21% × $150,000 = **$31,500**.\n4. **Check the saving.** Without the loss, the tax would be 21% × $200,000 = $42,000. The difference is $42,000 - $31,500 = $10,500, which equals 21% × $50,000.\n\nAn easy slip is to ignore the NOL, on the thought that C year losses die with the election, and answer $42,000. Another is to subtract the loss from the tax: $42,000 is less than $50,000, so the tax would seem to vanish. Only business credits from C years come off the tax itself.",
           "followups": [
             "What if the $50,000 were a business credit instead?",
             "How much would shareholders report from this sale?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-matters": 3,
         "tcp-tax-planning-for-s-corporations.c-year-nol-against-built-in-gain.card-detail": 1
       }
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the actual loss.** $80,000 basis - $50,000 price = $30,000, taking the basis as unchanged since conversion. This is the loss the corporation recognizes.\n2. **Find the loss built in at conversion.** $80,000 basis - $60,000 value = $20,000. Only this part belongs to the C years.\n3. **Take the smaller.** **$20,000** is recognized built-in loss.\n4. **Set aside the rest.** $30,000 - $20,000 = $10,000 arose after conversion and offsets no built-in gain.\n5. **See what the offset saves.** Suppose land with $100,000 of built-in gain is sold in the same year. The tax falls from 21% × $100,000 = $21,000 to 21% × ($100,000 - $20,000) = $16,800, a saving of $4,200.\n\nThe usual mistake is to offset the full $30,000 because that is what the sale lost. It would give a tax of 21% × $70,000 = $14,700, which is $2,100 too low.",
+          "text": "1. **Find the actual loss.** $80,000 basis - $50,000 price = $30,000, taking the basis as unchanged since conversion. This is the loss the corporation recognizes.\n2. **Find the loss built in at conversion.** $80,000 basis - $60,000 value = $20,000. Only this part belongs to the C years.\n3. **Take the smaller.** **$20,000** is recognized built-in loss.\n4. **Set aside the rest.** $30,000 - $20,000 = $10,000 arose after conversion and offsets no built-in gain.\n5. **See what the offset saves.** Suppose land with $100,000 of built-in gain is sold in the same year. The tax falls from 21% × $100,000 = $21,000 to 21% × ($100,000 - $20,000) = $16,800, a saving of $4,200.\n\nAn easy mistake is to offset the full $30,000 because that is what the sale lost. It would give a tax of 21% × $70,000 = $14,700, which is $2,100 too low.",
           "followups": [
             "What if the truck had been sold for $65,000?",
             "What if the land were sold a year later instead?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.recognized-built-in-loss.card-detail": 1
       }
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters.v3",
           "preset": "card-matters",
-          "text": "A company's best tax status can change. Owners who plan to keep profits in the business may prefer a 21% corporate rate to being taxed personally on income they never take out. The revocation rules let them switch, but not after seeing how the whole year turned out.\n\nSuppose Polar Inc. expects $1,000,000 of profit to stay in the business. Its owners decide in February to revoke, and the form goes out on March 20. The revocation takes effect next January, so this year's income is still taxed on the owners' returns. At a 37% rate, that is $370,000, before any QBI deduction, against 21% × $1,000,000 = $210,000 in the corporation. The cash was meant for new equipment, and now the owners need some of it for their taxes.\n\nThe step is also slow to undo, since a new election generally has to wait 5 years. And because a majority is enough, a minority owner may find the change made over their objection, unless a shareholder agreement asks for more than the law does.",
+          "text": "A company's best tax status can change. Owners who plan to keep profits in the business may prefer a 21% corporate rate to being taxed personally on income they never take out. The revocation rules let them switch, but not after seeing how the whole year turned out.\n\nSuppose Polar Inc. expects $1,000,000 of profit to stay in the business. Its owners decide in February to revoke, and the form goes out on March 20. It names no date, so the revocation takes effect next January, and this year's income is still taxed on the owners' returns. At a 37% rate, that is $370,000, before any QBI deduction, against 21% × $1,000,000 = $210,000 in the corporation. The cash was meant for new equipment, and now the owners need some of it for their taxes.\n\nThe step is also slow to undo, since a new election generally has to wait 5 years. And because a majority is enough, a minority owner may find the change made over their objection, unless a shareholder agreement asks for more than the law does.",
           "followups": [
             "Why does a January 1 change avoid a short-year return?",
             "What does a shareholder agreement usually restrict?",
@@ -381,7 +381,7 @@
       "versions": {
         "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-example": 2,
-        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters": 2,
+        "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-matters": 3,
         "tcp-tax-planning-for-s-corporations.voluntary-revocation.card-detail": 1
       }
     },
@@ -390,9 +390,9 @@
       "hash": "75c6aba17d93",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-detail.v1",
+          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-detail.v2",
           "preset": "card-detail",
-          "text": "An S corporation has to meet the ownership rules every day, not just on the day it elects. A partnership cannot be a shareholder, so the election ends the moment the shares reach one. No form is filed, no vote is taken, and nobody has to notice.\n\n**Events that do this.** An ineligible shareholder, a 101st shareholder, or a second class of stock. The size of the change does not matter. One share is enough.\n\n**What the date does.** August 20 becomes the first day of the C short year, and August 19 is the last day of the S short year. The corporation files Form 1120-S for the first part and Form 1120 for the second. Income is spread between them by days, unless the corporation elects to close its books or 50% or more of the stock is sold during the year.\n\n**The way back.** The IRS can treat the election as if it had never ended when three things are true: the termination was inadvertent, the problem was fixed promptly once discovered, and the corporation and shareholders accept the adjustments the IRS asks for. An owner who sold on purpose to an ineligible buyer has a weak case.\n\nThe date is the usual trap. A revocation can reach back to January 1, and excess passive income ends the election on the first day of the fourth year. A disqualifying event does neither. It works on the day it happens.",
+          "text": "An S corporation has to meet the ownership rules every day, not just on the day it elects. A partnership cannot be a shareholder, so the election ends the moment the shares reach one. No form is filed, no vote is taken, and nobody has to notice.\n\n**Events that do this.** An ineligible shareholder, a 101st shareholder, or a second class of stock. The size of the change does not matter. One share is enough.\n\n**What the date does.** August 20 becomes the first day of the C short year, and August 19 is the last day of the S short year. The corporation files Form 1120-S for the first part and Form 1120 for the second. Income is spread between them by days, unless the corporation elects to close its books or 50% or more of the stock is sold during the year.\n\n**The way back.** The IRS can treat the election as if it had never ended when three things are true: the termination was inadvertent, the problem was fixed promptly once discovered, and the corporation and shareholders accept the adjustments the IRS asks for. An owner who sold on purpose to an ineligible buyer has a weak case.\n\nThe date is a trap to watch for. A revocation can reach back to January 1, and excess passive income ends the election on the first day of the fourth year. A disqualifying event does neither. It works on the day it happens.",
           "followups": [
             "Whose consent is needed to close the books?",
             "What agreement can prevent a sale like this?",
@@ -414,9 +414,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters.v2",
+          "id": "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters.v3",
           "preset": "card-matters",
-          "text": "The special treatment of an S corporation is given on the condition that only certain people own it. Checking that condition every day keeps partnerships and other ineligible owners from using it for part of a year.\n\nThe cost falls on owners who did nothing. Suppose a shareholder of Panda Industries sells a few shares to a friend's partnership on August 20, and Panda earns $600,000 between then and December 31. The corporation now owes 21% × $600,000 = $126,000, and the owners are taxed again when the rest is paid out as dividends.\n\nIt is worse when nobody notices. Panda keeps filing Form 1120-S, and the owners keep reporting its income on their own returns. Every return from that day on is wrong: the corporation's tax is missing, and the owners' income is overstated. Three years later, the IRS assesses the corporate tax with interest and penalties, and the seller may be long gone. A yearly look at the shareholder list would have caught it while a prompt repair was still possible, and an agreement that blocks such sales would have prevented it.",
+          "text": "The special treatment of an S corporation is given on the condition that only certain people own it. Checking that condition every day keeps partnerships and other ineligible owners from using it for part of a year.\n\nThe cost falls on owners who did nothing. Suppose a shareholder of Panda Industries sells a few shares to a friend's partnership on August 20, and $600,000 of Panda's income for the year falls in the C short year. The corporation now owes 21% × $600,000 = $126,000, and the owners are taxed again when the rest is paid out as dividends.\n\nIt is worse when nobody notices. Panda keeps filing Form 1120-S, and the owners keep reporting its income on their own returns. Every return from that day on is wrong: the corporation's tax is missing, and the owners' income is overstated. Three years later, the IRS assesses the corporate tax with interest and penalties, and the seller may be long gone. A yearly look at the shareholder list would have caught it while a prompt repair was still possible, and an agreement that blocks such sales would have prevented it.",
           "followups": [
             "What does the IRS require for inadvertent termination relief?",
             "What should buy-sell provisions say about eligible buyers?",
@@ -429,8 +429,8 @@
       "versions": {
         "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-example": 2,
-        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters": 2,
-        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-detail": 1
+        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.ceasing-to-qualify.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the allowance.** 25% × $400,000 = $100,000. Passive income up to this amount is free of the tax.\n2. **Find the excess share.** $200,000 - $100,000 = $100,000, and $100,000 ÷ $200,000 = 50%. This is the part of passive income over the line.\n3. **Find net passive income.** $200,000 - $20,000 = $180,000. The tax falls on net income, so directly connected expenses come off here.\n4. **Take the excess share of it.** 50% × $180,000 = $90,000 of excess net passive income.\n5. **Apply the rate.** 21% × $90,000 = **$18,900**, as long as the corporation's taxable income, figured as a C corporation, is at least $90,000.\n\nThe usual mistake is to tax the $100,000 excess directly, which gives $21,000 and ignores the expenses. Taxing all $180,000 of net passive income gives $37,800, which ignores the allowance. Expenses have no place in steps 1 and 2, which use gross amounts only.",
+          "text": "1. **Find the allowance.** 25% × $400,000 = $100,000. Passive income up to this amount is free of the tax.\n2. **Find the excess share.** $200,000 - $100,000 = $100,000, and $100,000 ÷ $200,000 = 50%. This is the part of passive income over the line.\n3. **Find net passive income.** $200,000 - $20,000 = $180,000. The tax falls on net income, so directly connected expenses come off here.\n4. **Take the excess share of it.** 50% × $180,000 = $90,000 of excess net passive income.\n5. **Apply the rate.** 21% × $90,000 = **$18,900**, as long as the corporation's taxable income, figured as a C corporation, is at least $90,000.\n\nAn easy mistake is to tax the $100,000 excess directly, which gives $21,000 and ignores the expenses. Taxing all $180,000 of net passive income gives $37,800, which ignores the allowance. Expenses have no place in steps 1 and 2, which use gross amounts only.",
           "followups": [
             "What if gross receipts were $600,000?",
             "What if passive income were exactly $100,000?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.excess-net-passive-income-tax.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the gain to report.** The sale realizes only the built-in gain, so the corporation recognizes $60,000. There is no later growth to add.\n2. **Find each owner's percentage.** Kim and Pat each own 50% of the stock. Shares are the only thing that decides the split.\n3. **Split the gain.** 50% × $60,000 = **$30,000 each**.\n4. **Adjust stock basis.** Each shareholder's stock basis rises by the $30,000 reported, so that the same gain is not taxed again when the stock is sold.\n5. **Compare a partnership.** Section 704(c) would give Kim all $60,000 and Pat $0. The choice of entity moves $30,000 of gain onto Pat's return.\n\nThe usual mistake is to carry the partnership rule over and answer $60,000 for Kim and nothing for Pat. A second is to give Kim the first $60,000 only because Kim contributed the land, then share later growth. In an S corporation, both layers are split by stock.",
+          "text": "1. **Find the gain to report.** The sale realizes only the built-in gain, so the corporation recognizes $60,000. There is no later growth to add.\n2. **Find each owner's percentage.** Kim and Pat each own 50% of the stock. Shares are the only thing that decides the split.\n3. **Split the gain.** 50% × $60,000 = **$30,000 each**.\n4. **Adjust stock basis.** Each shareholder's stock basis rises by the $30,000 reported, so that the same gain is not taxed again when the stock is sold.\n5. **Compare a partnership.** Section 704(c) would give Kim all $60,000 and Pat $0. The choice of entity moves $30,000 of gain onto Pat's return.\n\nAn easy mistake is to carry the partnership rule over and answer $60,000 for Kim and nothing for Pat. A second is to give Kim the first $60,000 only because Kim contributed the land, then share later growth. In an S corporation, both layers are split by stock.",
           "followups": [
             "What if Kim owned 80% of the stock?",
             "What if the land had grown another $40,000 before the sale?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-matters": 3,
         "tcp-tax-planning-for-s-corporations.no-section-704c-for-s-corporations.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Count the transferor's shares.** 20 + 25 = 45. Only people who transfer property in the exchange count, and Sam is alone.\n2. **Count all shares afterward.** 100 + 25 = 125. The new shares raise the total as well as Sam's holding.\n3. **Test control.** 45 ÷ 125 = 36%, below 80%, so Section 351 does not apply.\n4. **Find Sam's gain.** The stock received is worth what the land is worth: $50,000 - $30,000 = **$20,000**.\n5. **Set the corporation's basis.** A taxable exchange works like a purchase, so the land takes a **$50,000** basis.\n6. **Set Sam's basis.** The 25 new shares also take $50,000. The 20 old shares keep the basis they had.\n\nThe usual mistake is to treat the exchange as tax-free because Sam is already a shareholder. That gives $0 of gain and a $30,000 carryover basis for the corporation, and both are wrong. Dividing by the old 100 shares is another slip, though 45% would fail the test too.",
+          "text": "1. **Count the transferor's shares.** 20 + 25 = 45. Only people who transfer property in the exchange count, and Sam is alone.\n2. **Count all shares afterward.** 100 + 25 = 125. The new shares raise the total as well as Sam's holding.\n3. **Test control.** 45 ÷ 125 = 36%, below 80%, so Section 351 does not apply.\n4. **Find Sam's gain.** The stock received is worth what the land is worth: $50,000 - $30,000 = **$20,000**.\n5. **Set the corporation's basis.** A taxable exchange works like a purchase, so the land takes a **$50,000** basis.\n6. **Set Sam's basis.** The 25 new shares also take $50,000. The 20 old shares keep the basis they had.\n\nAn easy mistake is to treat the exchange as tax-free because Sam is already a shareholder. That gives $0 of gain and a $30,000 carryover basis for the corporation, and both are wrong. Dividing by the old 100 shares is another slip, though 45% would fail the test too.",
           "followups": [
             "What if Sam had started with 80 of the 100 shares?",
             "What if another shareholder contributed equipment at the same time?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.minority-shareholder-contribution.card-detail": 1
       }
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps.v3",
           "preset": "card-steps",
-          "text": "**By default**, AAA comes first:\n\n1. **From AAA:** $100,000 of the $120,000, tax-free with enough stock basis.\n2. **From AE&P:** $120,000 - $100,000 = **$20,000**, a dividend. That leaves $40,000 - $20,000 = $20,000 of AE&P, so the passive income risk remains.\n\n**With the election**, AE&P comes first:\n\n1. **From AE&P:** the full **$40,000**, a dividend. AE&P is now $0, which is the purpose of the election.\n2. **From AAA:** $120,000 - $40,000 = $80,000, tax-free. That leaves $100,000 - $80,000 = $20,000 of AAA for later years.\n\n**Compare.** The election adds $40,000 - $20,000 = $20,000 of dividend income, or $4,000 of tax at a 20% rate. The $20,000 of AAA it leaves behind can come out tax-free later.\n\nThe usual mistake is to treat the whole $120,000 as a dividend once the election is made. The election changes the order, not the size of the accounts, so the dividend stops at $40,000.",
+          "text": "**By default**, AAA comes first:\n\n1. **From AAA:** $100,000 of the $120,000, tax-free with enough stock basis.\n2. **From AE&P:** $120,000 - $100,000 = **$20,000**, a dividend. That leaves $40,000 - $20,000 = $20,000 of AE&P, so the passive income risk remains.\n\n**With the election**, AE&P comes first:\n\n1. **From AE&P:** the full **$40,000**, a dividend. AE&P is now $0, which is the purpose of the election.\n2. **From AAA:** $120,000 - $40,000 = $80,000, tax-free. That leaves $100,000 - $80,000 = $20,000 of AAA for later years.\n\n**Compare.** The election adds $40,000 - $20,000 = $20,000 of dividend income, or $4,000 of tax at a 20% rate. The $20,000 of AAA it leaves behind can come out tax-free later.\n\nAn easy mistake is to treat the whole $120,000 as a dividend once the election is made. The election changes the order, not the size of the accounts, so the dividend stops at $40,000.",
           "followups": [
             "What if the distribution were only $30,000?",
             "What if stock basis were only $50,000?",
@@ -812,7 +812,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.aep-first-election.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.aep-first-election.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.aep-first-election.card-matters": 3,
         "tcp-tax-planning-for-s-corporations.aep-first-election.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the year's net negative adjustment.** The only item is the $45,000 loss, so it is $45,000. Set it aside for now.\n2. **Set AAA for the distribution.** It stays at the beginning balance of $30,000, because the loss waits.\n3. **Take the distribution.** $30,000 - $30,000 = $0. All of it comes from AAA, so there is **no dividend**. It is tax-free if stock basis is at least $30,000.\n4. **Now take the loss.** $0 - $45,000 = **-$45,000**. Losses can push AAA below zero.\n5. **Check AE&P.** Nothing came out of it, so it is unchanged.\n\nThe usual mistake is to subtract the loss first. $30,000 - $45,000 = -$15,000 leaves nothing in AAA for the distribution, so all $30,000 would seem to be a dividend from AE&P. A second slip is to stop AAA at zero, which makes next year's distributions look tax-free too soon.",
+          "text": "1. **Find the year's net negative adjustment.** The only item is the $45,000 loss, so it is $45,000. Set it aside for now.\n2. **Set AAA for the distribution.** It stays at the beginning balance of $30,000, because the loss waits.\n3. **Take the distribution.** $30,000 - $30,000 = $0. All of it comes from AAA, so there is **no dividend**. It is tax-free if stock basis is at least $30,000.\n4. **Now take the loss.** $0 - $45,000 = **-$45,000**. Losses can push AAA below zero.\n5. **Check AE&P.** Nothing came out of it, so it is unchanged.\n\nAn easy mistake is to subtract the loss first. $30,000 - $45,000 = -$15,000 leaves nothing in AAA for the distribution, so all $30,000 would seem to be a dividend from AE&P. A second slip is to stop AAA at zero, which makes next year's distributions look tax-free too soon.",
           "followups": [
             "What if the distribution had been $50,000?",
             "What if the year also had $10,000 of interest income?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.loss-year-distributions.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Split the dividend by stock.** $60,000 ÷ 2 = **$30,000** of dividend income for each shareholder.\n2. **Reduce AE&P.** $60,000 - $60,000 = $0. The deemed distribution comes out of this account.\n3. **Check AAA.** No change, because nothing was taken from it and contributions are not added to it.\n4. **Adjust stock basis for the dividend.** $0. A taxed dividend does not reduce basis.\n5. **Adjust stock basis for the contribution.** Each shareholder is treated as putting $30,000 back, so basis **rises by $30,000**.\n6. **Find the cost.** At a 20% rate, each owes 20% × $30,000 = $6,000, or $12,000 in all. No cash has left the corporation to pay it.\n\nThe usual mistake is to subtract the $30,000 dividend from basis and then add the $30,000 contribution, for a net change of $0. That treats the dividend like a tax-free distribution. Reducing AAA by $60,000 is the same error in another account.",
+          "text": "1. **Split the dividend by stock.** $60,000 ÷ 2 = **$30,000** of dividend income for each shareholder.\n2. **Reduce AE&P.** $60,000 - $60,000 = $0. The deemed distribution comes out of this account.\n3. **Check AAA.** No change, because nothing was taken from it and contributions are not added to it.\n4. **Adjust stock basis for the dividend.** $0. A taxed dividend does not reduce basis.\n5. **Adjust stock basis for the contribution.** Each shareholder is treated as putting $30,000 back, so basis **rises by $30,000**.\n6. **Find the cost.** At a 20% rate, each owes 20% × $30,000 = $6,000, or $12,000 in all. No cash has left the corporation to pay it.\n\nAn easy mistake is to subtract the $30,000 dividend from basis and then add the $30,000 contribution, for a net change of $0. That treats the dividend like a tax-free distribution. Reducing AAA by $60,000 is the same error in another account.",
           "followups": [
             "What if one shareholder owned 75% of the stock?",
             "What if $10,000 of AE&P was already distributed this year?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-matters": 3,
         "tcp-tax-planning-for-s-corporations.deemed-dividend-election.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Use stock basis first.** $40,000 of the loss is deductible against it, which takes stock basis to $0.\n2. **Find what is left.** $90,000 - $40,000 = $50,000. Without more basis, this part is suspended.\n3. **Find the debt basis needed.** The owner lends **$50,000** directly to the corporation before year-end, which creates $50,000 of debt basis.\n4. **Apply the rest of the loss.** $50,000 - $50,000 = $0, so debt basis is also used up. The deduction is $40,000 + $50,000 = $90,000.\n5. **See what the loan is worth.** At a 24% rate, it brings 24% × $50,000 = $12,000 of tax savings into this year.\n\nThe most common mistake is to count a guarantee. If the bank lends the $50,000 to the corporation and the owner only guarantees it, the deduction is $40,000, not $90,000. Lending the full $90,000 is a smaller slip. It would work, but $40,000 of that debt basis would go unused this year.",
+          "text": "1. **Use stock basis first.** $40,000 of the loss is deductible against it, which takes stock basis to $0.\n2. **Find what is left.** $90,000 - $40,000 = $50,000. Without more basis, this part is suspended.\n3. **Find the debt basis needed.** The owner lends **$50,000** directly to the corporation before year-end, which creates $50,000 of debt basis.\n4. **Apply the rest of the loss.** $50,000 - $50,000 = $0, so debt basis is also used up. The deduction is $40,000 + $50,000 = $90,000.\n5. **See what the loan is worth.** At a 24% rate, it brings 24% × $50,000 = $12,000 of tax savings into this year.\n\nAn easy mistake is to count a guarantee. If the bank lends the $50,000 to the corporation and the owner only guarantees it, the deduction is $40,000, not $90,000. Lending the full $90,000 is a smaller slip. It would work, but $40,000 of that debt basis would go unused this year.",
           "followups": [
             "What if the owner lent only $30,000?",
             "What if there were two equal shareholders?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.lending-before-year-end.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps.v3",
           "preset": "card-steps",
-          "text": "**No income this year:**\n\n1. **Debt basis:** $12,000, as losses left it. Nothing restores it.\n2. **Gain on repayment:** $30,000 - $12,000 = **$18,000**.\n\n**With $18,000 of income:**\n\n1. **Restore debt basis first.** $12,000 + $18,000 = $30,000. The loan is whole again, and nothing is left over for stock basis.\n2. **Measure the repayment after that.** $30,000 - $30,000 = **$0** of gain. The order matters, because the year's income counts even if the repayment came first on the calendar.\n3. **Report the income.** The owner is taxed on the $18,000 of pass-through income, as they would be with or without the repayment.\n\nThe usual mistake is to add the income to stock basis. Debt basis would then stay at $12,000, and the repayment would seem to produce $18,000 of gain in both cases. The other is to report the full $30,000 as gain, which ignores the basis that is left.",
+          "text": "**No income this year:**\n\n1. **Debt basis:** $12,000, as losses left it. Nothing restores it.\n2. **Gain on repayment:** $30,000 - $12,000 = **$18,000**.\n\n**With $18,000 of income:**\n\n1. **Restore debt basis first.** $12,000 + $18,000 = $30,000. The loan is whole again, and nothing is left over for stock basis.\n2. **Measure the repayment after that.** $30,000 - $30,000 = **$0** of gain. The order matters, because the year's income counts even if the repayment came first on the calendar.\n3. **Report the income.** The owner is taxed on the $18,000 of pass-through income, as they would be with or without the repayment.\n\nAn easy mistake is to add the income to stock basis. Debt basis would then stay at $12,000, and the repayment would seem to produce $18,000 of gain in both cases. Another is to report the full $30,000 as gain, which ignores the basis that is left.",
           "followups": [
             "What if the year's income were only $10,000?",
             "What if only $15,000 of the loan were repaid?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.timing-a-loan-repayment.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example.v2",
+          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example.v3",
           "preset": "card-example",
-          "text": "Jordan's S corporation earns $300,000 before paying Jordan, its only employee, and it owns no property that counts toward the limit. Jordan's income is far above the threshold, so the deduction is the smaller of 20% of QBI or 50% of W-2 wages. Ignore payroll tax.\n\n| Salary | QBI | 20% of QBI | 50% of wages | Deduction |\n|---:|---:|---:|---:|---:|\n| $60,000 | $240,000 | $48,000 | $30,000 | **$30,000** |\n| $90,000 | $210,000 | $42,000 | $45,000 | **$42,000** |\n| $150,000 | $150,000 | $30,000 | $75,000 | **$30,000** |\n\nAt $60,000, the wage limit holds the deduction down. At $150,000, the smaller profit does. The middle salary does best because the two limits are close together.\n\n**Change one fact.** Jordan's income is below the threshold. The wage limit no longer applies, and the deduction is simply 20% of QBI: $48,000 at the $60,000 salary and $30,000 at the $150,000 salary. Now every extra dollar of salary only costs deduction, though the salary still has to be reasonable.",
+          "text": "Jordan's S corporation earns $300,000 before paying Jordan, its only employee, and it owns no property that counts toward the limit. It is not a specified service business. Jordan's income is far above the threshold, so the deduction is the smaller of 20% of QBI or 50% of W-2 wages. Ignore payroll tax.\n\n| Salary | QBI | 20% of QBI | 50% of wages | Deduction |\n|---:|---:|---:|---:|---:|\n| $60,000 | $240,000 | $48,000 | $30,000 | **$30,000** |\n| $90,000 | $210,000 | $42,000 | $45,000 | **$42,000** |\n| $150,000 | $150,000 | $30,000 | $75,000 | **$30,000** |\n\nAt $60,000, the wage limit holds the deduction down. At $150,000, the smaller profit does. The middle salary does best because the two limits are close together.\n\n**Change one fact.** Jordan's income is below the threshold. The wage limit no longer applies, and the deduction is simply 20% of QBI: $48,000 at the $60,000 salary and $30,000 at the $150,000 salary. Now every extra dollar of salary only costs deduction, though the salary still has to be reasonable.",
           "followups": [
             "What if the company had other employees with large wages?",
             "What payroll tax comes with the higher salary?",
@@ -1038,9 +1038,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters.v3",
+          "id": "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters.v4",
           "preset": "card-matters",
-          "text": "Owners usually hear one piece of advice about S corporation salary: keep it as low as you reasonably can, to save payroll tax. For a high-income owner, that advice can cost more than it saves on another line of the return, so both have to be computed.\n\nSuppose Ava owns a profitable S corporation with no other employees. Ava's income is far above the threshold, and Ava's work would reasonably earn between $60,000 and $90,000. At a $60,000 salary, the wage limit holds the QBI deduction to 50% × $60,000 = $30,000. At $90,000, the deduction can rise to $42,000.\n\n- **Income tax:** at a 35% rate, the extra $12,000 of deduction saves $4,200.\n- **Payroll tax:** the extra $30,000 of salary costs up to 15.3% × $30,000 = $4,590, though the corporation deducts its half.\n\nThe two nearly cancel here. With a slightly different wage base or tax rate, one would clearly win. An adviser who looks only at payroll tax would never have checked, and one who looks only at the deduction would recommend a raise that gains almost nothing.",
+          "text": "Owners usually hear one piece of advice about S corporation salary: keep it as low as you reasonably can, to save payroll tax. For a high-income owner, that advice can cost more than it saves on another line of the return, so both have to be computed.\n\nSuppose Ava owns a profitable S corporation with no other employees, and it is not a specified service business. Ava's income is far above the threshold, and Ava's work would reasonably earn between $60,000 and $90,000. At a $60,000 salary, the wage limit holds the QBI deduction to 50% × $60,000 = $30,000. At $90,000, the deduction can rise to $42,000.\n\n- **Income tax:** at a 35% rate, the extra $12,000 of deduction saves $4,200.\n- **Payroll tax:** the extra $30,000 of salary costs up to 15.3% × $30,000 = $4,590, though the corporation deducts its half.\n\nThe two nearly cancel here. With a slightly different wage base or tax rate, one would clearly win. An adviser who looks only at payroll tax would never have checked, and one who looks only at the deduction would recommend a raise that gains almost nothing.",
           "followups": [
             "Why are the owner's wages not QBI?",
             "What supports a salary as reasonable?",
@@ -1052,8 +1052,8 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example": 2,
-        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters": 3,
+        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-example": 3,
+        "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-matters": 4,
         "tcp-tax-planning-for-s-corporations.salary-tradeoffs.card-detail": 1
       }
     },
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps.v2",
+          "id": "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide what the payment is.** There is no note, interest, or repayment, so the $50,000 is a distribution when taken.\n2. **Take AAA first.** $20,000 is tax-free, because the owner's stock basis covers it. AAA is now $0.\n3. **Take AE&P next.** $50,000 - $20,000 = $30,000. AE&P is $45,000, more than enough, so the whole **$30,000** is a dividend.\n4. **Update AE&P.** $45,000 - $30,000 = $15,000 is left.\n5. **Update stock basis.** It falls by only $20,000, the part from AAA. A dividend does not reduce basis.\n6. **Find the tax.** At a 20% rate, the dividend costs 20% × $30,000 = $6,000.\n\nThe usual mistake is to see \"ample basis\" and call all $50,000 tax-free. Basis protects what comes from AAA, or what is left once AE&P is used up, never the AE&P layer itself. The opposite slip is to tax the full $50,000 as a dividend and forget AAA.",
+          "text": "1. **Decide what the payment is.** There is no note, interest, or repayment, so the $50,000 is a distribution when taken.\n2. **Take AAA first.** $20,000 is tax-free, because the owner's stock basis covers it. AAA is now $0.\n3. **Take AE&P next.** $50,000 - $20,000 = $30,000. AE&P is $45,000, more than enough, so the whole **$30,000** is a dividend.\n4. **Update AE&P.** $45,000 - $30,000 = $15,000 is left.\n5. **Update stock basis.** It falls by only $20,000, the part from AAA. A dividend does not reduce basis.\n6. **Find the tax.** At a 20% rate, the dividend costs 20% × $30,000 = $6,000.\n\nAn easy mistake is to see \"ample basis\" and call all $50,000 tax-free. Basis protects what comes from AAA, or what is left once AE&P is used up, never the AE&P layer itself. The opposite slip is to tax the full $50,000 as a dividend and forget AAA.",
           "followups": [
             "What if the withdrawal had been $80,000?",
             "What if the corporation had never been a C corporation?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-plain": 1,
-        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps": 2,
+        "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-steps": 3,
         "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-matters": 2,
         "tcp-tax-planning-for-s-corporations.disguised-shareholder-loan.card-detail": 1
       }
@@ -1158,9 +1158,9 @@
       "hash": "1e5b301482e0",
       "answers": [
         {
-          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-detail.v1",
+          "id": "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-detail.v2",
           "preset": "card-detail",
-          "text": "When S status ends, the shareholders may have two pieces of unfinished business: income they were taxed on but never took out, and losses they could not deduct for lack of basis. The transition period gives them a limited time to settle both.\n\n**How long it lasts.** At least one year from the last day of the last S year. It runs longer if the last S return, with extensions, is due after that. Whichever date is later is the end.\n\n**Distributions.** They come from AAA first and are tax-free up to stock basis, as they were under S status. Only cash qualifies. A distribution of land in the same period follows C corporation rules.\n\n**Suspended losses.** They are treated as arising on the last day of the period, and they can be deducted up to stock basis on that day. Loans do not help here, because only stock basis counts. A shareholder without enough basis can contribute capital before the period ends.\n\n**Afterward.** Distributions are dividends to the extent of the corporation's E&P, including profits earned since it became a C corporation. What was left in AAA no longer comes out first, and losses still unused are lost.\n\nA frequent slip is to stop at one year without checking the return's due date, or to give the shareholder debt basis for the losses.",
+          "text": "When S status ends, the shareholders may have two pieces of unfinished business: income they were taxed on but never took out, and losses they could not deduct for lack of basis. The transition period gives them a limited time to settle both.\n\n**How long it lasts.** At least one year from the last day of the last S year. It runs longer if the last S return, with extensions, is due after that. Whichever date is later is the end.\n\n**Distributions.** They come from AAA first and are tax-free up to stock basis, as they were under S status. Only cash qualifies. A distribution of land in the same period follows C corporation rules.\n\n**Suspended losses.** They are treated as arising on the last day of the period, and they can be deducted up to stock basis on that day. Loans do not help here, because only stock basis counts. A shareholder without enough basis can contribute capital before the period ends.\n\n**Afterward.** Distributions are dividends to the extent of the corporation's E&P, including profits earned since it became a C corporation. What was left in AAA no longer comes out first, and losses still unused are lost.\n\nAn easy slip is to stop at one year without checking the return's due date, or to give the shareholder debt basis for the losses.",
           "followups": [
             "What events can end an S election?",
             "How is income split when the election ends midyear?",
@@ -1198,7 +1198,7 @@
         "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-plain": 1,
         "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-example": 2,
         "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-matters": 2,
-        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-detail": 1
+        "tcp-tax-planning-for-s-corporations.post-termination-transition-period.card-detail": 2
       }
     }
   ]

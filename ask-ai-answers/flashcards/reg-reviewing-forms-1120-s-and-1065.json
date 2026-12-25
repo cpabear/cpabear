@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps.v2",
+          "id": "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Ask whether owners face their own limit.** For §179 they do. For bonus and regular depreciation they do not.\n2. **Add what stays on page 1.** $30,000 bonus + $10,000 regular = **$40,000** in ordinary business income.\n3. **Separate the rest.** The **$50,000** of §179 expense goes on its own line of Schedule K, and each shareholder's K-1 shows a pro rata share.\n4. **Check the total.** $40,000 + $50,000 = $90,000, all of the depreciation on Form 4562. Nothing is lost.\n\nA 40% shareholder would see $16,000 of the $40,000 inside ordinary income and $20,000 of §179 expense on a separate line.\n\nThe most common mistake is to deduct all **$90,000** on page 1, because one form shows the three amounts together. That understates ordinary business income by $50,000. The opposite mistake keeps only the **$10,000** of regular depreciation there and states the bonus separately, which overstates it by $30,000.",
+          "text": "1. **Ask whether owners face their own limit.** For §179 they do. For bonus and regular depreciation they do not.\n2. **Add what stays on page 1.** $30,000 bonus + $10,000 regular = **$40,000** in ordinary business income.\n3. **Separate the rest.** The **$50,000** of §179 expense goes on its own line of Schedule K, and each shareholder's K-1 shows a pro rata share.\n4. **Check the total.** $40,000 + $50,000 = $90,000, all of the depreciation on Form 4562. Nothing is lost.\n\nA 40% shareholder would see $16,000 of the $40,000 inside ordinary income and $20,000 of §179 expense on a separate line.\n\nAn easy mistake is to deduct all **$90,000** on page 1, because one form shows the three amounts together. That understates ordinary business income by $50,000. The opposite mistake keeps only the **$10,000** of regular depreciation there and states the bonus separately, which overstates it by $30,000.",
           "followups": [
             "Does moving Section 179 change the Schedule M-1 result?",
             "What does the shareholder do with the $20,000?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps": 2,
+        "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-steps": 3,
         "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-matters": 2,
         "reg-reviewing-forms-1120-s-and-1065.section-179-vs-bonus.card-detail": 1
       }
@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps.v2",
+          "id": "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove the rent from other income.** Ordinary business income falls by **$36,000**.\n2. **Remove the rental's expenses from page 1 deductions.** Ordinary business income rises by **$20,000**.\n3. **Net the two.** $36,000 - $20,000 = a **$16,000 decrease**.\n4. **Report the rental.** Form 8825 shows $36,000 of rent and $20,000 of expenses. The $16,000 goes to Schedule K, line 2.\n5. **Check the total.** Ordinary income is down $16,000 and rental income is up $16,000, so the Schedule K total does not change.\n\nIf the draft showed ordinary business income of $150,000, the corrected figure is $150,000 - $16,000 = $134,000.\n\nThe most common mistake is to move only the rent. Ordinary business income would then fall by the full **$36,000**, to $114,000. The $20,000 of rental costs would still be deducted against the main business, and the rental would look $20,000 more profitable than it is.",
+          "text": "1. **Remove the rent from other income.** Ordinary business income falls by **$36,000**.\n2. **Remove the rental's expenses from page 1 deductions.** Ordinary business income rises by **$20,000**.\n3. **Net the two.** $36,000 - $20,000 = a **$16,000 decrease**.\n4. **Report the rental.** Form 8825 shows $36,000 of rent and $20,000 of expenses. The $16,000 goes to Schedule K, line 2.\n5. **Check the total.** Ordinary income is down $16,000 and rental income is up $16,000, so the Schedule K total does not change.\n\nIf the draft showed ordinary business income of $150,000, the corrected figure is $150,000 - $16,000 = $134,000.\n\nAn easy mistake is to move only the rent. Ordinary business income would then fall by the full **$36,000**, to $114,000. The $20,000 of rental costs would still be deducted against the main business, and the rental would look $20,000 more profitable than it is.",
           "followups": [
             "How are the building's costs divided between the two?",
             "What if the tenant were one of the shareholders?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps": 2,
+        "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-steps": 3,
         "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-matters": 2,
         "reg-reviewing-forms-1120-s-and-1065.rental-on-page-1.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps.v2",
+          "id": "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the whole loan.** $150,000 + $50,000 = **$200,000**.\n2. **Find the business share.** $150,000 ÷ $200,000 = **75%**.\n3. **Apply it to the interest.** 75% × $12,000 = **$9,000**, deducted on page 1.\n4. **Assign the rest to the stock.** $12,000 - $9,000 = **$3,000**, investment interest expense, on its own line of Schedule K.\n5. **Divide it among the partners.** A 40% partner's K-1 shows 40% × $3,000 = $1,200, to be tested against that partner's own net investment income.\n\nThe most common mistake is to follow the collateral. The building is business property, so all **$12,000** is deducted on page 1, and ordinary business income is $3,000 too low. A second mistake is to divide the interest equally because there are two uses, $6,000 each. The split follows dollars borrowed, not the number of purchases.",
+          "text": "1. **Find the whole loan.** $150,000 + $50,000 = **$200,000**.\n2. **Find the business share.** $150,000 ÷ $200,000 = **75%**.\n3. **Apply it to the interest.** 75% × $12,000 = **$9,000**, deducted on page 1.\n4. **Assign the rest to the stock.** $12,000 - $9,000 = **$3,000**, investment interest expense, on its own line of Schedule K.\n5. **Divide it among the partners.** A 40% partner's K-1 shows 40% × $3,000 = $1,200, to be tested against that partner's own net investment income.\n\nAn easy mistake is to follow the collateral. The building is business property, so all **$12,000** is deducted on page 1, and ordinary business income is $3,000 too low. A second mistake is to divide the interest equally because there are two uses, $6,000 each. The split follows dollars borrowed, not the number of purchases.",
           "followups": [
             "What if half of the loan had bought bonds?",
             "What if the loan had bought equipment instead of inventory?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps": 2,
+        "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-steps": 3,
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-matters": 2,
         "reg-reviewing-forms-1120-s-and-1065.interest-tracing.card-detail": 1
       }
@@ -402,9 +402,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps.v2",
+          "id": "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Move the donation.** Off page 1, ordinary business income rises by $10,000. On its own Schedule K line, it lowers the total by $10,000. Effect on the total: **$0**.\n2. **Disallow the penalty.** Off page 1, ordinary business income rises by $4,000. As a nondeductible expense, it is outside the total. Effect on the total: **up $4,000**.\n3. **Add up ordinary business income.** $10,000 + $4,000 = **up $14,000**.\n4. **Add up the Schedule K total.** $0 + $4,000 = **up $4,000**.\n5. **Compare with Schedule M-1.** Before the fix, it would have been off by exactly $4,000. That points to the penalty and says nothing about the donation.\n\nThe most common mistake is to raise both figures by **$14,000**, forgetting that the donation is still subtracted, only on another line. The reverse is to say that ordinary business income rises by just **$4,000**, because \"the donation is still deductible.\" It is, but not by the corporation.",
+          "text": "1. **Move the donation.** Off page 1, ordinary business income rises by $10,000. On its own Schedule K line, it lowers the total by $10,000. Effect on the total: **$0**.\n2. **Disallow the penalty.** Off page 1, ordinary business income rises by $4,000. As a nondeductible expense, it is outside the total. Effect on the total: **up $4,000**.\n3. **Add up ordinary business income.** $10,000 + $4,000 = **up $14,000**.\n4. **Add up the Schedule K total.** $0 + $4,000 = **up $4,000**.\n5. **Compare with Schedule M-1.** Before the fix, it would have been off by exactly $4,000. That points to the penalty and says nothing about the donation.\n\nAn easy mistake is to raise both figures by **$14,000**, forgetting that the donation is still subtracted, only on another line. The reverse is to say that ordinary business income rises by just **$4,000**, because \"the donation is still deductible.\" It is, but not by the corporation.",
           "followups": [
             "What if the donation had been deducted in both places?",
             "What would moving a capital gain do to each figure?",
@@ -428,7 +428,7 @@
       ],
       "versions": {
         "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-plain": 1,
-        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps": 2,
+        "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-steps": 3,
         "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-matters": 2,
         "reg-reviewing-forms-1120-s-and-1065.reclassify-vs-disallow.card-detail": 1
       }

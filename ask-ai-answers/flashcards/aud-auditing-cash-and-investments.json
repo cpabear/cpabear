@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-cash-and-investments.reconciliation-math.card-steps.v2",
+          "id": "aud-auditing-cash-and-investments.reconciliation-math.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the bank's balance.** $260,000 is what the bank says it holds, and the auditor has agreed it to the bank confirmation.\n2. **Subtract the outstanding checks.** The company has written and recorded them, but the bank has not paid them. $260,000 - $35,000 = $225,000. This removes money that already belongs to someone else.\n3. **Add the deposits in transit.** The company has received and recorded them, but the bank has not credited them. $225,000 + $20,000 = $245,000.\n4. **Compare with the general ledger.** It should show **$245,000**. Any difference needs an explanation.\n\nThe most common mistake is to reverse the signs: $260,000 + $35,000 - $20,000 = $275,000, which is $30,000 too high. To check yourself, ask what the bank will do next. It will pay the checks, so its balance will fall. It will credit the deposit, so its balance will rise. Another slip is to use only one of the two items, which gives $225,000 or $280,000.",
+          "text": "1. **Start with the bank's balance.** $260,000 is what the bank says it holds, and the auditor has agreed it to the bank confirmation.\n2. **Subtract the outstanding checks.** The company has written and recorded them, but the bank has not paid them. $260,000 - $35,000 = $225,000. This removes money that already belongs to someone else.\n3. **Add the deposits in transit.** The company has received and recorded them, but the bank has not credited them. $225,000 + $20,000 = $245,000.\n4. **Compare with the general ledger.** It should show **$245,000**. Any difference needs an explanation.\n\nAn easy mistake is to reverse the signs: $260,000 + $35,000 - $20,000 = $275,000, which is $30,000 too high. To check yourself, ask what the bank will do next. It will pay the checks, so its balance will fall. It will credit the deposit, so its balance will rise. Another slip is to use only one of the two items, which gives $225,000 or $280,000.",
           "followups": [
             "What if the general ledger shows $250,000?",
             "How would a bank service charge change this?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "aud-auditing-cash-and-investments.reconciliation-math.card-plain": 1,
-        "aud-auditing-cash-and-investments.reconciliation-math.card-steps": 2,
+        "aud-auditing-cash-and-investments.reconciliation-math.card-steps": 3,
         "aud-auditing-cash-and-investments.reconciliation-math.card-matters": 2,
         "aud-auditing-cash-and-investments.reconciliation-math.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps.v2",
+          "id": "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the bank.** It credited $400,000 of deposits in December.\n2. **Remove November's cash.** The $20,000 in transit at the start of December was received and recorded in November. The bank only got around to it in December. $400,000 - $20,000 = $380,000. This is December cash that the bank credited in December.\n3. **Add December's late cash.** The $50,000 in transit at the end was received and recorded in December, and the bank will credit it in January. $380,000 + $50,000 = $430,000.\n4. **Use the result.** Receipts per books should be **$430,000**. The auditor compares this with the cash receipts journal and follows up any difference.\n\nThe most common mistake is to reverse the adjustments: $400,000 + $20,000 - $50,000 = $370,000, which is $60,000 too low. To avoid it, ask for each amount, \"In which month did the company record this?\" Only what was recorded in December belongs in the answer. The November item comes out, and the late December item goes in.",
+          "text": "1. **Start with the bank.** It credited $400,000 of deposits in December.\n2. **Remove November's cash.** The $20,000 in transit at the start of December was received and recorded in November. The bank only got around to it in December. $400,000 - $20,000 = $380,000. This is December cash that the bank credited in December.\n3. **Add December's late cash.** The $50,000 in transit at the end was received and recorded in December, and the bank will credit it in January. $380,000 + $50,000 = $430,000.\n4. **Use the result.** Receipts per books should be **$430,000**. The auditor compares this with the cash receipts journal and follows up any difference.\n\nAn easy mistake is to reverse the adjustments: $400,000 + $20,000 - $50,000 = $370,000, which is $60,000 too low. To avoid it, ask for each amount, \"In which month did the company record this?\" Only what was recorded in December belongs in the answer. The November item comes out, and the late December item goes in.",
           "followups": [
             "What if the journal showed receipts of $415,000?",
             "How would I do the same for December disbursements?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-plain": 1,
-        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps": 2,
+        "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-steps": 3,
         "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-matters": 3,
         "aud-auditing-cash-and-investments.proof-of-cash-receipts.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "e3fbbf41a9c2",
       "answers": [
         {
-          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-detail.v1",
+          "id": "aud-auditing-cash-and-investments.fair-value-levels.card-detail.v2",
           "preset": "card-detail",
-          "text": "The levels describe how far a value is from an actual market price. The farther away it is, the more judgment it contains, and the more the auditor has to examine.\n\n- **Level 1: quoted prices in active markets for the identical security.** Nobody has to judge anything. The auditor agrees the price to an independent source as of December 31, such as the exchange's closing price, and recalculates quantity times price. Risk is low.\n- **Level 2: observable inputs other than quoted prices.** A corporate bond may not trade every day, so a pricing service or broker supplies a value. The auditor's question becomes how good the source is. The auditor evaluates its method and experience, and often compares a sample of prices with a second independent source.\n- **Level 3: unobservable inputs.** Management uses a model with its own cash flows and discount rate. The auditor tests the method, the significant assumptions, and the data, or develops an independent estimate, often with a valuation specialist.\n\nTwo points apply at every level. Fair value is measured **as of the measurement date**, so a price from February does not show that December's was wrong. And the notes are part of the work: they must give the level of each class of securities, along with the techniques and inputs for Levels 2 and 3.\n\nThe common trap is to give Level 3 the Level 1 test. Agreeing a value to management's own model proves only that it was copied correctly.",
+          "text": "The levels describe how far a value is from an actual market price. The farther away it is, the more judgment it contains, and the more the auditor has to examine.\n\n- **Level 1: quoted prices in active markets for the identical security.** Nobody has to judge anything. The auditor agrees the price to an independent source as of December 31, such as the exchange's closing price, and recalculates quantity times price. Risk is low.\n- **Level 2: observable inputs other than Level 1 quoted prices.** A corporate bond may not trade every day, so a pricing service or broker supplies a value. The auditor's question becomes how good the source is. The auditor evaluates its method and experience, and often compares a sample of prices with a second independent source.\n- **Level 3: unobservable inputs.** Management uses a model with its own cash flows and discount rate. The auditor tests the method, the significant assumptions, and the data, or develops an independent estimate, often with a valuation specialist.\n\nTwo points apply at every level. Fair value is measured **as of the measurement date**, so a price from February does not show that December's was wrong. And the notes are part of the work: they must give the level of each class of securities, along with the techniques and inputs for Levels 2 and 3.\n\nA trap to watch for is to give Level 3 the Level 1 test. Agreeing a value to management's own model proves only that it was copied correctly.",
           "followups": [
             "What makes a pricing service reliable?",
             "What must the notes show about Level 3 changes?",
@@ -814,7 +814,7 @@
         "aud-auditing-cash-and-investments.fair-value-levels.card-plain": 1,
         "aud-auditing-cash-and-investments.fair-value-levels.card-example": 2,
         "aud-auditing-cash-and-investments.fair-value-levels.card-matters": 3,
-        "aud-auditing-cash-and-investments.fair-value-levels.card-detail": 1
+        "aud-auditing-cash-and-investments.fair-value-levels.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-steps.v2",
+          "id": "aud-auditing-cash-and-investments.afs-credit-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the total decline.** Amortized cost less fair value: $500,000 - $430,000 = $70,000. This is the most that can go anywhere.\n2. **Check for a planned or forced sale.** There is none. If there were, all $70,000 would go to earnings and you could stop here.\n3. **Find the credit loss.** Amortized cost less the present value of expected cash flows: $500,000 - $480,000 = $20,000.\n4. **Apply the limit.** $20,000 is less than the $70,000 total decline, so it stands. **$20,000 goes to earnings**, through an allowance.\n5. **Send the rest to OCI.** $70,000 - $20,000 = **$50,000**.\n\nThe most common mistake is to compare fair value with present value first: $480,000 - $430,000 = $50,000, and to call that the credit loss. That swaps the two amounts, so earnings would take $50,000 instead of $20,000. Remember that the credit loss is always measured from amortized cost. Another slip is to put the whole $70,000 in OCI because the bond is available-for-sale, which leaves the credit loss out of earnings.",
+          "text": "1. **Find the total decline.** Amortized cost less fair value: $500,000 - $430,000 = $70,000. This is the most that can go anywhere.\n2. **Check for a planned or forced sale.** There is none. If there were, all $70,000 would go to earnings and you could stop here.\n3. **Find the credit loss.** Amortized cost less the present value of expected cash flows: $500,000 - $480,000 = $20,000.\n4. **Apply the limit.** $20,000 is less than the $70,000 total decline, so it stands. **$20,000 goes to earnings**, through an allowance.\n5. **Send the rest to OCI.** $70,000 - $20,000 = **$50,000**.\n\nAn easy mistake is to compare fair value with present value first: $480,000 - $430,000 = $50,000, and to call that the credit loss. That swaps the two amounts, so earnings would take $50,000 instead of $20,000. Remember that the credit loss is always measured from amortized cost. Another slip is to put the whole $70,000 in OCI because the bond is available-for-sale, which leaves the credit loss out of earnings.",
           "followups": [
             "What if the present value were $420,000?",
             "What if the committee had voted to sell the bond?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "aud-auditing-cash-and-investments.afs-credit-loss.card-plain": 2,
-        "aud-auditing-cash-and-investments.afs-credit-loss.card-steps": 2,
+        "aud-auditing-cash-and-investments.afs-credit-loss.card-steps": 3,
         "aud-auditing-cash-and-investments.afs-credit-loss.card-matters": 2,
         "aud-auditing-cash-and-investments.afs-credit-loss.card-detail": 1
       }

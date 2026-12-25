@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example.v3",
+          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example.v4",
           "preset": "card-example",
-          "text": "At Kodiak Co., refunds over $500 need a supervisor's approval. The auditor finds three things.\n\n1. **Two refunds of $620 and $710 have no approval.** The supervisor was on leave. The control is sound and is set up, and it was not performed: a **deviation**. Kodiak names a deputy and checks the rest of the leave period.\n2. **The system compares the customer's name with the sale but not the amount.** A $900 refund on a $90 sale passes, although everyone did their job: a **control gap**. Kodiak needs a check on the amount.\n3. **The manual says that a weekly refund report goes to the controller.** The report was never built. The described control does not exist: also a **control gap**.\n\n**Change one fact.** The weekly report in item 3 was built and arrives every Monday, and the controller has not opened it since May. Now there is a sound control that is not being performed, so it becomes a **deviation**. The manual says the same thing in both cases. What changed is whether the control was there to be performed.",
+          "text": "At Kodiak Co., refunds over $500 need a supervisor's approval. The auditor finds three things.\n\n1. **Two refunds of $620 and $710 have no approval.** The supervisor was on leave. The control is sound and is set up, and it was not performed: a **deviation**. Kodiak names a deputy and checks the rest of the leave period.\n2. **The system compares the customer's name with the sale but not the amount.** A $450 refund on a $45 sale passes, although everyone did their job: a **control gap**. Kodiak needs a check on the amount.\n3. **The manual says that a weekly refund report goes to the controller.** The report was never built. The described control does not exist: also a **control gap**.\n\n**Change one fact.** The weekly report in item 3 was built and arrives every Monday, and the controller has not opened it since May. Now there is a sound control that is not being performed, so it becomes a **deviation**. The manual says the same thing in both cases. What changed is whether the control was there to be performed.",
           "followups": [
             "What if the supervisor's $500 limit is too high?",
             "Who would design the check on the amount?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-plain": 1,
-        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 3,
+        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 4,
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters": 3,
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps.v2",
+          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Add up the yearly cost with the bot.** Both amounts recur, so both count: $8,000 + $7,000 = $15,000.\n2. **Find the annual saving.** Compare with what matching costs today: $40,000 - $15,000 = **$25,000**.\n3. **Find the payback.** The savings have to recover the $12,500 spent at the start: $12,500 ÷ $25,000 = 0.5 years. In months, that is 0.5 × 12 = **6 months**.\n4. **Find the three-year net benefit.** Three years of savings are 3 × $25,000 = $75,000. The building cost comes off once: $75,000 - $12,500 = **$62,500**.\n\nAs a check, the bot has paid for itself halfway through the first year. The remaining 2.5 years earn 2.5 × $25,000 = $62,500, which agrees.\n\nThe most common mistake is to leave out the $7,000 fee. The saving then looks like $32,000, and the net benefit becomes 3 × $32,000 - $12,500 = $83,500. That is $21,000 too high, which is three years of fees.",
+          "text": "1. **Add up the yearly cost with the bot.** Both amounts recur, so both count: $8,000 + $7,000 = $15,000.\n2. **Find the annual saving.** Compare with what matching costs today: $40,000 - $15,000 = **$25,000**.\n3. **Find the payback.** The savings have to recover the $12,500 spent at the start: $12,500 ÷ $25,000 = 0.5 years. In months, that is 0.5 × 12 = **6 months**.\n4. **Find the three-year net benefit.** Three years of savings are 3 × $25,000 = $75,000. The building cost comes off once: $75,000 - $12,500 = **$62,500**.\n\nAs a check, the bot has paid for itself halfway through the first year. The remaining 2.5 years earn 2.5 × $25,000 = $62,500, which agrees.\n\nAn easy mistake is to leave out the $7,000 fee. The saving then looks like $32,000, and the net benefit becomes 3 × $32,000 - $12,500 = $83,500. That is $21,000 too high, which is three years of fees.",
           "followups": [
             "What if the savings started only after six months?",
             "What if building the bot cost $25,000?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-plain": 1,
-        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps": 2,
+        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps": 3,
         "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters": 3,
         "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps.v2",
+          "id": "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find a year of purchases.** The card gives a monthly amount and asks for an annual benefit: $200,000 × 12 = $2,400,000.\n2. **Take the part that will be paid in time.** Only invoices paid within 10 days earn the discount: $2,400,000 × 75% = $1,800,000.\n3. **Apply the discount.** At 2%: $1,800,000 × 2% = **$36,000** a year.\n4. **Check that all of it is new.** No discounts are taken today, so the whole amount follows from the change. If some were, only the increase would count.\n\nA quick check by the month gives the same answer. $200,000 × 75% × 2% = $3,000 a month, and 12 × $3,000 = $36,000.\n\nThe most common mistake is to skip the 75%. That gives $2,400,000 × 2% = $48,000, as if every invoice would be paid in time, and overstates the benefit by $12,000. The other is to stop at one month and answer $3,000.",
+          "text": "1. **Find a year of purchases.** The card gives a monthly amount and asks for an annual benefit: $200,000 × 12 = $2,400,000.\n2. **Take the part that will be paid in time.** Only invoices paid within 10 days earn the discount: $2,400,000 × 75% = $1,800,000.\n3. **Apply the discount.** At 2%: $1,800,000 × 2% = **$36,000** a year.\n4. **Check that all of it is new.** No discounts are taken today, so the whole amount follows from the change. If some were, only the increase would count.\n\nA quick check by the month gives the same answer. $200,000 × 75% × 2% = $3,000 a month, and 12 × $3,000 = $36,000.\n\nAn easy mistake is to skip the 75%. That gives $2,400,000 × 2% = $48,000, as if every invoice would be paid in time, and overstates the benefit by $12,000. Another is to stop at one month and answer $3,000.",
           "followups": [
             "What if discounts were already taken on 20% of invoices?",
             "How would terms of 1/10, net 30 change the answer?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-plain": 1,
-        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps": 2,
+        "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-steps": 3,
         "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-matters": 2,
         "isc-reconciling-and-improving-processes.early-payment-discount-benefit.card-detail": 1
       }
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps.v3",
+          "id": "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Find the share by count.** Divide the unmatched invoices by all invoices: 900 ÷ 1,200 = **75%**. This shows how often the control is skipped.\n2. **Find the share by value.** Divide the unmatched dollars by all dollars: $500,000 ÷ $2,500,000 = **20%**. This shows how much money goes through unchecked.\n3. **Look at the typical unmatched invoice.** $500,000 ÷ 900 is about $556. These are ordinary small bills, the kind that nobody remembers.\n4. **State the risk.** No unmatched invoice is compared with a receipt. The company may pay for goods that never came, and a false invoice for $1,900 would be paid like any other.\n\nThe most common mistake is to use the matched share by accident. 300 invoices are matched, 300 ÷ 1,200 = 25%, and they hold $2,000,000 ÷ $2,500,000 = 80% of the value. Reporting \"25% and 80%\" as unmatched turns the finding around. The other is to give only the 20%, which makes a control that is skipped three times out of four look like a minor lapse.",
+          "text": "1. **Find the share by count.** Divide the unmatched invoices by all invoices: 900 ÷ 1,200 = **75%**. This shows how often the control is skipped.\n2. **Find the share by value.** Divide the unmatched dollars by all dollars: $500,000 ÷ $2,500,000 = **20%**. This shows how much money goes through unchecked.\n3. **Look at the typical unmatched invoice.** $500,000 ÷ 900 is about $556. These are ordinary small bills, the kind that nobody remembers.\n4. **State the risk.** No unmatched invoice is compared with a receipt. The company may pay for goods that never came, and a false invoice for $1,900 would be paid like any other.\n\nAn easy mistake is to use the matched share by accident. 300 invoices are matched, 300 ÷ 1,200 = 25%, and they hold $2,000,000 ÷ $2,500,000 = 80% of the value. Reporting \"25% and 80%\" as unmatched turns the finding around. Another is to give only the 20%, which makes a control that is skipped three times out of four look like a minor lapse.",
           "followups": [
             "How would a limit of $1,000 change the picture?",
             "What data test finds invoices just under $2,000?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-plain": 1,
-        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps": 3,
+        "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-steps": 4,
         "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-matters": 2,
         "isc-reconciling-and-improving-processes.partial-match-by-count-and-value.card-detail": 1
       }

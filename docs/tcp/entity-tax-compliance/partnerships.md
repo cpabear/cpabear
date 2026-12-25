@@ -121,7 +121,7 @@ A partner's outside basis includes a share of the partnership's debts. This is t
 | **Nonrecourse** | All partners, generally by their **profit-sharing ratios** | No |
 | **Qualified nonrecourse financing** (real estate) | Like other nonrecourse debt | Yes |
 
-When a partner lends money to the partnership, the partnership has a liability to that partner. Because the lending partner bears the risk of loss on the loan, it is a recourse liability allocated entirely to that partner, so it increases only the lender's outside basis.
+When a partner lends money to the partnership, the partnership has a liability to that partner. If no other partner is personally liable on the loan, the lending partner bears the risk of loss, so it is a recourse liability allocated entirely to that partner and increases only the lender's outside basis. If the general partner is personally liable on it, the general partner bears that risk instead, and the basis goes with it.
 
 > **Example:** Grizzly Partners LP has two partners who share profits equally: Jamie, the general partner, and Sarah, a limited partner. During the year, the partnership borrows \$100,000 from a bank on a recourse loan (Jamie bears the risk), borrows \$200,000 on a nonrecourse mortgage, and borrows \$40,000 from Sarah.
 >
@@ -151,7 +151,7 @@ The recourse loan is allocated entirely to Jamie, who bears its risk of loss. Th
 
 <MultipleChoice id="MCQ-TCP-00359">
 
-Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During 2026, Sarah lends Grizzly \$60,000 at 7% interest. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
+Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly Partners LP; Jamie, the general partner, has the other 60%. During 2026, Sarah lends Grizzly \$60,000 at 7% interest on a note on which no other partner is liable. Grizzly also borrows \$50,000 from a bank on a recourse loan, for which Jamie alone bears the economic risk of loss, and \$100,000 on a nonrecourse note. By what amount do these liabilities increase Sarah's outside basis?
 
 - \$40,000
   > This leaves out Sarah's own loan. A loan from a partner is a partnership liability, and it increases the lending partner's outside basis.
@@ -162,7 +162,7 @@ Sarah, a limited partner, has a 40% share of the profits and losses of Grizzly P
 - \$120,000
   > This also gives Sarah 40% of the recourse bank loan. A recourse liability goes to the partner who bears its economic risk of loss, here Jamie.
 
-When a partner lends money to the partnership, the partner bears the risk of loss on the loan, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
+When a partner lends money to the partnership and no other partner is liable on the loan, the lender bears the risk of loss, so it is a recourse liability allocated entirely to that partner: all \$60,000 goes to Sarah. The bank's recourse loan goes to Jamie, who bears its risk of loss. The nonrecourse note is shared by profit ratios, 40% × \$100,000 = \$40,000 to Sarah. Her outside basis increases by \$60,000 + \$40,000 = \$100,000. The 7% interest Grizzly pays her is income to her and does not change her basis.
 
 </MultipleChoice>
 

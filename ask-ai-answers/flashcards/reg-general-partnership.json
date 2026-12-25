@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.initial-outside-basis.card-steps.v2",
+          "id": "reg-general-partnership.initial-outside-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the land's adjusted basis.** $50,000. Its market value plays no part.\n2. **Subtract the debt Jordan is relieved of.** The partnership assumes the whole mortgage: $50,000 - $20,000 = $30,000.\n3. **Add Jordan's share of the partnership's new debt.** 25% × $20,000 = $5,000, so $30,000 + $5,000 = **$35,000**.\n4. **Test for gain.** The net relief is $20,000 - $5,000 = $15,000, a deemed cash distribution. It is less than the $50,000 basis, so Jordan recognizes no gain.\n\nA quick check is to subtract only the part of the debt that moved to the other partners: $50,000 - (75% × $20,000) = $50,000 - $15,000 = $35,000.\n\nThe most common mistake is to stop after step 2 and answer **$30,000**. That treats Jordan as free of the whole mortgage, when a quarter of it came back through the partnership. Leaving the debt out entirely gives $50,000, which overstates basis by $15,000.",
+          "text": "1. **Start with the land's adjusted basis.** $50,000. Its market value plays no part.\n2. **Subtract the debt Jordan is relieved of.** The partnership assumes the whole mortgage: $50,000 - $20,000 = $30,000.\n3. **Add Jordan's share of the partnership's new debt.** 25% × $20,000 = $5,000, so $30,000 + $5,000 = **$35,000**.\n4. **Test for gain.** The net relief is $20,000 - $5,000 = $15,000, a deemed cash distribution. It is less than the $50,000 basis, so Jordan recognizes no gain.\n\nA quick check is to subtract only the part of the debt that moved to the other partners: $50,000 - (75% × $20,000) = $50,000 - $15,000 = $35,000.\n\nAn easy mistake is to stop after step 2 and answer **$30,000**. That treats Jordan as free of the whole mortgage, when a quarter of it came back through the partnership. Leaving the debt out entirely gives $50,000, which overstates basis by $15,000.",
           "followups": [
             "What if the mortgage were $80,000?",
             "What if Jordan had received a 50% interest?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "reg-general-partnership.initial-outside-basis.card-plain": 1,
-        "reg-general-partnership.initial-outside-basis.card-steps": 2,
+        "reg-general-partnership.initial-outside-basis.card-steps": 3,
         "reg-general-partnership.initial-outside-basis.card-matters": 3,
         "reg-general-partnership.initial-outside-basis.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.ordinary-business-income.card-steps.v2",
+          "id": "reg-general-partnership.ordinary-business-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find gross profit.** $500,000 - $200,000 = $300,000.\n2. **Subtract employee wages.** They are an ordinary cost: $300,000 - $80,000 = $220,000.\n3. **Subtract the guaranteed payment.** The partnership deducts it like pay to an outsider: $220,000 - $40,000 = **$180,000**.\n4. **Set the Section 179 expense aside.** Each partner has a personal limit on it, so the $30,000 is separately stated and does not enter the computation.\n\nThen check what reaches the partners in total: $180,000 of ordinary income, $30,000 of Section 179 expense, and $40,000 of guaranteed payment income to one partner.\n\nThe most common mistake is to deduct the Section 179 expense as well, which gives $180,000 - $30,000 = **$150,000**. It feels right because the amount is deductible, but the deduction belongs to the partners. The second mistake is to treat the guaranteed payment as a withdrawal and leave it in, which gives **$220,000**.",
+          "text": "1. **Find gross profit.** $500,000 - $200,000 = $300,000.\n2. **Subtract employee wages.** They are an ordinary cost: $300,000 - $80,000 = $220,000.\n3. **Subtract the guaranteed payment.** The partnership deducts it like pay to an outsider: $220,000 - $40,000 = **$180,000**.\n4. **Set the Section 179 expense aside.** Each partner has a personal limit on it, so the $30,000 is separately stated and does not enter the computation.\n\nThen check what reaches the partners in total: $180,000 of ordinary income, $30,000 of Section 179 expense, and $40,000 of guaranteed payment income to one partner.\n\nAn easy mistake is to deduct the Section 179 expense as well, which gives $180,000 - $30,000 = **$150,000**. It feels right because the amount is deductible, but the deduction belongs to the partners. Another mistake is to treat the guaranteed payment as a withdrawal and leave it in, which gives **$220,000**.",
           "followups": [
             "What would each of two equal partners report?",
             "What if the partnership had also paid a $5,000 fine?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "reg-general-partnership.ordinary-business-income.card-plain": 1,
-        "reg-general-partnership.ordinary-business-income.card-steps": 2,
+        "reg-general-partnership.ordinary-business-income.card-steps": 3,
         "reg-general-partnership.ordinary-business-income.card-matters": 3,
         "reg-general-partnership.ordinary-business-income.card-detail": 1
       }
@@ -462,9 +462,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.nondeductible-expenses.card-matters.v2",
+          "id": "reg-general-partnership.nondeductible-expenses.card-matters.v3",
           "preset": "card-matters",
-          "text": "The rule keeps a refused deduction from slipping back in through a partner's basis. That only works if the partnership reports the item, since the partners have no other way to learn of it.\n\nThere are two ways to get this wrong, and they show up at different times.\n\n**Deducted on page 1.** With two equal partners, the $5,000 fine lowers each one's income by $2,500. In a 24% bracket, each underpays $600 this year. When the return is corrected, the bills go to the partners, not to the partnership.\n\n**Left off the K-1s.** This one is quieter. No tax changes this year, but each partner's basis stays too high. Suppose it happens every year with meals and entertainment, and Kai's share is $4,000 a year. After ten years, Kai's records overstate basis by $40,000. Kai sells the interest and reports $40,000 too little gain. At a 15% rate, that is $6,000 of tax, plus interest.\n\nA preparer may see nothing wrong with leaving off an item that nobody can deduct. The line on the K-1 is not there for the deduction. It is there for the partner's basis.",
+          "text": "The rule keeps a refused deduction from slipping back in through a partner's basis. That only works if the partnership reports the item, since the partners have no other way to learn of it.\n\nThere are two ways to get this wrong, and they show up at different times.\n\n**Deducted on page 1.** With two equal partners, the $5,000 fine lowers each one's income by $2,500. In a 24% bracket, each underpays $600 this year. When the partnership corrects its return, each partner has to correct one too.\n\n**Left off the K-1s.** This one is quieter. No tax changes this year, but each partner's basis stays too high. Suppose it happens every year with meals and entertainment, and Kai's share is $4,000 a year. After ten years, Kai's records overstate basis by $40,000. Kai sells the interest and reports $40,000 too little gain. At a 15% rate, that is $6,000 of tax, plus interest.\n\nA preparer may see nothing wrong with leaving off an item that nobody can deduct. The line on the K-1 is not there for the deduction. It is there for the partner's basis.",
           "followups": [
             "Which other items change basis without changing taxable income?",
             "Does this expense reduce self-employment income?",
@@ -477,7 +477,7 @@
       "versions": {
         "reg-general-partnership.nondeductible-expenses.card-plain": 1,
         "reg-general-partnership.nondeductible-expenses.card-example": 2,
-        "reg-general-partnership.nondeductible-expenses.card-matters": 2,
+        "reg-general-partnership.nondeductible-expenses.card-matters": 3,
         "reg-general-partnership.nondeductible-expenses.card-detail": 1
       }
     },
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.equipment-sale-split.card-steps.v2",
+          "id": "reg-general-partnership.equipment-sale-split.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the adjusted basis.** Cost less depreciation: $40,000 - $25,000 = $15,000.\n2. **Find the total gain.** $45,000 - $15,000 = $30,000.\n3. **Find the recapture.** It is the smaller of the $30,000 gain or the $25,000 of depreciation: **$25,000**. It is ordinary income and is included in ordinary business income.\n4. **Find what is left.** $30,000 - $25,000 = **$5,000** of Section 1231 gain, separately stated.\n5. **Check step 4.** The price less the original cost should match: $45,000 - $40,000 = $5,000.\n\nWith two equal partners, each K-1 would include $12,500 of the recapture in ordinary business income and show $2,500 of Section 1231 gain on its own line.\n\nThe most common mistake is to report the whole **$30,000** as Section 1231 gain, because the equipment was business property held for more than a year. That is true of the property, but recapture comes first. The opposite mistake is to call all $30,000 ordinary, which overstates the recapture by $5,000.",
+          "text": "1. **Find the adjusted basis.** Cost less depreciation: $40,000 - $25,000 = $15,000.\n2. **Find the total gain.** $45,000 - $15,000 = $30,000.\n3. **Find the recapture.** It is the smaller of the $30,000 gain or the $25,000 of depreciation: **$25,000**. It is ordinary income and is included in ordinary business income.\n4. **Find what is left.** $30,000 - $25,000 = **$5,000** of Section 1231 gain, separately stated.\n5. **Check step 4.** The price less the original cost should match: $45,000 - $40,000 = $5,000.\n\nWith two equal partners, each K-1 would include $12,500 of the recapture in ordinary business income and show $2,500 of Section 1231 gain on its own line.\n\nAn easy mistake is to report the whole **$30,000** as Section 1231 gain, because the equipment was business property held for more than a year. That is true of the property, but recapture comes first. The opposite mistake is to call all $30,000 ordinary, which overstates the recapture by $5,000.",
           "followups": [
             "What if the price had been $30,000?",
             "What if the price had been $12,000?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "reg-general-partnership.equipment-sale-split.card-plain": 1,
-        "reg-general-partnership.equipment-sale-split.card-steps": 2,
+        "reg-general-partnership.equipment-sale-split.card-steps": 3,
         "reg-general-partnership.equipment-sale-split.card-matters": 3,
         "reg-general-partnership.equipment-sale-split.card-detail": 1
       }
@@ -582,9 +582,9 @@
       "hash": "4e91287d1106",
       "answers": [
         {
-          "id": "reg-general-partnership.guaranteed-payment-vs-distribution.card-detail.v1",
+          "id": "reg-general-partnership.guaranteed-payment-vs-distribution.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both are checks from the partnership to a partner, but one is pay and the other is the partner's own money coming out.\n\n**A guaranteed payment** compensates the partner for work or for capital. It is a cost of the business, so the partnership deducts it. It is income to the one who receives it, taxed as ordinary income.\n\n**A distribution** hands over part of what the partner already owns. The partner was taxed on that profit when the partnership earned it, paid out or not. Taxing it again on the way out would be double tax, so it only lowers the partner's investment.\n\nThe basis rules follow from that:\n\n- A distribution **reduces** outside basis, because the partner has less left in the business. Cash above basis is gain.\n- A guaranteed payment has **no direct effect**. It was income to the partner and was paid out, so nothing stayed in the business. Its deduction does lower ordinary income, and that reduces what is added to every partner's basis.\n\nTwo more differences come up. A guaranteed payment for services is self-employment income, and a distribution is not. A guaranteed payment is never QBI, while the share of profit behind a distribution may be.\n\nAn exam question may use only one of the terms. It describes the payment. \"Fixed,\" \"for managing,\" and \"without regard to income\" mean guaranteed. \"Withdrew,\" \"drew,\" and \"share of profits\" mean distribution. The amount and the timing tell you nothing.",
+          "text": "Both are checks from the partnership to a partner, but one is pay and the other is the partner's own money coming out.\n\n**A guaranteed payment** compensates the partner for work or for capital. It is a cost of the business, so the partnership deducts it. It is income to the one who receives it, taxed as ordinary income.\n\n**A distribution** hands over part of what the partner already owns. The partner was taxed on that profit when the partnership earned it, paid out or not. Taxing it again on the way out would be double tax, so it only lowers the partner's investment.\n\nThe basis rules follow from that:\n\n- A distribution **reduces** outside basis, because the partner has less left in the business. Cash above basis is gain.\n- A guaranteed payment has **no direct effect**. It was income to the partner and was paid out, so nothing stayed in the business. Its deduction does lower ordinary income, and that reduces what is added to every partner's basis.\n\nTwo more differences come up. A guaranteed payment for services is self-employment income, and a distribution is not. A guaranteed payment is never QBI, while the share of profit behind a distribution may be.\n\nAn exam question may use neither term and only describe the payment. \"Fixed,\" \"for managing,\" and \"without regard to income\" mean guaranteed. \"Withdrew,\" \"drew,\" and \"share of profits\" mean distribution. The amount and the timing tell you nothing.",
           "followups": [
             "What happens when a distribution exceeds basis?",
             "How is a payment for the use of capital treated?",
@@ -622,7 +622,7 @@
         "reg-general-partnership.guaranteed-payment-vs-distribution.card-plain": 1,
         "reg-general-partnership.guaranteed-payment-vs-distribution.card-example": 2,
         "reg-general-partnership.guaranteed-payment-vs-distribution.card-matters": 2,
-        "reg-general-partnership.guaranteed-payment-vs-distribution.card-detail": 1
+        "reg-general-partnership.guaranteed-payment-vs-distribution.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.partner-qbi.card-steps.v2",
+          "id": "reg-general-partnership.partner-qbi.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Identify the QBI.** The K-1 gives $80,000. Leave out the $50,000 guaranteed payment, because pay for services is not qualified business income.\n2. **Check the extra tests.** The partner is below the income threshold, so the wage, property, and service business limits do not apply.\n3. **Take 20%.** 20% × $80,000 = **$16,000**.\n4. **Check the overall cap.** The deduction cannot be more than 20% of taxable income, less net capital gain. $16,000 ÷ 20% = $80,000, so the partner needs at least that much taxable income. If it were only $70,000, the deduction would be $14,000.\n\nThe most common mistake is to add the two amounts: 20% × ($80,000 + $50,000) = **$26,000**, which is $10,000 too much. The other is to subtract the guaranteed payment from the $80,000 and take 20% × $30,000 = $6,000. The partnership already deducted the payment, so the $80,000 is what was left afterward.",
+          "text": "1. **Identify the QBI.** The K-1 gives $80,000. Leave out the $50,000 guaranteed payment, because pay for services is not qualified business income.\n2. **Check the extra tests.** The partner is below the income threshold, so the wage, property, and service business limits do not apply.\n3. **Take 20%.** 20% × $80,000 = **$16,000**.\n4. **Check the overall cap.** The deduction cannot be more than 20% of taxable income, less net capital gain. $16,000 ÷ 20% = $80,000, so the partner needs at least that much taxable income. If it were only $70,000, the deduction would be $14,000.\n\nAn easy mistake is to add the two amounts: 20% × ($80,000 + $50,000) = **$26,000**, which is $10,000 too much. Another is to subtract the guaranteed payment from the $80,000 and take 20% × $30,000 = $6,000. The partnership already deducted the payment, so the $80,000 is what was left afterward.",
           "followups": [
             "What if the K-1 also showed a $10,000 capital gain?",
             "What if the business were a law firm?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "reg-general-partnership.partner-qbi.card-plain": 1,
-        "reg-general-partnership.partner-qbi.card-steps": 2,
+        "reg-general-partnership.partner-qbi.card-steps": 3,
         "reg-general-partnership.partner-qbi.card-matters": 2,
         "reg-general-partnership.partner-qbi.card-detail": 1
       }
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.outside-basis-computation.card-steps.v2",
+          "id": "reg-general-partnership.outside-basis-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Beginning basis.** $30,000.\n2. **Add taxable income.** $30,000 + $25,000 = $55,000.\n3. **Add tax-exempt interest.** $55,000 + $2,000 = $57,000. It counts although nobody is taxed on it.\n4. **Add the increase in the debt share.** $57,000 + $8,000 = $65,000. It is treated as a cash contribution.\n5. **Subtract the distribution.** $65,000 - $10,000 = **$55,000**. The cash is below $65,000, so none of it is taxed.\n\nThe usual mistakes each leave out something that is not taxable income:\n\n- Without the exempt interest: $53,000.\n- Without the debt increase: $47,000.\n- Without both: **$45,000**, the answer of someone who adds only what is on the tax return.\n\nA sensible check is to add up the changes alone: $25,000 + $2,000 + $8,000 - $10,000 = $25,000. Basis should be $25,000 higher than it began, and $55,000 is.",
+          "text": "1. **Beginning basis.** $30,000.\n2. **Add taxable income.** $30,000 + $25,000 = $55,000.\n3. **Add tax-exempt interest.** $55,000 + $2,000 = $57,000. It counts although nobody is taxed on it.\n4. **Add the increase in the debt share.** $57,000 + $8,000 = $65,000. It is treated as a cash contribution.\n5. **Subtract the distribution.** $65,000 - $10,000 = **$55,000**. The cash is below $65,000, so none of it is taxed.\n\nThe mistakes to watch for each leave out something that is not taxable income:\n\n- Without the exempt interest: $53,000.\n- Without the debt increase: $47,000.\n- Without both: **$45,000**, the answer of someone who adds only what is on the tax return.\n\nA sensible check is to add up the changes alone: $25,000 + $2,000 + $8,000 - $10,000 = $25,000. Basis should be $25,000 higher than it began, and $55,000 is.",
           "followups": [
             "What if the partner had taken out $70,000?",
             "What if the year had been a $25,000 loss?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "reg-general-partnership.outside-basis-computation.card-plain": 1,
-        "reg-general-partnership.outside-basis-computation.card-steps": 2,
+        "reg-general-partnership.outside-basis-computation.card-steps": 3,
         "reg-general-partnership.outside-basis-computation.card-matters": 2,
         "reg-general-partnership.outside-basis-computation.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.liability-decrease.card-steps.v2",
+          "id": "reg-general-partnership.liability-decrease.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Restate the debt change as cash.** A $15,000 decrease in the share of liabilities is a deemed cash distribution of $15,000.\n2. **Apply it to basis.** $12,000 of it is a tax-free return of the partner's investment, which leaves $12,000 - $12,000 = $0.\n3. **Find the excess.** $15,000 - $12,000 = **$3,000**, which is taxable gain.\n4. **State the ending basis.** **$0**. It never goes below zero.\n\nGive both parts of the answer: a gain **and** a basis.\n\nThe most common mistake is to report **no gain** because no cash was received. The deemed cash is treated like real cash in every step. A second is to subtract and write a basis of negative $3,000, which cannot exist. A third is to say that the extra $3,000 is suspended until there is more basis. That is the treatment of a loss. Here the $3,000 is income this year.",
+          "text": "1. **Restate the debt change as cash.** A $15,000 decrease in the share of liabilities is a deemed cash distribution of $15,000.\n2. **Apply it to basis.** $12,000 of it is a tax-free return of the partner's investment, which leaves $12,000 - $12,000 = $0.\n3. **Find the excess.** $15,000 - $12,000 = **$3,000**, which is taxable gain.\n4. **State the ending basis.** **$0**. It never goes below zero.\n\nGive both parts of the answer: a gain **and** a basis.\n\nAn easy mistake is to report **no gain** because no cash was received. The deemed cash is treated like real cash in every step. A second is to subtract and write a basis of negative $3,000, which cannot exist. A third is to say that the extra $3,000 is suspended until there is more basis. That is the treatment of a loss. Here the $3,000 is income this year.",
           "followups": [
             "What if the partner had also received $2,000 of cash?",
             "What if basis had been $20,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "reg-general-partnership.liability-decrease.card-plain": 1,
-        "reg-general-partnership.liability-decrease.card-steps": 2,
+        "reg-general-partnership.liability-decrease.card-steps": 3,
         "reg-general-partnership.liability-decrease.card-matters": 2,
         "reg-general-partnership.liability-decrease.card-detail": 1
       }
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.loss-with-debt-in-basis.card-steps.v2",
+          "id": "reg-general-partnership.loss-with-debt-in-basis.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the contribution.** $10,000 of cash.\n2. **Add the share of partnership debt.** It is treated as a cash contribution: $10,000 + $25,000 = **$35,000** of outside basis.\n3. **Check for distributions.** There are none. If there were, they would come out before the loss.\n4. **Compare the loss with basis.** $30,000 is less than $35,000, so **all $30,000** passes.\n5. **Find what is left.** $35,000 - $30,000 = $5,000.\n\nFor an S corporation shareholder, skip step 2. The basis is $10,000, so $10,000 passes and $20,000 is suspended.\n\nThe most common mistake is to leave out the debt and answer **$10,000**. That is the S corporation result given for a partnership. The opposite mistake is just as costly on an S corporation question: adding a bank loan the shareholder does not get. A third is to say that $30,000 is deductible without asking about the at-risk and passive activity rules.",
+          "text": "1. **Start with the contribution.** $10,000 of cash.\n2. **Add the share of partnership debt.** It is treated as a cash contribution: $10,000 + $25,000 = **$35,000** of outside basis.\n3. **Check for distributions.** There are none. If there were, they would come out before the loss.\n4. **Compare the loss with basis.** $30,000 is less than $35,000, so **all $30,000** passes.\n5. **Find what is left.** $35,000 - $30,000 = $5,000.\n\nFor an S corporation shareholder, skip step 2. The basis is $10,000, so $10,000 passes and $20,000 is suspended.\n\nAn easy mistake is to leave out the debt and answer **$10,000**. That is the S corporation result given for a partnership. The opposite mistake is just as costly on an S corporation question: adding a bank loan the shareholder does not get. A third is to say that $30,000 is deductible without asking about the at-risk and passive activity rules.",
           "followups": [
             "What if the loss were $50,000?",
             "What if the partner had taken a $10,000 distribution?",
@@ -990,9 +990,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.loss-with-debt-in-basis.card-matters.v2",
+          "id": "reg-general-partnership.loss-with-debt-in-basis.card-matters.v3",
           "preset": "card-matters",
-          "text": "A new business often borrows first and loses money at the start, so this rule decides whether its owners feel any tax relief in the years when cash is tightest.\n\nCompare two owners in the 24% bracket, each with $10,000 of cash in the business, a $25,000 share of a bank loan, and a $30,000 loss. Assume the other loss limits are met.\n\n- **The partner** deducts $30,000 and saves $7,200 this year.\n- **The S corporation shareholder** deducts $10,000 and saves $2,400. The other $4,800 has to wait, possibly for years.\n\nSomeone who chose an S corporation to save self-employment tax may not have been told about this side of the choice.\n\nThe partner's advantage has a cost later. Basis is down to $5,000, and $25,000 of it came from the loan. If the partnership repays the loan next year without earning anything, the partner has a $25,000 deemed distribution against $5,000 of basis, which is a $20,000 gain. In a business that recovers, profits rebuild basis first and the gain may never appear. In one that sells its assets to pay the bank, it can arrive when the partner has the least cash.",
+          "text": "A new business often borrows first and loses money at the start, so this rule decides whether its owners feel any tax relief in the years when cash is tightest.\n\nCompare two owners in the 24% bracket, each with $10,000 of cash in the business, a $25,000 share of a bank loan, and a $30,000 loss. Assume the other loss limits are met.\n\n- **The partner** deducts $30,000 and saves $7,200 this year.\n- **The S corporation shareholder** deducts $10,000 and saves $2,400. The other $4,800 has to wait, possibly for years.\n\nSomeone who chose an S corporation to save self-employment tax may not have been told about this side of the choice.\n\nThe partner's advantage has a cost later. Basis is down to $5,000, and $25,000 of the original $35,000 came from the loan. If the partnership repays the loan next year without earning anything, the partner has a $25,000 deemed distribution against $5,000 of basis, which is a $20,000 gain. In a business that recovers, profits rebuild basis first and the gain may never appear. In one that sells its assets to pay the bank, it can arrive when the partner has the least cash.",
           "followups": [
             "How can the partner rebuild basis before the repayment?",
             "In what order do the four loss limits apply?",
@@ -1004,8 +1004,8 @@
       ],
       "versions": {
         "reg-general-partnership.loss-with-debt-in-basis.card-plain": 1,
-        "reg-general-partnership.loss-with-debt-in-basis.card-steps": 2,
-        "reg-general-partnership.loss-with-debt-in-basis.card-matters": 2,
+        "reg-general-partnership.loss-with-debt-in-basis.card-steps": 3,
+        "reg-general-partnership.loss-with-debt-in-basis.card-matters": 3,
         "reg-general-partnership.loss-with-debt-in-basis.card-detail": 1
       }
     },
@@ -1014,9 +1014,9 @@
       "hash": "fa16a2470756",
       "answers": [
         {
-          "id": "reg-general-partnership.distribution-before-loss.card-detail.v1",
+          "id": "reg-general-partnership.distribution-before-loss.card-detail.v2",
           "preset": "card-detail",
-          "text": "Only $12,000 of the loss is within basis because the $8,000 of cash is taken out first, and the loss can use only what is left.\n\nThe order within a year is fixed:\n\n1. **Add** income items and any increase in the share of debt.\n2. **Subtract distributions,** including deemed ones from a decrease in debt.\n3. **Subtract losses,** down to zero.\n\nIt does not matter when in the year each thing happened. A loss from the spring and a withdrawal in December are still handled in this order.\n\nThe order favors the partner. The two items are treated very differently when they do not fit. **Cash above basis is taxed now. A loss above basis is only delayed.** With distributions first, the $8,000 is tax free, and $6,000 of loss waits. If the loss came first, it would use $18,000, and only $2,000 would be left for the cash. The partner would have a $6,000 gain this year.\n\nThe suspended $6,000 has no expiry date. It is deducted in the first year that basis allows, from profits, a contribution, or a larger share of debt. It is lost if the partner sells the interest before then.\n\nOn the exam, a loss and a distribution in the same question almost always mean that the order is being tested. If there is income or a debt increase as well, add it before anything comes out.",
+          "text": "Only $12,000 of the loss is within basis because the $8,000 of cash is taken out first, and the loss can use only what is left.\n\nThe order within a year is fixed:\n\n1. **Add** income items and any increase in the share of debt.\n2. **Subtract distributions,** including deemed ones from a decrease in debt.\n3. **Subtract losses,** down to zero.\n\nIt does not matter when in the year each thing happened. A loss from the spring and a withdrawal in December are still handled in this order.\n\nThe order favors the partner. The two items are treated very differently when they do not fit. **Cash above basis is taxed now. A loss above basis is only delayed.** With distributions first, the $8,000 is tax free, and $6,000 of loss waits. If the loss came first, it would use $18,000, and only $2,000 would be left for the cash. The partner would have a $6,000 gain this year.\n\nThe suspended $6,000 has no expiry date. It is deducted in the first year that basis allows, from profits, a contribution, or a larger share of debt. It is lost if the partner sells the interest before then.\n\nOn the exam, when a loss and a distribution appear in the same question, check the order. If there is income or a debt increase as well, add it before anything comes out.",
           "followups": [
             "What if the partnership's debt had also increased?",
             "What happens to the $6,000 if the partner sells?",
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.distribution-before-loss.card-steps.v2",
+          "id": "reg-general-partnership.distribution-before-loss.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Beginning basis.** $20,000. There is no income or debt increase to add.\n2. **Take the distribution first.** $20,000 - $8,000 = $12,000. The cash is within basis, so it is tax free.\n3. **Apply the loss to what remains.** The smaller of $18,000 or $12,000 is **$12,000**. Basis falls to $0.\n4. **Suspend the rest.** $18,000 - $12,000 = **$6,000**, carried forward until there is more basis.\n\nA check: everything that used basis should add up to the opening figure. $8,000 of cash + $12,000 of loss = $20,000.\n\nThe most common mistake is to compare the loss with the opening $20,000 and allow all **$18,000**. Then $8,000 + $18,000 = $26,000 has come out of $20,000 of basis, which cannot be right. A second mistake is to apply the loss first and then report a $6,000 gain on the cash. That uses the right amount of basis but in the wrong order.",
+          "text": "1. **Beginning basis.** $20,000. There is no income or debt increase to add.\n2. **Take the distribution first.** $20,000 - $8,000 = $12,000. The cash is within basis, so it is tax free.\n3. **Apply the loss to what remains.** The smaller of $18,000 or $12,000 is **$12,000**. Basis falls to $0.\n4. **Suspend the rest.** $18,000 - $12,000 = **$6,000**, carried forward until there is more basis.\n\nA check: everything that used basis should add up to the opening figure. $8,000 of cash + $12,000 of loss = $20,000.\n\nAn easy mistake is to compare the loss with the opening $20,000 and allow all **$18,000**. Then $8,000 + $18,000 = $26,000 has come out of $20,000 of basis, which cannot be right. A second mistake is to apply the loss first and then report a $6,000 gain on the cash. That uses the right amount of basis but in the wrong order.",
           "followups": [
             "What if the distribution had been $25,000?",
             "What if the partner contributed $6,000 before year-end?",
@@ -1052,9 +1052,9 @@
       ],
       "versions": {
         "reg-general-partnership.distribution-before-loss.card-plain": 1,
-        "reg-general-partnership.distribution-before-loss.card-steps": 2,
+        "reg-general-partnership.distribution-before-loss.card-steps": 3,
         "reg-general-partnership.distribution-before-loss.card-matters": 2,
-        "reg-general-partnership.distribution-before-loss.card-detail": 1
+        "reg-general-partnership.distribution-before-loss.card-detail": 2
       }
     },
     {
@@ -1122,9 +1122,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.general-partner-se-income.card-steps.v2",
+          "id": "reg-general-partnership.general-partner-se-income.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the share of ordinary business income.** $60,000. It counts for a general partner, paid out or not.\n2. **Add the guaranteed payment for services.** $60,000 + $30,000 = **$90,000**.\n3. **Leave out the rent.** The $4,000 is from real estate, not from the business.\n4. **If the question asks for more, go on.** Net earnings are $90,000 × 92.35% = $83,115. If that is below the Social Security wage base, the tax is $83,115 × 15.3% = $12,717, rounded.\n\nThe most common mistake is to add everything on the K-1, which gives **$94,000**. The opposite mistake is to count only the guaranteed payment, **$30,000**, on the theory that only pay for services is earned. That is the limited partner's answer. Look for the words \"general\" and \"limited\" before you start, because they decide whether the $60,000 is in or out.",
+          "text": "1. **Take the share of ordinary business income.** $60,000. It counts for a general partner, paid out or not.\n2. **Add the guaranteed payment for services.** $60,000 + $30,000 = **$90,000**.\n3. **Leave out the rent.** The $4,000 is from real estate, not from the business.\n4. **If the question asks for more, go on.** Net earnings are $90,000 × 92.35% = $83,115. If that is below the Social Security wage base, the tax is $83,115 × 15.3% = $12,717, rounded.\n\nAn easy mistake is to add everything on the K-1, which gives **$94,000**. The opposite mistake is to count only the guaranteed payment, **$30,000**, on the theory that only pay for services is earned. That is the limited partner's answer. Look for the words \"general\" and \"limited\" before you start, because they decide whether the $60,000 is in or out.",
           "followups": [
             "What would a limited partner report with these facts?",
             "What if the partnership had a $20,000 loss instead?",
@@ -1148,7 +1148,7 @@
       ],
       "versions": {
         "reg-general-partnership.general-partner-se-income.card-plain": 1,
-        "reg-general-partnership.general-partner-se-income.card-steps": 2,
+        "reg-general-partnership.general-partner-se-income.card-steps": 3,
         "reg-general-partnership.general-partner-se-income.card-matters": 2,
         "reg-general-partnership.general-partner-se-income.card-detail": 1
       }
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-general-partnership.se-income-in-loss-year.card-steps.v2",
+          "id": "reg-general-partnership.se-income-in-loss-year.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the guaranteed payment for services.** $50,000. It is self-employment income even though the partnership lost money.\n2. **Find the share of the business loss.** $12,000, computed after the partnership deducted the payment.\n3. **Net them.** $50,000 - $12,000 = **$38,000**. The question stops here.\n4. **To reach the tax:** $38,000 × 92.35% = $35,093, and $35,093 × 15.3% = about $5,369, if the partner is below the Social Security wage base.\n\nThe most common mistake is to stop after step 1 and answer **$50,000**. The rule that a guaranteed payment is income even in a loss year is true, but it describes one item, and the loss is another. A second mistake is to **add** the $12,000, which gives $62,000, by treating every K-1 amount as income. A third is to answer $35,093 when the question asks for the figure before the 92.35% step.",
+          "text": "1. **Start with the guaranteed payment for services.** $50,000. It is self-employment income even though the partnership lost money.\n2. **Find the share of the business loss.** $12,000, computed after the partnership deducted the payment.\n3. **Net them.** $50,000 - $12,000 = **$38,000**. The question stops here.\n4. **To reach the tax:** $38,000 × 92.35% = $35,093, and $35,093 × 15.3% = about $5,369, if the partner is below the Social Security wage base.\n\nAn easy mistake is to stop after step 1 and answer **$50,000**. The rule that a guaranteed payment is income even in a loss year is true, but it describes one item, and the loss is another. A second mistake is to **add** the $12,000, which gives $62,000, by treating every K-1 amount as income. A third is to answer $35,093 when the question asks for the figure before the 92.35% step.",
           "followups": [
             "What if part of the loss came from rental property?",
             "What if the partner also had $20,000 of sole proprietorship profit?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "reg-general-partnership.se-income-in-loss-year.card-plain": 1,
-        "reg-general-partnership.se-income-in-loss-year.card-steps": 2,
+        "reg-general-partnership.se-income-in-loss-year.card-steps": 3,
         "reg-general-partnership.se-income-in-loss-year.card-matters": 2,
         "reg-general-partnership.se-income-in-loss-year.card-detail": 1
       }

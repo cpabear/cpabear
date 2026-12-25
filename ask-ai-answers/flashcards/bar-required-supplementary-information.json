@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-steps.v2",
+          "id": "bar-required-supplementary-information.contribution-deficiency-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the actuarially determined contribution:** $1,800,000. This is what the actuary calculates the employer should pay for the year.\n2. **Pick out what the employer paid:** $1,500,000. Leave out the $400,000, because it was withheld from employees' pay and the schedule counts only the employer's contributions.\n3. **Subtract the payment from the requirement:** $1,800,000 - $1,500,000 = **$300,000 deficiency**.\n4. **Check the direction.** The city paid less than the requirement, so the result is a deficiency. The city covered $1,500,000 ÷ $1,800,000, or about 83%, of what was called for.\n\nThe usual mistake is to add both contributions: $1,500,000 + $400,000 = $1,900,000. That is more than $1,800,000, so the schedule would show an excess of $100,000. A city that fell short would seem to have paid more than it needed to.\n\nSubtracting the employees' share from the requirement first is the same mistake in another form: $1,800,000 - $400,000 = $1,400,000, which also makes the city look $100,000 ahead.",
+          "text": "1. **Take the actuarially determined contribution:** $1,800,000. This is what the actuary calculates the employer should pay for the year.\n2. **Pick out what the employer paid:** $1,500,000. Leave out the $400,000, because it was withheld from employees' pay and the schedule counts only the employer's contributions.\n3. **Subtract the payment from the requirement:** $1,800,000 - $1,500,000 = **$300,000 deficiency**.\n4. **Check the direction.** The city paid less than the requirement, so the result is a deficiency. The city covered $1,500,000 ÷ $1,800,000, or about 83%, of what was called for.\n\nAn easy mistake is to add both contributions: $1,500,000 + $400,000 = $1,900,000. That is more than $1,800,000, so the schedule would show an excess of $100,000. A city that fell short would seem to have paid more than it needed to.\n\nSubtracting the employees' share from the requirement first is the same mistake in another form: $1,800,000 - $400,000 = $1,400,000, which also makes the city look $100,000 ahead.",
           "followups": [
             "What if covered payroll were $12,000,000?",
             "What if the city had paid exactly $1,800,000?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-required-supplementary-information.contribution-deficiency-computation.card-plain": 1,
-        "bar-required-supplementary-information.contribution-deficiency-computation.card-steps": 2,
+        "bar-required-supplementary-information.contribution-deficiency-computation.card-steps": 3,
         "bar-required-supplementary-information.contribution-deficiency-computation.card-matters": 2,
         "bar-required-supplementary-information.contribution-deficiency-computation.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "ca4f60e218f6",
       "answers": [
         {
-          "id": "bar-required-supplementary-information.modified-approach-schedules.card-detail.v1",
+          "id": "bar-required-supplementary-information.modified-approach-schedules.card-detail.v2",
           "preset": "card-detail",
-          "text": "A government may choose not to depreciate an infrastructure network, such as its roads, if it promises to keep the network at a set condition. The two schedules are the evidence that it is keeping the promise. One shows results, and the other shows effort.\n\n**Assessed condition: three assessments.** The schedule gives the results of the three most recent **complete** assessments and their dates. Assessments must be performed at least every three years, so three of them can cover about six years.\n\n**Preservation costs: five periods.** For each of the past five years, it compares what the government estimated it would need to spend with what it actually expensed. A shortfall in spending often comes before a fall in condition.\n\n**What goes with them.** The basis for the measurement and the scale used, the condition level the government intends to maintain, and factors that significantly affect the trends. Without the scale, a rating of 71 would mean nothing.\n\n**Each network separately.** A government that uses the approach for both roads and bridges presents the two schedules for each. A network that is depreciated needs neither.\n\n**If the promise is not kept.** When the requirements are no longer met, the government begins to depreciate the network. It does so prospectively, as a change in accounting estimate, with no restatement of earlier years.\n\nThe numbers are the usual trap. Choices swap the three and the five, or offer the ten years that belong to pension and OPEB schedules.",
+          "text": "A government may choose not to depreciate an infrastructure network, such as its roads, if it promises to keep the network at a set condition. The two schedules are the evidence that it is keeping the promise. One shows results, and the other shows effort.\n\n**Assessed condition: three assessments.** The schedule gives the results of the three most recent **complete** assessments and their dates. Assessments must be performed at least every three years, so three of them can cover about six years.\n\n**Preservation costs: five periods.** For each of the past five years, it compares what the government estimated it would need to spend with what it actually expensed. A shortfall in spending often comes before a fall in condition.\n\n**What goes with them.** The basis for the measurement and the scale used, the condition level the government intends to maintain, and factors that significantly affect the trends. Without the scale, a rating of 71 would mean nothing.\n\n**Each network separately.** A government that uses the approach for both roads and bridges presents the two schedules for each. A network that is depreciated needs neither.\n\n**If the promise is not kept.** When the requirements are no longer met, the government begins to depreciate the network. It does so prospectively, as a change in accounting estimate, with no restatement of earlier years.\n\nThe numbers are the trap to watch for. Choices swap the three and the five, or offer the ten years that belong to pension and OPEB schedules.",
           "followups": [
             "How are preservation costs treated, as expense or as assets?",
             "Who sets the condition level?",
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-required-supplementary-information.modified-approach-schedules.card-example.v2",
+          "id": "bar-required-supplementary-information.modified-approach-schedules.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly City uses the modified approach for its bridges and has set 70 out of 100 as the lowest average rating it will accept. Its RSI for Year 7 shows:\n\n| Assessment | Rating |\n|---|---:|\n| Year 7 | 71 |\n| Year 4 | 75 |\n| Year 1 | 78 |\n\nFor preservation costs, Year 7 shows an estimate of $2,000,000 and actual spending of $1,400,000. Years 3 to 6 are shown in the same way.\n\nThe bridges still meet the target. But the rating has dropped at each assessment, and the city spent $2,000,000 - $1,400,000 = $600,000 less than it said it needed. A reader can see where this is heading.\n\n**Change one fact.** The Year 7 rating is 66. The bridges are below the level the city promised, so it can no longer use the modified approach. It begins to depreciate the bridges prospectively. Years 1 to 6 are not restated, and the two schedules are no longer required for the bridges once the city stops using the approach.",
+          "text": "Grizzly City uses the modified approach for its bridges and has set 70 out of 100 as the lowest average rating it will accept. Its RSI for Year 7 shows:\n\n| Assessment | Rating |\n|---|---:|\n| Year 7 | 71 |\n| Year 4 | 75 |\n| Year 1 | 78 |\n\nFor preservation costs, Year 7 shows an estimate of $2,000,000 and actual spending of $1,400,000. Years 3 to 6 are shown in the same way.\n\nThe bridges still meet the target. But the rating has dropped at each assessment, and the city spent $2,000,000 - $1,400,000 = $600,000 less than it said it needed. A reader can see where this is heading.\n\n**Change one fact.** The Year 7 rating is 66. The bridges have declined steadily to below the level the city promised, so it can no longer use the modified approach. It begins to depreciate the bridges prospectively. Years 1 to 6 are not restated, and the two schedules are no longer required for the bridges once the city stops using the approach.",
           "followups": [
             "When is the next assessment due after Year 7?",
             "What else must accompany these two schedules?",
@@ -284,9 +284,9 @@
       ],
       "versions": {
         "bar-required-supplementary-information.modified-approach-schedules.card-plain": 1,
-        "bar-required-supplementary-information.modified-approach-schedules.card-example": 2,
+        "bar-required-supplementary-information.modified-approach-schedules.card-example": 3,
         "bar-required-supplementary-information.modified-approach-schedules.card-matters": 3,
-        "bar-required-supplementary-information.modified-approach-schedules.card-detail": 1
+        "bar-required-supplementary-information.modified-approach-schedules.card-detail": 2
       }
     }
   ]

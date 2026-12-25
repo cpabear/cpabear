@@ -270,9 +270,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-lease-accounting.ninety-percent-test.card-matters.v2",
+          "id": "far-lease-accounting.ninety-percent-test.card-matters.v3",
           "preset": "card-matters",
-          "text": "The classification can turn on what goes into this one fraction, and the two usual mistakes push it in opposite directions.\n\n**Leaving out the guarantee.** An asset has a fair value of $100,000. The payments are worth $84,000 today, and the guaranteed residual $9,000. Together they are 93%, a finance lease. A lessee that forgets the guarantee gets 84% and reports an operating lease, though it carries nearly all of the asset's risk. The income statement then shows a level cost and no interest expense, so early net income is too high.\n\n**Skipping the discounting.** Another asset has a fair value of $110,000, and the lease calls for five year-end payments of $20,000. Added up, they are $100,000, or 91%. At 8%, their present value is $20,000 × 3.99271 = $79,854, or about 73%. The lessee is only renting, but the raw total would report a purchase, with extra expense piled into the first years.\n\nSomeone is misled either way. In the first case, a bank checking how well earnings cover interest finds almost no interest to cover. In the second, an investor sees an ordinary renter whose profit looks weaker than it is.",
+          "text": "The classification can turn on what goes into this one fraction, and two easy mistakes push it in opposite directions.\n\n**Leaving out the guarantee.** An asset has a fair value of $100,000. The payments are worth $84,000 today, and the guaranteed residual $9,000. Together they are 93%, a finance lease. A lessee that forgets the guarantee gets 84% and reports an operating lease, though it carries nearly all of the asset's risk. The income statement then shows a level cost and no interest expense, so early net income is too high.\n\n**Skipping the discounting.** Another asset has a fair value of $110,000, and the lease calls for five year-end payments of $20,000. Added up, they are $100,000, or 91%. At 8%, their present value is $20,000 × 3.99271 = $79,854, or about 73%. The lessee is only renting, but the raw total would report a purchase, with extra expense piled into the first years.\n\nSomeone is misled either way. In the first case, a bank checking how well earnings cover interest finds almost no interest to cover. In the second, an investor sees an ordinary renter whose profit looks weaker than it is.",
           "followups": [
             "Does a lower discount rate make this test easier to meet?",
             "Why is a finance lease's expense front-loaded?",
@@ -285,7 +285,7 @@
       "versions": {
         "far-lease-accounting.ninety-percent-test.card-plain": 1,
         "far-lease-accounting.ninety-percent-test.card-example": 2,
-        "far-lease-accounting.ninety-percent-test.card-matters": 2,
+        "far-lease-accounting.ninety-percent-test.card-matters": 3,
         "far-lease-accounting.ninety-percent-test.card-detail": 1
       }
     },
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-lease-accounting.residual-value-guarantee.card-steps.v2",
+          "id": "far-lease-accounting.residual-value-guarantee.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find what the lessee expects to pay.** $25,000 guaranteed - $19,000 expected value = **$6,000**. This is the amount probable of being owed.\n2. **Put it in the lease liability.** The $6,000 would be paid at the end of the lease, so the liability includes its present value. No rate or term is given, so there is nothing further to compute.\n3. **Run the 90% test on the whole promise.** The test uses the present value of the full **$25,000**, because it asks how much risk the lessee has taken on. The $6,000 is part of that amount, so do not add it again.\n\nThe usual slip is to use one amount for both jobs. Putting $25,000 in the liability overstates the payments by $25,000 - $6,000 = $19,000 before discounting. Putting $6,000 in the test leaves out the same $19,000 of guaranteed value and can turn a finance lease into an operating one. Counting both in the test gives $31,000, more than the lessee ever promised.",
+          "text": "1. **Find what the lessee expects to pay.** $25,000 guaranteed - $19,000 expected value = **$6,000**. This is the amount probable of being owed.\n2. **Put it in the lease liability.** The $6,000 would be paid at the end of the lease, so the liability includes its present value. No rate or term is given, so there is nothing further to compute.\n3. **Run the 90% test on the whole promise.** The test uses the present value of the full **$25,000**, because it asks how much risk the lessee has taken on. The $6,000 is part of that amount, so do not add it again.\n\nAn easy slip is to use one amount for both jobs. Putting $25,000 in the liability overstates the payments by $25,000 - $6,000 = $19,000 before discounting. Putting $6,000 in the test leaves out the same $19,000 of guaranteed value and can turn a finance lease into an operating one. Counting both in the test gives $31,000, more than the lessee ever promised.",
           "followups": [
             "What if the lessee expected the asset to be worth $26,000?",
             "Which discount rate applies to the $6,000?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "far-lease-accounting.residual-value-guarantee.card-plain": 1,
-        "far-lease-accounting.residual-value-guarantee.card-steps": 2,
+        "far-lease-accounting.residual-value-guarantee.card-steps": 3,
         "far-lease-accounting.residual-value-guarantee.card-matters": 2,
         "far-lease-accounting.residual-value-guarantee.card-detail": 1
       }
@@ -726,9 +726,9 @@
       "hash": "522718000537",
       "answers": [
         {
-          "id": "far-lease-accounting.lessee-discount-rate.card-detail.v1",
+          "id": "far-lease-accounting.lessee-discount-rate.card-detail.v2",
           "preset": "card-detail",
-          "text": "The lessee takes the best rate it can get, and there is an order to follow.\n\n1. **The rate implicit in the lease.** This is the return built into the lessor's side of the deal. It fits this lease best, but it depends on facts that the lessor seldom shares, such as what it expects the asset to be worth at the end. So it is used only when the lessee can readily determine it.\n2. **The incremental borrowing rate.** Otherwise, the lessee uses what it would pay to borrow a similar amount, over a similar term, with collateral. In practice, this is the rate most lessees use.\n3. **A risk-free rate, by election.** Working out a borrowing rate for every lease can be hard for a smaller company. A lessee that is not a public business entity may use a risk-free rate, such as a Treasury rate, instead. The choice is made for a whole class of assets, such as all vehicles. If the implicit rate is readily determinable for a lease, the lessee still uses that.\n\n**Direction matters.** A lower rate gives a larger present value. The risk-free rate is normally the lowest of the three, so the election saves work but makes the liability larger.\n\nAn exam question may give both an implicit rate and a borrowing rate. If the lessee knows the implicit rate, use it, whether it is higher or lower. There is no rule that picks the smaller of the two.",
+          "text": "The lessee uses the rate that fits the lease best, and there is an order to follow.\n\n1. **The rate implicit in the lease.** This is the return built into the lessor's side of the deal. It fits this lease best, but it depends on facts that the lessor seldom shares, such as what it expects the asset to be worth at the end. So it is used only when the lessee can readily determine it.\n2. **The incremental borrowing rate.** Otherwise, the lessee uses what it would pay to borrow a similar amount, over a similar term, with collateral. In practice, this is the rate most lessees use.\n3. **A risk-free rate, by election.** Working out a borrowing rate for every lease can be hard for a smaller company. A lessee that is not a public business entity may use a risk-free rate, such as a Treasury rate, instead. The choice is made for a whole class of assets, such as all vehicles. If the implicit rate is readily determinable for a lease, the lessee still uses that.\n\n**Direction matters.** A lower rate gives a larger present value. The risk-free rate is normally the lowest of the three, so the election saves work but makes the liability larger.\n\nAn exam question may give both an implicit rate and a borrowing rate. If the lessee knows the implicit rate, use it, whether it is higher or lower. There is no rule that picks the smaller of the two.",
           "followups": [
             "Can a public company elect the risk-free rate?",
             "Is the same rate used to compute interest each year?",
@@ -766,7 +766,7 @@
         "far-lease-accounting.lessee-discount-rate.card-plain": 2,
         "far-lease-accounting.lessee-discount-rate.card-example": 2,
         "far-lease-accounting.lessee-discount-rate.card-matters": 3,
-        "far-lease-accounting.lessee-discount-rate.card-detail": 1
+        "far-lease-accounting.lessee-discount-rate.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-lease-accounting.rou-asset-computation.card-steps.v2",
+          "id": "far-lease-accounting.rou-asset-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with the liability.** $90,000. It is stated after the first payment, so the $10,000 is not in it.\n2. **Add the payment at commencement.** $90,000 + $10,000 = $100,000. This is the present value of all the payments, made and still to come.\n3. **Add the initial direct cost.** The broker's commission brings it to $100,000 + $4,000 = $104,000.\n4. **Subtract the incentive.** $104,000 - $6,000 = **$98,000**.\n\nThe entry shows why it balances. Cash falls by $10,000 + $4,000 - $6,000 = $8,000:\n\n```journal\nDr. Right-of-use asset[a] 98,000\nCr. Lease liability[l] 90,000\nCr. Cash[a] 8,000\n```\n\nThe usual slip is to leave out the $10,000 because it has \"already been paid\", which gives $88,000. Paid or not, it is part of what the lessee gave for the asset. Another is to add the incentive instead of subtracting it, which gives $110,000.",
+          "text": "1. **Start with the liability.** $90,000. It is stated after the first payment, so the $10,000 is not in it.\n2. **Add the payment at commencement.** $90,000 + $10,000 = $100,000. This is the present value of all the payments, made and still to come.\n3. **Add the initial direct cost.** The broker's commission brings it to $100,000 + $4,000 = $104,000.\n4. **Subtract the incentive.** $104,000 - $6,000 = **$98,000**.\n\nThe entry shows why it balances. Cash falls by $10,000 + $4,000 - $6,000 = $8,000:\n\n```journal\nDr. Right-of-use asset[a] 98,000\nCr. Lease liability[l] 90,000\nCr. Cash[a] 8,000\n```\n\nAn easy slip is to leave out the $10,000 because it has \"already been paid\", which gives $88,000. Paid or not, it is part of what the lessee gave for the asset. Another is to add the incentive instead of subtracting it, which gives $110,000.",
           "followups": [
             "What if the $4,000 were staff salaries instead?",
             "What if there were no payment at commencement?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "far-lease-accounting.rou-asset-computation.card-plain": 1,
-        "far-lease-accounting.rou-asset-computation.card-steps": 2,
+        "far-lease-accounting.rou-asset-computation.card-steps": 3,
         "far-lease-accounting.rou-asset-computation.card-matters": 2,
         "far-lease-accounting.rou-asset-computation.card-detail": 1
       }
@@ -1170,9 +1170,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-lease-accounting.operating-year-one-entries.card-steps.v2",
+          "id": "far-lease-accounting.operating-year-one-entries.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Lease cost.** The payments are level and nothing else was paid, so straight-line cost is $20,000. Debit lease expense and credit cash. That is the first entry.\n2. **Interest on the liability.** $54,465 × 5% = $2,723. It is not recorded on its own line, but steps 3 and 4 need it.\n3. **Reduction of the liability.** $20,000 paid - $2,723 of interest = **$17,277**.\n4. **Reduction of the asset.** $20,000 of cost - $2,723 of interest = $17,277. Steps 3 and 4 make up the second entry.\n5. **Check the balances.** Both end the year at $54,465 - $17,277 = $37,188.\n\nThe usual slip is to take the whole $20,000 off the liability, which leaves $34,465. That is $2,723 too low, because it forgets that the debt grew by a year of interest before the payment arrived. The other slip is to debit interest expense for the $2,723 on top of the $20,000, which reports $22,723 of cost for a $20,000 year.",
+          "text": "1. **Lease cost.** The payments are level and nothing else was paid, so straight-line cost is $20,000. Debit lease expense and credit cash. That is the first entry.\n2. **Interest on the liability.** $54,465 × 5% = $2,723. It is not recorded on its own line, but steps 3 and 4 need it.\n3. **Reduction of the liability.** $20,000 paid - $2,723 of interest = **$17,277**.\n4. **Reduction of the asset.** $20,000 of cost - $2,723 of interest = $17,277. Steps 3 and 4 make up the second entry.\n5. **Check the balances.** Both end the year at $54,465 - $17,277 = $37,188.\n\nAn easy slip is to take the whole $20,000 off the liability, which leaves $34,465. That is $2,723 too low, because it forgets that the debt grew by a year of interest before the payment arrived. Another slip is to debit interest expense for the $2,723 on top of the $20,000, which reports $22,723 of cost for a $20,000 year.",
           "followups": [
             "What is the reduction of the liability in Year 2?",
             "How would a commission change these entries?",
@@ -1196,7 +1196,7 @@
       ],
       "versions": {
         "far-lease-accounting.operating-year-one-entries.card-plain": 1,
-        "far-lease-accounting.operating-year-one-entries.card-steps": 2,
+        "far-lease-accounting.operating-year-one-entries.card-steps": 3,
         "far-lease-accounting.operating-year-one-entries.card-matters": 2,
         "far-lease-accounting.operating-year-one-entries.card-detail": 1
       }
@@ -1410,9 +1410,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-lease-accounting.finance-lease-payment.card-steps.v2",
+          "id": "far-lease-accounting.finance-lease-payment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Interest for the year.** $100,000 × 6% = $6,000. The payment comes at year-end, so the full balance was owed all year.\n2. **Principal.** $25,000 - $6,000 = $19,000. This is the part that reduces the liability.\n3. **Record the payment.** Debit interest expense **$6,000** and lease liability **$19,000**, and credit cash $25,000. The debits equal the cash paid.\n4. **Find the new balance.** $100,000 - $19,000 = $81,000, the starting point for next year's interest.\n\nThe most common slip is to debit the liability for the whole payment. The balance would then be $100,000 - $25,000 = $75,000, which is $6,000 too low, and the year's interest would be missing. Another is to take 6% of the payment instead of the balance: 6% × $25,000 = $1,500. Interest is charged on what is owed, not on what is paid.",
+          "text": "1. **Interest for the year.** $100,000 × 6% = $6,000. The payment comes at year-end, so the full balance was owed all year.\n2. **Principal.** $25,000 - $6,000 = $19,000. This is the part that reduces the liability.\n3. **Record the payment.** Debit interest expense **$6,000** and lease liability **$19,000**, and credit cash $25,000. The debits equal the cash paid.\n4. **Find the new balance.** $100,000 - $19,000 = $81,000, the starting point for next year's interest.\n\nAn easy slip is to debit the liability for the whole payment. The balance would then be $100,000 - $25,000 = $75,000, which is $6,000 too low, and the year's interest would be missing. Another is to take 6% of the payment instead of the balance: 6% × $25,000 = $1,500. Interest is charged on what is owed, not on what is paid.",
           "followups": [
             "What is the current portion of the $81,000?",
             "What if the payment were made on January 1?",
@@ -1436,7 +1436,7 @@
       ],
       "versions": {
         "far-lease-accounting.finance-lease-payment.card-plain": 1,
-        "far-lease-accounting.finance-lease-payment.card-steps": 2,
+        "far-lease-accounting.finance-lease-payment.card-steps": 3,
         "far-lease-accounting.finance-lease-payment.card-matters": 2,
         "far-lease-accounting.finance-lease-payment.card-detail": 1
       }
@@ -1686,9 +1686,9 @@
       "hash": "f464b91bacc5",
       "answers": [
         {
-          "id": "far-lease-accounting.lease-presentation.card-detail.v1",
+          "id": "far-lease-accounting.lease-presentation.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two kinds of lease debt behave differently, and a combined line would hide which is which.\n\nA finance lease liability acts like a loan. It brings interest expense, and its principal payments are financing cash flows. An operating lease liability is closer to promised rent, with one level cost and operating cash flows. A reader who sees one total can no longer tell which costs and payments belong to which debt.\n\n**What the company may choose.** It has two options for each balance:\n\n- give it a line of its own on the balance sheet, or\n- include it in another line, and say in the notes which line it is in.\n\nSo a company does not need extra lines on a crowded balance sheet. It could put its finance lease assets with property and equipment and its operating lease assets in other assets.\n\n**What it may not choose.** The two kinds never go into the same line item. A note that gives the breakdown does not cure a combined line.\n\n**The rule covers assets and liabilities alike.** Finance and operating right-of-use assets are kept apart from each other, and so are the two kinds of liability. The liabilities are also split into current and noncurrent parts, which adds another place to get this wrong.\n\nOn the exam, watch for the choice that sounds reasonable: \"one line, with details in the notes\". Disclosure helps with the first option above, where a balance sits among other items. It does not make the mix allowed.",
+          "text": "The two kinds of lease debt behave differently, and a combined line would hide which is which.\n\nA finance lease liability acts like a loan. It brings interest expense, and its principal payments are financing cash flows. An operating lease liability is closer to promised rent, with one level cost and operating cash flows. A reader who sees one total can no longer tell which costs and payments belong to which debt.\n\n**What the company may choose.** It has two options for each balance:\n\n- give it a line of its own on the balance sheet, or\n- include it in another line, and say in the notes which line it is in.\n\nSo a company does not need extra lines on a crowded balance sheet. It could put its finance lease assets with property and equipment and its operating lease assets in other assets.\n\n**What it may not choose.** The two kinds never go into the same line item. A note that gives the breakdown does not cure a combined line.\n\n**The rule covers assets and liabilities alike.** Finance and operating right-of-use assets are kept apart from each other, and so are the two kinds of liability. The liabilities are also split into current and noncurrent parts, which adds another place to get this wrong.\n\nOn the exam, watch for the choice that sounds reasonable: \"one line, with details in the notes\". Disclosure helps with the second option above, where a balance sits among other items. It does not make the mix allowed.",
           "followups": [
             "What must the notes say without separate lines?",
             "How is the current portion of each liability found?",
@@ -1726,7 +1726,7 @@
         "far-lease-accounting.lease-presentation.card-plain": 1,
         "far-lease-accounting.lease-presentation.card-example": 2,
         "far-lease-accounting.lease-presentation.card-matters": 2,
-        "far-lease-accounting.lease-presentation.card-detail": 1
+        "far-lease-accounting.lease-presentation.card-detail": 2
       }
     },
     {

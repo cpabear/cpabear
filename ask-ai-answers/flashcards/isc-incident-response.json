@@ -150,9 +150,9 @@
       "hash": "a4302264f949",
       "answers": [
         {
-          "id": "isc-incident-response.incident-severity-levels.card-detail.v1",
+          "id": "isc-incident-response.incident-severity-levels.card-detail.v2",
           "preset": "card-detail",
-          "text": "Two questions set the level. How sure is the team that something was compromised, and how much harm could it do?\n\n| Level | What is known | Response |\n|---|---|---|\n| **Critical** | Confirmed compromise, major business impact | Full team at once |\n| **High** | Likely compromise or active threat of major harm | Team within an hour |\n| **Medium** | Suspicious, not confirmed | Investigate within hours |\n| **Low** | Minor, handled by routine operations | Log and monitor |\n\n**Why the hijacked administrator is high and not low.** Nothing may have been damaged yet. But the account can create users, delete logs, and open any system, and the attacker is using it now.\n\n**Why ransomware on production is critical.** The compromise is certain, and the business has stopped. Waiting an hour would add to the loss.\n\n**Why quarantined malware is low.** Antivirus software caught it and shut it away. The control worked.\n\n**Medium is the uncertain one.** A server that sends far more data than usual might be running a new backup or might be leaking files. The level buys a prompt look without waking everyone.\n\n**A rating can change.** It is a first judgment on the facts available, and the team raises or lowers it as it learns more.\n\nSchemes differ from one organization to the next, and an exam question may care about the logic. Match the facts to \"confirmed,\" \"active threat,\" \"suspicious,\" or \"handled,\" and the level follows.",
+          "text": "Two questions set the level. How sure is the team that something was compromised, and how much harm could it do?\n\n| Level | What is known | Response |\n|---|---|---|\n| **Critical** | Confirmed compromise, major business impact | Full team at once |\n| **High** | Likely compromise or active threat of major harm | Team within an hour |\n| **Medium** | Suspicious, not confirmed | Investigate within hours |\n| **Low** | Minor, handled by routine operations | Log and monitor |\n\n**Why the hijacked administrator is high and not low.** Nothing may have been damaged yet. But the account can create users, delete logs, and open any system, and the attacker is using it now.\n\n**Why ransomware on production is critical.** The compromise is certain, and the business has stopped. Waiting an hour would add to the loss.\n\n**Why quarantined malware is low.** Antivirus software caught it and shut it away. The control worked.\n\n**Medium is the uncertain one.** A server that sends far more data than usual might be running a new backup or might be leaking files. The level buys a prompt look without waking everyone.\n\n**A rating can change.** It is a first judgment on the facts available, and the team raises or lowers it as it learns more.\n\nSchemes differ from one organization to the next, so learn the logic and not one company's labels. Match the facts to \"confirmed,\" \"active threat,\" \"suspicious,\" or \"handled,\" and the level follows.",
           "followups": [
             "What criteria feed into the choice of level?",
             "Who is notified at the critical and high levels?",
@@ -190,7 +190,7 @@
         "isc-incident-response.incident-severity-levels.card-plain": 1,
         "isc-incident-response.incident-severity-levels.card-example": 2,
         "isc-incident-response.incident-severity-levels.card-matters": 2,
-        "isc-incident-response.incident-severity-levels.card-detail": 1
+        "isc-incident-response.incident-severity-levels.card-detail": 2
       }
     },
     {
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-incident-response.incident-common-criteria.card-example.v2",
+          "id": "isc-incident-response.incident-common-criteria.card-example.v3",
           "preset": "card-example",
-          "text": "Kodiak Co. processes insurance claims. At 2 a.m., one of its servers starts sending data abroad.\n\n1. The monitoring tool flags the odd traffic as a possible security event: **CC7.2**.\n2. An analyst finds a stolen account behind it, sees that client data is at risk, and declares an incident: **CC7.3**.\n3. The team disconnects the server, removes the intruder's access, and tells the affected clients: **CC7.4**.\n4. It rebuilds the server from a clean backup, checks it, and puts it back into service: **CC7.5**.\n\nEach step has its own evidence: the alert, the analyst's evaluation, the response tickets and client letters, and the restore log.\n\n**Change one fact.** The flag sits unread from Monday night until Thursday. The tool did its part, so data was monitored. But nobody evaluated the event for three days, and the weakness is under **CC7.3**. Buying a better monitoring tool would not help. Kodiak needs someone whose job is to judge alerts at night.",
+          "text": "Kodiak Co. processes insurance claims. At 2 a.m., one of its servers starts sending data abroad.\n\n1. The monitoring tool flags the odd traffic as a possible security event: **CC7.2**.\n2. An analyst finds a stolen account behind it, sees that client data is at risk, and declares an incident: **CC7.3**.\n3. The team disconnects the server, removes the intruder's access, and tells the affected clients: **CC7.4**.\n4. It rebuilds the server from a clean backup, checks it, and puts it back into service: **CC7.5**.\n\nEach step has its own evidence: the alert, the analyst's evaluation, the response tickets and client letters, and the restore log.\n\n**Change one fact.** The flag sits unread from Monday night until Thursday. The tool did its part, so data was monitored. But nobody evaluated the event for three days, so the weakness is under **CC7.3**. If Kodiak also relies on a person to review alerts each day, that missed review counts against CC7.2 as well. Buying a better monitoring tool would not help. Kodiak needs someone whose job is to judge alerts at night.",
           "followups": [
             "What evidence would show that alerts are evaluated on time?",
             "What if the backup had been infected too?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "isc-incident-response.incident-common-criteria.card-plain": 1,
-        "isc-incident-response.incident-common-criteria.card-example": 2,
+        "isc-incident-response.incident-common-criteria.card-example": 3,
         "isc-incident-response.incident-common-criteria.card-matters": 2,
         "isc-incident-response.incident-common-criteria.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-incident-response.cyber-claim-computation.card-steps.v2",
+          "id": "isc-incident-response.cyber-claim-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Take the retention off the costs.** The company pays the first $40,000 of the forensic bill: $190,000 - $40,000 = $150,000 for the insurer.\n2. **Count the covered hours.** The first 8 hours of the outage are the company's: 20 - 8 = 12 hours.\n3. **Price those hours.** 12 × $5,000 = $60,000 of lost income for the insurer.\n4. **Add the two parts.** $150,000 + $60,000 = **$210,000**.\n5. **Check against the whole loss.** The loss is $190,000 + (20 × $5,000) = $290,000. The company keeps $290,000 - $210,000 = $80,000, which is the $40,000 retention plus 8 hours at $5,000. The two sides add up.\n\nThe most common mistake is to pay for all 20 hours because the outage lasted longer than 8. That gives $150,000 + $100,000 = $250,000, which is $40,000 too much. The waiting period is not a test to pass. Its hours are never paid.",
+          "text": "1. **Take the retention off the costs.** The company pays the first $40,000 of the forensic bill: $190,000 - $40,000 = $150,000 for the insurer.\n2. **Count the covered hours.** The first 8 hours of the outage are the company's: 20 - 8 = 12 hours.\n3. **Price those hours.** 12 × $5,000 = $60,000 of lost income for the insurer.\n4. **Add the two parts.** $150,000 + $60,000 = **$210,000**.\n5. **Check against the whole loss.** The loss is $190,000 + (20 × $5,000) = $290,000. The company keeps $290,000 - $210,000 = $80,000, which is the $40,000 retention plus 8 hours at $5,000. The two sides add up.\n\nAn easy mistake is to pay for all 20 hours because the outage lasted longer than 8. That gives $150,000 + $100,000 = $250,000, which is $40,000 too much. The waiting period is not a test to pass. Its hours are never paid.",
           "followups": [
             "What if the policy limit were $200,000?",
             "What would a 12-hour waiting period pay?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "isc-incident-response.cyber-claim-computation.card-plain": 1,
-        "isc-incident-response.cyber-claim-computation.card-steps": 2,
+        "isc-incident-response.cyber-claim-computation.card-steps": 3,
         "isc-incident-response.cyber-claim-computation.card-matters": 2,
         "isc-incident-response.cyber-claim-computation.card-detail": 1
       }

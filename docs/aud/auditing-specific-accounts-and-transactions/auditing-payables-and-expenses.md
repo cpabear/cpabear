@@ -21,7 +21,7 @@ The basic control design separates the people who authorize purchases, receive t
 | **Accounts payable** | Matches documents, records the liability, and prepares the payment voucher |
 | **Treasurer** | Reviews the approved voucher package, signs or releases the payment, and cancels the supporting documents so they cannot be paid twice |
 
-The central control is the **three-way match**. Before an invoice is approved for payment, accounts payable compares the **purchase order** (what was authorized, at what price), the **receiving report** (what actually arrived), and the **vendor invoice** (what the vendor is billing). All three must agree on items, quantities, and prices, and any difference is resolved before payment.
+The central control is the **three-way match**. Before an invoice is approved for payment, accounts payable compares the **purchase order** (what was authorized, at what price), the **receiving report** (what actually arrived), and the **vendor invoice** (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment.
 
 **Example.** Bear Co. orders 500 units at \$10 each. The receiving report shows 480 units, but the vendor bills for 500. The accounts payable clerk catches the 20-unit difference, contacts the vendor, and approves payment of \$4,800 for the units actually received.
 
@@ -57,7 +57,7 @@ Bear Co.'s production department requisitioned 1,200 units of a part, and purcha
 - \$8,200
   > This pays the invoice as billed, skipping the match. The invoice overstates both the quantity received and the agreed price.
 
-The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items, quantities, and prices, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600. The 1,200-unit requisition is the internal request that led to the order; it does not change what Bear owes.
+The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items and quantities, the invoice must charge the price on the purchase order, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600. The 1,200-unit requisition is the internal request that led to the order; it does not change what Bear owes.
 
 </MultipleChoice>
 

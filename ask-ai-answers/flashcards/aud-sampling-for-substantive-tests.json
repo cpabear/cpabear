@@ -114,9 +114,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove what is tested in full.** $3,000,000 - $1,000,000 = $2,000,000. The large balances are examined one by one, so the sample does not have to represent them.\n2. **Divide by tolerable misstatement.** $2,000,000 ÷ $50,000 = 40. This measures the remaining population in units of the largest misstatement the auditor can accept.\n3. **Multiply by the assurance factor.** 40 × 1.5 = **60 balances**. The factor brings in how much assurance this sample has to supply.\n4. **State the whole test.** The auditor tests the 60 sampled balances and also every large balance that makes up the $1,000,000. The 60 does not include them.\n\nCheck the sizes against each other: at 1.5, the auditor tests one balance for about every $33,333 of the sampled dollars ($2,000,000 ÷ 60).\n\nThe usual mistake is to skip step 1 and start from the full balance: $3,000,000 ÷ $50,000 × 1.5 = 90. That adds 30 balances to cover dollars that are already being tested completely.",
+          "text": "1. **Remove what is tested in full.** $3,000,000 - $1,000,000 = $2,000,000. The large balances are examined one by one, so the sample does not have to represent them.\n2. **Divide by tolerable misstatement.** $2,000,000 ÷ $50,000 = 40. This measures the remaining population in units of the largest misstatement the auditor can accept.\n3. **Multiply by the assurance factor.** 40 × 1.5 = **60 balances**. The factor brings in how much assurance this sample has to supply.\n4. **State the whole test.** The auditor tests the 60 sampled balances and also every large balance that makes up the $1,000,000. The 60 does not include them.\n\nCheck the sizes against each other: at 1.5, the auditor tests one balance for about every $33,333 of the sampled dollars ($2,000,000 ÷ 60).\n\nAn easy mistake is to skip step 1 and start from the full balance: $3,000,000 ÷ $50,000 × 1.5 = 90. That adds 30 balances to cover dollars that are already being tested completely.",
           "followups": [
             "What would the size be with an assurance factor of 3.0?",
             "What if tolerable misstatement fell to $40,000?",
@@ -140,7 +140,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-plain": 1,
-        "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-steps": 2,
+        "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-steps": 3,
         "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-matters": 2,
         "aud-sampling-for-substantive-tests.nonstatistical-sample-size.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-sampling-unit.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.pps-sampling-unit.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Name the sampling unit.** In PPS it is **one recorded dollar**, and every dollar has the same chance of selection.\n2. **Count the units in each balance.** The $30,000 balance holds 30,000 units, and the $2,000 balance holds 2,000.\n3. **Divide to compare the chances.** $30,000 ÷ $2,000 = **15 times** as likely.\n4. **Test the ratio with an interval.** Suppose the auditor selects every 60,000th dollar. The chances are $30,000 ÷ $60,000 = 50% and $2,000 ÷ $60,000 = 3.3%. The chances depend on the interval, but the ratio is still 15 to 1.\n5. **Go from the dollar to the item.** Whichever dollar is selected, the auditor tests the entire balance that contains it: all $30,000 or all $2,000.\n\nThe usual mistake is to treat the customer as the unit. That gives both balances the same chance, a ratio of 1 to 1. It describes a simple random sample of accounts, in which size plays no part.",
+          "text": "1. **Name the sampling unit.** In PPS it is **one recorded dollar**, and every dollar has the same chance of selection.\n2. **Count the units in each balance.** The $30,000 balance holds 30,000 units, and the $2,000 balance holds 2,000.\n3. **Divide to compare the chances.** $30,000 ÷ $2,000 = **15 times** as likely.\n4. **Test the ratio with an interval.** Suppose the auditor selects every 60,000th dollar. The chances are $30,000 ÷ $60,000 = 50% and $2,000 ÷ $60,000 = 3.3%. The chances depend on the interval, but the ratio is still 15 to 1.\n5. **Go from the dollar to the item.** Whichever dollar is selected, the auditor tests the entire balance that contains it: all $30,000 or all $2,000.\n\nAn easy mistake is to treat the customer as the unit. That gives both balances the same chance, a ratio of 1 to 1. It describes a simple random sample of accounts, in which size plays no part.",
           "followups": [
             "At what size does a balance become certain to be selected?",
             "What chance does a zero balance have?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.pps-sampling-unit.card-plain": 1,
-        "aud-sampling-for-substantive-tests.pps-sampling-unit.card-steps": 2,
+        "aud-sampling-for-substantive-tests.pps-sampling-unit.card-steps": 3,
         "aud-sampling-for-substantive-tests.pps-sampling-unit.card-matters": 3,
         "aud-sampling-for-substantive-tests.pps-sampling-unit.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-size-and-interval.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.pps-size-and-interval.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the interval.** Tolerable misstatement ÷ reliability factor = $120,000 ÷ 3.00 = **$40,000**. This is the distance between selected dollars, so the auditor will select every 40,000th dollar after a random start.\n2. **Find the sample size.** Recorded balance ÷ interval = $4,000,000 ÷ $40,000 = **100**. This is how many selections fit in the balance.\n3. **Check it the other way.** Recorded balance × reliability factor = $4,000,000 × 3.00 = $12,000,000. Divided by tolerable misstatement, $12,000,000 ÷ $120,000 = 100. The two routes have to agree.\n4. **Check that it makes sense.** The interval must be smaller than tolerable misstatement whenever the factor is more than 1. Here $40,000 is one third of $120,000.\n\nThe most common mistake is to leave out the reliability factor: $4,000,000 ÷ $120,000 = 33.3, or 34 items. The factor carries the confidence level, so dropping it gives about a third of the sample that 95% confidence needs.",
+          "text": "1. **Find the interval.** Tolerable misstatement ÷ reliability factor = $120,000 ÷ 3.00 = **$40,000**. This is the distance between selected dollars, so the auditor will select every 40,000th dollar after a random start.\n2. **Find the sample size.** Recorded balance ÷ interval = $4,000,000 ÷ $40,000 = **100**. This is how many selections fit in the balance.\n3. **Check it the other way.** Recorded balance × reliability factor = $4,000,000 × 3.00 = $12,000,000. Divided by tolerable misstatement, $12,000,000 ÷ $120,000 = 100. The two routes have to agree.\n4. **Check that it makes sense.** The interval must be smaller than tolerable misstatement whenever the factor is more than 1. Here $40,000 is one third of $120,000.\n\nAn easy mistake is to leave out the reliability factor: $4,000,000 ÷ $120,000 = 33.3, or 34 items. The factor carries the confidence level, so dropping it gives about a third of the sample that 95% confidence needs.",
           "followups": [
             "What would the sample be at 90% confidence?",
             "What if tolerable misstatement were cut in half?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.pps-size-and-interval.card-plain": 1,
-        "aud-sampling-for-substantive-tests.pps-size-and-interval.card-steps": 2,
+        "aud-sampling-for-substantive-tests.pps-size-and-interval.card-steps": 3,
         "aud-sampling-for-substantive-tests.pps-size-and-interval.card-matters": 2,
         "aud-sampling-for-substantive-tests.pps-size-and-interval.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Reserve room for the expected misstatement.** $25,000 × 1.6 = $40,000. The factor adds the extra sampling risk that misstatements bring.\n2. **Find what is left of tolerable misstatement.** $140,000 - $40,000 = $100,000.\n3. **Multiply the balance by the reliability factor.** $3,000,000 × 3.00 = $9,000,000. The 3.00 brings in the 95% confidence level.\n4. **Divide.** $9,000,000 ÷ $100,000 = **90 items**.\n5. **Find the interval.** $3,000,000 ÷ 90 = $33,333, which is also $100,000 ÷ 3.00.\n\nWith no misstatement expected, the size would be $9,000,000 ÷ $140,000 = 64.3, or 65 items. The expected $25,000 adds 25 items.\n\nThe most common mistake is to subtract the plain $25,000 and leave out the expansion factor. The denominator becomes $115,000, and $9,000,000 ÷ $115,000 = 78.3, or 79 items. That sample is 11 items short and leaves too little room for the errors the auditor expects.",
+          "text": "1. **Reserve room for the expected misstatement.** $25,000 × 1.6 = $40,000. The factor adds the extra sampling risk that misstatements bring.\n2. **Find what is left of tolerable misstatement.** $140,000 - $40,000 = $100,000.\n3. **Multiply the balance by the reliability factor.** $3,000,000 × 3.00 = $9,000,000. The 3.00 brings in the 95% confidence level.\n4. **Divide.** $9,000,000 ÷ $100,000 = **90 items**.\n5. **Find the interval.** $3,000,000 ÷ 90 = $33,333, which is also $100,000 ÷ 3.00.\n\nWith no misstatement expected, the size would be $9,000,000 ÷ $140,000 = 64.3, or 65 items. The expected $25,000 adds 25 items.\n\nAn easy mistake is to subtract the plain $25,000 and leave out the expansion factor. The denominator becomes $115,000, and $9,000,000 ÷ $115,000 = 78.3, or 79 items. That sample is 11 items short and leaves too little room for the errors the auditor expects.",
           "followups": [
             "What would the size be if $50,000 were expected?",
             "What are the factors at 90% confidence?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-plain": 1,
-        "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-steps": 2,
+        "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-steps": 3,
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-matters": 3,
         "aud-sampling-for-substantive-tests.pps-expected-misstatement.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-selection.card-steps.v3",
+          "id": "aud-sampling-for-substantive-tests.pps-selection.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Build the running total.** A ends at $2,500. B ends at $2,500 + $6,000 = $8,500. C ends at $8,500 + $4,000 = $12,500. D ends at $12,500 + $5,000 = $17,500.\n2. **List the selected dollars.** Begin at the random start, $3,000, and add the interval: $3,000 + $10,000 = $13,000. The next would be $23,000, past the end of the list, so there are only two.\n3. **Find the first.** $3,000 is above A's total of $2,500 and not above B's total of $8,500, so it falls in **B**.\n4. **Find the second.** $13,000 is above C's total of $12,500 and not above D's total of $17,500, so it falls in **D**.\n5. **Test the items.** The auditor examines all of B's $6,000 and all of D's $5,000.\n\nThe usual mistake is to ignore the random start and count from the interval itself. The selected dollar is then $10,000, which falls in C. The next, $20,000, is past the end, so the auditor would test C alone.",
+          "text": "1. **Build the running total.** A ends at $2,500. B ends at $2,500 + $6,000 = $8,500. C ends at $8,500 + $4,000 = $12,500. D ends at $12,500 + $5,000 = $17,500.\n2. **List the selected dollars.** Begin at the random start, $3,000, and add the interval: $3,000 + $10,000 = $13,000. The next would be $23,000, past the end of the list, so there are only two.\n3. **Find the first.** $3,000 is above A's total of $2,500 and not above B's total of $8,500, so it falls in **B**.\n4. **Find the second.** $13,000 is above C's total of $12,500 and not above D's total of $17,500, so it falls in **D**.\n5. **Test the items.** The auditor examines all of B's $6,000 and all of D's $5,000.\n\nAn easy mistake is to ignore the random start and count from the interval itself. The selected dollar is then $10,000, which falls in C. The next, $20,000, is past the end, so the auditor would test C alone.",
           "followups": [
             "What if the selected dollar were exactly $8,500?",
             "Which customer has the best chance of selection here?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.pps-selection.card-plain": 1,
-        "aud-sampling-for-substantive-tests.pps-selection.card-steps": 3,
+        "aud-sampling-for-substantive-tests.pps-selection.card-steps": 4,
         "aud-sampling-for-substantive-tests.pps-selection.card-matters": 2,
         "aud-sampling-for-substantive-tests.pps-selection.card-detail": 1
       }
@@ -486,9 +486,9 @@
       "hash": "f524eb8910e4",
       "answers": [
         {
-          "id": "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-detail.v1",
+          "id": "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-detail.v2",
           "preset": "card-detail",
-          "text": "The upper misstatement limit answers this question: at the chosen confidence level, how large could the misstatement in the account be? It starts from the best estimate and adds two cushions for sampling risk.\n\n1. **Projected misstatement.** The estimate based on the errors found. It is zero when the sample is clean.\n2. **Basic precision.** The cushion that is needed even when nothing is found, because most dollars were not examined. It depends only on the reliability factor for zero misstatements and the interval, so it was fixed when the sample was planned.\n3. **Incremental allowance.** Each error found in a small item makes the auditor less sure about the untested items. The projections are ranked from largest to smallest. Each is multiplied by the rise in the reliability factor for one more misstatement, minus 1. At 95% confidence the first two multipliers are 0.75 and 0.55. An item at or above the interval adds nothing here, since all of it was tested.\n\n**The decision.** If the limit is at or below tolerable misstatement, the auditor can accept the balance. If it is above, the auditor asks the client to investigate and correct the population, does more testing, or proposes an adjustment.\n\nTwo traps come up often. One is comparing the projected misstatement alone with tolerable misstatement, as if the estimate were exact. The other is comparing the errors actually found, which describe only the sample.",
+          "text": "The upper misstatement limit answers this question: at the chosen confidence level, how large could the misstatement in the account be? It starts from the best estimate and adds two cushions for sampling risk.\n\n1. **Projected misstatement.** The estimate based on the errors found. It is zero when the sample is clean.\n2. **Basic precision.** The cushion that is needed even when nothing is found, because most dollars were not examined. It depends only on the reliability factor for zero misstatements and the interval, so it was fixed when the sample was planned.\n3. **Incremental allowance.** Each error found in a small item makes the auditor less sure about the untested items. The projections are ranked from largest to smallest. Each is multiplied by the rise in the reliability factor for one more misstatement, minus 1. At 95% confidence the first two multipliers are 0.75 and 0.55. An item at or above the interval adds nothing here, since all of it was tested.\n\n**The decision.** If the limit is at or below tolerable misstatement, the auditor can accept the balance. If it is above, the auditor asks the client to investigate and correct the population, does more testing, or proposes an adjustment.\n\nWatch for two traps. One is comparing the projected misstatement alone with tolerable misstatement, as if the estimate were exact. The other is comparing the errors actually found, which describe only the sample.",
           "followups": [
             "Why are the projections ranked from largest to smallest?",
             "Why does the multiplier subtract 1?",
@@ -526,7 +526,7 @@
         "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-plain": 1,
         "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-example": 2,
         "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-matters": 3,
-        "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-detail": 1
+        "aud-sampling-for-substantive-tests.upper-misstatement-limit.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.basic-precision.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.basic-precision.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Projected misstatement.** No errors were found, so there is nothing to project: $0.\n2. **Basic precision.** Reliability factor × interval = 3.00 × $40,000 = $120,000. It covers the dollars that were not tested, so it applies even to a clean sample.\n3. **Incremental allowance.** This is charged only for errors in items below the interval. There are none: $0.\n4. **Add the three parts.** $0 + $120,000 + $0 = **$120,000**.\n5. **Compare with tolerable misstatement.** The balance can be accepted only if tolerable misstatement is $120,000 or more. If the sample was planned with no error expected, tolerable misstatement was exactly $40,000 × 3.00 = $120,000, so the balance passes.\n\nThe common mistake is to answer $0 because the sample was clean. Another is to stop at the interval and answer $40,000. That leaves out the reliability factor and understates the limit by $80,000.",
+          "text": "1. **Projected misstatement.** No errors were found, so there is nothing to project: $0.\n2. **Basic precision.** Reliability factor × interval = 3.00 × $40,000 = $120,000. It covers the dollars that were not tested, so it applies even to a clean sample.\n3. **Incremental allowance.** This is charged only for errors in items below the interval. There are none: $0.\n4. **Add the three parts.** $0 + $120,000 + $0 = **$120,000**.\n5. **Compare with tolerable misstatement.** The balance can be accepted only if tolerable misstatement is $120,000 or more. If the sample was planned with no error expected, tolerable misstatement was exactly $40,000 × 3.00 = $120,000, so the balance passes.\n\nAn easy mistake is to answer $0 because the sample was clean. Another is to stop at the interval and answer $40,000. That leaves out the reliability factor and understates the limit by $80,000.",
           "followups": [
             "What sample size goes with this interval for a $4,000,000 balance?",
             "What if one error with a 10% tainting had been found?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.basic-precision.card-plain": 1,
-        "aud-sampling-for-substantive-tests.basic-precision.card-steps": 2,
+        "aud-sampling-for-substantive-tests.basic-precision.card-steps": 3,
         "aud-sampling-for-substantive-tests.basic-precision.card-matters": 2,
         "aud-sampling-for-substantive-tests.basic-precision.card-detail": 1
       }
@@ -594,9 +594,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.uml-computation.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.uml-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Projected misstatement.** This is given: $5,000. It is the best estimate of the error in the account.\n2. **Basic precision.** 3.00 × $20,000 = $60,000. It covers the dollars that were not tested, whatever the sample shows.\n3. **Incremental factor.** The reliability factor goes from 3.00 to 4.75 with one error, a rise of 1.75. Subtract 1, because the projection already counts the error once: 4.75 - 3.00 - 1 = 0.75.\n4. **Incremental allowance.** $5,000 × 0.75 = $3,750.\n5. **Upper misstatement limit.** $5,000 + $60,000 + $3,750 = **$68,750**.\n6. **Compare.** $68,750 is below $70,000, so the auditor **accepts the balance**, with $1,250 to spare.\n\nThe most common mistake is to use the full rise of 1.75 in step 4. That gives $5,000 × 1.75 = $8,750 and a limit of $5,000 + $60,000 + $8,750 = $73,750. The error is counted twice, and a balance that should be accepted is rejected.",
+          "text": "1. **Projected misstatement.** This is given: $5,000. It is the best estimate of the error in the account.\n2. **Basic precision.** 3.00 × $20,000 = $60,000. It covers the dollars that were not tested, whatever the sample shows.\n3. **Incremental factor.** The reliability factor goes from 3.00 to 4.75 with one error, a rise of 1.75. Subtract 1, because the projection already counts the error once: 4.75 - 3.00 - 1 = 0.75.\n4. **Incremental allowance.** $5,000 × 0.75 = $3,750.\n5. **Upper misstatement limit.** $5,000 + $60,000 + $3,750 = **$68,750**.\n6. **Compare.** $68,750 is below $70,000, so the auditor **accepts the balance**, with $1,250 to spare.\n\nAn easy mistake is to use the full rise of 1.75 in step 4. That gives $5,000 × 1.75 = $8,750 and a limit of $5,000 + $60,000 + $8,750 = $73,750. The error is counted twice, and a balance that should be accepted is rejected.",
           "followups": [
             "What if the misstated item had been larger than the interval?",
             "What if tolerable misstatement had been $65,000?",
@@ -620,7 +620,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.uml-computation.card-plain": 1,
-        "aud-sampling-for-substantive-tests.uml-computation.card-steps": 2,
+        "aud-sampling-for-substantive-tests.uml-computation.card-steps": 3,
         "aud-sampling-for-substantive-tests.uml-computation.card-matters": 2,
         "aud-sampling-for-substantive-tests.uml-computation.card-detail": 1
       }
@@ -702,9 +702,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.pps-understatement.card-matters.v2",
+          "id": "aud-sampling-for-substantive-tests.pps-understatement.card-matters.v3",
           "preset": "card-matters",
-          "text": "Companies under pressure usually want to report less debt and less expense, not more. For payables, then, the likely misstatement is the kind that PPS cannot see.\n\nSuppose Panda Industries is close to breaking a loan covenant. It holds back $600,000 of December supplier bills and records them in January. The auditor runs a PPS sample on the recorded payables at 95% confidence, and every item agrees with its invoice.\n\nThe result is true and beside the point. The recorded bills are fine, and the problem lies in the ones that are absent. Payables and expenses are understated by $600,000, net income is overstated before tax, and Panda appears to meet its covenant. The bank leaves the loan in place, and suppliers keep shipping on credit to a company that owes far more than it shows. When cash runs out, they are the ones left unpaid.\n\nThis failure is nonsampling risk, because the auditor chose a procedure that does not fit the objective. Doubling the sample would not have helped. The \"95% confidence\" in the file makes matters worse, since a reviewer may take it as assurance about the whole account.\n\nAsking \"am I worried that this is too high or too low?\" before choosing a population costs nothing and prevents the mistake.",
+          "text": "Companies under pressure usually want to report less debt and less expense, not more. For payables, then, the likely misstatement is the kind that PPS cannot see.\n\nSuppose Panda Industries is close to breaking a loan covenant. It holds back $600,000 of December supplier bills and records them in January. The auditor runs a PPS sample on the recorded payables at 95% confidence, and every item agrees with its invoice.\n\nThe result is true and beside the point. The recorded bills are fine, and the problem lies in the ones that are absent. Payables and expenses are understated by $600,000, income before tax is overstated by the same amount, and Panda appears to meet its covenant. The bank leaves the loan in place, and suppliers keep shipping on credit to a company that owes far more than it shows. When cash runs out, they are the ones left unpaid.\n\nThis failure is nonsampling risk, because the auditor chose a procedure that does not fit the objective. Doubling the sample would not have helped. The \"95% confidence\" in the file makes matters worse, since a reviewer may take it as assurance about the whole account.\n\nAsking \"am I worried that this is too high or too low?\" before choosing a population costs nothing and prevents the mistake.",
           "followups": [
             "How is nonsampling risk different from sampling risk?",
             "What could the auditor test instead of recorded payables?",
@@ -717,7 +717,7 @@
       "versions": {
         "aud-sampling-for-substantive-tests.pps-understatement.card-plain": 1,
         "aud-sampling-for-substantive-tests.pps-understatement.card-example": 2,
-        "aud-sampling-for-substantive-tests.pps-understatement.card-matters": 2,
+        "aud-sampling-for-substantive-tests.pps-understatement.card-matters": 3,
         "aud-sampling-for-substantive-tests.pps-understatement.card-detail": 1
       }
     },
@@ -774,9 +774,9 @@
       "hash": "fd23c9e7c6b2",
       "answers": [
         {
-          "id": "aud-sampling-for-substantive-tests.ratio-estimation.card-detail.v1",
+          "id": "aud-sampling-for-substantive-tests.ratio-estimation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ratio estimation assumes that the population is misstated at the same percentage as the sample. The sample shows how much each recorded dollar is really worth, and that rate is applied to all recorded dollars.\n\n**What the ratio means.** At 0.95, each recorded dollar is supported by 95 cents of audited value. A ratio below 1 points to overstatement and a ratio above 1 to understatement.\n\n**When it fits.** The method works best when misstatements are proportional to the size of the item: a wrong discount rate, a pricing error in percent, or a wrong exchange rate. Each takes the same share from a small invoice as from a large one. If every invoice is off by about the same number of dollars, difference estimation fits better.\n\n**What it needs.** The auditor must have a recorded value for each item and a reliable recorded total, so it cannot be used when detailed records are unreliable. It also needs a reasonable number of misstatements in the sample. A ratio based on one or two errors says little.\n\n**Why its sample is smaller.** The ratio of audited to recorded value varies much less from item to item than the values themselves do. Mean-per-unit has to deal with the full spread of values.\n\nRead the question for what it asks. The method gives an estimated **value**, $1,900,000. The estimated **misstatement** is the difference from the recorded balance, $100,000, and both amounts usually appear among the choices.",
+          "text": "Ratio estimation assumes that the population is misstated at the same percentage as the sample. The sample shows how much each recorded dollar is really worth, and that rate is applied to all recorded dollars.\n\n**What the ratio means.** At 0.95, each recorded dollar is supported by 95 cents of audited value. A ratio below 1 points to overstatement and a ratio above 1 to understatement.\n\n**When it fits.** The method works best when misstatements are proportional to the size of the item: a wrong discount rate, a pricing error in percent, or a wrong exchange rate. Each takes the same share from a small invoice as from a large one. If every invoice is off by about the same number of dollars, difference estimation fits better.\n\n**What it needs.** The auditor must have a recorded value for each item and a reliable recorded total, so it cannot be used when detailed records are unreliable. It also needs a reasonable number of misstatements in the sample. A ratio based on one or two errors says little.\n\n**Why its sample is smaller.** The ratio of audited to recorded value varies much less from item to item than the values themselves do. Mean-per-unit has to deal with the full spread of values.\n\nRead the question for what it asks. The method gives an estimated **value**, $1,900,000. The estimated **misstatement** is the difference from the recorded balance, $100,000, and both amounts may appear among the choices.",
           "followups": [
             "How does the auditor decide whether to accept the recorded balance?",
             "What would PPS offer if the sample held no errors?",
@@ -786,9 +786,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.ratio-estimation.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.ratio-estimation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the ratio in the sample.** Audited ÷ recorded = $190,000 ÷ $200,000 = **0.95**. Each recorded dollar in the sample is worth 95 cents.\n2. **Apply it to the recorded population.** 0.95 × $2,000,000 = **$1,900,000**. This assumes that the untested items are misstated at the same rate.\n3. **Find the misstatement it implies.** $2,000,000 - $1,900,000 = $100,000 of estimated overstatement.\n4. **Check by scale.** The population is $2,000,000 ÷ $200,000 = 10 times the sample. The sample's overstatement is $10,000, and 10 × $10,000 = $100,000. The two agree.\n\nThe usual mistake is to turn the ratio upside down. $200,000 ÷ $190,000 is about 1.0526, which gives an estimate of about $2,105,263. That is above the recorded balance, although the sample showed overstatement. If the audited sample is lower than the recorded sample, the estimate has to be lower than the recorded population.",
+          "text": "1. **Find the ratio in the sample.** Audited ÷ recorded = $190,000 ÷ $200,000 = **0.95**. Each recorded dollar in the sample is worth 95 cents.\n2. **Apply it to the recorded population.** 0.95 × $2,000,000 = **$1,900,000**. This assumes that the untested items are misstated at the same rate.\n3. **Find the misstatement it implies.** $2,000,000 - $1,900,000 = $100,000 of estimated overstatement.\n4. **Check by scale.** The population is $2,000,000 ÷ $200,000 = 10 times the sample. The sample's overstatement is $10,000, and 10 × $10,000 = $100,000. The two agree.\n\nAn easy mistake is to turn the ratio upside down. $200,000 ÷ $190,000 is about 1.0526, which gives an estimate of about $2,105,263. That is above the recorded balance, although the sample showed overstatement. If the audited sample is lower than the recorded sample, the estimate has to be lower than the recorded population.",
           "followups": [
             "What if the sample had been audited at $204,000?",
             "Is a precision range built around the $1,900,000?",
@@ -812,9 +812,9 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.ratio-estimation.card-plain": 1,
-        "aud-sampling-for-substantive-tests.ratio-estimation.card-steps": 2,
+        "aud-sampling-for-substantive-tests.ratio-estimation.card-steps": 3,
         "aud-sampling-for-substantive-tests.ratio-estimation.card-matters": 2,
-        "aud-sampling-for-substantive-tests.ratio-estimation.card-detail": 1
+        "aud-sampling-for-substantive-tests.ratio-estimation.card-detail": 2
       }
     },
     {
@@ -834,9 +834,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.difference-estimation.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.difference-estimation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the mean difference.** Total misstatement in the sample ÷ items tested = $1,500 ÷ 50 = **$30 per item**. Every item tested goes into the divisor, whether or not it was wrong.\n2. **Multiply by the items in the population.** $30 × 3,000 = **$90,000 of overstatement**.\n3. **Check by scale.** The population has 3,000 ÷ 50 = 60 times as many items as the sample, and $1,500 × 60 = $90,000.\n4. **Turn it into a value if asked.** Subtract the $90,000 from the recorded balance. If the account were recorded at $1,200,000, the estimated value would be $1,110,000.\n\nThe usual mistake is to divide only by the items that had errors. If 10 of the 50 were wrong, $1,500 ÷ 10 = $150, and $150 × 3,000 = $450,000. That treats every untested item as wrong, although 40 of the 50 tested items were right.",
+          "text": "1. **Find the mean difference.** Total misstatement in the sample ÷ items tested = $1,500 ÷ 50 = **$30 per item**. Every item tested goes into the divisor, whether or not it was wrong.\n2. **Multiply by the items in the population.** $30 × 3,000 = **$90,000 of overstatement**.\n3. **Check by scale.** The population has 3,000 ÷ 50 = 60 times as many items as the sample, and $1,500 × 60 = $90,000.\n4. **Turn it into a value if asked.** Subtract the $90,000 from the recorded balance. If the account were recorded at $1,200,000, the estimated value would be $1,110,000.\n\nAn easy mistake is to divide only by the items that had errors. If 10 of the 50 were wrong, $1,500 ÷ 10 = $150, and $150 × 3,000 = $450,000. That treats every untested item as wrong, although 40 of the 50 tested items were right.",
           "followups": [
             "What if some of the 50 items were understated?",
             "Why does the calculation not need the recorded total?",
@@ -860,7 +860,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.difference-estimation.card-plain": 1,
-        "aud-sampling-for-substantive-tests.difference-estimation.card-steps": 2,
+        "aud-sampling-for-substantive-tests.difference-estimation.card-steps": 3,
         "aud-sampling-for-substantive-tests.difference-estimation.card-matters": 2,
         "aud-sampling-for-substantive-tests.difference-estimation.card-detail": 1
       }
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.classical-decision-rule.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.classical-decision-rule.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the lower end of the interval.** $3,000,000 - $100,000 = $2,900,000.\n2. **Find the upper end.** $3,000,000 + $100,000 = $3,100,000.\n3. **Place the recorded balance.** $3,150,000 is above $3,100,000 by $50,000, so it is **outside the interval**.\n4. **Conclude.** The balance **may be materially misstated**. The auditor investigates further or proposes an adjustment.\n5. **Note the direction.** The books are above the estimate by $3,150,000 - $3,000,000 = $150,000, so overstatement is the concern.\n\nThe usual mistake is to use the precision twice. The balance is $50,000 past the upper end, and $50,000 is less than the $100,000 precision, so it can look acceptable. That reasoning stretches the upper end to $3,100,000 + $100,000 = $3,200,000 and accepts a balance the rule rejects. The allowance was already used in step 2.",
+          "text": "1. **Find the lower end of the interval.** $3,000,000 - $100,000 = $2,900,000.\n2. **Find the upper end.** $3,000,000 + $100,000 = $3,100,000.\n3. **Place the recorded balance.** $3,150,000 is above $3,100,000 by $50,000, so it is **outside the interval**.\n4. **Conclude.** The balance **may be materially misstated**. The auditor investigates further or proposes an adjustment.\n5. **Note the direction.** The books are above the estimate by $3,150,000 - $3,000,000 = $150,000, so overstatement is the concern.\n\nAn easy mistake is to use the precision twice. The balance is $50,000 past the upper end, and $50,000 is less than the $100,000 precision, so it can look acceptable. That reasoning stretches the upper end to $3,100,000 + $100,000 = $3,200,000 and accepts a balance the rule rejects. The allowance was already used in step 2.",
           "followups": [
             "What if the recorded balance were $3,080,000?",
             "What if the precision had been $200,000?",
@@ -956,7 +956,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.classical-decision-rule.card-plain": 1,
-        "aud-sampling-for-substantive-tests.classical-decision-rule.card-steps": 2,
+        "aud-sampling-for-substantive-tests.classical-decision-rule.card-steps": 3,
         "aud-sampling-for-substantive-tests.classical-decision-rule.card-matters": 2,
         "aud-sampling-for-substantive-tests.classical-decision-rule.card-detail": 1
       }
@@ -1026,9 +1026,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-steps.v2",
+          "id": "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Separate the part that was sampled.** $1,000,000 - $200,000 = $800,000. The sample was drawn from these dollars, so they are the only ones it represents.\n2. **Find the sample's error rate.** $2,000 ÷ $100,000 = 2%.\n3. **Project the rate.** 2% × $800,000 = $16,000. This includes the $2,000 already found in the sample, so do not add it again.\n4. **Add the errors from the items tested in full, as found.** $16,000 + $5,000 = **$21,000**.\n\nTwo mistakes are common:\n\n- Applying the 2% to the whole account gives $20,000, and adding the $5,000 makes $25,000. That projects errors onto $200,000 of dollars that were already checked.\n- Pooling all errors and all tested dollars gives $7,000 ÷ $300,000 × $1,000,000 = $23,333. That lets the larger items affect the rate for the smaller ones.",
+          "text": "1. **Separate the part that was sampled.** $1,000,000 - $200,000 = $800,000. The sample was drawn from these dollars, so they are the only ones it represents.\n2. **Find the sample's error rate.** $2,000 ÷ $100,000 = 2%.\n3. **Project the rate.** 2% × $800,000 = $16,000. This includes the $2,000 already found in the sample, so do not add it again.\n4. **Add the errors from the items tested in full, as found.** $16,000 + $5,000 = **$21,000**.\n\nWatch for two mistakes:\n\n- Applying the 2% to the whole account gives $20,000, and adding the $5,000 makes $25,000. That projects errors onto $200,000 of dollars that were already checked.\n- Pooling all errors and all tested dollars gives $7,000 ÷ $300,000 × $1,000,000 = $23,333. That lets the larger items affect the rate for the smaller ones.",
           "followups": [
             "What if the sample had contained no errors?",
             "What if the $200,000 had not been tested in full?",
@@ -1052,7 +1052,7 @@
       ],
       "versions": {
         "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-plain": 1,
-        "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-steps": 2,
+        "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-steps": 3,
         "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-matters": 2,
         "aud-sampling-for-substantive-tests.projection-with-items-tested-in-full.card-detail": 1
       }

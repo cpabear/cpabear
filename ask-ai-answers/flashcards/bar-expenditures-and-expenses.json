@@ -18,9 +18,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps.v3",
+          "id": "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **General Fund.** The purchase uses current financial resources: a capital outlay **expenditure of $240,000**.\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 240,000\nCr. Cash[a] 240,000\n```\n\n2. **Government-wide, at purchase.** Cash becomes equipment, so there is no expense yet.\n3. **Government-wide, for the year.** Depreciation: ($240,000 - $0) ÷ 8 = **$30,000 expense**.\n\n```journal\nDr. Depreciation Expense[x] 30,000\nCr. Accumulated Depreciation[ca] 30,000\n```\n\n4. **Compare.** The fund reports $240,000 - $30,000 = $210,000 more this year. In each of the next seven years, it reports nothing, and the government-wide statements report $30,000. Since 7 × $30,000 = $210,000, the two totals agree after eight years.\n\nThe usual mistake is to use one number for both. Reporting $240,000 as a government-wide expense makes it $210,000 too high and leaves the equipment off the statement of net position. Reporting $30,000 in the General Fund hides $210,000 of cash that has left.",
+          "text": "1. **General Fund.** The purchase uses current financial resources: a capital outlay **expenditure of $240,000**.\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 240,000\nCr. Cash[a] 240,000\n```\n\n2. **Government-wide, at purchase.** Cash becomes equipment, so there is no expense yet.\n3. **Government-wide, for the year.** Depreciation: ($240,000 - $0) ÷ 8 = **$30,000 expense**.\n\n```journal\nDr. Depreciation Expense[x] 30,000\nCr. Accumulated Depreciation[ca] 30,000\n```\n\n4. **Compare.** The fund reports $240,000 - $30,000 = $210,000 more this year. In each of the next seven years, it reports nothing, and the government-wide statements report $30,000. Since 7 × $30,000 = $210,000, the two totals agree after eight years.\n\nAn easy mistake is to use one number for both. Reporting $240,000 as a government-wide expense makes it $210,000 too high and leaves the equipment off the statement of net position. Reporting $30,000 in the General Fund hides $210,000 of cash that has left.",
           "followups": [
             "What is the carrying amount at the end of Year 1?",
             "What if the equipment had a $40,000 salvage value?",
@@ -44,7 +44,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-plain": 1,
-        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps": 3,
+        "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-steps": 4,
         "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-matters": 2,
         "bar-expenditures-and-expenses.equipment-expenditure-vs-expense.card-detail": 1
       }
@@ -162,9 +162,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps.v2",
+          "id": "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Purchase method.** All purchases count when bought: **$90,000**.\n2. **Consumption method.** Count what was used. Beginning supplies plus purchases minus ending supplies: $0 + $90,000 - $12,000 = **$78,000**.\n3. **Government-wide.** Always the amount used: **$78,000**.\n4. **Tie the two together.** Supplies on hand rose by $12,000 - $0 = $12,000, and $90,000 - $12,000 = $78,000. This is the adjustment that the conversion makes if the fund uses the purchase method.\n5. **Balance sheet.** Inventory of $12,000 and nonspendable fund balance of $12,000, under both methods.\n\nThe usual mistake is to carry the fund's $90,000 into the government-wide statements because the fund uses the purchase method. That overstates expense by $12,000. Another is to adjust in the wrong direction, $90,000 + $12,000 = $102,000. An increase in supplies means that some purchases were **not** used, so it comes off.",
+          "text": "1. **Purchase method.** All purchases count when bought: **$90,000**.\n2. **Consumption method.** Count what was used. Beginning supplies plus purchases minus ending supplies: $0 + $90,000 - $12,000 = **$78,000**.\n3. **Government-wide.** Always the amount used: **$78,000**.\n4. **Tie the two together.** Supplies on hand rose by $12,000 - $0 = $12,000, and $90,000 - $12,000 = $78,000. This is the adjustment that the conversion makes if the fund uses the purchase method.\n5. **Balance sheet.** Inventory of $12,000 and nonspendable fund balance of $12,000, under both methods.\n\nAn easy mistake is to carry the fund's $90,000 into the government-wide statements because the fund uses the purchase method. That overstates expense by $12,000. Another is to adjust in the wrong direction, $90,000 + $12,000 = $102,000. An increase in supplies means that some purchases were **not** used, so it comes off.",
           "followups": [
             "What if $10,000 had been on hand at the start?",
             "What if supplies had fallen by $3,000?",
@@ -188,7 +188,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.purchase-vs-consumption.card-plain": 1,
-        "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps": 2,
+        "bar-expenditures-and-expenses.purchase-vs-consumption.card-steps": 3,
         "bar-expenditures-and-expenses.purchase-vs-consumption.card-matters": 2,
         "bar-expenditures-and-expenses.purchase-vs-consumption.card-detail": 1
       }
@@ -210,9 +210,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-steps.v2",
+          "id": "bar-expenditures-and-expenses.interest-not-yet-due.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Debt service fund.** Look for payments due this year. The next one is March 1, so the expenditure for this interest is **$0**.\n2. **Monthly interest.** $60,000 ÷ 6 = $10,000.\n3. **Months from September 1 to December 31.** September, October, November, December: 4.\n4. **Government-wide.** 4 × $10,000 = **$40,000** of expense and a liability.\n\n```journal\nDr. Interest Expense[x] 40,000\nCr. Interest Payable[l] 40,000\n```\n\n5. **Check with the rest.** January and February add $20,000 next year, and $40,000 + $20,000 = $60,000, the payment due March 1.\n\nThe usual mistake is to accrue the $40,000 in the debt service fund as well, which overstates its expenditures by $40,000. Another is to count the months wrong. Including only three gives $30,000, and it usually comes from leaving out September, although the interest runs from the first day of that month.",
+          "text": "1. **Debt service fund.** Look for payments due this year. The next one is March 1, so the expenditure for this interest is **$0**.\n2. **Monthly interest.** $60,000 ÷ 6 = $10,000.\n3. **Months from September 1 to December 31.** September, October, November, December: 4.\n4. **Government-wide.** 4 × $10,000 = **$40,000** of expense and a liability.\n\n```journal\nDr. Interest Expense[x] 40,000\nCr. Interest Payable[l] 40,000\n```\n\n5. **Check with the rest.** January and February add $20,000 next year, and $40,000 + $20,000 = $60,000, the payment due March 1.\n\nAn easy mistake is to accrue the $40,000 in the debt service fund as well, which overstates its expenditures by $40,000. Another is to count the months wrong. Including only three gives $30,000, and it usually comes from leaving out September, although the interest runs from the first day of that month.",
           "followups": [
             "What are the two entries on March 1?",
             "What if the interest period had started October 1?",
@@ -236,7 +236,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.interest-not-yet-due.card-plain": 1,
-        "bar-expenditures-and-expenses.interest-not-yet-due.card-steps": 2,
+        "bar-expenditures-and-expenses.interest-not-yet-due.card-steps": 3,
         "bar-expenditures-and-expenses.interest-not-yet-due.card-matters": 3,
         "bar-expenditures-and-expenses.interest-not-yet-due.card-detail": 1
       }
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.leave-two-bases.card-steps.v2",
+          "id": "bar-expenditures-and-expenses.leave-two-bases.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Leave paid.** $150,000 used current resources during the year.\n2. **Matured and unpaid.** The retirees' $10,000 is due now, so it is also an expenditure, with a fund liability.\n3. **Add.** $150,000 + $10,000 = **$160,000**.\n\n```journal\nDr. Expenditures[xp] 160,000\nCr. Cash[a] 150,000\nCr. Compensated Absences Payable[l] 10,000\n```\n\n4. **Leave the rest out.** $200,000 - $160,000 = $40,000 was earned by people still at work and is reported only government-wide.\n5. **Check.** The fund amount plus the unmatured part should equal the leave earned: $160,000 + $40,000 = $200,000.\n\nThere are two usual mistakes. Answering $200,000 uses the accrual rule and overstates the expenditure by $40,000. Answering $150,000 uses cash and leaves out a bill that is already due. The correct figure lies between them whenever some leave has matured but not all of it.",
+          "text": "1. **Leave paid.** $150,000 used current resources during the year.\n2. **Matured and unpaid.** The retirees' $10,000 is due now, so it is also an expenditure, with a fund liability.\n3. **Add.** $150,000 + $10,000 = **$160,000**.\n\n```journal\nDr. Expenditures[xp] 160,000\nCr. Cash[a] 150,000\nCr. Compensated Absences Payable[l] 10,000\n```\n\n4. **Leave the rest out.** $200,000 - $160,000 = $40,000 was earned by people still at work and is reported only government-wide.\n5. **Check.** The fund amount plus the unmatured part should equal the leave earned: $160,000 + $40,000 = $200,000.\n\nWatch for two mistakes. Answering $200,000 uses the accrual rule and overstates the expenditure by $40,000. Answering $150,000 uses cash and leaves out a bill that is already due. The correct figure lies between them whenever some leave has matured but not all of it.",
           "followups": [
             "What if $5,000 paid this year was owed last year-end?",
             "What is the entry when the retirees are paid?",
@@ -332,7 +332,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.leave-two-bases.card-plain": 1,
-        "bar-expenditures-and-expenses.leave-two-bases.card-steps": 2,
+        "bar-expenditures-and-expenses.leave-two-bases.card-steps": 3,
         "bar-expenditures-and-expenses.leave-two-bases.card-matters": 2,
         "bar-expenditures-and-expenses.leave-two-bases.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps.v2",
+          "id": "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Remove capital outlay.** It bought an asset: $1,000,000 - $150,000 = $850,000.\n2. **Remove principal.** It reduced a liability: $850,000 - $80,000 = $770,000.\n3. **Add depreciation.** It is a cost that the fund never recorded: $770,000 + $60,000 = **$830,000**.\n4. **Check with the net change.** -$150,000 - $80,000 + $60,000 = -$170,000, and $1,000,000 - $170,000 = $830,000.\n\nThe usual mistake is to stop at $770,000 and forget the depreciation. Capital assets then seem to cost nothing. A second is to subtract the depreciation: $770,000 - $60,000 = $710,000. It is not in the $1,000,000, so there is nothing to take out. A third is to replace the $150,000 outlay with depreciation on the new equipment alone. The $60,000 covers every capital asset in use, and the question gives it as a total.",
+          "text": "1. **Remove capital outlay.** It bought an asset: $1,000,000 - $150,000 = $850,000.\n2. **Remove principal.** It reduced a liability: $850,000 - $80,000 = $770,000.\n3. **Add depreciation.** It is a cost that the fund never recorded: $770,000 + $60,000 = **$830,000**.\n4. **Check with the net change.** -$150,000 - $80,000 + $60,000 = -$170,000, and $1,000,000 - $170,000 = $830,000.\n\nAn easy mistake is to stop at $770,000 and forget the depreciation. Capital assets then seem to cost nothing. A second is to subtract the depreciation: $770,000 - $60,000 = $710,000. It is not in the $1,000,000, so there is nothing to take out. A third is to replace the $150,000 outlay with depreciation on the new equipment alone. The $60,000 covers every capital asset in use, and the question gives it as a total.",
           "followups": [
             "What if accrued interest had risen by $10,000?",
             "What if supplies had risen by $5,000 under the purchase method?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "bar-expenditures-and-expenses.expenditures-to-expenses.card-plain": 1,
-        "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps": 2,
+        "bar-expenditures-and-expenses.expenditures-to-expenses.card-steps": 3,
         "bar-expenditures-and-expenses.expenditures-to-expenses.card-matters": 2,
         "bar-expenditures-and-expenses.expenditures-to-expenses.card-detail": 1
       }

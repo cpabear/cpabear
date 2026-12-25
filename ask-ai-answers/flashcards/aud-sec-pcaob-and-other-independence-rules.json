@@ -66,9 +66,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries is private. Its audit firm lends a staff member to help Panda's internal audit director test controls over purchasing. The director chooses the tests, supervises the work, and decides what to do about the findings.\n\n1. **Under the AICPA Code,** the firm asks whether the threat can be kept at an acceptable level. Management has kept responsibility for the function, and the firm keeps this staff member off the audit team. The service can go ahead.\n2. **Panda then sells shares to the public.** Now the SEC's rules apply. The firm asks whether internal audit outsourcing is prohibited for an issuer audit client. It is. The director's supervision and the separate staffing no longer matter.\n\nThe work, the people, and the care taken are the same. The question changed from \"is this safe enough?\" to \"is this allowed?\"\n\n**Change one fact.** The service is tax compliance, not internal audit. It is not on the SEC's list, so the firm may continue after Panda goes public, but Panda's audit committee has to preapprove it first.",
+          "text": "Panda Industries is private. Its audit firm is hired to perform some tests of purchasing controls for Panda's internal audit director. The director chooses the tests, oversees the work, and decides what to do about the findings.\n\n1. **Under the AICPA Code,** the firm asks whether the threat can be kept at an acceptable level. Management has kept responsibility for the function, and the firm keeps the people who do the tests off the audit team. The service can go ahead.\n2. **Panda then sells shares to the public.** Now the SEC's rules apply. The firm asks whether internal audit outsourcing is prohibited for an issuer audit client. It is. The director's supervision and the separate staffing no longer matter.\n\nThe work, the people, and the care taken are the same. The question changed from \"is this safe enough?\" to \"is this allowed?\"\n\n**Change one fact.** The service is tax compliance, not internal audit. It is not on the SEC's list, so the firm may continue after Panda goes public, but Panda's audit committee has to preapprove it first.",
           "followups": [
             "What must the firm tell the committee before tax preapproval?",
             "Would the audit partners have to rotate after Panda goes public?",
@@ -92,7 +92,7 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-example": 2,
+        "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-example": 3,
         "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-matters": 2,
         "aud-sec-pcaob-and-other-independence-rules.aicpa-vs-sec-approach.card-detail": 1
       }
@@ -246,9 +246,9 @@
       "hash": "5448891b0f48",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-detail.v2",
           "preset": "card-detail",
-          "text": "A covered person's household is treated as one investor. What a spouse gains on the client's shares benefits the covered person too, so the ban covers both.\n\n**Who is in the immediate family.** The spouse, the spousal equivalent (a partner who lives in a relationship like marriage), and dependents. A dependent child's gift share counts, and so does an account that the spouse opened years ago.\n\n**Why no amount is small enough.** Materiality plays no part in a **direct** investment. If some amount were allowed, someone would have to decide how much, and investors would have to trust that judgment. A limit of zero can be checked by anyone.\n\n**Who is outside this ban.** Close family members, such as parents, siblings, and nondependent children, are not immediate family. The rule that mainly concerns them is about jobs at the client: an accounting role or a financial reporting oversight role held by any of them impairs independence.\n\n**Who has to be covered first.** The ban applies to the family of a **covered person**: the engagement team, the chain of command, those with ten or more hours of nonaudit services, and owners of the firm in the lead partner's office. The spouse of an uninvolved staff member in another office may own the client's shares.\n\nA question will often stress how small the holding is, or that the auditor did not know about it. Neither changes the answer.",
+          "text": "A covered person's household is treated as one investor. What a spouse gains on the client's shares benefits the covered person too, so the ban covers both.\n\n**Who is in the immediate family.** The spouse, the spousal equivalent (a partner who lives in a relationship like marriage), and dependents. A dependent child's gift share counts, and so does an account that the spouse opened years ago.\n\n**Why no amount is small enough.** Materiality plays no part in a **direct** investment. If some amount were allowed, someone would have to decide how much, and investors would have to trust that judgment. A limit of zero can be checked by anyone.\n\n**Who is outside this ban.** Close family members, such as parents, siblings, and nondependent children, are not immediate family. The rule that mainly concerns them is about jobs at the client: an accounting role or a financial reporting oversight role held by any of them impairs independence.\n\n**Who has to be covered first.** The ban applies to the family of a **covered person**: the engagement team, the chain of command, those with ten or more hours of nonaudit services, and owners of the firm in the lead partner's office. The spouse of an uninvolved staff member in another office may own the client's shares.\n\nA question may stress how small the holding is. That does not change the answer. Not knowing about it helps only in a narrow case: the covered person did not know, the holding is sold promptly once found, and the firm has a sound quality control system.",
           "followups": [
             "Which jobs at the client can a sibling not hold?",
             "Is a partner in another office a covered person?",
@@ -286,7 +286,7 @@
         "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-example": 2,
         "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.sec-direct-investment-ban.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "c41a54de0127",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-detail.v2",
           "preset": "card-detail",
-          "text": "The office category is about ownership of the firm, not about closeness to the audit. It includes partners, principals, and shareholders in the office where the lead partner primarily practices, and no one else.\n\n**Why owners are covered.** They share in the firm's profits, including the fee from this client. They also work beside the lead partner as equals and can influence how hard the partner presses the client. The SEC treats that as close enough, even for someone who has never opened the client's file.\n\n**Why a manager is not.** A manager is an employee. Without work on the client, the manager has no share of the profit and little influence on the lead partner. Another category has to bring the manager in: joining or advising the team, a place in the chain of command, or ten or more hours of nonaudit services to the client.\n\n**Two facts to check:**\n\n- **Which office?** The one where the lead partner primarily practices for this audit. A partner in a different office with no tie to the client is not covered.\n- **Which title?** The answer changes on the day a manager becomes a partner in that office.\n\nThe common mistake is to assume that everyone in the lead office is covered, or that nobody is unless they work on the audit. The Department of Labor draws its line differently for plan audits, where a partner in any office counts.",
+          "text": "The office category is about ownership of the firm, not about closeness to the audit. It includes partners, principals, and shareholders in the office where the lead partner primarily practices, and no one else.\n\n**Why owners are covered.** They share in the firm's profits, including the fee from this client. They also work beside the lead partner as equals and can influence how hard the partner presses the client. The SEC treats that as close enough, even for someone who has never opened the client's file.\n\n**Why a manager is not.** A manager is an employee. Without work on the client, the manager has no share of the profit and little influence on the lead partner. Another category has to bring the manager in: joining or advising the team, a place in the chain of command, or ten or more hours of nonaudit services to the client.\n\n**Two facts to check:**\n\n- **Which office?** The one where the lead partner primarily practices for this audit. A partner in a different office with no tie to the client is not covered.\n- **Which title?** The answer changes on the day a manager becomes a partner in that office.\n\nAn easy mistake is to assume that everyone in the lead office is covered, or that nobody is unless they work on the audit. The Department of Labor draws its line differently for plan audits, where a partner in any office counts.",
           "followups": [
             "Which nonaudit hours bring a manager into the rules?",
             "Could a covered partner's spouse own the shares instead?",
@@ -334,7 +334,7 @@
         "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-example": 2,
         "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.lead-office-stockholders.card-detail": 2
       }
     },
     {
@@ -498,9 +498,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries is private. Its internal audit director plans to test 30 expense reports and asks the audit firm for one person to help.\n\n1. **Which rules apply?** Panda is a nonissuer, so the AICPA Code decides.\n2. **Who is responsible?** The director chose the reports, supervises the work, and decides what to fix. Management has kept responsibility for the function.\n3. **Conclusion.** The service is **allowed**, as long as the firm finds that any threat is at an acceptable level.\n\nA year later, the director leaves and is not replaced. Panda tells the firm, \"Decide what needs auditing, and tell the board what you find.\" No one at Panda is in charge of the function now. The firm would be making management's decisions, so independence would be **impaired** if it agreed.\n\n**Change one fact.** Panda is a public company. Even the first arrangement is a problem, because an issuer's auditor may not take over internal audit work. The firm has to say no, and Panda hires someone else.",
+          "text": "Panda Industries is private. Its internal audit director plans to test 30 expense reports and hires the audit firm to do the tests.\n\n1. **Which rules apply?** Panda is a nonissuer, so the AICPA Code decides.\n2. **Who is responsible?** The director chose the reports, oversees the work, and decides what to fix. Management has kept responsibility for the function.\n3. **Conclusion.** The service is **allowed**, as long as the firm finds that any threat is at an acceptable level.\n\nA year later, the director leaves and is not replaced. Panda tells the firm, \"Decide what needs auditing, and tell the board what you find.\" No one at Panda is in charge of the function now. The firm would be making management's decisions, so independence would be **impaired** if it agreed.\n\n**Change one fact.** Panda is a public company. Even the first arrangement is a problem, because an issuer's auditor may not take over internal audit work. The firm has to say no, and Panda hires someone else.",
           "followups": [
             "Whom could Panda put in charge so that help is allowed again?",
             "Could a second firm run internal audit for the public company?",
@@ -524,7 +524,7 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-example": 2,
+        "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-example": 3,
         "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-matters": 2,
         "aud-sec-pcaob-and-other-independence-rules.internal-audit-outsourcing.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps.v3",
+          "id": "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **Check that the service qualifies at all.** It must be a permitted nonaudit service that was not recognized as one when the engagement began. The card says that it was not recognized, so the calculation is worth doing.\n2. **Find the ceiling.** 5% of the fees the client paid its auditor for the year: $2,000,000 × 5% = **$100,000**.\n3. **Add up all such services.** Here there is only one, for $90,000. If there were others, their total would be tested, not each one.\n4. **Compare.** $90,000 is below $100,000, by $10,000. As a share of fees, it is $90,000 ÷ $2,000,000 = 4.5%.\n5. **Check the timing.** The service has to be brought to the audit committee promptly and approved before the audit is completed. Until that happens, the exception does not apply.\n\nThe usual mistake is to stop at step 4 and call the service acceptable. The other is to test services one at a time. If a second unrecognized service had cost $30,000, the total would be $90,000 + $30,000 = $120,000, and the exception would fail for both.",
+          "text": "1. **Check that the service qualifies at all.** It must be a permitted nonaudit service that was not recognized as one when the engagement began. The card says that it was not recognized, so the calculation is worth doing.\n2. **Find the ceiling.** 5% of the fees the client paid its auditor for the year: $2,000,000 × 5% = **$100,000**.\n3. **Add up all such services.** Here there is only one, for $90,000. If there were others, their total would be tested, not each one.\n4. **Compare.** $90,000 is below $100,000, by $10,000. As a share of fees, it is $90,000 ÷ $2,000,000 = 4.5%.\n5. **Check the timing.** The service has to be brought to the audit committee promptly and approved before the audit is completed. Until that happens, the exception does not apply.\n\nAn easy mistake is to stop at step 4 and call the service acceptable. Another is to test services one at a time. If a second unrecognized service had cost $30,000, the total would be $90,000 + $30,000 = $120,000, and the exception would fail for both.",
           "followups": [
             "What if the CFO had approved the service?",
             "What if the committee approves it after the audit report?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps": 3,
+        "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-steps": 4,
         "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-matters": 2,
         "aud-sec-pcaob-and-other-independence-rules.de-minimis-exception.card-detail": 1
       }
@@ -822,9 +822,9 @@
       "hash": "1632b9f2b15b",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-detail.v2",
           "preset": "card-detail",
-          "text": "The time-out is counted in full years spent away from the engagement. The partner may come back in the first year after the last of them.\n\n**Lead partner.** The last year of service is Year 5. The five years off are Years 6, 7, 8, 9, and 10. Year 11 is the first year back. The engagement quality review partner follows the same schedule.\n\n**Other audit partner.** The last year of service is Year 7. The two years off are Years 8 and 9. Year 10 is the first year back.\n\nSo the first year back is the last year served, plus the years off, plus one: 5 + 5 + 1 = 11, and 7 + 2 + 1 = 10.\n\nNotice that the partner who served longer returns sooner. This looks odd until you remember why the schedules differ. The leaders have the most influence, so they need the longer break. Other audit partners return quickly because they carry knowledge of the company that the new leaders may not have yet.\n\nThe usual trap is a choice that is one year too early: Year 10 for the lead partner or Year 9 for the other. Those are the last years **off**. Another trap swaps the schedules, giving the lead partner a two-year break and a return in Year 8.\n\nAfter returning, the count of years served starts again.",
+          "text": "The time-out is counted in full years spent away from the engagement. The partner may come back in the first year after the last of them.\n\n**Lead partner.** The last year of service is Year 5. The five years off are Years 6, 7, 8, 9, and 10. Year 11 is the first year back. The engagement quality review partner follows the same schedule.\n\n**Other audit partner.** The last year of service is Year 7. The two years off are Years 8 and 9. Year 10 is the first year back.\n\nSo the first year back is the last year served, plus the years off, plus one: 5 + 5 + 1 = 11, and 7 + 2 + 1 = 10.\n\nNotice that the partner who served longer returns sooner. This looks odd until you remember why the schedules differ. The leaders have the most influence, so they need the longer break. Other audit partners return quickly because they carry knowledge of the company that the new leaders may not have yet.\n\nA trap to watch for is a choice that is one year too early: Year 10 for the lead partner or Year 9 for the other. Those are the last years **off**. Another trap swaps the schedules, giving the lead partner a two-year break and a return in Year 8.\n\nAfter returning, the count of years served starts again.",
           "followups": [
             "What threat does the time-out reduce?",
             "Do these schedules apply to a private company's audit?",
@@ -862,7 +862,7 @@
         "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-example": 2,
         "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.rotation-return-year.card-detail": 2
       }
     },
     {
@@ -870,9 +870,9 @@
       "hash": "b6dcec2ca16d",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-detail.v2",
           "preset": "card-detail",
-          "text": "A person who has just worked on the audit knows what the team tests and what it skips, and the team is used to trusting that person. If he or she moves straight into control of the client's numbers, both facts weaken the audit. A year away lets the knowledge age and the ties loosen.\n\n**Who is covered.** Members of the audit engagement team. People with 10 or fewer hours of audit, review, or attest services during the year are excluded. The lead partner and the engagement quality review partner are always covered, however few hours they worked.\n\n**Which jobs.** Financial reporting oversight roles: CEO, CFO, controller, chief accounting officer, or any position with influence over the financial statements. A job in marketing or store design is not one.\n\n**How the year is measured.** It runs back from the date when audit procedures began for the fiscal period that includes the hire date, not back from the hire date.\n\n**What happens if the rule is broken.** The **firm** is not independent. The company then needs another auditor, or has to wait to make the hire.\n\nA second condition applies to anyone who leaves the firm for an accounting or oversight role at the client, whether or not the person worked on the audit: no influence over the firm, no capital balance, and no payments that depend on the firm's results.\n\nThe AICPA has no fixed waiting period for nonissuers, so check first whether the client is an issuer.",
+          "text": "A person who has just worked on the audit knows what the team tests and what it skips, and the team is used to trusting that person. If he or she moves straight into control of the client's numbers, both facts weaken the audit. A year away lets the knowledge age and the ties loosen.\n\n**Who is covered.** Members of the audit engagement team. People with 10 or fewer hours of audit, review, or attest services during the year are excluded. The lead partner and the engagement quality review partner are always covered, however few hours they worked.\n\n**Which jobs.** Financial reporting oversight roles: CEO, CFO, controller, chief accounting officer, or any position with influence over the financial statements. A job in marketing or store design is not one.\n\n**How the year is measured.** It runs back from the date when audit procedures began for the fiscal period that includes the hire date, not back from the hire date. The SEC treats those procedures as beginning the day after the company files its annual report for the previous year.\n\n**What happens if the rule is broken.** The **firm** is not independent. The company then needs another auditor, or has to wait to make the hire.\n\nA second condition applies to anyone who leaves the firm for an accounting or oversight role at the client, whether or not the person worked on the audit: no influence over the firm, no capital balance, and no payments that depend on the firm's results.\n\nThe AICPA has no fixed waiting period for nonissuers, so check first whether the client is an issuer.",
           "followups": [
             "What does the AICPA Code look at instead?",
             "Which payments from the old firm are allowed?",
@@ -910,7 +910,7 @@
         "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-example": 2,
         "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.employment-cooling-off.card-detail": 2
       }
     },
     {
@@ -918,9 +918,9 @@
       "hash": "a66bf3549da1",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Most people count back from the day the new job starts. The rule counts back from a different day, the day when audit procedures began.\n\n**Two dates, two uses:**\n\n- **The hire date** (August, Year 3) only identifies which audit matters. It falls in fiscal Year 3, so the Year 3 audit is the one to look at.\n- **The start of procedures for that audit** (April 1, Year 3) is the end of the one-year period. Going back one year gives April 1, Year 2.\n\nThe manager must have done no work on the audit, or no more than 10 hours, between April 1, Year 2, and April 1, Year 3.\n\n**Why the rule uses that date.** It protects the audit of the statements that the new CFO will help prepare. What matters is how fresh the person's knowledge and ties were when that audit started. The date of the job offer has no bearing on that.\n\n**The effect.** Because procedures usually begin before the hire, the period starts earlier than a count from the hire date would suggest. Here, the hire-date method gives August, Year 2. Someone who last worked on the audit in June, Year 2, would seem to be in the clear and would in fact be inside the period.\n\nAn exam question may give several dates on purpose. Find the hire date, choose the audit, and then use only the start of the procedures.",
+          "text": "Most people count back from the day the new job starts. The rule counts back from a different day, the day when audit procedures began.\n\n**Two dates, two uses:**\n\n- **The hire date** (August, Year 3) only identifies which audit matters. It falls in fiscal Year 3, so the Year 3 audit is the one to look at.\n- **The start of procedures for that audit** (April 1, Year 3) is the end of the one-year period. Going back one year gives April 1, Year 2. (The SEC treats procedures as starting the day after the previous year's annual report is filed.)\n\nThe manager must have done no work on the audit, or no more than 10 hours, between April 1, Year 2, and April 1, Year 3.\n\n**Why the rule uses that date.** It protects the audit of the statements that the new CFO will help prepare. What matters is how fresh the person's knowledge and ties were when that audit started. The date of the job offer has no bearing on that.\n\n**The effect.** Because procedures usually begin before the hire, the period starts earlier than a count from the hire date would suggest. Here, the hire-date method gives August, Year 2. Someone who last worked on the audit in June, Year 2, would seem to be in the clear and would in fact be inside the period.\n\nAn exam question may give several dates on purpose. Find the hire date, choose the audit, and then use only the start of the procedures.",
           "followups": [
             "What if the hire had been in February, Year 4?",
             "Who is excluded because of low hours?",
@@ -942,9 +942,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-matters.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-matters.v3",
           "preset": "card-matters",
-          "text": "The wrong starting date gives a comforting answer, and the mistake shows up only after the person has started the job.\n\nSuppose Bear Co., a public company, wants its former audit manager as CFO. Its lawyer notes that the manager left the audit on July 15, Year 1, and that the hire date is August 1, Year 2. More than a year has passed. Bear announces the appointment.\n\nThe audit firm then looks at its own records. Procedures for the Year 2 audit began on April 1, Year 2, so the period that counts runs from April 1, Year 1. July 15 is inside it. The firm is not independent for Year 2, although everyone acted in good faith.\n\nNothing can repair it quickly. The past cannot be changed, and removing the new CFO would cost Bear its reputation along with a salary settlement. If the CFO stays, Bear needs another firm to audit a year that is already half over. Investors wait longer for the annual report, and the company pays two firms to learn the same business.\n\nOne question to the audit firm before the offer, \"When did you begin this year's work?\", would have given the right date. Waiting a few months for the next fiscal period might have solved the problem.",
+          "text": "The wrong starting date gives a comforting answer, and the mistake shows up only after the person has started the job.\n\nSuppose Bear Co., a public company, wants its former audit manager as CFO. Its lawyer notes that the manager left the audit on July 15, Year 1, and that the hire date is August 1, Year 2. More than a year has passed. Bear announces the appointment.\n\nThe audit firm then checks the rule. Bear filed its Year 1 annual report on March 31, Year 2, so procedures for the Year 2 audit count as beginning on April 1, Year 2, and the period that counts runs from April 1, Year 1. July 15 is inside it. The firm is not independent for Year 2, although everyone acted in good faith.\n\nNothing can repair it quickly. The past cannot be changed, and removing the new CFO would cost Bear its reputation along with a salary settlement. If the CFO stays, Bear needs another firm to audit a year that is already half over. Investors wait longer for the annual report, and the company pays two firms to learn the same business.\n\nOne question before the offer, \"When was last year's annual report filed?\", would have given the right date. Waiting a few months for the next fiscal period might have solved the problem.",
           "followups": [
             "What if the manager had worked only 8 hours that year?",
             "Would the AICPA Code apply a period like this?",
@@ -957,8 +957,8 @@
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-example": 2,
-        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-matters": 3,
+        "aud-sec-pcaob-and-other-independence-rules.cooling-off-computation.card-detail": 2
       }
     },
     {
@@ -1203,12 +1203,12 @@
     },
     {
       "question": "aud-sec-pcaob-and-other-independence-rules.ei-1000",
-      "hash": "298a32527e81",
+      "hash": "d5365f950a62",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-detail.v2",
           "preset": "card-detail",
-          "text": "EI 1000, *Integrity and Objectivity*, is about conduct. The independence rules ask what ties the firm and its people have to the client. This standard asks how they behave, including people who have no ties at all.\n\n**What it requires of firm personnel:**\n\n- **Act with integrity and objectivity.** Be honest, and judge matters on the evidence.\n- **Avoid conflicts of interest.** An interest that could influence a person's judgment has to be dealt with, even if it is not a prohibited relationship.\n- **Do not knowingly misrepresent facts.** A false date on a workpaper and a false statement to an inspector are both examples. \"Knowingly\" matters: an honest mistake is a different problem.\n- **Do not subordinate judgment to others.** A person who believes that something is wrong does not sign off because a manager or the client says so.\n\n**Timing.** It replaces the interim standard ET 102 on December 15, 2026, the day when the PCAOB's new quality control standard, QC 1000, takes effect. It is expected to be eligible for testing from January 1, 2027.\n\n**How to tell it from independence.** An auditor can own no stock, have no relatives at the client, and provide no other services, and still break this standard by going along with a false record. If a question describes pressure from a superior or a false document, and no financial or family tie, integrity and objectivity are the issue.",
+          "text": "EI 1000, *Integrity and Objectivity*, is about conduct. The independence rules ask what ties the firm and its people have to the client. This standard asks how they behave, including people who have no ties at all.\n\n**What it requires of firm personnel:**\n\n- **Act with integrity and objectivity.** Be honest, and judge matters on the evidence.\n- **Avoid conflicts of interest.** An interest that could influence a person's judgment has to be dealt with, even if it is not a prohibited relationship.\n- **Do not misrepresent facts, knowingly or recklessly.** A false date on a workpaper and a false statement to an inspector are both examples. An honest mistake is a different problem, but recklessness counts as well as intent.\n- **Do not subordinate judgment to others.** A person who believes that something is wrong does not sign off because a manager or the client says so.\n\n**Timing.** It replaces the interim standard ET 102 on December 15, 2026, the day when the PCAOB's new quality control standard, QC 1000, takes effect. It is expected to be eligible for testing from January 1, 2027.\n\n**How to tell it from independence.** An auditor can own no stock, have no relatives at the client, and provide no other services, and still break this standard by going along with a false record. If a question describes pressure from a superior or a false document, and no financial or family tie, integrity and objectivity are the issue.",
           "followups": [
             "Whose rules does EI 1000 sit beside for an issuer audit?",
             "What is the SEC's general standard on objectivity?",
@@ -1218,7 +1218,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-example.v3",
           "preset": "card-example",
           "text": "A firm has issued its report on Polar Inc., a public company. A staff member on the audit team notices that one planned test of receivables was never performed. The engagement manager tells the staff member to do it now and put a date on it from before the report, \"so the file is clean\".\n\n1. **Is independence the issue?** No. The staff member owns no Polar shares and has no relatives there.\n2. **Would the false date break EI 1000?** Yes. It **knowingly misrepresents a fact**: when the work was done.\n3. **Would \"my manager told me to\" excuse it?** No. Agreeing would **subordinate judgment** to someone else.\n4. **Has the manager broken it too?** Yes. The manager asked for a false record.\n\nThe staff member should refuse and raise the matter with someone above the manager.\n\n**Change one fact.** The manager asks for the test to be performed now and dated truthfully, and tells the partner so that the firm can consider what the missing work means for the report. Nothing is misrepresented. There may be other consequences for the audit, but the staff member is not being asked to break this standard.",
           "followups": [
@@ -1230,7 +1230,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-matters.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-matters.v3",
           "preset": "card-matters",
           "text": "Investors, regulators, and the firm's own reviewers all depend on the audit file being true. If people inside the firm will change it on request, no other rule can protect the audit.\n\nSuppose a senior on the audit of Koala Co., a public company, finds that $1,500,000 of inventory was not counted. The manager is under pressure to finish and says, \"Mark it as counted. We know that the client is honest.\" The senior does so. The senior has no shares and no family at Koala, so every independence form is clean.\n\nThe goods do not exist. Inventory and income are overstated by $1,500,000, and shareholders rely on an opinion that rests on work nobody did. When an inspector later reads the file, it shows a completed count. The inspector has no way to see the problem, and neither does the next year's team, which plans less work because the last count went well.\n\nA standard that binds each person gives the senior a clear answer to an unfair request. \"The rules do not let me record that\" is easier to say than \"I do not trust you\". It also makes clear that responsibility is shared. The senior who wrote the false entry and the manager who asked for it have both broken the standard.",
           "followups": [
@@ -1244,9 +1244,9 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-example": 2,
-        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-example": 3,
+        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-matters": 3,
+        "aud-sec-pcaob-and-other-independence-rules.ei-1000.card-detail": 2
       }
     },
     {
@@ -1302,9 +1302,9 @@
       "hash": "e08625c02826",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-detail.v2",
           "preset": "card-detail",
-          "text": "Independence has to hold over two spans of time, because a tie can affect the audit in two different ways.\n\n**The period covered by the subject matter.** For a financial audit, this is the fiscal year in the statements. If the auditor made decisions for the city during that year, auditing the year means judging those decisions. It does not help that the work ended before the audit began.\n\n**The period of the engagement.** While the audit is under way, a tie to the city could influence what the auditor looks for and reports.\n\nThe two periods may overlap, but they often do not. A June fiscal year-end is usually audited in the fall. Something that happened in the gap between them, or before both, falls outside the periods. Even then, the auditor should consider whether an earlier relationship still creates a threat.\n\n**Both kinds of independence.** During each period, the auditor and the audit organization must be independent in mind **and** in appearance.\n\n**Compare the Department of Labor.** Its rules for ERISA plans also look back over the period covered by the financial statements.\n\nIn a question, write down the dates of the fiscal year and the engagement first. Then place the service or relationship on that line. A relationship that ended \"before the engagement letter was signed\" is a common distractor, because the first period may still catch it.",
+          "text": "Independence has to hold over two spans of time, because a tie can affect the audit in two different ways.\n\n**The period covered by the subject matter.** For a financial audit, this is the fiscal year in the statements. If the auditor made decisions for the city during that year, auditing the year means judging those decisions. It does not help that the work ended before the audit began.\n\n**The period of the engagement.** While the audit is under way, a tie to the city could influence what the auditor looks for and reports.\n\nFor a continuing auditor, the engagement period runs on from one year's audit to the next, so there is no gap. For a new auditor, the two periods may not overlap. A June fiscal year-end is usually audited in the fall, and something that happened in the gap between them, or before both, falls outside the periods. Even then, the auditor should consider whether an earlier relationship still creates a threat.\n\n**Both kinds of independence.** During each period, the auditor and the audit organization must be independent in mind **and** in appearance.\n\n**Compare the Department of Labor.** Its rules for ERISA plans also look back over the period covered by the financial statements.\n\nIn a question, write down the dates of the fiscal year and the engagement first. Then place the service or relationship on that line. A relationship that ended \"before the engagement letter was signed\" is a common distractor, because the first period may still catch it.",
           "followups": [
             "Which nonaudit services impair independence whatever the safeguards?",
             "What does the DOL prohibit during its look-back period?",
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-example.v3",
           "preset": "card-example",
-          "text": "Bear City's fiscal year runs from July 1, Year 1, to June 30, Year 2. A CPA firm performs the audit under GAGAS from August to November, Year 2. From September to December, Year 1, one of the firm's managers had served as the city's acting finance director.\n\n1. **First period, the year under audit:** July, Year 1, to June, Year 2. The service falls inside it.\n2. **Second period, the engagement:** August to November, Year 2. The service had ended about eight months earlier.\n3. **Result.** Falling inside either period is enough. The manager carried out management's responsibilities, which safeguards cannot cure. The firm is **not independent** for this audit.\n\n**Change one fact.** The manager served from March to May, Year 1. That was over before the fiscal year began on July 1, so it is outside both periods. The firm would still ask whether any decision made then affects the year under audit, such as a long contract the manager signed, but the service does not automatically impair independence.",
+          "text": "Bear City's fiscal year runs from July 1, Year 1, to June 30, Year 2. A CPA firm audits the city for the first time, under GAGAS, from August to November, Year 2. From September to December, Year 1, one of the firm's managers had served as the city's acting finance director.\n\n1. **First period, the year under audit:** July, Year 1, to June, Year 2. The service falls inside it.\n2. **Second period, the engagement:** August to November, Year 2. The service had ended about eight months earlier.\n3. **Result.** Falling inside either period is enough. The manager carried out management's responsibilities, which safeguards cannot cure. The firm is **not independent** for this audit.\n\n**Change one fact.** The manager served from March to May, Year 1. That was over before the fiscal year began on July 1, so it is outside both periods. The firm would still ask whether any decision made then affects the year under audit, such as a long contract the manager signed, but the service does not automatically impair independence.",
           "followups": [
             "What if the manager had only calculated depreciation?",
             "What must the city's management do before a nonaudit service?",
@@ -1340,9 +1340,9 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-example": 2,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-example": 3,
         "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.gagas-independence-periods.card-detail": 2
       }
     },
     {
@@ -1458,9 +1458,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example.v3",
           "preset": "card-example",
-          "text": "A state audit office is reviewing a housing program. Four facts come up. Name the threat in each.\n\n1. An auditor on the team spent years campaigning to close the program. **Bias:** the conviction could color the conclusions.\n2. The housing secretary, who runs the program, can dismiss the head of the audit office. **Structural:** the problem is the office's place in the government.\n3. The senior auditor and the program's director have been close friends since college. **Familiarity.**\n4. Last year, the audit office designed the program's system for tracking applications. **Self-review.**\n\nThe first and third can be solved by assigning other people. The fourth may need someone from outside the office, since its own work is being judged. The second stays whoever does the audit, because everyone in the office answers to the same official.\n\n**Change one fact.** The head of the audit office is appointed by the legislature and can be removed only by it. The housing secretary no longer has power over the office, and the structural threat is addressed.",
+          "text": "A state audit office is reviewing a housing program. Four facts come up. Name the threat in each.\n\n1. An auditor on the team spent years campaigning to close the program. **Bias:** the conviction could color the conclusions.\n2. The housing secretary, who runs the program, can dismiss the head of the audit office. **Structural:** the problem is the office's place in the government.\n3. The senior auditor and the program's director have been close friends since college. **Familiarity.**\n4. Last year, the audit office designed the program's system for tracking applications. **Self-review.**\n\nThe first and third can be solved by assigning other people. The fourth may need someone from outside the office, since its own work is being judged. The second stays whoever does the audit, because everyone in the office answers to the same official.\n\n**Change one fact.** The head of the audit office is appointed by the legislature, answers to it, and can be removed only by it. The housing secretary no longer has power over the office, and the structural threat is addressed.",
           "followups": [
             "Which of these threats would the AICPA Code also name?",
             "What if the threat could not be reduced enough?",
@@ -1484,7 +1484,7 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example": 2,
+        "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-example": 3,
         "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-matters": 3,
         "aud-sec-pcaob-and-other-independence-rules.gagas-seven-threats.card-detail": 1
       }
@@ -1590,9 +1590,9 @@
       "hash": "61357e106bd2",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each of the three covers a different way in which the auditor's judgment could be bent.\n\n1. **Financial interest.** The accountant, the firm, or a member of the firm may not hold any direct interest, whatever its size, or a material indirect interest. A commitment to acquire one counts too. An immaterial holding through a broad mutual fund is indirect and allowed.\n2. **A role.** Promoters, underwriters, investment advisers, voting trustees, directors, officers, and employees owe loyalty to the plan or the company, or have a stake in its success.\n3. **Keeping the plan's records.** The firm would audit its own bookkeeping. Management's supervision does not cure it.\n\n**Plan or sponsor.** The first two apply to both. The sponsor is the employer that set up the plan. An auditor with a tie to the employer may hesitate to report that it sent workers' contributions late. The third concerns the **plan's** records.\n\n**When.** The rules apply during the engagement, at the date of the opinion, and during the period covered by the financial statements. Selling stock just before the engagement begins usually does not help.\n\n**Who.** \"Member of the firm\" includes every partner, wherever the partner works.\n\nThe most common trap is a tie to the sponsor described as if it did not matter: \"The partner owns shares of the employer but has no interest in the plan.\" It does matter.",
+          "text": "Each of the three covers a different way in which the auditor's judgment could be bent.\n\n1. **Financial interest.** The accountant, the firm, or a member of the firm may not hold any direct interest, whatever its size, or a material indirect interest. A commitment to acquire one counts too. An immaterial holding through a broad mutual fund is indirect and allowed.\n2. **A role.** Promoters, underwriters, investment advisers, voting trustees, directors, officers, and employees owe loyalty to the plan or the company, or have a stake in its success.\n3. **Keeping the plan's records.** The firm would audit its own bookkeeping. Management's supervision does not cure it.\n\n**Plan or sponsor.** The first two apply to both. The sponsor is the employer that set up the plan. An auditor with a tie to the employer may hesitate to report that it sent workers' contributions late. The third concerns the **plan's** records.\n\n**When.** The rules apply during the engagement, at the date of the opinion, and during the period covered by the financial statements. Selling stock just before the engagement begins usually does not help.\n\n**Who.** \"Member of the firm\" includes every partner, wherever the partner works.\n\nA trap to watch for is a tie to the sponsor described as if it did not matter: \"The partner owns shares of the employer but has no interest in the plan.\" It does matter.",
           "followups": [
             "What relief exists for a new auditor with sponsor stock?",
             "Which services may the firm provide to the sponsor?",
@@ -1630,17 +1630,17 @@
         "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-example": 2,
         "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.dol-prohibited-relationships.card-detail": 2
       }
     },
     {
       "question": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules",
-      "hash": "1aa9d449a255",
+      "hash": "4bd02d2bc11e",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-detail.v2",
           "preset": "card-detail",
-          "text": "The DOL starts from the same idea as the AICPA Code and leaves less room in three places.\n\n1. **Time.** Under the Code, a financial interest that is sold before the engagement begins usually causes no problem. The DOL also looks at the **period covered by the financial statements**. An auditor hired in Year 4 to audit Year 3 must consider who owned what during Year 3.\n2. **Reach.** The rules cover the **plan sponsor**, the employer, as well as the plan. A partner's shares in the employer count in the same way as an interest in the plan.\n3. **Bookkeeping.** The Code can allow it for an attest client if management takes responsibility and oversees the work. The DOL prohibits **maintaining the plan's financial records**, with no such condition.\n\n**Why it is stricter.** Workers have much of their savings in these plans and little ability to check on them. Firm lines are easier to enforce than case-by-case judgment.\n\n**What is not stricter.** The DOL expressly permits other professional services for the sponsor and actuarial services by an actuary associated with the firm.\n\n**Which one to follow.** A plan auditor must meet both sets of rules, so where they differ, the stricter one decides. When a question mentions ERISA, a 401(k) plan, or a pension plan's audit, work through time, reach, and bookkeeping in that order.",
+          "text": "The DOL starts from the same idea as the AICPA Code and leaves less room in three places.\n\n1. **Time.** Under the Code, a financial interest that is sold before the engagement begins usually causes no problem. The DOL also looks at the **period covered by the financial statements**. An auditor hired in Year 4 to audit Year 3 must consider who owned what during Year 3.\n2. **Reach.** The rules cover **every partner in the firm**. Under the Code, a partner in another office with no tie to the audit is usually not a covered member. The DOL's rules name the **plan sponsor**, the employer, as well as the plan, so any partner's shares in the employer count.\n3. **Bookkeeping.** The Code can allow it for an attest client if management takes responsibility and oversees the work. The DOL prohibits **maintaining the plan's financial records**, with no such condition.\n\n**Why it is stricter.** Workers have much of their savings in these plans and little ability to check on them. Firm lines are easier to enforce than case-by-case judgment.\n\n**What is not stricter.** The DOL expressly permits other professional services for the sponsor and actuarial services by an actuary associated with the firm.\n\n**Which one to follow.** A plan auditor must meet both sets of rules, so where they differ, the stricter one decides. When a question mentions ERISA, a 401(k) plan, or a pension plan's audit, work through time, reach, and bookkeeping in that order.",
           "followups": [
             "What exception exists to the look-back period?",
             "Who counts as a member of the firm?",
@@ -1650,7 +1650,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-example.v3",
           "preset": "card-example",
           "text": "Grizzly Inc. is privately held and sponsors a 401(k) plan. In February, Year 4, it hires a firm to audit the plan for Year 3. The lead partner on the plan audit had owned a few Grizzly shares and sold them in December, Year 3.\n\n1. **AICPA Code.** The partner sold before the engagement began. No interest existed while the firm was the auditor. **Not impaired.**\n2. **DOL, reach.** Grizzly is the plan sponsor, so its shares count.\n3. **DOL, time.** The partner owned them during Year 3, the period covered by the statements. **Impaired.**\n4. **Any relief?** The DOL's exception for a new auditor covers only publicly traded securities. Grizzly's shares are not.\n\nThe firm has to decline the Year 3 plan audit.\n\n**Change one fact.** The partner sold the shares in December, Year 2. Then no one held an interest during Year 3, during the engagement, or at the opinion date. Neither set of rules is broken, and the firm may accept.",
           "followups": [
@@ -1662,7 +1662,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-matters.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-matters.v3",
           "preset": "card-matters",
           "text": "Firms often take on a client's retirement plan as a small addition to work that they already do, and use the independence checks that they already have.\n\nSuppose Honeycomb & Hollow LLP reviews the statements of Cub Co., a private company, and agrees to audit its 401(k) plan too. For years, a member of the firm's staff has posted the plan's contributions and benefit payments each month, with Cub's office manager looking over the entries. For Cub's own books, that kind of help can be acceptable under the Code. For the plan's records, the DOL does not allow it.\n\nThe firm's checklist shows no problem, and the audit report is filed. Later, the DOL finds out who keeps the records. The report is no longer acceptable, and Cub has to pay another firm to audit the same year again.\n\nThe employees lose something too. In the first audit, the firm compared the plan's records with entries that it had made itself. Three workers' contributions, $9,000 in all, had been posted to the wrong accounts, and the firm did not see its own mistake. The second auditor finds it a year later.\n\nA separate checklist for plan audits, with the three differences on it, costs the firm one page.",
           "followups": [
@@ -1676,9 +1676,9 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-example": 2,
-        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-matters": 2,
-        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-example": 3,
+        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-matters": 3,
+        "aud-sec-pcaob-and-other-independence-rules.dol-stricter-rules.card-detail": 2
       }
     },
     {
@@ -1794,9 +1794,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-example.v2",
+          "id": "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-example.v3",
           "preset": "card-example",
-          "text": "Polar Inc.'s payroll manager leaves on September 30, Year 2, and joins the firm that audits Polar's 401(k) plan, as an audit manager. The plan's year is the calendar year.\n\n1. **Disassociation.** The manager moves her savings out of the plan, is paid everything Polar owes her, and has no further role there. This condition is **met**.\n2. **Audit of plan Year 2.** She was employed by Polar from January to September. She must **stay off** the audit of the whole year.\n3. **Audit of plan Year 3.** She was not employed there at any time in the year. She **may work** on it.\n\nThe firm assigns another manager for Year 2 and remains independent for both years.\n\n**Change one fact.** Polar asks her to keep running its payroll two evenings a week until it finds a replacement. She has not completely disassociated. She would be an employee of the plan sponsor and of the audit firm at the same time, so the firm is not independent, even if she never goes near the plan's audit.",
+          "text": "Polar Inc.'s payroll manager leaves on September 30, Year 2, and joins the firm that audits Polar's 401(k) plan, as an audit manager in the office that does the audit. The plan's year is the calendar year.\n\n1. **Disassociation.** The manager moves her savings out of the plan, is paid everything Polar owes her, and has no further role there. This condition is **met**.\n2. **Audit of plan Year 2.** She was employed by Polar from January to September. She must **stay off** the audit of the whole year.\n3. **Audit of plan Year 3.** She was not employed there at any time in the year. She **may work** on it.\n\nThe firm assigns another manager for Year 2 and remains independent for both years.\n\n**Change one fact.** Polar asks her to keep running its payroll two evenings a week until it finds a replacement. She has not completely disassociated. She would be an employee of the plan sponsor and of the audit firm at the same time, so the firm is not independent, even if she never goes near the plan's audit.",
           "followups": [
             "What if she had left Polar on January 2, Year 3?",
             "Why does the DOL look at the period covered?",
@@ -1820,7 +1820,7 @@
       ],
       "versions": {
         "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-plain": 1,
-        "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-example": 2,
+        "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-example": 3,
         "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-matters": 2,
         "aud-sec-pcaob-and-other-independence-rules.former-sponsor-employee.card-detail": 1
       }
@@ -1878,9 +1878,9 @@
       "hash": "ac6a7cd88627",
       "answers": [
         {
-          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-detail.v1",
+          "id": "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-detail.v2",
           "preset": "card-detail",
-          "text": "The DOL's rules look back over the period covered by the statements, so a firm whose partners had owned the sponsor's stock in that period would be shut out even after selling it. For a widely held company, that could exclude almost every large firm. The exception gives a new auditor a way in.\n\n**What it covers.** Only **publicly traded securities of the plan sponsor**. Shares of a private employer are not covered, and neither are other ties, such as a seat on the board.\n\n**Condition 1: a new auditor.** The firm did not audit the plan for the immediately preceding fiscal year. A continuing auditor should have been free of such holdings all along.\n\n**Condition 2: sold in time.** The firm, its partners, shareholder employees, and professional employees, and their immediate families must have disposed of every such holding before the **earlier** of two events: signing the initial engagement letter, and beginning any audit, review, or attest procedures. **Planning counts** as a procedure.\n\n**What it does not excuse.** The exception forgives the past only. Anyone covered by the rules who still holds the stock during the engagement or at the opinion date impairs independence.\n\nThe usual trap gives two dates and a sale that falls between them. Take the earlier date, whichever event it belongs to. The other trap is a firm that already audited last year's plan.",
+          "text": "The DOL's rules look back over the period covered by the statements, so a firm whose partners had owned the sponsor's stock in that period would be shut out even after selling it. For a widely held company, that could exclude almost every large firm. The exception gives a new auditor a way in.\n\n**What it covers.** Only **publicly traded securities of the plan sponsor**. Shares of a private employer are not covered, and neither are other ties, such as a seat on the board.\n\n**Condition 1: a new auditor.** The firm did not audit the plan for the immediately preceding fiscal year. A continuing auditor should have been free of such holdings all along.\n\n**Condition 2: sold in time.** The firm, its partners, shareholder employees, and professional employees, and their immediate families must have disposed of every such holding before the **earlier** of two events: signing the initial engagement letter, and beginning any audit, review, or attest procedures. **Planning counts** as a procedure.\n\n**What it does not excuse.** The exception forgives the past only. Anyone covered by the rules who still holds the stock during the engagement or at the opinion date impairs independence.\n\nThe trap to watch for gives two dates and a sale that falls between them. Take the earlier date, whichever event it belongs to. The other trap is a firm that already audited last year's plan.",
           "followups": [
             "What makes a security publicly traded under this rule?",
             "Why does the DOL look back at the audited period?",
@@ -1918,7 +1918,7 @@
         "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-plain": 1,
         "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-example": 2,
         "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-matters": 3,
-        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-detail": 1
+        "aud-sec-pcaob-and-other-independence-rules.dol-new-auditor-exception.card-detail": 2
       }
     }
   ]

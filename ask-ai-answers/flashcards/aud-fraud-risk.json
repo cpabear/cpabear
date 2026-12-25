@@ -6,9 +6,9 @@
       "hash": "16133036f64f",
       "answers": [
         {
-          "id": "aud-fraud-risk.responsibility-for-fraud.card-detail.v1",
+          "id": "aud-fraud-risk.responsibility-for-fraud.card-detail.v2",
           "preset": "card-detail",
-          "text": "Three groups have a part in this, and an exam question may check whether you can keep their roles apart.\n\n**Management** runs the business every day. It decides who can approve a payment, who counts the stock, and whether anyone compares the two. Only someone inside can put those controls in place and keep them working, so preventing and detecting fraud starts there.\n\n**Those charged with governance,** such as the board, oversee management. They matter most when the threat is management itself.\n\n**The auditor** is outside. The auditor does not design the controls and looks at only part of the year's transactions, often after the fact. The job is to plan and perform the audit to obtain **reasonable assurance** that the statements are free of **material** misstatement.\n\nEach of those limits carries weight:\n\n- **Reasonable** means a high level of assurance, but not a guarantee. A well-planned audit can miss a fraud that was hidden by forgery or collusion.\n- **Material** means that a small theft is outside the target, although the auditor still reports one that comes to light.\n- **Fraud or error** means that the auditor cannot say, \"That was fraud, so it was not our concern.\"\n\nTwo wrong answers come up often. One makes the auditor primarily responsible for preventing fraud. The other says that the auditor has no responsibility for fraud at all. The truth sits between them.",
+          "text": "Three groups have a part in this, and an exam question may check whether you can keep their roles apart.\n\n**Management** runs the business every day. It decides who can approve a payment, who counts the stock, and whether anyone compares the two. Only someone inside can put those controls in place and keep them working, so preventing and detecting fraud starts there.\n\n**Those charged with governance,** such as the board, oversee management. They matter most when the threat is management itself.\n\n**The auditor** is outside. The auditor does not design the controls and looks at only part of the year's transactions, often after the fact. The job is to plan and perform the audit to obtain **reasonable assurance** that the statements are free of **material** misstatement.\n\nEach of those limits carries weight:\n\n- **Reasonable** means a high level of assurance, but not a guarantee. A well-planned audit can miss a fraud that was hidden by forgery or collusion.\n- **Material** means that a small theft is outside the target, although the auditor still reports one that comes to light.\n- **Fraud or error** means that the auditor cannot say, \"That was fraud, so it was not our concern.\"\n\nThere are two wrong answers to watch for. One makes the auditor primarily responsible for preventing fraud. The other says that the auditor has no responsibility for fraud at all. The truth sits between them.",
           "followups": [
             "Why is the risk of missing fraud higher than for error?",
             "What steps does the auditor take to look for fraud?",
@@ -46,7 +46,7 @@
         "aud-fraud-risk.responsibility-for-fraud.card-plain": 1,
         "aud-fraud-risk.responsibility-for-fraud.card-example": 2,
         "aud-fraud-risk.responsibility-for-fraud.card-matters": 2,
-        "aud-fraud-risk.responsibility-for-fraud.card-detail": 1
+        "aud-fraud-risk.responsibility-for-fraud.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "1e1eef43bb1f",
       "answers": [
         {
-          "id": "aud-fraud-risk.fraud-triangle.card-detail.v1",
+          "id": "aud-fraud-risk.fraud-triangle.card-detail.v2",
           "preset": "card-detail",
-          "text": "The triangle describes what is generally present when fraud occurs. It helps the auditor ask where fraud is likely, instead of guessing who looks dishonest.\n\n1. **Incentive or pressure** answers \"why would someone want to?\" It may come from the company (a bonus, an earnings forecast, a debt covenant) or from private life (debts, illness, gambling).\n2. **Opportunity** answers \"how could they?\" Weak controls, one person doing incompatible jobs, a board that asks nothing, or a position from which controls can be overridden.\n3. **Attitude or rationalization** answers \"how could they live with it?\" Most people who commit fraud do not think of themselves as criminals. They tell themselves that they are borrowing, that they are owed the money, or that everyone does it.\n\n**How the auditor uses it.** Fraud risk factors are grouped under the three conditions. The auditor does not have to see all three before identifying a risk. Rationalization in particular may never be visible, because it lives in someone's head. One strong condition can be enough.\n\n**What it does not say.** The conditions do not prove fraud. Many people have debts and opportunities and stay honest.\n\nThe exam mostly asks you to match a fact to a side. \"Wants to\" facts are pressure, \"able to\" facts are opportunity, and \"feels entitled to\" facts are attitude. A dominant chief executive is usually opportunity, since the effect is that nobody can say no.",
+          "text": "The triangle describes what is generally present when fraud occurs. It helps the auditor ask where fraud is likely, instead of guessing who looks dishonest.\n\n1. **Incentive or pressure** answers \"why would someone want to?\" It may come from the company (a bonus, an earnings forecast, a debt covenant) or from private life (debts, illness, gambling).\n2. **Opportunity** answers \"how could they?\" Weak controls, one person doing incompatible jobs, a board that asks nothing, or a position from which controls can be overridden.\n3. **Attitude or rationalization** answers \"how could they live with it?\" Most people who commit fraud do not think of themselves as criminals. They tell themselves that they are borrowing, that they are owed the money, or that everyone does it.\n\n**How the auditor uses it.** Fraud risk factors are grouped under the three conditions. The auditor does not have to see all three before identifying a risk. Rationalization in particular may never be visible, because it lives in someone's head. One strong condition can be enough.\n\n**What it does not say.** The conditions do not prove fraud. Many people have debts and opportunities and stay honest.\n\nOn the exam, be ready to match a fact to a side. \"Wants to\" facts are pressure, \"able to\" facts are opportunity, and \"feels entitled to\" facts are attitude. A dominant chief executive is usually opportunity, since the effect is that nobody can say no.",
           "followups": [
             "Which side do internal controls act on?",
             "Where does a tight debt covenant fit?",
@@ -382,7 +382,7 @@
         "aud-fraud-risk.fraud-triangle.card-plain": 1,
         "aud-fraud-risk.fraud-triangle.card-example": 2,
         "aud-fraud-risk.fraud-triangle.card-matters": 2,
-        "aud-fraud-risk.fraud-triangle.card-detail": 1
+        "aud-fraud-risk.fraud-triangle.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-fraud-risk.fraud-steps-in-order.card-example.v2",
+          "id": "aud-fraud-risk.fraud-steps-in-order.card-example.v3",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP audits Polar Inc., which has had four clean years.\n\n1. **Skepticism.** The team does not let the four years settle the question.\n2. **Discussion.** A senior mentions that Polar's stock options vest if revenue tops $50,000,000.\n3. **Information.** December sales were double November's, and full-year revenue came to $50,300,000.\n4. **Assessment.** The team identifies a fraud risk in year-end cutoff and treats it as significant.\n5. **Response.** It examines shipping documents for the last week of December and the first week of January.\n6. **Evaluation.** $700,000 was shipped in January and recorded in December, with changed dates. Correct revenue is $50,300,000 - $700,000 = $49,600,000, below the target. The changed dates suggest intent, so the team reconsiders management's word on other matters.\n7. **Communication.** It goes to the audit committee, because management appears to be involved.\n\n**Change one fact.** The dates were not altered. A new clerk had used the order date by mistake, in both directions. The first five steps would be the same. In step 6 the team would conclude that it had probably found an error, propose a correction, and have no management fraud to report.",
+          "text": "Honeycomb & Hollow LLP audits Polar Inc., which has had four clean years.\n\n1. **Skepticism.** The team does not let the four years settle the question.\n2. **Discussion.** A senior mentions that Polar's stock options vest if revenue tops $50,000,000.\n3. **Information.** December sales were double November's, and full-year revenue came to $50,300,000.\n4. **Assessment.** The team identifies a fraud risk in year-end cutoff and treats it as significant.\n5. **Response.** It examines shipping documents for the last week of December and the first week of January.\n6. **Evaluation.** $700,000 was shipped in January and recorded in December, with changed dates. Correct revenue is $50,300,000 - $700,000 = $49,600,000, below the target. The changed dates suggest intent, so the team reconsiders management's word on other matters.\n7. **Communication.** It goes to the audit committee, because management appears to be involved.\n\n**Change one fact.** The dates were not altered. A new clerk had typed some shipping dates wrongly, in both directions. The first five steps would be the same. In step 6 the team would conclude that it had probably found an error, propose a correction, and have no management fraud to report.",
           "followups": [
             "Why the audit committee and not just the CFO?",
             "What other parts of the audit does this finding change?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "aud-fraud-risk.fraud-steps-in-order.card-plain": 1,
-        "aud-fraud-risk.fraud-steps-in-order.card-example": 2,
+        "aud-fraud-risk.fraud-steps-in-order.card-example": 3,
         "aud-fraud-risk.fraud-steps-in-order.card-matters": 2,
         "aud-fraud-risk.fraud-steps-in-order.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-fraud-risk.fraud-inquiries.card-example.v2",
+          "id": "aud-fraud-risk.fraud-inquiries.card-example.v3",
           "preset": "card-example",
-          "text": "Honeycomb & Hollow LLP makes its fraud inquiries at Panda Industries.\n\n1. **The CFO:** \"No fraud, known or suspected.\"\n2. **The audit committee chair:** the committee gets a fraud report every quarter, and the last one listed a hotline call about the Denver branch.\n3. **The head of internal audit:** the caller said that the branch manager signs time cards for people who no longer work there.\n4. **A payroll clerk in Denver:** two former employees still appear in the pay run, at about $3,500 a month each.\n\nThe auditor now has something specific to test. Two people × $3,500 × 6 months since they left = $42,000 of possible false wages. The team traces the payments to bank accounts and asks who holds them.\n\n**Change one fact.** The auditor had asked only the CFO. The answer was \"none\", and nothing in the file would have pointed to Denver. The CFO may have forgotten the call or may have preferred not to mention it. Either way, the auditor now also wonders what else that \"none\" left out, and gives the CFO's other answers a closer look.",
+          "text": "Honeycomb & Hollow LLP makes its fraud inquiries at Panda Industries.\n\n1. **The CFO:** \"No fraud, known or suspected.\"\n2. **The audit committee chair:** the committee gets a fraud report every quarter, and the last one listed a hotline call about the Denver branch.\n3. **The head of internal audit:** the caller said that the branch manager signs time cards for people who no longer work there.\n4. **A payroll clerk in Denver:** two former employees still appear in the pay run, at about $3,500 a month each.\n\nThe auditor now has something specific to test. Two people × $3,500 × 6 months since they left = $42,000 of possible false wages. The team traces the payments to bank accounts and asks who holds them.\n\n**Change one fact.** The auditor had asked only the CFO. The answer was \"none\", and nothing in the file would have pointed to Denver. The CFO may have forgotten the call or may have preferred not to mention it. Either way, an auditor who has heard the other answers also wonders what else that \"none\" left out, and gives the CFO's other answers a closer look.",
           "followups": [
             "Is this misappropriation or fraudulent reporting?",
             "What procedure would search for more false employees?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "aud-fraud-risk.fraud-inquiries.card-plain": 1,
-        "aud-fraud-risk.fraud-inquiries.card-example": 2,
+        "aud-fraud-risk.fraud-inquiries.card-example": 3,
         "aud-fraud-risk.fraud-inquiries.card-matters": 3,
         "aud-fraud-risk.fraud-inquiries.card-detail": 1
       }
@@ -678,9 +678,9 @@
       "hash": "edb1550fc7f9",
       "answers": [
         {
-          "id": "aud-fraud-risk.fraud-risk-is-significant.card-detail.v1",
+          "id": "aud-fraud-risk.fraud-risk-is-significant.card-detail.v2",
           "preset": "card-detail",
-          "text": "A **significant risk** is one that needs special attention in the audit. Some risks reach that level only after the auditor weighs them. An assessed fraud risk goes there automatically. There is no debate about whether it is serious enough, because someone may be working to hide the misstatement.\n\n**What follows from the label.** The auditor must evaluate the entity's related controls in two respects:\n\n- **Design.** If the control worked as intended, would it prevent or detect this fraud?\n- **Implementation.** Does the control exist, and is it in use? A line in a manual does not count.\n\nThe auditor does this even without planning to rely on the controls. Knowing that nothing stands between a false order and the revenue account changes the assessment and the procedures.\n\n**What the label does not require.** Evaluating design and implementation is not the same as testing **operating effectiveness**, which asks whether the control worked throughout the period. That testing is needed only if the auditor means to rely on the control, or if substantive procedures alone cannot provide enough evidence.\n\nFraud risks are assessed at the financial statement level and at the assertion level, and both kinds are significant.\n\nOn the exam, wrong choices grade the risk (\"moderate, because management seems honest\") or let the auditor skip the controls because the plan is to use substantive tests. Neither is allowed.",
+          "text": "A **significant risk** is one that needs special attention in the audit. Some risks reach that level only after the auditor weighs them. An assessed fraud risk goes there automatically. There is no debate about whether it is serious enough, because someone may be working to hide the misstatement.\n\n**What follows from the label.** The auditor must evaluate the entity's related controls in two respects:\n\n- **Design.** If the control worked as intended, would it prevent or detect this fraud?\n- **Implementation.** Does the control exist, and is it in use? A line in a manual does not count.\n\nThe auditor does this even without planning to rely on the controls. Knowing that nothing stands between a false order and the revenue account changes the assessment and the procedures.\n\n**What the label does not require.** Evaluating design and implementation is not the same as testing **operating effectiveness**, which asks whether the control worked throughout the period. That testing is needed only if the auditor means to rely on the control, if substantive procedures alone cannot provide enough evidence, or in an integrated audit.\n\nFraud risks are assessed at the financial statement level and at the assertion level, and both kinds are significant.\n\nOn the exam, wrong choices grade the risk (\"moderate, because management seems honest\") or let the auditor skip the controls because the plan is to use substantive tests. Neither is allowed.",
           "followups": [
             "How does the auditor respond to a significant risk?",
             "Which fraud risks are presumed in an audit?",
@@ -718,7 +718,7 @@
         "aud-fraud-risk.fraud-risk-is-significant.card-plain": 1,
         "aud-fraud-risk.fraud-risk-is-significant.card-example": 2,
         "aud-fraud-risk.fraud-risk-is-significant.card-matters": 2,
-        "aud-fraud-risk.fraud-risk-is-significant.card-detail": 1
+        "aud-fraud-risk.fraud-risk-is-significant.card-detail": 2
       }
     },
     {
@@ -738,9 +738,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-fraud-risk.overall-responses-to-fraud.card-example.v2",
+          "id": "aud-fraud-risk.overall-responses-to-fraud.card-example.v3",
           "preset": "card-example",
-          "text": "Grizzly Inc.'s new CEO will receive stock worth $1,000,000 if profit rises 20%. Honeycomb & Hollow LLP assesses a higher risk of fraudulent reporting and responds in three ways.\n\n1. **People.** A manager with ten years in the industry replaces a first-year supervisor and reviews the work every week.\n2. **Policies.** The team asks why Grizzly suddenly lengthened the useful lives of its machines from 8 to 12 years. On $4,800,000 of machines, yearly depreciation falls from $600,000 to $400,000, which adds $200,000 to pretax income. Is there support, or only a target?\n3. **Unpredictability.** The team plans to visit the Tulsa warehouse, which it has never visited, and gives little notice.\n\nNone of the three names a particular test. They change how the whole audit is done.\n\n**Change one fact.** The only worry is that one salesperson may have booked early orders to earn a commission. That risk is confined to certain sales, so the main response belongs at the assertion level: checking those orders against shipping documents. Replacing the supervisor and reviewing every accounting policy would be more than the risk calls for.",
+          "text": "Grizzly Inc.'s new CEO will receive stock worth $1,000,000 if profit rises 20%. Honeycomb & Hollow LLP assesses a higher risk of fraudulent reporting and responds in three ways.\n\n1. **People.** A manager with ten years in the industry replaces a first-year supervisor and reviews the work every week.\n2. **Policies.** The team asks why Grizzly suddenly lengthened the useful lives of its machines from 8 to 12 years. On $4,800,000 of new machines with no salvage value, yearly straight-line depreciation falls from $600,000 to $400,000, which adds $200,000 to pretax income. Is there support, or only a target?\n3. **Unpredictability.** The team plans to visit the Tulsa warehouse, which it has never visited, and gives little notice.\n\nNone of the three names a particular test. They change how the whole audit is done.\n\n**Change one fact.** The only worry is that one salesperson may have booked early orders to earn a commission. That risk is confined to certain sales, so the main response belongs at the assertion level: checking those orders against shipping documents. Replacing the supervisor and reviewing every accounting policy would be more than the risk calls for.",
           "followups": [
             "Is the CEO's stock award pressure or opportunity?",
             "What evidence would support the longer useful lives?",
@@ -764,7 +764,7 @@
       ],
       "versions": {
         "aud-fraud-risk.overall-responses-to-fraud.card-plain": 2,
-        "aud-fraud-risk.overall-responses-to-fraud.card-example": 2,
+        "aud-fraud-risk.overall-responses-to-fraud.card-example": 3,
         "aud-fraud-risk.overall-responses-to-fraud.card-matters": 2,
         "aud-fraud-risk.overall-responses-to-fraud.card-detail": 1
       }
@@ -870,9 +870,9 @@
       "hash": "c491e7a701a9",
       "answers": [
         {
-          "id": "aud-fraud-risk.false-credit-memo-response.card-detail.v1",
+          "id": "aud-fraud-risk.false-credit-memo-response.card-detail.v2",
           "preset": "card-detail",
-          "text": "Start with how the theft works, because that shows where it leaves a mark.\n\n1. A customer pays, and the clerk keeps the money.\n2. The payment cannot be recorded, so the customer's account still shows a balance.\n3. If the balance stays open, the customer will get a bill and complain. So the clerk records a **credit memo**, as if goods had been returned or a price had been reduced. The balance drops to zero.\n\nNow the company's records agree with one another. The false step is the credit, and the person who knows that it is false is the **customer**, who paid in full and sent nothing back.\n\n**Why ask about activity and not only the balance?** The customer believes that the account is settled, and the books say the same. A letter that asks \"Do you owe $0?\" brings a truthful yes. A letter that lists the credits gives the customer something to disagree with.\n\n**Why the other choices fail.** Observing inventory shows what is on the shelves, and this theft took cash. A payroll search looks for false employees. Recalculating invoices proves only that the arithmetic is right.\n\nThis question can appear on the exam because it tests fit. Several choices will be real, respectable procedures. Pick the one that meets the scheme where it had to be hidden: here, credits posted to customers' accounts.",
+          "text": "Start with how the theft works, because that shows where it leaves a mark.\n\n1. A customer pays, and the clerk keeps the money.\n2. The payment cannot be recorded, so the customer's account still shows a balance.\n3. If the balance stays open, the customer will get a bill and complain. So the clerk records a **credit memo**, as if goods had been returned or a price had been reduced. The balance drops to zero.\n\nNow the company's records agree with one another. The false step is the credit, and the person who knows that it is false is the **customer**, who paid in full and sent nothing back.\n\n**Why ask about activity and not only the balance?** The customer believes that the account is settled, and the books say the same. A letter that asks \"Do you owe $0?\" brings a truthful yes. A letter that lists the credits gives the customer something to disagree with.\n\n**Why the other choices fail.** Observing inventory shows what is on the shelves, and this theft took cash. A payroll search looks for false employees. Recalculating invoices proves only that the arithmetic is right.\n\nThis question can appear on the exam because it tests fit. Several choices may be real, respectable procedures. Pick the one that meets the scheme where it had to be hidden: here, credits posted to customers' accounts.",
           "followups": [
             "Which duties should be kept from a cash clerk?",
             "What other procedures suit misappropriation risks?",
@@ -910,7 +910,7 @@
         "aud-fraud-risk.false-credit-memo-response.card-plain": 1,
         "aud-fraud-risk.false-credit-memo-response.card-example": 2,
         "aud-fraud-risk.false-credit-memo-response.card-matters": 2,
-        "aud-fraud-risk.false-credit-memo-response.card-detail": 1
+        "aud-fraud-risk.false-credit-memo-response.card-detail": 2
       }
     },
     {
@@ -966,9 +966,9 @@
       "hash": "140ac7326577",
       "answers": [
         {
-          "id": "aud-fraud-risk.match-misappropriation-response.card-detail.v1",
+          "id": "aud-fraud-risk.match-misappropriation-response.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each response is built around how that asset tends to disappear.\n\n- **Cash: count it at or near year-end.** Cash can be taken and put back for a few days, so a count in October says little about December 31. Counting near the balance sheet date tests the amount that the statements report. The same reasoning applies to securities that can be converted easily.\n- **Inventory: analyze shortages by location or product type.** Every business loses some stock. A company-wide figure blends good sites with bad ones. Broken down, the shortage may turn out to be one store or one product, and that pattern points to theft.\n- **Expense reports: review those of senior management.** The auditor looks at the **level** (are the amounts reasonable?) and the **propriety** (was there a business purpose?). Senior people are chosen because few employees will question their claims.\n\nOther responses belong to the same family: confirming credit memos with customers, analyzing recoveries of written-off accounts, reviewing the authorization and carrying value of loans to senior management and related parties, and searching for fake vendors and employees.\n\nOn the exam, a matching question will offer a sound procedure beside the wrong asset. Ask what the procedure would show if the theft had happened. Counting cash shows nothing about a stolen drill, and a shortage report shows nothing about a holiday charged to the company.",
+          "text": "Each response is built around how that asset tends to disappear.\n\n- **Cash: count it at or near year-end.** Cash can be taken and put back for a few days, so a count in October says little about December 31. Counting near the balance sheet date tests the amount that the statements report. The same reasoning applies to securities that can be converted easily.\n- **Inventory: analyze shortages by location or product type.** Every business loses some stock. A company-wide figure blends good sites with bad ones. Broken down, the shortage may turn out to be one store or one product, and that pattern points to theft.\n- **Expense reports: review those of senior management.** The auditor looks at the **level** (are the amounts reasonable?) and the **propriety** (was there a business purpose?). Senior people are chosen because few employees will question their claims.\n\nOther responses belong to the same family: confirming credit memos with customers, analyzing recoveries of written-off accounts, reviewing the authorization and carrying value of loans to senior management and related parties, and searching for fake vendors and employees.\n\nOn the exam, a matching question may offer a sound procedure beside the wrong asset. Ask what the procedure would show if the theft had happened. Counting cash shows nothing about a stolen drill, and a shortage report shows nothing about a holiday charged to the company.",
           "followups": [
             "How could loans to executives hide a theft?",
             "What do recoveries of written-off accounts reveal?",
@@ -1006,7 +1006,7 @@
         "aud-fraud-risk.match-misappropriation-response.card-plain": 2,
         "aud-fraud-risk.match-misappropriation-response.card-example": 2,
         "aud-fraud-risk.match-misappropriation-response.card-matters": 3,
-        "aud-fraud-risk.match-misappropriation-response.card-detail": 1
+        "aud-fraud-risk.match-misappropriation-response.card-detail": 2
       }
     },
     {
@@ -1218,9 +1218,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "aud-fraud-risk.assets-susceptible-to-theft.card-example.v2",
+          "id": "aud-fraud-risk.assets-susceptible-to-theft.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries holds two kinds of inventory, each recorded at $500,000.\n\n1. **Industrial ovens.** There are 25, at $500,000 ÷ 25 = $20,000 each. Each is the size of a van. Taking one needs a truck and a buyer with a bakery.\n2. **Phone batteries.** There are 10,000, at $500,000 ÷ 10,000 = $50 each. They sell online within hours. They sit at a remote depot with one employee and no camera.\n\nIf one oven went missing, someone would notice that day. If 200 batteries went missing, a loss of 200 × $50 = $10,000, nobody might notice until the next count.\n\nHoneycomb & Hollow LLP assesses a higher risk of misappropriation for the batteries. It counts them at year-end and studies past shortages at the depot. The ovens get a quick count.\n\n**Change one fact.** Panda moves the batteries to its main warehouse, into a locked cage that needs two people to open, with a count every week. The batteries are as small and as easy to sell as before, so that part of the risk remains. The controls are now much stronger, so the opportunity is smaller, and the auditor may need less work there.",
+          "text": "Panda Industries holds two kinds of inventory, each recorded at $500,000.\n\n1. **Industrial ovens.** There are 25, at $500,000 ÷ 25 = $20,000 each. Each is the size of a van. Taking one needs a truck and a buyer with a bakery.\n2. **Phone batteries.** There are 10,000, at $500,000 ÷ 10,000 = $50 each. They sell online within hours. They sit at a remote depot with one employee and no camera.\n\nIf one oven went missing, someone would notice that day. If 200 batteries went missing, a loss of 200 × $50 = $10,000, nobody might notice until the next count.\n\nHoneycomb & Hollow LLP assesses a higher risk of misappropriation for the batteries. It counts them at year-end and studies past shortages at the depot. The ovens get a quick count.\n\n**Change one fact.** Panda moves the batteries to its main warehouse, into a locked cage that needs two people to open, with a count every week. The batteries are as small and as easy to sell as before, so that part of the risk remains. The controls are now much stronger, so the opportunity is smaller. If the auditor tests them and finds that they work, less direct testing may be needed there.",
           "followups": [
             "How might the depot employee hide missing batteries?",
             "Who else could count the batteries at the depot?",
@@ -1244,7 +1244,7 @@
       ],
       "versions": {
         "aud-fraud-risk.assets-susceptible-to-theft.card-plain": 2,
-        "aud-fraud-risk.assets-susceptible-to-theft.card-example": 2,
+        "aud-fraud-risk.assets-susceptible-to-theft.card-example": 3,
         "aud-fraud-risk.assets-susceptible-to-theft.card-matters": 3,
         "aud-fraud-risk.assets-susceptible-to-theft.card-detail": 1
       }

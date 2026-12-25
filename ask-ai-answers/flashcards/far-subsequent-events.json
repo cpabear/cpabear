@@ -102,9 +102,9 @@
       "hash": "48e9d120c2a0",
       "answers": [
         {
-          "id": "far-subsequent-events.available-to-be-issued.card-detail.v1",
+          "id": "far-subsequent-events.available-to-be-issued.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both conditions must be met, and the later one sets the date. The idea is that the statements are finished and could be handed to anyone who asks, whether or not anyone has asked.\n\n**Complete under GAAP.** The statements must be in the form and format GAAP requires, and that includes the notes. A set with accurate numbers but an unfinished debt note is not complete.\n\n**All necessary approvals.** Whose approval is needed depends on the company. It might be management alone, the board, or the owners. A finished draft waiting for a required signature is still a draft, because someone could send it back for changes.\n\n**What does not matter:**\n\n- **Distribution.** Mailing the statements or posting them online is what makes them issued, not available to be issued. It often happens later.\n- **The day the numbers were finished,** if approval comes afterward.\n\n**Who uses this date.** Most entities that are not SEC filers close their evaluation of subsequent events on it, and state and local governments do too. SEC filers do not. They look through the date the statements are issued.\n\nOn the exam, expect a timeline with four or five dates: a draft, a complete set, an approval, and a mailing. Find the first day on which both conditions hold. The mailing date is the usual wrong answer, since it looks like the final step.",
+          "text": "Both conditions must be met, and the later one sets the date. The idea is that the statements are finished and could be handed to anyone who asks, whether or not anyone has asked.\n\n**Complete under GAAP.** The statements must be in the form and format GAAP requires, and that includes the notes. A set with accurate numbers but an unfinished debt note is not complete.\n\n**All necessary approvals.** Whose approval is needed depends on the company. It might be management alone, the board, or the owners. A finished draft waiting for a required signature is still a draft, because someone could send it back for changes.\n\n**What does not matter:**\n\n- **Distribution.** Mailing the statements or posting them online is what makes them issued, not available to be issued. It often happens later.\n- **The day the numbers were finished,** if approval comes afterward.\n\n**Who uses this date.** Most entities that are not SEC filers close their evaluation of subsequent events on it, and state and local governments do too. SEC filers do not. They look through the date the statements are issued.\n\nAn exam question may give a timeline with four or five dates: a draft, a complete set, an approval, and a mailing. Find the first day on which both conditions hold. The mailing date is a tempting wrong answer, since it looks like the final step.",
           "followups": [
             "Why do SEC filers use a different date?",
             "Must the notes say which kind of date was used?",
@@ -142,7 +142,7 @@
         "far-subsequent-events.available-to-be-issued.card-plain": 1,
         "far-subsequent-events.available-to-be-issued.card-example": 2,
         "far-subsequent-events.available-to-be-issued.card-matters": 2,
-        "far-subsequent-events.available-to-be-issued.card-detail": 1
+        "far-subsequent-events.available-to-be-issued.card-detail": 2
       }
     },
     {
@@ -294,9 +294,9 @@
       "hash": "8d34f9e1e24a",
       "answers": [
         {
-          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-detail.v1",
+          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-detail.v2",
           "preset": "card-detail",
-          "text": "The accident happened during the year, so the obligation existed on December 31. What the company lacked was the exact amount. The settlement supplies it while the statements can still be changed, so the estimate of $90,000 gives way to $140,000.\n\n**Why the settlement date does not matter.** A settlement is only the end of the story. The condition that created the liability was the accident. New information about an old condition is a Type I event, and Type I events adjust the statements.\n\n**Why only $50,000 is recorded.** The first $90,000 is already in the liability and already in this year's loss. The entry adds what is missing.\n\n**What would change the treatment:**\n\n- **The accident happens after year-end.** The obligation is new, so this is a Type II event. Nothing is accrued at December 31.\n- **The settlement comes after the statements are issued.** The window has closed. The extra $50,000 goes into the next period.\n- **The settlement is lower than the accrual.** The rule works in both directions. A settlement of $70,000 would reduce the liability and the loss by $20,000.\n- **The company is the plaintiff.** Then the settlement is a gain, which is not recognized until it is realized.\n\nDisclosure alone is a common wrong answer. It would be right for an event that began after year-end. Here the company would be publishing a liability that it knows is too low, and a note does not correct that.",
+          "text": "The accident happened during the year, so the obligation existed on December 31. What the company lacked was the exact amount. The settlement supplies it while the statements can still be changed, so the estimate of $90,000 gives way to $140,000.\n\n**Why the settlement date does not matter.** A settlement is only the end of the story. The condition that created the liability was the accident. New information about an old condition is a Type I event, and Type I events adjust the statements.\n\n**Why only $50,000 is recorded.** The first $90,000 is already in the liability and already in this year's loss. The entry adds what is missing.\n\n**What would change the treatment:**\n\n- **The accident happens after year-end.** The obligation is new, so this is a Type II event. Nothing is accrued at December 31.\n- **The settlement comes after the statements are issued.** The window has closed. The extra $50,000 goes into the next period.\n- **The settlement is lower than the accrual.** The rule works in both directions. A settlement of $70,000 would reduce the liability and the loss by $20,000.\n- **The company is the plaintiff.** Then the settlement is a gain, which is not recognized until it is realized.\n\nDisclosure alone is not enough. It would be right for an event that began after year-end. Here the company would be publishing a liability that it knows is too low, and a note does not correct that.",
           "followups": [
             "What if nothing had been accrued at year-end?",
             "Does it matter when the suit was filed?",
@@ -306,9 +306,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-steps.v2",
+          "id": "far-subsequent-events.lawsuit-settlement-adjustment.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the event.** The accident happened before year-end, so the settlement is evidence about a condition that already existed. It is Type I, and the statements are adjusted.\n2. **Find what the liability should be.** The settlement fixes the amount at $140,000. No estimate is needed any more.\n3. **Find what is already recorded.** The company accrued $90,000 at year-end.\n4. **Record the difference.** $140,000 - $90,000 = **$50,000**. Debit the loss, because this year's cost was understated, and credit the liability, because the company owes more than it had recorded.\n5. **Check the balances.** The liability is $90,000 + $50,000 = $140,000, which matches the settlement. The year's total loss from the accident is $140,000 as well.\n\nThe most common mistake is to record the whole settlement and forget the accrual. That leaves a liability of $90,000 + $140,000 = $230,000, which is $90,000 too high.\n\nAnother is to make no entry and only disclose the settlement. The liability then stays at $90,000, which is $50,000 too low.",
+          "text": "1. **Classify the event.** The accident happened before year-end, so the settlement is evidence about a condition that already existed. It is Type I, and the statements are adjusted.\n2. **Find what the liability should be.** The settlement fixes the amount at $140,000. No estimate is needed any more.\n3. **Find what is already recorded.** The company accrued $90,000 at year-end.\n4. **Record the difference.** $140,000 - $90,000 = **$50,000**. Debit the loss, because this year's cost was understated, and credit the liability, because the company owes more than it had recorded.\n5. **Check the balances.** The liability is $90,000 + $50,000 = $140,000, which matches the settlement. The year's total loss from the accident is $140,000 as well.\n\nAn easy mistake is to record the whole settlement and forget the accrual. That leaves a liability of $90,000 + $140,000 = $230,000, which is $90,000 too high.\n\nAnother is to make no entry and only disclose the settlement. The liability then stays at $90,000, which is $50,000 too low.",
           "followups": [
             "What if the settlement had been $75,000?",
             "What if the accident had happened in January?",
@@ -332,9 +332,9 @@
       ],
       "versions": {
         "far-subsequent-events.lawsuit-settlement-adjustment.card-plain": 1,
-        "far-subsequent-events.lawsuit-settlement-adjustment.card-steps": 2,
+        "far-subsequent-events.lawsuit-settlement-adjustment.card-steps": 3,
         "far-subsequent-events.lawsuit-settlement-adjustment.card-matters": 2,
-        "far-subsequent-events.lawsuit-settlement-adjustment.card-detail": 1
+        "far-subsequent-events.lawsuit-settlement-adjustment.card-detail": 2
       }
     },
     {
@@ -342,9 +342,9 @@
       "hash": "3ecad524fe14",
       "answers": [
         {
-          "id": "far-subsequent-events.suit-filed-after-year-end.card-detail.v1",
+          "id": "far-subsequent-events.suit-filed-after-year-end.card-detail.v2",
           "preset": "card-detail",
-          "text": "The accident creates the obligation, and the suit only asserts it. If the accident happened before year-end, the condition existed at the balance sheet date, so what the company learns before issuance is evidence about year-end.\n\n**What Type I means here.** The company does not automatically record a loss because a suit was filed. It uses the usual test for a loss contingency, with what it knows before the statements are released:\n\n- **Probable, and the amount can be reasonably estimated:** accrue the loss at year-end.\n- **Reasonably possible, or probable but not estimable:** disclose the claim rather than accrue it.\n- **Settled before issuance:** the settlement gives the amount, and the accrual is adjusted to it.\n\n**What Type II means for the January accident.** On December 31, nobody had been hurt. The company accrues nothing for the old year, however certain the loss is by February. It discloses the suit if leaving it out would mislead readers, and the loss belongs to the new year.\n\n**How an exam question may hide the answer.** The question usually gives several dates: the accident, the filing, the settlement, and the issuance. The filing date is there to draw your eye. Use the accident date to choose the type, and the issuance date to check that the news arrived inside the window.\n\nThe same thinking applies to other claims. For a product that failed, look at when the failure happened, not when the customer complained.",
+          "text": "The accident creates the obligation, and the suit only asserts it. If the accident happened before year-end, the condition existed at the balance sheet date, so what the company learns before issuance is evidence about year-end.\n\n**What Type I means here.** The company does not automatically record a loss because a suit was filed. It uses the usual test for a loss contingency, with what it knows before the statements are released:\n\n- **Probable, and the amount can be reasonably estimated:** accrue the loss at year-end.\n- **Reasonably possible, or probable but not estimable:** disclose the claim rather than accrue it.\n- **Settled before issuance:** the settlement gives the amount, and the accrual is adjusted to it.\n\n**What Type II means for the January accident.** On December 31, nobody had been hurt. The company accrues nothing for the old year, however certain the loss is by February. It discloses the suit if leaving it out would mislead readers, and the loss belongs to the new year.\n\n**How an exam question may hide the answer.** The question may give several dates: the accident, the filing, the settlement, and the issuance. The filing date is there to draw your eye. Use the accident date to choose the type, and the issuance date to check that the news arrived inside the window.\n\nThe same thinking applies to other claims. For a product that failed, look at when the failure happened, not when the customer complained.",
           "followups": [
             "What if the company wins the suit as plaintiff?",
             "What entry adjusts an accrual after a settlement?",
@@ -382,7 +382,7 @@
         "far-subsequent-events.suit-filed-after-year-end.card-plain": 1,
         "far-subsequent-events.suit-filed-after-year-end.card-example": 2,
         "far-subsequent-events.suit-filed-after-year-end.card-matters": 3,
-        "far-subsequent-events.suit-filed-after-year-end.card-detail": 1
+        "far-subsequent-events.suit-filed-after-year-end.card-detail": 2
       }
     },
     {
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-subsequent-events.pro-forma-data.card-steps.v2",
+          "id": "far-subsequent-events.pro-forma-data.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Classify the event.** The bonds were issued in January, after the balance sheet date. They are a new event, so the year-end numbers are not adjusted.\n2. **Find liabilities on the balance sheet.** Report what the company owed on December 31: **$3,000,000**. The bonds are left out because they did not exist.\n3. **Find pro forma liabilities.** Treat the bonds as if they had been issued on December 31: $3,000,000 + $2,000,000 = **$5,000,000**.\n4. **Remember the other side of the event.** If the bonds were sold for $2,000,000 of cash, pro forma cash is $2,000,000 higher too. Assets and liabilities rise together, and equity does not change.\n\nThe most common mistake is to report $5,000,000 on the balance sheet itself, because the bonds were issued before the statements came out. That overstates year-end liabilities by $2,000,000.\n\nThe opposite mistake is to give $3,000,000 for both figures, as if pro forma data only repeated the balance sheet. They exist to show the event's effect, so the bonds must be in them.",
+          "text": "1. **Classify the event.** The bonds were issued in January, after the balance sheet date. They are a new event, so the year-end numbers are not adjusted.\n2. **Find liabilities on the balance sheet.** Report what the company owed on December 31: **$3,000,000**. The bonds are left out because they did not exist.\n3. **Find pro forma liabilities.** Treat the bonds as if they had been issued on December 31: $3,000,000 + $2,000,000 = **$5,000,000**.\n4. **Remember the other side of the event.** If the bonds were sold for $2,000,000 of cash, pro forma cash is $2,000,000 higher too. Assets and liabilities rise together, and equity does not change.\n\nAn easy mistake is to report $5,000,000 on the balance sheet itself, because the bonds were issued before the statements came out. That overstates year-end liabilities by $2,000,000.\n\nThe opposite mistake is to give $3,000,000 for both figures, as if pro forma data only repeated the balance sheet. They exist to show the event's effect, so the bonds must be in them.",
           "followups": [
             "What would the pro forma data show for a new stock issue?",
             "What if the bonds had been issued on December 30?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-subsequent-events.pro-forma-data.card-plain": 1,
-        "far-subsequent-events.pro-forma-data.card-steps": 2,
+        "far-subsequent-events.pro-forma-data.card-steps": 3,
         "far-subsequent-events.pro-forma-data.card-matters": 2,
         "far-subsequent-events.pro-forma-data.card-detail": 1
       }
@@ -774,9 +774,9 @@
       "hash": "b4e9bb0f0eec",
       "answers": [
         {
-          "id": "far-subsequent-events.fraud-found-after-year-end.card-detail.v1",
+          "id": "far-subsequent-events.fraud-found-after-year-end.card-detail.v2",
           "preset": "card-detail",
-          "text": "The fraud had already changed the company's position on December 31, whether or not anyone knew. Finding it later corrects the company's knowledge. It does not move the loss.\n\n**Why it is Type I.** The test is when the condition arose. If money, goods, or false entries were part of last year, the draft statements are wrong as of year-end. Assets may be listed that were gone, or revenue that was never earned. Since the statements have not been issued, they are corrected.\n\n**What gets adjusted** depends on the fraud:\n\n- **Theft of cash or goods:** reduce the asset and record the loss.\n- **Fake sales:** remove the revenue and the receivables that go with it.\n- **Hidden bills:** record the expense and the liability.\n\n**If the fraud ran across year-end,** split it. The part that took place by December 31 adjusts the old year. The part that took place in January belongs to the new year and is disclosed if it is significant.\n\n**If the discovery comes after the statements are issued,** this is no longer a subsequent event. The company has published statements with an error, and it deals with them under the rules for correcting errors.\n\nThe usual wrong answer is \"disclose only,\" because the discovery happened in the new year. The same trap appears with lawsuits and bankruptcies. In each case, the date of the news is a distraction, and the date of the cause is what counts.",
+          "text": "The fraud had already changed the company's position on December 31, whether or not anyone knew. Finding it later corrects the company's knowledge. It does not move the loss.\n\n**Why it is Type I.** The test is when the condition arose. If money, goods, or false entries were part of last year, the draft statements are wrong as of year-end. Assets may be listed that were gone, or revenue that was never earned. Since the statements have not been issued, they are corrected.\n\n**What gets adjusted** depends on the fraud:\n\n- **Theft of cash or goods:** reduce the asset and record the loss.\n- **Fake sales:** remove the revenue and the receivables that go with it.\n- **Hidden bills:** record the expense and the liability.\n\n**If the fraud ran across year-end,** split it. The part that took place by December 31 adjusts the old year. The part that took place in January belongs to the new year and is disclosed if it is significant.\n\n**If the discovery comes after the statements are issued,** this is no longer a subsequent event. The company has published statements with an error, and it deals with them under the rules for correcting errors.\n\nA tempting wrong answer is \"disclose only,\" because the discovery happened in the new year. The same trap appears with lawsuits and bankruptcies. In each case, the date of the news is a distraction, and the date of the cause is what counts.",
           "followups": [
             "Which other discoveries after year-end lead to an adjustment?",
             "What do revised statements say about the evaluation date?",
@@ -814,7 +814,7 @@
         "far-subsequent-events.fraud-found-after-year-end.card-plain": 1,
         "far-subsequent-events.fraud-found-after-year-end.card-example": 2,
         "far-subsequent-events.fraud-found-after-year-end.card-matters": 3,
-        "far-subsequent-events.fraud-found-after-year-end.card-detail": 1
+        "far-subsequent-events.fraud-found-after-year-end.card-detail": 2
       }
     },
     {
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-subsequent-events.cash-dividend-after-year-end.card-steps.v2",
+          "id": "far-subsequent-events.cash-dividend-after-year-end.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the amount of each dividend.** Each is $0.50 a share: 100,000 × $0.50 = $50,000.\n2. **Test the first dividend.** The board declared it on December 18, before year-end, so the company owed it on December 31. It adds **$50,000**. The January 12 payment date only says when the debt will be paid.\n3. **Test the second dividend.** The board declared it on January 28, after year-end, so nothing was owed on December 31. It adds $0, and the company discloses it if it is material.\n4. **Add the results.** $50,000 + $0 = **$50,000** of dividends payable.\n\nThe most common mistake is to count both, because both were declared before the statements were issued. That gives $50,000 + $50,000 = $100,000. The issuance date sets how long the company looks for events, not what it owed at year-end.\n\nThe other mistake is $0, on the reasoning that no cash had been paid by December 31. Cash that has not been paid yet is the reason there is a liability.",
+          "text": "1. **Find the amount of each dividend.** Each is $0.50 a share: 100,000 × $0.50 = $50,000.\n2. **Test the first dividend.** The board declared it on December 18, before year-end, so the company owed it on December 31. It adds **$50,000**. The January 12 payment date only says when the debt will be paid.\n3. **Test the second dividend.** The board declared it on January 28, after year-end, so nothing was owed on December 31. It adds $0, and the company discloses it if it is material.\n4. **Add the results.** $50,000 + $0 = **$50,000** of dividends payable.\n\nAn easy mistake is to count both, because both were declared before the statements were issued. That gives $50,000 + $50,000 = $100,000. The issuance date sets how long the company looks for events, not what it owed at year-end.\n\nAnother mistake is $0, on the reasoning that no cash had been paid by December 31. Cash that has not been paid yet is the reason there is a liability.",
           "followups": [
             "What if the first dividend had been declared on January 2?",
             "What if the January dividend were a stock dividend?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-subsequent-events.cash-dividend-after-year-end.card-plain": 1,
-        "far-subsequent-events.cash-dividend-after-year-end.card-steps": 2,
+        "far-subsequent-events.cash-dividend-after-year-end.card-steps": 3,
         "far-subsequent-events.cash-dividend-after-year-end.card-matters": 3,
         "far-subsequent-events.cash-dividend-after-year-end.card-detail": 1
       }

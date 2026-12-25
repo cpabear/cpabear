@@ -6,9 +6,9 @@
       "hash": "d8770065af78",
       "answers": [
         {
-          "id": "isc-threats-and-attacks.internal-vs-external-threat.card-detail.v1",
+          "id": "isc-threats-and-attacks.internal-vs-external-threat.card-detail.v2",
           "preset": "card-detail",
-          "text": "The label depends on how the person came to have access. The organization itself gave the temp that login, for work it had asked the temp to do. Leaving the job did not change where the access came from, and nobody switched it off.\n\n**Internal threats** come from people who have, or **had**, authorized access. That covers employees, contractors, temporary workers, and business partners with system access. **External threats** come from people who never had it and must find a way past the defenses.\n\nTwo features of the definition catch people out:\n\n- **It does not require bad intent.** An employee who emails a file to the wrong address does harm through access the organization gave, so that employee is an internal threat.\n- **It does not require a current job.** A former worker whose login still works is in the same position as an insider. The login is valid, and the person knows the systems.\n\n**Why the label matters.** It points to the control. Insiders are answered by limiting what each person can reach, splitting duties, and ending access promptly when someone leaves. Outsiders are answered by defenses at the edge, such as firewalls and strong sign-in. Here the failure was simple: access was not revoked.\n\nAn exam question may say that the temp \"no longer works there\" so that you choose external. Look past the employment status and ask where the login came from. If the organization issued it to this person, the threat is internal. If the person stole it from someone else, the threat is external.",
+          "text": "The label depends on how the person came to have access. The organization itself gave the temp that login, for work it had asked the temp to do. Leaving the job did not change where the access came from, and nobody switched it off.\n\n**Internal threats** come from people who have, or **had**, authorized access. That covers employees, contractors, temporary workers, and business partners with system access. **External threats** come from people who never had it and must find a way past the defenses.\n\nTwo features of the definition catch people out:\n\n- **It does not require bad intent.** An employee who emails a file to the wrong address does harm through access the organization gave, so that employee is an internal threat.\n- **It does not require a current job.** A former worker whose login still works is in the same position as an insider. The login is valid, and the person knows the systems.\n\n**Why the label matters.** It points to the control. Insiders are answered by limiting what each person can reach, splitting duties, and ending access promptly when someone leaves. Outsiders are answered by defenses at the edge, such as firewalls and strong sign-in. Here the failure was simple: access was not revoked.\n\nAn exam question may say that the temp \"no longer works there\" so that you choose external. Look past the employment status and ask where the login came from. If the organization issued it to this person, the threat is internal. If an outsider stole it from someone else, the threat is external.",
           "followups": [
             "What if a stranger steals the former temp's password?",
             "Why are insiders harder to detect than outsiders?",
@@ -46,7 +46,7 @@
         "isc-threats-and-attacks.internal-vs-external-threat.card-plain": 1,
         "isc-threats-and-attacks.internal-vs-external-threat.card-example": 2,
         "isc-threats-and-attacks.internal-vs-external-threat.card-matters": 2,
-        "isc-threats-and-attacks.internal-vs-external-threat.card-detail": 1
+        "isc-threats-and-attacks.internal-vs-external-threat.card-detail": 2
       }
     },
     {
@@ -390,9 +390,9 @@
       "hash": "a687ea0ce842",
       "answers": [
         {
-          "id": "isc-threats-and-attacks.virus-worm-trojan.card-detail.v1",
+          "id": "isc-threats-and-attacks.virus-worm-trojan.card-detail.v2",
           "preset": "card-detail",
-          "text": "Ask how it gets from one place to the next. That is what the three names describe.\n\n| | What it needs | Who does the work |\n|---|---|---|\n| Virus | A file or program to attach to | A user, by opening it |\n| Worm | An unrepaired flaw in networked machines | Nobody: it copies itself |\n| Trojan horse | Someone who believes it is useful | A user, by installing it |\n\n**Virus.** The code sits inside a genuine file and runs when the file runs. It then attaches itself to others. Until someone opens the file, it does nothing.\n\n**Worm.** It finds a vulnerable machine, copies itself over, and starts again from there. It needs no click, so it can spread across a company overnight.\n\n**Trojan horse.** The program may really do what it claims, and that is why people keep it. The harmful part works behind it. Unlike the other two, a Trojan does not copy itself.\n\n**The names describe spread, not harm.** Any of the three can carry ransomware or a keylogger. One attack can also combine them: a Trojan gets the first computer, and a worm carries on from there.\n\nOn the exam, underline the verb. \"Opened an attachment\" suggests a virus, \"spread by itself\" or \"no user action\" a worm, and \"downloaded a free utility\" a Trojan. The common trap is to call every infection a virus, or to call something a worm merely because many machines were affected.",
+          "text": "Ask how it gets from one place to the next. That is what the three names describe.\n\n| | What it needs | Who does the work |\n|---|---|---|\n| Virus | A file or program to attach to | A user, by opening it |\n| Worm | An unrepaired flaw in networked machines | Nobody: it copies itself |\n| Trojan horse | Someone who believes it is useful | A user, by installing it |\n\n**Virus.** The code sits inside a genuine file and runs when the file runs. It then attaches itself to others. Until someone opens the file, it does nothing.\n\n**Worm.** It finds a vulnerable machine, copies itself over, and starts again from there. It needs no click, so it can spread across a company overnight.\n\n**Trojan horse.** The program may really do what it claims, and that is why people keep it. The harmful part works behind it. Unlike the other two, a Trojan does not copy itself.\n\n**The names describe spread, not harm.** Any of the three can carry ransomware or a keylogger. One attack can also combine them: a Trojan gets the first computer, and a worm carries on from there.\n\nOn the exam, underline the verb. \"Opened an attachment\" suggests a virus, \"spread by itself\" or \"no user action\" a worm, and \"downloaded a free utility\" a Trojan. A trap to watch for is to call every infection a virus, or to call something a worm merely because many machines were affected.",
           "followups": [
             "Where does ransomware fit with these three?",
             "Which of the three does prompt patching stop best?",
@@ -430,7 +430,7 @@
         "isc-threats-and-attacks.virus-worm-trojan.card-plain": 1,
         "isc-threats-and-attacks.virus-worm-trojan.card-example": 2,
         "isc-threats-and-attacks.virus-worm-trojan.card-matters": 2,
-        "isc-threats-and-attacks.virus-worm-trojan.card-detail": 1
+        "isc-threats-and-attacks.virus-worm-trojan.card-detail": 2
       }
     },
     {
@@ -486,9 +486,9 @@
       "hash": "8a784f9514f0",
       "answers": [
         {
-          "id": "isc-threats-and-attacks.logic-bomb.card-detail.v1",
+          "id": "isc-threats-and-attacks.logic-bomb.card-detail.v2",
           "preset": "card-detail",
-          "text": "A logic bomb is harmful code hidden inside a program that otherwise works. It does nothing until its condition is met, and then it deletes files, corrupts data, or stops a system.\n\n**The condition.** It may be a date, in which case it is also called a **time bomb**. It may be an event, such as the author's name disappearing from the payroll file. Code that waits for its author to leave is the classic case.\n\n**Who plants it.** Usually an insider who can change production code, such as a programmer or an administrator. An outsider seldom has both the access and the knowledge.\n\n**Why antivirus software misses it.** Signature-based tools compare files with a list of known harmful code. This code was written once, for one company, so it is on no list. Ordinary testing may miss it too, because the condition is not met during the test.\n\n**What works.** Someone has to see the code before it goes live:\n\n- A person other than the author reviews and approves **every** change.\n- Developers cannot move their own changes into production, so the review cannot be skipped.\n- Access ends promptly when someone leaves, so that nothing can be added on the way out.\n\nThe last control does not disarm a bomb already in place. Only the first two could have kept it out.\n\nOn the exam, the clue is a delay with a trigger. Antivirus software, a firewall, and staff training are the usual wrong answers for the best control.",
+          "text": "A logic bomb is harmful code hidden inside a program that otherwise works. It does nothing until its condition is met, and then it deletes files, corrupts data, or stops a system.\n\n**The condition.** It may be a date, in which case it is also called a **time bomb**. It may be an event, such as the author's name disappearing from the payroll file. Code that waits for its author to leave is the classic case.\n\n**Who plants it.** Usually an insider who can change production code, such as a programmer or an administrator. An outsider seldom has both the access and the knowledge.\n\n**Why antivirus software misses it.** Signature-based tools compare files with a list of known harmful code. This code was written once, for one company, so it is on no list. Ordinary testing may miss it too, because the condition is not met during the test.\n\n**What works.** Someone has to see the code before it goes live:\n\n- A person other than the author reviews and approves **every** change.\n- Developers cannot move their own changes into production, so the review cannot be skipped.\n- Access ends promptly when someone leaves, so that nothing can be added on the way out.\n\nThe last control does not disarm a bomb already in place. Only the first two could have kept it out.\n\nOn the exam, the clue is a delay with a trigger. Antivirus software, a firewall, and staff training are wrong answers to watch for when a question asks for the best control.",
           "followups": [
             "How does fileless malware avoid antivirus software?",
             "Is the author of a logic bomb an internal threat?",
@@ -526,7 +526,7 @@
         "isc-threats-and-attacks.logic-bomb.card-plain": 1,
         "isc-threats-and-attacks.logic-bomb.card-example": 2,
         "isc-threats-and-attacks.logic-bomb.card-matters": 2,
-        "isc-threats-and-attacks.logic-bomb.card-detail": 1
+        "isc-threats-and-attacks.logic-bomb.card-detail": 2
       }
     },
     {
@@ -930,9 +930,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-threats-and-attacks.password-attack-types.card-example.v2",
+          "id": "isc-threats-and-attacks.password-attack-types.card-example.v3",
           "preset": "card-example",
-          "text": "Panda Industries looks through a night of failed sign-ins and sees three patterns.\n\n1. **One account, failure after failure.** The guesses look random: aaaa1, aaaa2, aaaa3. The account locks after five. The attacker was trying every combination. **Brute force.**\n2. **900 accounts, one failure each, all within an hour.** Every name on the list is a real Panda account. Someone tried a single common password on everybody. **Password spraying.**\n3. **9,000 attempts, mostly for names Panda has never had.** Twelve real accounts open on the first try. The list came from another website, so most of its names mean nothing here. The few that match open at once, because those people used the same password in both places. **Credential stuffing.**\n\nPanda locks the 12 accounts and has their owners choose new passwords.\n\n**Change one fact.** In the first pattern, the guesses are \"password,\" \"sunshine,\" and \"Panda123\" instead of random strings. The attacker is working through likely choices, so it is a **dictionary attack**. The lockout stops it in the same way.",
+          "text": "Panda Industries looks through a night of failed sign-ins and sees three patterns.\n\n1. **One account, failure after failure.** The guesses run in order: aaaa1, aaaa2, aaaa3. The account locks after five. The attacker was trying every combination. **Brute force.**\n2. **900 accounts, one failure each, all within an hour.** Every name on the list is a real Panda account. Someone tried a single common password on everybody. **Password spraying.**\n3. **9,000 attempts, mostly for names Panda has never had.** Twelve real accounts open on the first try. The list came from another website, so most of its names mean nothing here. The few that match open at once, because those people used the same password in both places. **Credential stuffing.**\n\nPanda locks the 12 accounts and has their owners choose new passwords.\n\n**Change one fact.** In the first pattern, the guesses are \"password,\" \"sunshine,\" and \"Panda123\" instead of strings in order. The attacker is working through likely choices, so it is a **dictionary attack**. The lockout stops it in the same way.",
           "followups": [
             "Which of Panda's three attackers got in?",
             "How could Panda have noticed the second pattern sooner?",
@@ -942,9 +942,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-threats-and-attacks.password-attack-types.card-matters.v2",
+          "id": "isc-threats-and-attacks.password-attack-types.card-matters.v3",
           "preset": "card-matters",
-          "text": "A defense against one of these can be useless against the others, and a company may not notice which one it is missing.\n\nSuppose Grizzly Inc. counts locked accounts each week and reports the figure to its board. Last week it was two, the lowest of the year. The board is pleased.\n\nThat same week, attackers tried 40,000 name and password pairs stolen from a hotel chain. Each pair was tried once. No account locked. On 260 customer accounts, the password was the same, and the attackers walked in.\n\n- **The customers** had chosen long, clever passwords. That did not help, because the hotel had lost them.\n- **Grizzly's report** showed improvement in the very week that the damage was done.\n- **The board** had been watching a measure that could only ever show brute force.\n\nIf someone had asked which password attacks the lockout rule covers, the gap would have been plain. The company could then have added a second proof at sign-in and an alert for many failures from one source across many accounts.\n\nKnowing the types also tells a company what to say to its customers. \"Choose a stronger password\" is good advice against guessing. After credential stuffing, what they need to hear is \"Do not use the same password anywhere else.\"",
+          "text": "A defense against one of these can be useless against the others, and a company may not notice which one it is missing.\n\nSuppose Grizzly Inc. counts locked accounts each week and reports the figure to its board. Last week it was two, the lowest of the year. The board is pleased.\n\nThat same week, attackers tried 40,000 name and password pairs stolen from a hotel chain. Each pair was tried once. No account locked. On 260 customer accounts, the password was the same, and the attackers walked in.\n\n- **The customers** had chosen long, clever passwords. That did not help, because the hotel had lost them.\n- **Grizzly's report** showed improvement in the very week that the damage was done.\n- **The board** had been watching a measure that shows only repeated guesses at one account.\n\nIf someone had asked which password attacks the lockout rule covers, the gap would have been plain. The company could then have added a second proof at sign-in and an alert for many failures from one source across many accounts.\n\nKnowing the types also tells a company what to say to its customers. \"Choose a stronger password\" is good advice against guessing. After credential stuffing, what they need to hear is \"Do not use the same password anywhere else.\"",
           "followups": [
             "Which password attack is most likely on a customer portal?",
             "How can a company screen out weak passwords?",
@@ -956,8 +956,8 @@
       ],
       "versions": {
         "isc-threats-and-attacks.password-attack-types.card-plain": 1,
-        "isc-threats-and-attacks.password-attack-types.card-example": 2,
-        "isc-threats-and-attacks.password-attack-types.card-matters": 2,
+        "isc-threats-and-attacks.password-attack-types.card-example": 3,
+        "isc-threats-and-attacks.password-attack-types.card-matters": 3,
         "isc-threats-and-attacks.password-attack-types.card-detail": 1
       }
     },
@@ -978,9 +978,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-threats-and-attacks.spraying-vs-lockout.card-steps.v2",
+          "id": "isc-threats-and-attacks.spraying-vs-lockout.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Test the lockout on one account.** The rule locks an account after 5 failures. Each account sees only 4 wrong passwords, and 4 is less than 5. No account locks.\n2. **Extend that to all accounts.** Every one of the 1,500 accounts has the same count of 4, so there are **no lockouts** at all.\n3. **Count the guesses.** 4 passwords × 1,500 accounts = **6,000 guesses**.\n4. **See how it looks hour by hour.** One password an hour means 1,500 guesses in each round, and 1,500 × 4 rounds = 6,000. In any hour, each account shows a single failure.\n5. **Compare with a single target.** Aimed at one account, the attacker is stopped after 5 guesses. Spreading them gave 6,000 ÷ 5 = 1,200 times as many.\n\n**The usual mistake** is to set the 6,000 failures against the limit of 5 and conclude that accounts must have locked, or even to compute 6,000 ÷ 5 = 1,200 lockouts. The limit applies to each account by itself, and the total never enters into it.",
+          "text": "1. **Test the lockout on one account.** The rule locks an account after 5 failures. Each account sees only 4 wrong passwords, and 4 is less than 5. No account locks.\n2. **Extend that to all accounts.** Every one of the 1,500 accounts has the same count of 4, so there are **no lockouts** at all.\n3. **Count the guesses.** 4 passwords × 1,500 accounts = **6,000 guesses**.\n4. **See how it looks hour by hour.** One password an hour means 1,500 guesses in each round, and 1,500 × 4 rounds = 6,000. In any hour, each account shows a single failure.\n5. **Compare with a single target.** Aimed at one account, the attacker is stopped after 5 guesses. Spreading them gave 6,000 ÷ 5 = 1,200 times as many.\n\n**An easy mistake** is to set the 6,000 failures against the limit of 5 and conclude that accounts must have locked, or even to compute 6,000 ÷ 5 = 1,200 lockouts. The limit applies to each account by itself, and the total never enters into it.",
           "followups": [
             "What would happen if the attacker tried a fifth password?",
             "What if the failure count reset every 30 minutes?",
@@ -1004,7 +1004,7 @@
       ],
       "versions": {
         "isc-threats-and-attacks.spraying-vs-lockout.card-plain": 1,
-        "isc-threats-and-attacks.spraying-vs-lockout.card-steps": 2,
+        "isc-threats-and-attacks.spraying-vs-lockout.card-steps": 3,
         "isc-threats-and-attacks.spraying-vs-lockout.card-matters": 2,
         "isc-threats-and-attacks.spraying-vs-lockout.card-detail": 1
       }
@@ -1062,9 +1062,9 @@
       "hash": "71561579fa33",
       "answers": [
         {
-          "id": "isc-threats-and-attacks.csrf-vs-session-hijacking.card-detail.v1",
+          "id": "isc-threats-and-attacks.csrf-vs-session-hijacking.card-detail.v2",
           "preset": "card-detail",
-          "text": "When you sign in, the website gives your browser a **session token**, a piece of data that shows you have already proved who you are. The browser sends it with each request, so you do not have to type your password for every page. Both attacks abuse that arrangement, in different ways.\n\n**Cross-site request forgery** leaves the token where it is. While you are signed in to one site, a page or message from elsewhere makes your browser send that site a request, such as adding a payee. Your browser attaches your token as usual. The site sees a genuine user on a familiar computer. The attacker never sees the token and usually never sees the reply.\n\n**Session hijacking** takes the token. The attacker may capture it on unsecured Wi-Fi, steal it with a script, or predict it if the site creates tokens in a simple pattern. The attacker then uses it from another computer and can do whatever you could.\n\n| | Whose browser acts? | What the attacker gets |\n|---|---|---|\n| Request forgery | The user's own | One action the user did not intend |\n| Session hijacking | The attacker's | The use of the whole session |\n\n**Neither one needs the password**, so a stronger password prevents neither.\n\nOn the exam, \"tricked the user's browser\" signals forgery, and \"stole or predicted the token\" signals hijacking. A frequent wrong choice is phishing, but the user here is properly signed in to the real site.",
+          "text": "When you sign in, the website gives your browser a **session token**, a piece of data that shows you have already proved who you are. The browser sends it with each request, so you do not have to type your password for every page. Both attacks abuse that arrangement, in different ways.\n\n**Cross-site request forgery** leaves the token where it is. While you are signed in to one site, a page or message from elsewhere makes your browser send that site a request, such as adding a payee. Your browser attaches your token as usual. The site sees a genuine user on a familiar computer. The attacker never sees the token and usually never sees the reply.\n\n**Session hijacking** takes the token. The attacker may capture it on unsecured Wi-Fi, steal it with a script, or predict it if the site creates tokens in a simple pattern. The attacker then uses it from another computer and can do whatever you could.\n\n| | Whose browser acts? | What the attacker gets |\n|---|---|---|\n| Request forgery | The user's own | One action the user did not intend |\n| Session hijacking | The attacker's | The use of the whole session |\n\n**Neither one needs the password**, so a stronger password prevents neither.\n\nOn the exam, \"tricked the user's browser\" signals forgery, and \"stole or predicted the token\" signals hijacking. A wrong choice to watch for is phishing, but the user here is properly signed in to the real site.",
           "followups": [
             "How does cross-site scripting help steal a session?",
             "Would signing out protect a user from both?",
@@ -1102,7 +1102,7 @@
         "isc-threats-and-attacks.csrf-vs-session-hijacking.card-plain": 1,
         "isc-threats-and-attacks.csrf-vs-session-hijacking.card-example": 2,
         "isc-threats-and-attacks.csrf-vs-session-hijacking.card-matters": 2,
-        "isc-threats-and-attacks.csrf-vs-session-hijacking.card-detail": 1
+        "isc-threats-and-attacks.csrf-vs-session-hijacking.card-detail": 2
       }
     },
     {
@@ -1314,9 +1314,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-threats-and-attacks.race-condition-loss.card-steps.v3",
+          "id": "isc-threats-and-attacks.race-condition-loss.card-steps.v4",
           "preset": "card-steps",
-          "text": "1. **See what each order saw.** All four orders read the balance before any deduction was saved, so each one saw $80. Each needed $80, so all four were approved.\n2. **Find what the store shipped.** 4 orders × $80 = $320 of goods.\n3. **Find what the store was paid.** The card held $80, and that is all the money there ever was. It covers one order.\n4. **Find the loss.** $320 - $80 = **$240**, which is the same as the three extra orders: 3 × $80 = $240.\n5. **Check the balance that remains.** Each order saved $80 - $80 = $0, and each wrote over the one before. The card shows $0, not a negative amount, so the balance itself gives no sign that anything went wrong.\n\n**The usual mistake** is to report a loss of $320. That counts all four orders as unpaid, but the card did pay for one of them. With the record locked, the first order would have been approved, the other three refused, and the loss would have been $0.",
+          "text": "1. **See what each order saw.** All four orders read the balance before any deduction was saved, so each one saw $80. Each needed $80, so all four were approved.\n2. **Find what the store shipped.** 4 orders × $80 = $320 of goods.\n3. **Find what the store was paid.** The card held $80, and that is all the money there ever was. It covers one order.\n4. **Find the loss.** $320 - $80 = **$240**, which is the same as the three extra orders: 3 × $80 = $240.\n5. **Check the balance that remains.** Each order saved $80 - $80 = $0, and each wrote over the one before. The card shows $0, not a negative amount, so the balance itself gives no sign that anything went wrong.\n\n**An easy mistake** is to report a loss of $320. That counts all four orders as unpaid, but the card did pay for one of them. With the record locked, the first order would have been approved, the other three refused, and the loss would have been $0.",
           "followups": [
             "How would a reconciliation reveal the $240?",
             "What if the four orders had been $20 each?",
@@ -1340,7 +1340,7 @@
       ],
       "versions": {
         "isc-threats-and-attacks.race-condition-loss.card-plain": 1,
-        "isc-threats-and-attacks.race-condition-loss.card-steps": 3,
+        "isc-threats-and-attacks.race-condition-loss.card-steps": 4,
         "isc-threats-and-attacks.race-condition-loss.card-matters": 2,
         "isc-threats-and-attacks.race-condition-loss.card-detail": 1
       }
@@ -1350,9 +1350,9 @@
       "hash": "1bf28a1539b2",
       "answers": [
         {
-          "id": "isc-threats-and-attacks.attack-stages-order.card-detail.v1",
+          "id": "isc-threats-and-attacks.attack-stages-order.card-detail.v2",
           "preset": "card-detail",
-          "text": "The order follows what the attacker needs next.\n\n1. **Reconnaissance.** Learn about the target: its systems, its staff, and its suppliers. Much of this uses public sources, so the target rarely notices.\n2. **Gaining access.** Get in, through a flaw, a stolen password, or a tricked user. The first account is often an ordinary one with little power.\n3. **Escalation of privileges.** Move up from that account to administrator rights.\n4. **Maintaining access.** Set up a way back, such as a backdoor or a new account, that survives a restart or a password change. This often needs the rights gained in stage 3.\n5. **Network exploitation.** Move from system to system, find the data, and take or damage it.\n6. **Covering tracks.** Delete or alter logs and other evidence.\n\n**Why the order matters to the defender.** The real harm comes mostly at stage 5. An alert at stage 2 or 3 may stop an attacker before any data leaves. Each stage is another chance.\n\n**Real attacks do not always go in a straight line.** An attacker who steals an administrator's password has no need for stage 3. The order is a guide to thinking, and an exam question may use it as given.\n\nThe slip most often tested is the order of 3 and 4, or placing the backdoor in stage 2. Getting in comes first, then more power, then a way to stay. Another is to put reconnaissance after access. An attacker may look around inside as well, but in this model the word means the study of the target beforehand.",
+          "text": "The order follows what the attacker needs next.\n\n1. **Reconnaissance.** Learn about the target: its systems, its staff, and its suppliers. Much of this uses public sources, so the target rarely notices.\n2. **Gaining access.** Get in, through a flaw, a stolen password, or a tricked user. The first account is often an ordinary one with little power.\n3. **Escalation of privileges.** Move up from that account to administrator rights.\n4. **Maintaining access.** Set up a way back, such as a backdoor or a new account, that survives a restart or a password change. This often needs the rights gained in stage 3.\n5. **Network exploitation.** Move from system to system, find the data, and take or damage it.\n6. **Covering tracks.** Delete or alter logs and other evidence.\n\n**Why the order matters to the defender.** The real harm comes mostly at stage 5. An alert at stage 2 or 3 may stop an attacker before any data leaves. Each stage is another chance.\n\n**Real attacks do not always go in a straight line.** An attacker who steals an administrator's password has no need for stage 3. The order is a guide to thinking, and an exam question may use it as given.\n\nThe slip to watch for is the order of 3 and 4, or placing the backdoor in stage 2. Getting in comes first, then more power, then a way to stay. Another is to put reconnaissance after access. An attacker may look around inside as well, but in this model the word means the study of the target beforehand.",
           "followups": [
             "How does the Cyber Kill Chain compare with these stages?",
             "Which stage is hardest for a defender to detect?",
@@ -1390,7 +1390,7 @@
         "isc-threats-and-attacks.attack-stages-order.card-plain": 1,
         "isc-threats-and-attacks.attack-stages-order.card-example": 2,
         "isc-threats-and-attacks.attack-stages-order.card-matters": 2,
-        "isc-threats-and-attacks.attack-stages-order.card-detail": 1
+        "isc-threats-and-attacks.attack-stages-order.card-detail": 2
       }
     },
     {
@@ -2094,9 +2094,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-threats-and-attacks.pasta-vs-attack-trees.card-matters.v2",
+          "id": "isc-threats-and-attacks.pasta-vs-attack-trees.card-matters.v3",
           "preset": "card-matters",
-          "text": "A method of the wrong size uses up the effort without giving the answer that was needed.\n\n**Too large.** Koala Co. decides that every change must go through all seven stages of PASTA. A two-day change to a contact form waits five weeks. The developers learn to describe their work as \"minor\" to avoid the process. By autumn, almost nothing is being reviewed, and one of those \"minor\" changes lets anyone read the messages that patients send.\n\n**Too small.** Bear Co. draws a single attack tree for the system that handles all of its clients' payroll. It is clever and detailed. The directors ask, \"Which of these should we pay for first?\" The tree does not say. They fund the control that is easiest to explain and leave the one that could have closed the company.\n\nIn both cases, people did threat modeling and stayed exposed. The patients and the payroll clients carry the result.\n\nA sensible company keeps both. It uses a quick diagram for a narrow question about one goal, and a full study where the money at risk justifies weeks of work.\n\nThe choice also affects who listens. Directors rarely act on a drawing of attack paths. They do act on a statement that a certain failure would stop payroll for 200 clients.",
+          "text": "A method of the wrong size uses up the effort without giving the answer that was needed.\n\n**Too large.** Koala Co. decides that every change must go through all seven stages of PASTA. A two-day change to a contact form waits five weeks. The developers learn to describe their work as \"minor\" to avoid the process. By autumn, almost nothing is being reviewed, and one of those \"minor\" changes lets anyone read the messages that patients send.\n\n**Too small.** Bear Co. draws a single attack tree for the system that handles all of its clients' payroll. It is clever and detailed. The directors ask, \"Which of these should we pay for first?\" The tree does not say. They fund the control that is easiest to explain and leave open the threat that could close the company.\n\nIn both cases, people did threat modeling and stayed exposed. The patients and the payroll clients carry the result.\n\nA sensible company keeps both. It uses a quick diagram for a narrow question about one goal, and a full study where the money at risk justifies weeks of work.\n\nThe choice also affects who listens. Directors rarely act on a drawing of attack paths. They do act on a statement that a certain failure would stop payroll for 200 clients.",
           "followups": [
             "How does a team estimate what a threat would cost?",
             "How often should a threat model be updated?",
@@ -2109,7 +2109,7 @@
       "versions": {
         "isc-threats-and-attacks.pasta-vs-attack-trees.card-plain": 1,
         "isc-threats-and-attacks.pasta-vs-attack-trees.card-example": 2,
-        "isc-threats-and-attacks.pasta-vs-attack-trees.card-matters": 2,
+        "isc-threats-and-attacks.pasta-vs-attack-trees.card-matters": 3,
         "isc-threats-and-attacks.pasta-vs-attack-trees.card-detail": 1
       }
     },

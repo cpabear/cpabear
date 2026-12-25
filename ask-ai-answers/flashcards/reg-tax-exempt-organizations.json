@@ -486,9 +486,9 @@
       "hash": "66fd80f6273e",
       "answers": [
         {
-          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-detail.v1",
+          "id": "reg-tax-exempt-organizations.social-welfare-lobbying.card-detail.v2",
           "preset": "card-detail",
-          "text": "The law offers a trade between a tax benefit for donors and freedom to press for laws.\n\n- **Section 501(c)(3) charity.** Donors deduct their gifts, so every taxpayer helps to pay for what the charity does. In exchange, its lobbying must stay an insubstantial part of its activities.\n- **Section 501(c)(4) group.** Donors get no deduction, so the money is fully their own. The group may lobby as much as it likes.\n\nBoth are exempt from income tax. The difference lies with the donors and with the freedom to speak.\n\n**The one condition.** The primary activity of a (c)(4) group must be promoting social welfare, meaning the good of the community as a whole. Lobbying for a law that serves the community counts toward that, so lobbying can even be most of what the group does. Working mainly for its members' private benefit would not count.\n\n**Candidates are different.** Supporting or opposing a candidate does not count as promoting social welfare. A (c)(4) group may do some of it, but not as its primary activity, and it can owe tax when it does. A charity may do none.\n\nOn the exam, keep three facts together for each type: lobbying, campaigning, and deductible gifts. A wrong choice usually gets two of them right. The most common one says that a (c)(4) group may lobby freely and that gifts to it are deductible, which combines the best half of each deal.",
+          "text": "The law offers a trade between a tax benefit for donors and freedom to press for laws.\n\n- **Section 501(c)(3) charity.** Donors deduct their gifts, so every taxpayer helps to pay for what the charity does. In exchange, its lobbying must stay an insubstantial part of its activities.\n- **Section 501(c)(4) group.** Donors get no deduction, so the money is fully their own. The group may lobby as much as it likes.\n\nBoth are exempt from income tax. The difference lies with the donors and with the freedom to speak.\n\n**The one condition.** The primary activity of a (c)(4) group must be promoting social welfare, meaning the good of the community as a whole. Lobbying for a law that serves the community counts toward that, so lobbying can even be most of what the group does. Working mainly for its members' private benefit would not count.\n\n**Candidates are different.** Supporting or opposing a candidate does not count as promoting social welfare. A (c)(4) group may do some of it, but not as its primary activity, and it can owe tax when it does. A charity may do none.\n\nOn the exam, keep three facts together for each type: lobbying, campaigning, and deductible gifts. A wrong choice may get two of them right. The most common one says that a (c)(4) group may lobby freely and that gifts to it are deductible, which combines the best half of each deal.",
           "followups": [
             "How is a (c)(4) group's campaign spending taxed?",
             "What happens if a charity's lobbying becomes substantial?",
@@ -526,7 +526,7 @@
         "reg-tax-exempt-organizations.social-welfare-lobbying.card-plain": 1,
         "reg-tax-exempt-organizations.social-welfare-lobbying.card-example": 2,
         "reg-tax-exempt-organizations.social-welfare-lobbying.card-matters": 2,
-        "reg-tax-exempt-organizations.social-welfare-lobbying.card-detail": 1
+        "reg-tax-exempt-organizations.social-welfare-lobbying.card-detail": 2
       }
     },
     {
@@ -546,9 +546,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.trade-association-dues.card-steps.v2",
+          "id": "reg-tax-exempt-organizations.trade-association-dues.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Decide what the payment is.** The payee is a Section 501(c)(6) business league, and Polar joined for business reasons. The dues are an ordinary and necessary business expense, not a gift.\n2. **Find the part that is not deductible.** 25% of the dues goes to lobbying: $12,000 × 25% = $3,000. Polar is treated as having spent this on lobbying itself.\n3. **Subtract it.** $12,000 - $3,000 = **$9,000** of deductible business expense.\n4. **Check with the other share.** The part not spent on lobbying is 75%, and $12,000 × 75% = $9,000.\n\nThe most common mistake is to deduct the full $12,000, because membership clearly helps the business. That ignores the lobbying rule and overstates the deduction by $3,000. The reverse mistake deducts nothing, on the theory that any lobbying makes all of the dues nondeductible.\n\nA third mistake gets the right $9,000 and puts it on the wrong line, with charitable contributions.",
+          "text": "1. **Decide what the payment is.** The payee is a Section 501(c)(6) business league, and Polar joined for business reasons. The dues are an ordinary and necessary business expense, not a gift.\n2. **Find the part that is not deductible.** 25% of the dues goes to lobbying: $12,000 × 25% = $3,000. Polar is treated as having spent this on lobbying itself.\n3. **Subtract it.** $12,000 - $3,000 = **$9,000** of deductible business expense.\n4. **Check with the other share.** The part not spent on lobbying is 75%, and $12,000 × 75% = $9,000.\n\nAn easy mistake is to deduct the full $12,000, because membership clearly helps the business. That ignores the lobbying rule and overstates the deduction by $3,000. The reverse mistake deducts nothing, on the theory that any lobbying makes all of the dues nondeductible.\n\nA third mistake gets the right $9,000 and puts it on the wrong line, with charitable contributions.",
           "followups": [
             "What if half of the dues went to lobbying?",
             "What if Polar gave $12,000 to a public charity instead?",
@@ -572,7 +572,7 @@
       ],
       "versions": {
         "reg-tax-exempt-organizations.trade-association-dues.card-plain": 1,
-        "reg-tax-exempt-organizations.trade-association-dues.card-steps": 2,
+        "reg-tax-exempt-organizations.trade-association-dues.card-steps": 3,
         "reg-tax-exempt-organizations.trade-association-dues.card-matters": 2,
         "reg-tax-exempt-organizations.trade-association-dues.card-detail": 1
       }
@@ -606,9 +606,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters.v2",
+          "id": "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters.v3",
           "preset": "card-matters",
-          "text": "A deduction lowers everyone's tax revenue, so the law limits it to recipients that must use the money for the public. A donor's good heart cannot be the test, because no one could check it. The result surprises generous people in both directions.\n\nSuppose Pat, in the 24% bracket, itemizes and gives money twice:\n\n- **$8,000 through an online fundraiser** for one coworker's medical bills. The page calls it a \"donation,\" and Pat deducts it.\n- **$3,000 to a public library run by the city.** Pat thinks only charities count and mentions it to no one.\n\nBoth are wrong. The $8,000 is a personal gift, so the return understates tax by 24% × $8,000 = $1,920, which comes back later with interest. The $3,000 was deductible, and leaving it out costs Pat 24% × $3,000 = $720 for good.\n\nA preparer who asks \"Did you give to charity?\" gets the same two wrong answers. A better question is \"Who exactly received the money?\" The name on the check decides the answer, not the reason Pat wrote it. (These amounts leave out the small floor on itemized gifts.)",
+          "text": "A deduction lowers everyone's tax revenue, so the law limits it to recipients that must use the money for the public. A donor's good heart cannot be the test, because no one could check it. The result surprises generous people in both directions.\n\nSuppose Pat, in the 24% bracket, itemizes and gives money twice:\n\n- **$8,000 through an online fundraiser** for one coworker's medical bills. The page calls it a \"donation,\" and Pat deducts it.\n- **$3,000 to a public library run by the city.** Pat thinks only charities count and mentions it to no one.\n\nBoth are wrong. The $8,000 is a personal gift, so the return understates tax by 24% × $8,000 = $1,920, which comes back later with interest. The $3,000 was deductible, and leaving it out costs Pat 24% × $3,000 = $720 for good.\n\nA preparer who asks \"Did you give to charity?\" gets the same two wrong answers. A better question is \"Who exactly received the money?\" In both cases, who received the money decides the answer, not Pat's reason for giving it. (These amounts leave out the small floor on itemized gifts.)",
           "followups": [
             "Are gifts to a state or a school district deductible?",
             "Is a gift to a social welfare group deductible?",
@@ -621,7 +621,7 @@
       "versions": {
         "reg-tax-exempt-organizations.deductible-gift-recipients.card-plain": 1,
         "reg-tax-exempt-organizations.deductible-gift-recipients.card-example": 2,
-        "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters": 2,
+        "reg-tax-exempt-organizations.deductible-gift-recipients.card-matters": 3,
         "reg-tax-exempt-organizations.deductible-gift-recipients.card-detail": 1
       }
     },

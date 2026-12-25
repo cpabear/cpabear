@@ -78,9 +78,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.revenue-vs-gain.card-matters.v2",
+          "id": "far-income-statement.revenue-vs-gain.card-matters.v3",
           "preset": "card-matters",
-          "text": "Readers treat revenue as something that will come back next year and a gain as something that may not. The two labels let them tell the difference without knowing every transaction.\n\nSuppose Koala Co., a retailer, has sales of $5,000,000 and net income of $200,000. It also sells its old headquarters and makes $600,000, which it reports in revenue as \"property sales.\" Net income is now $800,000, and revenue looks healthy.\n\nAn investor builds a forecast on those figures and offers a price based on $800,000 a year. The headquarters can be sold only once. Next year net income goes back to about $200,000, and the investor has paid roughly four times too much for the earning power that exists.\n\nA lender can be misled in the same way and set repayments that Koala cannot meet from sales of goods.\n\nA misplaced loss does harm in the other direction. If a one-time legal settlement is buried in operating expenses with no line of its own, the business looks more expensive to run than it is. A buyer may offer the owners too little. In both cases the total is right, and the reader still draws the wrong conclusion about the future.",
+          "text": "Readers treat revenue as something that will come back next year and a gain as something that may not. The two labels let them tell the difference without knowing every transaction.\n\nSuppose Koala Co., a retailer, has sales of $5,000,000 and net income of $200,000. It also sells its old headquarters and makes $600,000, which it reports in revenue as \"property sales.\" Ignoring tax, net income is now $800,000, and revenue looks healthy.\n\nAn investor builds a forecast on those figures and offers a price based on $800,000 a year. The headquarters can be sold only once. Next year net income goes back to about $200,000, and the investor has paid roughly four times too much for the earning power that exists.\n\nA lender can be misled in the same way and set repayments that Koala cannot meet from sales of goods.\n\nA misplaced loss does harm in the other direction. If a one-time legal settlement is buried in operating expenses with no line of its own, the business looks more expensive to run than it is. A buyer may offer the owners too little. In both cases the total is right, and the reader still draws the wrong conclusion about the future.",
           "followups": [
             "What makes an event unusual or infrequent?",
             "Do gains count in income from continuing operations?",
@@ -93,7 +93,7 @@
       "versions": {
         "far-income-statement.revenue-vs-gain.card-plain": 1,
         "far-income-statement.revenue-vs-gain.card-example": 2,
-        "far-income-statement.revenue-vs-gain.card-matters": 2,
+        "far-income-statement.revenue-vs-gain.card-matters": 3,
         "far-income-statement.revenue-vs-gain.card-detail": 1
       }
     },
@@ -258,9 +258,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.operating-income-computation.card-steps.v2",
+          "id": "far-income-statement.operating-income-computation.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Gross profit.** $1,000,000 - $600,000 = $400,000. This is what is left after paying for the goods.\n2. **Subtract operating expenses.** $400,000 - $200,000 = $200,000. Selling and administrative costs are needed to run the business.\n3. **Add the gain on equipment.** $200,000 + $10,000 = **$210,000**. The equipment was used in operations, so the gain is included here.\n4. **Stop before interest.** The next line is $210,000 - $20,000 = $190,000, which is income before income taxes, not operating income.\n\nThe mistake that most often gives a wrong amount is leaving out the gain, on the belief that every gain is nonoperating. That gives $200,000. Subtracting the interest gives $190,000, because it looks like one more expense in the list. Doing both gives $180,000. All three may appear among the choices, so decide on each item separately before adding.",
+          "text": "1. **Gross profit.** $1,000,000 - $600,000 = $400,000. This is what is left after paying for the goods.\n2. **Subtract operating expenses.** $400,000 - $200,000 = $200,000. Selling and administrative costs are needed to run the business.\n3. **Add the gain on equipment.** $200,000 + $10,000 = **$210,000**. The equipment was used in operations, so the gain is included here.\n4. **Stop before interest.** The next line is $210,000 - $20,000 = $190,000, which is income before income taxes, not operating income.\n\nAn easy mistake is leaving out the gain, on the belief that every gain is nonoperating. That gives $200,000. Subtracting the interest gives $190,000, because it looks like one more expense in the list. Doing both gives $180,000. All three may appear among the choices, so decide on each item separately before adding.",
           "followups": [
             "What if the $10,000 were a gain on investments?",
             "What is net income at a 25% tax rate?",
@@ -284,7 +284,7 @@
       ],
       "versions": {
         "far-income-statement.operating-income-computation.card-plain": 1,
-        "far-income-statement.operating-income-computation.card-steps": 2,
+        "far-income-statement.operating-income-computation.card-steps": 3,
         "far-income-statement.operating-income-computation.card-matters": 2,
         "far-income-statement.operating-income-computation.card-detail": 1
       }
@@ -354,9 +354,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.net-sales.card-steps.v2",
+          "id": "far-income-statement.net-sales.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Start with gross sales.** $500,000, everything billed to customers.\n2. **Take off returns and allowances.** $500,000 - $12,000 = $488,000. Customers will not pay for these goods, or will pay less.\n3. **Take off sales discounts.** $488,000 - $8,000 = **$480,000**. Customers paid early and kept the difference.\n4. **Leave freight-out where it belongs.** The $5,000 is a selling expense, further down the statement.\n5. **Check the total reduction.** $12,000 + $8,000 = $20,000, and $500,000 - $20,000 = $480,000.\n\nThe mistake that most often gives a wrong amount is subtracting the freight as well: $480,000 - $5,000 = $475,000. The customer owes the same amount whether delivery cost $5,000 or nothing, so it cannot change net sales. Stopping after returns gives $488,000, which is the other choice to watch for, since discounts are easy to mistake for a financing cost.",
+          "text": "1. **Start with gross sales.** $500,000, everything billed to customers.\n2. **Take off returns and allowances.** $500,000 - $12,000 = $488,000. Customers will not pay for these goods, or will pay less.\n3. **Take off sales discounts.** $488,000 - $8,000 = **$480,000**. Customers paid early and kept the difference.\n4. **Leave freight-out where it belongs.** The $5,000 is a selling expense, further down the statement.\n5. **Check the total reduction.** $12,000 + $8,000 = $20,000, and $500,000 - $20,000 = $480,000.\n\nAn easy mistake is subtracting the freight as well: $480,000 - $5,000 = $475,000. The customer owes the same amount whether delivery cost $5,000 or nothing, so it cannot change net sales. Stopping after returns gives $488,000, which is the other choice to watch for, since discounts are easy to mistake for a financing cost.",
           "followups": [
             "What is gross profit if the goods sold cost $300,000?",
             "What if purchase discounts of $4,000 were given too?",
@@ -380,7 +380,7 @@
       ],
       "versions": {
         "far-income-statement.net-sales.card-plain": 1,
-        "far-income-statement.net-sales.card-steps": 2,
+        "far-income-statement.net-sales.card-steps": 3,
         "far-income-statement.net-sales.card-matters": 2,
         "far-income-statement.net-sales.card-detail": 1
       }
@@ -450,9 +450,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.periodic-cost-of-goods-sold.card-steps.v2",
+          "id": "far-income-statement.periodic-cost-of-goods-sold.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find net purchases.** $400,000 + $20,000 - $6,000 - $4,000 = $410,000. Freight-in adds to the cost of the goods, and returns and discounts reduce it.\n2. **Find goods available for sale.** $60,000 + $410,000 = $470,000. This is everything the company could have sold.\n3. **Subtract what is left.** $470,000 - $70,000 = **$400,000**, the cost of what was sold.\n4. **Check with the change in inventory.** Inventory rose by $70,000 - $60,000 = $10,000, so cost of goods sold is $410,000 - $10,000 = $400,000.\n\nIt is a coincidence that the answer equals the $400,000 of purchases.\n\nThe mistake that most often gives a wrong amount is subtracting freight-in, because it sits among the deductions. That gives net purchases of $370,000 and cost of goods sold of $360,000. Swapping the two inventories is the other: $70,000 + $410,000 - $60,000 = $420,000.",
+          "text": "1. **Find net purchases.** $400,000 + $20,000 - $6,000 - $4,000 = $410,000. Freight-in adds to the cost of the goods, and returns and discounts reduce it.\n2. **Find goods available for sale.** $60,000 + $410,000 = $470,000. This is everything the company could have sold.\n3. **Subtract what is left.** $470,000 - $70,000 = **$400,000**, the cost of what was sold.\n4. **Check with the change in inventory.** Inventory rose by $70,000 - $60,000 = $10,000, so cost of goods sold is $410,000 - $10,000 = $400,000.\n\nIt is a coincidence that the answer equals the $400,000 of purchases.\n\nAn easy mistake is subtracting freight-in, because it sits among the deductions. That gives net purchases of $370,000 and cost of goods sold of $360,000. Swapping the two inventories is another: $70,000 + $410,000 - $60,000 = $420,000.",
           "followups": [
             "What if ending inventory were $80,000?",
             "What is gross profit on net sales of $650,000?",
@@ -476,7 +476,7 @@
       ],
       "versions": {
         "far-income-statement.periodic-cost-of-goods-sold.card-plain": 1,
-        "far-income-statement.periodic-cost-of-goods-sold.card-steps": 2,
+        "far-income-statement.periodic-cost-of-goods-sold.card-steps": 3,
         "far-income-statement.periodic-cost-of-goods-sold.card-matters": 2,
         "far-income-statement.periodic-cost-of-goods-sold.card-detail": 1
       }
@@ -642,9 +642,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.discontinued-operations-net-of-tax.card-steps.v2",
+          "id": "far-income-statement.discontinued-operations-net-of-tax.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the write-down.** The division is carried at the lower of $500,000 or $420,000, so the impairment loss is $500,000 - $420,000 = $80,000.\n2. **Add the operating loss.** Both parts belong to discontinued operations: $80,000 + $40,000 = $120,000 before tax.\n3. **Find the tax saving.** $120,000 × 25% = $30,000.\n4. **Report the loss net of tax.** $120,000 - $30,000 = **$90,000**.\n5. **Check with the parts.** Operations: $40,000 × 75% = $30,000. Impairment: $80,000 × 75% = $60,000. Together they are $90,000.\n\nThe mistake that most often gives a wrong amount is stopping at step 2 and reporting $120,000, because most lines on the statement are before tax. This section is not. Leaving out the write-down because the division has not been sold gives only $30,000. Taking tax off one part but not the other gives $100,000 or $110,000.",
+          "text": "1. **Find the write-down.** The division is carried at the lower of $500,000 or $420,000, so the impairment loss is $500,000 - $420,000 = $80,000.\n2. **Add the operating loss.** Both parts belong to discontinued operations: $80,000 + $40,000 = $120,000 before tax.\n3. **Find the tax saving.** $120,000 × 25% = $30,000.\n4. **Report the loss net of tax.** $120,000 - $30,000 = **$90,000**.\n5. **Check with the parts.** Operations: $40,000 × 75% = $30,000. Impairment: $80,000 × 75% = $60,000. Together they are $90,000.\n\nAn easy mistake is stopping at step 2 and reporting $120,000, because most lines on the statement are before tax. This section is not. Leaving out the write-down because the division has not been sold gives only $30,000. Taking tax off one part but not the other gives $100,000 or $110,000.",
           "followups": [
             "What if fair value less costs to sell were $510,000?",
             "What entry records the $80,000 write-down?",
@@ -668,7 +668,7 @@
       ],
       "versions": {
         "far-income-statement.discontinued-operations-net-of-tax.card-plain": 1,
-        "far-income-statement.discontinued-operations-net-of-tax.card-steps": 2,
+        "far-income-statement.discontinued-operations-net-of-tax.card-steps": 3,
         "far-income-statement.discontinued-operations-net-of-tax.card-matters": 2,
         "far-income-statement.discontinued-operations-net-of-tax.card-detail": 1
       }
@@ -690,9 +690,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.depreciation-stops.card-steps.v2",
+          "id": "far-income-statement.depreciation-stops.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Find the monthly amount.** $120,000 ÷ 12 = $10,000.\n2. **Count the months before the classification.** The division was held and used from January 1 through August 31, which is 8 months.\n3. **Multiply.** 8 × $10,000 = **$80,000**.\n4. **Record nothing for the rest of the year.** From September 1 the assets are held for sale, so September through December adds $0, even if the division keeps operating.\n5. **Check with the part left out.** 4 × $10,000 = $40,000 is not recorded, and $120,000 - $40,000 = $80,000.\n\nThe mistake that most often gives a wrong amount is taking the full $120,000, because the company still owned the division on December 31. Owning it is not the test. Another is counting the months from September on, which gives $40,000. Those are the months *without* depreciation.",
+          "text": "1. **Find the monthly amount.** $120,000 ÷ 12 = $10,000.\n2. **Count the months before the classification.** The division was held and used from January 1 through August 31, which is 8 months.\n3. **Multiply.** 8 × $10,000 = **$80,000**.\n4. **Record nothing for the rest of the year.** From September 1 the assets are held for sale, so September through December adds $0, even if the division keeps operating.\n5. **Check with the part left out.** 4 × $10,000 = $40,000 is not recorded, and $120,000 - $40,000 = $80,000.\n\nAn easy mistake is taking the full $120,000, because the company still owned the division on December 31. Owning it is not the test. Another is counting the months from September on, which gives $40,000. Those are the months *without* depreciation.",
           "followups": [
             "What if the date were March 1?",
             "What is the after-tax effect of the $80,000 at 25%?",
@@ -716,7 +716,7 @@
       ],
       "versions": {
         "far-income-statement.depreciation-stops.card-plain": 1,
-        "far-income-statement.depreciation-stops.card-steps": 2,
+        "far-income-statement.depreciation-stops.card-steps": 3,
         "far-income-statement.depreciation-stops.card-matters": 2,
         "far-income-statement.depreciation-stops.card-detail": 1
       }
@@ -882,9 +882,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "far-income-statement.payable-across-year-end.card-steps.v2",
+          "id": "far-income-statement.payable-across-year-end.card-steps.v3",
           "preset": "card-steps",
-          "text": "1. **Purchase date.** €50,000 × $1.10 = $55,000. This is the amount recorded for the inventory and the payable.\n2. **Year 1 year-end.** €50,000 × $1.16 = $58,000. The payable grew by $58,000 - $55,000, a **Year 1 loss of $3,000**.\n3. **Year 2 settlement.** €50,000 × $1.14 = $57,000. The company pays $1,000 less than the $58,000 on its books, a **Year 2 gain of $1,000**.\n4. **Check the whole transaction.** It paid $57,000 for goods recorded at $55,000, a net loss of $2,000. That equals $3,000 - $1,000.\n\nThe mistake that most often gives a wrong amount is measuring Year 2 from the purchase rate: €50,000 × ($1.14 - $1.10) = a $2,000 loss. Together with the Year 1 loss, that would total $5,000, when the company really lost $2,000. Start each period from the rate at the last balance sheet date.",
+          "text": "1. **Purchase date.** €50,000 × $1.10 = $55,000. This is the amount recorded for the inventory and the payable.\n2. **Year 1 year-end.** €50,000 × $1.16 = $58,000. The payable grew by $58,000 - $55,000, a **Year 1 loss of $3,000**.\n3. **Year 2 settlement.** €50,000 × $1.14 = $57,000. The company pays $1,000 less than the $58,000 on its books, a **Year 2 gain of $1,000**.\n4. **Check the whole transaction.** It paid $57,000 for goods recorded at $55,000, a net loss of $2,000. That equals $3,000 - $1,000.\n\nAn easy mistake is measuring Year 2 from the purchase rate: €50,000 × ($1.14 - $1.10) = a $2,000 loss. Together with the Year 1 loss, that would total $5,000, when the company really lost $2,000. Start each period from the rate at the last balance sheet date.",
           "followups": [
             "What entry records the settlement?",
             "What if the rate had stayed at $1.16?",
@@ -908,7 +908,7 @@
       ],
       "versions": {
         "far-income-statement.payable-across-year-end.card-plain": 1,
-        "far-income-statement.payable-across-year-end.card-steps": 2,
+        "far-income-statement.payable-across-year-end.card-steps": 3,
         "far-income-statement.payable-across-year-end.card-matters": 2,
         "far-income-statement.payable-across-year-end.card-detail": 1
       }

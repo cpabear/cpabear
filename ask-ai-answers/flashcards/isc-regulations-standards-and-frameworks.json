@@ -6,9 +6,9 @@
       "hash": "ba219f1fbd3f",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-detail.v2",
           "preset": "card-detail",
-          "text": "HIPAA regulates certain organizations, not health information wherever it turns up. The three kinds are the ones that give care, pay for it, and move the paperwork between the two.\n\n- **Health plans** provide or pay the cost of medical care. Private insurers count, and so do Medicare and Medicaid. An employer's group health plan counts too, but the plan is the covered entity, not the company in its role as employer.\n- **Health care clearinghouses** sit in the middle. A clinic's data may arrive in a form the insurer cannot read. The clearinghouse converts it into a standard format, or back again. Some billing services and repricing companies do this work.\n- **Health care providers** treat patients: hospitals, physicians, dentists, pharmacies. They carry an extra condition. A provider is covered only if it sends health information electronically in standard transactions, such as insurance claims. Plans and clearinghouses have no such condition.\n\nVendors that handle protected health information (PHI) for one of these three are bound as well, under a different name: business associate. That is a separate category, not a fourth kind of covered entity.\n\nThe common trap is an organization that knows a lot about someone's health but does none of these jobs. A gym, a lifestyle app, or an employer reading a sick note is not a covered entity just because its information is sensitive. Ask what the organization does, not what it knows.",
+          "text": "HIPAA regulates certain organizations, not health information wherever it turns up. The three kinds are the ones that give care, pay for it, and move the paperwork between the two.\n\n- **Health plans** provide or pay the cost of medical care. Private insurers count, and so do Medicare and Medicaid. An employer's group health plan counts too, but the plan is the covered entity, not the company in its role as employer.\n- **Health care clearinghouses** sit in the middle. A clinic's data may arrive in a form the insurer cannot read. The clearinghouse converts it into a standard format, or back again. Some billing services and repricing companies do this work.\n- **Health care providers** treat patients: hospitals, physicians, dentists, pharmacies. They carry an extra condition. A provider is covered only if it sends health information electronically in standard transactions, such as insurance claims. Plans and clearinghouses have no such condition.\n\nVendors that handle protected health information (PHI) for one of these three are bound as well, under a different name: business associate. That is a separate category, not a fourth kind of covered entity.\n\nA trap to watch for is an organization that knows a lot about someone's health but does none of these jobs. A gym, a lifestyle app, or an employer reading a sick note is not a covered entity just because its information is sensitive. Ask what the organization does, not what it knows.",
           "followups": [
             "What makes a vendor a business associate?",
             "Which organizations does the GDPR reach instead?",
@@ -46,7 +46,7 @@
         "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-example": 3,
         "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-detail": 1
+        "isc-regulations-standards-and-frameworks.hipaa-covered-entities.card-detail": 2
       }
     },
     {
@@ -150,9 +150,9 @@
       "hash": "cdb603f52e5c",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-detail.v2",
           "preset": "card-detail",
-          "text": "HIPAA follows the information down the chain. A subcontractor that creates, receives, maintains, or transmits protected health information (PHI) for a business associate is doing the same thing one step further along, so it gets the same label and the same direct duties.\n\n**Who signs with whom.** Each party contracts with the one it hired. The hospital signs with the billing company. The billing company signs with its subcontractor. The hospital signs nothing with the subcontractor, because it did not choose that firm and has no relationship with it. The chain can go on: if the subcontractor hires someone to handle the PHI, it needs an agreement with that firm.\n\n**What the hospital must do.** It needs its own agreement with the billing company. HIPAA does not require the hospital to approve the subcontractor in advance. Its contract with the billing company may ask for that, but the law does not.\n\n**What decides the label.** PHI. A subcontractor that never touches it, such as the firm that cleans the billing company's offices, is not a business associate.\n\nTwo wrong answers are common. One says that the hospital must sign with every firm in the chain. The other says that the subcontractor has no HIPAA status because it never dealt with a covered entity. The first puts the agreement in the wrong hands, and the second forgets that the law binds the subcontractor directly.",
+          "text": "HIPAA follows the information down the chain. A subcontractor that creates, receives, maintains, or transmits protected health information (PHI) for a business associate is doing the same thing one step further along, so it gets the same label and the same direct duties.\n\n**Who signs with whom.** Each party contracts with the one it hired. The hospital signs with the billing company. The billing company signs with its subcontractor. The hospital signs nothing with the subcontractor, because it did not choose that firm and has no relationship with it. The chain can go on: if the subcontractor hires someone to handle the PHI, it needs an agreement with that firm.\n\n**What the hospital must do.** It needs its own agreement with the billing company. HIPAA does not require the hospital to approve the subcontractor in advance. Its contract with the billing company may ask for that, but the law does not.\n\n**What decides the label.** PHI. A subcontractor that never touches it, such as the firm that cleans the billing company's offices, is not a business associate.\n\nWatch for two wrong answers. One says that the hospital must sign with every firm in the chain. The other says that the subcontractor has no HIPAA status because it never dealt with a covered entity. The first puts the agreement in the wrong hands, and the second forgets that the law binds the subcontractor directly.",
           "followups": [
             "How does the GDPR differ on approving a second processor?",
             "To whom does a subcontractor report a breach?",
@@ -190,7 +190,7 @@
         "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-example": 2,
         "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters": 3,
-        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-detail": 1
+        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-detail": 2
       }
     },
     {
@@ -366,9 +366,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-matters.v2",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-matters.v3",
           "preset": "card-matters",
-          "text": "A question that takes ten seconds at check-in protects two very different groups of people.\n\nFor most patients, the danger is needless silence. A hospital so afraid of HIPAA that it will not tell a frightened spouse whether the operation is over causes worry that no rule asks for. Families then stop trusting the staff, and the person who will be changing the bandages at home misses the instructions.\n\nFor a few patients, the danger is physical. Suppose Kodiak Hospital lists every patient automatically. One of them, Rivers, has left a violent partner. The partner calls the main number, asks for Rivers by name, and gets the ward and the room. The clerk was friendly and followed the usual routine. The failure happened earlier, when nobody asked Rivers about the listing.\n\nThe hospital cannot tell in advance which patient has a reason to hide, and a patient may not think to mention it. That is why the chance to object has to be offered to everyone. A listing without that chance is not a permitted disclosure at all, so Kodiak would also be facing an impermissible disclosure.",
+          "text": "A question that takes ten seconds at check-in protects two very different groups of people.\n\nFor most patients, the danger is needless silence. A hospital so afraid of HIPAA that it will not tell a frightened spouse whether the operation is over causes worry that no rule asks for. Families then stop trusting the staff, and the person who will be changing the bandages at home misses the instructions.\n\nFor a few patients, the danger is physical. Suppose Kodiak Hospital lists every patient automatically. One of them, Rivers, has left a violent partner. The partner calls the main number, asks for Rivers by name, and gets the ward and the room. The clerk was friendly and followed the usual routine. The failure happened earlier, when nobody asked Rivers about the listing.\n\nThe hospital cannot tell in advance which patient has a reason to hide, and a patient may not think to mention it. That is why the chance to object has to be offered to everyone. Except in an emergency or when a patient cannot answer, a listing without that chance is not a permitted disclosure, so Kodiak would also be facing an impermissible disclosure.",
           "followups": [
             "What presumption applies to an impermissible disclosure?",
             "When may a hospital disclose to prevent a serious threat?",
@@ -381,7 +381,7 @@
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-example": 2,
-        "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-matters": 2,
+        "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-matters": 3,
         "isc-regulations-standards-and-frameworks.hipaa-agree-or-object.card-detail": 1
       }
     },
@@ -486,9 +486,9 @@
       "hash": "f0ebd0d4b6ae",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-detail.v2",
           "preset": "card-detail",
-          "text": "The question behind both terms is whether someone could work back from the data to a person. A limited data set still leaves a path. De-identified information, done properly, does not.\n\n| | Limited data set | De-identified |\n|---|---|---|\n| Names, street addresses, account numbers | Removed | Removed |\n| Full dates, such as admission dates | May stay | Only the year may stay |\n| ZIP codes | May stay | At most the first three digits, for a populous area |\n| Is it PHI? | Yes | No |\n| Purposes | Research, public health, health care operations | Any |\n| Agreement | Data use agreement | None required |\n\nThe date and ZIP code limits in the last column come from the **safe harbor** method. It removes a specified list of identifiers, and the entity must have no actual knowledge that what is left could identify someone. The other route is a **qualified expert** who determines that the risk of identification is very small.\n\nThe **data use agreement** makes up for the risk that remains in a limited data set. The recipient promises, among other things, not to identify or contact the individuals.\n\nThe usual trap is a file with names and Social Security numbers removed. It sounds anonymous, but if it still has birth dates or full ZIP codes, it is not de-identified under the safe harbor. At best it is a limited data set, still PHI, and still restricted in both purpose and paperwork.",
+          "text": "The question behind both terms is whether someone could work back from the data to a person. A limited data set still leaves a path. De-identified information, done properly, does not.\n\n| | Limited data set | De-identified |\n|---|---|---|\n| Names, street addresses, account numbers | Removed | Removed |\n| Full dates, such as admission dates | May stay | Only the year may stay |\n| ZIP codes | May stay | At most the first three digits, for a populous area |\n| Is it PHI? | Yes | No |\n| Purposes | Research, public health, health care operations | Any |\n| Agreement | Data use agreement | None required |\n\nThe date and ZIP code limits in the last column come from the **safe harbor** method. It removes a specified list of identifiers, and the entity must have no actual knowledge that what is left could identify someone. The other route is a **qualified expert** who determines that the risk of identification is very small.\n\nThe **data use agreement** makes up for the risk that remains in a limited data set. The recipient promises, among other things, not to identify or contact the individuals.\n\nA trap to watch for is a file with names and Social Security numbers removed. It sounds anonymous, but if it still has birth dates or full ZIP codes, it is not de-identified under the safe harbor. At best it is a limited data set, still PHI, and still restricted in both purpose and paperwork.",
           "followups": [
             "Is pseudonymized data under the GDPR treated the same way?",
             "Would losing a limited data set require breach notices?",
@@ -510,9 +510,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters.v2",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters.v3",
           "preset": "card-matters",
-          "text": "Taking out the names feels like enough, and it often is not. A birth date, a small town, and the day of an accident can point to one person, especially if the accident was in the local paper.\n\nSuppose Grizzly Health removes the names from 10,000 records and posts the file on its website as \"anonymous data\" for anyone to use. The file still has birth dates, admission dates, and full ZIP codes. A reader matches it with public records and finds a neighbor's cancer diagnosis.\n\n- Grizzly thought it had published information outside HIPAA. It had disclosed PHI to the whole world.\n- A limited data set could not have been posted either, because there was no allowed purpose and no agreement with the readers.\n- The patients cannot take back a diagnosis that has been copied.\n\nThe distinction also decides what a lost file means. If a researcher loses a limited data set, the hospital has lost PHI and must work out whether it was a breach. If properly de-identified data goes missing, no patient has been exposed, and there is nothing to notify.",
+          "text": "Taking out the names feels like enough, and it often is not. A birth date, a small town, and the day of an accident can point to one person, especially if the accident was in the local paper.\n\nSuppose Grizzly Health removes the names from 10,000 records and posts the file on its website as \"anonymous data\" for anyone to use. The file still has birth dates, admission dates, and full ZIP codes. A reader matches it with public records and finds a neighbor's cancer diagnosis.\n\n- Grizzly thought it had published information outside HIPAA. It had disclosed PHI to the whole world.\n- A limited data set could not have been posted either, because there was no allowed purpose and no agreement with the readers.\n- The patients cannot take back a diagnosis that has been copied.\n\nThe distinction also decides what a lost file means. If the hospital loses a limited data set, it has lost PHI and must work out whether it was a breach. If properly de-identified data goes missing, no patient has been exposed, and there is nothing to notify.",
           "followups": [
             "What four factors help decide whether a loss was a breach?",
             "Which method of de-identifying uses a list of identifiers?",
@@ -525,8 +525,8 @@
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-plain": 2,
         "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-example": 3,
-        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-detail": 1
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-matters": 3,
+        "isc-regulations-standards-and-frameworks.hipaa-limited-vs-deidentified.card-detail": 2
       }
     },
     {
@@ -774,9 +774,9 @@
       "hash": "03f224f1f86d",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-detail.v2",
           "preset": "card-detail",
-          "text": "An accounting tells the individual about disclosures that he or she would otherwise have no way of knowing about. That purpose explains both what is in it and what is left out.\n\n**Left out, because the person expects it or already knows:**\n\n- treatment, payment, and health care operations;\n- disclosures to the individual, or under the individual's authorization;\n- a facility directory, and talks with family involved in the care;\n- disclosures incident to a permitted one, such as being overheard;\n- limited data sets, and a few others, such as national security.\n\n**Left in, because it may be news:** reports to health departments, disclosures required by law, answers to court orders, and disclosures to the police. A disclosure that the Privacy Rule did not permit also belongs on the list, which is the last thing an organization might want to report.\n\n**How it works.** The individual asks, and the covered entity looks back over the six years before the request.\n\nThe common mistake is to picture an access log, showing every employee who opened the file. An accounting lists *disclosures*, meaning PHI released outside the organization, and only some of those. A nurse who looks at the chart to give care is using the information, not disclosing it.\n\nOn the exam, test each item with one question: would the patient expect this, or have agreed to it? If so, it is probably left out. If not, it probably belongs.",
+          "text": "An accounting tells the individual about disclosures that he or she would otherwise have no way of knowing about. That purpose explains both what is in it and what is left out.\n\n**Left out, because the person expects it or already knows:**\n\n- treatment, payment, and health care operations;\n- disclosures to the individual, or under the individual's authorization;\n- a facility directory, and talks with family involved in the care;\n- disclosures incident to a permitted one, such as being overheard;\n- limited data sets, and a few others, such as national security.\n\n**Left in, because it may be news:** reports to health departments, disclosures required by law, answers to court orders, and disclosures to the police. A disclosure that the Privacy Rule did not permit also belongs on the list, which is the last thing an organization might want to report.\n\n**How it works.** The individual asks, and the covered entity looks back over the six years before the request.\n\nAn easy mistake is to picture an access log, showing every employee who opened the file. An accounting lists *disclosures*, meaning PHI released outside the organization, and only some of those. A nurse who looks at the chart to give care is using the information, not disclosing it.\n\nOn the exam, test each item with one question: would the patient expect this, or have agreed to it? If so, it is probably left out. If not, it probably belongs.",
           "followups": [
             "What other individual rights does the Privacy Rule give?",
             "Which public interest disclosures are permitted without authorization?",
@@ -814,7 +814,7 @@
         "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-example": 3,
         "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-detail": 1
+        "isc-regulations-standards-and-frameworks.hipaa-accounting-of-disclosures.card-detail": 2
       }
     },
     {
@@ -918,9 +918,9 @@
       "hash": "a194df26c7a9",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-detail.v2",
           "preset": "card-detail",
-          "text": "Notice travels back up the chain, one step at a time. Each party tells the one it works for, and the covered entity at the top tells the people affected.\n\n**The cloud provider's duty.** As a business associate, it must notify the insurer without unreasonable delay and within 60 days of discovering the breach. It reports what happened and whose records were involved. Hosting the data does not make it the one that writes to patients.\n\n**The insurer's duty.** As the covered entity, a health plan, it notifies the affected members. It also notifies HHS, at the same time if 500 or more people are affected, and the media if more than 500 residents of one state are. The members know the insurer. A letter from a hosting company they have never heard of might be thrown away as a scam.\n\n**Why this order.** The insurer has the addresses, the relationship, and the legal duty. The provider has the facts about the break-in. Each does the part that it is able to do.\n\n**If there is a subcontractor,** the same pattern holds. A backup firm hired by the cloud provider tells the provider, and the provider tells the insurer.\n\nTwo wrong answers appear often. One has the provider notifying the members or HHS directly. The other has it doing nothing, on the ground that the data belongs to the insurer. A contract may assign some of the work differently or set a shorter deadline, but the 60 days is the outer limit in the rule.",
+          "text": "Notice travels back up the chain, one step at a time. Each party tells the one it works for, and the covered entity at the top tells the people affected.\n\n**The cloud provider's duty.** As a business associate, it must notify the insurer without unreasonable delay and within 60 days of discovering the breach. It reports what happened and whose records were involved. Hosting the data does not make it the one that writes to patients.\n\n**The insurer's duty.** As the covered entity, a health plan, it notifies the affected members. It also notifies HHS, at the same time if 500 or more people are affected, and the media if more than 500 residents of one state are. The members know the insurer. A letter from a hosting company they have never heard of might be thrown away as a scam.\n\n**Why this order.** The insurer has the addresses, the relationship, and the legal duty. The provider has the facts about the break-in. Each does the part that it is able to do.\n\n**If there is a subcontractor,** the same pattern holds. A backup firm hired by the cloud provider tells the provider, and the provider tells the insurer.\n\nWatch for two wrong answers. One has the provider notifying the members or HHS directly. The other has it doing nothing, on the ground that the data belongs to the insurer. A contract may assign some of the work differently or set a shorter deadline, but the 60 days is the outer limit in the rule.",
           "followups": [
             "When does a breach involve \"unsecured\" PHI?",
             "What would the provider be called under the GDPR?",
@@ -958,7 +958,7 @@
         "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-example": 3,
         "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-detail": 1
+        "isc-regulations-standards-and-frameworks.hipaa-cloud-provider-breach.card-detail": 2
       }
     },
     {
@@ -1518,9 +1518,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-matters.v2",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-matters.v3",
           "preset": "card-matters",
-          "text": "Stolen passwords and bank details are used quickly, often within days. A short deadline is meant to get the response started while it can still help.\n\nThe most common failure is waiting for certainty. Suppose Polar Inc. in Copenhagen learns on Monday morning that customer accounts were copied. The managers want the full story first, so they hire an investigator and agree to say nothing until the report is ready. It arrives nineteen days later.\n\n- The 72 hours ran out on Thursday morning. Polar could have sent a first notice with what it knew.\n- For nineteen days, customers went on using passwords that were for sale. Many had used the same password for their email.\n- Polar now has two violations to explain, the weak security and the late notice. It could have avoided the second one completely.\n\nA company that has never decided who judges the risk, who writes the notice, and who sends it will spend those three days finding out. That is why an auditor or adviser asks to see the breach plan before there is a breach, and checks that it says who does each of these things.",
+          "text": "Stolen passwords and bank details are used quickly, often within days. A short deadline is meant to get the response started while it can still help.\n\nThe most common failure is waiting for certainty. Suppose Polar Inc. in Copenhagen learns on Monday morning that customer accounts were copied. The managers want the full story first, so they hire an investigator and agree to say nothing until the report is ready. It arrives nineteen days later.\n\n- The 72 hours ran out on Thursday morning. Polar could have sent a first notice with what it knew.\n- For nineteen days, customers went on using passwords that were for sale. Many had used the same password for their email.\n- Polar now has two things to explain, the breach and the late notice. It could have avoided the second one completely.\n\nA company that has never decided who judges the risk, who writes the notice, and who sends it will spend those three days finding out. That is why an auditor or adviser asks to see the breach plan before there is a breach, and checks that it says who does each of these things.",
           "followups": [
             "Is the 72-hour deadline going to change?",
             "When would Polar have to tell its customers directly?",
@@ -1533,7 +1533,7 @@
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-plain": 1,
         "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-example": 2,
-        "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-matters": 2,
+        "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-matters": 3,
         "isc-regulations-standards-and-frameworks.gdpr-breach-notice.card-detail": 1
       }
     },
@@ -1782,9 +1782,9 @@
       "hash": "af26f3c1726b",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-detail.v2",
           "preset": "card-detail",
-          "text": "Account data has two halves with different jobs, and the storage rule follows the job.\n\n**Cardholder data identifies the card:** the primary account number (PAN), the cardholder's name, the expiration date, and the service code. A merchant may have a real reason to keep some of it, such as handling a refund. It may do so if the data is protected, and stored account numbers must be made unreadable.\n\n**Sensitive authentication data proves that the real card or its owner is there:** the full contents of the magnetic stripe or chip, the card verification code, and the PIN. That proof is needed for a few seconds, while the bank decides whether to approve the payment. Once the payment is authorized, the merchant has no further use for it.\n\n**Why encryption is not enough.** For cardholder data, the rule is \"protect it\". For authentication data, it is \"do not have it\". Encrypted data can be read by anyone who gets the key, and with the verification code a thief can use a stolen number. The only safe copy is no copy.\n\n**The timing word is \"after\".** The code has to be collected to run the payment. The violation is keeping it once the payment is authorized.\n\nA typical wrong answer says that strong encryption, limited access, or the customer's permission makes it acceptable to keep the code. None of them does. The finding falls under Requirement 3, protect stored account data.",
+          "text": "Account data has two halves with different jobs, and the storage rule follows the job.\n\n**Cardholder data identifies the card:** the primary account number (PAN), the cardholder's name, the expiration date, and the service code. A merchant may have a real reason to keep some of it, such as handling a refund. It may do so if the data is protected, and stored account numbers must be made unreadable.\n\n**Sensitive authentication data proves that the real card or its owner is there:** the full contents of the magnetic stripe or chip, the card verification code, and the PIN. That proof is needed for a few seconds, while the bank decides whether to approve the payment. Once the payment is authorized, the merchant has no further use for it.\n\n**Why encryption is not enough.** For cardholder data, the rule is \"protect it\". For authentication data, it is \"do not have it\". Encrypted data can be read by anyone who gets the key, and with the verification code a thief can use a stolen number. The only safe copy is no copy.\n\n**The timing word is \"after\".** The code has to be collected to run the payment. The violation is keeping it once the payment is authorized.\n\nOne wrong answer says that strong encryption, limited access, or the customer's permission makes it acceptable to keep the code. None of them does. The finding falls under Requirement 3, protect stored account data.",
           "followups": [
             "Which requirement covers card data sent over public networks?",
             "Who has to follow these storage rules?",
@@ -1794,9 +1794,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-example.v2",
+          "id": "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-example.v3",
           "preset": "card-example",
-          "text": "Cub Co. takes orders by phone and records the calls for training. Customers read out the card number, the expiration date, and the three-digit code. The recordings sit on an encrypted drive that two managers can open.\n\n1. **Card number and expiration date.** Cardholder data. Cub may store it if it is protected.\n2. **Three-digit code.** Sensitive authentication data. After the payment is authorized, it may not be kept in any form. A customer's voice reading it aloud is a form.\n3. **Do the encryption and the short access list help?** Not for the code. Cub is in **violation**.\n\nCub pauses the recording while customers give their card details. The training calls stay useful, and the code is never captured. It also has to deal with the recordings that already exist and remove the codes from them.\n\n**Change one fact.** The recordings capture only the card number and the expiration date, because customers type the code on their phone's keypad. Nothing on the drive is sensitive authentication data. Storage is then allowed, as long as the card numbers are protected.",
+          "text": "Cub Co. takes orders by phone and records the calls for training. Customers read out the card number, the expiration date, and the three-digit code. The recordings sit on an encrypted drive that two managers can open.\n\n1. **Card number and expiration date.** Cardholder data. Cub may store it if it is protected.\n2. **Three-digit code.** Sensitive authentication data. After the payment is authorized, it may not be kept in any form. A customer's voice reading it aloud is a form.\n3. **Do the encryption and the short access list help?** Not for the code. Cub is in **violation**.\n\nCub pauses the recording while customers give their card details. The training calls stay useful, and the code is never captured. It also has to deal with the recordings that already exist and remove the codes from them.\n\n**Change one fact.** Customers type the code on their phone's keypad, and a masking tool keeps the key tones out of the recordings, so these capture only the card number and the expiration date. Nothing on the drive is sensitive authentication data. Storage is then allowed, as long as the card numbers are protected.",
           "followups": [
             "Is Cub's phone system in PCI DSS scope?",
             "Under which of the 12 requirements is this finding?",
@@ -1820,9 +1820,9 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-example": 2,
+        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-example": 3,
         "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-detail": 1
+        "isc-regulations-standards-and-frameworks.pci-sensitive-authentication-data.card-detail": 2
       }
     },
     {
@@ -1974,9 +1974,9 @@
       "hash": "0f25ee40ff67",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-detail.v2",
           "preset": "card-detail",
-          "text": "Requirements 1 to 6 are mostly about systems. These six are about people and attention: who gets in, whether anyone is watching, and whether the work continues.\n\n**Who gets in (7 to 9), the access control goal.**\n\n- 7 asks whether the person *needs* the access for the job.\n- 8 asks whether the person *is who they claim to be*, through a unique ID and authentication.\n- 9 asks whether someone could *physically reach* the data: a server, a terminal, a paper receipt.\n\n**Whether anyone is watching (10 and 11), the monitoring goal.**\n\n- 10 has two halves, logging and monitoring. A log that nobody reviews satisfies only the first.\n- 11 tests the defenses on purpose, for example with vulnerability scans and penetration tests.\n\n**Whether it lasts (12), the policy goal.** Written policies, staff awareness, an incident response plan, and the management of service providers all sit here.\n\n**Pairs to keep apart.** For 7 and 8, a person with a proper login who sees too much is a 7, while two people sharing one login is an 8. For 10 and 11, reviewing what happened is a 10, and trying to break in is an 11. For 9 and 7, a door left open is a 9, even if the person who walked in had no business need.\n\nRequirement 12 is a frequent answer to questions about vendors, since Requirement 12.8 covers third-party service providers.",
+          "text": "Requirements 1 to 6 are mostly about systems. These six are about people and attention: who gets in, whether anyone is watching, and whether the work continues.\n\n**Who gets in (7 to 9), the access control goal.**\n\n- 7 asks whether the person *needs* the access for the job.\n- 8 asks whether the person *is who they claim to be*, through a unique ID and authentication.\n- 9 asks whether someone could *physically reach* the data: a server, a terminal, a paper receipt.\n\n**Whether anyone is watching (10 and 11), the monitoring goal.**\n\n- 10 has two halves, logging and monitoring. A log that nobody reviews satisfies only the first.\n- 11 tests the defenses on purpose, for example with vulnerability scans and penetration tests.\n\n**Whether it lasts (12), the policy goal.** Written policies, staff awareness, an incident response plan, and the management of service providers all sit here.\n\n**Pairs to keep apart.** For 7 and 8, a person with a proper login who sees too much is a 7, while two people sharing one login is an 8. For 10 and 11, reviewing what happened is a 10, and trying to break in is an 11. For 9 and 7, a door left open is a 9, even if the person who walked in had no business need.\n\nRequirement 12 is the answer to look for in questions about vendors, since Requirement 12.8 covers third-party service providers.",
           "followups": [
             "What must the incident response plan include?",
             "Which goals do Requirements 1 to 6 serve?",
@@ -2014,17 +2014,17 @@
         "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-plain": 1,
         "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-example": 3,
         "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-detail": 1
+        "isc-regulations-standards-and-frameworks.pci-requirements-7-to-12.card-detail": 2
       }
     },
     {
       "question": "isc-regulations-standards-and-frameworks.pci-access-requirements",
-      "hash": "a14228b6319c",
+      "hash": "d9b7a808ded1",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-detail.v2",
           "preset": "card-detail",
-          "text": "Three questions stand between a person and the card data. Each has its own requirement, and a problem with one does not mean a problem with the others.\n\n- **Do you need this? (Requirement 7.)** Access is given by business need to know. A clerk who takes orders may need only the last four digits, so showing everyone the full number gives away more than the jobs require.\n- **Are you who you say you are? (Requirement 8.)** Each user has a unique ID and proves it, with a password and often a second factor. A shared login cannot do that, because \"clerk\" is not a person.\n- **Can you get your hands on it? (Requirement 9.)** Physical access covers servers, terminals, paper forms, receipts, and backup media.\n\n**Why (a) is not a 7.** All the clerks may have a perfectly good reason to use the system. What is missing is the ability to tell them apart. That also weakens Requirement 10, since a log can record only the login name that was used.\n\n**Why (b) is not an 8.** Everyone may have a personal account with strong authentication. Each one is properly identified and then sees too much.\n\nA quick test helps. If giving each person a separate account would fix the problem, it is Requirement 8. If changing what an account can see would fix it, it is Requirement 7. If a lock would fix it, it is Requirement 9.",
+          "text": "Three questions stand between a person and the card data. Each has its own requirement, and a problem with one does not mean a problem with the others.\n\n- **Do you need this? (Requirement 7.)** Access is given by business need to know. A clerk who takes orders may never need the card database, so opening it to everyone gives away more than the jobs require.\n- **Are you who you say you are? (Requirement 8.)** Each user has a unique ID and proves it, with a password and often a second factor. A shared login cannot do that, because \"clerk\" is not a person.\n- **Can you get your hands on it? (Requirement 9.)** Physical access covers servers, terminals, paper forms, receipts, and backup media.\n\n**Why (a) is not a 7.** All the clerks may have a perfectly good reason to use the system. What is missing is the ability to tell them apart. That also weakens Requirement 10, since a log can record only the login name that was used.\n\n**Why (b) is not an 8.** Everyone may have a personal account with strong authentication. Each one is properly identified and then reaches too much.\n\nA quick test helps. If giving each person a separate account would fix the problem, it is Requirement 8. If changing what an account can open would fix it, it is Requirement 7. If a lock would fix it, it is Requirement 9.",
           "followups": [
             "Which goal contains Requirements 7, 8, and 9?",
             "What does Requirement 10 add to access control?",
@@ -2034,9 +2034,9 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example.v3",
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example.v4",
           "preset": "card-example",
-          "text": "Koala Co. runs a call center with 50 agents.\n\n1. **Logins.** Each agent has a personal account and a second factor. Koala can tell who did what. **Requirement 8 is met.**\n2. **Screens.** Every agent sees full card numbers. The job is to look up orders, and the last four digits are enough. **Requirement 7 is broken.**\n3. **Paper.** Old order forms with card numbers sit in an open closet by the break room. **Requirement 9 is broken.**\n\nStrong logins do nothing about items 2 and 3. A dishonest agent would be properly identified and could still copy numbers from the screen or the closet.\n\nKoala's fixes match the findings: it masks the numbers for everyone who does not need them, and it locks up or destroys the forms.\n\n**Change one fact.** Five agents handle refunds and need the full number for them. For those five, seeing it is a business need, so Requirement 7 allows it. The other 45 still get the masked number. The requirement does not forbid access. It ties access to the job.",
+          "text": "Koala Co. runs a call center with 50 agents.\n\n1. **Logins.** Each agent has a personal account and a second factor. Koala can tell who did what. **Requirement 8 is met.**\n2. **Rights.** Every agent's account can open the database of full card numbers. The job is to look up orders, and the order screen, which shows the last four digits, is enough. **Requirement 7 is broken.**\n3. **Paper.** Old order forms with card numbers sit in an open closet by the break room. **Requirement 9 is broken.**\n\nStrong logins do nothing about items 2 and 3. A dishonest agent would be properly identified and could still copy numbers from the database or the closet.\n\nKoala's fixes match the findings: it removes database access from everyone who does not need it, and it locks up or destroys the forms.\n\n**Change one fact.** Five agents handle refunds and need the full number for them. For those five, opening the database is a business need, so Requirement 7 allows it. The other 45 still see only the last four digits. The requirement does not forbid access. It ties access to the job.",
           "followups": [
             "What if the five refund agents shared one account?",
             "Which requirement covers how the old forms are kept at all?",
@@ -2046,7 +2046,7 @@
           "written": "2026-12-25"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters.v3",
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters.v4",
           "preset": "card-matters",
           "text": "A report that says only \"access control is poor\" leads to the wrong repair. Each requirement is fixed by something different: separate accounts, narrower rights, or a lock.\n\nSuppose Polar Outfitters gets such a report and buys a new login system for $80,000. It had proper logins already. The real finding was that a storeroom with 9,000 paper receipts, card numbers included, had no lock. Three months after the purchase, a temporary worker carries out a box of them. The money went to Requirement 8, and the loss came through Requirement 9.\n\nShared logins do a different kind of harm, and it comes afterward. When card data is missing and the log shows \"cashier\" on every line, the honest cashiers cannot be cleared, and the dishonest one cannot be found. Eleven people are under suspicion, some are dismissed to be safe, and the thief may be among those who stay.\n\nNaming the requirement exactly protects customers, because the hole that lets their data out is the one that gets closed. It also protects employees, because the record can show who did not do it.",
           "followups": [
@@ -2060,9 +2060,9 @@
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-access-requirements.card-plain": 1,
-        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example": 3,
-        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters": 3,
-        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-detail": 1
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example": 4,
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters": 4,
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-detail": 2
       }
     },
     {
@@ -2070,9 +2070,9 @@
       "hash": "52a8b611223a",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-detail.v2",
           "preset": "card-detail",
-          "text": "Both allow something other than the literal requirement, for opposite reasons. One is a choice made from strength, and the other is a workaround for a limit.\n\n**Customized approach.** Each requirement has a stated objective. The entity designs its own control to reach that objective and does not have to follow the requirement's wording. It suits organizations with mature risk management. The entity documents the control and performs a **targeted risk analysis**, and the assessor designs tests to fit. No obstacle is needed.\n\n**Compensating control.** The entity is on the **defined approach**, the traditional one, and cannot meet a requirement as written because of a legitimate, documented technical or business constraint. The substitute must:\n\n- meet the intent and rigor of the original requirement;\n- give a similar level of defense;\n- go above and beyond other PCI DSS requirements, so a control that is already required does not count; and\n- match the added risk of not meeting the requirement.\n\nIt is recorded on a compensating controls worksheet.\n\n**They do not mix on one requirement.** Under the customized approach there is nothing to compensate for, because the entity is already free to design its control. An entity may, however, use one approach for some requirements and the other for the rest.\n\nOn the exam, look for \"cannot\" and a constraint, which point to a compensating control. \"Chooses to design\" and \"objective\" point to the customized approach.",
+          "text": "Both allow something other than the literal requirement, for opposite reasons. One is a choice made from strength, and the other is a workaround for a limit.\n\n**Customized approach.** Most requirements have a stated objective. The entity designs its own control to reach that objective and does not have to follow the requirement's wording. It suits organizations with mature risk management. The entity documents the control and performs a **targeted risk analysis**, and the assessor designs tests to fit. No obstacle is needed.\n\n**Compensating control.** The entity is on the **defined approach**, the traditional one, and cannot meet a requirement as written because of a legitimate, documented technical or business constraint. The substitute must:\n\n- meet the intent and rigor of the original requirement;\n- give a similar level of defense;\n- go above and beyond other PCI DSS requirements, so a control that is already required does not count; and\n- match the added risk of not meeting the requirement.\n\nIt is recorded on a compensating controls worksheet.\n\n**They do not mix on one requirement.** Under the customized approach there is nothing to compensate for, because the entity is already free to design its control. An entity may, however, use one approach for some requirements and the other for the rest.\n\nOn the exam, look for \"cannot\" and a constraint, which point to a compensating control. \"Chooses to design\" and \"objective\" point to the customized approach.",
           "followups": [
             "What happens when the constraint is removed?",
             "Who develops tests under the defined approach?",
@@ -2110,7 +2110,7 @@
         "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-plain": 1,
         "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-example": 3,
         "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-detail": 1
+        "isc-regulations-standards-and-frameworks.pci-customized-vs-compensating.card-detail": 2
       }
     },
     {
@@ -2262,9 +2262,9 @@
       "hash": "4848f39ff502",
       "answers": [
         {
-          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-detail.v1",
+          "id": "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-detail.v2",
           "preset": "card-detail",
-          "text": "Each source answers a different question about notice, so compare the audience before the number.\n\n| Source | First to be told | Limit | Also told |\n|---|---|---|---|\n| HIPAA | Affected individuals | 60 days from discovery | HHS, and sometimes the media |\n| GDPR | Supervisory authority | 72 hours from becoming aware | Individuals, if the risk is high |\n| PCI DSS | Payment brands and acquirer | None stated; follow the plan | Cardholders, but no deadline is set |\n\n**Why the numbers differ.** The GDPR's short limit is for a first report to a regulator, which can come before all the facts are known. HIPAA's longer limit is for letters to people, which takes more preparation. Even so, both laws add a standard under the limit: act without unreasonable or undue delay.\n\n**PCI DSS** is not silent. Requirement 12.10.1 calls for an incident response plan that includes contacting the brands and the acquirer. It simply sets no deadline for telling cardholders. The merchant agreement or other laws may.\n\n**The clocks run at the same time.** An organization under all three does not finish one and then start the next. It usually becomes aware once, and every clock starts there.\n\nTypical wrong choices give 72 hours to HIPAA, 60 days to the GDPR, or an invented number for PCI DSS. Another says that the 72 hours is for telling individuals. Learn each deadline together with the person who gets the message.",
+          "text": "Each source answers a different question about notice, so compare the audience before the number.\n\n| Source | First to be told | Limit | Also told |\n|---|---|---|---|\n| HIPAA | Affected individuals | 60 days from discovery | HHS, and sometimes the media |\n| GDPR | Supervisory authority | 72 hours from becoming aware | Individuals, if the risk is high |\n| PCI DSS | Payment brands and acquirer | None stated; follow the plan | Cardholders, only if a contract or another law requires it |\n\n**Why the numbers differ.** The GDPR's short limit is for a first report to a regulator, which can come before all the facts are known. HIPAA's longer limit is for letters to people, which takes more preparation. Even so, both laws add a standard under the limit: act without unreasonable or undue delay.\n\n**PCI DSS** is not silent. Requirement 12.10.1 calls for an incident response plan that includes contacting the brands and the acquirer. It simply sets no deadline for telling cardholders. The merchant agreement or other laws may.\n\n**The clocks run at the same time.** An organization under all three does not finish one and then start the next. It usually becomes aware once, and every clock starts there.\n\nWrong choices may give 72 hours to HIPAA, 60 days to the GDPR, or an invented number for PCI DSS. Another says that the 72 hours is for telling individuals. Learn each deadline together with the person who gets the message.",
           "followups": [
             "When does the GDPR not require notice to the authority?",
             "How does HIPAA treat a breach of fewer than 500 people?",
@@ -2302,7 +2302,7 @@
         "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-plain": 1,
         "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-example": 3,
         "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-matters": 2,
-        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-detail": 1
+        "isc-regulations-standards-and-frameworks.breach-deadlines-compared.card-detail": 2
       }
     }
   ]
