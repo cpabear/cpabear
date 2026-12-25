@@ -219,7 +219,7 @@ The other way around, `custom.css` repeats four of the exam view's colors, in th
 
 ### The bear
 
-The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. The website shows its 3D version, the beam diagram's logo bear, in the navbar, the footer, and the sign-in pages (`static/img/cpabear-logo-3d.webp`), and in the favicons (see the Logo rule in AGENTS.md). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
+The logo is a brown bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left. It is always the 3D bear in full color: there is no one-color version, and none should be made (`brand/bears/bear-213-broomstick.svg`, the drawing it came from, is one of the outline bears, not a logo). The website shows the beam diagram's logo bear, in the navbar, the footer, and the sign-in pages (`static/img/cpabear-logo-3d.webp`), and in the favicons (see the Logo rule in AGENTS.md). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated.
 
 ### Logo files
 
@@ -229,19 +229,18 @@ The brand guidelines page (`/brand`) shows these files and offers them for downl
 |---|---|
 | `static/img/brand/cpa-bear-logo-3d.svg` and `.webp` | The 3D brown bear, the primary logo, for light backgrounds |
 | `static/img/brand/cpa-bear-logo-3d-dark.svg` and `.webp` | The same with the light rim on the hat, for dark backgrounds |
+| `static/img/brand/cpa-bear-wordmark.svg` and `.webp`, and `-wordmark-dark` | The brown bear with the wordmark beside it (see Wordmark), for light and for dark backgrounds |
 | `static/img/brand/cpa-bear-logo-polar-bear.svg` and `.webp` | A variation: a polar bear in a blue ski helmet and goggles, on blue skis. One file for light and dark backgrounds |
 | `static/img/brand/cpa-bear-logo-panda.svg` and `.webp`, and `-panda-dark` | A variation: a panda in a green witch's hat, on a bamboo stalk with a few leaves. The dark file has the rim on its black fur |
 | `static/img/brand/cpa-bear-logo-black-bear.svg` and `.webp`, and `-black-bear-dark` | A variation: a black bear in a red helmet, on a red hoverboard. The dark file has the rim on its fur |
-| `static/img/brand/cpa-bear-logo.svg` and `.png` | The one-color bear in the text color (`#1c1e21`), cropped to the art; the PNG is 1024px wide and transparent |
-| `static/img/brand/cpa-bear-logo-white.svg` and `.png` | The same in white, for dark backgrounds |
 
 The brown bear is the primary logo, and the only one the site shows outside `/brand`. The three variations share its angle, finish, and direction, each with its own ride and headwear.
 
-The one-color files are the path of `brand/bears/bear-213-broomstick.svg` without its margin. Rebuild all of the brown bear's files when the logo changes.
+Rebuild all of the brown bear's files, the wordmark's and the profile pictures included, when the logo changes.
 
 The full-color WebP files are the largest renders in the repository, about 900px on the long side: they are masters and downloads, so they are kept at full size rather than at twice the size shown. Each is a 1024px render trimmed to its art, and the brown bear's is a redraw of `static/img/home/sections/bear-hub.webp`, whose own large render was not kept. The dark files follow the rule for the rim above, on the dark parts that touch the background. The full-color SVG files are traced from those renders: the fur's texture is smoothed away with the edges kept, the shading is reduced to 72 colors, each area of color becomes a path, and the bear's outline, traced on its own from the alpha channel, clips them all, so the edge stays clean at any size. They hold paths only, with no embedded image, at about 300 to 400 KB each, so pages show the WebP files instead.
 
-Keep a quarter of the bear's height clear on every side, and show the 3D bear at 32px tall or more and the one-color bear at 24px or more; the favicons are the only exception.
+Keep a quarter of the bear's height clear on every side, and show the bear at 32px tall or more; the favicons are the only exception.
 
 ### Wordmark
 
@@ -250,23 +249,18 @@ The wordmark is the name as it goes with the logo: `CPABEAR`, one word in capita
 - **On the site** (`src/components/Wordmark`), the letter spacing is 0.08rem at every size: 18px beside the bear in the navbar and on the sign-in pages, and 16px under it in the footer, 1rem below the bear.
 - **Anywhere larger,** such as the brand page, the social card, or a slide, scale the navbar's pair as a whole: the type size is 45% of the bear's height, the letter spacing 7% of the type size, and the gap 20% of the bear's height, with the capitals centered on the bear's height.
 
-| File | What it is |
-|---|---|
-| `brand/cpa-bear-wordmark.svg` | The master, the one-color bear and the wordmark in black (`#000000`): vector, with the text converted to outlines, so it needs no fonts installed |
-| `brand/cpa-bear-wordmark.png` | A transparent PNG, 720px tall |
-
-They are for videos, slides, and other materials outside the website. The bear is the path of `static/img/brand/cpa-bear-logo.svg`. The SVG is tight to the artwork, with no margin. Leave clear space around it of a quarter of the bear's height, as around the logo.
+The files are `static/img/brand/cpa-bear-wordmark.svg` and `.webp`, with the name in the text color (`#1c1e21`), and `cpa-bear-wordmark-dark`, with the rimmed hat and the name in `#f0f0f0`. They are for videos, slides, and other materials outside the website, and `/brand` offers them for download. The SVGs are the bear's traced files with the name added as outlines, so they need no fonts installed. All are tight to the artwork, with no margin. Leave clear space around them of a quarter of the bear's height, as around the logo.
 
 ### Profile picture
 
-The profile picture is the bear alone in black (`#000000`), centered on a 1024px square for avatars such as the GitHub organization's. The bear spans 72% of the square's width. The harp bear is nearly as tall as it is wide, and the top of the harp reaches into the corner of its outline, so at this size the farthest ink sits at 86% of the way from the center to the edge of a circular crop, which keeps it clear of a circle and leaves a margin in a rounded square.
+The profile picture is the logo bear alone, in full color, centered on a 1024px square for avatars such as the GitHub organization's. The bear spans 66% of the square's width. The ends of the broomstick reach into the corners of its outline, so at this size the farthest point sits at 86% of the way from the center to the edge of a circular crop, which keeps it clear of a circle and leaves a margin in a rounded square.
 
 | File | Background | Use |
 |---|---|---|
-| `brand/cpa-bear-avatar.png` and `.svg` | Transparent | Light backgrounds only |
-| `brand/cpa-bear-avatar-white.png` and `.svg` | White | Anywhere the background may be dark |
+| `brand/cpa-bear-avatar.png` | Transparent | Light backgrounds only |
+| `brand/cpa-bear-avatar-white.png` | White | Anywhere the background may be dark |
 
-GitHub shows a transparent avatar on the page background, so in its dark theme a black bear on a transparent background almost disappears. The white version reads in both themes.
+GitHub shows a transparent avatar on the page background, so in its dark theme the bear's black hat almost disappears. The white version reads in both themes.
 
 ### Images for other services
 
@@ -278,7 +272,7 @@ GitHub shows a transparent avatar on the page background, so in its dark theme a
 | `brand/cpa-bear-social-preview.png` | 1280 by 640, white | The repository's social preview (GitHub, Settings, General) |
 | `static/img/social-card.png` | 1200 by 630, white | The site's link preview image (`image` in `docusaurus.config.ts`) |
 
-The repository's card sets the wordmark across 60% of its width, centered, and is rendered from the SVG masters, so rebuild it whenever the wordmark changes.
+The repository's card sets the wordmark across 60% of its width, centered, so rebuild it whenever the wordmark changes.
 
 The site's card says what the site is for, for a reader who sees a link to it: the 3D logo beside the wordmark, as in the navbar, then "100% free CPA exam prep", what is free, and "No paywall", in Inter, with two of the logo's variations at the right, the polar bear on skis and, overlapping it in front, the panda on its bamboo stalk. Its source is `brand/social-card.html`: open it in a window of 1200 by 630 and take a screenshot at a scale of 1.
 

@@ -5,14 +5,13 @@ import Link from "@docusaurus/Link";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
 import { Check, Copy, Download, X } from "lucide-react";
 import SectionCode from "@site/src/components/SectionCode";
-import Wordmark from "@site/src/components/Wordmark";
 import styles from "./brand.module.css";
 
 // The brand guidelines (/brand), linked in the footer: how to write the
 // name, show the logo, and use the colors, type, and bears. It is the public
 // side of DESIGN.md, so keep the two in step, and keep what it says about
 // permission in step with /license. The profile pictures in brand/ are left
-// out while they show the earlier logo.
+// out, since they are for the project's own accounts.
 
 const ISSUES = "https://github.com/cpabear/cpabear/issues";
 
@@ -25,41 +24,37 @@ const CREDIT = "CPA Bear (cpabear.com), licensed under CC BY-NC 4.0";
 type Backdrop = "light" | "dark";
 
 /** The logo's files, each shown on the page as the file itself. The brown
-    bear is the logo; the other three are its variations. */
+    bear is the logo, with or without the wordmark; the other three are its
+    variations. */
 const LOGO = {
   brown: {
     light: "cpa-bear-logo-3d",
     dark: "cpa-bear-logo-3d-dark",
-    type: "webp",
     width: 894,
     height: 904,
   },
-  flat: {
-    light: "cpa-bear-logo",
-    dark: "cpa-bear-logo-white",
-    type: "svg",
-    width: 300,
-    height: 296,
+  wordmark: {
+    light: "cpa-bear-wordmark",
+    dark: "cpa-bear-wordmark-dark",
+    width: 3178,
+    height: 904,
   },
   polar: {
     // Light fur and bright colors: one file reads on both
     light: "cpa-bear-logo-polar-bear",
     dark: "cpa-bear-logo-polar-bear",
-    type: "webp",
     width: 865,
     height: 951,
   },
   panda: {
     light: "cpa-bear-logo-panda",
     dark: "cpa-bear-logo-panda-dark",
-    type: "webp",
     width: 958,
     height: 913,
   },
   black: {
     light: "cpa-bear-logo-black-bear",
     dark: "cpa-bear-logo-black-bear-dark",
-    type: "webp",
     width: 885,
     height: 909,
   },
@@ -69,32 +64,25 @@ type Version = keyof typeof LOGO;
 
 const logoPath = (file: string, type: string) => `/img/brand/${file}.${type}`;
 
-const LOGO_VERSIONS: { name: string; version: Version; raster: "WebP" | "PNG" }[] = [
-  { name: "Full color", version: "brown", raster: "WebP" },
-  { name: "One color", version: "flat", raster: "PNG" },
-];
-
-const VARIATIONS: { name: string; version: Version; raster: "WebP" }[] = [
-  { name: "Polar bear on skis", version: "polar", raster: "WebP" },
-  { name: "Panda on a bamboo stalk", version: "panda", raster: "WebP" },
-  { name: "Black bear on a hoverboard", version: "black", raster: "WebP" },
+const VARIATIONS: { name: string; version: Version }[] = [
+  { name: "Polar bear on skis", version: "polar" },
+  { name: "Panda on a bamboo stalk", version: "panda" },
+  { name: "Black bear on a hoverboard", version: "black" },
 ];
 
 const MISUSES: {
   caption: string;
   backdrop?: Backdrop;
-  version?: Version;
   className?: string;
 }[] = [
   { caption: "Do not stretch or squash it.", className: styles.stretched },
   { caption: "Do not tilt or flip it. The bear flies to the right.", className: styles.flipped },
-  { caption: "Do not recolor the full-color bear.", className: styles.recolored },
+  { caption: "Do not recolor it, or draw it in one color.", className: styles.recolored },
   { caption: "Do not add shadows, outlines, or glows.", className: styles.shadowed },
   { caption: "Do not set it on a busy background.", className: styles.busy },
   {
-    caption: "Do not put a dark logo on a dark background.",
+    caption: "Do not use the file for light backgrounds on a dark one. The hat disappears.",
     backdrop: "dark",
-    version: "flat",
   },
 ];
 
@@ -177,11 +165,11 @@ function Logo({
   className?: string;
 }) {
   const { withBaseUrl } = useBaseUrlUtils();
-  const { type, width, height, [backdrop]: file } = LOGO[version];
+  const { width, height, [backdrop]: file } = LOGO[version];
   return (
     <img
       className={clsx(styles.logo, className)}
-      src={withBaseUrl(logoPath(file, type))}
+      src={withBaseUrl(logoPath(file, "webp"))}
       width={width}
       height={height}
       alt={alt}
@@ -194,24 +182,29 @@ function Logo({
 function LogoFiles({
   versions,
 }: {
-  versions: { name: string; version: Version; raster: "WebP" | "PNG" }[];
+  versions: { name: string; version: Version }[];
 }) {
   const { withBaseUrl } = useBaseUrlUtils();
   return (
     <ul className={styles.logos}>
-      {versions.flatMap(({ name, version, raster }) =>
+      {versions.flatMap(({ name, version }) =>
         (["light", "dark"] as const).map((backdrop) => {
           const file = LOGO[version][backdrop];
           const label = `${name}, on ${backdrop}`;
           return (
             <li key={label}>
               <div className={styles.panel} data-backdrop={backdrop}>
-                <Logo version={version} backdrop={backdrop} alt={`The CPA Bear logo: ${name.toLowerCase()}`} />
+                <Logo
+                  version={version}
+                  backdrop={backdrop}
+                  alt={`The CPA Bear logo: ${name.toLowerCase()}`}
+                  className={version === "wordmark" ? styles.wordmark : undefined}
+                />
               </div>
               <div className={styles.caption}>
                 <span>{label}</span>
                 <span className={styles.files}>
-                  {["SVG", raster].map((format) => (
+                  {["SVG", "WebP"].map((format) => (
                     <a
                       key={format}
                       href={withBaseUrl(logoPath(file, format.toLowerCase()))}
@@ -229,16 +222,6 @@ function LogoFiles({
         }),
       )}
     </ul>
-  );
-}
-
-/** The logo with the wordmark beside it, as in the navbar. */
-function Lockup({ backdrop }: { backdrop: Backdrop }) {
-  return (
-    <span className={styles.lockup}>
-      <Logo backdrop={backdrop} className={styles.lockupLogo} />
-      <Wordmark className={styles.lockupName} />
-    </span>
   );
 }
 
@@ -382,17 +365,11 @@ export default function Brand(): React.JSX.Element {
 
         <Section id="logo" title="Logo">
           <p>
-            The logo is a brown bear in a witch's hat riding a broomstick. Use
-            the full-color bear wherever color is available, and the one-color
-            bear where it is not, such as a stamp or a single-color print. The
-            SVG files stay sharp at any size.
+            The logo is a brown bear in a witch's hat riding a broomstick, always
+            in full color. On a dark background, use the file made for it, whose
+            hat has a light rim. The SVG files stay sharp at any size.
           </p>
-          <LogoFiles versions={LOGO_VERSIONS} />
-          <p>
-            On a dark background, use the full-color bear made for it, whose hat
-            has a light rim. The one-color bear may be near-black, white, or the
-            color of the text around it.
-          </p>
+          <LogoFiles versions={[{ name: "Brown bear", version: "brown" }]} />
 
           <h3 className={styles.subheading}>Variations</h3>
           <p>
@@ -415,14 +392,7 @@ export default function Brand(): React.JSX.Element {
             with open letter spacing, 7% of the type size. Beside the bear, its type size is 45% of
             the bear's height, and the gap between them is 20%.
           </p>
-          <div className={styles.pair}>
-            <div className={styles.panel} data-backdrop="light">
-              <Lockup backdrop="light" />
-            </div>
-            <div className={styles.panel} data-backdrop="dark">
-              <Lockup backdrop="dark" />
-            </div>
-          </div>
+          <LogoFiles versions={[{ name: "With the wordmark", version: "wordmark" }]} />
 
           <h3 className={styles.subheading}>Space and size</h3>
           <div className={styles.pair}>
@@ -443,27 +413,22 @@ export default function Brand(): React.JSX.Element {
                     <Logo className={styles.smallest3d} />
                     32px
                   </span>
-                  <span>
-                    <Logo version="flat" className={styles.smallestFlat} />
-                    24px
-                  </span>
                 </span>
               </div>
               <p className={styles.note}>
-                Show the full-color bear at least 32 pixels tall, and the
-                one-color bear at least 24. Only the site's icon in a browser
-                tab is smaller.
+                Show the bear at least 32 pixels tall. Only the site's icon in a
+                browser tab is smaller.
               </p>
             </div>
           </div>
 
           <h3 className={styles.subheading}>What to avoid</h3>
           <ul className={styles.misuses}>
-            {MISUSES.map(({ caption, backdrop = "light", version = "brown", className }) => (
+            {MISUSES.map(({ caption, backdrop = "light", className }) => (
               <li key={caption}>
                 <div className={clsx(styles.panel, className)} data-backdrop={backdrop}>
                   {/* Always the file for a light page: the last one shows why */}
-                  <Logo version={version} />
+                  <Logo />
                 </div>
                 <p className={clsx(styles.note, styles.avoid)}>
                   <X aria-hidden />

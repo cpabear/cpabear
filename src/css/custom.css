@@ -632,17 +632,11 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
   font-size: 1.125rem;
 }
 
-/* Smaller on narrow phones, so it stays clear of the buttons beside it, here
-   and in the drawer. */
-@media (max-width: 374px) {
+/* The narrowest phones have no room for it beside the buttons, here and in
+   the drawer, so the bear stands alone. */
+@media (max-width: 349px) {
   .navbar__title {
-    font-size: 1rem;
-  }
-}
-
-@media (max-width: 340px) {
-  .navbar__title {
-    font-size: 0.875rem;
+    display: none;
   }
 }
 

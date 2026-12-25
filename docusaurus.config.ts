@@ -317,12 +317,11 @@ const config: Config = {
       },
     },
     navbar: {
-      // A trial of the 3D logo bear (static/img/cpabear-logo-3d.webp, the
-      // beam diagram's bear on its broomstick), with the wordmark beside it
-      // (src/theme/Navbar/Logo), as on the sign-in pages. The dark-mode copy
-      // gives its black hat a light rim, so the hat stands out from the dark
-      // page. The image has no alt text, since the wordmark already names the
-      // link.
+      // The logo bear (static/img/cpabear-logo-3d.webp, the beam diagram's
+      // bear on its broomstick), with the wordmark beside it, as on the
+      // sign-in pages (src/theme/Navbar/Logo). The dark-mode copy gives its
+      // black hat a light rim, so the hat stands out from the dark page. The
+      // image has no alt text, since the link has a name of its own.
       logo: {
         alt: "",
         src: "img/cpabear-logo-3d.webp",
