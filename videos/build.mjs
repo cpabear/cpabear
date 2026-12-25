@@ -6,7 +6,7 @@
    the cue times, lays each board out, sizes it to fill its room, and checks it,
    then writes videos/build/<name>/index.html. With --sheet it also saves a
    contact sheet of every board. See videos/README.md for the script's format. */
-import { copyFileSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { copyFileSync, cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -872,6 +872,7 @@ for (let i = 1; i < times.length; i++) if (times[i] - times[i - 1] > 13 && !(pau
 if (slow.length) console.log(`note: nothing changes on screen for over 13 s at ${slow.join(", ")}`);
 if (sheet) {
   const per = 9;
+  for (const old of readdirSync(out)) if (/^sheet-\d+\.png$/.test(old)) rmSync(join(out, old)); // a longer build may have left more
   for (let p = 0; p * per < shots.length; p++) {
     await tab.setViewportSize({ width: 1620, height: 990 });
     await tab.setContent(`<style>body{margin:0;background:#777;display:grid;grid-template-columns:repeat(3,534px);gap:6px 9px;font:15px sans-serif;color:#fff}img{width:534px;display:block}</style>${shots.slice(p * per, (p + 1) * per).map(([label, data]) => `<div><img src="data:image/jpeg;base64,${data.toString("base64")}">${label}</div>`).join("")}`);
