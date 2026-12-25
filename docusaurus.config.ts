@@ -153,10 +153,10 @@ const config: Config = {
     // Body text (see --cpab-font-body in src/css/custom.css)
     "https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400..700&display=swap",
     // The wordmark and the exam sections' codes (.cpab-wordmark and .cpab-code
-    // in src/css/custom.css). For now, all of Archivo, to try it on other text:
-    // every width (62% to 125%), weight, and letter, about 90 KB for Latin. The
-    // wordmark and the codes alone need 8 KB:
-    // family=Archivo:wdth,wght@100,500;125,400..600&display=swap&text=ABCDEFGIPRSTU
+    // in src/css/custom.css).
+    // TODO: load only their letters, 8 KB (TODO.md has the link). For now, this
+    // is all of Archivo, to try it on other text: every width (62% to 125%),
+    // weight, and letter, about 90 KB for Latin.
     "https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,100..900;1,62..125,100..900&display=swap",
     {
       href: "https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css",
