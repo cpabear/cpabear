@@ -1,0 +1,599 @@
+1
+00:00:00,600 --> 00:00:04,640
+Sloth Security has just printed
+its financial statements.
+
+2
+00:00:04,640 --> 00:00:07,709
+Then somebody spilled coffee
+on the income statement,
+
+3
+00:00:07,709 --> 00:00:10,120
+and you can't read a single number on it.
+
+4
+00:00:10,120 --> 00:00:14,120
+Could you still find net income,
+using only this other page?
+
+5
+00:00:14,120 --> 00:00:17,640
+You can, and it takes
+one line of arithmetic.
+
+6
+00:00:17,640 --> 00:00:20,988
+In this video, you'll see how
+the five statements connect,
+
+7
+00:00:20,988 --> 00:00:24,793
+so that you can find a missing
+number, or catch a wrong one.
+
+8
+00:00:25,493 --> 00:00:29,489
+Sloth installs alarms and
+watches over buildings at night.
+
+9
+00:00:29,489 --> 00:00:32,569
+At the end of the year, it
+prepares five statements,
+
+10
+00:00:32,569 --> 00:00:35,409
+and each one answers a different question.
+
+11
+00:00:35,649 --> 00:00:39,889
+The income statement: what did
+Sloth earn during the year?
+
+12
+00:00:40,049 --> 00:00:42,321
+The statement of comprehensive income:
+
+13
+00:00:42,321 --> 00:00:46,529
+did anything change its equity
+without going through net income?
+
+14
+00:00:46,529 --> 00:00:49,824
+The statement of changes
+in stockholders' equity:
+
+15
+00:00:49,824 --> 00:00:52,369
+how did each part of equity change?
+
+16
+00:00:52,369 --> 00:00:56,036
+The statement of cash flows:
+where did cash come from,
+
+17
+00:00:56,036 --> 00:00:57,649
+and where did it go?
+
+18
+00:00:57,649 --> 00:01:02,449
+And the balance sheet: what does
+Sloth own, and what does it owe?
+
+19
+00:01:02,609 --> 00:01:05,969
+That one is different,
+because it's true on one day.
+
+20
+00:01:05,969 --> 00:01:08,649
+The other four cover a whole year.
+
+21
+00:01:08,649 --> 00:01:10,889
+The notes are part of the set too.
+
+22
+00:01:10,889 --> 00:01:13,571
+All five are built from the same accounts,
+
+23
+00:01:13,571 --> 00:01:16,809
+so the same numbers turn
+up on more than one page.
+
+24
+00:01:16,809 --> 00:01:18,830
+There are three links to know.
+
+25
+00:01:19,530 --> 00:01:21,657
+The first link is net income.
+
+26
+00:01:21,657 --> 00:01:25,177
+Sloth earned $18,000.
+
+27
+00:01:25,177 --> 00:01:27,737
+That's the last line of
+the income statement,
+
+28
+00:01:27,737 --> 00:01:31,657
+and it's the first line of the
+statement of comprehensive income.
+
+29
+00:01:31,657 --> 00:01:34,146
+It goes into equity, and it's where the
+
+30
+00:01:34,146 --> 00:01:36,617
+statement of cash flows usually starts.
+
+31
+00:01:36,617 --> 00:01:41,657
+And it ends up inside one line of the
+balance sheet, retained earnings.
+
+32
+00:01:41,657 --> 00:01:44,057
+Here's that last step up close.
+
+33
+00:01:44,057 --> 00:01:48,697
+Retained earnings holds the income that
+a company has kept over the years.
+
+34
+00:01:48,697 --> 00:01:52,217
+Sloth starts the year with $28,000.
+
+35
+00:01:52,217 --> 00:01:55,337
+Net income adds $18,000.
+
+36
+00:01:55,337 --> 00:01:58,057
+Dividends take out $6,000.
+
+37
+00:01:58,057 --> 00:02:02,377
+That isn't an expense, so it never
+touches the income statement.
+
+38
+00:02:02,377 --> 00:02:05,177
+And that leaves $40,000.
+
+39
+00:02:05,177 --> 00:02:09,538
+One detail to watch: retained earnings
+goes down when the dividend is
+
+40
+00:02:09,538 --> 00:02:12,617
+declared, even if Sloth
+hasn't paid it yet.
+
+41
+00:02:12,617 --> 00:02:15,573
+The cash flow statement
+waits until it's paid.
+
+42
+00:02:16,273 --> 00:02:21,103
+The second link is other
+comprehensive income, or OCI.
+
+43
+00:02:21,263 --> 00:02:24,623
+A few gains and losses bypass net income.
+
+44
+00:02:24,623 --> 00:02:27,725
+For Sloth, it's a $1,000
+gain on some bonds
+
+45
+00:02:27,725 --> 00:02:30,543
+that it holds as available for sale.
+
+46
+00:02:30,543 --> 00:02:34,543
+It's added after net income,
+to get comprehensive income.
+
+47
+00:02:34,543 --> 00:02:36,623
+Then it goes into equity.
+
+48
+00:02:36,623 --> 00:02:38,543
+But look at where it lands.
+
+49
+00:02:38,543 --> 00:02:40,463
+Not in retained earnings.
+
+50
+00:02:40,463 --> 00:02:46,623
+It has a line of its own, accumulated
+other comprehensive income, or AOCI.
+
+51
+00:02:46,783 --> 00:02:49,986
+The statement of changes
+in equity shows this best,
+
+52
+00:02:49,986 --> 00:02:53,023
+because each part of equity
+gets its own column.
+
+53
+00:02:53,023 --> 00:02:54,863
+Here's where Sloth started.
+
+54
+00:02:54,863 --> 00:02:57,983
+Net income goes in the
+retained earnings column.
+
+55
+00:02:57,983 --> 00:03:01,183
+OCI goes in the AOCI column.
+
+56
+00:03:01,183 --> 00:03:03,903
+Dividends come out of retained earnings.
+
+57
+00:03:03,903 --> 00:03:06,332
+And the last row is the equity section of
+
+58
+00:03:06,332 --> 00:03:08,640
+the balance sheet, line for line.
+
+59
+00:03:09,340 --> 00:03:11,381
+The third link is cash.
+
+60
+00:03:11,381 --> 00:03:16,894
+The statement of cash flows ends
+with the cash that Sloth has at
+
+61
+00:03:16,894 --> 00:03:18,501
+year-end, $25,000.
+
+62
+00:03:18,501 --> 00:03:22,181
+And the first line of the balance
+sheet has to say the same thing.
+
+63
+00:03:22,181 --> 00:03:25,861
+The whole statement is there
+to explain one change.
+
+64
+00:03:25,861 --> 00:03:31,221
+Cash was $20,000 a year
+ago, and it's $25,000 now.
+
+65
+00:03:31,221 --> 00:03:32,341
+What happened?
+
+66
+00:03:32,501 --> 00:03:36,261
+Sloth's operations brought in $23,000.
+
+67
+00:03:36,261 --> 00:03:38,981
+It spent $7,000 on equipment.
+
+68
+00:03:38,981 --> 00:03:43,141
+And it paid $11,000 to its
+lender and its owners.
+
+69
+00:03:43,141 --> 00:03:45,661
+That's $25,000.
+
+70
+00:03:45,661 --> 00:03:50,901
+The $23,000 starts with net income,
+and then turns it into cash.
+
+71
+00:03:50,901 --> 00:03:54,561
+That takes a video of its own,
+and it's in the next unit.
+
+72
+00:03:55,261 --> 00:04:00,504
+The statements share transactions
+too, but not always on the same day.
+
+73
+00:04:00,504 --> 00:04:04,529
+Say that a customer pays
+Sloth $24,000 up front,
+
+74
+00:04:04,529 --> 00:04:06,744
+for six months of service.
+
+75
+00:04:06,744 --> 00:04:12,051
+On the balance sheet, cash goes up
+right away, and so does a liability,
+
+76
+00:04:12,051 --> 00:04:13,384
+unearned revenue.
+
+77
+00:04:13,384 --> 00:04:18,291
+The statement of cash flows
+shows all $24,000 right away.
+
+78
+00:04:18,291 --> 00:04:20,749
+And the income statement shows nothing,
+
+79
+00:04:20,749 --> 00:04:23,224
+because Sloth hasn't done anything yet.
+
+80
+00:04:23,224 --> 00:04:25,784
+Then each month, it earns some.
+
+81
+00:04:25,784 --> 00:04:28,797
+The liability goes down, no cash moves,
+
+82
+00:04:28,797 --> 00:04:33,424
+and the income statement finally
+shows $4,000 of revenue.
+
+83
+00:04:33,424 --> 00:04:37,064
+So for any transaction, ask two questions.
+
+84
+00:04:37,064 --> 00:04:38,344
+What's the entry?
+
+85
+00:04:38,344 --> 00:04:41,127
+And which statements change right now?
+
+86
+00:04:41,827 --> 00:04:43,907
+Now you can clean up the coffee.
+
+87
+00:04:43,907 --> 00:04:47,427
+Retained earnings started at $28,000.
+
+88
+00:04:47,427 --> 00:04:49,907
+Add net income, whatever it was.
+
+89
+00:04:49,907 --> 00:04:54,507
+Take away the dividends, and
+you have to get $40,000.
+
+90
+00:04:54,507 --> 00:04:57,094
+So net income had to be $18,000,
+
+91
+00:04:57,094 --> 00:05:00,787
+and you never needed the income statement.
+
+92
+00:05:00,947 --> 00:05:03,267
+The links catch mistakes, too.
+
+93
+00:05:03,427 --> 00:05:05,827
+Here's a draft of Sloth's equity.
+
+94
+00:05:05,827 --> 00:05:09,027
+The total is right, so the
+balance sheet balances.
+
+95
+00:05:09,187 --> 00:05:11,187
+But something's off.
+
+96
+00:05:11,187 --> 00:05:12,286
+Can you see it?
+
+97
+00:05:13,386 --> 00:05:18,152
+Retained earnings should
+be 28 plus 18, minus 6.
+
+98
+00:05:18,152 --> 00:05:21,592
+That's $40,000, not 41.
+
+99
+00:05:21,592 --> 00:05:27,592
+And AOCI should be $2,000
+plus the $1,000 of OCI.
+
+100
+00:05:27,592 --> 00:05:29,752
+That's $3,000.
+
+101
+00:05:29,752 --> 00:05:32,872
+Somebody put the OCI in retained earnings.
+
+102
+00:05:32,872 --> 00:05:36,472
+The mistake hides, because
+the total didn't change.
+
+103
+00:05:36,472 --> 00:05:38,927
+So when a set of statements won't tie,
+
+104
+00:05:38,927 --> 00:05:41,382
+roll those two accounts forward first,
+
+105
+00:05:41,382 --> 00:05:44,312
+from the opening balance
+to the closing one.
+
+106
+00:05:44,312 --> 00:05:45,994
+Most errors land there.
+
+107
+00:05:46,694 --> 00:05:49,631
+Here's the whole set,
+with all three links.
+
+108
+00:05:49,951 --> 00:05:54,486
+Net income goes from the income
+statement into comprehensive income,
+
+109
+00:05:54,486 --> 00:05:58,751
+equity, and cash flows, and it
+ends up in retained earnings.
+
+110
+00:05:58,751 --> 00:06:03,391
+OCI goes to AOCI, and never
+to retained earnings.
+
+111
+00:06:03,391 --> 00:06:05,625
+And the cash at the
+bottom of the cash flow
+
+112
+00:06:05,625 --> 00:06:08,209
+statement is the cash
+on the balance sheet.
+
+113
+00:06:08,909 --> 00:06:11,136
+Now you try one from the book.
+
+114
+00:06:11,136 --> 00:06:15,696
+You have Grizzly's retained earnings
+at the start and the end of the year.
+
+115
+00:06:15,696 --> 00:06:18,336
+In between, three things happened.
+
+116
+00:06:18,336 --> 00:06:21,362
+Decide which of them belong
+in retained earnings,
+
+117
+00:06:21,362 --> 00:06:23,456
+and work back to net income.
+
+118
+00:06:23,616 --> 00:06:26,066
+Stop the video here, and work it out.
+
+119
+00:06:34,766 --> 00:06:36,437
+Start with the change.
+
+120
+00:06:36,677 --> 00:06:44,317
+Retained earnings ended at
+$375,000, and it began at $300,000,
+
+121
+00:06:44,317 --> 00:06:47,557
+so it went up by $75,000.
+
+122
+00:06:47,717 --> 00:06:53,077
+But that's after the dividends
+came out, so add the $45,000 back.
+
+123
+00:06:53,397 --> 00:06:57,877
+The new stock goes to common stock
+and paid-in capital, not here.
+
+124
+00:06:58,037 --> 00:07:02,597
+And the OCI goes to AOCI,
+so it isn't here either.
+
+125
+00:07:03,077 --> 00:07:06,517
+Net income was $120,000.
+
+126
+00:07:06,517 --> 00:07:11,157
+$30,000 subtracts the dividends
+instead of adding them back.
+
+127
+00:07:11,157 --> 00:07:14,757
+$75,000 stops at the increase.
+
+128
+00:07:14,757 --> 00:07:18,153
+And $112,000 takes out the $8,000 of OCI,
+
+129
+00:07:18,153 --> 00:07:22,514
+as if it had been in
+retained earnings all along.
+
+130
+00:07:23,214 --> 00:07:25,294
+That's how the statements connect.
+
+131
+00:07:25,294 --> 00:07:30,494
+The full chapter is free on cpabear.com,
+along with practice questions.
+
+132
+00:07:30,494 --> 00:07:34,556
+In the next video, we'll step back
+and ask what makes any of this
+
+133
+00:07:34,556 --> 00:07:37,134
+information useful in the first place.
+
+134
+00:07:37,134 --> 00:07:38,191
+See you there.
