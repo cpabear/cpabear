@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01131.mcq-steps.v1",
+      "id": "MCQ-BAR-01131.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the cash interest.** $5,000,000 × 4% = $200,000 each December 31.\n2. **Year 1 interest expense.** $4,783,526 × 5% = $239,176.\n3. **Year 1 amortization.** $239,176 - $200,000 = $39,176. Carrying amount: $4,783,526 + $39,176 = $4,822,702.\n4. **Year 2 interest expense.** $4,822,702 × 5% = $241,135.\n5. **Year 2 amortization.** $241,135 - $200,000 = $41,135. Carrying amount: $4,822,702 + $41,135 = $4,863,837.\n\nThe answer is $4,863,837.\n\nOn the exam, check the direction first: a discount's carrying amount rises toward face and a premium's falls toward it. The answer must lie between the issue price and face, and after two years it should sit below the straight-line figure.",
+      "text": "1. **Cash interest.** The bonds pay the stated rate on face, the same every year: $5,000,000 × 4% = $200,000.\n2. **Year 1 interest expense.** The real cost of borrowing is the market rate on the amount borrowed: $4,783,526 × 5% = $239,176.\n3. **Year 1 amortization.** The part of the cost not paid in cash is added to the debt: $239,176 - $200,000 = $39,176. The carrying amount becomes $4,783,526 + $39,176 = $4,822,702.\n4. **Year 2 interest expense.** The county now owes more, so the expense is higher: $4,822,702 × 5% = $241,135.\n5. **Year 2 amortization.** $241,135 - $200,000 = $41,135, so the carrying amount is $4,822,702 + $41,135 = **$4,863,837**.\n\nThe most common slip is to stop after one year, at $4,822,702. Straight-line amortization of the discount, $43,295 a year, gives $4,870,116. The effective interest amount should be lower than that after two years, because its amortization starts small and grows.",
       "followups": [
         "When may a government use straight-line amortization instead?",
         "How much discount remains unamortized at December 31, Year 2?",
         "How would a premium change these steps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01131.mcq-explain-choices": 3,
     "MCQ-BAR-01131.mcq-concept": 3,
-    "MCQ-BAR-01131.mcq-steps": 1
+    "MCQ-BAR-01131.mcq-steps": 2
   }
 }

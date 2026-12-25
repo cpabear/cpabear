@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00483.mcq-steps.v1",
+      "id": "MCQ-BAR-00483.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the start date.** Amortization begins when the software is ready for its intended use, with all substantial testing complete: April 1, Year 1. The October 1 in-service date does not matter.\n2. **Compute annual amortization.** $720,000 ÷ 6 years = $120,000.\n3. **Count the months in Year 1.** April 1 through December 31 is 9 months.\n4. **Prorate.** $120,000 × 9/12 = $90,000.\n\nThe answer is $90,000.\n\nOn the exam, when a stem gives both a \"ready for its intended use\" date and a \"placed in service\" date, the in-service date is the distractor for internal-use software.",
+      "text": "1. **Start date.** Internal-use software is amortized from the day it is ready for its intended use, which means that all substantial testing is complete. That was April 1, Year 1.\n2. **Why October 1 does not count.** The software was finished and its useful life was running, even though Panda had not started to use it. The office move is a reason for the delay, not a reason to put off the expense.\n3. **Annual amortization.** There is no residual value, so spread the whole cost: $720,000 ÷ 6 = $120,000.\n4. **Months in Year 1.** April 1 through December 31 is nine months.\n5. **Year 1 amortization.** $120,000 × 9/12 = **$90,000**.\n\nThe most common slip is to start on October 1, the date the system was placed in service. That leaves three months and gives $30,000. Taking a full year gives $120,000, although the system was still being tested for the first three months.",
       "followups": [
         "What entry records Panda's Year 1 amortization?",
         "What is the carrying amount after Year 2?",
-        "What if testing had finished on October 1 instead?"
+        "What if the system could not work without an unfinished module?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00483.mcq-explain-choices": 1,
     "MCQ-BAR-00483.mcq-concept": 1,
-    "MCQ-BAR-00483.mcq-steps": 1
+    "MCQ-BAR-00483.mcq-steps": 2
   }
 }

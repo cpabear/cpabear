@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01673.mcq-steps.v1",
+      "id": "MCQ-BAR-01673.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the current financial resources.** Cash and investments $900,000, property taxes receivable (net) $300,000, due from the road fund $40,000, prepaid insurance $20,000.\n2. **Add them.** $900,000 + $300,000 + $40,000 + $20,000 = $1,260,000.\n3. **Exclude capital assets.** The $600,000 of police vehicles is reported only government-wide.\n4. **Exclude pension deferred outflows.** The $150,000 goes with the net pension liability, which the funds do not report.\n\nTotal assets and deferred outflows are $1,260,000. On the exam, ask of each item whether it is a current financial resource; if not, it belongs only in the government-wide statements.",
+      "text": "1. **What belongs.** A governmental fund uses the current financial resources focus. It reports assets that are cash, will soon become cash, or will save the fund from spending cash. Test each item.\n2. **Cash and receivables.** Cash and investments, property taxes at the net amount expected, and the road fund's debt all pass: $900,000 + $300,000 + $40,000 = $1,240,000. The interfund amount is not eliminated here, because each fund reports its own balances.\n3. **Prepaid insurance.** It saves a payment next period, so it is included: $1,240,000 + $20,000 = **$1,260,000**.\n4. **Police vehicles.** Buying them was an expenditure, so the fund has no asset left to report.\n5. **Pension deferred outflows.** They go with the net pension liability, a long-term liability that the fund does not report either.\n\nThe most common slip is to include the pension amount, because the total is labeled \"assets and deferred outflows\", which gives $1,410,000. Adding the vehicles gives $1,860,000. Adding both, as the government-wide statement does, gives $2,010,000.",
       "followups": [
-        "What would the statement of net position report instead?",
+        "How does the reconciliation to net position treat the vehicles?",
         "Does the road fund report a matching liability?",
         "Which fund balance classification covers prepaid insurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01673.mcq-explain-choices": 3,
     "MCQ-BAR-01673.mcq-concept": 3,
-    "MCQ-BAR-01673.mcq-steps": 1
+    "MCQ-BAR-01673.mcq-steps": 2
   }
 }

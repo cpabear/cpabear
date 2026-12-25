@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01809.mcq-steps.v1",
+      "id": "MCQ-BAR-01809.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the premium.** $4,000,000 × 1.5% = $60,000.\n2. **Find the amortization per period.** $60,000 ÷ 20 = $3,000.\n3. **Count the periods amortized by December 31, Year 2.** December 31, Year 1; July 1, Year 2; December 31, Year 2: three periods, $9,000.\n4. **Unamortized premium.** $60,000 - $9,000 = $51,000.\n5. **Bonds outstanding.** $4,000,000 - $400,000 = $3,600,000.\n6. **Add.** $3,600,000 + $51,000 = $3,651,000.\n\nThe answer is $3,651,000. On the exam, list the period-end dates from the issue date to the statement date before you multiply.",
+      "text": "1. **Premium.** At 101.5, investors paid 1.5% over face: $4,000,000 × 1.5% = $60,000.\n2. **Amortization per period.** Straight-line over 20 six-month periods: $60,000 ÷ 20 = $3,000.\n3. **Periods so far.** Count from July 1, Year 1. Periods end on December 31, Year 1, July 1, Year 2, and December 31, Year 2, which makes three: 3 × $3,000 = $9,000. Interest is paid on January 1, but it is accrued at December 31, so the third period counts.\n4. **Unamortized premium.** $60,000 - $9,000 = $51,000.\n5. **Bonds outstanding.** One installment has been paid, on July 1, Year 2: $4,000,000 - $400,000 = $3,600,000.\n6. **Net long-term debt.** $3,600,000 + $51,000 = **$3,651,000**. The $108,000 in the debt service fund stays out, because it is for interest and the question defines the measure.\n\nThe most common slip is to count only the two periods that end in Year 2, which gives $3,654,000. Forgetting the installment gives $4,051,000.",
       "followups": [
         "What would the amount be at December 31, Year 3?",
         "How much interest expense is reported for Year 2?",
         "What if the bonds had been issued on January 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01809.mcq-explain-choices": 3,
     "MCQ-BAR-01809.mcq-concept": 1,
-    "MCQ-BAR-01809.mcq-steps": 1
+    "MCQ-BAR-01809.mcq-steps": 2
   }
 }

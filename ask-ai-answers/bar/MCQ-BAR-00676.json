@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00676.mcq-steps.v1",
+      "id": "MCQ-BAR-00676.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Translate net income at the average rate.** €150,000 × $1.13 = $169,500.\n2. **Translate the net assets.** Ending: €1,000,000 × $1.15 = $1,150,000. Opening: €900,000 × $1.10 = $990,000.\n3. **Translate the dividends at the declaration-date rate.** €50,000 × $1.12 = $56,000.\n4. **Solve for the translation adjustment.** $1,150,000 - $990,000 - $169,500 + $56,000 = $46,500, a gain.\n5. **Add net income and OCI.** $169,500 + $46,500 = $216,000.\n6. **Check by components.** $45,000 + $3,000 - $1,500 = $46,500.\n\nThe answer is $216,000.\n\nOn the exam, add the dividends back when you reconcile net assets, but never count them in comprehensive income.",
+      "text": "1. **Net income.** It was earned evenly, so it takes the average rate: €150,000 × $1.13 = $169,500.\n2. **Change in net assets.** Balance sheet amounts take the rate on their own date: €1,000,000 × $1.15 = $1,150,000 at the end, less €900,000 × $1.10 = $990,000 at the start, for an increase of $160,000.\n3. **Dividends.** They reduced net assets at the rate on the day they were declared: €50,000 × $1.12 = $56,000.\n4. **Translation adjustment.** It is the part of the increase that income and dividends do not explain. Take out income and add back dividends: $160,000 - $169,500 + $56,000 = $46,500 gain, reported in OCI.\n5. **Comprehensive income.** Net income plus OCI: $169,500 + $46,500 = **$216,000**.\n\nThe most common slip is to stop at the $160,000 increase in net assets. Dividends lowered that figure, but a payment to the owner is not a loss, so it does not reduce comprehensive income. Leaving out OCI gives $169,500.",
       "followups": [
         "What if the dividends were paid at $1.15?",
         "How do I check the adjustment by components?",
         "What would comprehensive income be with no dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00676.mcq-explain-choices": 1,
     "MCQ-BAR-00676.mcq-concept": 3,
-    "MCQ-BAR-00676.mcq-steps": 1
+    "MCQ-BAR-00676.mcq-steps": 2
   }
 }

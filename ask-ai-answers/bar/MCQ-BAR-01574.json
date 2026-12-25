@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01574.mcq-steps.v1",
+      "id": "MCQ-BAR-01574.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check whether revenue was earned evenly.** It was not: CHF 4,000,000 of the CHF 5,000,000 came in from January through March.\n2. **Translate the winter revenue at its own average.** CHF 4,000,000 × $1.10 = $4,400,000.\n3. **Translate the rest of the year at its average.** CHF 1,000,000 × $1.18 = $1,180,000.\n4. **Add.** $4,400,000 + $1,180,000 = $5,580,000.\n5. **Set aside the other rates.** The $1.16 simple average, the $1.06 opening rate, and the $1.20 year-end rate do not apply.\n\nRevenues are $5,580,000. On the exam, before using a given average rate, ask whether the items were really spread evenly over the period.",
+      "text": "1. **Rule.** Revenues are translated at the rates on the dates they are recognized. An average rate is allowed only as a stand-in for those daily rates, so it must reflect when the revenue was earned.\n2. **Timing.** The revenue was not spread evenly: CHF 4,000,000 of the CHF 5,000,000 came in the first three months. Give each season its own average.\n3. **Winter revenue.** CHF 4,000,000 × $1.10 = $4,400,000.\n4. **Rest of the year.** CHF 1,000,000 × $1.18 = $1,180,000.\n5. **Revenues in dollars.** $4,400,000 + $1,180,000 = **$5,580,000**.\n6. **What stays out.** The $1.06 and $1.20 rates belong to single days, January 1 and December 31.\n\nThe most tempting slip is the simple average: CHF 5,000,000 × $1.16 = $5,800,000. It gives every month the same weight, although most of the revenue was earned while the franc was cheap. Using the year-end rate gives $6,000,000, as if revenue were a balance sheet amount.",
       "followups": [
-        "How much would the simple average overstate revenues?",
+        "What effective average rate did Polar Ski's revenues take?",
         "What rate applies to Polar Ski's year-end receivables?",
         "Would cost of sales follow the same seasonal weighting?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01574.mcq-explain-choices": 3,
     "MCQ-BAR-01574.mcq-concept": 3,
-    "MCQ-BAR-01574.mcq-steps": 1
+    "MCQ-BAR-01574.mcq-steps": 2
   }
 }

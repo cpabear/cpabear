@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01675.mcq-steps.v1",
+      "id": "MCQ-BAR-01675.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each listed item.** Inventories, $300,000: nonspendable. State-required reserve, $1,000,000: restricted, because another government's law imposes it. Fire station, $1,500,000: committed by ordinance. Finance director's shortfall reserve, $700,000: unassigned, because a stabilization amount cannot be assigned.\n2. **Total the constrained amounts.** $300,000 + $1,000,000 + $1,500,000 = $2,800,000.\n3. **Compute unassigned.** $12,000,000 - $2,800,000 = $9,200,000.\n4. **Pair the answers.** Restricted $1,000,000; unassigned $9,200,000.\n\nOn the exam, run any rainy-day reserve through a three-way test: restricted, committed, or unassigned, never assigned.",
+      "text": "1. **Inventories.** They are not in spendable form: $300,000 nonspendable.\n2. **State-required reserve.** GASB 54 has no class for rainy-day money. It looks at who imposed the limit. Here it is another government's law, an outside constraint, so $1,000,000 is restricted.\n3. **Finance director's amount.** A stabilization amount is restricted, or committed under strict conditions, or else unassigned. It is never assigned, even if the official has authority to assign. The $700,000 stays in the residual.\n4. **Fire station.** An ordinance of the highest authority commits it: $1,500,000.\n5. **Unassigned.** $300,000 + $1,000,000 + $1,500,000 = $2,800,000, and $12,000,000 - $2,800,000 = $9,200,000.\n\nThe answer is **$1,000,000; $9,200,000**. The most common slip is to treat the $700,000 as assigned, because the director's delegated authority would be enough for any other purpose. That gives $1,000,000; $8,500,000. Leaving the inventories in unassigned gives $9,500,000, and leaving the state reserve there gives $0; $10,200,000.",
       "followups": [
-        "What if the council had set aside the shortfall reserve by ordinance?",
-        "What does committed fund balance total here?",
-        "How much fund balance is assigned here?"
+        "What if an ordinance had set aside the shortfall reserve?",
+        "What conditions let a stabilization amount be committed?",
+        "How does the city disclose the state-required reserve?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01675.mcq-explain-choices": 3,
     "MCQ-BAR-01675.mcq-concept": 3,
-    "MCQ-BAR-01675.mcq-steps": 1
+    "MCQ-BAR-01675.mcq-steps": 2
   }
 }

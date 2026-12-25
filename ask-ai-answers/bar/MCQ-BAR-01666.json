@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01666.mcq-steps.v1",
+      "id": "MCQ-BAR-01666.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Roll capital assets forward.** $30,000,000 + $5,000,000 of capital outlay = $35,000,000.\n2. **Subtract depreciation.** $35,000,000 - $2,000,000 = $33,000,000.\n3. **Roll bonds forward.** $12,000,000 + $4,000,000 of new bonds = $16,000,000.\n4. **Subtract principal paid.** $16,000,000 - $1,000,000 = $15,000,000.\n5. **Check for unspent proceeds and other debt.** All proceeds are spent and all bonds are capital-related; the compensated absences did not finance capital assets.\n6. **Subtract.** $33,000,000 - $15,000,000 = $18,000,000.\n\nNet investment in capital assets is $18,000,000. On the exam, write both roll-forwards as separate lines before subtracting.",
+      "text": "1. **What to measure.** This component is capital assets, net of depreciation, less the debt that bought them. Both balances moved in Year 2, so roll each one forward.\n2. **Capital assets.** The funds called the outlay an expenditure, but government-wide it adds to assets. Depreciation takes away: $30,000,000 + $5,000,000 - $2,000,000 = $33,000,000.\n3. **Bonds.** New borrowing adds, and principal paid takes away: $12,000,000 + $4,000,000 - $1,000,000 = $15,000,000.\n4. **Unspent proceeds.** Debt whose cash is still on hand would not count here. All of the $4,000,000 was spent, so no adjustment is needed.\n5. **Net investment.** $33,000,000 - $15,000,000 = **$18,000,000**.\n6. **What stays out.** Compensated absences of $600,000 did not finance capital assets.\n\nThe most common slip is to roll forward only part of a balance. Leaving out the principal payment gives $17,000,000. Leaving out depreciation gives $20,000,000, and leaving out the capital outlay gives $13,000,000.",
       "followups": [
         "What if $500,000 of the new proceeds were unspent?",
         "What if depreciation were $3,000,000?",
-        "Where do the compensated absences appear in net position?"
+        "Which component do the compensated absences reduce?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01666.mcq-explain-choices": 1,
     "MCQ-BAR-01666.mcq-concept": 3,
-    "MCQ-BAR-01666.mcq-steps": 1
+    "MCQ-BAR-01666.mcq-steps": 2
   }
 }

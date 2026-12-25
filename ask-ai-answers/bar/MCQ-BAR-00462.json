@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00462.mcq-steps.v1",
+      "id": "MCQ-BAR-00462.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the original annual amortization.** $1,000,000 ÷ 8 = $125,000.\n2. **Find the carrying amount on the revision date.** Two years: $1,000,000 - 2 × $125,000 = $750,000.\n3. **Cap the revised remaining life.** Polar estimates 10 more years, but the cumulative period cannot exceed 10 years: 10 - 2 = 8 years at most.\n4. **Amortize prospectively.** $750,000 ÷ 8 = $93,750.\n\nThe answer is $93,750.\n\nOn the exam, add the years already used to the revised life; if the total passes 10, cut the remaining life to 10 minus the years used.",
+      "text": "1. **Amortization so far.** The original life was 8 years: $1,000,000 ÷ 8 = $125,000 a year.\n2. **Carrying amount at the revision.** Two years have passed: $1,000,000 - 2 × $125,000 = $750,000.\n3. **Revised remaining life.** Polar may lengthen the life, but the total for the goodwill of any one acquisition can never exceed 10 years. Two are used, so 10 - 2 = 8 years is the most that can remain, whatever Polar estimates.\n4. **Year 3 amortization.** A revision is a change in estimate. It looks forward only, so spread what is left: $750,000 ÷ 8 = **$93,750**.\n\nThe most common slip is to accept the 10 more years, which gives $75,000 and a total life of 12 years. Going back to the start and using $1,000,000 ÷ 10 = $100,000 restates years that are already closed. Keeping the old schedule gives $125,000 and ignores the revision.",
       "followups": [
         "What if the revision came on January 1, Year 5?",
         "How would an impairment change the amortization afterward?",
-        "Why did Polar need to justify the original 8 years?"
+        "What if Polar had shortened the remaining life to 3 years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00462.mcq-explain-choices": 1,
     "MCQ-BAR-00462.mcq-concept": 3,
-    "MCQ-BAR-00462.mcq-steps": 1
+    "MCQ-BAR-00462.mcq-steps": 2
   }
 }

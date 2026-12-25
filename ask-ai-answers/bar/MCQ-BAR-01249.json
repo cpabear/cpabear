@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01249.mcq-steps.v1",
+      "id": "MCQ-BAR-01249.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find net revenue.** Gross sales less returns and allowances: $3,160,000 - $160,000 = $3,000,000.\n2. **Average the asset balances.** Both balances are given, so average them: ($1,800,000 + $2,200,000) ÷ 2 = $2,000,000.\n3. **Divide.** $3,000,000 ÷ $2,000,000 = 1.50.\n4. **Set aside the extra fact.** Net income is used for return on assets, $240,000 ÷ $2,000,000 = 12.0%, not for turnover.\n\nThe answer is 1.50. On the exam, whenever a ratio divides an income statement flow by a balance sheet amount and both balances are given, average them.",
+      "text": "1. **Net revenue.** Goods that came back, or were discounted afterward, did not produce revenue, so returns and allowances come off gross sales: $3,160,000 - $160,000 = $3,000,000.\n2. **Average total assets.** Revenue is earned over the whole year, while a balance sheet shows one day. The average of the two balances matches the year better: ($1,800,000 + $2,200,000) ÷ 2 = $2,000,000.\n3. **Total asset turnover.** The ratio shows how many dollars of revenue each dollar of assets produced: $3,000,000 ÷ $2,000,000 = **1.50**.\n4. **What stays out.** Net income of $240,000 measures profit, not activity. It belongs in return on assets or the net profit margin.\n\nThe most common slip is to use ending assets alone, which gives 1.36. Beginning assets alone give 1.67. Either one is tempting because it saves a step, but when both balances are given, use their average. Starting from gross sales gives 1.58.",
       "followups": [
         "What was Polar's return on assets for Year 2?",
         "What was Polar's net profit margin?",
         "How would selling idle equipment change the turnover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01249.mcq-explain-choices": 1,
     "MCQ-BAR-01249.mcq-concept": 3,
-    "MCQ-BAR-01249.mcq-steps": 1
+    "MCQ-BAR-01249.mcq-steps": 2
   }
 }

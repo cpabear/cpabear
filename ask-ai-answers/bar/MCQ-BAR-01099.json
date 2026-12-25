@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01099.mcq-steps.v1",
+      "id": "MCQ-BAR-01099.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Read the stated policy.** Restricted first; then assigned, committed, and unassigned, in that order.\n2. **Spend the restricted grant.** $20,000. Remaining spending: $150,000 - $20,000 = $130,000.\n3. **Spend the assigned amount.** All $80,000. Remaining: $130,000 - $80,000 = $50,000.\n4. **Spend from committed.** $50,000 of the $100,000. Committed left: $100,000 - $50,000 = $50,000.\n5. **Check unassigned.** Nothing remains to spend, so unassigned fund balance stays at $700,000.\n6. **Answer in the order asked.** Committed, then assigned: $50,000; $0.\n\nOn the exam, a stated policy always beats the GASB 54 default. Underline the policy sentence before you start spending.",
+      "text": "1. **Spending order.** GASB 54 has a default order for unrestricted amounts, but a government's own policy replaces it. Panda's policy is restricted, assigned, committed, unassigned.\n2. **Restricted grant.** The grantor limited this money to park maintenance, and the policy uses it first: $150,000 - $20,000 = $130,000 still to cover.\n3. **Assigned.** All $80,000 is used, so the assigned balance is $0: $130,000 - $80,000 = $50,000 still to cover.\n4. **Committed.** The rest comes from the ordinance amount: $100,000 - $50,000 = $50,000 left.\n5. **Unassigned.** Nothing remains to cover, so the $700,000 does not change.\n\nIn the order asked, committed and then assigned, the answer is **$50,000; $0**. The most common slip is to follow the GASB 54 default out of habit. It spends committed amounts before assigned ones and gives $0; $50,000, the same figures in reverse. Skipping the grant takes $70,000 from the committed amount and gives $30,000; $0.",
       "followups": [
         "What if the township spent only $90,000?",
-        "How would the GASB 54 default change these balances?",
+        "Who can remove the constraint on a committed amount?",
         "What year-end entry adjusts the committed balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01099.mcq-explain-choices": 3,
     "MCQ-BAR-01099.mcq-concept": 3,
-    "MCQ-BAR-01099.mcq-steps": 1
+    "MCQ-BAR-01099.mcq-steps": 2
   }
 }

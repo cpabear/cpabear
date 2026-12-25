@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00864.mcq-steps.v1",
+      "id": "MCQ-BAR-00864.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Nonspendable.** Supplies inventories are not in spendable form: $200,000.\n2. **Restricted.** The state grantor, an outside party, limited the grant to public safety: $600,000.\n3. **Committed.** The council, the highest decision-making authority, set aside the park money by ordinance: $900,000.\n4. **Assigned.** The finance director has delegated authority and intends the money for computers: $300,000.\n5. **Total the constrained amounts.** $200,000 + $600,000 + $900,000 + $300,000 = $2,000,000.\n6. **Find the residual.** $5,000,000 - $2,000,000 = $3,000,000 unassigned.\n\nThe answer is $3,000,000.\n\nOn the exam, classify every listed item before subtracting. Each wrong choice here comes from leaving one item in the residual.",
+      "text": "1. **Method.** In the general fund, unassigned is what is left after every other classification. Classify each listed item, then subtract.\n2. **Nonspendable.** Supplies cannot be spent as money, only used up: $200,000.\n3. **Restricted.** The state is an outside party, and its limit is binding: $600,000.\n4. **Committed.** The council, the highest decision-making authority, acted formally by ordinance: $900,000.\n5. **Assigned.** An intended use is enough here, if the person who sets it has authority. The council delegated that authority to the finance director: $300,000.\n6. **Unassigned.** The four classes total $200,000 + $600,000 + $900,000 + $300,000 = $2,000,000, so $5,000,000 - $2,000,000 = **$3,000,000** is left.\n\nEach wrong choice leaves one item in the residual. The easiest to miss is the finance director's amount, because no ordinance backs it, and that gives $3,300,000. Overlooking the inventories gives $3,200,000, and leaving the park money in gives $3,900,000.",
       "followups": [
         "What if the finance director had no delegated authority?",
         "How could the council release the park money?",
         "Would these classifications change in a special revenue fund?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00864.mcq-explain-choices": 1,
     "MCQ-BAR-00864.mcq-concept": 3,
-    "MCQ-BAR-00864.mcq-steps": 1
+    "MCQ-BAR-00864.mcq-steps": 2
   }
 }

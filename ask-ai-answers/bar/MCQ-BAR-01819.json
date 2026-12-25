@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01819.mcq-steps.v1",
+      "id": "MCQ-BAR-01819.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Price each group at its statement-date rate.** Public safety: 6,000 × $40 = $240,000. General government: 4,000 × $25 = $100,000.\n2. **Add the groups.** $240,000 + $100,000 = $340,000.\n3. **Add salary-related payments.** $340,000 × 7.65% = $26,010.\n4. **Total.** $340,000 + $26,010 = $366,010.\n5. **Ignore the other rates.** The $38 and $24 rates at which most of the leave was earned, and the 10% raise effective January 1, Year 3, are not used.\n\nThe liability is $366,010. On the exam, circle the statement date and use only the pay rates in effect on it.",
+      "text": "1. **Pay rate to use.** Unused leave is measured at the pay rate on the statement date, because that is what the leave would cost the county then. The rates when it was earned are out of date.\n2. **Public safety.** 6,000 × $40 = $240,000.\n3. **General government.** The groups have different rates, so price them separately: 4,000 × $25 = $100,000.\n4. **Leave before taxes.** $240,000 + $100,000 = $340,000.\n5. **Salary-related payments.** The county must also pay its share of Social Security and Medicare when it pays the leave: $340,000 × 7.65% = $26,010.\n6. **Liability.** $340,000 + $26,010 = **$366,010**.\n\nThe most common slip is to forget the payroll taxes, which gives $340,000. The January 1 raise is also tempting, because the leave will be taken after it. It was not in effect at December 31, and using it gives $402,611. The old $38 and $24 rates give $348,786.",
       "followups": [
         "What if 500 hours were used in December but unpaid?",
         "Would an enterprise fund measure this liability the same way?",
         "Which kinds of leave would be left out of this measurement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01819.mcq-explain-choices": 3,
     "MCQ-BAR-01819.mcq-concept": 1,
-    "MCQ-BAR-01819.mcq-steps": 1
+    "MCQ-BAR-01819.mcq-steps": 2
   }
 }

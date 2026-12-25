@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01589.mcq-steps.v1",
+      "id": "MCQ-BAR-01589.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the sale at the rate on its date.** £140,000 × $1.24 = $173,600.\n2. **Compute Bear's profit.** $173,600 - $150,000 = $23,600.\n3. **Find the share still held.** Grizzly holds 40% of the goods at year-end.\n4. **Compute the unrealized profit.** $23,600 × 40% = $9,440.\n5. **Set aside the later rates.** The $1.22 average and the $1.20 year-end rate do not change the amount.\n\nBear eliminates $9,440. Exam habit: lock in the rate on the sale date first, then apply the share of the goods still held.",
+      "text": "1. **Sale in dollars.** Intercompany profit is measured at the exchange rate on the date of the sale, because that is when the profit arose: £140,000 × $1.24 = $173,600.\n2. **Bear's profit.** Bear's cost was already in dollars: $173,600 - $150,000 = $23,600.\n3. **Share still unrealized.** Goods resold to outside customers have earned their profit for the group. Only the 40% that Grizzly still holds has not left it.\n4. **Profit to eliminate.** $23,600 × 40% = **$9,440**.\n5. **What stays out.** The pound's later fall to $1.20 changes the translated amount of Grizzly's inventory, but not the profit Bear recorded on September 1. The $1.22 average is only a stand-in for sale-date rates that are not known.\n\nThe most common slip is to use the year-end rate. The profit then comes to $168,000 - $150,000 = $18,000, and 40% of it is $7,200. Forgetting the 40% eliminates the whole $23,600.",
       "followups": [
-        "What if Grizzly held all the goods at year-end?",
+        "When does the group recognize the remaining $9,440?",
         "How would an upstream sale at the same rates be measured?",
         "How is the elimination entry written?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01589.mcq-explain-choices": 3,
     "MCQ-BAR-01589.mcq-concept": 1,
-    "MCQ-BAR-01589.mcq-steps": 1
+    "MCQ-BAR-01589.mcq-steps": 2
   }
 }

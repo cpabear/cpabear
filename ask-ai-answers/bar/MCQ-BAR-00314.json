@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00314.mcq-steps.v1",
+      "id": "MCQ-BAR-00314.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the new machine's depreciation.** $200,000 ÷ 4 = $50,000 a year.\n2. **Find the increase in depreciation.** $50,000 - $15,000 = $35,000 a year.\n3. **Tax the savings.** $45,000 × (1 - 30%) = $31,500.\n4. **Find the tax shield on the increase.** $35,000 × 30% = $10,500.\n5. **Add them.** $31,500 + $10,500 = $42,000.\n6. **Check with net income.** ($45,000 - $35,000) × 70% = $7,000 of added net income, plus $35,000 of added depreciation = $42,000.\n\nThe answer is $42,000.\n\nOn the exam, a replacement question usually gives two depreciation figures. Use the difference between them, not the new machine's alone.",
+      "text": "1. **Savings after tax.** Lower costs mean higher taxable income, so Bear keeps 70%: $45,000 × (1 - 30%) = $31,500.\n2. **Increase in depreciation.** The new machine is depreciated at $200,000 ÷ 4 = $50,000 a year. Bear gives up the old machine's $15,000, so the increase is $50,000 - $15,000 = $35,000.\n3. **Tax saved on the increase.** Depreciation is not cash, but it lowers the tax bill: $35,000 × 30% = $10,500.\n4. **Annual cash flow.** $31,500 + $10,500 = **$42,000**.\n5. **What stays out.** The $40,000 sale price arrives today, so it belongs to the initial outlay and not to Years 1 through 4.\n\nThe most common slip is to take the tax saving on all $50,000 of new depreciation, which gives $31,500 + $15,000 = $46,500. Stopping at the change in net income, ($45,000 - $35,000) × 70%, gives $7,000. That treats depreciation as money spent.",
       "followups": [
         "What is the present value of these four flows at 10%?",
         "What if Bear's tax rate were 25%?",
-        "How do I treat the old machine's $60,000 book value?"
+        "What is the initial outlay for the replacement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00314.mcq-explain-choices": 3,
     "MCQ-BAR-00314.mcq-concept": 1,
-    "MCQ-BAR-00314.mcq-steps": 1
+    "MCQ-BAR-00314.mcq-steps": 2
   }
 }

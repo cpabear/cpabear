@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00463.mcq-steps.v1",
+      "id": "MCQ-BAR-00463.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spot the change in life.** The regulation limits the license to 8 more years with no renewal, so it is now finite-lived.\n2. **Test for impairment first.** $1,200,000 carrying amount - $1,040,000 fair value = $160,000 loss. New carrying amount: $1,040,000.\n3. **Amortize prospectively.** $1,040,000 ÷ 8 = $130,000 for Year 4.\n4. **Compute the year-end carrying amount.** $1,040,000 - $130,000 = $910,000.\n\nThe answer is $910,000.\n\nOn the exam, when an indefinite life ends, the order is always test, then amortize; amortizing the old carrying amount leads to the $1,050,000 trap.",
+      "text": "1. **Change in life.** The regulation ends the license in 8 years with no renewal, so its life is now finite. That calls for two things, in order: a last impairment test, then amortization.\n2. **Impairment test.** Until this date the license was indefinite-lived, so use that test, which compares carrying amount with fair value directly: $1,200,000 - $1,040,000 = $160,000 loss.\n3. **New basis.** After the write-down, $1,040,000 is the amount to spread over the rest of its life.\n4. **Year 4 amortization.** The change came on January 1, so Year 4 takes a full year: $1,040,000 ÷ 8 = $130,000.\n5. **Carrying amount at year-end.** $1,040,000 - $130,000 = **$910,000**.\n\nThe most common slip is to skip the test and amortize the old amount: $1,200,000 ÷ 8 = $150,000 a year, which leaves $1,050,000. Another is to stop after the write-down, at $1,040,000, and forget that amortization starts at once.",
       "followups": [
         "What is the carrying amount at December 31, Year 5?",
         "What total expense does Year 4 show for the license?",
-        "Would the order differ for a trademark?"
+        "What if fair value had been $1,300,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00463.mcq-explain-choices": 1,
     "MCQ-BAR-00463.mcq-concept": 1,
-    "MCQ-BAR-00463.mcq-steps": 1
+    "MCQ-BAR-00463.mcq-steps": 2
   }
 }

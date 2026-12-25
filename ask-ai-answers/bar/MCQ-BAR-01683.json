@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01683.mcq-steps.v1",
+      "id": "MCQ-BAR-01683.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the assets.** $1,800,000 + $500,000 + $150,000 + $90,000 + $30,000 = $2,570,000.\n2. **Total the liabilities.** $640,000 + $70,000 = $710,000.\n3. **Find total fund balance.** $2,570,000 - $710,000 - $210,000 of deferred inflows = $1,650,000.\n4. **Take out nonspendable amounts.** Inventories and prepaid rent: $90,000 + $30,000 = $120,000.\n5. **Take out committed amounts.** $400,000 committed by ordinance.\n6. **Compute unassigned.** $1,650,000 - $120,000 - $400,000 = $1,130,000.\n\nUnassigned fund balance is $1,130,000. On the exam, find total fund balance first, then peel off each class from most to least constrained.",
+      "text": "1. **Assets.** Fund balance is not given, so build it from the balance sheet: $1,800,000 + $500,000 + $150,000 + $90,000 + $30,000 = $2,570,000.\n2. **Liabilities.** Unearned revenue counts, because the county still owes something for it: $640,000 + $70,000 = $710,000.\n3. **Total fund balance.** The unavailable taxes are a deferred inflow, not yet revenue, so they come off too: $2,570,000 - $710,000 - $210,000 = $1,650,000.\n4. **Nonspendable.** Inventories and prepaid rent will be used up, never spent: $90,000 + $30,000 = $120,000.\n5. **Committed.** The board's ordinance sets aside $400,000.\n6. **Unassigned.** The rest has no constraint: $1,650,000 - $120,000 - $400,000 = **$1,130,000**.\n\nThe most common slip is to skip the deferred inflow because it is not a liability, which gives $1,340,000. Forgetting that inventories and prepaid rent are nonspendable gives $1,250,000. Overlooking the commitment, which is in the text and not in the table, gives $1,530,000.",
       "followups": [
-        "What is total fund balance here?",
+        "What if the taxes would be collected within 60 days?",
         "How would an assigned amount change unassigned fund balance?",
         "Is the amount due from the capital projects fund spendable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01683.mcq-explain-choices": 1,
     "MCQ-BAR-01683.mcq-concept": 3,
-    "MCQ-BAR-01683.mcq-steps": 1
+    "MCQ-BAR-01683.mcq-steps": 2
   }
 }

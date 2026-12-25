@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01251.mcq-steps.v1",
+      "id": "MCQ-BAR-01251.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the leverage term.** Average liabilities equal average equity, so average assets are 2 × average equity, and financial leverage is 2.0.\n2. **Multiply the first three components.** 0.75 × 0.80 × 12% = 7.2%, the net profit margin.\n3. **Multiply by asset turnover.** 7.2% × 1.25 = 9.0%, return on assets.\n4. **Multiply by financial leverage.** 9.0% × 2.0 = 18.0%.\n5. **Ignore the extra fact.** Revenue growth is not a DuPont component.\n\nThe answer is 18.0%. On the exam, turn any debt-to-equity figure into an equity multiplier (1 + debt-to-equity) before you multiply.",
+      "text": "1. **Financial leverage.** The model needs five components, and only four are given. Leverage is average assets divided by average equity. Assets equal liabilities plus equity, and here the two are equal, so assets are twice equity: 1.0 + 1.0 = 2.0.\n2. **Net profit margin.** The first three components carry operating income down to net income, after interest and then taxes: 0.75 × 0.80 × 12% = 7.2%.\n3. **Return on assets.** Turnover adds how much revenue each dollar of assets produces: 7.2% × 1.25 = 9.0%.\n4. **Return on equity.** Owners supplied only half of the assets but receive all of the net income, so leverage doubles the return: 9.0% × 2.0 = **18.0%**.\n5. **What stays out.** Revenue growth of 8% is not a component of the model.\n\nThe most common slip is to use the debt-to-equity ratio of 1.0 as the leverage term, which stops at 9.0%. Leaving out asset turnover gives 7.2% × 2.0 = 14.4%.",
       "followups": [
         "What would ROE be with financial leverage of 2.5?",
         "What tax rate does a tax burden of 0.75 imply?",
         "What ROE would an interest burden of 0.90 give?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01251.mcq-explain-choices": 3,
     "MCQ-BAR-01251.mcq-concept": 3,
-    "MCQ-BAR-01251.mcq-steps": 1
+    "MCQ-BAR-01251.mcq-steps": 2
   }
 }

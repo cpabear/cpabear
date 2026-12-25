@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01674.mcq-steps.v1",
+      "id": "MCQ-BAR-01674.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with total fund balance.** A deficit of $120,000, or ($120,000).\n2. **Classify what is not in spendable form.** Inventories of $80,000 are nonspendable, even though the fund has a deficit.\n3. **Check for restricted, committed, and assigned amounts.** The question says there are none, so everything else is unassigned.\n4. **Compute the residual.** Unassigned = ($120,000) - $80,000 = ($200,000).\n5. **Check the total.** $80,000 + ($200,000) = ($120,000).\n\nUnassigned fund balance is ($200,000). On the exam, always check that the classifications add back to total fund balance.",
+      "text": "1. **Total to explain.** The classifications must add up to total fund balance, and here that is a deficit: ($120,000).\n2. **Nonspendable.** Road salt and supplies are not in spendable form. That is a fact about the assets, so $80,000 is nonspendable whether the fund has a surplus or a deficit.\n3. **Other classifications.** The question says nothing is restricted, committed, or assigned, so everything else falls to unassigned.\n4. **Unassigned.** Take the nonspendable part out of the total: ($120,000) - $80,000 = **($200,000)**. Taking a positive amount out of a deficit makes the rest more negative.\n5. **Check.** $80,000 + ($200,000) = ($120,000).\n\nThe most common slip is to add the inventories, on the idea that they make up part of the shortfall, which gives ($40,000). Another is to remember that only the general fund reports unassigned and answer $0. That limit applies to a positive balance. A deficit in any other governmental fund still goes there.",
       "followups": [
         "What would unassigned be with no inventories?",
-        "Why is a positive leftover balance in a special revenue fund assigned?",
-        "Does a deficit change how inventories are classified?"
+        "Why is a special revenue fund's positive leftover balance assigned?",
+        "What if the road fund had a positive total of $120,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01674.mcq-explain-choices": 1,
     "MCQ-BAR-01674.mcq-concept": 3,
-    "MCQ-BAR-01674.mcq-steps": 1
+    "MCQ-BAR-01674.mcq-steps": 2
   }
 }

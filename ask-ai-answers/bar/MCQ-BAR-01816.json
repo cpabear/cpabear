@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01816.mcq-steps.v1",
+      "id": "MCQ-BAR-01816.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with service cost and interest.** $650,000 + $390,000 = $1,040,000.\n2. **Recognize this year's share of the assumption change.** $400,000 ÷ 5 = $80,000. The change decreased the liability, so it reduces expense: $1,040,000 - $80,000 = $960,000.\n3. **Leave benefit payments out of expense.** The $300,000 reduces the total OPEB liability.\n4. **General fund expenditures.** Benefits paid as they came due, with nothing matured and unpaid: $300,000.\n\nThe answer is $960,000; $300,000. On the exam, check the direction of each deferred item before you add or subtract it.",
+      "text": "1. **Cost of the year.** Employees earned new benefits, and the liability grew with time: $650,000 + $390,000 = $1,040,000.\n2. **Assumption change.** It is not recognized all at once. It is spread over the employees' five-year remaining service life, beginning in Year 2: $400,000 ÷ 5 = $80,000.\n3. **OPEB expense.** The higher bond rate lowered the liability, so the year's share lowers expense: $1,040,000 - $80,000 = $960,000.\n4. **Benefit payments and expense.** The $300,000 settles benefits earned in earlier years. It reduces the liability and is no part of the year's expense.\n5. **General fund.** A governmental fund reports what it paid, plus any change in matured amounts still owed. Benefits were paid as they came due, so expenditures are $300,000.\n\nThe answer is **$960,000; $300,000**. The most common slip is to add the $80,000 instead of subtracting it, which gives $1,120,000. Leaving out the assumption change gives $1,040,000. Reporting $960,000 in the fund as well mixes the two bases.",
       "followups": [
         "What deferred inflow remains at the end of Year 2?",
         "What is the government-wide journal entry for Year 2?",
         "How would unpaid matured benefits change the fund expenditure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01816.mcq-explain-choices": 3,
     "MCQ-BAR-01816.mcq-concept": 1,
-    "MCQ-BAR-01816.mcq-steps": 1
+    "MCQ-BAR-01816.mcq-steps": 2
   }
 }

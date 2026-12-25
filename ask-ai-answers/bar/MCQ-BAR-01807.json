@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01807.mcq-steps.v1",
+      "id": "MCQ-BAR-01807.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Government-wide interest expense.** Carrying amount × market rate: $2,768,348 × 5% = $138,417.\n2. **Cash interest.** Face × stated rate: $3,000,000 × 4% = $120,000.\n3. **Amortization.** $138,417 - $120,000 = $18,417, which raises the carrying amount to $2,768,348 + $18,417 = $2,786,765.\n4. **Debt service fund expenditure.** The interest due on December 31: $120,000. The fund records no discount.\n\nThe answer is $138,417; $120,000. On the exam, check the direction: with a discount, expense is more than the cash paid; with a premium, less.",
+      "text": "1. **Government-wide interest expense.** These statements use full accrual, so they show the real cost of borrowing: the market rate times what the county owes at the start of the year. $2,768,348 × 5% = $138,417.\n2. **Cash interest.** The bonds pay the stated rate on face: $3,000,000 × 4% = $120,000.\n3. **Check with the amortization.** $138,417 - $120,000 = $18,417 of the discount is amortized. Investors paid less than face because 4% was too low, so a discount is extra interest, and expense should be more than cash.\n4. **Debt service fund.** The fund reports neither the bonds nor the discount. Its interest expenditure is the amount that came due on December 31, $120,000.\n\nThe answer is **$138,417; $120,000**. The most common slip is to apply 5% to face, which gives $150,000. Subtracting the amortization, as for a premium, gives $101,583. Reporting $120,000 in both places ignores the discount.",
       "followups": [
         "What would Year 2 interest expense be?",
         "How does the debt service fund record the December 31 payment?",
-        "Does the effective interest method affect the debt service fund?"
+        "How was the discount reported when the bonds were issued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01807.mcq-explain-choices": 3,
     "MCQ-BAR-01807.mcq-concept": 1,
-    "MCQ-BAR-01807.mcq-steps": 1
+    "MCQ-BAR-01807.mcq-steps": 2
   }
 }

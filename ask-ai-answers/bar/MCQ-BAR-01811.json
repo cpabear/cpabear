@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01811.mcq-steps.v1",
+      "id": "MCQ-BAR-01811.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the long-term liabilities.** $16,000,000 + $800,000 + $1,200,000 = $18,000,000.\n2. **Bonds due within one year.** Principal maturing in Year 3: $1,600,000.\n3. **Claims due within one year.** Expected to be paid in Year 3: $300,000.\n4. **Lease due within one year.** Principal only: $260,000 - $60,000 = $200,000.\n5. **Total current portion.** $1,600,000 + $300,000 + $200,000 = $2,100,000.\n6. **Due in more than one year.** $18,000,000 - $2,100,000 = $15,900,000.\n\nThe answer is $15,900,000. On the exam, take interest out of every scheduled payment before calling any of it current.",
+      "text": "1. **Total long-term liabilities.** $16,000,000 + $800,000 + $1,200,000 = $18,000,000. The question asks for the part due later, so find what is due within one year and take it out.\n2. **Bonds.** The principal that matures in Year 3: $1,600,000.\n3. **Claims.** They have no maturity date, so use the amount expected to be paid in Year 3: $300,000.\n4. **Lease.** Only principal is in the liability. Next year's $60,000 of interest has not been incurred yet, so it is not owed: $260,000 - $60,000 = $200,000.\n5. **Due within one year.** $1,600,000 + $300,000 + $200,000 = $2,100,000.\n6. **Due in more than one year.** $18,000,000 - $2,100,000 = **$15,900,000**.\n\nThe most common slip is to treat the whole $260,000 of lease payments as current, which gives $15,840,000. Adding the $120,000 of accrued bond interest gives $16,020,000, but that interest is reported on its own line. Forgetting the claims gives $16,200,000.",
       "followups": [
-        "What amount is reported as due within one year?",
-        "Where does the accrued interest appear on the statement?",
-        "Would the general fund report any of these liabilities?"
+        "How would compensated absences be split between the two amounts?",
+        "Would the general fund report any of these liabilities?",
+        "When will the $60,000 of lease interest be recognized?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01811.mcq-explain-choices": 3,
     "MCQ-BAR-01811.mcq-concept": 1,
-    "MCQ-BAR-01811.mcq-steps": 1
+    "MCQ-BAR-01811.mcq-steps": 2
   }
 }

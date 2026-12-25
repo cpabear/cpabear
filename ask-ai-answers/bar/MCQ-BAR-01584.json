@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01584.mcq-steps.v1",
+      "id": "MCQ-BAR-01584.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the method.** Panda's functional currency is the dollar, so the test is applied in dollars, not in the peso books.\n2. **Remeasure cost at the historical rate.** MXN 3,000,000 × $0.050 = $150,000.\n3. **Remeasure NRV at the current rate.** MXN 2,800,000 × $0.060 = $168,000.\n4. **Take the lower.** $150,000 is less than $168,000, so inventory is $150,000.\n5. **Adjust the peso write-down.** The MXN 200,000 write-down in the peso books is reversed in the remeasured statements.\n\nInventory is $150,000. Exam habit: never carry a local currency write-down into dollars without redoing the test in the functional currency.",
+      "text": "1. **Currency for the test.** Panda's functional currency is the dollar, so the lower of cost and net realizable value test is made in dollars. The test in the peso books does not carry over.\n2. **Cost in dollars.** Inventory is nonmonetary, so its cost keeps the rate from when the goods were bought: MXN 3,000,000 × $0.050 = $150,000.\n3. **NRV in dollars.** NRV is a current price, so it takes the current rate: MXN 2,800,000 × $0.060 = $168,000.\n4. **Lower amount.** Cost of $150,000 is below NRV of $168,000, so inventory is reported at **$150,000**.\n5. **Peso write-down.** The peso rose after the purchase, so the goods lost no value in dollars. The MXN 200,000 write-down is reversed in the remeasured statements.\n\nThe most common slip is to accept the peso write-down and remeasure what is left: MXN 2,800,000 × $0.050 = $140,000. Remeasuring cost at the current rate, as if inventory were monetary, gives $180,000. The $0.055 average rate has no use here.",
       "followups": [
         "What if NRV in pesos were MXN 2,400,000?",
         "Is the normal profit margin used in this test?",
         "Where does a dollar write-down go in remeasured statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01584.mcq-explain-choices": 3,
     "MCQ-BAR-01584.mcq-concept": 3,
-    "MCQ-BAR-01584.mcq-steps": 1
+    "MCQ-BAR-01584.mcq-steps": 2
   }
 }

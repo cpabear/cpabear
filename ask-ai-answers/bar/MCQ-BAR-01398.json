@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01398.mcq-steps.v1",
+      "id": "MCQ-BAR-01398.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Recall the formula.** PI = present value of future cash flows ÷ initial investment.\n2. **Find the present value of the inflows.** NPV = present value - investment, so present value = $250,000 + $40,000 = $290,000.\n3. **Divide.** $290,000 ÷ $250,000 = 1.16.\n4. **Check.** 1 + NPV ÷ investment = 1 + $40,000 ÷ $250,000 = 1.16. It is above 1.0, consistent with a positive NPV.\n5. **Set aside the extras.** The $360,000 is undiscounted, and payback is irrelevant.\n\nThe answer is 1.16. On the exam, when a question gives NPV instead of the present value of the inflows, add the investment back before dividing.",
+      "text": "1. **What the index measures.** It is the present value of the future cash flows for each dollar invested. You have the investment, so find that present value.\n2. **Present value of the inflows.** NPV is this present value less the investment, so add the investment back: $40,000 + $250,000 = $290,000.\n3. **Profitability index.** $290,000 ÷ $250,000 = **1.16**.\n4. **Check.** Each dollar returns itself plus its share of the NPV: $40,000 ÷ $250,000 = 0.16, and 1 + 0.16 = 1.16. An index above 1.0 agrees with a positive NPV.\n5. **What stays out.** The $360,000 has not been discounted, and the 3.4-year payback measures speed, not value.\n\nThe most common slip is to use the $360,000 because the question calls it cash inflows, which gives 1.44. Dividing the NPV alone by the investment gives 0.16, which would wrongly suggest that the project loses most of its cost. Turning the ratio upside down gives 0.86.",
       "followups": [
         "What would PI be if NPV were negative $40,000?",
         "What if the project cost $300,000 with the same inflows?",
-        "How does PI relate to the project's IRR?"
+        "When is ranking projects by PI most useful?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01398.mcq-explain-choices": 1,
     "MCQ-BAR-01398.mcq-concept": 3,
-    "MCQ-BAR-01398.mcq-steps": 1
+    "MCQ-BAR-01398.mcq-steps": 2
   }
 }

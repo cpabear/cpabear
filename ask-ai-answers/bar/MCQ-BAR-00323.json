@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00323.mcq-steps.v1",
+      "id": "MCQ-BAR-00323.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find depreciation.** $120,000 ÷ 4 = $30,000 a year.\n2. **Tax the savings.** $50,000 × (1 - 25%) = $37,500.\n3. **Add the depreciation tax shield.** $30,000 × 25% = $7,500.\n4. **Find the annual cash flow.** $37,500 + $7,500 = $45,000.\n5. **Divide.** The flows are even, so payback = $120,000 ÷ $45,000 = 2.67 years.\n\nThe answer is 2.67 years.\n\nOn the exam, when a payback question mentions a tax rate, it wants after-tax cash flows, depreciation shield included. The required return is a distractor unless the question asks for discounted payback.",
+      "text": "1. **Savings after tax.** Payback counts cash that Cub keeps, and Cub pays tax on what it saves: $50,000 × (1 - 25%) = $37,500.\n2. **Depreciation.** $120,000 ÷ 4 = $30,000 a year. It is not cash, but it is deductible.\n3. **Tax saved by depreciation.** $30,000 × 25% = $7,500 a year.\n4. **Annual cash flow.** $37,500 + $7,500 = $45,000.\n5. **Payback.** The cash flow is the same every year, so divide: $120,000 ÷ $45,000 = **2.67 years**.\n6. **What stays out.** Simple payback does not discount, so the 10% required return is not used.\n\nThe most common slip is to skip taxes, because payback seems so simple: $120,000 ÷ $50,000 = 2.40 years. Forgetting the tax saved by depreciation gives $120,000 ÷ $37,500 = 3.20 years. Adding back all $30,000 of depreciation gives 1.78 years. That add-back works from net income, not from after-tax savings.",
       "followups": [
         "What if Cub's tax rate were 40%?",
         "How would accelerated tax depreciation shorten payback?",
         "What is the system's accounting rate of return?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00323.mcq-explain-choices": 1,
     "MCQ-BAR-00323.mcq-concept": 1,
-    "MCQ-BAR-00323.mcq-steps": 1
+    "MCQ-BAR-00323.mcq-steps": 2
   }
 }

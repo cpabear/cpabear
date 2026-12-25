@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01583.mcq-steps.v1",
+      "id": "MCQ-BAR-01583.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the opening net monetary position.** Monetary assets exceed monetary liabilities by C$400,000, a net monetary asset.\n2. **Opening position, exposed all year.** C$400,000 × ($0.75 - $0.70) = $20,000 gain.\n3. **Operations, received evenly.** C$300,000 × ($0.75 - $0.73) = $6,000 gain.\n4. **Equipment purchase, removed on October 1.** -C$200,000 × ($0.75 - $0.74) = -$2,000.\n5. **Add.** $20,000 + $6,000 - $2,000 = $24,000.\n\nThe remeasurement gain is $24,000, reported in net income. Exam habit: give every flow its own starting rate, and leave the nonmonetary items out.",
+      "text": "1. **What is exposed.** Under the temporal method, only monetary items are remeasured at the current rate, so only they produce a gain or loss. The C$150,000 of inventory keeps its historical rate and stays out.\n2. **Opening position.** The C$400,000 net monetary asset was held all year: C$400,000 × ($0.75 - $0.70) = $20,000 gain.\n3. **Inflow from operations.** It came in evenly, so on average it arrived at $0.73: C$300,000 × ($0.75 - $0.73) = $6,000 gain.\n4. **Equipment payment.** The cash left on October 1 and missed the last rise in the rate: C$200,000 × ($0.75 - $0.74) = $2,000 less gain.\n5. **Remeasurement gain.** $20,000 + $6,000 - $2,000 = **$24,000**. The sign makes sense, because Kodiak Canada held Canadian dollars while they rose. The gain goes to net income.\n\nThe most common slip is to leave out the equipment, which gives $26,000. The equipment is nonmonetary, but the cash paid for it was not. Applying the whole year's change to the ending C$500,000 gives $25,000.",
       "followups": [
-        "What is Kodiak Canada's ending net monetary position?",
+        "What if monetary liabilities had exceeded monetary assets?",
         "Would dividends paid in Canadian dollars change the gain?",
-        "How do I check the sign of the result quickly?"
+        "What rate would depreciation on the new equipment take?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01583.mcq-explain-choices": 3,
     "MCQ-BAR-01583.mcq-concept": 3,
-    "MCQ-BAR-01583.mcq-steps": 1
+    "MCQ-BAR-01583.mcq-steps": 2
   }
 }

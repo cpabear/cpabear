@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01681.mcq-steps.v1",
+      "id": "MCQ-BAR-01681.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with total fund balances.** $8,000,000.\n2. **Add net capital assets.** $50,000,000 - $18,000,000 = $32,000,000; running total $40,000,000.\n3. **Subtract long-term liabilities.** Bonds of $25,000,000 and the net pension liability of $6,000,000: $40,000,000 - $31,000,000 = $9,000,000.\n4. **Subtract interest accrued but not due.** $9,000,000 - $300,000 = $8,700,000.\n5. **Add pension deferred outflows, subtract deferred inflows.** $8,700,000 + $1,500,000 - $900,000 = $9,300,000.\n\nNet position is $9,300,000. On the exam, sign deferred outflows like assets and deferred inflows like liabilities.",
+      "text": "1. **Starting point.** Fund balances of $8,000,000 leave out everything long-term, so add or subtract each missing item.\n2. **Capital assets.** Government-wide, they are reported after depreciation: $50,000,000 - $18,000,000 = $32,000,000. Running total: $8,000,000 + $32,000,000 = $40,000,000.\n3. **Long-term liabilities.** $40,000,000 - $25,000,000 of bonds - $6,000,000 of pension liability = $9,000,000.\n4. **Accrued interest.** The funds record bond interest when it is due, May 1. Full accrual counts the two months already incurred: $9,000,000 - $300,000 = $8,700,000.\n5. **Pension deferrals.** The funds leave them out along with the pension liability. Deferred outflows raise net position, and deferred inflows lower it: $8,700,000 + $1,500,000 - $900,000 = **$9,300,000**.\n\nThe most common slip is to stop at $8,700,000 and forget the deferrals. Giving them the wrong signs gives $8,100,000. Leaving out the accrued interest, because the funds show no such liability, gives $9,600,000. That missing liability is the very reason it is a reconciling item.",
       "followups": [
         "What if the funds also had $200,000 of unavailable revenue?",
         "How would an internal service fund change the answer?",
-        "Why are the pension deferrals left out of the funds?"
+        "How much interest will the funds report on May 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01681.mcq-explain-choices": 3,
     "MCQ-BAR-01681.mcq-concept": 3,
-    "MCQ-BAR-01681.mcq-steps": 1
+    "MCQ-BAR-01681.mcq-steps": 2
   }
 }

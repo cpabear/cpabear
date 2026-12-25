@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01815.mcq-steps.v1",
+      "id": "MCQ-BAR-01815.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the plan.** No trust, so Kodiak reports the total OPEB liability, with no plan assets to subtract.\n2. **Take the liability as of the measurement date.** June 30, Year 1: $6,000,000.\n3. **Leave the reserve out.** The $500,000 is held outside a qualifying trust, so it does not reduce the liability.\n4. **Place the payments made after the measurement date.** The $350,000 paid during fiscal Year 2 is a deferred outflow of resources.\n\nThe answer is $6,000,000; $350,000. On the exam, compare each payment's date with the measurement date before deciding where it goes.",
+      "text": "1. **Type of plan.** There is no trust, so there are no plan assets. Kodiak reports the total OPEB liability, with nothing subtracted.\n2. **Measurement date.** A government may measure the liability as of the end of its prior fiscal year. Kodiak does, so the June 30, Year 2, statement shows the amount at June 30, Year 1: $6,000,000.\n3. **Benefit payments.** The $350,000 was paid after the measurement date, so the $6,000,000 does not reflect it yet. It waits as a deferred outflow of resources and will reduce the liability at the next measurement.\n4. **Reserve.** The $500,000 in the general fund is still the county's own money. Only assets in a qualifying trust can reduce an OPEB liability.\n\nThe answer is **$6,000,000; $350,000**. The most common slip is to subtract the payments now, which gives $5,650,000; $0 and mixes two dates in one figure. Subtracting the reserve gives $5,500,000. Treating the payments as expense leaves no deferred outflow.",
       "followups": [
-        "What happens to the deferred outflow next year?",
+        "What entry moves the deferred outflow next year?",
         "What if Kodiak measured the liability at June 30, Year 2?",
-        "Would the reserve count if held in a qualifying trust?"
+        "What makes a trust a qualifying one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01815.mcq-explain-choices": 3,
     "MCQ-BAR-01815.mcq-concept": 1,
-    "MCQ-BAR-01815.mcq-steps": 1
+    "MCQ-BAR-01815.mcq-steps": 2
   }
 }

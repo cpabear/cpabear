@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01808.mcq-steps.v1",
+      "id": "MCQ-BAR-01808.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find payments due during Year 1.** Interest on July 15: $6,000,000 × 5% × 6/12 = $150,000. The first principal installment is not due until Year 2.\n2. **Test the January 15 payment for the option.** Resources provided in Year 1: yes, $650,000 transferred in December. Due within one month after year-end: yes, January 15.\n3. **Measure the January 15 payment.** Principal $500,000 + interest $6,000,000 × 5% × 6/12 = $150,000, for $650,000.\n4. **Add.** $150,000 + $650,000 = $800,000.\n\nYear 1 expenditures are $800,000. On the exam, check both conditions before moving any payment into the earlier year.",
+      "text": "1. **Payments due in Year 1.** A governmental fund reports debt service when it is due. Only the July 15 interest came due: $6,000,000 × 5% × 6/12 = $150,000.\n2. **Test for the option.** A government may report the next payment early if it provided the resources by year-end and the payment is due within one month after year-end. The $650,000 was transferred in December, and January 15 is within the month. Both conditions hold, and Bear City uses the option whenever they do.\n3. **January 15 payment.** The option covers principal and interest: $500,000 + $6,000,000 × 5% × 6/12 = $650,000.\n4. **Year 1 expenditures.** $150,000 + $650,000 = **$800,000**.\n\nThe most common slip is to report only what was due, $150,000. Moving the January interest but not the principal gives $300,000. Accruing 5.5 months of interest, $137,500, gives $287,500, but that is the government-wide method. A fund reports the whole payment early or none of it.",
       "followups": [
         "What liability does the debt service fund report at December 31?",
-        "How much interest is accrued government-wide at year-end?",
-        "What would the answer be without the option?"
+        "What if the general fund had made the transfer in January?",
+        "Would a payment due February 15 qualify for the option?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01808.mcq-explain-choices": 3,
     "MCQ-BAR-01808.mcq-concept": 1,
-    "MCQ-BAR-01808.mcq-steps": 1
+    "MCQ-BAR-01808.mcq-steps": 2
   }
 }

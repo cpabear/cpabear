@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00466.mcq-steps.v1",
+      "id": "MCQ-BAR-00466.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Ask what was sold.** A single warehouse, which is not a business.\n2. **Decide on goodwill.** Goodwill goes only with a business, so none is allocated to the warehouse. The 10% fair value share does not apply.\n3. **Compute the gain.** $1,200,000 - $900,000 = $300,000.\n4. **Check the unit.** It keeps all $800,000 of its goodwill.\n\nThe answer is $300,000.\n\nOn the exam, before allocating goodwill on any disposal, ask whether what was sold is a business; if it is not, the allocation step disappears.",
+      "text": "1. **What is sold.** Ask this first, because goodwill is included only when a business is sold. One warehouse is an asset, not a business: it has no customers or operations of its own that would carry goodwill along.\n2. **Goodwill.** None goes with the warehouse, even though it belongs to a unit that has goodwill. The unit keeps all $800,000.\n3. **Gain.** Compare the price with the warehouse's own carrying amount: $1,200,000 - $900,000 = **$300,000**.\n4. **What stays out.** The 10% share of fair value and the unit's $6,000,000 of net assets matter only for allocating goodwill, and there is nothing to allocate.\n\nThe most common slip is to use the 10% because it is given: 10% × $800,000 = $80,000 of goodwill, for a gain of $220,000. That is the rule for selling a business. Using relative carrying amounts, 15% × $800,000 = $120,000, gives $180,000 and would be wrong even for a business. Including all of the goodwill gives a $500,000 loss.",
       "followups": [
-        "What if Grizzly sold a business worth 10% of the unit?",
         "What if the warehouse's carrying amount were $1,400,000?",
-        "Why does a business take goodwill but a warehouse not?"
+        "What if Grizzly sold a business it had never integrated?",
+        "What entry records the sale of the warehouse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00466.mcq-explain-choices": 1,
     "MCQ-BAR-00466.mcq-concept": 3,
-    "MCQ-BAR-00466.mcq-steps": 1
+    "MCQ-BAR-00466.mcq-steps": 2
   }
 }

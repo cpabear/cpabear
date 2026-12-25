@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00461.mcq-steps.v1",
+      "id": "MCQ-BAR-00461.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute annual amortization.** $1,200,000 ÷ 10 = $120,000.\n2. **Find goodwill at December 31, Year 3.** Three years: $1,200,000 - 3 × $120,000 = $840,000.\n3. **Compute the entity's carrying amount.** $5,000,000 of other net assets + $840,000 of goodwill = $5,840,000.\n4. **Compute the shortfall.** $5,840,000 - $5,600,000 = $240,000.\n5. **Apply the cap.** $240,000 is less than the $840,000 of goodwill, so the loss is $240,000.\n\nThe answer is $240,000.\n\nOn the exam, when a private company amortizes goodwill, bring the amortization up to the test date before comparing carrying amount with fair value.",
+      "text": "1. **Goodwill at the test date.** The alternative amortizes goodwill, so bring it up to date first: $1,200,000 ÷ 10 = $120,000 a year, and $1,200,000 - 3 × $120,000 = $840,000.\n2. **Carrying amount of the entity.** Grizzly tests at the entity level, and the test covers everything the entity carries, goodwill included: $5,000,000 + $840,000 = $5,840,000.\n3. **Shortfall.** The loss is the amount by which carrying amount exceeds fair value: $5,840,000 - $5,600,000 = $240,000.\n4. **Limit.** A goodwill loss cannot be more than the goodwill on the books. $240,000 is less than $840,000, so the full **$240,000** is recognized.\n\nThe most common slip is to use the original $1,200,000 of goodwill, as if it had never been amortized. The carrying amount is then $6,200,000 and the loss $600,000. Comparing fair value with the $5,000,000 of other net assets shows no shortfall and gives $0. Writing off all $840,000 treats the triggering event as the loss, when it is only the reason to test.",
       "followups": [
-        "What would the loss be if fair value were $5,000,000?",
+        "What would the loss be if fair value were $4,900,000?",
         "How is the remaining $600,000 amortized after the loss?",
         "Could Grizzly test at the reporting unit level instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00461.mcq-explain-choices": 1,
     "MCQ-BAR-00461.mcq-concept": 3,
-    "MCQ-BAR-00461.mcq-steps": 1
+    "MCQ-BAR-00461.mcq-steps": 2
   }
 }

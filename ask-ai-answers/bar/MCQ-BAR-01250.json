@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01250.mcq-steps.v1",
+      "id": "MCQ-BAR-01250.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Restate beginning inventory.** $350,000 + $150,000 = $500,000.\n2. **Restate ending inventory.** $450,000 + $250,000 = $700,000.\n3. **Average them.** ($500,000 + $700,000) ÷ 2 = $600,000.\n4. **Find the change in the reserve.** $250,000 - $150,000 = $100,000 increase.\n5. **Restate cost of goods sold.** $3,100,000 - $100,000 = $3,000,000.\n6. **Compute turnover.** $3,000,000 ÷ $600,000 = 5.00.\n\nThe answer is 5.00. On the exam, restate both the numerator and the denominator, and use only the year's change in the reserve for cost of goods sold.",
+      "text": "1. **Beginning FIFO inventory.** The LIFO reserve is the amount by which LIFO inventory falls short of FIFO inventory, so add it back: $350,000 + $150,000 = $500,000.\n2. **Ending FIFO inventory.** Use the year-end reserve: $450,000 + $250,000 = $700,000.\n3. **Average inventory.** Goods were sold all year, so average the two: ($500,000 + $700,000) ÷ 2 = $600,000.\n4. **Increase in the reserve.** $250,000 - $150,000 = $100,000. This is the extra cost that LIFO charged to cost of goods sold in Year 2. The rest of the reserve built up in earlier years.\n5. **FIFO cost of goods sold.** Take the extra cost out: $3,100,000 - $100,000 = $3,000,000.\n6. **Turnover.** $3,000,000 ÷ $600,000 = **5.00**. Net sales stay out, because inventory is carried at cost and is compared with cost.\n\nThe most common slip is to restate the inventory but not cost of goods sold, which gives 5.17. Adding the $100,000 instead of subtracting it gives 5.33.",
       "followups": [
         "What are Grizzly's days in inventory on a FIFO basis?",
         "What was Grizzly's gross profit on a FIFO basis?",
         "What if the reserve had fallen by $100,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01250.mcq-explain-choices": 3,
     "MCQ-BAR-01250.mcq-concept": 3,
-    "MCQ-BAR-01250.mcq-steps": 1
+    "MCQ-BAR-01250.mcq-steps": 2
   }
 }

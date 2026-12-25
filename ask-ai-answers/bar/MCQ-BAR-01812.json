@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01812.mcq-steps.v1",
+      "id": "MCQ-BAR-01812.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the net pension liability.** $90,000,000 - $70,000,000 = $20,000,000.\n2. **Find the water utility's share.** $20,000,000 × 15% = $3,000,000, reported in its statement of net position.\n3. **Find the general fund's matured amount.** Contributions due December 15 and unpaid at year-end: $100,000.\n4. **Keep governmental activities' share out of the fund.** $20,000,000 × 85% = $17,000,000 goes only to the government-wide statement.\n\nThe answer is $100,000; $3,000,000. On the exam, ask which measurement focus each statement uses before placing a long-term liability.",
+      "text": "1. **Net pension liability.** With a qualifying trust, the plan's assets reduce what the county owes: $90,000,000 - $70,000,000 = $20,000,000.\n2. **General fund.** It reports current financial resources, so a pension becomes its liability only when it has matured. The contributions due December 15 were unpaid at year-end, which makes them matured: $100,000.\n3. **Water utility.** An enterprise fund uses the same focus as the government-wide statements, so it reports its full share of the long-term liability: $20,000,000 × 15% = $3,000,000. Its contributions are paid, so nothing more is added.\n4. **Governmental activities.** Their share, $20,000,000 × 85% = $17,000,000, appears in no fund. It is reported only government-wide.\n\nThe answer is **$100,000; $3,000,000**. The most common slip is to put the $17,000,000 in the general fund. Another is to go too far the other way and report $0 there, which misses the overdue contributions.",
       "followups": [
-        "How much do governmental activities report government-wide?",
+        "Why does a proprietary fund report long-term liabilities?",
         "What are the fund's pension expenditures if it paid $900,000?",
-        "What if the utility also owed unpaid contributions?"
+        "What if the plan's assets exceeded the total pension liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01812.mcq-explain-choices": 3,
     "MCQ-BAR-01812.mcq-concept": 1,
-    "MCQ-BAR-01812.mcq-steps": 1
+    "MCQ-BAR-01812.mcq-steps": 2
   }
 }

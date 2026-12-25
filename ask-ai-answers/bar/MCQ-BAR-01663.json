@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01663.mcq-steps.v1",
+      "id": "MCQ-BAR-01663.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each transfer.** Two are between governmental funds; two cross between governmental and business-type activities.\n2. **Eliminate the internal ones.** The $1,200,000 and the $700,000 stay inside governmental activities and drop out.\n3. **Start with the transfers in.** From the water utility: $500,000.\n4. **Subtract the transfers out.** To the parking facilities: $500,000 - $300,000 = $200,000.\n5. **Check the other column.** Business-type activities show ($200,000), so the total column is zero.\n\nGovernmental activities report $200,000 of transfers. On the exam, mark each transfer \"same column\" or \"across columns\" before netting anything.",
+      "text": "1. **Which transfers count.** The statement has one column for governmental activities and one for business-type activities. A transfer inside one column moves money from one pocket to another, so it is eliminated. Only a transfer that crosses columns is reported.\n2. **Inside governmental activities.** The debt service and capital projects funds are governmental funds, like the general fund, so the $1,200,000 and the $700,000 drop out.\n3. **Transfer in.** The water utility is business-type, so its $500,000 crosses into governmental activities.\n4. **Transfer out.** The parking facilities are business-type too, so the $300,000 crosses the other way.\n5. **Net amount.** The line shows the two together: $500,000 - $300,000 = **$200,000**.\n6. **Check.** Business-type activities show ($200,000), so the total column is zero.\n\nThe most common slip is to report only the $500,000 received. Adding the two crossing transfers gives $800,000, although one flows in and the other out. Eliminating every transfer gives $0.",
       "followups": [
-        "What would business-type activities report on the transfers line?",
+        "What if all four transfers had been between governmental funds?",
         "Would a general fund payment for water be a transfer?",
-        "Where do transfers sit relative to unusual or infrequent items?"
+        "How are amounts due between the two activity types shown?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01663.mcq-explain-choices": 3,
     "MCQ-BAR-01663.mcq-concept": 1,
-    "MCQ-BAR-01663.mcq-steps": 1
+    "MCQ-BAR-01663.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00327.mcq-steps.v1",
+      "id": "MCQ-BAR-00327.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n2. **Value the loan.** At 6%, the after-tax loan payments are worth the $200,000 borrowed.\n3. **Find the annual tax shield.** Depreciation $200,000 ÷ 4 = $50,000; tax saved $50,000 × 25% = $12,500.\n4. **Discount the tax shield.** $12,500 × 3.465106 = $43,314.\n5. **Net them.** $200,000 - $43,314 = $156,686.\n\nThe answer is $156,686.\n\nOn the exam, use the factor at the after-tax rate for every cash flow in a lease-or-buy question. The pretax factor is in the stem to catch anyone who forgets the tax on interest.",
+      "text": "1. **Discount rate.** The choice is between a lease and a loan, so use what the loan costs after its tax deduction: 8% × (1 - 25%) = 6%.\n2. **Loan payments.** Discounted at the loan's own after-tax rate, the after-tax payments are worth exactly what was borrowed, $200,000. There is no need to work them out year by year.\n3. **Tax saved by depreciation.** An owner can deduct depreciation: $200,000 ÷ 4 = $50,000 a year, which saves $50,000 × 25% = $12,500.\n4. **Present value of the tax saved.** $12,500 × 3.465106 = $43,314.\n5. **Cost of buying.** $200,000 - $43,314 = **$156,686**.\n\nThe most common slip is to discount the tax savings at 8%, the rate printed on the loan, which gives $158,598. Subtracting them without discounting, 4 × $12,500 = $50,000, gives $150,000. Stopping at step 4 gives $43,314, which is a saving and not the cost.",
       "followups": [
         "What would a $55,000 annual lease payment cost after tax?",
         "How would accelerated depreciation lower the cost of buying?",
         "Who bears obsolescence risk if Kodiak buys?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00327.mcq-explain-choices": 3,
     "MCQ-BAR-00327.mcq-concept": 3,
-    "MCQ-BAR-00327.mcq-steps": 1
+    "MCQ-BAR-00327.mcq-steps": 2
   }
 }

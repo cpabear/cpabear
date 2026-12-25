@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01810.mcq-steps.v1",
+      "id": "MCQ-BAR-01810.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Carry the general obligation bonds net of the discount.** $25,000,000 - $500,000 = $24,500,000.\n2. **Carry the revenue bonds plus the premium.** $10,000,000 + $300,000 = $10,300,000. Business-type debt is included.\n3. **Add the other long-term liabilities.** Lease liabilities $3,000,000 and the total OPEB liability $4,000,000.\n4. **Leave out what is not a liability.** The $1,000,000 reserve is an asset, and the $600,000 of deferred outflows is a separate element.\n5. **Total.** $24,500,000 + $10,300,000 + $3,000,000 + $4,000,000 = $41,800,000.\n\nTotal indebtedness is $41,800,000. On the exam, mark each line as a liability, an asset, or a deferral before adding.",
+      "text": "1. **General obligation bonds.** Bonds are reported at their carrying amount, and a discount lowers it: $25,000,000 - $500,000 = $24,500,000.\n2. **Revenue bonds.** The primary government includes business-type activities, so the utility's debt counts. A premium raises the carrying amount: $10,000,000 + $300,000 = $10,300,000.\n3. **Leases and OPEB.** Both are long-term liabilities: $3,000,000 + $4,000,000 = $7,000,000. With no trust, the city has no plan assets to subtract, so the total OPEB liability goes in whole.\n4. **Total indebtedness.** $24,500,000 + $10,300,000 + $7,000,000 = **$41,800,000**.\n5. **What stays out.** The $1,000,000 reserve is the city's own asset, because the council could still spend it on something else. The $600,000 of deferred outflows is a separate element of the statement, not a reduction of debt.\n\nThe most common slip is to subtract the reserve from the OPEB liability, which gives $40,800,000. Subtracting the deferred outflows gives $41,200,000. Leaving out OPEB because benefits are paid as they come due gives $37,800,000.",
       "followups": [
         "What if the reserve were held in a qualifying trust?",
         "How would a net pension liability change the total?",
         "Which of these items appear in the electric utility's statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01810.mcq-explain-choices": 3,
     "MCQ-BAR-01810.mcq-concept": 1,
-    "MCQ-BAR-01810.mcq-steps": 1
+    "MCQ-BAR-01810.mcq-steps": 2
   }
 }

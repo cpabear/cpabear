@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00471.mcq-steps.v1",
+      "id": "MCQ-BAR-00471.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test retail.** $5,000,000 - $4,600,000 = $400,000. Goodwill is $800,000, so the loss is $400,000.\n2. **Test wholesale.** $3,000,000 - $2,500,000 = $500,000. Goodwill is $300,000, so the loss is capped at $300,000.\n3. **Test online.** Fair value $2,600,000 exceeds carrying amount $2,000,000, so there is no loss.\n4. **Add the unit losses.** $400,000 + $300,000 + $0 = $700,000.\n\nThe answer is $700,000.\n\nOn the exam, with a table of reporting units, work one row at a time, apply each unit's own cap, and never net the rows.",
+      "text": "1. **Level of the test.** A public business entity tests goodwill in each reporting unit separately, so work one row at a time and do not net the results. The carrying amounts already include goodwill.\n2. **Retail.** The shortfall is $5,000,000 - $4,600,000 = $400,000. It is less than the unit's $800,000 of goodwill, so the loss is $400,000.\n3. **Wholesale.** The shortfall is $3,000,000 - $2,500,000 = $500,000. A unit cannot lose more goodwill than it has, so the loss stops at $300,000.\n4. **Online.** Fair value of $2,600,000 is above the $2,000,000 carrying amount, so there is no loss, and goodwill is never written up.\n5. **Total loss.** $400,000 + $300,000 = **$700,000**.\n\nThe most common slip is to miss the limit in wholesale, which gives $900,000. Testing the company as a whole gives $10,000,000 - $9,700,000 = $300,000, because online's excess hides part of the other units' losses. Writing off all goodwill in both failing units gives $1,100,000.",
       "followups": [
-        "What if Bear were private and tested at the entity level?",
+        "What if Bear's goodwill were tested under the private company alternative?",
         "What if wholesale's fair value were $2,800,000?",
         "What entry records the $700,000 loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00471.mcq-explain-choices": 1,
     "MCQ-BAR-00471.mcq-concept": 3,
-    "MCQ-BAR-00471.mcq-steps": 1
+    "MCQ-BAR-00471.mcq-steps": 2
   }
 }

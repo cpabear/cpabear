@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01490.mcq-steps.v1",
+      "id": "MCQ-BAR-01490.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the Year 2 revenue ratio.** $300,000 ÷ ($300,000 + $300,000) = 50%.\n2. **Revenue-based amortization.** $480,000 × 50% = $240,000.\n3. **Straight-line amortization.** $480,000 ÷ 3 = $160,000.\n4. **Record the greater and find the year-end balance.** $480,000 - $240,000 = $240,000.\n5. **Compute net realizable value.** $300,000 - $30,000 - $60,000 = $210,000.\n6. **Compare and write down.** $240,000 - $210,000 = $30,000.\n\nThe loss is $30,000. On the exam, amortize first, then run the net realizable value test on what is left, and subtract every future cost, support included.",
+      "text": "1. **Order.** The test compares the year-end cost with net realizable value, so record Year 2 amortization first.\n2. **Revenue-based amount.** Year 2 brought half of the revenue still expected: $300,000 ÷ ($300,000 + $300,000) = 50%, and $480,000 × 50% = $240,000.\n3. **Straight-line amount.** $480,000 ÷ 3 = $160,000. Amortization is the greater of the two, $240,000.\n4. **Unamortized cost.** $480,000 - $240,000 = $240,000.\n5. **Net realizable value.** Take off every future cost the product will need, including support for customers who have bought it: $300,000 - $30,000 - $60,000 = $210,000.\n6. **Loss.** The cost is more than the product will bring in: $240,000 - $210,000 = **$30,000**.\n\nThe most common slip is to leave out maintenance and support. Net realizable value is then $270,000, above the cost, and the loss seems to be $0. Using straight-line amortization gives $320,000 - $210,000 = $110,000. Skipping amortization gives $270,000.",
       "followups": [
         "What is Year 3 amortization on the $210,000?",
-        "Does the write-down change Year 3's revenue ratio?",
+        "Can the write-down be reversed if sales recover?",
         "How would fair value matter here, if at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01490.mcq-explain-choices": 1,
     "MCQ-BAR-01490.mcq-concept": 3,
-    "MCQ-BAR-01490.mcq-steps": 1
+    "MCQ-BAR-01490.mcq-steps": 2
   }
 }

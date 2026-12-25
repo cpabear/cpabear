@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01671.mcq-steps.v1",
+      "id": "MCQ-BAR-01671.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the operating costs incurred in Year 2.** Salaries paid, $6,000,000, plus salaries earned by December 31 and paid in January, $120,000: $6,120,000.\n2. **Add compensated absences that have matured.** Vacation owed to employees who retired in December: $6,120,000 + $45,000 = $6,165,000.\n3. **Leave out obligations that have not matured.** The $180,000 of leave active employees have not taken and the $300,000 settlement payable in Year 4 are reported only government-wide.\n4. **Total.** $6,165,000.\n\nOn the exam, ask one question of each long-term obligation: is it due and payable now?",
+      "text": "1. **Salaries paid.** All of these were earned and paid in Year 2, including the pay for leave taken: $6,000,000.\n2. **Salaries owed.** General operating costs are expenditures when the liability is incurred, not when cash is paid. The work was done by December 31: $6,000,000 + $120,000 = $6,120,000.\n3. **Retirees' vacation.** Long-term obligations follow a different rule and count only as they mature. These employees have left, so their leave is due for payment: $6,120,000 + $45,000 = **$6,165,000**.\n4. **Active employees' leave.** They are still working and may take the $180,000 as time off later, so it has not matured.\n5. **Settlement.** The amount was agreed in Year 2, but the $300,000 is not payable until June, Year 4. A claim must be due, not only certain.\n\nThe most common slip is to add the settlement because it is probable and known, which gives $6,465,000. That is the government-wide rule. Adding the active employees' leave gives $6,345,000. Leaving out the retirees' leave because it was paid in January gives $6,120,000.",
       "followups": [
-        "What would full accrual report as Year 2 expenses for these items?",
-        "What if the settlement had been due in December, Year 2?",
+        "What Year 2 expenses would full accrual report for these items?",
+        "What if the retirees had been paid before year-end?",
         "How are claims shown in the reconciliation to net position?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01671.mcq-explain-choices": 3,
     "MCQ-BAR-01671.mcq-concept": 3,
-    "MCQ-BAR-01671.mcq-steps": 1
+    "MCQ-BAR-01671.mcq-steps": 2
   }
 }

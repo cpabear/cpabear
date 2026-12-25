@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01477.mcq-steps.v1",
+      "id": "MCQ-BAR-01477.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the goodwill losses by operation.** Retail continues: $400,000. Furniture is a discontinued operation: $250,000.\n2. **Move the discontinued one out.** The $250,000 is reported within the results of discontinued operations.\n3. **Separate the trade name loss.** The $150,000 is an impairment of another intangible: continuing operations, but not the goodwill line.\n4. **Read off the goodwill line.** $400,000.\n\nGoodwill impairment loss within continuing operations is $400,000. On the exam, ask two things of each loss: what asset is it on, and which operation does it belong to?",
+      "text": "1. **What the line holds.** The question sets two conditions: the loss must be on goodwill, and it must belong to continuing operations. Test each loss against both.\n2. **Retail goodwill.** Bear still operates the unit, so the loss meets both conditions: $400,000.\n3. **Furniture goodwill.** It is a goodwill loss, but the unit is a discontinued operation. Its $250,000 goes with that unit's other results, so that income from continuing operations shows only what Bear will go on doing.\n4. **Trade name.** The retail unit continues, but a trade name is another intangible asset. Goodwill losses have their own line, so the $150,000 is reported elsewhere within continuing operations.\n5. **Amount on the line.** Only the retail loss is left: **$400,000**.\n\nThe most common slip is to add the trade name, because the same unit uses it, which gives $550,000. Adding the furniture unit because its loss is on goodwill gives $650,000. Adding all three gives $800,000.",
       "followups": [
-        "What total impairment appears within continuing operations?",
+        "Would goodwill losses of two continuing units share one line?",
         "How would the notes describe these losses?",
         "Where does the goodwill itself appear on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01477.mcq-explain-choices": 1,
     "MCQ-BAR-01477.mcq-concept": 3,
-    "MCQ-BAR-01477.mcq-steps": 1
+    "MCQ-BAR-01477.mcq-steps": 2
   }
 }

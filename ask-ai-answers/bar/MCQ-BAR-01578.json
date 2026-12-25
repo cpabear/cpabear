@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01578.mcq-steps.v1",
+      "id": "MCQ-BAR-01578.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Translate the investee's net income.** €500,000 × $1.12 average = $560,000.\n2. **Take Polar's share of income.** 30% × $560,000 = $168,000, to net income.\n3. **Compute the investee's loss on opening net assets.** €2,000,000 × ($1.15 - $1.10) = $100,000.\n4. **Add the loss on the year's income.** €500,000 × ($1.12 - $1.10) = $10,000.\n5. **Total the investee's adjustment.** $100,000 + $10,000 = $110,000 loss.\n6. **Take Polar's share.** 30% × $110,000 = $33,000 loss, to OCI.\n\nThe answer is $168,000; $33,000 loss. On the exam, translate the investee first, then apply the ownership percentage to each piece.",
+      "text": "1. **Investee's income in dollars.** Translate the investee first, as if it were a subsidiary. Its income was earned evenly, so it takes the average rate: €500,000 × $1.12 = $560,000.\n2. **Polar's share of income.** 30% × $560,000 = $168,000, reported in net income.\n3. **Loss on opening net assets.** The euro fell all year: €2,000,000 × ($1.15 - $1.10) = $100,000.\n4. **Loss on the year's income.** It came in at $1.12 on average, so it lost only the rest of the fall: €500,000 × ($1.12 - $1.10) = $10,000.\n5. **Polar's share of the loss.** 30% × ($100,000 + $10,000) = $33,000, reported in OCI, where translation adjustments go.\n6. **What stays out.** The $1.30 rate is several years old, and its effect is already in past years' adjustments.\n\nThe answer is **$168,000; $33,000 loss**. The most common slip is to record the investee's whole $110,000 loss instead of 30% of it. Putting Polar's share of the loss in net income gives $135,000 and $0.",
       "followups": [
-        "What is the investment's balance change after these entries?",
-        "Why use the average rate for Bruin Italia's income?",
+        "How much does the investment account change in Year 2?",
+        "What entry records Polar's share of the translation loss?",
         "How do I check the $110,000 using ending net assets?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01578.mcq-explain-choices": 3,
     "MCQ-BAR-01578.mcq-concept": 3,
-    "MCQ-BAR-01578.mcq-steps": 1
+    "MCQ-BAR-01578.mcq-steps": 2
   }
 }

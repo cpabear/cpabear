@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01579.mcq-steps.v1",
+      "id": "MCQ-BAR-01579.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out the financing flows.** The bank loan (inflow) and the dividends to Bear (outflow). The equipment purchase is investing.\n2. **Translate the loan at its date's rate.** £200,000 × $1.27 = $254,000.\n3. **Translate the dividends at their date's rate.** £50,000 × $1.24 = $62,000.\n4. **Net them.** $254,000 - $62,000 = $192,000.\n\nNet cash provided by financing activities is $192,000. On the exam, classify each flow first, then give each one-day flow its own date's rate, and save the average for flows spread evenly over the year.",
+      "text": "1. **Financing activities.** Classify before you translate. Borrowing from the bank and paying dividends are financing. Buying equipment is investing, and the £120,000 is operating.\n2. **Rates.** Each cash flow is translated at the rate when it occurred. An average works only for flows spread over the year, and these two each happened on one day.\n3. **Loan proceeds.** £200,000 × $1.27 = $254,000 inflow.\n4. **Dividends.** £50,000 × $1.24 = $62,000 outflow. They count here because this is Cub's own statement, even though the cash went to its parent.\n5. **Net financing cash flow.** $254,000 - $62,000 = **$192,000**.\n\nThe most common slip is to net the two in pounds and use the average rate: £150,000 × $1.26 = $189,000. The year-end rate gives $180,000, but it is for balances, not for cash that moved earlier. Including the equipment, £80,000 × $1.30 = $104,000, gives $88,000.",
       "followups": [
         "How would I find the exchange rate effect on Cub's cash?",
         "How much is net cash from operating activities in dollars?",
         "Would a loan repayment use the original borrowing rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01579.mcq-explain-choices": 3,
     "MCQ-BAR-01579.mcq-concept": 3,
-    "MCQ-BAR-01579.mcq-steps": 1
+    "MCQ-BAR-01579.mcq-steps": 2
   }
 }

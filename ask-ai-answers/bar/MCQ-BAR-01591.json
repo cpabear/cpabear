@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01591.mcq-steps.v1",
+      "id": "MCQ-BAR-01591.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each item.** Euro payable to an outside supplier: transaction, net income. Panda: remeasurement, net income. Grizzly: translation, OCI. Loan not expected to be repaid: long-term investment nature, OCI.\n2. **Net income.** $45,000 gain - $12,000 loss = $33,000 increase.\n3. **OCI.** $20,000 loss + $8,000 loss = $28,000 decrease.\n\nThe answer is a $33,000 increase in net income and a $28,000 decrease in OCI. Exam habit: label each exchange effect as transaction, remeasurement, or translation before adding anything, and look for the long-term investment exception.",
+      "text": "1. **Euro payable.** Bear will settle it in cash with an outsider, so the $12,000 is a transaction loss in net income.\n2. **Panda.** Its functional currency is the dollar, so its statements are remeasured. The $45,000 gain goes to net income.\n3. **Grizzly.** Its functional currency is the pound, so its statements are translated. The $20,000 loss does not affect cash until Bear sells or liquidates Grizzly, so it waits in OCI.\n4. **Loan to Grizzly.** An exchange loss on a loan normally goes to net income. Bear does not expect repayment in the foreseeable future, though, so the loan is really part of its investment, and the $8,000 joins the translation adjustment in OCI.\n5. **Net income.** $45,000 - $12,000 = $33,000 increase.\n6. **OCI.** $20,000 + $8,000 = $28,000 decrease.\n\nThe answer is **$33,000 increase; $28,000 decrease**. The most common slip is to treat the loan like any other foreign currency receivable, which gives a $25,000 increase and a $20,000 decrease. Putting Grizzly's translation loss in net income gives a $13,000 increase and an $8,000 decrease.",
       "followups": [
         "What if Panda's functional currency were the peso?",
         "How is a trade receivable from Grizzly treated?",
         "Where does the CTA go when Grizzly is sold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01591.mcq-explain-choices": 3,
     "MCQ-BAR-01591.mcq-concept": 3,
-    "MCQ-BAR-01591.mcq-steps": 1
+    "MCQ-BAR-01591.mcq-steps": 2
   }
 }

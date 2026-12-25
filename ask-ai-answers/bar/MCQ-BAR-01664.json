@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01664.mcq-steps.v1",
+      "id": "MCQ-BAR-01664.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the funds' result.** Net change in fund balances: $1,000,000.\n2. **Capitalize capital outlay.** $1,000,000 + $4,000,000 = $5,000,000.\n3. **Record depreciation.** $5,000,000 - $2,500,000 = $2,500,000.\n4. **Remove the principal payment.** It reduces the bond liability: $2,500,000 + $1,500,000 = $4,000,000.\n5. **Remove the bond proceeds.** They become a liability: $4,000,000 - $3,000,000 = $1,000,000.\n6. **Accrue the interest increase.** $1,000,000 - $50,000 = $950,000.\n\nThe change in net position is $950,000. On the exam, run the same five-item checklist every time, and give each adjustment its sign before adding.",
+      "text": "1. **Starting point.** The funds' $1,000,000 leaves out long-term items, so adjust for each one.\n2. **Capital outlay.** The funds spent the cash, but government-wide the county still has the asset. Add it back: $1,000,000 + $4,000,000 = $5,000,000.\n3. **Depreciation.** This is the asset's real cost for the year: $5,000,000 - $2,500,000 = $2,500,000.\n4. **Principal paid.** Paying debt lowers a liability and is not an expense: $2,500,000 + $1,500,000 = $4,000,000.\n5. **Bond proceeds.** Borrowed money must be repaid, so it is a liability and not an inflow: $4,000,000 - $3,000,000 = $1,000,000.\n6. **Accrued interest.** The funds record interest only when due, so add this year's increase to expense: $1,000,000 - $50,000 = **$950,000**.\n\nThe most common slip is the sign of the interest. Adding the $50,000 gives $1,050,000. Forgetting depreciation gives $3,450,000, and keeping the bond proceeds as an inflow gives $3,950,000.",
       "followups": [
         "What if accrued interest had fallen by $50,000?",
-        "What would total expenses of governmental activities include?",
+        "What would net position be if the beginning balance were $20,000,000?",
         "Would unspent bond proceeds change this answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01664.mcq-explain-choices": 3,
     "MCQ-BAR-01664.mcq-concept": 1,
-    "MCQ-BAR-01664.mcq-steps": 1
+    "MCQ-BAR-01664.mcq-steps": 2
   }
 }

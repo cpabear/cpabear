@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00315.mcq-steps.v1",
+      "id": "MCQ-BAR-00315.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the new servers' after-tax salvage.** Fully depreciated, so the whole price is taxed: $30,000 × (1 - 25%) = $22,500.\n2. **Find the old servers' after-tax salvage.** Also fully depreciated: $8,000 × (1 - 25%) = $6,000.\n3. **Subtract what replacing gives up.** $22,500 - $6,000 = $16,500.\n4. **Check in one line.** ($30,000 - $8,000) × 75% = $16,500.\n\nThe answer is $16,500.\n\nOn the exam, set up a replacement's terminal flow as \"replace minus keep.\" Anything the company would receive only by keeping the old asset enters with a minus sign.",
+      "text": "1. **What to compare.** A replacement decision counts only what changes. At the end of Year 4, Sloth sells one set of servers or the other, never both.\n2. **New servers.** They are fully depreciated, so nothing offsets the price, and all of it is a taxable gain: $30,000 × (1 - 25%) = $22,500.\n3. **Old servers.** They are fully depreciated too: $8,000 × (1 - 25%) = $6,000. Sloth gives this up if it replaces them now.\n4. **Incremental cash flow.** $22,500 - $6,000 = **$16,500**. In one line: ($30,000 - $8,000) × 75% = $16,500.\n5. **What stays out.** The $20,000 of yearly savings belongs with the annual cash flows.\n\nThe most common slip is to count only the new servers, $22,500, because the old ones will be long gone by then. The lost sale is still a cost of replacing them. Adding the $6,000 instead of subtracting it gives $28,500, and forgetting the tax gives $22,000.",
       "followups": [
         "How would this flow be discounted to today?",
         "What if the tax rate were 30%?",
-        "Does the $20,000 of savings belong anywhere at Year 4?"
+        "What if the new servers still had $10,000 of book value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00315.mcq-explain-choices": 3,
     "MCQ-BAR-00315.mcq-concept": 1,
-    "MCQ-BAR-00315.mcq-steps": 1
+    "MCQ-BAR-00315.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01587.mcq-steps.v1",
+      "id": "MCQ-BAR-01587.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the currencies.** The books are in Hong Kong dollars, the functional currency is the yen, and Bear reports in U.S. dollars. All three differ, so remeasure first, then translate.\n2. **Find the yearly depreciation in HK$.** HK$900,000 ÷ 10 = HK$90,000.\n3. **Step 1, remeasure into yen at the historical rate.** HK$90,000 × ¥15.0 = ¥1,350,000.\n4. **Step 2, translate into dollars at the average rate.** ¥1,350,000 × $0.0075 = $10,125.\n\nDepreciation expense is $10,125. Exam habit: write the two steps on separate lines, and choose each step's rate by that step's method, temporal first and current rate second.",
+      "text": "1. **Two conversions.** The books are in Hong Kong dollars, the functional currency is the yen, and Bear reports in U.S. dollars. All three differ, so remeasure into yen first, then translate into dollars.\n2. **Yearly depreciation.** There is no salvage value: HK$900,000 ÷ 10 = HK$90,000.\n3. **Remeasurement into yen.** This step uses the temporal method. Equipment is nonmonetary, so its depreciation keeps the rate from the day it was bought: HK$90,000 × ¥15.0 = ¥1,350,000.\n4. **Translation into dollars.** This step uses the current rate method. Every expense in the yen income statement takes the average rate for the year: ¥1,350,000 × $0.0075 = **$10,125**.\n5. **What stays out.** Neither December 31 rate is used, because depreciation is not a year-end balance.\n\nThe most common slip is to keep the historical rate in the second step as well, which gives ¥1,350,000 × $0.0088 = $11,880. Using the average rate of ¥17.0 in the first step gives $11,475.",
       "followups": [
         "What rate would revenue take in each step?",
         "How would cash be converted in each step?",
         "What is the year-end equipment balance in dollars?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01587.mcq-explain-choices": 3,
     "MCQ-BAR-01587.mcq-concept": 1,
-    "MCQ-BAR-01587.mcq-steps": 1
+    "MCQ-BAR-01587.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01677.mcq-steps.v1",
+      "id": "MCQ-BAR-01677.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the initial lease liability.** $30,000 × 4.212364 = $126,371.\n2. **Roll it through Year 1.** Interest $126,371 × 6% = $7,582; principal $30,000 - $7,582 = $22,418; liability $126,371 - $22,418 = $103,953.\n3. **Split the Year 2 payment.** Interest $103,953 × 6% = $6,237; principal $30,000 - $6,237 = $23,763.\n4. **Total the Year 2 expenditures.** Debt service of $6,237 + $23,763 = $30,000, with no capital outlay, because that was recorded at commencement.\n\nYear 2 expenditures are $30,000. On the exam, remember that after the first year, a governmental fund's lease expenditure is simply the payment due.",
+      "text": "1. **Rule for later payments.** The fund recorded the whole lease in Year 1, as capital outlay matched by an other financing source. Each payment after that is debt service, reported when due. One payment of $30,000 falls due in Year 2.\n2. **Initial liability.** To split the payment, start from the present value: $30,000 × 4.212364 = $126,371.\n3. **Liability after Year 1.** Interest was $126,371 × 6% = $7,582, so principal was $30,000 - $7,582 = $22,418. That leaves $126,371 - $22,418 = $103,953.\n4. **Year 2 split.** Interest is $103,953 × 6% = $6,237, and principal is $30,000 - $6,237 = $23,763.\n5. **Total expenditures.** $6,237 + $23,763 = **$30,000**. The fund has no lease liability to reduce, so the principal is an expenditure too.\n\nThe question asks only for the total, so step 1 is enough on the exam. The most common slip is to report the government-wide expense, amortization of $25,274 plus interest, which gives $31,511. Counting only the interest gives $6,237.",
       "followups": [
         "What were total Year 1 expenditures for this lease?",
-        "What is the government-wide expense for Year 2?",
+        "How would a 12-month lease be reported in the fund?",
         "How much lease liability remains at December 31, Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01677.mcq-explain-choices": 3,
     "MCQ-BAR-01677.mcq-concept": 3,
-    "MCQ-BAR-01677.mcq-steps": 1
+    "MCQ-BAR-01677.mcq-steps": 2
   }
 }

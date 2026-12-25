@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00307.mcq-steps.v1",
+      "id": "MCQ-BAR-00307.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find annual depreciation.** ($90,000 - $10,000) ÷ 4 = $20,000.\n2. **Find average annual net income.** Cash inflow less depreciation, with no taxes: $32,000 - $20,000 = $12,000.\n3. **Find the average investment.** Starting carrying amount plus ending carrying amount, over two: ($90,000 + $10,000) ÷ 2 = $50,000.\n4. **Divide.** $12,000 ÷ $50,000 = 24.00%.\n\nThe answer is 24.00%.\n\nOn the exam, salvage appears twice with opposite signs: it is subtracted to find depreciation and added to find the average investment. Mixing them up produces the 30.00% distractor.",
+      "text": "1. **Annual depreciation.** Only the cost that will not come back as salvage is depreciated: ($90,000 - $10,000) ÷ 4 = $20,000.\n2. **Annual net income.** ARR is the one common method that uses accounting income and not cash flow, so depreciation is subtracted: $32,000 - $20,000 = $12,000. There are no taxes here.\n3. **Average investment.** The carrying amount falls evenly from $90,000 to $10,000. The average of a starting and an ending amount is their sum divided by two: ($90,000 + $10,000) ÷ 2 = $50,000.\n4. **Accounting rate of return.** $12,000 ÷ $50,000 = **24.00%**.\n\nThe most common slip is to subtract the salvage value in step 3, as in step 1. That gives an average of $40,000 and a return of 30.00%. Leaving salvage out of the average gives $45,000 and 26.67%. Dividing the $32,000 of cash by the average investment gives 64.00%.",
       "followups": [
         "What would ARR be on the initial investment instead?",
         "What if Grizzly paid income tax at 25%?",
-        "Why does depreciation reduce ARR but not cash flow?"
+        "What is the equipment's payback period?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00307.mcq-explain-choices": 1,
     "MCQ-BAR-00307.mcq-concept": 3,
-    "MCQ-BAR-00307.mcq-steps": 1
+    "MCQ-BAR-00307.mcq-steps": 2
   }
 }

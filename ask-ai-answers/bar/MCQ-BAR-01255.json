@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01255.mcq-steps.v1",
+      "id": "MCQ-BAR-01255.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each lawsuit.** The first is probable and reasonably estimable, so it is accrued. The second is reasonably possible, so it is disclosed only and changes no amount.\n2. **Adjust liabilities.** The accrual adds the estimated liability: $600,000 + $100,000 = $700,000.\n3. **Adjust equity.** The loss reduces net income and so retained earnings: $400,000 - $100,000 = $300,000.\n4. **Compute debt-to-equity.** $700,000 ÷ $300,000 = 2.33.\n\nThe answer is 2.33. On the exam, remember that every accrued loss has two sides: it adds to liabilities and takes from equity.",
+      "text": "1. **First lawsuit.** A loss contingency is accrued when it is probable and can be reasonably estimated. This one meets both conditions, so Grizzly records a $100,000 loss and a liability.\n2. **Second lawsuit.** A loss that is only reasonably possible is disclosed in the notes. Having an estimate does not change that, so the $150,000 stays out of the balance sheet.\n3. **Liabilities.** Add the accrual: $600,000 + $100,000 = $700,000.\n4. **Equity.** The loss lowers net income, which closes to retained earnings: $400,000 - $100,000 = $300,000.\n5. **Debt-to-equity.** $700,000 ÷ $300,000 = **2.33**. Without the accrual it would have been 1.50, so one entry moved the ratio from both ends.\n\nThe most common slip is to record only half of the entry. Adding the liability but leaving equity at $400,000 gives 1.75. Accruing both losses gives $850,000 ÷ $150,000 = 5.67, which treats a reasonably possible loss as if it were probable.",
       "followups": [
         "What would debt-to-assets be after the accrual?",
-        "What if both losses were probable and estimable?",
+        "What if the first loss could not be reasonably estimated?",
         "What if the second loss were remote instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01255.mcq-explain-choices": 3,
     "MCQ-BAR-01255.mcq-concept": 3,
-    "MCQ-BAR-01255.mcq-steps": 1
+    "MCQ-BAR-01255.mcq-steps": 2
   }
 }

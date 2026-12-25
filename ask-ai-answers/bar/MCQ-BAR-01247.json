@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01247.mcq-steps.v1",
+      "id": "MCQ-BAR-01247.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find gross profit.** $2,500,000 - $1,500,000 = $1,000,000.\n2. **Deduct operating expenses.** $1,000,000 - $600,000 = $400,000 of operating income.\n3. **Stop before interest and taxes.** Operating income is measured before both, so the $50,000 of interest and the 25% tax rate stay out.\n4. **Divide by net revenue.** $400,000 ÷ $2,500,000 = 0.16, or 16.0%.\n\nThe answer is 16.0%. On the exam, work the income statement down to the line the ratio names, and divide every margin by net revenue.",
+      "text": "1. **Gross profit.** Work down the income statement from net revenue. Cost of goods sold comes off first: $2,500,000 - $1,500,000 = $1,000,000.\n2. **Operating income.** Selling, general, and administrative expenses are also costs of running the business, so they come off next: $1,000,000 - $600,000 = $400,000.\n3. **What stays out.** Operating income is measured before interest and taxes, so that the margin shows how the business performs however it is financed and taxed. The $50,000 of interest and the 25% rate are not used.\n4. **Operating margin.** A margin is the share of each revenue dollar that is left, so divide by net revenue: $400,000 ÷ $2,500,000 = **16.0%**.\n\nThe most common slip is to deduct interest as well. That gives earnings before taxes of $350,000 and a margin of 14.0%. Dividing by average total assets, which is the base for a return and not a margin, gives 20.0%.",
       "followups": [
         "What was Cub's net profit margin?",
         "What would the margin be if SG&A were $700,000?",
-        "How does the operating margin differ from the gross margin?"
+        "What was Cub's return on assets for Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01247.mcq-explain-choices": 1,
     "MCQ-BAR-01247.mcq-concept": 1,
-    "MCQ-BAR-01247.mcq-steps": 1
+    "MCQ-BAR-01247.mcq-steps": 2
   }
 }

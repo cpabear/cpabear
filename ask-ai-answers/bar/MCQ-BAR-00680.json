@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00680.mcq-steps.v1",
+      "id": "MCQ-BAR-00680.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Grizzly's share of the translation adjustments.** 35% × $150,000 = $52,500, a debit in Grizzly's AOCI.\n2. **Compare the price with the carrying amount.** $900,000 - $820,000 = $80,000.\n3. **Release the AOCI amount.** A debit is an accumulated loss, so it reduces the gain: $80,000 - $52,500 = $27,500.\n\nThe answer is a $27,500 gain.\n\nOn the exam, apply the investor's percentage before releasing anything. An equity method investor never holds the investee's whole translation adjustment, only its share.",
+      "text": "1. **Amount in Grizzly's AOCI.** An equity method investor records only its own share of the investee's translation adjustments: 35% × $150,000 = $52,500. The balance is a debit, so it is an accumulated loss.\n2. **Price over carrying amount.** $900,000 - $820,000 = $80,000. The carrying amount already reflects the translation losses, because Grizzly reduced the investment when it recorded them in OCI.\n3. **Release from AOCI.** Those losses have not yet been in net income. Selling the whole investment realizes them, so they move out of AOCI and into the result of the sale.\n4. **Gain on the sale.** A loss reduces the gain: $80,000 - $52,500 = **$27,500**.\n\nThe most common slip is to stop at $80,000, which leaves a loss in AOCI for an investment Grizzly no longer holds. Adding the $52,500, as if the debit were a gain, gives $132,500. Releasing all $150,000 turns the gain into a $70,000 loss.",
       "followups": [
-        "Why isn't the full $150,000 released?",
+        "What would Year 4 OCI show for this investment?",
         "What if the carrying amount had been $900,000?",
         "What entry records the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00680.mcq-explain-choices": 1,
     "MCQ-BAR-00680.mcq-concept": 3,
-    "MCQ-BAR-00680.mcq-steps": 1
+    "MCQ-BAR-00680.mcq-steps": 2
   }
 }

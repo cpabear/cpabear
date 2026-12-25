@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00877.mcq-steps.v1",
+      "id": "MCQ-BAR-00877.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with fund balances.** $6,000,000.\n2. **Add capital assets.** $6,000,000 + $30,000,000 = $36,000,000.\n3. **Subtract long-term liabilities not in the funds.** Bonds of $18,000,000, compensated absences of $900,000 - $100,000 = $800,000, and the net pension liability of $7,000,000 total $25,800,000. $36,000,000 - $25,800,000 = $10,200,000.\n4. **Add unavailable revenue.** Full accrual recognizes it as revenue: $10,200,000 + $400,000 = $10,600,000.\n5. **Add the internal service fund.** It mainly serves governmental departments: $10,600,000 + $600,000 = $11,200,000.\n\nThe answer is $11,200,000.\n\nOn the exam, before subtracting a liability, check whether part of it is already in the funds. Matured amounts are, so subtract only the rest.",
+      "text": "1. **Starting point.** The funds report only current financial resources. Begin with their $6,000,000 and add or subtract what they leave out.\n2. **Capital assets.** The funds counted them as expenditures when bought, so add them: $6,000,000 + $30,000,000 = $36,000,000.\n3. **Long-term liabilities.** The funds report none of the bonds or the pension liability. They already report $100,000 of the compensated absences, so only $900,000 - $100,000 = $800,000 is missing. $36,000,000 - $18,000,000 - $7,000,000 - $800,000 = $10,200,000.\n4. **Unavailable revenue.** The funds deferred the taxes because cash will come too late. Full accrual counts them as revenue now: $10,200,000 + $400,000 = $10,600,000.\n5. **Internal service fund.** It is a proprietary fund, so it is not in the starting figure, but it mainly serves governmental departments: $10,600,000 + $600,000 = **$11,200,000**.\n\nThe most common slip is to subtract the full $900,000 of compensated absences, which counts the $100,000 twice and gives $11,100,000. Subtracting the unavailable revenue instead of adding it gives $10,400,000. Leaving out the internal service fund gives $10,600,000.",
       "followups": [
-        "What if none of the compensated absences had matured?",
+        "What if the internal service fund mainly served the utilities?",
         "Where would accrued interest payable fit in these steps?",
         "How is the change in net position reconciled?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00877.mcq-explain-choices": 1,
     "MCQ-BAR-00877.mcq-concept": 3,
-    "MCQ-BAR-00877.mcq-steps": 1
+    "MCQ-BAR-00877.mcq-steps": 2
   }
 }

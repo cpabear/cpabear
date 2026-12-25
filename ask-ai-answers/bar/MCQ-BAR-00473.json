@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00473.mcq-steps.v1",
+      "id": "MCQ-BAR-00473.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute goodwill before the election.** $3,000,000 - $2,200,000 = $800,000.\n2. **Sort the intangibles.** Subsumed: the customer relationships that cannot be sold or licensed separately ($300,000) and the noncompetition agreement ($100,000). Recognized separately: the customer list that can be sold or licensed ($200,000) and the trade name ($400,000).\n3. **Add the subsumed intangibles to goodwill.** $800,000 + $300,000 + $100,000 = $1,200,000.\n4. **Amortize.** $1,200,000 ÷ 10 = $120,000 for Year 1.\n\nThe answer is $120,000.\n\nOn the exam, test each intangible against the election's two categories; \"can be sold or licensed separately\" keeps a customer intangible out of goodwill.",
+      "text": "1. **Goodwill before the election.** Price less all identifiable net assets: $3,000,000 - $2,200,000 = $800,000.\n2. **What the election covers.** It spares a private company from valuing two kinds of intangibles: customer-related ones that cannot be sold or licensed apart from the business, and noncompetition agreements. These become part of goodwill.\n3. **Sort the table.** The customer relationships ($300,000) and the noncompetition agreement ($100,000) qualify. The customer list can be sold separately, and a trade name is not customer-related, so both stay out of goodwill.\n4. **Goodwill after the election.** Fewer identifiable assets means more goodwill: $800,000 + $300,000 + $100,000 = $1,200,000.\n5. **Year 1 amortization.** The deal closed on January 1, so take a full year: $1,200,000 ÷ 10 = **$120,000**.\n\nThe most common slip is to move the customer list as well, because it is customer-related, which gives $140,000. Moving the trade name instead gives $160,000, and moving all four intangibles gives $180,000.",
       "followups": [
         "What identifiable net assets does Polar recognize after the election?",
         "What is goodwill's carrying amount at the end of Year 2?",
-        "Is the noncompetition agreement amortized on its own?"
+        "Can Polar elect the intangibles alternative without amortizing goodwill?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00473.mcq-explain-choices": 1,
     "MCQ-BAR-00473.mcq-concept": 1,
-    "MCQ-BAR-00473.mcq-steps": 1
+    "MCQ-BAR-00473.mcq-steps": 2
   }
 }

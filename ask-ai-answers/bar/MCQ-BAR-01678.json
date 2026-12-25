@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01678.mcq-steps.v1",
+      "id": "MCQ-BAR-01678.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the patrol charges.** Services sold to another fund at normal rates: an interfund service, revenue of $120,000.\n2. **Classify the completed project's resources.** No repayment and no exchange: a transfer in, an other financing source of $200,000.\n3. **Classify the loan repayment.** Collection of an interfund receivable: neither revenue nor a financing source.\n4. **Classify the supplies repayment.** A reimbursement: general fund expenditures fall by $15,000.\n5. **Pair the answers.** Revenues $120,000; other financing sources $200,000.\n\nOn the exam, name the type of each interfund flow first: loan, service, reimbursement, or transfer.",
+      "text": "1. **Police patrols.** The parking fund bought a service at the price outsiders pay. The two funds acted like buyer and seller, so this is an interfund service: $120,000 of revenue.\n2. **Completed project's resources.** The money came with no repayment and nothing given in return. That is a transfer in: $200,000 of other financing sources.\n3. **Loan repayment.** The general fund swaps a receivable for cash and is no better off, so the $50,000 is neither revenue nor a financing source.\n4. **Supplies repayment.** The general fund paid a cost that belonged to the road fund. The $15,000 is a reimbursement, which takes the cost back out of the general fund's expenditures.\n\nThe answer is **$120,000; $200,000**. The most common slip is to call every receipt from another fund a transfer, which makes the patrol money a financing source and gives $0; $320,000. Treating the reimbursement as revenue gives $135,000; $200,000. Treating the loan repayment as a transfer in gives $120,000; $250,000.",
       "followups": [
         "How would the road fund report the $15,000?",
         "What would the capital projects fund report for the $200,000?",
-        "How do these receipts change the general fund's fund balance?"
+        "What if the road fund could not repay the loan?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01678.mcq-explain-choices": 3,
     "MCQ-BAR-01678.mcq-concept": 3,
-    "MCQ-BAR-01678.mcq-steps": 1
+    "MCQ-BAR-01678.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01468.mcq-steps.v1",
+      "id": "MCQ-BAR-01468.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Value the whole acquiree.** Consideration $3,600,000 + noncontrolling interest at fair value $380,000 + previously held interest $0 = $3,980,000.\n2. **Take the identifiable net assets at fair value.** $3,100,000. Ignore the $2,500,000 book value and the $200,000 of goodwill already on Cub Outdoor's books.\n3. **Subtract.** $3,980,000 - $3,100,000 = $880,000.\n\nGoodwill is $880,000. On the exam, write out the four-term formula every time, fill each term with a fair value, and put zero in any term that does not apply.",
+      "text": "1. **Value of the whole company.** Grizzly consolidates all of Cub Outdoor, not 90% of it, so goodwill is measured for the whole. Add what Grizzly paid to the fair value of the shares it does not own: $3,600,000 + $380,000 = $3,980,000. There was no earlier interest to add.\n2. **Identifiable net assets.** Use fair value at the acquisition date, $3,100,000.\n3. **Goodwill.** It is what the price covers beyond the identifiable net assets: $3,980,000 - $3,100,000 = **$880,000**.\n4. **What stays out.** The $2,500,000 book value is replaced by fair values. Its $200,000 of old goodwill came from another deal and is not an identifiable asset, so it adds nothing here.\n\nThe most common slip is to leave out the noncontrolling interest, which gives $500,000. Measuring it at 10% of net assets, $310,000, gives $810,000. IFRS allows that, but U.S. GAAP uses its fair value. Counting the old goodwill as an asset gives $680,000.",
       "followups": [
-        "What if the noncontrolling interest were worth $310,000?",
+        "What if Grizzly had already owned 15% before July 1?",
         "What entry records the acquisition?",
         "What if identifiable net assets exceeded $3,980,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01468.mcq-explain-choices": 1,
     "MCQ-BAR-01468.mcq-concept": 3,
-    "MCQ-BAR-01468.mcq-steps": 1
+    "MCQ-BAR-01468.mcq-steps": 2
   }
 }

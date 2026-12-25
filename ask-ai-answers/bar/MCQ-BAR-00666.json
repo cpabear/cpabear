@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00666.mcq-steps.v1",
+      "id": "MCQ-BAR-00666.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute consolidated net income.** Combine 100% of Cub: $900,000 + $250,000 = $1,150,000.\n2. **Compute consolidated OCI.** Include the full translation gain: $40,000.\n3. **Add them.** $1,150,000 + $40,000 = $1,190,000.\n4. **Check the attribution.** NCI: 20% × $250,000 = $50,000 of net income plus 20% × $40,000 = $8,000 of OCI, or $58,000. Bear Co.: $1,190,000 - $58,000 = $1,132,000.\n\nThe answer is $1,190,000.\n\nOn the exam, read which line the question asks for. \"Consolidated comprehensive income\" is the total, before attribution; \"comprehensive income attributable to Bear Co.\" is after the NCI's share comes out.",
+      "text": "1. **Consolidated net income.** A parent that controls a subsidiary combines all of it, not only the part it owns: $900,000 + $250,000 = $1,150,000.\n2. **Consolidated OCI.** The same rule holds for the translation adjustment, so the full $40,000 gain goes in. Cub's functional currency is the pound, which is why the gain is in OCI and not in net income.\n3. **Consolidated comprehensive income.** $1,150,000 + $40,000 = **$1,190,000**.\n4. **Attribution.** The noncontrolling interest's 20% is split off only below that total: 20% × ($250,000 + $40,000) = $58,000. That leaves Bear Co. $1,190,000 - $58,000 = $1,132,000.\n\nThe most common slip is to answer $1,132,000. That is comprehensive income attributable to Bear Co., and the question asks for the consolidated total. A half-correct version combines all of Cub's net income but only 80% of the translation gain, $32,000, which gives $1,182,000. Leaving out OCI gives $1,150,000.",
       "followups": [
         "What is net income attributable to Bear Co. here?",
-        "Why isn't the NCI's share left out of consolidated OCI?",
-        "How does the NCI's share affect the NCI balance?"
+        "Where is the noncontrolling interest's share of the gain kept?",
+        "How do Cub's results change the noncontrolling interest balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00666.mcq-explain-choices": 1,
     "MCQ-BAR-00666.mcq-concept": 1,
-    "MCQ-BAR-00666.mcq-steps": 1
+    "MCQ-BAR-00666.mcq-steps": 2
   }
 }

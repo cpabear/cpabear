@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01576.mcq-steps.v1",
+      "id": "MCQ-BAR-01576.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the opening NCI.** $250,000.\n2. **Add the NCI's share of net income.** 25% × $160,000 = $40,000.\n3. **Subtract its share of the translation loss.** 25% × $40,000 = $10,000.\n4. **Translate the dividends at the payment-date rate.** £50,000 × $1.24 = $62,000.\n5. **Subtract the NCI's share of the dividends.** 25% × $62,000 = $15,500.\n6. **Roll forward.** $250,000 + $40,000 - $10,000 - $15,500 = $264,500.\n\nThe NCI is $264,500. On the exam, treat the NCI like a small equity account: opening balance, plus its share of comprehensive income, minus its dividends.",
+      "text": "1. **NCI percentage.** Bear owns 75%, so outside shareholders own 25%. Roll their balance forward from $250,000 like any equity account.\n2. **Net income.** The NCI earns its share of Spirit Bear's income: 25% × $160,000 = $40,000.\n3. **Translation loss.** The outside owners also hold a claim on pound net assets, so they bear their share of the exchange loss: 25% × $40,000 = $10,000. It goes to the NCI, not to Bear's AOCI.\n4. **Dividends.** They take the rate on the day they were declared and paid: £50,000 × 25% × $1.24 = $15,500.\n5. **Ending NCI.** $250,000 + $40,000 - $10,000 - $15,500 = **$264,500**.\n6. **What stays out.** The $1.26 average is already in the translated net income, and the $1.20 rate is already in the translation adjustment.\n\nThe most common slip is to forget the translation loss, which gives $274,500. Leaving out the dividends gives $280,000, and using Bear's 75% for every item gives $293,500.",
       "followups": [
         "How would a translation gain change the NCI here?",
-        "What if the dividends were paid at a different rate?",
+        "What if the pound were worth $1.30 at the dividend date?",
         "How is the NCI shown in the statement of comprehensive income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01576.mcq-explain-choices": 3,
     "MCQ-BAR-01576.mcq-concept": 1,
-    "MCQ-BAR-01576.mcq-steps": 1
+    "MCQ-BAR-01576.mcq-steps": 2
   }
 }

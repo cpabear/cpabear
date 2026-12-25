@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01818.mcq-steps.v1",
+      "id": "MCQ-BAR-01818.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the vacation.** Earned, carries forward, all expected to be used or paid: 12,000 hours.\n2. **Test the sick leave.** It accumulates, but only 6,000 of the 20,000 hours are more likely than not to be used: 6,000 hours.\n3. **Test the unlimited leave.** Recognized only when used: 0 hours.\n4. **Measure.** (12,000 + 6,000) × $30 = $540,000.\n\nThe liability is $540,000. On the exam, run each type of leave through the three tests, then check the list of leave recognized only when it begins or is used.",
+      "text": "1. **The test.** Under GASB 101, unused leave is a liability when it was earned by past service, accumulates, and is more likely than not to be used or paid. Apply it to each type.\n2. **Vacation.** It carries forward, and history shows all of it will be used or paid: 12,000 hours.\n3. **Sick leave.** It carries forward too, but history supports only part of it: 6,000 hours. It counts even though none is paid at termination, because time off with pay also costs the county money.\n4. **Unlimited leave.** There is no balance to accumulate, so GASB 101 recognizes it only when it is used: 0 hours.\n5. **Liability.** Use the pay rate at year-end: (12,000 + 6,000) × $30 = **$540,000**.\n\nThe most common slip is to leave out sick leave because it is not paid at termination. That was the old rule, and it gives $360,000. Counting all 20,000 sick hours gives $960,000. Adding the directors' 800 hours gives $564,000.",
       "followups": [
         "How would salary-related payments change the amount?",
         "What if 8,000 sick hours were expected to be used?",
         "Which leave types wait until they commence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01818.mcq-explain-choices": 3,
     "MCQ-BAR-01818.mcq-concept": 1,
-    "MCQ-BAR-01818.mcq-steps": 1
+    "MCQ-BAR-01818.mcq-steps": 2
   }
 }

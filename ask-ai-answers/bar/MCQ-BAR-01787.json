@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01787.mcq-steps.v1",
+      "id": "MCQ-BAR-01787.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the policy.** Restricted first; no policy for unrestricted amounts, so use the GASB 54 default: committed, assigned, unassigned.\n2. **Spend the restricted grant.** $200,000 - $50,000 = $150,000 left to cover.\n3. **Spend committed.** $150,000 - $80,000 = $70,000 left.\n4. **Spend assigned.** $70,000 - $40,000 = $30,000 left. Assigned is now $0.\n5. **Charge the rest to unassigned.** $1,200,000 - $30,000 = $1,170,000.\n\nAssigned and unassigned fund balance are $0 and $1,170,000. On the exam, write the order down first, then work the spending down the list until nothing is left.",
+      "text": "1. **Spending order.** The county's policy covers only the first choice, restricted before unrestricted. For the unrestricted amounts it has no policy, so the GASB 54 default fills the gap: committed, assigned, unassigned. The most constrained money goes first.\n2. **Restricted grant.** $200,000 - $50,000 = $150,000 still to cover.\n3. **Committed.** The ordinance set this aside for roads, and all of it is used: $150,000 - $80,000 = $70,000 still to cover.\n4. **Assigned.** All $40,000 is used, so assigned fund balance is $0: $70,000 - $40,000 = $30,000 still to cover.\n5. **Unassigned.** General resources pay only for what the road money could not: $1,200,000 - $30,000 = $1,170,000.\n\nThe answer is **$0; $1,170,000**. The most common slip is to charge general money before the assigned amount, which gives $40,000; $1,130,000. Leaving the grant unspent takes $80,000 from unassigned instead of $30,000 and gives $0; $1,120,000.",
       "followups": [
         "What if the spending were only $150,000?",
         "How would assigned-before-committed change the answer?",
         "What entries adjust the classifications at year-end?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01787.mcq-explain-choices": 3,
     "MCQ-BAR-01787.mcq-concept": 1,
-    "MCQ-BAR-01787.mcq-steps": 1
+    "MCQ-BAR-01787.mcq-steps": 2
   }
 }

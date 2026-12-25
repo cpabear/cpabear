@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-00325.mcq-steps.v1",
+      "id": "MCQ-BAR-00325.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the formula.** EVA = NOPAT - (WACC × invested capital).\n2. **Find the capital charge.** 10% × $5,000,000 = $500,000. All invested capital counts, debt and equity alike.\n3. **Solve for NOPAT.** $150,000 + $500,000 = $650,000.\n4. **Convert NOPAT to EBIT.** NOPAT = EBIT × (1 - 25%), so EBIT = $650,000 ÷ 0.75 = $866,667.\n5. **Check.** $866,667 × 75% = $650,000, and $650,000 - $500,000 = $150,000.\n\nThe answer is $866,667.\n\nOn the exam, gross up an after-tax amount by dividing by (1 - tax rate), never by multiplying by (1 + tax rate). The two give different answers, and the multiplication is a planted distractor.",
+      "text": "1. **Method.** EVA is NOPAT less a charge for capital. The target is given, so work the formula backward.\n2. **Capital charge.** The WACC already blends the costs of debt and equity, so it applies to all of the capital: $5,000,000 × 10% = $500,000.\n3. **NOPAT needed.** The division must cover the charge and still have the target left: $500,000 + $150,000 = $650,000.\n4. **Operating income needed.** NOPAT is what remains after 25% tax, so it is 75% of EBIT. To go back, divide: $650,000 ÷ 0.75 = **$866,667**.\n5. **Check.** $866,667 × 75% = $650,000, and $650,000 - $500,000 = $150,000.\n\nThe most common slip is to go back by multiplying: $650,000 × 1.25 = $812,500. That adds 25% of NOPAT, but the tax is 25% of the larger EBIT. Stopping at NOPAT gives $650,000. Charging capital only on the $3,000,000 of equity gives $600,000.",
       "followups": [
         "What if the tax rate were 30%?",
         "What EVA would EBIT of $1,000,000 produce?",
         "How would $1,000,000 more of capital change the target EBIT?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00325.mcq-explain-choices": 3,
     "MCQ-BAR-00325.mcq-concept": 1,
-    "MCQ-BAR-00325.mcq-steps": 1
+    "MCQ-BAR-00325.mcq-steps": 2
   }
 }

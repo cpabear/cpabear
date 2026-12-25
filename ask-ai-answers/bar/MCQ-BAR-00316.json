@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00316.mcq-steps.v1",
+      "id": "MCQ-BAR-00316.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the after-tax payment.** $50,000 × (1 - 25%) = $37,500 a year.\n2. **Find the discount rate.** After-tax cost of debt: 8% × (1 - 25%) = 6%.\n3. **Pick the factor.** Ordinary annuity, four periods, 6%: 3.465106. The payments come at the end of each year, so no annuity due adjustment.\n4. **Discount.** $37,500 × 3.465106 = $129,941.\n\nThe answer is $129,941.\n\nOn the exam, a lease-or-buy question often gives factors at both the pretax and after-tax rates. Taxing the payments but not the rate, or the reverse, lands on a distractor. Adjust both.",
+      "text": "1. **After-tax payment.** Lease payments are deductible, so each one also saves tax: $50,000 × (1 - 25%) = $37,500.\n2. **Discount rate.** A lease takes the place of a loan, so compare it with what a loan costs. Interest is deductible too, which makes the after-tax cost of debt 8% × (1 - 25%) = 6%.\n3. **Factor.** Four equal payments at the end of each year make an ordinary annuity: 3.465106 at 6%.\n4. **Present value of leasing.** $37,500 × 3.465106 = **$129,941**.\n\nThe most common slip is to adjust the payment for tax but not the rate. The factor at 8% then gives $37,500 × 3.312127 = $124,205, which makes leasing look cheaper than it is. The reverse, adjusting the rate but not the payment, gives $173,255. Ignoring tax in both places gives $165,606. When a question gives factors at a pretax rate and at a lower one, check whether the lower is the after-tax rate.",
       "followups": [
-        "Why must both the payment and the rate be after tax?",
         "What if the lease payments were $45,000 a year?",
-        "Why aren't the lease payments discounted at Sloth's WACC?"
+        "What if payments were due at the start of each year?",
+        "How would I find the after-tax cost of buying?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00316.mcq-explain-choices": 1,
     "MCQ-BAR-00316.mcq-concept": 3,
-    "MCQ-BAR-00316.mcq-steps": 1
+    "MCQ-BAR-00316.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01476.mcq-steps.v1",
+      "id": "MCQ-BAR-01476.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the type of sale.** Cub Couriers is a business and was fully integrated, so the relative fair value rule applies.\n2. **Allocate goodwill.** $1,500,000 × 30% = $450,000.\n3. **Compute the carrying amount disposed of.** $900,000 of net assets + $450,000 of goodwill = $1,350,000.\n4. **Compute the gain or loss.** $1,200,000 - $1,350,000 = ($150,000), a loss.\n5. **Note what remains.** $1,500,000 - $450,000 = $1,050,000 of goodwill stays in the unit and is tested for impairment.\n\nThe loss is $150,000. On the exam, ask two questions before allocating goodwill: is it a business, and was it integrated?",
+      "text": "1. **Two questions first.** Is it a business? Yes, so goodwill goes with it. Was it integrated? Yes, so the goodwill bought with it now benefits the whole unit and can no longer be traced to it. The share is therefore based on relative fair values.\n2. **Goodwill sold.** Apply Cub Couriers' share to all of the unit's goodwill: $1,500,000 × 30% = $450,000.\n3. **Carrying amount sold.** $900,000 + $450,000 = $1,350,000.\n4. **Loss.** The carrying amount is higher than the price: $1,350,000 - $1,200,000 = $150,000 loss, or **($150,000)**.\n5. **Goodwill kept.** $1,500,000 - $450,000 = $1,050,000 stays in the unit, which is then tested for impairment.\n\nThe most tempting slip is to use the $400,000 recognized when Polar bought Cub Couriers, which gives ($100,000). That amount would be right only if the business had been run on its own. Leaving goodwill out turns the loss into a $300,000 gain.",
       "followups": [
         "What if Cub Couriers were 20% of the unit's fair value?",
-        "How is the loss presented in the income statement?",
+        "What entry records the sale?",
         "What if the remaining unit then fails the impairment test?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01476.mcq-explain-choices": 3,
     "MCQ-BAR-01476.mcq-concept": 3,
-    "MCQ-BAR-01476.mcq-steps": 1
+    "MCQ-BAR-01476.mcq-steps": 2
   }
 }

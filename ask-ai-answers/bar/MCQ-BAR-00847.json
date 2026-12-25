@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00847.mcq-steps.v1",
+      "id": "MCQ-BAR-00847.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the assets.** $9,000,000 + $2,000,000 + $50,000,000 = $61,000,000.\n2. **Total the liabilities.** $500,000 + $30,000,000 + $700,000 + $6,000,000 = $37,200,000.\n3. **Find total net position.** $61,000,000 - $37,200,000 = $23,800,000.\n4. **Compute net investment in capital assets.** All the bond proceeds were spent on capital assets: $50,000,000 - $30,000,000 = $20,000,000.\n5. **Compute restricted net position.** The debt service reserve, $1,000,000, with no liabilities payable from it.\n6. **Back into unrestricted.** $23,800,000 - $20,000,000 - $1,000,000 = $2,800,000.\n\nThe answer is $2,800,000.\n\nOn the exam, do not build unrestricted net position up from individual assets. Compute the total and the two defined components, then take the residual.",
+      "text": "1. **Method.** Unrestricted net position is a residual. Find the total and the other two components, then subtract.\n2. **Assets.** $9,000,000 + $2,000,000 + $50,000,000 = $61,000,000.\n3. **Liabilities.** Government-wide, long-term liabilities all count: $500,000 + $30,000,000 + $700,000 + $6,000,000 = $37,200,000.\n4. **Total net position.** $61,000,000 - $37,200,000 = $23,800,000.\n5. **Net investment in capital assets.** Subtract only the debt that bought the assets: $50,000,000 - $30,000,000 = $20,000,000.\n6. **Restricted.** The bond indenture ties up $1,000,000 for creditors, and no liabilities are payable from it.\n7. **Unrestricted.** $23,800,000 - $20,000,000 - $1,000,000 = **$2,800,000**.\n\nThe most common slip is to leave the debt service reserve in unrestricted, which gives $3,800,000. Leaving out the pension liability, as the funds do, gives $8,800,000. Charging the pension and compensated absences against capital assets makes that component too small and gives $9,500,000.",
       "followups": [
         "What if $5,000,000 of bond proceeds were unspent?",
         "What if interest were payable from the reserve?",
         "Where do compensated absences go on the statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-00847.mcq-explain-choices": 1,
     "MCQ-BAR-00847.mcq-concept": 3,
-    "MCQ-BAR-00847.mcq-steps": 1
+    "MCQ-BAR-00847.mcq-steps": 2
   }
 }

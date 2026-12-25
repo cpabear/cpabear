@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01805.mcq-steps.v1",
+      "id": "MCQ-BAR-01805.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Note the fund type.** The bus system is an enterprise fund, so it reports the whole claims liability, not only matured claims.\n2. **Include matured claims.** Settled and due: $70,000.\n3. **Add other probable, estimable claims.** Reported claims at the best estimate: $70,000 + $380,000 = $450,000.\n4. **Add claims incurred but not reported.** The accidents happened before year-end: $450,000 + $110,000 = $560,000.\n5. **Exclude reasonably possible losses.** The passenger's $200,000 lawsuit is disclosed, not recognized.\n\nThe liability is $560,000. On the exam, check the fund type first: it tells you whether to stop at the matured claims.",
+      "text": "1. **Fund type.** The bus system is an enterprise fund. It uses the economic resources focus and the accrual basis, so it reports every claims liability it has, not only those now due.\n2. **Settled claims.** These are certain in amount and payable: $70,000.\n3. **Other reported claims.** They are probable and can be estimated, the two conditions for recognition: $380,000.\n4. **Claims not yet reported.** The accidents have already happened, so the liability exists even though nobody has filed. Experience gives the estimate: $110,000.\n5. **Claims liability.** $70,000 + $380,000 + $110,000 = **$560,000**.\n6. **What stays out.** The passenger's lawsuit is only reasonably possible. It is disclosed in the notes, and having an estimate of $200,000 does not change that.\n\nThe most common slip is to leave out the unreported claims, which gives $450,000. Another is to stop at the $70,000 that is due, the answer for a governmental fund. Adding the lawsuit gives $760,000.",
       "followups": [
         "What would the government-wide statements report for these claims?",
-        "How are claims incurred but not reported usually estimated?",
-        "What if the lawsuit loss became probable at $200,000?"
+        "What if the lawsuit became probable, with only a range estimated?",
+        "Are lawyers' fees for defending the claims part of the liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01805.mcq-explain-choices": 3,
     "MCQ-BAR-01805.mcq-concept": 1,
-    "MCQ-BAR-01805.mcq-steps": 1
+    "MCQ-BAR-01805.mcq-steps": 2
   }
 }

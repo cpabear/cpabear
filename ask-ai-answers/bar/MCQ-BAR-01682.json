@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01682.mcq-steps.v1",
+      "id": "MCQ-BAR-01682.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the net change in fund balances.** ($400,000).\n2. **Capital assets.** Add capital outlay and subtract depreciation: -$400,000 + $1,800,000 - $1,100,000 = $300,000.\n3. **Debt.** Add principal repaid: $300,000 + $700,000 = $1,000,000.\n4. **Unavailable revenue.** Add the increase: $1,000,000 + $120,000 = $1,120,000.\n5. **Internal service fund.** Subtract its decrease: $1,120,000 - $50,000 = $1,070,000.\n\nThe change in net position is a $1,070,000 increase. On the exam, ask of each item whether full accrual makes net position higher or lower than the funds' result.",
+      "text": "1. **Starting point.** The funds' result is a decrease, so begin with a negative: ($400,000).\n2. **Capital outlay.** The funds deducted the full cost, but government-wide it becomes an asset. Add it back: $1,800,000 - $400,000 = $1,400,000.\n3. **Depreciation.** The funds never record it: $1,400,000 - $1,100,000 = $300,000.\n4. **Principal repaid.** It was an expenditure in the funds, but it only lowers a liability: $300,000 + $700,000 = $1,000,000.\n5. **Unavailable revenue.** An increase means that full accrual recognized $120,000 the funds put off: $1,000,000 + $120,000 = $1,120,000.\n6. **Internal service fund.** It serves governmental departments, so its $50,000 decrease belongs here: $1,120,000 - $50,000 = **$1,070,000**.\n\nThe most common slip is to subtract the principal, because paying debt feels like a cost. That moves the answer by twice $700,000, to ($330,000). Subtracting the unavailable revenue gives $830,000, and leaving out the capital outlay gives ($730,000).",
       "followups": [
         "What if $2,000,000 of bonds had also been issued?",
         "How would a decrease in unavailable revenue change the answer?",
         "What if pension expense exceeded contributions by $90,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01682.mcq-explain-choices": 3,
     "MCQ-BAR-01682.mcq-concept": 3,
-    "MCQ-BAR-01682.mcq-steps": 1
+    "MCQ-BAR-01682.mcq-steps": 2
   }
 }

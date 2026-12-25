@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01590.mcq-steps.v1",
+      "id": "MCQ-BAR-01590.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the acquisition-date equity.** Common stock of €400,000 plus retained earnings of €350,000 = €750,000.\n2. **Pick the rate.** For a purchased subsidiary, the historical rate for its equity is the spot rate on the acquisition date: $1.12.\n3. **Translate.** €750,000 × $1.12 = $840,000.\n4. **Set aside the other rates.** The $0.95 issue rate predates Bear's ownership. The $1.10 average is for income after April 1, and the $1.08 year-end rate is for the year-end net assets.\n\nThe equity eliminated is $840,000. Exam habit: for a purchased subsidiary, treat the acquisition date as day one for every rate.",
+      "text": "1. **Acquisition-date equity.** Bear's investment paid for all of the equity that existed on April 1, both parts of it: €400,000 + €350,000 = €750,000.\n2. **Historical rate.** Equity is translated at a historical rate. For a purchased subsidiary, history starts on the acquisition date, so the rate is the spot rate on April 1, $1.12.\n3. **Equity eliminated.** €750,000 × $1.12 = **$840,000**. This also makes sense against the investment, which Bear recorded at the same date and rate.\n4. **What stays out.** The $1.10 average is for income earned after April 1, and the $1.08 year-end rate is for the assets and liabilities at December 31.\n\nThe most common slip is to translate the common stock at $0.95, the rate when it was issued: €400,000 × $0.95 + €350,000 × $1.12 = $772,000. That rate belongs to a time before Bear owned the company, and exchange rate changes from those years are not the group's. Using the year-end rate gives $810,000.",
       "followups": [
-        "How would the year-end net assets be translated?",
-        "Where does the difference between the two amounts go?",
+        "What rate would goodwill take if there were any?",
+        "Where does the euro's fall since April 1 show up?",
         "Would a 70% acquisition change the rate used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-BAR-01590.mcq-explain-choices": 1,
     "MCQ-BAR-01590.mcq-concept": 3,
-    "MCQ-BAR-01590.mcq-steps": 1
+    "MCQ-BAR-01590.mcq-steps": 2
   }
 }
