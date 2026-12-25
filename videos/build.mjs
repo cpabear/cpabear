@@ -216,7 +216,7 @@ const BLOCKS = {
     const { rest } = take(args);
     return `<div class="note"${fx(t)}>${pair(rest, { time: t }).replaceAll('class="sub"', 'class="t2"')}</div>`;
   },
-  list: (args, items, t) => {
+  list: (args, items, t, width) => {
     const kind = /^(ticks|numbers|plain|x)?\s*(tight)?/.exec(args);
     const times = step(items, t, 0.15);
     let count = Number(options(args)[0].from ?? 1) - 1;
@@ -225,7 +225,7 @@ const BLOCKS = {
       const columns = width > 1200 && items.every((item) => / ;; /.test(item.rest));
       return `<div class="rows ${columns ? "three" : ""} ${kind[2] ?? ""}">${items.map((item, n) => {
         const [main, ...more] = columns ? item.rest.split(" ;; ") : [item.rest];
-        const extra = more.map((part) => { const [time, rest] = takeCue(part); return `<span class="q"${fx(time)}>${inline(rest, time ?? times[n])}</span>`; }).join("");
+        const extra = more.map((part) => { const [time, rest] = takeCue(part); return `<span class="q"${time === null ? "" : fx(time)}>${inline(rest, time ?? times[n])}</span>`; }).join("");
         return `<div${fx(times[n])}><span class="n">${++count}</span><span>${pair(main, { bold: / ;; /.test(main), time: times[n] })}</span>${extra}</div>`;
       }).join("")}</div>`;
     }
@@ -653,7 +653,9 @@ const board = (lines, start, end, last) => {
     if (!row) return;
     const leftShare = row.left.share ?? (row.right.share ? 100 - row.right.share : 50);
     const wl = Math.round((1680 - 120) * (leftShare / 100)), wr = 1680 - 120 - wl;
-    html += `<div class="row"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`;
+    // Two sections of the same kind get a thin line between them. A drawing or a document marks its own edge.
+    const alike = row.left.list[0]?.kind === row.right.list[0]?.kind && ["cap", "big", "text", "note", "list", "eq", "table", "journal", "statement"].includes(row.left.list[0]?.kind);
+    html += `<div class="row${alike ? " alike" : ""}"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`;
     row = null;
   };
   for (const b of blocks) {

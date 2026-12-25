@@ -105,7 +105,7 @@ stack max=6 Before the split: one share
 stack @twos max=6 After a 2-for-1 split: two shares
 - @twos gray 3 $3.00
 - @twos+0.4 gray 3 $3.00
-eq @ask Do the new shares count for one month? | @rule **No, from the start**
+eq @ask Do the new shares count for one month? | @rule! **No, from the start**
 --- @redo
 # Restate the whole year, not just December
 chart h=570 x=0..12 y=0..300000:100000 xt="0 January 1, 3 April 1, 9 October 1, 11 Split"
@@ -138,7 +138,7 @@ table What happens | What to do
 - @m3 Shares issued after the split ;; Or bought back | @m3b Leave them alone
 ```
 
-But the report shows Year 1 beside Year 2, and that's a problem. [mix] Put the old $5.50 [mix2] next to $3, and it looks like Kodiak had a terrible year. It didn't. It earned more. The two numbers just count different-sized shares. [both] So go back and restate Year 1 too. Its 100,000 shares become 200,000, and $550,000 divided by 200,000 is [both1] $2.75. [both2] Now you can see the truth. EPS went up. That's why the rule reaches back to the beginning of the earliest year in the report. [more] The exam has a few ways to ask about this. [m1] A stock dividend works like a split. [m1b] For 10%, multiply the earlier shares by 1.1. [m2] If the split comes after year-end, but before the statements are issued, [m2b] restate anyway. [m3] And if shares are issued or bought back after the split, [m3b] leave them alone. They're already counted in new shares.
+But the report shows Year 1 beside Year 2, and that's a problem. [mix] Put the old $5.50 [mix2] next to $3, and it looks like Kodiak had a terrible year. It didn't. It earned more. The two numbers just count different-sized shares. [both] So go back and restate Year 1 too. After the preferred dividend, it had $550,000. Its 100,000 shares become 200,000, and that makes [both1] $2.75. [both2] Now you can see the truth. EPS went up. That's why the rule reaches back to the beginning of the earliest year in the report. [more] The exam has a few ways to ask about this. [m1] A stock dividend works like a split. [m1b] For 10%, multiply the earlier shares by 1.1. [m2] If the split comes after year-end, but before the statements are issued, [m2b] restate anyway. [m3] And if shares are issued or bought back after the split, [m3b] leave them alone. They're already counted in new shares.
 
 ## The whole thing on one screen (recap)
 

@@ -130,9 +130,10 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `big`, `text`, `small`, `cap` | A line of text: large, normal, small and gray (for units and asides), or the bold name of the thing under it |
 | `eq $800 ÷ $2,000 \| @c **= 40%**` | A computation in large figures, a part at a time |
 | `note Heading ;; text` | A remark: a trap, a mistake to avoid, a rule of thumb. One a board at most |
-| `list` | `- item`. `list ticks`, `list numbers`, `list plain`, and `tight`. `(v)`, `(x)`, or `(!)` in front of an item gives it a mark, `(v@cue)` at a cue |
+| `list` | `- item`. `list ticks`, `list plain`, and `tight`. `(v)`, `(x)`, or `(!)` in front of an item gives it a mark, `(v@cue)` at a cue. Until then a faint circle keeps its place |
+| `list numbers` | Steps or tests in order, set as a table. When every item has a second part (`- @a Allocate the price ;; A share for each promise`), those stand in a column of their own, so give one to all or to none |
 | `cards` | Two to four columns, each with an icon: `- @a :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them. Keep each to a few words |
-| `buckets` | Two or three columns with a heading and items: `- @a Operating ;; Day to day`, then `  - @b Wages paid` indented two spaces |
+| `buckets` | Two or three columns, with a thin line between them, each with a heading and items: `- @a Operating ;; Day to day`, then `  - @b Wages paid` indented two spaces |
 | `table Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. Columns of amounts line up on the right by themselves. `tight` brings the rows closer. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to light a row |
 | `statement Polar Co. ;; Balance sheet \| Year 2 \| Year 1` | A financial statement, with the same rows. `>` indents a line |
 | `journal June 30, Year 1` | A journal entry: `- @a Dr Cash \| 500`, `- @b Cr Notes payable \| 500` |
@@ -148,6 +149,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
+| `image name 4:3 ;; What it shows` | A picture. Until `name.webp` (or `.png`, `.jpg`, `.svg`) is in the video's folder, a dashed frame keeps its place and says what goes there. `4:3` is the shape and `w=900` the width. In `buckets`, `  - image name 2:1 ;; ...` puts one over a column's heading |
 | `shot file.png` | A picture from the video's folder, with `- @a box 100,200,300,80` or `fill` to point at part of it (pixels of the picture) |
 | `strip 2`, `strip done 2 @cue $1,800` | Moves along the steps at the top, and writes the result of one under its name |
 | `svg h=600` | Anything else, drawn by hand, with `data-at="cue+0.5"` on its parts. Name colors by the kit's variables (`var(--tint)`, `var(--green)`, `var(--text)`, `var(--quiet)`), never by value |

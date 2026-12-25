@@ -1,0 +1,643 @@
+1
+00:00:00,600 --> 00:00:05,715
+Black Bear Sports needs a new ordering
+system, and it's found two vendors.
+
+2
+00:00:05,715 --> 00:00:09,955
+The first one sells the
+software for $60,000.
+
+3
+00:00:09,955 --> 00:00:15,139
+The second one rents it, over the
+internet, for $20,000 a year,
+
+4
+00:00:15,139 --> 00:00:16,475
+for three years.
+
+5
+00:00:16,475 --> 00:00:20,635
+It's the same money, and the same
+screens for the people who use it.
+
+6
+00:00:20,635 --> 00:00:25,075
+But if Black Bear buys it, it
+has an asset called software.
+
+7
+00:00:25,075 --> 00:00:27,395
+If it rents, it doesn't.
+
+8
+00:00:27,395 --> 00:00:29,595
+Now here's the strange part.
+
+9
+00:00:29,595 --> 00:00:35,195
+Either way, it has to pay a consultant
+$30,000 to set the system up.
+
+10
+00:00:35,195 --> 00:00:38,338
+And that $30,000 is an asset both times,
+
+11
+00:00:38,338 --> 00:00:41,715
+even when there's no
+software on the books.
+
+12
+00:00:41,715 --> 00:00:43,915
+In this video, you'll see why.
+
+13
+00:00:43,915 --> 00:00:46,778
+We'll follow one project
+from start to finish,
+
+14
+00:00:46,778 --> 00:00:51,077
+and you'll learn which costs are
+assets, and how long they last.
+
+15
+00:00:51,777 --> 00:00:57,278
+First, did Black Bear really get
+software, or is it a service?
+
+16
+00:00:57,278 --> 00:01:01,038
+When software runs in the
+cloud, there are two questions.
+
+17
+00:01:01,038 --> 00:01:05,102
+Does the contract let Black Bear
+take the software, at any time,
+
+18
+00:01:05,102 --> 00:01:06,878
+without a big penalty?
+
+19
+00:01:07,038 --> 00:01:11,537
+And if it took it, could it really
+run it, on its own computers,
+
+20
+00:01:11,537 --> 00:01:13,598
+or on another company's?
+
+21
+00:01:13,758 --> 00:01:18,078
+If the answer to either one is
+no, it's a service contract.
+
+22
+00:01:18,078 --> 00:01:19,758
+It's like streaming a movie.
+
+23
+00:01:19,758 --> 00:01:22,994
+You can watch it all you
+want, but it isn't yours,
+
+24
+00:01:22,994 --> 00:01:25,598
+and when you stop paying, it's gone.
+
+25
+00:01:25,598 --> 00:01:28,798
+If both answers are yes,
+Black Bear has a license,
+
+26
+00:01:28,798 --> 00:01:32,318
+and you treat it just like
+software that it bought.
+
+27
+00:01:32,318 --> 00:01:35,593
+Vendor B's contract doesn't
+let it take anything,
+
+28
+00:01:35,593 --> 00:01:37,630
+so that one is a service.
+
+29
+00:01:38,330 --> 00:01:40,309
+Now the project itself.
+
+30
+00:01:40,309 --> 00:01:44,789
+It has three stages, and they work
+the same way for both vendors.
+
+31
+00:01:44,949 --> 00:01:47,589
+First, Black Bear shops around.
+
+32
+00:01:47,589 --> 00:01:51,029
+It pays $5,000 to compare vendors.
+
+33
+00:01:51,029 --> 00:01:54,309
+That's an expense, because it
+doesn't have a system yet.
+
+34
+00:01:54,309 --> 00:01:56,309
+It's only deciding.
+
+35
+00:01:56,309 --> 00:02:00,067
+Then it picks one, and the
+consultant configures the system,
+
+36
+00:02:00,067 --> 00:02:02,149
+connects it, and tests it.
+
+37
+00:02:02,149 --> 00:02:05,909
+That's $30,000, and it's an asset.
+
+38
+00:02:05,909 --> 00:02:06,709
+Why?
+
+39
+00:02:06,869 --> 00:02:09,703
+This work turns a box of
+software into something
+
+40
+00:02:09,703 --> 00:02:12,069
+that Black Bear can use for years.
+
+41
+00:02:12,229 --> 00:02:13,669
+Then it's ready.
+
+42
+00:02:14,309 --> 00:02:19,029
+After that, Black Bear spends
+$4,000 to train the staff.
+
+43
+00:02:19,029 --> 00:02:23,749
+Training gets the people ready, not
+the software, so it's an expense.
+
+44
+00:02:23,749 --> 00:02:26,367
+Moving over the old
+data is an expense too,
+
+45
+00:02:26,367 --> 00:02:28,469
+because it gets the records ready.
+
+46
+00:02:28,469 --> 00:02:31,092
+A new standard will drop these stages,
+
+47
+00:02:31,092 --> 00:02:34,183
+but the exam doesn't test it until 2028.
+
+48
+00:02:34,883 --> 00:02:39,095
+Say that Black Bear buys it, and
+runs it on its own computers.
+
+49
+00:02:39,095 --> 00:02:44,248
+The license is $60,000, and the
+setup gets it ready to use,
+
+50
+00:02:44,248 --> 00:02:46,375
+so it's part of the software too.
+
+51
+00:02:46,375 --> 00:02:48,935
+That makes $90,000.
+
+52
+00:02:48,935 --> 00:02:50,695
+Debit software.
+
+53
+00:02:50,695 --> 00:02:56,215
+The $5,000 of shopping and the
+$4,000 of training are expenses.
+
+54
+00:02:56,215 --> 00:02:58,495
+Credit cash for all of it.
+
+55
+00:02:58,495 --> 00:03:03,455
+It's an intangible asset, and it won't
+last forever, so you amortize it.
+
+56
+00:03:03,455 --> 00:03:05,855
+But not from the day it's paid for.
+
+57
+00:03:05,855 --> 00:03:10,615
+You start when it's ready to use, and
+you spread it over its useful life.
+
+58
+00:03:10,615 --> 00:03:13,175
+For Black Bear, that's five years.
+
+59
+00:03:13,175 --> 00:03:18,135
+$90,000 over five years is $18,000 a year.
+
+60
+00:03:18,135 --> 00:03:21,331
+And if something goes wrong,
+you test it for impairment,
+
+61
+00:03:21,331 --> 00:03:23,188
+the same way as a machine.
+
+62
+00:03:23,888 --> 00:03:26,439
+Watch out for one thing when you buy.
+
+63
+00:03:26,679 --> 00:03:29,533
+What if that $60,000 covers the license,
+
+64
+00:03:29,533 --> 00:03:32,439
+a year of maintenance, and training?
+
+65
+00:03:32,599 --> 00:03:36,919
+Only the license is software,
+so you have to split the price.
+
+66
+00:03:37,159 --> 00:03:41,319
+First, find what the vendor
+charges for each one by itself.
+
+67
+00:03:41,479 --> 00:03:46,119
+$50,000 for the license,
+$15,000 for the maintenance,
+
+68
+00:03:46,119 --> 00:03:48,679
+and $10,000 for the training.
+
+69
+00:03:48,679 --> 00:03:51,319
+That's $75,000.
+
+70
+00:03:51,319 --> 00:03:55,630
+Black Bear pays only
+$60,000, which is 80%,
+
+71
+00:03:55,630 --> 00:03:59,799
+so each piece gets 80% of its own price.
+
+72
+00:03:59,799 --> 00:04:03,959
+The license gets $40,000,
+and that's the asset.
+
+73
+00:04:03,959 --> 00:04:06,399
+Maintenance gets $12,000.
+
+74
+00:04:06,399 --> 00:04:09,999
+It's prepaid, and it becomes
+an expense over the year.
+
+75
+00:04:09,999 --> 00:04:14,605
+And training gets $8,000, which
+is an expense when it happens.
+
+76
+00:04:15,305 --> 00:04:18,745
+Now go back, and say
+that it rents instead.
+
+77
+00:04:18,745 --> 00:04:20,185
+The fees are easy.
+
+78
+00:04:20,185 --> 00:04:24,185
+It's a service, so they're an
+expense as Black Bear uses it.
+
+79
+00:04:24,185 --> 00:04:26,745
+The setup is what surprises people.
+
+80
+00:04:26,745 --> 00:04:29,433
+It's still an asset,
+because that work helps
+
+81
+00:04:29,433 --> 00:04:31,945
+for as long as the contract lasts.
+
+82
+00:04:31,945 --> 00:04:37,065
+But there's no software to add it
+to, so it isn't an intangible asset.
+
+83
+00:04:37,065 --> 00:04:38,425
+It's a prepaid.
+
+84
+00:04:38,425 --> 00:04:41,190
+Black Bear is paying
+ahead for the service,
+
+85
+00:04:41,190 --> 00:04:44,825
+so this goes on the same line
+as prepaid hosting fees.
+
+86
+00:04:44,825 --> 00:04:46,969
+And the credit is to cash.
+
+87
+00:04:47,668 --> 00:04:51,428
+So how long do you spread that $30,000?
+
+88
+00:04:51,428 --> 00:04:56,108
+Not over the life of the software,
+because it isn't Black Bear's software.
+
+89
+00:04:56,108 --> 00:04:57,588
+Use the contract.
+
+90
+00:04:57,588 --> 00:05:02,508
+It starts on January 1 of Year
+1, and it runs for three years.
+
+91
+00:05:02,508 --> 00:05:07,708
+But don't divide by 36 months yet,
+because the exam changes two things.
+
+92
+00:05:07,708 --> 00:05:09,428
+First, the start.
+
+93
+00:05:09,428 --> 00:05:12,213
+The system wasn't ready until September 1,
+
+94
+00:05:12,213 --> 00:05:14,948
+so you don't spread anything before that.
+
+95
+00:05:14,948 --> 00:05:16,988
+Second, the end.
+
+96
+00:05:16,988 --> 00:05:19,535
+Black Bear can renew for one more year.
+
+97
+00:05:19,535 --> 00:05:21,929
+It just spent $30,000 on the setup,
+
+98
+00:05:21,929 --> 00:05:24,628
+so it's reasonably certain that it will.
+
+99
+00:05:24,628 --> 00:05:27,028
+Then you count that year too.
+
+100
+00:05:27,028 --> 00:05:31,468
+From September of Year 1 to the
+end of Year 4 is 40 months.
+
+101
+00:05:31,468 --> 00:05:36,068
+$30,000 over 40 months is $750 a month.
+
+102
+00:05:36,068 --> 00:05:39,908
+In Year 1, that's four months, or $3,000.
+
+103
+00:05:39,908 --> 00:05:41,268
+And look at the debit.
+
+104
+00:05:41,268 --> 00:05:45,218
+It goes to hosting expense,
+the same line as the fees,
+
+105
+00:05:45,218 --> 00:05:47,268
+not to amortization expense.
+
+106
+00:05:47,268 --> 00:05:49,487
+The credit takes down the prepaid.
+
+107
+00:05:50,187 --> 00:05:53,044
+Here's the same project, both ways.
+
+108
+00:05:53,044 --> 00:05:56,964
+Buy it, and the $60,000 is software.
+
+109
+00:05:56,964 --> 00:06:00,564
+Rent it, and it's an
+expense, year by year.
+
+110
+00:06:00,564 --> 00:06:03,364
+The setup is an asset both times.
+
+111
+00:06:03,364 --> 00:06:07,124
+It's part of the software,
+or it's a prepaid cost.
+
+112
+00:06:07,124 --> 00:06:10,136
+You spread it over the
+useful life if you own it,
+
+113
+00:06:10,136 --> 00:06:12,284
+and over the contract if you don't.
+
+114
+00:06:12,284 --> 00:06:16,844
+The yearly cost goes to
+amortization, or to hosting expense.
+
+115
+00:06:16,844 --> 00:06:20,604
+And there's one more difference,
+on the statement of cash flows.
+
+116
+00:06:20,604 --> 00:06:24,804
+Paying for a license is
+investing, like buying a machine.
+
+117
+00:06:24,804 --> 00:06:27,202
+When you rent, everything is operating,
+
+118
+00:06:27,202 --> 00:06:31,499
+even the setup that you capitalized,
+because it follows the fees.
+
+119
+00:06:32,199 --> 00:06:34,246
+Now try one from the book.
+
+120
+00:06:34,246 --> 00:06:38,871
+Polar Co. rents software that
+runs on the vendor's servers,
+
+121
+00:06:38,871 --> 00:06:40,646
+and it has five costs.
+
+122
+00:06:40,646 --> 00:06:43,446
+Think about which stage
+each one belongs to.
+
+123
+00:06:43,446 --> 00:06:45,834
+Stop the video here, and work it out.
+
+124
+00:06:54,534 --> 00:06:59,334
+Polar has no right to take the
+software, so this is a service.
+
+125
+00:06:59,494 --> 00:07:01,894
+Now go through the costs in order.
+
+126
+00:07:01,894 --> 00:07:06,534
+Comparing vendors comes before
+the choice, so it's an expense.
+
+127
+00:07:06,534 --> 00:07:12,294
+Configuring and integrating is
+building, so capitalize $60,000.
+
+128
+00:07:12,294 --> 00:07:14,134
+Testing is building too.
+
+129
+00:07:14,134 --> 00:07:16,374
+That's $18,000.
+
+130
+00:07:16,374 --> 00:07:19,894
+Training gets the people
+ready, so it's an expense.
+
+131
+00:07:19,894 --> 00:07:22,854
+And the hosting fees pay
+for the service itself.
+
+132
+00:07:22,854 --> 00:07:25,414
+They're an expense as Polar uses it.
+
+133
+00:07:25,414 --> 00:07:29,014
+So the answer is $78,000.
+
+134
+00:07:29,254 --> 00:07:30,694
+Now the wrong ones.
+
+135
+00:07:30,854 --> 00:07:34,054
+$87,000 adds the training.
+
+136
+00:07:34,054 --> 00:07:37,654
+$93,000 adds the search for a vendor.
+
+137
+00:07:37,654 --> 00:07:42,097
+And $114,000 adds a year of fees.
+
+138
+00:07:42,797 --> 00:07:47,837
+That's software, bought and rented,
+and it's the end of this unit.
+
+139
+00:07:47,837 --> 00:07:52,394
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+140
+00:07:52,394 --> 00:07:56,444
+and a simulation with a patent,
+a system that a company bought,
+
+141
+00:07:56,444 --> 00:07:58,317
+and one that it rents.
+
+142
+00:07:58,317 --> 00:08:02,364
+In the next video, we'll cross to
+the other side of the balance sheet,
+
+143
+00:08:02,364 --> 00:08:05,757
+and look at what a company
+owes before any bill arrives.
+
+144
+00:08:05,757 --> 00:08:06,808
+See you there.

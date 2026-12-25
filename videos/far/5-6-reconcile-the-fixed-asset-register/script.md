@@ -3,7 +3,7 @@ number: 5.6
 title: Simulation: reconcile // the fixed asset register
 subtitle: Two records of the same machines, $56,000 apart
 bear: checklist
-strip: Part 1: cost | Part 2: balances | Part 3: entries | Proof
+strip: Cost | Balances | Entries | Proof
 links: This simulation, another on a draft balance sheet, and the chapter
 ---
 

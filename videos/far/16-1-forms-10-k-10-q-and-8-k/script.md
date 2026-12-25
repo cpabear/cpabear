@@ -17,7 +17,7 @@ timeline 6..12 pad=200
 big @q Can the news wait until November?
 ```
 
-It's a Thursday in late August, [fired] and Grizzly Inc. fires its auditor. Grizzly is a public company, so investors will want to know. [next] But its next regular report isn't due until November. [q] So can the news wait until then? [wait] That's almost three months. It can't. Grizzly has less than a week. [title] In this video, you'll learn the three forms that a public company files, what goes in each one, and how long it has to file it.
+It's a Thursday in late August, [fired] and Grizzly Inc. fires its auditor. Grizzly is a public company, so investors will want to know. [next] But its next regular report isn't due until November. [q] So can the news wait until then? [wait] That's more than two months. It can't. Grizzly has less than a week. [title] In this video, you'll learn the three forms that a public company files, what goes in each one, and how long it has to file it.
 
 ## Two rule makers, three forms (forms)
 
@@ -175,11 +175,11 @@ Now you try one from the book. Polar Co. is hit by ransomware. You'll see three 
 
 ```screen
 # The clock starts on May 6
-timeline 0..10 pad=230
-- @t1 0 April 20 ;; Discovers the attack
-- @t2 4.5 May 6 ;; Decides it is material
-- @ok 5.6 ^ 8-K due ;; 4 business days later
-- @t3 10 June 30 ;; Quarter ends
+timeline 0..71 pad=170
+- @t1 0 w=360 April 20 ;; Finds the attack
+- @t2 16 w=360 May 6 ;; Calls it material
+- @ok 22 ^ 8-K due ;; 4 business days later
+- @t3 71 June 30 ;; Quarter ends
 answers
 - @x1 Within four business days after April 20 ;; Discovery does not start the clock
 - @x2 In the 10-Q for the quarter ending June 30 ;; Investors cannot wait that long

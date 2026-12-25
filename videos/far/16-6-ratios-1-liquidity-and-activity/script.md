@@ -104,10 +104,10 @@ Now we can see what's wrong. Follow one purchase. [k0] On day 0, Panda buys good
 ```screen
 # Which of these would help?
 table Panda could | Changes | Cycle
-- @o1 Give customers 60 days to pay | Collecting goes up | @o1n Longer
-- @o2 Hold more safety stock | Inventory days go up | @o2n Longer
-- @o3 Pay early to get a discount | Payable days go down | @o3n Longer
-- (hl@o4n) @o4 Take 45 days to pay suppliers | Payable days go up | @o4n Shorter
+- @o1 Give customers 60 days to pay | Collecting goes up | @o1n! Longer
+- @o2 Hold more safety stock | Inventory days go up | @o2n! Longer
+- @o3 Pay early to get a discount | Payable days go down | @o3n! Longer
+- (hl@o4n) @o4 Take 45 days to pay suppliers | Payable days go up | @o4n! Shorter
 --- @ocf
 # One more ratio uses the ending balance
 stack @x2 max=600 Current liabilities at year-end: $600,000

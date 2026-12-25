@@ -1,0 +1,621 @@
+1
+00:00:00,600 --> 00:00:04,458
+Bear Co. and Cub Co. each have a patent,
+
+2
+00:00:04,458 --> 00:00:08,810
+and each of them spent $160,000 to get it.
+
+3
+00:00:08,970 --> 00:00:10,890
+Now look at the balance sheets.
+
+4
+00:00:10,890 --> 00:00:14,970
+Bear shows its patent at $160,000.
+
+5
+00:00:14,970 --> 00:00:18,490
+Cub shows its patent at $10,000.
+
+6
+00:00:18,490 --> 00:00:22,570
+The other $150,000 isn't there at all.
+
+7
+00:00:22,570 --> 00:00:24,650
+And nobody made a mistake.
+
+8
+00:00:24,650 --> 00:00:26,570
+So where did it go?
+
+9
+00:00:26,730 --> 00:00:32,010
+The difference is that Cub invented
+its patent, and Bear bought one.
+
+10
+00:00:32,010 --> 00:00:36,444
+In this video, you'll learn when an
+intangible asset goes on the books,
+
+11
+00:00:36,444 --> 00:00:40,231
+how it comes off, and what
+happens when it loses value.
+
+12
+00:00:40,931 --> 00:00:42,442
+Start with Bear.
+
+13
+00:00:42,442 --> 00:00:46,531
+It paid an inventor
+$150,000, in a real deal,
+
+14
+00:00:46,531 --> 00:00:50,043
+so there's no doubt about the cost.
+
+15
+00:00:50,203 --> 00:00:54,843
+It also paid $10,000 of legal
+fees to register the patent.
+
+16
+00:00:55,003 --> 00:00:58,523
+A cost to get the asset
+ready is part of the asset,
+
+17
+00:00:58,523 --> 00:01:00,683
+so Bear records all of it.
+
+18
+00:01:01,003 --> 00:01:02,203
+Now Cub.
+
+19
+00:01:02,203 --> 00:01:08,203
+It spent its $150,000 in its own
+lab, on salaries and materials.
+
+20
+00:01:08,363 --> 00:01:12,602
+That's research and development,
+so it's an expense right away.
+
+21
+00:01:12,602 --> 00:01:13,483
+Why?
+
+22
+00:01:13,722 --> 00:01:16,727
+When you build something
+like this inside a company,
+
+23
+00:01:16,727 --> 00:01:21,242
+it's hard to separate its cost from
+the cost of just running the business.
+
+24
+00:01:21,242 --> 00:01:23,643
+But the legal fees are different.
+
+25
+00:01:23,643 --> 00:01:27,722
+They bought one thing that you
+can point to: the legal right.
+
+26
+00:01:27,722 --> 00:01:31,051
+So Cub records those, and nothing else.
+
+27
+00:01:31,751 --> 00:01:35,911
+Once you have that idea, you
+can sort almost anything.
+
+28
+00:01:35,911 --> 00:01:37,351
+A customer list?
+
+29
+00:01:37,351 --> 00:01:40,151
+If you buy it from
+somebody, it's an asset.
+
+30
+00:01:40,151 --> 00:01:45,031
+If you build it yourself, with ads
+and phone calls, it's an expense.
+
+31
+00:01:45,031 --> 00:01:47,831
+What about a lawsuit
+to defend your patent?
+
+32
+00:01:47,831 --> 00:01:50,788
+If you win, the legal
+costs go into the patent,
+
+33
+00:01:50,788 --> 00:01:54,471
+because they protected a
+right that still has value.
+
+34
+00:01:54,471 --> 00:01:58,791
+If you lose, they're an expense,
+and you write off the patent too.
+
+35
+00:01:58,791 --> 00:02:02,231
+The cost of opening a new
+office is a start-up cost.
+
+36
+00:02:02,231 --> 00:02:06,631
+That's always an expense, even
+though it feels like it should last.
+
+37
+00:02:06,631 --> 00:02:08,871
+And a brand that you built yourself?
+
+38
+00:02:08,871 --> 00:02:11,607
+It could be the most
+valuable thing you have,
+
+39
+00:02:11,607 --> 00:02:14,268
+and it still never goes on your books.
+
+40
+00:02:14,968 --> 00:02:17,840
+Now, how does it come off the books?
+
+41
+00:02:17,840 --> 00:02:20,240
+That depends on how long it lasts.
+
+42
+00:02:20,400 --> 00:02:24,240
+Bear's patent has 16
+years of legal life left.
+
+43
+00:02:24,240 --> 00:02:28,240
+But Bear thinks that the technology
+will be out of date in eight.
+
+44
+00:02:28,240 --> 00:02:32,037
+So use the shorter one, eight
+years, because after that,
+
+45
+00:02:32,037 --> 00:02:34,480
+the patent doesn't bring in any money.
+
+46
+00:02:34,480 --> 00:02:40,320
+$160,000 over eight
+years is $20,000 a year.
+
+47
+00:02:40,320 --> 00:02:44,640
+There's usually no residual value,
+so you spread the whole cost.
+
+48
+00:02:44,640 --> 00:02:49,920
+Debit amortization expense, and
+credit accumulated amortization.
+
+49
+00:02:49,920 --> 00:02:53,600
+Bear also bought a trademark, for $80,000.
+
+50
+00:02:53,600 --> 00:02:56,904
+It can renew it over and
+over, for very little,
+
+51
+00:02:56,904 --> 00:02:59,680
+so nothing limits how long it'll last.
+
+52
+00:02:59,680 --> 00:03:02,320
+We call that an indefinite life.
+
+53
+00:03:02,320 --> 00:03:04,160
+And its line is flat.
+
+54
+00:03:04,160 --> 00:03:08,000
+There's no end date, so there's
+nothing to spread the cost over.
+
+55
+00:03:08,000 --> 00:03:11,902
+The patent goes down every
+year, and after four years,
+
+56
+00:03:11,902 --> 00:03:15,102
+both of them are on the books at $80,000.
+
+57
+00:03:15,802 --> 00:03:19,948
+That's when a competitor shows
+up, and both of them lose value.
+
+58
+00:03:20,188 --> 00:03:24,348
+For the patent, you run the same
+test that you use for a machine.
+
+59
+00:03:24,348 --> 00:03:27,388
+Step one, can Bear get its money back?
+
+60
+00:03:27,388 --> 00:03:30,188
+It has to cover $80,000.
+
+61
+00:03:30,188 --> 00:03:33,668
+Bear expects cash from the
+patent for four more years,
+
+62
+00:03:33,668 --> 00:03:37,508
+and it adds up to $90,000, undiscounted.
+
+63
+00:03:37,508 --> 00:03:39,868
+That covers it, so stop there.
+
+64
+00:03:39,868 --> 00:03:41,468
+No loss.
+
+65
+00:03:41,468 --> 00:03:43,828
+Now try that on the trademark.
+
+66
+00:03:43,828 --> 00:03:45,788
+Its cash has no end.
+
+67
+00:03:45,788 --> 00:03:49,292
+It might come in slowly, but
+if you wait long enough,
+
+68
+00:03:49,292 --> 00:03:51,708
+it nearly always gets over the line.
+
+69
+00:03:51,708 --> 00:03:54,908
+So the test would tell you
+nothing, and you skip it.
+
+70
+00:03:54,908 --> 00:03:58,348
+For the trademark, you go
+straight to fair value.
+
+71
+00:03:58,348 --> 00:04:03,988
+Both are on the books at $80,000,
+and both are worth $70,000 today.
+
+72
+00:04:03,988 --> 00:04:07,668
+The patent already passed,
+so its loss is zero.
+
+73
+00:04:07,668 --> 00:04:11,108
+The trademark takes a loss of $10,000.
+
+74
+00:04:11,108 --> 00:04:16,268
+After that, it's on the books at
+$70,000, and it still isn't amortized.
+
+75
+00:04:16,268 --> 00:04:18,748
+A loss doesn't give it an end date.
+
+76
+00:04:18,748 --> 00:04:21,561
+If something else does,
+you test it one more time,
+
+77
+00:04:21,561 --> 00:04:24,830
+and then you amortize it
+over the years it has left.
+
+78
+00:04:25,530 --> 00:04:27,755
+What if the news had been worse?
+
+79
+00:04:27,755 --> 00:04:30,715
+The patent's still at $80,000.
+
+80
+00:04:30,715 --> 00:04:35,435
+But now, Bear expects only
+$60,000 of cash from it.
+
+81
+00:04:35,435 --> 00:04:40,555
+That doesn't cover $80,000,
+so it fails step one.
+
+82
+00:04:40,555 --> 00:04:42,475
+How big is the loss?
+
+83
+00:04:42,475 --> 00:04:46,635
+For that, use the fair value, $48,000.
+
+84
+00:04:46,635 --> 00:04:49,675
+The loss is $32,000.
+
+85
+00:04:49,675 --> 00:04:54,235
+The line drops, and $48,000
+is the new starting point.
+
+86
+00:04:54,235 --> 00:04:58,715
+With four years left, that's
+$12,000 a year from now on.
+
+87
+00:04:58,715 --> 00:05:02,786
+And if the patent recovers later,
+Bear can't write it back up.
+
+88
+00:05:03,486 --> 00:05:08,012
+One intangible only shows up
+when you buy a whole business.
+
+89
+00:05:08,252 --> 00:05:11,532
+Say that Bear pays $500,000.
+
+90
+00:05:11,532 --> 00:05:16,252
+First, it records everything that
+it can identify, at fair value.
+
+91
+00:05:16,252 --> 00:05:17,854
+That includes the patents,
+
+92
+00:05:17,854 --> 00:05:21,177
+and even the brand that the
+other company built itself,
+
+93
+00:05:21,177 --> 00:05:23,852
+because now somebody has paid for it.
+
+94
+00:05:23,852 --> 00:05:26,652
+That comes to $400,000.
+
+95
+00:05:26,652 --> 00:05:30,492
+The $100,000 that's left is goodwill.
+
+96
+00:05:30,492 --> 00:05:32,892
+After that, it works like the trademark.
+
+97
+00:05:32,892 --> 00:05:36,612
+There's no amortization, a
+test at least once a year,
+
+98
+00:05:36,612 --> 00:05:38,572
+and no going back up.
+
+99
+00:05:38,572 --> 00:05:41,212
+A private company has another choice.
+
+100
+00:05:41,212 --> 00:05:46,036
+It can amortize its goodwill,
+straight-line, over ten years or less.
+
+101
+00:05:46,736 --> 00:05:48,974
+So here are the two columns.
+
+102
+00:05:48,974 --> 00:05:52,894
+Ask how long it lasts,
+and the rest follows.
+
+103
+00:05:52,894 --> 00:05:54,494
+Do you amortize it?
+
+104
+00:05:54,494 --> 00:05:58,547
+A patent, yes, over its legal
+life or its useful life,
+
+105
+00:05:58,547 --> 00:06:00,494
+whichever is shorter.
+
+106
+00:06:00,494 --> 00:06:03,614
+A trademark with no end, no.
+
+107
+00:06:03,614 --> 00:06:05,054
+When do you test it?
+
+108
+00:06:05,054 --> 00:06:07,694
+The patent, when something goes wrong.
+
+109
+00:06:07,694 --> 00:06:10,179
+The trademark, at least once a year,
+
+110
+00:06:10,179 --> 00:06:13,374
+because no amortization
+is bringing it down.
+
+111
+00:06:13,374 --> 00:06:14,894
+And what's the test?
+
+112
+00:06:14,894 --> 00:06:19,374
+For the patent, look at the cash
+first, and then the fair value.
+
+113
+00:06:19,374 --> 00:06:22,254
+For the trademark, only the fair value.
+
+114
+00:06:22,254 --> 00:06:25,094
+And neither one ever goes back up.
+
+115
+00:06:25,794 --> 00:06:27,874
+Now try one from the book.
+
+116
+00:06:27,874 --> 00:06:33,234
+Panda Industries has four costs, and
+all of them could help it for years.
+
+117
+00:06:33,234 --> 00:06:36,434
+But only one is an intangible asset.
+
+118
+00:06:36,434 --> 00:06:38,965
+Stop the video here, and work it out.
+
+119
+00:06:47,665 --> 00:06:51,072
+Look for the cost that buys
+a right you can point to.
+
+120
+00:06:51,072 --> 00:06:53,712
+That's the legal and filing fees.
+
+121
+00:06:53,712 --> 00:06:58,482
+Panda developed the process itself,
+so the work behind it is an expense,
+
+122
+00:06:58,482 --> 00:07:01,952
+but the cost of getting
+the patent is an asset.
+
+123
+00:07:02,512 --> 00:07:03,792
+Now the others.
+
+124
+00:07:03,792 --> 00:07:06,992
+The engineers' salaries are
+research and development.
+
+125
+00:07:06,992 --> 00:07:10,832
+They're an expense, even if the
+product turns out to be a hit.
+
+126
+00:07:10,832 --> 00:07:13,392
+The campaign builds a customer list.
+
+127
+00:07:13,392 --> 00:07:17,632
+If Panda had bought that list from
+another company, it would be an asset.
+
+128
+00:07:17,632 --> 00:07:20,752
+It's building its own, so it's an expense.
+
+129
+00:07:20,752 --> 00:07:23,792
+And opening a sales office
+is a start-up cost.
+
+130
+00:07:23,792 --> 00:07:26,672
+On the tax return, you
+can amortize part of it.
+
+131
+00:07:26,672 --> 00:07:29,941
+In the financial statements,
+it's an expense right away.
+
+132
+00:07:30,641 --> 00:07:34,801
+That's how intangibles go on the
+books, and how they come off.
+
+133
+00:07:34,801 --> 00:07:39,717
+The full chapter is free on cpabear.com,
+along with practice questions,
+
+134
+00:07:39,717 --> 00:07:42,961
+and a simulation about
+patents and software.
+
+135
+00:07:42,961 --> 00:07:45,601
+In the next video, we'll do the software.
+
+136
+00:07:45,601 --> 00:07:49,372
+Some of what you pay for it
+is an asset, and some isn't,
+
+137
+00:07:49,372 --> 00:07:52,721
+and when it runs in the
+cloud, there's a twist.
+
+138
+00:07:52,721 --> 00:07:53,761
+See you there.

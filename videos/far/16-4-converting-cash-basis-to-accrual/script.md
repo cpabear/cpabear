@@ -47,7 +47,7 @@ tacct @ar Accounts receivable
 [right]
 table Work backward |
 - @w1 It ended at | $55,000
-- @w2 Cash went out | + 250,000
+- @w2 Cash collected | + 250,000
 - @w3 It began with | - 40,000
 - (total) @a5 Revenue | $265,000
 --- @off

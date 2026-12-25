@@ -166,7 +166,7 @@ Now you try one from the book. Bear Co. has stock options, convertible bonds, an
 [left 56]
 table | Income | Shares | EPS
 - @p1 Basic | $720,000 | 300,000 | @p1n $2.40
-- @p2 Options | 0 | 5,000 | @p2n $2.36
+- @p2 Options | 0 | @p2s 5,000 | @p2n $2.36
 - @p3 Bonds | 37,500 | @p3n 40,000
 - (double) @ok Diluted | $757,500 | 345,000 | $2.20
 [right]
@@ -177,7 +177,7 @@ answers
 - @ok $2.20
 ```
 
-Start with basic. [p1] Net income of $750,000, minus $30,000 of preferred dividends, is $720,000. Over 300,000 shares, [p1n] that's $2.40. The preferred can't be converted, so we're done with it. [p2] Next, the options. They'd bring in $600,000, and at the average price of $40, that buys back 15,000 shares. So 5,000 are new. [p2n] $2.36. [p3] Now the bonds. $50,000 of interest is $37,500 after tax, [p3n] and they add 40,000 shares. That's about 94 cents for each new share, well under $2.36, so they go in. [ok] $757,500, divided by 345,000 shares, is $2.20. [x1] $2.09 adds the bond shares, but forgets the interest. [x2] $2.10 adds all 20,000 option shares, with no buyback. [x3] And $2.18 buys back at $48, the year-end price. That was the number you didn't need.
+Start with basic. [p1] Net income of $750,000, minus $30,000 of preferred dividends, is $720,000. Over 300,000 shares, [p1n] that's $2.40. The preferred can't be converted, so we're done with it. [p2] Next, the 20,000 options. At $30 each, they'd bring in $600,000, and at the average price of $40, that buys back 15,000 shares. So [p2s] 5,000 are new. [p2n] $2.36. [p3] Now the bonds. $50,000 of interest is $37,500 after tax, [p3n] and they add 40,000 shares. That's about 94 cents for each new share, well under $2.36, so they go in. [ok] $757,500, divided by 345,000 shares, is $2.20. [x1] $2.09 adds the bond shares, but forgets the interest. [x2] $2.10 adds all 20,000 option shares, with no buyback. [x3] And $2.18 buys back at $48, the year-end price. That was the number you didn't need.
 
 ## Where to go next (outro)
 
