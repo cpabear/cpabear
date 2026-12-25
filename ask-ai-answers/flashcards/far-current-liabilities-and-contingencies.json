@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-matters.v2",
           "preset": "card-matters",
-          "text": "Booking the full $240,000 as revenue in Year 1 would overstate income by $210,000 and leave out the debt to customers. Year 1 would look like a record, and Year 2 would show nothing from passes, even though the company runs the park for those customers all year.\n\nThe split matters to a lender. Calling all $210,000 current adds $90,000 to the bills that seem to be due within a year. The current ratio looks worse than it is, which could be enough to break a loan agreement for no real reason.",
+          "text": "Booking the full $240,000 as revenue in Year 1 would overstate income by $210,000 and leave out the debt to customers. Year 1 would look like a record, and Year 2 would show nothing from passes, even though the company still has to serve those customers all year.\n\nThe split matters to a lender. Calling all $210,000 current adds $90,000 to the bills that seem to be due within a year. The current ratio looks worse than it is, which could be enough to break a loan agreement for no real reason.",
           "followups": [
             "Why is unearned revenue a liability if no cash is owed?",
             "What happens if a customer is owed a refund?",
             "Which other liabilities are split this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-plain": 1,
         "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-steps": 1,
-        "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-matters": 1
+        "far-current-liabilities-and-contingencies.customer-advance-current-portion.card-matters": 2
       }
     },
     {
@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.current-liability-test.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.current-liability-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "Lenders and suppliers compare current liabilities with current assets to see whether a company can pay what is coming due. The two sides have to use the same window. If Kodiak counted its half-built ships as current assets but left out a $2 million steel note because it is due in 15 months, the current ratio would look strong for no good reason.\n\nSomeone selling to Kodiak on credit would believe there was $2 million more to spare than there is. A window that fits the business keeps the bills beside the assets that will pay them.",
+          "text": "Lenders and suppliers compare current liabilities with current assets to see whether a company can pay what is coming due. The two sides have to use the same window. Take a shipbuilder with an 18-month operating cycle. If it counted its half-built ships as current assets but left out a $2 million steel note because it is due in 15 months, the current ratio would look strong for no good reason.\n\nSomeone selling to the shipbuilder on credit would believe there was $2 million more to spare than there is.",
           "followups": [
             "What does working capital measure?",
             "How does refinancing change the classification?",
             "What happens when a covenant violation makes debt callable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.current-liability-test.card-plain": 1,
         "far-current-liabilities-and-contingencies.current-liability-test.card-example": 1,
-        "far-current-liabilities-and-contingencies.current-liability-test.card-matters": 1
+        "far-current-liabilities-and-contingencies.current-liability-test.card-matters": 2
       }
     },
     {
@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-matters.v2",
           "preset": "card-matters",
-          "text": "The companies with the strongest reason to say \"we will refinance\" are the ones short of cash. If saying so were enough, a company could move $300,000 out of current liabilities in the very year it might not be able to pay. Suppliers would extend credit to a business that was about to run out of money.\n\nThe rule protects sound companies too. One that has truly replaced its note would report $300,000 of current debt that will never use its current assets. Its working capital would look weak, and it might seem to break a covenant that it meets.",
+          "text": "The companies with the strongest reason to say \"we will refinance\" are the ones short of cash. If saying so were enough, a company could move a $300,000 note out of current liabilities in the very year it might not be able to pay. Suppliers would extend credit to a business that was about to run out of money.\n\nThe rule protects sound companies too. Once long-term debt has replaced the note, the note will not use current assets. Calling it current would make working capital look weak, and the company might seem to break a covenant that it meets.",
           "followups": [
             "How can one covenant violation change long-term debt?",
             "What date ends the time to show ability?",
             "What stops a lender from backing out later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-plain": 1,
         "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-example": 1,
-        "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-matters": 1
+        "far-current-liabilities-and-contingencies.refinancing-intent-and-ability.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.financing-agreement-conditions.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.financing-agreement-conditions.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"Noncurrent\" tells readers that the company will not need cash for this debt in the coming year. If the lender can back out, that statement may be false, and the company could have to find $700,000 in April with nothing arranged.\n\nWeak agreements fail at the worst time. A bank uses a cancellation clause when the borrower's results turn down, just when its cash is short. A supplier who trusted the balance sheet would be holding unpaid invoices, and current liabilities would have been understated by the whole note.",
+          "text": "\"Noncurrent\" tells readers that the company will not need cash for this debt in the coming year. If the lender can back out, that may be false. A company with a $700,000 note due in April could have to find the cash with nothing arranged.\n\nWeak agreements fail at the worst time. A bank uses a cancellation clause when the borrower's results turn down, just when its cash is short. A supplier who trusted the balance sheet would be holding unpaid invoices, and current liabilities would have been understated by the whole note.",
           "followups": [
             "When must the agreement be signed?",
             "What happens to a note when no agreement qualifies?",
-            "What counts as an objectively measurable provision?"
+            "What kind of cancellation clause is still acceptable?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.financing-agreement-conditions.card-plain": 1,
         "far-current-liabilities-and-contingencies.financing-agreement-conditions.card-example": 1,
-        "far-current-liabilities-and-contingencies.financing-agreement-conditions.card-matters": 1
+        "far-current-liabilities-and-contingencies.financing-agreement-conditions.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.bonus-after-bonus.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.bonus-after-bonus.card-matters.v2",
           "preset": "card-matters",
           "text": "One word in the contract, \"before\" or \"after,\" is worth $5,000 here. Using the wrong base overstates bonus expense and the liability by $5,000 and understates income. If the checks go out on that figure, the company overpays its managers and has to ask for the money back.\n\nThe timing matters just as much. The managers earned the bonus this year, so it belongs in this year's expense even if it is paid in March. Leave it out, and income before taxes reads $550,000 when it was really $500,000.",
           "followups": [
-            "When is a bonus accrued if it is paid next year?",
+            "What entry records this bonus at year-end?",
             "Is a bonus payable a current liability?",
             "How would a bonus on after-tax income work?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.bonus-after-bonus.card-plain": 1,
         "far-current-liabilities-and-contingencies.bonus-after-bonus.card-steps": 1,
-        "far-current-liabilities-and-contingencies.bonus-after-bonus.card-matters": 1
+        "far-current-liabilities-and-contingencies.bonus-after-bonus.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.property-tax-year.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.property-tax-year.card-matters.v2",
           "preset": "card-matters",
           "text": "Expensing the whole bill in September makes that month look terrible and the next nine look too cheap. At year-end, expense is $24,000 too high and assets are $24,000 too low, and an owner reading the monthly reports might go looking for a problem that is not there.\n\nThe months before the payment can go wrong as well. By August 31, two months of tax, $8,000, have built up with no bill paid. Leave them out, and a lender reading that month's balance sheet sees less debt than the company has.",
           "followups": [
-            "Whose fiscal year decides the expense?",
+            "How is expense split when the next bill is higher?",
             "When is property tax a liability instead of prepaid?",
             "Which other costs are spread this way?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.property-tax-year.card-plain": 1,
         "far-current-liabilities-and-contingencies.property-tax-year.card-steps": 1,
-        "far-current-liabilities-and-contingencies.property-tax-year.card-matters": 1
+        "far-current-liabilities-and-contingencies.property-tax-year.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.payroll-tax-expense.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.payroll-tax-expense.card-matters.v2",
           "preset": "card-matters",
           "text": "Calling all $37,900 an expense counts $27,650 twice, once in wages and again in payroll tax. Income is understated by that much, and labor looks far more expensive than it is.\n\nLeaving out the employer's share is the costlier surprise for a manager. Someone who budgets $100,000 to hire a team will really need $110,250 before any benefits. And withheld amounts that are not shown as liabilities can end up being spent, although they are the employees' own tax payments, held by the company until it sends them in.",
           "followups": [
-            "Why is the employee's FICA not a company expense?",
+            "What entry records the employer's payroll taxes?",
             "How are payroll taxes accrued at year-end?",
             "Which payroll taxes have a wage base?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.payroll-tax-expense.card-plain": 1,
         "far-current-liabilities-and-contingencies.payroll-tax-expense.card-steps": 1,
-        "far-current-liabilities-and-contingencies.payroll-tax-expense.card-matters": 1
+        "far-current-liabilities-and-contingencies.payroll-tax-expense.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.sick-pay-exception.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.sick-pay-exception.card-matters.v2",
           "preset": "card-matters",
-          "text": "Two companies with the same benefits can differ by $12,000 of liabilities, and both be right. Someone comparing them needs to know that the gap comes from a permitted choice, not from one company being deeper in debt.\n\nThe word to check is \"vest.\" A company that pays out sick days when people leave, but skips the accrual because \"sick pay is optional,\" understates its liabilities and its wage cost. The money will go out the door with every departing employee, and if many leave at once, such as in a plant closing, the unrecorded bill arrives in one month.",
+          "text": "Two companies with the same benefits can report different liabilities, and both be right. Someone comparing them needs to know that the gap comes from a permitted choice, not from one company being deeper in debt.\n\nThe word to check is \"vest.\" A company that pays out sick days when people leave, but skips the accrual because \"sick pay is optional,\" understates its liabilities and its wage cost. The money will go out the door with every departing employee, and if many leave at once, such as in a plant closing, the unrecorded bill arrives in one month.",
           "followups": [
-            "What does it mean for rights to vest?",
+            "What are the other conditions for accrual?",
             "When must vacation pay be accrued?",
             "How does an unaccrued benefit reach expense later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.sick-pay-exception.card-plain": 1,
         "far-current-liabilities-and-contingencies.sick-pay-exception.card-example": 2,
-        "far-current-liabilities-and-contingencies.sick-pay-exception.card-matters": 1
+        "far-current-liabilities-and-contingencies.sick-pay-exception.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.self-insurance-liability.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.self-insurance-liability.card-matters.v2",
           "preset": "card-matters",
           "text": "Leaving out the $10,000 makes this year's expense too low and its income too high. The bills arrive in January, and the new year pays for care that employees received in December.\n\nIncluding the $60,000 is worse, because it creates a cushion. A company could overstate its liability in a strong year and release it in a weak one, and income would look steadier than the business is. A lender or investor would be looking at management's smoothing instead of the year's results.",
           "followups": [
             "When is a loss contingency accrued?",
-            "Why is choosing a risk not an obligation?",
+            "What happens when the unfiled claims finally arrive?",
             "What if a past claim cannot be estimated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.self-insurance-liability.card-plain": 1,
         "far-current-liabilities-and-contingencies.self-insurance-liability.card-steps": 1,
-        "far-current-liabilities-and-contingencies.self-insurance-liability.card-matters": 1
+        "far-current-liabilities-and-contingencies.self-insurance-liability.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.ongoing-severance-plan.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.ongoing-severance-plan.card-matters.v2",
           "preset": "card-matters",
-          "text": "Using the wrong rule moves the whole cost across year-end. If Grizzly waited until January to record $180,000 under a standing plan, December's income would be $180,000 too high and its liabilities $180,000 too low, at a time when management already expected the layoffs.\n\nA lender reviewing the December statements would be deciding without a fact that the company had. The reverse error, accruing a one-time package that no one has been told about, puts a debt on the books that no employee could claim.",
+          "text": "Using the wrong rule moves the whole cost across year-end. Suppose that in December a company expects layoffs that will cost $180,000 under its standing plan. If it waited until January to record them, December's income would be $180,000 too high and its liabilities $180,000 too low.\n\nA lender reviewing the December statements would be deciding without a fact that the company had. The reverse error, accruing a one-time package that no one has been told about, puts a debt on the books that no employee could claim.",
           "followups": [
             "How do ASC 712 and ASC 420 differ?",
             "What does \"probable\" mean here?",
             "What if the estimate changes in January?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.ongoing-severance-plan.card-plain": 1,
         "far-current-liabilities-and-contingencies.ongoing-severance-plan.card-example": 1,
-        "far-current-liabilities-and-contingencies.ongoing-severance-plan.card-matters": 1
+        "far-current-liabilities-and-contingencies.ongoing-severance-plan.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.aro-initial-entry.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.aro-initial-entry.card-matters.v2",
           "preset": "card-matters",
           "text": "A company could run a landfill for 30 years, report healthy profits, and then face a cleanup bill that none of those years had shown. If it had already paid out the profits, there might be no one left to pay for the work except the public.\n\nRecording the obligation puts $300,000 of debt where lenders and buyers can see it. Expensing it on day one would be a distortion too: the first year would look like a disaster, and every later year would look cheaper to run than it was.",
           "followups": [
             "Which assets commonly carry these obligations?",
-            "How does the retirement cost reach income?",
+            "What happens to the liability as the years pass?",
             "What if the cleanup date is unknown?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.aro-initial-entry.card-plain": 1,
         "far-current-liabilities-and-contingencies.aro-initial-entry.card-example": 1,
-        "far-current-liabilities-and-contingencies.aro-initial-entry.card-matters": 1
+        "far-current-liabilities-and-contingencies.aro-initial-entry.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-current-liabilities-and-contingencies.aro-first-year-expense.card-matters.v1",
+          "id": "far-current-liabilities-and-contingencies.aro-first-year-expense.card-matters.v2",
           "preset": "card-matters",
           "text": "If accretion is skipped, the liability stays at $200,000 while the real cleanup bill keeps getting closer. Income is $12,000 too high in the first year and by more each year after that, and on removal day the company faces a large loss it should have been recording all along.\n\nThe label matters too. Reported as interest, the $12,000 would drop out of operating expenses and make operating income look $12,000 better. It could even be capitalized into a construction project, which would push a cost of this year onto a building that has nothing to do with it.",
           "followups": [
-            "Where does accretion appear in the income statement?",
+            "What is the total expense in Year 2?",
             "What happens if the final cost differs from the liability?",
             "Do exit cost liabilities accrete too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-current-liabilities-and-contingencies.aro-first-year-expense.card-plain": 1,
         "far-current-liabilities-and-contingencies.aro-first-year-expense.card-steps": 1,
-        "far-current-liabilities-and-contingencies.aro-first-year-expense.card-matters": 1
+        "far-current-liabilities-and-contingencies.aro-first-year-expense.card-matters": 2
       }
     },
     {

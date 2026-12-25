@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.donated-asset.card-matters.v1",
+          "id": "far-property-plant-and-equipment.donated-asset.card-matters.v2",
           "preset": "card-matters",
           "text": "Leave the building off the books and total assets are $300,000 too low. The mistake then repeats every year: with no cost there is no depreciation, so operating in a donated building looks free and income is overstated for as long as the company uses it.\n\nThe credit side matters as well. A gift is income, but it is not sales. An investor who sees it mixed in with sales would expect it again next year, when it was a one-time event. Shown on its own line as contribution revenue or a gain, it explains why this year stands out.",
           "followups": [
             "Do not-for-profits follow the same rule?",
             "Are government grants treated the same way?",
-            "What date sets the fair value?"
+            "Does the donor's own cost matter?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-property-plant-and-equipment.donated-asset.card-plain": 1,
         "far-property-plant-and-equipment.donated-asset.card-example": 1,
-        "far-property-plant-and-equipment.donated-asset.card-matters": 1
+        "far-property-plant-and-equipment.donated-asset.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters.v1",
+          "id": "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters.v2",
           "preset": "card-matters",
           "text": "Record the equipment at $50,000, and on day one both the asset and the debt are $9,000 too high. After that, the $9,000 of interest leaks out as depreciation over the equipment's life instead of as interest over the two years of the note. Operating income looks worse than it was, and the cost of borrowing disappears from view.\n\nAn owner might even believe the \"free financing\" was a bargain. Separating the interest shows what the deal really cost, and lets a lender see that the company took on debt, not just a purchase.",
           "followups": [
-            "When is the cash price used instead?",
+            "Which interest rate is used for the present value?",
             "How does the effective interest method work here?",
-            "How is the present value of the note found?"
+            "How is a cash down payment included in the cost?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-property-plant-and-equipment.noninterest-bearing-purchase.card-plain": 1,
         "far-property-plant-and-equipment.noninterest-bearing-purchase.card-steps": 1,
-        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters": 1
+        "far-property-plant-and-equipment.noninterest-bearing-purchase.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-matters.v1",
+          "id": "far-property-plant-and-equipment.first-year-method-ranking.card-matters.v2",
           "preset": "card-matters",
           "text": "Two companies can buy the same machine, sell the same goods, and report different profits, only because one chose straight-line. An investor who picks the \"more profitable\" one has compared accounting policies, not businesses. That is why companies disclose the method, and why it is the first thing to check in a company with a lot of equipment.\n\nFor a company that keeps expanding, the gap does not close soon, since there is always new equipment in its heavy early years. A loan agreement with a minimum income or net worth can hang on the choice as well.",
           "followups": [
-            "Is total depreciation the same under every method?",
+            "Where does sum-of-the-years'-digits fall in this ranking?",
             "Which method ties depreciation to actual use?",
             "How does the choice affect a later gain on sale?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-property-plant-and-equipment.first-year-method-ranking.card-plain": 1,
         "far-property-plant-and-equipment.first-year-method-ranking.card-example": 1,
-        "far-property-plant-and-equipment.first-year-method-ranking.card-matters": 1
+        "far-property-plant-and-equipment.first-year-method-ranking.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-matters.v1",
+          "id": "far-property-plant-and-equipment.held-for-sale-measurement.card-matters.v2",
           "preset": "card-matters",
           "text": "Leave the asset at its $290,000 fair value, and the $15,000 of selling costs waits until the sale closes. This year's loss is $15,000 too small, and the company seems to have more cash coming than it will receive. An owner planning to pay off a loan with the proceeds would come up short.\n\nGoing on with depreciation is the other error. It keeps charging for the use of an asset the company has finished with, so income is too low now, and a gain that is only that extra depreciation turns up when the asset is sold.",
           "followups": [
             "What are the six held-for-sale criteria?",
             "How far can a write-down be recovered?",
-            "How does held for use differ?"
+            "What if the company decides not to sell?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-property-plant-and-equipment.held-for-sale-measurement.card-plain": 1,
         "far-property-plant-and-equipment.held-for-sale-measurement.card-steps": 1,
-        "far-property-plant-and-equipment.held-for-sale-measurement.card-matters": 1
+        "far-property-plant-and-equipment.held-for-sale-measurement.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters.v1",
+          "id": "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters.v2",
           "preset": "card-matters",
           "text": "Report the whole $45,000, and income includes $10,000 that depends on a buyer who has not signed anything. The building sits at $420,000, above what it was carried at when the company put it up for sale. If the deal falls through and prices slip, the \"gain\" has to be taken back.\n\nReporting nothing would be just as misleading. The books would stay at $375,000 when a sale is likely to bring more, and the $35,000 loss would stand as if the danger had not passed. Owners weighing an offer of $390,000 need the current figure.",
           "followups": [
             "Why are held-for-use recoveries not allowed?",
             "What happens if the company keeps the building?",
-            "When is the rest of the gain recognized?"
+            "Is the building depreciated while it waits for a buyer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-plain": 1,
         "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-steps": 1,
-        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters": 1
+        "far-property-plant-and-equipment.held-for-sale-recovery-limit.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-matters.v1",
+          "id": "far-property-plant-and-equipment.returned-to-held-for-use.card-matters.v2",
           "preset": "card-matters",
           "text": "Without the first amount, there would be a loophole. Depreciation stops while an asset is held for sale, so a company could list its equipment for a year, skip the depreciation, and take the equipment off the market at the old figure. Expenses would be too low and equipment too high, though the machines grew older as usual.\n\nThe fair value limit guards the other side. A plan to sell often collapses because offers were poor. Bringing the asset back above what buyers would pay hides that news from the owners and from any lender relying on it.",
           "followups": [
             "What are the criteria for held for sale?",
-            "Which income section takes the adjustment?",
+            "When does depreciation start again?",
             "How is it tested for impairment afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-property-plant-and-equipment.returned-to-held-for-use.card-plain": 1,
         "far-property-plant-and-equipment.returned-to-held-for-use.card-example": 1,
-        "far-property-plant-and-equipment.returned-to-held-for-use.card-matters": 1
+        "far-property-plant-and-equipment.returned-to-held-for-use.card-matters": 2
       }
     },
     {

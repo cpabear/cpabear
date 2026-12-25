@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.costs-in-inventory.card-matters.v1",
+          "id": "far-inventory.costs-in-inventory.card-matters.v2",
           "preset": "card-matters",
           "text": "A cost placed in inventory is not an expense until the goods sell, so the sorting decides which year's income it reduces. If a company puts $50,000 of selling costs into goods that are unsold at year-end, inventory and this year's income are both $50,000 too high. Next year pays for it with lower income.\n\nA growing company could repeat this every year and keep pushing costs forward. A bank lending against that inventory would be relying on money that was spent on advertising, which adds nothing to what the goods will sell for.",
           "followups": [
             "What if freight-in is expensed by mistake?",
-            "Is abnormal waste ever part of inventory?",
+            "How much fixed overhead goes into each unit?",
             "How does an inventory error affect the next year?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.costs-in-inventory.card-plain": 1,
         "far-inventory.costs-in-inventory.card-example": 1,
-        "far-inventory.costs-in-inventory.card-matters": 1
+        "far-inventory.costs-in-inventory.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.consignment.card-matters.v1",
+          "id": "far-inventory.consignment.card-matters.v2",
           "preset": "card-matters",
-          "text": "A manufacturer that treated these shipments as sales could report whatever revenue it liked by filling retailers' stockrooms. If Panda booked its shipment, revenue and receivables would appear with no customer behind them, and inventory would be $18,000 too low. When unsold goods came back, the sales would have to be reversed.\n\nThe retailer can go wrong too. Counting goods that belong to Panda makes its inventory look $18,000 larger, and a bank lending against that inventory would be relying on goods it could never claim.",
+          "text": "A manufacturer that treated these shipments as sales could report whatever revenue it liked by filling retailers' stockrooms. If Panda booked its shipment, revenue and receivables would appear with no customer behind them, and inventory would be $18,000 too low. When unsold goods came back, the sales would have to be reversed.\n\nThe retailer can go wrong too. Counting goods that belong to Panda makes its inventory look $18,000 larger, and a bank lending against that inventory would be relying on goods the retailer does not own.",
           "followups": [
             "How do consigned goods cause count differences?",
             "Is a buyback agreement a similar problem?",
             "Who owns goods in transit to a consignee?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.consignment.card-plain": 1,
         "far-inventory.consignment.card-example": 1,
-        "far-inventory.consignment.card-matters": 1
+        "far-inventory.consignment.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.buyback-at-higher-price.card-matters.v1",
+          "id": "far-inventory.buyback-at-higher-price.card-matters.v2",
           "preset": "card-matters",
           "text": "Booked as a sale, this deal would add $80,000 of revenue and $20,000 of gross profit in December, just in time for year-end, and hide an $80,000 loan. Three months later the goods would quietly come back.\n\nA bank reading those statements would see strong sales and little debt in a company that was in fact short of cash and borrowing against its own stock. Reporting a liability of $81,000 puts the debt where the next lender will look for it.",
           "followups": [
-            "How much interest is recognized in total?",
+            "What entry is made when the goods are bought back?",
             "How is this different from a bill-and-hold sale?",
-            "What does the finance company record?"
+            "Why has control not passed to the buyer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.buyback-at-higher-price.card-plain": 1,
         "far-inventory.buyback-at-higher-price.card-steps": 1,
-        "far-inventory.buyback-at-higher-price.card-matters": 1
+        "far-inventory.buyback-at-higher-price.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.moving-average.card-matters.v1",
+          "id": "far-inventory.moving-average.card-matters.v2",
           "preset": "card-matters",
           "text": "A shop owner who prices goods from the records needs the $12.50. At a selling price of $12, the periodic figure of $11.43 would suggest a small profit on each unit, while the goods on the shelf carry an average cost of $12.50, so each sale loses money.\n\nIn the accounts, charging $11.43 to later sales would leave too little in cost of goods sold and too much in inventory. Selling all 80 units would then leave about $86 on the books with nothing on the shelf to show for it.",
           "followups": [
             "How does an average method compare with FIFO when prices rise?",
             "Which write-down test applies to average cost?",
-            "Why do the two average methods differ?"
+            "What is the cost of the 60 units sold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.moving-average.card-plain": 1,
         "far-inventory.moving-average.card-steps": 1,
-        "far-inventory.moving-average.card-matters": 1
+        "far-inventory.moving-average.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.which-measurement-rule.card-matters.v1",
+          "id": "far-inventory.which-measurement-rule.card-matters.v2",
           "preset": "card-matters",
-          "text": "The wrong test puts the wrong loss in income. A LIFO company that used net realizable value could carry goods at $75 that belong on the balance sheet at $65. On 10,000 units, inventory and income would be $100,000 too high.\n\nThe mistake runs the other way for a FIFO company. Testing against replacement cost could force a loss on goods it can still sell for more than they cost, making a sound year look poor to its owners and its bank.",
+          "text": "The wrong test puts the wrong loss in income. Suppose a LIFO company's goods cost $80 each, with a net realizable value of $75 and a market value of $65. Testing against net realizable value would carry them at $75. On 10,000 units, inventory and income would be $100,000 too high.\n\nThe mistake runs the other way for a FIFO company. Testing against replacement cost could force a loss on goods it can still sell for more than they cost, making a sound year look poor to its owners and its bank.",
           "followups": [
             "Which test does the conventional retail method approximate?",
-            "Does weighted average use the simpler test?",
+            "What are the ceiling and the floor on market?",
             "Can either write-down be reversed later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.which-measurement-rule.card-plain": 1,
         "far-inventory.which-measurement-rule.card-example": 1,
-        "far-inventory.which-measurement-rule.card-matters": 1
+        "far-inventory.which-measurement-rule.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.gross-profit-method.card-matters.v1",
+          "id": "far-inventory.gross-profit-method.card-matters.v2",
           "preset": "card-matters",
           "text": "After a fire, this estimate may be all a company has to support its insurance claim, so the percentage is worth real money. If the true gross profit had slipped to 35%, cost of goods sold would be $178,750 and inventory $71,250. Using 40% would claim $13,750 too much.\n\nThat weakness is why annual statements need something firmer. The method assumes this year's margins match the past and that no goods were stolen, so it can never reveal shrinkage. Owners would be reading an expectation instead of a result.",
           "followups": [
             "How is it used as a reasonableness check?",
-            "Can it be used in quarterly reports?",
+            "What if only the markup on cost is given?",
             "How does the retail method differ?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.gross-profit-method.card-plain": 1,
         "far-inventory.gross-profit-method.card-steps": 1,
-        "far-inventory.gross-profit-method.card-matters": 1
+        "far-inventory.gross-profit-method.card-matters": 2
       }
     },
     {
@@ -1346,22 +1346,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-inventory.markup-to-gross-profit.card-matters.v1",
+          "id": "far-inventory.markup-to-gross-profit.card-matters.v2",
           "preset": "card-matters",
           "text": "Mixing up the two throws off every estimate built on them. Suppose a store with $500,000 of sales marks goods up 25% on cost. Its cost of goods sold is 80% of sales, or $400,000. Treating the 25% as gross profit on sales gives $375,000, so estimated ending inventory comes out $25,000 too high.\n\nOn an insurance claim, that is $25,000 the store cannot support. In a monthly report, it is $25,000 of profit that will vanish when someone counts the shelves.",
           "followups": [
             "What gross profit goes with a 100% markup?",
-            "How does the estimate change with the right percentage?",
+            "How do I turn a gross profit percentage into a markup?",
             "Does the retail method use a markup too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-inventory.markup-to-gross-profit.card-plain": 1,
         "far-inventory.markup-to-gross-profit.card-steps": 1,
-        "far-inventory.markup-to-gross-profit.card-matters": 1
+        "far-inventory.markup-to-gross-profit.card-matters": 2
       }
     },
     {

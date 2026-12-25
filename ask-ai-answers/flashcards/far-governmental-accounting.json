@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.general-fund-capital-asset.card-matters.v1",
+          "id": "far-governmental-accounting.general-fund-capital-asset.card-matters.v2",
           "preset": "card-matters",
-          "text": "Put the truck and its depreciation in the General Fund, and the council sees $450,000 of resources that it cannot spend. It might approve programs that the city has no money for.\n\nExpense the whole truck in the government-wide statements, and this year's fire protection looks ten times as costly as next year's, though residents get the same service. A voter comparing the two years could blame waste. Each statement needs its own treatment because one is used to control spending and the other to measure what services cost.",
+          "text": "Put the truck and its depreciation in the General Fund, and the council sees $450,000 of resources that it cannot spend. It might approve programs that the city has no money for.\n\nExpense the whole truck in the government-wide statements, and this year bears all $500,000 while the next nine years bear nothing, though residents get the same service. A voter comparing two of those years could blame waste. Each statement needs its own treatment because one is used to control spending and the other to measure what services cost.",
           "followups": [
             "What is the difference between an expenditure and an expense?",
             "Which funds do report capital assets?",
             "How is the sale of an old truck reported?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-governmental-accounting.general-fund-capital-asset.card-plain": 1,
         "far-governmental-accounting.general-fund-capital-asset.card-steps": 1,
-        "far-governmental-accounting.general-fund-capital-asset.card-matters": 1
+        "far-governmental-accounting.general-fund-capital-asset.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-matters.v1",
+          "id": "far-governmental-accounting.modified-accrual-or-accrual.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing the wrong basis moves revenue and costs into the wrong year. An enterprise fund that waited for cash to be \"available\" would leave out December's unpaid water bills, and its income would look too low to a bondholder counting on that revenue.\n\nGoing the other way, a capital projects fund on full accrual would count money that will not arrive for months. A manager could sign a construction contract against it and find the fund empty when the first invoice comes. For a pension trust fund, leaving out what is owed to it would understate what retirees have behind their benefits.",
+          "text": "Choosing the wrong basis moves revenue and costs into the wrong year. An enterprise fund that waited for cash to be \"available\" would leave out water bills paid months late, and its income would look too low to a bondholder counting on it.\n\nGoing the other way, a capital projects fund on full accrual would count money that will not arrive for months. A manager could sign a construction contract against it and find the fund empty when the first invoice comes. For a pension trust fund, leaving out what is owed to it would understate what retirees have behind their benefits.",
           "followups": [
             "What does \"available\" mean?",
             "Why are fiduciary funds on the accrual basis?",
             "How is interest on debt treated under each?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-governmental-accounting.modified-accrual-or-accrual.card-plain": 2,
         "far-governmental-accounting.modified-accrual-or-accrual.card-example": 2,
-        "far-governmental-accounting.modified-accrual-or-accrual.card-matters": 1
+        "far-governmental-accounting.modified-accrual-or-accrual.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.fiduciary-fund-types.card-matters.v1",
+          "id": "far-governmental-accounting.fiduciary-fund-types.card-matters.v2",
           "preset": "card-matters",
           "text": "Pension assets can be larger than everything else a city owns. If they were mixed in with city resources, a nearly broke city could look wealthy, and someone might suggest borrowing a little from the retirees to balance the budget.\n\nSeparate fiduciary funds show retirees, and the towns and people whose money the city holds, that it is still there and still theirs. Leaving the funds out of the government-wide statements matters just as much. A bond investor asking what the city could use to repay its debts must not count money that belongs to someone else.",
           "followups": [
-            "Why does GASB count four types instead of five?",
+            "How do custodial funds differ from trust funds?",
             "Are gifts to the city ever fiduciary?",
             "How many fund types are there in all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-governmental-accounting.fiduciary-fund-types.card-plain": 2,
         "far-governmental-accounting.fiduciary-fund-types.card-example": 1,
-        "far-governmental-accounting.fiduciary-fund-types.card-matters": 1
+        "far-governmental-accounting.fiduciary-fund-types.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.bond-financed-building-funds.card-matters.v1",
+          "id": "far-governmental-accounting.bond-financed-building-funds.card-matters.v2",
           "preset": "card-matters",
-          "text": "Lenders and voters approve bonds for one building. If the proceeds went into the General Fund, part of the money could slip into daily costs, and the library could stop halfway with the debt still owed. A separate capital projects fund makes every dollar of construction traceable.\n\nThe repayment side protects the future. A city that pays bondholders out of whatever happens to be in the General Fund may find it empty when a large payment falls due, and a missed payment raises the cost of every later loan. A debt service fund shows investors that the money is being put aside.",
+          "text": "Lenders and voters approve bonds for one building. If the proceeds went into the General Fund, part of the money could slip into daily costs, and city hall could stop halfway with the debt still owed. A separate capital projects fund makes every dollar of construction traceable.\n\nThe repayment side protects the future. A city that pays bondholders out of whatever happens to be in the General Fund may find it empty when a large payment falls due, and a missed payment raises the cost of every later loan. A debt service fund shows investors that the money is being put aside.",
           "followups": [
             "When is bond principal an expenditure?",
             "What about projects paid for by special assessments?",
-            "Which fund pays for library staff afterward?"
+            "Which fund pays the city hall's staff afterward?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-governmental-accounting.bond-financed-building-funds.card-plain": 1,
         "far-governmental-accounting.bond-financed-building-funds.card-example": 1,
-        "far-governmental-accounting.bond-financed-building-funds.card-matters": 1
+        "far-governmental-accounting.bond-financed-building-funds.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.taxes-collected-for-others.card-matters.v1",
+          "id": "far-governmental-accounting.taxes-collected-for-others.card-matters.v2",
           "preset": "card-matters",
-          "text": "Counting the school taxes as county revenue would make the county look richer than it is, by $3,000,000 on a $9,000,000 bill, for example. The council might think it could spend the money, and a bank might lend against it. The same dollars would also be counted twice, once by the county and once by the district that owns them.\n\nThe separate fund protects the district as well. At any moment, it shows how much the county has collected and not yet passed on, so the money cannot quietly fill a gap in the county's own budget.",
+          "text": "Suppose the county collects $9,000,000 of taxes, and $3,000,000 of it belongs to the school district. Counting that $3,000,000 as county revenue would make the county look richer than it is. The council might think it could spend the money, and a bank might lend against it. The same dollars would also be counted twice, once by the county and once by the district that owns them.\n\nThe separate fund protects the district as well. At any moment, it shows how much the county has collected and not yet passed on.",
           "followups": [
             "What are the other fiduciary fund types?",
             "What other money goes in a custodial fund?",
             "When does special assessment debt use this fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-governmental-accounting.taxes-collected-for-others.card-plain": 1,
         "far-governmental-accounting.taxes-collected-for-others.card-example": 1,
-        "far-governmental-accounting.taxes-collected-for-others.card-matters": 1
+        "far-governmental-accounting.taxes-collected-for-others.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-governmental-accounting.donated-scholarship-fund.card-matters.v1",
+          "id": "far-governmental-accounting.donated-scholarship-fund.card-matters.v2",
           "preset": "card-matters",
-          "text": "Putting the gift in a fiduciary fund takes it out of the government-wide statements altogether. The city's resources would be understated by the whole gift, $500,000 for a large endowment, and the donor would look in vain for it among the things the city owns.\n\nThe choice between the two governmental funds protects the donor's wishes. If an endowment sits in a special revenue fund, someone may reasonably think that all of it can be spent. A few generous years later, the gift that was meant to last forever is gone. The permanent fund tells every later council that only the earnings are theirs to use.",
+          "text": "Putting the gift in a fiduciary fund takes it out of the government-wide statements altogether. The city's resources would be understated by the whole gift, and the donor would look in vain for it among the things the city owns.\n\nThe choice between the two governmental funds protects the donor's wishes. If an endowment sits in a special revenue fund, someone may reasonably think that all of it can be spent. A few generous years later, the gift that was meant to last forever is gone. The permanent fund tells every later council that only the earnings are theirs to use.",
           "followups": [
             "How do permanent and private-purpose trust funds differ?",
-            "Which funds are left out of government-wide statements?",
+            "Which fund takes a gift to build a library?",
             "What other gifts go in a permanent fund?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-governmental-accounting.donated-scholarship-fund.card-plain": 2,
         "far-governmental-accounting.donated-scholarship-fund.card-example": 1,
-        "far-governmental-accounting.donated-scholarship-fund.card-matters": 1
+        "far-governmental-accounting.donated-scholarship-fund.card-matters": 2
       }
     },
     {

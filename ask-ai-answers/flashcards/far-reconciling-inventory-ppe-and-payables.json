@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-matters.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-matters.v2",
           "preset": "card-matters",
           "text": "Without the entry, the balance sheet lists $1,500 of goods that nobody can sell, and net income is $1,500 too high. Repeat that for a few years, and a lender is counting on a pile of inventory that exists only in the software.\n\nTracing the amount to items is what makes the entry useful. If the $1,500 is spread over hundreds of small parts, it may be careless picking. If it is all one kind of camera, someone may be stealing. The entry alone looks the same in both cases.",
           "followups": [
-            "What should be checked before writing it off?",
+            "How does shrinkage differ from a write-down?",
             "Is it ever shown on its own line?",
             "What if shrinkage turns out to be a count error?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-steps": 1,
-        "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-matters": 1
+        "far-reconciling-inventory-ppe-and-payables.shrinkage-entry.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-vs-write-down.card-matters.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.shrinkage-vs-write-down.card-matters.v2",
           "preset": "card-matters",
-          "text": "Mix the two, and inventory may still come out right while the explanation is wrong. A manager who sees $440 of \"shrinkage\" may install cameras, when more than half of the loss came from careless handling.\n\nInvestors read the two differently as well. Damaged or outdated stock can be an early sign that products are not selling, and it may grow. Missing stock points to weak control over the warehouse. Hiding a write-down inside shrinkage keeps the first warning from the people who would most want to see it.",
+          "text": "Mix the two, and inventory may still come out right while the explanation is wrong. A manager who sees $1,000 of \"shrinkage\" may install cameras, when $600 of it was goods damaged by careless handling.\n\nInvestors read the two differently as well. Damaged or outdated stock can be an early sign that products are not selling, and it may grow. Missing stock points to weak control over the warehouse. Hiding a write-down inside shrinkage keeps the first warning from the people who would most want to see it.",
           "followups": [
             "Is a write-down ever reversed later?",
             "Who should investigate each kind of loss?",
             "Do both reduce net income?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.shrinkage-vs-write-down.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.shrinkage-vs-write-down.card-example": 1,
-        "far-reconciling-inventory-ppe-and-payables.shrinkage-vs-write-down.card-matters": 1
+        "far-reconciling-inventory-ppe-and-payables.shrinkage-vs-write-down.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-matters.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-matters.v2",
           "preset": "card-matters",
           "text": "Depreciation expense is $3,000 too low this year, so income and equipment are $3,000 too high. Next year it is $6,000 more, and the gap keeps growing, because the register will never correct itself.\n\nThe danger is in stopping too early. A reviewer who finds the missing machine may say \"register error, no entry needed\" and only fix the list. That rule holds when the error stays in the subledger. Here the subledger feeds the ledger, so its mistake has already reached the income statement that investors read.",
           "followups": [
             "Which other register errors reach the ledger?",
-            "When does a subledger error need no entry?",
+            "How would a reconciliation reveal the missing machine?",
             "What if this is discovered two years later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-steps": 1,
-        "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-matters": 1
+        "far-reconciling-inventory-ppe-and-payables.register-error-reaches-the-ledger.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-matters.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-matters.v2",
           "preset": "card-matters",
           "text": "Bills that were never recorded are the hardest errors to see, because no wrong number appears anywhere. The subledger and the ledger can agree perfectly and both leave out $8,000. Liabilities are too low, inventory is $2,000 too low, and income is $6,000 too high.\n\nA lender testing the current ratio, or an owner deciding on a bonus, would be working from a debt figure that leaves things out. Looking only at large January payments misses small items and anything still unpaid, and a company short of cash is the one with the most bills still unpaid.",
           "followups": [
             "Which documents besides invoices should be searched?",
-            "Why search small January payments too?",
-            "Why doesn't the subledger reconciliation catch these?"
+            "Which services often go unrecorded at year-end?",
+            "What if a bill arrives after the statements are issued?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-steps": 1,
-        "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-matters": 1
+        "far-reconciling-inventory-ppe-and-payables.search-for-unrecorded-liabilities.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-matters.v1",
+          "id": "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-matters.v2",
           "preset": "card-matters",
           "text": "Ignoring a bill that arrives before issuance means publishing numbers known to be wrong: liabilities $1,500 too low and income $1,500 too high. Lenders would get a guess, although the company had the fact.\n\nGoing the other way, reopening published statements for each small miss would mean that last year is never finished, and readers could not trust any set to be final. The cutoff at issuance gives each piece of news one place to go. It also tempts some companies to \"find\" a large invoice the day after the statements go out, so check when it really arrived.",
           "followups": [
             "What does \"available to be issued\" mean?",
             "Why is the invoice evidence of a year-end liability?",
-            "Are last year's statements ever restated for this?"
+            "How is an accrual that ignored known information corrected?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-plain": 1,
         "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-example": 2,
-        "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-matters": 1
+        "far-reconciling-inventory-ppe-and-payables.accrual-vs-actual-invoice.card-matters": 2
       }
     }
   ]

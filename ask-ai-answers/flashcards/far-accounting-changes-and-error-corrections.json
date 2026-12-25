@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.useful-life-change.card-matters.v2",
           "preset": "card-matters",
           "text": "Keep charging $10,000 a year, and the equipment reaches the end of its seven years with $20,000 still on the balance sheet. Assets and income would be overstated in each of the last four years, and a $20,000 loss would arrive all at once when it is scrapped.\n\nRestating the first three years would be wrong too. It would tell investors that those earnings had been mistaken, when they were based on the best guess anyone had. Spreading the rest forward puts the higher cost where the new information arrived.",
           "followups": [
             "How do I know it is not an error?",
             "Is retained earnings adjusted at all?",
-            "Are earlier years' statements reprinted?"
+            "What must the notes say about the shorter life?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.useful-life-change.card-plain": 1,
         "far-accounting-changes-and-error-corrections.useful-life-change.card-steps": 1,
-        "far-accounting-changes-and-error-corrections.useful-life-change.card-matters": 1
+        "far-accounting-changes-and-error-corrections.useful-life-change.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.depreciation-method-change.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.depreciation-method-change.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company moving from an accelerated method to straight-line usually sees depreciation fall and profit rise. If it could also go back and restate, it would add to retained earnings for cost it has already charged, all because it changed its mind.\n\nGoing forward only prevents that, but this year's profit may still be helped. That is why the new method has to be preferable, and why the note has to say why. An investor who sees income jump can check whether the business improved or only the depreciation schedule did.",
+          "text": "A company moving from an accelerated method to straight-line usually sees depreciation fall and profit rise. If it could also go back and restate, it would add to retained earnings for cost it has already charged, all because it changed its mind.\n\nProspective treatment prevents that, but this year's profit may still be helped. That is why the new method has to be preferable, and why the note has to say why. An investor who sees income jump can check whether the business improved or only the depreciation schedule did.",
           "followups": [
             "How is this different from a pure change in estimate?",
             "Which amounts must the note show?",
             "How does this differ from correcting wrong depreciation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.depreciation-method-change.card-plain": 1,
         "far-accounting-changes-and-error-corrections.depreciation-method-change.card-example": 1,
-        "far-accounting-changes-and-error-corrections.depreciation-method-change.card-matters": 1
+        "far-accounting-changes-and-error-corrections.depreciation-method-change.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.impracticable-treatment.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.impracticable-treatment.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that knows the total and ignores it starts the year with the wrong inventory, and the difference runs through this year's cost of goods sold. Current profit would then carry an effect that belongs to the past.\n\nA company that does not know the total and guesses is no better: it adjusts retained earnings by a number it cannot support. The two branches let a reader know what they are looking at. Older columns may be on the old method, and the note says so, instead of leaving investors to assume the years are comparable.",
+          "text": "Take a change in inventory method. A company that knows the cumulative effect and ignores it starts the year with the wrong inventory, and the difference runs through this year's cost of goods sold. Current profit would then carry an effect that belongs to the past.\n\nA company that does not know the effect and guesses is no better: it adjusts retained earnings by a number it cannot support. In both cases, older columns may stay on the old method, and the note says so, instead of leaving investors to assume the years are comparable.",
           "followups": [
-            "What makes the total impossible to determine?",
+            "What makes the cumulative effect impossible to determine?",
             "Is the prospective case the same as a new estimate?",
             "How far back must the company go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.impracticable-treatment.card-plain": 1,
         "far-accounting-changes-and-error-corrections.impracticable-treatment.card-example": 1,
-        "far-accounting-changes-and-error-corrections.impracticable-treatment.card-matters": 1
+        "far-accounting-changes-and-error-corrections.impracticable-treatment.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-matters.v2",
           "preset": "card-matters",
           "text": "Running an old mistake through this year's income hides it twice. This year's profit is wrong by the amount of the error, and the year that was really misstated keeps its false number in the comparison column.\n\nThink of who used the original statements: a bank that lent on them, an investor who bought shares at a price based on them. A restatement tells them openly that the earlier numbers were wrong, and by how much. Without it, the company would be the only one to know.",
           "followups": [
             "What must the notes say about the error?",
-            "Is this year's net income affected at all?",
+            "Why is the adjustment shown net of tax?",
             "What is the difference from a retrospective change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-plain": 1,
         "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-example": 1,
-        "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-matters": 1
+        "far-accounting-changes-and-error-corrections.prior-period-adjustment.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-matters.v2",
           "preset": "card-matters",
-          "text": "The list draws the line between \"we were wrong\" and \"things changed.\" A company that finds a missed letter and calls the loss a new estimate puts it in this year's expense. Last year's overstated receivables and profit are never corrected, and lenders who relied on them never hear about it.\n\nThe second source surprises people most. A company can apply a method carefully and consistently for years, such as the cash basis, and still have an error, because the method itself is not GAAP. Good intentions do not make old statements right.",
+          "text": "The list draws the line between \"we were wrong\" and \"things changed.\" Suppose a company overlooked a December letter saying that a customer was bankrupt. If it later calls the loss a new estimate, it goes into this year's expense. Last year's overstated receivables and profit are never corrected, and lenders who relied on them never hear about it.\n\nThe second source surprises people most. A company can apply a method carefully and consistently for years, such as the cash basis, and still have an error, because the method itself is not GAAP.",
           "followups": [
             "Is moving from the cash basis an error correction?",
             "Why do existing facts matter so much here?",
             "What do companies disclose about each error?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-plain": 1,
         "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-example": 1,
-        "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-matters": 1
+        "far-accounting-changes-and-error-corrections.three-kinds-of-error.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.ending-inventory-error.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.ending-inventory-error.card-matters.v2",
           "preset": "card-matters",
           "text": "Because the error cancels, it is easy to shrug off. But the two years tell a false story: a strong Year 1 followed by a slump. An owner might cut staff or prices in answer to a decline that never happened.\n\nA buyer valuing the business on Year 1 alone would overpay, since both profit and assets are $12,000 too high. And because Year 2 ends with the right balances, nothing on the later balance sheet hints that anything was wrong.",
           "followups": [
             "Are both years restated if they are presented?",
-            "How does this error affect total assets?",
+            "What if the error is found before Year 2 closes?",
             "Which other errors cancel over two years?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.ending-inventory-error.card-plain": 1,
         "far-accounting-changes-and-error-corrections.ending-inventory-error.card-example": 1,
-        "far-accounting-changes-and-error-corrections.ending-inventory-error.card-matters": 1
+        "far-accounting-changes-and-error-corrections.ending-inventory-error.card-matters": 2
       }
     },
     {
@@ -1252,22 +1252,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-matters.v1",
+          "id": "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-matters.v2",
           "preset": "card-matters",
           "text": "Assuming that every old error has washed out is how bad balances survive for years. Missed depreciation leaves equipment and retained earnings overstated on every balance sheet, and a lender with a claim on that equipment believes it has better security than it does.\n\nThe bill arrives at the end. When the asset is finally sold, its book value is too high, so a loss appears, or a gain shrinks, in a year that had nothing to do with the mistake. The managers of that year answer for someone else's omission.",
           "followups": [
             "How is a non-counterbalancing error disclosed?",
-            "What is the entry with a 25% tax rate?",
-            "Is unrecorded accrued revenue counterbalancing?"
+            "What entry corrects unrecorded depreciation, including the tax effect?",
+            "How does an unrecorded prepaid item reverse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-plain": 1,
         "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-example": 1,
-        "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-matters": 1
+        "far-accounting-changes-and-error-corrections.counterbalancing-or-not.card-matters": 2
       }
     },
     {

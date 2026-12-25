@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-fair-value-measurement.principal-market.card-matters.v1",
+          "id": "far-fair-value-measurement.principal-market.card-matters.v2",
           "preset": "card-matters",
           "text": "Without a rule about which market to use, a company could search for the best quote it could find on December 31 and value everything at it. For 5,000 units, a price $10 higher in a thin market adds $50,000 to assets and to income, and that market might not have enough buyers to take even a tenth of them.\n\nA lender would be counting on money the company could not raise. Tying the measurement to the busiest market leaves little to shop for.",
           "followups": [
-            "When is the most advantageous market used?",
+            "Must the company have access to the principal market?",
             "Why aren't commissions deducted from fair value?",
             "Which hierarchy level is a quoted market price?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-fair-value-measurement.principal-market.card-plain": 1,
         "far-fair-value-measurement.principal-market.card-example": 1,
-        "far-fair-value-measurement.principal-market.card-matters": 1
+        "far-fair-value-measurement.principal-market.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-fair-value-measurement.current-use-vs-best-use.card-matters.v1",
+          "id": "far-fair-value-measurement.current-use-vs-best-use.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose another company bought Grizzly. It would record the land at fair value. At $800,000 the land would be $300,000 too low and goodwill $300,000 too high, so the buyer's shareholders would not learn that they now own valuable building land.\n\nAn impairment write-down has the same weak spot. Write land down to what it is worth as a storage yard, and the company reports a loss that no buyer would recognize, while a lender undervalues the best collateral it has.",
           "followups": [
-            "Do an owner's plans ever affect fair value?",
+            "What if zoning did not allow apartments?",
             "When is land measured at fair value?",
             "Does highest and best use apply to equipment?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-fair-value-measurement.current-use-vs-best-use.card-plain": 1,
         "far-fair-value-measurement.current-use-vs-best-use.card-example": 1,
-        "far-fair-value-measurement.current-use-vs-best-use.card-matters": 1
+        "far-fair-value-measurement.current-use-vs-best-use.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-fair-value-measurement.blockage-factor.card-matters.v1",
+          "id": "far-fair-value-measurement.blockage-factor.card-matters.v2",
           "preset": "card-matters",
           "text": "If holders could take a discount for size, each would pick its own percentage. Two funds with the same stock would report different prices per share on the same day, and a price that anyone can look up would be replaced by a guess. Here the guess would cut assets by $300,000, and a manager could raise or lower income just by changing it.\n\nThe rule does leave something for a careful reader to notice: a company that has to sell a huge holding quickly may not collect the full amount shown.",
           "followups": [
-            "Is a blockage factor allowed at Level 3?",
+            "Which restrictions on a stock do lower fair value?",
             "Who sets the unit of account?",
             "Do buyers care how many shares I hold?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-fair-value-measurement.blockage-factor.card-plain": 1,
         "far-fair-value-measurement.blockage-factor.card-steps": 1,
-        "far-fair-value-measurement.blockage-factor.card-matters": 1
+        "far-fair-value-measurement.blockage-factor.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-fair-value-measurement.cost-approach-computation.card-matters.v1",
+          "id": "far-fair-value-measurement.cost-approach-computation.card-matters.v2",
           "preset": "card-matters",
           "text": "Book value can be far from what a machine is worth. The owner may have depreciated it almost to zero while it still has years of work in it. A company that acquired the business and copied that book value would understate its equipment, record too little depreciation afterward, and look more profitable than it is.\n\nReplacement cost without the 60% of wear would do the reverse: the balance sheet would show a worn machine at the price of a new one, and a lender would take it for much better collateral.",
           "followups": [
-            "What is current replacement cost?",
+            "When is the cost approach used?",
             "Which assets have no market price to use?",
             "What are the three kinds of obsolescence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-fair-value-measurement.cost-approach-computation.card-plain": 1,
         "far-fair-value-measurement.cost-approach-computation.card-steps": 1,
-        "far-fair-value-measurement.cost-approach-computation.card-matters": 1
+        "far-fair-value-measurement.cost-approach-computation.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-fair-value-measurement.level-2-inputs.card-matters.v1",
+          "id": "far-fair-value-measurement.level-2-inputs.card-matters.v2",
           "preset": "card-matters",
           "text": "Report such a value as Level 1, and readers will assume that the holder could sell tomorrow at that price. For a bond that changes hands once a month, that is not so, and a company short of cash could find out the hard way. The label also skips the note that Level 2 requires, describing how the value was worked out.\n\nReport it as Level 3, and the reverse is lost: readers would think that the company had made up assumptions, when real market evidence stands behind the number.",
           "followups": [
-            "What does Level 1 require that Level 2 lacks?",
+            "What if a Level 2 price needs a large adjustment?",
             "What is matrix pricing?",
             "Which disclosures apply to Level 2?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-fair-value-measurement.level-2-inputs.card-plain": 1,
         "far-fair-value-measurement.level-2-inputs.card-example": 1,
-        "far-fair-value-measurement.level-2-inputs.card-matters": 1
+        "far-fair-value-measurement.level-2-inputs.card-matters": 2
       }
     },
     {

@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-business-combinations.goodwill-formula.card-matters.v1",
+          "id": "far-business-combinations.goodwill-formula.card-matters.v2",
           "preset": "card-matters",
-          "text": "Goodwill tells shareholders how much of the price rests on expectations rather than on things that could be sold. Report $68,000 here instead of $80,000, and both total assets and the outsiders' equity are understated by $12,000, so readers see a smaller bet than the group really made.\n\nThe number stays around, too. A public company tests it for impairment at least once a year, so a wrong starting figure carries through to later tests. If the purchase disappoints, the loss that investors see is measured from this amount.",
+          "text": "Goodwill tells shareholders how much of the price rests on expectations rather than on things that could be sold. Compare the price with only 80% of the net assets, and goodwill is $500,000 - $432,000 = $68,000. Total assets and the outsiders' equity are both $12,000 too low, so readers see a smaller bet than the group made.\n\nA public company tests goodwill for impairment at least once a year, so a wrong starting figure carries into later tests. If the purchase disappoints, the loss that investors see is measured from this amount.",
           "followups": [
             "What belongs in goodwill rather than separate intangibles?",
             "Can a private company amortize goodwill?",
             "What if a liability were discovered months later?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-business-combinations.goodwill-formula.card-plain": 1,
         "far-business-combinations.goodwill-formula.card-steps": 1,
-        "far-business-combinations.goodwill-formula.card-matters": 1
+        "far-business-combinations.goodwill-formula.card-matters": 2
       }
     },
     {

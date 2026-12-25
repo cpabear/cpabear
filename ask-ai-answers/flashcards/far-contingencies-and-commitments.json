@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-matters.v1",
+          "id": "far-contingencies-and-commitments.unasserted-defect-claims.card-matters.v2",
           "preset": "card-matters",
           "text": "Without the accrual, the year shows the full profit on 400 heaters and none of the $50,000 it will cost to fix them. Income is overstated, liabilities are understated, and next year takes the blame for goods it did not sell.\n\nThe company also knows something its readers do not. An investor buying shares in January would be paying a price based on profits that management already expects to give back. Recording the $50,000 now puts everyone in the same position, before the first customer picks up the phone.",
           "followups": [
             "How does this compare with an ordinary warranty accrual?",
-            "When is an unasserted claim left out entirely?",
+            "What if the repair cost were only a range?",
             "What if the parts supplier will reimburse the company?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-contingencies-and-commitments.unasserted-defect-claims.card-plain": 1,
         "far-contingencies-and-commitments.unasserted-defect-claims.card-steps": 1,
-        "far-contingencies-and-commitments.unasserted-defect-claims.card-matters": 1
+        "far-contingencies-and-commitments.unasserted-defect-claims.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.recovery-recognition.card-matters.v1",
+          "id": "far-contingencies-and-commitments.recovery-recognition.card-matters.v2",
           "preset": "card-matters",
           "text": "Two temptations meet here. One is to treat a hoped-for recovery as certain, which cancels a real loss with money that may never come. If the insurer refuses to pay, assets were overstated and a loss that belonged in this year shows up in a later one.\n\nThe other is to book the full expected check, even the part above the loss. A company could then report a profit from its own accident before anyone has paid it. Holding the asset to the loss recognized lets an investor see that the event cost nothing on balance, without suggesting that it made money.",
           "followups": [
             "What is a gain contingency?",
             "How does this rule apply to a destroyed building?",
-            "Why is the liability shown in full?"
+            "Where does the recovery go on the income statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-contingencies-and-commitments.recovery-recognition.card-plain": 1,
         "far-contingencies-and-commitments.recovery-recognition.card-example": 1,
-        "far-contingencies-and-commitments.recovery-recognition.card-matters": 1
+        "far-contingencies-and-commitments.recovery-recognition.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-matters.v1",
+          "id": "far-contingencies-and-commitments.remediation-vs-aro.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treat a spill as an asset retirement obligation, and the cost of an accident is added to an asset and dribbles into expense over decades. This year's income is overstated by the full cleanup, and the balance sheet shows an asset that has not gained any value.\n\nExpense a retirement obligation at once, and the opposite happens. The first year of a new plant carries the whole cost of closing it, while the years that benefit from it look too cheap. An investor judging how well the plant earns its keep needs the planned cost spread and the accident shown for what it was.",
+          "text": "Treat a spill as an asset retirement obligation, and the cost of an accident is added to an asset and dribbles into expense over decades. This year's income is overstated by nearly the full cleanup, and the balance sheet shows an asset that has gained no value.\n\nExpense a retirement obligation at once, and the opposite happens. The first year of a new plant carries the whole cost of closing it, while the years that benefit from it look too cheap. An investor judging how well the plant earns its keep needs the planned cost spread and the accident shown for what it was.",
           "followups": [
             "When is a remediation loss presumed probable?",
             "Can an ARO exist without a legal duty?",
             "Which costs go into a remediation estimate?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-contingencies-and-commitments.remediation-vs-aro.card-plain": 2,
         "far-contingencies-and-commitments.remediation-vs-aro.card-example": 1,
-        "far-contingencies-and-commitments.remediation-vs-aro.card-matters": 1
+        "far-contingencies-and-commitments.remediation-vs-aro.card-matters": 2
       }
     },
     {
@@ -1158,22 +1158,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.guarantee-for-no-fee.card-matters.v1",
+          "id": "far-contingencies-and-commitments.guarantee-for-no-fee.card-matters.v2",
           "preset": "card-matters",
           "text": "Without this entry, a company could take on large risks with no trace on its balance sheet simply by not charging for them. The more generous the promise, the less readers would see, which is the wrong way around.\n\nThe expense also tells shareholders something useful. Their company used its own credit to help another business, and that help had a price, even if no invoice was ever sent. They can ask whether keeping the supplier afloat was worth it. Leaving it out overstates income in the year of the promise and understates liabilities for as long as it lasts.",
           "followups": [
-            "Where does the fair value estimate come from?",
+            "How is the liability reduced over the guarantee's term?",
             "Which debit applies when a guarantee is part of a sale?",
             "Are there guarantees with no entry at all?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-contingencies-and-commitments.guarantee-for-no-fee.card-plain": 1,
         "far-contingencies-and-commitments.guarantee-for-no-fee.card-example": 1,
-        "far-contingencies-and-commitments.guarantee-for-no-fee.card-matters": 1
+        "far-contingencies-and-commitments.guarantee-for-no-fee.card-matters": 2
       }
     },
     {
@@ -1205,22 +1205,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.gain-contingency.card-matters.v1",
+          "id": "far-contingencies-and-commitments.gain-contingency.card-matters.v2",
           "preset": "card-matters",
           "text": "A company that books the award now reports $500,000 of income it may have to take back. If the appeal succeeds, next year shows a $500,000 loss, and investors who bought shares on this year's profit have been hurt by money that never existed.\n\nBonuses and dividends could already have been paid out of it. Losses get reported early and gains late because the two mistakes do not cost the same: a reader warned too soon can relax, but one who relied on a phantom gain cannot get the money back. The careful wording in the note serves the same purpose.",
           "followups": [
-            "Why are gains and losses treated differently?",
+            "What is the entry once the award is final?",
             "When does an insurance recovery become a gain contingency?",
             "Can a remote gain be disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-contingencies-and-commitments.gain-contingency.card-plain": 1,
         "far-contingencies-and-commitments.gain-contingency.card-example": 1,
-        "far-contingencies-and-commitments.gain-contingency.card-matters": 1
+        "far-contingencies-and-commitments.gain-contingency.card-matters": 2
       }
     },
     {
@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-contingencies-and-commitments.business-interruption-insurance.card-matters.v1",
+          "id": "far-contingencies-and-commitments.business-interruption-insurance.card-matters.v2",
           "preset": "card-matters",
           "text": "A company hit by a flood would love to record the claim right away. It would replace the missing profit and make a terrible quarter look normal. But the quarter was terrible, and the amount the insurer will pay for sales that never happened is open to argument.\n\nRecording it early overstates income and shows a receivable that may be cut down in negotiation. Investors would not see how much the shutdown hurt or how long the company can last without the money. Waiting for the settlement shows the damage first and the relief when it is real.",
           "followups": [
-            "Why is there no recorded loss to offset?",
+            "What if the policy also covers a damaged building?",
             "What is the rule for other gain contingencies?",
             "When is a receivable from an insurer allowed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-contingencies-and-commitments.business-interruption-insurance.card-plain": 1,
         "far-contingencies-and-commitments.business-interruption-insurance.card-example": 1,
-        "far-contingencies-and-commitments.business-interruption-insurance.card-matters": 1
+        "far-contingencies-and-commitments.business-interruption-insurance.card-matters": 2
       }
     }
   ]

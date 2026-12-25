@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.board-designation-correction.card-matters.v2",
           "preset": "card-matters",
           "text": "Left uncorrected, the error understates net assets without donor restrictions by $100,000. Total net assets are right and the statement balances, so nothing calls attention to it.\n\nA lender would think that $100,000 was out of reach in an emergency, when the board could free it with a vote. Donors would be misled as well: they would believe that someone gave $100,000 with strings attached. There is a temptation here too, since a board that wants to look needier could hide its savings in the restricted class.",
           "followups": [
             "Can a law create a donor-type restriction?",
             "How would I spot this error in a trial balance?",
-            "What is the opposite mistake?"
+            "What if a donor's endowment gift were booked as unrestricted?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.board-designation-correction.card-plain": 1,
         "far-nfp-statement-of-financial-position.board-designation-correction.card-example": 1,
-        "far-nfp-statement-of-financial-position.board-designation-correction.card-matters": 1
+        "far-nfp-statement-of-financial-position.board-designation-correction.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-matters.v1",
+          "id": "far-nfp-statement-of-financial-position.errors-by-class.card-matters.v2",
           "preset": "card-matters",
           "text": "The board would believe it had $80,000 more to spend than it does. If it spent the advance and then missed the condition, it would owe the grantor $50,000. If it spent the endowment gift, it would break its word to a donor who wanted the money kept forever.\n\nKnowing which total each error reaches also helps in finding them. The $30,000 mistake leaves total net assets correct, so a check of that figure against the assets and liabilities will never reveal it. Only the gift agreement will.",
           "followups": [
-            "Which document would reveal each error?",
+            "What entry corrects each error?",
             "Do these errors affect the liquidity note?",
             "Can the statement balance with both errors in it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-nfp-statement-of-financial-position.errors-by-class.card-plain": 1,
         "far-nfp-statement-of-financial-position.errors-by-class.card-steps": 1,
-        "far-nfp-statement-of-financial-position.errors-by-class.card-matters": 1
+        "far-nfp-statement-of-financial-position.errors-by-class.card-matters": 2
       }
     },
     {

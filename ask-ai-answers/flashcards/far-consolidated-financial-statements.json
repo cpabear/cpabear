@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-matters.v1",
+          "id": "far-consolidated-financial-statements.upstream-vs-downstream.card-matters.v2",
           "preset": "card-matters",
           "text": "The consolidated total is right even if you get the direction wrong, so nothing on the face of the statements gives the error away. It hides in the split. Treat a $10,000 upstream profit as downstream with a 30% NCI, and the outside owners are credited with $3,000 too much and the parent's owners with $3,000 too little.\n\nThat second figure is the one the parent's stockholders care about, because earnings per share is built on it. The balance of the noncontrolling interest is off as well, and a price to buy those owners out may be worked out from it.",
           "followups": [
             "Which other items adjust the NCI's income share?",
             "How does EPS use income attributable to the parent?",
-            "Are the worksheet entries different by direction?"
+            "When is the unrealized profit finally recognized?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.upstream-vs-downstream.card-plain": 1,
         "far-consolidated-financial-statements.upstream-vs-downstream.card-example": 1,
-        "far-consolidated-financial-statements.upstream-vs-downstream.card-matters": 1
+        "far-consolidated-financial-statements.upstream-vs-downstream.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-consolidated-financial-statements.markup-on-cost.card-matters.v1",
+          "id": "far-consolidated-financial-statements.markup-on-cost.card-matters.v2",
           "preset": "card-matters",
           "text": "Use $12,000, and the group's inventory is reported at $48,000 when it paid $50,000 for the goods. Income is $2,000 too low this year and $2,000 too high next year, when the goods are sold.\n\nThe outside shareholders of the subsidiary are affected too, because their income is reduced by their part of whatever is removed. The bigger the markup, the wider the gap. At a 100% markup, half of the price is profit, but someone who applies 100% to the inventory would wipe it off the balance sheet altogether.",
           "followups": [
             "How do I tell markup from gross margin?",
             "When is this profit finally recognized?",
-            "Does the same formula work for 100% markups?"
+            "What if the parent were the seller instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.markup-on-cost.card-plain": 1,
         "far-consolidated-financial-statements.markup-on-cost.card-steps": 1,
-        "far-consolidated-financial-statements.markup-on-cost.card-matters": 1
+        "far-consolidated-financial-statements.markup-on-cost.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-consolidated-financial-statements.constructive-retirement.card-matters.v1",
+          "id": "far-consolidated-financial-statements.constructive-retirement.card-matters.v2",
           "preset": "card-matters",
           "text": "Without this entry, the group shows $490,000 of debt that no outsider holds and a $480,000 investment in its own bonds. A lender deciding how much more the group can borrow would think it is close to its limit, when it has just cut its debt by nearly half a million dollars.\n\nThe $10,000 gain would go missing as well, since it is in neither company's books. If the price had been above the carrying amount, it would be a loss that stayed hidden, and owners would not learn what it cost to buy back the debt early.",
           "followups": [
             "When is the constructive gain reported?",
-            "Why is it called retirement if bonds still exist?",
+            "What if the subsidiary bought only part of the bonds?",
             "Are other intercompany loans eliminated without a gain?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.constructive-retirement.card-plain": 1,
         "far-consolidated-financial-statements.constructive-retirement.card-steps": 1,
-        "far-consolidated-financial-statements.constructive-retirement.card-matters": 1
+        "far-consolidated-financial-statements.constructive-retirement.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-consolidated-financial-statements.nci-cash-flows.card-matters.v1",
+          "id": "far-consolidated-financial-statements.nci-cash-flows.card-matters.v2",
           "preset": "card-matters",
           "text": "Investing outflows look like a company building its future. If the cost of buying out other owners lands there, readers think that the group is expanding, when it has only paid some shareholders to leave. The money is gone and there is nothing new to show for it.\n\nThe starting point matters too. Take the outside owners' share off net income, and operating cash flow is too low by that amount, though the statement is meant to cover all of the subsidiary's cash flows. A lender judging whether operations can cover the loan payments would think that they fall short.",
           "followups": [
             "What if the NCI's share is a loss?",
             "Which cash flows between affiliates are eliminated?",
-            "How is cash paid to obtain control reported?"
+            "What if the parent sells some shares but keeps control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-consolidated-financial-statements.nci-cash-flows.card-plain": 1,
         "far-consolidated-financial-statements.nci-cash-flows.card-example": 1,
-        "far-consolidated-financial-statements.nci-cash-flows.card-matters": 1
+        "far-consolidated-financial-statements.nci-cash-flows.card-matters": 2
       }
     }
   ]

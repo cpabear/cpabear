@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.suit-filed-after-year-end.card-matters.v1",
+          "id": "far-subsequent-events.suit-filed-after-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Injured people often take weeks or months to sue. If the filing date decided the year, accidents from late in the year would nearly always slip into the next one, and year-end liabilities would be too low every time.\n\nFor a $70,000 loss like this, the old year's income would be $70,000 too high and its liabilities $70,000 too low. A lender would see a clean balance sheet although the company already knew about the injury. The next year would then take a loss for something that happened before it began.",
+          "text": "Injured people often take weeks or months to sue. If the filing date decided the year, accidents from late in the year would nearly always slip into the next one, and year-end liabilities would be too low every time.\n\nIf the loss is $70,000, the old year's income would be $70,000 too high and its liabilities $70,000 too low. A lender would see a clean balance sheet although the company already knew about the injury. The next year would then take a loss for something that happened before it began.",
           "followups": [
-            "What makes a January suit Type II?",
+            "When is the loss accrued rather than only disclosed?",
             "How does a settlement before issuance change the accrual?",
             "What if the company is the one suing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.suit-filed-after-year-end.card-plain": 1,
         "far-subsequent-events.suit-filed-after-year-end.card-example": 1,
-        "far-subsequent-events.suit-filed-after-year-end.card-matters": 1
+        "far-subsequent-events.suit-filed-after-year-end.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.type-ii-examples.card-matters.v1",
+          "id": "far-subsequent-events.type-ii-examples.card-matters.v2",
           "preset": "card-matters",
-          "text": "Adjusting for these events would put things on the December 31 balance sheet that were not there. Panda would show a competitor's buildings and $2 million of bonds that did not yet exist, and a reader checking its year-end debt would be wrong by $2 million.\n\nSaying nothing is no better. An investor who reads in March that a company owes $3 million, when it has just borrowed $2 million more, is deciding on old news. The note closes that gap without rewriting the past, and the new year's statements then record the event where it belongs.",
+          "text": "Adjusting for these events would put things on the December 31 balance sheet that were not there. If a company borrowed $2 million in January to buy a competitor, its year-end debt would look $2 million too high.\n\nSaying nothing is no better. An investor who reads in March that a company owes $3 million, when it has just borrowed $2 million more, is deciding on old news. The note closes that gap without rewriting the past, and the new year's statements then record the event where it belongs.",
           "followups": [
             "Which customer bankruptcies belong on this list?",
             "Is a stock dividend declared in January on this list?",
             "What date closes the window for these events?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.type-ii-examples.card-plain": 1,
         "far-subsequent-events.type-ii-examples.card-example": 1,
-        "far-subsequent-events.type-ii-examples.card-matters": 1
+        "far-subsequent-events.type-ii-examples.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.type-ii-disclosure.card-matters.v1",
+          "id": "far-subsequent-events.type-ii-disclosure.card-matters.v2",
           "preset": "card-matters",
           "text": "Suppose the warehouse secures a loan. Without a note, the bank reads a balance sheet that shows the building and has no idea that it burned down six weeks later. It might even lend more against it.\n\nA vague note does little better. \"A fire occurred in January\" could mean a scorched wall or a $2 million loss, and readers will imagine the worst or the best. Booking the loss in the old year would go wrong the other way: last year's income would carry a cost that this year's results should bear.",
           "followups": [
             "What makes omitting an event misleading?",
-            "Which year reports the fire loss?",
+            "When would the note include pro forma data?",
             "How do other casualties compare with a fire?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.type-ii-disclosure.card-plain": 1,
         "far-subsequent-events.type-ii-disclosure.card-example": 1,
-        "far-subsequent-events.type-ii-disclosure.card-matters": 1
+        "far-subsequent-events.type-ii-disclosure.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.customer-bankruptcy.card-matters.v1",
+          "id": "far-subsequent-events.customer-bankruptcy.card-matters.v2",
           "preset": "card-matters",
-          "text": "Treat a slow failure as new news, and the company reports $50,000 of receivables and income that it already knows it does not have. A bank that lends against receivables would be advancing cash on a debt from a bankrupt customer.\n\nTreat the storm as old news, and the error reverses: December's income takes a loss that December did not cause, and the company looks careless about credit when it was only unlucky. Asking why the customer failed gives each year its own losses.",
+          "text": "Suppose the customer owes $50,000. Treat a slow failure as new news, and the company reports $50,000 of receivables and income that it already knows it does not have. A bank that lends against receivables would be advancing cash on a debt from a bankrupt customer.\n\nTreat the January fire as old news, and the error reverses: December's income takes a loss that December did not cause, and the company looks careless about credit when it was only unlucky. Asking why the customer failed gives each year its own losses.",
           "followups": [
             "How does the allowance absorb this kind of loss?",
             "Does the size of the receivable affect the type?",
             "Which other January events confirm December conditions?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.customer-bankruptcy.card-plain": 1,
         "far-subsequent-events.customer-bankruptcy.card-example": 1,
-        "far-subsequent-events.customer-bankruptcy.card-matters": 1
+        "far-subsequent-events.customer-bankruptcy.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.income-tax-exception.card-matters.v1",
+          "id": "far-subsequent-events.income-tax-exception.card-matters.v2",
           "preset": "card-matters",
           "text": "Apply the ordinary Type I habit here, and Year 1's tax expense changes for something that belongs to Year 2. With an $80,000 liability settled for $55,000, Year 1 income would be $25,000 too high and Year 2's too low.\n\nA new tax rate shows how large this can get. If a rate cut from 25% to 21% passed in January, a company with $1,000,000 of taxable temporary differences would shift $40,000 of income into the wrong year. Using the law in force at the balance sheet date keeps every company's December 31 statements on the same law.",
           "followups": [
-            "Which topic of the codification sets this rule?",
+            "How does this differ from settling a lawsuit?",
             "When are deferred taxes remeasured for a new rate?",
-            "Is the settlement always disclosed?"
+            "What if the new rate was enacted before year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.income-tax-exception.card-plain": 1,
         "far-subsequent-events.income-tax-exception.card-example": 1,
-        "far-subsequent-events.income-tax-exception.card-matters": 1
+        "far-subsequent-events.income-tax-exception.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.stock-dividend-after-year-end.card-matters.v1",
+          "id": "far-subsequent-events.stock-dividend-after-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose the company earns $550,000 both this year and next. With this year left at $5.50 a share and next year at $5.00, a shareholder sees a 9% drop and may sell, though profit did not fall by a dollar.\n\nRestating also keeps the figure in line with the shares people hold today. By the time the statements come out, an investor owns the new, smaller shares and is paying a price for one of them. Earnings per old share would make the stock look cheaper than it is.",
+          "text": "Suppose the company earns $550,000 both years, on 100,000 shares and then 110,000. With this year left at $5.50 a share and next year at $5.00, a shareholder sees a 9% drop and may sell, though profit did not fall by a dollar.\n\nRestating also keeps the figure in line with the shares people hold today. By the time the statements come out, an investor owns the new, smaller shares and is paying a price for one of them. Earnings per old share would make the stock look cheaper than it is.",
           "followups": [
             "Why do the other statement numbers stay the same?",
             "How is this different from issuing new shares?",
             "Is a stock dividend a liability once declared?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.stock-dividend-after-year-end.card-plain": 1,
         "far-subsequent-events.stock-dividend-after-year-end.card-example": 1,
-        "far-subsequent-events.stock-dividend-after-year-end.card-matters": 1
+        "far-subsequent-events.stock-dividend-after-year-end.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.fraud-found-after-year-end.card-matters.v1",
+          "id": "far-subsequent-events.fraud-found-after-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "A note alone would not be enough. The balance sheet would still list $45,000 of goods that left the building months ago, and income would be $45,000 too high, in statements issued by people who knew better. A bank lending against that inventory would have security that does not exist.\n\nThe owner is hurt as well. If the loss is pushed into the new year, last year looks normal, and it becomes harder to see when the theft began, how long it went on, and which controls failed.",
+          "text": "Suppose $45,000 of goods was stolen. A note alone would not be enough. The balance sheet would still list goods that left months ago, and income would be $45,000 too high, in statements issued by people who knew better. A bank lending against that inventory would have security that does not exist.\n\nThe owner is hurt as well. If the loss is pushed into the new year, last year looks normal, and it becomes harder to see when the theft began, how long it went on, and which controls failed.",
           "followups": [
-            "What makes this Type I and not Type II?",
+            "What if last year's statements had already been issued?",
             "What other events confirm year-end conditions?",
             "When would a theft only be disclosed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.fraud-found-after-year-end.card-plain": 1,
         "far-subsequent-events.fraud-found-after-year-end.card-example": 1,
-        "far-subsequent-events.fraud-found-after-year-end.card-matters": 1
+        "far-subsequent-events.fraud-found-after-year-end.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.gain-settled-after-year-end.card-matters.v1",
+          "id": "far-subsequent-events.gain-settled-after-year-end.card-matters.v2",
           "preset": "card-matters",
           "text": "Recording the $450,000 in Year 1 would show income and a receivable that Grizzly had no right to on December 31. If the talks had broken down in February, there would have been nothing to collect, and the gain would have to be taken back.\n\nIt would also flatter the year. An investor might pay more for the stock, or a board might pay a bonus, because of a one-time gain that had not happened yet. The note gives readers the good news without letting it into the numbers too early.",
           "followups": [
             "What does \"realized\" mean for a gain?",
-            "How would a loss of the same size be treated?",
+            "What does the note about the settlement include?",
             "Which other gains wait like this?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.gain-settled-after-year-end.card-plain": 1,
         "far-subsequent-events.gain-settled-after-year-end.card-example": 1,
-        "far-subsequent-events.gain-settled-after-year-end.card-matters": 1
+        "far-subsequent-events.gain-settled-after-year-end.card-matters": 2
       }
     },
     {
@@ -876,22 +876,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.cash-dividend-after-year-end.card-matters.v1",
+          "id": "far-subsequent-events.cash-dividend-after-year-end.card-matters.v2",
           "preset": "card-matters",
           "text": "Counting the January dividend makes December 31 liabilities $50,000 too high and retained earnings $50,000 too low. A lender checking the company's debt limits would see an obligation that did not exist on that date.\n\nLeaving out the December dividend, because the cash had not moved, is the more dangerous error. The company really did owe shareholders $50,000, and the cash on the balance sheet was already promised. A supplier would think that money was free to pay bills. The declaration date settles both questions.",
           "followups": [
             "Why doesn't a cash dividend restate earnings per share?",
-            "When does a January declaration need a note?",
+            "What entry records the December declaration?",
             "Are dividends payable current or noncurrent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.cash-dividend-after-year-end.card-plain": 1,
         "far-subsequent-events.cash-dividend-after-year-end.card-steps": 1,
-        "far-subsequent-events.cash-dividend-after-year-end.card-matters": 1
+        "far-subsequent-events.cash-dividend-after-year-end.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-subsequent-events.sale-plan-after-year-end.card-matters.v1",
+          "id": "far-subsequent-events.sale-plan-after-year-end.card-matters.v2",
           "preset": "card-matters",
-          "text": "Reclassifying the plant at December 31 would put an $80,000 write-down in a year when the company was still running it and had no plan to stop. Year 1 income would be $80,000 too low, and the balance sheet would tell investors that the plant was already on its way out.\n\nSaying nothing would mislead them in the other direction. If the plant makes a fifth of the company's products, anyone forecasting next year's sales needs to know that it is for sale. The note gives them that without moving the loss.",
+          "text": "Suppose reclassifying a plant means an $80,000 write-down. Doing it at December 31 would make Year 1 income $80,000 too low, in a year when the company was still running the plant and had no plan to stop.\n\nSaying nothing would mislead investors in the other direction. If the plant makes a fifth of the company's products, anyone forecasting next year's sales needs to know that it is for sale. The note gives them that without moving the loss.",
           "followups": [
             "When does depreciation stop?",
             "Which other January decisions are only disclosed?",
             "How does this compare with a fire after year-end?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-subsequent-events.sale-plan-after-year-end.card-plain": 1,
         "far-subsequent-events.sale-plan-after-year-end.card-example": 2,
-        "far-subsequent-events.sale-plan-after-year-end.card-matters": 1
+        "far-subsequent-events.sale-plan-after-year-end.card-matters": 2
       }
     }
   ]

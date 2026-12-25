@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-balance-sheet.total-equity-computation.card-matters.v1",
+          "id": "far-balance-sheet.total-equity-computation.card-matters.v2",
           "preset": "card-matters",
-          "text": "Total equity is the bottom of the debt-to-equity ratio, so an error here makes the company look safer than it is. With $700,000 of liabilities, the right figure gives a ratio of 2.0. Add the two losses instead of subtracting them, and $450,000 gives about 1.6.\n\nThe treasury stock mistake is worse than arithmetic. A company can't own itself. Showing its own shares as something of value tells creditors that there is $40,000 behind their loans, when that cash has already been paid out.",
+          "text": "Total equity is the bottom of the debt-to-equity ratio, so overstating it makes the company look safer than it is. With $700,000 of liabilities, the right figure gives a ratio of 2.0. Add the last two items instead of subtracting them, and equity of $450,000 gives about 1.6.\n\nThe treasury stock mistake is worse than arithmetic. A company can't own itself. Showing its own shares as something of value tells creditors that there is $40,000 behind their loans, when that cash has already been paid out.",
           "followups": [
             "What must be disclosed about shares outstanding?",
             "Where does noncontrolling interest fit in?",
             "How can I check equity against total assets?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.total-equity-computation.card-plain": 1,
         "far-balance-sheet.total-equity-computation.card-steps": 1,
-        "far-balance-sheet.total-equity-computation.card-matters": 1
+        "far-balance-sheet.total-equity-computation.card-matters": 2
       }
     },
     {
@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-balance-sheet.reclassified-debt-effect.card-matters.v1",
+          "id": "far-balance-sheet.reclassified-debt-effect.card-matters.v2",
           "preset": "card-matters",
           "text": "One reclassified loan can set off a chain. Suppose that another bank requires a current ratio of at least 1.75. At 2.0 the company was fine. At 1.5 it is in violation, so that second loan may become payable on demand and move to current as well, which pushes the ratio down again.\n\nThat is why companies resist the move, and why auditors read loan agreements closely. If the loan stays in the wrong place, investors see a comfortable 2.0 and miss a problem that could spread to every lender.",
           "followups": [
             "When does a waiver keep debt noncurrent?",
             "What if the company refinances before issuing its statements?",
-            "How much does the grace period rule help?"
+            "Can a grace period in the loan prevent the move?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-balance-sheet.reclassified-debt-effect.card-plain": 1,
         "far-balance-sheet.reclassified-debt-effect.card-steps": 1,
-        "far-balance-sheet.reclassified-debt-effect.card-matters": 1
+        "far-balance-sheet.reclassified-debt-effect.card-matters": 2
       }
     },
     {

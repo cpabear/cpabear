@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-introduction.advance-receipt-across-statements.card-matters.v1",
+          "id": "far-introduction.advance-receipt-across-statements.card-matters.v2",
           "preset": "card-matters",
           "text": "Record the $30,000 as revenue at once, and net income is overstated by everything Panda has not yet earned, while the balance sheet leaves out what it owes the customer. A lender sees a big month and no obligations. The following nine months then show costs with no revenue, and the business seems to collapse.\n\nIt also teaches a reader to compare. When operating cash flow is much higher than income, customers may be paying ahead. That is good for the bank balance, but it is work still to be done, not profit already made.",
           "followups": [
             "What if the customer had not paid in advance?",
             "Why is cash received not always revenue?",
-            "Which statement changes as the revenue is earned?"
+            "What entry does Panda make each month?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.advance-receipt-across-statements.card-plain": 1,
         "far-introduction.advance-receipt-across-statements.card-example": 1,
-        "far-introduction.advance-receipt-across-statements.card-matters": 1
+        "far-introduction.advance-receipt-across-statements.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-introduction.related-items-not-netted.card-matters.v1",
+          "id": "far-introduction.related-items-not-netted.card-matters.v2",
           "preset": "card-matters",
-          "text": "Netting makes a company look smaller and safer than it is. Suppose it has $900,000 in a sinking fund and $1,000,000 of bonds. Shown net, a lender sees $100,000 of debt. But if the fund's investments lose half their value, the company still owes the full $1,000,000.\n\nEquity comes out the same either way, so the shortcut looks harmless. The ratios give it away: with assets and liabilities both shrunk, debt looks low beside equity, and the next lender agrees to terms it would otherwise refuse.",
+          "text": "Netting makes a company look smaller and safer than it is. Suppose it has $900,000 in a sinking fund and $1,000,000 of bonds. Shown net, a lender sees $100,000 of debt. But if the fund's investments lose half their value, the company still owes the full $1,000,000.\n\nEquity comes out the same either way, so the shortcut looks harmless. The harm is in the ratios: with assets and liabilities both shrunk, debt looks low beside equity, and the next lender agrees to terms it would otherwise refuse.",
           "followups": [
-            "How does netting change the debt-to-equity ratio?",
+            "Is a building shown net of its mortgage?",
             "Where is a sinking fund reported?",
             "Are there exceptions to reporting gross?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.related-items-not-netted.card-plain": 1,
         "far-introduction.related-items-not-netted.card-example": 1,
-        "far-introduction.related-items-not-netted.card-matters": 1
+        "far-introduction.related-items-not-netted.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-introduction.comprehensive-income-excludes-dividends.card-matters.v1",
+          "id": "far-introduction.comprehensive-income-excludes-dividends.card-matters.v2",
           "preset": "card-matters",
           "text": "Subtracting the dividend would report $135,000 and punish the company for paying its owners. Two companies with identical years would show different performance only because one sent out checks and the other kept the money.\n\nLeaving out the $20,000 misleads in another way. An investor who sees only net income of $150,000 does not learn that the bonds rose in value, and in a bad year would not learn that they fell. Comprehensive income puts those changes on the page before a sale brings them into net income.",
           "followups": [
             "Where is comprehensive income reported?",
-            "Where does the gain sit on the balance sheet?",
+            "What other items go in other comprehensive income?",
             "How do dividends reach the balance sheet?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-introduction.comprehensive-income-excludes-dividends.card-plain": 1,
         "far-introduction.comprehensive-income-excludes-dividends.card-steps": 1,
-        "far-introduction.comprehensive-income-excludes-dividends.card-matters": 1
+        "far-introduction.comprehensive-income-excludes-dividends.card-matters": 2
       }
     }
   ]

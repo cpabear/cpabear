@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.failed-contract-cash.card-matters.v1",
+          "id": "far-revenue-recognition.failed-contract-cash.card-matters.v2",
           "preset": "card-matters",
           "text": "\"Nonrefundable\" makes it tempting to book the cash as income the day it arrives. Doing so overstates revenue and understates liabilities, and a lender would not see that the company may still have to deliver goods, at its own cost, for money it has already spent.\n\nThe rule also stops a shaky deal from looking better than a good one. A customer with sound credit who pays in advance creates a liability until delivery. It would be odd if a customer who probably cannot pay the rest produced revenue sooner.",
           "followups": [
             "When does a deposit under a valid contract become revenue?",
             "How is a nonrefundable setup fee treated?",
-            "Can a failed contract meet the criteria later?"
+            "What makes a contract fail the criteria?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.failed-contract-cash.card-plain": 1,
         "far-revenue-recognition.failed-contract-cash.card-example": 1,
-        "far-revenue-recognition.failed-contract-cash.card-matters": 1
+        "far-revenue-recognition.failed-contract-cash.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.modification-prospective.card-matters.v1",
+          "id": "far-revenue-recognition.modification-prospective.card-matters.v2",
           "preset": "card-matters",
-          "text": "The total never changes, so this is about which period gets it. Suppose 60 more units ship before year-end and 30 after. Keeping the old price would report 60 × $100 = $6,000 this year instead of 60 × $90 = $5,400. Revenue is $600 too high now, and the shortfall appears next year, when the cheap units go out.\n\nThe $94 average fails the other way: it would take back $6 on each of 60 units that were sold and delivered at $100. Anyone comparing the two years would see a change in pricing at the wrong time.",
+          "text": "The total never changes, so this is about which period gets it. Suppose 60 more units ship before year-end and 30 after. Keeping the old price would report 60 × $100 = $6,000 this year instead of 60 × $90 = $5,400. Revenue is $600 too high now, and the shortfall appears next year, when the cheap units go out.\n\nAveraging all 150 units ($14,100 ÷ 150 = $94) fails the other way: it takes back $6 on each of 60 units already delivered at $100. Comparing the years would show a price change at the wrong time.",
           "followups": [
             "When does a modification become its own contract?",
             "How much revenue is left for next year?",
             "How are partly finished single projects handled?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.modification-prospective.card-plain": 1,
         "far-revenue-recognition.modification-prospective.card-steps": 1,
-        "far-revenue-recognition.modification-prospective.card-matters": 1
+        "far-revenue-recognition.modification-prospective.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.constraint.card-matters.v1",
+          "id": "far-revenue-recognition.constraint.card-matters.v2",
           "preset": "card-matters",
           "text": "Investors act on revenue when it is announced. If a company books a large performance bonus and cancels it two quarters later, the people who bought shares in between paid for revenue that never existed. The first period's revenue and assets were overstated, and the later one takes a reduction that has nothing to do with its own sales.\n\nUncertain amounts are also where optimism does its work, because managers who want a good quarter can always find reasons to expect the bonus. The constraint puts the burden on them to show that the amount will hold.",
           "followups": [
             "Do sales-based royalties follow the constraint?",
             "How is variable consideration estimated first?",
-            "Is the constraint checked only at inception?"
+            "What happens to revenue once an excluded bonus is earned?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.constraint.card-plain": 1,
         "far-revenue-recognition.constraint.card-example": 1,
-        "far-revenue-recognition.constraint.card-matters": 1
+        "far-revenue-recognition.constraint.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.significant-financing.card-matters.v1",
+          "id": "far-revenue-recognition.significant-financing.card-matters.v2",
           "preset": "card-matters",
           "text": "A furniture chain that offers three years to pay would report every dollar as sales on the day of delivery if financing were ignored. Its revenue and gross margin would look better than those of a rival that sells for cash at the lower price, though much of the difference is interest it has not yet earned.\n\nIn the prepaid case, the danger is a hidden loan. A company living on customers' advances would show no interest expense, and its later revenue would be understated. A creditor would miss how much of the business its customers are funding.",
           "followups": [
-            "When can the one-year expedient be used?",
+            "Which interest rate is used for the adjustment?",
             "What does a contract liability represent?",
             "Does the financing adjustment change total profit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.significant-financing.card-plain": 2,
         "far-revenue-recognition.significant-financing.card-example": 1,
-        "far-revenue-recognition.significant-financing.card-matters": 1
+        "far-revenue-recognition.significant-financing.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.noncash-consideration.card-matters.v1",
+          "id": "far-revenue-recognition.noncash-consideration.card-matters.v2",
           "preset": "card-matters",
-          "text": "If the price moved with the shares, the same service would earn $36,000 in a rising market and perhaps $24,000 in a falling one. Someone judging the consulting business would be looking at the stock market instead. Here, using the completion date would overstate revenue by $6,000, or 20%.\n\nIt also keeps the timing honest. A company paid in shares cannot raise its reported sales by dragging out a project while the customer's stock climbs. What it gains or loses by holding the shares is a separate matter, and an investor should not mistake it for something the company earned from customers.",
+          "text": "If the price moved with the shares, the same service would earn $36,000 in a rising market and perhaps $24,000 in a falling one. Someone judging the service business would be looking at the stock market instead. Here, using the completion date would overstate revenue by $6,000, or 20%.\n\nIt also keeps the timing honest. A company paid in shares cannot raise its reported sales by dragging out a project while the customer's stock climbs. What it gains or loses by holding the shares is a separate matter, and an investor should not mistake it for something the company earned from customers.",
           "followups": [
             "Which other items change the transaction price?",
             "What if fair value cannot be estimated at all?",
             "Do these rules apply to share options too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.noncash-consideration.card-plain": 1,
         "far-revenue-recognition.noncash-consideration.card-steps": 1,
-        "far-revenue-recognition.noncash-consideration.card-matters": 1
+        "far-revenue-recognition.noncash-consideration.card-matters": 2
       }
     },
     {
@@ -923,22 +923,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.ssp-estimates.card-matters.v1",
+          "id": "far-revenue-recognition.ssp-estimates.card-matters.v2",
           "preset": "card-matters",
           "text": "These estimates decide how much revenue lands today and how much waits. Set too high a price on the item delivered first, and revenue comes early, while the contract liability for the rest is understated. Since the figure is an estimate, someone hoping for a good quarter has room to lean on it.\n\nThat explains the ranking. A price real customers have paid is hard to argue with. The residual approach is hemmed in because it can give one item the package's whole discount, so an item delivered late could end up with too little revenue to cover its cost.",
           "followups": [
             "Can one item ever carry the whole discount?",
             "Are standalone prices updated if they change later?",
-            "What is the best evidence of a standalone price?"
+            "How does the residual approach work with three items?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.ssp-estimates.card-plain": 1,
         "far-revenue-recognition.ssp-estimates.card-example": 1,
-        "far-revenue-recognition.ssp-estimates.card-matters": 1
+        "far-revenue-recognition.ssp-estimates.card-matters": 2
       }
     },
     {
@@ -1534,22 +1534,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.long-term-contract-balances.card-matters.v1",
+          "id": "far-revenue-recognition.long-term-contract-balances.card-matters.v2",
           "preset": "card-matters",
           "text": "A growing contract asset can be an early warning. It may mean that the work is running ahead of the billing schedule, that the customer is disputing a milestone, or that progress was estimated too generously. If all $220,000 were shown as receivables, a lender would see none of that.\n\nNetting one contract against another hides just as much. A contractor that has overbilled one customer by $150,000 owes real work. Setting that against unbilled revenue from someone else would make both the claim and the obligation disappear, and the company would look simpler and safer than it is.",
           "followups": [
-            "When does a contract show a liability instead?",
+            "Do billings affect how much revenue is recognized?",
             "Does overbilling mean the contract is unprofitable?",
             "How do collections affect the contract asset?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.long-term-contract-balances.card-plain": 1,
         "far-revenue-recognition.long-term-contract-balances.card-steps": 1,
-        "far-revenue-recognition.long-term-contract-balances.card-matters": 1
+        "far-revenue-recognition.long-term-contract-balances.card-matters": 2
       }
     },
     {
@@ -1675,22 +1675,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.costs-to-fulfill.card-matters.v1",
+          "id": "far-revenue-recognition.costs-to-fulfill.card-matters.v2",
           "preset": "card-matters",
           "text": "A large outsourcing contract can take months of preparation. Expense all of it, and the first year shows a loss on a contract that will earn well for the next five. Investors might judge a good deal as a bad one.\n\nThe three conditions guard against the opposite temptation. When a project runs over budget, it would be convenient to call the overrun an asset and deal with it later. Those costs paid for work already done, so carrying them would overstate assets and profit and hide the overrun from the owners until the contract was nearly finished.",
           "followups": [
-            "How is the capitalized asset amortized?",
+            "Does equipment bought for the contract count?",
             "When is an impairment loss recognized?",
             "Can an impairment of this asset be reversed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.costs-to-fulfill.card-plain": 1,
         "far-revenue-recognition.costs-to-fulfill.card-example": 1,
-        "far-revenue-recognition.costs-to-fulfill.card-matters": 1
+        "far-revenue-recognition.costs-to-fulfill.card-matters": 2
       }
     },
     {
@@ -1769,22 +1769,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.principal-vs-agent.card-matters.v1",
+          "id": "far-revenue-recognition.principal-vs-agent.card-matters.v2",
           "preset": "card-matters",
           "text": "Profit is the same under both, so the difference shows only in the top line, and it can be enormous. A marketplace that keeps $10 of each $100 sale would report ten times its real revenue by claiming to be the principal. Investors who value young companies by sales growth would be paying for goods the company never owned.\n\nMargins mislead as well. An agent's true margin is high on a small base, while the same business reported gross looks like a thin-margin retailer. An analyst comparing two sites would be comparing labels, not businesses.",
           "followups": [
-            "What are the three indicators of control?",
+            "Can one company be both principal and agent?",
             "How does a consignment compare with an agency?",
             "Where does cash collected for the seller go?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.principal-vs-agent.card-plain": 1,
         "far-revenue-recognition.principal-vs-agent.card-example": 1,
-        "far-revenue-recognition.principal-vs-agent.card-matters": 1
+        "far-revenue-recognition.principal-vs-agent.card-matters": 2
       }
     },
     {
@@ -1816,22 +1816,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.agent-revenue.card-matters.v1",
+          "id": "far-revenue-recognition.agent-revenue.card-matters.v2",
           "preset": "card-matters",
           "text": "Scale it up. A site that handles 10,000 such tickets has $300,000 of revenue as an agent. Reported gross, it would show $2,000,000, and next to a rival that reports correctly, it would seem almost seven times larger. A buyer valuing the company by its sales would overpay badly.\n\nThe balance sheet has a stake in it too. Until the owners are paid, up to $1,700,000 of the cash belongs to them. If the site books it as its own sales and loses track of the liability, it may spend money that it owes to other people.",
           "followups": [
-            "How does a principal report the same sale?",
+            "What entry does the site record for the sale?",
             "What are the indicators of controlling a ticket?",
             "Is a consignee also an agent?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.agent-revenue.card-plain": 1,
         "far-revenue-recognition.agent-revenue.card-steps": 1,
-        "far-revenue-recognition.agent-revenue.card-matters": 1
+        "far-revenue-recognition.agent-revenue.card-matters": 2
       }
     },
     {
@@ -2004,22 +2004,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.service-type-warranty-signs.card-matters.v1",
+          "id": "far-revenue-recognition.service-type-warranty-signs.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two kinds are recorded in different ways, so a wrong label moves income between years. Call a five-year maintenance plan an ordinary guarantee, and the whole price becomes revenue at the sale. This year's revenue is overstated, and nothing shows the service the customer has already paid for.\n\nThe liabilities differ too. An ordinary guarantee is recorded at what the repairs should **cost** the seller, a service plan at the **price** the customer paid for it. A lender comparing two appliance makers needs to know which obligation it is looking at.",
+          "text": "The two kinds are recorded in different ways, so a wrong label moves income between years. Call a five-year maintenance plan an ordinary guarantee, and the whole price becomes revenue at the sale. This year's revenue is overstated, and the years in which the maintenance is done show none.\n\nThe liabilities differ too. An ordinary guarantee is recorded at what the repairs should **cost** the seller, a service plan at the **price** the customer paid for it. A lender comparing two appliance makers needs to know which obligation it is looking at.",
           "followups": [
             "Why is an assurance-type warranty not a separate obligation?",
             "How is part of the price allocated to a warranty?",
             "Why does it matter that a law requires it?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.service-type-warranty-signs.card-plain": 1,
         "far-revenue-recognition.service-type-warranty-signs.card-example": 1,
-        "far-revenue-recognition.service-type-warranty-signs.card-matters": 1
+        "far-revenue-recognition.service-type-warranty-signs.card-matters": 2
       }
     },
     {
@@ -2286,22 +2286,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-revenue-recognition.logo-license.card-matters.v1",
+          "id": "far-revenue-recognition.logo-license.card-matters.v2",
           "preset": "card-matters",
           "text": "Taking the whole fee in Year 1 would report $120,000, three times the right amount. The next four years would show only royalties, so revenue would seem to collapse to about $20,000 a year though the licensee was selling as well as ever. An investor would have seen a boom and a bust in a perfectly steady contract.\n\nThe $80,000 of unearned fee matters as well. It tells a creditor that part of the company's cash came with a duty: to keep the brand worth paying for until the license ends.",
           "followups": [
-            "When would the whole fee be recognized at once?",
+            "What entry records the upfront fee?",
             "Why are royalties not estimated in advance?",
             "How is a franchise right treated?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-revenue-recognition.logo-license.card-plain": 1,
         "far-revenue-recognition.logo-license.card-steps": 1,
-        "far-revenue-recognition.logo-license.card-matters": 1
+        "far-revenue-recognition.logo-license.card-matters": 2
       }
     },
     {

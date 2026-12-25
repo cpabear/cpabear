@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters.v2",
           "preset": "card-matters",
-          "text": "Dividends go only to shares that are outstanding. A company that used the 90,000 issued shares to plan a $1 dividend would set aside $90,000, when it owes $84,000. A measure for each share, such as the profit behind it, would come out too low for the same reason.\n\nInvestors rely on the count as well. A person with 8,400 shares owns 10% of the 84,000 outstanding, but would seem to own less if the count included shares sitting in the treasury. The statement lists each change on its own row, so a reader can follow how the number got from 40,000 to 84,000.",
+          "text": "Dividends go only to shares that are outstanding. A company that used the 90,000 issued shares to plan a $1 dividend would set aside $90,000, when it owes $84,000. Earnings per share figured on issued shares would come out too low for the same reason.\n\nInvestors rely on the count as well. A person with 8,400 shares owns 10% of the 84,000 outstanding, but would seem to own less if the count included shares sitting in the treasury. The statement lists each change on its own row, so a reader can follow how the number got from 40,000 to 84,000.",
           "followups": [
             "Why does a split change no dollar amounts?",
             "Where is treasury stock shown in equity?",
             "What makes shares issued go down?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-plain": 1,
         "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-steps": 1,
-        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.year-end-share-counts.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters.v1",
+          "id": "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters.v2",
           "preset": "card-matters",
           "text": "When these numbers disagree, at least one published statement is wrong, and a reader has no way to tell which. An investor who sees $94,000 of net income in one place and $90,000 in another will doubt every other figure in the report.\n\nThe noncontrolling interest is where honest preparers slip. If the group earned $100,000 and outside owners have $10,000 of it, only $90,000 belongs in retained earnings. Posting the full $100,000 there credits the parent's shareholders with other people's profit, and total equity ends up $10,000 too high if the outsiders' column gets its share as well.",
           "followups": [
-            "Why use net income attributable to the parent?",
+            "What changes the noncontrolling interest column during the year?",
             "How do the rows and columns check each other?",
             "Where do stock issues tie in the cash flow statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-plain": 1,
         "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-example": 1,
-        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters": 1
+        "far-statement-of-changes-in-stockholders-equity.ties-to-other-statements.card-matters": 2
       }
     }
   ]

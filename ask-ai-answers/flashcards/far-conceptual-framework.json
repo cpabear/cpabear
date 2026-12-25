@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-conceptual-framework.materiality-test.card-matters.v1",
+          "id": "far-conceptual-framework.materiality-test.card-matters.v2",
           "preset": "card-matters",
           "text": "A fixed cutoff would be easy to abuse. Announce that anything under $100,000 is too small to matter, and a manager who is $90,000 short of a target knows just how far the numbers can be pushed. Asking whether a reasonable reader would care leaves no safe zone.\n\nThe test works the other way as well. A company that chased every $20 difference would spend heavily, publish late, and fill its notes with trivia that hides what counts. Investors are best served when the errors that would change their minds are fixed and the rest are let go.",
           "followups": [
             "How does the cost constraint compare?",
-            "Is materiality the same for every company?",
+            "How does materiality differ from relevance?",
             "When was this definition last changed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.materiality-test.card-plain": 1,
         "far-conceptual-framework.materiality-test.card-example": 1,
-        "far-conceptual-framework.materiality-test.card-matters": 1
+        "far-conceptual-framework.materiality-test.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-conceptual-framework.substantial-doubt-threshold.card-matters.v1",
+          "id": "far-conceptual-framework.substantial-doubt-threshold.card-matters.v2",
           "preset": "card-matters",
           "text": "A warning like this has effects of its own. Suppliers may ask for cash, and banks may refuse to renew loans. If it were required whenever failure was merely possible, healthy companies would carry it too, readers would stop noticing, and some businesses would be pushed under by the words alone.\n\nSet the bar too high, and the warning arrives after the damage. A supplier who ships $80,000 of goods on credit, or an employee who turns down another job, needs to know while there is still time to choose. \"Probable within a year\" is meant to sit between the two.",
           "followups": [
-            "How often is this evaluation made?",
-            "What if the plans remove the doubt?",
+            "What must the notes say when substantial doubt exists?",
+            "What if management's plans remove the doubt?",
             "What does available to be issued mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-conceptual-framework.substantial-doubt-threshold.card-plain": 1,
         "far-conceptual-framework.substantial-doubt-threshold.card-example": 1,
-        "far-conceptual-framework.substantial-doubt-threshold.card-matters": 1
+        "far-conceptual-framework.substantial-doubt-threshold.card-matters": 2
       }
     },
     {

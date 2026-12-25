@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-types-of-accounts.contra-asset-accounts.card-matters.v1",
+          "id": "far-types-of-accounts.contra-asset-accounts.card-matters.v2",
           "preset": "card-matters",
           "text": "Two companies both show equipment of $30,000. One bought it new last month for $30,000. The other paid $300,000 long ago and has used up $270,000 of it. The second will soon need money for new machines, and a lender should know. With only the net figure, the two look the same.\n\nPut the contra account on the wrong side, and the damage is doubled: a $20,000 credit treated as a debit overstates assets by $40,000. That is why its credit balance, on an account listed among the assets, is worth pausing over.",
           "followups": [
             "Where do companies show the original cost?",
             "What other accounts work this way?",
-            "Why not credit the asset account directly?"
+            "Is Treasury Stock a contra-asset?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-types-of-accounts.contra-asset-accounts.card-plain": 1,
         "far-types-of-accounts.contra-asset-accounts.card-example": 1,
-        "far-types-of-accounts.contra-asset-accounts.card-matters": 1
+        "far-types-of-accounts.contra-asset-accounts.card-matters": 2
       }
     },
     {
@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-matters.v1",
+          "id": "far-types-of-accounts.bond-premium-is-adjunct.card-matters.v2",
           "preset": "card-matters",
           "text": "Subtract a $4,000 premium instead of adding it, and bonds of $104,000 appear as $96,000. Liabilities are understated by $8,000, twice the premium, and a lender checking how much debt the company already carries gets a figure that is too low.\n\nThe mix-up is natural, since premium and discount sit in the same place and their names come as a pair. The balance settles it. Bonds Payable has a credit balance, so another credit adds to it, and only a debit can reduce it.",
           "followups": [
-            "How do I tell a contra account from an adjunct one?",
+            "Which accounts are contra-liabilities?",
             "Which side increases a contra-liability?",
             "Is a contra-equity account a debit or a credit?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-types-of-accounts.bond-premium-is-adjunct.card-plain": 1,
         "far-types-of-accounts.bond-premium-is-adjunct.card-example": 1,
-        "far-types-of-accounts.bond-premium-is-adjunct.card-matters": 1
+        "far-types-of-accounts.bond-premium-is-adjunct.card-matters": 2
       }
     },
     {

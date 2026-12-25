@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-modified-cash-basis.accrual-revenue.card-matters.v1",
+          "id": "far-modified-cash-basis.accrual-revenue.card-matters.v2",
           "preset": "card-matters",
           "text": "At $500,000, revenue is $23,000 too low. The business did that work, but because customers were slow to pay or had paid in advance, the year gets no credit for it. An owner might conclude that sales are weak and cut prices, when the real question is why customers are taking longer to pay.\n\nIt can mislead the other way just as easily. A December rush of advance payments would make cash revenue jump, and a lender could take it for growth when none of that work had been done yet.",
           "followups": [
             "What does a rise in receivables suggest?",
             "Why would a lender ask for accrual figures?",
-            "Can cash revenue exceed accrual revenue?"
+            "What if unearned revenue had risen instead?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-modified-cash-basis.accrual-revenue.card-plain": 1,
         "far-modified-cash-basis.accrual-revenue.card-steps": 1,
-        "far-modified-cash-basis.accrual-revenue.card-matters": 1
+        "far-modified-cash-basis.accrual-revenue.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-modified-cash-basis.advance-rent-tax-basis.card-matters.v1",
+          "id": "far-modified-cash-basis.advance-rent-tax-basis.card-matters.v2",
           "preset": "card-matters",
           "text": "Year 1 looks $24,000 stronger than the landlord's activity justifies, and Year 2 will look that much weaker, though the tenant and the rent never changed. A lender who sees only Year 1 could expect rent at a level that will not repeat.\n\nThe missing liability deserves a question as well. The landlord has to provide space for all of Year 2 and has already been paid for it, so no more cash is coming from that tenant. GAAP would show that as unearned rent. Here only the notes on the basis of accounting tell the reader to ask.",
           "followups": [
             "How are lawsuit losses timed on the tax basis?",
-            "What does GAAP call rent collected in advance?",
+            "Do tax basis statements record deferred tax on this?",
             "What do the notes say about differences from GAAP?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-modified-cash-basis.advance-rent-tax-basis.card-plain": 1,
         "far-modified-cash-basis.advance-rent-tax-basis.card-example": 1,
-        "far-modified-cash-basis.advance-rent-tax-basis.card-matters": 1
+        "far-modified-cash-basis.advance-rent-tax-basis.card-matters": 2
       }
     }
   ]

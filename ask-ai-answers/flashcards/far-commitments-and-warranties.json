@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-commitments-and-warranties.favorable-purchase-commitment.card-matters.v1",
+          "id": "far-commitments-and-warranties.favorable-purchase-commitment.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose companies could book gains on good contracts. A business with a weak year could sign a long purchase agreement, watch prices tick up in December, and report a profit without buying or selling a single item. If prices fell in January, the profit would vanish.\n\nInvestors would be looking at income that depends on a price on one particular day. Waiting for the sale keeps an unearned $8,000 out of assets and income. The cost is that a real advantage goes unseen, though the note on commitments gives a careful reader a hint of it.",
+          "text": "Suppose companies could book gains on good contracts. A business with a weak year could sign a long purchase agreement, watch prices tick up in December, and report a profit without buying or selling a single item. If prices fell in January, the profit would vanish.\n\nInvestors would be looking at income that depends on a price on one particular day. Waiting for the sale keeps an unearned gain out of assets and income. The cost is that a real advantage goes unseen, though the note on commitments gives a careful reader a hint of it.",
           "followups": [
             "Why are losses treated differently from gains?",
             "Is this the same idea as a gain contingency?",
             "What does the note say about a favorable contract?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-commitments-and-warranties.favorable-purchase-commitment.card-plain": 1,
         "far-commitments-and-warranties.favorable-purchase-commitment.card-example": 1,
-        "far-commitments-and-warranties.favorable-purchase-commitment.card-matters": 1
+        "far-commitments-and-warranties.favorable-purchase-commitment.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "far-commitments-and-warranties.warranty-rollforward.card-matters.v1",
+          "id": "far-commitments-and-warranties.warranty-rollforward.card-matters.v2",
           "preset": "card-matters",
           "text": "Two mistakes are common, and they push in opposite directions. If the company simply expenses the $42,000 as it is paid, income is $8,000 too high and the liability stays at $30,000, which is $8,000 too low. If it expenses both amounts, income is $42,000 too low.\n\nThe rollforward is a good place to catch trouble. When claims paid keep running above the amounts accrued, the liability shrinks while sales do not, and an analyst will ask whether the company has been setting aside too little to make its profit look better.",
           "followups": [
-            "What does a steadily falling warranty liability suggest?",
+            "What if last year's sales need more repairs than expected?",
             "Which lines must the note's rollforward show?",
             "Does the rollforward cover extended warranties?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "far-commitments-and-warranties.warranty-rollforward.card-plain": 1,
         "far-commitments-and-warranties.warranty-rollforward.card-steps": 1,
-        "far-commitments-and-warranties.warranty-rollforward.card-matters": 1
+        "far-commitments-and-warranties.warranty-rollforward.card-matters": 2
       }
     },
     {
