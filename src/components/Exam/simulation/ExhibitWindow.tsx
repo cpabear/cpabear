@@ -4,11 +4,12 @@ import { placedStyle } from "../placement";
 import { boxInExam, examArea } from "../screen";
 import { GripIcon } from "./icons";
 import {
-  BOTTOM_MARGIN,
   type Edge,
+  type Pane,
   type Rect,
   type Viewport,
   WINDOW_MAX_HEIGHT,
+  bottomMargin,
   resizeBox,
 } from "./layout";
 import { useDrag } from "./useDrag";
@@ -20,6 +21,8 @@ interface ExhibitWindowProps {
   rect: Rect;
   /** The exam's room when the window was put there. */
   room: Viewport;
+  /** The task's place, which depends on the look. */
+  pane: Pane;
   zIndex: number;
   onChange: (rect: Rect) => void;
   onActivate: () => void;
@@ -71,7 +74,7 @@ export function ExhibitWindow(props: ExhibitWindowProps) {
         height: rect.height ?? undefined,
         maxHeight:
           rect.height === null
-            ? `min(${WINDOW_MAX_HEIGHT}px, calc(100cqh - ${rect.top + BOTTOM_MARGIN}px))`
+            ? `min(${WINDOW_MAX_HEIGHT}px, calc(100cqh - ${rect.top + bottomMargin(props.room, props.pane)}px))`
             : undefined,
         zIndex: props.zIndex,
       }}

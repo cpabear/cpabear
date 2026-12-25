@@ -1,0 +1,174 @@
+/* The bar spans the window, not the exam's frame, so it goes by the window's
+   size. --exam-bar, its height, is in custom.css, which paints it before the
+   exam's code has loaded. */
+.bar {
+  display: grid;
+  flex: none;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  column-gap: 12px;
+  box-sizing: border-box;
+  height: var(--exam-bar);
+  padding: 0 16px 0 10px;
+  border-bottom: 1px solid #e3e6e8;
+  background: #ffffff;
+  color: #1f2937;
+  font-family: var(--ifm-font-family-base);
+  letter-spacing: -0.01em;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.bar button {
+  cursor: pointer;
+}
+
+.bar button:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.lead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.close,
+.tool {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+.close {
+  width: 34px;
+  border-radius: 50%;
+}
+
+.close svg,
+.tool svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+
+.title {
+  margin: 0;
+  overflow: hidden;
+  color: inherit;
+  font: 500 15px/1.6 var(--ifm-font-family-base);
+  letter-spacing: -0.01em;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.title > :global(.cpab-code):first-child {
+  margin-right: 2px;
+}
+
+.tools {
+  display: flex;
+  gap: 4px;
+}
+
+.tool {
+  gap: 7px;
+  padding: 0 11px;
+  border-radius: 6px;
+  font: 500 14px/1 var(--ifm-font-family-base);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.tool[aria-pressed="true"] {
+  background: #eceff1;
+}
+
+@media (hover: hover) {
+  .close:hover,
+  .tool:not([aria-pressed="true"]):hover {
+    background: #f3f5f6;
+  }
+}
+
+.views {
+  justify-self: end;
+}
+
+/* Between a phone and a desktop, the names alone, so the title keeps some room. */
+@media (max-width: 900px) {
+  .tool {
+    padding: 0 9px;
+  }
+
+  .tool svg {
+    display: none;
+  }
+}
+
+@media (max-width: 900px), (max-height: 544px) {
+  .bar {
+    grid-template-columns: minmax(0, 1fr) auto auto;
+  }
+}
+
+@media (pointer: coarse) {
+  .close,
+  .tool {
+    height: 40px;
+  }
+
+  .close {
+    width: 40px;
+  }
+}
+
+/* A phone held upright: the tools are a row of their own under the bar, on the
+   page's gray. */
+@media (max-width: 700px) and (min-height: 545px) {
+  .bar {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: calc(var(--exam-bar) - 1px) auto;
+    height: auto;
+    padding: 0 10px 0 6px;
+    border-bottom: 0;
+    background: linear-gradient(
+      #ffffff calc(var(--exam-bar) - 1px),
+      #e3e6e8 calc(var(--exam-bar) - 1px) var(--exam-bar),
+      #f1f3f4 var(--exam-bar)
+    );
+  }
+
+  .tools {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    justify-content: space-between;
+    padding: 5px 0 0;
+  }
+
+  .tool {
+    padding: 0 10px;
+    color: #374151;
+  }
+
+  .tool svg {
+    display: block;
+  }
+
+  .tool[aria-pressed="true"] {
+    background: #e2e6e9;
+  }
+
+  /* Over the lower half of the screen, Ask AI leaves the question the rest. */
+  html[data-ask-ai-half] .tools {
+    display: none;
+  }
+}

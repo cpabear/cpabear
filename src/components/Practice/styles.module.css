@@ -1,25 +1,82 @@
-/* In the study view of a practice set, the way to the exam view, above the
-   set. The practice pages' own styles are in pages.module.css. */
-.viewSwitch button {
+/* The switch between the exam view and the study view (ViewSwitch.tsx), in the
+   exam view's bar and under the title of a practice page. It looks like the
+   reader settings' segments (ReaderSettings/styles.module.css). The practice
+   pages' own styles are in pages.module.css. */
+.views {
+  display: inline-flex;
+  flex: none;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 8px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+[data-theme="dark"] .views {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.views button {
   display: inline-flex;
   align-items: center;
-  gap: 0.3rem;
-  padding: 0;
-  border: none;
+  gap: 6px;
+  height: 27px;
+  margin: 0;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 6px;
   background: none;
-  color: var(--ifm-link-color);
-  font: inherit;
-  font-family: var(--ifm-font-family-base);
-  font-size: 0.875rem;
-  font-weight: 500;
+  color: var(--ifm-color-emphasis-700);
+  font: 500 13px/1 var(--ifm-font-family-base);
+  letter-spacing: -0.01em;
+  white-space: nowrap;
   cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
 }
 
-.viewSwitch button:hover {
-  text-decoration: underline;
+.views svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 1.75;
 }
 
-.viewSwitch button:focus-visible {
+.views button[aria-pressed="true"] {
+  background: #ffffff;
+  color: var(--ifm-font-color-base);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 14%);
+  cursor: default;
+}
+
+[data-theme="dark"] .views button[aria-pressed="true"] {
+  background: var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 40%);
+}
+
+@media (hover: hover) {
+  .views button[aria-pressed="false"]:hover {
+    color: var(--ifm-font-color-base);
+  }
+}
+
+.views button:focus-visible {
   outline: 2px solid var(--ifm-color-primary);
   outline-offset: 1px;
+}
+
+@media (pointer: coarse) {
+  .views button {
+    height: 34px;
+  }
+}
+
+.viewSwitch {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin-bottom: var(--ifm-paragraph-margin-bottom);
+  color: var(--ifm-color-emphasis-700);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.875rem;
 }

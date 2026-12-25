@@ -10,10 +10,10 @@
    right and wrong colors. Admonition fills are faint, so body text keeps at
    least 13:1 on them in light mode and 11:1 in dark mode; every title and
    colored text passes 4.5:1 on its own fill. Keep DESIGN.md in step.
-   The exam view (.exam-frame) stays light in dark mode, so it takes these
-   values again under it, for the explanations it shows after an answer. */
+   The exam view (.exam-screen) stays light in dark mode, so it takes these
+   values again under it. */
 :root,
-.exam-frame {
+.exam-screen {
   --ifm-color-primary: #008940;
   --ifm-color-primary-dark: #007b3a;
   --ifm-color-primary-darker: #007436;
@@ -1189,13 +1189,33 @@ button[data-privacy-choices] {
 
 /* The exam view of a practice set (src/components/Practice/settings.ts) fills the
    window in place of the site. Until its code has loaded, the page shows the
-   bands of its screen: the ribbon, the toolbar over its rule, and the gray
-   behind the question. The colors are the exam's (src/components/Exam). */
+   bar at its top, over its hairline, and the gray behind the question. The
+   colors are the exam view's (src/components/Exam). */
 html[data-practice-view="exam"] {
   color-scheme: light;
+  /* The bar's height (Exam/components/Bar.tsx), which is lower on a phone on
+     its side. The exam has the room under it. */
+  --exam-bar: 56px;
+}
+
+@media (max-height: 544px) {
+  html[data-practice-view="exam"] {
+    --exam-bar: 44px;
+  }
 }
 
 html[data-practice-view="exam"] body {
+  background: linear-gradient(
+      #ffffff calc(var(--exam-bar) - 1px),
+      #e3e6e8 calc(var(--exam-bar) - 1px) var(--exam-bar),
+      #f1f3f4 var(--exam-bar)
+    )
+    no-repeat #f1f3f4;
+}
+
+/* In the CPA exam's look: the ribbon, the toolbar over its rule, and a gray of
+   its own. */
+html[data-exam-look="exam"][data-practice-view="exam"] body {
   background: linear-gradient(
       #043a4e 38px,
       #ffffff 38px 114px,
@@ -1207,7 +1227,7 @@ html[data-practice-view="exam"] body {
 
 /* On a phone the two bands are other heights (exam.css). */
 @media (max-width: 700px) {
-  html[data-practice-view="exam"] body {
+  html[data-exam-look="exam"][data-practice-view="exam"] body {
     background-image: linear-gradient(
       #043a4e 40px,
       #ffffff 40px 97px,
@@ -1231,12 +1251,20 @@ html[data-ask-ai-half] .main-wrapper {
    be a phone's, Ask AI is a bottom sheet over the exam (AskAI/Panel.tsx), and
    the exam keeps the window. */
 html[data-practice-view="exam"] {
-  --ask-ai-room: 44rem;
+  --ask-ai-room: 44.75rem;
 }
 
 .exam-frame {
   margin-right: var(--ask-ai-right);
   margin-left: var(--ask-ai-left);
+}
+
+/* Beside the question's card, the panel is a card too, set in from the edge of
+   the window (AskAI/panel.module.css). */
+@media (min-width: 1080px) {
+  html[data-ask-ai-panel="open"]:not([data-exam-look="exam"]) .exam-frame {
+    margin-right: calc(var(--ask-ai-right) + 12px);
+  }
 }
 
 @media (max-width: 1079px) {

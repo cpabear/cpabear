@@ -31,6 +31,8 @@ import {
   type PracticeChapter,
 } from "./session";
 import {
+  setExamLook,
+  useExamLook,
   usePracticeKind,
   usePracticeLength,
   useRandomOrder,
@@ -58,6 +60,7 @@ export default function PracticeSectionPage({
   sectionId: string;
 }): React.JSX.Element {
   const { code, name } = examSection(sectionId);
+  const look = useExamLook();
   const section = catalog.find((s) => s.id === sectionId)!;
   const history = useHistory();
   const isBrowser = useIsBrowser();
@@ -127,6 +130,13 @@ export default function PracticeSectionPage({
         />
         <p className={styles.note}>
           The exam view is not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
+          <br />
+          {look === "exam"
+            ? "It is laid out like the CPA exam's own screen."
+            : "It can also be laid out like the CPA exam's own screen."}{" "}
+          <button type="button" onClick={() => setExamLook(look === "exam" ? "book" : "exam")}>
+            {look === "exam" ? "Use the CPA Bear layout" : "Use the CPA exam layout"}
+          </button>
         </p>
         <Dock
           name={chapters.length > 0 ? picksName(catalog, picks) : null}

@@ -15,7 +15,7 @@ import clsx from "clsx";
 import { number } from "@site/src/components/ChapterPicker/picks";
 import InfoTip from "@site/src/components/InfoTip";
 import Switch from "@site/src/components/Switch";
-import { BookThumbnail, ExamThumbnail } from "./thumbnails";
+import { BookThumbnail, ExamThumbnail, TestThumbnail } from "./thumbnails";
 import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "./session";
 import {
   setPracticeKind,
@@ -24,30 +24,48 @@ import {
   setRandomOrder,
   setTextbookQuestions,
   setTypedCount,
+  useExamLook,
   usePracticeKind,
   usePracticeLength,
   usePracticeView,
   useRandomOrder,
   useTextbookQuestions,
   useTypedCount,
+  type ExamLook,
   type PracticeView,
 } from "./settings";
 import styles from "./pages.module.css";
 
-const VIEWS: { id: PracticeView; name: string; about: string; Thumbnail: () => ReactNode }[] = [
-  {
-    id: "exam",
-    name: "Exam view",
-    about: "Laid out like the CPA exam, with its tools",
-    Thumbnail: ExamThumbnail,
-  },
-  {
-    id: "book",
-    name: "Study view",
-    about: "One page to scroll, with no clock",
-    Thumbnail: BookThumbnail,
-  },
-];
+type View = { id: PracticeView; name: string; about: string; Thumbnail: () => ReactNode };
+
+const STUDY_VIEW: View = {
+  id: "book",
+  name: "Study view",
+  about: "Every question on one page to scroll",
+  Thumbnail: BookThumbnail,
+};
+
+/** The views to pick from. The exam view shows the look the reader has. */
+const VIEWS: Record<ExamLook, View[]> = {
+  book: [
+    {
+      id: "exam",
+      name: "Exam view",
+      about: "One at a time, with the exam's tools",
+      Thumbnail: TestThumbnail,
+    },
+    STUDY_VIEW,
+  ],
+  exam: [
+    {
+      id: "exam",
+      name: "Exam view",
+      about: "Laid out like the CPA exam, with its tools",
+      Thumbnail: ExamThumbnail,
+    },
+    STUDY_VIEW,
+  ],
+};
 
 type Option<T extends string> = {
   value: T;
@@ -81,12 +99,13 @@ export default function PracticeOptions({
   unit: string;
 }): React.JSX.Element {
   const view = usePracticeView();
+  const look = useExamLook();
   const kind = usePracticeKind();
   const group = useId();
   return (
     <div className={styles.options}>
       <div className={styles.views} role="radiogroup" aria-label="View">
-        {VIEWS.map(({ id, name, about, Thumbnail }) => (
+        {VIEWS[look].map(({ id, name, about, Thumbnail }) => (
           <label key={id} className={styles.view}>
             <input
               type="radio"

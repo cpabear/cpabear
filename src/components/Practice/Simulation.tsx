@@ -33,7 +33,7 @@ import type {
   RichText,
   TbsQuestion,
 } from "@site/src/components/Exam/simulation/types";
-import { keepWork, takeWork } from "./keptWork";
+import { keepWork, useKeptWork } from "./keptWork";
 import styles from "./simulation.module.css";
 
 // A task-based simulation in the study view: the task the exam view shows
@@ -64,7 +64,7 @@ export default function Simulation({
 }): React.JSX.Element {
   const { id } = question;
   // What the reader had entered, back from signing in to Ask AI.
-  const [kept] = useState(() => takeWork<SimulationWork>(id));
+  const kept = useKeptWork<SimulationWork>(id);
   const [responses, setResponses] = useState<Responses>(kept?.responses ?? {});
   const [checked, setChecked] = useState(kept?.checked ?? false);
   useEffect(() => {

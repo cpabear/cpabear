@@ -1,5 +1,6 @@
 /*
- * The exam interface. Dimensions are in px on purpose: the screen this follows
+ * The exam interface in the CPA exam's look. book.css sets the book's look, the
+ * default, over it. Dimensions are in px on purpose: the screen this follows
  * is a fixed desktop layout, and every number here was measured against it at
  * 1920x1080. It keeps that layout on tablets, and the end of the file
  * rearranges it for phones, which the exam itself does not run on.
@@ -12,14 +13,27 @@
  * (github.com/cpabear/testbank).
  */
 
+/* The window, in place of the site: the bar of the book's look, if it has that,
+   over the exam's room. */
+.exam-screen {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+}
+
+.exam-screen[hidden] {
+  display: none;
+}
+
 /*
- * The room the exam has: the window, less the Ask AI panel beside it
- * (custom.css). The floating windows are placed in it, and the container
+ * The room the exam has: the window, less the bar over it and the Ask AI panel
+ * beside it (custom.css). The floating windows are placed in it, and the container
  * queries and the cqw and cqh units below measure it, as screen.ts does.
  */
 .exam-frame {
   position: relative;
-  height: 100dvh;
+  flex: 1;
+  min-height: 0;
   overflow: clip;
   contain: layout;
   container: exam / size;
@@ -28,10 +42,6 @@
      reset.css gives the exam others under the same names. */
   --exam-book-link: var(--ifm-color-primary);
   --exam-book-font: var(--ifm-font-family-base);
-}
-
-.exam-frame[hidden] {
-  display: none;
 }
 
 .exam {
@@ -75,7 +85,7 @@
 }
 
 .exam :focus-visible {
-  outline: 1px dotted var(--exam-teal);
+  outline: var(--exam-focus, 1px dotted var(--exam-teal));
   outline-offset: 1px;
 }
 
@@ -1410,6 +1420,10 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 }
 
 /* The way back to the topics on a phone, where they are not in view. */
+.exam .exam-help__look {
+  margin-top: 4px;
+}
+
 .exam .exam-help__back {
   display: none;
   margin: 0 0 10px;

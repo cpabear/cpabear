@@ -28,7 +28,7 @@ import {
   type PageContent,
 } from "./textbook";
 import { showContents } from "./contents";
-import ViewSwitch from "./ViewSwitch";
+import { StudyViewSwitch } from "./ViewSwitch";
 
 /** The exam's screen loads with the first set the reader opens in it. */
 const ExamShell = lazy(() => import("@site/src/components/Exam/ExamShell"));
@@ -135,7 +135,7 @@ export default function PracticeSet({ children, loadChapter }: PracticeSetProps)
 
   return (
     <>
-      <ViewSwitch testOpened={opened} />
+      <StudyViewSwitch testOpened={opened} />
       {page}
       {chapterPage && !chapter ? (
         <PageReader

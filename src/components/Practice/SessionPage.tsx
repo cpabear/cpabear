@@ -19,7 +19,7 @@ import { durationOf } from "@site/src/components/Exam/types";
 import { examSection } from "@site/src/components/sections";
 import { indexes } from "./data";
 import { useExamScreen, useSwitchView } from "./examScreen";
-import { keepWork, takeWork } from "./keptWork";
+import { keepWork, useKeptWork } from "./keptWork";
 import { useQuestionStore } from "./questionStore";
 import { usePracticeRecord } from "./record";
 import {
@@ -124,8 +124,9 @@ function PracticeSession({ session }: { session: Session }): React.JSX.Element {
 
   /** The question the page goes to: the one its address names, or coming back
    *  from the exam view, or from signing in to Ask AI. */
+  const keptPlace = useKeptWork<string>("place");
   const [target, setTarget] = useState(
-    () => takeWork<string>("place") ?? readPlace(window.location.hash.slice(1)),
+    () => keptPlace ?? readPlace(window.location.hash.slice(1)),
   );
   const place = useRef(target);
   const record = usePracticeRecord(session.url, total, () => place.current);

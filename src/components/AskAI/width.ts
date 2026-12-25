@@ -15,7 +15,7 @@ const MAX_REM = 60;
 /** The room, in rem, kept beside the panel: for the chapter and the folded
  *  sidebar's rail, or for the exam's screen, which is laid out for a phone
  *  with less. custom.css has the same as --ask-ai-room. */
-const ROOM_REM = { page: 36, exam: 44 };
+const ROOM_REM = { page: 36, exam: 44.75 };
 
 function rem(): number {
   return parseFloat(getComputedStyle(document.documentElement).fontSize) || 16;

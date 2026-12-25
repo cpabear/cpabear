@@ -22,7 +22,7 @@ import { pageBottom } from "@site/src/components/AskAI/sheet";
 import { ASK_AI_NAME, toggleAskAI, useAskAI } from "@site/src/components/AskAI/store";
 import { number } from "@site/src/components/ChapterPicker/picks";
 import type { StudyCard } from "./session";
-import { takeTurned, useAskAi } from "./useAskAi";
+import { useAskAi, useKeptTurned } from "./useAskAi";
 import styles from "./study.module.css";
 
 /**
@@ -104,10 +104,8 @@ const readTurned = (): string | null => window.history.state?.[TURNED] ?? null;
 function useTurned(card: StudyCard): [boolean, () => void] {
   const history = useHistory();
   const { key: entry } = useLocation();
-  const [turned, setTurned] = useState(() => {
-    const kept = takeTurned();
-    return { entry, card: readTurned() ?? kept };
-  });
+  const keptCard = useKeptTurned();
+  const [turned, setTurned] = useState(() => ({ entry, card: readTurned() ?? keptCard }));
   if (turned.entry !== entry) {
     // Shuffling changes the entry and stays on the card, as it is.
     const kept = turned.card === card.key ? turned.card : null;

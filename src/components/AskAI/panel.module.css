@@ -35,14 +35,27 @@
   display: none;
 }
 
-/* Beside the exam, which is light in both modes, the panel keeps the reader's
-   mode. */
+/* Beside the exam in the CPA exam's look, which is light in both modes, the
+   panel keeps the reader's mode. (The other look makes it light too:
+   Exam/useLightMode.ts.) */
 .aside[data-exam] {
   color-scheme: light;
 }
 
 [data-theme="dark"] .aside[data-exam] {
   color-scheme: dark;
+}
+
+/* In the exam view's own look, the panel is a card like the question's, under
+   the bar, which spans the window (custom.css leaves it the room). */
+html:not([data-exam-look="exam"]) .aside[data-exam] {
+  top: calc(var(--exam-bar) + 12px);
+  right: 12px;
+  bottom: 12px;
+  border-radius: 8px;
+  box-shadow:
+    0 0 0 1px rgb(17 24 39 / 5%),
+    0 1px 3px rgb(17 24 39 / 9%);
 }
 
 /* The handle along the panel's inner edge that drags it wider or narrower

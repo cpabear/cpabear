@@ -1,29 +1,41 @@
 import { type ReactNode, useState } from "react";
 
+import { setExamLook, useExamLook } from "@site/src/components/Practice/settings";
 import { useSmallScreen } from "../screen";
 
 interface Topic {
+  /** As the CPA exam's look has it, with capitals. */
   title: string;
+  /** As the book's look has it. */
+  bookTitle: string;
   body: ReactNode;
   /** What a phone shows in its place. */
   phoneBody?: ReactNode;
 }
 
-/** Help for this practice interface. Written for it; not the exam's own help text. */
-const TOPICS: Topic[] = [
+/** Help for this practice interface. Written for it; not the exam's own help
+ *  text. The book's look (`book`) has no clock, and its controls are elsewhere. */
+const topicsFor = (book: boolean): Topic[] => [
   {
     title: "Navigating the Exam",
+    bookTitle: "Finding your way",
     body: (
       <>
         <p>
-          A practice test is one testlet of multiple-choice questions, task-based simulations, or
-          both, which you work one at a time. There is nothing to submit: a question shows its result
-          as soon as you answer it, and a simulation has its answer among its exhibits.
+          {book
+            ? "A practice test is multiple-choice questions, task-based simulations, or both, which you work one at a time."
+            : "A practice test is one testlet of multiple-choice questions, task-based simulations, or both, which you work one at a time."}{" "}
+          There is nothing to submit: a question shows its result as soon as you answer it, and a
+          simulation has its answer among its exhibits.
         </p>
         <p>Move between questions in any order:</p>
         <ul>
           <li>Select a question number above the question. On a phone, swipe the row of numbers.</li>
-          <li>Use the arrows above or below the question to go back or forward one.</li>
+          <li>
+            {book
+              ? "Use Previous and Next, at the foot of the question."
+              : "Use the arrows above or below the question to go back or forward one."}
+          </li>
           <li>Open the Overview and select any question from the list.</li>
         </ul>
         <p>
@@ -32,14 +44,15 @@ const TOPICS: Topic[] = [
           submitted.
         </p>
         <p>
-          Close Practice Test, at the top right, takes you back to the practice page. Your answers
-          are not kept.
+          {book ? "The x at the top left" : "Close Practice Test, at the top right,"} takes you back
+          to the practice page. Your answers are not kept.
         </p>
       </>
     ),
   },
   {
     title: "Exam Time Remaining",
+    bookTitle: "Time remaining",
     body: (
       <>
         <p>
@@ -62,6 +75,7 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Multiple Choice Questions",
+    bookTitle: "Multiple-choice questions",
     body: (
       <>
         <p>
@@ -73,19 +87,21 @@ const TOPICS: Topic[] = [
           The result shows at once, as it does in the textbook: the correct choice is marked in
           green and, if you chose a different one, yours in red. What each choice gets right or
           wrong is under it, with questions you can ask Ask AI under yours, and an explanation of
-          the whole question follows. To answer again, select Try Again, or Reset Question after a
-          correct answer.
+          the whole question follows. To answer again, select{" "}
+          {book ? "Try again, or Reset question" : "Try Again, or Reset Question"} after a correct
+          answer.
         </p>
         <p>
           The exam shows no results, and there you can change an answer until you submit the
           testlet. It has no penalty for a wrong answer, so do not leave a question blank.
         </p>
-        <p>A question number shown in lighter type has been answered.</p>
+        <p>A question number shown in {book ? "gray" : "lighter type"} has been answered.</p>
       </>
     ),
   },
   {
     title: "Task-Based Simulations",
+    bookTitle: "Task-based simulations",
     body: (
       <>
         <p>
@@ -100,8 +116,9 @@ const TOPICS: Topic[] = [
         </ul>
         <p>
           When you are done, select Show Correct Answer, the last of the exhibits. It says how many of
-          your responses are right, marks each one, and explains the answers. Start Over, under the
-          task, then clears your responses. The exam has neither.
+          your responses are right, marks each one, and explains the answers.{" "}
+          {book ? "Start over, at the foot of the task," : "Start Over, under the task,"} then clears
+          your responses. The exam has neither.
         </p>
         <p>
           Each response counts on its own, so give one for every cell, even if you are not sure.
@@ -111,6 +128,7 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Exhibits",
+    bookTitle: "Exhibits",
     phoneBody: (
       <p>
         The documents a simulation is based on are listed above the task; swipe the list for more. Each
@@ -130,7 +148,8 @@ const TOPICS: Topic[] = [
             overlaps them so every title shows, and tile places them side by side.
           </li>
           <li>
-            Close a window with the button in its corner, or all of them with close all exhibits.
+            Close a window with the button in its corner, or all of them with{" "}
+            {book ? "Close all" : "close all exhibits"}.
           </li>
         </ul>
         <p>
@@ -146,6 +165,7 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Entering Numbers",
+    bookTitle: "Entering numbers",
     body: (
       <>
         <p>
@@ -166,6 +186,7 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Document Review",
+    bookTitle: "Document review",
     body: (
       <>
         <p>
@@ -191,6 +212,7 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Journal Entries",
+    bookTitle: "Journal entries",
     body: (
       <>
         <p>
@@ -208,37 +230,42 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Reminders",
+    bookTitle: "Reminders",
     body: (
       <>
         <p>
-          Select the flag beside the large question number to set a reminder on a question you want
-          to come back to. Select it again to remove the reminder.
+          Select the {book ? "bookmark beside" : "flag beside the large"} question number to set a
+          reminder on a question you want to come back to. Select it again to remove the reminder.
         </p>
         <p>
-          A flagged question shows a small flag beside its number in the row above the question and
-          in the Overview. A reminder is only a note to yourself.
+          {book
+            ? "Its number is then highlighted in the row above the question and in the Overview."
+            : "A flagged question shows a small flag beside its number in the row above the question and in the Overview."}{" "}
+          A reminder is only a note to yourself.
         </p>
       </>
     ),
   },
   {
     title: "Overview",
+    bookTitle: "Overview",
     body: (
       <>
         <p>
           The Overview lists every question in the test with the start of its text, and a
-          simulation with the start of its task. Use it to see at a glance which questions you have answered and which you have flagged, then
-          select a row to go to that question.
+          simulation with the start of its task. Use it to see at a glance which questions you have
+          answered and which have a reminder, then select a row to go to that question.
         </p>
       </>
     ),
   },
   {
     title: "Calculator",
+    bookTitle: "Calculator",
     body: (
       <>
         <p>
-          Select Calc. to open the calculator. Drag it by its title bar to move it. It closes when
+          Select {book ? "Calculator" : "Calc."} to open the calculator. Drag it by its title bar to move it. It closes when
           you move to another question, but keeps its numbers: open it again and the display,
           memory and tape are as you left them. The exam clears it at the end of each testlet.
         </p>
@@ -284,8 +311,8 @@ const TOPICS: Topic[] = [
         <p>
           While the calculator is open and selected you can also type: digits, the point, + - * /
           and %, Enter or = for =, and Backspace. Delete clears the display but keeps the operation
-          you chose. Close the calculator with its × button or the Calc. button: Escape does not
-          close it.
+          you chose. Close the calculator with the button in its corner or the{" "}
+          {book ? "Calculator" : "Calc."} button: Escape does not close it.
         </p>
         <p>
           Before you use the keypad, check that Num Lock is on. While it is off, the digits do
@@ -307,6 +334,7 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Spreadsheet",
+    bookTitle: "Spreadsheet",
     phoneBody: (
       <p>
         The exam has a spreadsheet for your own calculations. It needs more room than a phone has, so
@@ -319,7 +347,7 @@ const TOPICS: Topic[] = [
           Select Spreadsheet to open a blank workbook for your own calculations. Nothing in it is
           graded. Drag it by its title bar to move it, and by any edge or corner to resize it. It
           stays open as you move between questions, and one workbook serves every question in the
-          test. Save &amp; Close puts it away with its contents, which stay until you leave the
+          test. {book ? "Save & close" : "Save & Close"} puts it away with its contents, which stay until you leave the
           practice test. On the exam, each testlet starts with a blank workbook.
         </p>
         <p>
@@ -440,45 +468,56 @@ const TOPICS: Topic[] = [
   },
   {
     title: "Ask AI",
+    bookTitle: "Ask AI",
     body: (
       <>
         <p>
-          Ask AI, at the right of the toolbar, is a study assistant. It opens beside the test and
-          reads the question on your screen, your answer to it and, for a simulation, its exhibits
-          and your responses so far. Pick a suggested question or type your own. Drag the
-          left edge of its panel to make it wider or narrower.
+          Ask AI, at the {book ? "top right of the question" : "right of the toolbar"}, is a study
+          assistant. It opens beside the test and reads the question on your screen, your answer to
+          it and, for a simulation, its exhibits and your responses so far. Pick a suggested question
+          or type your own. Drag the left edge of its panel to make it wider or narrower.
         </p>
         <p>
-          It does not give away an answer unless you ask for it. The clock keeps running while it is
-          open. The exam has nothing like it.
+          It does not give away an answer unless you ask for it.
+          {book ? null : " The clock keeps running while it is open."} The exam has nothing like it.
         </p>
       </>
     ),
     phoneBody: (
       <>
         <p>
-          Ask AI, at the right of the toolbar, is a study assistant. It opens over the lower half of
-          the screen, with the question above it, and reads that question, your answer to it and,
-          for a simulation, its exhibits and your responses so far. Pick a suggested question or
-          type your own. Drag the panel up for more room, and down to close it.
+          Ask AI, at the {book ? "top right of the question" : "right of the toolbar"}, is a study
+          assistant. It opens over the lower half of the screen, with the question above it, and
+          reads that question, your answer to it and, for a simulation, its exhibits and your
+          responses so far. Pick a suggested question or type your own. Drag the panel up for more
+          room, and down to close it.
         </p>
         <p>
-          It does not give away an answer unless you ask for it. The clock keeps running while it is
-          open. The exam has nothing like it.
+          It does not give away an answer unless you ask for it.
+          {book ? null : " The clock keeps running while it is open."} The exam has nothing like it.
         </p>
       </>
     ),
   },
   {
     title: "Study View",
+    bookTitle: "Study view",
     body: (
       <>
-        <p>
-          Study View, at the top right, shows the same questions one after another on a page that you
-          scroll, without the clock, the calculator or the spreadsheet. The test waits while you are
-          away: Exam view, at the top of that page, brings you back to it with your answers and the
-          time you had left.
-        </p>
+        {book ? (
+          <p>
+            Study, at the top right, shows the same questions one after another on a page that you
+            scroll, without the calculator or the spreadsheet. The test waits while you are away:
+            Exam, at the top of that page, brings you back to it as you left it.
+          </p>
+        ) : (
+          <p>
+            Study View, at the top right, shows the same questions one after another on a page that
+            you scroll, without the clock, the calculator or the spreadsheet. The test waits while
+            you are away: Exam, at the top of that page, brings you back to it with your answers and
+            the time you had left.
+          </p>
+        )}
         <p>
           Practice opens in the view you used last. You can also choose it on the practice page
           of each exam section.
@@ -487,37 +526,82 @@ const TOPICS: Topic[] = [
     ),
   },
   {
-    title: "About This Practice Test",
-    body: (
+    title: "CPA Exam Layout",
+    bookTitle: "CPA exam layout",
+    body: book ? (
       <>
         <p>
-          This is an independent study tool, part of the CPA Bear textbook. Its layout
-          follows the exam so that the screen is familiar on exam day, but it is not affiliated with
-          or endorsed by the AICPA, NASBA or Prometric, and its questions are written for practice.
+          You can also practice on a screen laid out like the CPA exam&apos;s own, to get used to it
+          before exam day. It has the exam&apos;s ribbon and toolbar, its type and colors, and a
+          clock that counts down a minute and a half for each question and 18 minutes for each
+          simulation.
         </p>
+        <p>
+          The questions and the tools are the same, and your answers stay as they are. To come back
+          to this layout, open this page of the Help again.
+        </p>
+        <LookButton look="exam">Use the CPA exam layout</LookButton>
       </>
+    ) : (
+      <>
+        <p>
+          This screen is laid out like the CPA exam&apos;s own. CPA Bear&apos;s layout is simpler: one
+          bar at the top, no clock, and Ask AI beside the question.
+        </p>
+        <p>The questions and the tools are the same, and your answers stay as they are.</p>
+        <LookButton look="book">Use the CPA Bear layout</LookButton>
+      </>
+    ),
+  },
+  {
+    title: "About This Practice Test",
+    bookTitle: "About this practice test",
+    body: (
+      <p>
+        This is an independent study tool, part of the CPA Bear textbook.{" "}
+        {book ? "Its tools follow the exam's so that they are" : "Its layout follows the exam so that the screen is"}{" "}
+        familiar on exam day, but it is not affiliated with or endorsed by the AICPA, NASBA or
+        Prometric, and its questions are written for practice.
+      </p>
     ),
   },
 ];
 
+/** Changes the look of the test on the screen, with Help still open on it. */
+function LookButton({ look, children }: { look: "book" | "exam"; children: ReactNode }) {
+  return (
+    <button type="button" className="exam-button exam-help__look" onClick={() => setExamLook(look)}>
+      {children}
+    </button>
+  );
+}
+
+const TOPICS = {
+  book: topicsFor(true).filter(({ title }) => title !== "Exam Time Remaining"),
+  exam: topicsFor(false),
+};
+
 export function HelpWindow() {
   // Opens on a bare title page, with no topic chosen yet.
-  const [selected, setSelected] = useState<number | null>(null);
-  const topic = selected === null ? null : TOPICS[selected];
+  const [selected, setSelected] = useState<string | null>(null);
+  const look = useExamLook();
+  const topics = TOPICS[look];
+  const name = (t: Topic) => (look === "book" ? t.bookTitle : t.title);
+  const topic = topics.find(({ title }) => title === selected) ?? null;
   const small = useSmallScreen();
   return (
     // A phone has room for the topics or for one of them (exam.css).
     <div className={`exam-help${topic ? " exam-help--open" : ""}`}>
       <nav className="exam-help__topics" aria-label="Help topics">
         <ul>
-          {TOPICS.map((t, i) => (
+          {topics.map((t) => (
             <li key={t.title}>
               <button
                 type="button"
-                aria-current={i === selected ? "page" : undefined}
-                onClick={() => setSelected(i)}
+                aria-current={t === topic ? "page" : undefined}
+                onClick={() => setSelected(t.title)}
               >
-                {t.title}
+                {name(t)}
               </button>
             </li>
           ))}
@@ -528,7 +612,7 @@ export function HelpWindow() {
         <button type="button" className="exam-help__back" onClick={() => setSelected(null)}>
           All topics
         </button>
-        <h2>{topic ? topic.title : "Practice Test Help"}</h2>
+        <h2>{topic ? name(topic) : look === "book" ? "Help" : "Practice Test Help"}</h2>
         {topic ? ((small && topic.phoneBody) || topic.body) : <p>Select a topic from the list.</p>}
       </article>
     </div>
