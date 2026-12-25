@@ -118,6 +118,16 @@
   line-height: 1;
 }
 
+/* The wordmark, "CPABEAR" with the logo (src/components/Wordmark), in the
+   navbar, the footer, and the sign-in pages: Archivo at its normal width.
+   Each place sets its own size. */
+.cpab-wordmark {
+  font-family: Archivo, var(--ifm-font-family-base);
+  font-weight: 500;
+  letter-spacing: 0.08rem;
+  white-space: nowrap;
+}
+
 @media (max-width: 1440px) {
   :root {
     --doc-sidebar-width: 240px;
@@ -606,8 +616,8 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 }
 
 /* Navbar logo: the 3D bear on its broomstick, at 2.5rem, a step larger
-   than Infima's 2rem, with the book's name beside it in Inter at 600 and
-   18px, as in the sign-in pages' lockup. */
+   than Infima's 2rem, with the wordmark beside it at 18px, as in the sign-in
+   pages' lockup (src/theme/Navbar/Logo). */
 .navbar__logo {
   height: 2.5rem;
   margin-right: 0.5rem;
@@ -620,8 +630,20 @@ svg[id^="mermaid-svg"] .edgeLabel foreignObject {
 .navbar__title {
   color: var(--ifm-font-color-base);
   font-size: 1.125rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
+}
+
+/* Smaller on narrow phones, so it stays clear of the buttons beside it, here
+   and in the drawer. */
+@media (max-width: 374px) {
+  .navbar__title {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .navbar__title {
+    font-size: 0.875rem;
+  }
 }
 
 /* Phone navbar: the drawer toggle is a 2rem round icon button like the

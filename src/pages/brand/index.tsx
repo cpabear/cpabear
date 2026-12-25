@@ -5,13 +5,14 @@ import Link from "@docusaurus/Link";
 import { useBaseUrlUtils } from "@docusaurus/useBaseUrl";
 import { Check, Copy, Download, X } from "lucide-react";
 import SectionCode from "@site/src/components/SectionCode";
+import Wordmark from "@site/src/components/Wordmark";
 import styles from "./brand.module.css";
 
 // The brand guidelines (/brand), linked in the footer: how to write the
 // name, show the logo, and use the colors, type, and bears. It is the public
 // side of DESIGN.md, so keep the two in step, and keep what it says about
-// permission in step with /license. The wordmark and profile pictures in
-// brand/ are left out while they show the earlier logo.
+// permission in step with /license. The profile pictures in brand/ are left
+// out while they show the earlier logo.
 
 const ISSUES = "https://github.com/cpabear/cpabear/issues";
 
@@ -231,12 +232,12 @@ function LogoFiles({
   );
 }
 
-/** The logo with the name beside it, as in the navbar. */
+/** The logo with the wordmark beside it, as in the navbar. */
 function Lockup({ backdrop }: { backdrop: Backdrop }) {
   return (
     <span className={styles.lockup}>
       <Logo backdrop={backdrop} className={styles.lockupLogo} />
-      <span className={styles.lockupName}>CPA Bear</span>
+      <Wordmark className={styles.lockupName} />
     </span>
   );
 }
@@ -347,10 +348,12 @@ export default function Brand(): React.JSX.Element {
 
         <Section id="name" title="Name">
           <p>
-            The name is <strong>CPA Bear</strong>: two words, with CPA in
-            capitals and a capital B. Do not run it together (CPABear), set it
-            in all capitals (CPA BEAR), or shorten it to "the Bear". Only the
-            web address, cpabear.com, is one lowercase word.
+            In a sentence, the name is <strong>CPA Bear</strong>: two words,
+            with CPA in capitals and a capital B. Do not run it together
+            (CPABear), set it in all capitals (CPA BEAR), or shorten it to "the
+            Bear". Only the wordmark that goes with the logo is one word in
+            capitals, and only the web address, cpabear.com, is one lowercase
+            word.
           </p>
           <dl className={styles.phrases}>
             <div>
@@ -405,10 +408,12 @@ export default function Brand(): React.JSX.Element {
             dark backgrounds. The polar bear's file works on both.
           </p>
 
-          <h3 className={styles.subheading}>With the name</h3>
+          <h3 className={styles.subheading}>With the wordmark</h3>
           <p>
-            Beside the logo, the name is in Inter at weight 600. Its type size
-            is 45% of the bear's height, and the gap between them is 20%.
+            With the logo, the name is one word in capitals, in{" "}
+            <Link href="https://fonts.google.com/specimen/Archivo">Archivo</Link> at weight 500
+            with open letter spacing, 7% of the type size. Beside the bear, its type size is 45% of
+            the bear's height, and the gap between them is 20%.
           </p>
           <div className={styles.pair}>
             <div className={styles.panel} data-backdrop="light">
@@ -486,8 +491,8 @@ export default function Brand(): React.JSX.Element {
 
         <Section id="type" title="Typefaces">
           <p>
-            Two open-source typefaces, and a third for the exam sections' codes,
-            all free to use under the SIL Open Font License.
+            Two open-source typefaces, and a third for the wordmark and the exam
+            sections' codes, all free to use under the SIL Open Font License.
           </p>
           <div className={styles.pair}>
             <div>
@@ -513,7 +518,8 @@ export default function Brand(): React.JSX.Element {
             The six sections' codes, such as <SectionCode>FAR</SectionCode> and{" "}
             <SectionCode>AUD</SectionCode>, are always in{" "}
             <Link href="https://fonts.google.com/specimen/Archivo">Archivo</Link> Expanded, at the
-            size and weight of the text around them. Nothing else is.
+            size and weight of the text around them. The wordmark is in Archivo too, at its
+            normal width. Nothing else is.
           </p>
           <p>
             Write labels in sentence case with normal letter spacing. Capitals

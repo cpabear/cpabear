@@ -64,7 +64,7 @@
   max-width: 28rem;
 }
 
-/* The lockup: the logo bear and the name, which lean apart a little on
+/* The lockup: the logo bear and the wordmark, which lean apart a little on
    hover, as Dataslope's do. */
 .brand {
   display: flex;
@@ -88,8 +88,6 @@
 
 .brandName {
   font-size: 1.125rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
   transition: transform 0.2s;
 }
 

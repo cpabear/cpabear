@@ -219,7 +219,7 @@ The other way around, `custom.css` repeats four of the exam view's colors, in th
 
 ### The bear
 
-The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. The website shows its 3D version, the beam diagram's logo bear, in the navbar, the footer, and the sign-in pages (`static/img/cpabear-logo-3d.webp`), and in the favicons (see the Logo rule in AGENTS.md). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The wordmark and profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
+The logo is a bear in a witch's hat riding a broomstick, flying to the right, with the broom's bristles trailing at the lower left (`brand/bears/bear-213-broomstick.svg`). It is one solid shape with the details cut out, so it can be drawn in any single color. The website shows its 3D version, the beam diagram's logo bear, in the navbar, the footer, and the sign-in pages (`static/img/cpabear-logo-3d.webp`), and in the favicons (see the Logo rule in AGENTS.md). Its black hat would sit close to the page color in dark mode, so dark mode has a copy with a light rim on the hat (`cpabear-logo-3d-dark.webp`): the hat's pixels within 40 pixels of the background, in the 1024px render, are blended toward `#c9d2dc`, by up to 90% at the edge and less further in, so the rim follows the hat's outline and leaves its inside black. Remake it the same way if the logo is regenerated. The profile pictures below still show the earlier logo, the bear playing a harp, until they are rebuilt with this one.
 
 ### Logo files
 
@@ -241,25 +241,21 @@ The one-color files are the path of `brand/bears/bear-213-broomstick.svg` withou
 
 The full-color WebP files are the largest renders in the repository, about 900px on the long side: they are masters and downloads, so they are kept at full size rather than at twice the size shown. Each is a 1024px render trimmed to its art, and the brown bear's is a redraw of `static/img/home/sections/bear-hub.webp`, whose own large render was not kept. The dark files follow the rule for the rim above, on the dark parts that touch the background. The full-color SVG files are traced from those renders: the fur's texture is smoothed away with the edges kept, the shading is reduced to 72 colors, each area of color becomes a path, and the bear's outline, traced on its own from the alpha channel, clips them all, so the edge stays clean at any size. They hold paths only, with no embedded image, at about 300 to 400 KB each, so pages show the WebP files instead.
 
-Keep a quarter of the bear's height clear on every side, and show the 3D bear at 32px tall or more and the one-color bear at 24px or more; the favicons are the only exception. With the name beside it, as in the navbar, the name is Inter at 600 with -0.025em letter spacing, its type size 45% of the bear's height, and the gap 20%.
+Keep a quarter of the bear's height clear on every side, and show the 3D bear at 32px tall or more and the one-color bear at 24px or more; the favicons are the only exception.
 
 ### Wordmark
 
-The wordmark sets "CPA" on the left, the bear in the middle, and "Bear" on the right, all in black (`#000000`), for videos, slides, and other materials outside the website. It is not used on the site.
+The wordmark is the name as it goes with the logo: `CPABEAR`, one word in capitals, in [Archivo](https://fonts.google.com/specimen/Archivo) at its normal width and weight 500, with open letter spacing. It is used with the logo and nowhere else: in a sentence, a title, or a label, the name is "CPA Bear".
+
+- **On the site** (`src/components/Wordmark`), the letter spacing is 0.08rem at every size: 18px beside the bear in the navbar and on the sign-in pages, and 16px under it in the footer, 1rem below the bear.
+- **Anywhere larger,** such as the brand page, the social card, or a slide, scale the navbar's pair as a whole: the type size is 45% of the bear's height, the letter spacing 7% of the type size, and the gap 20% of the bear's height, with the capitals centered on the bear's height.
 
 | File | What it is |
 |---|---|
-| `brand/cpa-bear-wordmark.svg` | The master: vector, with the text converted to outlines, so it needs no fonts installed |
+| `brand/cpa-bear-wordmark.svg` | The master, the one-color bear and the wordmark in black (`#000000`): vector, with the text converted to outlines, so it needs no fonts installed |
 | `brand/cpa-bear-wordmark.png` | A transparent PNG, 720px tall |
 
-It was chosen from four versions (Inter Display or Source Serif 4, with "Bear" or "BEAR"), then from Inter Display weights 400 to 800 and six gap widths, with the running bear. When the logo became the harp bear, the bear was swapped in at the same height and the gaps retuned. To rebuild or adjust it, keep this layout:
-
-- **Typeface.** Inter Display Medium (500) for both words. Inter Display is the large-size cut of Inter, the site's heading font, with tighter spacing.
-- **Size.** The capital letters are 42% of the bear's height.
-- **Vertical position.** The capitals are centered on the bear's height, so the baseline falls through the bear's lower body.
-- **Spacing.** The gaps from "CPA" to the bear and from the bear to "Bear" are each 18% of the bear's height. Wider gaps let the three parts drift apart; the harp's frame leans in toward its foot, which already leaves open space at the lower right.
-
-The SVG is tight to the artwork, with no margin. Leave clear space around the wordmark of at least the height of its capital letters.
+They are for videos, slides, and other materials outside the website. The bear is the path of `static/img/brand/cpa-bear-logo.svg`. The SVG is tight to the artwork, with no margin. Leave clear space around it of a quarter of the bear's height, as around the logo.
 
 ### Profile picture
 
@@ -284,7 +280,7 @@ GitHub shows a transparent avatar on the page background, so in its dark theme a
 
 The repository's card sets the wordmark across 60% of its width, centered, and is rendered from the SVG masters, so rebuild it whenever the wordmark changes.
 
-The site's card says what the site is for, for a reader who sees a link to it: the 3D logo beside the name, as in the navbar, then "100% free CPA exam prep", what is free, and "No paywall", all in Inter, with two of the logo's variations at the right, the polar bear on skis and, overlapping it in front, the panda on its bamboo stalk. Its source is `brand/social-card.html`: open it in a window of 1200 by 630 and take a screenshot at a scale of 1.
+The site's card says what the site is for, for a reader who sees a link to it: the 3D logo beside the wordmark, as in the navbar, then "100% free CPA exam prep", what is free, and "No paywall", in Inter, with two of the logo's variations at the right, the polar bear on skis and, overlapping it in front, the panda on its bamboo stalk. Its source is `brand/social-card.html`: open it in a window of 1200 by 630 and take a screenshot at a scale of 1.
 
 ## 3D bears
 
@@ -307,9 +303,9 @@ The full-color bears are generated images: on the home page, the hero's two rows
 
 | Typeface | Used for |
 |---|---|
-| [Inter](https://rsms.me/inter/) | Headings and interface text on the website; the wordmark (Inter Display, its large-size cut) |
+| [Inter](https://rsms.me/inter/) | Headings and interface text on the website |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Chapter body text on the website, plus breadcrumbs and search excerpts |
-| [Archivo](https://fonts.google.com/specimen/Archivo) Expanded | The six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own, and nothing else |
+| [Archivo](https://fonts.google.com/specimen/Archivo) | The wordmark, at the normal width, and in Archivo Expanded, the six exam sections' codes (FAR, AUD, REG, BAR, ISC, and TCP), wherever they stand on their own. Nothing else |
 | [Roboto](https://fonts.google.com/specimen/Roboto), Roboto Condensed, and [Carlito](https://fonts.google.com/specimen/Carlito) | The exam view of practice sets and sessions only: its controls, and its spreadsheet's cells |
 
 Headings and bold text use weight 600 and the wordmark 500; the website avoids weights above 600 unless strictly necessary. Labels use sentence case with normal letter spacing, not all capitals. The exam view follows the CPA exam's screen instead. All of the typefaces are open source (SIL Open Font License). The full rules for type on the website are in the Typefaces, Font weight, and Letter spacing rules in AGENTS.md.

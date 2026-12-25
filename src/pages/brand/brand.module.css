@@ -233,11 +233,11 @@
   height: 4rem;
 }
 
-.lockupName {
+.lockup .lockupName {
   /* 45% of the bear's height */
   font-size: 1.8rem;
-  font-weight: 600;
-  letter-spacing: -0.025em;
+  /* The navbar's 0.08rem at 1.6 times the size, like the rest of the lockup */
+  letter-spacing: 0.128rem;
   line-height: 1;
 }
 
