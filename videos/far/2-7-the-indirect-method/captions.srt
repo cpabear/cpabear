@@ -1,681 +1,676 @@
 1
-00:00:00,700 --> 00:00:01,689
-W.
+00:00:00,685 --> 00:00:03,170
+W. T. Grant was a chain of stores,
 
 2
-00:00:01,689 --> 00:00:02,511
-T.
+00:00:03,170 --> 00:00:06,465
+and in 1973 it looked like a healthy one.
 
 3
-00:00:02,511 --> 00:00:07,474
-Grant was a chain of stores, and in
-1973 it looked like a healthy one.
-
-4
-00:00:07,474 --> 00:00:11,097
+00:00:06,465 --> 00:00:10,088
 Investors were paying nearly 20
 times earnings for its stock.
 
-5
-00:00:11,097 --> 00:00:12,885
+4
+00:00:10,088 --> 00:00:11,876
 But all the way through that year,
 
-6
-00:00:12,885 --> 00:00:16,184
+5
+00:00:11,876 --> 00:00:15,175
 its operations were using more
 cash than they brought in.
 
-7
-00:00:16,184 --> 00:00:19,818
+6
+00:00:15,175 --> 00:00:18,809
 In 1975, it went bankrupt.
 
-8
-00:00:19,818 --> 00:00:20,943
+7
+00:00:18,809 --> 00:00:19,934
 Net income isn't cash,
 
-9
-00:00:20,943 --> 00:00:23,989
+8
+00:00:19,934 --> 00:00:22,979
 and there's a statement that
 shows you the difference.
 
-10
-00:00:23,989 --> 00:00:27,986
+9
+00:00:22,979 --> 00:00:26,976
 In this video, you'll learn to build
 the part of it that matters most:
 
-11
-00:00:27,986 --> 00:00:30,919
+10
+00:00:26,976 --> 00:00:29,910
 cash from operations,
 by the indirect method.
 
-12
-00:00:31,714 --> 00:00:33,866
+11
+00:00:30,705 --> 00:00:32,857
 Net income is an accrual number.
 
-13
-00:00:33,866 --> 00:00:37,831
+12
+00:00:32,857 --> 00:00:36,822
 It counts sales you haven't collected
 yet, and costs you haven't paid.
 
-14
-00:00:37,831 --> 00:00:39,460
+13
+00:00:36,822 --> 00:00:38,451
 So how does it get to cash?
 
-15
-00:00:39,460 --> 00:00:41,617
+14
+00:00:38,451 --> 00:00:40,607
 There are only three kinds of difference.
 
-16
-00:00:41,617 --> 00:00:44,299
+15
+00:00:40,607 --> 00:00:43,290
 First, some expenses use no cash at all.
 
-17
-00:00:44,299 --> 00:00:46,465
+16
+00:00:43,290 --> 00:00:45,455
 Depreciation is the big one.
 
-18
-00:00:46,465 --> 00:00:49,393
+17
+00:00:45,455 --> 00:00:48,384
 Second, some gains and
 losses are in net income,
 
-19
-00:00:49,393 --> 00:00:53,911
+18
+00:00:48,384 --> 00:00:52,902
 but the cash behind them belongs in
 another section of the statement.
 
-20
-00:00:53,911 --> 00:00:55,323
+19
+00:00:52,902 --> 00:00:54,314
 And third, timing.
 
-21
-00:00:55,323 --> 00:00:58,248
+20
+00:00:54,314 --> 00:00:57,239
 You made the sale, but
 the customer hasn't paid.
 
-22
-00:00:58,248 --> 00:01:01,427
+21
+00:00:57,239 --> 00:01:00,417
 Or you used the supplies, but
 you haven't paid for them.
 
-23
-00:01:01,427 --> 00:01:04,013
+22
+00:01:00,417 --> 00:01:03,004
 The indirect method
 starts with net income,
 
-24
-00:01:04,013 --> 00:01:06,914
+23
+00:01:03,004 --> 00:01:05,904
 and undoes those
 differences one at a time.
 
-25
-00:01:06,914 --> 00:01:11,248
+24
+00:01:05,904 --> 00:01:10,239
 Almost every company uses it, and
 it's the one the exam tests most.
 
-26
-00:01:12,024 --> 00:01:16,277
+25
+00:01:11,015 --> 00:01:15,268
 Here's Bear Co. It earned
 $180,000 this year.
 
-27
-00:01:16,277 --> 00:01:18,189
+26
+00:01:15,268 --> 00:01:17,179
 Below that is everything you need,
 
-28
-00:01:18,189 --> 00:01:21,520
+27
+00:01:17,179 --> 00:01:20,511
 and you'll get a list a lot
 like this one on the exam.
 
-29
-00:01:21,520 --> 00:01:23,229
+28
+00:01:20,511 --> 00:01:22,220
 Two noncash expenses.
 
-30
-00:01:23,229 --> 00:01:24,777
+29
+00:01:22,220 --> 00:01:23,767
 A gain, and a loss.
 
-31
-00:01:24,777 --> 00:01:27,801
+30
+00:01:23,767 --> 00:01:26,792
 And five balance sheet
 accounts that went up or down.
 
-32
-00:01:27,801 --> 00:01:30,106
+31
+00:01:26,792 --> 00:01:29,097
 Notice that the list
 doesn't tell you which
 
-33
-00:01:30,106 --> 00:01:32,263
+32
+00:01:29,097 --> 00:01:31,254
 ones to add and which to subtract.
 
-34
-00:01:32,263 --> 00:01:35,600
+33
+00:01:31,254 --> 00:01:34,590
 That's the whole skill, so let's
 take the three groups in order.
 
-35
-00:01:36,410 --> 00:01:38,084
+34
+00:01:35,401 --> 00:01:37,075
 Start with depreciation.
 
-36
-00:01:38,084 --> 00:01:39,366
+35
+00:01:37,075 --> 00:01:38,357
 Here's the entry.
 
-37
-00:01:39,366 --> 00:01:43,673
+36
+00:01:38,357 --> 00:01:42,663
 Debit depreciation expense,
 credit accumulated depreciation.
 
-38
-00:01:43,673 --> 00:01:44,894
+37
+00:01:42,663 --> 00:01:43,885
 Look for cash.
 
-39
-00:01:44,894 --> 00:01:45,978
+38
+00:01:43,885 --> 00:01:44,969
 It isn't there.
 
-40
-00:01:45,978 --> 00:01:49,753
+39
+00:01:44,969 --> 00:01:48,744
 The expense brought net income
 down, but nobody wrote a check.
 
-41
-00:01:49,753 --> 00:01:51,053
+40
+00:01:48,744 --> 00:01:50,044
 So we put it back.
 
-42
-00:01:51,053 --> 00:01:54,200
+41
+00:01:50,044 --> 00:01:53,191
 Add $45,000 for depreciation.
 
-43
-00:01:54,200 --> 00:01:59,009
+42
+00:01:53,191 --> 00:01:58,000
 The patent works the same way,
 so add $5,000 of amortization.
 
-44
-00:01:59,009 --> 00:02:01,355
+43
+00:01:58,000 --> 00:02:00,346
 That's $50,000 so far.
 
-45
-00:02:01,355 --> 00:02:03,830
+44
+00:02:00,346 --> 00:02:02,821
 Now, one thing the exam likes to test.
 
-46
-00:02:03,830 --> 00:02:06,511
+45
+00:02:02,821 --> 00:02:05,501
 Depreciation is not a source of cash.
 
-47
-00:02:06,511 --> 00:02:09,992
+46
+00:02:05,501 --> 00:02:08,982
 A company can't raise money
 by depreciating faster.
 
-48
-00:02:09,992 --> 00:02:13,764
+47
+00:02:08,982 --> 00:02:12,754
 We add it back only because it was
 subtracted in the first place.
 
-49
-00:02:13,764 --> 00:02:18,702
+48
+00:02:12,754 --> 00:02:17,692
 Before depreciation, Bear
 had $225,000 of income.
 
-50
-00:02:18,702 --> 00:02:22,923
+49
+00:02:17,692 --> 00:02:21,914
 Adding back the $45,000
 just gets us there again.
 
-51
-00:02:23,721 --> 00:02:25,504
+50
+00:02:22,711 --> 00:02:24,495
 Next, gains and losses.
 
-52
-00:02:25,504 --> 00:02:27,939
+51
+00:02:24,495 --> 00:02:26,930
 We're at $230,000.
 
-53
-00:02:27,939 --> 00:02:31,839
+52
+00:02:26,930 --> 00:02:30,830
 Bear Co. has a $12,000
 gain on some equipment.
 
-54
-00:02:31,839 --> 00:02:35,474
+53
+00:02:30,830 --> 00:02:34,465
 Say that the equipment had
 a book value of $30,000,
 
-55
-00:02:35,474 --> 00:02:38,398
+54
+00:02:34,465 --> 00:02:37,388
 and Bear sold it for $42,000.
 
-56
-00:02:38,398 --> 00:02:42,762
+55
+00:02:37,388 --> 00:02:41,753
 The difference is the $12,000 gain,
 and it's sitting in net income.
 
-57
-00:02:42,762 --> 00:02:45,792
+56
+00:02:41,753 --> 00:02:44,782
 But selling equipment is
 an investing activity.
 
-58
-00:02:45,792 --> 00:02:48,582
+57
+00:02:44,782 --> 00:02:47,573
 The investing section shows
 the cash that came in,
 
-59
-00:02:48,582 --> 00:02:52,625
+58
+00:02:47,573 --> 00:02:51,616
 and that's the whole
 $42,000, gain included.
 
-60
-00:02:52,625 --> 00:02:57,437
+59
+00:02:51,616 --> 00:02:56,428
 So if you leave the gain in net
 income, you count that $12,000 twice.
 
-61
-00:02:57,437 --> 00:02:58,616
+60
+00:02:56,428 --> 00:02:57,606
 Take it out.
 
-62
-00:02:58,616 --> 00:03:00,008
+61
+00:02:57,606 --> 00:02:58,999
 Subtract the gain.
 
-63
-00:03:00,008 --> 00:03:01,909
+62
+00:02:58,999 --> 00:03:00,900
 A loss is the mirror image.
 
-64
-00:03:01,909 --> 00:03:06,361
+63
+00:03:00,900 --> 00:03:05,352
 It lowered net income, and the cash
 from the sale is in investing,
 
-65
-00:03:06,361 --> 00:03:08,274
+64
+00:03:05,352 --> 00:03:07,265
 so add the $8,000 back.
 
-66
-00:03:08,274 --> 00:03:11,018
+65
+00:03:07,265 --> 00:03:10,009
 Together, that's minus $4,000.
 
-67
-00:03:11,018 --> 00:03:13,269
+66
+00:03:10,009 --> 00:03:12,259
 Subtract gains, add losses.
 
-68
-00:03:14,039 --> 00:03:17,771
+67
+00:03:13,029 --> 00:03:16,762
 The last group is the one people
 mix up, so let's slow down.
 
-69
-00:03:17,771 --> 00:03:21,293
+68
+00:03:16,762 --> 00:03:20,284
 Bear's receivables went up by $25,000.
 
-70
-00:03:21,293 --> 00:03:22,922
+69
+00:03:20,284 --> 00:03:21,912
 What does that do to cash?
 
-71
-00:03:22,922 --> 00:03:29,443
+70
+00:03:21,912 --> 00:03:28,433
 Suppose Bear sold $100,000 on
 account and collected $75,000 of it.
 
-72
-00:03:29,443 --> 00:03:32,589
+71
+00:03:28,433 --> 00:03:31,580
 The other $25,000 is still owed.
 
-73
-00:03:32,589 --> 00:03:35,776
+72
+00:03:31,580 --> 00:03:34,767
 All $100,000 is in net income.
 
-74
-00:03:35,776 --> 00:03:39,514
+73
+00:03:34,767 --> 00:03:38,505
 But only $75,000 showed up in the bank.
 
-75
-00:03:39,514 --> 00:03:43,086
+74
+00:03:38,505 --> 00:03:42,077
 So we have to subtract
 the $25,000 increase.
 
-76
-00:03:43,086 --> 00:03:45,187
+75
+00:03:42,077 --> 00:03:44,178
 That logic gives you two rules.
 
-77
-00:03:45,187 --> 00:03:47,925
+76
+00:03:44,178 --> 00:03:46,916
 For a current asset, an
 increase is subtracted,
 
-78
-00:03:47,925 --> 00:03:50,002
+77
+00:03:46,916 --> 00:03:48,992
 because cash is tied up in it.
 
-79
-00:03:50,002 --> 00:03:51,518
+78
+00:03:48,992 --> 00:03:50,509
 A decrease is added.
 
-80
-00:03:51,518 --> 00:03:54,033
+79
+00:03:50,509 --> 00:03:53,024
 A current liability goes the other way.
 
-81
-00:03:54,033 --> 00:03:57,363
+80
+00:03:53,024 --> 00:03:56,354
 If payables went up, you used
 something and haven't paid for it,
 
-82
-00:03:57,363 --> 00:03:58,774
+81
+00:03:56,354 --> 00:03:57,765
 so add the increase.
 
-83
-00:03:58,774 --> 00:04:02,528
+82
+00:03:57,765 --> 00:04:01,519
 If they went down, you paid off
 more than you used, so subtract.
 
-84
-00:04:02,528 --> 00:04:06,630
+83
+00:04:01,519 --> 00:04:05,621
 In short, assets move against cash,
 and liabilities move with it.
 
-85
-00:04:06,630 --> 00:04:08,852
+84
+00:04:05,621 --> 00:04:07,843
 Now run through Bear's five accounts.
 
-86
-00:04:08,852 --> 00:04:10,661
+85
+00:04:07,843 --> 00:04:09,651
 Say the answer before I do.
 
-87
-00:04:10,661 --> 00:04:12,124
+86
+00:04:09,651 --> 00:04:11,114
 Receivables are up.
 
-88
-00:04:12,124 --> 00:04:15,279
+87
+00:04:11,114 --> 00:04:14,270
 Asset, up, subtract $25,000.
 
-89
-00:04:15,279 --> 00:04:16,916
+88
+00:04:14,270 --> 00:04:15,907
 Inventory is down.
 
-90
-00:04:16,916 --> 00:04:19,757
+89
+00:04:15,907 --> 00:04:18,748
 Asset, down, add $15,000.
 
-91
-00:04:19,757 --> 00:04:21,359
+90
+00:04:18,748 --> 00:04:20,350
 Accounts payable, up.
 
-92
-00:04:21,359 --> 00:04:24,195
+91
+00:04:20,350 --> 00:04:23,186
 Liability, up, add $10,000.
 
-93
-00:04:24,195 --> 00:04:25,934
+92
+00:04:23,186 --> 00:04:24,925
 Wages payable, down.
 
-94
-00:04:25,934 --> 00:04:27,933
+93
+00:04:24,925 --> 00:04:26,924
 Subtract $3,000.
 
-95
-00:04:27,933 --> 00:04:30,307
+94
+00:04:26,924 --> 00:04:29,298
 And the deferred tax liability went up.
 
-96
-00:04:30,307 --> 00:04:35,240
+95
+00:04:29,298 --> 00:04:34,231
 Bear recorded tax expense it
 hasn't paid yet, so add $7,000.
 
-97
-00:04:35,240 --> 00:04:38,275
+96
+00:04:34,231 --> 00:04:37,266
 The five accounts add up to $4,000.
 
-98
-00:04:39,026 --> 00:04:40,390
+97
+00:04:38,017 --> 00:04:39,381
 Put it all together.
 
-99
-00:04:40,390 --> 00:04:43,898
+98
+00:04:39,381 --> 00:04:42,889
 Start with net income of $180,000.
 
-100
-00:04:43,898 --> 00:04:46,217
+99
+00:04:42,889 --> 00:04:45,208
 Add depreciation, and the patent.
 
-101
-00:04:46,217 --> 00:04:48,707
+100
+00:04:45,208 --> 00:04:47,697
 Take out the gain, and put back the loss.
 
-102
-00:04:48,707 --> 00:04:50,684
+101
+00:04:47,697 --> 00:04:49,675
 Receivables up, subtract.
 
-103
-00:04:50,684 --> 00:04:52,365
+102
+00:04:49,675 --> 00:04:51,356
 Inventory down, add.
 
-104
-00:04:52,365 --> 00:04:53,814
+103
+00:04:51,356 --> 00:04:52,805
 Payables up, add.
 
-105
-00:04:53,814 --> 00:04:56,236
+104
+00:04:52,805 --> 00:04:55,227
 Wages payable down, subtract.
 
-106
-00:04:56,236 --> 00:04:57,954
+105
+00:04:55,227 --> 00:04:56,945
 Deferred taxes up, add.
 
-107
-00:04:57,954 --> 00:05:00,864
+106
+00:04:56,945 --> 00:04:59,855
 And you land on $230,000.
 
-108
-00:05:00,864 --> 00:05:03,453
+107
+00:04:59,855 --> 00:05:02,444
 Here it is the way it's
 printed on the statement.
 
-109
-00:05:03,453 --> 00:05:08,447
+108
+00:05:02,444 --> 00:05:07,438
 Net cash provided by operating
 activities, $230,000.
 
-110
-00:05:08,447 --> 00:05:11,599
+109
+00:05:07,438 --> 00:05:10,590
 Bear brought in $50,000
 more cash than it earned,
 
-111
-00:05:11,599 --> 00:05:14,899
+110
+00:05:10,590 --> 00:05:13,889
 and this section tells
 the reader exactly why.
 
-112
-00:05:15,679 --> 00:05:17,623
+111
+00:05:14,669 --> 00:05:16,613
 Two traps before you try one.
 
-113
-00:05:17,623 --> 00:05:19,639
+112
+00:05:16,613 --> 00:05:18,629
 The first is dividends paid.
 
-114
-00:05:19,639 --> 00:05:22,907
+113
+00:05:18,629 --> 00:05:21,898
 They'll often be on the list,
 just to see if you use them.
 
-115
-00:05:22,907 --> 00:05:25,650
+114
+00:05:21,898 --> 00:05:24,641
 Dividends paid are a financing outflow.
 
-116
-00:05:25,650 --> 00:05:29,016
+115
+00:05:24,641 --> 00:05:28,006
 They were never in net income,
 so there's nothing to undo.
 
-117
-00:05:29,016 --> 00:05:30,152
+116
+00:05:28,006 --> 00:05:29,143
 Leave them out.
 
-118
-00:05:30,152 --> 00:05:32,565
+117
+00:05:29,143 --> 00:05:31,556
 The second is a payable for equipment.
 
-119
-00:05:32,565 --> 00:05:36,486
+118
+00:05:31,556 --> 00:05:35,476
 If part of the increase in accounts
 payable is owed for a new machine,
 
-120
-00:05:36,486 --> 00:05:38,344
+119
+00:05:35,476 --> 00:05:37,335
 that part isn't operating.
 
-121
-00:05:38,344 --> 00:05:40,870
+120
+00:05:37,335 --> 00:05:39,861
 Take it out of the change
 before you use it.
 
-122
-00:05:41,656 --> 00:05:43,709
+121
+00:05:40,647 --> 00:05:42,700
 Here's the method on one screen.
 
-123
-00:05:43,709 --> 00:05:45,279
+122
+00:05:42,700 --> 00:05:44,270
 Start with net income.
 
-124
-00:05:45,279 --> 00:05:47,718
+123
+00:05:44,270 --> 00:05:46,708
 Noncash expenses, add them back.
 
-125
-00:05:47,718 --> 00:05:51,321
+124
+00:05:46,708 --> 00:05:50,312
 Gains and losses: subtract
 gains, add losses.
 
-126
-00:05:51,321 --> 00:05:54,596
+125
+00:05:50,312 --> 00:05:53,587
 Current assets: up means
 subtract, down means add.
 
-127
-00:05:54,596 --> 00:05:58,355
+126
+00:05:53,587 --> 00:05:57,346
 Current liabilities: up means
 add, down means subtract.
 
-128
-00:05:59,157 --> 00:06:00,473
+127
+00:05:58,147 --> 00:05:59,464
 Now you try one.
 
-129
-00:06:00,473 --> 00:06:02,445
+128
+00:05:59,464 --> 00:06:01,436
 This question is from the book.
 
-130
-00:06:02,445 --> 00:06:07,601
+129
+00:06:01,436 --> 00:06:06,592
 Grizzly Inc. earned $400,000, and you
 have seven items to sort through.
 
-131
-00:06:07,601 --> 00:06:10,311
+130
+00:06:06,592 --> 00:06:09,302
 What's the net cash from
 operating activities?
 
-132
-00:06:10,311 --> 00:06:12,506
+131
+00:06:09,302 --> 00:06:11,497
 Stop the video here, and work it out.
 
-133
-00:06:21,309 --> 00:06:22,475
+132
+00:06:20,299 --> 00:06:21,466
 Let's work it.
 
-134
-00:06:22,475 --> 00:06:24,783
+133
+00:06:21,466 --> 00:06:23,774
 Start with $400,000.
 
-135
-00:06:24,783 --> 00:06:27,608
+134
+00:06:23,774 --> 00:06:26,599
 Add $70,000 of depreciation.
 
-136
-00:06:27,608 --> 00:06:30,315
+135
+00:06:26,599 --> 00:06:29,306
 Subtract the $25,000 gain.
 
-137
-00:06:30,315 --> 00:06:33,879
+136
+00:06:29,306 --> 00:06:32,870
 Receivables are up, so subtract $40,000.
 
-138
-00:06:33,879 --> 00:06:37,234
+137
+00:06:32,870 --> 00:06:36,225
 Inventory is down, so add $30,000.
 
-139
-00:06:37,234 --> 00:06:41,388
+138
+00:06:36,225 --> 00:06:40,379
 Accounts payable is down,
 so subtract $15,000.
 
-140
-00:06:41,388 --> 00:06:44,825
+139
+00:06:40,379 --> 00:06:43,815
 Taxes payable is up, so add $10,000.
 
-141
-00:06:44,825 --> 00:06:46,127
+140
+00:06:43,815 --> 00:06:45,118
 And the dividends?
 
-142
-00:06:46,127 --> 00:06:47,259
+141
+00:06:45,118 --> 00:06:46,250
 Financing.
 
-143
-00:06:47,259 --> 00:06:48,386
+142
+00:06:46,250 --> 00:06:47,377
 Leave them out.
 
-144
-00:06:48,386 --> 00:06:50,853
+143
+00:06:47,377 --> 00:06:49,844
 That's $430,000.
 
-145
-00:06:50,853 --> 00:06:52,890
+144
+00:06:49,844 --> 00:06:51,880
 Each wrong answer is one slip.
 
-146
-00:06:52,890 --> 00:06:58,462
+145
+00:06:51,880 --> 00:06:57,453
 $370,000 subtracts the drop in
 inventory instead of adding it.
 
-147
-00:06:58,462 --> 00:07:02,157
+146
+00:06:57,453 --> 00:07:01,147
 $380,000 subtracts the dividends.
 
-148
-00:07:02,157 --> 00:07:05,280
+147
+00:07:01,147 --> 00:07:04,271
 And $480,000 adds the gain.
 
-149
-00:07:05,280 --> 00:07:08,864
+148
+00:07:04,271 --> 00:07:07,855
 If you got one of those, you know
 exactly which rule to review.
 
-150
-00:07:09,603 --> 00:07:12,751
+149
+00:07:08,594 --> 00:07:11,738
 That's the operating section
 by the indirect method.
 
-151
-00:07:12,751 --> 00:07:15,633
+150
+00:07:11,738 --> 00:07:14,631
 The full chapter is free on cpabear.com,
 
-152
-00:07:15,633 --> 00:07:20,736
+151
+00:07:14,631 --> 00:07:19,752
 along with practice questions and
 a simulation on this exact skill.
 
-153
-00:07:20,736 --> 00:07:23,466
+152
+00:07:19,752 --> 00:07:22,482
 In the next video, we'll
 build all three sections,
 
-154
-00:07:23,466 --> 00:07:26,311
+153
+00:07:22,482 --> 00:07:25,327
 starting from nothing
 but two balance sheets.
 
-155
-00:07:26,311 --> 00:07:27,315
+154
+00:07:25,327 --> 00:07:26,331
 See you there.

@@ -61,6 +61,10 @@ THINGS = (
 )
 
 
+# The initials of a name, such as the W. T. in W. T. Grant, which end no sentence and are read without a stop.
+INITIALS = re.compile(r"(?<![\w.])(?:[A-Z]\. ?){2,}(?=[A-Z][a-z])")
+
+
 def words(number: str) -> str:
     """1,800 as "eighteen hundred"; other numbers in the usual way."""
     plain = number.replace(",", "")
@@ -105,6 +109,7 @@ def written(text: str) -> str:
 def say(text: str) -> str:
     """The narration as the voice should read it."""
     text = re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", text)
+    text = INITIALS.sub(lambda m: " ".join("eigh" if c == "A" else c for c in re.findall("[A-Z]", m[0])) + " ", text)
     text = re.sub(r"\b(ASC|ASU) (\d{3})(?:-(\d+))?", codification, text)
     for short in sorted(SPOKEN, key=len, reverse=True):
         text = re.sub(rf"(?<![\w.]){re.escape(short)}(?!\w)", SPOKEN[short], text)
@@ -175,7 +180,9 @@ def sentences(parts):
         elif kind == "cue":
             group.append((kind, value))
         else:
+            value = INITIALS.sub(lambda m: m[0].replace(" ", "\0"), value)
             for piece in re.split(r'(?:(?<=[.?!])|(?<=[.?!]"))(?<!Co\.)(?<!Inc\.)(?<!U\.S\.)(?<!vs\.)\s+', value):
+                piece = piece.replace("\0", " ")
                 group.append(("text", piece))
                 if re.search(r'[.?!]"?$', piece) and not re.search(r"(Co|Inc|U\.S|vs)\.$", piece):
                     yield "speech", group

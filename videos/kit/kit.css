@@ -16,7 +16,7 @@
 
 :root {
   --text: #1c1e21; --quiet: #606770; --line: #dadde1; --track: #ebedf0;
---green: #00ab4f; --green-text: #007f38; --tint: #caffd2;
+--green: #00ab4f; --green-text: #007f38; --tint: #d3ffd9;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { background: #ffffff; }
