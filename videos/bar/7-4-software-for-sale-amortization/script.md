@@ -89,6 +89,7 @@ table Year 1 | Amount
 - @s By time, $360,000 ÷ 4 | @s2 **$90,000**
 [right]
 svg h=540
+<path d="M0 471.5H670" stroke="var(--text)" stroke-width="3" />
 <g data-at="r1"><column x="60" y="367" width="230" height="103" class="gray" /><text x="175" y="345" text-anchor="middle">$36,000</text><text x="175" y="518" text-anchor="middle" class="ax">By revenue</text></g>
 <g data-at="s2"><column x="380" y="213" width="230" height="257" class="green" /><text x="495" y="191" text-anchor="middle" font-weight="500">$90,000</text><text x="495" y="518" text-anchor="middle" class="ax">By time</text></g>
 <text x="495" y="130" text-anchor="middle" class="ax" data-at="fl">Never less than this</text>
@@ -109,6 +110,7 @@ eq @r1 $270,000 × 50% | @r2 **= $135,000**
 eq @s $270,000 ÷ 3 years | @s2 = $90,000
 [right]
 svg h=430
+<path d="M0 371.5H670" stroke="var(--text)" stroke-width="3" />
 <g data-at="r2"><column x="60" y="70" width="230" height="300" class="green" /><text x="175" y="48" text-anchor="middle" font-weight="500">$135,000</text><text x="175" y="418" text-anchor="middle" class="ax">By revenue</text></g>
 <g data-at="s2"><column x="380" y="170" width="230" height="200" class="gray" /><text x="495" y="148" text-anchor="middle">$90,000</text><text x="495" y="418" text-anchor="middle" class="ax">By time</text></g>
 note @n The usual mistake ;; @n2 Dividing by the first $2,000,000
@@ -165,6 +167,7 @@ Now you do Year 3. A company gives away a map app that's just as good, and Kodia
 ```screen
 # Every year, the taller one
 svg h=560
+<path d="M0 441.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="y1"><column x="40" y="342" width="200" height="98" class="gray" /><text x="140" y="320" text-anchor="middle">$36,000</text><text x="140" y="488" text-anchor="middle" class="ax">By revenue</text></g>
 <g data-at="y1"><column x="270" y="196" width="200" height="244" class="green" /><text x="370" y="174" text-anchor="middle" font-weight="500">$90,000</text><text x="370" y="488" text-anchor="middle" class="ax">By time</text></g>
 <text x="255" y="546" text-anchor="middle" font-weight="500" data-at="y1">Year 1</text>

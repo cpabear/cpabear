@@ -46,6 +46,7 @@ First, do you even have to test it? You already know that this control is well d
 ```screen
 # Four ways to test, from weakest to strongest
 svg h=640
+<path d="M0 465.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="ask" data-fx="fade"><column x="55" y="394" width="230" height="70" class="gray" /></g>
 <g data-at="watch" data-fx="fade"><column x="495" y="314" width="230" height="150" class="gray" /></g>
 <g data-at="look" data-fx="fade"><column x="935" y="224" width="230" height="240" class="gray" /></g>

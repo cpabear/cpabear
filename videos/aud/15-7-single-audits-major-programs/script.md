@@ -59,6 +59,7 @@ Back to Bruin. [p1] Here's what it spent on each program this year. Bruin makes 
 ```screen
 # Step 1: which programs are big?
 svg h=620
+<path d="M0 461.5H1680" stroke="var(--text)" stroke-width="3" />
 <g data-at="start+0.20" data-fx="fade"><column x="10" y="76" width="130" height="384" class="gray" /></g>
 <text x="75" y="510" text-anchor="middle">Early<tspan x="75" dy="42">childhood</tspan></text><text x="75" y="600" text-anchor="middle" class="ax">$6.0M</text>
 <g data-at="start+0.35" data-fx="fade"><column x="220" y="204" width="130" height="256" class="gray" /></g>
@@ -117,6 +118,7 @@ We don't have to test every big program every year. In step two, we look for the
 # Step 3: is there trouble in a small one?
 [left 50]
 svg h=600
+<path d="M0 475.5H790" stroke="var(--text)" stroke-width="3" />
 <g data-at="b1" data-fx="fade"><column x="20" y="60" width="180" height="414" class="gray" /></g><text data-at="b1" x="110" y="524" text-anchor="middle">Energy bills</text><text data-at="b1" x="110" y="568" text-anchor="middle" class="ax">$900,000</text>
 <g data-at="b1+0.3" data-fx="fade"><column x="290" y="198" width="180" height="276" class="green" /></g><text data-at="b1+0.3" x="380" y="524" text-anchor="middle">After school</text><text data-at="b1+0.3" x="380" y="568" text-anchor="middle" class="ax">$600,000</text>
 <g data-at="b1+0.6" data-fx="fade"><column x="560" y="382" width="180" height="92" class="gray" /></g><text data-at="b1+0.6" x="650" y="524" text-anchor="middle">Library</text><text data-at="b1+0.6" x="650" y="568" text-anchor="middle" class="ax">$200,000</text>
