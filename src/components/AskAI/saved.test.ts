@@ -74,13 +74,11 @@ describe("the marks on an answer that explains each choice", () => {
 });
 
 describe("a flashcard's suggested questions", () => {
-  const ids = (turned: boolean, calculation: boolean) =>
-    flashcardPresets({ turned, calculation }).map(({ id }) => id);
+  const ids = (calculation: boolean) => flashcardPresets(calculation).map(({ id }) => id);
 
-  it("come once the card is turned over, three to a card", () => {
-    expect(ids(false, false)).toEqual([]);
-    expect(ids(true, false)).toEqual(["card-detail", "card-example", "card-matters"]);
-    expect(ids(true, true)).toEqual(["card-detail", "card-steps", "card-matters"]);
+  it("come three to a card", () => {
+    expect(ids(false)).toEqual(["card-detail", "card-example", "card-matters"]);
+    expect(ids(true)).toEqual(["card-detail", "card-steps", "card-matters"]);
   });
 
   it("take a card for a calculation when its answer is worked out from its figures", () => {

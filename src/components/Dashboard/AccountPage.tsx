@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import clsx from "clsx";
 import Link from "@docusaurus/Link";
 import { ArrowRight, LogOut, Mail, Trash2 } from "lucide-react";
-import { newChat, signOut } from "@site/src/components/AskAI/store";
+import { forgetChats, signOut } from "@site/src/components/AskAI/store";
 import type { Provider } from "@site/src/components/AskAI/protocol";
 import { auth } from "./api";
 import Shell, { useDashboard } from "./Shell";
@@ -427,7 +427,7 @@ function DeleteAccount({ account }: { account: AccountInfo }): React.JSX.Element
       ...(askPassword ? { password } : {}),
     });
     if (result.ok) {
-      newChat();
+      forgetChats();
       window.location.assign("/");
       return;
     }

@@ -46,6 +46,7 @@ async function handleStatus(request: Request, env: Env): Promise<Response> {
     limit: questionLimit(null, env) ?? 0,
     user: user
       ? {
+          id: user.id,
           name: user.name,
           email: user.email,
           image: user.image,

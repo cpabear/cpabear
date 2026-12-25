@@ -58,7 +58,8 @@ export type TurnRequest = {
 };
 
 /** Where a reader is when they ask a suggested question about a flashcard: in
- *  the study view, with the card turned over, which is when it has them. */
+ *  the study view. The card counts as turned over, whichever side was up,
+ *  since the answer gives its back away. */
 export function turnedCard(key: string): Pick<TurnRequest, "path" | "question" | "view"> {
   const work = { answerShown: true };
   return {

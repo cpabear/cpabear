@@ -4,6 +4,8 @@ import { currentView, getAskState, useAskAI } from "./store";
 import { spot, type Region, type Spot } from "./spotlight";
 import type { Outline } from "./reading";
 import { useIsExam } from "./screen";
+import { isAt } from "@site/src/components/activeDoc";
+import { STUDY_PATH } from "@site/src/components/Flashcards/address";
 import { getAskSide } from "./side";
 import styles from "./spotlight.module.css";
 
@@ -12,8 +14,10 @@ import styles from "./spotlight.module.css";
 // alongside the focus fade a little, and the focus stays as it is. The
 // panel's inner edge is the spotlight's bar: a hairline that lights up in the
 // link accent beside what Ask AI reads, full strength beside the focus. Phones
-// have neither, since the panel covers the chapter there, nor does the exam
-// view, which shows one question and none of the chapter.
+// have neither, since the panel covers the chapter there, nor do the exam view
+// and the flashcards, which show one question and none of the chapter. (Beside
+// the exam the panel has a hairline of its own, and beside the flashcards
+// none.)
 
 const DESKTOP = "(min-width: 997px)";
 
@@ -116,7 +120,7 @@ export default function Spotlight(): React.JSX.Element | null {
   }, []);
 
   const exam = useIsExam();
-  const active = open && desktop && !exam;
+  const active = open && desktop && !exam && !isAt(pathname, STUDY_PATH);
 
   useEffect(() => {
     if (!active) return;
