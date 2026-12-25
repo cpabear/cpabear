@@ -11,14 +11,14 @@ question: MCQ-BAR-00629
 ```screen
 # The deal was done, and the goodwill still changed
 table Microsoft buys Activision Blizzard | In millions
-- @a1 Total price, October 13, 2023 | $75,400
+- @a1 Total price, October 13, 2023 | $75,408
 - @a2 Goodwill, as reported for March 2024 | 50,989
 - @a3 Goodwill, final, September 2024 | 51,001
 - (total) @a4 Change | $12
 text @a5 Who is allowed to change it?
 ```
 
-In October of 2023, Microsoft finished buying Activision Blizzard. [a1] The price was $75.4 billion. [a2] In its report for March, it had $50,989 million of goodwill for the deal, and it called that preliminary. [a3] By the end of September, the work was complete, and the number was $51,001 million. [a4] That's $12 million more. The notes don't say what changed. But think about it. The deal was done. The papers were signed. [a5] So who's allowed to change goodwill almost a year later? [title] In this video, you'll learn one question that tells you if a change goes to goodwill, or to income. And it works for almost everything that can happen after a closing.
+In October of 2023, Microsoft finished buying Activision Blizzard. [a1] The price was $75.4 billion. [a2] In its report for March, it had $50,989 million of goodwill for the deal, and it called that preliminary. [a3] By the end of September, the work was complete, and the number was $51,001 million. [a4] That's $12 million more. The notes don't say why. But think about it. The deal was done. The papers were signed. [a5] So who's allowed to change goodwill almost a year later? [title] In this video, you'll learn one question that tells you if a change goes to goodwill, or to income. And it works for almost everything that can happen after a closing.
 
 ## One question (line)
 
@@ -94,7 +94,7 @@ table Extra depreciation | Amount
 text @h5 The statements for June stay **as they were**
 ```
 
-Now the other kind of news. It takes months to find out what a workshop is worth, and Grizzly couldn't wait for that. [g1] So on April 1, [g2] it used a first number, and it told its readers that the number was provisional. [g3] From there, it has time to finish. That's called the measurement period. It ends when Grizzly has what it was looking for, and it's never more than a year. [g4] In that time, it can put in better numbers, but only for what was already there on April 1. [h0] In September, the appraiser is done. The workshop was worth $50,000 more on April 1 than Grizzly thought. [h1] So the workshop goes up, [h2] and goodwill goes down. It's the same price for the same company, so if one part is worth more, [hg] there's less left over. [h3] A higher workshop also means more depreciation. Over 10 years, that's $5,000 a year. [h4] Six months have gone by, so Grizzly books $2,500 of extra depreciation now, and it tells the reader how much of that belongs to earlier quarters. [h5] It doesn't go back and change the statements that it already gave out. After the year is over, the numbers are final. You'd only open them again for a real mistake.
+Now the other kind of news. It takes months to find out what the workshop at the shipyard is worth, and Grizzly couldn't wait for that. [g1] So on April 1, [g2] it used a first number, and it told its readers that the number was provisional. [g3] From there, it has time to finish. That's called the measurement period. It ends when Grizzly has what it was looking for, and it's never more than a year. [g4] In that time, it can put in better numbers, but only for what was already there on April 1. [h0] In September, the appraiser is done. The workshop was worth $50,000 more on April 1 than Grizzly thought. [h1] So the workshop goes up, [h2] and goodwill goes down. It's the same price for the same company, so if one part is worth more, [hg] there's less left over. [h3] A higher workshop also means more depreciation. Over 10 years, that's $5,000 a year. [h4] Six months have gone by, so Grizzly books $2,500 of extra depreciation now, and it tells the reader how much of that belongs to earlier quarters. [h5] It doesn't go back and change the statements that it already gave out. After the year is over, the numbers are final. You'd only open them again for a real mistake.
 
 ## Four pieces of news (try)
 
@@ -123,7 +123,7 @@ table Income | Amount
 - (total) @m7 Loss | $65,000
 ```
 
-Your turn. By December 31, Grizzly has four pieces of news. [k1] The workshop, that we just did. [k2] A customer who was hurt in March says that Moon Bear owes them $20,000, and Grizzly agrees. Nobody knew about it on April 1. [k3] A storm in November sinks $40,000 of boats. [k4] And the earn-out went up by $25,000. So what's the goodwill on December 31? [stop] Stop the video here, and work it out. [pause 8] [done] [m1] Start with $160,000. [m2] The workshop takes it down by $50,000. [m3] The accident was in March, before the deal, so Moon Bear already owed that money. Grizzly got less than it thought, so goodwill goes up by $20,000. [m4] That makes $130,000. [m5] Now the storm. In April, those boats were fine, so it's a loss for Grizzly. [m6] And you know about the earn-out. [m7] That's $65,000 in income. If you put the storm in goodwill, look at the date. It was still inside the year, and that's what makes it a good trap. The year only tells you how long you can look. It doesn't let you put new events in.
+Your turn. By December 31, Grizzly has four pieces of news. [k1] The workshop, that we just did. [k2] A customer who was hurt in March says that Moon Bear owes them $20,000, and Grizzly agrees to pay all of it. Nobody knew about it on April 1. [k3] A storm in November sinks $40,000 of boats. [k4] And the earn-out went up by $25,000. So what's the goodwill on December 31? [stop] Stop the video here, and work it out. [pause 8] [done] [m1] Start with $160,000. [m2] The workshop takes it down by $50,000. [m3] The accident was in March, before the deal, so Moon Bear already owed that money. Grizzly got less than it thought, so goodwill goes up by $20,000. [m4] That makes $130,000. [m5] Now the storm. In April, those boats were fine, so it's a loss for Grizzly. [m6] And you know about the earn-out. [m7] That's $65,000 in income. If you put the storm in goodwill, look at the date. It was still inside the year, and that's what makes it a good trap. The year only tells you how long you can look. It doesn't let you put new events in.
 
 ## Before you answer (recap)
 

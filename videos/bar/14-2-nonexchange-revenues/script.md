@@ -4,6 +4,7 @@ title: Taxes and grants: // when is it revenue?
 subtitle: Four checks, and only one of them counts today
 bear: hourglass
 question: MCQ-BAR-01196
+links: Nonexchange Revenue Transactions: the chapter, practice questions, and a simulation
 ---
 
 ## Four checks in one week (hook)

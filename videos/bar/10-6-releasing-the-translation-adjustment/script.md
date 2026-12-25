@@ -69,7 +69,7 @@ table
 note @sense Grizzly paid $1,400,000, and sold for $1,500,000 ;; It really made $100,000
 --- @j1
 # The sale empties the account
-[left 58]
+[left 56]
 journal The sale
 - @j1 Dr Cash | 1,500,000
 - @j2 Cr Net assets | 1,300,000

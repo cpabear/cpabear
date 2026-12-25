@@ -4,6 +4,7 @@ title: Net position in three parts
 subtitle: What moves when a city borrows, builds, and gets a grant
 bear: graduate
 question: MCQ-BAR-01076
+links: Net Position and Components: the chapter, practice questions, and a simulation
 ---
 
 ## Did the new firehouse make the city richer? (hook)

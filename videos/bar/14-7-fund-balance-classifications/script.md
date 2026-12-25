@@ -4,6 +4,7 @@ title: Fund balance in five layers
 subtitle: How much of the money is really free?
 bear: pie
 question: MCQ-BAR-01784
+links: Fund Balances and Components: the chapter, practice questions, and a simulation
 ---
 
 ## The city is sitting on $5 million (hook)

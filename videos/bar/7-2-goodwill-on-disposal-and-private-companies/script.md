@@ -20,7 +20,7 @@ table The food trucks | Amount
 - @r The gain that Bear reported | ==@r+1 $40,000==
 ```
 
-Bear Co. owns a group of restaurants, and this year it sold the food trucks. [p] The buyer paid $500,000. [b] The trucks, the ovens, and everything else that went with them were on the books at $360,000, less what they owed. [g] So Bear made $140,000, right? That's what the manager thought. [r] But the income statement says $40,000. Nobody made a mistake, and nothing was stolen. So where did the other $100,000 go? [title] In this video, you'll see what happens to goodwill after the deal. A slice of it can be sold, and in a private company, it can be spread over time.
+Bear Co. owns a group of restaurants, and this year it sold the food trucks. [p] The buyer paid $500,000. [b] The trucks, the ovens, and everything else that went with them, less what they owed, were on the books at $360,000. [g] So Bear made $140,000, right? That's what the manager thought. [r] But the income statement says $40,000. Nobody made a mistake, and nothing was stolen. So where did the other $100,000 go? [title] In this video, you'll see what happens to goodwill after the deal. A slice of it can be sold, and in a private company, it can be spread over time.
 
 ## The slice that leaves (slice)
 

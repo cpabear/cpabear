@@ -18,7 +18,7 @@ stack @b max=360 Cost of the app: $360,000
 - @b2 gray 270 75% ;; Later
 ```
 
-Kodiak Corp. sells a trail map app to hikers. It expects to sell $2 million of it over four years. [a1] The first year was slow, and it only brought in $200,000. [a2] That's a tenth of the money. [b] The app cost $360,000 to finish. So how much of that should be an expense in Year 1? A tenth of it sounds fair. [b1] But the answer is a quarter, $90,000. [b2] And in Year 2, the reason for the number changes completely. [title] In this video, we'll follow one app from its first line of code, until the year that somebody gives away a better one for free.
+Kodiak Corp. sells a trail map app to hikers. It expects to sell $2 million of it over four years. [a1] The first year was slow, and it only brought in $200,000. [a2] That's a tenth of the money. [b] The app cost $360,000 to finish. So how much of that should be an expense in Year 1? A tenth of it sounds fair. [b1] But the answer is a quarter, $90,000. [b2] And in Year 2, the reason for the number changes completely. [title] In this video, we'll follow one app from its first line of code, until the year that a rival gives one away for free.
 
 ## The asset starts late (start)
 
@@ -124,7 +124,7 @@ stack max=900 Sales still to come: $900,000
 - @p1 gray 400 $400,000 ;; Costs still to come
 - @p2 green 500 $500,000 ;; Net realizable value
 stack @q max=900 Cost still on the books
-- @q green 135 $135,000
+- @q dark 135 $135,000
 - (hatch) @q2 365 ;; Room to spare
 text @q3 If the cost is higher, write it down, and **never write it back up**
 ```

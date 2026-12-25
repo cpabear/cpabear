@@ -4,6 +4,7 @@ title: A budget in the ledger
 subtitle: How a city stops a purchase before it happens
 bear: piggy
 question: MCQ-BAR-01229
+links: Budgetary Accounting and Encumbrances: the chapter, practice questions, and a simulation
 ---
 
 ## Can the city buy a playground? (hook)

@@ -13,7 +13,7 @@ question: MCQ-BAR-00457
 [left 46]
 image fridge 4:3 ;; A shopper at an open supermarket fridge, reaching past a well-known package for the cheaper one next to it
 [right]
-table Kraft Heinz, end of 2018 | Loss
+table Kraft Heinz, February 2019 | Loss
 - @g Goodwill | $7.1 billion
 - @i Intangible assets | $8.3 billion
 - (total) @t Impairment losses | $15.4 billion
@@ -35,7 +35,7 @@ note @tn2 Trade name ;; Tested by itself
 note @gw2 Goodwill ;; Tested with its reporting unit
 ```
 
-Here's Polar Inc.'s frozen dinner business. It bought the whole thing a few years ago. [oth] There's a factory, some trucks, and a lot of dinners, less what it owes. That's $600,000. [tn] There's a trade name that people know, for $200,000. Polar can renew it for almost nothing, as long as it likes. [gw] And there's goodwill. That's what Polar paid on top of everything that it could put a name to. In FAR, you learned that neither of these gets amortized. They get tested instead, at least once a year. [tn2] The trade name can be sold, so it's tested by itself. [gw2] But nobody can buy goodwill without the business. So you test the whole business that it belongs to. That's called the reporting unit. It's an operating segment, or one level below that.
+Here's Polar Inc.'s frozen dinner business. Polar bought the whole thing a few years ago. [oth] There's a factory, some trucks, and a lot of dinners, less what it owes. That's $600,000. [tn] There's a trade name that people know, for $200,000. Polar can renew it for almost nothing, as long as it likes. [gw] And there's goodwill. That's what Polar paid on top of everything that it could put a name to. In FAR, you learned that neither of these gets amortized. They get tested instead, at least once a year. [tn2] The trade name can be sold, so it's tested by itself. [gw2] But nobody can buy goodwill without the business. So you test the whole business that it belongs to. That's called the reporting unit. It's an operating segment, or one level below that.
 
 ## What sends you to the test (signs)
 

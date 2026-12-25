@@ -4,6 +4,7 @@ title: Money between funds: // loaned, charged, // given, or repaid
 subtitle: What the funds record, and what the whole city leaves out
 bear: high-five
 question: MCQ-BAR-01170
+links: Interfund Activity and Transfers: the chapter, practice questions, and a simulation
 ---
 
 ## $305,000, and it never left the building (hook)

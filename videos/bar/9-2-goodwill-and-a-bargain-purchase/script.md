@@ -37,7 +37,7 @@ table Not in the bar | Where it goes
 - @b5 Cost of issuing the shares, $10,000 | @b5b Less paid-in capital
 ```
 
-Start with the price. It's everything that Grizzly gives to the seller, and you measure it on the day that Grizzly takes control. [b1] There's $800,000 in cash. [b2] There are 10,000 shares of Grizzly, at $40 each. That's what they trade for on that day, not on the day that they signed the deal. [b3] And if the boats sell well next year, the seller gets more. That promise is worth $60,000 today, so it counts today. Now watch what's not in the bar. [b4] Grizzly paid $50,000 to its bankers and lawyers. The seller didn't get that. [b4b] So it's an expense. [b5] It also cost $10,000 to issue the new shares. [b5b] That one comes out of paid-in capital.
+Start with the price. It's everything that Grizzly gives to the seller, and you measure it on the day that Grizzly takes control. [b1] There's $800,000 in cash. [b2] There are 10,000 shares of Grizzly, at $40 each. That's what they trade for on that day, not on the day that they signed the deal. [b3] And if the boats sell well in the next two years, the seller gets more. That promise is worth $60,000 today, so it counts today. Now watch what's not in the bar. [b4] Grizzly paid $50,000 to its bankers and lawyers. The seller didn't get that. [b4b] So it's an expense. [b5] It also cost $10,000 to issue the new shares. [b5b] That one comes out of paid-in capital.
 
 ## The second bar (got)
 

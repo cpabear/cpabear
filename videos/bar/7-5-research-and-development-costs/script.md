@@ -55,9 +55,9 @@ svg h=620
 <building x="0" y="0" width="780" height="510" green="a0" />
 <building x="900" y="0" width="780" height="510" />
 <g data-at="a1!" data-fx="fade"><icon name="flask-conical" x="74" y="126" size="46" /><text x="124" y="164">Testing materials</text></g>
-<g data-at="a2!" data-fx="fade"><icon name="footprints" x="74" y="196" size="46" /><text x="124" y="234">Six trial pairs of boots</text></g>
+<g data-at="a2!" data-fx="fade"><icon name="footprints" x="74" y="196" size="46" /><text x="124" y="234">Six pairs of prototypes</text></g>
 <g data-at="a3!" data-fx="fade"><icon name="box" x="74" y="266" size="46" /><text x="124" y="304">A mold nobody has made</text></g>
-<g data-at="a4!" data-fx="fade"><icon name="cog" x="74" y="336" size="46" /><text x="124" y="374">A small trial plant</text></g>
+<g data-at="a4!" data-fx="fade"><icon name="cog" x="74" y="336" size="46" /><text x="124" y="374">A pilot plant</text></g>
 <g data-at="a5!" data-fx="fade"><icon name="graduation-cap" x="74" y="406" size="46" /><text x="124" y="444">A university's tests</text></g>
 <g data-at="b1!" data-fx="fade"><icon name="clipboard-check" x="974" y="126" size="46" /><text x="1024" y="164">Checking each batch</text></g>
 <g data-at="b2!" data-fx="fade"><icon name="wrench" x="974" y="196" size="46" /><text x="1024" y="234">Fixing a stopped line</text></g>
@@ -68,7 +68,7 @@ svg h=620
 <text x="1290" y="580" text-anchor="middle" data-at="b0"><tspan font-weight="500">The factory</tspan></text>
 ```
 
-So let's put each of Polar's costs in the right building. Ask one question. Is Polar still finding out if this can be done, or is it already making something? [a0] In the laboratory, they're still finding out. [a1] They test different materials, to see what stays warm. [a2] They make six trial pairs of boots. Those come before real production, so they're in. [a3] They design a mold with a technology that nobody has tried. [a4] They run a small trial plant, one that's too small to ever make money. [a5] And they pay a university to test the boots. Other people did that work, but it's for Polar's project, so it's in.
+So let's put each of Polar's costs in the right building. Ask one question. Is Polar still finding out if this can be done, or is it already making something? [a0] In the laboratory, they're still finding out. [a1] They test different materials, to see what stays warm. [a2] They make six trial pairs of boots, called prototypes. Those come before real production, so they're in. [a3] They design a mold with a technology that nobody has tried. [a4] They run a pilot plant. That's a trial factory, one that's too small to ever make money. [a5] And they pay a university to test the boots. Other people did that work, but it's for Polar's project, so it's in.
 
 [b0] Now the factory. It already makes ordinary boots. [b1] Somebody checks each batch. That's testing, too, but it's testing boots that are for sale. [b2] The line stops, and somebody finds out why. [b3] A designer picks new colors for this winter. [b4] One store asks for a wider boot, and Polar changes a design that it already has. [b5] And Polar builds a new production line. That's a lot of engineering. But it makes more boots, and it doesn't find out anything new. None of these are research and development.
 
@@ -79,12 +79,12 @@ So let's put each of Polar's costs in the right building. Ask one question. Is P
 table | In the laboratory | In the factory
 - @m1 A mold | New technology | @m1b Routine design
 - @m2 Testing | Different ways to build it | @m2b Quality, batch by batch
-- @m3 A plant | A small trial plant | @m3b A real one
+- @m3 A plant | A pilot plant | @m3b A real one
 - @m4 A new design | A new product | @m4b A new season
 text @leg In neither one: the patent lawyer, and the survey of customers
 ```
 
-The exam likes to use one word on both sides. So don't look for the word. Look for what comes with it. [m1] A mold with new technology is in. [m1b] A routine mold is out. [m2] Testing different ways to build it is in. [m2b] Testing the quality of each batch is out. [m3] A trial plant is in. [m3b] A real plant is out. [m4] And a design for a new product is in, [m4b] but a new look for the season is out. [leg] There are also two costs that don't belong in either building. The lawyer who files the patent is a legal cost, and it can become part of the patent. And a survey of customers is marketing. It feels like research, and people even call it that. But it doesn't help anybody build the boot.
+The exam likes to use one word on both sides. So don't look for the word. Look for what comes with it. [m1] A mold with new technology is in. [m1b] A routine mold is out. [m2] Testing different ways to build it is in. [m2b] Testing the quality of each batch is out. [m3] A pilot plant is in. [m3b] A real plant is out. [m4] And a design for a new product is in, [m4b] but a new look for the season is out. [leg] There are also two costs that don't belong in either building. The lawyer who files the patent is a legal cost, and it can become part of the patent. And a survey of customers is marketing. It feels like research, and people even call it that. But it doesn't help anybody build the boot.
 
 ## Two machines (machines)
 
@@ -158,10 +158,10 @@ journal Year 1
 [left 50]
 note @o1 Still on the books ;; The machine that works for any boot
 [right]
-note @o2 If somebody buys Polar ;; The buyer can put the project on its own books
+note @o2 If somebody had bought Polar ;; The project would be on the buyer's books
 ```
 
-Here's the entry. [j1] Debit research and development for all of it. [j2] $430,000 was paid in cash, [j3] and $20,000 is depreciation. So nothing's left of the project, [o1] except for the machine that Polar can use again. Now here's something strange. [o2] If another company bought Polar's whole business, that company would put the unfinished project on its own balance sheet, at fair value. It's the same boot. But now somebody has paid a price for it. We'll come back to that when we get to business combinations.
+Here's the entry. [j1] Debit research and development for all of it. [j2] $430,000 was paid in cash, [j3] and $20,000 is depreciation. So nothing's left of the project, [o1] except for the machine that Polar can use again. Now here's something strange. [o2] Say that another company had bought Polar's whole business before the boot was finished. That company would've put the unfinished project on its own balance sheet, at fair value. It's the same boot. But now somebody has paid a price for it. We'll come back to that when we get to business combinations.
 
 ## Before you answer (recap)
 
