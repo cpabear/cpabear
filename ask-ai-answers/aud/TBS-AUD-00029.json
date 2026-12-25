@@ -3,45 +3,45 @@
   "hash": "4bb0b7ae266f",
   "answers": [
     {
-      "id": "TBS-AUD-00029.tbs-concept.v2",
+      "id": "TBS-AUD-00029.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Auditing property and equipment means matching each procedure to the misstatement it can find, and testing that costs and depreciation are right.\n\n- **Direction.** Picking assets from the register and looking for them on the floor tests existence. Picking assets on the floor and looking for them in the register tests completeness.\n- **Capital or repair.** Under the company's policy, costs over $5,000 that add life, capacity, or output are capitalized.\n- **Depreciation.** Recalculate it from cost, useful life, and months in service. This company's policy counts the month of disposal.\n- **Cost.** It includes what it takes to get the asset in place and working, such as freight and installation.\n\nHarrowgate's three items apply these last rules. See [Testing Depreciation](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation).",
+      "text": "Machinery changes slowly, so its audit concentrates on what moved during the year: what was bought, what left, and how much was depreciated. Each procedure can find some misstatements and is blind to others, depending on where it starts.\n\n- **Direction.** Start from the register and look for the machine, and you test existence: is what the books show really there? Start from the machine and look for it in the register, and you test completeness: is what is there in the books? Neither test does the other's work.\n- **Where to look.** Some errors cannot be seen on the plant floor at all. A cost in the wrong account is found in that account, and a claim on an asset is found in documents.\n- **Capital or expense.** Harrowgate's policy has two conditions for capitalizing an expenditure. It must be over $5,000, and it must extend the asset's life or increase its capacity or output. A capitalized cost is then depreciated from the month the item is placed in service.\n- **What cost includes.** An asset's cost is the price plus whatever it takes to bring the asset to the place and condition for its intended use.\n- **Depreciation up to a sale.** Bring depreciation up to the date of disposal before you measure the gain or loss. The gain is the price less the carrying amount, so any depreciation left out makes the carrying amount too high.\n\nFor Harrowgate, count the months each asset was in service, hold each item against the policy, and ask what the books already show before you propose an entry. See [Testing Depreciation](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation).",
       "followups": [
-        "Why look in repairs expense for capital items?",
-        "How does a disposal affect the depreciation test?",
-        "What do large disposal gains suggest about useful lives?"
+        "How does the auditor find disposals that nobody recorded?",
+        "What evidence shows that the company owns its equipment?",
+        "What do frequent disposal gains say about useful lives?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00029.tbs-steps.v2",
+      "id": "TBS-AUD-00029.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Register to floor (first table, B2).** A missing machine shows that an asset on the register has been scrapped or sold.\n2. **Floor to register (B3).** This finds an asset the company owns that is not on the register.\n3. **Repairs, liens, recalculation (B4, B5, B6).** Repairs expense is where a capital expenditure charged to expense would sit. Loan agreements and the bank's confirmation show liens, so they reveal pledged equipment that is not disclosed. Recomputing from cost, life, and dates finds miscalculated depreciation.\n4. **Expected depreciation (second table, B2).** Machinery held all year is $720,000. The press is $540,000 ÷ 10 × 5/12 = $22,500, the extruder $900,000 ÷ 10 × 9/12 = $67,500, and the granulator $108,000 ÷ 10 × 10/12 = $9,000. The total is $819,000.\n5. **Difference (B3).** Subtract the recorded depreciation from your expectation to get the difference: $819,000 - $796,500 = $22,500.\n6. **Press sale (entry 1).** The unrecorded five months belong in expense. They lower the carrying amount to $540,000 - $405,000 - $22,500 = $112,500, so the gain was $140,000 - $112,500 = $27,500, not $5,000. Debit Depreciation expense and credit Gain on sale of equipment for $22,500.\n7. **Cooling system (entry 2).** It raises output, so capitalize it and depreciate it from July 1: $64,000 ÷ 4 × 6/12 = $8,000.\n\n```journal\nDr. Machinery and equipment[a] 64,000\nDr. Depreciation expense[x] 8,000\nCr. Repairs and maintenance expense[x] 64,000\nCr. Accumulated depreciation[ca] 8,000\n```\n\n8. **Freight and installation (entry 3).** These costs belong in the extruder's cost, so No entry required.",
+      "text": "1. **Register to floor (first table, B2).** You start from the record and look for the machine. One that cannot be found may be gone: **An asset on the register has been scrapped or sold**.\n2. **Floor to register (B3).** Now you start from the machine. If the register does not list it, **An asset the company owns is not on the register**.\n3. **Large repair charges (B4).** The invoices show what was really bought, so this finds that **A capital expenditure was charged to expense**.\n4. **Loan agreements and the bank's reply (B5).** Liens appear in these documents and must be disclosed: **Equipment pledged as collateral is not disclosed**.\n5. **Recomputing (B6).** Cost, life, and dates give the correct amount, so a difference means **Depreciation expense is miscalculated**.\n6. **Expected depreciation (second table, B2).** Use the costs, lives, and dates in Machinery and Equipment Activity. The policy counts both the month placed in service and the month of disposal.\n   - Held all year: $7,200,000 ÷ 10 = $720,000\n   - Press, January through May: $540,000 ÷ 10 × 5/12 = $22,500\n   - Extruder, April through December: $900,000 ÷ 10 × 9/12 = $67,500\n   - Granulator, March through December: $108,000 ÷ 10 × 10/12 = $9,000\n\n   The total is **$819,000**.\n7. **Difference (B3).** $819,000 - $796,500 = **$22,500**, which is the press's five months. Harrowgate recorded none.\n8. **Press sale (entry 1).** With those five months, the carrying amount at the sale was $540,000 - $405,000 - $22,500 = $112,500. The gain was $140,000 - $112,500 = $27,500, not $5,000. Harrowgate has already removed the press and its accumulated depreciation, so crediting accumulated depreciation now would leave a balance for a machine that is gone. The missing expense goes against the gain:\n\n```journal\nDr. Depreciation expense[x] 22,500\nCr. Gain on sale of equipment[g] 22,500\n```\n\n9. **Cooling system (entry 2).** Matters for Review says it cost $64,000 and raised output by 15%, so it meets both conditions of the policy. Move it out of repairs, then depreciate it from July 1: $64,000 ÷ 4 × 6/12 = $8,000.\n\n```journal\nDr. Machinery and equipment[a] 64,000\nDr. Depreciation expense[x] 8,000\nCr. Repairs and maintenance expense[x] 64,000\nCr. Accumulated depreciation[ca] 8,000\n```\n\n10. **Extruder (entry 3).** Shipping and installation bring the extruder to the place and condition for its use, so the $30,000 belongs in its cost. Check **No Entry Required**.",
       "followups": [
-        "Why is accumulated depreciation unchanged in entry 1?",
-        "Why capitalize freight and installation?",
-        "How do existence and completeness tests differ?"
+        "How would entry 1 differ if the sale were a loss?",
+        "How is depreciation revised when a useful life changes?",
+        "How would an auditor test whether the granulator is owned?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00029.tbs-exhibits.v1",
+      "id": "TBS-AUD-00029.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Machinery and Equipment Activity.** Use costs, lives, and in-service or sale dates to build your own depreciation expectation, then compare it with the recorded column. The policies give the month convention and the capitalization threshold. The cost rollforward changes no response.\n\n**Matters for Review.** Each item is one journal entry. For A, note the sale date, price, accumulated depreciation, and what Harrowgate recorded. For B, note the output change, service date, and life. For C, note what the $30,000 paid for.",
+      "text": "**Machinery and Equipment Activity.** This supplies the depreciation figures and the policies that every entry rests on.\n\n- **Cost, useful life, and dates.** Build your own depreciation for each asset from these three before you look at what was recorded.\n- **Year 2 depreciation recorded.** Compare it with your own amount, asset by asset as well as in total. That shows where a difference comes from, which matters for an entry later on.\n- **Policies.** The sentence on depreciation tells you how to count the first and last months. The sentence on expenditures gives the dollar limit and the other condition for capitalizing a cost. There is no salvage value to subtract.\n- **The cost rollforward.** It shows how the balance moved from January to December. It changes no answer.\n\n**Matters for Review.** Each item is one journal entry, or a decision that none is needed.\n\n- **Item A.** Rebuild the sale yourself. You need the cost, the accumulated depreciation and the date it was measured, the sale date, and the price. Then compare your gain or loss with the entry that Harrowgate made. Note which accounts that entry has already cleared, so that you correct only what is still wrong. This item also bears on the depreciation you expect.\n- **Item B.** Hold the invoice against the policy: the amount first, then what the system did for the line. The date placed in service and the useful life are there in case depreciation is needed. The invoice date changes no answer.\n- **Item C.** Ask what the $30,000 paid for and whether the extruder could have been used without it. Then check which cost the depreciation in the other exhibit was based on.",
       "followups": [
-        "How is straight-line depreciation computed for part of a year?",
-        "What makes a repair a capital expenditure?",
-        "How is a gain on disposal computed?"
+        "When is an expenditure on a machine a repair?",
+        "What should the auditor examine to vouch an addition?",
+        "Why must pledged equipment be disclosed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00029.tbs-concept": 2,
-    "TBS-AUD-00029.tbs-steps": 2,
-    "TBS-AUD-00029.tbs-exhibits": 1
+    "TBS-AUD-00029.tbs-concept": 3,
+    "TBS-AUD-00029.tbs-steps": 3,
+    "TBS-AUD-00029.tbs-exhibits": 2
   }
 }

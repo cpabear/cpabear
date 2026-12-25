@@ -3,45 +3,45 @@
   "hash": "e059259bc0a3",
   "answers": [
     {
-      "id": "TBS-AUD-00020.tbs-concept.v1",
+      "id": "TBS-AUD-00020.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Auditors must find related party relationships, including ones management leaves out, and assess which estimates carry higher inherent risk.\n\n- **Related parties.** These include management, principal owners holding more than 10% of voting interests, their immediate families, and entities they control. Heavy dependence on a customer is not enough.\n- **Warning signs.** Significant unusual transactions call for inquiry, reading the agreement, and evaluating business purpose, authorization and accounting.\n- **Estimate risk factors.** Estimation uncertainty is imprecision in measurement. Complexity is in the method or data. Subjectivity is judgment in choosing assumptions. Bias risk is pressure to tilt the result.\n\nRavelston's list and estimates should be tested against the other evidence. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "text": "Both halves of this work ask where management's own account could be incomplete or tilted: the parties it left off its list, and the estimates it had room to shape.\n\n**Related parties.** These are people and companies close enough to influence the entity, so a deal with them may not be at arm's length.\n\n- They include management, principal owners (more than 10% of the voting interests), the immediate families of both, and companies these people control.\n- Anyone else counts only if they can significantly influence the entity's policies. Being important to the business is not the same thing.\n- Management may not volunteer a relationship, so the auditor compares its list with minutes, confirmations, and public records.\n- A significant unusual transaction is outside the normal course of business, or odd in its timing, size, or terms. The auditor needs to learn why it was made, not only whether the amount agrees.\n\n**Inherent risk in estimates.** Each factor asks a different question.\n\n- **Estimation uncertainty.** How precisely can anyone measure the amount, however carefully they work?\n- **Complexity.** How hard are the method and the data to handle without error?\n- **Subjectivity.** How much depends on management's judgment, such as choosing one assumption among several reasonable ones?\n- **Susceptibility to management bias.** Does management have a reason to want a certain result, and does the change go that way without a cause in the facts?\n\nAn estimate may show a little of each, or not much of any. Look for the one that the facts stress.\n\nFor Ravelston, ask who stands behind each counterparty and what drives each estimate. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
       "followups": [
-        "What makes a transaction significant and unusual?",
-        "Why does estimation uncertainty differ from subjectivity?",
-        "What should auditors do with an undisclosed related party?"
+        "What must the notes disclose about related party transactions?",
+        "When does a founder have dominant influence over a company?",
+        "Which records most often reveal undisclosed related parties?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00020.tbs-steps.v2",
+      "id": "TBS-AUD-00020.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **RLM lease (first table, B2).** The CEO owns RLM and the list includes it: Related party that management identified.\n2. **Ashvale and Thistlecombe (B3, B5).** Each is a Related party, or an indicator of one, that management did not identify. The CFO's wife owns Ashvale. Thistlecombe shares the CEO's home address.\n3. **Dunmore and Sallowfield (B4, B6).** Each is Not a related party. Dunmore is a large customer, but it has no shares or board seat. Sallowfield's 7% is not more than the 10% that makes a principal owner, and it has no other influence.\n4. **Land sale (second table, B2).** This is a significant unusual transaction with a buyer that may be tied to the CEO, so a confirmation or the CFO's word is not enough. Ask management who owns Thistlecombe and why the sale was made, read the sale agreement, and evaluate the business purpose, authorization and accounting.\n5. **Depreciation (third table, B2).** Choose None stands out: lower inherent risk, since it is simple and stable.\n6. **Remediation (B3).** Choose Estimation uncertainty: a regulator will choose the method, with costs from $800,000 to $6,000,000.\n7. **Credit losses (B4).** Choose Complexity, given more than 30 linked inputs from outside providers and invoice data.\n8. **Goodwill (B5).** Choose Subjectivity, because the discount rate chosen decides whether a $1,200,000 impairment is recorded.\n9. **Obsolescence (B6).** Choose Susceptibility to management bias: the cut to 2% despite more slow-moving items lifts income past the bonus trigger.",
+      "text": "1. **Plant lease (first table, B2).** Marcus Ravelston, the CEO and 62% owner, owns RLM, and the CFO's list names it: **Related party that management identified**.\n2. **Ashvale guarantee (B3).** The notes show that the CFO's wife is Ashvale's sole owner. A member of management's immediate family is a related party, and so is a company under her control. The list leaves Ashvale out: **Related party, or an indicator of one, that management did not identify**.\n3. **Dunmore (B4).** Buying 32% of the output makes Dunmore important, but it owns no shares, has no board seat, and buys on standard terms. That is a concentration, not influence: **Not a related party**.\n4. **Thistlecombe (B5).** The buyer was formed in November and is registered at the CEO's home address. It pays $2,900,000 - $1,800,000 = $1,100,000 more than the land's carrying amount, over five years, with no interest. Its owner is not known yet, but these are strong indicators: **Related party, or an indicator of one, that management did not identify**.\n5. **Sallowfield (B6).** A principal owner holds more than 10% of the votes. Sallowfield holds 7% and has no other influence: **Not a related party**.\n6. **Next step on the land sale (second table, B2).** This is a significant unusual transaction, so choose **Ask management who owns Thistlecombe and why the sale was made, read the sale agreement, and evaluate the business purpose, authorization and accounting of the sale**. A confirmation could be signed by the CEO's own company. The CFO has already left Ashvale off the list. A disclaimer is too early, because the facts can still be found.\n7. **Depreciation (third table, B2).** Straight-line, unchanged lives, and disposals that bear those lives out: **None stands out: lower inherent risk**.\n8. **Remediation (B3).** A regulator will choose the method, and the costs run from $800,000 to $6,000,000. No amount of care can make that precise: **Estimation uncertainty**. The engineers supplied the costs, so little rests on management's judgment.\n9. **Credit losses (B4).** The model links more than 30 inputs from three providers to each customer and invoice: **Complexity**. Management does not adjust the rates, and write-offs have been steady.\n10. **Goodwill (B5).** The result turns on one rate chosen from a range of 8% to 11%. At 9.5% there is no impairment, and at 10% there is $1,200,000: **Subjectivity**. Management kept the midpoint, as in prior years, so the facts do not point to bias.\n11. **Obsolescence (B6).** The reserve fell from 6% to 2% while slow-moving items rose 20%, and income landed just above the CEO's bonus trigger: **Susceptibility to management bias**.",
       "followups": [
-        "Why isn't a heavily dependent customer a related party?",
-        "How does a CFO's omission affect other evidence?",
-        "What procedures respond to possible management bias?"
+        "What if the lease note claimed arm's-length terms?",
+        "How would the opinion change if the guarantee stayed undisclosed?",
+        "What should the team ask about the CFO's omission?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00020.tbs-exhibits.v2",
+      "id": "TBS-AUD-00020.tbs-exhibits.v3",
       "preset": "tbs-exhibits",
-      "text": "**Management's Related Party List.** Use it to see which parties and dealings management reported. Compare every note against it for the first table.\n\n**Notes from Audit Procedures.** For each matter, look for who owns or controls the other party, family ties, ownership percentages, influence, and unusual terms. Matter N-4 also feeds the next step, so note the buyer's formation date, address, price and payment terms.\n\n**Significant Estimates.** For each estimate, ask what makes it hard: a complicated model, a motive to shift the number, an unsettled future event, or a judgment about an assumption. It may also be none of these. Read each note for who or what decides the amount, how it is calculated, and what changed in Year 2. Amounts and materiality matter less than how each figure is measured.",
+      "text": "**Management's Related Party List.** This is the claim to be tested. For the first table you need to know which names are on it, so keep it beside the notes as you read them. The last sentence, that there are no others, is what the team's own evidence either supports or contradicts. The sender's name matters too, so look for it in the notes.\n\n**Notes from Audit Procedures.** For each matter, ask two questions: does the other party have a tie to management or to an owner, and did the list mention it?\n\n- **N-1.** Trace the landlord back to the list.\n- **N-2.** Look at who owns the borrower and how that person is connected to Ravelston.\n- **N-3.** Separate the size of the customer from any power over Ravelston's policies.\n- **N-4.** Read the date, the price against the carrying amount, the payment terms, and what is known about the buyer. The same facts serve the second table, where you decide what evidence would settle the open questions.\n- **N-5.** Compare the holding with the percentage that makes a principal owner, then look for any other influence.\n\n**Significant Estimates.** This is for the third table. Read the notes column for what makes each amount hard to get right.\n\n- **E-1.** Check whether anything changed and whether experience supports the lives.\n- **E-2.** Ask who decides the outcome and how far apart the amounts are.\n- **E-3.** Look at how the figure is calculated and at who supplied the rates.\n- **E-4.** Find the assumption that decides the result, and compare how it was chosen this year with prior years.\n- **E-5.** Set the change in the reserve beside the change in the inventory, then ask who benefits.\n- **Amounts and materiality.** The task asks what kind of risk each estimate carries, not how large it is, so these change no answer.",
       "followups": [
-        "Who counts as immediate family?",
-        "What is a significant unusual transaction?",
-        "How are inherent risk factors identified?"
+        "How does ASC 850 define a principal owner?",
+        "Which related party transactions need no disclosure?",
+        "Can an estimate within a reasonable range still show bias?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00020.tbs-concept": 1,
-    "TBS-AUD-00020.tbs-steps": 2,
-    "TBS-AUD-00020.tbs-exhibits": 2
+    "TBS-AUD-00020.tbs-concept": 2,
+    "TBS-AUD-00020.tbs-steps": 3,
+    "TBS-AUD-00020.tbs-exhibits": 3
   }
 }
