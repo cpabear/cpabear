@@ -18,7 +18,7 @@ doc Rule 10, the last one ;; Harlow Brook's firewall
 - @v Service | Any
 - (hl@act+0.5) @act Action | Permit
 [right]
-image @img open-gate 4:3 ;; The security gate of an office building stands wide open at night, with nobody at the desk
+image @img gate-at-night 4:3 ;; The security gate of an office building stands wide open at night, with nobody at the desk
 ```
 
 Harlow Brook Medical Billing has a firewall with ten rules. The last one is for anything that the first nine don't cover. [s] Any source, [d] any destination, [v] any service. [act] And since August 2, what it says is, permit. [img] So if no other rule mentions you, come on in. Now it's September 30, and you're the {IT|I T} auditor who gets to read all ten. [title] Let's work the whole simulation, first one rule at a time, and then the way the firewall reads them, in order.
