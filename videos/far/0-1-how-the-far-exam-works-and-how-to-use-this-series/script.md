@@ -77,7 +77,7 @@ shot exam-view.png w=1080
 small @note CPA Bear's practice screen. Not affiliated with or endorsed by the AICPA, NASBA, or Prometric.
 ```
 
-So what's a simulation? A multiple-choice question gives you a few facts and four answers. A simulation gives you a small job to do. This is one from the practice pages on cpabear.com. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one is an income statement. [task] And down here is the job. Somebody drafted a statement, and you fill in what each line should be. Other simulations ask for journal entries, or choices from a list. [note] Our practice screen is laid out like the exam's, so that the real one feels familiar. The exam moves to an updated screen in July 2027, but what it tests stays the same. And we have no connection to the people who make the exam.
+So what's a simulation? A multiple-choice question gives you a few facts and four answers. A simulation gives you a small job to do. This is one from the practice pages on cpabear.com. [ex] Up here are the exhibits, which are the documents that you work from. [doc] This one is an income statement. [task] And down here is the job. Somebody drafted a statement, and you fill in what each line should be. Other simulations ask for journal entries, or choices from a list. [note] Our practice screen is laid out like the exam's, so you can get used to working this way. In July 2027 the exam moves to an updated screen, but what it tests stays the same. And we have no connection to the people who make the exam.
 
 ## What it covers (areas)
 
