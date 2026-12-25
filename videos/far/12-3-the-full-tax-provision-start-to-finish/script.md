@@ -21,7 +21,7 @@ note @n2 $74,550 ;; The tax on its tax return
 note @n3 $79,800 ;; Neither of those
 ```
 
-Bear Co. made $400,000 before tax, [inc] and the tax rate is 21%. [tax] So what goes on this line? [n1] You could take 21% of $400,000, and write $84,000. [n2] Or you could look at the tax return, which says that Bear owes $74,550. [n3] But the right answer is $79,800, and it isn't either one. [title] In this video, we'll build that number from the beginning. It takes one worksheet, and it ends with one journal entry. If you can do this one, you can do almost any tax question on the exam.
+Bear Co. made $400,000 before tax, [inc] and the tax rate is 21%. [tax] So what goes on this line? [n1] You could take 21% of $400,000, and write $84,000. [n2] Or you could look at the tax return, which says that Bear owes $74,550. [n3] But the right answer is $79,800, and it isn't either one. [title] In this video, we'll build that number from the beginning. It takes one worksheet, and it ends with one journal entry. Most tax questions ask for one piece of it.
 
 ## This year's column (current)
 

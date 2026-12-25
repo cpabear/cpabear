@@ -17,11 +17,11 @@ svg h=470
 <text x="910" y="248" text-anchor="middle" font-weight="600">Cub</text>
 <path data-at="sale" data-fx="draw" d="M320 235H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="sale+0.7" data-fx="fade" d="M802 215L830 235L802 255" fill="none" style="stroke:var(--text);stroke-width:6" />
 <text data-at="sale" x="575" y="208" text-anchor="middle">Price $100,000</text>
-<text data-at="sale" x="575" y="290" text-anchor="middle">Cost $60,000</text>
+<text data-at="cost" x="575" y="290" text-anchor="middle">Cost $60,000</text>
 eq @earned How much has the group earned? | @zero! **$0**
 ```
 
-Grizzly Inc. owns 80% of Cub Entertainment. [sale] This year, Grizzly sells some goods to Cub for $100,000. They cost Grizzly $60,000. So Grizzly books a $40,000 profit. And it did nothing wrong. That entry belongs in its own books. [ring] But now draw a circle around the two of them, and look at them as one company. All that happened is that some goods moved from one shelf to another. [earned] So how much has the group earned? [zero] Nothing. Not until somebody outside the circle buys them. [title] In this video, you'll learn how to take that sale out, how much of the profit has to wait, and who pays for the wait.
+Grizzly Inc. owns 80% of Cub Entertainment. [sale] This year, Grizzly sells some goods to Cub for $100,000. [cost] They cost Grizzly $60,000. So Grizzly books a $40,000 profit. And it did nothing wrong. That entry belongs in its own books. [ring] But now draw a circle around the two of them, and look at them as one company. All that happened is that some goods moved from one shelf to another. [earned] So how much has the group earned? [zero] Nothing. Not until somebody outside the circle buys them. [title] In this video, you'll learn how to take that sale out, how much of the profit has to wait, and who pays for the wait.
 
 ## What the group really did (group)
 
@@ -78,7 +78,7 @@ journal Step 2: the profit on the shelf
 - @b2 Cr Inventory | 10,000
 ```
 
-So where did the $10,000 come from? Look at the shelf. Cub has 25% of the goods left, and it carries them at what it paid: $25,000. [cost] But they cost the group only $15,000. [prof] The other $10,000 is Grizzly's profit, and it's sitting inside Cub's inventory. [short] The short way is to take the whole $40,000 of profit, times the 25% that's left. [entries] Here are the two entries. [a1] Debit sales, [a2] and credit cost of goods sold, for the full $100,000. [b1] Then debit cost of goods sold, [b2] and credit inventory, for the $10,000. That second entry fixes both statements. It lowers the profit, and it takes the inventory down to $15,000, its real cost. And you use all of it, never 80% of it. The ownership percentage has nothing to do with this.
+So where did the $10,000 come from? Look at the shelf. Cub has 25% of the goods left, and it carries them at what it paid: $25,000. [cost] But they cost the group only $15,000. [prof] The other $10,000 is Grizzly's profit, and it's sitting inside Cub's inventory. [short] The short way is to take the whole $40,000 of profit, times the 25% that's left. And all $10,000 has to wait, never just 80% of it. The ownership percentage has nothing to do with this. [entries] Here are the two entries. [a1] Debit sales, [a2] and credit cost of goods sold, for the full $100,000. [b1] Then debit cost of goods sold, [b2] and credit inventory, for the $10,000. That second entry fixes both statements. It lowers the profit, and it takes the inventory down to $15,000, its real cost.
 
 ## The profit comes back (next)
 

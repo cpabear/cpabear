@@ -30,7 +30,7 @@ table When this goes up | Cash goes | Because
 - @e Equity | **Up** | It came from profit, or from owners
 ```
 
-Why can two balance sheets tell you about cash at all? [bal] Because a balance sheet always balances. If cash changed, something else on it changed, too. [a] When another asset goes up, cash went into it. [l] When a liability goes up, somebody lent the company money, or is still waiting to be paid. [e] And when equity goes up, it earned the money, or the owners put it in. So if you explain the change in every other account, you've explained the change in cash. That's the whole method.
+Why can two balance sheets tell you about cash at all? [bal] Because a balance sheet always balances. If cash changed, something else on it changed, too. [a] When another asset goes up, cash went into it. [l] When a liability goes up, somebody lent the company money, or is still waiting to be paid. [e] And when equity goes up, the company earned money, or its owners put some in. So if you explain the change in every other account, you've explained the change in cash. That's the whole method.
 
 ## What we have (have)
 

@@ -143,7 +143,7 @@ statement Reconciliation
 - @r6 (total) Net cash provided | $59,000
 ```
 
-Here's the finished section. [d] $485,000 in from customers. [d2] Then the four payments: suppliers, [d3] operating expenses, [d4] interest, [d5] and taxes. [d6] That leaves $59,000. Now, here's the catch. If you use the direct method, GAAP also wants a separate schedule that reconciles [r] net income to that same number. [r2] Depreciation and amortization, [r3] gains, [r4] changes in the operating accounts. [r6] That's the indirect method. So a company that picks the direct method ends up doing both, and that's one reason you'll rarely see it.
+Here's the finished section. [d] $485,000 in from customers. [d2] Then the four payments: suppliers, [d3] operating expenses, [d4] interest, [d5] and taxes. [d6] That leaves $59,000. Now, here's the catch. If you use the direct method, GAAP also wants a separate schedule that reconciles [r] net income to that same number. [r2] Depreciation and amortization, [r3] gains, [r4] changes in the operating accounts. [r6] That's the indirect method. So a company that picks the direct method ends up doing both. You'll rarely see it in practice.
 
 ## Disclosures (disc)
 

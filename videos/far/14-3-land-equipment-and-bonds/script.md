@@ -67,13 +67,13 @@ Equipment needs one more step, because it wears out. Back to our machine. [c2] I
 # Step 2: every year, take out the extra depreciation
 table | Cub | The group | Extra
 - Book value at the sale | $60,000 | $40,000 | @s1 $20,000
-- @x1 (hl@s1) One year of 4 | 15,000 | @x2 10,000 | @x3 $5,000
+- @x1 (hl@trap) One year of 4 | 15,000 | @x2 10,000 | @x3 $5,000
 journal December 31, Year 1
 - @j1 Dr Accumulated depreciation | 5,000
 - @j2 Cr Depreciation expense | 5,000
 ```
 
-Now a year goes by. The machine has four years left, and no salvage value. [x1] Cub depreciates the $60,000 it paid. That's $15,000 a year. [x2] The group depreciates $40,000, and that's $10,000. [x3] So Cub's expense is $5,000 too high for the group. [j1] Debit accumulated depreciation, [j2] and credit depreciation expense. There's a quicker way to the same number. [s1] Take the gain, and divide it by the years that are left: $20,000 over four years. And here's the trap. You take out the extra $5,000. You don't take out all $15,000. The group still owns this machine, and still uses it, so it still has depreciation.
+Now a year goes by. The machine has four years left, and no salvage value. [x1] Cub depreciates the $60,000 it paid. That's $15,000 a year. [x2] The group depreciates $40,000, and that's $10,000. [x3] So Cub's expense is $5,000 too high for the group. [j1] Debit accumulated depreciation, [j2] and credit depreciation expense. There's a quicker way to the same number. [s1] Take the gain, and divide it by the years that are left: $20,000 over four years. [trap] And here's the trap. You take out the extra $5,000. You don't take out all $15,000. The group still owns this machine, and still uses it, so it still has depreciation.
 
 ## The gap closes (gap)
 
@@ -87,7 +87,7 @@ chart h=560 x=0..4 y=0..60000:20000 $ xt="0 Sale, 1 Year 1, 2 Year 2, 3 Year 3, 
 eq Still waiting: $20,000, | @still then $15,000 after Year 1, | @g1 **and $0 after Year 4**
 ```
 
-Look at it over the machine's whole life. [cub] Cub's books start at $60,000, and go down by $15,000 a year. [grp] The group starts at $40,000, and goes down by $10,000. [g0] At the start, the gap between them is $20,000, the whole gain. [still] After a year, it's $15,000. [g1] And after four years, both lines are at zero, and the gap is gone. That's how a gain on equipment gets earned: not when somebody outside buys it, but a little at a time, as the group uses it. So if a question asks what the group carries the machine at, follow the lower line. After one year, [one] it's $30,000.
+Look at it over the machine's whole life. [cub] Cub's books start at $60,000, and go down by $15,000 a year. [grp] The group starts at $40,000, and goes down by $10,000. [g0] At the start, the gap between them is $20,000, the whole gain. [still] After a year, it's $15,000. [g1] And after four years, both lines are at zero, and the gap is gone. That's how a gain on equipment gets earned: not when somebody outside buys it, but a little at a time, as the group uses it. So if a question asks what the group carries the machine at, [one] follow the lower line. After one year, it's $30,000.
 
 ## Bonds: a debt to yourself (bonds)
 

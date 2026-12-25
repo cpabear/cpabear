@@ -32,7 +32,7 @@ table What Cub buys | Cash flow?
 - @t2 A six-month certificate of deposit | **Investing outflow**
 ```
 
-Let's follow one theater, Cub Entertainment. It starts the year with $50,000, and the statement counts three things in that. [k1] Cash, [k2] cash equivalents, which are due within three months of the day Cub buys them, [k3] and restricted cash. Moving money from one of these to another isn't a cash flow. [t1] So if Cub buys a Treasury bill that's due in 60 days, nothing shows up on the statement at all. [t2] But a six-month certificate of deposit isn't a cash equivalent. Buying one is a real outflow.
+Let's follow one theater, Cub Entertainment. It starts the year with $50,000, and the statement counts three things in that. [k1] Cash, [k2] cash equivalents, which are short-term investments due within three months of the day Cub buys them, [k3] and restricted cash. Moving money from one of these to another isn't a cash flow. [t1] So if Cub buys a Treasury bill that's due in 60 days, nothing shows up on the statement at all. [t2] But a six-month certificate of deposit isn't a cash equivalent. Buying one is a real outflow.
 
 ## Three buckets (buckets)
 
@@ -73,7 +73,7 @@ buckets
 note @why The test that settles most of them ;; ==@w2 Is it in net income?== Interest and taxes are. Dividends paid are not.
 ```
 
-Those were the easy ones. Now the ones the exam loves. Cub pays the bank $12,000 of interest. Which bucket? [pause 2] [a1] It's operating. The loan is financing, but U.S. GAAP treats the interest as a cost of running the business. Next, Cub pays a dividend to its stockholders. [a2] That one is financing. A dividend isn't an expense. It's a payment to the owners. What about interest and dividends that Cub receives? [a3] Operating. And its income taxes? [a4] All operating, even the tax on a building it sold. Last, Cub lends money to one of its suppliers. [a5] That's investing, because Cub is the one doing the lending. [why] There's a test that settles most of these. [w2] Ask whether it goes through net income. Interest and taxes do, so they're operating. Dividends paid never do.
+Those were the easy ones. Now the ones the exam loves. Cub pays the bank $12,000 of interest. Which bucket? [pause 2] [a1] It's operating. The loan is financing, but U.S. GAAP treats the interest as a cost of running the business. Next, Cub pays a dividend to its stockholders. [a2] That one is financing. A dividend isn't an expense. It's a payment to the owners. What about interest and dividends that Cub receives? [a3] Operating. And its income taxes? [a4] All operating, even the tax on something it sold. Last, Cub lends money to one of its suppliers. [a5] That's investing, because Cub is the one doing the lending. [why] There's a test that settles most of these. [w2] Ask whether it goes through net income. Interest and taxes do, so they're operating. Dividends paid never do.
 
 ## One check, two sections (check)
 

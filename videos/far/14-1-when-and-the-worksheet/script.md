@@ -57,7 +57,7 @@ text @step The extra $100,000 is called the **step-up**
 --- @deal
 # All of Cub goes in, and the rest is goodwill
 stack max=600000 What all of Cub is worth: $600,000
-- @p green 480000 $480,000 ;; Grizzly paid this for 80%
+- @p gray 480000 $480,000 ;; Grizzly paid this for 80%
 - @n gray 120000 $120,000 ;; The other 20%
 stack max=600000 What is inside
 - @bk gray 400000 $400,000 ;; Net assets, in Cub's books
