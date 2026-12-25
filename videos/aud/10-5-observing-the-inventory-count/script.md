@@ -4,7 +4,7 @@ title: The inventory count: // watch, test, and tie it out
 subtitle: Every test count starts in one of two places
 bear: lantern
 question: MCQ-AUD-00700
-links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
+links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and a simulation
 ---
 
 ## Everything matched (hook)

@@ -16,11 +16,11 @@ columns h=460
 - @q2 Quarter 2 | 40%
 - @q3 green Quarter 3 | 31%
 [right]
-note @who Kodiak Partners ;; It roasts coffee
+note @who Kodiak Corp. ;; It roasts coffee
 text @hon What can we honestly say by Friday?
 ```
 
-[who] Kodiak Partners roasts coffee. It isn't a public company, but its bank wants to see its numbers every quarter, and wants us to look at them first. Here's gross margin. [q1] 41% in the first quarter. [q2] 40% in the second. [q3] And 31% in the third. The bank wants this by Friday. There's no time for an audit, and nobody's paying for one. So what can we do by Friday? [hon] And what can we honestly say when we're done? [title] In this video, we'll review Kodiak's third quarter. You'll see which questions to ask, what to do with an answer that doesn't quite work, and what the report can say.
+[who] Kodiak Corp. roasts coffee. It isn't a public company, but its bank wants to see its numbers every quarter, and wants us to look at them first. Here's gross margin. [q1] 41% in the first quarter. [q2] 40% in the second. [q3] And 31% in the third. The bank wants this by Friday. There's no time for an audit, and nobody's paying for one. So what can we do by Friday? [hon] And what can we honestly say when we're done? [title] In this video, we'll review Kodiak's third quarter. You'll see which questions to ask, what to do with an answer that doesn't quite work, and what the report can say.
 
 ## Listen to the engine (what)
 
@@ -126,23 +126,23 @@ svg h=656
 <g style="font-family:'Source Serif 4',serif;font-size:32px">
 <rect x="0" y="0" width="686" height="636" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="r1+0.4" data-fx="sweep" x="35.5" y="110.8" width="576.2" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+1" data-fx="sweep" x="273.9" y="236.8" width="335.1" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+1.6" data-fx="sweep" x="35.5" y="280.8" width="209.4" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+4.5" data-fx="sweep" x="494.0" y="324.8" width="60.1" height="13.1" fill="var(--marker)" />
-<rect data-at="r2+4.9" data-fx="sweep" x="35.5" y="368.8" width="302.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+1.4" data-fx="sweep" x="460.8" y="438.8" width="158.7" height="13.1" fill="var(--marker)" />
-<rect data-at="r3+1.8" data-fx="sweep" x="35.5" y="482.8" width="451.6" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+1" data-fx="sweep" x="273.9" y="234.8" width="335.1" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+1.6" data-fx="sweep" x="35.5" y="278.8" width="209.4" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+4.5" data-fx="sweep" x="494.0" y="322.8" width="60.1" height="13.1" fill="var(--marker)" />
+<rect data-at="r2+4.9" data-fx="sweep" x="35.5" y="366.8" width="302.7" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+1.4" data-fx="sweep" x="460.8" y="436.8" width="158.7" height="13.1" fill="var(--marker)" />
+<rect data-at="r3+1.8" data-fx="sweep" x="35.5" y="480.8" width="451.6" height="13.1" fill="var(--marker)" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text><path class="gr" d="M40 68H646" />
 <text x="40" y="122" font-weight="500" style="font-size:32px">Independent Auditor's Review Report</text>
-<rect x="40" y="182" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="200" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="248" style="font-size:32px">...principally of analytical procedures</text>
-<text x="40" y="292" style="font-size:32px">and inquiries... substantially less</text>
-<text x="40" y="336" style="font-size:32px">in scope than an audit... we do not</text>
-<text x="40" y="380" style="font-size:32px">express an opinion.</text>
-<text x="40" y="450" style="font-size:32px">Based on our review, we are not aware</text>
-<text x="40" y="494" style="font-size:32px">of any material modifications that should</text>
-<text x="40" y="538" style="font-size:32px">be made...</text>
-<text x="40" y="606" style="font-size:32px">November 6, Year 2</text>
+<rect x="40" y="162" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="180" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="246" style="font-size:32px">...principally of analytical procedures</text>
+<text x="40" y="290" style="font-size:32px">and inquiries... substantially less</text>
+<text x="40" y="334" style="font-size:32px">in scope than an audit... we do not</text>
+<text x="40" y="378" style="font-size:32px">express an opinion.</text>
+<text x="40" y="448" style="font-size:32px">Based on our review, we are not aware</text>
+<text x="40" y="492" style="font-size:32px">of any material modifications that should</text>
+<text x="40" y="536" style="font-size:32px">be made...</text>
+<text x="40" y="604" style="font-size:32px">November 6, Year 2</text>
 </g>
 [right]
 note @r1 The title ;; Says "review"

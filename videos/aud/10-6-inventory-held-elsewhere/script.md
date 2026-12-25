@@ -4,7 +4,7 @@ title: Inventory you cannot see: // warehouses, consignments, // and goods in tr
 subtitle: Who owns it matters more than where it is
 bear: biplane
 question: MCQ-AUD-00702
-links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and simulations
+links: Auditing Inventory and Cost of Sales: the chapter, practice questions, and a simulation
 ---
 
 ## The count came up short (hook)
@@ -189,4 +189,4 @@ answers
 
 ## Where to go next (outro)
 
-So the count wasn't short. You were just standing in one of five places. [links] The full chapter is free on cpabear.com, along with practice questions and simulations. [next] In the next video, we'll look at things that stay put, property and equipment, and follow what was bought and what was sold. [date] See you there.
+So the count wasn't short. You were just standing in one of five places. [links] The full chapter is free on cpabear.com, along with practice questions and a simulation. [next] In the next video, we'll look at things that stay put, property and equipment, and follow what was bought and what was sold. [date] See you there.

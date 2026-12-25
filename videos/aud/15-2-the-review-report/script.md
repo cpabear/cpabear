@@ -217,7 +217,7 @@ Now one from the book. Birch and Burrow has finished its review of Polar Inc. It
 table The sentence | Its report
 - @x1 "Present fairly" | <Audit
 - @x2 "Do not express..." | <Compilation
-- @x3 "Not required..." | <Nobody's
+- @x3 "Not required..." | <None
 - (hl@ok+0.4) @ok "Not aware of" | <Review
 [right]
 answers

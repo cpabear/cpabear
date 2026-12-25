@@ -4,7 +4,7 @@ title: Property and equipment: // work the rollforward
 subtitle: Test what moved, and then look for what did not
 bear: bicycle
 question: MCQ-AUD-00719
-links: Auditing Property, Plant, and Equipment: the chapter, practice questions, and simulations
+links: Auditing Property, Plant, and Equipment: the chapter, practice questions, and a simulation
 ---
 
 ## It adds up (hook)

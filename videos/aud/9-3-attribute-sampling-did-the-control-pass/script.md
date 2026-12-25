@@ -3,7 +3,7 @@ number: 9.3
 title: Attribute sampling 2: // did the control pass?
 subtitle: The rate you found is not the rate you compare
 bear: scale
-links: Sampling for Tests of Controls: the chapter, practice questions, and simulations
+links: Sampling for Tests of Controls: the chapter, practice questions, and a simulation
 ---
 
 ## Two misses out of a hundred (hook)

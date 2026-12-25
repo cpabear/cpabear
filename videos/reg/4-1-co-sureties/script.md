@@ -96,10 +96,10 @@ timeline 0..10 pad=40
 - @rei span row=3 gray 3.4..10 Reimbursement: get the money back
 - @sub span row=2 gray 3.4..10 Subrogation: take over the bank's rights
 - @con span row=1 green 3.4..10 Contribution: collect from the co-sureties
-text @go Only contribution is against the co-sureties
+text @go The first three are against **Koala**
 ```
 
-There are three other rights, and those are against Koala. The names sound alike, so go by the timing. [def] Koala has defaulted, and Grizzly hasn't paid yet. [exo] So it can ask a court to make Koala pay its own debt. That's exoneration. [pay] Then Grizzly pays, and the other rights open up. [rei] With reimbursement, it can get its money back from Koala, if Koala has any. [sub] With subrogation, it steps into the bank's shoes. If the bank had a claim on Koala's truck, now Grizzly has it. [con] And contribution is the one that you just saw, [go] the only one of the four against the co-sureties.
+There are three other rights, and those are against Koala. The names sound alike, so go by the timing. [def] Koala has defaulted, and Grizzly hasn't paid yet. [exo] So it can ask a court to make Koala pay its own debt. That's exoneration. [pay] Then Grizzly pays, and the other rights open up. [rei] With reimbursement, it can get its money back from Koala, if Koala has any. [sub] With subrogation, it steps into the bank's shoes. If the bank had a claim on Koala's truck, now Grizzly has it. [con] And contribution is the one that you just saw. [go] The first three are against Koala, and only that last one is against the co-sureties.
 
 ## The bank lets one go (release)
 

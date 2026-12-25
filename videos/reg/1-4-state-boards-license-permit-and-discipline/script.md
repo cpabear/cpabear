@@ -116,9 +116,9 @@ And the permit isn't forever. If a firm does audits, or reviews, or compilations
 recap
 - @r1 The state board | @r1b Gives the license, and takes it
 - @r2 The AICPA | @r2b Can only expel a member
-- @r3 The IRS and the SEC | @r3b Can bar her from their own work
+- @r3 The IRS and the SEC | @r3b Can bar her from practice there
 - @r4 Work in another state | @r4b Two boards can discipline her
-- @r5 A firm's permit | @r5b CPAs own most, and the others work there
+- @r5 A firm's permit | @r5b CPAs own most, the rest work there
 ```
 
 Here it is on one screen. [r1] The state board gives a license, [r1b] so it's the only one that can take it. [r2] The AICPA [r2b] can throw out a member. [r3] The IRS and the SEC [r3b] can keep her from practicing before them. [r4] If she works in another state, [r4b] she answers to two boards. [r5] And for a firm's permit, [r5b] CPAs own more than half, and the other owners have to work there.

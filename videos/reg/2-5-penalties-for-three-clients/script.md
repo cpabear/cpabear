@@ -94,14 +94,14 @@ Welcome back. Start with Holt, and find what he hadn't paid on April 15. His tax
 ```screen
 strip 1
 # The August payment makes the later months cheaper
-columns h=330 $
-- @m1 Apr 15 | 150
-- @m2 May 15 | 150
-- @m3 Jun 15 | 150
-- @m4 Jul 15 | 150
-- @m5 green Aug 15 | 100
-- @m6 green Sep 15 | 100
-- @m7 green Oct 15 | 100
+columns h=320 $ bare lines=2
+- @m1 Apr 15 // $150 | 150
+- @m2 May 15 // $150 | 150
+- @m3 Jun 15 // $150 | 150
+- @m4 Jul 15 // $150 | 150
+- @m5 green Aug 15 // $100 | 100
+- @m6 green Sep 15 // $100 | 100
+- @m7 green Oct 15 // $100 | 100
 text @sum 4 × $150, plus 3 × $100 = ==@ans $900==
 ```
 
@@ -174,7 +174,7 @@ Last one. Orrin Vance's return was $11,000 too low, and the IRS made two changes
 strip 3
 # With the QBI deduction, the line drops to 5%
 table What Vance has to exceed |
-- @ten ~~@tenx 10% × $104,000~~ | ~~@tenx $10,400~~
+- @ten ~~@tenx 10% × $104,000 = $10,400~~ |
 - @five 5% × $104,000 | $5,200
 - @min Or $5,000 | 5,000
 - (total) @g The greater | $5,200
@@ -185,7 +185,7 @@ stack max=8400 What counts, $8,400
 - @all green 8400
 - (mark) @ln 5200 $5,200
 table tight Vance |
-- @over ~~@overx 20% × $3,200~~ | ~~@overx $640~~
+- @over ~~@overx 20% × $3,200 = $640~~ |
 - (total) @p 20% × $8,400 | ==@fin $1,680==
 ```
 
@@ -196,13 +196,11 @@ Now, is $8,400 large enough? [ten] The usual test is 10% of the correct tax. Tha
 ```screen
 strip done 3 $1,680
 # All seven amounts
-table  | Paying late | Filing late | Accuracy
-- @a Holt | $900 | @b $5,400 |
-- @c Ferro | @d $250 | @c2 $0 |
-- @v Vance | | | @g $1,680
-table tight Vance |
-- @e What counts | $8,400
-- @f What it must exceed | $5,200
+table Holt and Ferro | Paying late | Filing late
+- @a Holt | $900 | @b $5,400
+- @c Ferro | @d $250 | @c2 $0
+table Vance | What counts | The line | Penalty
+- @v Accuracy | @e $8,400 | @f $5,200 | @g $1,680
 ```
 
 Here are all seven. [a] Holt, $900 for paying late, [b] and $5,400 for filing late. [c] Ferro, [c2] zero for filing late, [d] and $250 for paying late. [v] And for Vance, [e] $8,400 that counts, [f] $5,200 that it has to beat, [g] and a penalty of $1,680. If you missed one, find out if it was the math or the reading. They're different problems, and you fix them in different ways.
