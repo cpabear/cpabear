@@ -3,28 +3,28 @@
   "hash": "1b980f44a2fb",
   "answers": [
     {
-      "id": "TBS-ISC-00069.tbs-concept.v1",
+      "id": "TBS-ISC-00069.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The system description is management's account of the system. It must match what really exists and happens, and cover what the description criteria ask for.\n\n- **Boundaries.** Include what delivers the services and commitments, and say clearly what is left out.\n- **Subservice organizations.** Inclusive presents their controls, identified as theirs. Carve-out states the services and assumed controls, without testing them.\n- **User controls.** List only customer controls the system's design depends on, not mere contract terms.\n- **Monitoring.** Under either method, describe how the company watches the provider.\n\nLarchwood's draft should be checked against the engagement team's notes and these criteria, passage by passage.\n\nSee [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
+      "text": "The system description is management's account of the system. It must match what really exists and happens, and cover what the description criteria ask for.\n\n- **Boundaries.** Include what delivers the services and commitments, and say clearly what is left out.\n- **Subservice organizations.** These are providers whose controls the company relies on to meet its commitments. The inclusive method describes their controls, identified as theirs, and the service auditor tests them. The carve-out method gives their services, the types of controls assumed there, and the criteria those controls should meet. They are not tested.\n- **User controls.** List only customer controls the system's design depends on, not mere contract terms.\n- **Monitoring.** Under either method, describe how the company watches the provider.\n\nLarchwood's draft should be checked against the engagement team's notes and these criteria, passage by passage.\n\nSee [DC7: Subservice Organizations](/isc/soc-engagements/the-system-description#dc7-subservice-organizations).",
       "followups": [
-        "How does carve-out differ from inclusive?",
+        "What does the inclusive method require of the provider?",
         "What is a complementary user entity control?",
-        "Why does data deletion fall inside the boundaries?"
+        "What happens if the description omits something the criteria require?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00069.tbs-steps.v1",
+      "id": "TBS-ISC-00069.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "1. **\"The system consists.\"** With confidentiality in scope, the data's whole life counts. Include the Vaultline backups and deletion after subscriptions end.\n2. **\"Larchwood's onboarding team sets up.\"** Management excluded onboarding, so say plainly that it is outside the system.\n3. **\"Sterncliff Cloud provides.\"** It gives the services, assumed controls, and criteria that carve-out requires. Keep the original text.\n4. **\"Because Sterncliff Cloud provides.\"** Larchwood's own team patches the operating systems, so state that as Larchwood's control.\n5. **\"Vaultline Backup stores.\"** Vaultline gave an assertion and is being tested. Use the inclusive method, with its controls identified as its own.\n6. **\"Larchwood's contract.\"** A contract clause is not monitoring. Instead, say that each year, within 30 days after receiving Sterncliff's SOC 2 Type 2 report, the security manager reviews it. The manager evaluates deviations, confirms the listed user controls, and records a memo the CIO approves.\n7. **\"Hadley Voss LLP tested.\"** Carved-out controls are not tested, and auditor tests do not belong in management's description. Delete the text.\n8. **\"Each customer's TenantDesk administrator.\"** Larchwood relies on this control over users. Keep the original text.\n9. **\"Customers pay.\"** Payment terms are not controls the system depends on. Delete the text.",
       "followups": [
         "Why can't the description report the auditor's tests?",
-        "Why is patching not a subservice control?",
+        "Which layers does the customer secure under infrastructure as a service?",
         "What must be disclosed about a carved-out provider?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00069.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00069.tbs-concept": 1,
-    "TBS-ISC-00069.tbs-steps": 1,
+    "TBS-ISC-00069.tbs-concept": 2,
+    "TBS-ISC-00069.tbs-steps": 2,
     "TBS-ISC-00069.tbs-exhibits": 1
   }
 }

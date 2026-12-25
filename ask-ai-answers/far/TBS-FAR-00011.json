@@ -3,11 +3,11 @@
   "hash": "de7047774a4e",
   "answers": [
     {
-      "id": "TBS-FAR-00011.tbs-concept.v1",
+      "id": "TBS-FAR-00011.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A not-for-profit's statement of activities shows two classes of net assets, and only donors or the law can restrict them.\n\n- **Donor restrictions.** A donor's limit on purpose or time puts a gift, or endowment return, in net assets with donor restrictions. A promise payable in a later period carries an implied time restriction.\n- **Board designations.** The board can reverse its own decision, so the money stays without donor restrictions.\n- **Releases.** Meeting the purpose, or reaching the time, moves the amount to net assets without donor restrictions. For a gift to buy a long-lived asset, that happens when the asset is placed in service, unless the donor says how long to use it.\n\nFor each item here, first ask who limited the money, and then whether that limit has been met. See [Net Assets With Donor Restrictions](/far/specialized-reporting/not-for-profit-accounting#net-assets-with-donor-restrictions).",
       "followups": [
-        "Why is a board designation not a donor restriction?",
+        "What is a quasi-endowment?",
         "When is an endowment's return released from restriction?",
         "Where do a not-for-profit's expenses appear?"
       ],
@@ -15,12 +15,12 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00011.tbs-steps.v1",
+      "id": "TBS-FAR-00011.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "1. **Okafor pledge (first table, B2).** The Gift Log shows an unconditional promise, so it is revenue now. It is not payable until Year 3, which restricts it by time: Contributions with donor restrictions.\n2. **Endowment return (B3).** The Investment Summary note says the donor restricted all return, including gains, to environmental education. Choose Investment return with donor restrictions.\n3. **Camp spending (B4).** Spending that return on the education camp meets the donor's purpose: Net assets released from restrictions.\n4. **Board reserve (B5, B6).** The Board Minutes show the board, not a donor, set this money aside and may undo it. B5 is No change in either class of net assets. The reserve's unrealized gains in B6 are Investment return without donor restrictions.\n5. **Solar array (B7).** Placing it in service meets the Greenleaf donor's purpose: Net assets released from restrictions.\n6. **Tamsin gift (B8).** It was restricted when received, and Marlow Creek has not elected to report same-year restricted gifts as unrestricted. Choose Contributions with donor restrictions.\n7. **Releases (second table, B2).** Add the camp, the donor's $60,000 for the array, the trail repairs, and the Heller pledge collected for Year 2 operations: $19,000 + $60,000 + $30,000 + $45,000 = $154,000.\n8. **With donor restrictions (B3).** The increases are the Okafor pledge, endowment return of $17,500 + $8,500 = $26,000, and the Tamsin gift: $75,000 + $26,000 + $30,000 = $131,000. Subtracting releases gives $131,000 - $154,000 = -$23,000.\n9. **Without donor restrictions (B4).** Add other gifts, program fees, reserve gains, and releases: $512,000 + $138,000 + $14,000 + $154,000 = $818,000. Subtract the three expenses, $596,000 + $121,000 + $64,000 = $781,000, leaving $37,000. Volunteer guides need no specialized skills, so their hours are not revenue.",
       "followups": [
         "Why is the array release $60,000 rather than $64,000?",
-        "Why are the nature-walk volunteers' hours not recorded?",
+        "What happens to the Okafor pledge in Year 3?",
         "Why does the Heller payment count as a release?"
       ],
       "model": "claude-code",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00011.tbs-concept": 1,
-    "TBS-FAR-00011.tbs-steps": 1,
+    "TBS-FAR-00011.tbs-concept": 2,
+    "TBS-FAR-00011.tbs-steps": 2,
     "TBS-FAR-00011.tbs-exhibits": 1
   }
 }

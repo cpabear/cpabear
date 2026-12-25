@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00005.tbs-steps.v1",
+      "id": "TBS-ISC-00005.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Disk failure (first table, B2).** Sales uses incrementals, so restore the full backup of March 22, then the incrementals of March 23, 24, and 25, in order.\n2. **Inventory fault (B3).** A differential holds all changes since the full backup. Restore the full backup of March 21 and the differential of March 25.\n3. **Server room fire (B4).** Only full backups go off site. Restore the full backup of March 22 only, from the vault.\n4. **Faulty price update (B5).** Backups must predate March 10 at 2:00 p.m. The clean March 9 incremental was deleted after 14 days, so restore the full backup of March 8 only.\n5. **Data restored (second table, B2).** From the Backup Job Log, the 600 GB full backup plus incrementals of 18, 22, and 15 GB give 655 GB.\n6. **Differential size (B3).** It copies everything changed since the full backup on Saturday, so add Sunday through Wednesday: 6 + 14 + 12 + 9 = 41 GB.\n7. **Data lost after the fire (B4).** The last surviving backup ran Sunday, March 22, at 11:00 p.m. To 5:00 a.m. Thursday is 3 days and 6 hours, or 78 hours.\n8. **Fix (third table, B2).** Choose \"Copy each night's backup off site as soon as it finishes\". The other changes keep every copy in the burned building.",
+      "text": "1. **Disk failure (first table, B2).** Sales uses incrementals, and each one holds only the changes since the backup before it. Restore the full backup of March 22, then the incrementals of March 23, 24, and 25, in order.\n2. **Inventory fault (B3).** A differential holds all changes since the full backup. Restore the full backup of March 21 and the differential of March 25.\n3. **Server room fire (B4).** Only full backups go off site. Restore the full backup of March 22 only, from the vault.\n4. **Faulty price update (B5).** Backups must predate March 10 at 2:00 p.m. The clean March 9 incremental was deleted after 14 days, so restore the full backup of March 8 only.\n5. **Data restored (second table, B2).** From the Backup Job Log, the 600 GB full backup plus incrementals of 18, 22, and 15 GB give 655 GB.\n6. **Differential size (B3).** It copies everything changed since the full backup on Saturday, so add Sunday through Wednesday: 6 + 14 + 12 + 9 = 41 GB.\n7. **Data lost after the fire (B4).** The last surviving backup ran Sunday, March 22, at 11:00 p.m. To 5:00 a.m. Thursday is 3 days and 6 hours, or 78 hours.\n8. **Fix (third table, B2).** Choose \"Copy each night's backup off site as soon as it finishes\". The other changes keep every copy in the burned building.",
       "followups": [
         "Why not use the March 14 full backup for inventory?",
         "Why does the March 21 incremental not count?",
         "Why would the March 1 full backup be a worse choice?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00005.tbs-exhibits.v1",
+      "id": "TBS-ISC-00005.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Backup Standard.** This drives the whole task. For each database, note full, incremental, or differential, and the backup days and times. For the fire, check which copies leave the building and when. For the price update, check how long each backup type is kept.\n\n**Backup Job Log.** It shows that the sales backups completed and how much each copied. Use it for the data restored in scenario 1, after deciding which backups belong to that restore. It also gives the inventory database's full backup size.\n\n**Inventory Database Activity.** Use it for the Wednesday differential's size. Decide which days fall after the last full backup and before the backup ran. Note that changes were to different records each day.",
+      "text": "**Backup Standard.** This drives the whole task. For each database, note full, incremental, or differential, and the backup days and times. For the fire, check which copies leave the building and when. For the price update, check how long each backup type is kept.\n\n**Backup Job Log.** It shows that the sales backups completed and how much each copied. Use it for the data restored in scenario 1, after deciding which backups belong to that restore. The size of the inventory database's full backup changes no answer.\n\n**Inventory Database Activity.** Use it for the Wednesday differential's size. Decide which days fall after the last full backup and before the backup ran. Note that changes were to different records each day.",
       "followups": [
         "What does an incremental backup copy?",
         "How does retention affect recovery from corruption?",
         "Where should backup copies be stored?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-ISC-00005.tbs-concept": 1,
-    "TBS-ISC-00005.tbs-steps": 1,
-    "TBS-ISC-00005.tbs-exhibits": 1
+    "TBS-ISC-00005.tbs-steps": 2,
+    "TBS-ISC-00005.tbs-exhibits": 2
   }
 }

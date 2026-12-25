@@ -3,9 +3,9 @@
   "hash": "e9e6b7e8d5ba",
   "answers": [
     {
-      "id": "TBS-AUD-00008.tbs-concept.v1",
+      "id": "TBS-AUD-00008.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "For each identified control, the auditor asks whether it is designed effectively and whether it has been implemented.\n\n- **COSO.** Internal control has five components and 17 principles. Each entity-level control serves one principle.\n- **Design.** A control that cannot prevent or detect what it aims at is not designed effectively.\n- **Implementation.** It means the control is in use. Inquiry alone does not show that.\n- **Scope.** General IT controls matter only for applications subject to risks from IT that bear on identified controls.\n\nOperating effectiveness is a separate question, which Brannock's team does not plan to test for entity-level controls. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
+      "text": "For each identified control, the auditor asks whether it is designed effectively and whether it has been implemented.\n\n- **COSO.** Internal control has five components and 17 principles. Match an entity-level control to the principle that its purpose fits best.\n- **Design.** A control that cannot prevent or detect what it aims at is not designed effectively.\n- **Implementation.** It means the control is in use. Inquiry alone does not show that.\n- **Scope.** General IT controls matter only for applications subject to risks from IT that bear on identified controls.\n\nOperating effectiveness is a separate question, which Brannock's team does not plan to test for entity-level controls. See [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
       "followups": [
         "What are the five COSO components?",
         "How does design differ from implementation?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00008.tbs-concept": 1,
+    "TBS-AUD-00008.tbs-concept": 2,
     "TBS-AUD-00008.tbs-steps": 1,
     "TBS-AUD-00008.tbs-exhibits": 1
   }

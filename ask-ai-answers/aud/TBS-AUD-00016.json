@@ -3,9 +3,9 @@
   "hash": "f198f0e312da",
   "answers": [
     {
-      "id": "TBS-AUD-00016.tbs-concept.v1",
+      "id": "TBS-AUD-00016.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Overall materiality drives several smaller amounts, each with its own job. The percentages here come from the firm's policy.\n\n- **Performance materiality.** It is set below materiality to leave room for undetected errors. Here it is 75%, 60%, or 50% of materiality, depending on how many risk factors apply.\n- **Particular items.** A lower materiality may apply to sensitive items, with the same percentage.\n- **Clearly trivial.** 5% of materiality. Misstatements at or below it are not accumulated.\n- **Tolerable misstatement.** It drives sample sizes.\n- **Revision.** If new information would have changed the original amount, recompute everything.\n\nBrightwick's new system and related party dealings shape these amounts. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
+      "text": "Overall materiality drives several smaller amounts, each with its own job. The percentages here come from the firm's policy.\n\n- **Performance materiality.** It is set below materiality to leave room for undetected errors. Here it is 75%, 60%, or 50% of materiality, depending on how many risk factors apply.\n- **Particular items.** A lower materiality may apply to sensitive items, with the same percentage.\n- **Clearly trivial.** 5% of materiality. Misstatements at or below it are not accumulated.\n- **Tolerable misstatement.** It drives sample sizes.\n- **Revision.** If new information would have changed the original amount, revise overall materiality. Then recompute performance materiality and the clearly trivial amount with the same percentages.\n\nBrightwick's new system and related party dealings shape these amounts. See [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality).",
       "followups": [
         "How is tolerable misstatement related to performance materiality?",
         "Why set lower materiality for related party transactions?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00016.tbs-concept": 1,
+    "TBS-AUD-00016.tbs-concept": 2,
     "TBS-AUD-00016.tbs-steps": 1,
     "TBS-AUD-00016.tbs-exhibits": 1
   }

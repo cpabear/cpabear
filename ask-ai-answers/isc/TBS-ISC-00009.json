@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00009.tbs-steps.v1",
+      "id": "TBS-ISC-00009.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **P-0411 (first table, B2).** The Patch Log shows a staging test, deployment in 7 days, and a clean scan before closing, so it Complies with the standard.\n2. **P-0418 (B3).** A high patch was due May 21 but went in June 2: Deployed after the deadline.\n3. **P-0426 (B4).** It was closed with no scan, and the later routine scan does not replace validation: Ticket closed without confirming installation.\n4. **P-0429 (B5).** It is high severity with no active exploitation, so testing was required: Deployed without testing in staging.\n5. **P-0433 (B6).** No patch exists, and EX-07 was approved before June 1, has compensating controls, and expires within 180 days: Complies with the standard.\n6. **P-0440 (B7).** No exception was requested before the June 16 deadline: Not applied, with no approved exception.\n7. **P-0447 (B8).** It was actively exploited, deployed by emergency change, and tested the next day: Complies with the standard.\n8. **Price tolerance (second table, B2).** The Configuration Comparison Report shows that the live 2% equals the approved baseline, so choose No exception.\n9. **Second approval amount (B3).** CHG-3091 was approved before the change: Approved change that the baseline does not yet reflect.\n10. **Duplicate invoice check (B4).** No record supports weakening it: Changed without an approved change request.\n11. **Own journal approval (B5).** The upgrade left the vendor default and the review never happened: New setting left at its vendor default without a decision.",
+      "text": "1. **P-0411 (first table, B2).** The Patch Log shows a staging test, deployment in 7 days against a 14-day limit, and a clean scan before closing, so it Complies with the standard.\n2. **P-0418 (B3).** A high patch is due within 30 days of release. April 21 plus 30 days is May 21, but it went in June 2: Deployed after the deadline.\n3. **P-0426 (B4).** It was closed with no scan, and the later routine scan does not replace validation: Ticket closed without confirming installation.\n4. **P-0429 (B5).** It is high severity with no active exploitation, so testing was required: Deployed without testing in staging.\n5. **P-0433 (B6).** No patch exists. The deadline was June 1, 14 days after May 18, and EX-07 was approved before then, has compensating controls, and expires within 180 days: Complies with the standard.\n6. **P-0440 (B7).** No exception was requested before the June 16 deadline: Not applied, with no approved exception.\n7. **P-0447 (B8).** It was actively exploited, deployed by emergency change, and tested the next day: Complies with the standard.\n8. **Price tolerance (second table, B2).** The Configuration Comparison Report shows that the live 2% equals the approved baseline, so choose No exception.\n9. **Second approval amount (B3).** CHG-3091 was approved before the change: Approved change that the baseline does not yet reflect.\n10. **Duplicate invoice check (B4).** No record supports weakening it: Changed without an approved change request.\n11. **Own journal approval (B5).** The upgrade left the vendor default and the review never happened: New setting left at its vendor default without a decision.",
       "followups": [
         "Why is a later routine scan not enough for P-0426?",
         "What must happen to the baseline after CHG-3091?",
-        "Why is P-0433 compliant without a patch?"
+        "Which compensating controls reduce the risk of an unpatched system?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00009.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00009.tbs-concept": 1,
-    "TBS-ISC-00009.tbs-steps": 1,
+    "TBS-ISC-00009.tbs-steps": 2,
     "TBS-ISC-00009.tbs-exhibits": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00036.tbs-steps.v1",
+      "id": "TBS-ISC-00036.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Harlan files (B2, C2).** These are client sales files due for disposal, so choose C1.2 Disposing of confidential information. It is not an exception, because CF-2 allows legal holds. The April 10 hold predates the April 30 deletion date and is recorded in the register.\n2. **Four clients' files (B3, C3).** Choose C1.2 Disposing of confidential information again, since this is client information. It is an operating deviation, because the suitably designed deletion was skipped for four months.\n3. **Missing notice link (B4, C4).** Choose P1 Notice, since 2,400 shoppers were not shown the notice. It is an operating deviation, because a suitable control stopped working after a mistaken release.\n4. **Request My Data (B5, C5).** Choose P5 Access, because shoppers asked for copies of their information. It is a design deficiency, since PR-3 covers only the privacy mailbox and misses app requests.\n5. **Complaints (B6, C6).** Choose P8 Monitoring and enforcement, which covers resolving privacy complaints. It is a design deficiency, because no control addresses them at all.",
+      "text": "1. **Harlan files (B2, C2).** These are client sales files due for disposal, so choose C1.2 Disposing of confidential information. It is not an exception, because CF-2 allows legal holds. Deletion was due April 30, which is 60 days after the contract ended on March 1. The April 10 hold came before that date and is recorded in the register.\n2. **Four clients' files (B3, C3).** Choose C1.2 Disposing of confidential information again, since this is client information. It is an operating deviation, because the suitably designed deletion was skipped for four months.\n3. **Missing notice link (B4, C4).** Choose P1 Notice, since 2,400 shoppers were not shown the notice. It is an operating deviation, because a suitable control stopped working after a mistaken release.\n4. **Request My Data (B5, C5).** Choose P5 Access, because shoppers asked for copies of their information. It is a design deficiency, since PR-3 covers only the privacy mailbox and misses app requests.\n5. **Complaints (B6, C6).** Choose P8 Monitoring and enforcement, which covers resolving privacy complaints. It is a design deficiency, because no control addresses them at all.",
       "followups": [
-        "Why isn't Harlan's late deletion a deviation?",
-        "Why are the answered mailbox requests not enough?",
-        "Why is the files matter not under P4?"
+        "What if the legal hold had been placed after April 30?",
+        "Would staff shortages ever excuse an operating deviation?",
+        "When would late deletion fall under P4 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00036.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00036.tbs-concept": 1,
-    "TBS-ISC-00036.tbs-steps": 1,
+    "TBS-ISC-00036.tbs-steps": 2,
     "TBS-ISC-00036.tbs-exhibits": 1
   }
 }

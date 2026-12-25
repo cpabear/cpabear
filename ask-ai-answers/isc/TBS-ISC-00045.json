@@ -3,28 +3,28 @@
   "hash": "12c2442e18cb",
   "answers": [
     {
-      "id": "TBS-ISC-00045.tbs-concept.v1",
+      "id": "TBS-ISC-00045.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A Type 1 report speaks as of a date, while a Type 2 report covers a period.\n\n- **Type 1.** The description and suitability of design as of one date. It says nothing about operating effectiveness.\n- **Type 2.** The description, design, and operating effectiveness throughout the period. Relevant changes during the period are described and the controls before and after are tested.\n- **Representation letter.** Management's written representations are dated as of the date of the service auditor's report.\n- **User auditors.** They can rely on operating evidence only for the part of their year that a Type 2 period covers.\n\nOstrander's two reports apply these to one system. See [Choosing Type 1 or Type 2](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-type-1-or-type-2).",
+      "text": "A Type 1 report speaks as of a date, while a Type 2 report covers a period.\n\n- **Type 1.** The description and suitability of design as of one date. The service auditor does not test operating effectiveness and gives no opinion on it.\n- **Type 2.** The description, design, and operating effectiveness throughout the period. Relevant changes during the period are described and the controls before and after are tested.\n- **Representation letter.** Management's written representations are dated as of the date of the service auditor's report.\n- **User auditors.** They can rely on operating evidence only for the part of their year that a Type 2 period covers.\n\nOstrander's two reports apply these to one system. See [Choosing Type 1 or Type 2](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-type-1-or-type-2).",
       "followups": [
         "What does a user auditor do about uncovered months?",
-        "Can a Type 1 report support reliance on controls?",
-        "What must a representation letter's date match?"
+        "Why would a new system start with a Type 1 report?",
+        "What does management state in a representation letter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00045.tbs-steps.v1",
+      "id": "TBS-ISC-00045.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The dates come from the Engagement Timeline, and the November change comes from the Memo on SOC 1 Reporting Plan.\n\n1. **Coverage (B2, C2).** A Type 1 report speaks as of a date: As of June 30, Year 1. A Type 2 covers a period: Throughout July 1, Year 1, to March 31, Year 2.\n2. **Opinion (B3, C3).** Type 1 addresses Suitability of design only. Type 2 addresses Suitability of design and operating effectiveness.\n3. **Rate-change workflow (B4, C4).** The November 15 change falls after the Type 1 date and report, so it is not covered. It falls inside the Type 2 period, so the report describes its date and the controls before and after it, and both are tested.\n4. **Representation letter (B5, C5).** It carries the report date, not the delivery date: August 12, Year 1 for Type 1 and May 9, Year 2 for Type 2.\n5. **Calder Mills' audit, Type 1 (B6).** It gives an understanding of the controls and their design, but no evidence that they operated effectively.\n6. **Calder Mills' audit, Type 2 (C6).** Calder Mills' year shares July 1 to December 31 with the period. So it is evidence of operating effectiveness for those months, and the auditor considers what else is needed for January to June.",
+      "text": "The dates come from the Engagement Timeline, and the November change comes from the Memo on SOC 1 Reporting Plan.\n\n1. **Coverage (B2, C2).** A Type 1 report speaks as of a date: As of June 30, Year 1. A Type 2 covers a period: Throughout July 1, Year 1, to March 31, Year 2.\n2. **Opinion (B3, C3).** Type 1 addresses Suitability of design only. Type 2 addresses Suitability of design and operating effectiveness.\n3. **Rate-change workflow (B4, C4).** The November 15 change falls after the Type 1 date and report, so it is not covered. It falls inside the Type 2 period, so the report describes its date and the controls before and after it, and both are tested.\n4. **Representation letter (B5, C5).** It carries the report date, not the delivery date: August 12, Year 1 for Type 1 and May 9, Year 2 for Type 2.\n5. **Calder Mills' audit, Type 1 (B6).** A Type 1 report contains no tests of whether the controls operated. It gives an understanding of the controls and their design, but no evidence that they operated effectively.\n6. **Calder Mills' audit, Type 2 (C6).** Calder Mills' year shares July 1 to December 31 with the period. So it is evidence of operating effectiveness for those months. The old system ran until April, and no Type 2 report covers Keel before July, so the auditor considers what else is needed for January to June.",
       "followups": [
         "Why test the manual review if it was replaced?",
         "Why is delivery date not the report date?",
         "What evidence could cover January to June?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00045.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00045.tbs-concept": 1,
-    "TBS-ISC-00045.tbs-steps": 1,
+    "TBS-ISC-00045.tbs-concept": 2,
+    "TBS-ISC-00045.tbs-steps": 2,
     "TBS-ISC-00045.tbs-exhibits": 1
   }
 }

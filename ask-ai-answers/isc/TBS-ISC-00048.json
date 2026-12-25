@@ -3,28 +3,28 @@
   "hash": "52364bc9eef5",
   "answers": [
     {
-      "id": "TBS-ISC-00048.tbs-concept.v1",
+      "id": "TBS-ISC-00048.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A SOC 2 Type 2 report says exactly what was examined, over what period, and with what opinion. Its parts turn on these rules.\n\n- **Carve-out.** The subservice organization is identified, its assumed controls are listed, and they are not tested.\n- **CUECs.** They are not tested, and the opinion assumes they operate.\n- **Other information.** Management's response gets no opinion.\n- **Qualified opinion.** A material but confined failure is stated with \"except for\" wording.\n- **Date.** The report is dated no earlier than when sufficient evidence, including management's signed assertion, is in hand.\n\nFor Ferrisgate, check each passage against the engagement's facts. See [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
+      "text": "A SOC 2 Type 2 report says exactly what was examined, over what period, and with what opinion. Its parts turn on these rules.\n\n- **Carve-out.** The subservice organization is identified, its assumed controls are listed, and they are not tested.\n- **Complementary user entity controls.** These are controls that customers must perform. They are not tested, and the opinion assumes they operate.\n- **Other information.** Management's response to exceptions is not examined, and the report expresses no opinion on it.\n- **Qualified opinion.** When a failure is material but confined, the opinion is qualified with \"except for\" wording.\n- **Date.** The report is dated no earlier than when sufficient evidence, including management's signed assertion, is in hand.\n\nFor Ferrisgate, check each passage against the engagement's facts. See [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
       "followups": [
         "When would the opinion be adverse instead of qualified?",
         "Why is the SOC 2 report restricted?",
         "What is a disclaimer of opinion used for?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00048.tbs-steps.v1",
+      "id": "TBS-ISC-00048.tbs-steps.v2",
       "preset": "tbs-steps",
       "text": "The engagement facts come from the Engagement Completion Memo, and the failure from the Summary of A1.2 Exception.\n\n1. **\"throughout the period January 1\".** A Type 2 covers a period, the calendar year, so keep the original text.\n2. **\"Ferrisgate uses Cirrane\".** Cirrane is carved out. Say the description presents Ferrisgate's controls and the types of controls assumed at Cirrane, and the examination did not extend to Cirrane's controls.\n3. **\"We tested the complementary\".** No user entity controls were tested. Say they are necessary to achieve the commitments, were not included in the examination, and were not evaluated.\n4. **\"It has been subjected\".** Management's response is other information: it has not been subjected to examination procedures, and no opinion is expressed.\n5. **\"attestation standards\".** A SOC 2 is an AICPA attestation engagement, so keep the original text.\n6. **\"controls were not suitably\".** The review was designed well but not performed. Say controls did not operate effectively throughout the period for A1.2.\n7. **\"Management assigned a new\".** Remediation is management's statement, so delete the text.\n8. **\"in all material respects\".** The failure is material but confined, so use \"except for the effects of the matter described in the preceding paragraph, in all material respects,\".\n9. **\"is intended solely\".** The list of specified parties for a SOC 2 report is correct, so keep the original text, which says the report is intended solely for them.\n10. **\"February 20\".** The signed assertion arrived March 4, so date the report March 4, Year 3.",
       "followups": [
         "Why doesn't the fix in October change the opinion?",
-        "Why is this a failure of operation, not design?",
+        "What would have made the backup review a design failure?",
         "What if Cirrane had agreed to take part?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00048.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00048.tbs-concept": 1,
-    "TBS-ISC-00048.tbs-steps": 1,
+    "TBS-ISC-00048.tbs-concept": 2,
+    "TBS-ISC-00048.tbs-steps": 2,
     "TBS-ISC-00048.tbs-exhibits": 1
   }
 }

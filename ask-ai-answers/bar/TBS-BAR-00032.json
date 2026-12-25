@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00032.tbs-steps.v1",
+      "id": "TBS-BAR-00032.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Method (first table, B2).** The Memo from Corporate Controller shows that Kessel's prices, costs, loan, and cash flows are in euros. The euro is functional, so use the current rate method and report the adjustment in OCI.\n2. **Equipment and stock (second table, C2, C3).** Equipment takes the year-end rate: 680,000 × 1.04 = $707,200. Common stock keeps its issue rate: 500,000 × 1.20 = $600,000.\n3. **Depreciation and net income (C5, C6).** Both use the 1.08 average rate. Depreciation is 80,000 × 1.08 = $86,400, and net income is 210,000 × 1.08 = $226,800.\n4. **Dividends (C7).** The dividend is translated at the rate on the date it was declared, so it is 60,000 × 1.06 = $63,600.\n5. **Retained earnings (C8).** Start with last year's dollar balance, add income, and subtract dividends: $171,000 + $226,800 - $63,600 = $334,200.\n6. **Cumulative adjustment (C9).** Translated net assets are 800,000 euros × 1.04 = $832,000. Stock plus retained earnings is $600,000 + $334,200 = $934,200. The shortfall is a debit, so enter -102,200.\n7. **Year 2 adjustment (C10).** The debit balance grew from $56,000 to $102,200, a loss of $46,200. Enter -46,200.\n8. **Reporting (third table, B2).** The year's loss goes to other comprehensive income and accumulates in AOCI within equity. It stays out of net income until Corvallis sells or substantially liquidates Kessel.",
+      "text": "1. **Method (first table, B2).** The Memo from Corporate Controller shows that Kessel's prices, costs, loan, and cash flows are in euros. The euro is functional, so use the current rate method and report the adjustment in OCI.\n2. **Equipment and stock (second table, C2, C3).** Equipment takes the year-end rate: 680,000 × 1.04 = $707,200. Common stock keeps its issue rate: 500,000 × 1.20 = $600,000.\n3. **Depreciation and net income (C5, C6).** Both use the 1.08 average rate. Depreciation is 80,000 × 1.08 = $86,400, and net income is 210,000 × 1.08 = $226,800.\n4. **Dividends (C7).** The dividend is translated at the rate on the date it was declared, so it is 60,000 × 1.06 = $63,600.\n5. **Retained earnings (C8).** Start with last year's dollar balance, add income, and subtract dividends: $171,000 + $226,800 - $63,600 = $334,200.\n6. **Cumulative adjustment (C9).** Net assets in euros are 1,290,000 of assets less 490,000 of liabilities, or 800,000. At the year-end rate, that is 800,000 × 1.04 = $832,000. Stock plus retained earnings is $600,000 + $334,200 = $934,200. The shortfall is a debit, so enter -102,200.\n7. **Year 2 adjustment (C10).** The debit balance grew from $56,000 to $102,200, a loss of $46,200. Enter -46,200.\n8. **Reporting (third table, B2).** The year's loss goes to other comprehensive income and accumulates in AOCI within equity. It stays out of net income until Corvallis sells or substantially liquidates Kessel.",
       "followups": [
         "How can I prove the $46,200 loss by source?",
         "Why aren't retained earnings translated at one rate?",
         "What would change if the dollar were functional?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00032.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00032.tbs-concept": 1,
-    "TBS-BAR-00032.tbs-steps": 1,
+    "TBS-BAR-00032.tbs-steps": 2,
     "TBS-BAR-00032.tbs-exhibits": 1
   }
 }

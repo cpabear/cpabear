@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00024.tbs-steps.v1",
+      "id": "TBS-REG-00024.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Corvan (B2).** Bought April 29, 2025 and sold April 29, 2026, it was held exactly one year. That is short-term.\n2. **Coins (B3).** An investment coin collection held over a year is in the 28% group.\n3. **Token B (B4).** Swapping it for Token C is a taxable sale. It was held under a year, so the result is short-term.\n4. **Staking and wallet move (B5, B6).** Staking rewards are ordinary income when Wendell gains control. Moving tokens to his own wallet is not a taxable event.\n5. **Car (B7).** It was for personal use, so its loss is nondeductible.\n6. **Token A (B8).** It was held over a year and is not a collectible: 0%/15%/20% group.\n7. **Net short-term (B2, second table).** Halden gained $21,500 - $15,000 = $6,500. Corvan lost $23,000 - $9,000 = $14,000, and Token B lost $9,000 - $6,000 = $3,000. The net is $6,500 - $14,000 - $3,000 = -$10,500.\n8. **28% group (B3, second table).** Take the $30,000 - $12,000 = $18,000 coin gain, subtract the $4,000 carryover, then the short-term loss: $18,000 - $4,000 - $10,500 = $3,500.\n9. **0%/15%/20% group (B4, second table).** The Token A sale gained $52,000 - $40,000 = $12,000, and the Mercer stock lost $16,000 - $11,000 = $5,000. The carryover and short-term loss are already used up, so enter $12,000 - $5,000 = $7,000.",
+      "text": "1. **Corvan (B2).** It was bought April 29, 2025, and sold April 29, 2026, so Wendell held it exactly one year. Long-term requires more than one year, so it is short-term.\n2. **Coins (B3).** An investment coin collection held over a year is in the 28% group.\n3. **Token B (B4).** Swapping it for Token C is a taxable sale. It was held under a year, so the result is short-term.\n4. **Staking and wallet move (B5, B6).** Staking rewards are ordinary income when Wendell gains control. Moving tokens to his own wallet is not a taxable event.\n5. **Car (B7).** It was for personal use, so its loss is nondeductible.\n6. **Token A (B8).** It was held over a year and is not a collectible: 0%/15%/20% group.\n7. **Net short-term (B2, second table).** Halden gained $21,500 - $15,000 = $6,500. Corvan lost $23,000 - $9,000 = $14,000, and Token B lost $9,000 - $6,000 = $3,000. The net is $6,500 - $14,000 - $3,000 = -$10,500.\n8. **28% group (B3, second table).** The coin gain is $30,000 - $12,000 = $18,000. The long-term carryover and the net short-term loss both offset this group before the other one: $18,000 - $4,000 - $10,500 = $3,500.\n9. **0%/15%/20% group (B4, second table).** The Token A sale gained $52,000 - $40,000 = $12,000, and the Mercer stock lost $16,000 - $11,000 = $5,000. The carryover and short-term loss are already used up, so enter $12,000 - $5,000 = $7,000.",
       "followups": [
         "What if Corvan had been sold one day later?",
         "Why is the car loss not deductible?",
-        "Where does the staking income's basis come from?"
+        "What is Wendell's basis in the staking rewards?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00024.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00024.tbs-concept": 1,
-    "TBS-REG-00024.tbs-steps": 1,
+    "TBS-REG-00024.tbs-steps": 2,
     "TBS-REG-00024.tbs-exhibits": 1
   }
 }

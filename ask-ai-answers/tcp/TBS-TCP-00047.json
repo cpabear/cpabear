@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00047.tbs-exhibits.v1",
+      "id": "TBS-TCP-00047.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Insurance Settlement Letter.** Use the total building settlement for the warehouse gain, including what went directly to the bank. The note that the land was not damaged confirms only the building was lost.\n\n**Condemnation Award Notice.** The award and the August 10 taking date set the parcel's gain, year and deadline. Note that the county took business property.\n\n**Fixed Asset and Replacement Log.** This gives each asset's basis, proceeds and replacement. For the warehouse, compare the full cost of the new building with the proceeds. For the van, decide whether the forklift qualifies.\n\n**Email from Chief Financial Officer.** Note that Fenwick wants every deferral, and check the filing dates against the parcel's reporting year.",
+      "text": "**Insurance Settlement Letter.** The settlement was paid in two parts, one to the bank and one to Fenwick. Decide how much of it counts as proceeds for the warehouse gain. The note that the land was not damaged confirms only the building was lost.\n\n**Condemnation Award Notice.** The award and the August 10 taking date set the parcel's gain, year and deadline. Note that the county took business property.\n\n**Fixed Asset and Replacement Log.** This gives each asset's basis, proceeds and replacement. For the warehouse, decide whether borrowed money counts as part of the replacement's cost, and whether paying down the line of credit matters. For the van, decide whether the forklift qualifies.\n\n**Email from Chief Financial Officer.** Note that Fenwick wants every deferral, and check the filing dates against the parcel's reporting year.",
       "followups": [
         "How is replacement basis figured?",
         "What counts as amount realized in a conversion?",
         "Which replacement standard applies to condemned land?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00047.tbs-concept": 1,
     "TBS-TCP-00047.tbs-steps": 1,
-    "TBS-TCP-00047.tbs-exhibits": 1
+    "TBS-TCP-00047.tbs-exhibits": 2
   }
 }

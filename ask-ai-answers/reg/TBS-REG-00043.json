@@ -3,16 +3,16 @@
   "hash": "679f8e9a5aca",
   "answers": [
     {
-      "id": "TBS-REG-00043.tbs-concept.v1",
+      "id": "TBS-REG-00043.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A current distribution is usually tax free. It first reduces the member's outside basis, which is the member's tax basis in the LLC interest.\n\n- **Order.** Add the year's income, including tax-exempt income, before subtracting distributions.\n- **Money.** A drop in a member's share of liabilities counts as cash. Only money in excess of basis is gain.\n- **Land.** Money comes off first. The land then takes the LLC's basis, but no more than the basis the member has left.\n- **Character.** The gain is treated as gain from selling the partnership interest, except for ordinary income tied to items such as inventory or receivables.\n\nEach member here starts with a different basis, so run the order separately for each. See [Nonliquidating (current) distributions](/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions).",
       "followups": [
         "Why doesn't distributed land create gain?",
         "How is a liquidating distribution different?",
-        "What happens to basis the member could not move to land?"
+        "What if the LLC's land basis exceeds the member's remaining basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00043.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00043.tbs-concept": 1,
+    "TBS-REG-00043.tbs-concept": 2,
     "TBS-REG-00043.tbs-steps": 1,
     "TBS-REG-00043.tbs-exhibits": 1
   }

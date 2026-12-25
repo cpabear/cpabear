@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00014.tbs-steps.v1",
+      "id": "TBS-TCP-00014.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Emergency cash (Table 1, B2).** The Client Data Summary shows essential expenses of $6,000 a month, so six months is $36,000. Checking and savings hold $9,000 + $15,000 = $24,000. Add $36,000 - $24,000 = $12,000.\n2. **Life insurance (B3).** Simon reaches 18 in 14 years, so the salary need is 70% × $140,000 × 14 = $1,372,000. Total needs are $20,000 + $310,000 + $150,000 + $1,372,000 = $1,852,000. Subtract group insurance and the brokerage account: $1,852,000 - $280,000 - $40,000 = $1,532,000.\n3. **Disability income (B4).** Under C, pretax premiums count as employer-paid, so benefits are taxable: 60% × $140,000 = $84,000.\n4. **Policy and premium (second table, B2, B3).** Pick 20-year level term, since the need is large but temporary. Pick Arrangement B, after-tax payroll deductions, so benefits are tax-free.\n5. **Added match (third table, B2).** Halvard matches up to 4%, so the added 2% earns 2% × $140,000 = $2,800.\n6. **Traditional (B3).** The full $8,000 triples to $24,000 and is taxed at 22%: $24,000 × (1 - 22%) = $18,720.\n7. **Roth (B4).** Only $8,000 × (1 - 24%) = $6,080 is invested after tax. It triples to $18,240, tax-free in a qualified distribution.\n8. **Direction (fourth table, B2).** Choose traditional deferrals, because the expected 22% retirement rate is below today's 24%.",
+      "text": "1. **Emergency cash (Table 1, B2).** Add the rows that the Client Data Summary marks essential: $2,400 + $450 + $1,100 + $500 + $550 + $1,000 = $6,000 a month, so six months is $36,000. Checking and savings hold $9,000 + $15,000 = $24,000. Add $36,000 - $24,000 = $12,000.\n2. **Life insurance (B3).** Simon reaches 18 in 14 years, so the salary need is 70% × $140,000 × 14 = $1,372,000. With final expenses, the mortgage, and the education goal, total needs are $20,000 + $310,000 + $150,000 + $1,372,000 = $1,852,000. Subtract group insurance and the brokerage account: $1,852,000 - $280,000 - $40,000 = $1,532,000.\n3. **Disability income (B4).** Under C, pretax premiums count as employer-paid, so benefits are taxable: 60% × $140,000 = $84,000.\n4. **Policy and premium (second table, B2, B3).** Pick 20-year level term, since the need is large but temporary. Pick Arrangement B, after-tax payroll deductions, so benefits are tax-free.\n5. **Added match (third table, B2).** Halvard matches up to 4%, so the added 2% earns 2% × $140,000 = $2,800.\n6. **Traditional (B3).** The full $8,000 triples to $24,000 and is taxed at 22%: $24,000 × (1 - 22%) = $18,720.\n7. **Roth (B4).** Only $8,000 × (1 - 24%) = $6,080 is invested after tax. It triples to $18,240, tax-free in a qualified distribution.\n8. **Direction (fourth table, B2).** Choose traditional deferrals, because the expected 22% retirement rate is below today's 24%.",
       "followups": [
         "What if the retirement tax rate were higher?",
         "Why aren't retirement accounts counted against the insurance need?",
         "Why choose after-tax disability premiums?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00014.tbs-exhibits.v1",
+      "id": "TBS-TCP-00014.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Data Summary.** Use the spending types and cash accounts to work out the emergency fund shortfall. For life insurance, use the children's ages, Daniel's salary, the mortgage, the education goal, insurance in force, and investments. The two tax rates are for the 401(k) comparison.\n\n**Firm Planning Guidelines.** These set each calculation. Read carefully what counts and what does not, both for cash reserves and for life insurance.\n\n**Halvard Freight Benefits Summary.** Use the disability terms and premium arrangements for the taxability items. Use the match terms and Daniel's current deferral for the added match. The group life row also confirms the employer-paid coverage already on Daniel. Mireille's job details do not enter any amount.",
+      "text": "**Client Data Summary.** Use the spending types and cash accounts to work out the emergency fund shortfall. For life insurance, use the children's ages, Daniel's salary, the mortgage, the education goal, insurance in force, and investments. The two tax rates are for the 401(k) comparison. Mireille's job details do not enter any amount.\n\n**Firm Planning Guidelines.** These set each calculation. Read carefully what counts and what does not, both for cash reserves and for life insurance.\n\n**Halvard Freight Benefits Summary.** Use the disability terms and premium arrangements for the taxability items. Use the match terms and Daniel's current deferral for the added match. The group life row also confirms the employer-paid coverage already on Daniel.",
       "followups": [
         "Which expenses belong in an emergency fund target?",
         "How is a life insurance need estimated?",
         "Why should the employer match come first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00014.tbs-concept": 1,
-    "TBS-TCP-00014.tbs-steps": 1,
-    "TBS-TCP-00014.tbs-exhibits": 1
+    "TBS-TCP-00014.tbs-steps": 2,
+    "TBS-TCP-00014.tbs-exhibits": 2
   }
 }

@@ -3,9 +3,9 @@
   "hash": "d1dfb3cc49ed",
   "answers": [
     {
-      "id": "TBS-FAR-00013.tbs-concept.v1",
+      "id": "TBS-FAR-00013.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A not-for-profit reports all costs of an activity that includes an appeal as fundraising, unless the activity passes three tests. If it passes, the joint costs are split among functions.\n\n- **Purpose.** It must include a program or management goal. A program part calls for specific action that furthers the mission. The test fails if a majority of any performing party's pay or fees depends on contributions raised.\n- **Audience.** People are chosen because they need or can take that action. Choosing prior donors, or people able to give, presumes failure.\n- **Content.** The activity itself supports the program or management function.\n\nHere each of the three activities is tested separately. Other expenses go to the function they serve. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
+      "text": "A not-for-profit reports all costs of an activity that includes an appeal as fundraising, unless the activity passes three tests. If it passes, the joint costs are split among functions.\n\n- **Purpose.** It must include a program or management goal. A program part calls for specific action that furthers the mission. The test fails if a majority of any performing party's pay or fees depends on contributions raised.\n- **Audience.** People are chosen because they need or can take that action. If they were chosen as prior donors, or for their ability to give, the test is presumed to fail.\n- **Content.** The activity itself supports the program or management function.\n\nHere each of the three activities is tested separately. Other expenses go to the function they serve. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
       "followups": [
         "What counts as a call to action?",
         "What is the physical units method?",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00013.tbs-concept": 1,
+    "TBS-FAR-00013.tbs-concept": 2,
     "TBS-FAR-00013.tbs-steps": 1,
     "TBS-FAR-00013.tbs-exhibits": 1
   }

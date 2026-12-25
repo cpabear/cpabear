@@ -3,28 +3,28 @@
   "hash": "77d879ff6e3c",
   "answers": [
     {
-      "id": "TBS-REG-00027.tbs-concept.v1",
+      "id": "TBS-REG-00027.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Itemized deductions are built category by category, and each has its own test.\n\n- **Medical.** Only unreimbursed care paid with after-tax money counts, above 7.5% of AGI.\n- **Taxes.** State and local taxes count in the year paid, up to the SALT cap. Federal income tax never counts.\n- **Interest.** Home loan interest counts only for debt used to buy, build, or substantially improve the home that secures it, up to the debt limit.\n- **Charity.** Long-term appreciated stock given to a public charity counts at fair market value, subject to an AGI limit. Services never count. Only giving above 0.5% of AGI is deductible.\n\nCheck each draft sentence against these rules and the Bramwells' documents. See [Itemized Deductions](/reg/taxation-of-individuals/adjustments-and-deductions#itemized-deductions).",
       "followups": [
         "Which state taxes count toward the SALT cap?",
-        "When is home equity interest deductible?",
-        "How is donated stock valued?"
+        "Which medical costs are not deductible?",
+        "How do the AGI limits on charitable gifts work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00027.tbs-steps.v1",
+      "id": "TBS-REG-00027.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Qualifying medical expenses\".** Use the version totaling $23,200. Count the hospital bills, drugs, and after-tax premiums, less the reimbursement: $21,700 + $2,200 + $1,900 - $2,600 = $23,200.\n2. **\"Only the amount above\".** Keep it. Medical costs count only above 7.5% of AGI, $240,000 × 7.5% = $18,000, which leaves $5,200 to deduct.\n3. **\"State income taxes\".** Deduct what was paid in 2026: $18,600 + $2,900 = $21,500. The January 2027 estimate belongs to 2027.\n4. **\"The $41,000\".** Delete it, because federal income tax is never deductible.\n5. **\"With the $22,800\".** Taxes total $21,500 + $22,800 + $700 = $45,000, limited to the $40,400 cap. AGI is too low to reduce the cap.\n6. **\"All $48,000\".** The loan exceeds $750,000, so prorate by the average balance: $48,000 × $750,000 ÷ $960,000 = $37,500.\n7. **\"The $3,100\".** Use the version saying it is not deductible. The home equity line's proceeds were not used to buy, build, or substantially improve the home, since they paid credit cards and a trip.\n8. **\"The Hartwell Corp. stock\".** Use its $20,000 fair market value, since the stock was held more than a year and went to a public charity.\n9. **\"Lena's 120 volunteer hours\".** Delete the sentence, because the value of donated services is never deductible, whatever the volunteer's usual rate.\n10. **\"Total contributions\".** Keep it. Only the amount over 0.5% of AGI counts: $26,000 - $1,200 = $24,800.",
+      "text": "1. **\"Qualifying medical expenses\".** Use the version totaling $23,200. Count the hospital bills, drugs, and after-tax premiums, less the reimbursement: $21,700 + $2,200 + $1,900 - $2,600 = $23,200. Premiums paid before tax were never taxed, and elective cosmetic surgery and over-the-counter medicines do not qualify.\n2. **\"Only the amount above\".** Keep it. Medical costs count only above 7.5% of AGI, $240,000 × 7.5% = $18,000, which leaves $5,200 to deduct.\n3. **\"State income taxes\".** Deduct what was paid in 2026: $18,600 + $2,900 = $21,500. The January 2027 estimate belongs to 2027.\n4. **\"The $41,000\".** Delete it, because federal income tax is never deductible.\n5. **\"With the $22,800\".** Taxes total $21,500 + $22,800 + $700 = $45,000, limited to the $40,400 cap. AGI is too low to reduce the cap.\n6. **\"All $48,000\".** The loan dates from 2021, after December 15, 2017, so the $750,000 limit applies. Prorate the interest by the average balance: $48,000 × $750,000 ÷ $960,000 = $37,500.\n7. **\"The $3,100\".** Use the version saying it is not deductible. The home equity line's proceeds were not used to buy, build, or substantially improve the home, since they paid credit cards and a trip.\n8. **\"The Hartwell Corp. stock\".** Use its $20,000 fair market value, since the stock was held more than a year and went to a public charity.\n9. **\"Lena's 120 volunteer hours\".** Delete the sentence, because the value of donated services is never deductible, whatever the volunteer's usual rate.\n10. **\"Total contributions\".** Keep it. Only the amount over 0.5% of AGI counts: $26,000 - $1,200 = $24,800.",
       "followups": [
-        "Why are pre-tax premiums not deductible?",
+        "What if the mortgage had been taken out in 2016?",
         "Why use the average mortgage balance?",
         "What limit applies to stock given to charity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00027.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00027.tbs-concept": 1,
-    "TBS-REG-00027.tbs-steps": 1,
+    "TBS-REG-00027.tbs-concept": 2,
+    "TBS-REG-00027.tbs-steps": 2,
     "TBS-REG-00027.tbs-exhibits": 1
   }
 }

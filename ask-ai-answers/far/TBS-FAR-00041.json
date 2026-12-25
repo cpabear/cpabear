@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00041.tbs-steps.v1",
+      "id": "TBS-FAR-00041.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Inventory method (B2).** The Memo from Controller shows a move between two GAAP methods, so it is a change in accounting principle.\n2. **Truck depreciation (B3).** A new depreciation method reflects a new view of how benefits are used up. It is a change in estimate effected by a change in principle.\n3. **Warranty rate (B4).** New claims data revise an earlier good-faith rate, so this is a change in accounting estimate.\n4. **Crestline and Ridley (B5, B6).** Adding Crestline to the combined statements is a change in reporting entity. Buying Ridley is an acquisition, so it is not an accounting change.\n5. **Commissions (B7).** Expensing commissions only when paid is not GAAP, so moving to accrual is a correction of an error.\n6. **Inventory retained earnings (second table, B2).** Year 2 is the earliest year shown, so use the December 31, Year 1, costs. Weighted average is lower by $860,000 - $812,000 = $48,000. After 25% tax, $48,000 × 75% = $36,000, so enter -36,000.\n7. **Year 2 net income (second table, B3).** The lower beginning inventory of $48,000 reduces cost of goods sold. The lower ending inventory, $940,000 - $884,000 = $56,000, raises it. Cost of goods sold rises $56,000 - $48,000 = $8,000. After tax, income falls $8,000 × 75% = $6,000, so enter -6,000.\n8. **Year 3 depreciation (second table, B4).** The change is prospective. Start with the book value from the Delivery Fleet Record: $360,000 - $200,000 = $160,000. Subtract salvage and spread the rest over the 4 years left: ($160,000 - $20,000) ÷ 4 = $35,000.\n9. **Commissions retained earnings (second table, B5).** At January 1, Year 2, $30,000 of earned commissions were unrecorded. After tax, $30,000 × 75% = $22,500 comes out, so enter -22,500.",
+      "text": "1. **Inventory method (B2).** The Memo from Controller shows a move between two GAAP methods, so it is a change in accounting principle.\n2. **Truck depreciation (B3).** A new depreciation method reflects a new view of how benefits are used up. It is a change in estimate effected by a change in principle.\n3. **Warranty rate (B4).** New claims data revise an earlier good-faith rate, so this is a change in accounting estimate.\n4. **Crestline and Ridley (B5, B6).** Adding Crestline to the combined statements is a change in reporting entity. Buying Ridley is an acquisition, so it is not an accounting change.\n5. **Commissions (B7).** Expensing commissions only when paid is not GAAP, so moving to accrual is a correction of an error.\n6. **Inventory retained earnings (second table, B2).** Year 2 is the earliest year shown, so use the December 31, Year 1, costs. Weighted average is lower by $860,000 - $812,000 = $48,000. After 25% tax, $48,000 × 75% = $36,000, so enter -36,000.\n7. **Year 2 net income (second table, B3).** Year 2 beginning inventory is $48,000 lower, which reduces cost of goods sold. Ending inventory is lower by $940,000 - $884,000 = $56,000, which raises it. Cost of goods sold rises $56,000 - $48,000 = $8,000. After tax, income falls $8,000 × 75% = $6,000, so enter -6,000.\n8. **Year 3 depreciation (second table, B4).** The change is prospective. Start with the book value from the Delivery Fleet Record: $360,000 - $200,000 = $160,000. Subtract salvage and spread the rest over the 4 years left: ($160,000 - $20,000) ÷ 4 = $35,000.\n9. **Commissions retained earnings (second table, B5).** At January 1, Year 2, $30,000 of earned commissions were unrecorded. After tax, $30,000 × 75% = $22,500 comes out, so enter -22,500.",
       "followups": [
         "Why isn't the Ridley purchase a change in reporting entity?",
         "Why aren't prior years' depreciation amounts restated?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00041.tbs-concept": 1,
-    "TBS-FAR-00041.tbs-steps": 1,
+    "TBS-FAR-00041.tbs-steps": 2,
     "TBS-FAR-00041.tbs-exhibits": 1
   }
 }

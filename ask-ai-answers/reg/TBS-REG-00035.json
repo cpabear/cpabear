@@ -3,28 +3,28 @@
   "hash": "e378d4a73b3c",
   "answers": [
     {
-      "id": "TBS-REG-00035.tbs-concept.v1",
+      "id": "TBS-REG-00035.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A cash-method taxpayer's final return includes only what was actually or constructively received by the date of death. Amounts earned but still unpaid then are income in respect of a decedent.\n\n- **Who reports it.** Whoever receives that income, such as the estate, includes it, with the same character.\n- **Joint return.** It covers the decedent through death and the surviving spouse for the whole year.\n- **Alimony.** The decree's date controls. Before 2019, it is deductible and taxable. After 2018, it is neither, and a modification changes old treatment only if it says so.\n- **Exclusions.** Life insurance paid at death and child support are not income.\n\nHere, date each receipt and each decree. See [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
+      "text": "A cash-method taxpayer's final return includes only what was actually or constructively received by the date of death. Amounts earned but still unpaid then are income in respect of a decedent.\n\n- **Who reports it.** Whoever receives that income, such as the estate, includes it, with the same character.\n- **Joint return.** It covers the decedent through death and the surviving spouse for the whole year.\n- **Alimony.** The decree's date controls. Under a decree from before 2019, the payer deducts alimony and the recipient is taxed on it. Under a later decree, neither happens. A modification changes old treatment only if it says so.\n- **Exclusions.** Life insurance paid at death is not income. Child support is neither income nor deductible.\n\nHere, date each receipt and each decree. See [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
       "followups": [
         "What is constructive receipt?",
-        "Who pays tax on income in respect of a decedent?",
+        "Does an inherited IRA get a stepped-up basis?",
         "Can a surviving spouse still file jointly?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00035.tbs-steps.v1",
+      "id": "TBS-REG-00035.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Salary before death (B2 of the first table).** Harold received it while alive, so choose gross income on the joint return.\n2. **Final paycheck and interest (B3, B4).** Receipts and Payments in 2026 shows both reached the estate after he died, though earned or accrued before. Choose income of the estate in respect of a decedent.\n3. **Life insurance (B5).** Proceeds paid because of death are excluded, so choose not income or a deduction.\n4. **Alimony to Joan (B6).** The 2015 decree predates 2019, and the 2022 change to the amount did not adopt the new rules. Choose a deduction for AGI.\n5. **Child support and Lise's alimony (B7, B8).** Child support is never income or deductible. Lise's 2021 decree falls under the new rules. Choose neither for both.\n6. **Gross income (B2 of the second table).** Add Harold's salary and dividends to Lise's wages: $96,000 + $3,100 + $58,000 = $157,100.\n7. **AGI (B3).** Subtract Harold's deductible alimony from the joint gross income: $157,100 - $20,000 = $137,100.\n8. **Estate's income (B4).** The estate's income in respect of a decedent is the final paycheck plus the interest: $7,400 + $900 = $8,300.",
+      "text": "1. **Salary before death (B2 of the first table).** Harold received it while alive, so choose gross income on the joint return.\n2. **Final paycheck and interest (B3, B4).** Receipts and Payments in 2026 shows both reached the estate after he died, though earned or accrued before. Choose income of the estate in respect of a decedent.\n3. **Life insurance (B5).** Proceeds paid because of death are excluded, so choose not income or a deduction.\n4. **Alimony to Joan (B6).** The payer deducts alimony under a decree from before 2019. This decree is from 2015, and the 2022 change to the amount did not adopt the later rules. Choose a deduction for AGI.\n5. **Child support and Lise's alimony (B7, B8).** Child support is never income or deductible. Lise's decree is from 2021, and alimony under a decree from after 2018 is not taxed to the recipient. Choose not income or a deduction for both.\n6. **Gross income (B2 of the second table).** Add Harold's salary and dividends to Lise's wages: $96,000 + $3,100 + $58,000 = $157,100.\n7. **AGI (B3).** Subtract Harold's deductible alimony from the joint gross income: $157,100 - $20,000 = $137,100.\n8. **Estate's income (B4).** The estate's income in respect of a decedent is the final paycheck plus the interest: $7,400 + $900 = $8,300.",
       "followups": [
         "Would a modification ever change the old alimony rules?",
         "Why are the dividends on the joint return?",
-        "Does the estate report life insurance paid to Lise?"
+        "What if Harold had used the accrual method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00035.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00035.tbs-concept": 1,
-    "TBS-REG-00035.tbs-steps": 1,
+    "TBS-REG-00035.tbs-concept": 2,
+    "TBS-REG-00035.tbs-steps": 2,
     "TBS-REG-00035.tbs-exhibits": 1
   }
 }

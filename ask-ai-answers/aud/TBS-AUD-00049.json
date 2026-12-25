@@ -3,9 +3,9 @@
   "hash": "f5ba37bccfe1",
   "answers": [
     {
-      "id": "TBS-AUD-00049.tbs-concept.v1",
+      "id": "TBS-AUD-00049.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under the SSAEs, the assurance the client needs and who measures the subject matter decide which engagement fits.\n\n- **Examination.** Reasonable assurance and an opinion. In a direct examination, the practitioner does the measuring.\n- **Review.** Limited assurance, but not for compliance, internal control, or prospective financial information.\n- **Agreed-upon procedures.** Procedures and findings only, with no opinion or conclusion.\n\nCriteria must also be suitable, including complete. For examination reports, ask whether there is a misstatement or missing evidence, and whether it is pervasive. See [Three Types of Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements#three-types-of-attestation-engagements).",
+      "text": "Under the SSAEs, the assurance the client needs and who measures the subject matter decide which engagement fits.\n\n- **Examination.** Reasonable assurance and an opinion. In a direct examination, the practitioner does the measuring.\n- **Review.** Limited assurance. The SSAEs do not permit a review of compliance, internal control, or prospective financial information.\n- **Agreed-upon procedures.** Procedures and findings only, with no opinion or conclusion.\n\nThe criteria must also be suitable, which means, among other things, that they leave out nothing relevant. For examination reports, ask whether there is a misstatement or missing evidence, and whether it is pervasive. See [Three Types of Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements#three-types-of-attestation-engagements).",
       "followups": [
         "What makes criteria suitable?",
         "How is a direct examination different?",
@@ -27,12 +27,12 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00049.tbs-exhibits.v1",
+      "id": "TBS-AUD-00049.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Engagement Requests.** Each row in the first table comes from one request. Note the assurance wanted, whether management gives an assertion, who designs and measures, the subject matter, and the criteria. For Easton, weigh what the criteria count and leave out. The firm's independence is given, so it needs no testing.\n\n**Examination Findings.** These drive the second table, each judged alone. Ask whether there is a known misstatement, a gap in evidence, or neither. Then check whether it is material and pervasive, and whether anything limits who can use the criteria or how precisely the subject can be measured.",
       "followups": [
         "What assurance does each attestation engagement give?",
-        "What does AT-C 215 report?",
+        "What does an agreed-upon procedures report include?",
         "When is an examination opinion modified?"
       ],
       "model": "claude-code",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00049.tbs-concept": 1,
+    "TBS-AUD-00049.tbs-concept": 2,
     "TBS-AUD-00049.tbs-steps": 1,
-    "TBS-AUD-00049.tbs-exhibits": 1
+    "TBS-AUD-00049.tbs-exhibits": 2
   }
 }

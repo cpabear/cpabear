@@ -3,45 +3,45 @@
   "hash": "999bfbe911fc",
   "answers": [
     {
-      "id": "TBS-ISC-00037.tbs-concept.v1",
+      "id": "TBS-ISC-00037.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A notification duty depends on whether personal information, as the law defines it, was acquired unencrypted by an unauthorized person. A security incident alone does not trigger it.\n\n- **Definition.** A name must come with a listed number, or a username or email with its password.\n- **Encryption.** Encrypted data is safe from notice only if the key or credentials were not also acquired.\n- **Misuse.** Notice does not wait for evidence of misuse.\n- **Cost.** Every incident is investigated, but notice and monitoring costs arise only when people are notified.\n\nHere you decide each incident first, then cost the results using the policy and estimates. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
+      "text": "A notification duty depends on whether personal information, as the law defines it, was acquired unencrypted by an unauthorized person. A security incident alone does not trigger it.\n\n- **Definition.** Under the law in this task, a name counts only together with a Social Security number, a driver's license or state ID number, or a financial account number with the code that opens it. A username or email address counts only together with its password.\n- **Encryption.** Encrypted data does not call for notice unless the key or credentials were also acquired.\n- **Misuse.** Notice does not wait for evidence of misuse.\n- **Cost.** Every incident is investigated, but notice and monitoring costs arise only when people are notified.\n\nHere you decide each incident first, then cost the results using the policy and estimates. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
       "followups": [
-        "When does encrypted data still require notice?",
-        "What counts as personal information here?",
+        "Do all states define personal information the same way?",
+        "Who besides the affected individuals may need notice?",
         "Is a denial-of-service attack a data breach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00037.tbs-steps.v1",
+      "id": "TBS-ISC-00037.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Stolen laptop (B2).** The drive was encrypted and neither the key nor the password went with it. Choose the encrypted answer, with no notice.\n2. **Copied file (B3).** Unencrypted names with Social Security or license numbers left the network. Notice is required.\n3. **Backup tape (B4).** The key was inside the tape's case, so notice is required.\n4. **Attack and shared link (B5, B6).** Choose no personal information acquired for both. The attack reached no data, and names with email addresses do not qualify.\n5. **People notified (second table, B2).** Only the copied file and the tape require notices, so add their people: 9,000 + 2,600 = 11,600.\n6. **Vendor cost (B3).** The vendor charges a $5,000 setup for each of the two notice incidents and $2.00 for each person. That is $10,000 + $23,200 = $33,200.\n7. **Monitoring (B4).** Offer it only where Social Security numbers were involved: 5,500 + 2,600 = 8,100. With 20% enrolling, 1,620 people each cost $9.00 × 12 = $108, so 1,620 × $108 = $174,960.\n8. **Total cost (B5).** Forensic fees for all five are $6,000 + $85,000 + $12,000 + $18,000 + $9,000 = $130,000. Counsel is 170 hours × $400 = $68,000. Adding vendor and monitoring gives $33,200 + $174,960 + $130,000 + $68,000 = $406,160.\n9. **Cost avoided on the laptop (B6).** The vendor would have cost $5,000 + 6,400 × $2.00 = $17,800. Monitoring would have cost 6,400 × 20% × $108 = $138,240. Together that is $156,040.",
+      "text": "1. **Stolen laptop (B2).** The drive was encrypted and neither the key nor the password went with it. Choose the encrypted answer, with no notice.\n2. **Copied file (B3).** Unencrypted names with Social Security or license numbers left the network. Notice is required.\n3. **Backup tape (B4).** The key was inside the tape's case, so the law treats the data as unencrypted. Notice is required.\n4. **Attack and shared link (B5, B6).** Choose no personal information acquired for both. The attack reached no data, and names with email addresses do not qualify.\n5. **People notified (second table, B2).** Only the copied file and the tape require notices, so add their people: 9,000 + 2,600 = 11,600.\n6. **Vendor cost (B3).** The vendor charges a $5,000 setup for each of the two notice incidents, 2 × $5,000 = $10,000, and $2.00 for each person, 11,600 × $2.00 = $23,200. That is $10,000 + $23,200 = $33,200.\n7. **Monitoring (B4).** Offer it only where Social Security numbers were involved: 5,500 + 2,600 = 8,100. With 20% enrolling, 1,620 people each cost $9.00 × 12 = $108, so 1,620 × $108 = $174,960.\n8. **Total cost (B5).** Forensic fees for all five are $6,000 + $85,000 + $12,000 + $18,000 + $9,000 = $130,000. Counsel is 170 hours × $400 = $68,000. Adding vendor and monitoring gives $33,200 + $174,960 + $130,000 + $68,000 = $406,160.\n9. **Cost avoided on the laptop (B6).** Without encryption, all 6,400 customers would have been notified and offered monitoring, since each had a Social Security number on the drive. The vendor would have cost $5,000 + 6,400 × $2.00 = $17,800. Monitoring would have cost 6,400 × 20% × $108 = $138,240. Together that is $156,040.",
       "followups": [
         "Why is no insurance recovery deducted?",
         "When must the attorney general be notified?",
-        "Why are license-only customers not offered monitoring?"
+        "Why do incidents without notices still cost money?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00037.tbs-exhibits.v1",
+      "id": "TBS-ISC-00037.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Memo from Outside Counsel.** This decides the first table. Use its definition of personal information, the notice trigger and the encryption rule for each incident. The policy sentence below the list says who is offered credit monitoring. The attorney general and documentation items change no amount.\n\n**Incident Log.** For each incident, check what data was involved, whether it was encrypted, whether any key or password went with it, and whether anyone outside actually obtained it. The customer and employee counts feed the second table.\n\n**Cost Estimates.** Use these for the second table. Decide which costs apply to every incident and which only to incidents with notices. Note the enrollment rate and the 12 months. The insurance retention affects no amount, because the estimates are before recovery.",
+      "text": "**Memo from Outside Counsel.** This decides the first table. Use its definition of personal information, the notice trigger and the encryption rule for each incident. The documentation item helps you decide which costs the second table includes. The policy sentence below the list says who is offered credit monitoring. The attorney general item changes no amount.\n\n**Incident Log.** For each incident, check what data was involved, whether it was encrypted, whether any key or password went with it, and whether anyone outside actually obtained it. The customer and employee counts feed the second table.\n\n**Cost Estimates.** Use these for the second table. Decide which costs apply to every incident and which only to incidents with notices. Note the enrollment rate and the 12 months. The insurance retention affects no amount, because the estimates are before recovery.",
       "followups": [
         "Does a lack of misuse remove the duty to notify?",
         "Which incidents still need to be documented?",
         "What costs can a data breach cause?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00037.tbs-concept": 1,
-    "TBS-ISC-00037.tbs-steps": 1,
-    "TBS-ISC-00037.tbs-exhibits": 1
+    "TBS-ISC-00037.tbs-concept": 2,
+    "TBS-ISC-00037.tbs-steps": 2,
+    "TBS-ISC-00037.tbs-exhibits": 2
   }
 }

@@ -15,11 +15,11 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00035.tbs-steps.v1",
+      "id": "TBS-FAR-00035.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Initial obligation (entry 1).** Weight the Engineering Estimate: 25% × $1,000,000 + 50% × $1,200,000 + 25% × $1,600,000 = $1,250,000. Discount it 10 periods at 7%: $1,250,000 × 0.508349 = $635,436. Debit Compression station and credit Asset retirement obligation.\n2. **Year 1 expenses (entry 2).** Accretion is $635,436 × 7% = $44,481. Debit Accretion expense and credit the obligation. Depreciation of the added cost is $635,436 ÷ 10 = $63,544. Debit Depreciation expense and credit Accumulated depreciation.\n3. **Upward revision (entry 3).** The new $200,000 is a separate layer with 8 years left, at 8%: $200,000 × 0.540269 = $108,054. Debit Compression station and credit the obligation.\n4. **December 31, Year 2 (B2).** Year 2 accretion is $679,917 × 7% = $47,594, where $679,917 is the Year 1 ending balance. The balance becomes $727,511.\n5. **Year 3 accretion (B3).** Each layer keeps its own rate. The original layer accretes $727,511 × 7% = $50,926, and the new one $108,054 × 8% = $8,644, for $59,570.\n6. **End of Year 3 (B4).** Start with the Year 2 balance, then add the new layer and the year's accretion: $727,511 + $108,054 + $59,570 = $895,135.\n7. **Settlement (entry 4).** The liability of $1,450,000 is paid off with $1,410,000, so record a $40,000 gain.\n\n```journal\nDr. Asset retirement obligation[l] 1,450,000\nCr. Cash[a] 1,410,000\nCr. Gain on settlement of asset retirement obligation[g] 40,000\n```",
+      "text": "1. **Initial obligation (entry 1).** Weight the Engineering Estimate: 25% × $1,000,000 + 50% × $1,200,000 + 25% × $1,600,000 = $1,250,000. Discount it 10 periods at 7%, the credit-adjusted risk-free rate on January 1, Year 1: $1,250,000 × 0.508349 = $635,436. Debit Compression station and credit Asset retirement obligation.\n2. **Year 1 expenses (entry 2).** Accretion is $635,436 × 7% = $44,481. Debit Accretion expense and credit the obligation. Depreciation of the added cost is $635,436 ÷ 10 = $63,544. Debit Depreciation expense and credit Accumulated depreciation.\n3. **Upward revision (entry 3).** The $200,000 increase in the Email from Regulatory Affairs is a separate layer with 8 years left. An increase takes the current credit-adjusted risk-free rate, which is 8% on January 1, Year 3: $200,000 × 0.540269 = $108,054. Debit Compression station and credit the obligation.\n4. **December 31, Year 2 (B2).** The balance at the end of Year 1 is $635,436 + $44,481 = $679,917. Year 2 accretion is $679,917 × 7% = $47,594, so the balance becomes $727,511.\n5. **Year 3 accretion (B3).** Each layer keeps its own rate. The original layer accretes $727,511 × 7% = $50,926, and the new one $108,054 × 8% = $8,644, for $59,570.\n6. **End of Year 3 (B4).** Start with the Year 2 balance, then add the new layer and the year's accretion: $727,511 + $108,054 + $59,570 = $895,135.\n7. **Settlement (entry 4).** The liability of $1,450,000 is paid off with $1,410,000, so record a $40,000 gain.\n\n```journal\nDr. Asset retirement obligation[l] 1,450,000\nCr. Cash[a] 1,410,000\nCr. Gain on settlement of asset retirement obligation[g] 40,000\n```",
       "followups": [
-        "Why does the second layer use 8%?",
+        "How is the added $108,054 of cost depreciated?",
         "Why is the risk-free rate not used?",
         "What if the contractor cost more than the obligation?"
       ],
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00035.tbs-exhibits.v1",
+      "id": "TBS-FAR-00035.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engineering Estimate.** Use the three costs and their probabilities for the initial measurement. The station's cost and 10-year life are for depreciation, though entry 2 notes that the construction cost's depreciation is already recorded. The costs are already in Year 10 dollars and include the contractor's charge for uncertainty.\n\n**Discount Rates and Factors.** Each date has two rates. Decide which type applies to an asset retirement obligation, and which date's rate fits each layer. Then pick the factor that matches the years remaining.\n\n**Email from Regulatory Affairs.** This drives entry 3 and the Year 3 rows. Note the added cost, the effective date, and that nothing else in the estimate changed.",
+      "text": "**Engineering Estimate.** Use the three costs and their probabilities for the initial measurement. The station's cost and 10-year life are for depreciation, though entry 2 notes that the construction cost's depreciation is already recorded. The costs are already in Year 10 dollars and include the contractor's charge for uncertainty.\n\n**Discount Rates and Factors.** Each date has two rates. Decide which type applies to an asset retirement obligation, and which date's rate fits the first estimate and the later added cost. Then pick the factor that matches the years remaining.\n\n**Email from Regulatory Affairs.** This drives entry 3 and the Year 3 rows. Note the added cost, the effective date, and that nothing else in the estimate changed.",
       "followups": [
         "How is an asset retirement obligation first measured?",
         "How are changes in estimated cash flows handled?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00035.tbs-concept": 1,
-    "TBS-FAR-00035.tbs-steps": 1,
-    "TBS-FAR-00035.tbs-exhibits": 1
+    "TBS-FAR-00035.tbs-steps": 2,
+    "TBS-FAR-00035.tbs-exhibits": 2
   }
 }

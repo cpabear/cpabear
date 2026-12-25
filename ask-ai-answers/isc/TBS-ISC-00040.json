@@ -3,16 +3,16 @@
   "hash": "2ba9f1f0cf48",
   "answers": [
     {
-      "id": "TBS-ISC-00040.tbs-concept.v1",
+      "id": "TBS-ISC-00040.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A cyber policy splits costs into the insured's own losses and claims by others, then limits what the insurer pays.\n\n- **First-party.** The insured's own costs, such as investigation, ransom and lost income.\n- **Third-party.** Claims brought by others, including defense and settlements.\n- **Retention.** The part the insured absorbs, applied as the policy states.\n- **Sub-limit.** A cap on one coverage, inside the aggregate limit.\n- **Waiting period.** Early outage hours whose lost income is not covered.\n- **Exclusions and conditions.** Betterment is excluded, and required controls and notice must be met.\n\nSort each cost first, then apply these limits. See [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).",
+      "text": "A cyber policy splits costs into the insured's own losses and claims by others, then limits what the insurer pays.\n\n- **First-party.** The insured's own costs, such as investigation, ransom and lost income.\n- **Third-party.** Claims brought by others, including defense and settlements.\n- **Retention.** The part of a loss the insured absorbs before the insurer pays. The policy says which costs it applies to and how often.\n- **Sub-limit.** A cap on one coverage, inside the aggregate limit.\n- **Waiting period.** Early outage hours whose lost income is not covered.\n- **Exclusions and conditions.** Betterment, the cost of making systems better than they were before the incident, is typically excluded. Required controls and notice must be met.\n\nSort each cost first, then apply these limits. See [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).",
       "followups": [
         "How do first-party and third-party coverage differ?",
-        "What is betterment?",
+        "Which other losses do cyber policies often exclude?",
         "Why do insurers require offline backups?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00040.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00040.tbs-concept": 1,
+    "TBS-ISC-00040.tbs-concept": 2,
     "TBS-ISC-00040.tbs-steps": 1,
     "TBS-ISC-00040.tbs-exhibits": 1
   }

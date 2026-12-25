@@ -3,16 +3,16 @@
   "hash": "dbece3282e0d",
   "answers": [
     {
-      "id": "TBS-BAR-00062.tbs-concept.v1",
+      "id": "TBS-BAR-00062.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A company may show non-GAAP measures, but they must not mislead or outshine the GAAP figures.\n\n- **Reconciliation and prominence.** Each measure is reconciled to the comparable GAAP measure, which gets equal or greater prominence, with a statement of why it is useful.\n- **Misleading adjustments.** Excluding normal, recurring cash operating costs, removing one-time charges but not one-time gains, or replacing GAAP recognition with the company's own method.\n- **Titles.** A measure called EBITDA adds back only interest, taxes, depreciation, and amortization.\n- **Liquidity measures.** They may not be shown per share.\n\nRetention measures count only customers who were there at the start of the year. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
+      "text": "A company may show non-GAAP measures, but they must not mislead or outshine the GAAP figures.\n\n- **Reconciliation and prominence.** Each measure is reconciled to the comparable GAAP measure, which gets equal or greater prominence, with a statement of why it is useful.\n- **Misleading adjustments.** A measure can mislead if it excludes normal, recurring cash operating costs, or removes one-time charges but not one-time gains. So can one that replaces GAAP recognition with the company's own method.\n- **Titles.** A measure called EBITDA adds back only interest, taxes, depreciation, and amortization.\n- **Liquidity measures.** They may not be shown per share.\n\nRetention measures count only customers who were there at the start of the year. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
       "followups": [
         "What is the difference between Regulation G and Item 10(e)?",
         "Why is free cash flow a liquidity measure?",
         "How does net revenue retention exceed 100%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00062.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00062.tbs-concept": 1,
+    "TBS-BAR-00062.tbs-concept": 2,
     "TBS-BAR-00062.tbs-steps": 1,
     "TBS-BAR-00062.tbs-exhibits": 1
   }

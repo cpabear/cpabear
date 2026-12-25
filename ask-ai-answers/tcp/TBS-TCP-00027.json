@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00027.tbs-steps.v1",
+      "id": "TBS-TCP-00027.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Books and maps (first table, B2).** They are used in trails and classes, so they are substantially related.\n2. **Logo merchandise (B3).** It has no educational content and sells daily, so it is unrelated business income.\n3. **Garage (B4).** It serves mostly the public and is run by employees, so it is unrelated business income.\n4. **Gala (B5).** One evening a year is not regularly carried on.\n5. **Plant shop (B6).** Volunteers do all the work, so it is excluded. The plants are bought, not donated.\n6. **Interest (B7).** Saltmarsh is 80% controlled and deducted the $12,000, so it is unrelated business income.\n7. **Royalties (B8).** The Center only approves use of its name, so this is excluded passive income.\n8. **Credit union (B9).** The signs only acknowledge support, so it is a qualified sponsorship payment.\n9. **UBTI (second table, B2).** Logo profit is $60,000 - $41,000 = $19,000, and parking is $150,000 - $98,000 = $52,000. Add the $12,000 interest and subtract the $1,000 specific deduction: $82,000. General expenses and the advertising loss do not reduce it.\n10. **Tax (B3).** The Center is a corporation, so its unrelated income is taxed at the corporate rate: 21% × $82,000 = $17,220.\n11. **Advertising loss (B4).** Expenses exceed receipts by $44,000 - $36,000 = $8,000, which carries forward against that business only.",
+      "text": "1. **Books and maps (first table, B2).** They are used in trails and classes, so they are substantially related.\n2. **Logo merchandise (B3).** It has no educational content and sells daily, so it is unrelated business income.\n3. **Garage (B4).** It serves mostly the public and is run by employees, so it is unrelated business income.\n4. **Gala (B5).** One evening a year is not regularly carried on.\n5. **Plant shop (B6).** Volunteers do all the work, so it is excluded. The plants are bought, not donated.\n6. **Interest (B7).** Interest is usually excluded, but not when a controlled corporation pays and deducts it. The Center owns 80% of Saltmarsh Services Inc., which deducted the $12,000, so it is unrelated business income.\n7. **Royalties (B8).** The Center only approves use of its name, so this is excluded passive income.\n8. **Credit union (B9).** The signs only acknowledge support, so it is a qualified sponsorship payment.\n9. **UBTI (second table, B2).** Logo profit is $60,000 - $41,000 = $19,000, and parking is $150,000 - $98,000 = $52,000. Add the $12,000 interest and subtract the $1,000 specific deduction: $82,000. General expenses and the advertising loss do not reduce it.\n10. **Tax (B3).** The Center is a corporation, so its unrelated income is taxed at the corporate rate: 21% × $82,000 = $17,220.\n11. **Advertising loss (B4).** Expenses exceed receipts by $44,000 - $36,000 = $8,000, which carries forward against that business only.",
       "followups": [
         "Why can't the advertising loss offset parking income?",
         "Would a lease of the garage be treated differently?",
         "What would make the sponsorship payment taxable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00027.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00027.tbs-concept": 1,
-    "TBS-TCP-00027.tbs-steps": 1,
+    "TBS-TCP-00027.tbs-steps": 2,
     "TBS-TCP-00027.tbs-exhibits": 1
   }
 }

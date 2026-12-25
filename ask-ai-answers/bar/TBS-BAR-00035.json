@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00035.tbs-steps.v1",
+      "id": "TBS-BAR-00035.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Investments (first table, B2).** The custodian uses settlement date, so adjust for both pending trades: $25,100,000 - $400,000 + $250,000 = $24,950,000.\n2. **Contribution receivable (B3).** The board formally approved $750,000 for Year 2 in December, so it is receivable. The Year 3 schedule and pension cost are not.\n3. **Pending trades (B4, B8).** The bond sale creates a $400,000 receivable, and the stock purchase a $250,000 payable.\n4. **Net assets (B9).** Assets, including accrued income and cash, total $24,950,000 + $750,000 + $400,000 + $110,000 + $85,000 = $26,295,000. Subtract the $360,000 of liabilities to get $25,935,000.\n5. **Interest and dividends (second table, B2).** Start with the cash received, add the year-end accrual, and remove last year's: $960,000 + $110,000 - $90,000 = $980,000.\n6. **Appreciation (B3).** Combine the changes on investments sold and still held: $310,000 + $1,180,000 - $245,000 = $1,245,000.\n7. **Employer contributions (B4).** Count Year 2 amounts only: $1,050,000 + $750,000 = $1,800,000. The February receipt was for Year 1.\n8. **Administrative expenses (B7).** Take the fees paid, add what is still owed, and remove last year's balance: $200,000 + $110,000 - $100,000 = $210,000.\n9. **Actuarial figure (third table, B2).** Report the $23,600,000 as a separate statement, combined with the net asset statements, or in the notes. It does not reduce net assets.",
+      "text": "1. **Investments (first table, B2).** A plan records trades on the trade date, but the custodian uses the settlement date. Take out the $400,000 of bonds sold and add the $250,000 of stocks bought: $25,100,000 - $400,000 + $250,000 = $24,950,000.\n2. **Contribution receivable (B3).** The board formally approved $750,000 for Year 2 in December, so it is receivable. The Year 3 schedule and pension cost are not.\n3. **Pending trades (B4, B8).** The bond sale creates a $400,000 receivable, and the stock purchase a $250,000 payable.\n4. **Net assets (B9).** Assets, including accrued income and cash, total $24,950,000 + $750,000 + $400,000 + $110,000 + $85,000 = $26,295,000. Liabilities are the accrued expenses and the amount due to the broker: $110,000 + $250,000 = $360,000. Net assets are $26,295,000 - $360,000 = $25,935,000.\n5. **Interest and dividends (second table, B2).** Start with the cash received, add the year-end accrual, and remove last year's: $960,000 + $110,000 - $90,000 = $980,000.\n6. **Appreciation (B3).** Combine the changes on investments sold and still held: $310,000 + $1,180,000 - $245,000 = $1,245,000.\n7. **Employer contributions (B4).** Count Year 2 amounts only: $1,050,000 + $750,000 = $1,800,000. The February receipt was for Year 1.\n8. **Administrative expenses (B7).** Take the fees paid, add what is still owed, and remove last year's balance: $200,000 + $110,000 - $100,000 = $210,000.\n9. **Actuarial figure (third table, B2).** Report the $23,600,000 as a separate statement, combined with the net asset statements, or in the notes. It does not reduce net assets.",
       "followups": [
         "How do I check that the two statements agree?",
         "Why don't the pending trades change net appreciation?",
         "Is the plan overfunded or underfunded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00035.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00035.tbs-concept": 1,
-    "TBS-BAR-00035.tbs-steps": 1,
+    "TBS-BAR-00035.tbs-steps": 2,
     "TBS-BAR-00035.tbs-exhibits": 1
   }
 }

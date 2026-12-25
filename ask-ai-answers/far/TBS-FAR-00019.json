@@ -15,12 +15,12 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00019.tbs-steps.v1",
+      "id": "TBS-FAR-00019.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Titles (\"balance sheet\", \"income statement\").** Name the basis: choose \"statement of assets, liabilities, and stockholders' equity (income tax basis)\" and \"statement of revenues and expenses (income tax basis)\".\n2. **Method (\"the cash method\").** The email and Form 1120 show accrual: \"the accrual method of accounting that the Company uses for federal income tax purposes\".\n3. **\"which is a basis\".** Keep the original text, since this is a basis other than GAAP.\n4. **\"A statement of cash flows\".** It is not required: \"A statement of cash flows is not required under this basis and is not presented.\"\n5. **\"Depreciation is computed\".** Follow the return: \"Depreciation is computed using the methods and recovery periods allowed for federal income tax purposes, including bonus depreciation.\"\n6. **\"Accounts receivable are reported\".** Tax deducts only write-offs: \"Bad debts are deducted when specific accounts are determined to be uncollectible and are written off; no allowance is recorded.\"\n7. **\"Deferred income tax\".** No temporary differences arise, so choose Delete the text.\n8. **\"Interest on municipal bonds\".** Transactions still appear: \"Interest on municipal bonds is included in revenues, and fines and penalties are included in expenses, although neither affects taxable income.\"\n9. **\"The effects of these differences\".** Keep the original text, \"have not been quantified\", because quantifying is not required.",
+      "text": "1. **Titles (\"balance sheet\", \"income statement\").** These are GAAP titles, and statements on another basis must not look like GAAP statements. Choose the titles that name the basis: \"statement of assets, liabilities, and stockholders' equity (income tax basis)\" and \"statement of revenues and expenses (income tax basis)\".\n2. **Method (\"the cash method\").** The email and Form 1120 show accrual: \"the accrual method of accounting that the Company uses for federal income tax purposes\".\n3. **\"which is a basis\".** Keep the original text, since this is a basis other than GAAP.\n4. **\"A statement of cash flows\".** This basis does not require one, and the controller will not include one. Choose \"A statement of cash flows is not required under this basis and is not presented.\"\n5. **\"Depreciation is computed\".** Depreciation on this basis is the tax depreciation on the return, not a straight-line amount. Choose \"Depreciation is computed using the methods and recovery periods allowed for federal income tax purposes, including bonus depreciation.\"\n6. **\"Accounts receivable are reported\".** Tax law allows a bad debt deduction only when a specific account is written off, so there is no allowance. Choose \"Bad debts are deducted when specific accounts are determined to be uncollectible and are written off; no allowance is recorded.\"\n7. **\"Deferred income tax\".** The statements measure items as the return does, so no temporary differences arise. Choose Delete the text.\n8. **\"Interest on municipal bonds\".** The statements still report every transaction, even one that never reaches taxable income. Choose \"Interest on municipal bonds is included in revenues, and fines and penalties are included in expenses, although neither affects taxable income.\"\n9. **\"The effects of these differences\".** Keep the original text, \"have not been quantified\", because quantifying is not required.",
       "followups": [
-        "Why are there no deferred taxes on this basis?",
-        "Does the income tax basis require a cash flow statement?",
+        "What if Halberd filed its return on the cash method?",
+        "How does tax depreciation differ from GAAP depreciation?",
         "How would cash basis titles differ?"
       ],
       "model": "claude-code",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00019.tbs-concept": 1,
-    "TBS-FAR-00019.tbs-steps": 1,
+    "TBS-FAR-00019.tbs-steps": 2,
     "TBS-FAR-00019.tbs-exhibits": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "9ef31865e180",
   "answers": [
     {
-      "id": "TBS-ISC-00068.tbs-concept.v1",
+      "id": "TBS-ISC-00068.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A SOC 2 Type 2 examination asks whether controls were suitably designed and operated effectively over the whole period, so that each criterion is met.\n\n- **Deviations.** The methodology's limits decide whether a sample supports a control or needs extending.\n- **Outside findings.** Deviations learned elsewhere are still evaluated and reported.\n- **Design gaps.** A control that can never reach part of the population fails in design, however well it runs.\n- **Other controls.** One can help only if it is described, operated, and acts in time.\n\nWrexley's commitment to remove access by the next business day is the yardstick for departures.\n\nSee [Investigating Deviations](/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations).",
+      "text": "A SOC 2 Type 2 examination asks whether controls were suitably designed and operated effectively over the whole period, so that each criterion is met.\n\n- **Deviations.** The methodology's limits decide whether a sample supports a control or needs extending.\n- **Outside findings.** Deviations learned elsewhere are still evaluated and reported.\n- **Design gaps.** A control that can never reach part of the population fails in design, however well it runs.\n- **Other controls.** Another control can make up for a failed one only if it is in the description, was tested and operated effectively, and addresses the same risk in time to meet the commitment.\n\nWrexley's commitment to remove access by the next business day is the yardstick for departures.\n\nSee [Investigating Deviations](/isc/soc-engagements/evaluating-soc-2-controls#investigating-deviations).",
       "followups": [
-        "How does a design deficiency differ from a deviation?",
-        "When can another control support a criterion?",
+        "How does an isolated deviation differ from a systematic one?",
+        "Can a criterion be met despite a deviation?",
         "Does a clean sign-in log show a control worked?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00068.tbs-steps.v1",
+      "id": "TBS-ISC-00068.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Accounts tested (first table, B2).** Test 1 in Other Evidence had one isolated deviation in 25, so 15 more were tested: 25 + 15 = 40.\n2. **CC6.2-01 rate (B3).** The one deviation is divided by all 40 accounts tested, not only the first 25: 1 ÷ 40 = 2.5%.\n3. **Sample deviations (B4, B5).** Items 5 and 15 in the Termination Sample missed the next business day, after counting weekends and holidays. That is 2 deviations, and 2 ÷ 25 = 8.0%.\n4. **All deviations (B6).** Add the employee internal audit found, who kept access until June 29 instead of June 16: 2 + 1 = 3.\n5. **CC6.2-01 (second table, B2).** One isolated deviation in 25 and none in the next 15 supports it. Choose Operated effectively.\n6. **CC6.2-02 (B3).** Two deviations in the first 25 mean it did not operate effectively.\n7. **Contractors (third table, B2).** They never reach HR records, so no ticket ever opens. Choose a design deficiency.\n8. **Quarterly review (B3).** It cannot remove access by the next business day. Choose No.\n9. **CC6.2 (B4).** Removal failed for employees, does not cover contractors, and no other control acts in time. Choose Not met.",
+      "text": "1. **Accounts tested (first table, B2).** Test 1 in Other Evidence had one isolated deviation in 25, so 15 more were tested: 25 + 15 = 40.\n2. **CC6.2-01 rate (B3).** The one deviation is divided by all 40 accounts tested, not only the first 25: 1 ÷ 40 = 2.5%.\n3. **Sample deviations (B4, B5).** Two items in the Termination Sample missed the next business day. In item 5, the last day was Tuesday, March 10, so the deadline was Wednesday, but the accounts were disabled Thursday. In item 15, it was Friday, August 14, so the deadline was Monday, but they were disabled Tuesday. Items 10, 13, 17, and 22 only look late, because holidays moved their deadlines. That is 2 deviations, and 2 ÷ 25 = 8.0%.\n4. **All deviations (B6).** Add the employee internal audit found, who kept access until June 29 instead of June 16: 2 + 1 = 3.\n5. **CC6.2-01 (second table, B2).** One isolated deviation in 25 and none in the next 15 supports it. Choose Operated effectively.\n6. **CC6.2-02 (B3).** Two deviations in the first 25 mean it did not operate effectively.\n7. **Contractors (third table, B2).** They never reach HR records, so no ticket ever opens. Choose a design deficiency.\n8. **Quarterly review (B3).** It is in the description and was tested with no exceptions, but it runs only once a quarter. Choose No, because it cannot remove access by the end of the next business day.\n9. **CC6.2 (B4).** Removal failed for employees, does not cover contractors, and no other control acts in time. Choose Not met.",
       "followups": [
         "Why aren't contractor lapses counted as operating deviations?",
-        "How do holidays affect a next-business-day deadline?",
+        "What if only one of the 25 employees had been late?",
         "Why doesn't the internal audit finding change the rate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00068.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00068.tbs-concept": 1,
-    "TBS-ISC-00068.tbs-steps": 1,
+    "TBS-ISC-00068.tbs-concept": 2,
+    "TBS-ISC-00068.tbs-steps": 2,
     "TBS-ISC-00068.tbs-exhibits": 1
   }
 }

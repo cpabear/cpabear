@@ -3,12 +3,12 @@
   "hash": "e4981152d280",
   "answers": [
     {
-      "id": "TBS-FAR-00005.tbs-concept.v1",
+      "id": "TBS-FAR-00005.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A debt is current if it is due, or can be demanded, within one year of the balance sheet date and will be paid with current assets. There are conditions and exceptions.\n\n- **Refinancing.** Short-term debt can be noncurrent if, before the statements are issued, it is refinanced long term, or a qualifying agreement shows the ability to do so. Intent alone is not enough.\n- **Covenant violations.** A callable loan is current unless the lender waives its demand right for more than one year.\n- **Installments.** Only principal due within a year is current.\n- **Noncurrent funding.** Debt to be repaid from noncurrent assets stays noncurrent.\n\nTest each of Pellston's five debts against these. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "text": "A debt is current if it is due, or can be demanded, within one year of the balance sheet date and will be paid with current assets. There are conditions and exceptions.\n\n- **Refinancing.** Short-term debt can be noncurrent if, before the statements are issued, it is refinanced long term, or a qualifying agreement shows the ability to do so. Intent alone is not enough.\n- **Covenant violations.** A loan that a violation makes callable is current, with two exceptions. The lender waives its demand right for more than one year from the balance sheet date, or the borrower will probably cure the violation within a grace period.\n- **Installments.** Only principal due within a year is current.\n- **Noncurrent funding.** Debt to be repaid from noncurrent assets stays noncurrent.\n\nTest each of Pellston's five debts against these. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
       "followups": [
         "What makes a financing agreement qualify for refinancing?",
-        "How does a covenant waiver affect classification?",
+        "What is a subjective acceleration clause?",
         "Why does a sinking fund matter?"
       ],
       "model": "claude-code",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00005.tbs-concept": 1,
+    "TBS-FAR-00005.tbs-concept": 2,
     "TBS-FAR-00005.tbs-steps": 1,
     "TBS-FAR-00005.tbs-exhibits": 1
   }

@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00052.tbs-steps.v1",
+      "id": "TBS-AUD-00052.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Financial statements (first table, B2).** Preparing them entirely from the trial balance is a significant threat. The deputy finance director can oversee it, so provide it only with safeguards, and document both.\n2. **Invoices and federal awards schedule (B3, B4).** Approving invoices is a management responsibility, so it impairs independence. For the schedule, no one at the county can oversee the work, so do not provide it.\n3. **Threats (second table, B2 to B4).** Loyalty to the county executive's political rival is bias. A threat to drop the firm unless a finding is removed is undue influence. An internal audit division that reports to the finance director raises a structural threat.\n4. **Toledo tax partner (third table, B2).** A partner is a member anywhere. However, the firm is new, the stock is publicly traded, and the sale on February 20 came before the March 3 engagement letter. No impairment.\n5. **Audit manager and senior associate (B3, B4).** The Dayton office performs the audit, so the manager is a member. The April 2 purchase impairs independence. The Toledo associate has no role and is not in a participating office, so is not a member.\n6. **Bookkeeping and tax returns (B5, B6).** Keeping the plan's records impairs independence, even with Quenby's review. Preparing the sponsor's tax returns is a permitted other service.\n7. **Former payroll employee (B7).** She worked at Quenby during part of Year 2 and is on the audit team, so independence is impaired.",
+      "text": "1. **Financial statements (first table, B2).** Preparing them entirely from the trial balance is a significant threat. The deputy finance director can oversee the work, so provide it only if safeguards reduce the threat to an acceptable level. Document the threat and the safeguards.\n2. **Invoices and federal awards schedule (B3, B4).** Approving invoices is a management responsibility, so it impairs independence. For the schedule, no one at the county can oversee the work, so do not provide it.\n3. **Threats (second table, B2 to B4).** Loyalty to the county executive's political rival is bias. A threat to drop the firm unless a finding is removed is undue influence. An internal audit division that reports to the finance director raises a structural threat.\n4. **Toledo tax partner (third table, B2).** A partner is a member of the firm, whatever the office. However, the firm did not audit the plan's Year 1 statements, the stock is publicly traded, and the sale on February 20 came before the March 3 engagement letter. The new-auditor exception applies, so independence is not impaired.\n5. **Audit manager and senior associate (B3, B4).** The Dayton office performs the audit, so the manager is a member. The April 2 purchase came during the engagement, so it impairs independence. The Toledo associate has no role and is not in a participating office, so is not a member.\n6. **Bookkeeping and tax returns (B5, B6).** Keeping the plan's records impairs independence, even with Quenby's review. Preparing the sponsor's tax returns is a permitted other service.\n7. **Former payroll employee (B7).** She worked at Quenby during part of Year 2 and is on the audit team, so independence is impaired.",
       "followups": [
         "Would the Toledo partner's later purchase matter?",
         "What safeguards could apply to preparing financial statements?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00052.tbs-concept": 1,
-    "TBS-AUD-00052.tbs-steps": 1,
+    "TBS-AUD-00052.tbs-steps": 2,
     "TBS-AUD-00052.tbs-exhibits": 1
   }
 }

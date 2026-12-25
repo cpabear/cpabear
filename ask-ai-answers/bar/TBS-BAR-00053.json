@@ -3,16 +3,16 @@
   "hash": "f4fb034961c8",
   "answers": [
     {
-      "id": "TBS-BAR-00053.tbs-concept.v1",
+      "id": "TBS-BAR-00053.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "COSO's ERM framework links risk to strategy and performance, and gives names to the parts of that job and to the ways of answering a risk.\n\n- **Components.** Governance and Culture; Strategy and Objective-Setting; Performance; Review and Revision; and Information, Communication, and Reporting.\n- **Responses.** Accept, avoid, pursue, reduce, or share the risk.\n- **Appetite and limits.** Appetite is the broad amount of risk accepted. Tolerance is the allowed variation around an objective. Capacity is the most the entity can absorb.\n- **Inherent and residual.** Risk before and after management's response.\n\nHere, you match the company's activities, risks, and statements to these terms. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
+      "text": "COSO's ERM framework links risk to strategy and performance, and gives names to the parts of that job and to the ways of answering a risk.\n\n- **Components.** Governance and Culture covers oversight and people. Strategy and Objective-Setting covers risk appetite and the choice of strategy. Performance covers rating, ranking, and responding to risks. Review and Revision covers the effect of major changes. Information, Communication, and Reporting covers risk data and technology.\n- **Responses.** To accept is to take no action, and to avoid is to leave the activity. To pursue is to take on more risk for better performance. To reduce is to lower the likelihood or impact, and to share is to pass part of the risk to others.\n- **Appetite and limits.** Appetite is the broad amount of risk accepted. Tolerance is the allowed variation around an objective. Capacity is the most the entity can absorb.\n- **Inherent and residual.** Risk before and after management's response.\n\nHere, you match the company's activities, risks, and statements to these terms. See [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles).",
       "followups": [
         "How does the ERM framework differ from internal control?",
         "How do risk appetite and tolerance relate?",
         "When is accepting a risk appropriate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00053.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00053.tbs-concept": 1,
+    "TBS-BAR-00053.tbs-concept": 2,
     "TBS-BAR-00053.tbs-steps": 1,
     "TBS-BAR-00053.tbs-exhibits": 1
   }

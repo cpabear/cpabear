@@ -3,28 +3,28 @@
   "hash": "406976bdfc18",
   "answers": [
     {
-      "id": "TBS-TCP-00067.tbs-concept.v1",
+      "id": "TBS-TCP-00067.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A trust is a conduit. Income it distributes is generally taxed to the beneficiary, and the rest to the trust.\n\n- **Accounting income.** The trust instrument decides what is income and what is principal.\n- **DNI.** Distributable net income caps the distribution deduction. Capital gains kept in principal are left out.\n- **Character.** Each class of income passes out in proportion, so tax-exempt interest stays exempt and its share is not deductible.\n- **Property in kind.** Without an election, it counts at the lower of basis and value.\n- **Depreciation.** With no reserve, it is split by the income each party receives.\n\nHere, the Trust Instrument Excerpts control the income and principal split. See [Distributable Net Income](/tcp/entity-tax-compliance/trusts#distributable-net-income).",
+      "text": "A trust is a conduit. Income it distributes is generally taxed to the beneficiary, and the rest to the trust.\n\n- **Accounting income.** The trust instrument decides what is income and what is principal.\n- **DNI.** Distributable net income caps the distribution deduction. Capital gains kept in principal are left out.\n- **Character.** Each class of income passes out in proportion, so tax-exempt interest stays exempt and its share is not deductible.\n- **Property in kind.** Unless the trustee elects to recognize gain, distributed property counts toward the deduction at the lower of its basis and value.\n- **Depreciation.** If the trustee sets aside no income as a reserve for it, the trust and the beneficiary split the deduction by the income each receives.\n\nHere, the Trust Instrument Excerpts control the income and principal split. See [Distributable Net Income](/tcp/entity-tax-compliance/trusts#distributable-net-income).",
       "followups": [
         "How does trust accounting income differ from DNI?",
         "When are capital gains included in DNI?",
         "What is a complex trust?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00067.tbs-steps.v1",
+      "id": "TBS-TCP-00067.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Accounting income (B2).** Rents, less expenses, plus both kinds of interest, less half the fee: $96,000 - $32,000 + $12,000 + $12,000 - $4,000 = $84,000. Gains are principal, and no depreciation reserve is allowed.\n2. **Depreciation (B3, B8).** Henrietta received $42,000 of the $84,000, so the $20,000 splits equally: $10,000 each.\n3. **DNI (B4).** The fee allocated to exempt interest is $800. Add net rents of $54,000, taxable interest of $12,000, and net exempt interest of $11,200, less the $7,200 deductible fee: $70,000.\n4. **Distribution deduction and exempt share (B5, B7).** The stock counts at its $12,000 basis, so distributions are $54,000. The exempt share is $11,200 × $54,000 ÷ $70,000 = $8,640. Deduct $54,000 - $8,640 = $45,360.\n5. **Taxable income (B6).** Start with rents, taxable interest, and the gain, $138,000. Subtract expenses $32,000, depreciation $10,000, fee $7,200, distribution deduction $45,360, and the $100 exemption: $43,340.\n6. **Share basis (B9).** With no election, Henrietta takes the trust's $12,000 basis.\n7. **The gain (second table, B2).** The trust is taxed, because gain kept in principal stays out of DNI.\n8. **Election (B3).** The trust would recognize $30,000 - $12,000 = $18,000 of gain, and Henrietta's basis would be $30,000.",
+      "text": "1. **Accounting income (B2).** Take rents less operating expenses, add both kinds of interest, and subtract the half of the fee charged to income: $96,000 - $32,000 + $12,000 + $12,000 - $4,000 = $84,000. Gains are principal. No depreciation reserve is allowed, so depreciation does not reduce income.\n2. **Depreciation (B3, B8).** Henrietta received $42,000 of the $84,000, so the $20,000 splits equally: $10,000 each.\n3. **DNI (B4).** Tax-exempt interest is $12,000 of the $120,000 of rents and interest, so it bears $800 of the $8,000 fee. That leaves $11,200 of net exempt interest and a $7,200 deductible fee. Net rents are $96,000 - $32,000 - $10,000 = $54,000. DNI is $54,000 + $12,000 + $11,200 - $7,200 = $70,000.\n4. **Distribution deduction and exempt share (B5, B7).** The stock counts at its $12,000 basis, so distributions are $42,000 + $12,000 = $54,000, which is under DNI. The exempt share is $11,200 × $54,000 ÷ $70,000 = $8,640. Deduct $54,000 - $8,640 = $45,360.\n5. **Taxable income (B6).** Start with rents, taxable interest, and the gain, $138,000. Subtract expenses $32,000, depreciation $10,000, fee $7,200, distribution deduction $45,360, and the $100 exemption: $43,340.\n6. **Share basis (B9).** With no election, Henrietta takes the trust's $12,000 basis.\n7. **The gain (second table, B2).** The trust is taxed, because gain kept in principal stays out of DNI.\n8. **Election (B3).** The trust would recognize $30,000 - $12,000 = $18,000 of gain, and Henrietta's basis would be $30,000.",
       "followups": [
         "Why does the stock count at only $12,000?",
         "Why is part of the fee allocated to exempt interest?",
-        "What does the section 643(e)(3) election do?"
+        "How would the election change the distribution deduction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00067.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00067.tbs-concept": 1,
-    "TBS-TCP-00067.tbs-steps": 1,
+    "TBS-TCP-00067.tbs-concept": 2,
+    "TBS-TCP-00067.tbs-steps": 2,
     "TBS-TCP-00067.tbs-exhibits": 1
   }
 }

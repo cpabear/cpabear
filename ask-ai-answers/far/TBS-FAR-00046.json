@@ -3,11 +3,11 @@
   "hash": "05784971ec18",
   "answers": [
     {
-      "id": "TBS-FAR-00046.tbs-concept.v1",
+      "id": "TBS-FAR-00046.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Income tax expense has two parts: current tax on this year's return and deferred tax on temporary differences.\n\n- **Permanent differences.** Items that are never taxed or never deductible change taxable income only.\n- **Temporary differences.** These reverse later. Future taxable amounts create a liability, and future deductions create an asset.\n- **Rate.** Current tax uses this year's rate. Deferred balances use the enacted rate for the years of reversal, not a proposed one.\n- **Rate changes.** Remeasuring old balances goes to tax expense in the period of enactment.\n\nCalloway's current tax and deferred balances therefore use different rates. See [DTL and DTA Calculations](/far/special-topics-and-transactions/accounting-for-income-taxes#dtl-and-dta-calculations).",
       "followups": [
-        "What is a permanent difference?",
+        "What are common examples of permanent differences?",
         "When is a valuation allowance needed?",
         "Why are proposed tax rates ignored?"
       ],
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00046.tbs-exhibits.v1",
+      "id": "TBS-FAR-00046.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Tax Provision Workpaper.** This drives the first table. For each item, decide whether it is permanent or temporary and which way it moves taxable income. Start from income before taxes. The estimated payments matter for the payable row and the entry.\n\n**Deferred Tax Balances.** These are the opening balances for the deferred rows and the entry. Note the cumulative differences, since the rate change applies to them.\n\n**Email from Tax Director.** Use the enacted date and rates to choose the rate for current and deferred amounts. Decide whether the separate bill counts. The note on future taxable income bears on any valuation allowance. Check which tax years each rate covers.",
+      "text": "**Tax Provision Workpaper.** This drives the taxable income and current tax rows, and gives the year's change in each temporary difference. For each item, decide whether it is permanent or temporary and which way it moves taxable income. Start from income before taxes. The estimated payments matter for the payable row and the entry.\n\n**Deferred Tax Balances.** These are the opening balances for the deferred rows and the entry. Note the cumulative differences, since the rate change applies to them.\n\n**Email from Tax Director.** Use the enactment date and the rates to choose the rate for current and deferred amounts. Decide whether the separate bill counts. The note on future taxable income bears on any valuation allowance. Check which tax years each rate covers.",
       "followups": [
         "What is the difference between current and deferred tax?",
         "How does an enacted rate change affect deferred balances?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00046.tbs-concept": 1,
+    "TBS-FAR-00046.tbs-concept": 2,
     "TBS-FAR-00046.tbs-steps": 1,
-    "TBS-FAR-00046.tbs-exhibits": 1
+    "TBS-FAR-00046.tbs-exhibits": 2
   }
 }

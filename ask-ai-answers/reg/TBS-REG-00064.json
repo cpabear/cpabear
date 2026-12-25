@@ -3,28 +3,28 @@
   "hash": "3a3ba60e5157",
   "answers": [
     {
-      "id": "TBS-REG-00064.tbs-concept.v1",
+      "id": "TBS-REG-00064.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Gain or loss is the amount realized minus basis, and how property was acquired sets both the basis and the holding period.\n\n- **Gifts.** The donor's basis carries over for a gain. If the value at the gift was lower, that value is the basis for a loss, and a sale in between gives neither.\n- **Inheritances.** Basis is generally value at death, and the holding is long-term.\n- **Related sales.** A loss on a sale to a sibling is not deductible.\n- **Home and personal use.** A qualifying single seller may exclude up to $250,000 of home gain. A personal car's loss is not deductible.\n\nHere, trace how Philippa got each asset before trusting the draft. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
+      "text": "Gain or loss is the amount realized minus basis, and how property was acquired sets both the basis and the holding period.\n\n- **Gifts.** The donor's basis carries over for a gain. If the value at the gift was lower, that value is the basis for a loss, and a sale in between gives neither. The donor's holding period is added only when the donor's basis is used.\n- **Inheritances.** Basis is generally value at death, and the holding period is always long-term.\n- **Related sales.** A loss on a sale to a sibling is not deductible.\n- **Home and personal use.** A qualifying single seller may exclude up to $250,000 of home gain. A personal car's loss is not deductible.\n\nHere, trace how Philippa got each asset before trusting the draft. See [Gifted Property](/reg/property-transactions/determination-of-basis#gifted-property).",
       "followups": [
         "When does the dual basis rule apply?",
         "Why does inherited property get long-term treatment?",
         "What happens to a disallowed related-party loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00064.tbs-steps.v1",
+      "id": "TBS-REG-00064.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Tenwick (first table, B2).** Sold at a gain, so use the aunt's basis from the Gift and Estate Records: $34,000 - $18,000 = $16,000.\n2. **Ossian (B3).** Value at the gift was below basis. The $41,000 sale price falls between $36,000 and $50,000, so enter 0.\n3. **Delmore (B4).** The sale was below the $20,000 gift value, so that is the basis: $14,000 - $20,000 = -$6,000.\n4. **Land (B5).** The basis is the value at death, $210,000. Proceeds net of costs are $228,000 - $13,000 = $215,000, so the gain is $5,000.\n5. **Pellworth (B6).** The $12,000 loss on a sale to her brother is disallowed, so enter 0.\n6. **Tenwick holding (second table, B2).** Long-term: the donor's holding period is added, because the carryover basis is used.\n7. **Delmore holding (B3).** Short-term: the holding period starts on the gift date, September 15, 2025, because the gift value is the basis.\n8. **Land holding (B4).** Inherited property is long-term, whatever the holding period.\n9. **House (third table, B2).** From the Client Questionnaire, the amount realized is $705,000 - $35,000 = $670,000. The gain is $670,000 - $360,000 = $310,000. Excluding $250,000 leaves $60,000.\n10. **Line 16 (B3).** Add the long-term gains: $16,000 + $5,000 + $60,000 = $81,000. Subtract the $6,000 short-term loss: $75,000.",
+      "text": "1. **Tenwick (first table, B2).** Sold at a gain, so use the aunt's basis from the Gift and Estate Records: $34,000 - $18,000 = $16,000.\n2. **Ossian (B3).** The value at the gift, $36,000, was below the uncle's basis, $50,000. The $41,000 sale price falls between them, so there is no gain or loss: enter 0.\n3. **Delmore (B4).** The sale was below the $20,000 gift value, so that is the basis: $14,000 - $20,000 = -$6,000.\n4. **Land (B5).** The basis is the value at death, $210,000. Proceeds net of costs are $228,000 - $13,000 = $215,000, so the gain is $5,000.\n5. **Pellworth (B6).** The $12,000 loss on a sale to her brother is disallowed, so enter 0.\n6. **Tenwick holding (second table, B2).** Long-term: the donor's holding period is added, because the carryover basis is used.\n7. **Delmore holding (B3).** Short-term: the holding period starts on the gift date, September 15, 2025, because the gift value is the basis.\n8. **Land holding (B4).** Inherited property is long-term, whatever the holding period.\n9. **House (third table, B2).** From the Client Questionnaire, the amount realized is $705,000 - $35,000 = $670,000. The gain is $670,000 - $360,000 = $310,000. She owned and lived in the house for at least two of the last five years, so she may exclude $250,000, which leaves $60,000.\n10. **Line 16 (B3).** Add the long-term gains: $16,000 + $5,000 + $60,000 = $81,000. Subtract the $6,000 short-term loss: $75,000.",
       "followups": [
         "Why is the car's loss ignored?",
         "What basis does Leandro take in the Pellworth shares?",
-        "Why does Ossian produce neither gain nor loss?"
+        "What if Ossian had sold for less than $36,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00064.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00064.tbs-concept": 1,
-    "TBS-REG-00064.tbs-steps": 1,
+    "TBS-REG-00064.tbs-concept": 2,
+    "TBS-REG-00064.tbs-steps": 2,
     "TBS-REG-00064.tbs-exhibits": 1
   }
 }

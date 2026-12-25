@@ -3,28 +3,28 @@
   "hash": "11d232bd28be",
   "answers": [
     {
-      "id": "TBS-REG-00047.tbs-concept.v1",
+      "id": "TBS-REG-00047.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S election depends on timing and eligibility to start, and it ends only through certain events.\n\n- **Start.** Form 2553 filed by the 15th day of the 3rd month of the tax year works for that year. Everyone who held stock earlier that year must consent. Otherwise it starts the next year.\n- **Eligibility.** A partnership or corporation cannot own shares. An estate can.\n- **Revocation.** Holders of more than half of all shares must consent. With no date named, timing depends on the same filing deadline.\n- **Passive income.** It ends the election only if there is C corporation E&P and the income tops 25% of gross receipts three years running.\n\nHere, take each corporation's dates and owners separately. See [Termination of the election](/reg/taxation-of-entities/s-corporation#termination-of-the-election).",
+      "text": "An S election depends on timing and eligibility to start, and it ends only through certain events.\n\n- **Start.** Form 2553 filed by the 15th day of the 3rd month of the tax year works for that year. Everyone who held stock earlier that year must consent. Otherwise it starts the next year. A new corporation's first year begins when it first has shareholders, has assets, or does business.\n- **Eligibility.** A partnership or corporation cannot own shares. An estate can. The election ends the day an ineligible owner takes stock.\n- **Revocation.** Holders of more than half of all shares must consent. With no date named, a revocation filed by that same deadline takes effect at the start of the year. A later one waits until the next year.\n- **Passive income.** It ends the election only if there is C corporation E&P and the income tops 25% of gross receipts three years running.\n\nHere, take each corporation's dates and owners separately. See [Termination of the election](/reg/taxation-of-entities/s-corporation#termination-of-the-election).",
       "followups": [
         "What relief exists for a late S election?",
         "How long must a corporation wait to elect again?",
         "Which trusts can own S corporation stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00047.tbs-steps.v1",
+      "id": "TBS-REG-00047.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Bellwether (first table, B2).** The Form 2553 Filing Log shows a March 27 filing, after March 15, so the election starts January 1, 2027.\n2. **Copperleaf (B3).** Filing was timely, but Hal held stock earlier in 2026 and did not consent. It starts January 1, 2027.\n3. **Driftwood (B4).** Its first tax year began April 1, when it got shareholders and assets. June 12 is within 2 months and 15 days, so it starts on the first day of its 2026 tax year.\n4. **Elmstead (B5).** A partnership owns stock, so there is no date: the corporation is not eligible.\n5. **Fernhill (second table, B2).** The S Corporation Client Events log shows 520 of 1,000 shares, which is over half. Filed by March 15, the revocation ends the election January 1, 2026.\n6. **Greystone (B3).** This revocation was filed after March 15 and names no date, so it ends January 1, 2027.\n7. **Ironwood (B4).** A C corporation cannot own shares, so the election ends on the date of the event.\n8. **Juno (B5).** An estate is an eligible owner, so the election does not end.\n9. **Kittredge (B6).** It had E&P and too much passive income for 2023 through 2025. The election ends January 1, 2026.\n10. **Larch (B7).** It has no C corporation E&P, so the passive income test does not apply and the election does not end.",
+      "text": "1. **Bellwether (first table, B2).** The Form 2553 Filing Log shows a March 27 filing, after March 15, so the election starts January 1, 2027.\n2. **Copperleaf (B3).** Filing was timely, but Hal held stock earlier in 2026 and did not consent. It starts January 1, 2027.\n3. **Driftwood (B4).** Its first tax year began April 1, when it got shareholders and assets. June 12 is within 2 months and 15 days, so it starts on the first day of its 2026 tax year.\n4. **Elmstead (B5).** A partnership owns stock, so there is no date: the corporation is not eligible.\n5. **Fernhill (second table, B2).** The S Corporation Client Events log shows 520 of 1,000 shares, which is over half. Filed by March 15, the revocation ends the election January 1, 2026.\n6. **Greystone (B3).** This revocation was filed after March 15 and names no date, so the election ends January 1, 2027.\n7. **Ironwood (B4).** A C corporation cannot own shares, so the election ends on the date of the event.\n8. **Juno (B5).** An estate is an eligible owner, so the election does not end.\n9. **Kittredge (B6).** It had C corporation E&P, and its passive income was over 25% of gross receipts for three years in a row, 2023 through 2025. The election ends at the start of the next year, January 1, 2026.\n10. **Larch (B7).** It has no C corporation E&P, so the passive income test does not apply and the election does not end.",
       "followups": [
-        "Why does Driftwood's year start April 1?",
+        "What if Driftwood had filed on June 20?",
         "Do nonvoting shares count toward a revocation?",
         "What happens to the tax year when eligibility ends midyear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00047.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00047.tbs-concept": 1,
-    "TBS-REG-00047.tbs-steps": 1,
+    "TBS-REG-00047.tbs-concept": 2,
+    "TBS-REG-00047.tbs-steps": 2,
     "TBS-REG-00047.tbs-exhibits": 1
   }
 }

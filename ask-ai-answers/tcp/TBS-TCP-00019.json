@@ -3,45 +3,45 @@
   "hash": "2ae7edff0101",
   "answers": [
     {
-      "id": "TBS-TCP-00019.tbs-concept.v1",
+      "id": "TBS-TCP-00019.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A redemption is taxed as a sale only if it meets a test showing the shareholder's interest has really shrunk. Otherwise it is a distribution, a dividend to the extent of E&P.\n\n- **Substantially disproportionate.** The percentage after is below 80% of the percentage before, and below 50%.\n- **Complete termination.** The shareholder ends every interest. Family attribution can be waived by keeping only a creditor's interest, acquiring nothing for 10 years, and filing the agreement.\n- **Attribution.** It counts a parent's and child's shares, but not a sibling's.\n\nHere, count constructive shares before and after each plan. See [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
+      "text": "A redemption is taxed as a sale only if it meets a test showing the shareholder's interest has really shrunk. Otherwise it is a distribution, a dividend to the extent of E&P.\n\n- **Substantially disproportionate.** The percentage after is below 80% of the percentage before, and below 50%.\n- **Complete termination.** The shareholder ends every interest. Family attribution can be waived by keeping only a creditor's interest, acquiring no stock for 10 years except by inheritance, and filing the agreement.\n- **Attribution.** It counts a parent's and child's shares, but not a sibling's.\n\nHere, count constructive shares before and after each plan. See [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
       "followups": [
         "Which relatives' shares are attributed under the rules?",
         "What happens to basis when a redemption is a dividend?",
         "What is a partial liquidation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00019.tbs-steps.v1",
+      "id": "TBS-TCP-00019.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Plan A (first table, B2; second table, B2).** Arthur owns his shares plus Beth's. Before, that is 450 + 250 of 1,000, or 70%. After, 500 of 800 is 62.5%. That exceeds 56% and 50%, so it is a Section 301 distribution.\n2. **Plan B (B3).** Siblings' shares are not attributed. Colm falls from 10% to 40 ÷ 940 = 4.3%, so it is a substantially disproportionate exchange.\n3. **Plan C (B4).** With family attribution waived, Beth owns nothing, so it is a complete termination.\n4. **Arthur's dividend (second table, B3).** Thornbury's $900,000 of E&P covers the whole $200,000 payment, so all of it is dividend income.\n5. **Arthur's basis (B4).** The redeemed shares' basis moves to the rest, so he keeps $90,000.\n6. **Colm's gain (B5).** The basis of the shares Colm gives up is $30,000 × 60 ÷ 100 = $18,000. The gain is $60,000 - $18,000 = $42,000.\n7. **Beth's gain (B6).** Subtract Beth's stock basis from the face of the note to get the gain: $250,000 - $25,000 = $225,000.\n8. **Disqualifying change (third table, B2).** Choose remaining on Thornbury's board of directors after the redemption, because keeping a director's role bars the waiver.",
+      "text": "1. **Plan A (first table, B2; second table, B2).** Arthur owns his shares plus Beth's. Before, that is 450 + 250 of 1,000, or 70%. After, 500 of 800 is 62.5%. That is not below 80% of 70%, which is 56%, and not below 50%, so it is a Section 301 distribution.\n2. **Plan B (B3).** Siblings' shares are not attributed. Colm falls from 10% to 40 ÷ 940 = 4.3%. That is below 80% of 10%, which is 8%, and below 50%, so it is a substantially disproportionate exchange.\n3. **Plan C (B4).** With family attribution waived, Beth owns nothing, so it is a complete termination.\n4. **Arthur's dividend (second table, B3).** Thornbury's $900,000 of E&P covers the whole $200,000 payment, so all of it is dividend income.\n5. **Arthur's basis (B4).** The redeemed shares' basis moves to the rest, so he keeps $90,000.\n6. **Colm's gain (B5).** The basis of the shares Colm gives up is $30,000 × 60 ÷ 100 = $18,000. The gain is $60,000 - $18,000 = $42,000.\n7. **Beth's gain (B6).** Subtract Beth's stock basis from the face of the note to get the gain: $250,000 - $25,000 = $225,000.\n8. **Disqualifying change (third table, B2).** Choose remaining on Thornbury's board of directors after the redemption, because keeping a director's role bars the waiver. A creditor's note is allowed, stock received by inheritance is an exception to the 10-year rule, and an unrelated job does not matter.",
       "followups": [
         "What if Colm's parents were alive?",
         "Can Beth report her gain in installments?",
         "Why does Arthur's board seat not decide Plan A?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00019.tbs-exhibits.v1",
+      "id": "TBS-TCP-00019.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Shareholder Register.** Use the share counts, value per share, and stock basis for every percentage, gain, and basis figure. How and when each person acquired shares matters for Beth's attribution waiver.\n\n**Family and Company Facts.** Use the family ties to decide whose shares each person owns constructively. Roles at the company matter for Plan C. E&P decides how much of any distribution is a dividend.\n\n**Proposed Redemptions.** Test each plan separately, using the shares redeemed and the payment. For Plan A, note Arthur's continuing roles. For Plan C, look at the note, what Beth gives up, and the waiver filing. The last question asks which change would undo that setup.",
+      "text": "**Shareholder Register.** Use the share counts, value per share, and stock basis for every percentage, gain, and basis figure. How and when each person acquired shares matters for Beth's attribution waiver.\n\n**Family and Company Facts.** Use the family ties to decide whose shares each person owns constructively. Roles at the company matter for Plan C. E&P decides how much of any distribution is a dividend.\n\n**Proposed Redemptions.** Test each plan separately, using the shares redeemed and the payment. For each plan, work out the percentages from the shares left outstanding after the redemption. For Plan C, look at the note, what Beth gives up, and the waiver filing. The last question asks which change would undo that setup.",
       "followups": [
         "What tests give a redemption exchange treatment?",
         "How does constructive ownership work?",
         "Why does E&P matter for a redemption?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-TCP-00019.tbs-concept": 1,
-    "TBS-TCP-00019.tbs-steps": 1,
-    "TBS-TCP-00019.tbs-exhibits": 1
+    "TBS-TCP-00019.tbs-concept": 2,
+    "TBS-TCP-00019.tbs-steps": 2,
+    "TBS-TCP-00019.tbs-exhibits": 2
   }
 }

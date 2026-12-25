@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00038.tbs-steps.v1",
+      "id": "TBS-BAR-00038.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Provisional goodwill (B2).** Consideration includes both earn-outs: $6,000,000 + $600,000 + $360,000 = $6,960,000. Subtract net assets of $5,200,000 to get $1,760,000. Fees are expensed.\n2. **Appraisal (entry 1).** The appraisal is new information about April 1. Debit Customer relationships and credit Goodwill for $300,000.\n3. **Hospital contract (entry 2).** It existed on April 1, so debit Goodwill and credit Contingent consideration liability for $80,000.\n4. **Year-end goodwill (B3).** $1,760,000 - $300,000 + $80,000 = $1,540,000. The fire and later value changes do not affect it.\n5. **Amortization (B4).** Amortize the appraised value over 10 years for the nine months owned: $1,500,000 ÷ 10 × 9/12 = $112,500.\n6. **Earn-out A (entry 3, B5).** Sales after acquisition raised its value from $680,000 to $850,000. Debit Loss on contingent consideration and credit the liability for $170,000. The year-end liability is $850,000.\n7. **Earn-out B (entry 4).** It is equity, so it is not remeasured: No Entry Required.\n8. **Payment (entry 5).** Clear the $850,000 liability, debit a $150,000 loss, and credit Cash for $1,000,000.",
+      "text": "1. **Provisional goodwill (B2).** Consideration includes both earn-outs: $6,000,000 + $600,000 + $360,000 = $6,960,000. Subtract net assets of $5,200,000 to get $1,760,000. Fees are expensed.\n2. **Appraisal (entry 1).** The appraisal is new information about April 1, so it adjusts goodwill. Customer relationships rise by $1,500,000 - $1,200,000 = $300,000. Debit Customer relationships and credit Goodwill for that amount.\n3. **Hospital contract (entry 2).** It existed on April 1, so the change in Earn-out A's value at that date also adjusts goodwill: $680,000 - $600,000 = $80,000. Debit Goodwill and credit Contingent consideration liability.\n4. **Year-end goodwill (B3).** $1,760,000 - $300,000 + $80,000 = $1,540,000. The fire and later value changes do not affect it.\n5. **Amortization (B4).** Amortize the appraised value over 10 years for the nine months owned: $1,500,000 ÷ 10 × 9/12 = $112,500.\n6. **Earn-out A (entry 3, B5).** Sales after acquisition raised its value from $680,000 to $850,000. Debit Loss on contingent consideration and credit the liability for $170,000. The year-end liability is $850,000.\n7. **Earn-out B (entry 4).** It is equity, so it is not remeasured: No Entry Required.\n8. **Payment (entry 5).** Stanwick pays $1,000,000 to settle a liability carried at $850,000. The $150,000 difference is a further change in value after the acquisition date, so it goes to earnings. Debit Contingent consideration liability for $850,000 and Loss on contingent consideration for $150,000, and credit Cash for $1,000,000.",
       "followups": [
         "Why doesn't the warehouse fire change goodwill?",
         "What if new facts surface after the measurement period ends?",
         "What if Earn-out B's clearance never happens?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00038.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00038.tbs-concept": 1,
-    "TBS-BAR-00038.tbs-steps": 1,
+    "TBS-BAR-00038.tbs-steps": 2,
     "TBS-BAR-00038.tbs-exhibits": 1
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00002.tbs-exhibits.v1",
+      "id": "TBS-TCP-00002.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Email from Client.** Note each person's age, filing status, modified AGI, and planned IRA type. Ages decide the catch-up amount. Remember that no one has contributed yet for 2026.\n\n**Form W-2 Summaries.** Use the box 13 column to decide who is covered by a workplace plan. Noor has no form, so rely on the email for her. Marisa's wages matter only as part of the combined compensation test. The deferral amounts in box 12 do not change any answer.\n\n**IRA Limits for 2026.** Use the limit and rounding rules for every amount. Match each person to the right phase-out row, using the traditional table for deductions and the Roth table for Roth contributions.",
+      "text": "**Email from Client.** Note each person's age, filing status, modified AGI, and planned IRA type. Ages decide the catch-up amount. Remember that no one has contributed yet for 2026.\n\n**Form W-2 Summaries.** Use the box 13 column to decide who is covered by a workplace plan. Noor has no form, so rely on the email for her. Marisa earned little, so check her wages against the compensation rule in the research note. The deferral amounts in box 12 do not change any answer.\n\n**IRA Limits for 2026.** Use the limit and rounding rules for every amount. Match each person to the right phase-out row, using the traditional table for deductions and the Roth table for Roth contributions.",
       "followups": [
         "Which phase-out applies when only one spouse is covered?",
         "How is a reduced limit rounded?",
         "Does a 401(k) deferral reduce the IRA limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00002.tbs-concept": 1,
     "TBS-TCP-00002.tbs-steps": 1,
-    "TBS-TCP-00002.tbs-exhibits": 1
+    "TBS-TCP-00002.tbs-exhibits": 2
   }
 }

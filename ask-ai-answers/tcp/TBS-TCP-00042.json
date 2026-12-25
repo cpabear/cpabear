@@ -3,28 +3,28 @@
   "hash": "a46aec87cc3d",
   "answers": [
     {
-      "id": "TBS-TCP-00042.tbs-concept.v1",
+      "id": "TBS-TCP-00042.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A C corporation's asset sale is taxed twice, but a stock sale is taxed only once, to the shareholders.\n\n- **Stock sale.** Each shareholder's gain is the price received minus stock basis. The corporation recognizes nothing, and the buyer inherits its old asset basis.\n- **Asset sale and liquidation.** The corporation pays tax on its gain. Shareholders then treat the liquidating cash as payment for their stock and are taxed again.\n- **Buyer's side.** A buyer of assets gets a cost basis to depreciate and amortize, so it may pay more.\n- **S corporation.** With no C corporation history, gain passes through once, keeping its character.\n\nHere you compare the after-tax cash from each offer, not the headline prices. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
+      "text": "A C corporation's asset sale is taxed twice, but a stock sale is taxed only once, to the shareholders.\n\n- **Stock sale.** Each shareholder's gain is the price received minus stock basis. The corporation recognizes nothing, and its assets keep their old basis under the new owner.\n- **Asset sale and liquidation.** The corporation pays tax on its gain. Shareholders then treat the liquidating cash as payment for their stock and are taxed again.\n- **Buyer's side.** A buyer of assets gets a cost basis to depreciate and amortize, so it may pay more.\n- **S corporation.** With no C corporation history, gain passes through once, keeping its character.\n\nHere you compare the after-tax cash from each offer, not the headline prices. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
       "followups": [
-        "Why do buyers usually prefer buying assets?",
+        "Why might a buyer avoid taking over the stock?",
         "What is a liquidating distribution?",
-        "How does an S corporation avoid double tax?"
+        "What if the S corporation had once been a C corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00042.tbs-steps.v1",
+      "id": "TBS-TCP-00042.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Stock sale gains (first table, B2, B3).** Each holder's share of the $4,000,000 price, less basis from the Shareholder Register, is the gain. Mara: $2,800,000 - $210,000 = $2,590,000. Rafael: $1,200,000 - $540,000 = $660,000.\n2. **Corporate tax (B4).** The asset price minus total asset basis is $4,600,000 - $1,800,000 = $2,800,000. At 21% the tax is $588,000.\n3. **Cash distributed (B5).** Thistledown pays that tax and distributes the rest: $4,600,000 - $588,000 = $4,012,000.\n4. **Mara's liquidation gain (B6).** Mara owns 70% of the shares, so she receives $2,808,400 of the cash. Her gain is that amount minus her $210,000 basis, or $2,598,400.\n5. **Break-even stock price (B7).** Bases are the same under both offers, so equal pretax cash leaves equal after-tax cash. The price is $4,012,000.\n6. **Better offer (second table, B2).** Total stock basis is $750,000. Offer 1 nets $4,000,000 - 23.8% × $3,250,000 = $3,226,500. Offer 2 nets $4,012,000 - 23.8% × $3,262,000 = $3,235,644. Offer 2 wins by $9,144.\n7. **Buyer's extra price (B3).** Choose the cost basis answer: Corvane can recover the price through depreciation and amortization, including 15 years for goodwill.\n8. **S corporation (B4).** Choose taxed once, to the shareholders. Gain passes through and raises stock basis, and equipment recapture stays ordinary income.",
+      "text": "1. **Stock sale gains (first table, B2, B3).** Each holder's share of the $4,000,000 price, less basis from the Shareholder Register, is the gain. Mara owns 70% and receives $2,800,000, so her gain is $2,800,000 - $210,000 = $2,590,000. Rafael owns 30% and receives $1,200,000, so his is $1,200,000 - $540,000 = $660,000.\n2. **Corporate tax (B4).** The asset price minus total asset basis is $4,600,000 - $1,800,000 = $2,800,000. At 21% the tax is $588,000.\n3. **Cash distributed (B5).** Thistledown pays that tax and distributes the rest: $4,600,000 - $588,000 = $4,012,000.\n4. **Mara's liquidation gain (B6).** Mara owns 70% of the shares, so she receives 70% × $4,012,000 = $2,808,400. Her gain is that amount minus her $210,000 basis, or $2,598,400.\n5. **Break-even stock price (B7).** Bases are the same under both offers, so equal pretax cash leaves equal after-tax cash. The price is $4,012,000.\n6. **Better offer (second table, B2).** Total stock basis is $210,000 + $540,000 = $750,000, and the shareholders pay 23.8% on the cash above it. Offer 1 nets $4,000,000 - 23.8% × ($4,000,000 - $750,000) = $3,226,500. Offer 2 nets $4,012,000 - 23.8% × ($4,012,000 - $750,000) = $3,235,644. Offer 2 wins by $9,144.\n7. **Buyer's extra price (B3).** Choose the cost basis answer: Corvane can recover the price through depreciation and amortization, including 15 years for goodwill.\n8. **S corporation (B4).** Choose taxed once, to the shareholders. Gain passes through and raises stock basis, and equipment recapture stays ordinary income.",
       "followups": [
         "Why doesn't recapture change a C corporation's tax rate?",
-        "How much is lost by comparing only headline prices?",
+        "Why is Offer 2's advantage so much smaller than $600,000?",
         "Would a built-in gains tax apply to this S corporation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00042.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00042.tbs-concept": 1,
-    "TBS-TCP-00042.tbs-steps": 1,
+    "TBS-TCP-00042.tbs-concept": 2,
+    "TBS-TCP-00042.tbs-steps": 2,
     "TBS-TCP-00042.tbs-exhibits": 1
   }
 }

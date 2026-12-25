@@ -3,28 +3,28 @@
   "hash": "e00c63d5bb12",
   "answers": [
     {
-      "id": "TBS-ISC-00063.tbs-concept.v1",
+      "id": "TBS-ISC-00063.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A backup schedule must meet two separate objectives: how much data can be lost, and how long recovery takes.\n\n- **RPO.** The recovery point objective caps lost data. More frequent backups shrink the loss.\n- **RTO.** The recovery time objective caps restore time. Every set restored adds time.\n- **Differential.** It holds all changes since the last full backup, so only the latest one is needed.\n- **Incremental.** It holds changes since the previous backup, so each one in the chain must be applied.\n- **Off-site copy.** If the appliance is lost, only what has been copied elsewhere survives.\n\nHere each Tansyfield schedule must be tested at its worst moment of the week.\n\nSee [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
       "followups": [
-        "How do RPO and RTO differ?",
-        "Why does a differential shorten a restore?",
+        "How does a business impact analysis set the RPO and RTO?",
+        "Why isn't replication a substitute for backups?",
         "What does the 3-2-1 backup rule require?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00063.tbs-steps.v1",
+      "id": "TBS-ISC-00063.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Current sets (first table, B2).** From Backup Schedules, restore Sunday's full backup and each incremental from Monday through Saturday: 1 + 6 = 7 sets.\n2. **Proposed sets (C2).** Restore the full backup, Saturday's 1:00 a.m. differential, and the 11 later incrementals: 1 + 1 + 11 = 13 sets.\n3. **Orders lost (B3, C3).** The current schedule's last backup was 1:00 a.m. Saturday, so the loss to 11:50 p.m. is 22 × 60 + 50 = 1,370 minutes. The proposed schedule backed up at 11:00 p.m., so it loses 50 minutes.\n4. **Current restore (B4).** Restore Test Results show 2 GB of changes an hour, so six daily incrementals hold 288 GB. Reading 600 + 288 = 888 GB at 4 GB a minute takes 222 minutes. Add 7 × 10 = 70 minutes for the sets and the 30-minute check: 222 + 70 + 30 = 322.\n5. **Proposed restore (C4).** The differential holds 288 GB and the 11 incrementals hold 44 GB. Reading 932 GB takes 233 minutes. Add 13 × 10 = 130 and 30: 393.\n6. **Current objectives (second table, B2).** Almost 24 hours of orders can be lost, over the 2-hour RPO. The longest restore, 322 minutes, fits the 360-minute RTO. Choose The RTO only.\n7. **Proposed objectives (B3).** Backups every 2 hours meet the RPO, but 393 minutes exceeds 360. Choose The RPO only.\n8. **Revised objectives (B4).** Backups still run every 2 hours. The worst restore reads the full backup, a 324 GB differential, and two incrementals: 600 + 324 + 8 = 932 GB. That takes 233 + 4 × 10 + 30 = 303 minutes. Choose Both.\n9. **Restore point (third table, B2).** The appliance is lost, so use the cloud copy made at 2:00 a.m. Thursday. Its latest backup is Thursday, 1:00 a.m.\n10. **Fix (B3).** Copy each backup to the cloud as soon as it finishes, so no more than about 2 hours of orders are kept only on site.",
+      "text": "1. **Current sets (first table, B2).** From Backup Schedules, restore Sunday's full backup and each incremental from Monday through Saturday: 1 + 6 = 7 sets.\n2. **Proposed sets (C2).** Restore the full backup, Saturday's 1:00 a.m. differential, and the 11 later incrementals: 1 + 1 + 11 = 13 sets.\n3. **Orders lost (B3, C3).** The current schedule's last backup was 1:00 a.m. Saturday, so the loss to 11:50 p.m. is 22 × 60 + 50 = 1,370 minutes. The proposed schedule backed up at 11:00 p.m., so it loses 50 minutes.\n4. **Current restore (B4).** Restore Test Results show 2 GB of changes an hour, so six daily incrementals hold 6 × 24 × 2 = 288 GB. Reading 600 + 288 = 888 GB at 4 GB a minute takes 222 minutes. Add 10 minutes for each set and the 30-minute check: 222 + 70 + 30 = 322.\n5. **Proposed restore (C4).** Saturday's differential also holds 288 GB. The 11 incrementals each hold 2 hours of changes, 4 GB, or 44 GB in all. Reading 600 + 288 + 44 = 932 GB takes 233 minutes: 233 + 13 × 10 + 30 = 393.\n6. **Current objectives (second table, B2).** Almost 24 hours of orders can be lost, over the 2-hour RPO. The longest restore, 322 minutes, fits the 360-minute RTO. Choose The RTO only.\n7. **Proposed objectives (B3).** Backups every 2 hours meet the RPO, but 393 minutes exceeds 360. Choose The RPO only.\n8. **Revised objectives (B4).** Backups still run every 2 hours. Late on Saturday, the worst case, the 7:00 p.m. differential holds 162 hours of changes, 324 GB, and two incrementals hold 8 GB. With the full backup, that is 932 GB again, but only 4 sets: 233 + 4 × 10 + 30 = 303 minutes. Choose Both.\n9. **Restore point (third table, B2).** The appliance is lost, so use the cloud copy made at 2:00 a.m. Thursday. Its latest backup is Thursday, 1:00 a.m.\n10. **Fix (B3).** Copy each backup to the cloud as soon as it finishes, so no more than about 2 hours of orders are kept only on site.",
       "followups": [
-        "Why can't Thursday's later incrementals be restored?",
+        "How do unchangeable backup copies protect against ransomware?",
         "Why doesn't a second disk in the appliance help?",
         "What makes the proposed restore slower than the current one?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00063.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00063.tbs-concept": 1,
-    "TBS-ISC-00063.tbs-steps": 1,
+    "TBS-ISC-00063.tbs-concept": 2,
+    "TBS-ISC-00063.tbs-steps": 2,
     "TBS-ISC-00063.tbs-exhibits": 1
   }
 }

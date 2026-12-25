@@ -3,28 +3,28 @@
   "hash": "f0ffe632eebd",
   "answers": [
     {
-      "id": "TBS-ISC-00016.tbs-concept.v1",
+      "id": "TBS-ISC-00016.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A nightly load needs controls that make it complete, accurate, and protected from unlogged edits.\n\n- **Extraction.** An incremental load must catch changes and deletions, not only new rows. Change data capture records them.\n- **Validation.** Rules must fit the source's conventions. Rejected rows are kept, corrected at the source, and reloaded.\n- **Reconciliation.** Compare counts and amounts with a total produced independently at the source, and hold reports until differences are cleared.\n- **Access.** Users do not edit warehouse data. Corrections are made in the source and flow through the next load.\n\nPemberton's pilot failures show where the draft falls short. See [ETL and ELT](/isc/data-management/#etl-and-elt).",
+      "text": "A nightly load needs controls that make it complete, accurate, and protected from direct edits.\n\n- **Extraction.** An incremental load must catch changes and deletions, not only new rows. Change data capture records them.\n- **Validation.** Rules must fit the source's conventions. Rejected rows are kept, corrected at the source, and reloaded.\n- **Reconciliation.** Compare counts and amounts with a total produced independently at the source, and hold reports until differences are cleared.\n- **Access.** Users do not edit warehouse data. Corrections are made in the source and flow through the next load.\n\nPemberton's pilot failures show where the draft falls short. See [ETL and ELT](/isc/data-management/#etl-and-elt).",
       "followups": [
         "What is change data capture?",
         "What is the difference between ETL and ELT?",
         "Why keep an error table?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00016.tbs-steps.v1",
+      "id": "TBS-ISC-00016.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Each night the job extracts\".** CreatedAt never moves, so changes are missed. The Source System Notes say change data capture records them, and a full extraction is too slow. Choose the change data capture revision.\n2. **\"Web store dates\".** Converting DD/MM/YYYY is a sound transformation. Keep the original text.\n3. **\"Any line whose Quantity\".** Return lines are negative, so reject negatives unless TransType is R.\n4. **\"A line with the same OrderID\".** A line with the same OrderID and LineNo already in the warehouse is a changed line. It replaces that line rather than being added as a second one. Keep the original text.\n5. **\"Lines that fail validation\".** Deleting loses them. Choose the error table, with correction at the source and a later load.\n6. **\"After each load\".** The staging check compares the extract with itself. Compare counts and NetAmount, including the error table, with the ERP daily control report.\n7. **\"On nights when the job finishes\".** Late loads are the riskiest, so skipping reconciliation is unsafe. Delete the text.\n8. **\"If the reconciliation shows\".** Holding unproven reports for the data owner and engineering lead is right. Keep the original text.\n9. **\"Analysts who find an error\".** The next load can overwrite direct edits. Give analysts read-only access, with errors reported to the data steward and fixed in the source.",
+      "text": "1. **\"Each night the job extracts\".** CreatedAt stays the same when a line is later changed or cancelled, so this extraction misses those changes. The Source System Notes say change data capture records them, and a full extraction is too slow. Choose the change data capture revision.\n2. **\"Web store dates\".** Dates must be in one format to be read and compared correctly, so converting DD/MM/YYYY is a sound transformation. Keep the original text.\n3. **\"Any line whose Quantity\".** Return lines are negative, so reject negatives unless TransType is R.\n4. **\"A line with the same OrderID\".** A line with the same OrderID and LineNo already in the warehouse is a changed line. It replaces that line rather than being added as a second one. Keep the original text.\n5. **\"Lines that fail validation\".** Deleting loses them. Choose the error table, with correction at the source and a later load.\n6. **\"After each load\".** The staging check compares the extract with itself. Compare counts and NetAmount, including the error table, with the ERP daily control report.\n7. **\"On nights when the job finishes\".** Late loads are the riskiest, so skipping reconciliation is unsafe. Delete the text.\n8. **\"If the reconciliation shows\".** Reports from a load not shown to be complete should not go out, so holding them for the data owner and engineering lead is right. Keep the original text.\n9. **\"Analysts who find an error\".** The next load can overwrite direct edits. Give analysts read-only access, with errors reported to the data steward and fixed in the source.",
       "followups": [
-        "Why is a full extraction not used here?",
-        "Why didn't the pilot's staging check catch missing lines?",
+        "Why would adding a changed line as a second row be wrong?",
+        "Why not rerun the load automatically until the totals agree?",
         "Who is the data owner?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00016.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00016.tbs-concept": 1,
-    "TBS-ISC-00016.tbs-steps": 1,
+    "TBS-ISC-00016.tbs-concept": 2,
+    "TBS-ISC-00016.tbs-steps": 2,
     "TBS-ISC-00016.tbs-exhibits": 1
   }
 }

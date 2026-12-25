@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00041.tbs-exhibits.v1",
+      "id": "TBS-AUD-00041.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Completion Memo.** Check whether Marrowfield is an issuer, which drives the report title, the look-ahead period, and the key audit matters paragraph. For the opinion and the going concern wording, use the management plans, the team's view of substantial doubt, and its conclusion on Note 2. The note that the firm was not engaged for key audit matters settles that paragraph. You can skip the loss amounts, the materiality figure, and the inventory counts.\n\n**Completion Timeline.** This is only for the report date. For each date, decide whether the statements and representations were final and the documentation had been reviewed by then. Compare each event with what an auditor needs before dating a report.",
+      "text": "**Engagement Completion Memo.** Check whether Marrowfield is an issuer, which drives the report title, the look-ahead period, and the key audit matters paragraph. For the opinion and the going concern wording, use the management plans, the team's view of substantial doubt, and its conclusion on Note 2. For the key audit matters paragraph, look also at what the firm was engaged to communicate. You can skip the loss amounts, the materiality figure, and the inventory counts.\n\n**Completion Timeline.** This is only for the report date. For each date, decide whether the statements and representations were final and the documentation had been reviewed by then. Compare each event with what an auditor needs before dating a report.",
       "followups": [
         "What goes in a going concern section?",
         "Does going concern doubt always modify the opinion?",
@@ -42,6 +42,6 @@
   "versions": {
     "TBS-AUD-00041.tbs-concept": 1,
     "TBS-AUD-00041.tbs-steps": 1,
-    "TBS-AUD-00041.tbs-exhibits": 1
+    "TBS-AUD-00041.tbs-exhibits": 2
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00050.tbs-steps.v1",
+      "id": "TBS-BAR-00050.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Public safety (first table, B4 to D4).** From the Notes from the Finance Office, expenses are $7,480,000 + $420,000 + 80% × $250,000 = $8,100,000. Charges are the traffic fines and ambulance fees, $380,000 + $640,000 = $1,020,000. The identified police training grant is $300,000.\n2. **Public works (B5, D5, E5).** Expenses are department costs plus infrastructure depreciation, $2,940,000 + $1,200,000 = $4,140,000. The road repairs grant gives $200,000 operating, and the bridge grant $1,500,000 capital.\n3. **Culture and recreation (B6, D6, E6).** Expenses are $1,260,000 + $300,000 + 20% × $250,000 = $1,610,000. The outreach and youth grant names no split, so D6 is 0. The donated land's acquisition value is $650,000.\n4. **Taxes (second table, B2).** All taxes are general revenues, so add the property, sales and motor fuel taxes: $11,900,000 + $3,400,000 + $860,000 = $16,160,000.\n5. **Unrestricted grants (B3).** General revenues also take grants not tied to one program. Add the revenue-sharing aid and the unsplit grant: $900,000 + $240,000 = $1,140,000.\n6. **Change in net position (B6).** Net expense is total expenses of $17,820,000 less program revenues of $4,660,000, or $13,160,000. Add general revenues of $17,610,000 and the $450,000 transfer. Then deduct the net tornado amount, $1,100,000 - $600,000 = $500,000, giving $4,400,000.\n7. **Tornado (third table, B2).** The first tornado in the city's history is infrequent. Choose Unusual or infrequent item, costs and grant shown gross, after transfers.",
+      "text": "1. **Public safety (first table, B4 to D4).** Use the Notes from the Finance Office. Expenses are department costs, fire station and truck depreciation, and the police department's share of the services building: $7,480,000 + $420,000 + 80% × $250,000 = $8,100,000. Charges are the traffic fines and ambulance fees, $380,000 + $640,000 = $1,020,000. The identified police training grant is $300,000.\n2. **Public works (B5, D5, E5).** Expenses are department costs plus infrastructure depreciation, $2,940,000 + $1,200,000 = $4,140,000. The road repairs grant gives $200,000 operating, and the bridge grant $1,500,000 capital.\n3. **Culture and recreation (B6, D6, E6).** Expenses are department costs, park depreciation, and the parks share of the services building: $1,260,000 + $300,000 + 20% × $250,000 = $1,610,000. The outreach and youth grant names no split, so D6 is 0. The donated land's acquisition value is $650,000.\n4. **Taxes (second table, B2).** All taxes are general revenues, so add the property, sales and motor fuel taxes: $11,900,000 + $3,400,000 + $860,000 = $16,160,000.\n5. **Unrestricted grants (B3).** General revenues also take grants not tied to one program. Add the revenue-sharing aid and the unsplit grant: $900,000 + $240,000 = $1,140,000.\n6. **Change in net position (B6).** The governmental rows of the first table total $17,820,000 of expenses and $4,660,000 of program revenues, a net expense of $13,160,000. General revenues are $16,160,000 + $1,140,000 + $310,000 = $17,610,000, and the transfer adds $450,000. Then deduct the net tornado amount, $1,100,000 - $600,000 = $500,000, giving $4,400,000.\n7. **Tornado (third table, B2).** The first tornado in the city's history is infrequent. Such items are the last flows in the statement, with inflows and outflows on separate lines. Choose Unusual or infrequent item, costs and grant shown gross, after transfers.",
       "followups": [
         "Why is the tornado not an extraordinary item?",
         "Why is motor fuel tax not a public works revenue?",
         "Why are Water and Sewer amounts kept separate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00050.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00050.tbs-concept": 1,
-    "TBS-BAR-00050.tbs-steps": 1,
+    "TBS-BAR-00050.tbs-steps": 2,
     "TBS-BAR-00050.tbs-exhibits": 1
   }
 }

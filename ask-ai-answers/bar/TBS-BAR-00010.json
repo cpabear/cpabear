@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00010.tbs-exhibits.v1",
+      "id": "TBS-BAR-00010.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Year 2 Scorecard Draft.** Use each measure's objective to choose its perspective. Then compare targets with actual results for the conclusion, after computing the two missing actuals. Note that the scrap and turnover targets are ceilings, so lower is better for those two measures. The other targets have no such wording.\n\n**Operating Data.** The account counts serve retention, and the employee counts and separations serve turnover. The note below says which base each rate uses. You can skip the number of bakeries.\n\n**Benchmarking Plan.** For each project, note who Ambrose is comparing itself with and what is being studied. Those two facts set the type of benchmarking. Neither project changes a Year 2 result.",
+      "text": "**Year 2 Scorecard Draft.** Use each measure's objective to choose its perspective. Then compare targets with actual results for the conclusion, after computing the two missing actuals. Note that the scrap and turnover targets are ceilings, so lower is better for those two measures. For the others, higher is better.\n\n**Operating Data.** The account counts serve retention, and the employee counts and separations serve turnover. The note below says which base each rate uses. You can skip the number of bakeries.\n\n**Benchmarking Plan.** For each project, note who Ambrose is comparing itself with and what is being studied. Those two facts set the type of benchmarking. Neither project changes a Year 2 result.",
       "followups": [
         "How is customer retention computed?",
         "What are the main types of benchmarking?",
         "Which measures belong in learning and growth?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-BAR-00010.tbs-concept": 1,
     "TBS-BAR-00010.tbs-steps": 1,
-    "TBS-BAR-00010.tbs-exhibits": 1
+    "TBS-BAR-00010.tbs-exhibits": 2
   }
 }

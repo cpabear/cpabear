@@ -3,28 +3,28 @@
   "hash": "2ba4a78652a4",
   "answers": [
     {
-      "id": "TBS-REG-00069.tbs-concept.v1",
+      "id": "TBS-REG-00069.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An S corporation figures ordinary business income, then reports items with their own tax treatment separately, so each shareholder can apply them.\n\n- **Separately stated.** Capital and Section 1231 gains, portfolio income, contributions, and Section 179 expense.\n- **Allocation.** Each item is split per share, per day, unless an election to close the books is made.\n- **Fringe benefits.** Health premiums for a more-than-2% shareholder-employee are wages the corporation deducts.\n- **AAA.** It rises with taxable income and falls with deductions, nondeductible expenses, and distributions. Tax-exempt interest goes elsewhere.\n\nHere, Clementine's April sale splits the year's shares. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
+      "text": "An S corporation figures ordinary business income, then reports items with their own tax treatment separately, so each shareholder can apply that treatment on their own return.\n\n- **Separately stated.** Capital and Section 1231 gains, portfolio income, contributions, and Section 179 expense stay out of ordinary business income.\n- **Allocation.** Each item is split per share, per day, unless an election to close the books is made.\n- **Fringe benefits.** Health premiums for a more-than-2% shareholder-employee are wages the corporation deducts.\n- **Accumulated adjustments account (AAA).** It rises with taxable income and falls with deductions, nondeductible expenses, and distributions. Tax-exempt interest goes to the other adjustments account instead.\n\nHere, Clementine's April sale splits the year's shares. See [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
       "followups": [
         "Why are some items separately stated?",
         "How does the per-share, per-day method work?",
-        "What goes into the other adjustments account?"
+        "Why does the AAA matter when distributions are made?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00069.tbs-steps.v1",
+      "id": "TBS-REG-00069.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Health premiums (first table, B2).** The premiums are wages for Clementine, a more-than-2% shareholder, so they are deducted in ordinary business income (loss).\n2. **Kiln gain (B3).** Each shareholder must net Section 1231 gain with their own items, so it is separately stated on Schedule K.\n3. **Meals (B4).** Only half of the meals is deductible, so the other half is reported as a nondeductible expense.\n4. **Ordinary income (second table, B2).** Subtract cost of goods sold, wages, premiums, rent, depreciation, and half the meals: $1,480,000 - $610,000 - $385,000 - $12,000 - $60,000 - $45,000 - $3,000 = $365,000.\n5. **Kaia's income (B3).** There are 365,000 share-days, so each carries $1 of ordinary income. Kaia held 200 shares for 245 days, giving $49,000.\n6. **Clementine's income (B4).** Clementine held 600 shares for 120 days and 400 for 245 days. That is 72,000 + 98,000 = 170,000 share-days, or $170,000.\n7. **Kaia's capital gain (B5).** The long-term capital gain is split by the same share-days, so multiply the total by the fraction of days Kaia holds: $7,300 × 49,000 ÷ 365,000 = $980.\n8. **AAA (B6).** Start at $120,000 and add ordinary income of $365,000, interest of $3,650, dividends of $2,190, and gains of $7,300 and $10,950. Subtract Section 179 of $29,200, contributions of $8,030, $3,000 of meals, and the $2,000 fine, giving $466,860. Less the $90,000 distributed, the balance is $376,860.",
+      "text": "1. **Health premiums (first table, B2).** The premiums are wages for Clementine, a more-than-2% shareholder, so they are deducted in ordinary business income (loss).\n2. **Kiln gain (B3).** Each shareholder must net Section 1231 gain with their own items, so it is separately stated on Schedule K.\n3. **Meals (B4).** Only half of the meals is deductible, so the other half is reported as a nondeductible expense.\n4. **Ordinary income (second table, B2).** Subtract cost of goods sold, wages, premiums, rent, depreciation, and half the meals: $1,480,000 - $610,000 - $385,000 - $12,000 - $60,000 - $45,000 - $3,000 = $365,000.\n5. **Kaia's income (B3).** There are 1,000 × 365 = 365,000 share-days, so each carries $1 of ordinary income. Kaia held 200 shares from May 1 to December 31, which is 245 days: 200 × 245 = 49,000 share-days, or $49,000.\n6. **Clementine's income (B4).** Clementine held 600 shares for the 120 days through April 30, counting the day of the sale, and 400 for the other 245 days. That is 72,000 + 98,000 = 170,000 share-days, or $170,000.\n7. **Kaia's capital gain (B5).** The long-term capital gain is split by the same share-days, so multiply the total by Kaia's part of them: $7,300 × 49,000 ÷ 365,000 = $980.\n8. **Accumulated adjustments account (B6).** Start at $120,000 and add ordinary income of $365,000, interest of $3,650, dividends of $2,190, and gains of $7,300 and $10,950. Subtract Section 179 of $29,200, contributions of $8,030, $3,000 of meals, and the $2,000 fine, giving $466,860. Less the $90,000 distributed, the balance is $376,860.",
       "followups": [
-        "Why is municipal interest left out of the AAA?",
+        "Why is municipal interest left out of the accumulated adjustments account?",
         "Can shareholders close the books on a sale date?",
         "Where does Clementine deduct the health insurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00069.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00069.tbs-concept": 1,
-    "TBS-REG-00069.tbs-steps": 1,
+    "TBS-REG-00069.tbs-concept": 2,
+    "TBS-REG-00069.tbs-steps": 2,
     "TBS-REG-00069.tbs-exhibits": 1
   }
 }

@@ -3,13 +3,13 @@
   "hash": "b5b01eedb4bd",
   "answers": [
     {
-      "id": "TBS-FAR-00017.tbs-concept.v1",
+      "id": "TBS-FAR-00017.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A not-for-profit's liquidity note shows which financial assets it can use for general spending within a year.\n\n- **Financial assets.** Start with cash, receivables, and investments. Supplies, prepaid expenses, and property are not financial assets.\n- **Subtractions.** Remove amounts not convertible to cash within a year, amounts donors restrict to long-term purposes or in perpetuity, and board designations.\n- **Qualitative notes.** A credit line is not an asset, so it is only described.\n\nA time restriction that ends within the year does not block availability if donors set no other purpose. Fernhill's items get sorted by these rules. See [Liquidity and Availability Note](/far/specialized-reporting/nfp-statement-of-financial-position#liquidity-and-availability-note).",
       "followups": [
         "Why are board designations subtracted if the board can reverse them?",
         "What goes in the qualitative liquidity information?",
-        "Are prepaid expenses ever financial assets?"
+        "What makes something a financial asset?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00017.tbs-concept": 1,
+    "TBS-FAR-00017.tbs-concept": 2,
     "TBS-FAR-00017.tbs-steps": 1,
     "TBS-FAR-00017.tbs-exhibits": 1
   }

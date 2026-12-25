@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00048.tbs-steps.v1",
+      "id": "TBS-REG-00048.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Interest (C5).** On the Trial Balance, only the corporate bond interest is taxable, so enter $6,000. Municipal interest is excluded.\n2. **Capital gain (C6).** Net the long-term gain against the short-term loss: $9,000 - $2,000 = $7,000.\n3. **Total income (C7).** Total income is gross profit plus the taxable interest and net capital gain: $1,340,000 + $6,000 + $7,000 = $1,353,000.\n4. **Officers (C8).** The Notes from the Controller show Ruth owns 70% and is paid in 2027, so Ruth's bonus waits. Sam is unrelated and was paid within 2½ months: $240,000 - $30,000 = $210,000.\n5. **Bad debts (C11).** Tax uses actual write-offs, $15,000, not the book expense.\n6. **Taxes (C13).** Add payroll, state income, and property taxes: $52,000 + $18,000 + $9,000 = $79,000. Federal income tax is not deductible.\n7. **Depreciation (C15).** The return takes the tax depreciation on Form 4562, which is $112,000, in place of book depreciation.\n8. **Other deductions (C19).** Take half of meals, $6,000, plus office supplies $31,000, insurance $16,000, and legal and accounting $11,000: $64,000. Leave out entertainment, fines, life insurance, and the political gift.\n9. **Taxable income (C20).** All deductions, including the lines already filled, total $1,104,000. So $1,353,000 - $1,104,000 = $249,000. Dividends are not deducted.",
+      "text": "1. **Interest (C5).** On the Trial Balance, only the corporate bond interest is taxable, so enter $6,000. Municipal interest is excluded.\n2. **Capital gain (C6).** Net the long-term gain against the short-term loss: $9,000 - $2,000 = $7,000.\n3. **Total income (C7).** Total income is gross profit plus the taxable interest and net capital gain: $1,340,000 + $6,000 + $7,000 = $1,353,000.\n4. **Officers (C8).** The Notes from the Controller show Ruth owns 70%, and an owner of more than 50% is a related party. Ruth's bonus is therefore not deductible until 2027, when it is paid and Ruth reports it. Sam is unrelated and was paid within 2½ months: $240,000 - $30,000 = $210,000.\n5. **Bad debts (C11).** Tax uses actual write-offs, $15,000, not the book expense.\n6. **Taxes (C13).** Add payroll, state income, and property taxes: $52,000 + $18,000 + $9,000 = $79,000. Federal income tax is not deductible.\n7. **Depreciation (C15).** The return takes the tax depreciation on Form 4562, which is $112,000, in place of book depreciation.\n8. **Other deductions (C19).** Take half of meals, $6,000, plus office supplies $31,000, insurance $16,000, and legal and accounting $11,000: $64,000. Leave out entertainment, fines, life insurance, and the political gift.\n9. **Taxable income (C20).** All deductions, including the lines already filled, total $1,104,000. So $1,353,000 - $1,104,000 = $249,000. Dividends are not deducted.",
       "followups": [
         "Why is federal income tax not deductible?",
         "What would change if Ruth owned 40%?",
         "Why does the business interest limit not apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00048.tbs-exhibits.v1",
+      "id": "TBS-REG-00048.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Trial Balance.** This supplies the amounts for every line you enter. For each income and expense account, decide whether it is taxable or deductible and on which line it belongs. Decide whether balance sheet accounts and dividends declared affect any line.\n\n**Notes from the Controller.** Read each note with its account. Note 1 is for officers' compensation, note 2 for bad debts, note 3 for depreciation, and note 4 for capital gain. Note 5 covers interest expense. Note 6 explains who benefits from the insurance, what the meals, entertainment, and fines were, and where the political money went. Note 7 is about the federal tax account.",
+      "text": "**Trial Balance.** This supplies most of the amounts, but some lines need an amount from the controller's notes instead. For each income and expense account, decide whether it is taxable or deductible and on which line it belongs. Decide whether balance sheet accounts and dividends declared affect any line.\n\n**Notes from the Controller.** Read each note with its account. Note 1 is for officers' compensation, note 2 for bad debts, note 3 for depreciation, and note 4 for capital gain. Note 5 covers interest expense, a line that is already filled in. Note 6 explains who benefits from the insurance, what the meals, entertainment, and fines were, and where the political money went. Note 7 is about the federal tax account.",
       "followups": [
         "How does tax bad debt expense differ from book?",
         "Which corporate expenses are never deductible?",
         "How much of business meals is deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-REG-00048.tbs-concept": 1,
-    "TBS-REG-00048.tbs-steps": 1,
-    "TBS-REG-00048.tbs-exhibits": 1
+    "TBS-REG-00048.tbs-steps": 2,
+    "TBS-REG-00048.tbs-exhibits": 2
   }
 }

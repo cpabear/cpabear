@@ -3,16 +3,16 @@
   "hash": "05614f06b3a5",
   "answers": [
     {
-      "id": "TBS-ISC-00062.tbs-concept.v1",
+      "id": "TBS-ISC-00062.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A software bot suits only stable, high-volume, rule-based work, and it needs controls like any other system. Outsourcing moves a process but not the responsibility for it.\n\n- **Fit for a bot.** A bot cannot use judgment, needs consistent electronic inputs, and breaks when screens change. A feature the existing system already has beats a bot.\n- **Bot controls.** Give it its own least-privilege account, protect its password, manage changes to it, and assign its exceptions to an owner.\n- **Provider reports.** For processing that affects financial statements, a SOC 1 Type 2 report tests controls over a period. Check what it carves out and which months it misses.\n\nAlderwick's standard adds its own tests, such as a minimum yearly volume.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "text": "A software bot suits only stable, high-volume, rule-based work, and it needs controls like any other system. Outsourcing moves a process but not the responsibility for it.\n\n- **Fit for a bot.** A bot cannot use judgment, needs consistent electronic inputs, and breaks when screens change. A feature the existing system already has beats a bot.\n- **Bot controls.** Give it its own least-privilege account, protect its password, manage changes to it, and assign its exceptions to an owner.\n- **Provider reports.** For processing that affects financial statements, a SOC 1 Type 2 report tests controls over a period. It says nothing about months outside that period, and under the carve-out method it leaves out the controls of the provider's own vendors. The company must cover both some other way.\n\nAlderwick's standard adds its own tests, such as a minimum yearly volume.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
       "followups": [
         "Why does a bot need its own account?",
-        "What is the carve-out method?",
+        "What due diligence should come before outsourcing a process?",
         "How does a Type 2 report differ from Type 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00062.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00062.tbs-concept": 1,
+    "TBS-ISC-00062.tbs-concept": 2,
     "TBS-ISC-00062.tbs-steps": 1,
     "TBS-ISC-00062.tbs-exhibits": 1
   }

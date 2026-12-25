@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00011.tbs-steps.v1",
+      "id": "TBS-BAR-00011.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **May collections (B2).** The Email from Controller spreads collections over three months. May collects 30% of May sales, 50% of April sales, and 18% of March sales: $180,000 + $250,000 + $81,000 = $511,000.\n2. **May merchandise payments (B3).** Purchases are 60% of the next month's sales, so April buys $360,000 and May buys $390,000. May pays half of each: $180,000 + $195,000 = $375,000.\n3. **May borrowing (B4).** April collects $447,000 and pays $413,000 for merchandise, wages, March commissions, and rent. So April ends with $45,000 + $447,000 - $413,000 = $79,000. May pays $375,000 for merchandise, $55,000 of wages, $20,000 of April commissions, $10,000 of rent, and $125,000 for equipment, or $585,000. Cash before financing is $79,000 + $511,000 - $585,000 = $5,000. Reaching the $40,000 minimum needs $35,000, so borrow $40,000, the next multiple of $10,000.\n4. **June interest (B5).** June has enough cash to repay the whole loan. It was outstanding for May and June: $40,000 × 12% × 2/12 = $800.\n5. **June 30 cash (B6).** June collects $585,000. It pays $484,000: merchandise $360,000, wages $55,000, commissions $24,000, rent $10,000, and tax $35,000. May ended with $45,000: the $5,000 before financing plus the $40,000 borrowed. Then $45,000 + $585,000 - $484,000 - $40,000 - $800 = $105,200.\n6. **Receivables (B7).** At June 30, 18% of May sales and 68% of June sales will still be collected: $108,000 + $442,000 = $550,000.\n7. **Depreciation (second table, B2).** It records an old cost and pays no cash, so it is not in the budget.\n8. **March commissions (B3).** Commissions are paid the month after the sale, so this is a cash payment in April.\n9. **June commissions (B4).** They are paid in July, so they are not in the budget: paid after June 30.\n10. **Income tax (B5).** It is due June 15, so it is a cash payment in June. It is an operating payment, not financing.",
+      "text": "1. **May collections (B2).** The Email from Controller spreads collections over three months. May collects 30% of May sales, 50% of April sales, and 18% of March sales: $180,000 + $250,000 + $81,000 = $511,000.\n2. **May merchandise payments (B3).** Purchases are 60% of the next month's sales, so April buys $360,000 and May buys $390,000. May pays half of each: $180,000 + $195,000 = $375,000.\n3. **May borrowing (B4).** On the same pattern, April collects $150,000 + $225,000 + $72,000 = $447,000. It pays $150,000 of accounts payable, $180,000 for half of its own purchases, $55,000 of wages, $18,000 of March commissions, and $10,000 of rent, or $413,000. So April ends with $45,000 + $447,000 - $413,000 = $79,000. May pays $375,000 for merchandise, $55,000 of wages, $20,000 of April commissions, $10,000 of rent, and $125,000 for equipment, or $585,000. Cash before financing is $79,000 + $511,000 - $585,000 = $5,000. Reaching the $40,000 minimum needs $35,000, so borrow $40,000, the next multiple of $10,000.\n4. **June interest (B5).** June has enough cash to repay the whole loan. It was outstanding for May and June: $40,000 × 12% × 2/12 = $800.\n5. **June 30 cash (B6).** June collects $195,000 + $300,000 + $90,000 = $585,000. Merchandise takes $360,000, half of May's $390,000 and half of June's $330,000. With wages of $55,000, commissions of $24,000, rent of $10,000, and tax of $35,000, June pays $484,000. May ended with $45,000: the $5,000 before financing plus the $40,000 borrowed. Then $45,000 + $585,000 - $484,000 - $40,000 - $800 = $105,200.\n6. **Receivables (B7).** At June 30, 18% of May sales and 68% of June sales will still be collected: $108,000 + $442,000 = $550,000.\n7. **Depreciation (second table, B2).** It records an old cost and pays no cash, so it is not in the budget.\n8. **March commissions (B3).** Commissions are paid the month after the sale, so this is a cash payment in April.\n9. **June commissions (B4).** They are paid in July, so they are not in the budget: paid after June 30.\n10. **Income tax (B5).** It is due June 15, so it is a cash payment in June. It is an operating payment, not financing.",
       "followups": [
         "Why is the borrowing rounded up rather than down?",
         "Where does the unpaid dividend appear at June 30?",
         "How would a higher minimum balance change the borrowing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00011.tbs-exhibits.v1",
+      "id": "TBS-BAR-00011.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Sales Forecast.** These sales drive collections, purchases, commissions, and receivables. You need February and March actuals for early collections, and July because June's purchases depend on it.\n\n**Email from Controller.** This sets the timing for every row. Check the collection pattern, the purchase lag, which costs are paid in the month or later, the dates for equipment, tax, and dividend, and the line of credit terms. For the second table, decide for each item whether and when cash leaves.\n\n**Balance Sheet Excerpt.** Use March 31 cash as the starting point, and accounts payable and commissions payable for April's payments. The line of credit shows what is owed at the start. You can skip merchandise inventory and prepaid insurance.",
+      "text": "**Sales Forecast.** These sales drive collections, purchases, commissions, and receivables. You need February and March actuals for early collections, and July because June's purchases depend on it.\n\n**Email from Controller.** This sets the timing for every row. Check the collection pattern, the purchase lag, which costs are paid in the month or later, the dates for equipment, tax, and dividend, and the line of credit terms. For the second table, decide for each item whether and when cash leaves.\n\n**Balance Sheet Excerpt.** Use March 31 cash as the starting point. Accounts payable and commissions payable are still owed at that date, and the email tells you when each is paid. The line of credit shows what is owed at the start. You can skip merchandise inventory and prepaid insurance.",
       "followups": [
         "What makes a payment belong in the financing section?",
         "How do I find one month's purchases from sales?",
         "Why do earlier months' sales matter for this quarter?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-BAR-00011.tbs-concept": 1,
-    "TBS-BAR-00011.tbs-steps": 1,
-    "TBS-BAR-00011.tbs-exhibits": 1
+    "TBS-BAR-00011.tbs-steps": 2,
+    "TBS-BAR-00011.tbs-exhibits": 2
   }
 }

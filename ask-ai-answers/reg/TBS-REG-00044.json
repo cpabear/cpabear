@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00044.tbs-steps.v1",
+      "id": "TBS-REG-00044.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Your guaranteed payments total\".** Replace it with the $84,000 version. The $12,000 of premiums for Elena's services is also a guaranteed payment: $72,000 + $12,000 = $84,000.\n2. **\"Larchmont will report these payments\".** Replace it. Elena is a partner, so there is no W-2 or withholding. The payments go on the K-1, and Elena pays self-employment tax on them.\n3. **\"Your net earnings from self-employment\".** Replace it with $176,000. The Draft Schedule K Summary note shows recapture, which is excluded. So Elena's share is 40% × ($250,000 - $20,000) = $92,000. Adding the $84,000 of guaranteed payments gives $176,000.\n4. **\"You may deduct the $12,000\".** Replace it. The Email from Elena Voss shows neither spouse can join an employer plan, so Elena may deduct the premiums in computing AGI. That deduction does not reduce self-employment earnings.\n5. **\"You received no guaranteed payments\".** Replace it with $92,000. Tomas is a general partner, so the ordinary income share counts even without guaranteed payments: 40% × $230,000 = $92,000.\n6. **\"Your $6,000 guaranteed payment\".** Keep it. Priya is a limited partner, and this payment is for capital, not services.\n7. **\"The $18,000 of net rental\".** Keep it. Real estate rent without services to the tenant and interest are excluded, and both are separately stated.\n8. **\"Larchmont itself must also pay\".** Delete it. A partnership pays no employment tax on payments to partners.\n9. **\"Elena's $84,000 of guaranteed payments\".** Keep it. A guaranteed payment is not Elena's QBI, but Larchmont's deduction reduces everyone's QBI.",
+      "text": "1. **\"Your guaranteed payments total\".** The $12,000 of premiums for Elena's services is also a guaranteed payment: $72,000 + $12,000 = $84,000. Replace the sentence with the version that says so. The other $84,000 version is wrong, because Larchmont may deduct the premiums.\n2. **\"Larchmont will report these payments\".** Replace it. Elena is a partner, so there is no W-2 or withholding. The payments go on the K-1, and Elena pays self-employment tax on them.\n3. **\"Your net earnings from self-employment\".** Replace it with $176,000. The Draft Schedule K Summary note shows recapture, which is excluded. So Elena's share is 40% × ($250,000 - $20,000) = $92,000. Adding the $84,000 of guaranteed payments gives $176,000.\n4. **\"You may deduct the $12,000\".** Replace it. The Email from Elena Voss shows neither spouse can join an employer plan, so Elena may deduct the premiums in computing AGI. That deduction does not reduce self-employment earnings.\n5. **\"You received no guaranteed payments\".** Replace it with $92,000. Tomas is a general partner, so the ordinary income share counts even without guaranteed payments: 40% × $230,000 = $92,000.\n6. **\"Your $6,000 guaranteed payment\".** Keep it. Priya is a limited partner, and this payment is for capital, not services.\n7. **\"The $18,000 of net rental\".** Keep it. Real estate rent without services to the tenant and interest are excluded, and both are separately stated.\n8. **\"Larchmont itself must also pay\".** Delete it. A partnership pays no employment tax on payments to partners.\n9. **\"Elena's $84,000 of guaranteed payments\".** Keep it. A guaranteed payment is not Elena's QBI, but Larchmont's deduction reduces everyone's QBI.",
       "followups": [
         "How would self-employment tax change if Priya managed?",
         "Why does recapture stay out of self-employment earnings?",
         "When may a partner deduct health insurance premiums?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00044.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00044.tbs-concept": 1,
-    "TBS-REG-00044.tbs-steps": 1,
+    "TBS-REG-00044.tbs-steps": 2,
     "TBS-REG-00044.tbs-exhibits": 1
   }
 }

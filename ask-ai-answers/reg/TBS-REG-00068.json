@@ -3,28 +3,28 @@
   "hash": "dd70d7170aab",
   "answers": [
     {
-      "id": "TBS-REG-00068.tbs-concept.v1",
+      "id": "TBS-REG-00068.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Taxable income starts from book income, then reverses every item where the tax rules differ.\n\n- **Add back.** Federal income tax, a corporation's net capital loss, half of business meals, premiums on officers' policies that pay the company, and government fines.\n- **Subtract.** Municipal bond interest, excluded life insurance proceeds, and tax depreciation above book depreciation.\n- **Charity.** A corporation deducts contributions only above 1% and up to 10% of taxable income figured before the deduction.\n\nHere, compare each account and controller's note with these rules before computing the charitable limit. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
+      "text": "Taxable income starts from book income, then reverses every item where the tax rules differ.\n\n- **Add back.** Federal income tax, a corporation's net capital loss, half of business meals, premiums on officers' policies that pay the company, and government fines.\n- **Subtract.** Municipal bond interest, excluded life insurance proceeds, and tax depreciation above book depreciation.\n- **Charity.** A corporation deducts contributions only above 1% and up to 10% of taxable income figured before the deduction. The part under 1% carries forward only from a year when contributions also exceed the 10% limit.\n\nHere, compare each account and controller's note with these rules before computing the charitable limit. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
       "followups": [
         "How do permanent and temporary differences differ?",
         "Why is state income tax not an adjustment?",
         "When are life insurance proceeds taxable to a company?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00068.tbs-steps.v1",
+      "id": "TBS-REG-00068.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Federal tax and capital loss (first table, B2, B3).** Federal income tax is never deductible, so add back all $167,878. Fernmoor has no capital gains to absorb the capital loss, so add back the $34,000.\n2. **Meals and insurance (B4, B5).** Only half of business meals is deductible, so add back $18,000. Add back the $14,000 of officer premiums too, because Fernmoor is the beneficiary.\n3. **Fine and state tax (B6, B7).** A government fine is not deductible, so add $12,000. State income tax is deductible, so enter 0.\n4. **Municipal interest and insurance proceeds (B8, B9).** Both are book income that is excluded from gross income, so enter -22,000 and -300,000.\n5. **Depreciation (B10).** Tax depreciation exceeds book depreciation by $260,000 - $180,000 = $80,000. That extra deduction means you enter -80,000.\n6. **Charity (second table, B2).** Apply the adjustments to $868,122 of book income, then add back the $30,000 of contributions, giving $742,000. The floor is 1%, or $7,420, and the ceiling is $74,200. The deduction is $30,000 - $7,420 = $22,580.\n7. **Taxable income (B3).** Subtract the allowed charitable deduction from the income figured before it: $742,000 - $22,580 = $719,420.\n8. **Floor amount (third table, B2).** The $7,420 is disallowed permanently, never carried to another year, because contributions did not exceed the 10% limit.",
+      "text": "1. **Federal tax and capital loss (first table, B2, B3).** Federal income tax is never deductible, so add back all $167,878. Fernmoor has no capital gains to absorb the capital loss, so add back the $34,000.\n2. **Meals and insurance (B4, B5).** Only half of business meals is deductible, so add back $18,000. Add back the $14,000 of officer premiums too, because Fernmoor is the beneficiary.\n3. **Fine and state tax (B6, B7).** A government fine is not deductible, so add $12,000. State income tax is deductible, so enter 0.\n4. **Municipal interest and insurance proceeds (B8, B9).** Both are book income that is excluded from gross income, so enter -22,000 and -300,000.\n5. **Depreciation (B10).** Tax depreciation exceeds book depreciation by $260,000 - $180,000 = $80,000. That extra deduction means you enter -80,000.\n6. **Charity (second table, B2).** Apply the adjustments to book income, then add back the $30,000 of contributions: $868,122 + $167,878 + $34,000 + $18,000 + $14,000 + $12,000 - $22,000 - $300,000 - $80,000 + $30,000 = $742,000. The floor is 1%, or $7,420, and the ceiling is 10%, or $74,200. The deduction is $30,000 - $7,420 = $22,580.\n7. **Taxable income (B3).** Subtract the allowed charitable deduction from the income figured before it: $742,000 - $22,580 = $719,420.\n8. **Floor amount (third table, B2).** The $7,420 is disallowed permanently, never carried to another year, because contributions did not exceed the 10% limit.",
       "followups": [
-        "Why is the capital loss added back?",
+        "Why are all the life insurance proceeds excluded?",
         "What happens to the capital loss in other years?",
         "When would the floored contributions carry forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00068.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00068.tbs-concept": 1,
-    "TBS-REG-00068.tbs-steps": 1,
+    "TBS-REG-00068.tbs-concept": 2,
+    "TBS-REG-00068.tbs-steps": 2,
     "TBS-REG-00068.tbs-exhibits": 1
   }
 }

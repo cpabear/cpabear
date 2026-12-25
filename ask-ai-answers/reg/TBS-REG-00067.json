@@ -3,45 +3,45 @@
   "hash": "b0d14a81eeeb",
   "answers": [
     {
-      "id": "TBS-REG-00067.tbs-concept.v1",
+      "id": "TBS-REG-00067.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The Additional Medicare Tax and the net investment income tax are separate surtaxes, and estimated tax has its own safe harbors.\n\n- **Additional Medicare Tax.** It is 0.9% on wages and self-employment earnings above the threshold, which wages use up first. Employers withhold above $200,000 regardless.\n- **Net investment income tax.** It is 3.8% on the lesser of net investment income or modified AGI over the threshold.\n- **Estimated tax.** The required payment is the lesser of 90% of this year's tax or 100% of last year's, 110% if joint AGI topped $150,000.\n\nHere, the couple's wages, business earnings, and investments feed each rule. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
+      "text": "The Additional Medicare Tax and the net investment income tax are separate surtaxes, and estimated tax has its own safe harbors.\n\n- **Additional Medicare Tax.** It is 0.9% on wages and self-employment earnings above the threshold, which wages use up first. Employers withhold above $200,000 regardless.\n- **Net investment income tax.** It is 3.8% on the lesser of net investment income or modified AGI over the threshold.\n- **Estimated tax.** The required payment is the lesser of 90% of this year's tax or 100% of last year's. The 100% becomes 110% if last year's AGI topped $150,000 on a joint return.\n\nHere, the couple's wages, business earnings, and investments feed each rule. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
       "followups": [
         "Why can withholding exceed the tax actually owed?",
         "Which income counts as net investment income?",
-        "When does the 110% safe harbor apply?"
+        "Can extra withholding replace estimated tax payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00067.tbs-steps.v1",
+      "id": "TBS-REG-00067.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Wage tax (first table, B2).** Soren's $215,000 is below the $250,000 joint threshold, so enter 0.\n2. **Self-employment tax (B3).** Wages use up part of the threshold, leaving $250,000 - $215,000 = $35,000. Ottilie's excess earnings are $55,410 - $35,000 = $20,410, and 0.9% × $20,410 is $184.\n3. **Withholding (B4).** The employer withheld on wages over $200,000: 0.9% × $15,000 = $135. The couple claims it as a payment.\n4. **Net investment income (B5).** Add $3,880 + $9,000 + $22,000 + $11,000 = $45,880. Municipal interest and Ottilie's business income do not count.\n5. **Investment tax (B6).** Income over the threshold is $316,641 - $250,000 = $66,641. Use the smaller $45,880: 3.8% × $45,880 = $1,743.\n6. **Basis (second table, B2).** AGI tops $150,000, so compare 90% × $76,000 = $68,400 with 110% × $58,400 = $64,240. Choose 110% of the 2026 tax.\n7. **Annual payment (B3).** The required annual payment is the smaller of those two figures, which is $64,240.\n8. **Quarterly (B4).** The withholding counts toward the required payment, so subtract it: $64,240 - $30,000 = $34,240. Split that balance into four installments: $34,240 ÷ 4 = $8,560.",
+      "text": "1. **Wage tax (first table, B2).** Soren's $215,000 is below the $250,000 joint threshold, so enter 0.\n2. **Self-employment tax (B3).** Wages use up part of the threshold, leaving $250,000 - $215,000 = $35,000. Ottilie's excess earnings are $55,410 - $35,000 = $20,410, and 0.9% × $20,410 is $184.\n3. **Withholding (B4).** The employer withheld on wages over $200,000: 0.9% × $15,000 = $135. The couple claims it as a payment.\n4. **Net investment income (B5).** Add taxable interest, qualified dividends, the capital gain, and the rental income, which counts because the duplex is a passive activity: $3,880 + $9,000 + $22,000 + $11,000 = $45,880. Municipal bond interest is tax-exempt, and Ottilie works in her practice, so neither counts.\n5. **Investment tax (B6).** Income over the threshold is $316,641 - $250,000 = $66,641. Use the smaller $45,880: 3.8% × $45,880 = $1,743.\n6. **Basis (second table, B2).** AGI tops $150,000, so compare 90% × $76,000 = $68,400 with 110% × $58,400 = $64,240. Choose 110% of the 2026 tax.\n7. **Annual payment (B3).** The required annual payment is the smaller of those two figures, which is $64,240.\n8. **Quarterly (B4).** The withholding counts toward the required payment, so subtract it: $64,240 - $30,000 = $34,240. Split that balance into four installments: $34,240 ÷ 4 = $8,560.",
       "followups": [
         "Why is the threshold reduced by wages?",
-        "Why does municipal interest drop out?",
+        "What if the couple's 2027 tax turns out lower?",
         "How is withholding spread across the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00067.tbs-exhibits.v1",
+      "id": "TBS-REG-00067.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Wage and Business Income.** This is for the Additional Medicare Tax rows. Use Soren's wages and withholding, and Ottilie's net earnings from self-employment rather than her net profit. The note below the table explains what Halberg withheld.\n\n**Investment Income.** This is for the net investment income rows. Decide which items count, using the management company fact to judge the duplex. Note which interest is from municipal bonds, and use the adjusted gross income for the threshold test.\n\n**2027 Planning Notes.** These are for the second table. Use the 2026 total tax, the projected 2027 tax, the expected withholding, and the four installments. The solo 401(k) plan changes no response.",
+      "text": "**Wage and Business Income.** This is for the Additional Medicare Tax rows. Use Soren's wages and withholding, and Ottilie's net earnings from self-employment rather than her net profit. The note below the table explains what Halberg withheld.\n\n**Investment Income.** This is for the net investment income rows. Decide which items count, using the management company fact to judge the duplex. Note which interest is from municipal bonds, and use the adjusted gross income for the threshold test. You need that same income figure again in the second table, to decide which percentage of the 2026 tax applies.\n\n**2027 Planning Notes.** These are for the second table. Use the 2026 total tax, the projected 2027 tax, the expected withholding, and the four installments. The solo 401(k) plan changes no response.",
       "followups": [
         "What is material participation?",
         "How does withholding count toward estimated tax?",
         "Which taxes are included in total tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-REG-00067.tbs-concept": 1,
-    "TBS-REG-00067.tbs-steps": 1,
-    "TBS-REG-00067.tbs-exhibits": 1
+    "TBS-REG-00067.tbs-concept": 2,
+    "TBS-REG-00067.tbs-steps": 2,
+    "TBS-REG-00067.tbs-exhibits": 2
   }
 }

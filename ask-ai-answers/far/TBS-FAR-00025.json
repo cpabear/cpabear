@@ -3,24 +3,24 @@
   "hash": "b6ab31db5f13",
   "answers": [
     {
-      "id": "TBS-FAR-00025.tbs-concept.v1",
+      "id": "TBS-FAR-00025.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Inventory is written down when its value falls below cost. Which value to use depends on the cost flow method.\n\n- **FIFO.** Use the lower of cost and net realizable value (NRV), the selling price less costs to complete and sell.\n- **LIFO.** Use the lower of cost or market. Market is replacement cost, held between a ceiling of NRV and a floor of NRV less a normal profit margin.\n- **No reversal.** A written-down amount becomes the new cost, so a later recovery is not recognized.\n\nHere, kitchenware takes the first test and furniture the second, item by item. See [Lower of Cost or Market](/far/assets/inventory#lower-of-cost-or-market).",
       "followups": [
         "Why do LIFO items use a different test?",
-        "What are the ceiling and floor?",
-        "Why can't a write-down be reversed?"
+        "Which test applies to inventory costed by weighted average?",
+        "How does a write-down affect next year's gross profit?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00025.tbs-steps.v1",
+      "id": "TBS-FAR-00025.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Cookware (first table, B2).** Subtract the selling costs to get NRV: $62,000 - $5,000 = $57,000. That is above the $48,000 cost, so keep the cookware at $48,000.\n2. **Stand mixers (first table, B3).** The mixers' NRV is $88,000 - $6,500 = $81,500. That is below the $90,000 cost, so report $81,500.\n3. **Knife sets (first table, B4).** The Year 1 write-down made $30,000 the new cost. NRV of $37,500 - $3,500 = $34,000 is higher, so report $30,000.\n4. **Dining tables (second table, B2, C2).** The ceiling is $130,000 - $18,000 = $112,000 and the floor is $112,000 - $15,000 = $97,000. Replacement cost of $104,000 falls between them, so market is $104,000. It is below the $120,000 cost, so report $104,000.\n5. **Chairs (second table, B3, C3).** The ceiling is $82,000 - $12,000 = $70,000 and the floor is $61,000. Replacement cost of $80,000 is above the ceiling, so market is $70,000. Cost of $68,000 is lower, so report $68,000.\n6. **Bookcases (second table, B4, C4).** The ceiling is $52,000 and the floor is $42,000. Replacement cost of $38,000 is below the floor, so market is $42,000. It is below the $54,000 cost, so report $42,000.\n7. **Write-down (entry 1).** Add the write-downs on the mixers, tables, and bookcases: $8,500 + $16,000 + $12,000 = $36,500. Harrowgate credits inventory directly.\n\n```journal\nDr. Loss on inventory write-down[lo] 36,500\nCr. Inventory[a] 36,500\n```",
+      "text": "1. **Cookware (first table, B2).** Kitchenware is costed by FIFO, so compare cost with net realizable value (NRV) alone. Subtract the selling costs to get NRV: $62,000 - $5,000 = $57,000. That is above the $48,000 cost, so keep the cookware at $48,000.\n2. **Stand mixers (first table, B3).** The mixers' NRV is $88,000 - $6,500 = $81,500. That is below the $90,000 cost, so report $81,500.\n3. **Knife sets (first table, B4).** The Year 1 write-down made $30,000 the new cost. NRV of $37,500 - $3,500 = $34,000 is higher, so report $30,000.\n4. **Dining tables (second table, B2, C2).** Furniture is costed by LIFO, so compare cost with market. Market is replacement cost, but no more than a ceiling of NRV and no less than a floor of NRV less the normal profit. The ceiling is $130,000 - $18,000 = $112,000 and the floor is $112,000 - $15,000 = $97,000. Replacement cost of $104,000 falls between them, so market is $104,000. It is below the $120,000 cost, so report $104,000.\n5. **Chairs (second table, B3, C3).** The ceiling is $82,000 - $12,000 = $70,000 and the floor is $70,000 - $9,000 = $61,000. Replacement cost of $80,000 is above the ceiling, so market is $70,000. Cost of $68,000 is lower, so report $68,000.\n6. **Bookcases (second table, B4, C4).** The ceiling is $60,000 - $8,000 = $52,000 and the floor is $52,000 - $10,000 = $42,000. Replacement cost of $38,000 is below the floor, so market is $42,000. It is below the $54,000 cost, so report $42,000.\n7. **Write-down (entry 1).** Add the write-downs on the mixers, tables, and bookcases: $8,500 + $16,000 + $12,000 = $36,500. Harrowgate credits inventory directly.\n\n```journal\nDr. Loss on inventory write-down[lo] 36,500\nCr. Inventory[a] 36,500\n```",
       "followups": [
-        "Why is replacement cost ignored for the cookware?",
-        "How is the floor computed?",
+        "What if the bookcases were costed by FIFO?",
+        "What if the chairs' replacement cost were $65,000?",
         "Why is no gain recorded for the knife sets?"
       ],
       "model": "claude-code",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00025.tbs-concept": 1,
-    "TBS-FAR-00025.tbs-steps": 1,
+    "TBS-FAR-00025.tbs-concept": 2,
+    "TBS-FAR-00025.tbs-steps": 2,
     "TBS-FAR-00025.tbs-exhibits": 1
   }
 }

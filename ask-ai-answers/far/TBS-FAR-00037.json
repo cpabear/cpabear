@@ -3,9 +3,9 @@
   "hash": "7271adb7a97c",
   "answers": [
     {
-      "id": "TBS-FAR-00037.tbs-concept.v1",
+      "id": "TBS-FAR-00037.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under the effective interest method, interest expense is the bonds' carrying amount times the market rate at issue.\n\n- **Expense.** Multiply the carrying amount at the start of the period by the half-year market rate.\n- **Discount.** When expense exceeds the cash coupon, the difference amortizes the discount and raises the carrying amount. Expense therefore grows each period.\n- **Straight-line.** It spreads the discount evenly, so it amortizes too much early on. A material difference must be corrected.\n\nWhitcombe's Year 1 books are still open, so the fix goes to interest expense rather than retained earnings. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "text": "Under the effective interest method, interest expense is the bonds' carrying amount times the market rate at issue.\n\n- **Expense.** Multiply the carrying amount at the start of the period by the half-year market rate.\n- **Discount.** When expense exceeds the cash coupon, the difference amortizes the discount and raises the carrying amount. Expense therefore grows each period.\n- **Straight-line.** It spreads the discount evenly, so it amortizes too much early on. A material difference must be corrected.\n- **Corrections.** An error found before a year's books are closed is corrected in that year's own accounts.\n\nWhitcombe used straight-line in Year 1, and it has not yet closed that year's books. See [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
       "followups": [
         "Why is the bond issued at a discount?",
         "When is straight-line amortization acceptable?",
@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00037.tbs-exhibits.v1",
+      "id": "TBS-FAR-00037.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Bond Terms and Closing Statement.** Use the proceeds as the starting carrying amount, the 6% rate for the cash coupon, and the market yield for expense. Halve both annual rates. Decide whether the redemption option affects anything here.\n\n**Draft Amortization Schedule.** This shows what was posted, so compare it with your effective interest figures for entry 1. Its interest expense and discount amortization are the amounts in the ledger.\n\n**Email from Engagement Senior.** It sets the method, asks for Year 2 amounts, and says the Year 1 difference is material. Check whether Year 1 has been closed, because that decides which accounts entry 1 uses.",
       "followups": [
         "How does the effective interest method work?",
         "How are bond discounts shown on the balance sheet?",
-        "What records an interest payment on discount bonds?"
+        "How is an interest payment on discount bonds recorded?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     }
   ],
   "versions": {
-    "TBS-FAR-00037.tbs-concept": 1,
+    "TBS-FAR-00037.tbs-concept": 2,
     "TBS-FAR-00037.tbs-steps": 1,
-    "TBS-FAR-00037.tbs-exhibits": 1
+    "TBS-FAR-00037.tbs-exhibits": 2
   }
 }

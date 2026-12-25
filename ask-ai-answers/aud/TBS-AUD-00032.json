@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00032.tbs-steps.v1",
+      "id": "TBS-AUD-00032.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "Use the Evidence Obtained on Management's Plans to judge each plan.\n\n1. **Terminal, tractors, and staff (B2, B3, B4).** Each can be considered. The terminal has a signed, financed sale, the tractor order is cancelled and the fleet can last, and the layoff notices are delivered.\n2. **New equity (B5).** It is not probable of effective implementation, because no investor or term sheet exists.\n3. **Shareholder loan (B6).** It is not probable of effective implementation. The signed letter shows intent, but $150,000 of liquid assets cannot support a $1,500,000 loan.\n4. **Brokerage platform (B7).** It would not mitigate in time, since positive cash flow starts in Year 5.\n5. **Period end (B2 of the second table).** Add one year to March 20, Year 3, the date the statements are available to be issued: March 20, Year 4.\n6. **Cash from usable plans (B3).** Add the terminal proceeds, the tractor purchases avoided, and the salary savings: $2,600,000 + $1,900,000 + $700,000 = $5,200,000.\n7. **Conclusion (B4).** Substantial doubt remains, because $5,200,000 falls short of the $5,600,000 shortfall.\n8. **Adequate disclosure (B5).** Give an unmodified opinion with a separate section on substantial doubt, because Note 1 tells the story properly.\n9. **Omitted statement (B6).** Give a qualified opinion, because the omission is a GAAP departure that is material but not pervasive.",
+      "text": "Use the Evidence Obtained on Management's Plans to judge each plan.\n\n1. **Terminal, tractors, and staff (B2, B3, B4).** Each can be considered. The terminal has a signed, financed sale, the tractor order is cancelled and the fleet can last, and the layoff notices are delivered.\n2. **New equity (B5).** It is not probable of effective implementation, because no investor or term sheet exists.\n3. **Shareholder loan (B6).** It is not probable of effective implementation. The signed letter shows intent, but $150,000 of liquid assets cannot support a $1,500,000 loan.\n4. **Brokerage platform (B7).** It would not mitigate in time, since positive cash flow starts in Year 5.\n5. **Period end (B2 of the second table).** Add one year to March 20, Year 3, the date the statements are available to be issued: March 20, Year 4.\n6. **Cash from usable plans (B3).** Add the terminal proceeds, the tractor purchases avoided, and the salary savings: $2,600,000 + $1,900,000 + $700,000 = $5,200,000.\n7. **Conclusion (B4).** Substantial doubt remains, because $5,200,000 falls short of the $5,600,000 shortfall.\n8. **Adequate disclosure (B5).** Give an unmodified opinion with a separate section on substantial doubt. Note 1 describes the conditions and the plans and states that substantial doubt exists, so the disclosure is adequate.\n9. **Omitted statement (B6).** Give a qualified opinion, because the omission is a GAAP departure that is material but not pervasive.",
       "followups": [
         "What changes if the omission were pervasive?",
         "Why isn't an emphasis-of-matter paragraph used here?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00032.tbs-exhibits.v1",
+      "id": "TBS-AUD-00032.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Selected Financial Information.** This shows why substantial doubt arose, which the task already concludes. You need no figures from it for the responses, so skim it.\n\n**Management's Going Concern Memo.** Use each plan's amount and timing, the $5,600,000 shortfall, and the forecast's end date. Decide which plans you can accept before adding any amounts. Do not rely on management's own conclusion.\n\n**Evidence Obtained on Management's Plans.** This drives Part 1. For each plan, ask whether the evidence makes it probable that it will happen. For the shareholder, check ability as well as intent. Then compare each plan's cash timing, shown in the memo, with the look-ahead period.",
+      "text": "**Selected Financial Information.** This shows why substantial doubt arose, which the task already concludes. You need no figures from it for the responses, so skim it.\n\n**Management's Going Concern Memo.** Use each plan's amount and timing and the $5,600,000 shortfall. The forecast's end date is management's choice, so work out the look-ahead period yourself from the date the statements are available to be issued, which the task gives. Decide which plans you can accept before adding any amounts. Do not rely on management's own conclusion.\n\n**Evidence Obtained on Management's Plans.** This drives Part 1. For each plan, ask whether the evidence makes it probable that it will happen. For the shareholder, check ability as well as intent. Then compare each plan's cash timing, shown in the memo, with the look-ahead period.",
       "followups": [
         "What makes a management plan probable of implementation?",
         "How long is the look-ahead period under U.S. GAAP?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00032.tbs-concept": 1,
-    "TBS-AUD-00032.tbs-steps": 1,
-    "TBS-AUD-00032.tbs-exhibits": 1
+    "TBS-AUD-00032.tbs-steps": 2,
+    "TBS-AUD-00032.tbs-exhibits": 2
   }
 }

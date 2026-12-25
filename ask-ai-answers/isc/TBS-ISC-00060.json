@@ -3,16 +3,16 @@
   "hash": "89e3e0b83d56",
   "answers": [
     {
-      "id": "TBS-ISC-00060.tbs-concept.v1",
+      "id": "TBS-ISC-00060.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "What a service auditor does with a matter depends on when it happened, when it was learned, and whether it affects the period covered.\n\n- **Changes during the period.** A Type 2 description must give significant changes, with the date and the controls before and after.\n- **Subsequent events.** Those learned before the report date may affect the opinions, or only need disclosure if they arose afterward.\n- **Facts learned after the report date.** Consider whether the report would have changed.\n- **Representations.** They are dated as of the report date. Refusing one limits the scope.\n\nHere, place each matter on the timeline first. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
+      "text": "What a service auditor does with a matter depends on when it happened, when it was learned, and whether it affects the period covered.\n\n- **Changes during the period.** A Type 2 description must give significant changes, with the date and the controls before and after.\n- **Subsequent events.** News learned before the report date about conditions during the period may affect the description and the opinions. A condition that arose after the period does not affect the opinions, but it is disclosed if users would otherwise be misled.\n- **Facts learned after the report date.** The service auditor asks management about them and decides whether the issued report would have been different.\n- **Representations.** They are dated as of the report date. Refusing to give one is a scope limitation.\n\nHere, place each matter on the timeline first. See [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts).",
       "followups": [
         "What makes a change to a system significant?",
-        "What are subsequently discovered facts?",
+        "How are users told that an issued report was wrong?",
         "How does the inclusive method work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00060.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00060.tbs-concept": 1,
+    "TBS-ISC-00060.tbs-concept": 2,
     "TBS-ISC-00060.tbs-steps": 1,
     "TBS-ISC-00060.tbs-exhibits": 1
   }

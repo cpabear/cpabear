@@ -3,9 +3,9 @@
   "hash": "77ebc87376f2",
   "answers": [
     {
-      "id": "TBS-AUD-00003.tbs-concept.v1",
+      "id": "TBS-AUD-00003.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "An audit engagement letter records terms that GAAS and the AICPA Code allow the firm to agree to.\n\n- **Objective.** Reasonable assurance, which is high but not absolute, that the statements are free from material misstatement. It includes an opinion.\n- **Management's responsibilities.** The statements under the applicable framework, the related internal control, full access to information and people, and written representations.\n- **Limits.** The auditor cannot promise a particular opinion, or give assurance on internal control when it only audits the statements.\n- **Fees.** A fee contingent on an outcome is banned for an audit client.\n\nMarlowe is a nonissuer with a first-year audit, so the letter must follow GAAS, not PCAOB standards. See [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
+      "text": "An audit engagement letter records terms that GAAS and the AICPA Code allow the firm to agree to.\n\n- **Objective.** An audit gives reasonable assurance, which is high but not absolute, that the statements are free from material misstatement. It ends in a report with the auditor's opinion.\n- **Management's responsibilities.** Management must agree that it is responsible for the statements under the applicable framework and for the related internal control. It must also give the auditor full access to information and people, and written representations.\n- **Limits.** The auditor cannot promise a particular opinion, or give assurance on internal control when it only audits the statements.\n- **Fees.** A fee contingent on an outcome is banned for an audit client.\n\nMarlowe is a nonissuer whose bank and board have asked for special terms, so test each passage against what GAAS and the Code allow. See [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
       "followups": [
         "What are the preconditions for an audit?",
         "Why can't an audit give absolute assurance?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00003.tbs-exhibits.v1",
+      "id": "TBS-AUD-00003.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Acceptance Notes.** Check the passages on auditing standards and the financial reporting framework against the entity description and the reason for the audit. Check the fee passage against the fee line, which shows the amount and billing terms agreed with the CFO. Check the timing sentence against the timing line. Governance explains who the letter goes to. The predecessor inquiries are complete, so they change no passage.\n\n**Email from CFO.** Each of the three requests shows up in the draft. Compare the request about a bank letter, the request about the opinion, and the fee idea with the matching passages. Test each against what GAAS and the AICPA Code allow, not against what the bank or board wants. For the other passages, rely on the required contents of an engagement letter.",
+      "text": "**Engagement Acceptance Notes.** Check the passages on auditing standards and the financial reporting framework against the entity description and the reason for the audit. Check the fee passage against the fee line, which shows the amount and billing terms agreed with the CFO. The timing and governance lines match parts of the letter that are not underlined, and the predecessor inquiries are complete, so none of them changes a passage.\n\n**Email from CFO.** Each of the three requests shows up in the draft. Compare the request about a bank letter, the request about the opinion, and the fee idea with the matching passages. Test each against what GAAS and the AICPA Code allow, not against what the bank or board wants. For the other passages, rely on the required contents of an engagement letter.",
       "followups": [
         "What must an audit engagement letter contain?",
         "Which standards govern audits of nonissuers?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00003.tbs-concept": 1,
+    "TBS-AUD-00003.tbs-concept": 2,
     "TBS-AUD-00003.tbs-steps": 1,
-    "TBS-AUD-00003.tbs-exhibits": 1
+    "TBS-AUD-00003.tbs-exhibits": 2
   }
 }

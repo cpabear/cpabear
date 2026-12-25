@@ -3,9 +3,9 @@
   "hash": "844881d10bdf",
   "answers": [
     {
-      "id": "TBS-AUD-00025.tbs-concept.v1",
+      "id": "TBS-AUD-00025.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Monetary unit sampling selects dollars, so larger balances are more likely to be picked, and it estimates the most the population could be overstated.\n\n- **Sizing.** Expected misstatement, times an expansion factor, reduces the room left under tolerable misstatement.\n- **Projection.** A balance at or above the interval is taken at its actual misstatement. A smaller one is projected using its tainting, the misstated share of the balance.\n- **Upper limit.** Add projected misstatement, basic precision, and an incremental allowance.\n- **Decision.** Compare the upper limit, not the projection, with tolerable misstatement.\n\nWrenfield's three overstatements feed those last steps. See [Evaluating a PPS Sample](/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample).",
+      "text": "Monetary unit sampling selects dollars, so larger balances are more likely to be picked, and it estimates the most the population could be overstated.\n\n- **Sizing.** Expected misstatement, times an expansion factor, reduces the room left under tolerable misstatement, so the sample must be larger.\n- **Projection.** A balance at or above the interval is taken at its actual misstatement. A smaller one is projected using its tainting, the misstated share of the balance.\n- **Upper limit.** Add the projected misstatement and two allowances for sampling risk. Basic precision is needed even when no misstatement is found. The incremental allowance grows with the misstatements found in the smaller balances.\n- **Decision.** Compare the upper limit, not the projection, with tolerable misstatement.\n\nWrenfield's three overstatements feed those last steps. See [Evaluating a PPS Sample](/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample).",
       "followups": [
         "Why are larger balances more likely to be selected?",
         "What is tainting?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00025.tbs-steps.v1",
+      "id": "TBS-AUD-00025.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sample size (first table, B2).** Divide the population times the factor by tolerable misstatement less expanded expected misstatement: $4,200,000 × 3.00 ÷ ($150,000 - $15,000 × 1.6) = 100.\n2. **Interval (B3).** To get the interval, spread the population evenly over the selections: $4,200,000 ÷ 100 = $42,000.\n3. **Pellham (second table, B2).** Its $60,000 balance exceeds the interval, so use the actual $6,000 misstatement.\n4. **Oakridge (B3).** The balance is under the interval, so find the share misstated: $3,000 ÷ $12,000 = 25%. Apply it to the interval: 25% × $42,000 = $10,500.\n5. **Marsh Valley (B4).** Find the share of this small balance that is misstated, $840 ÷ $8,400 = 10%, and apply it: 10% × $42,000 = $4,200.\n6. **Basic precision (B5).** Even with no misstatements, the team needs an allowance for sampling risk: 3.00 × $42,000 = $126,000.\n7. **Incremental allowance (B6).** Only the smaller balances count, largest projection first. Each factor increase, less 1, is 0.75 and 0.55: $10,500 × 0.75 = $7,875 and $4,200 × 0.55 = $2,310, totaling $10,185.\n8. **Upper limit (B7).** First total the three projected misstatements: $6,000 + $10,500 + $4,200 = $20,700. Then add both allowances: $20,700 + $126,000 + $10,185 = $156,885.\n9. **Conclusion (third table, B2).** $156,885 exceeds $150,000 tolerable misstatement: The upper misstatement limit exceeds tolerable misstatement, so the balance may be materially misstated.",
+      "text": "1. **Sample size (first table, B2).** Multiply the population by the 3.00 reliability factor. Divide by tolerable misstatement less expected misstatement times the 1.6 expansion factor: $4,200,000 × 3.00 ÷ ($150,000 - $15,000 × 1.6) = 100.\n2. **Interval (B3).** To get the interval, spread the population evenly over the selections: $4,200,000 ÷ 100 = $42,000.\n3. **Pellham (second table, B2).** Its $60,000 balance exceeds the interval, so use the actual $6,000 misstatement.\n4. **Oakridge (B3).** The balance is under the interval, so find the share misstated: $3,000 ÷ $12,000 = 25%. Apply it to the interval: 25% × $42,000 = $10,500.\n5. **Marsh Valley (B4).** Find the share of this small balance that is misstated, $840 ÷ $8,400 = 10%, and apply it: 10% × $42,000 = $4,200.\n6. **Basic precision (B5).** Even with no misstatements, the team needs an allowance for sampling risk: 3.00 × $42,000 = $126,000.\n7. **Incremental allowance (B6).** Only the smaller balances count, largest projection first. Multiply each by the increase in the reliability factor, less 1. Oakridge: 4.75 - 3.00 - 1 = 0.75, and $10,500 × 0.75 = $7,875. Marsh Valley: 6.30 - 4.75 - 1 = 0.55, and $4,200 × 0.55 = $2,310. The total is $10,185.\n8. **Upper limit (B7).** First total the three projected misstatements: $6,000 + $10,500 + $4,200 = $20,700. Then add both allowances: $20,700 + $126,000 + $10,185 = $156,885.\n9. **Conclusion (third table, B2).** $156,885 exceeds $150,000 tolerable misstatement: The upper misstatement limit exceeds tolerable misstatement, so the balance may be materially misstated.",
       "followups": [
         "Why does Pellham get no incremental allowance?",
         "What can the team do after this result?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00025.tbs-concept": 1,
-    "TBS-AUD-00025.tbs-steps": 1,
+    "TBS-AUD-00025.tbs-concept": 2,
+    "TBS-AUD-00025.tbs-steps": 2,
     "TBS-AUD-00025.tbs-exhibits": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "9602fad98301",
   "answers": [
     {
-      "id": "TBS-REG-00053.tbs-concept.v1",
+      "id": "TBS-REG-00053.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Two tests apply: who controls a worker, and who receives a foreign payment and why.\n\n- **Employees.** Control over what is done and how makes a worker an employee, whatever the contract says. Some workers are treated by statute, such as certain traveling salespeople and direct sellers.\n- **Bribes.** The FCPA bars payments to foreign officials, parties, or candidates to win or keep business, even through an agent.\n- **Exceptions and defenses.** Small payments to speed routine, nondiscretionary action are allowed. So are payments lawful under written foreign law, and reasonable, bona fide promotional expenses.\n- **Accounting provisions.** Books, records, and internal control rules apply only to issuers.\n\nKestrel is privately held, which matters for that last rule. See [Anti-Bribery Provisions](/reg/business-law/government-regulation-of-business#anti-bribery-provisions).",
+      "text": "Two tests apply: who controls a worker, and who receives a foreign payment and why.\n\n- **Employees.** Control over what is done and how makes a worker an employee, whatever the contract says.\n- **Workers classed by statute.** Certain full-time traveling salespeople are statutory employees: FICA is withheld, but not income tax. Direct sellers paid on sales under a written contract are statutory nonemployees, with no withholding.\n- **Bribes.** The FCPA bars payments to foreign officials, parties, or candidates to win or keep business, even through an agent.\n- **Exceptions and defenses.** Small payments to speed routine, nondiscretionary action are allowed. So are payments lawful under written foreign law, and reasonable, bona fide promotional expenses.\n- **Accounting provisions.** Books, records, and internal control rules apply only to issuers.\n\nKestrel is privately held, which matters for that last rule. See [Anti-Bribery Provisions](/reg/business-law/government-regulation-of-business#anti-bribery-provisions).",
       "followups": [
         "What factors show control over a worker?",
         "Who counts as a foreign official?",
         "What is a domestic concern under the FCPA?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00053.tbs-steps.v1",
+      "id": "TBS-REG-00053.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Marisol (first table, B2).** Kestrel sets her shift, trains her, supplies equipment, and pays by the hour with no end date. She is an employee despite the contract, with income tax and FICA withheld and a W-2.\n2. **Devin (B3).** A one-day job with his own studio and methods makes him a contractor. $1,500 is below $2,000, so no 1099-NEC.\n3. **Harper (B4).** Own schedule, equipment, expenses, and clients make a contractor. $18,000 requires a 1099-NEC, with no withholding.\n4. **Rafael (B5).** He is a full-time traveling salesperson selling to retailers for resale, with no substantial investment beyond his car. He is a statutory employee: withhold FICA only, and issue a W-2.\n5. **Tanya (B6).** She sells in homes, is paid on sales, and has the required written contract. She is a statutory nonemployee, with no withholding and a 1099-NEC.\n6. **Customs clerk (second table, B2).** Processing qualified papers is routine, so this is a permitted facilitating payment.\n7. **Oil company director (B3).** A government-owned company's employees are foreign officials. Using an agent does not help, so it violates.\n8. **Retail manager (B4).** A private company's manager is not a foreign official, so it is outside these provisions.\n9. **Ministry engineers (B5).** Economy travel for a plant demonstration is a bona fide promotional expenditure defense.\n10. **Trade official (B6).** A discretionary license is not routine, and custom is not written law. It violates.\n11. **Books and records (third table, B2).** Answer No, because they apply only to issuers, and Kestrel is privately held.",
+      "text": "1. **Marisol (first table, B2).** Kestrel sets her shift, trains her, supplies equipment, and pays by the hour with no end date. She is an employee despite the contract, with income tax and FICA withheld and a W-2.\n2. **Devin (B3).** A one-day job with his own studio and methods makes him a contractor. $1,500 is below $2,000, so no 1099-NEC.\n3. **Harper (B4).** Harper sets her own schedule, uses her own equipment, pays her own expenses, and has other clients, so she is an independent contractor. Kestrel withholds nothing. Her $18,000 is over the $2,000 threshold, so a 1099-NEC is required.\n4. **Rafael (B5).** He is a full-time traveling salesperson selling to retailers for resale, with no substantial investment beyond his car. He is a statutory employee: withhold FICA only, and issue a W-2.\n5. **Tanya (B6).** She sells in homes, is paid on sales, and has the required written contract. She is a statutory nonemployee, with no withholding and a 1099-NEC.\n6. **Customs clerk (second table, B2).** Processing qualified papers is routine, so this is a permitted facilitating payment.\n7. **Oil company director (B3).** A government-owned company's employees are foreign officials, and this payment was made to win a contract. Paying through an agent does not help, because Kestrel's manager knew the money would be passed on. It violates the anti-bribery provisions.\n8. **Retail manager (B4).** A private company's manager is not a foreign official, so it is outside these provisions.\n9. **Ministry engineers (B5).** Economy travel for a plant demonstration is a bona fide promotional expenditure defense.\n10. **Trade official (B6).** The official chooses who gets a license, so the payment buys a decision and does not just speed up routine work. Local custom is no defense, because only a written law of the country counts. It violates the anti-bribery provisions.\n11. **Books and records (third table, B2).** Answer No, because they apply only to issuers, and Kestrel is privately held.",
       "followups": [
         "What is a facilitating payment?",
         "How do statutory employees differ from common law employees?",
         "Can a commercial bribe break other laws?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00053.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00053.tbs-concept": 1,
-    "TBS-REG-00053.tbs-steps": 1,
+    "TBS-REG-00053.tbs-concept": 2,
+    "TBS-REG-00053.tbs-steps": 2,
     "TBS-REG-00053.tbs-exhibits": 1
   }
 }

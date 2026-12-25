@@ -3,9 +3,9 @@
   "hash": "bfc679397393",
   "answers": [
     {
-      "id": "TBS-AUD-00058.tbs-concept.v1",
+      "id": "TBS-AUD-00058.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "When inventory is counted before year end, the auditor must connect the count to the year-end balance.\n\n- **Test counts.** Floor to tag tests completeness. Tag to floor tests existence.\n- **Cutoff.** Record the last receiving and shipping documents.\n- **Ownership.** Consignors own consigned goods, wherever they sit. Goods held elsewhere need evidence.\n- **Valuation.** Counting does not show that old or discontinued goods are worth their cost.\n- **Rollforward.** Start with the count, add purchases, subtract cost of sales, and investigate differences beyond the planned threshold.\n\nAlder Creek counted two months early, so each link matters. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
+      "text": "When inventory is counted before year end, the auditor must connect the count to the year-end balance.\n\n- **Test counts.** Tracing goods on the floor to the tags tests completeness. Finding the goods behind a sample of tags tests existence.\n- **Cutoff.** The auditor records the last receiving and shipping documents used before the count.\n- **Ownership.** Consignors own consigned goods, wherever they sit. For goods that others hold, the auditor needs evidence that they exist, usually a confirmation.\n- **Valuation.** Counting does not show that old or discontinued goods are worth their cost.\n- **Rollforward.** Start with the count, add purchases, subtract cost of sales, and investigate differences beyond the planned threshold.\n\nAlder Creek counted two months early, so each link matters. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
       "followups": [
         "When can inventory be counted before year end?",
         "How is inventory held by others audited?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00058.tbs-steps.v1",
+      "id": "TBS-AUD-00058.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Period after the count.** Replace the claim that no work is needed. Say you will obtain evidence that changes through December 31 were properly recorded.\n2. **Floor to tag.** Keep the original text, because tracing goods to tags tests completeness.\n3. **Tag to floor.** Change to existence, since it shows recorded items are there. Tags carry no prices.\n4. **Cutoff.** Record RR-8841 and BL-22917, the last receiving and shipping documents, because cutoff follows the movement of goods.\n5. **Verdant goods.** Say they were properly excluded, because Verdant owns them.\n6. **Pinecrest goods.** Include them, since Alder Creek owns them, and confirm quantities and condition.\n7. **Fertilizer.** Inquire and evaluate a write-down to net realizable value.\n8. **Expected balance.** Keep the original figure. With a 30% margin, cost of sales is 70% of sales: $2,300,000 × 70% = $1,610,000. Count plus purchases less that cost is $3,860,000 + $1,420,000 - $1,610,000 = $3,670,000.\n9. **Difference.** Change the ending to say you will investigate. The records exceed the expected balance by $3,742,000 - $3,670,000 = $72,000, more than the $30,000 the audit plan allows.\n10. **Conclusion.** Delete the text, since observing an earlier count cannot show that year-end inventory is fairly stated.",
+      "text": "1. **Period after the count.** Replace the claim that no work is needed. Say you will obtain evidence that changes through December 31 were properly recorded.\n2. **Floor to tag.** Keep the original text, because tracing goods to tags tests completeness.\n3. **Tag to floor.** Change to existence, since finding the goods behind a tag shows that what was recorded is there. The tags show quantities, not prices, so this test says nothing about pricing.\n4. **Cutoff.** Record RR-8841 and BL-22917, the last receiving and shipping documents, because cutoff follows the movement of goods.\n5. **Verdant goods.** Say they were properly excluded, because Verdant owns them.\n6. **Pinecrest goods.** Include them, since Alder Creek owns them, and confirm their quantities and condition with Pinecrest.\n7. **Fertilizer.** The product is discontinued and past its best-by date, and counting it does not show that it is worth its cost. Inquire of management and evaluate a write-down to net realizable value.\n8. **Expected balance.** Keep the original figure. With a 30% margin, cost of sales is 70% of sales: $2,300,000 × 70% = $1,610,000. Count plus purchases less that cost is $3,860,000 + $1,420,000 - $1,610,000 = $3,670,000.\n9. **Difference.** Change the ending to say you will investigate. The records exceed the expected balance by $3,742,000 - $3,670,000 = $72,000, more than the $30,000 the audit plan allows.\n10. **Conclusion.** Delete the text, since observing an earlier count cannot show that year-end inventory is fairly stated.",
       "followups": [
         "Why not compare the difference with performance materiality?",
         "How does gross margin give cost of sales?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00058.tbs-concept": 1,
-    "TBS-AUD-00058.tbs-steps": 1,
+    "TBS-AUD-00058.tbs-concept": 2,
+    "TBS-AUD-00058.tbs-steps": 2,
     "TBS-AUD-00058.tbs-exhibits": 1
   }
 }

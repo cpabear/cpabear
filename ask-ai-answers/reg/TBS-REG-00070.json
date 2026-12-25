@@ -3,16 +3,16 @@
   "hash": "72ed76354dec",
   "answers": [
     {
-      "id": "TBS-REG-00070.tbs-concept.v1",
+      "id": "TBS-REG-00070.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partnership separates what it deducts in ordinary income from items partners treat themselves, and payments to partners follow their own rules.\n\n- **Guaranteed payments.** Fixed payments for services or capital, regardless of income, are deductible by the partnership. Partner health premiums count as payments for services.\n- **Separately stated.** Portfolio income, capital and Section 1231 items, and contributions.\n- **Self-employment.** General partners include their ordinary income and service payments. A limited partner's share of income is excluded.\n- **Distributions.** They are not deductions.\n\nHere, read the agreement to classify each payment before fixing the draft. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "text": "A partnership separates what it deducts in ordinary income from items partners treat themselves, and payments to partners follow their own rules.\n\n- **Guaranteed payments.** Fixed payments for services or capital, regardless of income, are deductible by the partnership. Partner health premiums count as payments for services.\n- **Separately stated.** Portfolio income, capital and Section 1231 items, and contributions stay out of ordinary income and pass to each partner on their own lines.\n- **Self-employment.** General partners include their ordinary income and service payments. A limited partner's share of income is excluded, and so is a payment for the use of capital.\n- **Distributions.** They are not deductions.\n\nHere, read the agreement to classify each payment before fixing the draft. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
       "followups": [
         "What makes a payment guaranteed?",
         "Why are contributions separately stated?",
         "How do nondeductible expenses affect partner basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00070.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00070.tbs-concept": 1,
+    "TBS-REG-00070.tbs-concept": 2,
     "TBS-REG-00070.tbs-steps": 1,
     "TBS-REG-00070.tbs-exhibits": 1
   }

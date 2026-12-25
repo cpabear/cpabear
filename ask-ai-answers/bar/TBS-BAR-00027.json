@@ -3,16 +3,16 @@
   "hash": "7615458729f3",
   "answers": [
     {
-      "id": "TBS-BAR-00027.tbs-concept.v1",
+      "id": "TBS-BAR-00027.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Research and development (R&D) costs are generally expensed as they are incurred. The task turns on what counts as R&D and when a cost waits.\n\n- **Alternative future use.** Equipment or purchased assets with another use are capitalized, and their depreciation on research is R&D expense. Without one, they are expensed at once.\n- **Advance payments.** A nonrefundable payment for future research is deferred and expensed as the work is performed.\n- **Work for others.** Research done under contract for another party that owns the results is not the company's R&D.\n- **Exclusions.** Routine quality control and market research are not R&D.\n\nPellucid charged all of these to one account, so each needs its own test. See [Costs Included in R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-included-in-rd).",
+      "text": "Research and development (R&D) costs are generally expensed as they are incurred. The task turns on what counts as R&D and in which year its cost becomes an expense.\n\n- **Alternative future use.** Equipment or purchased assets with another use are capitalized, and their depreciation while they are used in research is R&D expense. Without one, they are expensed at once.\n- **Advance payments.** A nonrefundable payment for future research is deferred and expensed as the work is performed.\n- **Work for others.** Research done under contract for another party that owns the results is not the company's R&D.\n- **Exclusions.** Routine quality control and market research are not R&D.\n\nPellucid charged all of these to one account, so each needs its own test. See [Costs Included in R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-included-in-rd).",
       "followups": [
         "What does alternative future use mean?",
         "How is acquired in-process R&D treated in a business combination?",
         "Why are nonrefundable advance payments deferred?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00027.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00027.tbs-concept": 1,
+    "TBS-BAR-00027.tbs-concept": 2,
     "TBS-BAR-00027.tbs-steps": 1,
     "TBS-BAR-00027.tbs-exhibits": 1
   }

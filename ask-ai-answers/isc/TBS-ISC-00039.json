@@ -3,16 +3,16 @@
   "hash": "8fa9054da098",
   "answers": [
     {
-      "id": "TBS-ISC-00039.tbs-concept.v1",
+      "id": "TBS-ISC-00039.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Testing whether an entity followed its incident response plan means comparing each recorded action with the plan's own requirement, using the evidence and not the draft's opinion.\n\n- **Severity.** The plan's definitions set the level, and the level sets the containment deadline.\n- **Clocks.** Each deadline runs from a named event, such as classification, declaration, or closure.\n- **Out-of-band communication.** Any sign that an attacker can access email or chat moves the team elsewhere.\n- **Evidence.** Capture memory and disk images before disconnecting, with hashes and chain of custody.\n- **Scope.** A compliance section reports compliance, not unrelated decisions.\n\nCheck every passage against the timeline, the plan and the evidence log. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "text": "Testing whether an entity followed its incident response plan means comparing each recorded action with the plan's own requirement, using the evidence and not the draft's opinion.\n\n- **Severity.** The plan's definitions set the level, and the level sets the containment deadline.\n- **Clocks.** Each deadline runs from a named event, such as classification, declaration, or closure.\n- **Out-of-band communication.** Any sign that an attacker can access email or chat moves the team to a separate channel that the attacker cannot read.\n- **Evidence.** Capture memory and disk images before disconnecting, with hashes and chain of custody.\n- **Scope.** A compliance section reports compliance, not unrelated decisions.\n\nCheck every passage against the timeline, the plan and the evidence log. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
       "followups": [
-        "What is an out-of-band communication channel?",
+        "What does recording a hash prove about evidence?",
         "Why does chain of custody matter?",
-        "When does a plan's notification clock start?"
+        "Why does a plan set shorter deadlines for severe incidents?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00039.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00039.tbs-concept": 1,
+    "TBS-ISC-00039.tbs-concept": 2,
     "TBS-ISC-00039.tbs-steps": 1,
     "TBS-ISC-00039.tbs-exhibits": 1
   }

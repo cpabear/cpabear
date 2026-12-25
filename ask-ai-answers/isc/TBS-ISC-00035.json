@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-ISC-00035.tbs-steps.v1",
+      "id": "TBS-ISC-00035.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Patient spreadsheet (B2).** Restricted, because Standard DS-1 counts names with diagnosis codes or record numbers as protected health information.\n2. **Draft financial statements (B3).** Confidential, because DS-1 lists unreleased financial results as Confidential information.\n3. **Training schedule (B4).** Internal, because it is for the workforce and disclosure would cause minor harm.\n4. **Services agreement (B5).** Confidential, because DS-1 lists client contracts and fee terms there.\n5. **Web upload (second table, B2).** Network DLP could not read the encrypted web traffic, since TLS inspection was off. Endpoint DLP does not check uploads.\n6. **Zip file (B3).** The gateway could not open the protected attachment, so it delivered it uninspected.\n7. **Diagnosis spreadsheet (B4).** No DLP rule covers this data, because the active rules look only for Social Security and card numbers.\n8. **Scanned list (B5).** The data was in an image, which the DLP tools do not read.\n9. **Claims file (B6).** The transfer used the approved channel, which policy permits. DS-1 allows Restricted data to go to insurers by SFTP.",
+      "text": "1. **Patient spreadsheet (B2).** Restricted, because Standard DS-1 counts names with diagnosis codes or record numbers as protected health information.\n2. **Draft financial statements (B3).** Confidential, because DS-1 lists unreleased financial results as Confidential information.\n3. **Training schedule (B4).** Internal, because it is for the workforce and disclosure would cause minor harm.\n4. **Services agreement (B5).** Confidential, because DS-1 lists client contracts and fee terms there.\n5. **Web upload (second table, B2).** Network DLP could not read the encrypted web traffic, since TLS inspection was off. Endpoint DLP does not check uploads.\n6. **Zip file (B3).** The gateway could not open the protected attachment, so it delivered it uninspected.\n7. **Diagnosis spreadsheet (B4).** No DLP rule covers this data, because the active rules look only for Social Security and card numbers.\n8. **Scanned list (B5).** The data was in an image, which the DLP tools do not read. None of them uses optical character recognition, so the 60 numbers in the PDF were only a picture to the gateway.\n9. **Claims file (B6).** The transfer used the approved channel, which policy permits. DS-1 allows Restricted data to go to insurers by SFTP.",
       "followups": [
         "How could Quillon catch protected attachments?",
         "What new DLP rule would catch diagnosis data?",
-        "Why did endpoint DLP miss the web upload?"
+        "Would turning on TLS inspection have stopped E-1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00035.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-ISC-00035.tbs-concept": 1,
-    "TBS-ISC-00035.tbs-steps": 1,
+    "TBS-ISC-00035.tbs-steps": 2,
     "TBS-ISC-00035.tbs-exhibits": 1
   }
 }

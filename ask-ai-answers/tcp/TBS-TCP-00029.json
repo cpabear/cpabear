@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00029.tbs-steps.v1",
+      "id": "TBS-TCP-00029.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Riverbend (first table, B2).** Holdings owns 85%, so it is a member and all of its income is included.\n2. **Tidewater (B3).** At 70% it is not a member, and its dividend gets a dividends-received deduction.\n3. **Inventory (second table, B2).** Foods' profit is $100,000, and 30% is still on hand, so enter -30,000.\n4. **Equipment (B3).** Holdings reports only $8,000 of its $40,000 gain this year, matching the extra depreciation. Enter -32,000.\n5. **Interest and dividend (B4, B5).** The $20,000 income and expense offset, so enter 0. Remove the Foods dividend, -150,000.\n6. **Capital gain (B6).** Add the deferred $50,000 and Holdings' own $30,000 land gain, less the $20,000 stock loss: $60,000.\n7. **Contributions (B7).** Income before this deduction and the dividends deduction is $1,330,000. The $55,000 given, less the 1% floor of $13,300, is $41,700, within the 10% cap.\n8. **Dividends-received deduction (B8).** Holdings owns 70% of the payer, which gives a 65% deduction on its dividend: 65% × $80,000 = $52,000.\n9. **Consolidated taxable income (B9).** Start with the income before both deductions and subtract each one: $1,330,000 - $41,700 - $52,000 = $1,236,300.",
+      "text": "1. **Riverbend (first table, B2).** Holdings owns 85%, so it is a member and all of its income is included.\n2. **Tidewater (B3).** At 70% it is not a member, and its dividend gets a dividends-received deduction.\n3. **Inventory (second table, B2).** Foods' profit is $400,000 - $300,000 = $100,000. The 30% still on hand has not left the group, so $30,000 of the profit is deferred: enter -30,000.\n4. **Equipment (B3).** Holdings reports only $8,000 of its $40,000 gain this year, matching the extra depreciation. The other $40,000 - $8,000 = $32,000 is deferred, so enter -32,000.\n5. **Interest and dividend (B4, B5).** The $20,000 income and expense offset, so enter 0. Remove the Foods dividend, -150,000.\n6. **Capital gain (B6).** Add the deferred $50,000 and Holdings' own $30,000 land gain, less the $20,000 stock loss: $60,000.\n7. **Contributions (B7).** Income before this deduction and the dividends deduction is the three members' income plus the amounts above: $902,000 + $420,000 + $160,000 - $30,000 - $32,000 - $150,000 + $60,000 = $1,330,000. The $55,000 given, less the 1% floor of $13,300, is $41,700, within the 10% cap.\n8. **Dividends-received deduction (B8).** Holdings owns 70% of the payer, which gives a 65% deduction on its dividend: 65% × $80,000 = $52,000.\n9. **Consolidated taxable income (B9).** Start with the income before both deductions and subtract each one: $1,330,000 - $41,700 - $52,000 = $1,236,300.",
       "followups": [
-        "How is adjusted taxable income for contributions built?",
+        "When will Foods' deferred inventory profit be taxed?",
         "Why does the land gain keep its character?",
         "What happens if the equipment leaves the group?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00029.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00029.tbs-concept": 1,
-    "TBS-TCP-00029.tbs-steps": 1,
+    "TBS-TCP-00029.tbs-steps": 2,
     "TBS-TCP-00029.tbs-exhibits": 1
   }
 }

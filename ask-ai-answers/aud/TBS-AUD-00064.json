@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00064.tbs-exhibits.v1",
+      "id": "TBS-AUD-00064.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Firm Methodology Excerpt.** This sets the rules for every part. Use step 1 for the widths, step 2 for where each estimate falls, and step 3 for the approach.\n\n**Significant Estimates.** For E-1 and E-2, use the amounts, units, rates, and claim cost, and use the reasonably possible rates, not management's, for the widths. Note the CFO's response to the Series 9 field claims. For E-3, note the range and payment date. Compare both materiality levels and the report date.\n\n**Retrospective Review.** Use the warranty row for the shortfall, and both rows to judge whether management's past estimates leaned one way. The sales growth and single shift change no answer.",
+      "text": "**Firm Methodology Excerpt.** This sets the rules for every part. Use step 1 for the widths, step 2 for where each estimate falls, and step 3 for the approach.\n\n**Significant Estimates.** For E-1 and E-2, use the amounts, units, rates, and claim cost, and use the reasonably possible rates, not management's, for the widths. Note the CFO's response to the Series 9 field claims. For E-3 and E-4, note the range, and for E-3 the payment date. Compare each width with both materiality levels, and the payment date with the report date.\n\n**Retrospective Review.** Use the warranty row for the shortfall, and both rows to judge whether management's past estimates leaned one way. The sales growth and single shift change no answer.",
       "followups": [
         "What is performance materiality used for here?",
         "How do later events help audit an estimate?",
@@ -42,6 +42,6 @@
   "versions": {
     "TBS-AUD-00064.tbs-concept": 1,
     "TBS-AUD-00064.tbs-steps": 1,
-    "TBS-AUD-00064.tbs-exhibits": 1
+    "TBS-AUD-00064.tbs-exhibits": 2
   }
 }

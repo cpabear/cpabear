@@ -3,28 +3,28 @@
   "hash": "285c5dba7f34",
   "answers": [
     {
-      "id": "TBS-ISC-00070.tbs-concept.v1",
+      "id": "TBS-ISC-00070.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A service auditor's opinion depends on what kind of problem was found, how far it spreads, and which opinion it touches.\n\n- **Misstatement or failure.** A material one confined to part of the report gives a qualified opinion. A pervasive one gives an adverse opinion.\n- **Missing evidence.** This is a scope limitation: qualified for possible effects, or a disclaimer if pervasive.\n- **Three opinions.** The description, the design, and the operating effectiveness are judged separately.\n- **Deviations.** One does not modify the opinion if the objective was still achieved.\n\nEllingham's matters are each judged alone.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "text": "A service auditor's opinion depends on what kind of problem was found, how far it spreads, and which opinion it touches.\n\n- **Misstatement or failure.** A material one confined to part of the report gives a qualified opinion. A pervasive one gives an adverse opinion.\n- **Missing evidence.** This is a scope limitation: qualified for possible effects, or a disclaimer if pervasive.\n- **Three opinions.** The description, the design, and the operating effectiveness are judged separately.\n- **Deviations.** A deviation does not modify the opinion if the control objective was still achieved.\n\nEllingham's matters are each judged alone.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
       "followups": [
         "What makes a matter pervasive?",
-        "How does a disclaimer differ from an adverse opinion?",
+        "When is an emphasis-of-matter paragraph allowed?",
         "Where are deviations reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00070.tbs-steps.v1",
+      "id": "TBS-ISC-00070.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **M-1 (first and second tables, B2).** Approvals were skipped on 5 of 40 disbursements, so CO3 failed. It is confined, so choose Qualified: except for the effects, on operating effectiveness.\n2. **M-2 (both tables, B3).** The description claims a control that never existed. It is confined to one control, so choose Qualified: except for the effects, on the description.\n3. **M-3 (first table, B4).** Failed access and change controls are material and pervasive. That gives an adverse opinion.\n4. **M-4 (first table, B5; second table, B4).** Destroyed approvals mean no evidence, but only for CO2. Qualify operating effectiveness for the possible effects.\n5. **M-5 (first table, B6).** One isolated error left CO1 achieved, so the opinion is unmodified.\n6. **M-6 (first table, B7).** Records for most objectives are gone, so the limitation is pervasive. Choose Disclaimer of opinion.\n7. **Explaining M-1 (third table, B2).** A modified opinion needs a paragraph immediately before it describing the reason.\n8. **Second approver (B3).** It started October 19, after the period, and is management's statement. Put it in Section V, which the opinion does not cover.\n9. **M-6 report (B4).** State that no opinion is expressed, do not describe the procedures performed, and identify any deficiencies found.",
+      "text": "1. **M-1 (first and second tables, B2).** Approvals were skipped on 5 of 40 disbursements, so CO3 failed. The failure is confined to that one objective, so choose Qualified: except for the effects, on operating effectiveness.\n2. **M-2 (both tables, B3).** The description claims a control that never existed. It is confined to one control, so choose Qualified: except for the effects, on the description.\n3. **M-3 (first table, B4).** Failed access and change controls are material and pervasive. That gives an adverse opinion.\n4. **M-4 (first table, B5; second table, B4).** Destroyed approvals mean no evidence, but only for CO2. Qualify operating effectiveness for the possible effects.\n5. **M-5 (first table, B6).** One isolated error left CO1 achieved, so the opinion is unmodified.\n6. **M-6 (first table, B7).** Records for most objectives are gone, so the limitation is pervasive. Choose Disclaimer of opinion.\n7. **Explaining M-1 (third table, B2).** A modified opinion needs a paragraph immediately before it describing the reason.\n8. **Second approver (B3).** It started October 19, after the period, and is management's statement. Put it in Section V, which the opinion does not cover.\n9. **M-6 report (B4).** State that no opinion is expressed, and identify any deficiencies found. Do not describe the procedures performed, because that could overshadow the disclaimer.",
       "followups": [
         "Why isn't M-2 an operating effectiveness problem?",
-        "Why omit procedures from a disclaimer?",
+        "Why isn't M-3 a disclaimer of opinion?",
         "What can Section V contain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00070.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00070.tbs-concept": 1,
-    "TBS-ISC-00070.tbs-steps": 1,
+    "TBS-ISC-00070.tbs-concept": 2,
+    "TBS-ISC-00070.tbs-steps": 2,
     "TBS-ISC-00070.tbs-exhibits": 1
   }
 }

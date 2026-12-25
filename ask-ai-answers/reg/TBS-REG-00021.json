@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00021.tbs-exhibits.v1",
+      "id": "TBS-REG-00021.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Brokerage Account Activity.** Use each sale's date and proceeds for the first table. Look for purchases of the same company within 30 days before or after each loss sale, and count the shares bought. Those purchases' costs start the second table. You can skip the Juniper dividend.\n\n**Lots Held at January 1, 2026.** This gives the cost and acquisition date of the lots sold, for gain or loss and for holding periods. Juniper was not sold.\n\n**Email from Marisol Vance.** Item 1 says which Cinder lot was sold. Item 2 reports an IRA purchase that is not in the brokerage activity; decide its effect on the Dunmore sale. Item 3 helps you decide whether Granary Hill matters to Arbor. Item 5's planned sale date shows why the holding periods matter.",
       "followups": [
-        "How long is the wash sale window?",
+        "What happens to a loss the wash sale rule disallows?",
         "Does an IRA purchase count as a repurchase?",
         "How is the holding period of stock counted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-REG-00021.tbs-concept": 1,
     "TBS-REG-00021.tbs-steps": 1,
-    "TBS-REG-00021.tbs-exhibits": 1
+    "TBS-REG-00021.tbs-exhibits": 2
   }
 }

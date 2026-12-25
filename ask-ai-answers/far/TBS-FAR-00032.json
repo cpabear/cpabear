@@ -15,11 +15,11 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00032.tbs-steps.v1",
+      "id": "TBS-FAR-00032.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Goodwill (B2).** The Acquisition Memo gives a $2,400,000 price for 30% of $6,000,000 book value, or $1,800,000. The $600,000 excess covers 30% of each fair value step-up: $240,000 buildings, $45,000 inventory, and $90,000 land. Goodwill is the remaining $225,000.\n2. **Year 1 earnings (B3).** Start with 30% × $900,000 = $270,000. Subtract building amortization, $240,000 ÷ 20 = $12,000, and the $45,000 inventory excess, since that inventory was sold. Goodwill is not amortized. The result is $213,000.\n3. **End of Year 1 (B4).** Add earnings to cost and subtract dividends of 30% × $300,000: $2,400,000 + $213,000 - $90,000 = $2,523,000.\n4. **Year 2 earnings (B5).** Start with 30% × $1,100,000 = $330,000 and subtract $12,000. Wexcombe's unsold profit is $60,000 × 40% = $24,000, and Ostrander's 30% share is $7,200. The result is $310,800.\n5. **OCI (B6).** Ostrander's share of the other comprehensive income is 30% × $50,000 = $15,000. It goes to Ostrander's own OCI, not to equity in earnings.\n6. **Dividend income (B7).** Enter 0, because the dividends are a return of the investment.\n7. **End of Year 2 (B8).** $2,523,000 + $310,800 + $15,000 - $120,000 = $2,728,800. The $2,950,000 valuation is ignored because the investment is not remeasured to fair value.",
+      "text": "1. **Goodwill (B2).** The Acquisition Memo gives a $2,400,000 price for 30% of $6,000,000 book value, or $1,800,000. The $600,000 excess covers 30% of each fair value step-up: $240,000 buildings, $45,000 inventory, and $90,000 land. Goodwill is the remaining $225,000.\n2. **Year 1 earnings (B3).** Start with 30% × $900,000 = $270,000. Subtract building amortization, $240,000 ÷ 20 = $12,000, and the $45,000 inventory excess, since that inventory was sold. Ostrander is a public business entity, so its goodwill is not amortized. The result is $213,000.\n3. **End of Year 1 (B4).** Add earnings to cost and subtract dividends of 30% × $300,000: $2,400,000 + $213,000 - $90,000 = $2,523,000.\n4. **Year 2 earnings (B5).** Start with 30% × $1,100,000 = $330,000 and subtract another $12,000 of building amortization. Wexcombe's profit on the packaging materials was $200,000 - $140,000 = $60,000, and 40% of them are unsold, so $24,000 of it is unrealized. Subtract Ostrander's 30% share, $7,200. The result is $310,800.\n5. **OCI (B6).** Ostrander's share of the other comprehensive income is 30% × $50,000 = $15,000. It goes to Ostrander's own OCI, not to equity in earnings.\n6. **Dividend income (B7).** Enter 0, because the dividends are a return of the investment.\n7. **End of Year 2 (B8).** Start with the Year 1 balance, add the Year 2 earnings and OCI share, and subtract dividends of 30% × $400,000: $2,523,000 + $310,800 + $15,000 - $120,000 = $2,728,800. The $2,950,000 valuation is ignored because the investment is not remeasured to fair value.",
       "followups": [
-        "Why is the inventory excess expensed in Year 1?",
+        "Which errors did the draft schedule make?",
         "When is the deferred intra-entity profit recognized?",
         "Why does OCI increase the investment account?"
       ],
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00032.tbs-concept": 1,
-    "TBS-FAR-00032.tbs-steps": 1,
+    "TBS-FAR-00032.tbs-steps": 2,
     "TBS-FAR-00032.tbs-exhibits": 1
   }
 }

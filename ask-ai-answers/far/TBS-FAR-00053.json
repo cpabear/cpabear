@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00053.tbs-steps.v1",
+      "id": "TBS-FAR-00053.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Cash (B2).** From the Development Office Notes, the $100,000 Pruitt gift is for a permanent endowment, so remove it from current cash: $418,000 - $100,000 = $318,000.\n2. **Board-designated (B4).** The board reserve fund can be spent by board vote, so report its $268,000 fair value here.\n3. **With donor restrictions (B5).** Add the Ferris and Lindqvist funds at fair value, the Pruitt gift, the unspent Abernathy gift, and the Corwin pledge: $684,000 + $371,000 + $100,000 + $45,000 + $60,000 = $1,260,000.\n4. **Undesignated (B3).** Subtract both other amounts from total net assets: $2,294,000 - $1,260,000 - $268,000 = $766,000.\n5. **Underwater (B6).** The Lindqvist fund is the only donor fund worth less than its required gift. The shortfall is $400,000 - $371,000 = $29,000.\n6. **Endowment gain and loss (second table, B2, B3).** Unappropriated gains and underwater losses both stay in Net assets with donor restrictions.\n7. **Merriam (B4, B5).** The matching requirement and right of release make the grant conditional. The advance is a Liability. The rest is Not recognized; disclosed in the notes.\n8. **Van and pledge (B6, B7).** The van was placed in service with no required period of use, so that gift is in Net assets without donor restrictions, undesignated. The Corwin pledge is due next year, which implies a time restriction: Net assets with donor restrictions.",
+      "text": "1. **Cash (B2).** From the Development Office Notes, the $100,000 Pruitt gift is for a permanent endowment, so remove it from current cash: $418,000 - $100,000 = $318,000.\n2. **Board-designated (B4).** The board reserve fund can be spent by board vote, so report its $268,000 fair value here.\n3. **With donor restrictions (B5).** Add the Ferris and Lindqvist funds at fair value, the Pruitt gift, the unspent Abernathy gift, and the Corwin pledge: $684,000 + $371,000 + $100,000 + $45,000 + $60,000 = $1,260,000.\n4. **Undesignated (B3).** Subtract both other amounts from total net assets: $2,294,000 - $1,260,000 - $268,000 = $766,000.\n5. **Underwater (B6).** The Lindqvist fund is the only donor fund worth less than its required gift. The shortfall is $400,000 - $371,000 = $29,000.\n6. **Endowment gain and loss (second table, B2, B3).** Unappropriated gains and underwater losses both stay in Net assets with donor restrictions.\n7. **Merriam (second table, B4, B5).** The matching requirement and right of release make the grant conditional. The advance is a Liability. The rest is Not recognized; disclosed in the notes.\n8. **Van and pledge (second table, B6, B7).** The van was placed in service with no required period of use, so that gift is in Net assets without donor restrictions, undesignated. The Corwin pledge is due next year, which implies a time restriction: Net assets with donor restrictions.",
       "followups": [
         "Why is the Abernathy balance still in current cash?",
         "What happens when Larkfield meets the matching requirement?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00053.tbs-concept": 1,
-    "TBS-FAR-00053.tbs-steps": 1,
+    "TBS-FAR-00053.tbs-steps": 2,
     "TBS-FAR-00053.tbs-exhibits": 1
   }
 }

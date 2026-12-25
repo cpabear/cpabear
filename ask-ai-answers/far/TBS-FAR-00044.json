@@ -3,21 +3,21 @@
   "hash": "b8464471cfb4",
   "answers": [
     {
-      "id": "TBS-FAR-00044.tbs-concept.v1",
+      "id": "TBS-FAR-00044.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "ASC 606 recognizes revenue for each distinct promise as Brightwater satisfies it.\n\n- **Performance obligations.** A promise is separate if it is distinct. Setup work that transfers nothing is not a promise. Shipping after control passes can be treated as a fulfillment cost.\n- **Transaction price.** Include variable amounts, such as a bonus, if a significant revenue reversal is probably not going to happen.\n- **Allocation.** Split the price in proportion to standalone selling prices.\n- **Timing.** An obligation is satisfied over time only if it meets a criterion. Otherwise it is satisfied when control passes.\n\nFor Delmont, decide which promises stand alone before allocating any price. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
+      "text": "ASC 606 recognizes revenue for each distinct promise as Brightwater satisfies it.\n\n- **Performance obligations.** A promise is separate if it is distinct. Setup work that transfers nothing is not a promise. Shipping after control passes can be treated as a fulfillment cost.\n- **Transaction price.** Include variable amounts, such as a bonus, if a significant revenue reversal is probably not going to happen.\n- **Allocation.** Split the price in proportion to standalone selling prices.\n- **Timing.** An obligation is satisfied over time if the customer uses the benefit as the seller performs, if the work improves an asset the customer controls, or if the asset has no other use to the seller, who has a right to payment for work done. Otherwise it is satisfied when control passes.\n\nFor Delmont, decide which promises stand alone before allocating any price. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
       "followups": [
         "What makes a promise distinct?",
-        "When is revenue recognized over time?",
+        "What are the five steps of revenue recognition?",
         "How is variable consideration estimated?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00044.tbs-steps.v1",
+      "id": "TBS-FAR-00044.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Unit (B2).** Others can install it, and installation does not modify it, so it is distinct. Title and risk pass at shipment, so it is a separate obligation satisfied at a point in time.\n2. **Survey and freight (B3, B6).** The survey delivers nothing to Delmont. Freight follows the transfer of control, and policy treats it as a cost. Neither is a separate performance obligation.\n3. **Installation and maintenance (B4, B5).** Each is distinct and satisfied over time. Installation enhances a unit Delmont already controls. Delmont consumes maintenance as it is provided.\n4. **Price (second table, B2).** From the Contract Summary and Memo on Pricing and Estimates, add the most likely incentive amount to the fixed price, since a reversal is not probable: $700,000 + $60,000 = $760,000.\n5. **Allocation (B3, B4).** Standalone prices total $640,000 + $40,000 + $120,000 = $800,000, with two years of maintenance. The unit gets $760,000 × $640,000 ÷ $800,000 = $608,000. Maintenance gets $760,000 × $120,000 ÷ $800,000 = $114,000.\n6. **Year 1 revenue (B5).** Count the unit at $608,000. Add installation, finished December 1: $760,000 × $40,000 ÷ $800,000 = $38,000. Add one of 24 maintenance months: $114,000 ÷ 24 = $4,750. The total is $650,750.",
+      "text": "1. **Unit (B2).** Others can install it, and installation does not modify it, so it is distinct. Title and risk pass at shipment, so it is a separate obligation satisfied at a point in time.\n2. **Survey and freight (B3, B6).** The survey delivers nothing to Delmont. Freight follows the transfer of control, and policy treats it as a cost. Neither is a separate performance obligation.\n3. **Installation and maintenance (B4, B5).** Each is distinct and satisfied over time. Installation enhances a unit Delmont already controls. Delmont consumes maintenance as it is provided.\n4. **Price (second table, B2).** From the Contract Summary and Memo on Pricing and Estimates, add the most likely incentive amount to the fixed price, since a reversal is not probable: $700,000 + $60,000 = $760,000.\n5. **Allocation (second table, B3, B4).** Standalone prices total $640,000 + $40,000 + $120,000 = $800,000, with two years of maintenance. The unit gets $760,000 × $640,000 ÷ $800,000 = $608,000. Maintenance gets $760,000 × $120,000 ÷ $800,000 = $114,000.\n6. **Year 1 revenue (second table, B5).** Count the unit at $608,000. Add installation, finished December 1: $760,000 × $40,000 ÷ $800,000 = $38,000. Add one of 24 maintenance months: $114,000 ÷ 24 = $4,750. The total is $650,750.",
       "followups": [
         "Why use the most likely amount for the incentive?",
         "Why isn't the discount assigned to one item?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00044.tbs-concept": 1,
-    "TBS-FAR-00044.tbs-steps": 1,
+    "TBS-FAR-00044.tbs-concept": 2,
+    "TBS-FAR-00044.tbs-steps": 2,
     "TBS-FAR-00044.tbs-exhibits": 1
   }
 }

@@ -3,13 +3,13 @@
   "hash": "b4ed8cf5c327",
   "answers": [
     {
-      "id": "TBS-FAR-00047.tbs-concept.v1",
+      "id": "TBS-FAR-00047.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Fair value is a market-based exit price, so it does not depend on the holder's plans.\n\n- **Approaches.** The market approach uses prices of comparable items. The income approach discounts future amounts. The cost approach uses adjusted replacement cost.\n- **Hierarchy.** Level 1 is quoted prices for identical items in active markets. Level 2 is other observable inputs. Level 3 is unobservable inputs. The lowest-level significant input sets the level.\n- **Highest and best use.** A nonfinancial asset is valued at a use that is possible, legal, and financially feasible.\n- **Principal market.** Use its price, without deducting transaction fees.\n\nKingsbridge's items each turn on one of these rules. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
+      "text": "Fair value is a market-based exit price, so it does not depend on the holder's plans.\n\n- **Approaches.** The market approach uses prices of comparable items. The income approach discounts future amounts. The cost approach uses adjusted replacement cost.\n- **Hierarchy.** Level 1 is quoted prices for identical items in active markets. Level 2 is other observable inputs. Level 3 is unobservable inputs. The lowest-level significant input sets the level.\n- **Highest and best use.** A nonfinancial asset is valued at the use that brings market participants the most value, among uses that are possible, legal, and financially feasible.\n- **Principal market.** This is the market with the most activity in the item. Use its price, without deducting transaction fees.\n\nKingsbridge's items each turn on one of these rules. See [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
       "followups": [
         "What makes an input observable?",
         "When is the most advantageous market used?",
-        "What is highest and best use?"
+        "Does highest and best use apply to financial assets?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00047.tbs-concept": 1,
+    "TBS-FAR-00047.tbs-concept": 2,
     "TBS-FAR-00047.tbs-steps": 1,
     "TBS-FAR-00047.tbs-exhibits": 1
   }

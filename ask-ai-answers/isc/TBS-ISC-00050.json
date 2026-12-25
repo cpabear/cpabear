@@ -3,16 +3,16 @@
   "hash": "9e6e43747fdd",
   "answers": [
     {
-      "id": "TBS-ISC-00050.tbs-concept.v1",
+      "id": "TBS-ISC-00050.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A service auditor accepts and plans a SOC 2 examination only when management takes its responsibilities and the engagement can produce a useful report.\n\n- **Independence.** A readiness assessment is allowed if the firm takes on no management responsibilities.\n- **Preconditions.** Management must give a written assertion, and the scope must leave the report useful.\n- **Materiality.** It concerns the description and controls, largely in qualitative terms.\n- **Change and risk.** Changes during the period and a weak basis for the description call for more work.\n- **Internal audit.** Its work may affect the extent of testing but does not replace it.\n\nEach planning matter for Coalbrook turns on one of these. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
+      "text": "A service auditor accepts and plans a SOC 2 examination only when management takes its responsibilities and the engagement can produce a useful report.\n\n- **Independence.** A readiness assessment is allowed if the firm takes on no management responsibilities.\n- **Preconditions.** Management must give a written assertion, and the scope must leave the report useful.\n- **Materiality.** It concerns the description and controls, largely in qualitative terms.\n- **Change and risk.** Changes during the period and a weak basis for the description call for more work.\n- **Internal audit.** Its work may affect the extent of testing but does not replace it.\n- **Evidence.** Inquiry alone does not show that a control works. Inspecting documents and following items through the process gives stronger evidence.\n\nEach planning matter for Coalbrook turns on one of these. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
       "followups": [
         "What counts as a management responsibility?",
         "Why must management give a written assertion?",
         "What qualitative factors affect materiality?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00050.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00050.tbs-concept": 1,
+    "TBS-ISC-00050.tbs-concept": 2,
     "TBS-ISC-00050.tbs-steps": 1,
     "TBS-ISC-00050.tbs-exhibits": 1
   }

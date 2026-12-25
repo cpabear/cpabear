@@ -3,16 +3,16 @@
   "hash": "9888b286b393",
   "answers": [
     {
-      "id": "TBS-TCP-00018.tbs-concept.v1",
+      "id": "TBS-TCP-00018.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A below-market loan is treated as if the lender transferred the forgone interest to the borrower, who then paid it back as interest.\n\n- **Direction.** From corporation to shareholder, the deemed transfer is a distribution, a dividend to the extent of E&P. From shareholder to corporation, it is a capital contribution.\n- **Rate.** A demand loan uses the short-term applicable federal rate (AFR).\n- **Small compensation loans.** At $10,000 or less, none is imputed, unless tax avoidance is a principal purpose.\n- **Market-rate loans.** No interest is imputed, and debt treatment turns on the loan's terms.\n\nHere, classify each loan by who lent, the rate charged, and the amount. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
+      "text": "A below-market loan is treated as if the lender transferred the forgone interest to the borrower, who then paid it back as interest.\n\n- **Direction.** From corporation to shareholder, the deemed transfer is a distribution, a dividend to the extent of E&P. From shareholder to corporation, it is a capital contribution.\n- **Rate.** A demand loan uses the short-term applicable federal rate (AFR).\n- **Small compensation loans.** No interest is imputed while an employer's loans to an employee total $10,000 or less, unless tax avoidance is a principal purpose.\n- **Market-rate loans.** No interest is imputed, and debt treatment turns on the loan's terms.\n\nHere, classify each loan by who lent, the rate charged, and the amount. See [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
       "followups": [
         "Why is a dividend not deductible?",
         "How is the deemed interest's deductibility decided?",
         "What makes shareholder debt look like equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00018.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00018.tbs-concept": 1,
+    "TBS-TCP-00018.tbs-concept": 2,
     "TBS-TCP-00018.tbs-steps": 1,
     "TBS-TCP-00018.tbs-exhibits": 1
   }

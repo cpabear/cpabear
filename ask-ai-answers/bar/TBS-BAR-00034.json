@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00034.tbs-steps.v1",
+      "id": "TBS-BAR-00034.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **HP-101 (B2, C2).** Returns make the price variable. With 40 similar contracts and a steady return history, use the expected value method. Revenue covers the 94% expected to be kept: $2,400,000 × 94% = $2,256,000, leaving a $144,000 refund liability.\n2. **HP-102 (B3, C3).** Wexford either earns the rebate or does not, so use the most likely amount. Its 30,000 units plus 26,000 firm orders pass 50,000, so the price is $36. Revenue is 30,000 × $36 = $1,080,000.\n3. **HP-103 (B4, C4).** The success fee depends on a regulator, stays uncertain until Year 4, and Halberd has no experience with such fees. Constrain it. Only the $300,000 fixed fee is Year 2 revenue.\n4. **HP-104 (B5, C5).** Vendors set prices, ship, and answer for quality, and Halberd never holds the goods. Report net as an agent: $1,500,000 × 12% = $180,000.\n5. **HP-105 (B6, C6).** Halberd is primarily responsible, pays for every box printed, and sets the price, so it is the principal. No change: report $900,000. The expected 2% shortfall is a credit loss, not a price cut.",
+      "text": "1. **HP-101 (B2, C2).** Returns make the price variable. With 40 similar contracts and a steady return history, use the expected value method. Halberd expects 6% of the boxes back, so revenue covers the other 94%: $2,400,000 × 94% = $2,256,000, leaving a $144,000 refund liability.\n2. **HP-102 (B3, C3).** Wexford either earns the rebate or does not, so use the most likely amount. Its 30,000 units plus 26,000 firm orders pass 50,000, so the price is $36. Revenue is 30,000 × $36 = $1,080,000.\n3. **HP-103 (B4, C4).** The success fee depends on a regulator, stays uncertain until Year 4, and Halberd has no experience with such fees. Constrain it. Only the $300,000 fixed fee is Year 2 revenue.\n4. **HP-104 (B5, C5).** Vendors set prices, ship, and answer for quality, and Halberd never holds the goods. Report net as an agent. Halberd remits 88% to the vendors and keeps 12%: $1,500,000 × 12% = $180,000.\n5. **HP-105 (B6, C6).** Halberd is primarily responsible, pays for every box printed, and sets the price, so it is the principal. No change: report $900,000. The expected 2% shortfall is a credit loss, not a price cut.",
       "followups": [
         "Why not use a probability-weighted price for HP-102?",
         "When would Halberd recognize the HP-103 success fee?",
         "What is the entry for expected returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00034.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00034.tbs-concept": 1,
-    "TBS-BAR-00034.tbs-steps": 1,
+    "TBS-BAR-00034.tbs-steps": 2,
     "TBS-BAR-00034.tbs-exhibits": 1
   }
 }

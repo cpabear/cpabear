@@ -3,28 +3,28 @@
   "hash": "d58f0f67dca4",
   "answers": [
     {
-      "id": "TBS-REG-00019.tbs-concept.v1",
+      "id": "TBS-REG-00019.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In Chapter 7, the trustee first recovers improper transfers, then pays creditors in a fixed order.\n\n- **Preference.** A payment on an old debt, while insolvent, within 90 days before filing (one year for insiders), that gives the creditor more than liquidation would. Fully secured payments and exchanges for new value are not.\n- **Fraudulent transfer.** A transfer within two years for less than reasonably equivalent value while insolvent.\n- **Order of payment.** Secured creditors take their collateral. Priority claims follow, up to their dollar limits. General claims share what is left pro rata.\n\nA secured creditor's shortfall becomes a general claim, so Lowell's claimants can fall in two classes. See [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
+      "text": "In Chapter 7, the trustee first recovers improper transfers, then pays creditors in a fixed order.\n\n- **Preference.** The trustee can recover a payment on an old debt, made while the debtor was insolvent and within 90 days before filing (one year for insiders), if it gives the creditor more than liquidation would. A payment to a fully secured creditor or an exchange for new value is not a preference.\n- **Fraudulent transfer.** A transfer within two years for less than reasonably equivalent value while insolvent.\n- **Order of payment.** Secured creditors take their collateral. Priority claims follow, up to their dollar limits. General claims share what is left pro rata.\n\nA secured creditor's shortfall becomes a general claim, so Lowell's claimants can fall in two classes. See [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
       "followups": [
         "Who counts as an insider?",
         "What is the ordinary course of business defense?",
         "What is a pro rata distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00019.tbs-steps.v1",
+      "id": "TBS-REG-00019.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The first table:\n\n1. **Truck (B2).** $5,000 for a $40,000 truck within two years, while insolvent, is recoverable as a fraudulent transfer.\n2. **President's loan (B3).** The president is an insider, so one year applies. It is recoverable as a preference.\n3. **Pacific (B4).** The $40,000 van fully covered the loan, so it is not recoverable.\n4. **Brennan (B5).** A late lump sum within 90 days, under threat of suit, is recoverable as a preference.\n5. **Hollis (B6).** Cash on delivery is new value, so it is not recoverable.\n\nThe second table:\n\n6. **Priority total.** Trustee, Chen, Ellis, Ross, Ibarra, and IRS priority amounts are $26,000 + $9,400 + $17,150 + $3,800 + $2,500 + $18,000 = $76,850. That leaves $126,850 - $76,850 = $50,000.\n7. **General dividend.** General claims are $40,000 (Granger's shortfall) + $4,000 (Ellis) + $6,000 (Fisk) + $1,200 (Ross) + $8,000 (Coral Bay) + $140,800 = $200,000. So each gets 25%.\n8. **Granger (B2).** Granger gets its collateral money plus the dividend on its shortfall: $110,000 + 25% × $40,000 = $120,000.\n9. **Ellis (B3).** His priority stops at $17,150, and the other $4,000 earns the dividend, for $18,150.\n10. **Fisk (B4).** His January wages are more than 180 days old, so he gets only the dividend: 25% × $6,000 = $1,500.\n11. **Ross and Coral Bay (B5, B6).** Ross, a household buyer, gets $3,800 first plus 25% of the other $1,200, for $4,100. Coral Bay is a business, so it gets only the dividend: 25% × $8,000 = $2,000.",
+      "text": "The first table:\n\n1. **Truck (B2).** $5,000 for a $40,000 truck within two years, while insolvent, is recoverable as a fraudulent transfer.\n2. **President's loan (B3).** Lowell repaid an old unsecured debt about four months before filing. That is past 90 days, but the president is an insider, so the period is one year. It is recoverable as a preference.\n3. **Pacific (B4).** The $40,000 van fully covered the loan, so Pacific got no more than it would in liquidation. The payment is not recoverable.\n4. **Brennan (B5).** A late lump sum within 90 days, under threat of suit, is recoverable as a preference.\n5. **Hollis (B6).** Cash on delivery is new value, so it is not recoverable.\n\nThe second table:\n\n6. **Priority total.** Trustee, Chen, Ellis, Ross, Ibarra, and IRS priority amounts are $26,000 + $9,400 + $17,150 + $3,800 + $2,500 + $18,000 = $76,850. That leaves $126,850 - $76,850 = $50,000.\n7. **General dividend.** General claims are $40,000 (Granger's shortfall) + $4,000 (Ellis) + $6,000 (Fisk) + $1,200 (Ross) + $8,000 (Coral Bay) + $140,800 = $200,000. So each gets 25%.\n8. **Granger (B2).** Granger gets its collateral money plus the dividend on its shortfall: $110,000 + 25% × $40,000 = $120,000.\n9. **Ellis (B3).** His priority stops at $17,150, and the other $4,000 earns the dividend, for $18,150.\n10. **Fisk (B4).** His January wages are more than 180 days old, so he gets only the dividend: 25% × $6,000 = $1,500.\n11. **Ross and Coral Bay (B5, B6).** Ross, a household buyer, gets $3,800 first plus 25% of the other $1,200, for $4,100. Coral Bay is a business, so it gets only the dividend: 25% × $8,000 = $2,000.",
       "followups": [
         "Why is the Brennan payment not ordinary course?",
         "What would Coral Bay get if it were an individual?",
         "How would a smaller estate change the priority payments?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00019.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00019.tbs-concept": 1,
-    "TBS-REG-00019.tbs-steps": 1,
+    "TBS-REG-00019.tbs-concept": 2,
+    "TBS-REG-00019.tbs-steps": 2,
     "TBS-REG-00019.tbs-exhibits": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "77242e25e0f7",
   "answers": [
     {
-      "id": "TBS-ISC-00012.tbs-concept.v1",
+      "id": "TBS-ISC-00012.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A normalized design stores each fact once, in the table whose key determines it.\n\n- **First normal form.** Each field holds one value, not a list.\n- **Second normal form.** With a composite key, every other field depends on the whole key, not just part of it.\n- **Third normal form.** A field depends on the key, not on another non-key field.\n- **Keys.** A candidate key could identify each row. The one chosen is the primary key, and the others are alternate keys. A foreign key points to a row in a table.\n\nHere, the managing partner's rules say what depends on what and how the tables relate. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
+      "text": "A normalized design stores each fact once, in the table whose key determines it.\n\n- **First normal form.** Each field holds one value, not a list.\n- **Second normal form.** With a composite key, every other field depends on the whole key, not just part of it.\n- **Third normal form.** A field depends on the key, not on another non-key field.\n- **Keys.** A candidate key could identify each row. The one chosen is the primary key, and the others are alternate keys. A foreign key holds the primary key value of a row in another table, or in its own table.\n\nHere, the managing partner's rules say what depends on what and how the tables relate. See [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form).",
       "followups": [
         "What is a transitive dependency?",
         "How is a many-to-many relationship built in tables?",
         "What makes a field a candidate key?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00012.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00012.tbs-concept": 1,
+    "TBS-ISC-00012.tbs-concept": 2,
     "TBS-ISC-00012.tbs-steps": 1,
     "TBS-ISC-00012.tbs-exhibits": 1
   }

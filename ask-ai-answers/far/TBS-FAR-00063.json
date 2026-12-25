@@ -3,9 +3,9 @@
   "hash": "0ce9319d9c28",
   "answers": [
     {
-      "id": "TBS-FAR-00063.tbs-concept.v1",
+      "id": "TBS-FAR-00063.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A hosting arrangement that gives no right to take the software is a service contract, so the customer owns no intangible asset. Some of its setup costs are still capitalized.\n\n- **Implementation costs.** Capitalize costs in the application development stage. Expense preliminary work, training, data conversion and overhead.\n- **Amortization.** Spread them over the noncancelable term plus renewals reasonably certain to be exercised, starting when ready for use.\n- **Purchased software.** A package price is split by standalone prices, and only the software portion, with installation, is capitalized.\n- **Other intangibles.** Finite-lived ones are amortized and tested for recoverability. Indefinite-lived ones are not amortized.\n\nHaverline has one asset of each kind. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "text": "A hosting arrangement that gives no right to take the software is a service contract, so the customer owns no intangible asset. Some of its setup costs are still capitalized.\n\n- **Implementation costs.** Capitalize costs in the application development stage, such as configuring and testing the software. Expense preliminary work, training, data conversion and overhead.\n- **Amortization.** Spread them over the noncancelable term plus renewals reasonably certain to be exercised, starting when ready for use.\n- **Purchased software.** A package price is split by standalone prices, and only the software portion, with installation, is capitalized.\n- **Other intangibles.** Finite-lived ones are amortized, and tested for recoverability when events suggest a loss. Indefinite-lived ones are not amortized, but are tested for impairment at least once a year.\n\nHaverline has one asset of each kind. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
       "followups": [
         "What is the difference between a license and a service contract?",
         "Where does amortization of implementation costs appear?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00063.tbs-steps.v1",
+      "id": "TBS-FAR-00063.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Capitalized setup costs (B2).** The ledger's configuration $96,000, analyst payroll $48,000 and testing $24,000 are development work, totaling $168,000. Expense the other rows.\n2. **Their amortization (B3 and entry 2).** The term runs from July 1, Year 2, through the reasonably certain first renewal, to February 28, Year 7. That is 56 months, so $168,000 × 6 ÷ 56 = $18,000. Debit Hosting service expense and credit Capitalized implementation costs for $18,000.\n3. **Forecaster cost (B4).** The invoice splits by standalone prices, so the license gets $150,000 × $144,000 ÷ $180,000 = $120,000. Add the $22,000 installation, which readies the software for use, for $142,000.\n4. **Forecaster amortization (B5).** It was ready October 1, so record three months: $142,000 ÷ 4 × 3 ÷ 12 = $8,875.\n5. **Customer list (B6).** Carrying amount is $300,000 less two years at $50,000, or $200,000. Cash flows of $170,000 do not recover it, so the loss is $200,000 - $128,000 = $72,000.\n6. **Trademark (B7).** Its life is indefinite and it passed its impairment test, so it stays at $250,000.\n7. **Presentation (second table, B2).** The costs create no software asset, so choose In the same line as prepaid hosting fees.\n8. **Invoice (entry 1).** Allocate the $150,000 by separate prices. Maintenance is $24,000 × 150 ÷ 180 = $20,000, a prepayment, and training is $12,000 × 150 ÷ 180 = $10,000, already received.\n\n```journal\nDr. Software[a] 120,000\nDr. Prepaid maintenance[a] 20,000\nDr. Training expense[x] 10,000\nCr. Cash[a] 150,000\n```",
+      "text": "1. **Capitalized setup costs (B2).** The ledger's configuration $96,000, analyst payroll $48,000 and testing $24,000 are development work, totaling $168,000. Expense the platform comparison, which came before development began, and the data conversion, training and allocated overhead, which are never capitalized.\n2. **Their amortization (B3 and entry 2).** The term runs from July 1, Year 2, through the reasonably certain first renewal, to February 28, Year 7. That is 56 months, so $168,000 × 6 ÷ 56 = $18,000. Debit Hosting service expense and credit Capitalized implementation costs for $18,000.\n3. **Forecaster cost (B4).** The invoice splits by standalone prices, so the license gets $150,000 × $144,000 ÷ $180,000 = $120,000. Add the $22,000 installation, which readies the software for use, for $142,000.\n4. **Forecaster amortization (B5).** It was ready October 1, so record three months: $142,000 ÷ 4 × 3 ÷ 12 = $8,875.\n5. **Customer list (B6).** Carrying amount is $300,000 less two years at $50,000, or $200,000. Cash flows of $170,000 do not recover it, so the loss is $200,000 - $128,000 = $72,000.\n6. **Trademark (B7).** Its life is indefinite and it passed its impairment test, so it stays at $250,000.\n7. **Presentation (second table, B2).** The costs create no software asset, so choose In the same line as prepaid hosting fees.\n8. **Invoice (entry 1).** Allocate the $150,000 by separate prices. Maintenance is $24,000 × 150 ÷ 180 = $20,000, a prepayment, and training is $12,000 × 150 ÷ 180 = $10,000, already received.\n\n```journal\nDr. Software[a] 120,000\nDr. Prepaid maintenance[a] 20,000\nDr. Training expense[x] 10,000\nCr. Cash[a] 150,000\n```",
       "followups": [
         "Why is the second renewal left out of the term?",
         "Why is the installation added to the software's cost?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00063.tbs-concept": 1,
-    "TBS-FAR-00063.tbs-steps": 1,
+    "TBS-FAR-00063.tbs-concept": 2,
+    "TBS-FAR-00063.tbs-steps": 2,
     "TBS-FAR-00063.tbs-exhibits": 1
   }
 }

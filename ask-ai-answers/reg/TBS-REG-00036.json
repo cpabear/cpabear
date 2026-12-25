@@ -3,28 +3,28 @@
   "hash": "4b87cbb42269",
   "answers": [
     {
-      "id": "TBS-REG-00036.tbs-concept.v1",
+      "id": "TBS-REG-00036.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Schedule C takes only ordinary and necessary business expenses, and several kinds are limited or barred.\n\n- **Meals and entertainment.** Client meals are 50% deductible, a party for all employees is fully deductible, and entertainment is not.\n- **Gifts.** The limit is $25 per recipient per year, apart from incidental costs.\n- **Car.** The standard mileage rate replaces operating costs, but business parking and tolls add to it.\n- **Personal items.** The owner's health insurance, charity, and income taxes go elsewhere or nowhere.\n- **Bad debts.** A business bad debt needs basis and a business reason.\n\nTest each of Noor's accounts line by line, not by its title. See [Deductible business expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses).",
+      "text": "Schedule C takes only ordinary and necessary business expenses, and several kinds are limited or barred.\n\n- **Meals and entertainment.** Client meals are 50% deductible, a party for all employees is fully deductible, and entertainment is not.\n- **Gifts.** The limit is $25 per recipient per year, apart from incidental costs.\n- **Car.** The standard mileage rate replaces operating costs, but business parking and tolls add to it.\n- **Personal items.** The owner's health insurance can be an adjustment to income, and charity is an itemized deduction. Federal income tax is not deductible.\n- **Bad debts.** A business bad debt arises from the business, and the amount must have been lent or already included in income. A worthless personal loan is a short-term capital loss.\n\nTest each of Noor's accounts line by line, not by its title. See [Deductible business expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses).",
       "followups": [
-        "How does a business bad debt differ from a nonbusiness one?",
-        "Can a sole proprietor deduct their own health insurance?",
+        "What limits the self-employed health insurance deduction?",
+        "Can a partly worthless personal loan be deducted?",
         "What is the simplified home office method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00036.tbs-steps.v1",
+      "id": "TBS-REG-00036.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Meals and entertainment (B2 of the first table).** From the General Ledger Expense Detail, take half the client meals plus the whole staff dinner: 50% × $4,600 + $900 = $3,200. Tickets are entertainment.\n2. **Gifts (B3).** Baskets are capped at $25 for each of 15 clients, $375. Add shipping of $105 and the $400 of cheap imprinted pens: $880.\n3. **Car (B4).** From the notes and rates, business mileage is 5,800 × $0.725 = $4,205. Add parking and tolls: $4,205 + $260 = $4,465. The ticket is a fine.\n4. **Insurance (B5).** Only the business liability premium, $2,100, is a Schedule C expense.\n5. **Taxes and licenses (B6).** Add the employer payroll taxes and the license: $3,825 + $250 = $4,075. Income tax and penalties are not deductible.\n6. **Bad debts (B7).** The unpaid fee was never income to a cash-method taxpayer. Only the $2,000 supplier advance counts.\n7. **Home office (B8).** The simplified method caps space at 300 square feet: 300 × $5 = $1,500.\n8. **Health insurance (B2 of the second table).** Neither spouse had an employer plan, so choose an adjustment to income on Schedule 1.\n9. **Food bank gift (B3).** A charitable gift is personal, not a business cost, so choose itemized deduction on Schedule A.\n10. **Brother-in-law loan (B4).** A worthless personal loan is a short-term capital loss on Schedule D.",
+      "text": "1. **Meals and entertainment (B2 of the first table).** From the General Ledger Expense Detail, take half the client meals plus the whole staff dinner: 50% × $4,600 + $900 = $3,200. Leave out the concert tickets, because entertainment is not deductible.\n2. **Gifts (B3).** Baskets are capped at $25 for each of 15 clients, $375. Shipping of $105 is outside the cap. So are the $400 of imprinted pens, because each cost $4 or less and they were handed out widely. The total is $880.\n3. **Car (B4).** From the notes and rates, business mileage is 5,800 × $0.725 = $4,205. Add parking and tolls: $4,205 + $260 = $4,465. Leave out the parking ticket, because a fine is not deductible.\n4. **Insurance (B5).** The business liability premium, $2,100, is deductible. Life insurance that would pay Noor's husband is a personal expense.\n5. **Taxes and licenses (B6).** Add the employer payroll taxes and the license: $3,825 + $250 = $4,075. Income tax and penalties are not deductible.\n6. **Bad debts (B7).** The unpaid fee was never income to a cash-method taxpayer, so there is nothing to deduct. The cash advanced to the supplier was for a business reason, so its loss is a business bad debt: $2,000.\n7. **Home office (B8).** The simplified method caps space at 300 square feet: 300 × $5 = $1,500.\n8. **Health insurance (B2 of the second table).** Neither spouse had an employer plan, so choose an adjustment to income on Schedule 1.\n9. **Food bank gift (B3).** A charitable gift is personal, not a business cost, so choose itemized deduction on Schedule A.\n10. **Brother-in-law loan (B4).** A worthless personal loan is a short-term capital loss on Schedule D.",
       "followups": [
-        "Why is the uncollected design fee not deductible?",
+        "Could an accrual-method owner deduct the uncollected fee?",
         "What happens to Noor's mortgage interest and property taxes?",
-        "Why is the parking ticket not deductible?"
+        "Does the health insurance deduction reduce self-employment tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00036.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00036.tbs-concept": 1,
-    "TBS-REG-00036.tbs-steps": 1,
+    "TBS-REG-00036.tbs-concept": 2,
+    "TBS-REG-00036.tbs-steps": 2,
     "TBS-REG-00036.tbs-exhibits": 1
   }
 }

@@ -3,13 +3,13 @@
   "hash": "2ba75ff7ecb4",
   "answers": [
     {
-      "id": "TBS-FAR-00054.tbs-concept.v1",
+      "id": "TBS-FAR-00054.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Inventory includes every good the company owns at year-end, wherever it sits, and excludes goods that belong to others.\n\n- **Shipping terms.** Under FOB shipping point, the buyer owns goods once they ship. Under FOB destination, the seller owns them until they arrive.\n- **Consignment.** The consignor owns the goods until the consignee sells them.\n- **Purchase commitments.** When the market price falls below a noncancelable contract price, the loss is recognized in that period, unless firm sales contracts protect the amounts to be realized.\n\nArdley starts from a physical count, so each item is judged by ownership and by whether the count included it. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
       "followups": [
         "How does a periodic system compute cost of goods sold?",
         "Which freight costs belong in inventory?",
-        "When is a purchase commitment loss recognized?"
+        "What entry records a purchase commitment loss?"
       ],
       "model": "claude-code",
       "written": "2026-12-24"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00054.tbs-concept": 1,
+    "TBS-FAR-00054.tbs-concept": 2,
     "TBS-FAR-00054.tbs-steps": 1,
     "TBS-FAR-00054.tbs-exhibits": 1
   }

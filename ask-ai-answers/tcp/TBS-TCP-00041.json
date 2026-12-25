@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00041.tbs-exhibits.v1",
+      "id": "TBS-TCP-00041.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Operating Agreement Excerpts.** Use the March 15, 2022 contribution date for Celia's waiting period and the distribution in Proposal 2. Parcel 9's $400,000 agreed value and $150,000 basis drive every gain figure. Section 4.1 gives the sharing ratio, and 4.4 says which §704(c) method applies to the sales.\n\n**Member Capital and Basis Schedule.** Dev's tax basis on December 1, 2026, is the limit for his basis in the land and the starting point for his remaining interest basis. The note below gives the Company's tax basis and book value in Parcel 9. You can skip the rent and the money market balance.\n\n**Email from Managing Member.** Each proposal sets its own price or transfer date. Check the $460,000 appraisal and offer for Proposals 1 and 2, and the $350,000 price for Proposal 3. Note that Celia would receive nothing in the distribution, and that the attorney wants the remedial method too.",
       "followups": [
         "How does §704(c) use the agreed value of property?",
         "What is a partner's outside basis?",
-        "Which date starts the 7-year period?"
+        "When does distributing contributed property tax the contributor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00041.tbs-concept": 1,
     "TBS-TCP-00041.tbs-steps": 1,
-    "TBS-TCP-00041.tbs-exhibits": 1
+    "TBS-TCP-00041.tbs-exhibits": 2
   }
 }

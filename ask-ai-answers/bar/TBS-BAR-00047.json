@@ -3,28 +3,28 @@
   "hash": "661b363158d7",
   "answers": [
     {
-      "id": "TBS-BAR-00047.tbs-concept.v1",
+      "id": "TBS-BAR-00047.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under the modified approach, a government does not depreciate an infrastructure network. Instead, it shows that it keeps the network at or above a condition level it set.\n\n- **Preservation.** Costs that keep the assets at that level are expensed.\n- **Additions.** Costs that increase capacity or efficiency are capitalized.\n- **Requirements.** An asset management system and condition assessments support the approach. If the requirements are no longer met, depreciation starts prospectively.\n- **RSI.** It shows recent condition results and estimated versus actual preservation costs.\n\nFernbrook uses this approach only for roads. Its bridges follow ordinary rules: capitalize new assets, depreciate them, and expense repairs. See [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
+      "text": "Under the modified approach, a government does not depreciate an infrastructure network. Instead, it shows that it keeps the network at or above a condition level it set.\n\n- **Preservation.** Costs that keep the assets at that level are expensed.\n- **Additions.** Costs that increase capacity or efficiency are capitalized.\n- **Requirements.** An asset management system and condition assessments support the approach. If the requirements are no longer met, depreciation starts prospectively.\n- **RSI.** It shows the three most recent complete condition assessments, and estimated versus actual preservation costs for the past five years.\n\nFernbrook uses this approach only for roads. Its bridges follow ordinary rules: capitalize new assets, depreciate them, and expense repairs. See [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
       "followups": [
         "What must a government do to qualify for this approach?",
         "How does an improvement differ from preservation?",
         "Is a fall in road condition an impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00047.tbs-steps.v1",
+      "id": "TBS-BAR-00047.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Resurfacing and painting (first table, B2, B4).** Resurfacing only preserves the roads, and painting only maintains the bridges. Choose Expense when incurred for both.\n2. **Widening and new bridge (B3, B5).** Widening adds road capacity, so choose Capitalize without depreciating. The new bridge is in a depreciated network, so choose Capitalize and depreciate.\n3. **Road expense (second table, B2).** Use the Year 6 Road and Bridge Costs. Resurfacing plus sealing and potholes is $2,650,000 + $420,000 = $3,070,000, with no depreciation.\n4. **Bridge depreciation (B3).** Old bridges are $48,000,000 ÷ 50 = $960,000. The new one, for half a year, is $6,000,000 ÷ 40 × 6/12 = $75,000. The total is $1,035,000.\n5. **Net infrastructure (B4).** Add the widening to the roads' carrying amount: $82,000,000 + $3,800,000 = $85,800,000. For bridges, take the old and new cost less all accumulated depreciation: $48,000,000 + $6,000,000 - $19,200,000 - $1,035,000 = $33,765,000. Together they are $119,565,000.\n6. **Assessments (third table, B2).** RSI shows the three latest complete assessments, so choose Years 2, 4, and 6.\n7. **Cost comparison (B3).** It covers the past five years, so choose Years 2 through 6.\n8. **Losing eligibility (B4).** Choose Begin depreciating the network prospectively, as a change in accounting estimate. Prior years are not restated.",
+      "text": "1. **Resurfacing and painting (first table, B2, B4).** The roads use the modified approach, so the cost of preserving them is expensed. Painting only maintains the bridges. Choose Expense when incurred for both.\n2. **Widening and new bridge (B3, B5).** Widening adds road capacity, so it is capitalized, but the roads are not depreciated. Choose Capitalize without depreciating. The new bridge is in a depreciated network, so choose Capitalize and depreciate.\n3. **Road expense (second table, B2).** Use the Year 6 Road and Bridge Costs. Resurfacing plus sealing and potholes is $2,650,000 + $420,000 = $3,070,000, with no depreciation.\n4. **Bridge depreciation (B3).** Old bridges are $48,000,000 ÷ 50 = $960,000. The new one, for half a year, is $6,000,000 ÷ 40 × 6/12 = $75,000. The total is $1,035,000.\n5. **Net infrastructure (B4).** Add the widening to the roads' carrying amount: $82,000,000 + $3,800,000 = $85,800,000. For bridges, take the old and new cost less all accumulated depreciation: $48,000,000 + $6,000,000 - $19,200,000 - $1,035,000 = $33,765,000. Together they are $119,565,000.\n6. **Assessments (third table, B2).** RSI shows the three latest complete assessments, so choose Years 2, 4, and 6.\n7. **Cost comparison (B3).** It covers the past five years, so choose Years 2 through 6.\n8. **Losing eligibility (B4).** The modified approach is available only while its requirements are met. Once they are not, the county must depreciate the roads from then on, and prior years are not restated. Choose Begin depreciating the network prospectively, as a change in accounting estimate.",
       "followups": [
         "Why is the widening capitalized but not depreciated?",
         "Why is the Year 0 assessment left out?",
         "What would change if the bridges used this approach?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00047.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00047.tbs-concept": 1,
-    "TBS-BAR-00047.tbs-steps": 1,
+    "TBS-BAR-00047.tbs-concept": 2,
+    "TBS-BAR-00047.tbs-steps": 2,
     "TBS-BAR-00047.tbs-exhibits": 1
   }
 }

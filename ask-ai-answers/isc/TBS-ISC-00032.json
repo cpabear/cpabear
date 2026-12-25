@@ -3,16 +3,16 @@
   "hash": "82a27999e2c8",
   "answers": [
     {
-      "id": "TBS-ISC-00032.tbs-concept.v1",
+      "id": "TBS-ISC-00032.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A walkthrough follows one instance of a procedure to understand a control, confirm it is implemented, and spot design problems. It cannot show that the control worked all year.\n\n- **Design deficiency.** The control would not meet the criterion even if performed exactly as described. A control that misses part of the population is one example.\n- **Operating deviation.** A suitably designed control was not performed as described.\n- **Operating effectiveness.** A Type 2 report needs tests of a sample from across the period. Inquiry alone is never enough.\n- **Population.** To test whether a control responds to every event, start from an independent record of the events.\n\nEach underlined passage in this memo draws a conclusion to check against these ideas. See [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
       "followups": [
-        "How does a design deficiency differ from an operating deviation?",
-        "What can a walkthrough not prove?",
+        "What are the steps of a walkthrough?",
+        "Why is inquiry alone never enough evidence?",
         "What does CC6.2 cover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00032.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00032.tbs-concept": 1,
+    "TBS-ISC-00032.tbs-concept": 2,
     "TBS-ISC-00032.tbs-steps": 1,
     "TBS-ISC-00032.tbs-exhibits": 1
   }

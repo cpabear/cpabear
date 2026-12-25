@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00058.tbs-steps.v1",
+      "id": "TBS-REG-00058.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **State B (first table, B2).** The representative only solicits pump orders, approved and shipped from State A. P.L. 86-272 protects Brightwater despite $2,000,000 of sales.\n2. **State C (B3).** Collecting accounts and repairing from a rented shop go beyond solicitation, so it is taxable.\n3. **State D (B4).** Ridgeline serves several principals, so it is an independent contractor. Its work and office do not remove Brightwater's protection.\n4. **State E (B5).** Design services are not tangible goods, and $800,000 exceeds the $500,000 threshold. Taxable.\n5. **State B sales tax (second table, B2).** Sales exceed $100,000 and are not for resale. Brightwater must register and collect.\n6. **Property factor (third table, B2).** Leave out the investment land, and value the rented shop at 8 × $30,000 = $240,000. State A's share is $7,680,000 ÷ $8,000,000 = 96%.\n7. **Sales factor (B3).** Throw back the State B and State D pumps to State A: $5,000,000 + $2,000,000 + $1,400,000 = $8,400,000. Divided by $14,000,000 of total sales, that is 60%.\n8. **Apportionment (B4).** Payroll is $3,600,000 ÷ $4,000,000 = 90%, leaving out commissions. Weighting the factors gives (25% × 96%) + (25% × 90%) + (50% × 60%) = 76.5%.\n9. **Apportioned income (B5).** Business income is federal taxable income without the nonbusiness interest and rent: $5,010,000 - $150,000 - $60,000 = $4,800,000. Then $4,800,000 × 76.5% = $3,672,000.\n10. **Taxable income (B6).** State A is the commercial domicile, so add back the interest: $3,672,000 + $150,000 = $3,822,000. The rent belongs to State C.",
+      "text": "1. **State B (first table, B2).** The representative only solicits pump orders, approved and shipped from State A. P.L. 86-272 protects Brightwater despite $2,000,000 of sales.\n2. **State C (B3).** Collecting accounts and repairing from a rented shop go beyond solicitation, so it is taxable.\n3. **State D (B4).** Ridgeline serves several principals, so it is an independent contractor. Its work and office do not remove Brightwater's protection.\n4. **State E (B5).** P.L. 86-272 covers only tangible goods, and Brightwater sells design services there. Its $800,000 of sales exceeds the $500,000 threshold, so State E can tax it.\n5. **State B sales tax (second table, B2).** P.L. 86-272 limits only net income taxes, so it does not help here. Sales exceed $100,000 and are not for resale, so Brightwater must register and collect.\n6. **Property factor (third table, B2).** Leave out the investment land, and value the rented shop at 8 × $30,000 = $240,000. State A's share is $7,680,000 ÷ $8,000,000 = 96%.\n7. **Sales factor (B3).** States B and D cannot tax Brightwater, so throw back the pumps shipped there to State A: $5,000,000 + $2,000,000 + $1,400,000 = $8,400,000. Divided by $14,000,000 of total sales, that is 60%.\n8. **Apportionment (B4).** Payroll is $3,600,000 ÷ $4,000,000 = 90%, leaving out commissions. Weighting the factors gives (25% × 96%) + (25% × 90%) + (50% × 60%) = 76.5%.\n9. **Apportioned income (B5).** Business income is federal taxable income without the nonbusiness interest and rent: $5,010,000 - $150,000 - $60,000 = $4,800,000. Then $4,800,000 × 76.5% = $3,672,000.\n10. **Taxable income (B6).** State A is the commercial domicile, so add back the interest: $3,672,000 + $150,000 = $3,822,000. The rent belongs to State C.",
       "followups": [
         "Why aren't Ridgeline's commissions in the payroll factor?",
         "What would change if State B could tax Brightwater?",
         "Why is the investment land left out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00058.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00058.tbs-concept": 1,
-    "TBS-REG-00058.tbs-steps": 1,
+    "TBS-REG-00058.tbs-steps": 2,
     "TBS-REG-00058.tbs-exhibits": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "af10a839f7fc",
   "answers": [
     {
-      "id": "TBS-BAR-00023.tbs-concept.v1",
+      "id": "TBS-BAR-00023.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A public company does not amortize goodwill. It tests goodwill for impairment by reporting unit, at least once a year.\n\n- **Sale of a business within a unit.** If the business was integrated into the unit, goodwill goes with it based on relative fair values.\n- **Qualitative screen.** A unit may stop there if a shortfall in fair value is not more likely than not.\n- **Measuring a loss.** Compare fair value with carrying amount including goodwill. The loss is the excess, capped at that unit's goodwill.\n- **No reversal.** A goodwill loss is never restored.\n\nLarchmont has a sale at midyear and a test at year-end, so the sale changes the goodwill tested. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
+      "text": "A public company does not amortize goodwill. It tests goodwill for impairment by reporting unit, at least once a year.\n\n- **Sale of a business within a unit.** If the business was integrated into the unit, goodwill goes with it based on relative fair values.\n- **Qualitative screen.** A company may first ask whether it is more likely than not that the unit's fair value is below its carrying amount. If it is not, the test ends there.\n- **Measuring a loss.** Compare fair value with carrying amount including goodwill. The loss is the amount by which carrying amount exceeds fair value, capped at that unit's goodwill.\n- **No reversal.** A goodwill loss is never restored.\n\nLarchmont has a sale at midyear and a test at year-end, so ask what the sale does to the goodwill tested. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
       "followups": [
         "What is a reporting unit?",
         "How can the private company alternative change goodwill accounting?",
         "Why is goodwill allocated using relative fair values?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00023.tbs-steps.v1",
+      "id": "TBS-BAR-00023.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"It tests goodwill\".** Keep the original. A public company tests each reporting unit yearly, and more often when events warrant.\n2. **\"Because goodwill cannot be sold\".** Replace it with the relative fair value revision. Mobile Imaging's share is $9,000,000 ÷ $36,000,000 = 25%, so $2,000,000 of goodwill leaves and the gain is $500,000.\n3. **\"and goodwill of $8,000,000\".** Choose the revision with $6,000,000 and a $2,500,000 loss. The carrying amount of $24,000,000 exceeds the fair value of $21,500,000 by that loss.\n4. **\"We recognized an impairment loss of $5,200,000\".** Choose the $4,000,000 loss, because the loss cannot exceed the unit's goodwill.\n5. **\"The remaining $1,200,000\".** Delete it, since the excess over goodwill is never recognized by this test.\n6. **\"For the Supplies unit\".** Keep it, because a favorable qualitative assessment ends the test.\n7. **\"For each unit with a shortfall\".** Replace it with carrying amount over fair value, capped at goodwill. That is the one-step test.\n8. **\"If the units' fair values recover\".** Choose no reversal, since goodwill losses are permanent.\n9. **Sale (entry 1).** Debit Cash $9,000,000. Credit Net assets of Mobile Imaging $6,500,000, Goodwill $2,000,000 and Gain on sale of business $500,000.\n10. **Year-end loss (entry 2).** The losses are $2,500,000 and $4,000,000. Debit Goodwill impairment loss and credit Goodwill for $6,500,000.",
+      "text": "1. **\"It tests goodwill\".** Keep the original. A public company tests each reporting unit yearly, and more often when events warrant.\n2. **\"Because goodwill cannot be sold\".** Replace it with the relative fair value revision. The two fair values total $9,000,000 + $27,000,000 = $36,000,000, so Mobile Imaging's share is $9,000,000 ÷ $36,000,000 = 25%. Goodwill of $8,000,000 × 25% = $2,000,000 leaves with it, and the gain is $9,000,000 - $6,500,000 - $2,000,000 = $500,000.\n3. **\"and goodwill of $8,000,000\".** Choose the revision with $6,000,000 and a $2,500,000 loss. The sale left $6,000,000 of goodwill, so the carrying amount is $18,000,000 + $6,000,000 = $24,000,000. That exceeds the fair value of $21,500,000 by the loss.\n4. **\"We recognized an impairment loss of $5,200,000\".** Choose the $4,000,000 loss, because the loss cannot exceed the unit's goodwill.\n5. **\"The remaining $1,200,000\".** Delete it, since the excess over goodwill is never recognized by this test.\n6. **\"For the Supplies unit\".** Keep it, because a favorable qualitative assessment ends the test.\n7. **\"For each unit with a shortfall\".** Replace it with carrying amount over fair value, capped at goodwill. That is the one-step test.\n8. **\"If the units' fair values recover\".** Choose no reversal, since goodwill losses are permanent.\n9. **Sale (entry 1).** Debit Cash $9,000,000. Credit Net assets of Mobile Imaging $6,500,000, Goodwill $2,000,000 and Gain on sale of business $500,000.\n10. **Year-end loss (entry 2).** The losses are $2,500,000 and $4,000,000. Debit Goodwill impairment loss and credit Goodwill for $6,500,000.",
       "followups": [
         "How is goodwill retained after a sale tested?",
         "What if Mobile Imaging had never been integrated?",
         "Where is a goodwill impairment loss presented?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00023.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00023.tbs-concept": 1,
-    "TBS-BAR-00023.tbs-steps": 1,
+    "TBS-BAR-00023.tbs-concept": 2,
+    "TBS-BAR-00023.tbs-steps": 2,
     "TBS-BAR-00023.tbs-exhibits": 1
   }
 }

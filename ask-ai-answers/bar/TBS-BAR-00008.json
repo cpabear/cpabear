@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00008.tbs-steps.v1",
+      "id": "TBS-BAR-00008.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Rate (B2).** The rate comes from the worksheet's estimates for the year: $1,080,000 of overhead ÷ 36,000 labor hours = $30 per hour.\n2. **Actual overhead (B3).** Add indirect wages, overtime premium, shop supplies, shop depreciation, utilities, and rent and insurance: $1,146,000. Sales, office, and delivery costs stay out.\n3. **Applied (B4).** Normal costing applies the preset rate to the actual hours worked on jobs: 37,500 × $30 = $1,125,000.\n4. **Underapplied (B5).** Actual overhead is $21,000 more than the amount applied, so it is underapplied. Enter 21,000 as a positive number.\n5. **Work in process (B6).** Each hour carries $28 of labor and $30 of overhead, or $58. Add materials to that for jobs 802 and 806: $191,600 + $89,000 = $280,600.\n6. **Finished goods (B7).** Job 805 is done but not delivered. Its materials plus $58 an hour are $52,000 + 1,600 × $58 = $144,800.\n7. **Cost of goods sold (B8).** Delivered jobs are Job 711 at $116,200, including its Year 1 cost, and the others at $3,059,400. Add the $21,000: $3,196,600.\n8. **Jobs completed (entry 1).** Move the cost of every job finished this year, delivered or not: $3,175,600 delivered plus $144,800 for Job 805.\n\n```journal\nDr. Finished Goods[a] 3,320,400\nCr. Work in Process[a] 3,320,400\n```\n\n9. **Closing overhead (entry 2).** The immaterial debit balance goes to cost of goods sold.\n\n```journal\nDr. Cost of Goods Sold[x] 21,000\nCr. Manufacturing Overhead[clr] 21,000\n```",
+      "text": "1. **Rate (B2).** The rate comes from the worksheet's estimates for the year: $1,080,000 of overhead ÷ 36,000 labor hours = $30 per hour.\n2. **Actual overhead (B3).** Add indirect wages, overtime premium, shop supplies, shop depreciation, utilities, and rent and insurance: $1,146,000. The overtime premium counts because the busy season caused it, not any one job. Sales, office, and delivery costs stay out.\n3. **Applied (B4).** Normal costing applies the preset rate to the actual hours worked on jobs: 37,500 × $30 = $1,125,000.\n4. **Underapplied (B5).** Actual overhead is $21,000 more than the amount applied, so it is underapplied. Enter 21,000 as a positive number.\n5. **Work in process (B6).** Each hour carries $28 of labor and $30 of overhead, or $58. Job 802 is $64,000 + 2,200 × $58 = $191,600, and Job 806 is $31,000 + 1,000 × $58 = $89,000. Together they are $280,600.\n6. **Finished goods (B7).** Job 805 is done but not delivered. Its materials plus $58 an hour are $52,000 + 1,600 × $58 = $144,800.\n7. **Cost of goods sold (B8).** Job 711 includes its Year 1 cost: $46,000 + $18,000 + 900 × $58 = $116,200. The other delivered jobs cost $1,215,000 + 31,800 × $58 = $3,059,400. Add the $21,000 of underapplied overhead: $3,196,600.\n8. **Jobs completed (entry 1).** Move the cost of every job finished this year, delivered or not: $3,175,600 delivered plus $144,800 for Job 805.\n\n```journal\nDr. Finished Goods[a] 3,320,400\nCr. Work in Process[a] 3,320,400\n```\n\n9. **Closing overhead (entry 2).** The immaterial debit balance goes to cost of goods sold.\n\n```journal\nDr. Cost of Goods Sold[x] 21,000\nCr. Manufacturing Overhead[clr] 21,000\n```",
       "followups": [
         "How does cost of goods manufactured tie to these jobs?",
-        "Why is the overtime premium treated as overhead?",
+        "How would overapplied overhead change cost of goods sold?",
         "Which costs are period costs here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00008.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00008.tbs-concept": 1,
-    "TBS-BAR-00008.tbs-steps": 1,
+    "TBS-BAR-00008.tbs-steps": 2,
     "TBS-BAR-00008.tbs-exhibits": 1
   }
 }

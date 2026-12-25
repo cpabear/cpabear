@@ -3,16 +3,16 @@
   "hash": "da75878842cc",
   "answers": [
     {
-      "id": "TBS-ISC-00033.tbs-concept.v1",
+      "id": "TBS-ISC-00033.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Choose a protection technique by what must stay usable and whether anyone may ever get the original back.\n\n- **Masking.** Static masking permanently changes a copy. Dynamic masking hides a value only on display.\n- **Tokenization.** A random token stands in for the value, and only the token vault can reverse it.\n- **Encryption.** A key reverses it. Symmetric suits bulk data, and a recipient's public key lets only that recipient read.\n- **Hashing.** It is one-way. Passwords also need a salt.\n- **Anonymization.** It removes identity for good, while pseudonymization keeps a way back.\n\nPCI DSS covers systems that store, process or transmit card data, or could affect those systems' security. See [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
+      "text": "Choose a protection technique by what must stay usable and whether anyone may ever get the original back.\n\n- **Masking.** Static masking permanently changes a copy. Dynamic masking hides a value only on display.\n- **Tokenization.** A random token stands in for the value, and only the token vault can reverse it.\n- **Encryption.** A key reverses it. Symmetric encryption is fast enough for bulk data. A file encrypted with a recipient's public key can be read only by that recipient.\n- **Hashing.** It is one-way. Passwords also need a salt.\n- **Anonymization.** It removes identity for good, while pseudonymization keeps a way back.\n\nPCI DSS covers systems that store, process or transmit card data, or could affect those systems' security. See [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
       "followups": [
-        "How is tokenization different from encryption?",
+        "What is a token vault?",
         "Why does a password need a salt?",
         "How can tokenization shrink PCI DSS scope?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00033.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00033.tbs-concept": 1,
+    "TBS-ISC-00033.tbs-concept": 2,
     "TBS-ISC-00033.tbs-steps": 1,
     "TBS-ISC-00033.tbs-exhibits": 1
   }

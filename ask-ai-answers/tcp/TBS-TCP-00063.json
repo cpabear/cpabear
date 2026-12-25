@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00063.tbs-steps.v1",
+      "id": "TBS-TCP-00063.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Gift to Annelie (B2).** She is not a U.S. citizen, so use her $194,000 exclusion: $230,000 - $194,000 = $36,000. A gift to a spouse cannot be split.\n2. **Niamh (B3).** Each spouse's half of the 529 gift is $75,000, or $15,000 a year over five years. Add half the birthday check, $5,000. Then $20,000 - $19,000 = $1,000.\n3. **Emrys (B4).** Tuition paid to the college is excluded. Room, board, and the check are gifts of $42,000, or $21,000 each. Subtract $19,000 to get $2,000.\n4. **Totals (B5, B6).** Split, Caspian's gift is $32,000 from each spouse, leaving $13,000 after the exclusion. The surgery payment is excluded, and the revocable trust is not a completed gift. Stellan has $36,000 + $1,000 + $2,000 + $13,000 = $52,000. Annelie has the last three, or $16,000.\n5. **Exclusion left and tax (B7, B8).** From the Engagement Notes, subtract earlier gifts too: $15,000,000 - $3,200,000 - $52,000 = $11,748,000. The credit covers the tax, so B8 is 0.\n6. **Annelie's return (second table, B2).** Yes, she must file: her split gifts to these donees exceed the exclusion, and she makes her own 529 election.\n7. **Nonresident noncitizen (B3).** Choose the option that splitting is unavailable, so Stellan reports all third-party gifts.\n8. **Tuition reporting (B4).** It is excluded and not reported on Form 709.\n9. **2027 room (B5).** Each spouse already has $15,000 treated as given to Niamh, so each has $4,000 left.",
+      "text": "1. **Gift to Annelie (B2).** She is not a U.S. citizen, so use her $194,000 exclusion: $230,000 - $194,000 = $36,000. A gift to a spouse cannot be split.\n2. **Niamh (B3).** Each spouse's half of the 529 gift is $75,000, or $15,000 a year over five years. Add half the birthday check, $5,000. Then $20,000 - $19,000 = $1,000.\n3. **Emrys (B4).** Tuition paid to the college is excluded. Room, board, and the check are gifts of $42,000, or $21,000 each. Subtract $19,000 to get $2,000.\n4. **Totals (B5, B6).** Split, Caspian's gift is $32,000 from each spouse, leaving $13,000 after the exclusion. The surgery bill was paid directly to the hospital, so it is excluded. Stellan can revoke the living trust, so the transfer to it is not a completed gift. Stellan has $36,000 + $1,000 + $2,000 + $13,000 = $52,000. Annelie has the last three, or $16,000.\n5. **Exclusion left and tax (B7, B8).** From the Engagement Notes, subtract earlier gifts too: $15,000,000 - $3,200,000 - $52,000 = $11,748,000. The credit covers the tax, so B8 is 0.\n6. **Annelie's return (second table, B2).** Yes, she must file: her split gifts to these donees exceed the exclusion, and she makes her own 529 election.\n7. **Nonresident noncitizen (B3).** Gifts cannot be split if either spouse is a nonresident who is not a citizen. Choose the option in which Stellan reports all third-party gifts himself.\n8. **Tuition reporting (B4).** Tuition paid directly to the college is excluded without limit, and it is not reported on Form 709.\n9. **2027 room (B5).** Each spouse already has $15,000 treated as given to Niamh, so each has $4,000 left.",
       "followups": [
         "Why is room and board a taxable gift?",
         "When may a consenting spouse skip filing Form 709?",
         "Why is there no marital deduction for Annelie?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00063.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00063.tbs-concept": 1,
-    "TBS-TCP-00063.tbs-steps": 1,
+    "TBS-TCP-00063.tbs-steps": 2,
     "TBS-TCP-00063.tbs-exhibits": 1
   }
 }

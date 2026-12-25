@@ -3,16 +3,16 @@
   "hash": "74c3e8a44835",
   "answers": [
     {
-      "id": "TBS-REG-00018.tbs-concept.v1",
+      "id": "TBS-REG-00018.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Under Article 9, priority among secured parties depends mostly on who perfected, when, and on what kind of collateral.\n\n- **Classification.** The debtor's use decides it: goods held for sale are inventory, goods used in business are equipment, and household goods are consumer goods.\n- **Basic priority.** A perfected interest beats an unperfected one.\n- **Purchase money in equipment.** It wins if perfected within 20 days after delivery.\n- **Purchase money in inventory.** It wins only if perfected by delivery and the earlier filer was notified.\n- **Buyers.** Some buyers take free of a security interest.\n\nClassify each item in Pemberton's case first, because the priority rule depends on it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "text": "Under Article 9, priority among secured parties depends mostly on who perfected, when, and on what kind of collateral.\n\n- **Classification.** The debtor's use decides it: goods held for sale are inventory, goods used in business are equipment, and household goods are consumer goods.\n- **Basic priority.** A perfected interest beats an unperfected one.\n- **Purchase money in equipment.** It wins if perfected within 20 days after delivery.\n- **Purchase money in inventory.** It wins only if perfected by delivery and the earlier filer was notified.\n- **Buyers.** A buyer in the ordinary course of the seller's business takes free of the seller's lender. A consumer who buys from another consumer takes free of an interest the consumer did not know of, unless it was filed.\n\nClassify each item in Pemberton's case first, because the priority rule depends on it. See [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
       "followups": [
         "What is a purchase money security interest?",
         "How can a security interest be perfected?",
-        "When does a buyer take free of a security interest?"
+        "Who counts as a buyer in the ordinary course of business?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00018.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00018.tbs-concept": 1,
+    "TBS-REG-00018.tbs-concept": 2,
     "TBS-REG-00018.tbs-steps": 1,
     "TBS-REG-00018.tbs-exhibits": 1
   }

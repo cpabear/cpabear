@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00046.tbs-steps.v1",
+      "id": "TBS-TCP-00046.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Crane recapture (first table, B2).** The gain is $500,000 - $20,000 - $120,000 = $360,000. Recapture is limited to the $300,000 depreciation, so report $300,000 in 2026.\n2. **Percentage (B3).** Basis, commission, and recapture total $440,000. Gross profit is $500,000 - $440,000 = $60,000, and $60,000 ÷ $500,000 = 12.00%.\n3. **2026 and 2027 gain (B4, B5).** In 2026, add $12,000 on the $100,000 cash to the recapture, for $312,000. In 2027, $100,000 × 12% = $12,000.\n4. **2027 character (second table, B2).** All recapture was taxed in 2026, so choose §1231 gain.\n5. **Land contract price (third table, B2).** Start with $600,000, subtract the $200,000 mortgage, and add back its $40,000 excess over $160,000 of basis and costs: $440,000.\n6. **Land 2026 gain (B3).** Gross profit is also $440,000, so the percentage is 100%. Cash of $80,000 plus the $40,000 excess gives $120,000.\n7. **Land 2027 gain (B4).** The percentage is 100%, so all of the $80,000 principal payment received in 2027 is gain.\n8. **Payments received (fourth table, B2).** Choose the cash plus the $40,000 excess over basis plus selling expenses.",
+      "text": "1. **Crane recapture (first table, B2).** The gain is $500,000 - $20,000 - $120,000 = $360,000. Recapture is limited to the $300,000 depreciation, so report $300,000 in 2026.\n2. **Percentage (B3).** Add the recapture to basis so that it is not taxed twice. Basis, commission, and recapture total $120,000 + $20,000 + $300,000 = $440,000. Gross profit is $500,000 - $440,000 = $60,000, and $60,000 ÷ $500,000 = 12.00%.\n3. **2026 and 2027 gain (B4, B5).** Each $100,000 payment brings $100,000 × 12% = $12,000 of gain. In 2026, add the recapture: $300,000 + $12,000 = $312,000. In 2027, report only the $12,000.\n4. **2027 character (second table, B2).** All recapture was taxed in 2026, so choose §1231 gain.\n5. **Land contract price (third table, B2).** Basis plus closing costs is $150,000 + $10,000 = $160,000, so the mortgage exceeds it by $40,000. Start with the price, subtract the mortgage, and add back that excess: $600,000 - $200,000 + $40,000 = $440,000.\n6. **Land 2026 gain (B3).** Gross profit is $600,000 - $160,000 = $440,000. That equals the contract price, so the percentage is 100%. Cash of $80,000 plus the $40,000 excess gives $120,000.\n7. **Land 2027 gain (B4).** The percentage is 100%, so all of the $80,000 principal payment received in 2027 is gain.\n8. **Payments received (fourth table, B2).** Choose the cash plus the $40,000 excess over basis plus selling expenses.",
       "followups": [
-        "Why is the percentage 100% on the land?",
+        "Can the gross profit percentage ever exceed 100%?",
         "How is interest on the notes taxed?",
         "What if the mortgage were below basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00046.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00046.tbs-concept": 1,
-    "TBS-TCP-00046.tbs-steps": 1,
+    "TBS-TCP-00046.tbs-steps": 2,
     "TBS-TCP-00046.tbs-exhibits": 1
   }
 }

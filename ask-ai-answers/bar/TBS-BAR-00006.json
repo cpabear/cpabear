@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00006.tbs-exhibits.v1",
+      "id": "TBS-BAR-00006.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Overhead Cost Pools.** Each activity's cost and total driver volume give its ABC rate. The note below gives the labor hours for the plantwide rate. Its description of a setup helps you classify that activity.\n\n**Product Data.** Use units, materials, labor hours, and the $24 wage for unit costs. Each product's driver volumes go with the ABC rates. Total labor hours and units help you convert totals to per-unit amounts.\n\n**Email from Vice President of Sales.** The quoted prices and the competitor's price are for the third table. Compare each price with the cost you compute. The request for what each valve really costs is why the two methods are compared.",
+      "text": "**Overhead Cost Pools.** Each activity's cost and total driver volume give its ABC rate. The note below gives the labor hours for the plantwide rate. Its description of a setup helps you classify that activity.\n\n**Product Data.** Use materials, labor hours per unit, and the $24 wage for unit costs. Each product's driver volumes go with the ABC rates. Divide a product's total ABC overhead by its units to get the amount per unit. The total labor hours only repeat units times hours per unit, so you can skip them.\n\n**Email from Vice President of Sales.** The quoted prices and the competitor's price are for the third table. Compare each price with the cost you compute. The request for what each valve really costs is why the two methods are compared.",
       "followups": [
         "What makes a cost driver a good choice?",
         "How does a batch-level cost differ from a unit-level cost?",
         "Why might competitors avoid a low-volume product?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-BAR-00006.tbs-concept": 1,
     "TBS-BAR-00006.tbs-steps": 1,
-    "TBS-BAR-00006.tbs-exhibits": 1
+    "TBS-BAR-00006.tbs-exhibits": 2
   }
 }

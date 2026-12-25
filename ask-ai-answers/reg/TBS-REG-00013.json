@@ -3,16 +3,16 @@
   "hash": "968465fdff53",
   "answers": [
     {
-      "id": "TBS-REG-00013.tbs-concept.v1",
+      "id": "TBS-REG-00013.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A contract needs an offer, an acceptance that matches it, and something bargained for in return.\n\n- **Offer and acceptance.** A call for bids only invites offers. A reply that changes a term is a counteroffer, which ends the original offer.\n- **Timing.** An acceptance sent by the invited means counts when sent. A revocation counts only when received.\n- **Options.** An offeror may revoke before acceptance, unless the other side paid to hold the offer open.\n- **Consideration.** Past acts and duties already owed are not enough. Reasonable reliance can still make a promise enforceable.\n- **Minors.** A minor may usually cancel a contract.\n\nThe bids test timing, and the Controller's four items test consideration and capacity. See [Formation](/reg/business-law/contracts#formation).",
+      "text": "A contract needs an offer, an acceptance that matches it, and something bargained for in return.\n\n- **Offer and acceptance.** A call for bids only invites offers. A reply that changes a term is a counteroffer, which ends the original offer.\n- **Timing.** An acceptance sent by the invited means counts when sent. A revocation counts only when received.\n- **Options.** In a service contract, an offeror may revoke before acceptance, even after promising to wait, unless the other side paid to hold the offer open.\n- **Consideration.** Past acts and duties already owed are not enough. Reasonable reliance can still make a promise enforceable.\n- **Minors.** A minor may usually cancel a contract.\n\nThe bids test timing, and the Controller's four items test consideration and capacity. See [Formation](/reg/business-law/contracts#formation).",
       "followups": [
         "What is the mirror image rule?",
         "How does an option contract differ from a firm offer?",
         "When does promissory estoppel apply?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00013.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-REG-00013.tbs-concept": 1,
+    "TBS-REG-00013.tbs-concept": 2,
     "TBS-REG-00013.tbs-steps": 1,
     "TBS-REG-00013.tbs-exhibits": 1
   }

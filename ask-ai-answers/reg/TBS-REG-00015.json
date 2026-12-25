@@ -3,28 +3,28 @@
   "hash": "d2bf2304bf2a",
   "answers": [
     {
-      "id": "TBS-REG-00015.tbs-concept.v1",
+      "id": "TBS-REG-00015.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Whether a party must still perform, or has breached, depends on the kind of contract and what happened.\n\n- **Conditions.** If a condition precedent fails despite good faith, the duty never arises.\n- **Standard of performance.** Services need substantial performance in good faith. Goods need perfect tender, with a right to cure while delivery time remains.\n- **Discharge.** Death ends a personal services contract. Higher costs alone excuse nobody.\n- **Substitutes.** An unperformed accord leaves the old debt enforceable. Delegating duties does not release the delegator without a novation.\n- **Repudiation.** A clear refusal in advance can be treated as a breach at once.\n\nMatch each of Ardent's disputes to one of these. See [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
+      "text": "Whether a party must still perform, or has breached, depends on the kind of contract and what happened.\n\n- **Conditions.** A condition precedent is an event that must happen before a duty arises. If it fails despite good faith, the duty never arises.\n- **Standard of performance.** Services need substantial performance in good faith. Goods must conform in every respect (perfect tender), with a right to cure while delivery time remains.\n- **Discharge.** Death ends a personal services contract. Higher costs alone excuse nobody.\n- **Substitutes.** An accord is an agreement to accept something different in payment, and until it is performed, the old debt stays enforceable. A party that delegates its duties stays liable unless the other side releases it in a novation.\n- **Repudiation.** A clear refusal in advance can be treated as a breach at once.\n\nMatch each of Ardent's disputes to one of these. See [Ways a Contract Is Discharged](/reg/business-law/contracts#ways-a-contract-is-discharged).",
       "followups": [
         "How does an accord differ from a novation?",
         "What is substantial performance?",
         "When is performance commercially impracticable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00015.tbs-steps.v1",
+      "id": "TBS-REG-00015.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "The Contract Status Notes give the facts for each passage.\n\n1. **Linden Street.** The loan was a condition precedent. No bank made the loan by June 30 despite good faith, so the financing condition did not occur and Ardent need not close. Keep the original text.\n2. **Hall B.** Equal-quality fixtures are a minor deviation in a services contract. Brookfield substantially performed, so Ardent owes $600,000 less any damages.\n3. **Chairs.** Wrong color breaks perfect tender, so Ardent may reject all. Midland may still cure with charcoal gray chairs by August 15.\n4. **Speaker.** Her death made performance impossible. The contract is discharged, and neither side owes anything.\n5. **Punitive damages.** A discharged contract supports no claim, and contract breaches carry no punitive damages. Delete the text.\n6. **Tablecloths.** A cost increase is a normal market risk, not impracticability. Coastline must deliver at the contract price.\n7. **Harlow.** The accord was never performed, so Ardent may sue on the $40,000 debt or on the accord.\n8. **Security.** Ardent never agreed to a novation, so Pinecrest remains liable for Sentinel's poor work.\n9. **Audiovisual.** A flat refusal is an anticipatory repudiation. Ardent may act now, so keep the original text.",
+      "text": "The Contract Status Notes give the facts for each passage.\n\n1. **Linden Street.** The loan was a condition precedent. No bank made the loan by June 30 despite good faith, so the financing condition did not occur and Ardent need not close. Keep the original text.\n2. **Hall B.** Equal-quality fixtures are a minor deviation in a services contract. Brookfield substantially performed, so Ardent owes $600,000 less any damages.\n3. **Chairs.** Chairs are goods, which must conform to the contract in every respect, so Ardent may reject all of them for the wrong color. Delivery is not due until August 15, so Midland may still cure with charcoal gray chairs by then.\n4. **Speaker.** Her death made performance impossible. The contract is discharged, and neither side owes anything.\n5. **Punitive damages.** A discharged contract supports no claim, and contract breaches carry no punitive damages. Delete the text.\n6. **Tablecloths.** A cost increase is a normal market risk, not impracticability. Coastline must deliver at the contract price.\n7. **Harlow.** The accord was never performed, so Ardent may sue on the $40,000 debt or on the accord.\n8. **Security.** Ardent never agreed to a novation, so Pinecrest remains liable for Sentinel's poor work.\n9. **Audiovisual.** A flat refusal is an anticipatory repudiation. Ardent may act now, so keep the original text.",
       "followups": [
-        "Why does the perfect tender rule not apply to Hall B?",
+        "What if Midland had delivered the wrong chairs on August 15?",
         "What if Ardent had not applied to any bank?",
         "When may a party demand adequate assurance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00015.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-REG-00015.tbs-concept": 1,
-    "TBS-REG-00015.tbs-steps": 1,
+    "TBS-REG-00015.tbs-concept": 2,
+    "TBS-REG-00015.tbs-steps": 2,
     "TBS-REG-00015.tbs-exhibits": 1
   }
 }

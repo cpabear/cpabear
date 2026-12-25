@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00024.tbs-steps.v1",
+      "id": "TBS-FAR-00024.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Unit costs.** The December lot includes the freight Cinderhill paid: $38.50 + $600 ÷ 400 = $40.00, or $16,000. Goods available are $12,000 + $26,400 + $17,000 + $16,000 = $71,400 for 2,100 units. The count leaves 900, so 1,200 were sold.\n2. **FIFO (B2, C2).** The newest 900 units are the 400 December units and 500 August units: $16,000 + $17,000 = $33,000. Cost of goods sold is $71,400 - $33,000 = $38,400.\n3. **Weighted average (B3, C3).** The average cost is $71,400 ÷ 2,100 = $34. Inventory is 900 × $34 = $30,600, and cost of goods sold is 1,200 × $34 = $40,800.\n4. **Periodic LIFO (B4, C4).** The oldest units stay: 400 × $30 + 500 × $33 = $28,500. Cost of goods sold is $71,400 - $28,500 = $42,900.\n5. **Moving average (B5, C5).** After March the average is ($12,000 + $26,400) ÷ 1,200 = $32. The May sale costs $22,400, leaving $16,000. After August the average is ($16,000 + $17,000) ÷ 1,000 = $33. The October sale costs $16,500, leaving $16,500. Add December's $16,000 for inventory of $32,500. Cost of goods sold is $38,900.\n6. **Perpetual LIFO (B6, C6).** May takes 700 March units at $33, costing $23,100. October takes 500 August units at $34, costing $17,000. The sales total $40,100. What remains is $12,000 + $3,300 + $16,000 = $31,300.",
+      "text": "1. **Unit costs.** The December lot includes the freight Cinderhill paid: $38.50 + $600 ÷ 400 = $40.00, or $16,000. Goods available are $12,000 + $26,400 + $17,000 + $16,000 = $71,400 for 2,100 units. The count leaves 900, so 1,200 were sold.\n2. **FIFO (B2, C2).** The newest 900 units are the 400 December units and 500 August units: $16,000 + $17,000 = $33,000. Cost of goods sold is $71,400 - $33,000 = $38,400.\n3. **Weighted average (B3, C3).** The average cost is $71,400 ÷ 2,100 = $34. Inventory is 900 × $34 = $30,600, and cost of goods sold is 1,200 × $34 = $40,800.\n4. **Periodic LIFO (B4, C4).** The oldest units stay: 400 × $30 + 500 × $33 = $28,500. Cost of goods sold is $71,400 - $28,500 = $42,900.\n5. **Moving average (B5, C5).** After March the average is ($12,000 + $26,400) ÷ 1,200 = $32. The May sale costs 700 × $32 = $22,400, leaving 500 units at $16,000. After August the average is ($16,000 + $17,000) ÷ 1,000 = $33. The October sale costs 500 × $33 = $16,500, leaving 500 units at $16,500. Add December's $16,000 for inventory of $32,500. Cost of goods sold is $22,400 + $16,500 = $38,900.\n6. **Perpetual LIFO (B6, C6).** May takes 700 March units at $33, costing $23,100. October takes 500 August units at $34, costing $17,000. The sales total $40,100. What remains is the 400 opening units, 400 × $30 = $12,000, the last 100 March units, 100 × $33 = $3,300, and the December lot: $12,000 + $3,300 + $16,000 = $31,300.",
       "followups": [
         "Why is December's freight part of inventory cost?",
         "Why does LIFO give the highest cost of goods sold here?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-FAR-00024.tbs-concept": 1,
-    "TBS-FAR-00024.tbs-steps": 1,
+    "TBS-FAR-00024.tbs-steps": 2,
     "TBS-FAR-00024.tbs-exhibits": 1
   }
 }

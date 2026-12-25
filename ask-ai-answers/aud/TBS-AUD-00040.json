@@ -3,9 +3,9 @@
   "hash": "3104fbdd0cf6",
   "answers": [
     {
-      "id": "TBS-AUD-00040.tbs-concept.v1",
+      "id": "TBS-AUD-00040.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Emphasis-of-matter and other-matter paragraphs add information without changing the opinion, and they cannot fix a misstatement.\n\n- **Emphasis of matter.** It points to something presented or disclosed in the statements. It is required for a material change affecting comparability, and optional for matters fundamental to users.\n- **Other matter.** It covers matters not in the statements, such as a prior period that was reviewed.\n- **Omissions.** A missing required disclosure calls for a modified opinion.\n\nSort each Wexcombe item into one of these. See [Telling Them Apart](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#telling-them-apart).",
+      "text": "Emphasis-of-matter and other-matter paragraphs add information without changing the opinion, and they cannot fix a misstatement.\n\n- **Emphasis of matter.** It points to something presented or disclosed in the statements. It is required for a change in accounting principle that materially affects comparability, and optional for matters the auditor judges fundamental to users' understanding.\n- **Other matter.** It covers matters not in the statements, such as a prior period that was reviewed.\n- **Omissions.** Leaving out a required disclosure is a misstatement. If it is material, it calls for a modified opinion.\n\nSort each Wexcombe item into one of these. See [Telling Them Apart](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#telling-them-apart).",
       "followups": [
         "When is an emphasis-of-matter paragraph required?",
         "Where does an other-matter paragraph appear?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00040.tbs-steps.v1",
+      "id": "TBS-AUD-00040.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Because Wexcombe applied the change\" (change in principle).** Choose the emphasis paragraph referring to Note 2, with opinion not modified, since the change materially affects comparability.\n2. **\"Each emphasis-of-matter paragraph\" (placement).** Keep the original: each emphasis paragraph gets its own section, with a heading that includes \"Emphasis of Matter.\"\n3. **\"We may also add\" (hurricane).** Keep the original. A disclosed subsequent event may be emphasized at the auditor's judgment.\n4. **\"Because Wexcombe will not disclose\" (headquarters lease).** Because Wexcombe will not disclose the lease from Tidewater, choose the qualified opinion, describing the omitted information in the Basis for Qualified Opinion section. The omission is material but not pervasive.\n5. **\"Because other accountants examined\" (Year 1).** Choose the other-matter paragraph saying Year 1 was reviewed, with the review report's date and its limited scope.\n6. **\"Because our report will include\" (effect on opinion).** Choose the statement that these paragraphs do not modify the opinion; only the lease omission does.\n7. **\"Because these paragraphs\" (communication).** Tell the audit committee on March 10 about the expected paragraphs and wording. Approval is not needed.\n8. **\"We will also add\" (accounting policies).** Delete the sentence, because routine policy notes are not fundamental matters.",
+      "text": "1. **\"Because Wexcombe applied the change\" (change in principle).** Choose the emphasis paragraph referring to Note 2, with opinion not modified, since the change materially affects comparability.\n2. **\"Each emphasis-of-matter paragraph\" (placement).** Keep the original: each emphasis paragraph gets its own section, with a heading that includes \"Emphasis of Matter.\"\n3. **\"We may also add\" (hurricane).** Keep the original. A disclosed subsequent event may be emphasized at the auditor's judgment.\n4. **\"Because Wexcombe will not disclose\" (headquarters lease).** Because Wexcombe will not disclose the lease from Tidewater, choose the qualified opinion, describing the omitted information in the Basis for Qualified Opinion section. The omission is material but not pervasive.\n5. **\"Because other accountants examined\" (Year 1).** Year 1 was reviewed, not audited, and the statements do not disclose which service was performed. Choose the other-matter paragraph, which gives the date of the review report and says that a review is substantially less in scope than an audit.\n6. **\"Because our report will include\" (effect on opinion).** Choose the statement that these paragraphs do not modify the opinion; only the lease omission does.\n7. **\"Because these paragraphs\" (communication).** Tell the audit committee on March 10 about the expected paragraphs and wording. Approval is not needed.\n8. **\"We will also add\" (accounting policies).** Delete the sentence, because routine policy notes are not fundamental matters.",
       "followups": [
         "Why can't an emphasis paragraph replace a missing disclosure?",
         "What must a reviewed prior period paragraph say?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00040.tbs-concept": 1,
-    "TBS-AUD-00040.tbs-steps": 1,
+    "TBS-AUD-00040.tbs-concept": 2,
+    "TBS-AUD-00040.tbs-steps": 2,
     "TBS-AUD-00040.tbs-exhibits": 1
   }
 }

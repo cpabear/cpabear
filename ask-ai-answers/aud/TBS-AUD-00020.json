@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00020.tbs-steps.v1",
+      "id": "TBS-AUD-00020.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **RLM lease (first table, B2).** The CEO owns RLM and the list includes it: Related party that management identified.\n2. **Ashvale and Thistlecombe (B3, B5).** Each is a Related party, or an indicator of one, that management did not identify. The CFO's wife owns Ashvale. Thistlecombe shares the CEO's home address.\n3. **Dunmore and Sallowfield (B4, B6).** Each is Not a related party. Buying much output, or holding 7%, gives no influence here.\n4. **Land sale (second table, B2).** Ask management who owns Thistlecombe and why the sale was made, read the sale agreement, and evaluate the business purpose, authorization and accounting.\n5. **Depreciation (third table, B2).** Choose None stands out: lower inherent risk, since it is simple and stable.\n6. **Remediation (B3).** Choose Estimation uncertainty: a regulator will choose the method, with costs from $800,000 to $6,000,000.\n7. **Credit losses (B4).** Choose Complexity, given more than 30 linked inputs from outside providers and invoice data.\n8. **Goodwill (B5).** Choose Subjectivity, because the discount rate chosen decides whether a $1,200,000 impairment is recorded.\n9. **Obsolescence (B6).** Choose Susceptibility to management bias: the cut to 2% despite more slow-moving items lifts income past the bonus trigger.",
+      "text": "1. **RLM lease (first table, B2).** The CEO owns RLM and the list includes it: Related party that management identified.\n2. **Ashvale and Thistlecombe (B3, B5).** Each is a Related party, or an indicator of one, that management did not identify. The CFO's wife owns Ashvale. Thistlecombe shares the CEO's home address.\n3. **Dunmore and Sallowfield (B4, B6).** Each is Not a related party. Dunmore is a large customer, but it has no shares or board seat. Sallowfield's 7% is not more than the 10% that makes a principal owner, and it has no other influence.\n4. **Land sale (second table, B2).** This is a significant unusual transaction with a buyer that may be tied to the CEO, so a confirmation or the CFO's word is not enough. Ask management who owns Thistlecombe and why the sale was made, read the sale agreement, and evaluate the business purpose, authorization and accounting.\n5. **Depreciation (third table, B2).** Choose None stands out: lower inherent risk, since it is simple and stable.\n6. **Remediation (B3).** Choose Estimation uncertainty: a regulator will choose the method, with costs from $800,000 to $6,000,000.\n7. **Credit losses (B4).** Choose Complexity, given more than 30 linked inputs from outside providers and invoice data.\n8. **Goodwill (B5).** Choose Subjectivity, because the discount rate chosen decides whether a $1,200,000 impairment is recorded.\n9. **Obsolescence (B6).** Choose Susceptibility to management bias: the cut to 2% despite more slow-moving items lifts income past the bonus trigger.",
       "followups": [
         "Why isn't a heavily dependent customer a related party?",
         "How does a CFO's omission affect other evidence?",
@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00020.tbs-exhibits.v1",
+      "id": "TBS-AUD-00020.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Management's Related Party List.** Use it to see which parties and dealings management reported. Compare every note against it for the first table.\n\n**Notes from Audit Procedures.** For each matter, look for who owns or controls the other party, family ties, ownership percentages, influence, and unusual terms. Matter N-4 also feeds the next step, so note the buyer's formation date, address, price and payment terms.\n\n**Significant Estimates.** For each estimate, ask what makes it hard: an unsettled future event, a complicated model, a judgment about an assumption, or a motive to shift the number. Amounts and materiality matter less than how each figure is measured. The CEO's bonus detail matters for the last one.",
+      "text": "**Management's Related Party List.** Use it to see which parties and dealings management reported. Compare every note against it for the first table.\n\n**Notes from Audit Procedures.** For each matter, look for who owns or controls the other party, family ties, ownership percentages, influence, and unusual terms. Matter N-4 also feeds the next step, so note the buyer's formation date, address, price and payment terms.\n\n**Significant Estimates.** For each estimate, ask what makes it hard: a complicated model, a motive to shift the number, an unsettled future event, or a judgment about an assumption. It may also be none of these. Read each note for who or what decides the amount, how it is calculated, and what changed in Year 2. Amounts and materiality matter less than how each figure is measured.",
       "followups": [
         "Who counts as immediate family?",
         "What is a significant unusual transaction?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00020.tbs-concept": 1,
-    "TBS-AUD-00020.tbs-steps": 1,
-    "TBS-AUD-00020.tbs-exhibits": 1
+    "TBS-AUD-00020.tbs-steps": 2,
+    "TBS-AUD-00020.tbs-exhibits": 2
   }
 }

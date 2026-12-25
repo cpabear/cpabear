@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00030.tbs-steps.v1",
+      "id": "TBS-TCP-00030.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **German sales (first table, B2).** Kestrel made the instruments in Ohio, so the income is U.S. source wherever title passes.\n2. **Canadian resales (B3).** These are purchased goods with title passing in Canada, so they are foreign source, general category.\n3. **Interest (B4, B5).** The U.S. Treasury pays the first, so it is U.S. source. The French payer makes the second foreign source, passive category.\n4. **Taxes (second table, B2, B3, B4).** Deduct the Mexican value added tax as a business expense, since it is not an income tax. Credit the French tax, subject to the limitation. The Swedish tax gets neither credit nor deduction, because of §245A.\n5. **General category income (third table, B2).** Start with $1,000,000 of gross income. Subtract $330,000 of direct expenses and $100,000 of overhead to get $570,000.\n6. **U.S. tax (B3).** Gross income less expenses and the dividend deduction is $5,400,000 - $2,640,000 - $300,000 = $2,460,000. Taxing that at 21% gives $516,600.\n7. **General limitation (B4).** The cap is U.S. tax times the category's share of worldwide taxable income: $516,600 × $570,000 ÷ $2,460,000 = $119,700.\n8. **Total credit (B5).** Mexican tax of $150,000 is capped at $119,700. The passive limit of $37,800 covers the $20,000 French tax, for $139,700.\n9. **Excess (B6).** The unused Mexican tax, $150,000 - $119,700 = $30,300, is carried back one year and then forward up to ten.",
+      "text": "1. **German sales (first table, B2).** Kestrel made the instruments in Ohio, so the income is U.S. source wherever title passes.\n2. **Canadian resales (B3).** These are purchased goods with title passing in Canada, so they are foreign source, general category.\n3. **Interest (B4, B5).** The U.S. Treasury pays the first, so it is U.S. source. The French payer makes the second foreign source, passive category.\n4. **Taxes (second table, B2, B3, B4).** Deduct the Mexican value added tax as a business expense, since it is not an income tax. Credit the French tax, subject to the limitation. The Swedish tax gets neither credit nor deduction, because of §245A.\n5. **General category income (third table, B2).** The Canadian resales and Mexican services bring in $400,000 + $600,000 = $1,000,000. Their direct expenses are $60,000 + $250,000 + $20,000 = $330,000. Their share of overhead, by gross income without the dividend, is $510,000 × $1,000,000 ÷ $5,100,000 = $100,000. That leaves $570,000.\n6. **U.S. tax (B3).** Gross income less all other expenses and the dividend deduction is $5,400,000 - $2,640,000 - $300,000 = $2,460,000. Taxing that at 21% gives $516,600.\n7. **General limitation (B4).** The cap is U.S. tax times the category's share of worldwide taxable income: $516,600 × $570,000 ÷ $2,460,000 = $119,700.\n8. **Total credit (B5).** Mexican tax of $150,000 is capped at $119,700. Passive income is $200,000 less $20,000 of overhead, so its limit is $516,600 × $180,000 ÷ $2,460,000 = $37,800. That covers all $20,000 of French tax, for $119,700 + $20,000 = $139,700.\n9. **Excess (B6).** The unused Mexican tax, $150,000 - $119,700 = $30,300, is carried back one year and then forward up to ten.",
       "followups": [
         "Why can't unused passive limitation absorb Mexican tax?",
-        "How is overhead apportioned among income categories?",
+        "Is crediting foreign taxes always better than deducting them?",
         "Why is the dividend left out of the fraction?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00030.tbs-exhibits.v1",
+      "id": "TBS-TCP-00030.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Gross Income Schedule.** For each item, find the fact that decides its source: where goods were made or title passed, where work was done, or who pays. The Swedish ownership stake matters for that dividend.\n\n**Deductions Schedule.** Match each directly related expense to its income. The overhead must be spread, using the method stated below the table. The dividend deduction affects U.S. taxable income and the treatment of the Swedish tax.\n\n**Foreign Taxes and Tax Department Notes.** Decide which taxes are income taxes, then whether each can be credited. The notes rule out a foreign branch, controlled foreign corporations, and carryovers, and tell you to ignore the §250 deduction. The election to credit matters for every tax.",
+      "text": "**Gross Income Schedule.** For each item, find the fact that decides its source: where goods were made or title passed, where work was done, or who pays. The Swedish ownership stake matters for that dividend.\n\n**Deductions Schedule.** Match each directly related expense to its income. The overhead must be spread, using the method stated below the table. The dividend deduction affects U.S. taxable income and the treatment of the Swedish tax.\n\n**Foreign Taxes and Tax Department Notes.** Decide which taxes are income taxes, then whether each can be credited. The notes rule out a foreign branch, controlled foreign corporations, and carryovers, and tell you to ignore the §250 deduction. The election to credit covers only foreign income taxes.",
       "followups": [
         "How is inventory income sourced?",
         "What taxes can be credited against U.S. tax?",
         "How are directly related expenses allocated to income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00030.tbs-concept": 1,
-    "TBS-TCP-00030.tbs-steps": 1,
-    "TBS-TCP-00030.tbs-exhibits": 1
+    "TBS-TCP-00030.tbs-steps": 2,
+    "TBS-TCP-00030.tbs-exhibits": 2
   }
 }

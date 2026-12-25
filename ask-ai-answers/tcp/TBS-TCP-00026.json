@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00026.tbs-steps.v1",
+      "id": "TBS-TCP-00026.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Accounting income (first table, B2).** Add the income receipts and charge half the trustee's fees and all the preparation fee: $34,000 + $38,000 + $18,000 - $4,000 - $2,000 = $84,000.\n2. **DNI (B3).** Use taxable interest net of deductible fees, $26,000, plus $38,000 of dividends and $16,000 of net tax-exempt interest. The capital gain stays out, giving $80,000.\n3. **Theo's DNI (B4).** Lena's required $42,000 takes DNI first, so Theo's discretionary payment gets only what is left: $80,000 - $42,000 = $38,000.\n4. **Distribution deduction (B5).** Distributions of $92,000 exceed DNI, so start with $80,000 and remove the tax-exempt $16,000: $64,000.\n5. **Taxable income (B6).** The trust has $34,000 + $38,000 + $30,000 - $8,000 - $100 exemption = $93,900. After the $64,000 deduction, it is $29,900.\n6. **Lena's character (B7, B8).** Her share is $42,000 of $80,000, or 52.5%. Qualified dividends are 52.5% × $38,000 = $19,950, and tax-exempt interest is 52.5% × $16,000 = $8,400.\n7. **Theo's taxable interest (B9).** Theo holds the other 47.5% of DNI, so apply that share to the net interest: 47.5% × $26,000 = $12,350.\n8. **Capital gain (second table, B2).** The trust is taxed, because the gain is allocated to principal, not distributed, and left out of DNI.",
+      "text": "1. **Accounting income (first table, B2).** Add the income receipts and charge half the trustee's fees and all the preparation fee: $34,000 + $38,000 + $18,000 - $4,000 - $2,000 = $84,000.\n2. **DNI (B3).** Taxable interest less the deductible fees is $34,000 - $8,000 = $26,000. Tax-exempt interest less its share of the fees is $18,000 - $2,000 = $16,000. Add the dividends: $26,000 + $38,000 + $16,000 = $80,000. The capital gain stays out, because it belongs to principal.\n3. **Theo's DNI (B4).** Lena's required $42,000, half of accounting income, takes DNI first, so Theo's discretionary payment gets only what is left: $80,000 - $42,000 = $38,000.\n4. **Distribution deduction (B5).** Distributions of $92,000 exceed DNI, so start with $80,000 and remove the tax-exempt $16,000: $64,000.\n5. **Taxable income (B6).** The trust has $34,000 + $38,000 + $30,000 - $8,000 - $100 exemption = $93,900. After the $64,000 deduction, it is $29,900.\n6. **Lena's character (B7, B8).** Her share is $42,000 of $80,000, or 52.5%. Qualified dividends are 52.5% × $38,000 = $19,950, and tax-exempt interest is 52.5% × $16,000 = $8,400.\n7. **Theo's taxable interest (B9).** Theo holds the other 47.5% of DNI, so apply that share to the net interest: 47.5% × $26,000 = $12,350.\n8. **Capital gain (second table, B2).** The trust is taxed, because the gain is allocated to principal, not distributed, and left out of DNI.",
       "followups": [
         "Why is Theo's extra principal tax-free?",
         "How are trustee's fees allocated against tax-exempt income?",
         "What is the 65-day election for trust distributions?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00026.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00026.tbs-concept": 1,
-    "TBS-TCP-00026.tbs-steps": 1,
+    "TBS-TCP-00026.tbs-steps": 2,
     "TBS-TCP-00026.tbs-exhibits": 1
   }
 }

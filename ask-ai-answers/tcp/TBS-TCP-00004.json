@@ -3,28 +3,28 @@
   "hash": "ad9b338d0305",
   "answers": [
     {
-      "id": "TBS-TCP-00004.tbs-concept.v1",
+      "id": "TBS-TCP-00004.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Section 121 lets a seller exclude gain on a principal residence, up to $250,000, or $500,000 on a joint return.\n\n- **Two-year tests.** The seller must own and use the home for 2 of the last 5 years. The $500,000 limit needs both spouses to meet the use test.\n- **Reduced limit.** A sale because of a job change, health, or unforeseen circumstances gets a fraction of the limit.\n- **Depreciation.** Gain equal to depreciation claimed after May 6, 1997, cannot be excluded.\n- **Nonqualified use.** Certain periods when the home was not a residence, such as rental before moving in, block a time-based share of the gain.\n\nEach client raises a different one of these. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "text": "Section 121 lets a seller exclude gain on a principal residence, up to $250,000, or $500,000 on a joint return.\n\n- **Two-year tests.** The seller must own and use the home for 2 of the last 5 years. The $500,000 limit needs both spouses to meet the use test.\n- **Reduced limit.** A seller who falls short of the two years because of a job change, health, or unforeseen circumstances gets a fraction of the limit.\n- **Depreciation.** Gain equal to depreciation claimed after May 6, 1997, cannot be excluded.\n- **Nonqualified use.** Certain periods when the home was not a residence, such as rental before moving in, block a time-based share of the gain.\n\nEach client raises a different one of these. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
       "followups": [
         "What counts as a change of place of employment?",
         "How is nonqualified use allocated?",
         "What is unrecaptured section 1250 gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00004.tbs-steps.v1",
+      "id": "TBS-TCP-00004.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Marchettis (B2, C2).** The amount realized is $1,240,000 - $62,000 = $1,178,000. Basis is $520,000 + $85,000 - $9,000 = $596,000, ignoring repairs. Gain is $582,000. Both meet the tests, so exclude $500,000 and recognize $82,000, which includes the $9,000 depreciation.\n2. **Pereira (B3, C3).** Gain is $640,000 - $20,000 - $410,000 = $210,000. His job transfer qualifies him for 18 of 24 months: $250,000 × 18/24 = $187,500 excluded, leaving $22,500 recognized.\n3. **Abernathy (B4, C4).** Gain is $660,000 - $40,000 - ($300,000 - $18,000) = $338,000. The $18,000 of depreciation is taxed first. Rental took 2 of 8 years owned, so $320,000 × 2/8 = $80,000 is also blocked. Exclude $240,000 and recognize $98,000.\n4. **Okoros (B5, C5).** Gain is $735,000 - $35,000 - $390,000 = $310,000, where $390,000 is cost plus improvements. Bettina used the home only 16 months and has no qualifying reason to move early, so the limit is Leopold's $250,000. Recognize $60,000.\n5. **Office depreciation (second table, B2).** A home office is part of a building, depreciated straight-line. Its gain is unrecaptured section 1250 gain, taxed at up to 25%.",
+      "text": "1. **Marchettis (B2, C2).** The amount realized is $1,240,000 - $62,000 = $1,178,000. Basis is $520,000 + $85,000 - $9,000 = $596,000, ignoring repairs. Gain is $582,000. Both meet the tests, so exclude $500,000 and recognize $82,000, which includes the $9,000 depreciation.\n2. **Pereira (B3, C3).** Gain is $640,000 - $20,000 - $410,000 = $210,000. He owned and used the condominium for only 18 months, but he sold because of a job transfer, so he gets 18/24 of the limit. He excludes $250,000 × 18/24 = $187,500, leaving $22,500 recognized.\n3. **Abernathy (B4, C4).** Gain is $660,000 - $40,000 - ($300,000 - $18,000) = $338,000. The $18,000 of depreciation is taxed first, which leaves $338,000 - $18,000 = $320,000. Rental took 2 of 8 years owned, so $320,000 × 2/8 = $80,000 is also blocked. Exclude $240,000 and recognize $98,000.\n4. **Okoros (B5, C5).** Gain is $735,000 - $35,000 - $390,000 = $310,000, where $390,000 is cost plus improvements. Bettina used the home only 16 months and has no qualifying reason to move early, so the limit is Leopold's $250,000. Recognize $60,000.\n5. **Office depreciation (second table, B2).** A home office is part of a building, depreciated straight-line. Its gain is unrecaptured section 1250 gain, taxed at up to 25%.",
       "followups": [
         "Why isn't the Marchettis' gain split for the office?",
         "Why is Abernathy's depreciation taxed first?",
         "Could Bettina have qualified for a reduced limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00004.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00004.tbs-concept": 1,
-    "TBS-TCP-00004.tbs-steps": 1,
+    "TBS-TCP-00004.tbs-concept": 2,
+    "TBS-TCP-00004.tbs-steps": 2,
     "TBS-TCP-00004.tbs-exhibits": 1
   }
 }

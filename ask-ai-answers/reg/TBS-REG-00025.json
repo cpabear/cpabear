@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00025.tbs-steps.v1",
+      "id": "TBS-REG-00025.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Capital gain (B2).** A long-term capital gain keeps its character, so it goes to Schedule D.\n2. **Section 1231 gain (B3).** It goes to Form 4797 to be netted with her own items and five-year history.\n3. **Charity (B4).** Imogen itemizes, so the cash gift goes on Schedule A, subject to her own limits.\n4. **Tax-exempt interest (B5).** Report it on Form 1040, line 2a. It is not taxed.\n5. **Nondeductible expenses and distributions (B6, B7).** Neither is income or a deduction. Both reduce stock basis; her distributions were less than basis.\n6. **Taxable interest (B2, second table).** Add the interest on the K-1 to the interest on her own savings account: $1,800 + $650 = $2,450.\n7. **Qualified dividends (B3, second table).** Add the box 5b amount to her brokerage qualified dividends: $2,400 + $1,100 = $3,500.\n8. **Schedule E (B4, second table).** She materially participates by working there full time. Subtract the Section 179 deduction from ordinary income: $142,000 - $6,000 = $136,000. Her wages are reported separately.\n9. **Self-employment (B5, second table).** An S corporation share is never self-employment income, so enter 0.",
+      "text": "1. **Capital gain (B2).** A long-term capital gain keeps its character, so it goes to Schedule D.\n2. **Section 1231 gain (B3).** It goes to Form 4797 to be netted with her own items and five-year history.\n3. **Charity (B4).** Imogen itemizes, so the cash gift goes on Schedule A, subject to her own limits.\n4. **Tax-exempt interest (B5).** Report it on Form 1040, line 2a. It is not taxed.\n5. **Nondeductible expenses and distributions (B6, B7).** Neither is income or a deduction. Both reduce stock basis; her distributions were less than basis.\n6. **Taxable interest (B2, second table).** Add the interest on the K-1 to the interest on her own savings account: $1,800 + $650 = $2,450.\n7. **Qualified dividends (B3, second table).** Add the box 5b amount to her brokerage qualified dividends: $2,400 + $1,100 = $3,500.\n8. **Schedule E (B4, second table).** She works there full time, so she materially participates and the income is nonpassive. Subtract the Section 179 deduction from ordinary income: $142,000 - $6,000 = $136,000. Her wages are reported separately.\n9. **Self-employment (B5, second table).** An S corporation share is never self-employment income, so enter 0.",
       "followups": [
         "What if a distribution exceeded her stock basis?",
         "Why are her wages not on Schedule E?",
         "What is the five-year Section 1231 lookback?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00025.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00025.tbs-concept": 1,
-    "TBS-REG-00025.tbs-steps": 1,
+    "TBS-REG-00025.tbs-steps": 2,
     "TBS-REG-00025.tbs-exhibits": 1
   }
 }

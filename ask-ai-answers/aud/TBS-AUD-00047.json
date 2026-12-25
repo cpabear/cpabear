@@ -3,9 +3,9 @@
   "hash": "1e4ba3181dbe",
   "answers": [
     {
-      "id": "TBS-AUD-00047.tbs-concept.v1",
+      "id": "TBS-AUD-00047.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "With comparative statements, the report deals with both years. What it says about Year 1 depends on who did what for that year, and whether anything changed.\n\n- **Same auditor audited Year 1.** Update the Year 1 opinion, and explain it if it differs from the original.\n- **Consistency.** A change in principle or a corrected material misstatement calls for an emphasis-of-matter paragraph. A change in estimate does not.\n- **Predecessor.** If it reissues its report, the successor adds nothing. If not, an other-matter paragraph describes it.\n- **Year 1 not audited.** An other-matter paragraph states what service, if any, was performed.\n\nFor each client, check these in turn. See [Reporting on Prior Periods](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods).",
+      "text": "With comparative statements, the report deals with both years. What it says about Year 1 depends on who did what for that year, and whether anything changed.\n\n- **Same auditor audited Year 1.** Update the Year 1 opinion, and explain it if it differs from the original.\n- **Consistency.** A material change in accounting principle or a corrected material misstatement calls for an emphasis-of-matter paragraph. A change in estimate alone does not.\n- **Predecessor.** If it reissues its report, the successor adds nothing. If not, an other-matter paragraph describes it.\n- **Year 1 not audited.** An other-matter paragraph states what service, if any, was performed.\n\nFor each client, check these in turn. See [Reporting on Prior Periods](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-on-prior-periods).",
       "followups": [
         "What affects the consistency of financial statements?",
         "When is a report dual-dated?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00047.tbs-steps.v1",
+      "id": "TBS-AUD-00047.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Brightwater (B2).** The firm's Year 1 opinion changes from qualified to unmodified. Give opinions on both years and an other-matter paragraph explaining the difference.\n2. **Copperline and Dunmore (B3, B4).** Give opinions on both years. Add an emphasis-of-matter paragraph on Copperline's corrected misstatement and on Dunmore's change in principle.\n3. **Elkhorn (B5).** Longer useful lives are a change in estimate, not principle, so give opinions on both years with no added paragraph.\n4. **Fairhaven (B6).** The predecessor will not reissue. Report on Year 2 only, and state in an other-matter paragraph that other auditors audited Year 1, with date and opinion type.\n5. **Glenrock (B7).** The predecessor reissues, so report on Year 2 only with no paragraph about Year 1.\n6. **Harlow (B8).** Year 1 was only reviewed. Report on Year 2 only. The other-matter paragraph states that Year 1 was reviewed, gives the review report's date, and says a review is substantially less in scope than an audit.\n7. **Ivers (B9).** No CPA did any work on Year 1. Report on Year 2 only, stating that Year 1 was not audited, reviewed, or compiled and that the firm assumes no responsibility.\n8. **Reading and letters (second table, B2, B3, B4).** Before reissuing, the predecessor reads the Year 2 statements and gets representation letters from management and Tolland & Reese. All three are required.\n9. **Working papers (second table, B5).** It need not review the successor's audit documentation.\n10. **Dual-dating (second table, B6).** It is required only if a later event forces a revision. Otherwise, the report keeps its original date.",
+      "text": "1. **Brightwater (B2).** The firm's Year 1 opinion changes from qualified to unmodified. Give opinions on both years and an other-matter paragraph explaining the difference.\n2. **Copperline and Dunmore (B3, B4).** Give opinions on both years. Add an emphasis-of-matter paragraph on Copperline's corrected misstatement and on Dunmore's change in principle.\n3. **Elkhorn (B5).** Longer useful lives are a change in estimate, not principle, so give opinions on both years with no added paragraph.\n4. **Fairhaven (B6).** The predecessor will not reissue. Report on Year 2 only, and state in an other-matter paragraph that other auditors audited Year 1, with date and opinion type.\n5. **Glenrock (B7).** The predecessor reissues, so report on Year 2 only with no paragraph about Year 1.\n6. **Harlow (B8).** Year 1 was only reviewed. Report on Year 2 only. The other-matter paragraph states that Year 1 was reviewed, gives the review report's date, and says a review is substantially less in scope than an audit.\n7. **Ivers (B9).** No CPA did any work on Year 1. Report on Year 2 only, and state in an other-matter paragraph that Year 1 was not audited, reviewed, or compiled and that the firm assumes no responsibility for it.\n8. **Reading and letters (second table, B2, B3, B4).** Before reissuing, the predecessor reads the Year 2 statements and gets representation letters from management and Tolland & Reese. All three are required.\n9. **Working papers (second table, B5).** It need not review the successor's audit documentation, because it relies on reading the statements and on the two letters.\n10. **Dual-dating (second table, B6).** It is required only if a later event forces a revision. Otherwise, the report keeps its original date.",
       "followups": [
         "Why does a change in estimate need no paragraph?",
         "Why is the predecessor not named?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00047.tbs-concept": 1,
-    "TBS-AUD-00047.tbs-steps": 1,
+    "TBS-AUD-00047.tbs-concept": 2,
+    "TBS-AUD-00047.tbs-steps": 2,
     "TBS-AUD-00047.tbs-exhibits": 1
   }
 }

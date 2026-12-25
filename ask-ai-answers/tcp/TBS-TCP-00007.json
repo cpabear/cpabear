@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00007.tbs-steps.v1",
+      "id": "TBS-TCP-00007.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Tractor (first table, B2).** Contributed property adds its $12,000 basis to both basis and the amount at risk.\n2. **Equipment note (B3).** Her nonrecourse share adds to basis but not at-risk, because the lender sold the equipment.\n3. **Bank line (B4).** Only the general partner is liable, so her share is zero for both.\n4. **2025 allowed and suspended (second table, B2, B3).** At-risk is $30,000 + $12,000 = $42,000. That much of the $50,000 loss is allowed, and $8,000 is suspended.\n5. **2026 allowed and suspended (C2, C3).** At-risk rises only by the $10,000 contribution. The $18,000 loss plus $8,000 is $26,000, so $10,000 is allowed and $16,000 is suspended.\n6. **Passive carryovers (B4, C4).** The $42,000 from 2025 is suspended with no passive income. In 2026, add $10,000 for $52,000, less Kestrel Point's $7,000, leaving $45,000.\n7. **Basis (third table, B2).** For 2025, contributions plus her debt share give $42,000 + $80,000 = $122,000. The whole $50,000 loss reduces that to $72,000. For 2026, add the contribution and subtract the note decrease and the loss: $72,000 + $10,000 - $4,000 - $18,000 = $60,000.",
+      "text": "1. **Tractor (first table, B2).** Contributed property adds its $12,000 basis to both basis and the amount at risk.\n2. **Equipment note (B3).** Her share of any partnership debt adds to basis. It does not add to the amount at risk, because no partner is personally liable on the note. The exception for qualified nonrecourse financing covers only real property.\n3. **Bank line (B4).** Only the general partner is liable, so her share is zero for both.\n4. **2025 allowed and suspended (second table, B2, B3).** At-risk is $30,000 + $12,000 = $42,000. That much of the $50,000 loss is allowed, and $8,000 is suspended.\n5. **2026 allowed and suspended (C2, C3).** The 2025 loss used up her amount at risk, so only the $10,000 contribution is at risk now. The $18,000 loss plus $8,000 is $26,000, so $10,000 is allowed and $16,000 is suspended.\n6. **Passive carryovers (B4, C4).** The losses are passive because she is a limited partner who does not work in the business. The $42,000 from 2025 is suspended with no passive income. In 2026, add $10,000 for $52,000, less Kestrel Point's $7,000, leaving $45,000.\n7. **Basis (third table, B2).** For 2025, contributions plus her debt share give $42,000 + $80,000 = $122,000. The whole $50,000 loss reduces that to $72,000. For 2026, add the contribution and subtract the note decrease and the loss: $72,000 + $10,000 - $4,000 - $18,000 = $60,000.",
       "followups": [
         "Why did basis fall by the suspended loss too?",
         "What happens to the $16,000 later?",
         "Why is the note's decrease treated as a distribution?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00007.tbs-exhibits.v1",
+      "id": "TBS-TCP-00007.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Partnership Summary.** Use her contributions, including the tractor's basis and value, for both basis and at-risk. For each debt, check who is liable, what secures it, and who lent the money, to decide how it affects each limit. Note her limited partner role for the passive rules.\n\n**Schedules K-1 Summary.** Use the losses, contributions, and debt shares for each year, and Kestrel Point's 2026 income as a possible passive offset. The distribution lines show nothing was paid out, so they change no figure.\n\n**Email from Senior.** It says the 2025 return must be amended and gives the opening basis and at-risk amounts, where your figures start. Do not rely on the other firm's deduction.",
+      "text": "**Partnership Summary.** Decide what each contribution does to each limit, and whether the tractor counts at its basis or its value. For each debt, check who is liable, what secures it, and who lent the money, to decide how it affects each limit. Note her limited partner role for the passive rules.\n\n**Schedules K-1 Summary.** Use the losses, contributions, and debt shares for each year, and Kestrel Point's 2026 income as a possible passive offset. The distribution lines show nothing was paid out, so they change no figure.\n\n**Email from Senior.** It says the 2025 return must be amended and gives the opening basis and at-risk amounts, where your figures start. Do not rely on the other firm's deduction.",
       "followups": [
         "What makes a partnership liability nonrecourse?",
         "How do contributions affect the amount at risk?",
         "Which limit is applied first?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-TCP-00007.tbs-concept": 1,
-    "TBS-TCP-00007.tbs-steps": 1,
-    "TBS-TCP-00007.tbs-exhibits": 1
+    "TBS-TCP-00007.tbs-steps": 2,
+    "TBS-TCP-00007.tbs-exhibits": 2
   }
 }

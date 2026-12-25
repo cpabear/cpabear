@@ -3,28 +3,28 @@
   "hash": "a927a354f21c",
   "answers": [
     {
-      "id": "TBS-BAR-00066.tbs-concept.v1",
+      "id": "TBS-BAR-00066.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The rules depend on whether software is for sale or for the company's own use.\n\n- **For sale.** Costs before technological feasibility are research and development. Costs after it, until release, are capitalized. Amortize by the greater of the revenue ratio or straight-line, then write down to net realizable value.\n- **Own use.** Preliminary-stage, training, data conversion, overhead, and maintenance costs are expensed. Application development costs are capitalized.\n- **Dependent modules.** Amortization waits until the module it needs is ready.\n\nFairholt is for sale, and the warehouse system is for Oxlade's own use. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
+      "text": "The rules depend on whether software is for sale or for the company's own use.\n\n- **For sale.** Costs before technological feasibility are research and development. Costs after it, until release, are capitalized. Amortize by the greater of straight-line or the revenue ratio, which is the year's revenue over that plus expected later revenue. Then write down to net realizable value if that is lower.\n- **Own use.** Preliminary-stage, training, manual data conversion, overhead, and maintenance costs are expensed. The direct costs of designing, coding, and testing are capitalized, and so is software that converts old data.\n- **Dependent modules.** Amortization waits until the module it needs is ready.\n\nFairholt is for sale, and the warehouse system is for Oxlade's own use. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
       "followups": [
         "What establishes technological feasibility?",
         "What is net realizable value for software?",
         "Which internal-use software stage allows capitalization?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00066.tbs-steps.v1",
+      "id": "TBS-BAR-00066.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Research and development (first table, B2).** Feasibility came with the May 31 working model. Planning and coding up to then total $130,000 + $240,000 = $370,000.\n2. **Capitalized cost (B3).** Costs after feasibility until release, including product documentation, total $410,000 + $95,000 + $45,000 = $550,000. Advertising is a selling cost.\n3. **Year 2 amortization (B4).** The revenue ratio gives $550,000 × $480,000 ÷ $2,400,000 = $110,000. Straight-line gives $550,000 ÷ 4 = $137,500. Take the greater, $137,500.\n4. **Year 3 amortization (B5).** Unamortized cost is $550,000 - $137,500 = $412,500. The revenue ratio, using Year 3 revenue over that plus the $360,000 still expected, is $412,500 × $540,000 ÷ $900,000 = $247,500. That beats straight-line of $137,500.\n5. **Carrying amount (B6, entry 1).** After amortization, $412,500 - $247,500 = $165,000 remains. Net realizable value is $360,000 - $150,000 - $60,000 = $150,000. Debit Loss on write-down of software and credit Capitalized software development costs for $15,000, leaving $150,000.\n6. **Warehouse amortization (second table, B2).** Capitalized costs are $732,000. Slotting cannot work without Receiving, so both start July 1: $732,000 ÷ 5 × 6/12 = $73,200.\n7. **Warehouse costs (entry 2).** Capitalize consultants' fees, direct payroll, and conversion software as Internal-use software, $732,000. Expense vendor selection, data cleansing, overhead, training, and maintenance, $180,000. Credit Cash for $912,000.\n\n```journal\nDr. Internal-use software[a] 732,000\nDr. Software project expense[x] 180,000\nCr. Cash[a] 912,000\n```",
+      "text": "1. **Research and development (first table, B2).** Feasibility came with the May 31 working model. Planning and coding up to then total $130,000 + $240,000 = $370,000.\n2. **Capitalized cost (B3).** Costs after feasibility until release, including product documentation, total $410,000 + $95,000 + $45,000 = $550,000. Advertising is a selling cost.\n3. **Year 2 amortization (B4).** The revenue ratio gives $550,000 × $480,000 ÷ $2,400,000 = $110,000. Straight-line gives $550,000 ÷ 4 = $137,500. Take the greater, $137,500.\n4. **Year 3 amortization (B5).** Unamortized cost is $550,000 - $137,500 = $412,500. The revenue ratio, using Year 3 revenue over that plus the $360,000 still expected, is $412,500 × $540,000 ÷ $900,000 = $247,500. That beats straight-line over the three years left, $412,500 ÷ 3 = $137,500.\n5. **Carrying amount (B6, entry 1).** After amortization, $412,500 - $247,500 = $165,000 remains. Net realizable value is $360,000 - $150,000 - $60,000 = $150,000. Debit Loss on write-down of software and credit Capitalized software development costs for $15,000, leaving $150,000.\n6. **Warehouse amortization (second table, B2).** Capitalize fees, payroll, and conversion software: $330,000 + $96,000 + $24,000 = $450,000 for Receiving and $210,000 + $72,000 = $282,000 for Slotting, $732,000 in all. Slotting cannot work without Receiving, so both start July 1: $732,000 ÷ 5 × 6/12 = $73,200.\n7. **Warehouse costs (entry 2).** The $732,000 of consultants' fees, direct payroll, and conversion software is Internal-use software. Expense vendor selection $70,000, data cleansing $31,000, overhead $38,000, training $27,000, and maintenance $14,000: $180,000. Credit Cash for $912,000.\n\n```journal\nDr. Internal-use software[a] 732,000\nDr. Software project expense[x] 180,000\nCr. Cash[a] 912,000\n```",
       "followups": [
-        "Why is straight-line used for Year 2?",
+        "Why is conversion software capitalized but data cleansing expensed?",
         "Can a software write-down be reversed?",
-        "Why does Slotting start amortizing in July?"
+        "How is software amortized after a write-down?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00066.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00066.tbs-concept": 1,
-    "TBS-BAR-00066.tbs-steps": 1,
+    "TBS-BAR-00066.tbs-concept": 2,
+    "TBS-BAR-00066.tbs-steps": 2,
     "TBS-BAR-00066.tbs-exhibits": 1
   }
 }

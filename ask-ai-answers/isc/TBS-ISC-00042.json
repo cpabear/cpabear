@@ -3,16 +3,16 @@
   "hash": "5026e91dfbe6",
   "answers": [
     {
-      "id": "TBS-ISC-00042.tbs-concept.v1",
+      "id": "TBS-ISC-00042.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The right report depends on what the readers need to rely on, over what time, and who may read it.\n\n- **SOC 1.** Controls relevant to user entities' financial reporting. It is restricted to the service organization, user entities, and their auditors.\n- **SOC 2.** Security, availability, processing integrity, confidentiality, or privacy, in detail. It is restricted to specified parties.\n- **SOC 3.** The same categories without the detailed description and tests, for general use.\n- **SOC for Cybersecurity.** An entity-wide cybersecurity risk management program, for any entity, for general use.\n- **Type 1 or Type 2.** Type 1 covers design at a date. Type 2 also covers operating effectiveness over a period.\n\nEach inquiry turns on subject, timing, and audience. See [Types of SOC Reports](/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
+      "text": "The right report depends on what the readers need to rely on, over what time, and who may read it.\n\n- **SOC 1.** Controls relevant to user entities' financial reporting. It is restricted to the service organization, its user entities during the period, and their auditors.\n- **SOC 2.** Security, availability, processing integrity, confidentiality, or privacy, in detail. It is restricted to specified parties who know enough about the system. They can include current and prospective user entities, business partners, practitioners serving them, and regulators.\n- **SOC 3.** The same categories without the detailed description and tests, for general use.\n- **SOC for Cybersecurity.** An entity-wide cybersecurity risk management program, for any entity, for general use.\n- **Type 1 or Type 2.** Type 1 covers design at a date. Type 2 also covers operating effectiveness over a period.\n\nEach inquiry turns on subject, timing, and audience. See [Types of SOC Reports](/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
       "followups": [
         "Why is a SOC 2 report restricted but not a SOC 3?",
-        "What does a Type 2 report add to a Type 1?",
+        "When is a Type 1 report enough?",
         "Who is a user entity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00042.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00042.tbs-concept": 1,
+    "TBS-ISC-00042.tbs-concept": 2,
     "TBS-ISC-00042.tbs-steps": 1,
     "TBS-ISC-00042.tbs-exhibits": 1
   }

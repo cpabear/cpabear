@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00009.tbs-steps.v1",
+      "id": "TBS-TCP-00009.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Leona's items (first table, B2, B3, B4).** From her 2026 documents, director's fees are self-employment earnings, because a director is not the bank's employee. The limited partner share is excluded, since she performs no services. The duplex rent is excluded because she gives only the usual services.\n2. **Leona's tax (second table, B2).** Earnings are ($56,000 + $8,000) × 92.35% = $59,104. Her $150,000 box 3 wages leave $34,500 of the base: $34,500 × 12.4% = $4,278. Add 2.9% × $59,104 = $1,714, for $5,992.\n3. **Pruetts' tax (C2).** Only Wendell has a profit: $210,000 × 92.35% = $193,935 of net earnings. The Social Security part stops at the base, $184,500 × 12.4% = $22,878. The Medicare part is $5,624, so the total is $28,502.\n4. **Half deductions (B3, C3).** Half of each self-employment tax is deducted for AGI: $2,996 for Leona and $14,251 for the Pruetts.\n5. **Additional Medicare (B4, C4).** Leona's threshold is $200,000 - $150,000 = $50,000, so 0.9% × ($59,104 - $50,000) = $82. The Pruetts' $193,935 is under $250,000, so enter 0.\n6. **Tamsin's loss (third table, B2).** Spouses file separate Schedule SEs, so her loss does not affect their self-employment tax.",
+      "text": "1. **Leona's items (first table, B2, B3, B4).** From her 2026 documents, director's fees are self-employment earnings, because a director is not the bank's employee. The Ashgrove income is excluded because it is a limited partner's share, and she receives no guaranteed payments for services. The duplex rent is excluded because she gives only the usual services.\n2. **Leona's tax (second table, B2).** Earnings are ($56,000 + $8,000) × 92.35% = $59,104. Her $150,000 box 3 wages leave $34,500 of the base: $34,500 × 12.4% = $4,278. Add 2.9% × $59,104 = $1,714, for $5,992.\n3. **Pruetts' tax (C2).** Only Wendell has a profit: $210,000 × 92.35% = $193,935 of net earnings. The Social Security part stops at the base, $184,500 × 12.4% = $22,878. The Medicare part is $193,935 × 2.9% = $5,624, so the total is $28,502.\n4. **Half deductions (B3, C3).** Half of each self-employment tax is deducted for AGI: $2,996 for Leona and $14,251 for the Pruetts.\n5. **Additional Medicare (B4, C4).** Leona's threshold is $200,000 - $150,000 = $50,000, so 0.9% × ($59,104 - $50,000) = $82. The Pruetts' $193,935 is under $250,000, so enter 0.\n6. **Tamsin's loss (third table, B2).** Spouses file separate Schedule SEs, so her loss does not affect their self-employment tax.",
       "followups": [
         "Does Tamsin's loss still lower AGI?",
         "Why use box 3 wages, not box 1?",
         "Is Additional Medicare Tax deductible?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00009.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00009.tbs-concept": 1,
-    "TBS-TCP-00009.tbs-steps": 1,
+    "TBS-TCP-00009.tbs-steps": 2,
     "TBS-TCP-00009.tbs-exhibits": 1
   }
 }

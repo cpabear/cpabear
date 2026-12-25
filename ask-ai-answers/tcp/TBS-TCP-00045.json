@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00045.tbs-steps.v1",
+      "id": "TBS-TCP-00045.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The exchange qualifies.\"** Keep it. Both are real property held for business or investment, and the parties are unrelated.\n2. **\"Harlan's realized gain.\"** Replace with $468,000. He received $900,000 in building, cash, and net debt relief. Less $12,000 expenses and $420,000 basis, that is $468,000.\n3. **\"Because the mortgage.\"** Replace with boot of $138,000. Cash of $30,000 plus net debt relief of $120,000, less $12,000 expenses.\n4. **\"He recognizes.\"** Keep it, since $138,000 is less than the realized gain.\n5. **\"The other $330,000.\"** Keep it, because the realized gain that is not recognized is deferred: $468,000 - $138,000 = $330,000.\n6. **\"Harlan's basis.\"** Replace with $420,000: the $750,000 value less the $330,000 deferred gain.\n7. **\"The office building's holding period.\"** Replace it. The warehouse period carries over, starting in 2011.\n8. **\"Harlan can still avoid.\"** Delete it, because nothing defers boot already received in a completed exchange.\n9. **\"The exchange is reported.\"** Keep it, since Form 8824 reports every like-kind exchange.",
+      "text": "1. **\"The exchange qualifies.\"** Keep it. Both are real property held for business or investment, and the parties are unrelated.\n2. **\"Harlan's realized gain.\"** Replace with $468,000. His net debt relief is $300,000 - $180,000 = $120,000. With the building and the cash, he received $750,000 + $30,000 + $120,000 = $900,000. Subtract the $12,000 of expenses and the $420,000 basis, leaving $468,000.\n3. **\"Because the mortgage.\"** Replace with boot of $138,000. The mortgage he assumed offsets only the mortgage he was relieved of, not the cash. Boot is the cash plus net debt relief, less the expenses: $30,000 + $120,000 - $12,000 = $138,000.\n4. **\"He recognizes.\"** Keep it. Recognized gain is the lesser of boot or realized gain, and $138,000 is less than $468,000.\n5. **\"The other $330,000.\"** Keep it, because the realized gain that is not recognized is deferred: $468,000 - $138,000 = $330,000.\n6. **\"Harlan's basis.\"** Replace with $420,000: the $750,000 value less the $330,000 deferred gain.\n7. **\"The office building's holding period.\"** Replace it. The warehouse period carries over, starting in 2011.\n8. **\"Harlan can still avoid.\"** Delete it, because nothing defers boot already received in a completed exchange.\n9. **\"The exchange is reported.\"** Keep it, since Form 8824 reports every like-kind exchange.",
       "followups": [
         "How else can the new basis be checked?",
         "When does the 180-day period matter?",
         "What if the parties had been related?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00045.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00045.tbs-concept": 1,
-    "TBS-TCP-00045.tbs-steps": 1,
+    "TBS-TCP-00045.tbs-steps": 2,
     "TBS-TCP-00045.tbs-exhibits": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "fc1bdaf4bb5c",
   "answers": [
     {
-      "id": "TBS-BAR-00061.tbs-concept.v1",
+      "id": "TBS-BAR-00061.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Ratios show how a company's liquidity, debt load, and efficiency have changed, but only when built consistently and read with the business facts behind them.\n\n- **Averages.** A ratio that pairs a balance sheet amount with an income statement amount uses the average balance here. A ratio of two balance sheet amounts uses year-end figures.\n- **Current ratio.** Current assets divided by current liabilities. Paying down both by the same amount moves a ratio above 1.00 up.\n- **Refinancing.** Moving debt from current to long-term raises the current ratio but leaves total liabilities unchanged.\n- **Selling receivables.** A loss on the sale reduces equity.\n\nHere the current ratio and debt-to-equity are tested against bank covenants, and each proposed transaction changes them differently. See [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios).",
+      "text": "Ratios show how a company's liquidity, debt load, and efficiency have changed, but only when built consistently and read with the business facts behind them.\n\n- **Averages.** A ratio that pairs a balance sheet amount with an income statement amount uses the average balance here. A ratio of two balance sheet amounts uses year-end figures.\n- **Current ratio.** Current assets divided by current liabilities. Paying a current liability in cash lowers both by the same amount. If the ratio is above 1.00, that raises it.\n- **Refinancing.** Moving debt from current to long-term raises the current ratio but leaves total liabilities unchanged.\n- **Selling receivables.** A loss on the sale reduces equity.\n\nHere the current ratio and debt-to-equity are tested against bank covenants, and each proposed transaction changes them differently. See [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios).",
       "followups": [
         "Why do some ratios use average balances?",
-        "How does paying suppliers change the current ratio?",
+        "How does the quick ratio differ from the current ratio?",
         "What is a loan covenant?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00061.tbs-steps.v1",
@@ -27,21 +27,21 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00061.tbs-exhibits.v1",
+      "id": "TBS-BAR-00061.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Comparative Balance Sheets.** Year 2 and Year 1 receivables and inventories feed the average balances for days sales outstanding and turnover. Year 2 current assets, current liabilities, total liabilities, and equity feed the other two ratios and both transactions. The revolving credit line balance matters for Transaction 1.\n\n**Comparative Income Statements.** Use net sales for days sales outstanding and cost of goods sold for inventory turnover. The note says all sales are on credit. Dividends change no answer.\n\n**Email from CFO.** Take the covenant limits and the averaging and 365-day policy, plus last year's ratios for comparison. The three background items help you explain the changes in collection and inventory. Read the two transaction descriptions for what each one moves, including the $780,000 due in Year 3, the sale price, and the loss. You are told to ignore income taxes.",
+      "text": "**Comparative Balance Sheets.** Year 2 and Year 1 receivables and inventories feed the average balances for days sales outstanding and turnover. Year 2 current assets, current liabilities, total liabilities, and equity feed the other two ratios and both transactions. The revolving credit line balance matters for Transaction 1.\n\n**Comparative Income Statements.** Use net sales for days sales outstanding and cost of goods sold for inventory turnover. The note says all sales are on credit. Dividends change no answer.\n\n**Email from CFO.** Take the covenant limits and the averaging and 365-day policy, plus last year's ratios for comparison. Decide which of the three background items explain the changes in collection and inventory. Read the two transaction descriptions for what each one moves, including the $780,000 due in Year 3, the sale price, and the loss. You are told to ignore income taxes.",
       "followups": [
         "Which balances are averaged in a turnover ratio?",
         "How is a current portion of debt classified?",
         "What makes a receivables transfer a sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-BAR-00061.tbs-concept": 1,
+    "TBS-BAR-00061.tbs-concept": 2,
     "TBS-BAR-00061.tbs-steps": 1,
-    "TBS-BAR-00061.tbs-exhibits": 1
+    "TBS-BAR-00061.tbs-exhibits": 2
   }
 }

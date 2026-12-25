@@ -3,9 +3,9 @@
   "hash": "4bb0b7ae266f",
   "answers": [
     {
-      "id": "TBS-AUD-00029.tbs-concept.v1",
+      "id": "TBS-AUD-00029.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Auditing property and equipment means matching each procedure to the misstatement it can find, and testing that costs and depreciation are right.\n\n- **Direction.** Register to floor tests existence. Floor to register tests completeness.\n- **Capital or repair.** Under the company's policy, costs over $5,000 that add life, capacity, or output are capitalized.\n- **Depreciation.** Recalculate it for each month in service, including the month of disposal.\n- **Cost.** It includes what it takes to get the asset in place and working, such as freight and installation.\n\nHarrowgate's three items apply these last rules. See [Testing Depreciation](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation).",
+      "text": "Auditing property and equipment means matching each procedure to the misstatement it can find, and testing that costs and depreciation are right.\n\n- **Direction.** Picking assets from the register and looking for them on the floor tests existence. Picking assets on the floor and looking for them in the register tests completeness.\n- **Capital or repair.** Under the company's policy, costs over $5,000 that add life, capacity, or output are capitalized.\n- **Depreciation.** Recalculate it from cost, useful life, and months in service. This company's policy counts the month of disposal.\n- **Cost.** It includes what it takes to get the asset in place and working, such as freight and installation.\n\nHarrowgate's three items apply these last rules. See [Testing Depreciation](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#testing-depreciation).",
       "followups": [
         "Why look in repairs expense for capital items?",
         "How does a disposal affect the depreciation test?",
@@ -15,9 +15,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00029.tbs-steps.v1",
+      "id": "TBS-AUD-00029.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Register to floor (first table, B2).** A missing machine shows that an asset on the register has been scrapped or sold.\n2. **Floor to register (B3).** This finds an asset the company owns that is not on the register.\n3. **Repairs, liens, recalculation (B4, B5, B6).** Choose, in order, a capital expenditure charged to expense, pledged equipment not disclosed, and miscalculated depreciation.\n4. **Expected depreciation (second table, B2).** Machinery held all year is $720,000, the press $540,000 ÷ 10 × 5/12 = $22,500, the extruder $67,500, and the granulator $9,000, totaling $819,000.\n5. **Difference (B3).** Subtract the recorded depreciation from your expectation to get the difference: $819,000 - $796,500 = $22,500.\n6. **Press sale (entry 1).** The unrecorded five months belong in expense. That lowers the carrying amount, so the gain was $27,500, not $5,000. Debit Depreciation expense and credit Gain on sale of equipment for $22,500.\n7. **Cooling system (entry 2).** It raises output, so capitalize it and depreciate it from July 1: $64,000 ÷ 4 × 6/12 = $8,000.\n\n```journal\nDr. Machinery and equipment[a] 64,000\nDr. Depreciation expense[x] 8,000\nCr. Repairs and maintenance expense[x] 64,000\nCr. Accumulated depreciation[ca] 8,000\n```\n\n8. **Freight and installation (entry 3).** These costs belong in the extruder's cost, so No entry required.",
+      "text": "1. **Register to floor (first table, B2).** A missing machine shows that an asset on the register has been scrapped or sold.\n2. **Floor to register (B3).** This finds an asset the company owns that is not on the register.\n3. **Repairs, liens, recalculation (B4, B5, B6).** Repairs expense is where a capital expenditure charged to expense would sit. Loan agreements and the bank's confirmation show liens, so they reveal pledged equipment that is not disclosed. Recomputing from cost, life, and dates finds miscalculated depreciation.\n4. **Expected depreciation (second table, B2).** Machinery held all year is $720,000. The press is $540,000 ÷ 10 × 5/12 = $22,500, the extruder $900,000 ÷ 10 × 9/12 = $67,500, and the granulator $108,000 ÷ 10 × 10/12 = $9,000. The total is $819,000.\n5. **Difference (B3).** Subtract the recorded depreciation from your expectation to get the difference: $819,000 - $796,500 = $22,500.\n6. **Press sale (entry 1).** The unrecorded five months belong in expense. They lower the carrying amount to $540,000 - $405,000 - $22,500 = $112,500, so the gain was $140,000 - $112,500 = $27,500, not $5,000. Debit Depreciation expense and credit Gain on sale of equipment for $22,500.\n7. **Cooling system (entry 2).** It raises output, so capitalize it and depreciate it from July 1: $64,000 ÷ 4 × 6/12 = $8,000.\n\n```journal\nDr. Machinery and equipment[a] 64,000\nDr. Depreciation expense[x] 8,000\nCr. Repairs and maintenance expense[x] 64,000\nCr. Accumulated depreciation[ca] 8,000\n```\n\n8. **Freight and installation (entry 3).** These costs belong in the extruder's cost, so No entry required.",
       "followups": [
         "Why is accumulated depreciation unchanged in entry 1?",
         "Why capitalize freight and installation?",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-AUD-00029.tbs-concept": 1,
-    "TBS-AUD-00029.tbs-steps": 1,
+    "TBS-AUD-00029.tbs-concept": 2,
+    "TBS-AUD-00029.tbs-steps": 2,
     "TBS-AUD-00029.tbs-exhibits": 1
   }
 }

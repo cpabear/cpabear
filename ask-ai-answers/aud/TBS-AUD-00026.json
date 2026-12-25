@@ -15,12 +15,12 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00026.tbs-steps.v1",
+      "id": "TBS-AUD-00026.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **PC-1 (B2).** Each hire leaves a record, so inspect a sample of new hires for approval dated before the first payroll.\n2. **PC-2 (B3).** An automated edit is tested by entering time records over 80 hours and testing the IT general controls.\n3. **PC-4 (B4).** Segregation of duties leaves little paper, so observe the treasurer and inspect the bank's list of authorized users.\n4. **PC-5 (B5).** Reperform selected reconciliations and inspect for the controller's review, because a signature alone proves little.\n5. **\"The HR manager's approval for one hire\".** Count it as a deviation, since nothing shows the hire was approved and replacement is not allowed.\n6. **\"The sample deviation rate does not exceed\".** Keep the original: 1 ÷ 60 = 1.7%, within the 2% expected rate, and nothing suggests a fictitious hire.\n7. **\"No further work on PC-1\".** Replace it with obtaining evidence about changes since September 30 and deciding what more is needed, such as a fourth-quarter sample.\n8. **\"Because PC-2 operated effectively\".** Delete it. A working control does not show that payroll expense is fairly stated.\n9. **\"The controller initialed all 26\".** Initials show a review happened, not how. Choose the revision that inspects how variances over $5,000 were investigated and resolved.\n10. **\"We will therefore use the Year 1 evidence\".** Keep it. This nonissuer's control is unchanged, checked by inquiry and inspection, and addresses no significant risk.",
+      "text": "1. **PC-1 (B2).** Each hire leaves a record, so inspect a sample of new hires for approval dated before the first payroll.\n2. **PC-2 (B3).** An automated edit works the same way every time unless the program changes. Enter time records over 80 hours to see whether the system rejects them, and test the IT general controls.\n3. **PC-4 (B4).** Segregation of duties leaves little paper, so observe the treasurer and inspect the bank's list of authorized users.\n4. **PC-5 (B5).** Reperform selected reconciliations and inspect for the controller's review, because a signature alone proves little.\n5. **\"The HR manager's approval for one hire\".** Count it as a deviation, since nothing shows the hire was approved. Only an item that was never subject to the control may be replaced.\n6. **\"The sample deviation rate does not exceed\".** Keep the original: 1 ÷ 60 = 1.7%, within the 2% expected rate, and nothing suggests a fictitious hire.\n7. **\"No further work on PC-1\".** The sample stops at September 30, but the team relies on the control all year. Replace it with obtaining evidence about changes since then and deciding what more is needed, such as a fourth-quarter sample.\n8. **\"Because PC-2 operated effectively\".** Delete it. A working control does not show that payroll expense is fairly stated.\n9. **\"The controller initialed all 26\".** Initials show a review happened, not how. Choose the revision that inspects how variances over $5,000 were investigated and resolved.\n10. **\"We will therefore use the Year 1 evidence\".** Keep it. This nonissuer's control is unchanged, checked by inquiry and inspection, and addresses no significant risk.",
       "followups": [
         "Why can't one hire be replaced with another?",
-        "Why isn't a controller's initials enough evidence?",
+        "Why aren't a controller's initials enough evidence?",
         "How would the PCAOB treat prior-year evidence?"
       ],
       "model": "claude-code",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-AUD-00026.tbs-concept": 1,
-    "TBS-AUD-00026.tbs-steps": 1,
+    "TBS-AUD-00026.tbs-steps": 2,
     "TBS-AUD-00026.tbs-exhibits": 1
   }
 }

@@ -3,28 +3,28 @@
   "hash": "cb518769d981",
   "answers": [
     {
-      "id": "TBS-ISC-00020.tbs-concept.v1",
+      "id": "TBS-ISC-00020.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A database rule protects data only if it is declared, switched on, and actually covers the risk.\n\n- **Keys.** A primary key is unique and never empty. A foreign key ties a child row to a parent, unless disabled. A UNIQUE field may still hold NULLs.\n- **Delete rules.** CASCADE removes child rows with the parent. RESTRICT blocks the delete.\n- **Checks and defaults.** A CHECK refuses bad values from any source. A default fills in a value nobody entered.\n- **Operations.** Logs help only if reviewed, and backups only if a restore works.\n\nEach memo passage tests one of these against Granbury's evidence. See [Declared Is Not the Same as Enforced](/isc/data-management/relational-databases#declared-is-not-the-same-as-enforced).",
       "followups": [
-        "What does ON DELETE CASCADE do?",
-        "Can a UNIQUE column hold several NULLs?",
+        "Why is CASCADE risky for financial records?",
+        "Why can a UNIQUE column hold more than one NULL?",
         "Why test a restore?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00020.tbs-steps.v1",
+      "id": "TBS-ISC-00020.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Every table has a declared primary key\".** The declared keys and the clean duplicate test support it. Keep the original text.\n2. **\"Payments.InvoiceID is declared\".** The foreign key is disabled, and 6 payments totaling $48,300 have no invoice. Choose the revision that says so.\n3. **\"Vendors.TaxID is declared UNIQUE\".** UNIQUE allows NULL, and 41 vendors have no Tax ID, so a supplier could be set up twice. Choose the revision that also declares TaxID NOT NULL.\n4. **\"The ON DELETE CASCADE rule\".** Deleting a vendor would erase its invoices. Choose RESTRICT, with InactiveDate for unused vendors.\n5. **\"Because InvoiceDate is NOT NULL\".** The default records the keying date instead of the printed date. Choose removing the default and refusing a missing date.\n6. **\"Because the AP application already checks\".** The nightly import skips those checks, so keep the CHECK constraints. Delete the text.\n7. **\"AP clerks and the AP supervisor\".** The notes confirm it. Keep the original text.\n8. **\"Two DBAs and a developer\".** Nobody reviews the log, and the developer's rights should have ended. Choose removing them and having someone independent of the DBAs review the log.\n9. **\"The backup job reported success\".** Success does not prove recovery, and the last test restore was October, Year 1. Choose testing a restore now and regularly.",
+      "text": "1. **\"Every table has a declared primary key\".** The declared keys and the clean duplicate test support it. Keep the original text.\n2. **\"Payments.InvoiceID is declared\".** The foreign key is disabled, and 6 payments totaling $48,300 have no invoice. Choose the revision that says so.\n3. **\"Vendors.TaxID is declared UNIQUE\".** UNIQUE allows NULL, and 41 vendors have no Tax ID, so a supplier could be set up twice. Choose the revision that also declares TaxID NOT NULL.\n4. **\"The ON DELETE CASCADE rule\".** Deleting a vendor would erase its invoices. Choose RESTRICT, with InactiveDate for unused vendors.\n5. **\"Because InvoiceDate is NOT NULL\".** When no date is entered, the default fills in the keying date instead of the printed date. That happened to 6 of the 40 invoices sampled. Choose removing the default and refusing a missing date.\n6. **\"Because the AP application already checks\".** The nightly import skips those checks, so keep the CHECK constraints. Delete the text.\n7. **\"AP clerks and the AP supervisor\".** The Access and Operations Notes confirm it. Keep the original text.\n8. **\"Two DBAs and a developer\".** Nobody reviews the log, and the developer's rights should have ended. Choose removing them and having someone independent of the DBAs review the log.\n9. **\"The backup job reported success\".** Success does not prove recovery, and the last test restore was October, Year 1. Choose testing a restore now and regularly.",
       "followups": [
         "Why not change the delete rule to SET NULL?",
-        "Why keep CHECK constraints if the application checks amounts?",
+        "Why is a monthly query weaker than a CHECK constraint?",
         "Why are DBA rights acceptable with review?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00020.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00020.tbs-concept": 1,
-    "TBS-ISC-00020.tbs-steps": 1,
+    "TBS-ISC-00020.tbs-concept": 2,
+    "TBS-ISC-00020.tbs-steps": 2,
     "TBS-ISC-00020.tbs-exhibits": 1
   }
 }

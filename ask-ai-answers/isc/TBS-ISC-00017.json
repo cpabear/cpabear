@@ -3,16 +3,16 @@
   "hash": "05b94a6a4736",
   "answers": [
     {
-      "id": "TBS-ISC-00017.tbs-concept.v1",
+      "id": "TBS-ISC-00017.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "A query answers an audit question only if it returns the right rows, all of them and no others.\n\n- **Unmatched records.** A left join keeps every row of the first table. Then test the other table's key for NULL. An inner join drops the unmatched rows.\n- **ON and WHERE.** A filter on the joined table belongs in ON when rows without a match must survive.\n- **Totals.** HAVING tests each group. WHERE tests single rows.\n- **NULL.** Test it with IS NULL, never with an equals sign.\n- **Counting.** COUNT(*) counts rows. COUNT of a field skips NULLs.\n\nEach audit question here turns on one of these choices. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
       "followups": [
-        "How do I find records with no match?",
+        "When is an inner join the right choice?",
         "Why can't an equals sign test for NULL?",
-        "How does COUNT of a field differ from COUNT(*)?"
+        "What is an orphan record?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00017.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00017.tbs-concept": 1,
+    "TBS-ISC-00017.tbs-concept": 2,
     "TBS-ISC-00017.tbs-steps": 1,
     "TBS-ISC-00017.tbs-exhibits": 1
   }

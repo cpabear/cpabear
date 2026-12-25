@@ -3,16 +3,16 @@
   "hash": "5115c39da2aa",
   "answers": [
     {
-      "id": "TBS-ISC-00018.tbs-concept.v1",
+      "id": "TBS-ISC-00018.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Before testing an extract, prove that it holds every record it should, once, with values that are right.\n\n- **Completeness.** Records and required fields are all present. Compare counts and totals with an independent report, after removing duplicates.\n- **Uniqueness.** Each real item appears once.\n- **Accuracy.** A value agrees with its source document, even if it passes a range check.\n- **Validity.** A value fits its required format, type, or range.\n- **Consistency and timeliness.** Consistency means systems agree. Timeliness means data is current enough for its use.\n\nMerriton's extract is checked against a payroll register and HR records. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "text": "Before testing an extract, prove that it holds every record it should, once, with values that are right.\n\n- **Completeness.** Records and required fields are all present. Compare counts and totals with an independent report, after removing duplicates.\n- **Uniqueness.** Each real item appears once.\n- **Accuracy.** A value agrees with its source document. A wrong value can still pass a range check.\n- **Validity.** A value fits its required format, type, or range.\n- **Consistency and timeliness.** Consistency means systems agree. Timeliness means data is current enough for its use.\n\nMerriton's extract is checked against a payroll register and HR records. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
       "followups": [
-        "How does accuracy differ from validity?",
+        "What does profiling a data set look for?",
         "Why compare an extract with a system report?",
         "What can extract parameters leave out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00018.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00018.tbs-concept": 1,
+    "TBS-ISC-00018.tbs-concept": 2,
     "TBS-ISC-00018.tbs-steps": 1,
     "TBS-ISC-00018.tbs-exhibits": 1
   }

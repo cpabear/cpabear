@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00012.tbs-exhibits.v1",
+      "id": "TBS-AUD-00012.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Disbursements Narrative.** This gives the design of each control. Check who performs it, which transactions it covers, what threshold it uses, and whether anything requires exceptions to be resolved.\n\n**Walkthrough Notes.** This shows whether each control is in use and what it misses. Compare each note with the narrative. Look for transactions that bypass a control, what happens to differences found, who else does the performer's work, and dates when a step stopped.\n\n**Planning Data.** Use the $250,000 materiality to judge precision and the size of any gap. The risk of misappropriation matters for the cash controls. The business description, purchases forecast, and warehouse move change no conclusion.",
+      "text": "**Disbursements Narrative.** This gives the design of each control. Check who performs it, which transactions it covers, what threshold it uses, and whether anything requires exceptions to be resolved.\n\n**Walkthrough Notes.** This shows whether each control is in use and what it misses. Compare each note with the narrative. Look for transactions that bypass a control, what happens to differences found, what other duties the person performing it has, and dates when a step stopped.\n\n**Planning Data.** Use the $250,000 materiality to judge precision and the size of any gap. The risk of misappropriation matters for the cash controls. The business description, purchases forecast, and warehouse move change no conclusion.",
       "followups": [
         "How do walkthroughs differ from tests of controls?",
         "Why does materiality matter when judging control precision?",
@@ -42,6 +42,6 @@
   "versions": {
     "TBS-AUD-00012.tbs-concept": 1,
     "TBS-AUD-00012.tbs-steps": 1,
-    "TBS-AUD-00012.tbs-exhibits": 1
+    "TBS-AUD-00012.tbs-exhibits": 2
   }
 }

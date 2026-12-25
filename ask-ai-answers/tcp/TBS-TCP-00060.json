@@ -3,28 +3,28 @@
   "hash": "a202bc67c2d5",
   "answers": [
     {
-      "id": "TBS-TCP-00060.tbs-concept.v1",
+      "id": "TBS-TCP-00060.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Related parties get special rules: interest-free loans can create imputed interest and gifts, and sales to controlled corporations can turn gain into ordinary income.\n\n- **Gift loans.** Loans of $10,000 or less can be ignored, unless used to buy income-producing assets.\n- **$100,000 limit.** If loans total $100,000 or less, with no main tax-avoidance purpose, imputed interest income is capped at the borrower's net investment income. That is treated as zero if $1,000 or less. The gift is not capped.\n- **§1239.** Gain on property depreciable by a related buyer is ordinary. Over 50% ownership, counting family, makes a corporation related.\n\nWalter's loans and sale are tested against these. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872).",
+      "text": "Related parties get special rules: interest-free loans can create imputed interest and gifts, and sales to controlled corporations can turn gain into ordinary income.\n\n- **Gift loans.** If all loans from the lender to the borrower total $10,000 or less, they can be ignored, unless used to buy income-producing assets.\n- **$100,000 limit.** If those loans total $100,000 or less, with no main tax-avoidance purpose, imputed interest income is capped at the borrower's net investment income. That is treated as zero if $1,000 or less. The gift is not capped.\n- **§1239.** Gain on property depreciable by a related buyer is ordinary. Over 50% ownership, counting family, makes a corporation related.\n\nWalter's loans and sale are tested against these. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872).",
       "followups": [
         "What is a below-market loan?",
         "How does family attribution work?",
-        "Why doesn't §1239 apply to land?"
+        "Who else is a related person under §1239?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00060.tbs-steps.v1",
+      "id": "TBS-TCP-00060.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Calvin (first table, B2, C2).** The loans total $98,000, over $10,000 but not over $100,000. His $800 net investment income is $1,000 or less, so interest is 0. The gift is $98,000 × 4% = $3,920.\n2. **Petronella (B3, C3).** The stock purchase bars the $10,000 exception. Forgone interest is $9,500 × 4% = $380, within her $1,400 income. Enter $380 for both.\n3. **Lucan (B4, C4).** His loan is over $100,000, so his investment income does not limit the interest. Both columns are $150,000 × 4% = $6,000.\n4. **Building (second table, B2, C2).** Walter is related to the buyer, so the whole gain, $420,000 - $270,000 = $150,000, is ordinary. §1231 gain is 0.\n5. **Land (B3, C3).** Land is not depreciable, so §1239 does not reach it. The gain, $110,000 - $80,000 = $30,000, is §1231 gain.\n6. **Equipment (B4, C4).** Basis is 0, so the $50,000 gain is all §1245 ordinary income, with no §1231 gain.\n7. **Why related (third table, B2).** Walter owns 30% and is treated as owning Calvin's 25%, so he owns over 50% of the stock.\n8. **Actual building gain (B3).** The building is depreciable to the related buyer, so §1239 makes the whole gain ordinary.\n9. **Unrelated 25% holder (B4).** Walter would own only 30%, so it is §1231 gain, with $130,000 unrecaptured §1250 gain.",
+      "text": "1. **Calvin (first table, B2, C2).** The loans total $98,000, over $10,000 but not over $100,000. His $800 net investment income is $1,000 or less, so interest is 0. That limit is only for income tax, so the gift is the full forgone interest: $98,000 × 4% = $3,920.\n2. **Petronella (B3, C3).** The stock purchase bars the $10,000 exception. Forgone interest is $9,500 × 4% = $380, within her $1,400 income. Enter $380 for both.\n3. **Lucan (B4, C4).** His loan is over $100,000, so his investment income does not limit the interest. Both columns are $150,000 × 4% = $6,000.\n4. **Building (second table, B2, C2).** Adjusted basis is $400,000 - $130,000 = $270,000. Walter is related to the buyer, so the whole gain, $420,000 - $270,000 = $150,000, is ordinary. §1231 gain is 0.\n5. **Land (B3, C3).** Land is not depreciable, so §1239 does not reach it. The gain, $110,000 - $80,000 = $30,000, is §1231 gain.\n6. **Equipment (B4, C4).** Basis is 0, so the $50,000 gain is all §1245 ordinary income, with no §1231 gain.\n7. **Why related (third table, B2).** Walter owns 30% and is treated as owning Calvin's 25%, so he owns over 50% of the stock.\n8. **Actual building gain (B3).** The building is depreciable to the related buyer, so §1239 makes the whole gain ordinary.\n9. **Unrelated 25% holder (B4).** Walter would own only 30%, so §1239 would not apply. Straight-line depreciation brings no ordinary recapture. Choose §1231 gain, with the $130,000 of depreciation as unrecaptured §1250 gain.",
       "followups": [
         "Why does Calvin's gift differ from the imputed interest?",
         "What is unrecaptured §1250 gain?",
         "Does §1239 apply if ownership is exactly 50%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00060.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00060.tbs-concept": 1,
-    "TBS-TCP-00060.tbs-steps": 1,
+    "TBS-TCP-00060.tbs-concept": 2,
+    "TBS-TCP-00060.tbs-steps": 2,
     "TBS-TCP-00060.tbs-exhibits": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00029.tbs-steps.v1",
+      "id": "TBS-BAR-00029.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sales (B2).** Add both companies and remove both directions of intercompany sales: $9,000,000 + $4,000,000 - $800,000 - $500,000 = $11,700,000.\n2. **Cost of goods sold (B3).** Combined cost less $1,300,000 of intercompany sales is $6,700,000. Add ending profit of $60,000 and $20,000, and take out $45,000 from beginning inventory, giving $6,735,000.\n3. **Inventory (B4).** Remove the unrealized profit from the combined balances: $1,300,000 + $700,000 - $60,000 - $20,000 = $1,920,000.\n4. **Consolidated net income (B5).** Operating expenses include step-up depreciation of $400,000 ÷ 8 = $50,000, for $2,850,000. So $11,700,000 - $6,735,000 - $2,850,000 = $2,115,000.\n5. **Noncontrolling share (B6).** Adjust Tolland's income for depreciation and its own profits: $670,000 - $50,000 - $60,000 + $45,000 = $605,000. The 20% share is $121,000.\n6. **Mercer Valley's share (B7).** The parent's share is whatever is left after taking the noncontrolling share out of consolidated income: $2,115,000 - $121,000 = $1,994,000.\n7. **Noncontrolling interest (B8).** Add its income share and subtract its 20% of the $200,000 dividends: $1,640,000 + $121,000 - $40,000 = $1,721,000.\n8. **Dividends to outsiders (second table, B2).** Report a financing outflow, because the noncontrolling shareholders are owners of consolidated equity.",
+      "text": "1. **Sales (B2).** Add both companies and remove both directions of intercompany sales: $9,000,000 + $4,000,000 - $800,000 - $500,000 = $11,700,000.\n2. **Cost of goods sold (B3).** Combined cost less $1,300,000 of intercompany sales is $6,700,000. Profit still in ending inventory is $200,000 × 30% = $60,000 on Tolland's sales and $100,000 × 20% = $20,000 on Mercer Valley's. Profit in beginning inventory is $150,000 × 30% = $45,000, which is earned this year when the goods are sold. So $6,700,000 + $60,000 + $20,000 - $45,000 = $6,735,000.\n3. **Inventory (B4).** Remove the unrealized profit from the combined balances: $1,300,000 + $700,000 - $60,000 - $20,000 = $1,920,000.\n4. **Consolidated net income (B5).** Operating expenses include step-up depreciation of $400,000 ÷ 8 = $50,000, so they are $2,100,000 + $700,000 + $50,000 = $2,850,000. The dividend income and the loan interest are intercompany, so they drop out. That leaves $11,700,000 - $6,735,000 - $2,850,000 = $2,115,000.\n5. **Noncontrolling share (B6).** Adjust Tolland's income for the step-up depreciation and the profit on its own sales: $670,000 - $50,000 - $60,000 + $45,000 = $605,000. The 20% share is $121,000.\n6. **Mercer Valley's share (B7).** The parent's share is whatever is left after taking the noncontrolling share out of consolidated income: $2,115,000 - $121,000 = $1,994,000.\n7. **Noncontrolling interest (B8).** Add its income share and subtract its 20% of the $200,000 dividends: $1,640,000 + $121,000 - $40,000 = $1,721,000.\n8. **Dividends to outsiders (second table, B2).** Report a financing outflow, because the noncontrolling shareholders are owners of consolidated equity.",
       "followups": [
         "Why does the downstream profit skip the noncontrolling interest?",
         "How is beginning inventory profit realized?",
         "How would an impairment of goodwill change consolidated income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00029.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00029.tbs-concept": 1,
-    "TBS-BAR-00029.tbs-steps": 1,
+    "TBS-BAR-00029.tbs-steps": 2,
     "TBS-BAR-00029.tbs-exhibits": 1
   }
 }

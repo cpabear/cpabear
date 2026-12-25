@@ -3,16 +3,16 @@
   "hash": "d70e2fd5cf61",
   "answers": [
     {
-      "id": "TBS-ISC-00043.tbs-concept.v1",
+      "id": "TBS-ISC-00043.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A vendor is a subservice organization when its services are part of the system and its controls are needed, along with the service organization's, to meet the commitments. Management presents each one by one of two methods.\n\n- **Carve-out.** The vendor's controls are excluded. The description lists the controls assumed of it, called complementary subservice organization controls (CSOCs), and they are not tested.\n- **Inclusive.** The vendor's relevant controls are described and tested, and its management gives a written assertion.\n- **Complementary user entity controls (CUECs).** Controls that customers must perform. They are listed, not tested.\n\nFor Tidewell, ask of each item who performs the control. See [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations).",
+      "text": "A vendor is a subservice organization when its services are part of the system and its controls are needed, along with the service organization's, to meet the commitments. Management presents each one by one of two methods.\n\n- **Carve-out.** The vendor's controls are excluded. The description lists the controls assumed of it, called complementary subservice organization controls (CSOCs), and they are not tested.\n- **Inclusive.** The vendor's relevant controls are described and tested, and its management gives a written assertion.\n- **Changing the method.** Once the engagement is under way, the service auditor agrees to a change only if there is a reasonable justification for it.\n- **Complementary user entity controls (CUECs).** Controls that customers must perform. They are listed, not tested.\n\nFor Tidewell, ask of each item who performs the control. See [Subservice Organizations](/isc/soc-engagements/planning-and-performing-soc-engagements#subservice-organizations).",
       "followups": [
-        "What is a complementary subservice organization control?",
-        "Is every vendor a subservice organization?",
+        "How does a service organization monitor a carved-out vendor?",
+        "What is an example of a complementary user entity control?",
         "When is the inclusive method practical?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00043.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00043.tbs-concept": 1,
+    "TBS-ISC-00043.tbs-concept": 2,
     "TBS-ISC-00043.tbs-steps": 1,
     "TBS-ISC-00043.tbs-exhibits": 1
   }

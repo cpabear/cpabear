@@ -3,12 +3,12 @@
   "hash": "3c5c1ab339a5",
   "answers": [
     {
-      "id": "TBS-FAR-00022.tbs-concept.v1",
+      "id": "TBS-FAR-00022.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Under CECL, the allowance for credit losses is set to the amount the company now expects not to collect. Expense is whatever brings the allowance to that amount.\n\n- **Pools.** Receivables with similar risk are pooled, for example by age. Historical loss rates are adjusted for current conditions and reasonable, supportable forecasts.\n- **Individual accounts.** A receivable that no longer shares the pool's risk is evaluated on its own.\n- **Write-offs.** A write-off reduces both receivables and the allowance, so it is not an expense.\n- **Recoveries.** A recovery goes back to the allowance, not to income.\n\nHere, record the two missed items first, because they change the allowance balance before the year-end adjustment. See [Estimating the Allowance](/far/assets/cash-and-receivables#estimating-the-allowance).",
       "followups": [
         "Why adjust historical loss rates for forecasts?",
-        "When is a receivable evaluated on its own?",
+        "What is the practical expedient for current receivables?",
         "How does a write-off affect net receivables?"
       ],
       "model": "claude-code",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00022.tbs-concept": 1,
+    "TBS-FAR-00022.tbs-concept": 2,
     "TBS-FAR-00022.tbs-steps": 1,
     "TBS-FAR-00022.tbs-exhibits": 1
   }

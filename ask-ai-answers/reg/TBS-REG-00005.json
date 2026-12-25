@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00005.tbs-steps.v1",
+      "id": "TBS-REG-00005.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Binding decision (first table, B2).** Larchmont's appeals go to the Fifth Circuit, so the Tax Court follows that court's decision.\n2. **Authority against (first table, B3).** A proposed regulation binds no one but counts as authority. Choose it.\n3. **Kiln payment (second table, B2, C2).** The Fifth Circuit decision is substantial authority by itself. Choose Substantial authority and No disclosure is needed.\n4. **Dallas payment (B3, C3).** The amended Code says government contributions are not capital. Older cases, the article, and counsel's letter do not help. Choose Neither substantial authority nor a reasonable basis, and Disclosure will not help.\n5. **Certification fee (B4, C4).** The District Court decision gives a reasonable basis, but the regulation and Tax Court opinion outweigh it, so authority is not substantial. Because it is contrary to a regulation, disclose on Form 8275-R.\n6. **Relining (B5, C5).** The Arizona decision gives a reasonable basis, but the ruling and Tax Court opinion outweigh it, so it falls short of substantial authority. Disclose on Form 8275.\n7. **Understatement (third table, B2).** Correct tax is 21% of $10,920,000, or $2,293,200. Less the $1,344,000 shown, that is $949,200. Remove the kiln payment's tax, 21% × $2,300,000 = $483,000: $949,200 - $483,000 = $466,200.\n8. **Threshold (third table, B3).** For a C corporation it is the lesser of $10,000,000 or the greater of $10,000 and 10% of the correct tax: 10% × $2,293,200 = $229,320.",
+      "text": "1. **Binding decision (first table, B2).** The Client Profile puts Larchmont's principal place of business in Texas, so its appeals go to the Fifth Circuit. The Tax Court follows that court's decision, even over its own earlier opinions.\n2. **Authority against (first table, B3).** A proposed regulation binds no one until it is adopted, but it still counts as authority, and this one would deny the deduction. The journal article also argues against the deduction, but an article is not authority. Choose the proposed regulation.\n3. **Kiln payment (second table, B2, C2).** The Fifth Circuit decision is substantial authority by itself. Choose Substantial authority and No disclosure is needed.\n4. **Dallas payment (B3, C3).** The Code, as amended in 2017, says a government's contribution is not a contribution to capital. The 1990s cases applied the old law, and the article and counsel's letter are not authority. Choose Neither substantial authority nor a reasonable basis, and Disclosure will not help.\n5. **Certification fee (B4, C4).** The District Court decision gives a reasonable basis, but the regulation and Tax Court opinion outweigh it, so authority is not substantial. Because it is contrary to a regulation, disclose on Form 8275-R.\n6. **Relining (B5, C5).** The Arizona decision gives a reasonable basis, but the ruling and Tax Court opinion outweigh it, so it falls short of substantial authority. Disclose on Form 8275.\n7. **Understatement (third table, B2).** With all four positions disallowed, taxable income is $6,400,000 + $2,300,000 + $1,150,000 + $450,000 + $620,000 = $10,920,000. The correct tax is 21% of that, or $2,293,200. Less the $1,344,000 shown, the understatement is $949,200. Only the kiln payment has substantial authority, so remove its tax, 21% × $2,300,000 = $483,000: $949,200 - $483,000 = $466,200.\n8. **Threshold (third table, B3).** For a C corporation it is the lesser of $10,000,000 or the greater of $10,000 and 10% of the correct tax: 10% × $2,293,200 = $229,320.",
       "followups": [
-        "Why is the kiln payment left out without disclosure?",
-        "When is Form 8275-R used instead of Form 8275?",
-        "How is a corporation's substantial understatement threshold set?"
+        "How much would the substantial understatement penalty be?",
+        "What would change if Larchmont attached both disclosure forms?",
+        "What happens to authority when the IRS announces nonacquiescence?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-REG-00005.tbs-exhibits.v1",
+      "id": "TBS-REG-00005.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
       "text": "**Memo from Tax Manager.** This drives the four positions in the second table and the amounts in the third. For each, note the authority on both sides, its court and date, whether a later statute changed the law, and whether the position contradicts a regulation or only a ruling.\n\n**Research Notes.** These are for the first table and the kiln payment's row. For each source, note the court or issuer, which way it points, and whether it can be weighed as authority.\n\n**Client Profile.** Use the principal place of business to find the appeals court. The draft taxable income and tax start the third table. The note on tax shelters and reportable transactions rules out their special rules.",
       "followups": [
         "Which sources count as authority for a tax position?",
-        "Which appeals court does a corporation's case go to?",
+        "When must the Tax Court follow an appeals court?",
         "What is a reasonable basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-REG-00005.tbs-concept": 1,
-    "TBS-REG-00005.tbs-steps": 1,
-    "TBS-REG-00005.tbs-exhibits": 1
+    "TBS-REG-00005.tbs-steps": 2,
+    "TBS-REG-00005.tbs-exhibits": 2
   }
 }

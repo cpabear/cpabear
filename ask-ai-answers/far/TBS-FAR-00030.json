@@ -3,9 +3,9 @@
   "hash": "2ff8dfe9fa1a",
   "answers": [
     {
-      "id": "TBS-FAR-00030.tbs-concept.v1",
+      "id": "TBS-FAR-00030.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A debt security's classification decides where changes in its value go: net income, other comprehensive income (OCI), or nowhere.\n\n- **Trading.** Fair value changes go to net income.\n- **Held-to-maturity.** Carry at amortized cost less an allowance for expected credit losses. Changes in that allowance hit net income.\n- **Available-for-sale.** Unrealized changes go to OCI. A sale recycles the gain or loss into net income. A credit loss goes to net income, limited to the fair value shortfall.\n- **Intent to sell.** If you intend to sell, or more likely than not must sell, before recovery, the whole shortfall goes to net income.\n\nHere, apply the rule for each security's class. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
+      "text": "A debt security's classification decides where changes in its value go: net income, other comprehensive income (OCI), or nowhere.\n\n- **Trading.** Fair value changes go to net income.\n- **Held-to-maturity.** Carry at amortized cost less an allowance for expected credit losses. Changes in that allowance hit net income.\n- **Available-for-sale.** Unrealized changes go to OCI. A sale recycles the gain or loss into net income. A credit loss goes to net income, but never more than the shortfall, the amount by which fair value is below amortized cost.\n- **Intent to sell.** If you intend to sell, or more likely than not must sell, before recovery, the whole shortfall goes to net income.\n\nHere, apply the rule for each security's class. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
       "followups": [
         "What is a reclassification adjustment?",
         "How is an AFS credit loss measured?",
@@ -15,12 +15,12 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-FAR-00030.tbs-steps.v1",
+      "id": "TBS-FAR-00030.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Corbin (B2, C2).** These are trading notes, so the whole change in fair value during Year 2 goes to net income: $297,000 - $306,000 = -$9,000. Nothing goes to OCI, so enter 0.\n2. **Harwell (B3, C3).** Net income gets the realized gain, $204,000 - $200,000 = $4,000. In OCI, first record the $3,000 drop in value from $207,000 to the $204,000 sale price. Then reclassify the $4,000 realized gain out, so it is not counted twice. OCI is -$7,000.\n3. **Dunmore (B4, C4).** Pelham will not sell, so split the $48,000 decline. The credit loss is $400,000 - $382,000 = $18,000, in net income: -18,000. The remaining $30,000 goes to OCI: -30,000.\n4. **Keller (B5, C5).** The allowance rises from $1,500 to $2,500, so net income is -1,000. Held-to-maturity fair value changes are not recorded, so OCI is 0.\n5. **Eastvale (B6, C6).** The board intends to sell, so the full $9,000 shortfall, $150,000 - $141,000, goes to net income. OCI first takes the year's holding loss of $6,000. Then the $9,000 moved to net income is added back, so OCI is a positive $3,000.",
+      "text": "1. **Corbin (B2, C2).** These are trading notes, so the whole change in fair value during Year 2 goes to net income: $297,000 - $306,000 = -$9,000. Nothing goes to OCI, so enter 0.\n2. **Harwell (B3, C3).** Net income gets the realized gain, $204,000 - $200,000 = $4,000. In OCI, first record the $3,000 drop in value from $207,000 to the $204,000 sale price. Then reclassify the $4,000 realized gain out, so it is not counted twice. OCI is -$7,000.\n3. **Dunmore (B4, C4).** Pelham does not intend to sell and will probably not have to, so split the decline of $400,000 - $352,000 = $48,000. The credit loss is amortized cost less the present value of the cash flows expected, $400,000 - $382,000 = $18,000, in net income: -18,000. The remaining $30,000 goes to OCI: -30,000.\n4. **Keller (B5, C5).** The allowance rises from $1,500 to $2,500, so net income is -1,000. Held-to-maturity fair value changes are not recorded, so OCI is 0.\n5. **Eastvale (B6, C6).** The board intends to sell, so the full $9,000 shortfall, $150,000 - $141,000, goes to net income. OCI first takes the year's holding loss, $147,000 - $141,000 = $6,000. Then the $9,000 moved to net income is added back, so OCI is a positive $3,000.",
       "followups": [
-        "Why does Eastvale's OCI come out positive?",
-        "Why is Harwell's OCI negative despite a gain?",
+        "How much AOCI remains for Eastvale at year-end?",
+        "What if Pelham had intended to sell the Dunmore bonds?",
         "What limits an AFS credit loss?"
       ],
       "model": "claude-code",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-FAR-00030.tbs-concept": 1,
-    "TBS-FAR-00030.tbs-steps": 1,
+    "TBS-FAR-00030.tbs-concept": 2,
+    "TBS-FAR-00030.tbs-steps": 2,
     "TBS-FAR-00030.tbs-exhibits": 1
   }
 }

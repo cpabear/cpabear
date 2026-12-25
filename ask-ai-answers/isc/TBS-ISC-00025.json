@@ -3,16 +3,16 @@
   "hash": "e47a6ff38fc6",
   "answers": [
     {
-      "id": "TBS-ISC-00025.tbs-concept.v1",
+      "id": "TBS-ISC-00025.tbs-concept.v2",
       "preset": "tbs-concept",
       "text": "Controls can be classified two ways: by when they act relative to a security event, and by what they are made of.\n\n- **Preventive** controls stop an event from happening.\n- **Detective** controls find an event after or while it happens.\n- **Corrective** controls limit the damage and restore a clean state.\n- **Administrative** controls are policies, procedures, and actions by people.\n- **Physical** controls protect places and equipment.\n- **Technical** controls are built into technology.\n\nMany controls can serve more than one purpose. Here, classify each by what its matrix description emphasizes. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
       "followups": [
-        "How does an intrusion prevention system differ from detection?",
-        "Can one control be both preventive and detective?",
+        "How do intrusion prevention and intrusion detection systems differ?",
+        "What is defense in depth?",
         "Is an access review administrative or technical?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-ISC-00025.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-ISC-00025.tbs-concept": 1,
+    "TBS-ISC-00025.tbs-concept": 2,
     "TBS-ISC-00025.tbs-steps": 1,
     "TBS-ISC-00025.tbs-exhibits": 1
   }

@@ -3,28 +3,28 @@
   "hash": "29053151b2ca",
   "answers": [
     {
-      "id": "TBS-TCP-00058.tbs-concept.v1",
+      "id": "TBS-TCP-00058.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A partnership may split items as its agreement says, but the tax results depend on the kind of payment and on whether allocations have substantial economic effect.\n\n- **Guaranteed payment.** It is fixed without regard to income, deductible, and ordinary income to the partner. It is not qualified business income.\n- **Self-employment.** A limited partner counts only guaranteed payments for services.\n- **Economic effect.** A partner who need not restore a deficit can rely on a qualified income offset, but only for allocations that create no deficit. Capital accounts and liquidations must also follow the rules.\n- **Substantiality.** An allocation fails if capital accounts will likely end up about the same while total tax falls.\n\nIone's plans and Bertrand's proposals are tested against these. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "text": "A partnership may split items as its agreement says, but the tax results depend on the kind of payment and on whether allocations have substantial economic effect.\n\n- **Guaranteed payment.** It is fixed without regard to income, deductible, and ordinary income to the partner. It is not qualified business income.\n- **Self-employment.** A general partner counts guaranteed payments for services and the distributive share of business income. A limited partner counts only the payments.\n- **Economic effect.** Capital accounts must follow the regulations, and liquidations must follow positive balances. A partner who need not restore a deficit can rely on a qualified income offset, which allocates income to cure an unexpected deficit. It supports only allocations that create no deficit.\n- **Substantiality.** An allocation fails if capital accounts will likely end up about the same while total tax falls.\n\nIone's plans and Bertrand's proposals are tested against these. See [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
       "followups": [
         "What is a shifting allocation?",
         "How do capital accounts relate to economic effect?",
         "Why isn't a guaranteed payment qualified business income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00058.tbs-steps.v1",
+      "id": "TBS-TCP-00058.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Plan A, typical year (first table, B2, B3).** After the payment, income is $180,000. Ione gets $120,000 plus 20%, $36,000, or $156,000. Bertrand gets 80%, $144,000.\n2. **Bertrand's self-employment (B4).** A limited partner with no guaranteed payment has none, so enter 0.\n3. **Plan B (B5).** With no guaranteed payment, Ione's self-employment earnings are her 50% share: 50% × $300,000 = $150,000.\n4. **Bad year (B6, B7).** The payment is still owed, so the loss is $80,000 - $120,000 = -$40,000. Bertrand takes -$32,000. Ione reports $120,000 - $8,000 = $112,000.\n5. **Qualified business income (second table, B2).** Choose Plan B, because guaranteed payments are excluded. Plan A leaves only $36,000, versus $150,000.\n6. **Interest allocation (B3).** Bertrand gets $32,000 either way, but the proposal makes more of it tax-exempt. Capital accounts are unchanged while total tax falls, so the effect is not substantial.\n7. **Qualified income offset (B4).** After an unexpected deficit, Bertrand gets income and gain to eliminate it. He contributes nothing.\n8. **Depreciation (B5).** The allocation has economic effect only until it would create a deficit. That is his projected capital account, so enter $210,000.",
+      "text": "1. **Plan A, typical year (first table, B2, B3).** After the guaranteed payment, income is $300,000 - $120,000 = $180,000. Ione's self-employment earnings are the payment for services plus, because she is a general partner, her 20% share: $120,000 + $36,000 = $156,000. Bertrand's share is 80% × $180,000 = $144,000.\n2. **Bertrand's self-employment (B4).** A limited partner with no guaranteed payment has none, so enter 0.\n3. **Plan B (B5).** With no guaranteed payment, Ione's self-employment earnings are her 50% share: 50% × $300,000 = $150,000.\n4. **Bad year (B6, B7).** The payment is still owed, so the loss is $80,000 - $120,000 = -$40,000. Bertrand takes 80% of it, -$32,000. Ione reports the whole payment less her 20% of the loss: $120,000 - $8,000 = $112,000.\n5. **Qualified business income (second table, B2).** Choose Plan B, because guaranteed payments are excluded. Plan A leaves only $36,000, versus $150,000.\n6. **Interest allocation (B3).** Under the 20/80 split, Bertrand gets 80% × $40,000 = $32,000 of interest. Under the proposal he gets $20,000 + $12,000 = $32,000, but more of it is tax-exempt. Capital accounts are unchanged while total tax falls, so the effect is not substantial.\n7. **Qualified income offset (B4).** After an unexpected deficit, Bertrand gets income and gain to eliminate it. He contributes nothing.\n8. **Depreciation (B5).** Bertrand need not restore a deficit, so the allocation has economic effect only until his capital account reaches zero. His projected balance is $210,000, so enter 210,000.",
       "followups": [
         "What happens to the other $30,000 of depreciation?",
         "How is interest reallocated when an allocation fails?",
-        "Does a general partner's distributive share count as self-employment?"
+        "What if Bertrand were paid for services to Lumenfold?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00058.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00058.tbs-concept": 1,
-    "TBS-TCP-00058.tbs-steps": 1,
+    "TBS-TCP-00058.tbs-concept": 2,
+    "TBS-TCP-00058.tbs-steps": 2,
     "TBS-TCP-00058.tbs-exhibits": 1
   }
 }

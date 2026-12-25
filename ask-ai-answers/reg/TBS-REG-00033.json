@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-REG-00033.tbs-steps.v1",
+      "id": "TBS-REG-00033.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Tax-exempt interest and excluded home gain (B2, B8 of the first table).** Neither is in gross income, so choose Neither for both.\n2. **Stock gain and condominium rent (B3, B6).** Investment gains and passive rents are net investment income and are also in AGI. Choose both.\n3. **IRA distribution (B4).** It is taxable, so it raises AGI, but retirement distributions are not net investment income. Choose MAGI only.\n4. **S corporation income (B5).** The Notes from Client Meeting show Ines works there full time. That is material participation, so choose MAGI only.\n5. **Taxable home gain (B7).** The gain above the exclusion, $565,000 - $500,000 = $65,000, is in gross income. Choose both.\n6. **Net investment income (B2 of the second table).** Add taxable interest, dividends, stock gain, rent, and home gain: $3,400 + $8,600 + $12,500 + $9,500 + $65,000 = $99,000.\n7. **MAGI (B3).** Add wages, the IRA distribution, and the S corporation income to that total, then deduct the health savings account contribution: $99,000 + $172,000 + $20,000 + $46,000 - $8,000 = $329,000.\n8. **Tax (B4).** MAGI exceeds the threshold by $329,000 - $250,000 = $79,000. That is less than net investment income, so the tax is 3.8% × $79,000 = $3,002.",
+      "text": "1. **Tax-exempt interest and excluded home gain (B2, B8 of the first table).** Neither is in gross income, so choose Neither for both.\n2. **Stock gain and condominium rent (B3, B6).** Investment gains and passive rents are net investment income and are also in AGI. Choose net investment income and MAGI.\n3. **IRA distribution (B4).** It is taxable, so it raises AGI, but retirement distributions are not net investment income. Choose MAGI only.\n4. **S corporation income (B5).** The Notes from Client Meeting show Ines works there full time. That is material participation, which keeps the income out of net investment income. It is still in AGI, so choose MAGI only.\n5. **Taxable home gain (B7).** The gain above the exclusion, $565,000 - $500,000 = $65,000, is in gross income. Choose net investment income and MAGI.\n6. **Net investment income (B2 of the second table).** Add taxable interest, dividends, stock gain, rent, and home gain: $3,400 + $8,600 + $12,500 + $9,500 + $65,000 = $99,000.\n7. **MAGI (B3).** Add wages, the IRA distribution, and the S corporation income to that total, then deduct the health savings account contribution: $99,000 + $172,000 + $20,000 + $46,000 - $8,000 = $329,000.\n8. **Tax (B4).** MAGI exceeds the threshold by $329,000 - $250,000 = $79,000. That is less than net investment income, so the tax is 3.8% × $79,000 = $3,002.",
       "followups": [
         "Why can IRA money still increase this tax?",
         "What if Ines did not materially participate?",
         "Is life insurance received at death ever in MAGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-REG-00033.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-REG-00033.tbs-concept": 1,
-    "TBS-REG-00033.tbs-steps": 1,
+    "TBS-REG-00033.tbs-steps": 2,
     "TBS-REG-00033.tbs-exhibits": 1
   }
 }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00009.tbs-steps.v1",
+      "id": "TBS-BAR-00009.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **EBITDA (B2).** Add interest, taxes, depreciation, and amortization to net income. The result, in thousands, is 70,100.\n2. **Adjusted EBITDA (B3).** Add restructuring of $7,500, impairment of $2,100, and stock pay of $6,400, then subtract the $4,300 gain: 81,800.\n3. **Free cash flow (B4).** The policy takes operating cash flow less property purchases, in thousands: $58,900 - $21,400 = 37,500.\n4. **\"Year 2 was a record year\".** Choose the revision starting with net income, because GAAP results need equal or greater prominence.\n5. **\"EBITDA is net income before interest\".** Choose the version without restructuring charges. EBITDA must match its title and Calderline's definition.\n6. **\"non-recurring restructuring charges\".** Choose plain \"restructuring charges\". Year 1 had a similar charge, so the label is not allowed.\n7. **\"In Year 2, Adjusted EBITDA excluded\".** Choose the version that also excludes the warehouse gain. The definition removes gains as well as charges.\n8. **\"We also present free cash flow per\".** Delete the text. A liquidity measure cannot be shown per share, whatever the share count.\n9. **\"We present these measures because\".** Keep the original text. It explains usefulness without claiming the measures beat GAAP.\n10. **\"Reconciliations of EBITDA\".** Keep the original text. Each measure ties to its closest GAAP figure, net income or operating cash flow.",
+      "text": "1. **EBITDA (B2).** Add interest, taxes, depreciation, and amortization to net income. In thousands, $23,180 + $9,600 + $7,320 + $24,800 + $5,200 = 70,100.\n2. **Adjusted EBITDA (B3).** Start from EBITDA. Add restructuring of $7,500, impairment of $2,100, and stock-based compensation of $6,400, then subtract the $4,300 gain: 81,800.\n3. **Free cash flow (B4).** The policy takes operating cash flow less property purchases, in thousands: $58,900 - $21,400 = 37,500.\n4. **\"Year 2 was a record year\".** Choose the revision starting with net income, because GAAP results need equal or greater prominence.\n5. **\"EBITDA is net income before interest\".** Choose the version without restructuring charges. EBITDA must match its title and Calderline's definition.\n6. **\"non-recurring restructuring charges\".** Choose plain \"restructuring charges\". Year 1 had a similar charge, so the label is not allowed.\n7. **\"In Year 2, Adjusted EBITDA excluded\".** Choose the version that also excludes the warehouse gain. The definition removes gains as well as charges.\n8. **\"We also present free cash flow per\".** Delete the text. A liquidity measure cannot be shown per share, whatever the share count.\n9. **\"We present these measures because\".** Keep the original text. It explains usefulness without claiming the measures beat GAAP.\n10. **\"Reconciliations of EBITDA\".** Keep the original text. Each measure ties to its closest GAAP figure, net income or operating cash flow.",
       "followups": [
         "How does EBITDA differ from Adjusted EBITDA?",
         "Why is restructuring still excluded from Adjusted EBITDA?",
         "Which GAAP measure does free cash flow reconcile to?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00009.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00009.tbs-concept": 1,
-    "TBS-BAR-00009.tbs-steps": 1,
+    "TBS-BAR-00009.tbs-steps": 2,
     "TBS-BAR-00009.tbs-exhibits": 1
   }
 }

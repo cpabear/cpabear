@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-TCP-00064.tbs-steps.v1",
+      "id": "TBS-TCP-00064.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Thibault's 401(k) (B2, B3).** He is 61 at year-end, so add the higher catch-up: $24,500 + $11,250 = $35,750. His 2025 wages of $176,100 exceed $150,000, so the catch-up must be Roth. Only $24,500 may be pretax.\n2. **Linnet's 401(k) (B4).** She is 52, so add the age-50 catch-up to the deferral limit: $24,500 + $8,000 = $32,500.\n3. **HSA (B5, B6).** Add Thibault's $1,000 catch-up to the family limit: $8,750 + $1,000 = $9,750. Underhill's $1,200 counts, so the spouses may add $8,550.\n4. **Linnet's IRA deduction (B7).** She is an active participant, and $247,000 is above her $129,000 to $149,000 range. Enter 0.\n5. **Thibault's Roth IRA (B8).** His limit is $7,500 + $1,100 = $8,600. MAGI is halfway through the $242,000 to $252,000 range, so he gets $4,300.\n6. **MAGI reduction (B9).** The full amount requires MAGI no higher than $242,000: $247,000 - $242,000 = $5,000.\n7. **Election change (second table, B2).** Choose making Thibault's $5,000 of Roth regular deferrals pretax, which lowers MAGI to $242,000.\n8. **Age 64 (B3).** The higher catch-up ends after 63, so the answer is $32,500.\n9. **Roth access (B4).** Make a nondeductible traditional IRA contribution of $8,600 and convert it. With no other IRA balances, this is almost entirely tax-free.",
+      "text": "1. **Thibault's 401(k) (B2, B3).** He is 61 at year-end, so add the higher catch-up: $24,500 + $11,250 = $35,750. His 2025 wages of $176,100 exceed $150,000, so the catch-up must be Roth. Only $24,500 may be pretax.\n2. **Linnet's 401(k) (B4).** She is 52, so add the age-50 catch-up to the deferral limit: $24,500 + $8,000 = $32,500.\n3. **HSA (B5, B6).** Add Thibault's $1,000 catch-up to the family limit: $8,750 + $1,000 = $9,750. Underhill's $1,200 counts toward it, so the spouses may add $9,750 - $1,200 = $8,550.\n4. **Linnet's IRA deduction (B7).** She is an active participant, and $247,000 is above her $129,000 to $149,000 range. Enter 0.\n5. **Thibault's Roth IRA (B8).** His limit is $7,500 + $1,100 = $8,600. MAGI of $247,000 is halfway through the $242,000 to $252,000 range, so he loses half: 50% × $8,600 = $4,300.\n6. **MAGI reduction (B9).** The full amount requires MAGI no higher than $242,000: $247,000 - $242,000 = $5,000.\n7. **Election change (second table, B2).** Choose making Thibault's $5,000 of Roth regular deferrals pretax, which lowers MAGI to $242,000.\n8. **Age 64 (B3).** The higher catch-up covers only ages 60 through 63, so at 64 he returns to the age-50 amount: $24,500 + $8,000 = $32,500.\n9. **Roth access (B4).** Make a nondeductible traditional IRA contribution of $8,600 and convert it. With no other IRA balances, this is almost entirely tax-free.",
       "followups": [
-        "Why can't Thibault's catch-up be pretax?",
+        "Why don't Roth deferrals lower modified AGI?",
         "What is the pro rata rule for conversions?",
         "Whose Roth IRA can receive a 529 rollover?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00064.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-TCP-00064.tbs-concept": 1,
-    "TBS-TCP-00064.tbs-steps": 1,
+    "TBS-TCP-00064.tbs-steps": 2,
     "TBS-TCP-00064.tbs-exhibits": 1
   }
 }

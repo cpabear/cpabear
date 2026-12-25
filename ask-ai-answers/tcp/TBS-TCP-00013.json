@@ -3,28 +3,28 @@
   "hash": "f3959ca7a41c",
   "answers": [
     {
-      "id": "TBS-TCP-00013.tbs-concept.v1",
+      "id": "TBS-TCP-00013.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The annual exclusion applies only to gifts of a present interest, meaning the donee can use or enjoy the gift now.\n\n- **Trusts.** A delayed benefit is usually a future interest. A right to withdraw creates a present interest up to the amount that can be withdrawn.\n- **Minors.** A trust is also a present interest if it may be spent for the child before 21 and passes to the child at 21, or to the child's estate.\n- **529 plans.** A donor may elect to spread up to five annual exclusions of one contribution over five years.\n- **Filing.** Gifts above the exclusion or of future interests require Form 709, even with no tax due.\n\nHere, test each transfer for a present interest before applying the $19,000. See [The Annual Exclusion](/tcp/gift-taxation/#the-annual-exclusion).",
+      "text": "The annual exclusion applies only to gifts of a present interest, meaning the donee can use or enjoy the gift now.\n\n- **Trusts.** A delayed benefit is usually a future interest. A right to withdraw creates a present interest up to the amount that can be withdrawn.\n- **Minors.** A gift in trust is also a present interest if the property may be spent for the child before 21 and what is left passes to the child at 21, or to the child's estate on an earlier death.\n- **529 plans.** A contribution counts as a present interest. The donor may elect to spread it over five years, up to five times the annual exclusion.\n- **Filing.** Gifts above the exclusion or of future interests require Form 709, even with no tax due.\n\nHere, test each transfer for a present interest before applying the $19,000. See [The Annual Exclusion](/tcp/gift-taxation/#the-annual-exclusion).",
       "followups": [
         "What is a Crummey withdrawal power?",
         "Who owns the money in a 529 account?",
         "What happens if a gift is a future interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-TCP-00013.tbs-steps.v1",
+      "id": "TBS-TCP-00013.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"Each contribution to a 529 plan\".** Keep it. A 529 contribution is a completed gift of a present interest, despite the owner's control.\n2. **\"Because Beatrice elects\".** Replace it. The election covers only $95,000 of Mia's $120,000, so her 2026 gift is $19,000 + $25,000 = $44,000, with $25,000 taxable. Each year from 2027 through 2030 gets $19,000.\n3. **\"The election uses Theo's\".** Keep it. The election already uses Theo's $19,000 exclusion for 2026, so the $10,000 check is fully taxable.\n4. **\"Beatrice may also deduct\".** Delete it, because 529 contributions are not deductible for federal income tax.\n5. **\"The trust for Leo\".** Replace it with the §2503(c) version. The Trust Agreement Excerpts meet each test for a minor's trust, so $40,000 - $19,000 = $21,000 is taxable.\n6. **\"The trust for Petra\".** Keep it. Petra can use nothing until 40, so all $60,000 is a future interest.\n7. **\"Anders did not exercise\".** Choose the version making $19,000 a present interest. His withdrawal right counts even though it lapsed, leaving $30,000 - $19,000 = $11,000 taxable.\n8. **\"Beatrice's taxable gifts\".** Use $127,000: Theo $10,000 + Mia $25,000 + Leo $21,000 + Petra $60,000 + Anders $11,000. The unified credit shelters it, so no tax is due.\n9. **\"Because no gift tax\".** Replace it with the version requiring Form 709. She made gifts above the exclusion and of future interests, and the 529 election is made on that return.",
+      "text": "1. **\"Each contribution to a 529 plan\".** Keep it. A 529 contribution is a completed gift of a present interest, despite the owner's control.\n2. **\"Because Beatrice elects\".** Replace it. The election covers only $95,000 of Mia's $120,000, so her 2026 gift is $19,000 + $25,000 = $44,000, with $25,000 taxable. Each year from 2027 through 2030 gets $19,000.\n3. **\"The election uses Theo's\".** Keep it. The election already uses Theo's $19,000 exclusion for 2026, so the $10,000 check is fully taxable.\n4. **\"Beatrice may also deduct\".** Delete it, because 529 contributions are not deductible for federal income tax.\n5. **\"The trust for Leo\".** Replace it with the §2503(c) version. The trustee may spend the property for Leo before 21, and what is left goes to him at 21 or to his estate if he dies sooner. That makes the gift a present interest, so $40,000 - $19,000 = $21,000 is taxable.\n6. **\"The trust for Petra\".** Keep it. Petra can use nothing until 40, so all $60,000 is a future interest.\n7. **\"Anders did not exercise\".** Choose the version making $19,000 a present interest. His withdrawal right counts even though it lapsed, leaving $30,000 - $19,000 = $11,000 taxable.\n8. **\"Beatrice's taxable gifts\".** Use $127,000: Theo $10,000 + Mia $25,000 + Leo $21,000 + Petra $60,000 + Anders $11,000. The unified credit shelters it, so no tax is due.\n9. **\"Because no gift tax\".** Replace it with the version requiring Form 709. She made gifts above the exclusion and of future interests, and the 529 election is made on that return.",
       "followups": [
         "Why is Leo's trust treated differently from Petra's?",
-        "How is Mia's contribution spread over five years?",
-        "When is Form 709 required without any tax?"
+        "Why does a lapsed withdrawal right still count?",
+        "How much of the unified credit has Beatrice used?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-TCP-00013.tbs-exhibits.v1",
@@ -40,8 +40,8 @@
     }
   ],
   "versions": {
-    "TBS-TCP-00013.tbs-concept": 1,
-    "TBS-TCP-00013.tbs-steps": 1,
+    "TBS-TCP-00013.tbs-concept": 2,
+    "TBS-TCP-00013.tbs-steps": 2,
     "TBS-TCP-00013.tbs-exhibits": 1
   }
 }

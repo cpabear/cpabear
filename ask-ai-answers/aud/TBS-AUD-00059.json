@@ -27,9 +27,9 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-AUD-00059.tbs-exhibits.v1",
+      "id": "TBS-AUD-00059.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Single Audit Guide (Excerpt).** Use it for the projection, the finding tests, and the amount a finding reports. Note which tests depend on a dollar level and which do not. Its definition of questioned costs is background.\n\n**Single Audit Planning Summary.** Use the program names, their sizes, and the matching rule for the first table and the opinions. The deadline, Type A threshold, total awards, and low-risk status change no answer.\n\n**Compliance Testing Results.** Use each sample's found costs, dollars tested, and population for the projections. For each item, weigh the amounts, the nature of what happened, and the team's materiality and control judgments under the table.",
+      "text": "**Single Audit Guide (Excerpt).** Use it for the projection, the finding tests, and the amount a finding reports. Note which tests depend on a dollar level and which do not. Its definition of questioned costs is background.\n\n**Single Audit Planning Summary.** Use it to see which two programs are major, and use the bullet on Head Start's non-federal share for one row of the first table. The programs' sizes, total awards, Type A threshold, low-risk status, and deadline change no answer.\n\n**Compliance Testing Results.** Use each sample's found costs, dollars tested, and population for the projections. For each item, weigh the amounts, the nature of what happened, and the team's materiality and control judgments under the table.",
       "followups": [
         "How are questioned costs projected?",
         "Which findings must an auditor report?",
@@ -42,6 +42,6 @@
   "versions": {
     "TBS-AUD-00059.tbs-concept": 1,
     "TBS-AUD-00059.tbs-steps": 1,
-    "TBS-AUD-00059.tbs-exhibits": 1
+    "TBS-AUD-00059.tbs-exhibits": 2
   }
 }
