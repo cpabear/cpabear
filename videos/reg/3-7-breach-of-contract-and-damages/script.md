@@ -3,6 +3,7 @@ number: 3.7
 title: A builder walks away: // breach and damages
 subtitle: What it costs to break a promise
 bear: calculator
+question: MCQ-REG-00136
 links: Contracts: the chapter, its practice questions, and a simulation
 ---
 
@@ -74,7 +75,7 @@ table
 - Cub's price to paint the shop | $8,000
 - Cub quits before it starts |
 - Anybody else would charge | $11,000
-- Sales lost while the shop is shut | $2,000
+- Lost sales that Cub knew about | $2,000
 [right]
 countdown
 --- @a0
@@ -112,7 +113,7 @@ timeline 0..10 pad=90
 note @n It has to be a clear no ;; @n2 "We might be late" is not enough
 ```
 
-So far, everybody quit when the work was due. What if they tell you before that? [d1] In August, Polar Co. hires a band [d3] to play at its holiday party on December 15. [d2] On November 10, the band writes, "We got a better offer, and we won't be there." Nothing's due for another month. Does Polar have to wait, and see if they show up? [pause 1] [d4] No. It can treat the contract as broken that day, and sue right away. That's called anticipatory repudiation. It just means that you broke it early. [n] But it has to be a clear statement that you won't perform. [n2] "We might be a little late" isn't that.
+What if they tell you that they're quitting before anything's even due? [d1] In August, Polar Co. hires a band [d3] to play at its holiday party on December 15. [d2] On November 10, the band writes, "We got a better offer, and we won't be there." Nothing's due for another month. Does Polar have to wait, and see if they show up? [pause 1] [d4] No. It can treat the contract as broken that day, and sue right away. That's called anticipatory repudiation. It just means that you broke it early. [n] But it has to be a clear statement that you won't perform. [n2] "We might be a little late" isn't that.
 
 ## Three checks (recap)
 
@@ -129,20 +130,26 @@ So here's how you'd do it on the exam. [z1] Start with the extra cost to get wha
 
 ## Your turn (question)
 
-Here's one from the book. Bear hires Cub to build a warehouse, and Cub backs out before the work even starts. Look at the dates, and look at what Cub says. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. This time, Panda needs a new roof on its warehouse, and it's Cub that backs out. You'll see two bids, and some rent that Panda lost. Go through the checks, one at a time. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Bear can sue in March
+# Two of Panda's losses don't count
+[left 52]
+bridge h=440 $
+- @b1 (start) Extra cost | 15,000
+- @b2 Better bid | -7,000
+- @b3 (total) Damages | 8,000
+[right]
 answers
-- @ok Bear may treat the contract as breached...
-- @x1 Bear must wait until June 1... ;; A clear no counts right away
-- @x2 Bear has no claim... ;; That is the rule for an offer
-- @x3 Bear's only remedy... ;; Another builder can do it
+- @ok $8,000
+- @x1 $15,000 ;; Panda could have paid less
+- @x2 $18,000 ;; Cub didn't know about the tenant
+- @x3 $25,000 ;; Makes both mistakes
 ```
 
-The work was supposed to start on June 1, and on March 15, Cub wrote that it will not build the warehouse. That's a clear no, before anything's due, so it's an anticipatory repudiation. [ok] Bear can treat the contract as broken, and sue now. [x1] It doesn't have to wait until June. [x2] What if you said that Cub just withdrew in time? You can do that with an offer. But they signed on February 1, so this is a contract, and backing out is a breach. [x3] And Bear can't make Cub build it. Other builders in the area could do the work, so money will cover it.
+[b1] Panda paid $75,000 for a roof that should've cost it 60, so the extra cost is $15,000. Next, there's the $10,000 of rent. Did Cub have any reason to know about that tenant when they signed? The question says that it didn't, so leave the rent out. [b2] And last, could Panda have kept the bill down? It could. It had a bid for $68,000, from a roofer who was just as good. Take off that $7,000, [b3] and $8,000 is left. [ok] That's what Cub owes. [x1] If you said $15,000, you let Panda pick the expensive roofer, and send Cub the bill. [x2] If you said $18,000, you used the better bid, but you added the rent. [x3] And $25,000 has both of those mistakes in it.
 
 ## Where to go next (outro)
 

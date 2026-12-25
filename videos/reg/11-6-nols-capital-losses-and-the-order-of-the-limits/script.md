@@ -101,7 +101,7 @@ table Kodiak gave $30,000 | Amount
 - (total) @t Deducted | $18,000
 ```
 
-Step two. Kodiak gave $30,000 of cash to charity. From 11.4, you know that a gift has to fit between 1% and 10% of income. But which income? [a] Not $340,000. An old loss that's carried forward [b] comes off first. [c] So the limits are measured on $200,000. You're not deducting the loss yet. You're only using it to find the limits. [cap] The cap is $20,000, [fl] and the floor is $2,000. [t] So Kodiak deducts $18,000. And don't take the deduction for dividends out of that income. It stays in. If a loss is carried back from a later year, leave that alone, too. Only the one that comes forward counts here.
+Step two. Kodiak gave $30,000 of cash to charity. From the video on gifts, you know that a gift has to fit between 1% and 10% of income. But which income? [a] Not $340,000. An old loss that's carried forward [b] comes off first. [c] So the limits are measured on $200,000. You're not deducting the loss yet. You're only using it to find the limits. [cap] The cap is $20,000, [fl] and the floor is $2,000. [t] So Kodiak deducts $18,000. And don't take the deduction for dividends out of that income. It stays in. If a loss is carried back from a later year, leave that alone, too. Only the one that comes forward counts here.
 
 ## You finish it (try)
 
@@ -125,7 +125,7 @@ strip 3
 strip done 3 @d -$26,000
 strip 4 @l
 strip done 4 @t -$140,000
-# Steps 3 and 4: the limits do not bind
+# Steps 3 and 4: both limits have room
 table Kodiak, 2026 | Amount | Its limit
 - @s After the gift | $322,000 |
 - @d 65% of the dividends | (26,000) | @dl $209,300
@@ -167,7 +167,7 @@ Now you try one from the book. Bear Co. has all three: a gift, some dividends, a
 [left 52]
 table Bear, 2026 | Amount
 - @a Before the limits | $500,000
-- @g The gift, $30,000 - $3,000 | (27,000)
+- @g The gift, less the floor | (27,000)
 - @d Half of the dividends | (50,000)
 - @l The old loss | (200,000)
 - (total) @t Taxable income | $223,000
