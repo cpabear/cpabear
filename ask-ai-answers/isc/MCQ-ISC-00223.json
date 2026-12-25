@@ -3,13 +3,13 @@
   "hash": "1b01aa4122a8",
   "answers": [
     {
-      "id": "MCQ-ISC-00223.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00223.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is referential integrity, which requires foreign keys to match. Invoice 5007 points to a customer who does not exist, and a pointer to nowhere is exactly what referential integrity forbids.\n\n**Referential integrity.** This is the answer. CustomerID is the primary key of Customers and a foreign key in Invoices, where it says which customer was billed. Referential integrity requires every foreign key value to match a primary key in the parent table. Customers holds 101 through 105, so 199 matches none of them, and invoice 5007 is an orphan. A database that enforced the rule, through a `REFERENCES` constraint on Invoices.CustomerID, would have refused to save it.\n\n**Entity integrity.** This rule concerns each table's own primary key: every row needs a key value that is unique and not NULL. Invoice 5007 has its own unique, non-null InvoiceID, so entity integrity holds in Invoices. What is wrong is not how the invoice is identified but the customer it points to.\n\n**Domain integrity.** This rule keeps each value within its column's allowed type and values, such as a status from a fixed list. 199 is a perfectly ordinary number for a CustomerID. The problem is the link between two related tables, which is referential integrity's job.\n\n**Normalization.** Normalization is about storing each fact in exactly one place, and Bear's tables already follow it: customer names and limits sit in Customers, not on every invoice. An invoice with no matching customer is a broken link, not redundant data.\n\nThe orphan matters for the rest of the chapter. Invoice 5007's customer cannot be checked for credit, and any query that reads Invoices alone treats 199 as a customer like any other.",
       "followups": [
-        "What constraint would have refused invoice 5007?",
         "Why does the chapter plant an orphan invoice?",
-        "What does Sun Bear Sporting's NULL credit limit mean?"
+        "What does Sun Bear Sporting's NULL credit limit mean?",
+        "What happens if someone deletes a customer who has invoices?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00223.mcq-explain-choices": 3,
+    "MCQ-ISC-00223.mcq-explain-choices": 4,
     "MCQ-ISC-00223.mcq-concept": 3,
     "MCQ-ISC-00223.mcq-remember": 1
   }

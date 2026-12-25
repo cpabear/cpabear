@@ -22,8 +22,8 @@ MACRS assigns each asset a **recovery period** based on its class. The **General
 | Recovery Period | Examples |
 |---|---|
 | **3-year** | Tractor units for over-the-road use, certain racehorses |
-| **5-year** | Automobiles, light trucks, computers, copiers and other office equipment, research equipment |
-| **7-year** | Office furniture and fixtures, agricultural machinery, and any property with no assigned class |
+| **5-year** | Automobiles, light trucks, computers, copiers and other office equipment, research equipment, new farm machinery |
+| **7-year** | Office furniture and fixtures, used farm machinery, and any property with no assigned class |
 | **10-year** | Vessels and barges, single-purpose agricultural structures |
 | **15-year** | Land improvements (sidewalks, fences, parking lots) and qualified improvement property (QIP), meaning interior improvements to nonresidential buildings |
 | **20-year** | Farm buildings, municipal sewers |

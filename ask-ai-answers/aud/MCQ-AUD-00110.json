@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00110.mcq-concept.v3",
+      "id": "MCQ-AUD-00110.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests what the report says after an audit is changed, with reasonable justification, to a lower level of service.\n\nThe idea in plain English: a report should describe the engagement that was actually completed, and nothing else. Once Panda's audit becomes a review, the work required and the report issued are those of a review. Mentioning the audit, even favorably, would muddy that: a reader seeing confirmations and inventory observation in a review report might think the statements had more assurance than a review gives.\n\nThe rule has three parts. After a justified change, the auditor and management agree on the new terms in writing, and the report for the new engagement does **not** mention:\n\n- the original engagement;\n- any procedures performed under it; or\n- any scope limitation that led to the change.\n\nThe rule holds whatever the reason for the change and however the earlier work turned out. Its one exception is a change to an agreed-upon procedures engagement, where the report lists the procedures performed because that is what such a report is.\n\nPanda's change is justified, because its only outside user now accepts reviewed statements, and the firm performs the review under the SSARSs. Its review report makes no reference to the original audit engagement. See [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
       "followups": [
-        "Why might mentioning audit work mislead a review report's users?",
         "How does the agreed-upon procedures exception work?",
-        "What if the change had been unjustified?"
+        "What if the change had been unjustified?",
+        "What must the firm consider before agreeing to Panda's request?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-AUD-00110.mcq-explain-choices": 3,
-    "MCQ-AUD-00110.mcq-concept": 3,
+    "MCQ-AUD-00110.mcq-concept": 4,
     "MCQ-AUD-00110.mcq-remember": 1
   }
 }

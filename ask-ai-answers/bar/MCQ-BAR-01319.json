@@ -3,13 +3,13 @@
   "hash": "a0b5f96801bb",
   "answers": [
     {
-      "id": "MCQ-BAR-01319.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-01319.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is $15,000. A material variance is prorated in proportion to the standard cost of the related input in each account, and a materials price variance recorded at purchase also relates to the materials still in Raw Materials.\n\n**$15,000.** This is the answer. The standard cost of the materials bought totals $50,000 + $25,000 + $75,000 + $150,000 = $300,000. Cost of goods sold holds $150,000, or 50%, so it takes $30,000 × 50% = $15,000.\n\n**$18,000.** This prorates among work in process, finished goods, and cost of goods sold only: $150,000 ÷ $250,000 = 60%. That base suits a variance that relates only to production, such as a labor variance. A price variance taken at purchase also relates to the materials not yet used, so Raw Materials takes its share.\n\n**$20,000.** This leaves out both Raw Materials and work in process: $150,000 ÷ $225,000 = 2/3. Units still in process carry standard materials cost too, and they take their share of the variance.\n\n**$30,000.** This closes the whole variance to cost of goods sold, the usual practice when variances are immaterial. Polar considers this one material, and closing it would leave inventory at a standard cost far from actual cost.\n\n| Account | Standard materials cost | Share | Variance assigned |\n|---|---:|---:|---:|\n| Raw Materials | $50,000 | 1/6 | $5,000 |\n| Work in process | 25,000 | 1/12 | 2,500 |\n| Finished goods | 75,000 | 1/4 | 7,500 |\n| Cost of goods sold | 150,000 | 1/2 | 15,000 |\n| **Total** | **$300,000** | | **$30,000** |",
       "followups": [
-        "When can variances simply be closed to cost of goods sold?",
         "Why must standard cost approximate actual cost for inventory?",
-        "How would a favorable variance be prorated?"
+        "How would a favorable variance be prorated?",
+        "What entry does Polar make to close the prorated variance?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01319.mcq-explain-choices": 3,
+    "MCQ-BAR-01319.mcq-explain-choices": 4,
     "MCQ-BAR-01319.mcq-concept": 3,
     "MCQ-BAR-01319.mcq-steps": 1
   }

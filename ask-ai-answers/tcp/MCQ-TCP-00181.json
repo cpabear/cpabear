@@ -3,13 +3,13 @@
   "hash": "376add79fbe3",
   "answers": [
     {
-      "id": "MCQ-TCP-00181.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00181.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is $10,000; $1,000. A distribution paid to the employee is tax-free to the extent it is deposited in an IRA within 60 days. Whatever is not deposited is taxable, and for Casey it also bears the additional tax.\n\n**$10,000; $0.** This gets the taxable amount right but waives the additional tax under the exception for employees who leave a job in or after the year they turn 55. Casey is 52, so the exception does not apply, and the $10,000 not rolled over bears 10%.\n\n**$10,000; $1,000.** This is the answer. The whole $100,000 was distributed, including the $20,000 withheld. Casey deposited $90,000 in a traditional IRA within 60 days, so $100,000 - $90,000 = $10,000 is a taxable distribution. Casey is under 59½ and left before the year he turns 55, so it bears $10,000 × 10% = $1,000.\n\n**$20,000; $2,000.** This taxes the full $20,000 that was withheld. Casey replaced $10,000 of it from his savings, and whatever is deposited within 60 days counts as rolled over, whatever its source. Only the $10,000 he did not replace is taxable.\n\n**$100,000; $10,000.** This treats only a direct rollover as tax-free. A distribution paid to the employee is also tax-free to the extent it is deposited in an IRA or another plan within 60 days.\n\nThe $20,000 withheld is credited against Casey's 2026 tax like any other withholding. A direct rollover would have avoided both the withholding and the tax.",
       "followups": [
         "What if Casey had left Polar Co. at age 55?",
-        "How would a direct rollover have changed the result?",
-        "How does Casey get credit for the $20,000 withheld?"
+        "Can the IRS waive the 60-day rollover deadline?",
+        "What if Casey had rolled the money into a Roth IRA?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00181.mcq-explain-choices": 3,
+    "MCQ-TCP-00181.mcq-explain-choices": 4,
     "MCQ-TCP-00181.mcq-concept": 3,
     "MCQ-TCP-00181.mcq-steps": 3
   }

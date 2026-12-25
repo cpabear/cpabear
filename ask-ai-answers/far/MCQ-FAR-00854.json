@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00854.mcq-concept.v3",
+      "id": "MCQ-FAR-00854.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how to put a LIFO company on the same footing as FIFO companies. In rising prices, LIFO raises inventory turnover: it charges the newest, highest costs to cost of goods sold and leaves old, low costs in inventory. A LIFO company therefore looks faster than a FIFO competitor even when the two operate identically.\n\nThe **LIFO reserve** is the difference between inventory at FIFO and inventory at LIFO. It lets an analyst restate both parts of the ratio:\n\n- **FIFO inventory** = LIFO inventory + LIFO reserve.\n- **FIFO cost of goods sold** = LIFO cost of goods sold - the increase in the reserve during the year.\n\nThe second rule works because the reserve is cumulative. Purchases are the same under both methods, so when the reserve grows by $40,000, FIFO has kept $40,000 more cost in inventory, and that is $40,000 it did not charge to cost of goods sold.\n\nFor Kodiak:\n\n| | January 1 | December 31 | Average |\n|---|---:|---:|---:|\n| Inventory at LIFO | $280,000 | $320,000 | $300,000 |\n| LIFO reserve | 100,000 | 140,000 | |\n| Inventory at FIFO | $380,000 | $460,000 | $420,000 |\n\nFIFO cost of goods sold is $1,200,000 - $40,000 = $1,160,000, and FIFO turnover is $1,160,000 ÷ $420,000 = 2.76 times, well below the 4.00 times Kodiak reports under LIFO. As in the chapter's Grizzly example, the faster LIFO turnover comes from the cost flow assumption, not from better inventory management. See [Inventory Methods and the Ratios](/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios).",
       "followups": [
         "How would restating to FIFO change Kodiak's current ratio?",
         "What does a growing LIFO reserve say about prices?",
-        "Why does LIFO make inventory turnover look faster?"
+        "What would Kodiak's gross margin be under FIFO?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00854.mcq-explain-choices": 3,
-    "MCQ-FAR-00854.mcq-concept": 3,
+    "MCQ-FAR-00854.mcq-concept": 4,
     "MCQ-FAR-00854.mcq-steps": 1
   }
 }

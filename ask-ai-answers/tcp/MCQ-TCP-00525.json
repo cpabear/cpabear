@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00525.mcq-concept.v3",
+      "id": "MCQ-TCP-00525.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "This question tests why the choice between selling stock and selling assets matters so much for a C corporation.\n\nThe idea: a buyer usually prefers to buy assets, because it takes a cost basis in them and can depreciate or amortize the price. For a C corporation's owner, that preference is costly. An asset sale is taxed to the corporation at 21%, and distributing the proceeds in liquidation is taxed again to the shareholder, the same two levels as any C corporation liquidation. A stock sale is taxed only once, to the shareholder, but the buyer inherits the corporation's old basis in its assets.\n\n| Bear Co. | Stock sale | Asset sale, then liquidation |\n|---|---:|---:|\n| Corporate gain: $2,000,000 - $800,000 | None | $1,200,000 |\n| Corporate tax at 21% | None | $252,000 |\n| Jordan receives | $2,000,000 | $1,748,000 |\n| Jordan's gain over his $500,000 basis | $1,500,000 | $1,248,000 |\n| Jordan's tax at 23.8% | $357,000 | $297,024 |\n| Total tax | $357,000 | $549,024 |\n\nThe question asks about the asset sale, so the answer is $549,024. For an S corporation or a partnership, the choice matters much less, because an asset sale is taxed once, apart from any built-in gains tax, though the character can differ: an asset sale passes through ordinary depreciation recapture, while a stock sale is generally all capital gain. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
+      "text": "This question tests why the choice between selling stock and selling assets matters so much for a C corporation.\n\nThe idea: a buyer usually prefers to buy assets, because it takes a cost basis in them and can depreciate or amortize the price. For a C corporation's owner, that preference is costly. An asset sale is taxed to the corporation at 21%, and distributing the proceeds in liquidation is taxed again to the shareholder, the same two levels as any C corporation liquidation. A stock sale is taxed only once, to the shareholder, but the buyer inherits the corporation's old basis in its assets.\n\n| Bear Co. | Stock sale | Asset sale, then liquidation |\n|---|---:|---:|\n| Corporate gain: $2,000,000 - $800,000 | None | $1,200,000 |\n| Corporate tax at 21% | None | $252,000 |\n| Jordan receives | $2,000,000 | $1,748,000 |\n| Jordan's gain over his $500,000 basis | $1,500,000 | $1,248,000 |\n| Jordan's tax at 23.8% | $357,000 | $297,024 |\n| Total tax | $357,000 | $549,024 |\n\nThe question asks about the asset sale, so the answer is $549,024. For an S corporation or a partnership, the choice matters much less, because an asset sale is taxed once, apart from any built-in gains tax, though the character can differ: an S corporation's asset sale passes through ordinary depreciation recapture, while a sale of its stock is generally all capital gain. See [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
       "followups": [
         "Why is an S corporation's asset sale taxed only once?",
         "What if Bear Co. had converted to S status recently?",
-        "Is a partnership's asset sale also taxed once?"
+        "Can a buyer get stepped-up basis in the assets after buying stock?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00525.mcq-explain-choices": 3,
-    "MCQ-TCP-00525.mcq-concept": 3,
+    "MCQ-TCP-00525.mcq-concept": 4,
     "MCQ-TCP-00525.mcq-steps": 1
   }
 }

@@ -3,13 +3,13 @@
   "hash": "98f26f96399e",
   "answers": [
     {
-      "id": "MCQ-TCP-00015.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00015.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is $5,500. The minimum tax credit can reduce regular tax only down to that year's tentative minimum tax, so Kim uses $3,500 in 2027 and carries the rest forward.\n\n**$0.** This uses the entire $9,000 credit in 2027. The credit cannot push the tax below the $48,500 tentative minimum tax, so it can take only $52,000 - $48,500 = $3,500 off Kim's regular tax.\n\n**$3,500.** This is the credit Kim uses in 2027, the excess of her regular tax over her tentative minimum tax. The question asks what is left for 2028.\n\n**$5,500.** This is the answer. All $9,000 of Kim's 2026 AMT came from the ISO exercise, a deferral item, so all of it is credit. She uses $3,500 in 2027, pays $48,500, and carries $9,000 - $3,500 = $5,500 forward, with no time limit.\n\n**$9,000.** This assumes the credit must wait until the ISO shares are sold. The credit can be used in any later year in which regular tax exceeds the tentative minimum tax, whether or not the shares have been sold.\n\nKim's still holding the shares at the end of 2027 is there to distract: it does not block the credit. A later sale would help, though. The negative adjustment in the year of sale lowers the tentative minimum tax and widens the gap the credit can fill.",
       "followups": [
         "What if Kim's 2027 tentative minimum tax were $55,000?",
         "Can the minimum tax credit be carried back?",
-        "How does selling the ISO shares free up more credit?"
+        "Which AMT adjustments create no minimum tax credit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00015.mcq-explain-choices": 3,
+    "MCQ-TCP-00015.mcq-explain-choices": 4,
     "MCQ-TCP-00015.mcq-concept": 1,
     "MCQ-TCP-00015.mcq-steps": 1
   }

@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00944.mcq-concept.v3",
+      "id": "MCQ-REG-00944.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests how an agency is formed. In plain English, an agency is a relationship, not a bargain: one person agrees to act for another, and that is enough. The law asks for few formalities because the principal chose to put the agent in its place.\n\nThe rule: most agencies are created by agreement, which may be oral or written. No consideration is required, so an unpaid friend can be an agent. The principal must have capacity to make the contracts the agent will sign, but the agent need not. A writing is needed only under the equal dignities rule: when the agent's contract must be in writing under the Statute of Frauds, such as a sale of land, the agent's authority must be in writing too. An agency can also arise without an agreement, by ratification, estoppel, or operation of law.\n\nApplied here: Panda's president orally asked Kim to hire a band for up to $3,000, and Kim agreed. That created an agency and gave Kim express authority. Her lack of pay does not matter, and a contract for a band to play next month is not one the Statute of Frauds requires to be in writing, so oral authority was enough. Kim's $2,500 contract was within her authority, so Panda is bound.\n\nThe chapter's section on [Formation of an Agency](/reg/business-law/agency#formation-of-an-agency) covers each way an agency can arise.",
       "followups": [
         "What is a power of attorney?",
-        "Does the agent need legal capacity to contract?",
-        "What if Kim had spent $3,500 on the band?"
+        "What if Kim had spent $3,500 on the band?",
+        "What duties does Kim owe Panda as an unpaid agent?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-REG-00944.mcq-explain-choices": 3,
-    "MCQ-REG-00944.mcq-concept": 3
+    "MCQ-REG-00944.mcq-concept": 4
   }
 }

@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01281.mcq-concept.v3",
+      "id": "MCQ-REG-01281.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests when an S election takes effect. The idea is that an election can cover a whole tax year only if it is made in time, everyone who owns stock agrees, and the corporation qualified for the whole year.\n\nThe rule has three parts:\n\n1. **Timing.** File Form 2553 at any time during the preceding tax year or no later than 2 months and 15 days after the year begins (March 15 for a calendar-year corporation). A late election takes effect for the following year unless the IRS grants relief.\n2. **Consent.** Every shareholder who owns stock when the election is filed must consent. For an election filed during the year it is to cover, anyone who owned stock earlier in that year must also consent.\n3. **Eligibility before the election.** For an election filed during the year, the corporation must have been eligible for the whole part of the year before the election. If it was not, the election starts the next year.\n\nApplied to Polar: the November 2, 2026, filing is made during the preceding year, with every shareholder's consent, while Polar was eligible, so it takes effect on January 1, 2027. The March 1 filing fails the consent rule, the March 10 filing fails the eligibility rule because a corporation held stock in January, and the March 22 filing is late.\n\nThe chapter covers these rules in [Filing Form 2553](/reg/taxation-of-entities/s-corporation#filing-form-2553) and [Shareholder consent](/reg/taxation-of-entities/s-corporation#shareholder-consent).",
       "followups": [
-        "What if Polar filed on March 15, 2027, instead?",
         "Do holders of nonvoting shares have to consent too?",
-        "When does a new corporation's 2 months and 15 days start?"
+        "When does a new corporation's 2 months and 15 days start?",
+        "How many shares must consent to revoke Polar's S election?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-REG-01281.mcq-explain-choices": 3,
-    "MCQ-REG-01281.mcq-concept": 3
+    "MCQ-REG-01281.mcq-concept": 4
   }
 }

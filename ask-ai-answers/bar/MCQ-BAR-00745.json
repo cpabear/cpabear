@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-00745.mcq-concept.v4",
+      "id": "MCQ-BAR-00745.mcq-concept.v5",
       "preset": "mcq-concept",
       "text": "This question tests how a lessor recognizes income in an operating lease, and how doubtful collection limits it.\n\nThe idea: in an operating lease the lessor has not given up the asset, so it keeps the asset, depreciates it, and earns rent over time. Rent is spread evenly over the lease term, even when the payments rise or fall, because the lessee gets the same use of the asset each year. But when the lessor doubts it will be paid, it should not report income it may never receive.\n\nThe rule: lease income is recognized straight-line over the lease term. If collection of the lease payments is not probable, lease income to date is limited to the lesser of the straight-line amount and the lease payments collected. Doubtful collection affects each lessor classification differently:\n\n| Classification | When collection is not probable |\n|---|---|\n| Sales-type | Payments are a deposit liability; no income |\n| Direct financing | Not possible; the lease is operating |\n| Operating | Income is the lesser of straight-line and payments collected |\n\nFor Polar, straight-line income is $135,000 ÷ 3 = $45,000 a year, but Panda has paid only $30,000 of rent by the end of Year 1. The lesser amount is $30,000. The $10,000 security deposit is refundable, so it is a liability, not a lease payment, and the $12,000 of depreciation is a separate expense. See [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
       "followups": [
-        "Why is rent spread straight-line when payments rise?",
         "How are initial direct costs handled in an operating lease?",
-        "Why does a sales-type lease give $0 instead?"
+        "Why does a sales-type lease give $0 instead?",
+        "What happens to Polar's income if collection becomes probable in Year 2?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-00745.mcq-explain-choices": 4,
-    "MCQ-BAR-00745.mcq-concept": 4,
+    "MCQ-BAR-00745.mcq-concept": 5,
     "MCQ-BAR-00745.mcq-steps": 4
   }
 }

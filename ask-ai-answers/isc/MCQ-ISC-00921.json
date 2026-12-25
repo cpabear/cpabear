@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00921.mcq-concept.v3",
+      "id": "MCQ-ISC-00921.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests calculated (derived) fields, values that can be worked out from other stored data.\n\nIn plain English, if a row stores both the ingredients and the result, the result is a second copy of a fact the row already holds. Change an ingredient without changing the result, and the row disagrees with itself.\n\nThe rule: LineTotal depends on Quantity and UnitPrice, two non-key fields, rather than on the key, the same kind of dependency third normal form removes. The cure is to calculate when reading: a query works out `Quantity * UnitPrice` every time it runs. Many databases also offer a computed (generated) column that the database maintains itself, so it cannot drift. Any other stored calculated value is deliberate redundancy, acceptable only if it is documented and reconciled.\n\nApplied to Grizzly: the billing program set LineTotal once, at the first save, and never again. The clerk later corrected line 2's quantity and line 3's price, so those lines' stored totals ($2,000 and $500) describe values that no longer exist. A report that reads LineTotal shows $6,100. A report that calculates from the current fields shows $3,600 + $1,600 + $450 = $5,650, and it stays right however often the lines are edited.\n\nSee [Calculated Fields](/isc/data-management/normalization-and-database-review#calculated-fields).",
       "followups": [
         "Why is a stored days-outstanding field even riskier?",
-        "When is storing a calculated total acceptable?",
-        "How would a reconciliation query catch these lines?"
+        "How would a reconciliation query catch these lines?",
+        "What do first and second normal form require?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-ISC-00921.mcq-explain-choices": 3,
-    "MCQ-ISC-00921.mcq-concept": 3,
+    "MCQ-ISC-00921.mcq-concept": 4,
     "MCQ-ISC-00921.mcq-steps": 1
   }
 }

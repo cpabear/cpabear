@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00698.mcq-concept.v3",
+      "id": "MCQ-REG-00698.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how a partnership splits the gain on a sale of business equipment between ordinary business income and separately stated items.\n\nIn plain English, depreciation deductions reduced ordinary income in earlier years. When the equipment sells for more than its depreciated basis, the part of the gain that just gives back those deductions is taxed as ordinary income, the same way the deductions saved tax. Only gain above the original cost is true appreciation, and it gets §1231 treatment.\n\nFor equipment used in the business more than a year:\n\n| Part of the result | Character | Where it goes |\n|---|---|---|\n| Gain up to the depreciation taken | §1245 recapture, ordinary | Included in ordinary business income |\n| Gain from a price above original cost | §1231 gain | Separately stated on Schedule K |\n| A loss | §1231 loss, no recapture | Separately stated |\n\nThe §1231 part is separately stated because each partner nets it with his or her own §1231 gains and losses to learn whether it ends up capital gain or ordinary income.\n\nBlack Bear's machine has an adjusted basis of $40,000 - $25,000 = $15,000, so its gain is $44,000 - $15,000 = $29,000. The first $25,000 is recapture and the remaining $4,000 is §1231 gain. Ordinary business income is $90,000 + $25,000 = $115,000, and the $3,000 of interest is separately stated as portfolio income. See [Sales of business property](/reg/taxation-of-entities/general-partnership#sales-of-business-property).",
       "followups": [
         "What if the machine had sold for $38,000?",
-        "How does each partner treat the $4,000 §1231 gain?",
-        "Why is the interest income separately stated?"
+        "Why is the interest income separately stated?",
+        "Is the depreciation recapture subject to self-employment tax for the partners?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00698.mcq-explain-choices": 3,
-    "MCQ-REG-00698.mcq-concept": 3,
+    "MCQ-REG-00698.mcq-concept": 4,
     "MCQ-REG-00698.mcq-steps": 3
   }
 }

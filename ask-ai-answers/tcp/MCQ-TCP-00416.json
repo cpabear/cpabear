@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00416.mcq-concept.v4",
+      "id": "MCQ-TCP-00416.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "This question tests what death does to an S corporation shareholder's suspended losses. Each carryforward follows its own limit, and death is neither a sale nor a gift.\n\n**Losses suspended under the basis limit (§1366(d))** are personal to the shareholder. They cannot follow the stock to an heir, so they are lost when the shareholder dies holding the stock. Only a spouse, or a former spouse incident to a divorce, can take them over.\n\n**Losses suspended under the passive rules** survive in part. At death, they are deductible on the decedent's final return only to the extent they exceed the step-up in basis the heir receives under §1014. The rest are never deductible (§469(g)(2)).\n\n| Alex's carryforwards | Amount | At death |\n|---|---:|---|\n| Basis limit | $9,000 | Lost |\n| Passive | 14,000 | |\n| Less step-up ($11,000 FMV - $0 basis) | (11,000) | Never deductible |\n| Deductible on the final return | $3,000 | |\n\nCompare the other two ways out. A fully taxable sale to an unrelated party would release all $14,000. A gift would release none, but would add the $14,000 to the donee's basis.\n\nSo $3,000 is deductible on Alex's final return. See [Gifts and Deaths](/tcp/entity-tax-compliance/how-to-review-basis-schedules#gifts-and-deaths).",
+      "text": "This question tests what death does to an S corporation shareholder's suspended losses. Each carryforward follows its own limit, and death is neither a sale nor a gift.\n\n**Losses suspended under the basis limit (§1366(d))** are personal to the shareholder. They cannot follow the stock to an heir, so they are lost when the shareholder dies holding the stock. The one exception is a lifetime transfer of the stock to a spouse, or to a former spouse incident to a divorce, who takes the losses over.\n\n**Losses suspended under the passive rules** survive in part. At death, they are deductible on the decedent's final return only to the extent they exceed the step-up in basis the heir receives under §1014. The rest are never deductible (§469(g)(2)).\n\n| Alex's carryforwards | Amount | At death |\n|---|---:|---|\n| Basis limit | $9,000 | Lost |\n| Passive | 14,000 | |\n| Less step-up ($11,000 FMV - $0 basis) | (11,000) | Never deductible |\n| Deductible on the final return | $3,000 | |\n\nCompare the other two ways out. A fully taxable sale to an unrelated party would release all $14,000. A gift would release none, but would add the $14,000 to the donee's basis.\n\nSo $3,000 is deductible on Alex's final return. See [Gifts and Deaths](/tcp/entity-tax-compliance/how-to-review-basis-schedules#gifts-and-deaths).",
       "followups": [
         "Why does the step-up reduce the deductible passive loss?",
         "What is the son's basis in the stock?",
-        "Does the son inherit any of the suspended losses?"
+        "What if Polar had earned income in 2027 before Alex's death?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00416.mcq-explain-choices": 4,
-    "MCQ-TCP-00416.mcq-concept": 4,
+    "MCQ-TCP-00416.mcq-concept": 5,
     "MCQ-TCP-00416.mcq-steps": 2
   }
 }

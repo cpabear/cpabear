@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00194.mcq-concept.v3",
+      "id": "MCQ-FAR-00194.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how to value a non-interest-bearing note received in a sale when the goods have an established cash price.\n\nThe idea in plain English: a note that states no interest still has interest built into it. A customer who signs a $145,200 note due in two years is paying for the machine and for two years of credit, so Bear has to split the note into a sale and a loan.\n\nThere are two ways to make the split. When the goods have no established cash price, Bear discounts the note at the market rate. When they do have one, the **cash selling price** is the better evidence: it is what the customer would have paid without financing, so it is the revenue, and everything the note adds above it is interest. (The general rule is to use the fair value of the goods or the market value of the note, whichever is more clearly determinable.)\n\nThe rate that discounts the note's payments to the cash price is the **implicit rate**, and it drives interest income under the effective interest method. For Bear:\n\n| Item | Amount |\n|---|---:|\n| Face of the note | $145,200 |\n| Sales revenue, the cash price | 120,000 |\n| Discount, interest over two years | 25,200 |\n\nThe implicit rate is 10%, because $120,000 × 1.10 × 1.10 = $145,200. Year 2 interest income for the half year is $120,000 × 10% × 6/12 = $6,000. The list price plays no part, because customers do not pay it. So revenue is $120,000. See [Using the Cash Price to Value a Note](/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note).",
       "followups": [
         "How is the unamortized discount shown on the balance sheet?",
         "What if the note bore a market rate of interest?",
-        "Why is the cash price better evidence than discounting?"
+        "How much interest income does Bear recognize in Year 3?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00194.mcq-explain-choices": 3,
-    "MCQ-FAR-00194.mcq-concept": 3,
+    "MCQ-FAR-00194.mcq-concept": 4,
     "MCQ-FAR-00194.mcq-steps": 3
   }
 }

@@ -3,13 +3,13 @@
   "hash": "c7bb1fcb3e27",
   "answers": [
     {
-      "id": "MCQ-AUD-00560.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00560.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is a heat map of entry counts by user and hour of posting. The objective is a concentration of activity across two categories, who posted and at what hour, and a heat map shows concentrations of activity at a glance.\n\n**A line chart of the number of entries posted each month.** Line charts show trends over time. Monthly totals hide both the users and the hours of posting, so a late-night pattern by one person would disappear.\n\n**A histogram of entry amounts across all users and hours.** A histogram shows how one variable is distributed, here the amounts. It says nothing about who posted the entries or when.\n\n**A scatter plot of each entry's amount against its user ID.** A scatter plot shows the relationship between two measured variables. A user ID is only a label, a nominal field, so plotting amounts against it shows no real relationship. And the plot leaves out the time of posting altogether.\n\n**A heat map of entry counts by user and hour of posting.** This is the answer. With the 25 staff down one side and the hours across the other, each cell shades by how many entries that user posted in that hour. A user with many entries late at night stands out at once as a hot spot.\n\nEntries posted at odd hours or by unusual users are two signs of possible management override that ADAs look for in risk assessment. The auditor would then select the late-night entries for testing. The amount field is not needed for this objective.",
       "followups": [
         "What other journal entry features point to management override?",
-        "Which chart would best show trends in monthly entry volume?",
-        "What must the auditor check before relying on the entry file?"
+        "What must the auditor check before relying on the entry file?",
+        "How would the auditor test the late-night entries it selects?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00560.mcq-explain-choices": 3,
+    "MCQ-AUD-00560.mcq-explain-choices": 4,
     "MCQ-AUD-00560.mcq-concept": 3,
     "MCQ-AUD-00560.mcq-remember": 1
   }

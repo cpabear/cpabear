@@ -3,13 +3,13 @@
   "hash": "e6728eac61db",
   "answers": [
     {
-      "id": "MCQ-REG-00108.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00108.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that Bear and Ivy are both liable for the misrepresentation. A principal is liable for an agent's false statements to a third party when the agent has authority to make statements on that subject, and the agent who made a fraudulent statement is liable too.\n\n**Bear is not liable, because Ivy is an independent contractor.** The general rule that a principal is not liable for an independent contractor's torts comes from respondeat superior, which rests on control. Liability for misrepresentations rests on the agent's authority instead, so it applies to agents who are not employees. Ivy's own car, office, and hours prove she is an independent contractor, but they do not help Bear here.\n\n**Bear is not liable, because it did not know of Ivy's statement.** A principal is liable for an agent's misrepresentations made within the agent's authority even if it never knew of them. Bear authorized Ivy to sell the forklifts; what she said in selling them is Bear's responsibility.\n\n**Only Bear is liable, because Ivy acted for a disclosed principal.** This borrows the contract rule that an agent for a disclosed principal is generally not liable on the contract. Fraud is different: an agent who commits fraud is personally liable for it, whoever the principal is.\n\n**Bear and Ivy are both liable for the misrepresentation.** This is the answer. Ivy had authority to sell Bear's forklifts, which includes describing their condition, so Bear is liable for her statement about the engine. Ivy knowingly lied, so she is liable for her own fraud. Polar may rescind the $20,000 purchase or recover damages.\n\nThe details showing that Ivy is an independent contractor (commission pay, her own car and office, her own hours) are there to tempt the independent contractor rule; they do not decide the question.",
       "followups": [
-        "What remedies does Polar have for the fraud?",
         "Would Bear be liable for Ivy's car accident on a sales call?",
-        "Can Bear recover from Ivy what it pays Polar?"
+        "Can Bear recover from Ivy what it pays Polar?",
+        "What if Ivy honestly believed the engine had been rebuilt?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00108.mcq-explain-choices": 3,
+    "MCQ-REG-00108.mcq-explain-choices": 4,
     "MCQ-REG-00108.mcq-concept": 3,
     "MCQ-REG-00108.mcq-remember": 1
   }

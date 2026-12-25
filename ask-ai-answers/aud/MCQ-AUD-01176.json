@@ -3,13 +3,13 @@
   "hash": "42e084ea24cb",
   "answers": [
     {
-      "id": "MCQ-AUD-01176.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01176.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is a statement that the effects of the departure have not been determined. The separate paragraph gives the effects of a known departure when management has determined them or the accountant knows them from the compilation work. Here neither is true, so the paragraph says the effects have not been determined.\n\n**An estimate of the allowance prepared by Birch & Burrow.** The accountant is not required to determine the effects of a departure that management has not determined. Management declined to estimate the allowance, and a compilation does not oblige the accountant to do that work itself.\n\n**A description of the procedures Birch & Burrow applied to the receivables balance.** A compilation report describes no procedures. It states that the accountant did not audit or review the statements and was not required to perform any procedures to verify the information management provided. Describing procedures on receivables would suggest a level of work the engagement does not involve.\n\n**A conclusion that receivables may be materially misstated.** A compilation report expresses no conclusion of any kind. The separate paragraph describes the departure, here that GAAP requires an allowance for credit losses and Panda records losses only when it writes accounts off; it does not assess the statements.\n\n**A statement that the effects of the departure have not been determined.** This is the answer. Management will not estimate the allowance, and nothing in the compilation work reveals the amount, so the paragraph describes the departure and states that its effects have not been determined.\n\nThe $1,800,000 of receivables does not measure the effect. The missing allowance is some unknown part of that balance, and no one has estimated it.",
       "followups": [
-        "How would the paragraph change if management estimated the allowance?",
         "When must the accountant withdraw instead of adding the paragraph?",
-        "Why is recording losses only at write-off a GAAP departure?"
+        "Why is recording losses only at write-off a GAAP departure?",
+        "How would this departure be reported in a review engagement?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01176.mcq-explain-choices": 3,
+    "MCQ-AUD-01176.mcq-explain-choices": 4,
     "MCQ-AUD-01176.mcq-concept": 3,
     "MCQ-AUD-01176.mcq-remember": 1
   }

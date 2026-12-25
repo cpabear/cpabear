@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00871.mcq-concept.v3",
+      "id": "MCQ-FAR-00871.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "A variance is favorable when it makes income higher than planned and unfavorable when it makes income lower. For a cost such as advertising, spending less than budgeted is therefore always favorable: Bear's $100,000 - $60,000 = $40,000 is a favorable variance.\n\nWhat this question tests is what that label does not mean. \"Favorable\" describes the effect on income, not whether the result is good. The chapter uses advertising as its example: spending well below plan is a favorable cost variance that could signal underinvestment. Cutting advertising raises this year's income, but it may also cost sales, and Bear's sales came in 15% below budget. Together the two facts suggest the savings may not have been savings at all.\n\nThe chapter lists other limits on reading variances:\n\n- An unrealistic budget produces misleading variances.\n- A single period does not reveal trends.\n- Netting favorable against unfavorable variances can hide problems.\n\nThe rule that ties them together is that a variance tells you where to look; it does not explain why results differed from plan. So the best description of Bear's advertising variance keeps the correct label and adds the caution: favorable, but possibly a sign of underinvestment. See [Reading Variances with Care](/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care).",
       "followups": [
         "Could a favorable cost of goods sold variance also mislead?",
-        "Why does the quality of the budget matter for variances?",
-        "How do revenue and cost variances read differently?"
+        "How do revenue and cost variances read differently?",
+        "How would a flexible budget change how Bear reads this variance?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-FAR-00871.mcq-explain-choices": 3,
-    "MCQ-FAR-00871.mcq-concept": 3,
+    "MCQ-FAR-00871.mcq-concept": 4,
     "MCQ-FAR-00871.mcq-remember": 1
   }
 }

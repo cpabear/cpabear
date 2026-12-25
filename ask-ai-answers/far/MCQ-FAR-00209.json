@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00209.mcq-concept.v3",
+      "id": "MCQ-FAR-00209.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests repurchase agreements, one of the exceptions to the rule that inventory follows title. Under ASC 606, the question is whether the buyer has obtained control. A buyer that must give the goods back cannot direct their use, so control has not passed and no sale occurs, even though the goods were moved and paid for.\n\nThe rule: when a company sells inventory and must buy it back (a forward) or has the right to (a call option), and the repurchase price is at least the original selling price, the arrangement is a financing. The seller keeps the goods in inventory, records the cash received as a liability, and recognizes the excess of the repurchase price over the cash received as interest over the term. A repurchase price below the original selling price would make it a lease.\n\nBear's entries:\n\n```journal\nNov 1, Year 2\nDr. Cash[a] 150,000\nCr. Liability to Polar[l] 150,000\n```\n\nThe interest is $159,000 - $150,000 = $9,000 over six months, $1,500 a month. Two months have passed by year-end:\n\n```journal\nDec 31, Year 2\nDr. Interest expense[x] 3,000\nCr. Liability to Polar[l] 3,000\n```\n\nThe inventory never leaves Bear's books, so it is $500,000 + $120,000 = $620,000, and the liability is $153,000. See [Repurchase Agreements and Bill-and-Hold Sales](/far/assets/inventory#repurchase-agreements-and-bill-and-hold-sales).",
       "followups": [
-        "Why does a required repurchase block a sale?",
         "What entry does Bear make on April 30, Year 3?",
-        "Does Bear recognize any revenue on the transfer?"
+        "What if Polar had an option to sell the goods back?",
+        "How would Polar record the transfer on its own books?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00209.mcq-explain-choices": 3,
-    "MCQ-FAR-00209.mcq-concept": 3,
+    "MCQ-FAR-00209.mcq-concept": 4,
     "MCQ-FAR-00209.mcq-steps": 3
   }
 }

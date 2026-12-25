@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-01034.mcq-concept.v3",
+      "id": "MCQ-ISC-01034.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests the social engineering attacks and how to tell them apart.\n\nThe idea: social engineering manipulates people instead of exploiting technology. The attacks differ mainly in their medium and their method. Phishing, spear phishing, whaling, and business email compromise come by email, vishing by phone, smishing by text message, baiting through infected media left to be found, and deepfake impersonation through fake audio or video. Pretexting is the one defined by its method rather than its medium: the attacker invents a believable scenario to win trust and extract information, in person, by phone, or in writing.\n\nThe rule for the exam: find the medium first, then the method. If the attacker built a story to make the requests seem normal, that is pretexting.\n\nApplied to Bear: the woman came in person, claimed to be a new staff accountant at Bear's own audit firm, and gave a reason for her questions, a manager's request before fieldwork. The receptionist answered questions that each seemed harmless. Together, the staff names, the bank, and the payment day are what an attacker needs to time and aim a fake payment request. Because the attack targets a person, the key control is security awareness training, together with procedures such as confirming who a visitor is with the firm itself before discussing company business.\n\nSee [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
       "followups": [
         "How should staff handle a caller claiming to be a vendor?",
-        "What is the difference between smishing and vishing?",
-        "Why can't technical controls fully stop social engineering?"
+        "Why can't technical controls fully stop social engineering?",
+        "What is tailgating, and how does it differ from pretexting?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-ISC-01034.mcq-explain-choices": 3,
-    "MCQ-ISC-01034.mcq-concept": 3
+    "MCQ-ISC-01034.mcq-concept": 4
   }
 }

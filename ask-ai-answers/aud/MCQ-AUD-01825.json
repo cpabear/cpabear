@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01825.mcq-concept.v3",
+      "id": "MCQ-AUD-01825.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests how the report changes when regulatory-basis statements are meant for everyone, not just the regulator.\n\nThe idea: a regulatory basis serves the regulator who wrote the rules. Once the statements are published as general-purpose statements, ordinary readers will treat them like GAAP statements, so the report has to tell those readers how they measure up against GAAP.\n\nThe rule: regulatory-basis statements are usually reported on with an opinion on the regulatory basis, a Basis of Accounting paragraph, and an alert restricting use. When they are intended for general use, for example filed publicly and distributed beyond the regulator, the alert is not appropriate. The report instead includes an opinion on whether the statements are presented fairly in accordance with GAAP, usually adverse because the regulatory basis differs from GAAP, and a separate opinion on whether they are presented in accordance with the regulatory basis. The Basis of Accounting paragraph is left out, because the paragraph explaining the GAAP opinion already describes the regulatory basis and how it differs from GAAP.\n\nKodiak Power files with the public utility commission and also publishes the statements for investors and the public, so they are intended for general use. The material and pervasive differences give an adverse opinion on GAAP, and fair presentation under the commission's rules gives an unmodified opinion on that basis. The report has no Basis of Accounting paragraph and no alert.\n\nThe chapter's section on [Regulatory-Basis Statements Intended for General Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#regulatory-basis-statements-intended-for-general-use) contrasts the two reports for Grizzly Mutual Insurance.",
       "followups": [
         "Must the auditor restate the statements under GAAP?",
-        "What if Kodiak filed the statements only with the commission?",
-        "What does the matter giving rise section explain?"
+        "What does the matter giving rise section explain?",
+        "Would a tax-basis report for Kodiak need a restricted-use alert?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-AUD-01825.mcq-explain-choices": 3,
-    "MCQ-AUD-01825.mcq-concept": 3
+    "MCQ-AUD-01825.mcq-concept": 4
   }
 }

@@ -27,13 +27,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00278.mcq-steps.v3",
+      "id": "MCQ-FAR-00278.mcq-steps.v4",
       "preset": "mcq-steps",
       "text": "1. **Find the carrying amount of the old shares on July 1.** They were measured at fair value through net income: $200,000.\n2. **Add the new shares.** $200,000 + $400,000 = $600,000.\n3. **Check for an excess.** 30% × $2,000,000 = $600,000, equal to the basis, so there is nothing to amortize.\n4. **Record income from July 1 only.** Polar earned evenly, so $300,000 × 6/12 = $150,000 after July 1. Bear's share: 30% × $150,000 = $45,000.\n5. **Subtract dividends.** 30% × $40,000 = $12,000, paid December 1, after the switch.\n6. **Add it up.** $600,000 + $45,000 - $12,000 = $633,000.\n\nThe investment is reported at $633,000.\n\nOn the exam, once the equity method starts, apply the investor's total ownership percentage, not just the newly bought shares, and only to the months after significant influence was obtained.",
       "followups": [
-        "What is Bear's Year 2 equity in earnings?",
         "What if the dividend had been paid in May?",
-        "How would an excess of cost be amortized here?"
+        "How would an excess of cost be amortized here?",
+        "Does Bear restate Year 1 when it switches to the equity method?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-FAR-00278.mcq-explain-choices": 3,
     "MCQ-FAR-00278.mcq-concept": 3,
-    "MCQ-FAR-00278.mcq-steps": 3
+    "MCQ-FAR-00278.mcq-steps": 4
   }
 }

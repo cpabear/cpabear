@@ -3,13 +3,13 @@
   "hash": "7c3073fd0121",
   "answers": [
     {
-      "id": "MCQ-AUD-01350.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01350.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is March 23, Year 2. For an issuer, AS 1000 requires the final audit file to be assembled no later than 14 days after the report release date, and Polar's release date is March 9.\n\n**March 16, Year 2.** This counts 14 days from the report date, March 2. The period runs from the report release date, the date the auditor grants the client permission to use the report, which here is a week later.\n\n**March 23, Year 2.** This is the answer: March 9 plus 14 days. The 14-day period applies to issuer audits under AS 1000.\n\n**April 23, Year 2.** This applies the former PCAOB period of 45 days: 22 days left in March after March 9, plus 23 in April. AS 1000 replaced the 45 days with 14, and older study materials may still show 45.\n\n**May 8, Year 2.** This is 60 days after the release date, the AICPA period for nonissuer audits: 22 days in March, 30 in April, and 8 in May. Polar is an issuer, so the PCAOB rule applies.\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Documentation completion | 60 days after report release | 14 days after report release |\n| Retention | At least 5 years from report release | 7 years from report release |",
       "followups": [
-        "How long must Honeycomb retain Polar's audit documentation?",
         "What may not happen after the completion date?",
-        "What belongs in the current file versus the permanent file?"
+        "What belongs in the current file versus the permanent file?",
+        "When does the retention period start if Honeycomb never issues a report?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01350.mcq-explain-choices": 3,
+    "MCQ-AUD-01350.mcq-explain-choices": 4,
     "MCQ-AUD-01350.mcq-concept": 3
   }
 }

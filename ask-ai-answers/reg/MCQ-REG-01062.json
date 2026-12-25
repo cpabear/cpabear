@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01062.mcq-concept.v3",
+      "id": "MCQ-REG-01062.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests how research and experimental expenditures are recovered under the current rules and the move from the old ones. After several years of required capitalization, the law again lets businesses deduct domestic research right away and gave them a way to catch up on costs they had capitalized, but it kept foreign research on a slow schedule.\n\nThe rules from the chapter:\n\n- For tax years beginning after 2024, domestic research costs can be deducted currently under §174A, or capitalized and amortized over at least 60 months.\n- Foreign research costs must still be amortized over 15 years, starting at the midpoint of the year they are paid or incurred.\n- Domestic research costs capitalized in 2022 through 2024 (over 5 years from the midpoint) may be deducted in full in the first tax year beginning after 2024 or spread over two years.\n\nApplied to Bear: of its 2024 domestic costs, $50,000 was amortized in 2024, and Bear deducted the remaining $450,000 in 2025, leaving nothing for 2026. Its 2024 foreign costs did not qualify for the catch-up. They were amortized $10,000 in 2024 (half a year) and $20,000 in each full year after, so the 2026 deduction for the 2024 costs is $20,000. The new 2026 domestic costs are a separate, current deduction.\n\nSee [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures) in the chapter.",
+      "text": "The question tests how research and experimental expenditures are recovered under the current rules and the move from the old ones. After several years of required capitalization, the law again lets businesses deduct domestic research right away and gave them a way to catch up on costs they had capitalized, but it kept foreign research on a slow schedule.\n\nThe rules from the chapter:\n\n- For tax years beginning after 2024, domestic research costs can be deducted currently under §174A, or capitalized and amortized over at least 60 months.\n- Foreign research costs must still be amortized over 15 years, starting at the midpoint of the year they are paid or incurred.\n- Domestic research costs capitalized in 2022 through 2024 (over 5 years from the midpoint) may be deducted in full in the first tax year beginning after 2024 or spread over two years.\n\nApplied to Bear: of its 2024 domestic costs, $50,000 was amortized in 2024 ($500,000 ÷ 5 × 1/2), and Bear deducted the remaining $450,000 in 2025, leaving nothing for 2026. Its 2024 foreign costs did not qualify for the catch-up. They were amortized $300,000 ÷ 15 × 1/2 = $10,000 in 2024 (half a year) and $300,000 ÷ 15 = $20,000 in each full year after, so the 2026 deduction for the 2024 costs is $20,000. The new 2026 domestic costs are a separate, current deduction.\n\nSee [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures) in the chapter.",
       "followups": [
         "What if Bear had spread the domestic balance over two years?",
         "Are software development costs treated as research costs?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01062.mcq-explain-choices": 3,
-    "MCQ-REG-01062.mcq-concept": 3,
+    "MCQ-REG-01062.mcq-concept": 4,
     "MCQ-REG-01062.mcq-steps": 1
   }
 }

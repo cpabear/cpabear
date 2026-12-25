@@ -3,13 +3,13 @@
   "hash": "eb7f299200e6",
   "answers": [
     {
-      "id": "MCQ-REG-01111.mcq-explain-choices.v3",
+      "id": "MCQ-REG-01111.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is Lori's brother, 40, who is permanently and totally disabled. A disabled person meets the age test at any age, and the rule that a qualifying child must be younger than the taxpayer does not apply to him.\n\n**Her brother, 40, who is permanently and totally disabled.** This is the answer. A sibling is a close relative. A person who is permanently and totally disabled meets the age test at any age, even if older than the taxpayer. He lives with Lori all year and does not provide more than half of his own support. There is no gross income test for a qualifying child, so any income he has does not matter.\n\n**Her niece, 17, who provides more than half of her own support.** A niece is a descendant of a sibling, so she is a close relative, and at 17 she meets the age test. But a qualifying child must not provide more than half of his or her own support, and she does.\n\n**Her cousin, 12, whose parents died in 2024.** Age and residency are fine, but a cousin is not a close relative. The qualifying child test reaches children, stepchildren, eligible foster children, siblings, step-siblings, half-siblings, and their descendants, not the children of aunts and uncles. Because he lives with Lori all year, he could still be her qualifying relative.\n\n**Her son, 21, who works full time and attends school part time.** A child who is 19 or older at year-end meets the age test only as a full-time student under 24 or if permanently and totally disabled. A part-time student does not qualify. He too could be a qualifying relative if his gross income is under the limit.",
       "followups": [
-        "Could the cousin be Lori's qualifying relative instead?",
         "What if Lori's brother were not disabled?",
-        "Does the son's income affect the qualifying child test?"
+        "Can Lori file as head of household because of her brother?",
+        "Who claims a qualifying child when two taxpayers are eligible?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-01111.mcq-explain-choices": 3,
+    "MCQ-REG-01111.mcq-explain-choices": 4,
     "MCQ-REG-01111.mcq-concept": 3,
     "MCQ-REG-01111.mcq-remember": 2
   }

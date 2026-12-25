@@ -3,13 +3,13 @@
   "hash": "581edb96150b",
   "answers": [
     {
-      "id": "MCQ-AUD-00781.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00781.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the lawyer declines to give any information about a pending lawsuit on management's list. A lawyer's refusal to furnish the requested information, in writing or orally, is a scope limitation sufficient to preclude an unmodified opinion, and here the auditor cannot get the information any other way.\n\n**The lawyer limits the response to matters above an agreed amount.** A materiality threshold that the lawyer and the auditor have agreed on is a normal feature of a response, not a scope limitation.\n\n**The lawyer comments only on matters given substantive attention.** Lawyers routinely limit their responses this way, and the inquiry letter itself asks only about such matters. It is not a scope limitation.\n\n**The lawyer declines to give any information about a listed suit.** This is the answer. The refusal takes away the corroboration the letter exists to provide. With no other way to get the evidence, the auditor expresses a qualified opinion or disclaims an opinion, depending on how pervasive the possible effects are.\n\n**The lawyer states that a suit is at too early a stage to evaluate.** This is an inherent uncertainty about the case, not a limitation on the audit. The lawyer has answered; the answer is that no one can yet predict the outcome. The auditor evaluates whether the financial statements disclose the uncertainty adequately.",
       "followups": [
-        "When would the auditor disclaim rather than qualify?",
         "How should Grizzly disclose a suit too early to evaluate?",
-        "What if management, not the lawyer, blocks the letter?"
+        "What if management, not the lawyer, blocks the letter?",
+        "Who sends the audit inquiry letter to the lawyer?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00781.mcq-explain-choices": 3,
+    "MCQ-AUD-00781.mcq-explain-choices": 4,
     "MCQ-AUD-00781.mcq-concept": 3,
     "MCQ-AUD-00781.mcq-remember": 1
   }

@@ -3,45 +3,45 @@
   "hash": "a9fb4701e1b0",
   "answers": [
     {
-      "id": "TBS-FAR-00015.tbs-concept.v2",
+      "id": "TBS-FAR-00015.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A government's fund type decides what each fund measures and when it records transactions.\n\n- **Governmental funds.** They track current financial resources on the modified accrual basis. Buying equipment is an expenditure, and long-term debts are not reported in the fund until they come due. Revenue must be measurable and available; until it is available, a receivable is offset by a deferred inflow of resources.\n- **Proprietary funds.** They track all economic resources on the accrual basis, like a business. They capitalize assets, record expenses when incurred, and recognize revenue when earned.\n- **Fiduciary funds.** These hold money for others and also use economic resources and accrual.\n\nFirst place each city fund in a category, then apply that category's rules to the transactions. See [Measurement Focus and Basis of Accounting](/far/specialized-reporting/governmental-accounting#measurement-focus-and-basis-of-accounting).",
+      "text": "What a fund reports follows from the question it is meant to answer. A governmental fund shows how much is on hand to spend in the near term. A proprietary fund shows whether its charges cover the full cost of a service, as a business does. The same event can therefore look quite different in two funds.\n\n- **Placing a fund.** Governmental funds carry out the government's own general activities, mostly with taxes, grants, and restricted gifts. Proprietary funds charge the people or departments they serve. Fiduciary funds hold resources that belong to others.\n- **Two combinations.** Governmental funds use the current financial resources focus and the modified accrual basis. Proprietary and fiduciary funds use the economic resources focus and the accrual basis.\n- **Assets that last.** To a governmental fund, buying one uses up spendable resources, so the whole cost is an outflow of that year, with nothing left on the books to depreciate. A proprietary fund capitalizes the asset and depreciates it.\n- **Obligations not yet due.** A governmental fund reports items such as unused leave only when they have matured, meaning they have come due for payment. On the accrual basis, the cost is reported as employees earn it.\n- **Revenue.** Modified accrual revenue must be measurable and available: collected in the period, or soon enough afterward to pay its liabilities. A receivable that fails the test is offset by a deferred inflow of resources. The accrual basis has no such test.\n\nFor Ashford Falls, use each description to place the fund first. Then check whether any leave had come due and whether each bill will be collected within the city's availability period. See [Measurement Focus and Basis of Accounting](/far/specialized-reporting/governmental-accounting#measurement-focus-and-basis-of-accounting).",
       "followups": [
-        "What makes revenue available in a governmental fund?",
-        "Which funds are fiduciary funds?",
-        "Where do governmental funds' capital assets appear?"
+        "How does a governmental fund report money it borrows?",
+        "What happens to property taxes collected a year early?",
+        "Which funds are left out of the government-wide statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00015.tbs-steps.v2",
+      "id": "TBS-FAR-00015.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Motor fuel and cemetery (first table, B2, B3).** The Fund Descriptions show that state law restricts the fuel tax to streets, which makes that fund a special revenue fund. The cemetery gifts must stay invested, with the earnings spent for a city purpose, which makes that fund a permanent fund. Both are governmental, so choose Current financial resources; modified accrual.\n2. **Garage and county taxes (B4, B5).** The garage is an internal service fund, a proprietary fund. The county taxes are held in a custodial fund, a fiduciary fund. Choose Economic resources; accrual for both.\n3. **Equipment (second table, B2, C2).** Per the Year 2 Transactions, the General Fund spends current resources, so B2 is Expenditure. The Water Utility Fund keeps the equipment on its books, so C2 is Capital asset.\n4. **Vacation leave (B3, C3).** The General Fund's $46,000 had not come due, so choose Not reported in the fund. The water fund accrues its $12,000 as employees earn it: Expense and liability.\n5. **December billings (B4, C4).** April collection is past the 60-day availability period, so the General Fund's $38,000 is a Deferred inflow of resources. The water fund has no availability test, so its $210,000 is Revenue.",
+      "text": "1. **Motor Fuel Tax Fund (first table, B2).** The Fund Descriptions say state law limits this tax to street maintenance. Revenue restricted to a purpose other than debt service or capital projects goes in a special revenue fund, which is a governmental fund. Choose **Current financial resources; modified accrual**.\n2. **Cemetery Perpetual Care Fund (B3).** The gifts must stay invested, and only the earnings may be spent, on the city's own cemetery. That is a permanent fund. The endowment makes a trust fund tempting, but a permanent fund is governmental, so choose **Current financial resources; modified accrual** again.\n3. **Fleet Services Fund (B4).** The garage bills other city departments at cost, so it is an internal service fund, a proprietary fund: **Economic resources; accrual**.\n4. **County Tax Collections Fund (B5).** The taxes belong to Ashford County, and the city only collects and remits them. With no trust, that is a custodial fund, a fiduciary fund: **Economic resources; accrual**. The choice \"No measurement focus; accrual\" described the agency funds of earlier rules.\n5. **Equipment (second table, B2 and C2).** Each fund paid $80,000. For the General Fund, that is $80,000 it can no longer spend, so it reports an **Expenditure** and no asset. The Water Utility Fund measures all economic resources, so it reports a **Capital asset** and depreciates it over five years: $80,000 ÷ 5 = $16,000 a year, or $8,000 for July through December.\n6. **Vacation leave, General Fund (B3).** The Year 2 Transactions say none of the leave was due and payable at year-end. A governmental fund reports leave only once it matures, so the $46,000 is **Not reported in the fund**. It appears in the government-wide statements.\n7. **Vacation leave, Water Utility Fund (C3).** The employees earned the leave in Year 2, and accrual accounting does not wait for the due date. The $12,000 is an **Expense and liability**.\n8. **Ambulance fees (B4).** The availability period is 60 days, which ends about March 1. Collection in April is too late, so the $38,000 is not yet revenue. The General Fund records the receivable with a **Deferred inflow of resources**, and recognizes the revenue in Year 3.\n9. **Water charges (C4).** These will also be collected in April, but the accrual basis has no availability test. The water was delivered in Year 2, so the $210,000 is **Revenue** of Year 2.",
       "followups": [
-        "Why can a fund holding an endowment be governmental?",
-        "When would the General Fund record the vacation leave?",
-        "What if the ambulance fees were collected in February?"
+        "What if an employee had retired in December with unused leave?",
+        "What if the ambulance fees were collected in February?",
+        "Where are the police radios reported as an asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00015.tbs-exhibits.v1",
+      "id": "TBS-FAR-00015.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Fund Descriptions.** These drive the first table and the two columns of the second. For each fund, note where its money comes from, any legal or donor limit, who benefits, and whether it charges for services. That tells you its fund category, and the category sets its measurement focus and basis.\n\n**Year 2 Transactions.** Each numbered item matches a row of the second table. For the equipment, note that both funds paid cash. For the vacation leave, check whether any of it was due at year-end. For the December billings, compare the April collection date with the availability period stated below the list. The equipment's useful life matters only to how a fund treats it afterward.",
+      "text": "**Fund Descriptions.** This settles the whole first table, and it tells you which rules apply to each column of the second.\n\n- **Motor Fuel Tax Fund.** Note who limits the money, and to what purpose.\n- **Cemetery Perpetual Care Fund.** Separate what the gift terms let the city spend from what they do not, and note who owns the cemetery.\n- **Fleet Services Fund.** Look at who its customers are and how its price is set.\n- **County Tax Collections Fund.** Ask whose money this is and whether a trust is mentioned.\n- **General Fund and Water Utility Fund.** Neither is in the first table. How each one is financed tells you its category, which you need for the second.\n\nFor each fund, name the fund type and then its category. The category settles both halves of the option.\n\n**Year 2 Transactions.** Each numbered item is one row of the second table, to be answered once for each fund.\n\n- **Item 1.** Both funds paid the same price in cash. Ask what each kind of fund does with something it will use for years. The useful life matters only to a fund that keeps the asset on its books.\n- **Item 2.** The words to weigh are that none of the leave was due and payable at year-end. Decide whether that matters in both funds or only in one.\n- **Item 3.** Compare the April collection date with the availability period stated under the list, and decide which fund has an availability test at all. Both funds record a receivable, so you are choosing the other side of the entry.\n- **The dollar amounts.** They change no answer, because the task asks how each item is reported, not for how much.",
       "followups": [
-        "What are the categories of governmental funds?",
-        "How do governmental funds treat capital purchases?",
-        "What is the modified accrual basis?"
+        "What are the three fund categories?",
+        "Does the 60-day rule apply to every kind of revenue?",
+        "Which expenditures wait until they are due?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00015.tbs-concept": 2,
-    "TBS-FAR-00015.tbs-steps": 2,
-    "TBS-FAR-00015.tbs-exhibits": 1
+    "TBS-FAR-00015.tbs-concept": 3,
+    "TBS-FAR-00015.tbs-steps": 3,
+    "TBS-FAR-00015.tbs-exhibits": 2
   }
 }

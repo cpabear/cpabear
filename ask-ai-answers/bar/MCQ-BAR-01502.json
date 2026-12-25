@@ -3,13 +3,13 @@
   "hash": "8bf18d229449",
   "answers": [
     {
-      "id": "MCQ-BAR-01502.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-01502.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is December 20, Year 1, when Panda accepts the scanner. Goods delivered for a trial, when the customer is not committed to pay until it decides to keep them, transfer control when the customer accepts them or when the trial period ends without a rejection.\n\n**December 1, Year 1, when Bear ships.** Shipment would transfer control in an ordinary sale, but not here. Until Panda decides to keep the scanner, it has no obligation to pay, so it has not bought anything. Recognizing revenue on shipment treats a trial as a sale.\n\n**December 20, Year 1, when Panda accepts.** Panda's written notice that it will keep the scanner is its acceptance. From that day Panda controls the scanner and Bear has a right to the $80,000, so Bear recognizes the revenue on December 20, in Year 1.\n\n**January 15, Year 2, when the trial ends.** The end of the trial is the fallback date for a customer that keeps the goods without saying yes or no: if Panda had never responded, control would have passed when the 45 days ran out. Panda accepted earlier, so the end of the trial no longer matters.\n\n**January 30, Year 2, when Panda pays.** Revenue follows the transfer of control, not the receipt of cash. Once Panda accepted the scanner, Bear's right to payment was established, and the payment only settles the receivable.\n\nThe December 31 invoice is also a distraction. Billing records a receivable, but it does not decide when revenue is earned.",
       "followups": [
-        "What if Panda never responded before January 15?",
         "How does an objective acceptance clause differ from a trial?",
-        "What if acceptance depended on tests Bear cannot perform?"
+        "What if acceptance depended on tests Bear cannot perform?",
+        "How would Bear record a refundable deposit from Panda on December 1?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01502.mcq-explain-choices": 3,
+    "MCQ-BAR-01502.mcq-explain-choices": 4,
     "MCQ-BAR-01502.mcq-concept": 3
   }
 }

@@ -3,13 +3,13 @@
   "hash": "117c087f929e",
   "answers": [
     {
-      "id": "MCQ-BAR-01118.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-01118.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is the garage it has decided to sell, with a sale probable in Year 3. Under GASB 104, a capital asset is held for sale when the government has decided to pursue its sale and the sale is probable within one year of the statement date. Only this garage meets both conditions.\n\n**A garage it has decided to sell, with a sale probable in Year 3.** This is the answer. Polar has decided to pursue the sale, and Year 3 falls within one year of the December 31, Year 2, statement date. For this garage, the note gives its historical cost and accumulated depreciation by major class, and the carrying amount of any debt it secures, here none.\n\n**A garage it has not yet decided whether to keep or to sell.** This fails the first condition. A capital asset is held for sale only once the government has decided to pursue its sale; weighing the choice is not enough.\n\n**A garage it has decided to sell, with a sale probable only in Year 5.** This meets the first condition but fails the second. The sale must be probable within one year of the statement date, and Year 5 is well beyond December 31, Year 3.\n\n**A garage it has closed and plans to tear down during Year 3.** A garage the county plans to demolish will not be sold, so there is no decision to pursue a sale. Its timing, within the next year, is beside the point.\n\nThe similar carrying amounts and the absence of secured debt do not affect the answer; they only remove other differences among the garages.",
       "followups": [
-        "What does the note disclose for a capital asset held for sale?",
         "What other assets must GASB 104 show separately?",
-        "Could the Year 5 garage qualify in a later year?"
+        "Could the Year 5 garage qualify in a later year?",
+        "Does Polar stop depreciating the garage it holds for sale?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01118.mcq-explain-choices": 3,
+    "MCQ-BAR-01118.mcq-explain-choices": 4,
     "MCQ-BAR-01118.mcq-concept": 3,
     "MCQ-BAR-01118.mcq-remember": 1
   }

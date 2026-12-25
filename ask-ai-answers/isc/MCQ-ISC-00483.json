@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00483.mcq-concept.v3",
+      "id": "MCQ-ISC-00483.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how COSO's *Managing Cyber Risk in a Digital Age* applies the five components of the 2017 enterprise risk management framework to cyber risk.\n\nThe guide's point is that cyber risk is a business risk, managed with the same discipline as any other, not just an IT problem. Each ERM component has a cyber meaning:\n\n| ERM component | Applied to cyber risk |\n|---|---|\n| Governance and culture | The board oversees cyber risk; leadership builds a culture in which security is everyone's job |\n| Strategy and objective-setting | Cyber risk is considered when setting strategy, and the organization defines its risk appetite |\n| Performance | Cyber risks are identified, assessed, and prioritized, and responses are chosen and carried out |\n| Review and revision | The organization watches for changes that alter its cyber risk, and improves its approach |\n| Information, communication, and reporting | Cyber risk information reaches the right people, including the board |\n\n**Risk appetite** is the amount of risk the organization will accept in pursuit of its strategy. It is set alongside strategy, and it guides the work that follows: a risk already within the appetite may simply be accepted, while one beyond it must be reduced, shared, or avoided.\n\nBear's board, while setting its strategy for online sales, decides how much cyber risk the company is willing to accept in pursuing it. That is defining risk appetite, which falls under strategy and objective-setting. The board's involvement does not move it to governance and culture, because the component depends on the activity, not on who performs it. See [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk).",
       "followups": [
-        "Which component covers choosing responses to cyber risks?",
         "What is the other COSO guide the References list?",
-        "How do the Trust Services Criteria use COSO's 2013 framework?"
+        "How do the Trust Services Criteria use COSO's 2013 framework?",
+        "How does risk appetite differ from risk tolerance?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-ISC-00483.mcq-explain-choices": 3,
-    "MCQ-ISC-00483.mcq-concept": 3,
+    "MCQ-ISC-00483.mcq-concept": 4,
     "MCQ-ISC-00483.mcq-remember": 1
   }
 }

@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00509.mcq-concept.v3",
+      "id": "MCQ-AUD-00509.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests the substantive work that no audit can skip, however low the risks and however good the controls.\n\nEffective controls and low assessed risks can shrink substantive testing a great deal, but they never eliminate it, because the risk assessment is a judgment that could be wrong and controls have inherent limitations, including management override. So some procedures are required in every audit:\n\n- **Substantive procedures for each material item.** The auditor performs substantive procedures for the relevant assertions of each material class of transactions, account balance, and disclosure. With low risks, these may be substantive analytical procedures.\n- **The financial statement closing process.** The auditor agrees or reconciles the financial statements, including the disclosures, to the underlying accounting records, and examines material journal entries and other adjustments made in preparing the statements.\n- **Significant risks.** When there are any, the auditor responds to each with specific substantive procedures, including tests of details when the response is substantive only.\n\nBear's auditor has low risks everywhere, effective controls, and no significant risks. That frees it to use analytical procedures for many assertions, to use the low-risk exception to confirming receivables, and to skip testing controls it does not plan to rely on. What it cannot skip is the closing process work, so it must agree the statements and notes to the accounting records. See [Why Substantive Procedures Are Always Required](/aud/audit-evidence-and-procedures/substantive-procedures#why-substantive-procedures-are-always-required).",
       "followups": [
-        "Can low risk let the auditor rely only on analytics?",
         "How does management override relate to the closing process?",
-        "What would change if Bear had one significant risk?"
+        "What would change if Bear had one significant risk?",
+        "Besides low risk, when may the auditor skip confirming receivables?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-AUD-00509.mcq-explain-choices": 3,
-    "MCQ-AUD-00509.mcq-concept": 3,
+    "MCQ-AUD-00509.mcq-concept": 4,
     "MCQ-AUD-00509.mcq-remember": 1
   }
 }

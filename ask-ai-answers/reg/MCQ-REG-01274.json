@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01274.mcq-concept.v3",
+      "id": "MCQ-REG-01274.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests the alternative simplified credit (ASC), the usual way to compute the research credit, and its rule for a corporation without three years of research history.\n\nThe idea: the research credit rewards growth in research spending, so it normally credits only spending above a base drawn from recent years. A corporation that has not been doing research long enough to have a full base gets a smaller, simpler credit on all its current spending instead.\n\nThe rules, from the chapter:\n\n- The ASC is **14%** of the current year's qualified research expenses above a base of **50%** of the average for the three preceding tax years.\n- If the corporation had **no** qualified research expenses in any one of those three years, the credit is **6%** of the current year's expenses.\n- The research credit is part of the general business credit, so the result is then subject to that credit's annual limit.\n\nApplied to Kodiak: the three years before 2026 are 2023, 2024, and 2025, and Kodiak had no expenses in 2023. The 14% formula therefore does not apply, and the credit is 6% × $500,000 = $30,000. In 2027, with expenses in all three preceding years, Kodiak will move to the 14% formula. The $150,000 regular tax would allow $150,000 - 25% × ($150,000 - $25,000) = $118,750 of general business credits, far more than $30,000.\n\nSee [The alternative simplified credit](/reg/taxation-of-entities/c-corporation#the-alternative-simplified-credit) for the formula and an example.",
       "followups": [
         "How is the general business credit limit computed?",
         "What happens to research credits above the limit?",
-        "Why does the research credit use a base amount?"
+        "Which costs count as qualified research expenses?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01274.mcq-explain-choices": 3,
-    "MCQ-REG-01274.mcq-concept": 3,
+    "MCQ-REG-01274.mcq-concept": 4,
     "MCQ-REG-01274.mcq-steps": 1
   }
 }

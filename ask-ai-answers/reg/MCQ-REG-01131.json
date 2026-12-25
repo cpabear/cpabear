@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01131.mcq-concept.v3",
+      "id": "MCQ-REG-01131.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests what counts as a contribution when the donor gets something back or gives time rather than property. The idea: the deduction measures what the donor actually gives up.\n\nTwo rules apply:\n\n- **Benefits received.** When a payment buys something, such as a dinner or an auction prize, only the part above the benefit's value is a contribution. A charity that receives more than $75 in such a payment must tell the donor in writing how much of it is deductible.\n- **Services donated.** Time is not property, so the value of a volunteer's hours is never deductible. Unreimbursed costs of volunteering are: supplies, required uniforms not suitable for everyday wear, and travel. For a personal car, the deduction is the actual cost of gas and oil or 14 cents a mile, plus parking and tolls.\n\nApplied to Nadia: she paid $450 for a stay worth $300, so her auction contribution is $150. For 1,500 miles of errands, the standard rate gives $210 and her actual gas and oil cost $240, so she takes $240. Depreciation and insurance are not part of either method. Adding $30 of tolls, her contributions total $150 + $240 + $30 = $420, before the 0.5% floor and the AGI limits.\n\nSee [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
       "followups": [
         "What if the cabin stay were worth $500?",
         "How does the 0.5% floor apply to Nadia's total?",
-        "Is parking deductible along with the mileage rate?"
+        "When does Nadia need a written acknowledgment from the charity?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01131.mcq-explain-choices": 3,
-    "MCQ-REG-01131.mcq-concept": 3,
+    "MCQ-REG-01131.mcq-concept": 4,
     "MCQ-REG-01131.mcq-steps": 1
   }
 }

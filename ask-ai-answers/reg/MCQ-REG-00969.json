@@ -3,13 +3,13 @@
   "hash": "bef91d4e7a8c",
   "answers": [
     {
-      "id": "MCQ-REG-00969.mcq-explain-choices.v3",
+      "id": "MCQ-REG-00969.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that Polar Bank lied to Grizzly about Ben's finances to get it to sign. A surety can use defenses of its own and most of the debtor's contract defenses, but not defenses personal to the debtor.\n\n**Ben was a minor.** Lack of capacity, such as minority, is a defense personal to the debtor. Ben may be able to use it, but Grizzly cannot. Protection against this kind of risk is part of why a creditor asks for a surety in the first place.\n\n**Ben has filed for bankruptcy.** The debtor's bankruptcy or insolvency is exactly the risk a surety agrees to cover. If it were a defense, a surety would be worthless just when the creditor needs it most.\n\n**Ben lied to Grizzly, and Polar Bank did not know.** Fraud by the debtor that induced the surety to sign is not a defense against the creditor unless the creditor knew of it. Polar Bank did nothing wrong, so Grizzly remains liable to it and must look to Ben.\n\n**Polar Bank lied to Grizzly.** This is the answer. Fraud or duress by the creditor on the surety is the surety's own defense. The creditor cannot hold Grizzly to a promise it obtained by lying.\n\n| Fact | Defense for Grizzly? |\n|---|---|\n| Debtor's minority | No, personal to Ben |\n| Debtor's bankruptcy | No, the risk Grizzly took on |\n| Debtor's fraud, creditor unaware | No |\n| Creditor's fraud on the surety | Yes |",
       "followups": [
-        "What if Polar Bank knew Ben had lied to Grizzly?",
         "Does releasing collateral give a surety a defense?",
-        "Would Ben's payment of the loan release Grizzly?"
+        "Would Ben's payment of the loan release Grizzly?",
+        "What can Grizzly recover from Ben after paying Polar Bank?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-REG-00969.mcq-explain-choices": 3,
+    "MCQ-REG-00969.mcq-explain-choices": 4,
     "MCQ-REG-00969.mcq-concept": 3
   }
 }

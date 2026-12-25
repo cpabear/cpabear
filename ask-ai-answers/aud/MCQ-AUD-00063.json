@@ -3,13 +3,13 @@
   "hash": "1b0ebd3c833e",
   "answers": [
     {
-      "id": "MCQ-AUD-00063.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00063.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is the concurring partner, who worked 6 hours on the audit, hired as Kodiak's CFO. The 10-hour exclusion from the cooling-off rule does not apply to the lead partner or the concurring partner, and a CFO holds a financial reporting oversight role.\n\n**A staff auditor who worked 8 hours on the audit, hired as Kodiak's controller.** Controller is a financial reporting oversight role, but team members who provided 10 or fewer hours of audit, review, or attest services during the one-year period are excluded from the rule. Eight hours is within the exclusion, and a staff auditor is not the lead or concurring partner.\n\n**A senior who worked 300 hours on the audit, hired as Kodiak's plant manager.** The hours are well over 10, but the rule covers only hires into a financial reporting oversight role, one with influence over the financial statements. A plant manager has none.\n\n**A manager whose last work on the audit was three years ago, hired as Kodiak's CFO.** CFO is an oversight role, but the cooling-off period is one year. The manager did not participate in the audit during the one-year period before audit procedures began for the period that includes the hiring date, so the rule is satisfied.\n\n**The concurring partner, who worked 6 hours on the audit, hired as Kodiak's CFO.** This is the answer. Six hours would fall within the 10-hour exclusion for most team members, but the lead partner and the concurring partner are covered no matter how few hours they worked. The concurring partner participated in the audit during the one-year period and is joining Kodiak as CFO, so the firm's independence is impaired.\n\nEach wrong choice fails exactly one condition of the rule: the hours, the role, or the timing. Only the concurring partner meets all of them.",
       "followups": [
         "Who counts as a financial reporting oversight role?",
         "How does the AICPA treat a team member joining a client?",
-        "What if the lead partner worked only 5 hours?"
+        "May a hired partner keep a capital balance in the firm?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00063.mcq-explain-choices": 3,
+    "MCQ-AUD-00063.mcq-explain-choices": 4,
     "MCQ-AUD-00063.mcq-concept": 3,
     "MCQ-AUD-00063.mcq-remember": 1
   }

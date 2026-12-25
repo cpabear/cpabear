@@ -15,13 +15,13 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-BAR-01105.mcq-concept.v3",
+      "id": "MCQ-BAR-01105.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests how a government measures a capital asset it receives as a donation.\n\nThe idea: when a government buys an asset, what it paid is the natural measure. When it gets one for free, there is no price, so GASB asks what the asset would cost the government to acquire. That is the value of the service the government now has.\n\nThe rules:\n\n- Purchased capital assets are recorded at **historical cost**, including the charges needed to place them in their intended location and condition.\n- Donated capital assets are recorded at **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential on the acquisition date. It is an entry price, not fair value.\n\n| Measure | What it asks | Grizzly's parcel |\n|---|---|--:|\n| Developer's cost | What someone else paid years ago | $400,000 |\n| Fair value (exit price) | What the county could sell it for | $900,000 |\n| Acquisition value (entry price) | What the county would pay to acquire it | $950,000 |\n\nOnly the last is the GASB measure for a donation, so Grizzly records land of $950,000, with capital grants and contributions as program revenue. The governmental funds record nothing, because no financial resources changed hands. See [Initial Measurement](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#initial-measurement).",
       "followups": [
         "Which other assets are measured at acquisition value?",
-        "Where does the contribution appear in the statement of activities?",
-        "Is interest during construction part of an asset's cost?"
+        "Is interest during construction part of an asset's cost?",
+        "How would an enterprise fund report the same donated land?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01105.mcq-explain-choices": 1,
-    "MCQ-BAR-01105.mcq-concept": 3,
+    "MCQ-BAR-01105.mcq-concept": 4,
     "MCQ-BAR-01105.mcq-steps": 3
   }
 }

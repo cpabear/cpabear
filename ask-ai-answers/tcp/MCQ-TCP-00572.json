@@ -27,13 +27,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00572.mcq-steps.v3",
+      "id": "MCQ-TCP-00572.mcq-steps.v4",
       "preset": "mcq-steps",
       "text": "1. **Check the recognition period.** Bear converted January 1, 2024, so the period runs through 2028. The 2026 sale is inside it.\n2. **Compute the gain on the land.** $350,000 - $200,000 = $150,000.\n3. **Compute the land's built-in gain at conversion.** $320,000 - $200,000 = $120,000.\n4. **Take the lesser.** Recognized built-in gain is the lesser of $150,000 or $120,000: $120,000. The other $30,000 is appreciation after conversion.\n5. **Ignore the machine.** It was bought in 2025, so its $20,000 loss is not a recognized built-in loss.\n6. **Check the NUBIG ceiling.** $200,000 - $50,000 recognized in 2025 = $150,000 left. $120,000 fits.\n7. **Check the taxable income limit.** $400,000 is more than $120,000, so it does not bind.\n8. **Apply the rate.** 21% × $120,000 = $25,200.\n\nAnswer: $25,200.\n\nTest each asset's own limit first, then the NUBIG ceiling. Earlier years' gains reduce the ceiling, never an asset's built-in gain.",
       "followups": [
         "What if the land had sold for $300,000?",
         "What if Bear had recognized $100,000 in 2025?",
-        "Would the tax apply if Bear sold the land in 2029?"
+        "Does Bear's built-in gains tax reduce what its shareholders report?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-TCP-00572.mcq-explain-choices": 3,
     "MCQ-TCP-00572.mcq-concept": 3,
-    "MCQ-TCP-00572.mcq-steps": 3
+    "MCQ-TCP-00572.mcq-steps": 4
   }
 }

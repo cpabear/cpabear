@@ -3,13 +3,13 @@
   "hash": "dfd753364461",
   "answers": [
     {
-      "id": "MCQ-AUD-01422.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01422.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is reading the board minutes for approval of the purchase. One of the procedures for a significant unusual transaction is determining whether it was authorized and approved in accordance with the entity's established policies, and Polar's policy names the board as the approver.\n\n**Reading the board minutes.** This is the answer. A $3.5 million purchase of an intangible asset exceeds the $2 million threshold, so the policy requires board approval. The minutes are where that approval, or its absence, is recorded. A purchase from an entity the CEO controls makes the board's approval especially important.\n\n**Inspecting the officers' signatures.** The signatures show that the CEO and CFO executed the agreement. They are not the approval the policy calls for, and one of the signers controls the seller. An officer signing off on a transaction that benefits the officer is the opposite of independent authorization.\n\n**Evaluating the seller's ability to meet its obligations.** The auditor evaluates a counterparty's financial capability when the entity depends on it, for example to pay a significant receivable, honor a guarantee, or perform under a supply arrangement. Polar paid cash and is owed nothing, so the seller's finances do not answer whether the purchase followed policy.\n\n**Confirming the amount paid with the seller.** A confirmation shows the seller received $3.5 million. It supports the amount, not the authorization.\n\nThe patent's 12-year remaining legal life matters for amortization, not for this question. The auditor would also compare the agreement's terms with management's explanations and consider whether they are consistent with arm's-length dealing, since the seller is a related party.",
       "followups": [
         "What warning signs suggest an unusual transaction lacks substance?",
-        "When does a counterparty's financial capability matter?",
-        "What if the board never approved the purchase?"
+        "What if the board never approved the purchase?",
+        "How should Polar disclose the patent purchase in its notes?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01422.mcq-explain-choices": 3,
+    "MCQ-AUD-01422.mcq-explain-choices": 4,
     "MCQ-AUD-01422.mcq-concept": 3
   }
 }

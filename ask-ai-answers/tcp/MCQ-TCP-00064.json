@@ -3,13 +3,13 @@
   "hash": "c75aaebc6659",
   "answers": [
     {
-      "id": "MCQ-TCP-00064.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00064.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is $23,420: the $21,600 of interest paid during 2026, plus the $1,820 of December 2026 interest in the installment paid early on December 28.\n\n**$21,570.** This counts interest for the periods in 2026, as an accrual-method taxpayer would: $21,600 - $1,850 + $1,820. Bailey uses the cash method, so the $1,850 of December 2025 interest paid on January 1, 2026, is deductible in 2026, the year it was paid. Paying interest for a past period is not prepaying it.\n\n**$21,600.** This counts only the 12 payments made on their due dates. The January 1, 2027, installment was paid on December 28, 2026, and its $1,820 is interest for December 2026, a period within the year, so it is deductible in 2026.\n\n**$23,420.** This is the answer: $21,600 + $1,820. The principal in each installment is never deductible.\n\n**$25,235.** This also deducts the $1,815 in the February installment. That interest is for January 2027, so paying it in December is prepaying it, and a cash-method taxpayer deducts prepaid interest in the period it covers: 2027.\n\nMortgage interest is paid in arrears, so paying the next installment early moves one month of interest into the year, once. A second early installment covers next year's interest and stays in next year. The loan bought Bailey's home and is under the debt limit, so all the interest is qualified residence interest.",
       "followups": [
-        "Why is the December 2025 interest deductible in 2026?",
         "What if Bailey paid the February installment in January?",
-        "Does this help a client who takes the standard deduction?"
+        "Does this help a client who takes the standard deduction?",
+        "How high is the debt limit for home acquisition loans?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00064.mcq-explain-choices": 3,
+    "MCQ-TCP-00064.mcq-explain-choices": 4,
     "MCQ-TCP-00064.mcq-concept": 3,
     "MCQ-TCP-00064.mcq-steps": 3
   }

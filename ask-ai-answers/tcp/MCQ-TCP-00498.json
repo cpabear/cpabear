@@ -3,13 +3,13 @@
   "hash": "960c821aee40",
   "answers": [
     {
-      "id": "MCQ-TCP-00498.mcq-explain-choices.v3",
+      "id": "MCQ-TCP-00498.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is $185,000. An S corporation's income passes through to Kim, and a specified service business whose owner is above the phase-out range gets no QBI deduction, so all $500,000 is taxed at 37%.\n\n**$105,000.** This is the 21% corporate tax, 21% × $500,000 = $105,000, the current cost of a C corporation that keeps its profit. An S corporation pays no entity-level income tax; Kim is taxed on all of its income instead.\n\n**$148,000.** This takes the 20% QBI deduction: 37% × ($500,000 - $100,000) = $148,000. The deduction would apply to most pass-through businesses, but a specified service business loses it entirely once the owner's taxable income is above the phase-out range, and the stem puts Kim well above it.\n\n**$185,000.** This is the answer. With no QBI deduction, Kim is taxed on the full $500,000: 37% × $500,000 = $185,000.\n\n**$199,010.** This is the cost of a C corporation that pays out all of its profit. The corporation pays $105,000, and Kim pays 23.8% × ($500,000 - $105,000) = 23.8% × $395,000 = $94,010 on the dividends, for $105,000 + $94,010 = $199,010.\n\nThe 23.8% dividend rate is there to distract. An S corporation's income is taxed to Kim as it is earned, and distributing income already taxed to her does not tax it again, so the dividend rate plays no part.\n\nComparing the three results shows the book's point: for a service business without the QBI deduction, the S corporation's $185,000 beats a C corporation that pays out its profit, but a C corporation that keeps its profit costs only $105,000 for now, so deferral inside a C corporation looks stronger.",
       "followups": [
-        "What if the practice qualified for the full QBI deduction?",
         "What if Kim's income were below the threshold?",
-        "Do payroll taxes make an S corporation better here?"
+        "Do payroll taxes make an S corporation better here?",
+        "Could Kim's C corporation owe accumulated earnings tax on retained profit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-TCP-00498.mcq-explain-choices": 3,
+    "MCQ-TCP-00498.mcq-explain-choices": 4,
     "MCQ-TCP-00498.mcq-concept": 3,
     "MCQ-TCP-00498.mcq-steps": 1
   }

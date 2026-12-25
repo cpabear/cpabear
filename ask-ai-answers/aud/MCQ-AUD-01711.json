@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01711.mcq-concept.v3",
+      "id": "MCQ-AUD-01711.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests how each modified opinion changes the report. The idea: the report's wording mirrors the problem. A misstatement problem still yields an opinion, because the auditor has the evidence to say the statements are wrong. An evidence problem may yield no opinion at all.\n\nThe rule: each modification changes the opinion section's heading and wording and adds a basis section that explains the reason.\n\n- **Qualified:** \"Qualified Opinion,\" with \"except for the effects of the matter described..., the financial statements present fairly,\" and a Basis for Qualified Opinion section.\n- **Adverse:** \"Adverse Opinion,\" stating that the financial statements do not present fairly, and a Basis for Adverse Opinion section.\n- **Disclaimer:** \"Disclaimer of Opinion,\" stating that the auditor was engaged to audit the statements and does not express an opinion, and a Basis for Disclaimer of Opinion section.\n\nA disclaimer changes more: it says \"engaged to audit\" rather than \"audited,\" omits the statement that the evidence obtained is sufficient and appropriate, and revises the auditor's responsibilities section. Key audit matters are not reported.\n\nApplied to Cub: the failure to consolidate a controlled subsidiary is a material and pervasive misstatement, and the auditor has the evidence for that conclusion. The report says the auditor audited the statements, states that they do not present fairly, and keeps the statement that the evidence is sufficient and appropriate, now as the basis for the adverse opinion.\n\nThe chapter's section [How the Report Changes](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#how-the-report-changes) compares the three reports.",
       "followups": [
         "Why does a disclaimer omit the evidence statement?",
-        "What heading does a qualified opinion's basis section take?",
-        "Do PCAOB reports change the same way?"
+        "Do PCAOB reports change the same way?",
+        "Must the basis section quantify the effects of not consolidating?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-AUD-01711.mcq-explain-choices": 3,
-    "MCQ-AUD-01711.mcq-concept": 3
+    "MCQ-AUD-01711.mcq-concept": 4
   }
 }

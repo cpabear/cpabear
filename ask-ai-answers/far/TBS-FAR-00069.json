@@ -3,45 +3,45 @@
   "hash": "b985d20a9629",
   "answers": [
     {
-      "id": "TBS-FAR-00069.tbs-concept.v2",
+      "id": "TBS-FAR-00069.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Fair value is an exit price: what market participants would pay to buy the asset in an orderly sale.\n\n- **Market.** Use the principal market if one exists. Otherwise use the most advantageous market, chosen after transaction and transport costs.\n- **Measurement.** Deduct transport costs from the price, but not transaction costs.\n- **Highest and best use.** For nonfinancial assets, use what is physically possible, legal and financially feasible, and worth the most.\n- **Hierarchy.** Level 1 is quoted prices in active markets for identical items, Level 2 other observable inputs, and Level 3 significant unobservable inputs.\n\nTarragon's assets and liabilities each test one of these ideas. See [Principal Market vs. Most Advantageous Market](/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market).",
+      "text": "Fair value is an exit price: what market participants would pay to buy the asset in an orderly sale on the measurement date. The company's own costs and plans stay out, because a different owner would not share them. The steps are to find the right market, then the right price in it, and then to say how observable the inputs were.\n\n- **Choosing the market.** The principal market has the greatest volume and level of activity for the asset. If there is one, use its price, even when another market pays more. Only without one do you turn to the most advantageous market, which leaves the seller with the most after both transaction costs and transport costs.\n- **Measuring in that market.** Deduct transport costs from the price, because location is a characteristic of the asset. Do not deduct transaction costs, such as commissions, because they belong to the sale. The same commission can help choose the market and still stay out of fair value.\n- **Highest and best use.** A nonfinancial asset is valued at the use that is physically possible, legally permissible, financially feasible, and worth the most, after the cost of preparing it for that use.\n- **Held for sale.** This is a different measurement. The asset is carried at the lower of its carrying amount and fair value less costs to sell, so here selling costs do come off, and a write-down is a loss.\n- **Hierarchy.** Level 1 is a quoted price for the identical item in an active market, Level 2 is other observable inputs, and Level 3 is significant unobservable inputs.\n\nFor Tarragon, look for where each machine mostly trades, what zoning allows on the yard, and who can see the main input to each measurement. See [Principal Market vs. Most Advantageous Market](/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market).",
       "followups": [
-        "What is a principal market?",
-        "How does held-for-sale measurement differ from fair value?",
-        "Why is a company's own intended use ignored?"
+        "When does the price paid differ from fair value?",
+        "Does holding a very large block of shares lower fair value?",
+        "How is the fair value of a liability measured?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00069.tbs-steps.v2",
+      "id": "TBS-FAR-00069.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Excavator market (B2).** Most regional trading is at Kendal, so choose Kendal Auction House, the principal market for used model 330s.\n2. **Rig market (B3).** No principal market exists, so compare what is left after transaction and transport costs. Steelyard nets $1,450,000 - $60,000 - $40,000 = $1,350,000, and Gravesend $1,520,000 - $95,000 - $85,000 = $1,340,000, so choose Steelyard, the most advantageous market after all costs.\n3. **Yard use (B4).** Housing is not permitted. The warehouse site nets $2,890,000 (step 7), more than the $2,600,000 as a yard. Choose A cleared site for a logistics warehouse, after demolition and grading.\n4. **Excavator value (second table, B2).** Start with the Kendal price and subtract only the cost of getting the excavator there: $210,000 - $6,000 = $204,000.\n5. **Held for sale (second table, B3, B4).** These assets are carried at the lower of carrying amount and fair value less costs to sell. Fair value less the commission is $204,000 - $16,000 = $188,000, below the $195,000 carrying amount. All 12 are carried at 12 × $188,000 = $2,256,000. The loss is ($195,000 - $188,000) × 12 = $84,000.\n6. **Rig value (second table, B5).** Fair value is the Steelyard price less transport, not transaction costs: $1,450,000 - $40,000 = $1,410,000.\n7. **Yard value (second table, B6).** The warehouse price less demolition and grading is $3,150,000 - $260,000 = $2,890,000.\n8. **Shares and fund (third table, B2, B3).** Both have quoted prices for identical units, so each is Level 1.\n9. **Bonds and swap (third table, B4, B5).** The inputs, similar bonds and the SOFR curve, are observable, so each is Level 2.\n10. **Contingent consideration (third table, B6).** It rests on Tarragon's own forecast, so it is Level 3.",
+      "text": "1. **Excavator market (first table, B2).** The sale memo says most trading in used model 330s in the region goes through Kendal, so choose **Kendal Auction House, the principal market for used model 330s**. Westmarch leaves more after all costs, but that test applies only when there is no principal market.\n2. **Rig market (B3).** The acquisition notes say no market has the greatest volume, so compare what is left after both kinds of cost. Steelyard: $1,450,000 - $60,000 - $40,000 = $1,350,000. Gravesend: $1,520,000 - $95,000 - $85,000 = $1,340,000. Choose **Steelyard, the most advantageous market after all costs**.\n3. **Use of the yard (B4).** Zoning prohibits housing and no change is expected, so the $3,900,000 is out. A warehouse site is allowed and brings $3,150,000 - $260,000 = $2,890,000, more than $2,600,000 as an equipment yard. Choose **A cleared site for a logistics warehouse, after demolition and grading**. Tarragon's own plan does not count.\n4. **One excavator (second table, B2).** Take Kendal's price less the cost of getting the excavator there: $210,000 - $6,000 = **$204,000**. The commission stays out of fair value.\n5. **Held-for-sale carrying amount (B3).** Now the $16,000 commission comes off, because the measure is the lower of carrying amount and fair value less costs to sell. $204,000 - $16,000 = $188,000, which is below $195,000. For all 12: 12 × $188,000 = **$2,256,000**.\n6. **Loss (B4).** The write-down is 12 × ($195,000 - $188,000) = **$84,000**. The $240,000 insured amount is what a new machine costs, not what a used one sells for.\n7. **Rig (B5).** Fair value is Steelyard's price less transport only: $1,450,000 - $40,000 = **$1,410,000**. The $1,350,000 in step 2 chose the market. It is not the fair value.\n8. **Yard (B6).** Use the amount from step 3, **$2,890,000**, because a buyer would pay less by the cost of clearing the site.\n9. **Skelmore shares and fund units (third table, B2 and B3).** The exchange's closing price is a quoted price for the identical shares. The fund publishes its value daily and redeems units at it the same day, so that is a quoted price for the identical units. Both are **Level 1**.\n10. **Dunholt bonds and the swap (B4 and B5).** The bonds did not trade, but the prices of similar bonds are observable. The swap is valued with a model, but its SOFR curve is observable for the full term. Both are **Level 2**.\n11. **Contingent consideration (B6).** The acquisition notes say the model rests on Tarragon's own revenue forecasts, which outsiders cannot see, so it is **Level 3**.",
       "followups": [
-        "Why are transaction costs left out of fair value?",
-        "Can a model-based value be Level 2?",
-        "Why is Pellow's cost of the rig ignored?"
+        "What if the excavators had no principal market?",
+        "When would the swap become a Level 3 measurement?",
+        "What if the zoning allowed housing on the yard?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00069.tbs-exhibits.v1",
+      "id": "TBS-FAR-00069.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Excavator Sale Memo.** For the excavator rows, find which market most used model 330s trade in. Note each market's price, commission and transport cost, and the carrying amount for the held-for-sale rows. The insured replacement cost is not a selling price.\n\n**Pellow Acquisition Notes.** For the rig, note the lack of a principal market and both markets' costs. For the yard, test each use for legality and weigh its costs. The contingent consideration note supports the last level row. Pellow's original rig cost does not matter.\n\n**Other Fair Value Measurements.** Use each valuation method to place the first four items in the hierarchy. Ask whether the price is for the identical item and whether the inputs are observable.",
+      "text": "**Excavator Sale Memo.** This is for the first question and the first three amounts.\n\n- **The opening paragraph.** Before you compare any prices, use the sentence about where used model 330s trade to decide whether they have a principal market. The number of excavators and the carrying amount are for the held-for-sale amounts.\n- **The table.** Treat the price, the commission, and the transport cost as three separate facts. Decide which cost belongs in fair value and which comes in only when an asset is held for sale.\n- **The insured amount.** It is the cost of a new machine, so it changes no answer.\n\n**Pellow Acquisition Notes.** This is for the rig, the yard, and the last row of the third table.\n\n- **Micro-tunneling rig.** What the note says about volume tells you which market rule applies. Do the arithmetic for the choice of market and for fair value separately, and ask whether both use the same costs. What Pellow paid in Year 0 changes no answer.\n- **Pellow's yard.** There are three uses, each with a price. Test each against the zoning, take off what a buyer would have to spend first, and compare what is left. Decide whether Tarragon's own plan for the land should count.\n- **Contingent consideration.** Look for whose forecasts go into the model. The $1,000,000 limit is not needed, because the task asks only for the level.\n\n**Other Fair Value Measurements.** This is for the first four rows of the third table. For each item, ask whether there is a quoted price for the identical item in an active market. If there is not, ask whether the inputs used instead can be observed.\n\n- **Shares and fund units.** Check whether Tarragon could deal at the stated price on that day.\n- **Bonds.** Check whose prices the pricing service uses, and whether Dunholt's own bonds traded.\n- **Swap.** Look past the model to the curve that feeds it and how much of the swap's term it covers.",
       "followups": [
-        "How is the most advantageous market chosen?",
-        "What makes an input unobservable?",
-        "Which uses are considered in highest and best use?"
+        "Who counts as a market participant?",
+        "How does an entry price differ from an exit price?",
+        "Which disclosures does a Level 3 measurement need?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00069.tbs-concept": 2,
-    "TBS-FAR-00069.tbs-steps": 2,
-    "TBS-FAR-00069.tbs-exhibits": 1
+    "TBS-FAR-00069.tbs-concept": 3,
+    "TBS-FAR-00069.tbs-steps": 3,
+    "TBS-FAR-00069.tbs-exhibits": 2
   }
 }

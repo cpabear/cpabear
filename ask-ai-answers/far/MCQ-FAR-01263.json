@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01263.mcq-concept.v3",
+      "id": "MCQ-FAR-01263.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests Step 2: deciding which promises are separate performance obligations. A performance obligation is a promise to transfer a distinct good or service. Distinct has two parts, and both must be met. The customer must be able to benefit from the item on its own or with readily available resources (capable of being distinct), and the item must be separately identifiable from the other promises in the contract (distinct within the context of the contract). The second part fails when promises are inputs to a combined item the customer contracted for, such as software and a service that significantly customizes it.\n\nHere, the installation is capable of being distinct, since other vendors could do it. But it significantly customizes the software, so the license and the installation together produce the customized system the customer wants. They are one performance obligation. The technical support stands apart: the software functions without it, so it is a second obligation. The 90-day warranty only assures that the software works as specified, so it is an assurance-type warranty, whose cost Grizzly accrues, and not a performance obligation.\n\nThe result is two performance obligations. Compare the chapter's example in [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations), where a license and support with no customization are also two.",
       "followups": [
-        "What makes a promise capable of being distinct?",
         "How is shipping treated when it happens after control transfers?",
-        "Can a series of services count as one performance obligation?"
+        "Can a series of services count as one performance obligation?",
+        "What if the customer could buy the warranty separately?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01263.mcq-explain-choices": 3,
-    "MCQ-FAR-01263.mcq-concept": 3,
+    "MCQ-FAR-01263.mcq-concept": 4,
     "MCQ-FAR-01263.mcq-steps": 1
   }
 }

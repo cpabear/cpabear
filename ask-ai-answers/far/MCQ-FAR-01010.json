@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01010.mcq-concept.v3",
+      "id": "MCQ-FAR-01010.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "A balance sheet reports what an entity owes today, not what it plans to spend. The test is whether something has already happened that ties the entity to a future outflow it cannot avoid.\n\nThe rule: the framework defines a liability as a present obligation of an entity to transfer an economic benefit, and the word present does the work. An obligation exists when, at the balance sheet date, the entity already owes something, usually because of a past event: goods or services received, money borrowed, cash collected in advance, a dividend declared. A plan, a budget, or an expectation of future spending is not enough, because the entity can still change course. The obligation does not have to be due immediately, and its amount can be an estimate.\n\nApplied here: the wages ($14,000) are owed because employees have already worked. The note ($100,000) is owed because the bank has already lent the cash, even though repayment is three years away. The warranty repairs ($8,000) are owed because the products have already been sold, even though the amount is estimated. The total is $122,000. The $35,000 campaign is only an approved plan with no contract, and the $60,000 of salaries depends on hiring that has not happened, so Grizzly can avoid both.\n\nSee the worked table in [When an Obligation Is Present](/far/introduction-and-conceptual-framework/conceptual-framework#when-an-obligation-is-present).",
       "followups": [
         "How does the present-right test apply to assets?",
         "What did the old SFAC No. 6 liability definition say?",
-        "Can a liability exist before its exact amount is known?"
+        "What if Grizzly had signed the advertising contract in December?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-01010.mcq-explain-choices": 3,
-    "MCQ-FAR-01010.mcq-concept": 3,
+    "MCQ-FAR-01010.mcq-concept": 4,
     "MCQ-FAR-01010.mcq-steps": 1
   }
 }

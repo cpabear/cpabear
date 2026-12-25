@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01208.mcq-concept.v4",
+      "id": "MCQ-TCP-01208.mcq-concept.v5",
       "preset": "mcq-concept",
       "text": "This question tests the constructive ownership rules of §267(c), which decide whether a taxpayer owns more than 50% of a corporation. In plain English: you are treated as owning what your family and your entities own, but the rules stop the chain before it runs through the whole extended family.\n\nThe rules:\n\n- **Entity to owner.** Stock owned by a corporation, partnership, estate, or trust is treated as owned proportionately by its shareholders, partners, or beneficiaries, with no minimum stake.\n- **Family.** An individual is treated as owning stock owned by siblings, a spouse, ancestors, and lineal descendants.\n- **Partner.** An individual who owns stock in the corporation (other than through family attribution) is also treated as owning the stock owned by his or her partners.\n- **No double attribution.** Stock attributed under the family or partner rule cannot be attributed again under those rules. Stock attributed from an entity is treated as actually owned, so it can.\n\nApply the last rule to the statements. Stock a partner picks up from a partnership counts as the partner's own, so the family rule passes it to the partner's spouse. Stock an individual picks up from a parent came through the family rule, so it cannot pass on to the individual's spouse. A corporation's stock goes to every shareholder in proportion, not only to large owners, and the partner rule needs the individual to own some stock first.\n\nThe chapter's table is in [Constructive Ownership Under §267(c)](/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c).",
       "followups": [
         "How does entity attribution work through a chain of corporations?",
         "Why does §267(c) differ from the §318 redemption rules?",
-        "Can stock owned by a trust be attributed to a beneficiary?"
+        "What happens to a loss disallowed on a related-party sale?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-TCP-01208.mcq-explain-choices": 4,
-    "MCQ-TCP-01208.mcq-concept": 4
+    "MCQ-TCP-01208.mcq-concept": 5
   }
 }

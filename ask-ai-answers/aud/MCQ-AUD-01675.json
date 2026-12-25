@@ -3,13 +3,13 @@
   "hash": "26980ab301bc",
   "answers": [
     {
-      "id": "MCQ-AUD-01675.mcq-explain-choices.v4",
+      "id": "MCQ-AUD-01675.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
       "text": "The answer is when performing risk assessment procedures. For a nonissuer, AU-C 570 makes going concern part of the audit from the start rather than a step saved for the end.\n\n**Only after management completes its own evaluation.** The evaluation is management's responsibility under ASC 205-40, but the auditor does not wait for it. During risk assessment, the auditor considers whether conditions raise substantial doubt and determines whether management has made a preliminary evaluation. If conditions have been identified and management has not evaluated them, the auditor asks management to make an evaluation.\n\n**When performing risk assessment procedures.** This is the answer. AU-C 570 has the auditor consider going concern while performing risk assessment procedures, including whether management has made a preliminary evaluation. The auditor then evaluates management's evaluation and stays alert to new conditions throughout the audit. Kodiak's negative operating cash flows in the second half of the year are exactly the kind of condition the auditor notes at this stage.\n\n**After completing the procedures for other audit objectives.** This borrows from the PCAOB's approach. For an issuer, AS 2415 bases the evaluation on procedures performed for other audit objectives, so the auditor need not design procedures solely to look for going concern problems. Kodiak is a nonissuer, and AU-C 570 starts the consideration during risk assessment rather than after the other work is done.\n\n**When reviewing subsequent events near the report date.** The review of subsequent events is one of the procedures that can surface going concern problems, such as a lost customer or a missed payment in January. But it is one source of evidence late in the audit, not the starting point. The auditor considers going concern from risk assessment onward.\n\nThe length of Kodiak's banking relationship does not change when the auditor starts.",
       "followups": [
-        "What if Kodiak's management never made a preliminary evaluation?",
-        "How does the issuer approach under AS 2415 differ?",
-        "Which procedures usually reveal going concern problems?"
+        "Which procedures usually reveal going concern problems?",
+        "How long a period does the evaluation look ahead for Kodiak?",
+        "What does the report say if substantial doubt remains?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01675.mcq-explain-choices": 4,
+    "MCQ-AUD-01675.mcq-explain-choices": 5,
     "MCQ-AUD-01675.mcq-concept": 4
   }
 }

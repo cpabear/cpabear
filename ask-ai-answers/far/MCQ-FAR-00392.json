@@ -15,13 +15,13 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00392.mcq-concept.v3",
+      "id": "MCQ-FAR-00392.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests the disclosure of an **unconditional purchase obligation**. Under a take-or-pay contract, the buyer must pay for a minimum quantity whether or not it takes the goods. Suppliers often use such contracts to finance the plant that makes the goods. Nothing is recorded, because the purchases have not happened yet, but readers need to know the buyer is locked in.\n\nASC 440 requires disclosure of an unrecorded obligation that is:\n\n1. Noncancelable, or cancelable only in remote or costly circumstances,\n2. Negotiated as part of arranging financing for the facilities that will provide the goods, and\n3. More than one year from ending.\n\nKodiak's contract meets all three: it is noncancelable, Polar used it to finance the plant, and four years remain.\n\nThe note gives the nature and term of the obligation, the **fixed and determinable portion** at the balance sheet date in total and for each of the next five years, any variable components, and the amounts purchased in each year presented. The fixed portion is the minimum still owed: not what the buyer expects to buy, and not years already completed.\n\n| Remaining years | Minimum units a year | Price | Amount |\n|---|---:|---:|---:|\n| Year 3 through Year 6 (4 years) | 10,000 | $50 | $500,000 a year |\n| **Total** | | | **$2,000,000** |\n\nThat is why the answer is $2,000,000. Kodiak also discloses $600,000 of purchases in each of Year 1 and Year 2. See [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
       "followups": [
         "Would a price tied to an index change the amount?",
         "Is a take-or-pay contract ever recorded as a liability?",
-        "How is the disclosure split among the next five years?"
+        "How would Kodiak account for buying only 8,000 units in Year 3?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-FAR-00392.mcq-explain-choices": 1,
-    "MCQ-FAR-00392.mcq-concept": 3,
+    "MCQ-FAR-00392.mcq-concept": 4,
     "MCQ-FAR-00392.mcq-steps": 3
   }
 }

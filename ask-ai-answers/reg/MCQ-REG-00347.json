@@ -27,13 +27,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00347.mcq-steps.v3",
+      "id": "MCQ-REG-00347.mcq-steps.v4",
       "preset": "mcq-steps",
       "text": "1. **Split out the land.** Building adjusted basis: $464,000 - $100,000 = $364,000. Building value at conversion: $422,000 - $110,000 = $312,000.\n2. **Take the lesser.** $312,000 is lower, so it is the building's basis for depreciation.\n3. **Apply the business percentage.** $312,000 × 10% = $31,200.\n4. **Pick the class.** A home office is nonresidential real property: 39-year straight-line, mid-month convention.\n5. **Compute a full year.** $31,200 ÷ 39 = $800.\n6. **Count the months.** Placed in service August 1 and treated as placed in service mid-August: half of August plus September through December = 4.5 months.\n7. **Compute 2026 depreciation.** $800 × 4.5/12 = $300.\n\nThe answer is $300. On the exam, when a stem gives both cost and value for a converted asset, it is testing the lesser-of rule. Split the land out of both numbers before comparing them.",
       "followups": [
         "What would Sam's 2027 depreciation on the office be?",
-        "Why does August count as only half a month?",
-        "What if the conversion had happened on January 1?"
+        "What if the conversion had happened on January 1?",
+        "What happens to this depreciation when Sam sells the home?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-REG-00347.mcq-explain-choices": 3,
     "MCQ-REG-00347.mcq-concept": 3,
-    "MCQ-REG-00347.mcq-steps": 3
+    "MCQ-REG-00347.mcq-steps": 4
   }
 }

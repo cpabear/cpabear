@@ -27,9 +27,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00081.mcq-steps.v3",
+      "id": "MCQ-TCP-00081.mcq-steps.v4",
       "preset": "mcq-steps",
-      "text": "1. **Provisional income with the RMD in cash.** Pension $14,000 + RMD $20,000 + half of benefits $12,000 = $46,000.\n2. **Taxable benefits with the cash RMD.** 85% × ($46,000 - $34,000) + $4,500 = $10,200 + $4,500 = $14,700, under the $20,400 cap (85% × $24,000).\n3. **Provisional income with the QCD.** The $5,000 QCD is excluded: $14,000 + $15,000 + $12,000 = $41,000.\n4. **Taxable benefits with the QCD.** 85% × ($41,000 - $34,000) + $4,500 = $5,950 + $4,500 = $10,450.\n5. **Drop in income.** IRA income falls by $5,000, and taxable benefits fall by $14,700 - $10,450 = $4,250.\n6. **Deduction given up.** The cash gift would have earned the $1,000 non-itemizer deduction for a single filer; the QCD earns none.\n7. **Net change.** $5,000 + $4,250 - $1,000 = $8,250 lower.\n\nAnswer: $8,250.\n\nOn the exam, when a retiree with Social Security lowers AGI, rerun the benefits computation. The drop in taxable benefits is often the biggest piece.",
+      "text": "1. **Provisional income with the RMD in cash.** Pension $14,000 + RMD $20,000 + half of benefits $12,000 = $46,000.\n2. **Taxable benefits with the cash RMD.** 85% × ($46,000 - $34,000) + 50% × ($34,000 - $25,000) = $10,200 + $4,500 = $14,700, under the $20,400 cap (85% × $24,000).\n3. **Provisional income with the QCD.** The $5,000 QCD is excluded: $14,000 + $15,000 + $12,000 = $41,000.\n4. **Taxable benefits with the QCD.** 85% × ($41,000 - $34,000) + the same $4,500 = $5,950 + $4,500 = $10,450.\n5. **Drop in income.** IRA income falls by $5,000, and taxable benefits fall by $14,700 - $10,450 = $4,250.\n6. **Deduction given up.** The cash gift would have earned the $1,000 non-itemizer deduction for a single filer; the QCD earns none.\n7. **Net change.** $5,000 + $4,250 - $1,000 = $8,250 lower.\n\nAnswer: $8,250.\n\nOn the exam, when a retiree with Social Security lowers AGI, rerun the benefits computation. The drop in taxable benefits can be nearly as large as the drop in the other income: up to 85 cents for each $1.",
       "followups": [
         "What if Wynn's provisional income were below $34,000?",
         "How much tax does the $8,250 save at 12%?",
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-TCP-00081.mcq-explain-choices": 3,
     "MCQ-TCP-00081.mcq-concept": 3,
-    "MCQ-TCP-00081.mcq-steps": 3
+    "MCQ-TCP-00081.mcq-steps": 4
   }
 }

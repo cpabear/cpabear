@@ -3,13 +3,13 @@
   "hash": "48e360c7474c",
   "answers": [
     {
-      "id": "MCQ-AUD-00276.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00276.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is federal income tax law. Tax law determines amounts in Kodiak's statements directly, so the auditor's responsibility for it is the same as for any other material misstatement: obtain sufficient appropriate evidence about compliance.\n\n**Workplace safety rules for its factories.** These govern how Kodiak runs its plants. They reach the statements only if they are broken, through fines or lawsuits, so they are other laws. For them the auditor performs the specified procedures (inquiry of management and those charged with governance, and inspection of correspondence with regulators) and stays alert, but it does not test compliance directly.\n\n**Federal income tax law.** This is the answer. The tax law tells Kodiak how much to record: income tax expense, the tax liability, and deferred taxes. The auditor tests compliance as part of its procedures on those amounts, for example by recalculating income tax expense under the law.\n\n**Data privacy rules for its customer records.** A breach could bring penalties, but the rules do not determine any amount or disclosure. They govern how Kodiak handles data, which makes them other laws with the narrower responsibility.\n\n**Anti-bribery provisions of the FCPA.** Bribery could bring material fines, but the FCPA does not tell Kodiak how much to record. Anti-corruption laws are one of the chapter's examples of other laws, so the auditor performs the specified procedures rather than testing compliance.\n\nThe stem's point that every violation could bring fines larger than materiality is there to distract. The size of a possible fine does not move a law into the direct-effect category. What decides the category is whether the law determines amounts and disclosures.",
       "followups": [
         "Are pension laws like ERISA direct-effect laws too?",
-        "What procedures apply to the workplace safety rules?",
-        "Does AS 2405 draw the same line for issuers?"
+        "Does AS 2405 draw the same line for issuers?",
+        "What if the auditor suspects that Kodiak violated a workplace safety rule?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00276.mcq-explain-choices": 3,
+    "MCQ-AUD-00276.mcq-explain-choices": 4,
     "MCQ-AUD-00276.mcq-concept": 3,
     "MCQ-AUD-00276.mcq-remember": 1
   }

@@ -27,13 +27,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00168.mcq-steps.v3",
+      "id": "MCQ-FAR-00168.mcq-steps.v4",
       "preset": "mcq-steps",
       "text": "1. **Total the next five years.** $30,000 in each of Years 3 through 7: 5 × $30,000 = $150,000.\n2. **Add the later years.** $150,000 + $60,000 = $210,000 of undiscounted lease payments.\n3. **Find the discounted liability.** Operating lease liabilities on the balance sheet: $165,000.\n4. **Subtract.** $210,000 - $165,000 = $45,000, the interest that reconciles the undiscounted payments to the liability.\n5. **Set aside the asset.** The $158,000 right-of-use asset is not part of the reconciliation. It can differ from the liability, for example because of prepaid rent, lease incentives, or initial direct costs.\n6. **Lay out the reconciliation.** Undiscounted payments $210,000, less interest $45,000, equals lease liabilities of $165,000.\n\nThe answer is $45,000.\n\nOn the exam, the maturity analysis always reconciles to the lease liability, never to the right-of-use asset. Start from all the undiscounted payments, including the total after year five.",
       "followups": [
         "What if the lease liabilities were $180,000 instead?",
         "What if Kodiak's payments were $40,000 a year?",
-        "What if the right-of-use asset were $170,000?"
+        "Must finance and operating leases have separate maturity analyses?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-FAR-00168.mcq-explain-choices": 1,
     "MCQ-FAR-00168.mcq-concept": 3,
-    "MCQ-FAR-00168.mcq-steps": 3
+    "MCQ-FAR-00168.mcq-steps": 4
   }
 }

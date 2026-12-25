@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-01192.mcq-concept.v3",
+      "id": "MCQ-TCP-01192.mcq-concept.v4",
       "preset": "mcq-concept",
-      "text": "The question tests how a reviewer checks the basis of property received in a like-kind exchange, the number that goes on the depreciation schedule.\n\nThe idea: a like-kind exchange defers gain rather than forgiving it. The deferred gain is preserved by giving the new property a lower basis than its value, so the gain shows up later through smaller depreciation deductions or a larger gain on a sale.\n\nThe rule: realized gain is the FMV received plus boot received, less exchange expenses and the basis given up. Gain is recognized to the extent of net boot received, and Form 8824 subtracts exchange expenses from the boot received, though not below zero. The new property's basis is its FMV less the deferred gain, which equals the old basis, less net boot received, plus gain recognized.\n\nHere: realized gain is $680,000 - $260,000 = $420,000. Net boot is $50,000 of cash less $20,000 of expenses, or $30,000, so $30,000 is recognized and $390,000 is deferred. The office building and land take $650,000 - $390,000 = $260,000. The draft's $650,000 would give Grizzly depreciation on gain it never paid tax on.\n\nSee [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824), which lists the dates, the boot, and the basis as the three things to tie to the closing statements.",
+      "text": "The question tests how a reviewer checks the basis of property received in a like-kind exchange, the number that goes on the depreciation schedule.\n\nThe idea: a like-kind exchange defers gain rather than forgiving it. The deferred gain is preserved by giving the new property a lower basis than its value, so the gain shows up later through smaller depreciation deductions or a larger gain on a sale.\n\nThe rule: realized gain is the FMV received plus boot received, less exchange expenses and the basis given up. Gain is recognized to the extent of net boot received, and Form 8824 subtracts exchange expenses from the boot received, though not below zero. The new property's basis is its FMV less the deferred gain, which equals the old basis, less net boot received, plus gain recognized.\n\nHere: Grizzly received $650,000 + $50,000 - $20,000 of expenses = $680,000, so realized gain is $680,000 - $260,000 = $420,000. Net boot is $50,000 of cash less $20,000 of expenses, or $30,000, so $30,000 is recognized and $390,000 is deferred. The office building and land take $650,000 - $390,000 = $260,000. The draft's $650,000 would give Grizzly depreciation on gain it never paid tax on.\n\nSee [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824), which lists the dates, the boot, and the basis as the three things to tie to the closing statements.",
       "followups": [
         "What deadlines apply if this were a deferred exchange?",
         "Why are related-party exchanges reported for two more years?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-01192.mcq-explain-choices": 3,
-    "MCQ-TCP-01192.mcq-concept": 3,
+    "MCQ-TCP-01192.mcq-concept": 4,
     "MCQ-TCP-01192.mcq-steps": 1
   }
 }

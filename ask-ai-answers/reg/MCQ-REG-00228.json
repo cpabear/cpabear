@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00228.mcq-concept.v3",
+      "id": "MCQ-REG-00228.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests the UCC's answer to an acceptance that adds terms, sometimes called the battle of the forms.\n\nAt common law, the mirror image rule says an acceptance must match the offer exactly, and any change makes the reply a counteroffer. Article 2 rejects that rule. Under UCC §2-207, a definite and timely expression of acceptance is an acceptance even if it adds or changes terms, unless it is expressly conditioned on the offeror's agreement to them. So a contract forms. The only question left is what happens to the new term, and that depends on who the parties are:\n\n| Parties | What happens to the additional term |\n|---|---|\n| Both merchants | It becomes part of the contract unless the offer limits acceptance to its terms, it materially alters the contract, or the offeror objects within a reasonable time |\n| Either party not a merchant | It is only a proposal, and it becomes part of the contract only if the offeror agrees |\n\nPolar is an appliance dealer, so it is a merchant. Ann is buying a refrigerator for her home, so she is not. Her reply, \"I accept your offer,\" is a definite acceptance, so a contract for $1,800 was formed. Because one party is not a merchant, her demand for free delivery and installation is a proposal, and Polar has not agreed to it. Silence is not agreement.\n\nThat is why the contract was formed and free installation is part of it only if Polar agrees. See [Acceptance and the Battle of the Forms](/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms).",
       "followups": [
         "Which new terms count as material alterations?",
-        "How does the mirror image rule treat Ann's reply?",
-        "What if Polar's offer limited acceptance to its terms?"
+        "What if Polar's offer limited acceptance to its terms?",
+        "Could Polar have revoked its signed offer before Ann accepted?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-REG-00228.mcq-explain-choices": 3,
-    "MCQ-REG-00228.mcq-concept": 3,
+    "MCQ-REG-00228.mcq-concept": 4,
     "MCQ-REG-00228.mcq-remember": 1
   }
 }

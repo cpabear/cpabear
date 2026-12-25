@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01004.mcq-concept.v3",
+      "id": "MCQ-REG-01004.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests the procedure for a derivative suit. The idea is that a derivative suit enforces a claim that belongs to the corporation, usually against its own directors or officers, when the board will not act. Because the shareholder is borrowing the corporation's claim, the law first gives the board a chance to deal with it and limits who may step in.\n\nThe rules under the RMBCA:\n\n- The shareholder must have **owned shares when the wrong occurred**.\n- The shareholder must first make a **written demand** that the corporation take suitable action.\n- The shareholder then must wait **90 days** before suing, unless the corporation **rejects** the demand sooner or waiting would cause **irreparable injury** to the corporation.\n- Any recovery goes to the **corporation**. If the suit substantially benefits the corporation, the court may order it to pay the shareholder's reasonable expenses, including attorney's fees.\n\nHere the wrong is a director's sale of a warehouse to Polar for twice its value, which harmed Polar itself, so the claim is derivative. Ann bought after the wrong; Cy never made a demand; Bo made one but has waited only 30 days, with no rejection and no irreparable injury. Dee owned shares in March, made a written demand, and was rejected, so she may file now. If she wins, the director pays Polar.\n\nSee [Derivative Suits](/reg/business-law/business-structures#derivative-suits) for the difference between derivative and direct suits.",
       "followups": [
         "How do I tell a derivative claim from a direct one?",
-        "When does the 90-day wait not apply?",
-        "Does Dee get a share of Polar's recovery?"
+        "Can Dee settle the suit without the court's approval?",
+        "When can a director safely sell property to the corporation?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-REG-01004.mcq-explain-choices": 3,
-    "MCQ-REG-01004.mcq-concept": 3
+    "MCQ-REG-01004.mcq-concept": 4
   }
 }

@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01029.mcq-concept.v3",
+      "id": "MCQ-REG-01029.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests when a cost must be **capitalized** into basis and when it may be **expensed**. The idea: a cost that creates or improves an asset is recovered over time through depreciation, while a cost that only keeps property running is deducted now. Two simplifying rules let a business deduct small items even though they would otherwise be assets.\n\nThe rules:\n\n- **Improvements** that better, restore, or adapt property, such as a new roof or HVAC system, are capitalized. **Repairs** such as painting, patching, and cleaning are deducted.\n- **Materials and supplies** may be deducted if an item costs $200 or less or lasts 12 months or less.\n- The **de minimis safe harbor**, an annual election, lets a taxpayer deduct items costing up to $5,000 per item or invoice if it has an applicable financial statement and a written policy at the start of the year, or up to $2,500 without one. The items must also be expensed on the books. The limit is a ceiling: an item above it does not qualify at all.\n\nApplied to Polar: it has audited statements, so its limit is $5,000. The $180 chairs and the $4,500 laptops are deducted. The $6,000 servers are over the limit, so all $30,000 is capitalized. The new HVAC system is an improvement, $80,000, and the painting is a repair. Polar capitalizes $110,000.\n\nSee [Capitalize or Expense?](/reg/property-transactions/determination-of-basis#capitalize-or-expense).",
       "followups": [
-        "Can Polar deduct part of each server's cost?",
         "Does the safe harbor apply per item or per invoice?",
-        "Is replacing an entire roof always capitalized?"
+        "Is replacing an entire roof always capitalized?",
+        "Could Polar expense the HVAC system under Section 179?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-01029.mcq-explain-choices": 3,
-    "MCQ-REG-01029.mcq-concept": 3,
+    "MCQ-REG-01029.mcq-concept": 4,
     "MCQ-REG-01029.mcq-steps": 1
   }
 }

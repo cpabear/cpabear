@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00055.mcq-concept.v3",
+      "id": "MCQ-ISC-00055.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests the four ways an auditor can classify a difference found in a walkthrough, including the one that is about efficiency rather than control.\n\nA walkthrough traces a transaction through the process and compares each observed step with the documentation. Every difference is then sorted by asking a few questions:\n\n| Question | If yes |\n|---|---|\n| Is a documented control not being performed? | Deviation |\n| Is a risk addressed by no control, documented or not? | Control missing from the design |\n| Has the process changed but still achieves the control? | Out-of-date documentation |\n| Does a step add work without adding control? | Inefficient step |\n\nThe last one matters because the blueprint asks candidates not only to reconcile processes but to improve them, and the chapter notes that often the cheapest improvement is removing a step that adds nothing.\n\nAt Polar, the approval control matches the flowchart and is performed, with the ERP system recording the approver's user ID and the time. So there is no deviation and no design gap. The printing step is a difference from the flowchart, but it is not a new form of the approval control; it copies a record the system already keeps onto paper that nobody retrieves. It adds work and no control. That is why it is an inefficient step, and why the fix is to stop printing. See [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
       "followups": [
         "Does a walkthrough show the approvals happened all year?",
-        "How would a skipped approval be classified?",
-        "What documentation does a walkthrough compare against?"
+        "What documentation does a walkthrough compare against?",
+        "How many transactions does an auditor trace in a walkthrough?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-ISC-00055.mcq-explain-choices": 3,
-    "MCQ-ISC-00055.mcq-concept": 3,
+    "MCQ-ISC-00055.mcq-concept": 4,
     "MCQ-ISC-00055.mcq-remember": 1
   }
 }

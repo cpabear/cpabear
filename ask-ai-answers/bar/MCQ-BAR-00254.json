@@ -3,13 +3,13 @@
   "hash": "a64ae618d51e",
   "answers": [
     {
-      "id": "MCQ-BAR-00254.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-00254.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that Model 1 is better, because adjusted R Square penalizes the six added drivers. When models have different numbers of variables, compare them on adjusted R Square, and here Model 1 leads, 0.76 to 0.69.\n\n**Model 2 explains more of the variation in past sales.** True, but it proves nothing: R Square always rises when a variable is added, even one that is pure noise, because the model bends to fit the quirks of the sample. A gain from 0.78 to 0.80 for six drivers, none of them significant, does not show that they help.\n\n**Model 1 is better because adjusted R Square penalizes the added drivers.** This is the answer. Adjusted R Square charges a penalty for each variable, and it falls from 0.76 to 0.69 when the six are added. None of them is significant at the 5% level, so Model 2 is fitting noise.\n\n**Each added driver makes Model 2's forecasts more precise.** Variables that are not significant add noise, not precision. With eight drivers and only 24 monthly observations, Model 2 is overfitted: it matches the past slightly better and is likely to predict the future worse.\n\n**The models are equally good because their R Square values are nearly equal.** R Square is the wrong measure for comparing models of different sizes. On adjusted R Square, Model 1 is clearly ahead.\n\nTesting both models on months they were not fitted on, a holdout sample, would confirm which one predicts better.",
       "followups": [
-        "What is a holdout sample, and why use one?",
-        "Why does R Square rise even with useless variables?",
-        "Could one of the six drivers still be worth keeping?"
+        "Could one of the six drivers still be worth keeping?",
+        "What is multicollinearity, and could it explain the insignificant drivers?",
+        "Does statistical significance prove that a driver causes sales to change?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00254.mcq-explain-choices": 3,
+    "MCQ-BAR-00254.mcq-explain-choices": 4,
     "MCQ-BAR-00254.mcq-concept": 3,
     "MCQ-BAR-00254.mcq-remember": 1
   }

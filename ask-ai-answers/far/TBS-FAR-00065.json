@@ -3,45 +3,45 @@
   "hash": "484c44721616",
   "answers": [
     {
-      "id": "TBS-FAR-00065.tbs-concept.v2",
+      "id": "TBS-FAR-00065.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A liability is accrued for what the employer already owes because of past services or events, not for future ones.\n\n- **Vacation and sick pay.** Accrue earned days that vest, meaning they are paid even if the employee leaves, or that carry over. The exception is sick days that carry over but do not vest, which may be left unaccrued.\n- **One-time termination benefits.** Recognize them at once if no service beyond the minimum retention period is required. Otherwise spread them over the service.\n- **Contract exit costs.** A termination penalty is recorded on termination. Costs of a contract still in use wait until use stops.\n- **Self-insurance.** Accrue claims for injuries already suffered, filed or not.\n\nMabry's plant closure raises several of these timing questions. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "text": "A liability is recorded for what a company already owes because of something that has happened, not for what it expects to owe. At year-end, ask the same thing of every item: has the work been done, the contract ended, or the injury occurred? If so, the cost belongs to this year, even though the cash goes out later.\n\n- **Paid time off.** Accrue it when it relates to work already done, the rights vest or accumulate, payment is probable, and the amount can be estimated. Rights vest when they are paid even if the employee leaves. They accumulate when unused days carry forward. Sick pay is the exception: days that accumulate but do not vest may be left unaccrued.\n- **Bonuses.** A bonus is accrued in the year it is earned. When the formula deducts the bonus itself and the income tax, the bonus is on both sides of the equation and has to be solved for.\n- **One-time termination benefits.** Recognize them in full when the plan is communicated if employees need not work past the minimum retention period, which is at most 60 days when no law requires notice. If they must work longer, recognize the cost ratably over that service.\n- **Contract costs.** A penalty for ending a contract is incurred when the contract is terminated. Payments that go on without any benefit are incurred at the cease-use date, when the company stops using the service.\n- **Self-insurance.** Accrue claims for events that have already happened, reported or not. Bearing your own risk is a choice, and it creates no liability for future events.\n\nFor Mabry, check which sick days are paid at departure, how long each group of employees must stay, whether each contract has ended or is still in use, and when each injury happened. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
       "followups": [
         "When is paid sabbatical leave accrued?",
         "How is severance under an ongoing plan treated?",
-        "Why can't a self-insurer accrue future injuries?"
+        "What happens if an estimated exit cost changes later?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00065.tbs-steps.v2",
+      "id": "TBS-FAR-00065.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Vacation (B2).** The days vest, and year-end rates apply, so accrue 1,460 × $200 = $292,000.\n2. **Sick pay (B3).** Only production employees are paid for unused days when they leave, so only their days vest: 620 × $180 = $111,600. Mabry's policy skips the nonvesting office days.\n3. **Bonus (B4).** Tax takes 25% of income after the bonus B, so net income is 75% × ($2,090,000 - B). The bonus is 6% of that: B = 0.045 × ($2,090,000 - B). So 1.045B = $94,050, and B = $90,000.\n4. **Termination benefits (B5 and entry 1).** Office staff owe no more service, so record all $96,000. Production staff earn $420,000 over seven months, and two have passed: $420,000 × 2 ÷ 7 = $120,000. The total is $216,000. The books show $516,000, so reverse the excess, $516,000 - $216,000 = $300,000:\n\n```journal\nDr. Accrued termination benefits[l] 300,000\nCr. Restructuring expense[x] 300,000\n```\n\n5. **Workers' compensation (B6).** Accrue filed and unfiled claims from Year 2 injuries: $64,000 + $28,000 = $92,000.\n6. **Kiln contract (entry 2).** Written notice ended it on December 20, so the penalty is owed. Debit Restructuring expense and credit Accrued contract termination costs for $30,000.\n7. **Security contract (entry 3).** Mabry keeps using the service until May 31, Year 3, so the answer is No entry required.",
+      "text": "1. **Vacation pay (B2).** The payroll summary says that unused days carry over and are paid at departure, so they must be accrued. Mabry's policy uses the rates in effect at year-end, so the January raise stays out: 1,460 × $200 = **$292,000**.\n2. **Sick pay (B3).** Production employees are paid for unused days when they leave, so their days vest: 620 × $180 = **$111,600**. Office employees lose theirs. Accruing days that do not vest is optional, and Mabry's policy is not to, so leave out 210 × $220 = $46,200.\n3. **Plant manager's bonus (B4).** Call the bonus B. It is deductible, so the tax is 25% of ($2,090,000 - B), and net income is the other 75%. The bonus is 6% of net income: B = 6% × 75% × ($2,090,000 - B) = $94,050 - 0.045B. So 1.045B = $94,050, and B = **$90,000**. Stopping at $94,050 forgets that the bonus reduces the income it is based on.\n4. **Termination benefits (B5).** The closure memo says no law requires notice, so the minimum retention period is 60 days. The office employees left on December 15, within it, so their $96,000 was recognized in full on November 1 and is still unpaid. The production employees must stay seven months, November through May, and two have passed: $420,000 × 2 ÷ 7 = $120,000. The total is $96,000 + $120,000 = **$216,000**.\n5. **Workers' compensation (B6).** Add the two unpaid amounts for Year 2 injuries, filed and not yet filed: $64,000 + $28,000 = **$92,000**. The $236,000 has been paid, and the $110,000 is for injuries that have not happened.\n6. **Correcting the November entry (entry 1).** The books show $516,000 and should show $216,000. The excess, $300,000, is the production employees' cost for the five months still to be worked ($420,000 × 5 ÷ 7):\n\n```journal\nDr. Accrued termination benefits[l] 300,000\nCr. Restructuring expense[x] 300,000\n```\n\n7. **Kiln contract (entry 2).** Written notice on December 20 terminated the contract, so the penalty was incurred in Year 2, although it is paid in February:\n\n```journal\nDr. Restructuring expense[x] 30,000\nCr. Accrued contract termination costs[l] 30,000\n```\n\n8. **Security contract (entry 3).** Check **No Entry Required**. The contract cannot be canceled, but Mabry keeps using the service until May 31, Year 3. That is the cease-use date, when Mabry will record a liability for the payments that remain. The fees through December were expensed as they were paid.",
       "followups": [
         "What if the bonus were based on income before taxes?",
-        "When would the security contract create a liability?",
-        "Are relocation costs accrued before the move?"
+        "How is the security contract liability measured at the cease-use date?",
+        "What if production employees only had to stay 45 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00065.tbs-exhibits.v1",
+      "id": "TBS-FAR-00065.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Payroll and Benefits Summary.** Use the day counts and pay rates for the vacation and sick pay rows, and check whether each kind of leave is paid at departure. Note which rate date Mabry uses. The bonus formula, income and tax rate are for the bonus row.\n\n**Workers' Compensation Summary.** For each amount, decide whether the injury had happened by year-end and whether the claim is still unpaid.\n\n**Memo on Ashcott Plant Closure.** Items 1 to 3 drive the termination benefits row and entry 1: check how long each group must work. Item 4 is entry 2, and item 5 is entry 3. Item 6 concerns a later move; decide whether anything is owed yet.\n\n**Entries Recorded for the Closure.** This is what entry 1 corrects. Compare the recorded amount with what had been earned by December 31. The note below shows how the security fees were booked.",
+      "text": "**Payroll and Benefits Summary.** This supplies the first three amounts in the response table.\n\n- **Vacation.** Use the number of unused days and choose between two pay rates by reading which date Mabry's policy goes by. Whether days carry over and are paid at departure tells you if an accrual is required. The 20-day limit changes no answer, since the count of days is given.\n- **Sick leave.** Take the two groups one at a time. Ask what happens to unused days when someone leaves, then apply Mabry's policy on sick pay that does not vest.\n- **Plant manager's bonus.** Read what the 6% is taken on. You need the income before the bonus and taxes, the tax rate, and the fact that the bonus is deductible, which means that the tax depends on the bonus too. The payment date changes no answer.\n\n**Workers' Compensation Summary.** This is for the last row. Ask two questions of each amount: had the injury happened by December 31, and is the claim still unpaid? Then decide whether it matters that a claim has not been filed. The missing insurance tells you that Mabry bears the claims itself.\n\n**Memo on Ashcott Plant Closure.** This is for the termination benefits row and all three entries.\n\n- **Item 1.** The date the plan was announced starts the count. What it says about the law sets the minimum retention period, and the lack of an ongoing plan tells you that these are one-time benefits.\n- **Items 2 and 3.** For each group, count the time it must work after the announcement to earn its payment, and compare that with the minimum retention period. The dates of payment change no answer.\n- **Item 4.** For the kiln entry, compare the date of the notice with the date the penalty is due, and decide which one creates the cost.\n- **Item 5.** For the security entry, find the last day Mabry will use the service and compare it with the balance sheet date.\n- **Item 6.** No row or entry asks for the cost of moving the kilns, so it changes no answer.\n\n**Entries Recorded for the Closure.** This is the starting point for the first entry. Set the recorded amount for each group beside what should have been recognized by December 31. The note below the table says how the security fees were booked and that nothing else about the closure has been recorded.",
       "followups": [
-        "What is the minimum retention period?",
-        "How are vested and accumulated rights different?",
-        "Which exit costs are recognized when incurred?"
+        "How do vested rights differ from accumulated rights?",
+        "How long can a minimum retention period be?",
+        "When does ASC 712 apply to severance instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00065.tbs-concept": 2,
-    "TBS-FAR-00065.tbs-steps": 2,
-    "TBS-FAR-00065.tbs-exhibits": 1
+    "TBS-FAR-00065.tbs-concept": 3,
+    "TBS-FAR-00065.tbs-steps": 3,
+    "TBS-FAR-00065.tbs-exhibits": 2
   }
 }

@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-BAR-01282.mcq-concept.v3",
+      "id": "MCQ-BAR-01282.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests job order costing in a service firm.\n\nJob order costing tracks costs to individual jobs when each job is distinct and the customer pays for that job. A CPA firm fits: each audit or consulting engagement is a job, and its main cost is professional time. An engagement's cost is built the same way as a factory job's: the costs traced to it from time records and receipts, plus overhead applied at a predetermined rate, because overhead such as rent and support staff cannot be traced.\n\nThe predetermined rate is estimated overhead divided by the estimated allocation base, and it is applied to the job's actual use of that same base. When the base is labor cost, the rate is a percentage of labor dollars.\n\nFor Honeycomb & Hollow:\n\n- Rate: $2,400,000 ÷ $3,000,000 = 80% of professional labor cost\n- Labor traced to the audit: (100 × $150) + (300 × $60) = $33,000\n- Overhead applied: 80% × $33,000 = $26,400\n- Travel traced to the audit: $1,600\n- Engagement cost: $61,000\n\nThe 60,000 professional hours would matter only if the firm used hours as its base, and the fee is revenue, not cost.\n\nSee [Job Order Costing](/bar/business-analysis-historical/costing-methods#job-order-costing) for where job order costing fits, and [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate) for rates set on labor cost.",
       "followups": [
         "What does normal costing mean for this engagement?",
         "When should a rate use hours instead of labor cost?",
-        "Is the travel cost overhead or a direct cost?"
+        "How is overapplied or underapplied overhead handled at year-end?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-BAR-01282.mcq-explain-choices": 3,
-    "MCQ-BAR-01282.mcq-concept": 3,
+    "MCQ-BAR-01282.mcq-concept": 4,
     "MCQ-BAR-01282.mcq-steps": 1
   }
 }

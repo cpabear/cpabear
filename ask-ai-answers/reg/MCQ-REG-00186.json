@@ -27,13 +27,13 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00186.mcq-steps.v3",
+      "id": "MCQ-REG-00186.mcq-steps.v4",
       "preset": "mcq-steps",
       "text": "1. **Find the base.** Use only the premiums Grizzly pays: $60,000. The employees' $20,000 does not count.\n2. **Apply the rate.** Grizzly is a taxable employer, so the rate is 50%: 50% × $60,000 = $30,000.\n3. **Compute the size reduction.** FTEs above 10: 16 - 10 = 6. Fraction: 6 ÷ 15 = 40%. Reduction: 40% × $30,000 = $12,000.\n4. **Compute the wage reduction.** Average wages are below the indexed amount, so it is $0.\n5. **Subtract.** $30,000 - $12,000 - $0 = $18,000.\n\nThe answer is $18,000.\n\nOn the exam, test the size fraction at both ends: it must take nothing at 10 FTEs and everything at 25. (FTEs - 10) ÷ 15 passes both tests; FTEs ÷ 25 fails the first. Then check by the fraction kept: 9/15 × $30,000 = $18,000.",
       "followups": [
         "What if Grizzly had 22 FTEs instead?",
         "What if Grizzly were tax-exempt?",
-        "What if Grizzly had only 10 FTEs?"
+        "For how many years can Grizzly claim this credit?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-REG-00186.mcq-explain-choices": 3,
     "MCQ-REG-00186.mcq-concept": 1,
-    "MCQ-REG-00186.mcq-steps": 3
+    "MCQ-REG-00186.mcq-steps": 4
   }
 }

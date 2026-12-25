@@ -560,7 +560,7 @@ A loss suspended under §704(d) is treated as a loss of the next year, so it goe
 
 #### Gifts and Deaths {/* #gifts-and-deaths */}
 
-A gift or a death also ends an owner's interest, and each carryforward again follows its own limit. A loss suspended under §1366(d) is personal to the shareholder (Reg. §1.1366-2(a)(5)). It cannot follow the stock to a donee or an heir, so it is lost when the shareholder gives the stock away or dies holding it; only a spouse, or a former spouse who receives the stock incident to a divorce, takes it over.
+A gift or a death also ends an owner's interest, and each carryforward again follows its own limit. A loss suspended under §1366(d) is personal to the shareholder (Reg. §1.1366-2(a)(6)). It cannot follow the stock to a donee or an heir, so it is lost when the shareholder gives the stock away or dies holding it. The one exception is a lifetime transfer: a spouse, or a former spouse who receives the stock incident to a divorce, takes the loss over with it.
 
 Passive losses that cleared the basis and at-risk limits are not simply lost, but neither a gift nor a death releases them the way a fully taxable sale to an unrelated party does. On a gift, the suspended passive losses are added to the basis of the interest immediately before the transfer, the donee takes that basis, and nobody ever deducts them (§469(j)(6)). At death, the losses are deductible on the decedent's final return only to the extent they exceed the step-up in basis the heir receives under §1014; the rest are never deductible (§469(g)(2)).
 

@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-00130.mcq-concept.v3",
+      "id": "MCQ-AUD-00130.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests the elements every workpaper must record for the audit procedures performed. In plain English, a workpaper should let a later reader see what was tested, who did it, who checked it, and what it showed.\n\nAU-C 230 requires the auditor to record:\n\n- the **identifying characteristics** of the specific items tested, so another auditor could find the same items;\n- **who performed** the work and the date it was completed;\n- **who reviewed** the work, and the date and **extent** of the review; and\n- the **conclusions** reached.\n\nThe review element matters because review is part of how the audit is supervised and how reviewers evaluate the work. If the file does not show a review, a later reader, such as a peer reviewer, cannot tell whether anyone checked the work, how carefully, or when. The fact that the senior really did review it does not help, since the file is meant to speak for itself.\n\nThe requirement is also limited to these elements. Hours spent, management's approval, and a dollar total of the items tested are not on the list.\n\nPanda's payroll workpaper identifies each paycheck by employee number and pay date, shows the staff accountant's initials and completion date, and states her conclusion that payroll expense is not materially misstated. The only missing element is the review, so the senior adds a sign-off showing who reviewed the work, when, and how extensively. See [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
       "followups": [
-        "Why must the file identify the specific paychecks tested?",
         "Could the senior add her sign-off after the file is locked?",
-        "Does documentation have to show compliance with every requirement?"
+        "Does documentation have to show compliance with every requirement?",
+        "Who must be able to understand Panda's workpapers without asking the auditor?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-AUD-00130.mcq-explain-choices": 3,
-    "MCQ-AUD-00130.mcq-concept": 3,
+    "MCQ-AUD-00130.mcq-concept": 4,
     "MCQ-AUD-00130.mcq-remember": 1
   }
 }

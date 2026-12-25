@@ -3,13 +3,13 @@
   "hash": "52e76e58fb79",
   "answers": [
     {
-      "id": "MCQ-ISC-00387.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00387.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that Panda should pick the Tier that fits its risks and resources. The CSF Tiers describe the maturity of an organization's approach, not a score to maximize, so the consultant's claim misreads the framework.\n\n**The consultant is right: the CSF requires every organization to reach Tier 4.** The CSF is voluntary, and it sets no required Tier. Reading Tier 4 as the passing grade treats the Tiers as a score to maximize, which is exactly what the chapter says they are not.\n\n**Tier 4 would mean Panda achieves every outcome in the CSF Core.** This mixes up two parts of the framework. Which Core outcomes Panda achieves now, and which it wants to achieve, is what its Organizational Profiles describe. Tiers describe how rigorous its cybersecurity risk governance and management practices are. An organization at Tier 4 could still have gaps in its Profile.\n\n**Tiers apply only to critical infrastructure, so Panda need not pick one.** The CSF's original audience was critical infrastructure, but CSF 2.0 broadened it to organizations of every size and sector. A regional distributor is squarely within that audience, and the Tiers apply to it.\n\n**Panda should pick the Tier that fits its risks and resources.** This is the answer. A small distributor with a small IT staff and a modest budget may reasonably aim for Tier 3, Repeatable, if formal, regularly updated policies match its risks. An organization facing greater risks may need the continuous, predictive practices of Tier 4.\n\nPanda's small staff and modest budget are relevant here: they are the kind of facts that shape which Tier fits.",
       "followups": [
         "What would Panda need to move from Tier 2 to Tier 3?",
-        "What do Organizational Profiles describe?",
-        "Who was the CSF originally written for?"
+        "What does Tier 1, Partial, look like in practice?",
+        "What are the six Functions in the CSF 2.0 Core?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00387.mcq-explain-choices": 3,
+    "MCQ-ISC-00387.mcq-explain-choices": 4,
     "MCQ-ISC-00387.mcq-concept": 3,
     "MCQ-ISC-00387.mcq-remember": 1
   }

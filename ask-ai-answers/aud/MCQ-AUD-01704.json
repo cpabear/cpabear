@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01704.mcq-concept.v3",
+      "id": "MCQ-AUD-01704.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests the required elements of an issuer's audit report under PCAOB AS 3101 and how they differ from the AICPA's nonissuer report. The two models share the same backbone, an opinion first and then its basis, but the issuer report has its own title and a few features the nonissuer report lacks.\n\nThe rule: the issuer report is titled \"Report of Independent Registered Public Accounting Firm\" and is addressed to the shareholders and the board of directors. Its sections are:\n\n1. Opinion on the Financial Statements\n2. Basis for Opinion, which states that the statements are management's responsibility, that the firm is registered with the PCAOB and required to be independent, and that the audit followed PCAOB standards to obtain reasonable assurance, with a brief description of the procedures\n3. Critical Audit Matters\n4. The firm's signature, a statement of auditor tenure, the city and state, and the date\n\nApplied to the draft: the addressee, the opinion-first order, and the tenure statement all match AS 3101. The firm's eight consecutive years with Grizzly simply go into the tenure statement. The title \"Independent Auditor's Report,\" though, is the nonissuer title, so it must become \"Report of Independent Registered Public Accounting Firm.\"\n\nThe chapter's section [The Issuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-issuer-report) compares the two models element by element.",
       "followups": [
         "Why does the issuer report state PCAOB registration?",
-        "What standards does the issuer report say the audit followed?",
-        "Does a nonissuer report ever include auditor tenure?"
+        "Does a nonissuer report ever include auditor tenure?",
+        "What must the report say if Grizzly had no critical audit matters?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,6 +29,6 @@
   ],
   "versions": {
     "MCQ-AUD-01704.mcq-explain-choices": 3,
-    "MCQ-AUD-01704.mcq-concept": 3
+    "MCQ-AUD-01704.mcq-concept": 4
   }
 }

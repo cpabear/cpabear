@@ -3,9 +3,9 @@
   "hash": "31c03493c9ed",
   "answers": [
     {
-      "id": "MCQ-FAR-00981.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-00981.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
-      "text": "The answer is \"As a $225,000 deduction from equity.\" Under the cost method, the treasury shares are carried at what Bear paid for them, 5,000 × $45 = $225,000, in a treasury stock account that is subtracted in arriving at total stockholders' equity.\n\n**As a $225,000 noncurrent investment.** Treasury stock is not an asset. A company cannot own a claim on itself: buying back its own shares returns capital to the owners who sold, so equity shrinks rather than an investment appearing.\n\n**As a $225,000 reduction of retained earnings.** Under the cost method, the purchase does not touch retained earnings. The whole cost is debited to treasury stock, which sits in equity as its own line.\n\n**As a $5,000 reduction of common stock.** This removes the shares at par, 5,000 × $1, as a retirement or the par value method would. Under the cost method, common stock still shows all the shares issued at par, and the shares bought back are carried at their full cost in their own account.\n\n**As a $225,000 deduction from equity.** This is the answer. The purchase is recorded at cost:\n\n```journal\nOct 1, Year 2\nDr. Treasury stock[ce] 225,000\nCr. Cash[a] 225,000\n```\n\nThe balance sheet then shows \"Treasury stock, at cost (5,000 shares)\" as a deduction, usually after the other components of equity. Bear's balance sheet lists it last, as ($225,000), in arriving at total stockholders' equity of $3,157,500.",
+      "text": "The answer is \"As a $225,000 deduction from equity.\" Under the cost method, the treasury shares are carried at what Bear paid for them, 5,000 × $45 = $225,000, in a treasury stock account that is subtracted in arriving at total stockholders' equity.\n\n**As a $225,000 noncurrent investment.** Treasury stock is not an asset. A company cannot own a claim on itself: buying back its own shares returns capital to the owners who sold, so equity shrinks rather than an investment appearing.\n\n**As a $225,000 reduction of retained earnings.** Under the cost method, the purchase does not touch retained earnings. The whole cost is debited to treasury stock, which sits in equity as its own line.\n\n**As a $5,000 reduction of common stock.** This removes the shares at par, 5,000 × $1, as a retirement or the par value method would. Under the cost method, common stock still shows all the shares issued at par, and the shares bought back are carried at their full cost in their own account.\n\n**As a $225,000 deduction from equity.** This is the answer. The purchase is recorded at cost:\n\n```journal\nOct 1, Year 2\nDr. Treasury stock[ce] 225,000\nCr. Cash[a] 225,000\n```\n\nThe balance sheet then shows \"Treasury stock, at cost (5,000 shares)\" as a deduction, usually after the other components of equity. So total stockholders' equity falls by the full $225,000, the cash Bear paid out.",
       "followups": [
         "Where does the buyback appear in the statement of cash flows?",
         "Why does common stock still show 210,000 shares?",
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-00981.mcq-explain-choices": 3,
+    "MCQ-FAR-00981.mcq-explain-choices": 4,
     "MCQ-FAR-00981.mcq-concept": 3,
     "MCQ-FAR-00981.mcq-remember": 1
   }

@@ -3,13 +3,13 @@
   "hash": "26439aa124dd",
   "answers": [
     {
-      "id": "MCQ-FAR-01455.mcq-explain-choices.v3",
+      "id": "MCQ-FAR-01455.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is $13,000. A missed accrual counterbalances in the next year, but a missed depreciation entry stays in retained earnings until it is corrected or the asset is retired.\n\n**$0.** This treats both errors as counterbalancing. The wage error does reverse, because the January payment was charged to Year 2 expense. But nothing in Year 2's routine entries records the Year 1 depreciation, so that error remains.\n\n**$5,000.** This has the errors backward, keeping the wages and dropping the depreciation. The wages reached expense in Year 2 when they were paid, which undid Year 1's overstatement. The depreciation has no such second chance.\n\n**$8,000.** This is $13,000 - $5,000. It counts Year 2's $5,000 understatement of income from the wages but forgets that Year 1 income was overstated by the same $5,000. Over the two years the wage effects cancel, so the wages do not change retained earnings at all.\n\n**$13,000.** This is the answer. Retained earnings at December 31, Year 2, add up both years' income. The wage error adds $5,000 in Year 1 and takes it away in Year 2. The depreciation error adds $13,000 in Year 1, and nothing takes it away, because Year 2 depreciation was recorded correctly.\n\n| | Year 1 income | Year 2 income | Retained earnings, end of Year 2 |\n|---|---|---|---|\n| Missed wages | Overstated $5,000 | Understated $5,000 | Correct |\n| Missed depreciation | Overstated $13,000 | No effect | Overstated $13,000 |",
       "followups": [
-        "What is the effect on Grizzly's Year 2 net income?",
         "How is accumulated depreciation misstated at December 31, Year 2?",
-        "What if Grizzly had sold the machine during Year 2?"
+        "What if Grizzly had sold the machine during Year 2?",
+        "How would Grizzly correct the depreciation error if found in Year 3?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-FAR-01455.mcq-explain-choices": 3,
+    "MCQ-FAR-01455.mcq-explain-choices": 4,
     "MCQ-FAR-01455.mcq-concept": 3,
     "MCQ-FAR-01455.mcq-steps": 1
   }

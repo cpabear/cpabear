@@ -3,13 +3,13 @@
   "hash": "da44940c5368",
   "answers": [
     {
-      "id": "MCQ-AUD-00266.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00266.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the CFO's travel expenses are reimbursed without anyone reviewing them. Inadequate oversight of senior management's expenditures, such as travel and other reimbursements, is one of the control weaknesses that give an opportunity to misappropriate assets.\n\n**A cashier at one of Bear's stores is known to have large gambling debts.** Personal debts create a pressure, a reason to steal. They do not give the cashier a way to do it.\n\n**The CFO's travel expenses are reimbursed without anyone reviewing them.** This is the answer. With no review, the CFO could charge personal costs to Bear and be reimbursed without anyone noticing. That is weak control over assets, the second source of opportunity for misappropriation after the assets themselves.\n\n**A warehouse clerk often complains that Bear underpays its hourly staff.** A belief that the company underpays its staff is a rationalization, the attitude side of the fraud triangle, not an opportunity.\n\n**Customers mail their payments to a bank lockbox rather than to Bear's office.** A bank lockbox keeps customer payments away from employees. It is a control that reduces the opportunity to steal receipts rather than creating one.\n\nThe choices cover the whole fraud triangle: a pressure (the gambling debts), a rationalization (the complaints about pay), an opportunity (the unreviewed reimbursements), and a control that removes an opportunity (the lockbox).",
       "followups": [
         "What procedure responds to unreviewed executive expenses?",
         "What other control weaknesses create an opportunity for theft?",
-        "Why does a lockbox reduce the risk of theft?"
+        "Must the auditor see all three conditions to identify a fraud risk?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00266.mcq-explain-choices": 3,
+    "MCQ-AUD-00266.mcq-explain-choices": 4,
     "MCQ-AUD-00266.mcq-concept": 3,
     "MCQ-AUD-00266.mcq-remember": 1
   }

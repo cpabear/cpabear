@@ -3,13 +3,13 @@
   "hash": "6d75e5ca04f9",
   "answers": [
     {
-      "id": "MCQ-AUD-01551.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-01551.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that Honeycomb may use Timberline's tests as far as Timberline's competence and objectivity allow. In an integrated audit, AS 2201 widens the circle of people whose work the auditor may use to include third parties working under the direction of management or the audit committee.\n\n**May use them, as far as competence and objectivity allow.** This is the answer. Honeycomb assesses Timberline's competence and objectivity, and the higher both are, the more of the work it may use. Purchasing is routine, so the lower risk also allows more use.\n\n**May not use them, since only internal auditors' work may be used.** This applies the narrower circle of a financial statement audit, where AU-C 610 deals with the internal audit function. AS 2201 adds other company personnel and third parties.\n\n**May not use them, since Timberline works under management's direction.** AS 2201 names third parties working under the direction of management or the audit committee. Being hired by management is not a bar; Honeycomb assesses Timberline's competence and objectivity as it would anyone else's.\n\n**May use them without assessing Timberline.** Being outside Kodiak does not establish competence or objectivity. Honeycomb assesses both first, and it does not use the work of people with a low degree of either, however strong the other quality is.\n\nTwo qualities and one more factor decide the extent of use: competence, objectivity, and the risk associated with the control. As the risk rises, Honeycomb does more of the work on that control itself.",
       "followups": [
         "What if the purchasing manager tested her own controls?",
-        "How does a control's risk change how much work is used?",
-        "Could a firm hired by the audit committee be used too?"
+        "What does Honeycomb look at to judge Timberline's objectivity?",
+        "Does Honeycomb's report mention that it used Timberline's tests?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-01551.mcq-explain-choices": 3,
+    "MCQ-AUD-01551.mcq-explain-choices": 4,
     "MCQ-AUD-01551.mcq-concept": 3
   }
 }

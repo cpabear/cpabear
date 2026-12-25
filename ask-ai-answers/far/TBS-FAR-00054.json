@@ -3,45 +3,45 @@
   "hash": "2ba75ff7ecb4",
   "answers": [
     {
-      "id": "TBS-FAR-00054.tbs-concept.v2",
+      "id": "TBS-FAR-00054.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Inventory includes every good the company owns at year-end, wherever it sits, and excludes goods that belong to others.\n\n- **Shipping terms.** Under FOB shipping point, the buyer owns goods once they ship. Under FOB destination, the seller owns them until they arrive.\n- **Consignment.** The consignor owns the goods until the consignee sells them.\n- **Purchase commitments.** When the market price falls below a noncancelable contract price, the loss is recognized in that period, unless firm sales contracts protect the amounts to be realized.\n\nArdley starts from a physical count, so each item is judged by ownership and by whether the count included it. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
+      "text": "Goods belong in the inventory of the company that owns them, wherever they are. A physical count lists only what is in the building. It has to be corrected for goods the company owns somewhere else, and for goods in the building that belong to others.\n\n- **Goods in transit.** Under FOB shipping point, the buyer owns the goods once the carrier has them. Under FOB destination, the seller owns them until they arrive.\n- **Consignment.** The consignor keeps title until the consignee sells the goods to a customer. The consignee never counts them as its own.\n- **Cost.** The cost of inventory includes freight to bring the goods to where they will be sold. Selling prices and commissions stay out.\n- **Cost of goods sold.** In a periodic system, it is beginning inventory plus net purchases less ending inventory. Purchases therefore need the same ownership test, or the error goes straight into income.\n- **Purchase commitments.** Suppose the market price falls below the price in a noncancelable contract. The buyer cannot escape the loss, so it recognizes the loss in the period of the decline. There is no loss on goods covered by a firm sales contract whose price recovers the contract price and the remaining costs. That protection reaches only the goods the sales contract covers.\n\nFor each item in Ardley's count, ask two separate questions: who owned it on December 31, and was it counted? An item changes the count only when the two answers disagree. For the Marchetti contract, separate the tile already promised to a buyer from the rest. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
       "followups": [
-        "How does a periodic system compute cost of goods sold?",
-        "Which freight costs belong in inventory?",
-        "What entry records a purchase commitment loss?"
+        "When does a bill-and-hold sale leave the seller's inventory?",
+        "Who reports goods sold under an agreement to buy them back?",
+        "How does an ending inventory error affect the next year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00054.tbs-steps.v1",
+      "id": "TBS-FAR-00054.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Pavia tile (B2).** The Consignment Arrangements show Pavia keeps title, so remove the counted bay 13 tile: -$41,600.\n2. **Lakeshore boxes (B3).** Ardley still owns 500 - 180 = 320 boxes. Delivery freight adds $1,500 ÷ 500 = $3 to each box's $52 cost: 320 × $55 = $17,600.\n3. **Suppliers' shipments (B4, B5).** Durango shipped FOB shipping point in December, so add $36,800. Ostrava's FOB destination goods arrived in January, so enter 0.\n4. **Customers' shipments (B6, B7).** Fairmont's FOB destination goods were still Ardley's at year-end and not counted, so add $27,400. Kittredge owned its goods once shipped, so enter 0.\n5. **Inventory (B8).** Start from the count of goods on hand, then apply each adjustment above to it: $684,300 - $41,600 + $17,600 + $36,800 + $27,400 = $724,500.\n6. **Cost of goods sold (B9).** First correct purchases by adding Durango and removing Ostrava: $4,215,600 + $36,800 - $18,900 = $4,233,500. Then $702,000 + $4,233,500 - $724,500 = $4,211,000.\n7. **Year-end entry (entry 1).** The Brightline contract protects 10,000 square feet, because its $9.40 price exceeds the $6.50 cost plus $0.60. The loss on the other square feet uses the December 31 price: 30,000 × ($6.50 - $5.60) = $27,000. Debit Loss on purchase commitment and credit Estimated liability on purchase commitment.\n8. **Delivery (entry 2).** Protected tile enters inventory at contract price, $65,000. The rest enters at market, 30,000 × $5.40 = $162,000. The further price drop on unprotected tile, $6,000, is a Year 3 loss.\n\n```journal\nDr. Inventory[a] 227,000\nDr. Estimated liability on purchase commitment[l] 27,000\nDr. Loss on purchase commitment[lo] 6,000\nCr. Cash[a] 260,000\n```",
+      "text": "1. **Pavia tile (B2).** Under the consignment agreement, title stays with Pavia until Ardley sells the tile. The 1,600 cartons × $26 = $41,600 in bay 13 were counted, so take them out: **-41,600**.\n2. **Lakeshore boxes (B3).** Ardley still owns 500 - 180 = 320 boxes, which were not in the count. Freight to the place of sale adds $1,500 ÷ 500 = $3 to each $52 box: 320 × $55 = **17,600**.\n3. **Durango (B4).** The terms were FOB shipping point, so the goods were Ardley's from December 28. They had not arrived to be counted: **36,800**.\n4. **Ostrava (B5).** The terms were FOB destination and the goods arrived on January 3, so they were not Ardley's and were not counted: **0**. Recording the purchase on December 30 was wrong, but that is an error in purchases.\n5. **Fairmont (B6).** The terms were FOB destination, so the goods stayed Ardley's until January 2. They had left before the count, so add their cost, not the selling price: **27,400**.\n6. **Kittredge (B7).** The terms were FOB shipping point, so the customer owned the goods on December 31. They were rightly left out: **0**.\n7. **Inventory (B8).** $684,300 - $41,600 + $17,600 + $36,800 + $27,400 = **724,500**.\n8. **Cost of goods sold (B9).** Correct purchases first by adding Durango and removing Ostrava: $4,215,600 + $36,800 - $18,900 = $4,233,500. Then $702,000 + $4,233,500 - $724,500 = **4,211,000**. Uncorrected purchases would give $4,193,100.\n9. **Year-end entry (entry 1).** Brightline will pay $9.40 a square foot, more than the $6.50 contract price plus $0.60 of other costs, so its 10,000 square feet are protected. The other 30,000 lose $6.50 - $5.60 = $0.90 each at the December 31 price, or $27,000. The February price reflects a decline in Year 3:\n\n```journal\nDr. Loss on purchase commitment[lo] 27,000\nCr. Estimated liability on purchase commitment[l] 27,000\n```\n\n10. **Delivery (entry 2).** Ardley pays 40,000 × $6.50 = $260,000. The protected tile goes into inventory at the contract price, 10,000 × $6.50 = $65,000, and the rest at market, 30,000 × $5.40 = $162,000. The total is $227,000. The liability absorbs $27,000. The further decline, 30,000 × ($5.60 - $5.40) = $6,000, is a Year 3 loss:\n\n```journal\nDr. Inventory[a] 227,000\nDr. Estimated liability on purchase commitment[l] 27,000\nDr. Loss on purchase commitment[lo] 6,000\nCr. Cash[a] 260,000\n```",
       "followups": [
-        "Why is the February price not used at year-end?",
-        "Why does the Ostrava purchase need correcting?",
-        "What if the sales contract covered all the tile?"
+        "What if the Brightline contract covered all 40,000 square feet?",
+        "What correcting entry does the Ostrava purchase need?",
+        "What if the Pavia tile had stayed in the count?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00054.tbs-exhibits.v1",
+      "id": "TBS-FAR-00054.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Physical Count and Ledger Data.** Start the first table from the count total. Note when the count was taken and what it left out. The ledger's beginning inventory and purchases are for cost of goods sold.\n\n**Shipments in Transit.** For each shipment, check the terms against the ship and arrival dates to decide who owned the goods at year-end. Also check when Ardley recorded it, which can affect purchases.\n\n**Consignment Arrangements.** This is for the Pavia and Lakeshore rows. Decide who holds title, how many boxes remain, and which costs, including freight, belong to them. The commission rates change no answer.\n\n**Memo on Purchase Commitment.** Use it for both entries. Compare the contract price with the prices on each date. Check which square feet the Brightline sale covers, and whether its price covers cost and other costs.",
+      "text": "**Physical Count and Ledger Data.** This is the starting point for reported inventory and cost of goods sold.\n\n- **The count.** Your adjustments are added to or taken from the $684,300 total. Only bay 13 needs a closer look, so the other locations change no answer on their own.\n- **The note under the table.** It says when the count was taken and what it left out. For each item, ask whether it is already in the total before you add or remove anything.\n- **The ledger.** Beginning inventory and purchases are for cost of goods sold. The purchases figure has not been adjusted, so test it against the shipments first.\n\n**Shipments in Transit.** This is for four rows and for the check on purchases.\n\n- **The terms and the two dates.** The terms tell you which date title passes on, shipment or arrival. Compare that date with December 31.\n- **The other party.** Two are suppliers and two are customers, so think about which side Ardley is on each time.\n- **Cost.** Use the cost column. The selling prices change no answer.\n- **Recorded by Ardley.** For the two purchases, compare the date recorded with the date Ardley became the owner. A mismatch affects purchases, not the count.\n\n**Consignment Arrangements.** This is for the Pavia and Lakeshore rows.\n\n- **Pavia.** Find who holds title, then check whether the tile is in the count. The cartons and the price let you prove the amount in bay 13.\n- **Lakeshore.** Work out how many boxes are unsold and who owns them. Then decide what one box cost, and whether the freight belongs in that cost.\n- **The commission rates.** They change no answer.\n\n**Memo on Purchase Commitment.** This is for both entries.\n\n- **The price table.** Decide which date measures the loss at year-end. For the delivery entry, use the market price given in the task.\n- **The Brightline contract.** Note how many square feet it covers. Then test whether its price recovers the contract price and the $0.60 of other costs, and treat that tile apart from the rest.\n- **The issue date of the statements.** Decide whether a price that changed after year-end belongs in Year 2.",
       "followups": [
-        "Who owns consigned goods?",
-        "What does FOB shipping point mean?",
-        "What makes a purchase commitment noncancelable?"
+        "Why must the contract be noncancelable to cause a loss?",
+        "Which costs are never added to inventory?",
+        "How is shrinkage found in a count recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00054.tbs-concept": 2,
-    "TBS-FAR-00054.tbs-steps": 1,
-    "TBS-FAR-00054.tbs-exhibits": 1
+    "TBS-FAR-00054.tbs-concept": 3,
+    "TBS-FAR-00054.tbs-steps": 2,
+    "TBS-FAR-00054.tbs-exhibits": 2
   }
 }

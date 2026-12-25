@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00641.mcq-concept.v3",
+      "id": "MCQ-ISC-00641.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests why written representations are dated as of the service auditor's report date.\n\nThe idea: the representation letter is management's last word before the report goes out. It confirms that management has told the service auditor everything relevant, including what it has learned since the period ended. For that confirmation to be complete, it has to be given as of the day the service auditor's work ends.\n\nThe rule: the service auditor must obtain written representations from service organization management in every SOC 1® and SOC 2® engagement, usually in a representation letter, dated as of the date of the service auditor's report. Typical representations confirm that management:\n\n- reaffirms its assertion about the description and the controls;\n- accepts responsibility for the description, the assertion, and selecting the criteria;\n- has provided all relevant information and the access agreed to;\n- has disclosed known deviations, design deficiencies, instances of fraud or noncompliance, and, in SOC 2®, system incidents; and\n- has disclosed events after the period, up to the report date, that could significantly affect its assertion.\n\nApplied to Polar:\n\n| Date | Milestone | Reaches the report date? |\n|---|---|---|\n| December 31, Year 1 | Period ends | No |\n| February 10, Year 2 | Assertion delivered | No |\n| February 20, Year 2 | Testing finished | No |\n| March 3, Year 2 | Report dated | Yes |\n\nOnly March 3, Year 2, lets the last representation, about events after the period, run right up to the report. See [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations).",
       "followups": [
         "Is an oral representation ever acceptable?",
-        "Which representations apply only in SOC 2® engagements?",
-        "Does a Type 1 letter follow the same dating rule?"
+        "What happens if Polar's management refuses to sign the letter?",
+        "Who at Polar should sign the representation letter?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-ISC-00641.mcq-explain-choices": 3,
-    "MCQ-ISC-00641.mcq-concept": 3,
+    "MCQ-ISC-00641.mcq-concept": 4,
     "MCQ-ISC-00641.mcq-remember": 1
   }
 }

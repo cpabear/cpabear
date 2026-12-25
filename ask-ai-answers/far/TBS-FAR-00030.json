@@ -3,45 +3,45 @@
   "hash": "2ff8dfe9fa1a",
   "answers": [
     {
-      "id": "TBS-FAR-00030.tbs-concept.v2",
+      "id": "TBS-FAR-00030.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A debt security's classification decides where changes in its value go: net income, other comprehensive income (OCI), or nowhere.\n\n- **Trading.** Fair value changes go to net income.\n- **Held-to-maturity.** Carry at amortized cost less an allowance for expected credit losses. Changes in that allowance hit net income.\n- **Available-for-sale.** Unrealized changes go to OCI. A sale recycles the gain or loss into net income. A credit loss goes to net income, but never more than the shortfall, the amount by which fair value is below amortized cost.\n- **Intent to sell.** If you intend to sell, or more likely than not must sell, before recovery, the whole shortfall goes to net income.\n\nHere, apply the rule for each security's class. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
+      "text": "A debt security is classified by why the company holds it, and the class decides where a change in value goes: net income, other comprehensive income (OCI), or nowhere.\n\n- **Trading.** These are bought to profit from short-term price changes, so every change in fair value goes to net income.\n- **Held-to-maturity.** The company intends to hold these until they are repaid and is able to, so price changes along the way are not recognized. They are carried at amortized cost less an allowance for lifetime expected credit losses. Only a change in that allowance reaches net income.\n- **Available-for-sale.** These fall in between. They are reported at fair value, but unrealized changes go to OCI and build up in equity.\n- **Credit losses on available-for-sale debt.** The credit loss is amortized cost less the present value of the cash flows the company expects to collect. It goes to net income through an allowance, and it cannot exceed the amount by which fair value is below amortized cost. The rest of the decline goes to OCI.\n- **Intent to sell.** If the company intends to sell, or more likely than not will have to sell, before it recovers amortized cost, the whole shortfall goes to net income, whatever caused it.\n- **Reclassification.** When a gain or loss held in OCI reaches net income, it is taken out of OCI, so that it is not counted twice.\n\nFor each of Pelham's securities, read the class first. Then look for what caused the decline, what the board or management intends, and what was already in equity when the year began. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
       "followups": [
-        "What is a reclassification adjustment?",
-        "How is an AFS credit loss measured?",
-        "Why are HTM bonds not remeasured to fair value?"
+        "What happens when a bond moves from available-for-sale to trading?",
+        "How does a discount affect the unrealized gain on a bond?",
+        "Why can one sale taint a held-to-maturity portfolio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00030.tbs-steps.v2",
+      "id": "TBS-FAR-00030.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Corbin (B2, C2).** These are trading notes, so the whole change in fair value during Year 2 goes to net income: $297,000 - $306,000 = -$9,000. Nothing goes to OCI, so enter 0.\n2. **Harwell (B3, C3).** Net income gets the realized gain, $204,000 - $200,000 = $4,000. In OCI, first record the $3,000 drop in value from $207,000 to the $204,000 sale price. Then reclassify the $4,000 realized gain out, so it is not counted twice. OCI is -$7,000.\n3. **Dunmore (B4, C4).** Pelham does not intend to sell and will probably not have to, so split the decline of $400,000 - $352,000 = $48,000. The credit loss is amortized cost less the present value of the cash flows expected, $400,000 - $382,000 = $18,000, in net income: -18,000. The remaining $30,000 goes to OCI: -30,000.\n4. **Keller (B5, C5).** The allowance rises from $1,500 to $2,500, so net income is -1,000. Held-to-maturity fair value changes are not recorded, so OCI is 0.\n5. **Eastvale (B6, C6).** The board intends to sell, so the full $9,000 shortfall, $150,000 - $141,000, goes to net income. OCI first takes the year's holding loss, $147,000 - $141,000 = $6,000. Then the $9,000 moved to net income is added back, so OCI is a positive $3,000.",
+      "text": "1. **Corbin (B2 and C2).** The register classifies these as trading, so the whole Year 2 change goes to net income: $297,000 - $306,000 = **-9,000**. Measuring from the $300,000 cost would give -$3,000, but the Year 1 gain of $6,000 was already recognized last year. OCI is **0**.\n2. **Harwell (B3 and C3).** The treasurer's memo says that these available-for-sale bonds were sold for $204,000. The realized gain is proceeds less amortized cost: $204,000 - $200,000 = **4,000** in net income. OCI has two parts. Fair value fell from $207,000 to $204,000 before the sale, a $3,000 loss. Then the $4,000 gain now in net income is reclassified out. The total is -$3,000 - $4,000 = **-7,000**, which clears the $7,000 gain recorded in OCI in Year 1.\n3. **Dunmore (B4 and C4).** Pelham does not intend to sell and probably will not have to, so the decline is split. The whole decline is $400,000 - $352,000 = $48,000. The credit loss is $400,000 - $382,000 = $18,000, which is under the $48,000 limit, so net income takes **-18,000**. The rest comes from interest rates: $48,000 - $18,000 = $30,000, so OCI takes **-30,000**.\n4. **Keller (B5 and C5).** Held-to-maturity bonds stay at amortized cost less an allowance. The allowance rises from $1,500 to $2,500, so credit loss expense is $1,000: **-1,000**. The $2,500 is the balance, not the year's expense. The fall in fair value is not recognized, so OCI is **0**.\n5. **Eastvale (B6 and C6).** In December, the board approved a sale before amortized cost can be recovered. It no longer matters that interest rates caused the decline. The whole shortfall goes to net income: $141,000 - $150,000 = **-9,000**. In OCI, the Year 2 decline is $141,000 - $147,000 = -$6,000, and the $9,000 now in net income is reclassified out: -$6,000 + $9,000 = **3,000**. That clears the $3,000 loss recorded in OCI in Year 1.\n6. **Check.** For a security carried at fair value, the two columns together equal its change in value for the year. Harwell: $4,000 - $7,000 = -$3,000. Dunmore: -$18,000 - $30,000 = -$48,000. Eastvale: -$9,000 + $3,000 = -$6,000.",
       "followups": [
-        "How much AOCI remains for Eastvale at year-end?",
         "What if Pelham had intended to sell the Dunmore bonds?",
-        "What limits an AFS credit loss?"
+        "What if Dunmore's expected cash flows were worth only $340,000?",
+        "What is Eastvale's amortized cost after the write-down?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00030.tbs-exhibits.v1",
+      "id": "TBS-FAR-00030.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Investment Register.** For each security, take its classification first, then its amortized cost and its two year-end fair values. The acquisition dates tell you which had a prior-year unrealized amount. You can skip the interest received, since the task excludes interest income.\n\n**Memo from Treasurer.** Use the sale price and date for Harwell. For Dunmore, Keller, and Eastvale, separate the causes of the decline, and check any credit loss estimates and plans to sell. The note on Corbin confirms how it is held.",
+      "text": "**Investment Register.** This gives the class and the amounts for each security.\n\n- **Classification.** Read it first. It decides whether a change in fair value is recognized, and in which column of the task.\n- **Amortized cost.** Every security was bought at par, so there is no discount or premium to amortize. For available-for-sale securities, compare this amount with the sale price, the fair value, or the expected cash flows.\n- **The two fair value columns.** The difference between them is the change in Year 2. For an available-for-sale security held since Year 1, the first column less amortized cost also shows what was in equity when the year began.\n- **Acquisition dates.** They tell you which securities have such an opening balance and which do not.\n- **Interest received.** It changes no answer, because the task leaves out interest income.\n\n**Memo from Treasurer.** This gives the events and the intentions that the register does not show.\n\n- **Harwell.** Compare the sale price with two amounts, amortized cost and the last fair value. Decide which comparison is for net income and which is for OCI.\n- **Dunmore.** The sentence about intent tells you whether the decline may be split. The present value of expected cash flows tells you how.\n- **Keller.** The memo gives a reason for the lower fair value and two allowance balances. Decide which of these counts for a bond in this class, and whether you need the balance or the change.\n- **Eastvale.** Two facts point in different directions: what caused the decline, and what the board approved in December. Decide which one governs.\n- **Corbin.** This only confirms how the notes are held.",
       "followups": [
-        "What are the three classes of debt securities?",
-        "Where do unrealized gains on AFS securities go?",
-        "When does intent to sell matter?"
+        "What is accumulated other comprehensive income?",
+        "When is an available-for-sale credit loss allowance reduced?",
+        "What must be true to classify a bond as held-to-maturity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00030.tbs-concept": 2,
-    "TBS-FAR-00030.tbs-steps": 2,
-    "TBS-FAR-00030.tbs-exhibits": 1
+    "TBS-FAR-00030.tbs-concept": 3,
+    "TBS-FAR-00030.tbs-steps": 3,
+    "TBS-FAR-00030.tbs-exhibits": 2
   }
 }

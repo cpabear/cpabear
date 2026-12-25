@@ -3,13 +3,13 @@
   "hash": "390811d053f9",
   "answers": [
     {
-      "id": "MCQ-ISC-00354.mcq-explain-choices.v3",
+      "id": "MCQ-ISC-00354.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is storage limitation. Sun Bear keeps identifiable records long after the purpose for collecting them ended, and storage limitation allows personal data to be kept in identifiable form only as long as the purpose needs.\n\n**Accuracy.** Accuracy requires keeping data correct and up to date, and correcting or erasing inaccurate data without delay. Nothing suggests the old records are wrong. The problem is that they still exist at all.\n\n**Data minimization.** Data minimization limits how much data is collected and processed: only what is adequate, relevant, and limited to what the purpose needs. Sun Bear collected names, email addresses, and purchase histories to fill orders, which fits that purpose. The issue is not how much it collected but how long it kept it.\n\n**Purpose limitation.** Purpose limitation forbids using data in ways incompatible with the purpose it was collected for. Sun Bear is not using the old records for marketing or anything new; it is simply keeping them.\n\n**Storage limitation.** This is the answer. The purpose, filling orders, ended when the customers closed their accounts five years ago. Sun Bear has no further use for the records and no law requires it to keep them, so it should have deleted or anonymized them.\n\nThe encryption is there to distract. Encryption serves the integrity and confidentiality principle, but protecting data well does not cure keeping it too long.",
       "followups": [
         "What if Irish tax law required keeping the invoices?",
         "Would removing the names solve the problem?",
-        "Which principle does encrypting the records satisfy?"
+        "Which GDPR right would let a former customer demand deletion?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-ISC-00354.mcq-explain-choices": 3,
+    "MCQ-ISC-00354.mcq-explain-choices": 4,
     "MCQ-ISC-00354.mcq-concept": 3,
     "MCQ-ISC-00354.mcq-remember": 1
   }

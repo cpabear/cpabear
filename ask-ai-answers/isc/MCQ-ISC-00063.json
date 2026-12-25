@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-ISC-00063.mcq-concept.v3",
+      "id": "MCQ-ISC-00063.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests the three ways to keep a live copy of data, and what each one costs.\n\nAll three copy data to a second disk or system, so operations can continue, or resume quickly, if the primary fails. They differ in when the copy is made:\n\n| Technique | When the copy is made | Effect |\n|---|---|---|\n| Mirroring | At the same moment: every write goes to both copies | Near-instant failover, essentially no data loss |\n| Synchronous replication | Before the transaction completes: the secondary confirms each change | No data loss, but every transaction waits, so it suits shorter distances |\n| Asynchronous replication | Shortly after the change, without waiting | Fast and suits long distances, but the latest changes can be lost if the primary fails |\n\nThe trade-off is wait or risk. Synchronous replication waits for the distant site and loses nothing; asynchronous replication does not wait and accepts a small window of loss.\n\nKodiak's facts fit the third row: the secondary is 1,500 miles away, each change is sent shortly after it is saved, and transactions do not wait for confirmation. If the primary site lost power, the secondary could take over within minutes, missing only the orders saved in the moments before the outage. So the answer is asynchronous replication, with the latest changes at risk.\n\nAll three techniques copy mistakes too, which is why none replaces backups. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
       "followups": [
         "Can asynchronous replication meet a recovery point objective of zero?",
         "Why does distance matter for synchronous replication?",
-        "Why doesn't replication replace backups?"
+        "How does a recovery time objective differ from a recovery point objective?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-ISC-00063.mcq-explain-choices": 3,
-    "MCQ-ISC-00063.mcq-concept": 3,
+    "MCQ-ISC-00063.mcq-concept": 4,
     "MCQ-ISC-00063.mcq-remember": 1
   }
 }

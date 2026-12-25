@@ -3,13 +3,13 @@
   "hash": "46155836ae73",
   "answers": [
     {
-      "id": "MCQ-BAR-01090.mcq-explain-choices.v3",
+      "id": "MCQ-BAR-01090.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is \"Unassigned.\" The $1,000,000 meets neither the restricted nor the committed criteria for a stabilization amount, and GASB 54 does not let a failed stabilization amount fall back to assigned, so it stays in unassigned fund balance.\n\n**Restricted.** Restricted fund balance needs a constraint imposed by outside parties or by a constitution or enabling legislation. The stem rules all of those out. The council's own ordinance can be repealed by the council, so it cannot create a restriction.\n\n**Committed.** This is the tempting choice, because the council acted by ordinance, which is formal action of the highest level of decision-making authority. For a stabilization amount, though, formal action is not enough: the money must be usable only in specific circumstances that are not expected to occur routinely. This ordinance lets the council use it in any year budgeted revenues fall short of budgeted expenditures, and budget shortfalls can be expected to occur routinely.\n\n**Assigned.** GASB 54 sets a high bar for stabilization amounts and does not allow one that fails the committed criteria to be reported as assigned. In the general fund, it is unassigned.\n\n**Unassigned.** This is the answer. With no outside or legal restriction, and no non-routine condition for its use, the $1,000,000 remains part of unassigned fund balance. The city still discloses the arrangement in its notes: the authority that set it up, the requirements for additions, the conditions for spending, and the balance if the statements do not show it.",
       "followups": [
-        "What condition would make this set-aside committed?",
         "Why can't a stabilization amount be assigned?",
-        "How does a minimum fund balance policy differ from this?"
+        "How does a minimum fund balance policy differ from this?",
+        "Which fund balances would Bear City report as nonspendable?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-01090.mcq-explain-choices": 3,
+    "MCQ-BAR-01090.mcq-explain-choices": 4,
     "MCQ-BAR-01090.mcq-concept": 3,
     "MCQ-BAR-01090.mcq-remember": 1
   }

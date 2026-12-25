@@ -3,45 +3,45 @@
   "hash": "437b688d4940",
   "answers": [
     {
-      "id": "TBS-FAR-00020.tbs-concept.v2",
+      "id": "TBS-FAR-00020.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A ratio or variance means something only once you see which amounts drive it.\n\n- **Liquidity.** The current ratio uses all current assets. The quick ratio keeps only cash, marketable securities, and net receivables, so inventory growth does not help it.\n- **Averages.** A ratio comparing income statement and balance sheet figures uses the average balance, as the task directs here.\n- **Coverage.** Times interest earned divides earnings before interest and taxes by interest expense.\n- **Variances.** More revenue or less cost than budget is favorable. A total cost can come in under budget just because fewer units were sold, so check the cost per unit too.\n\nThe board's questions turn on what sits behind each change. See [Quick Ratio (Acid-Test Ratio)](/far/specialized-reporting/financial-ratio-analysis#quick-ratio-acid-test-ratio).",
+      "text": "A ratio or a budget variance tells you that something changed. To say why, you go back to the amounts behind it.\n\n- **Liquidity ratios.** The current ratio and the quick ratio both divide by current liabilities, which include long-term debt due within a year. The current ratio counts every current asset. The quick ratio counts only cash, marketable securities, and net receivables, because inventory must be sold first and prepaid expenses are used up rather than turned into cash. A change in inventory therefore moves one ratio and not the other.\n- **Turnover.** Cost of goods sold covers a whole year, while inventory is a balance on one date. So inventory turnover divides cost of goods sold by average inventory, the opening and closing balances added and divided by two.\n- **Interest coverage.** Times interest earned divides earnings before interest and taxes by interest expense. The numerator comes before interest because it measures what is available to pay the interest.\n- **Variances.** A variance is favorable if it makes income higher than planned. Revenue and cost therefore read in opposite directions: more revenue than budget is favorable, and more cost is unfavorable.\n- **What sits behind a variance.** Favorable does not always mean good. A total cost depends on how many units were sold and on what each one cost, so divide by the units to see which of the two moved.\n\nThe board's two questions about Copperleaf need this last kind of work. Find the lines that changed most, then trace them into the ratio or the variance. See [Reading Variances with Care](/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care).",
       "followups": [
-        "Why can the current and quick ratios move apart?",
-        "Why use average inventory for turnover?",
-        "What does a low times interest earned ratio signal?"
+        "What does the cash ratio leave out?",
+        "Why can a very high current ratio be a bad sign?",
+        "How do I turn inventory turnover into days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00020.tbs-steps.v2",
+      "id": "TBS-FAR-00020.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Current and quick (first table, B2, B3).** The current ratio is current assets ÷ current liabilities: $680,000 ÷ $325,000 = 2.09. Quick assets are cash plus net receivables, $64,000 + $186,000 = $250,000, so the quick ratio is $250,000 ÷ $325,000 = 0.77.\n2. **Inventory turnover (B4).** Average inventory is ($412,000 + $298,000) ÷ 2 = $355,000. Divide cost of goods sold by it: $1,104,000 ÷ $355,000 = 3.11.\n3. **Interest coverage (B5).** Operating income is earnings before interest and taxes: $188,000 ÷ $40,000 = 4.70.\n4. **Sales and cost variances (second table, B2, B3).** Sales fell short, $1,840,000 - $2,000,000 = -$160,000. Cost came in under budget, so it is favorable: $1,200,000 - $1,104,000 = $96,000.\n5. **Operating income (B4).** Actual income was below budget, so the variance is unfavorable: $188,000 - $280,000 = -$92,000.\n6. **Cost question (third table, B2).** Unit cost was $1,200,000 ÷ 50,000 = $24 in the budget and $1,104,000 ÷ 46,000 = $24 actual. The cost of each unit did not change, so choose Fewer units were sold than budgeted.\n7. **Liquidity question (B3).** The current ratio rose from 2.00 to 2.09 while the quick ratio fell from 0.88 to 0.77. Inventory rose by $412,000 - $298,000 = $114,000, and only the current ratio counts it. Choose Current ratio rose and quick ratio fell, as the growth was mostly inventory.",
+      "text": "1. **Current ratio (first table, B2).** From the Comparative Balance Sheets, divide total current assets by total current liabilities: $680,000 ÷ $325,000 = **2.09**. The $325,000 rightly includes the $45,000 of long-term debt due within a year.\n2. **Quick ratio (B3).** The CFO's email limits quick assets to cash and net receivables, since Copperleaf holds no marketable securities: $64,000 + $186,000 = $250,000. Then $250,000 ÷ $325,000 = **0.77**. Inventory and prepaid expenses stay out.\n3. **Inventory turnover (B4).** Average inventory is ($412,000 + $298,000) ÷ 2 = $355,000. Divide actual cost of goods sold by it: $1,104,000 ÷ $355,000 = **3.11**. Using ending inventory alone gives 2.68, which the CFO's instruction to use averages rules out.\n4. **Times interest earned (B5).** Operating income is earnings before interest and taxes here, because Copperleaf has no other income or expense: $188,000 ÷ $40,000 = **4.70**. Income before taxes, $148,000, would give 3.70, but interest has already been taken out of it.\n5. **Sales variance (second table, B2).** Actual less budget is $1,840,000 - $2,000,000 = **-$160,000**. Less revenue lowers income, so it is unfavorable and negative.\n6. **Cost of goods sold variance (B3).** Cost reads the other way. Actual cost was below budget, which raises income, so the variance is favorable and positive: $1,200,000 - $1,104,000 = **$96,000**.\n7. **Operating income variance (B4).** Actual less budget is $188,000 - $280,000 = **-$92,000**. The lines confirm it. Operating expenses were $548,000 - $520,000 = $28,000 over budget, and -$160,000 + $96,000 - $28,000 = -$92,000.\n8. **Why cost of goods sold was favorable (third table, B2).** Divide by the units sold. The cost per unit was $1,200,000 ÷ 50,000 = $24 in the budget and $1,104,000 ÷ 46,000 = $24 in fact, so suppliers did not charge less. The variance is all volume: 4,000 fewer units × $24 = $96,000. Choose **Fewer units were sold than budgeted**. Selling prices ($40 a unit) and the gross profit percentage (40%) also matched the budget, which rules out the other two choices.\n9. **How liquidity changed (B3).** Compare with the Year 1 ratios in the CFO's email. The current ratio rose from 2.00 to 2.09, and the quick ratio fell from 0.88 to 0.77. Current assets grew by $120,000, and $114,000 of that was inventory. Meanwhile cash fell by $28,000 and current liabilities grew by $45,000. Choose **Current ratio rose and quick ratio fell, as the growth was mostly inventory**.",
       "followups": [
-        "How do operating expenses affect the operating income variance?",
-        "Did the gross profit percentage change?",
-        "What would turnover be using ending inventory?"
+        "How many days does Copperleaf hold its inventory?",
+        "What would the cash ratio show for Copperleaf?",
+        "How would paying suppliers change the current ratio?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-FAR-00020.tbs-exhibits.v1",
+      "id": "TBS-FAR-00020.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Comparative Balance Sheets.** Use the Year 2 current assets and current liabilities for the two liquidity ratios, and both years of inventory for turnover. Compare which current asset lines moved most for the liquidity question.\n\n**Budget and Actual Results.** These give the variances, cost of goods sold for turnover, and the figures for interest coverage. Watch whether each line is revenue or cost when you sign it. Use units sold to work out cost per unit for the board's cost question. Dividends and income taxes are not needed.\n\n**Email from CFO.** It gives last year's two ratios for comparison, defines quick assets, and says to use average balances. It also states the board's two questions. The new camping line's launch date changes no answer.",
+      "text": "**Comparative Balance Sheets.** This supplies both liquidity ratios, the inventory balances for turnover, and the evidence for the board's liquidity question.\n\n- **Current assets.** Decide which lines count in each ratio. One ratio takes them all, and the other takes only some.\n- **Current liabilities.** The same total goes under both ratios. Check that it holds everything due within a year, including the current portion of long-term debt.\n- **Inventory, both years.** Turnover needs more than the closing balance.\n- **The change in each line.** Subtract Year 1 from Year 2 line by line and see which current asset moved most, and in which direction the others went.\n- **Property, long-term debt, and equity.** These change no answer.\n\n**Budget and Actual Results.** This supplies the three variances, the cost question, and the income figures for two ratios.\n\n- **Budget and actual columns.** Find each difference, then set its sign by asking whether it makes income higher or lower than planned. Revenue and cost do not work the same way.\n- **Units sold.** Divide sales and cost of goods sold by the units in each column. Comparing the amounts per unit tells you what lies behind the cost variance.\n- **Actual cost of goods sold.** This also goes into inventory turnover.\n- **Operating income down to net income.** Interest coverage needs one of these lines over interest expense. Pick the one measured before both interest and taxes.\n- **The dividends.** They change no answer.\n\n**Email from CFO.** This sets the rules and gives the comparison.\n\n- **Year 1 ratios.** Set your two Year 2 ratios beside them to see which way each one moved.\n- **Definitions.** The email says what counts as a quick asset and when to use average balances.\n- **The board's questions.** They name what the last part of the task explains. The remark about inventory tells you which line to look at first. The month of the launch changes no answer.",
       "followups": [
-        "How is times interest earned computed?",
-        "Which assets count as quick assets?",
-        "How is a variance labeled favorable or unfavorable?"
+        "Which ratios use ending rather than average balances?",
+        "What can make a budget variance misleading?",
+        "What does days sales outstanding measure?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-FAR-00020.tbs-concept": 2,
-    "TBS-FAR-00020.tbs-steps": 2,
-    "TBS-FAR-00020.tbs-exhibits": 1
+    "TBS-FAR-00020.tbs-concept": 3,
+    "TBS-FAR-00020.tbs-steps": 3,
+    "TBS-FAR-00020.tbs-exhibits": 2
   }
 }

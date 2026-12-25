@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-TCP-00983.mcq-concept.v3",
+      "id": "MCQ-TCP-00983.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "The question tests the order of stock basis adjustments when a loss from an earlier year is waiting to be used. Basis cannot go below zero, so the order decides which items get the basis that is available.\n\nThe rule: each year, stock basis is adjusted in this order:\n\n1. contributions and all income items, including tax-exempt income (increase);\n2. distributions that are not dividends (decrease);\n3. nondeductible expenses that are not capital expenditures (decrease);\n4. losses and deductions (decrease).\n\nA loss that exceeds basis is suspended and carries forward indefinitely. In the next year it is treated as a loss of that year, so it enters at step 4. Suspended losses are personal to the shareholder and do not pass to a buyer of the stock.\n\nApplied to Sam: step 1 raises basis from zero by $4,000 of ordinary income and $1,000 of tax-exempt interest, to $5,000. Step 2 takes out the $3,000 distribution, tax-free, leaving $2,000. Grizzly has no nondeductible expenses, so step 4 comes next: the $8,000 carried loss can use only the $2,000 left. Sam deducts $2,000, his basis ends at zero, and $6,000 carries to 2027. Putting distributions before losses is what keeps the distribution tax-free.\n\nSee [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
       "followups": [
-        "Where does a nondeductible penalty fit in the order?",
         "How does a charitable gift of property reduce basis?",
-        "Can debt basis absorb a suspended loss?"
+        "Can debt basis absorb a suspended loss?",
+        "What if Grizzly had distributed $7,000 instead?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-TCP-00983.mcq-explain-choices": 3,
-    "MCQ-TCP-00983.mcq-concept": 3,
+    "MCQ-TCP-00983.mcq-concept": 4,
     "MCQ-TCP-00983.mcq-steps": 3
   }
 }

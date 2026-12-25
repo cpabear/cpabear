@@ -3,13 +3,13 @@
   "hash": "729e684fc15c",
   "answers": [
     {
-      "id": "MCQ-BAR-00467.mcq-explain-choices.v4",
+      "id": "MCQ-BAR-00467.mcq-explain-choices.v5",
       "preset": "mcq-explain-choices",
       "text": "The answer is $100,000. Cub Outfitters was never integrated into the retail reporting unit, so the current carrying amount of the goodwill acquired with it, $600,000, goes with it in full, rather than a share of the unit's goodwill based on relative fair values. $3,200,000 - ($2,500,000 + $600,000) = $100,000.\n\n**($1,300,000).** This includes all of the unit's goodwill in the carrying amount sold: $3,200,000 - $2,500,000 - $2,000,000. Only goodwill that relates to the business sold goes with it. The other $1,400,000 belongs to the rest of the retail unit, which Panda keeps.\n\n**($100,000).** This applies the general relative fair value rule: 40% × $2,000,000 = $800,000 of goodwill, so $3,200,000 - $2,500,000 - $800,000. That rule assumes the goodwill benefits the whole unit. Cub Outfitters ran on its own, so the rest of the unit never realized the benefits of its goodwill, and the goodwill acquired with it follows it instead.\n\n**$100,000.** This is the answer: the $3,200,000 price less the $2,500,000 of identifiable net assets and the $600,000 of goodwill acquired with Cub Outfitters. Panda is a public business entity, so that goodwill was not amortized, and with no impairment recognized its current carrying amount is still $600,000.\n\n**$700,000.** This leaves goodwill out of the carrying amount disposed of: $3,200,000 - $2,500,000. When a business is sold from a reporting unit, goodwill is included in what is sold; only assets that are not a business leave the goodwill behind.\n\nThe 40% figure and the $3,000,000 Panda originally paid are there to distract: neither enters the computation once the never-integrated rule applies. The retail unit keeps $2,000,000 - $600,000 = $1,400,000 of goodwill.",
       "followups": [
-        "What if Panda had integrated Cub Outfitters into the unit?",
         "Why doesn't the original $3,000,000 price matter here?",
-        "Is the unit's remaining goodwill tested after the sale?"
+        "Is the unit's remaining goodwill tested after the sale?",
+        "What if Panda were a private company amortizing goodwill?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "MCQ-BAR-00467.mcq-explain-choices": 4,
+    "MCQ-BAR-00467.mcq-explain-choices": 5,
     "MCQ-BAR-00467.mcq-concept": 4,
     "MCQ-BAR-00467.mcq-steps": 4
   }

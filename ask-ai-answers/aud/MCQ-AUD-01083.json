@@ -15,13 +15,13 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01083.mcq-concept.v3",
+      "id": "MCQ-AUD-01083.mcq-concept.v4",
       "preset": "mcq-concept",
       "text": "This question tests what a nonissuer's auditor's report says about other information. Because readers might assume the auditor stands behind everything in the annual report, the report spells out who is responsible for the other information and how little the auditor did with it.\n\nWhen the auditor has obtained some or all of the other information by the report date, the report includes a separate section titled \"Other Information.\" It:\n\n- states that management is responsible for the other information;\n- identifies the other information obtained before the report date;\n- states that the opinion does not cover it and that the auditor does not express an opinion or any form of assurance on it;\n- describes the auditor's responsibility to read it and consider whether it is materially inconsistent with the financial statements or otherwise appears to be materially misstated; and\n- states that the auditor must describe any uncorrected material misstatement of it, and describes one if it exists.\n\nHoneycomb & Hollow obtained Bear's letter to shareholders and selected financial data before the report date and found no misstatement. So its section names those documents, states management's responsibility, and disclaims any assurance, with no misstatement described. Limited assurance, \"fairly stated,\" and an audit of the other information all claim more than the auditor did. See [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
       "followups": [
-        "Which other information does the section identify?",
         "When is the Other Information section left out?",
-        "How does the section describe the auditor's responsibility?"
+        "Must an issuer's audit report have an Other Information section?",
+        "Is a press release part of Bear's other information?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -29,7 +29,7 @@
   ],
   "versions": {
     "MCQ-AUD-01083.mcq-explain-choices": 3,
-    "MCQ-AUD-01083.mcq-concept": 3,
+    "MCQ-AUD-01083.mcq-concept": 4,
     "MCQ-AUD-01083.mcq-remember": 1
   }
 }

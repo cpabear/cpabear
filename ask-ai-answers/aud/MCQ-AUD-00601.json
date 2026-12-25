@@ -3,13 +3,13 @@
   "hash": "83e8a8aaf0f9",
   "answers": [
     {
-      "id": "MCQ-AUD-00601.mcq-explain-choices.v3",
+      "id": "MCQ-AUD-00601.mcq-explain-choices.v4",
       "preset": "mcq-explain-choices",
       "text": "The answer is that the report should state that another auditor audited the subsidiary, and give its size. When the group auditor makes reference, its report says that part of the group was audited by another auditor and gives the size of that part, in dollar amounts or percentages. The referred-to auditor is named only if it gives permission and its report is presented with the group auditor's report.\n\n**Name Birch & Burrow, because the firm has given its permission.** Permission is one of two conditions. A referred-to auditor is named only if it agrees and its report is presented with the group auditor's report, and here the second condition fails.\n\n**Not mention the subsidiary's audit, since the opinion is unmodified.** Silence fits a component auditor on the engagement team. Once the partner decides to make reference, the report must say that another auditor audited part of the group and give the size of that part.\n\n**Qualify the opinion on the portion audited by Birch & Burrow.** Making reference divides responsibility; it does not modify the opinion. The opinion on that part rests on the other auditor's report.\n\n**State that another auditor audited the subsidiary, and give its size.** This is the answer. The conditions for making reference are met, so the report refers to the other auditor's audit and gives the size of the subsidiary, without naming Birch & Burrow, whose report will not be presented.\n\nThe stem's detail that Birch & Burrow gave permission is the trap: it satisfies only half of the naming rule.",
       "followups": [
-        "How is the subsidiary's size shown in the report?",
         "What conditions must be met to make reference?",
-        "Does making reference change the type of opinion?"
+        "Where in the report does the reference to the other auditor go?",
+        "What if Birch & Burrow's opinion on the subsidiary were qualified?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
@@ -28,7 +28,7 @@
     }
   ],
   "versions": {
-    "MCQ-AUD-00601.mcq-explain-choices": 3,
+    "MCQ-AUD-00601.mcq-explain-choices": 4,
     "MCQ-AUD-00601.mcq-concept": 3,
     "MCQ-AUD-00601.mcq-remember": 1
   }
