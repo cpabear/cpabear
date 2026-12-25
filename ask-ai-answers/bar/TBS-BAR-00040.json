@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00040.tbs-steps.v1",
+      "id": "TBS-BAR-00040.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Inception (entry 1).** The Hedge Documentation shows a fair value of zero, and no cash changes hands at the start. There is nothing to record yet: No Entry Required.\n2. **Year 1 change (entry 2).** SOFR rose above the fixed rate, and the dealer quote shows a $92,971 asset. Debit Interest rate swap and credit Other comprehensive income for that change.\n3. **Year 2 change (entry 3).** Just before settlement the swap is worth $25,845, a fall of $67,126. Because this is a cash flow hedge, debit OCI and credit the swap.\n4. **Settlement (entry 4).** Ashgrove receives the 5% SOFR and pays 4% fixed: (5% - 4%) × $5,000,000 = $50,000. Debit Cash and credit Interest rate swap.\n5. **Reclassification (entry 5).** The hedged Year 2 interest has now reached earnings, so move the matching amount out of AOCI. Debit OCI and credit Interest expense for $50,000.\n6. **Interest expense (second table, B2).** The loan charges SOFR of 5% plus 1%, so interest is 6% × $5,000,000 = $300,000. The $50,000 reclassification reduces it to $250,000.\n7. **OCI and AOCI (B3, B4).** Year 2 OCI combines two decreases, $67,126 + $50,000 = $117,126, so enter -117,126. AOCI began Year 2 at $92,971 and ends at a $24,155 debit, so enter -24,155.\n\n```journal\nDr. Interest rate swap[a] 92,971\nCr. Other comprehensive income[oci] 92,971\n```\n\n```journal\nDr. Other comprehensive income[oci] 67,126\nCr. Interest rate swap[a] 67,126\n```\n\n```journal\nDr. Cash[a] 50,000\nCr. Interest rate swap[a] 50,000\n```\n\n```journal\nDr. Other comprehensive income[oci] 50,000\nCr. Interest expense[x] 50,000\n```",
+      "text": "1. **Inception (entry 1).** The Hedge Documentation shows a fair value of zero, and no cash changes hands at the start. There is nothing to record yet: No Entry Required.\n2. **Year 1 change (entry 2).** SOFR rose above the fixed rate, and the dealer quote shows a $92,971 asset. Debit Interest rate swap and credit Other comprehensive income for that change.\n3. **Year 2 change (entry 3).** Just before settlement the swap is worth $25,845, a fall of $67,126. Because this is a cash flow hedge, debit OCI and credit the swap.\n4. **Settlement (entry 4).** Ashgrove receives the 5% SOFR and pays 4% fixed: (5% - 4%) × $5,000,000 = $50,000. Debit Cash and credit Interest rate swap.\n5. **Reclassification (entry 5).** The hedged Year 2 interest has now reached earnings, so move the matching amount out of AOCI. Debit OCI and credit Interest expense for $50,000.\n6. **Interest expense (B2).** The loan charges SOFR of 5% plus 1%, so interest is 6% × $5,000,000 = $300,000. The $50,000 reclassification reduces it to $250,000.\n7. **OCI and AOCI (B3, B4).** Year 2 OCI combines two decreases, $67,126 + $50,000 = $117,126, so enter -117,126. AOCI began Year 2 at $92,971 and ends at a $24,155 debit, so enter -24,155.\n\n```journal\nDr. Interest rate swap[a] 92,971\nCr. Other comprehensive income[oci] 92,971\n```\n\n```journal\nDr. Other comprehensive income[oci] 67,126\nCr. Interest rate swap[a] 67,126\n```\n\n```journal\nDr. Cash[a] 50,000\nCr. Interest rate swap[a] 50,000\n```\n\n```journal\nDr. Other comprehensive income[oci] 50,000\nCr. Interest expense[x] 50,000\n```",
       "followups": [
         "Why is the swap a liability at the end of Year 2?",
         "Why is interest expense effectively 5%?",
         "When does the remaining AOCI reach earnings?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00040.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00040.tbs-concept": 1,
-    "TBS-BAR-00040.tbs-steps": 1,
+    "TBS-BAR-00040.tbs-steps": 2,
     "TBS-BAR-00040.tbs-exhibits": 1
   }
 }

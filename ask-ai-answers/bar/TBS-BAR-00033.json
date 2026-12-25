@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00033.tbs-steps.v1",
+      "id": "TBS-BAR-00033.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Transaction A (first table, B2).** The 5-year term is 20% of the 25-year life, and the payments are worth 32% of fair value. It is an operating lease, so the transfer is a sale.\n2. **Transaction B (B3).** The term is 20% of the life, and the payments are worth 21% of fair value. It is also an operating lease and a sale.\n3. **Transaction C (B4).** The leaseback covers all 6 remaining years, so it is a finance lease and not a sale.\n4. **Warehouse sale (entry 1).** Remove the $2,400,000 cost and $1,000,000 depreciation. Gain is $2,000,000 - $1,400,000 = $600,000. The liability and right-of-use asset are $150,000 × 4.212364 = $631,855.\n5. **Outlet sale (entry 2).** Measure the gain at fair value: $1,000,000 - $600,000 = $400,000. The lease liability is $60,000 × 3.465106 = $207,906. The $100,000 price shortfall is prepaid rent, so the right-of-use asset is $307,906.\n6. **Equipment (entry 3).** With no sale, debit Cash and credit Financial liability for $700,000.\n7. **First payment (entry 4).** Interest is $700,000 × 6% = $42,000. The remaining $100,355 of the $142,355 payment repays the liability.\n8. **Warehouse lease expense (second table, B2).** An operating lease with level rent has a straight-line cost of $150,000.\n9. **Warehouse liability (B3).** The liability grows by a year of interest at 6% and falls by the payment: $631,855 × 1.06 - $150,000 = $519,766.\n\n```journal\nDr. Cash[a] 2,000,000\nDr. Accumulated depreciation[ca] 1,000,000\nDr. Right-of-use asset[a] 631,855\nCr. Buildings[a] 2,400,000\nCr. Lease liability[l] 631,855\nCr. Gain on sale of assets[g] 600,000\n```\n\n```journal\nDr. Cash[a] 900,000\nDr. Accumulated depreciation[ca] 500,000\nDr. Right-of-use asset[a] 307,906\nCr. Buildings[a] 1,100,000\nCr. Lease liability[l] 207,906\nCr. Gain on sale of assets[g] 400,000\n```\n\n```journal\nDr. Interest expense[x] 42,000\nDr. Financial liability[l] 100,355\nCr. Cash[a] 142,355\n```",
+      "text": "1. **Transaction A (first table, B2).** The 5-year term is 20% of the 25-year life. The payments are worth $150,000 × 4.212364 = $631,855, only 32% of fair value. It is an operating lease, so the transfer is a sale.\n2. **Transaction B (B3).** The term is 20% of the life. The payments are worth $60,000 × 3.465106 = $207,906, only 21% of fair value. It is also an operating lease and a sale.\n3. **Transaction C (B4).** The leaseback covers all 6 remaining years, so it is a finance lease and not a sale.\n4. **Warehouse sale (entry 1).** The warehouse's book value is $2,400,000 - $1,000,000 = $1,400,000, so the gain is $2,000,000 - $1,400,000 = $600,000. The liability and right-of-use asset are the $631,855 from step 1.\n\n```journal\nDr. Cash[a] 2,000,000\nDr. Accumulated depreciation[ca] 1,000,000\nDr. Right-of-use asset[a] 631,855\nCr. Buildings[a] 2,400,000\nCr. Lease liability[l] 631,855\nCr. Gain on sale of assets[g] 600,000\n```\n\n5. **Outlet sale (entry 2).** The outlet's book value is $1,100,000 - $500,000 = $600,000. Measure the gain at fair value: $1,000,000 - $600,000 = $400,000. The lease liability is the $207,906 from step 2. The $100,000 price shortfall is prepaid rent, so the right-of-use asset is $207,906 + $100,000 = $307,906.\n\n```journal\nDr. Cash[a] 900,000\nDr. Accumulated depreciation[ca] 500,000\nDr. Right-of-use asset[a] 307,906\nCr. Buildings[a] 1,100,000\nCr. Lease liability[l] 207,906\nCr. Gain on sale of assets[g] 400,000\n```\n\n6. **Equipment (entry 3).** With no sale, debit Cash and credit Financial liability for $700,000.\n7. **First payment (entry 4).** Interest is $700,000 × 6% = $42,000. The remaining $100,355 of the $142,355 payment repays the liability.\n\n```journal\nDr. Interest expense[x] 42,000\nDr. Financial liability[l] 100,355\nCr. Cash[a] 142,355\n```\n\n8. **Warehouse lease expense (second table, B2).** An operating lease with level rent has a straight-line cost of $150,000.\n9. **Warehouse liability (B3).** The liability grows by a year of interest at 6% and falls by the payment: $631,855 × 1.06 - $150,000 = $519,766.",
       "followups": [
         "Why isn't any gain on the warehouse deferred?",
         "What happens to the equipment's depreciation after a failed sale?",
         "Why is the outlet's shortfall added to the right-of-use asset?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00033.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00033.tbs-concept": 1,
-    "TBS-BAR-00033.tbs-steps": 1,
+    "TBS-BAR-00033.tbs-steps": 2,
     "TBS-BAR-00033.tbs-exhibits": 1
   }
 }

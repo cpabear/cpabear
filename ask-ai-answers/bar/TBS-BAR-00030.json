@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00030.tbs-steps.v1",
+      "id": "TBS-BAR-00030.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Entry 1, January 1.** No entry is required, because the swap's fair value is zero and nothing is exchanged.\n2. **Entry 2, swap.** SOFR rose to 6%, so the swap is an asset. Debit Interest rate swap and credit Gain on interest rate swap for $73,336.\n3. **Entry 3, note.** Under the shortcut method, the note's hedged change equals the swap's. Debit Loss on hedged note receivable and credit Note receivable for $73,336.\n4. **Entry 4, settlement.** For Year 2, Crestmoor receives 6% and pays 5%: 1% × $4,000,000 = $40,000. Debit Cash and credit Interest income.\n5. **Entry 5, swap.** The swap falls from a $73,336 asset to a $19,139 liability, a $92,475 change. Debit Loss on interest rate swap and credit Interest rate swap for $92,475.\n6. **Entry 6, note.** The note rises by the same amount. Debit Note receivable and credit Gain on hedged note receivable for $92,475.\n7. **Note carrying amount (B2).** Only the hedge adjustment counts, not the credit spread: $4,000,000 - $73,336 = $3,926,664.\n8. **Interest income (B3).** Add the note's $200,000, the $40,000 settlement and the $92,475 gain, then subtract the $92,475 loss. The result is $240,000.",
+      "text": "1. **Entry 1, January 1.** No entry is required, because the swap's fair value is zero and nothing is exchanged.\n2. **Entry 2, swap.** SOFR rose to 6%, so the swap is an asset. Debit Interest rate swap and credit Gain on interest rate swap for $73,336.\n3. **Entry 3, note.** Under the shortcut method, the note's hedged change equals the swap's. Debit Loss on hedged note receivable and credit Note receivable for $73,336.\n4. **Entry 4, settlement.** For Year 2, Crestmoor receives 6% and pays 5%: 1% × $4,000,000 = $40,000. Debit Cash and credit Interest income.\n5. **Entry 5, swap.** The swap falls from a $73,336 asset to a $19,139 liability, a change of $73,336 + $19,139 = $92,475. Debit Loss on interest rate swap and credit Interest rate swap for $92,475.\n6. **Entry 6, note.** The note rises by the same amount. Debit Note receivable and credit Gain on hedged note receivable for $92,475.\n7. **Note carrying amount (B2).** Only the hedge adjustment counts, not the credit spread: $4,000,000 - $73,336 = $3,926,664.\n8. **Interest income (B3).** The note pays 5% × $4,000,000 = $200,000. Add the $40,000 settlement and the $92,475 gain, then subtract the $92,475 loss. The result is $240,000.",
       "followups": [
         "Why is the credit spread change ignored?",
         "What would change if this were a cash flow hedge?",
         "What happens to the hedge adjustment after hedging stops?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00030.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00030.tbs-concept": 1,
-    "TBS-BAR-00030.tbs-steps": 1,
+    "TBS-BAR-00030.tbs-steps": 2,
     "TBS-BAR-00030.tbs-exhibits": 1
   }
 }

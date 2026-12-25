@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00054.tbs-steps.v1",
+      "id": "TBS-BAR-00054.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Rates (B2 to B5).** Prepaid rent is nonmonetary, so it uses the historical rate. The note is monetary, so it uses the current rate at December 31. Sales accrued evenly, so they use the weighted-average rate. Depreciation follows the equipment at historical rates.\n2. **Inventory (second table, B2).** Ending inventory uses the fourth-quarter rate when it was bought: BRL 1,200,000 × 0.184 = $220,800. Net realizable value exceeds cost, so there is no write-down.\n3. **Equipment, net (B3).** The old equipment has BRL 3,500,000 left after three years, times 0.220, or $770,000. The new has BRL 1,140,000 left, times 0.188, or $214,320. Together, $984,320.\n4. **Cost of goods sold (B4).** Add beginning inventory, BRL 1,000,000 × 0.205 = $205,000, to purchases, BRL 6,200,000 × 0.190 = $1,178,000. Subtract ending inventory of $220,800 to get $1,162,200.\n5. **Depreciation (B5).** The two pieces are BRL 500,000 × 0.220 = $110,000 and BRL 60,000 × 0.188 = $11,280, totaling $121,280.\n6. **Gain (B6).** Remeasured assets total $1,439,420. Liabilities are $486,000 and common stock $550,000, leaving retained earnings of $403,420. Less the $235,000 opening balance, net income is $168,420. Income before remeasurement is sales of $1,710,000, less $1,162,200, operating expenses of $247,000, interest of $38,000, and depreciation of $121,280, or $141,520. The difference is a $26,900 gain.\n7. **Where reported (third table, B2).** Choose net income, because the functional currency is the U.S. dollar. Other comprehensive income applies only to translation.",
+      "text": "1. **Rates (B2 to B5).** Prepaid rent is nonmonetary, so it uses the historical rate. The note is monetary, so it uses the current rate at December 31. Sales accrued evenly, so they use the weighted-average rate. Depreciation follows the equipment at historical rates.\n2. **Inventory (second table, B2).** Ending inventory uses the fourth-quarter rate when it was bought: BRL 1,200,000 × 0.184 = $220,800. Net realizable value exceeds cost, so there is no write-down.\n3. **Equipment, net (B3).** The old equipment has three years of depreciation: BRL 5,000,000 - 3 × BRL 500,000 = BRL 3,500,000, times 0.220, or $770,000. The new has BRL 1,200,000 - BRL 60,000 = BRL 1,140,000, times 0.188, or $214,320. Together, $984,320.\n4. **Cost of goods sold (B4).** Add beginning inventory, BRL 1,000,000 × 0.205 = $205,000, to purchases, BRL 6,200,000 × 0.190 = $1,178,000. Subtract ending inventory of $220,800 to get $1,162,200.\n5. **Depreciation (B5).** The two pieces are BRL 500,000 × 0.220 = $110,000 and BRL 60,000 × 0.188 = $11,280, totaling $121,280.\n6. **Net income (for B6).** Work back from the balance sheet. Cash and receivables are BRL 1,150,000 × 0.180 = $207,000, and prepaid rent is BRL 150,000 × 0.182 = $27,300. With inventory and equipment, assets are $207,000 + $27,300 + $220,800 + $984,320 = $1,439,420. Subtract the two payables, BRL 2,700,000 × 0.180 = $486,000, and common stock, BRL 2,500,000 × 0.220 = $550,000, to get retained earnings of $403,420. Less the $235,000 opening balance, net income is $168,420.\n7. **Gain (B6).** At the 0.190 average rate, sales are $1,710,000, operating expenses $247,000, and interest $38,000. Income before remeasurement is $1,710,000 - $1,162,200 - $247,000 - $38,000 - $121,280 = $141,520. The rest of net income is the gain: $168,420 - $141,520 = $26,900.\n8. **Where reported (third table, B2).** Choose net income, because the functional currency is the U.S. dollar. Other comprehensive income applies only to translation.",
       "followups": [
         "Why does a net liability position produce a gain?",
         "Why isn't the average rate used for cost of goods sold?",
         "What changes if the real were the functional currency?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00054.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00054.tbs-concept": 1,
-    "TBS-BAR-00054.tbs-steps": 1,
+    "TBS-BAR-00054.tbs-steps": 2,
     "TBS-BAR-00054.tbs-exhibits": 1
   }
 }

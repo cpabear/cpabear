@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00013.tbs-steps.v1",
+      "id": "TBS-BAR-00013.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **After-tax debt (B2).** Lenders now require the 6.4% yield in Capital Structure Data, not the coupon. After the 25% tax saving, 6.4% × 75% = 4.80%.\n2. **Preferred (B3).** The dividend is 6% of $100 par, or $6, and the shares trade at $75: $6 ÷ $75 = 8.00%.\n3. **Common equity (B4).** From the Memo from Treasurer, the premium is 10.0% - 4.0% = 6.0%. So the cost is 4.0% + 1.25 × 6.0% = 11.50%.\n4. **Equity weight (B5).** Market values are $30,000,000 of debt, $15,000,000 of preferred, and $105,000,000 of common, or $150,000,000. Common's share is $105,000,000 ÷ $150,000,000 = 70.00%.\n5. **Current WACC (B6).** Debt is 20% of the total and preferred stock 10%. Weight each cost by its share and add: 20% × 4.80% + 10% × 8.00% + 70% × 11.50% = 9.81%.\n6. **Plan equity (second table, B2, C2).** Use each plan's beta from the Investment Bank Proposal: 4.0% + 1.55 × 6.0% = 13.30% for Plan A, and 4.0% + 2.40 × 6.0% = 18.40% for Plan B.\n7. **Plan A WACC (B3).** The plan's debt costs 7.2% × 75% = 5.40% after tax. Weighting it with the preferred and common costs gives 40% × 5.40% + 10% × 8.00% + 50% × 13.30% = 9.61%.\n8. **Plan B WACC (C3).** Here the debt costs 9.6% × 75% = 7.20% after tax. The weighted total for Plan B is 60% × 7.20% + 10% × 9.00% + 30% × 18.40% = 10.74%.\n9. **Conclusion (third table, B2).** Choose Plan A: the added after-tax debt saves more than the higher costs of debt and equity add. WACC falls from 9.81% to 9.61%, while Plan B raises it to 10.74%.",
+      "text": "1. **After-tax debt (B2).** Lenders now require the 6.4% yield in Capital Structure Data, not the coupon. After the 25% tax saving, 6.4% × 75% = 4.80%.\n2. **Preferred (B3).** The dividend is 6% of $100 par, or $6, and the shares trade at $75: $6 ÷ $75 = 8.00%.\n3. **Common equity (B4).** From the Memo from Treasurer, the premium is 10.0% - 4.0% = 6.0%. So the cost is 4.0% + 1.25 × 6.0% = 11.50%.\n4. **Equity weight (B5).** At market value, debt is $25,000,000 × 120% = $30,000,000, preferred is 200,000 × $75 = $15,000,000, and common is 4,200,000 × $25 = $105,000,000. The total is $150,000,000. Common's share is $105,000,000 ÷ $150,000,000 = 70.00%.\n5. **Current WACC (B6).** Debt is 20% of the total and preferred stock 10%. Weight each cost by its share and add: 20% × 4.80% + 10% × 8.00% + 70% × 11.50% = 9.81%.\n6. **Plan equity (second table, B2, C2).** Use each plan's beta from the Investment Bank Proposal: 4.0% + 1.55 × 6.0% = 13.30% for Plan A, and 4.0% + 2.40 × 6.0% = 18.40% for Plan B.\n7. **Plan A WACC (B3).** The plan's debt costs 7.2% × 75% = 5.40% after tax. Weighting it with the preferred and common costs gives 40% × 5.40% + 10% × 8.00% + 50% × 13.30% = 9.61%.\n8. **Plan B WACC (C3).** Here the debt costs 9.6% × 75% = 7.20% after tax. The weighted total for Plan B is 60% × 7.20% + 10% × 9.00% + 30% × 18.40% = 10.74%.\n9. **Conclusion (third table, B2).** Choose Plan A: the added after-tax debt saves more than the higher costs of debt and equity add. WACC falls from 9.81% to 9.61%, while Plan B raises it to 10.74%.",
       "followups": [
         "How does the dividend growth model check the equity cost?",
         "Why is preferred stock's cost not tax-adjusted?",
         "Why does Plan B's WACC rise?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00013.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00013.tbs-concept": 1,
-    "TBS-BAR-00013.tbs-steps": 1,
+    "TBS-BAR-00013.tbs-steps": 2,
     "TBS-BAR-00013.tbs-exhibits": 1
   }
 }

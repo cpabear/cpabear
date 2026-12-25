@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00001.tbs-steps.v1",
+      "id": "TBS-BAR-00001.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Current ratio (B2).** The bank uses year-end balances, so divide current assets by current liabilities from the balance sheet: $1,960,000 ÷ $1,100,000 = 1.78.\n2. **Quick ratio (B3).** Only cash and net receivables count here, because there are no short-term investments: ($150,000 + $720,000) ÷ $1,100,000 = 0.79.\n3. **Days sales outstanding (B4).** Average receivables are $600,000. Sales of $6,000,000 turn them over 10 times, and 365 ÷ 10 = 36.5 days.\n4. **Inventory turnover (B5).** Divide cost of goods sold by average inventory: $4,500,000 ÷ $900,000 = 5.00.\n5. **Interest coverage (B6).** The bank uses operating income over interest expense: $480,000 ÷ $80,000 = 6.00.\n6. **Return on equity (B7).** The bank divides net income by the average of the two years' equity, which is $2,185,000. That gives $300,000 ÷ $2,185,000 = 13.7%.\n7. **Liquidity (second table, B2).** Choose \"Weaker than in Year 1 and below the industry median\". The current ratio fell from 2.41 to 1.78 and the quick ratio from 1.17 to 0.79. The medians are 1.90 and 0.95. Short-term borrowing helped pay for the inventory.\n8. **Receivables and inventory (second table, B3).** Choose \"Both slowed from Year 1 but remain faster\". Collection days rose from 33.0 to 36.5, against a median of 38.0. That fits Delmont's net 60 terms. Turnover slipped from 5.20 to 5.00, against 4.60, which fits the December stock-up.\n9. **Profitability (second table, B4).** Choose \"Return on equity fell but is still above\". It fell from 16.7% to 13.7%, above the 12.5% median. The main cause is the gross margin, which fell from 28.0% to 25.0% with Delmont's discounted prices.",
+      "text": "1. **Current ratio (B2).** The bank uses year-end balances, so divide current assets by current liabilities from the balance sheet: $1,960,000 ÷ $1,100,000 = 1.78.\n2. **Quick ratio (B3).** Only cash and net receivables count here, because there are no short-term investments: ($150,000 + $720,000) ÷ $1,100,000 = 0.79.\n3. **Days sales outstanding (B4).** The bank averages the two years' balances. Average receivables are ($480,000 + $720,000) ÷ 2 = $600,000. Sales of $6,000,000 turn them over 10 times, and 365 ÷ 10 = 36.5 days.\n4. **Inventory turnover (B5).** Average inventory is ($750,000 + $1,050,000) ÷ 2 = $900,000. Divide cost of goods sold by it: $4,500,000 ÷ $900,000 = 5.00.\n5. **Interest coverage (B6).** The bank uses operating income over interest expense: $480,000 ÷ $80,000 = 6.00.\n6. **Return on equity (B7).** Average equity is ($2,070,000 + $2,300,000) ÷ 2 = $2,185,000. Divide net income by it: $300,000 ÷ $2,185,000 = 13.7%.\n7. **Liquidity (second table, B2).** Choose \"Weaker than in Year 1 and below the industry median\". The current ratio fell from 2.41 to 1.78 and the quick ratio from 1.17 to 0.79. The medians are 1.90 and 0.95. Short-term borrowing helped pay for the inventory.\n8. **Receivables and inventory (second table, B3).** Choose \"Both slowed from Year 1 but remain faster\". Collection days rose from 33.0 to 36.5, against a median of 38.0. That fits Delmont's net 60 terms. Turnover slipped from 5.20 to 5.00, against 4.60, which fits the December stock-up.\n9. **Profitability (second table, B4).** Choose \"Return on equity fell but is still above\". It fell from 16.7% to 13.7%, above the 12.5% median. The main cause is the gross margin, which fell from 28.0% to 25.0% with Delmont's discounted prices.",
       "followups": [
         "Why can't a price discount slow collections by itself?",
         "Why do prepaid expenses stay out of the quick ratio?",
         "How would DuPont analysis explain the lower return on equity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00001.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00001.tbs-concept": 1,
-    "TBS-BAR-00001.tbs-steps": 1,
+    "TBS-BAR-00001.tbs-steps": 2,
     "TBS-BAR-00001.tbs-exhibits": 1
   }
 }

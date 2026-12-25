@@ -3,16 +3,16 @@
   "hash": "6dcaac213ea5",
   "answers": [
     {
-      "id": "TBS-BAR-00070.tbs-concept.v1",
+      "id": "TBS-BAR-00070.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Governmental activities in the government-wide statements use full accrual, so the conversion starts from fund balances and adjusts for what funds leave out.\n\n- **Add** capital assets net of depreciation, revenue deferred only because it was not available, and pension deferred outflows.\n- **Subtract** long-term debt, accrued interest, unrecorded compensated absences, pension liability, and pension deferred inflows.\n- **Internal service funds** serving mainly governmental departments join governmental activities.\n- **Leave out** enterprise and fiduciary funds, and eliminate balances between governmental funds.\n\nVelloway's memo and table apply these adjustments to one city. See [Step 1: Convert to Full Accrual](/bar/governmental-financial-statements/government-wide-financial-statements#step-1-convert-to-full-accrual).",
+      "text": "Governmental funds use modified accrual, and the government-wide statements use full accrual. So the conversion starts from fund balances and adjusts for what funds leave out.\n\n- **Add** capital assets net of depreciation, revenue deferred only because it was not available, and pension deferred outflows.\n- **Subtract** long-term debt, accrued interest, unrecorded compensated absences, pension liability, and pension deferred inflows.\n- **Internal service funds** serving mainly governmental departments join governmental activities.\n- **Leave out** enterprise and fiduciary funds, and eliminate balances between governmental funds.\n\nVelloway's memo and table apply these adjustments to one city. See [Step 1: Convert to Full Accrual](/bar/governmental-financial-statements/government-wide-financial-statements#step-1-convert-to-full-accrual).",
       "followups": [
-        "What is the difference between the two accounting bases?",
+        "What is the difference between modified and full accrual?",
         "Why do property taxes levied for next year stay deferred?",
         "Where are enterprise funds reported government-wide?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00070.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00070.tbs-concept": 1,
+    "TBS-BAR-00070.tbs-concept": 2,
     "TBS-BAR-00070.tbs-steps": 1,
     "TBS-BAR-00070.tbs-exhibits": 1
   }

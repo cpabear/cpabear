@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00057.tbs-steps.v1",
+      "id": "TBS-BAR-00057.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The capital projects fund recorded\" passage.** A governmental fund records no liability. Replace it: other financing sources of $8,160,000 and an expenditure of $90,000 for issuance costs.\n2. **\"Because the general fund\" passage.** Keep it. Resources were provided for a payment due within one month, and city policy allows the $160,000 expenditure in Year 2.\n3. **\"Interest expense\" passage.** Change to $156,000: $160,000 of interest less half a year of premium amortization, $4,000.\n4. **\"The $90,000 of issuance costs\" passage.** Replace it, because issuance costs other than prepaid insurance are expensed when incurred. The $90,000 is a Year 2 expense.\n5. **\"The new bonds are reported\" passage.** Report $8,156,000, the face amount of $8,000,000 plus the $160,000 premium less $4,000 amortized.\n6. **\"Water treatment plant\" passage.** Water charges repay these bonds, so report them in the utility fund and business-type activities.\n7. **\"Net pension liability\" passage.** Governmental activities' $6,200,000 is reported only in the government-wide statement of net position.\n8. **\"Compensated absences\" passage.** None has matured, so report the whole $1,400,000 government-wide only.\n9. **\"The $700,000\" passage.** Delete it. Money set aside is an asset and does not reduce the debt.\n10. **\"Summary\" total passage.** Keep it. Add $8,156,000, library bonds of $2,955,000 net of discount, absences of $1,400,000, and pensions of $6,200,000: $18,711,000. Current amounts are $400,000 plus $300,000 of principal and $500,000 of leave, or $1,200,000.",
+      "text": "1. **\"The capital projects fund recorded\" passage.** A governmental fund records no liability. Replace it: other financing sources of $8,160,000 and an expenditure of $90,000 for issuance costs.\n2. **\"Because the general fund\" passage.** Keep it. Resources were provided for a payment due within one month after year-end, and city policy allows the $160,000 expenditure in Year 2.\n3. **\"Interest expense\" passage.** Change to $156,000: $160,000 of interest less half a year of premium amortization, $4,000.\n4. **\"The $90,000 of issuance costs\" passage.** Replace it, because issuance costs other than prepaid insurance are expensed when incurred. The $90,000 is a Year 2 expense.\n5. **\"The new bonds are reported\" passage.** Report $8,156,000, the face amount of $8,000,000 plus the $160,000 premium less $4,000 amortized.\n6. **\"Water treatment plant\" passage.** Water charges repay these bonds, so report them in the utility fund and business-type activities.\n7. **\"Net pension liability\" passage.** Governmental funds report a liability only for amounts that have matured. Governmental activities' $6,200,000 is therefore reported only in the government-wide statement of net position.\n8. **\"Compensated absences\" passage.** None has matured, so report the whole $1,400,000 government-wide only.\n9. **\"The $700,000\" passage.** Delete it. Money set aside is an asset and does not reduce the debt.\n10. **\"Summary\" total passage.** Keep it. Add $8,156,000, library bonds of $2,955,000 net of discount, absences of $1,400,000, and pensions of $6,200,000: $18,711,000. Current amounts are $400,000 plus $300,000 of principal and $500,000 of leave, or $1,200,000.",
       "followups": [
         "Why is the premium amortized only government-wide?",
         "Where do the water utility's liabilities appear?",
         "Why aren't the water plant bonds in governmental totals?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00057.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00057.tbs-concept": 1,
-    "TBS-BAR-00057.tbs-steps": 1,
+    "TBS-BAR-00057.tbs-steps": 2,
     "TBS-BAR-00057.tbs-exhibits": 1
   }
 }

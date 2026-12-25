@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00012.tbs-steps.v1",
+      "id": "TBS-BAR-00012.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Breakeven units (B2).** From Product Data, Model S earns $120 - $78 = $42 and Model P $300 - $174 = $126. Three S and one P earn $252, or $63 a unit. Fixed costs are $1,512,000, so $1,512,000 ÷ $63 = 24,000 units.\n2. **Breakeven revenue (B3).** The breakeven units are 18,000 Model S and 6,000 Model P. Multiply each by its selling price and add: $2,160,000 + $1,800,000 = $3,960,000.\n3. **Margin of safety (B4).** This is the share of budgeted sales that could be lost before a loss: ($4,950,000 - $3,960,000) ÷ $4,950,000 = 20.0%.\n4. **Net income target (B5).** The tax rate is 25%, so pretax income must be $472,500 ÷ 75% = $630,000. The units must cover fixed costs and that profit: ($1,512,000 + $630,000) ÷ $63 = 34,000.\n5. **Sales 10% lower (B6).** Total volume falls to 27,000 units. Take fixed costs from their total contribution margin: 27,000 × $63 - $1,512,000 = $189,000.\n6. **New mix (B7).** Two S and one P earn $210, or $70 a unit, so breakeven is $1,512,000 ÷ $70 = 21,600 units.\n7. **Cell breakeven (second table, B2).** The cell raises margins to $48 and $144, or $72 a unit in the budgeted mix. Fixed costs become $1,764,000, so $1,764,000 ÷ $72 = 24,500 units.\n8. **Indifference point (B3).** The cell adds $9 a unit for $252,000 more fixed cost: $252,000 ÷ $9 = 28,000 units.\n9. **At 26,000 units (third table, B2).** This is below 28,000, so the current cost structure, with lower fixed costs, earns more.\n10. **At 30,000 units (B3).** The cell earns $396,000 against $378,000, so it raises operating income. Its higher breakeven cuts the margin of safety from 20.0% to 18.3%, so it lowers that.",
+      "text": "1. **Breakeven units (B2).** From Product Data, variable costs are $44 + $18 + $10 + $6 = $78 for Model S and $99 + $36 + $24 + $15 = $174 for Model P. So Model S earns $120 - $78 = $42 and Model P $300 - $174 = $126. Three S and one P earn $252, or $63 a unit. Fixed costs are $1,008,000 + $504,000 = $1,512,000, so $1,512,000 ÷ $63 = 24,000 units.\n2. **Breakeven revenue (B3).** The breakeven units are 18,000 Model S and 6,000 Model P. Multiply each by its selling price and add: $2,160,000 + $1,800,000 = $3,960,000.\n3. **Margin of safety (B4).** This is the share of budgeted sales that could be lost before a loss: ($4,950,000 - $3,960,000) ÷ $4,950,000 = 20.0%.\n4. **Net income target (B5).** The tax rate is 25%, so pretax income must be $472,500 ÷ 75% = $630,000. The units must cover fixed costs and that profit: ($1,512,000 + $630,000) ÷ $63 = 34,000.\n5. **Sales 10% lower (B6).** Total volume falls to 27,000 units. Take fixed costs from their total contribution margin: 27,000 × $63 - $1,512,000 = $189,000.\n6. **New mix (B7).** Two S and one P earn $210, or $70 a unit, so breakeven is $1,512,000 ÷ $70 = 21,600 units.\n7. **Cell breakeven (second table, B2).** The cell saves $4 + $2 = $6 on each Model S and $12 + $6 = $18 on each Model P. That raises margins to $48 and $144, or $72 a unit in the budgeted mix. Fixed costs rise by $252,000 to $1,764,000, so $1,764,000 ÷ $72 = 24,500 units.\n8. **Indifference point (B3).** The cell adds $72 - $63 = $9 a unit for $252,000 more fixed cost: $252,000 ÷ $9 = 28,000 units.\n9. **At 26,000 units (third table, B2).** This is below 28,000, so the current cost structure, with lower fixed costs, earns more.\n10. **At 30,000 units (B3).** The cell earns 30,000 × $72 - $1,764,000 = $396,000 against $378,000, so it raises operating income. The margin of safety falls from 20.0% to (30,000 - 24,500) ÷ 30,000 = 18.3%, so it lowers that.",
       "followups": [
         "How do I check breakeven revenue with a margin ratio?",
         "What does degree of operating leverage tell me?",
         "Why does the cell add risk as well as profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00012.tbs-exhibits.v1",
+      "id": "TBS-BAR-00012.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Product Data.** Take price, materials, labor, variable overhead, and commission for each model to build contribution margins. Skip the applied fixed overhead and the total cost per unit, which treat fixed cost as if it varied.\n\n**Year 3 Budget.** The unit counts give the budgeted mix. Sales are the base for the margin of safety, the two fixed cost lines drive breakeven, and operating income is the comparison for the cell. The 36,000 capacity is a check on your target volume.\n\n**Email from CFO.** This gives the net income target, the new mix for one row, and the cell's new labor, overhead, and lease costs for the second and third tables. The tax rate turns the target into pretax income.",
+      "text": "**Product Data.** Take price, materials, labor, variable overhead, and commission for each model to build contribution margins. Skip the applied fixed overhead and the total cost per unit, which treat fixed cost as if it varied.\n\n**Year 3 Budget.** The unit counts give the budgeted mix. Sales are the base for the margin of safety, the two fixed cost lines drive breakeven, and operating income is the comparison for the cell. The 25% tax rate turns a net income target into pretax income. The 36,000 capacity is a check on your target volume.\n\n**Email from CFO.** This gives the net income target, the new mix for one row, and the cell's new labor, overhead, and lease costs for the second and third tables.",
       "followups": [
         "Which costs count as variable here?",
         "How do I find an average margin for a mix?",
         "Why does a tax rate matter for a profit target?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-BAR-00012.tbs-concept": 1,
-    "TBS-BAR-00012.tbs-steps": 1,
-    "TBS-BAR-00012.tbs-exhibits": 1
+    "TBS-BAR-00012.tbs-steps": 2,
+    "TBS-BAR-00012.tbs-exhibits": 2
   }
 }

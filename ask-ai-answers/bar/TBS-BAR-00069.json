@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00069.tbs-steps.v1",
+      "id": "TBS-BAR-00069.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Consideration (first table, B2).** Add cash $13,300,000, shares 140,000 × $70 = $9,800,000, and the earn-out's $1,100,000 fair value: $24,200,000.\n2. **Noncontrolling interest (B3).** The 200,000 shares not bought are priced at the $36 market price, not the control price: $7,200,000.\n3. **Old holding (B4, entry 1).** The 250,000 shares are worth $9,000,000 against $7,400,000 carried. Debit Investment in Ambrell and credit Gain on remeasurement of investment for $1,600,000.\n4. **Provisional goodwill (B5).** Add the consideration, the noncontrolling interest, and the old holding's fair value, then subtract net assets: $24,200,000 + $7,200,000 + $9,000,000 - $30,000,000 = $10,400,000.\n5. **Year-end goodwill (B6).** The technology adds $600,000 to net assets and the lawsuit takes $350,000, so goodwill drops by $250,000 to $10,150,000.\n6. **Fees and share costs (second table, B2, B3).** Charge the legal and advisory fees to earnings of the period. Reduce additional paid-in capital for the registration costs.\n7. **Appraisal (B4).** It is a measurement period adjustment, because it reveals facts from March 1. Revise the acquisition-date amounts and goodwill.\n8. **Earn-out rise (B5).** Charge it to earnings of the period, since it reflects later results and the earn-out is a cash liability.\n9. **Adjustments (entry 2).** Record both, since the lawsuit also rests on facts that existed on March 1. Goodwill takes the net effect.\n\n```journal\nDr. Developed technology[a] 600,000\nCr. Litigation liability[l] 350,000\nCr. Goodwill[a] 250,000\n```",
+      "text": "1. **Consideration (first table, B2).** Add cash $13,300,000, shares 140,000 × $70 = $9,800,000, and the earn-out's $1,100,000 fair value: $24,200,000.\n2. **Noncontrolling interest (B3).** Others still hold 1,000,000 - 250,000 - 550,000 = 200,000 shares. Price them at the $36 market price, because the $42 paid to the family includes a premium for control: $7,200,000.\n3. **Old holding (B4, entry 1).** The 250,000 shares are worth 250,000 × $36 = $9,000,000 against $7,400,000 carried. Debit Investment in Ambrell and credit Gain on remeasurement of investment for $1,600,000.\n4. **Provisional goodwill (B5).** Add the consideration, the noncontrolling interest, and the old holding's fair value, then subtract net assets: $24,200,000 + $7,200,000 + $9,000,000 - $30,000,000 = $10,400,000.\n5. **Year-end goodwill (B6).** The technology adds $600,000 to net assets and the lawsuit takes $350,000, so goodwill drops by $250,000 to $10,150,000.\n6. **Fees and share costs (second table, B2, B3).** Neither is part of the price paid for Ambrell. Charge the legal and advisory fees to earnings of the period. The registration costs are a cost of issuing shares, so they reduce additional paid-in capital.\n7. **Appraisal (B4).** It is a measurement period adjustment, because it reveals facts from March 1. Revise the acquisition-date amounts and goodwill.\n8. **Earn-out rise (B5).** Charge it to earnings of the period, since it reflects later results and the earn-out is a cash liability.\n9. **Adjustments (entry 2).** Record both, since the lawsuit also rests on facts that existed on March 1. Goodwill takes the net effect.\n\n```journal\nDr. Developed technology[a] 600,000\nCr. Litigation liability[l] 350,000\nCr. Goodwill[a] 250,000\n```",
       "followups": [
-        "Why is the minority priced below $42?",
+        "What is a control premium?",
         "Why doesn't the earn-out increase change goodwill?",
         "What happens to adjustments found after one year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00069.tbs-exhibits.v1",
+      "id": "TBS-BAR-00069.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Acquisition Terms.** The share counts, old carrying amount, cash, shares issued, earn-out, and market price feed consideration, the noncontrolling interest, and the gain. The $42 and $36 prices serve different purposes, so decide which applies to which shares. The fees and registration costs need their own treatment.\n\n**Provisional Purchase Price Allocation.** The identifiable net assets total is used for goodwill. The developed technology is marked provisional, so compare it with the later appraisal. Ambrell's own book amount for its net assets changes no answer.\n\n**Controller's Notes.** For each matter, ask whether it reflects facts that existed on March 1, Year 2, or later events. That decides entry 2 and the second table.",
+      "text": "**Acquisition Terms.** The share counts, old carrying amount, cash, shares issued, earn-out, and market price feed consideration, the noncontrolling interest, and the gain. The $42 and $36 prices serve different purposes, so decide which applies to which shares. The fees and registration costs need their own treatment.\n\n**Provisional Purchase Price Allocation.** The identifiable net assets total is used for goodwill. The developed technology is marked provisional, so compare it with the later appraisal. Ambrell's own book amount for its net assets changes no answer.\n\n**Controller's Notes.** For each matter, ask whether it reflects facts that existed on March 1, Year 2, or later events. That decides entry 2, the goodwill at year-end, and the last two items in the second table.",
       "followups": [
         "How is goodwill computed in a step acquisition?",
         "Which costs of an acquisition are expensed?",
         "How are identifiable assets measured at acquisition?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-BAR-00069.tbs-concept": 1,
-    "TBS-BAR-00069.tbs-steps": 1,
-    "TBS-BAR-00069.tbs-exhibits": 1
+    "TBS-BAR-00069.tbs-steps": 2,
+    "TBS-BAR-00069.tbs-exhibits": 2
   }
 }

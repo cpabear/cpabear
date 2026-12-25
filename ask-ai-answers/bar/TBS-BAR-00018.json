@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00018.tbs-steps.v1",
+      "id": "TBS-BAR-00018.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Year 2 cycle (B2).** Using Financial Data, sales are $120,000 a day and cost of goods sold $80,000. Days are 80 inventory, 50 receivables, and 35 payables: 80 + 50 - 35 = 95.\n2. **All proposals (B3).** Put the three proposed days from the Memo from Treasurer into the same formula: 65 + 38 - 45 = 58.\n3. **Discount cash (second table, B2).** Receivable days fall from 50 to 38, and each is worth a day of sales: (50 - 38) × $120,000 = $1,440,000.\n4. **Discount effect (C2).** Interest saved is $100,800 and discounts cost 1% × 40% × $43,800,000 = $175,200, a net of -$74,400.\n5. **Vendor-managed inventory (B3, C3).** Inventory days fall from 80 to 65, which frees (80 - 65) × $80,000 = $1,200,000. Interest of $84,000 less the $60,000 fee is $24,000.\n6. **Supplier terms (B4, C4).** Payable days rise from 35 to 45, which frees (45 - 35) × $80,000 = $800,000. Interest of $56,000 less the $29,200 price increase is $26,800.\n7. **Current ratio (third table, B2).** It is now above 1.0, at 1.75, so paying a current liability with cash makes it increase.\n8. **Quick ratio (C2).** It is now 0.90, below 1.0, so the same payment makes it decrease.",
+      "text": "1. **Year 2 cycle (B2).** Using Financial Data, sales are $43,800,000 ÷ 365 = $120,000 a day and cost of goods sold $29,200,000 ÷ 365 = $80,000. Inventory is $6,400,000 ÷ $80,000 = 80 days, receivables are $6,000,000 ÷ $120,000 = 50, and payables are $2,800,000 ÷ $80,000 = 35. The cycle is 80 + 50 - 35 = 95.\n2. **All proposals (B3).** Put the three proposed days from the Memo from Treasurer into the same formula: 65 + 38 - 45 = 58.\n3. **Discount cash (second table, B2).** Receivable days fall from 50 to 38, and each is worth a day of sales: (50 - 38) × $120,000 = $1,440,000.\n4. **Discount effect (C2).** Interest saved is $1,440,000 × 7% = $100,800, and discounts cost 1% × 40% × $43,800,000 = $175,200, a net of -$74,400.\n5. **Vendor-managed inventory (B3, C3).** Inventory days fall from 80 to 65, which frees (80 - 65) × $80,000 = $1,200,000. That saves $1,200,000 × 7% = $84,000 of interest. Less the $60,000 fee, the effect is $24,000.\n6. **Supplier terms (B4, C4).** Payable days rise from 35 to 45, which frees (45 - 35) × $80,000 = $800,000. That saves $800,000 × 7% = $56,000 of interest. Less the price increase of 0.1% × $29,200,000 = $29,200, the effect is $26,800.\n7. **Current ratio (third table, B2).** It is now $14,000,000 ÷ $8,000,000 = 1.75, which is above 1.0, so paying a current liability with cash makes it increase.\n8. **Quick ratio (C2).** It is now ($1,200,000 + $6,000,000) ÷ $8,000,000 = 0.90, which is below 1.0, so the same payment makes it decrease.",
       "followups": [
         "Why value receivable days at sales, not cost?",
-        "Which proposal lowers pretax income, and why?",
+        "How would a higher line rate change these results?",
         "Why does working capital stay the same after the bonuses?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00018.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00018.tbs-concept": 1,
-    "TBS-BAR-00018.tbs-steps": 1,
+    "TBS-BAR-00018.tbs-steps": 2,
     "TBS-BAR-00018.tbs-exhibits": 1
   }
 }

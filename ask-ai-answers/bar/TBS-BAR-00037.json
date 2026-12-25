@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00037.tbs-steps.v1",
+      "id": "TBS-BAR-00037.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Investment contract (first table, B2).** Report the Statement of Holdings contract value, $2,000,000, not the $2,060,000 fair value.\n2. **Participant loans (B3).** Start with the opening loans, add new loans, and remove repayments and defaults: $520,000 + $260,000 - $190,000 - $35,000 = $555,000.\n3. **Net assets (B4).** Add mutual funds, stock fund, contract, loans, both receivables, and cash, then subtract the $15,000 accrued expenses. The result is $22,268,000.\n4. **Employer contributions (B5).** Forfeitures reduce what Ridgecrest pays in: $1,300,000 - $60,000 = $1,240,000, including the true-up.\n5. **Benefits paid (B6).** Add cash distributions and defaulted loans: $2,050,000 + $35,000 = $2,085,000. Forfeitures stay in the plan.\n6. **Vesting and forfeitures (second table, B2).** Include this, because forfeitures affect what participants and the sponsor receive and pay.\n7. **Accumulated benefits (B3).** Omit it as required only for defined benefit plans, since participants are owed just their balances.\n8. **5% investments (B4).** Omit it, because U.S. GAAP no longer requires this disclosure.\n9. **Sponsor's expense (B5).** Omit it, because it belongs in Ridgecrest's own statements.\n10. **Fair value levels (B6).** Include this, because plan investments at fair value need fair value disclosures.",
+      "text": "1. **Investment contract (first table, B2).** Report the Statement of Holdings contract value, $2,000,000, not the $2,060,000 fair value. Contract value is what participants would receive if they transacted under the contract.\n2. **Participant loans (B3).** Start with the opening loans, add new loans, and remove repayments and defaults: $520,000 + $260,000 - $190,000 - $35,000 = $555,000.\n3. **Net assets (B4).** Add mutual funds, stock fund, contract, loans, both receivables, and cash, then subtract the accrued expenses: $17,630,000 + $1,800,000 + $2,000,000 + $555,000 + $110,000 + $140,000 + $48,000 - $15,000 = $22,268,000.\n4. **Employer contributions (B5).** Forfeitures reduce what Ridgecrest pays in: $1,300,000 - $60,000 = $1,240,000, including the true-up.\n5. **Benefits paid (B6).** Add cash distributions and defaulted loans: $2,050,000 + $35,000 = $2,085,000. Forfeitures stay in the plan.\n6. **Vesting and forfeitures (second table, B2).** Include this, because forfeitures affect what participants and the sponsor receive and pay.\n7. **Accumulated benefits (B3).** Omit it as required only for defined benefit plans, since participants are owed just their balances.\n8. **5% investments (B4).** Omit it, because U.S. GAAP no longer requires this disclosure.\n9. **Sponsor's expense (B5).** Omit it, because it belongs in Ridgecrest's own statements.\n10. **Fair value levels (B6).** Include this, because plan investments at fair value need fair value disclosures.",
       "followups": [
         "How do I check net assets with the changes?",
         "What happens to unused forfeitures?",
         "Why aren't forfeitures a benefit paid?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00037.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00037.tbs-concept": 1,
-    "TBS-BAR-00037.tbs-steps": 1,
+    "TBS-BAR-00037.tbs-steps": 2,
     "TBS-BAR-00037.tbs-exhibits": 1
   }
 }

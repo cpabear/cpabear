@@ -15,33 +15,33 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00046.tbs-steps.v1",
+      "id": "TBS-BAR-00046.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Employer contributions (first table, B2).** From Retirement System Activity, remove last year's receivable and add the amount now legally due: $6,200,000 - $500,000 + $540,000 = $6,240,000.\n2. **Investment income (B3).** Combine the fair value increase with interest and dividends, then subtract fees: $3,900,000 + $1,680,000 - $410,000 = $5,170,000.\n3. **Benefits (B4).** Remove last year's payable and add this year's: $7,350,000 - $600,000 + $620,000 = $7,370,000.\n4. **Ending net position (B5).** Add $2,750,000 of member contributions to the other additions, for $14,160,000. Deductions are benefits, $280,000 of refunds and $360,000 of administration, or $8,010,000. So $118,400,000 + $14,160,000 - $8,010,000 = $124,550,000.\n5. **Custodial additions (second table, B2).** The Memo from County Treasurer shows the districts' taxes and the fire district's aid: $41,800,000 + $1,200,000 = $43,000,000.\n6. **Custodial deductions and balance (B3, B4).** Count remittances, Fernvale's requested share and the forwarded aid: $40,900,000 + $650,000 + $1,200,000 = $42,750,000. The remaining $250,000 is net position, since no request compels payment.\n7. **Fire district aid (third table, B2).** The county is only a conduit, so choose Custodial fund.\n8. **Food bank grant (B3).** The county chooses and monitors recipients, so choose Governmental fund, such as a special revenue fund.\n9. **Investment pool (B4).** The districts' shares are held in a qualifying trust, so choose Investment trust fund.",
+      "text": "1. **Employer contributions (first table, B2).** From Retirement System Activity, remove last year's receivable and add the amount now legally due: $6,200,000 - $500,000 + $540,000 = $6,240,000.\n2. **Investment income (B3).** Combine the fair value increase with interest and dividends, then subtract fees: $3,900,000 + $1,680,000 - $410,000 = $5,170,000.\n3. **Benefits (B4).** Remove last year's payable and add this year's: $7,350,000 - $600,000 + $620,000 = $7,370,000.\n4. **Ending net position (B5).** Add $2,750,000 of member contributions to the other additions, for $14,160,000. Deductions are benefits, $280,000 of refunds and $360,000 of administration, or $8,010,000. So $118,400,000 + $14,160,000 - $8,010,000 = $124,550,000.\n5. **Custodial additions (second table, B2).** The Memo from County Treasurer shows the districts' taxes and the fire district's aid: $41,800,000 + $1,200,000 = $43,000,000.\n6. **Custodial deductions and balance (B3, B4).** Count remittances, Fernvale's requested share and the forwarded aid: $40,900,000 + $650,000 + $1,200,000 = $42,750,000. The remaining $250,000 is net position, since no request compels payment.\n7. **Fire district aid (third table, B2).** The county did not choose the district, does not monitor it, adds no matching money, and bears no disallowed costs. It is only a cash conduit, so choose Custodial fund.\n8. **Food bank grant (B3).** The county chooses and monitors recipients, so choose Governmental fund, such as a special revenue fund.\n9. **Investment pool (B4).** The districts' shares are held in a qualifying trust, so choose Investment trust fund.",
       "followups": [
         "Why is Fernvale's unpaid share already a deduction?",
         "How would the pool be reported without a trust?",
         "Why is the county's own tax levy left out?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-BAR-00046.tbs-exhibits.v1",
+      "id": "TBS-BAR-00046.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Retirement System Activity.** For the first table, check which year each cash contribution and benefit payment belongs to, and use the June amounts due at June 30, Year 2. Decide which investment-related items belong within additions. The actuary's total pension liability and the county's net pension liability are not needed for any row.\n\n**Memo from County Treasurer.** For the second table, decide which collections are custodial, and whether each unpaid amount is owed yet. The request dates matter. For the third table, look at who selects and monitors recipients, any matching or cost liability, and the pool's trust terms.",
+      "text": "**Retirement System Activity.** For the first table, check which year each cash contribution and benefit payment belongs to, and decide how to count the June amounts that were still unpaid at each June 30. Decide which investment-related items belong within additions. The actuary's total pension liability and the county's net pension liability are not needed for any row.\n\n**Memo from County Treasurer.** For the second table, decide which collections are custodial, and whether each unpaid amount is owed yet. The request dates matter. For the third table, look at who selects and monitors recipients, any matching or cost liability, and the pool's trust terms.",
       "followups": [
         "When are employer contributions recognized in a pension trust?",
         "What counts as administrative involvement in a grant?",
         "When does a custodial fund record a liability?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "TBS-BAR-00046.tbs-concept": 1,
-    "TBS-BAR-00046.tbs-steps": 1,
-    "TBS-BAR-00046.tbs-exhibits": 1
+    "TBS-BAR-00046.tbs-steps": 2,
+    "TBS-BAR-00046.tbs-exhibits": 2
   }
 }

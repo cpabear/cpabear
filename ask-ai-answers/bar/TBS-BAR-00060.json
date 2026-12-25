@@ -3,16 +3,16 @@
   "hash": "827d7afe55b9",
   "answers": [
     {
-      "id": "TBS-BAR-00060.tbs-concept.v1",
+      "id": "TBS-BAR-00060.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "Governmental fund balance is split by how tightly each amount is constrained.\n\n- **Nonspendable.** Not in spendable form, such as inventory, prepaids, and long-term receivables.\n- **Restricted.** Limited by outside parties or by another government's law.\n- **Committed.** Formal action by the highest decision-making level, taken before year-end.\n- **Assigned.** Intended for a purpose by the council or a delegate. In other governmental funds, a positive remainder is assigned.\n- **Unassigned.** The General Fund's residual. A stabilization amount that fails the committed test stays here.\n\nHere, each amount of both funds is sorted into one of these. See [The Five Classifications](/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications).",
+      "text": "Governmental fund balance is split by how tightly each amount is constrained.\n\n- **Nonspendable.** Not in spendable form, such as inventory, prepaids, and long-term receivables whose collections are not restricted, committed, or assigned.\n- **Restricted.** Limited by outside parties, by another government's law, or by enabling legislation.\n- **Committed.** Formal action by the highest decision-making level, taken before year-end.\n- **Assigned.** Intended for a purpose by the council or a delegate. In other governmental funds, a positive remainder is assigned.\n- **Unassigned.** The General Fund's residual. A stabilization amount that fails the committed test stays here.\n\nHere, each amount of both funds is sorted into one of these. See [The Five Classifications](/bar/governmental-transactions-and-items/fund-balances-and-components#the-five-classifications).",
       "followups": [
         "What is the difference between committed and assigned?",
         "Why is a minimum fund balance policy not a classification?",
         "Where do encumbrances show up in fund balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00060.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00060.tbs-concept": 1,
+    "TBS-BAR-00060.tbs-concept": 2,
     "TBS-BAR-00060.tbs-steps": 1,
     "TBS-BAR-00060.tbs-exhibits": 1
   }

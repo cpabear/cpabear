@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00004.tbs-steps.v1",
+      "id": "TBS-BAR-00004.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Price variances (first table, B2, B3).** Multiply the price change by actual units. Aria is -$5 × 30,800 = -$154,000. Aria Pro is $5 × 13,200 = $66,000.\n2. **Volume variances (first table, C2, C3).** Multiply the unit change by budgeted margin. Aria is 6,800 × $60 = $408,000. Aria Pro is -2,800 × $120 = -$336,000.\n3. **Mix (second table, B2).** Aria's share of units rose from 60% to 70%, and Aria Pro's fell from 40% to 30%. A 10% shift of 44,000 units is 4,400. That gives $264,000 for Aria, less $528,000 for Aria Pro, or -$264,000.\n4. **Quantity (second table, B3).** The budgeted average margin is $84. The 4,000 extra units give $336,000.\n5. **Market size (second table, B4).** The market grew by 100,000. At the planned 10% share and $84, that is $840,000.\n6. **Market share (second table, B5).** Actual share was 8.8%, or 6,000 units short of 10% of 500,000. At $84, the variance is -$504,000.\n7. **Conclusion (third table, B2).** Choose \"Contribution margin fell $16,000 short\". Budgeted margin was $3,360,000 and actual was $3,344,000. The market grew, but Larkhaven lost share and sold more of the cheaper-margin Aria.\n8. **Competitor measure (third table, B3).** Choose Market share variance, because it isolates share won or lost in the market that actually existed.",
+      "text": "1. **Price variances (first table, B2, B3).** Multiply the price change by actual units. Aria is -$5 × 30,800 = -$154,000. Aria Pro is $5 × 13,200 = $66,000.\n2. **Volume variances (first table, C2, C3).** Multiply the unit change by budgeted margin. Aria is 6,800 × $60 = $408,000. Aria Pro is -2,800 × $120 = -$336,000.\n3. **Mix (second table, B2).** Aria's share of units rose from 60% to 70%, and Aria Pro's fell from 40% to 30%. A 10% shift of 44,000 units is 4,400. That adds 4,400 × $60 = $264,000 for Aria and loses 4,400 × $120 = $528,000 for Aria Pro, for a net -$264,000.\n4. **Quantity (second table, B3).** Budgeted margin is 24,000 × $60 + 16,000 × $120 = $3,360,000. Over 40,000 units, that averages $84. The 4,000 extra units give $336,000.\n5. **Market size (second table, B4).** The market grew by 100,000. At the planned 10% share and $84, that is $840,000.\n6. **Market share (second table, B5).** Actual share was 8.8%, or 6,000 units short of 10% of 500,000. At $84, the variance is -$504,000.\n7. **Conclusion (third table, B2).** Choose \"Contribution margin fell $16,000 short\". At actual prices, Aria earned $145 - $90 = $55 a unit and Aria Pro $255 - $130 = $125. Actual margin was 30,800 × $55 + 13,200 × $125 = $3,344,000, against $3,360,000 budgeted. The market grew, but Larkhaven lost share and sold more of the lower-margin Aria.\n8. **Competitor measure (third table, B3).** Choose Market share variance, because it isolates share won or lost in the market that actually existed.",
       "followups": [
         "How do mix and quantity tie to the volume variance?",
-        "How is the budgeted average contribution margin computed?",
+        "Why are mix and quantity variances measured at budgeted margins?",
         "Why can higher revenue still mean lower profit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00004.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00004.tbs-concept": 1,
-    "TBS-BAR-00004.tbs-steps": 1,
+    "TBS-BAR-00004.tbs-steps": 2,
     "TBS-BAR-00004.tbs-exhibits": 1
   }
 }

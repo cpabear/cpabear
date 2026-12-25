@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00055.tbs-steps.v1",
+      "id": "TBS-BAR-00055.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Aluminum sheet (B2).** It meets the derivative definition, but Dunmere will use the metal and documented a normal purchase. Choose the normal purchases exclusion.\n2. **Euro forward and futures (B3, B6).** Both have an underlying, a notional amount, little investment, and net settlement. Both are derivatives at fair value. The trading desk never takes delivery, so no normal purchase applies.\n3. **Shares and hangar (B4, B5).** The shares took a full initial investment. The hangar can only be built, with no market, so it cannot be settled net.\n4. **SOFR note (second table, B2).** A market interest rate is clearly and closely related to debt, so do not separate it.\n5. **Aluminum note (B3).** Aluminum is unrelated to debt, the note is at amortized cost, and a standalone feature would be a derivative. Bifurcate it.\n6. **Index bond (B4).** The whole bond is already at fair value through earnings, so nothing is separated.\n7. **Sales step-up (B5).** A separate contract would not be exchange-traded and depends on Dunmere's own sales. A scope exception means it is not a derivative.\n8. **Issuance (entry 1).** Measure the feature first at $600,000; the note gets the rest, $9,400,000.\n\n```journal\nDr. Cash[a] 10,000,000\nCr. Note payable[l] 9,400,000\nCr. Embedded derivative liability[l] 600,000\n```\n\n9. **Year-end (entry 2).** The liability rises from $600,000 to $750,000, and an undesignated change goes to earnings.\n\n```journal\nDr. Loss on embedded derivative[lo] 150,000\nCr. Embedded derivative liability[l] 150,000\n```\n\n10. **Host note (third table, B2).** The host is carried at amortized cost, so add the $110,000 of Year 2 amortization to the initial $9,400,000, giving $9,510,000.",
+      "text": "1. **Aluminum sheet (B2).** It meets the derivative definition, but Dunmere will use the metal and documented a normal purchase. Choose the normal purchases exclusion.\n2. **Euro forward and futures (B3, B6).** Both have an underlying, a notional amount, little investment, and net settlement. Both are derivatives at fair value. The trading desk never takes delivery, so the normal purchases exception cannot cover the futures.\n3. **Shares and hangar (B4, B5).** Dunmere paid the full price of the shares, so they fail the test of little or no initial net investment. The hangar contract can be settled only by building the hangar, and there is no market for one of this design, so it cannot be settled net.\n4. **SOFR note (second table, B2).** A market interest rate is clearly and closely related to debt, so do not bifurcate (separate) the feature.\n5. **Aluminum note (B3).** Aluminum is unrelated to debt, the note is at amortized cost, and a standalone feature would be a derivative. Bifurcate it.\n6. **Index bond (B4).** The whole bond is already at fair value through earnings, so nothing is separated.\n7. **Sales step-up (B5).** A separate contract would not be exchange-traded and depends on Dunmere's own sales. A scope exception means it is not a derivative.\n8. **Issuance (entry 1).** Measure the feature first at $600,000; the note gets the rest, $9,400,000.\n\n```journal\nDr. Cash[a] 10,000,000\nCr. Note payable[l] 9,400,000\nCr. Embedded derivative liability[l] 600,000\n```\n\n9. **Year-end (entry 2).** The liability rises from $600,000 to $750,000, and an undesignated change goes to earnings.\n\n```journal\nDr. Loss on embedded derivative[lo] 150,000\nCr. Embedded derivative liability[l] 150,000\n```\n\n10. **Host note (third table, B2).** The host is carried at amortized cost, so add the $110,000 of Year 2 amortization to the initial $9,400,000, giving $9,510,000.",
       "followups": [
         "Why isn't the $9,250,000 value used for the host?",
         "When would the hangar contract be a derivative?",
         "Where would a cash flow hedge's change be reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00055.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00055.tbs-concept": 1,
-    "TBS-BAR-00055.tbs-steps": 1,
+    "TBS-BAR-00055.tbs-steps": 2,
     "TBS-BAR-00055.tbs-exhibits": 1
   }
 }

@@ -3,16 +3,16 @@
   "hash": "43dbcec91a88",
   "answers": [
     {
-      "id": "TBS-BAR-00044.tbs-concept.v1",
+      "id": "TBS-BAR-00044.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "The reconciliation converts the governmental funds' change in fund balances, a current-resources measure, into governmental activities' change in net position, a full accrual measure.\n\n- **Capital assets.** Remove capital outlay and subtract depreciation. A sale counts only its gain or loss, and donated assets are added.\n- **Debt.** Remove borrowing, add back principal repaid, and adjust interest for accruals and premium amortization.\n- **Timing.** Recognize revenue when earned and expenses, such as leave and pensions, when incurred.\n- **Nonitems.** Anything treated alike on both bases, or netted within the total, needs no adjustment.\n\nFor Maple Hollow, enter the effect of each difference on the change in net position, with its sign. See [Reconciling the Change in Fund Balances to the Change in Net Position](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#reconciling-the-change-in-fund-balances-to-the-change-in-net-position).",
+      "text": "The reconciliation converts the governmental funds' change in fund balances, a current-resources measure, into governmental activities' change in net position, a full accrual measure.\n\n- **Capital assets.** Add back capital outlay and subtract depreciation. For a sale, take out the proceeds the funds reported and put in the gain or loss. Add donated assets at acquisition value.\n- **Debt.** Remove borrowing, add back principal repaid, and adjust interest for accruals and premium amortization.\n- **Timing.** Recognize revenue when earned and expenses, such as leave and pensions, when incurred.\n- **No adjustment.** Anything treated alike on both bases, or netted within the total, is not a reconciling item.\n\nFor Maple Hollow, enter the effect of each difference on the change in net position, with its sign. See [Reconciling the Change in Fund Balances to the Change in Net Position](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#reconciling-the-change-in-fund-balances-to-the-change-in-net-position).",
       "followups": [
         "What makes an item a reconciling item?",
         "How do the two measurement focuses differ?",
         "How are internal service funds handled in the conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00044.tbs-steps.v1",
@@ -40,7 +40,7 @@
     }
   ],
   "versions": {
-    "TBS-BAR-00044.tbs-concept": 1,
+    "TBS-BAR-00044.tbs-concept": 2,
     "TBS-BAR-00044.tbs-steps": 1,
     "TBS-BAR-00044.tbs-exhibits": 1
   }

@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00014.tbs-steps.v1",
+      "id": "TBS-BAR-00014.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Initial investment (B2).** From the Capital Request, add price, installation, and working capital: $900,000 + $100,000 + $100,000 = $1,100,000. The feasibility study is already spent.\n2. **Annual cash flow (B3).** Depreciation is $1,000,000 ÷ 5 = $200,000. Sales less cash costs are $700,000 - $340,000 = $360,000, which is $360,000 × 75% = $270,000 after tax, and the depreciation tax saving is $50,000, for $320,000. Overhead and interest are left out.\n3. **Year 5 extra cash (B4).** The sale is fully taxable, so it nets $60,000 × 75% = $45,000. Add back the $100,000 of working capital: $145,000.\n4. **NPV (B5).** Discount the annual cash flow and the Year 5 extra cash at 10%, then take off the investment: $320,000 × 3.791 + $145,000 × 0.621 - $1,100,000 = $203,165.\n5. **Profitability index (B6).** Divide the present value of inflows by the investment: $1,303,165 ÷ $1,100,000 = 1.18.\n6. **Payback (B7).** Cash flows are level, so divide the investment by them: $1,100,000 ÷ $320,000 = 3.44 years.\n7. **IRR range (second table, B2).** NPV is $16,700 at 16% and -$35,995 at 18%, so the internal rate of return (IRR) is between 16% and 18%.\n8. **Choice (B3).** Choose Line 4, because it adds more value in present value terms: $203,165 against the retrofit's $115,576.\n9. **Accelerated depreciation (B4).** NPV rises, because the same total tax savings arrive sooner and are worth more today.",
+      "text": "1. **Initial investment (B2).** From the Capital Request, add price, installation, and working capital: $900,000 + $100,000 + $100,000 = $1,100,000. The feasibility study is already spent.\n2. **Annual cash flow (B3).** Sales less cash costs are $700,000 - $340,000 = $360,000, which is $360,000 × 75% = $270,000 after tax. Depreciation is $1,000,000 ÷ 5 = $200,000, and it saves $200,000 × 25% = $50,000 of tax. Together they are $320,000. Leave out the allocated overhead, because its total does not change, and the interest, because the 10% discount rate already covers financing.\n3. **Year 5 extra cash (B4).** The line is fully depreciated, so the whole sale price is taxed, and it nets $60,000 × 75% = $45,000. Add back the $100,000 of working capital: $145,000.\n4. **NPV (B5).** Discount the annual cash flow and the Year 5 extra cash at 10%: $320,000 × 3.791 = $1,213,120 and $145,000 × 0.621 = $90,045. Then take off the investment: $1,213,120 + $90,045 - $1,100,000 = $203,165.\n5. **Profitability index (B6).** Divide the present value of inflows by the investment: ($1,213,120 + $90,045) ÷ $1,100,000 = 1.18.\n6. **Payback (B7).** Cash flows are level, so divide the investment by them: $1,100,000 ÷ $320,000 = 3.44 years.\n7. **IRR range (second table, B2).** Repeat the NPV with other factors. At 16%, it is $320,000 × 3.274 + $145,000 × 0.476 - $1,100,000 = $16,700. At 18%, it is $320,000 × 3.127 + $145,000 × 0.437 - $1,100,000 = -$35,995. NPV is zero at the internal rate of return (IRR), so the IRR is between 16% and 18%.\n8. **Choice (B3).** Only one project can be done, so take the larger NPV. Choose Line 4, because it adds more value in present value terms: $203,165 against the retrofit's $115,576.\n9. **Accelerated depreciation (B4).** NPV rises, because the same total tax savings arrive sooner and are worth more today.",
       "followups": [
-        "Why is loan interest left out of the cash flows?",
-        "Why is the sale price fully taxable?",
+        "How does the discount rate already cover financing?",
+        "Why is recovered working capital not taxed?",
         "Why does the retrofit have a higher IRR?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00014.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00014.tbs-concept": 1,
-    "TBS-BAR-00014.tbs-steps": 1,
+    "TBS-BAR-00014.tbs-steps": 2,
     "TBS-BAR-00014.tbs-exhibits": 1
   }
 }

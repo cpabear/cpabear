@@ -15,16 +15,16 @@
       "written": "2026-12-24"
     },
     {
-      "id": "TBS-BAR-00048.tbs-steps.v1",
+      "id": "TBS-BAR-00048.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Net investment in capital assets (B2).** Start with $57,500,000 of capital assets. From the Long-Term Debt Schedule, subtract capital debt: $4,800,000 spent from the Year 3 bonds, $12,800,000 of refunding debt, $4,000,000 (80% of Year 1 bonds) and $1,150,000 of leases. Add the $450,000 refunding loss, giving $35,200,000.\n2. **Transportation (B3).** Net the $750,000 grant cash against $130,000 of road bills, then add $420,000 of fuel taxes: $1,040,000.\n3. **Debt service (B4).** The bond covenants restrict the debt service account, and the accrued interest paid from it reduces the amount: $900,000 - $160,000 = $740,000.\n4. **Tourism and projects (B5, B6).** The hotel tax ordinance restricts $280,000. The $3,200,000 of unspent bond cash is offset by its debt, so capital projects is 0.\n5. **Cemetery (B7, B8).** The permanent principal is nonexpendable, $1,500,000. Its spendable earnings are expendable, $95,000.\n6. **Total net position (B10).** Assets are $79,170,000 and deferred outflows $3,850,000. Subtract $50,490,000 of liabilities and $6,800,000 of deferred inflows: $25,730,000.\n7. **Unrestricted (B9).** Subtract the other components from the total: $25,730,000 - $35,200,000 - $1,040,000 - $740,000 - $280,000 - $1,500,000 - $95,000 = -$13,125,000. The council's park set-aside stays in here.",
+      "text": "1. **Net investment in capital assets (B2).** Start with $57,500,000 of capital assets and use the Long-Term Debt Schedule to find the capital debt. The Year 3 bonds count only for what was spent, $8,000,000 - $3,200,000 = $4,800,000. The refunding bonds and premium are $12,500,000 + $300,000 = $12,800,000. The Year 1 bonds count for 80% × $5,000,000 = $4,000,000, and the leases for $1,150,000. Add the $450,000 refunding loss: $57,500,000 - $4,800,000 - $12,800,000 - $4,000,000 - $1,150,000 + $450,000 = $35,200,000.\n2. **Transportation (B3).** Net the grant cash against the road bills it will pay, then add the fuel taxes: $750,000 - $130,000 + $420,000 = $1,040,000.\n3. **Debt service (B4).** The bond covenants restrict the debt service account, and the accrued interest paid from it reduces the amount: $900,000 - $160,000 = $740,000.\n4. **Tourism and projects (B5, B6).** The hotel tax ordinance restricts $280,000. The $3,200,000 of unspent bond cash is offset by its debt, so capital projects is 0.\n5. **Cemetery (B7, B8).** The permanent principal is nonexpendable, $1,500,000. Its spendable earnings are expendable, $95,000.\n6. **Total net position (B10).** Assets are $14,620,000 + $7,050,000 + $57,500,000 = $79,170,000, and deferred outflows are $3,400,000 + $450,000 = $3,850,000. The five liabilities total $50,490,000, and deferred inflows are $1,600,000 + $5,200,000 = $6,800,000. So $79,170,000 + $3,850,000 - $50,490,000 - $6,800,000 = $25,730,000.\n7. **Unrestricted (B9).** Subtract the other components from the total: $25,730,000 - $35,200,000 - $1,040,000 - $740,000 - $280,000 - $1,500,000 - $95,000 = -$13,125,000. The council's park set-aside stays in here.",
       "followups": [
         "Why do pension obligation bonds stay unrestricted?",
         "Why does the refunding debt count as capital debt?",
         "Why is the council's park money not restricted?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
       "id": "TBS-BAR-00048.tbs-exhibits.v1",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "TBS-BAR-00048.tbs-concept": 1,
-    "TBS-BAR-00048.tbs-steps": 1,
+    "TBS-BAR-00048.tbs-steps": 2,
     "TBS-BAR-00048.tbs-exhibits": 1
   }
 }
