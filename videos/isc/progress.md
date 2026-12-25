@@ -6,7 +6,7 @@ One row for each unit of [the plan](plan.md). "Written" means that the script bu
 |---|---:|---|---|
 | 0. Start here | 1 | All | All |
 | 1. Infrastructure, the cloud, and ERP systems | 6 | All | All |
-| 2. Availability | 5 | 2.2 | 2.2 |
+| 2. Availability | 5 | All | All |
 | 3. Change management | 5 |  |  |
 | 4. Data and databases | 4 |  |  |
 | 5. SQL and combined data | 5 | 5.2 | 5.2 |
