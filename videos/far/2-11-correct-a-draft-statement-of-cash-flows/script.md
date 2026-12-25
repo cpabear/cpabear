@@ -33,10 +33,10 @@ Ollerton Hardware Supply is about to send its statement of cash flows to the aud
 # Know where everything is before you start
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 40,404,1908,200
-- @open (until@task) box 2008,228,940,1404
-- @task (until@cells) box 160,636,1620,572
-- @cells box 1332,1358,504,342
+- @exh (until@open) box 40,404,1908,200 ;; 1 beside
+- @open (until@task) box 2008,228,940,1404 ;; 1
+- @task (until@cells) box 160,636,1620,572 ;; 2
+- @cells box 1332,1358,504,342 ;; 3
 [right]
 list numbers
 - @exh Exhibits ;; Each opens beside the task

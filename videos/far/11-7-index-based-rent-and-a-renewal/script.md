@@ -28,7 +28,7 @@ Halden runs refrigerated warehouses. It leases one of them for five years, and i
 # One warehouse, and three small leases
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 38,400,1912,208
+- @exh (until@open) box 38,400,1912,208 ;; 1 beside
 - @open (until@cells) box 2008,228,940,1400
 - @cells box 1314,1116,520,430
 [right]

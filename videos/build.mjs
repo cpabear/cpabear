@@ -576,9 +576,11 @@ const BLOCKS = {
     copyFileSync(join(folder, file), join(out, basename(file)));
     const w = Number(o.w ?? Math.min(width, 1600));
     const k = w / pw;
-    return `<div class="shot" style="width:${px(w)};height:${px(ph * k)}"${fx(t)}><img src="${basename(file)}" alt="" />${items.map((item) => {
-      const m = /^(box|fill)\s+([\d.]+),([\d.]+),([\d.]+),([\d.]+)/.exec(item.rest);
-      return `<div class="bx${m[1] === "fill" ? " fillbx" : ""}" style="left:${px(m[2] * k)};top:${px(m[3] * k)};width:${px(m[4] * k)};height:${px(m[5] * k)}"${fx(item.time ?? t + 1, "fade")}${item.flags.until ? ` data-out="${item.flags.until.toFixed(3)}"` : ""}></div>`;
+    return `<div class="shot" style="width:${px(w)};height:${px(ph * k)}"${fx(t)}><img src="${basename(file)}" alt="" />${items.map((item, n) => {
+      // A box is numbered in order, or takes the number of the line it goes with, or none: box 100,200,300,80 ;; 2 (;; 2 beside sets it at the left)
+      const m = /^(box|fill)\s+([\d.]+),([\d.]+),([\d.]+),([\d.]+)(?:\s*;;\s*(\d+|none)\s*(beside)?)?$/.exec(item.rest);
+      if (!m) return fail(`${scene.id}: a part of a picture should read "box x,y,width,height": ${item.rest}`), "";
+      return `<div class="bx${m[1] === "fill" ? " fillbx" : ""}" style="left:${px(m[2] * k)};top:${px(m[3] * k)};width:${px(m[4] * k)};height:${px(Math.min(m[5], ph - m[3] - 4) * k)}"${fx(item.time ?? t + 1, "fade")}${item.flags.until ? ` data-out="${item.flags.until.toFixed(3)}"` : ""}>${m[1] === "box" && m[6] !== "none" ? `<b${m[7] ? ` class="by"` : ""}>${m[6] ?? n + 1}</b>` : ""}</div>`;
     }).join("")}</div>`;
   },
   svg: (args, items, t, width, raw) => {
@@ -865,7 +867,7 @@ const sizes = await ruler.evaluate((ROOMY) => {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
         return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
-      for (const el of body.querySelectorAll("*:not(.hl)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
         if (el.matches(".under > div") && crowds(el)) return false;
@@ -893,7 +895,7 @@ const sizes = await ruler.evaluate((ROOMY) => {
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
-      for (const el of body.querySelectorAll("*:not(.hl)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b)")) {
         const r = el.getBoundingClientRect();
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
@@ -939,7 +941,7 @@ for (const b of boards) {
     }
     const notes = new Set();
     for (const a of seen) {
-      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
+      if (a.size < 27.5 && !a.n.parentElement.closest(".strip em, .bx b")) notes.add(`text under 28px (${a.size.toFixed(0)}px): "${a.text}"`);
       if (a.r[0] < 40 || a.r[2] > 1885 || a.r[1] < 20 || a.r[3] > 1062) notes.add(`text runs off the screen: "${a.text}"`);
     }
     for (let i = 0; i < seen.length; i++) for (let j = i + 1; j < seen.length; j++) {

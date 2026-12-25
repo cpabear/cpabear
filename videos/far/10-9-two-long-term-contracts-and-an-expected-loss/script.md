@@ -29,12 +29,12 @@ Gillmoor has two big jobs, and each one takes years. [car] At Carraway, it's reb
 # Two contracts, and four parts
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 36,400,1916,206
+- @exh (until@open) box 36,400,1916,206 ;; 1 beside
 - @open (until@line) box 2008,228,940,1056
-- @line (until@cells) box 2026,386,780,66
-- @cum (until@cells) box 2394,468,172,652
-- @cum (until@cells) box 2748,468,186,652
-- @cells box 834,1190,1000,262
+- @line (until@cells) box 2026,386,780,66 ;; 2 beside
+- @cum (until@cells) box 2394,468,172,652 ;; none
+- @cum (until@cells) box 2748,468,186,652 ;; none
+- @cells box 834,1190,1000,262 ;; 3
 [right]
 list numbers
 - @exh Four exhibits ;; Prices, costs, a memo, policies

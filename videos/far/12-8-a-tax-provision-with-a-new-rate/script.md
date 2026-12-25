@@ -28,9 +28,9 @@ Calloway Medical Supply needs its tax numbers for Year 2, and the tax director h
 # One workpaper, one table, and one email
 [left 68]
 shot exam-view.png
-- @exh (until@open) box 38,400,1912,208
+- @exh (until@open) box 38,400,1912,208 ;; 1 beside
 - @open (until@cells) box 2008,228,940,1400
-- @cells box 1314,1232,520,600
+- @cells box 1314,1232,520,466
 [right]
 list numbers
 - @exh Three exhibits ;; The data, last year's balances, an email
