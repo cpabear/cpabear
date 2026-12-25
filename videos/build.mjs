@@ -230,7 +230,7 @@ const BLOCKS = {
       return `<div class="rows ${columns ? "three" : ""} ${kind[2] ?? ""}">${items.map((item, n) => {
         const [main, ...more] = columns ? item.rest.split(" ;; ") : [item.rest];
         const extra = more.map((part) => { const [time, rest] = takeCue(part); return `<span class="q"${time === null ? "" : fx(time)}>${inline(rest, time ?? times[n])}</span>`; }).join("");
-        return `<div${fx(times[n])}><span class="n">${++count}</span><span>${pair(main, { bold: / ;; /.test(main), time: times[n] })}</span>${extra}</div>`;
+        return `<div${fx(times[n])}><span class="n">${++count}</span><span>${pair(main, { bold: false, time: times[n] })}</span>${extra}</div>`;
       }).join("")}</div>`;
     }
     return `<div class="list ${kind[2] ?? ""}">${items.map((item, n) => {
