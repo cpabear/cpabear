@@ -3,45 +3,45 @@
   "hash": "50dc3103c124",
   "answers": [
     {
-      "id": "TBS-ISC-00076.tbs-concept.v1",
+      "id": "TBS-ISC-00076.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A log review compares what happened with what the policy allows, and an odd-looking event is a violation only if a rule was broken.\n\n- **Match each event to its evidence.** An approval counts only if it was given in time and covers that person, those dates, and those hours.\n- **Compare logs with each other.** Some violations show only when two logs are read together.\n- **Find the cause.** A control can fail because its setting is wrong, because it relies on someone's memory, or because nothing enforces the policy.\n\nThe best fix makes the system enforce the rule. Cresswold's settings report shows why each violation was possible. See [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).",
+      "text": "Testing access logs means comparing what happened with what the policy allowed at that moment. An event that looks strange may be fine, and one that looks ordinary may break a rule. The evidence decides.\n\n- **An approval has limits.** It covers named people, dates, hours, and sometimes a ticket. It must also be given at the time the policy requires, since the purpose is for someone to say yes or no before the risk is taken.\n- **An exception ends.** After its end date, the ordinary rule applies again.\n- **One log may not be enough.** A server's log shows that an account was used. The password vault's log shows who had the account at the time. If a shared account is used without a matching checkout, no one can be held accountable for it.\n\nAfter you find a violation, ask why the system let it happen. There are three common causes.\n\n- **The setting does not match the policy.** The control works, but it enforces a different rule.\n- **A step depends on someone remembering it.** It works until the day that person is busy.\n- **Nothing enforces the policy at all.** The rule exists only on paper.\n\nThe strongest correction makes the system apply the rule by itself. Training and later reviews have their place, but they rely on people or find the problem afterward.\n\nFor Cresswold, take each entry to the rule that covers it, then to the record that would excuse it. For the second table, find the setting that should have stopped it. See [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).",
       "followups": [
-        "How does a SIEM compare logs from different systems?",
-        "Why are shared administrator accounts a risk?",
-        "What is a privileged account?"
+        "Where should logs be kept so no one can alter them?",
+        "How long should access logs be kept?",
+        "What are the four links in the access control chain?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00076.tbs-steps.v1",
+      "id": "TBS-ISC-00076.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sorenby (B2).** The CISO approved Portugal on October 1, before the trip, and the sign-in used MFA. It is allowed by the policy.\n2. **Bryndale Systems (B3).** The ticket's hours began at 10:00 p.m. on October 7, and this session was the night before. The vendor signed in outside the hours on its ticket.\n3. **Novotny (B4).** The account should have locked at the fifth failure, but there were seven and then a sign-in. The account was not locked after 5 failed sign-ins.\n4. **Okereke (B5).** The approval came on October 9, the day after the sign-in from Canada. The person signed in from abroad before approval was given.\n5. **Pellerin (B6).** The exception ended on September 30, so this sign-in was without MFA and with no exception in force.\n6. **Gunnarsson (B7).** The last day of work was October 2, and the account still worked on October 9. It was still active after the person's last day.\n7. **S-1 (B8).** Umarov checked dbadmin1 out for an approved ticket and returned it within 4 hours. It is allowed by the policy.\n8. **S-3 (B9).** The Password vault log shows no checkout of dbadmin1 on October 8. The administrator account was used without a checkout.\n9. **Bryndale's fix (second table, B2).** Vendor accounts are on at all hours. Turn a vendor's account on only for the hours approved on its ticket.\n10. **Novotny's fix (second table, B3).** The directory locks at 10 failures, not 5. Lower the lockout setting to match the policy.\n11. **Pellerin's fix (second table, B4).** Names stay in the bypass group until someone removes them. Remove a person automatically when the exception ends.\n12. **Gunnarsson's fix (second table, B5).** Disabling waits for an email. Have the HR system send last days to the directory, which disables the account.\n13. **S-3's fix (second table, B6).** The password for dbadmin1 has not changed since June, so earlier users may still know it. Turn on the vault's password change each time the account is returned.",
+      "text": "1. **V-1, Sorenby (first table, B2): Allowed by the policy.** The CISO approved Portugal for October 5 to 16 on October 1, before the trip, and the sign-in used MFA. A foreign country is not a violation by itself.\n2. **V-2, Bryndale (B3): Vendor signed in outside the hours on its ticket.** CHG-2215 runs from 10:00 p.m. on October 7 to 2:00 a.m. on October 8. This session began at 11:47 p.m. on October 6, a night early.\n3. **V-3, Novotny (B4): Account not locked after 5 failed sign-ins.** Seven failed within 7 minutes, then one worked. MFA does not excuse it, because the lock and the service desk's check are separate requirements.\n4. **V-4, Okereke (B5): Signed in from abroad before approval was given.** The sign-in was on October 8, and approval came on October 9. Asking on the day of travel is not enough.\n5. **V-5, Pellerin (B6): Signed in without MFA and with no exception in force.** The exception ended on September 30, eight days earlier.\n6. **V-6, Gunnarsson (B7): Account still active after the person's last day.** The last day was October 2, and the account still worked on October 9. HR's email went out that afternoon, after the sign-in.\n7. **S-1, dbadmin1 on October 5 (B8): Allowed by the policy.** Umarov had the account from 1:05 to 3:40 p.m., 2 hours 35 minutes, for CHG-2204. The server session, 1:12 to 3:31 p.m., falls inside that time.\n8. **S-3, dbadmin1 on October 8 (B9): Administrator account used without a checkout.** The vault shows only the October 5 checkout. Nothing shows who used the account three days later.\n9. **Bryndale's fix (second table, B2): Turn a vendor's account on only for the hours approved on its ticket.** The settings report shows vendor accounts on at all hours, so nothing enforces the ticket.\n10. **Novotny's fix (B3): Lower the directory's lockout setting to match the policy.** The directory waits for 10 failures. The policy says 5.\n11. **Pellerin's fix (B4): Remove a person from the bypass group automatically when the exception ends.** Names stay in that group until someone takes them out.\n12. **Gunnarsson's fix (B5): Have the HR system send last days to the directory, which disables the account.** The service desk now waits for an email, and this one came a week late.\n13. **The fix for S-3 (B6): Turn on the vault's password change each time this account is returned.** It has been off for dbadmin1 since June 12, so anyone who has had the password since then can use the account without the vault.",
       "followups": [
-        "Why doesn't a late approval cure the violation?",
-        "Why isn't a monthly log review the best fix?",
-        "What should happen after an unexplained administrator sign-in?"
+        "What should Cresswold investigate about the October 8 escrow sign-in?",
+        "Would a SIEM rule have caught the Novotny sign-in?",
+        "Why is a monthly sample of the VPN log a weaker fix?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00076.tbs-exhibits.v1",
+      "id": "TBS-ISC-00076.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Access Policy.** This is the standard for the first table. Each numbered rule has conditions: who approves, before what, for how long, or after how many tries. Match each log entry to the rule that covers it.\n\n**Approvals and Tickets.** Use this to test each entry that needs permission. Check the name, the dates and hours covered, and the day that approval was given. For a person who left, compare the last day of work with the log.\n\n**Log Extracts.** Each row of the first table points to one line here. For the VPN log, look at the time, the country, the MFA column, and the result. For the two administrator accounts, compare the vault's checkouts with the server's sign-ins. No row asks about S-2.\n\n**System Settings Report.** This is for the second table. For each entry there, find the setting that should have enforced the rule, and ask why it did not. A fix should change that setting or take away a step that someone must remember. The country and idle session settings explain none of those five entries.",
+      "text": "**Access Policy.** This is the standard for the first table. Break each rule into its parts, because an entry can meet one part and fail another.\n\n- **Rules 1 and 2** need an approval. Note who gives it, whom it must name, and the date or time it must be given.\n- **Rules 3 and 6** set a limit: a number of failures and the end of a day.\n- **Rules 4 and 5** depend on a ticket. Rule 5 also needs a named checkout, a time limit, and a password change.\n\n**Approvals and Tickets.** This is the evidence that could excuse an entry.\n\n- For each approval, compare three dates: when it was requested, when it was given, and when the person signed in.\n- For the exception and the vendor's ticket, compare the end or the hours with the log. Take care with the date when the hours run past midnight.\n- For Gunnarsson, note both the last day of work and the date of HR's email.\n\n**Log Extracts.** Each row of the first table is one line here.\n\n- **VPN log.** Read across all the columns, since the point that matters differs from line to line.\n- **Password vault log and server sign-in log.** Read them together. For each server session, look for a checkout of the same account that covers the same time.\n- **S-2.** No row asks about it, so it changes no answer.\n\n**System Settings Report.** This explains the violations and is for the second table.\n\n- For each of the five entries, find the setting that should have enforced the rule. Compare its value with the policy.\n- Look for steps done by hand and for controls that are on for some accounts but not others.\n- Then choose the change to that setting, rather than one that would only remind people or find the problem later.\n- The settings for countries and idle sessions explain none of the five.",
       "followups": [
-        "What does a password vault do?",
-        "What should an access policy cover?",
-        "Why must system clocks agree before logs are compared?"
+        "Why should shared accounts be rare?",
+        "What is number matching?",
+        "Which is stronger, a preventive fix or a detective one?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00076.tbs-concept": 1,
-    "TBS-ISC-00076.tbs-steps": 1,
-    "TBS-ISC-00076.tbs-exhibits": 1
+    "TBS-ISC-00076.tbs-concept": 2,
+    "TBS-ISC-00076.tbs-steps": 2,
+    "TBS-ISC-00076.tbs-exhibits": 2
   }
 }

@@ -3,45 +3,45 @@
   "hash": "d1605426cacd",
   "answers": [
     {
-      "id": "TBS-ISC-00079.tbs-concept.v1",
+      "id": "TBS-ISC-00079.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A vendor's SOC 2 Type 2 report gives assurance only for the period, categories, and controls that it covers, so its customer must fill in the rest.\n\n- **Period.** The opinion stops when the period ends. A bridge letter covers later months, but it is the vendor's own statement, and no auditor has examined it.\n- **Scope.** Only the categories named in the report were examined. Under the carve-out method, a subservice organization's controls were not tested.\n- **Exceptions.** They may matter to a customer even when the opinion is unmodified.\n- **Complementary user entity controls.** The customer must perform them, and the service auditor does not test them.\n\nAldersyde's standard turns each of these limits into something the memo must say. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
+      "text": "A vendor's SOC 2 Type 2 report gives real assurance, but only inside its own edges. A customer that relies on the vendor has to find those edges and decide what to do about everything outside them.\n\n- **The categories.** Security is always covered. The other four are covered only if the vendor chose them, so an opinion says nothing about a category that the report does not name.\n- **The period.** The opinion stops on the last day of the period. A bridge letter can tell a customer about the months after that, but the vendor's management writes it, and no auditor has examined it.\n- **Exceptions.** An unmodified opinion means that the controls met the criteria overall. It does not mean that every test was clean, and an exception that is small to the auditor may matter to one customer.\n- **Controls with nothing to test.** Some controls work only when something happens. If it never did, the report can show neither success nor failure.\n- **The vendor's own vendors.** Under the carve-out method, their controls are left out. The report lists what the vendor assumes they do.\n- **The customer's own part.** Complementary user entity controls are the ones the vendor expects its customers to perform. The service auditor does not test them.\n- **Who may read it.** A SOC 2 report is for the vendor, its customers, and others who know enough about the system to understand it.\n\nFor Aldersyde, compare each sentence of the draft with the report, then with its own records, and ask whether it claims more than the evidence supports. See [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs).",
       "followups": [
-        "How does a Type 1 report differ from a Type 2?",
-        "What is a subservice organization?",
-        "Who may receive a SOC 2 report?"
+        "How does privacy differ from confidentiality?",
+        "What makes a vendor a subservice organization?",
+        "Would a Type 1 report have been enough for this review?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00079.tbs-steps.v1",
+      "id": "TBS-ISC-00079.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"The report covers October 1 ...\"** A Type 2 report covers a period and gives an opinion on design and operation, as the extracts show. Keep the original text.\n2. **\"It covers every category ...\"** It covers only security and availability, but Copperfen holds health information. Choose the version that says confidentiality and privacy are missing and asks Copperfen what else it can show.\n3. **\"Arkwell Hexley's opinion extends ...\"** Copperfen's officer signed the letter, so it is management's word, not the auditor's. The standard accepts such a letter for up to 3 months and has Aldersyde follow up changes. Choose the version that says so and asks about the move of the backups.\n4. **\"The opinion is unmodified ...\"** The standard has Aldersyde assess every exception. Choose the version that says Copperfen was late to end access for two of its own former employees, and neither account was used afterward.\n5. **\"Copperfen's response to security incidents ...\"** No incident occurred, so the control was not tested. Choose the version that says the report does not show whether it works.\n6. **\"The yearly test of restoring data ...\"** The report shows no exceptions, and 8 hours is within the 12 that Aldersyde can wait. Keep the original text.\n7. **\"Thornquist's data centers were tested ...\"** Thornquist is carved out, so its controls were left out of the examination. Choose the version that gets Thornquist's own SOC 2 Type 2 report.\n8. **\"The auditor tested the controls that Copperfen expects ...\"** The service auditor does not test customers' controls. Choose the version that admits two missed reviews and 3 former employees still active, and promises to fix both.\n9. **\"To reassure residents' families ...\"** The report's use is restricted, and families are not among its users. Delete the text.",
+      "text": "1. **\"The report covers October 1\": keep the original text.** The SOC 2 Report Extracts show a Type 2 report with an opinion on design and operating effectiveness for that period. A report on a single date would be a Type 1.\n2. **\"It covers every category\": choose \"It covers security and availability but not confidentiality or privacy, so we will ask Copperfen what else it can show us.\"** Copperfen holds residents' health information, so both missing categories matter. Security overlaps with them but does not replace their criteria.\n3. **\"Arkwell Hexley's opinion extends\": choose \"Copperfen's letter covers these three months. It is management's word, not the auditor's, and we will ask about the move of the backups.\"** The chief operating officer signed the letter. Point 2 of the standard accepts such a letter for up to 3 months and requires follow-up on a change. Ellerslie Storage now holds the backups.\n4. **\"The opinion is unmodified\": choose \"Copperfen was late to end access for two of its former employees. Neither account was used afterward, so no one opened our records with either.\"** Point 3 requires every exception to be assessed, whatever the opinion. The access logs settle this one. The two people worked for Copperfen, not for Aldersyde.\n5. **\"Copperfen's response to security incidents was tested\": choose \"Copperfen's response to security incidents was not tested, because none occurred. The report does not show whether it works.\"** A quiet year is neither a pass nor a failure.\n6. **\"The yearly test of restoring data\": keep the original text.** No exceptions were noted, and 8 hours is within the 12 that Aldersyde can wait. For a control that runs once a year, one test is all there is, and it counts.\n7. **\"Thornquist's data centers were tested\": choose \"Thornquist's controls were left out of the examination, so we will get Thornquist's own SOC 2 Type 2 report.\"** Thornquist is carved out, and Aldersyde has no report on file. A carve-out does not qualify the opinion.\n8. **\"The auditor tested the controls that Copperfen expects of us\": choose \"The auditor did not test the controls that Copperfen expects of us. We missed two user list reviews and left 3 former employees active, and we will fix both.\"** These are Aldersyde's gaps, so they are not exceptions in Copperfen's report. They do weaken the protection of residents' records.\n9. **\"To reassure residents' families\": choose Delete the text.** Families are not among the parties allowed to use the report. Posting it without the exceptions would also mislead them.",
       "followups": [
-        "Why doesn't a carve-out modify the opinion?",
-        "What could Aldersyde ask about the new backup vendor?",
-        "When would a SOC 3 report be the better choice?"
+        "What should Aldersyde ask about Ellerslie Storage?",
+        "Which kind of report could Copperfen give to families?",
+        "What if Copperfen had presented Thornquist by the inclusive method?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00079.tbs-exhibits.v1",
+      "id": "TBS-ISC-00079.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Vendor Review Standard.** This says what the memo must cover. Point 1 goes with the first section of the memo, point 2 with October to December, and point 3 with the exceptions and untested controls. Point 4 goes with Thornquist Hosting and point 5 with Aldersyde's own part.\n\n**SOC 2 Report Extracts.** Check the first section's passages against the type of report, its period, and its categories. For the third section, compare each passage with its row of tests and results. See how the subservice organization is presented and what the report expects of customers. The restricted use row is for the last passage.\n\n**Letter from Copperfen.** This is for the section on October to December. Note who signed it, which months it covers, and what it says changed.\n\n**Aldersyde's Own Records.** These show whether Aldersyde did its part, what the two late removals led to, and how long it can wait for its records. The first row tells you which categories matter for the data that Copperfen holds.",
+      "text": "**Vendor Review Standard.** This says what a finished memo must contain. Its five points follow the order of the memo's sections.\n\n- For each marked passage, find the point that covers it, and check whether the sentence says everything the point asks for.\n- Note the limit on how many months a letter may cover, and what must happen when a letter reports a change.\n- Note that point 3 applies \"whatever the opinion\".\n\n**SOC 2 Report Extracts.** This is the evidence for most passages.\n\n- **Categories, dates, and opinion.** Compare them with the memo's first section, word for word.\n- **Subservice organization and complementary user entity controls.** For each, ask who performs the control and whether the service auditor tested it.\n- **Tests and results.** Read each result in full, with the numbers and any reason it gives, before you compare it with the memo.\n- **Restricted use.** Compare the permitted readers with the plan in the last section.\n\n**Letter from Copperfen.** This is for October to December only.\n\n- Look at who signed it, and ask what kind of evidence that makes it.\n- Look for anything that changed in those months.\n\n**Aldersyde's Own Records.** This shows what the report means for Aldersyde in particular.\n\n- **Data held.** Use it to decide which categories matter.\n- **User list reviews and former employees.** Set these beside the two controls that Copperfen expects of its customers.\n- **The two late removals.** Note whose employees they were and what the access logs show.\n- **Time to wait for records.** Compare it with the limit in the restore test.\n- **Thornquist Hosting.** Compare it with point 4 of the standard.",
       "followups": [
-        "What does the carve-out method leave out?",
-        "What does an unmodified opinion tell a customer?",
-        "Why do vendors list controls for their customers?"
+        "What does a service auditor do with every deviation it finds?",
+        "Why must user entity controls be listed in the description?",
+        "What is a service commitment?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00079.tbs-concept": 1,
-    "TBS-ISC-00079.tbs-steps": 1,
-    "TBS-ISC-00079.tbs-exhibits": 1
+    "TBS-ISC-00079.tbs-concept": 2,
+    "TBS-ISC-00079.tbs-steps": 2,
+    "TBS-ISC-00079.tbs-exhibits": 2
   }
 }

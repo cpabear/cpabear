@@ -3,45 +3,45 @@
   "hash": "98a33b1afb22",
   "answers": [
     {
-      "id": "TBS-ISC-00026.tbs-concept.v2",
+      "id": "TBS-ISC-00026.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "Sign-in strength depends on factor categories, and permissions depend on who or what decides them.\n\n- **Factors.** The categories are something you know, have, or are. Two items from one category count once.\n- **Discretionary.** The resource owner decides.\n- **Mandatory.** A central authority enforces labels and clearances.\n- **Role-based.** Permissions follow job roles.\n- **Rule-based and attribute-based.** Rule-based applies set rules to everyone. Attribute-based weighs attributes of the user, resource, and setting.\n\nLeast privilege then gives each user only what the current job needs, and keeps conflicting duties apart. Fenwick's requests test that idea. See [Authorization Models](/isc/security/mitigation#authorization-models).",
+      "text": "Signing in and being allowed to do something are two separate questions. Authentication proves who a person is. Authorization then decides what that person may open, change, or approve. A design can be strong on one and weak on the other.\n\n- **Factor categories.** Proof comes in three kinds: something you know, something you have, and something you are, meaning a physical trait. Multi-factor authentication needs at least two different kinds. Two items of the same kind count once, because one method of attack can often capture both.\n- **Discretionary access control (DAC).** The owner of each resource decides who may use it. This is flexible, but no one oversees the owners' choices.\n- **Mandatory access control (MAC).** The system compares a person's clearance with a label on the data, and no owner can relax the result.\n- **Role-based access control (RBAC).** Permissions belong to job roles, and a person receives them only by being assigned the role.\n- **Rule-based access control.** An administrator's rules apply to every request alike, whoever makes it.\n- **Attribute-based access control (ABAC).** Each request is checked against facts about the user, the resource, and the setting.\n\nWhatever the model, **least privilege** limits access to what the current job requires, and **segregation of duties** keeps one person from controlling two steps that should check each other. Access must also change when a job does, or old permissions pile up.\n\nFor Fenwick, sort each sign-in item by kind, ask who or what decides each permission, and compare each request with the person's actual job and the policy on combinations and transfers. See [Authorization Models](/isc/security/mitigation#authorization-models).",
       "followups": [
-        "Why is a security question not a second factor?",
-        "What is segregation of duties?",
-        "What makes multi-factor authentication stronger than a password?"
+        "When would a company need mandatory access control?",
+        "Can a code from an authenticator app be phished?",
+        "How should administrator accounts be controlled?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00026.tbs-steps.v2",
+      "id": "TBS-ISC-00026.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Factor counts (first table, B2 to B5).** The Access Design Summary lists each method. The VPN uses a password and a phone code, so enter 2. The treasury portal uses two things you know, so enter 1. The data center door uses a card, a PIN, and a fingerprint, so enter 3. The executive door uses two biometrics, so enter 1.\n2. **Models (second table, B2 to B4).** Project leads decide who may use their own folders, which is Discretionary access control (DAC). ERP permissions come only through job roles, which is Role-based access control (RBAC). The pricing application checks region, limit, and device on each request, which is Attribute-based access control (ABAC).\n3. **Dana (third table, B2).** Her job is accounts payable clerk, and the policy bars holding AP Clerk and AP Supervisor together, since she could then approve her own invoices. Grant AP Clerk only.\n4. **Owen (B3).** Old roles must go on the transfer date. Grant AP Clerk and remove Payroll Clerk on June 1.\n5. **Mei (B4).** An auditor needs to view changes, not make them. Grant Read-Only Auditor.",
+      "text": "1. **Remote access VPN (first table, B2): 2.** The Access Design Summary lists a password, which is something you know, and a code from an app on a company phone, which is something you have. Two categories make this multi-factor authentication.\n2. **Treasury payment portal (B3): 1.** A password and the answer to a security question are both something you know. It is tempting to count two steps, but someone who tricks an employee into giving up one secret can get the other in the same way.\n3. **Data center door (B4): 3.** The smart card is something you have, the PIN something you know, and the fingerprint something you are.\n4. **Executive suite door (B5): 1.** A fingerprint and a face are both something you are. Each check may be strong, but the category still counts once.\n5. **Engineering file share (second table, B2): Discretionary access control (DAC).** Each project lead owns the folders and decides who may open them, without any approval. The owner's discretion is what defines this model.\n6. **ERP system (B3): Role-based access control (RBAC).** Permissions are grouped into roles that match job functions, and users receive them only through those roles.\n7. **Pricing application (B4): Attribute-based access control (ABAC).** Every request is checked against the manager's region and approval limit, the customer's region, and the device. Rule-based control is the tempting choice because conditions are checked each time. But its rules treat everyone alike, and here the result depends on who is asking and about which customer.\n8. **Dana Ruiz (third table, B2): Grant AP Clerk only.** Her job is accounts payable clerk. The policy under the ERP Role Matrix bars holding AP Clerk with AP Supervisor, since she could enter an invoice and approve it herself. A monthly review would find a bad invoice only after it was approved. When her manager is away, another approver should step in.\n9. **Owen Pratt (B3): Grant AP Clerk and remove Payroll Clerk on June 1.** He needs the new role for the new job, and the policy removes the old one on the transfer date. Waiting for the annual review would leave him able to change pay rates after he had left payroll.\n10. **Mei Tanaka (B4): Grant Read-Only Auditor.** She needs to see the changes made to vendor bank accounts, and this role shows every record with its change history. Vendor Master Administrator would let her make such changes herself, even if it ended with the audit. Denying access would stop the audit.",
       "followups": [
-        "Why not let Dana approve with a monthly review?",
-        "Why is access creep a risk?",
-        "When is mandatory access control used?"
+        "What would make the treasury portal multi-factor?",
+        "Who should review these ERP roles, and how often?",
+        "How would a new region change the pricing application's access?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00026.tbs-exhibits.v1",
+      "id": "TBS-ISC-00026.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Access Design Summary.** Part A is for the factor counts in the first table. Sort each item a user presents into something known, held, or physical to the user. Part B is for the models in the second table: find who decides access and what gets checked.\n\n**ERP Role Matrix.** Use the permissions for each role and all three sentences of the access policy. They cover needed roles, combinations one person may not hold, and what happens on a transfer.\n\n**Pending Access Requests.** Each request is one row of the third table. Compare the roles requested with the person's job, the reason given, the roles already held, and any transfer date.",
+      "text": "**Access Design Summary.** This settles the first two tables.\n\n- **Part A, sign-in methods.** List every item a person must present, then label each one as something known, something held, or a physical trait. Count the different labels, not the number of steps. Pay attention to where the VPN code comes from, because that tells you what it proves.\n- **Part B, how permissions are decided.** For each application, find the words that say who or what makes the decision: an owner, a job function, or conditions checked at the time of the request. If conditions are checked, ask whether they treat everyone the same or depend on facts about the person, the customer, and the device.\n\n**ERP Role Matrix.** This is the standard for the third table.\n\n- **The permissions.** Read what each role can do, not only its name. For each request, look for the role that gives the person what the task needs and nothing further.\n- **The access policy.** It makes three separate points: which roles a user receives, which roles may never be held together, and what happens on a transfer. Work out which of the three applies to each request. The segregation rule covers only the four roles it names.\n\n**Pending Access Requests.** Each row of this exhibit is a row of the third table.\n\n- **User and job.** Start here, because the job sets the access. For Owen, note the role he holds now and the date his job changes.\n- **Roles requested.** Compare these with the matrix and the policy before you read the reason.\n- **Reason given.** A manager's reason does not override the policy. For Mei, separate what she has to look at from what she would be able to change.\n- **The May 26 date.** It shows only that the requests are still pending, and it changes no answer.",
       "followups": [
-        "What are the three authentication factor categories?",
-        "What does least privilege mean?",
-        "How does role-based access support segregation of duties?"
+        "How do roles enforce segregation of duties?",
+        "Why is a smart card treated as something you have?",
+        "What are the steps in managing access over time?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00026.tbs-concept": 2,
-    "TBS-ISC-00026.tbs-steps": 2,
-    "TBS-ISC-00026.tbs-exhibits": 1
+    "TBS-ISC-00026.tbs-concept": 3,
+    "TBS-ISC-00026.tbs-steps": 3,
+    "TBS-ISC-00026.tbs-exhibits": 2
   }
 }

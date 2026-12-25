@@ -3,45 +3,45 @@
   "hash": "2d69d4b17709",
   "answers": [
     {
-      "id": "TBS-ISC-00055.tbs-concept.v2",
+      "id": "TBS-ISC-00055.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A firewall applies the first rule that matches a packet, so both the rules and their order decide what gets through.\n\n- **Order.** A rule placed after a broader rule that matches the same traffic never takes effect.\n- **Default deny.** The last rule should block everything not permitted above it.\n- **Least privilege.** Name specific sources, destinations, and services, and open only what is needed.\n- **Administration.** Route remote administration through a controlled jump host.\n- **Cleartext and logging.** Avoid protocols that send passwords unencrypted, and log matching traffic.\n\nHere, test each rule against the standard, then trace each packet from the top down. See [Firewall Types](/isc/security/mitigation#firewall-types).",
+      "text": "A firewall reads its rules from the top down and applies the first one that matches a packet. Everything after that rule is ignored for that packet. So a review has to ask two things: is each rule acceptable by itself, and does its position let it do its job?\n\n- **Order.** If a broad rule comes before a narrow one that covers part of the same traffic, the narrow one is never used. A rule that has matched nothing for months may be a sign of this, or may only mean that no such traffic arrived.\n- **Default deny.** No one can list every kind of bad traffic. The last rule therefore refuses whatever was not expressly allowed.\n- **Least privilege.** Each rule should name its source, its destination, and its service. \"Any\" opens more than the business needs.\n- **Zones.** Servers that the public uses stand in the DMZ. Internal servers should not be reachable from the internet, and a DMZ server may reach inside only by a narrow, named path.\n- **Administrative access.** Remote control of servers goes through one jump host, a hardened gateway where sign-in is strong and activity can be watched.\n- **Cleartext protocols.** Telnet and FTP send passwords unencrypted, so anyone who captures the traffic can read them.\n- **Logging.** Without a log, no one can later see what a rule let through.\n\nRead each requirement for what it covers and what it leaves out, since a rule can look like a violation and fall outside the wording. For Harlow Brook, identify what each object is, test each rule against the standard, and then trace each packet from rule 1 down. See [Firewall Types](/isc/security/mitigation#firewall-types).",
       "followups": [
-        "What does a hit count tell an auditor?",
-        "Why do companies put public servers in a DMZ?",
-        "What is a jump host?"
+        "What does a stateful firewall track that packet filtering does not?",
+        "Which firewall can block SQL injection?",
+        "Why must logs be protected from the people they record?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00055.tbs-steps.v1",
+      "id": "TBS-ISC-00055.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Rules 1 and 2 (first table, B2, B3).** Each admits only the internet traffic that 3.4 allows, to the named server, with logging. Both comply.\n2. **Rules 3 and 4 (B4, B5).** Rule 3 has logging off, which breaks 3.8. Rule 4 uses only JUMP-01 for SSH and RDP, so it complies.\n3. **Rule 5 (B6).** It allows RDP to servers from the IT staff VLAN, not only the jump host.\n4. **Rule 6 (B7).** It opens the claims database to the internet, which 3.4 does not allow.\n5. **Rule 7 (B8).** The rule permits TCP 23, which is Telnet. Requirement 3.6 bans it because it sends passwords in cleartext.\n6. **Rule 8 (B9).** Its service is Any, which 3.3 allows only in the last rule.\n7. **Rule 9 (B10).** Threat list addresses are internet addresses, so rule 1 matches them first. Rule 9 never takes effect.\n8. **Rule 10 (B11).** It permits everything left over, instead of denying it as 3.2 requires.\n9. **Threat list packet (second table, B2).** It is to WEB-01 on TCP 443, so rule 1 permits it first.\n10. **Packet to APP-02 (B3).** No rule from 1 to 9 matches this source and service, so rule 10 permits it.",
+      "text": "1. **Rules 1 and 2 (first table, B2 and B3): Complies with the standard.** Requirement 3.4 allows internet traffic on TCP 443 to WEB-01 and on TCP 22 to SFTP-01. Both rules log. The jump host requirement, 3.5, covers only the server subnet, and the Network Objects exhibit puts SFTP-01 in the DMZ.\n2. **Rule 3 (B4): Logging is turned off.** It names both hosts and one port, so it meets 3.7. The Log column says Off, against 3.8.\n3. **Rule 4 (B5): Complies with the standard.** SSH and remote desktop reach the server subnet only from JUMP-01, as 3.5 requires.\n4. **Rule 5 (B6): Allows administrative access from a source other than the jump host.** TCP 3389 is remote desktop. The rule lets the IT staff's workstations connect directly, around the jump host and its MFA.\n5. **Rule 6 (B7): Admits internet traffic the standard does not allow.** The source is the Internet object, and DB-01 is not one of the two servers in 3.4. The name suggests one clearinghouse, but the rule admits everyone. Internet is not the same as Any, so 3.3 is not the problem.\n6. **Rule 7 (B8): Permits a cleartext protocol.** TCP 23 is Telnet, which 3.6 bans. Coming from the jump host does not help, because the password still crosses the network unencrypted.\n7. **Rule 8 (B9): Uses Any where the standard does not allow it.** The source and destination are specific, but the service is Any, and 3.3 allows that only in the last rule. Requirements 3.5 and 3.6 apply to rules that name those services, and this one names none.\n8. **Rule 9 (B10): Never takes effect, because an earlier rule matches its traffic first.** Threat list addresses are internet addresses, so rule 1 permits their traffic to WEB-01 on TCP 443 first. The 0 hits agree. Under 3.1 it must move above rule 1.\n9. **Rule 10 (B11): Ends the rule base without denying all other traffic.** Using Any is right for the last rule, but 3.2 requires Deny. The engineer changed it to Permit on August 2 and never changed it back.\n10. **Threat list packet to WEB-01 on TCP 443 (second table, B2): Permitted by rule 1.** Rule 1 is the first match, so the packet never reaches the rule written to block it.\n11. **Packet to APP-02 on TCP 3389 (B3): Permitted by rule 10.** Rules 4 and 5 cover this service but not this source. Rule 6 is for DB-01, and rule 8 accepts only the vendor's server. Nothing matches until rule 10, which permits everything. Remote desktop on an internal server is open to the internet.",
       "followups": [
-        "Where should the threat list rule go?",
-        "How does the jump host protect servers?",
-        "Why is Telnet unsafe?"
+        "How should the clearinghouse connect to the claims database?",
+        "Should the change to rule 10 have gone through change management?",
+        "What would the APP-02 packet do if rule 10 were fixed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-ISC-00055.tbs-exhibits.v1",
+      "id": "TBS-ISC-00055.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Network Security Standard.** These are the tests for the first table. Read each requirement's exact scope: which source, destination, or service it covers, and which rule may use Any.\n\n**Network Objects.** Use this to see what each rule and packet really covers. Note which zone each server is in, and what the Internet and ThreatList objects include.\n\n**Firewall Rule Base.** Check each rule's source, destination, service, action, and log setting. Keep the order in mind for both tables, because the first matching rule applies. Compare each rule's hit count with its purpose. Weigh the engineer's note about rule 10 against the standard's requirement for the last rule.",
+      "text": "**Network Security Standard.** These requirements are the tests for the first table.\n\n- Read each one for its scope: which source, which destination, and whether it speaks of rules that name a service. A rule outside the scope does not fail that requirement.\n- Requirements 3.2 and 3.3 work together. One says what the last rule must look like, and the other says where Any is not allowed.\n- Requirement 3.1 is about position, so test it by comparing rules with each other rather than one at a time.\n\n**Network Objects.** This tells you what the names in the rule base stand for.\n\n- **Zone of each server.** Note whether it is in the DMZ or in the server subnet, because several requirements apply to only one of them.\n- **Internet and ThreatList.** Read how each is defined, and ask whether one contains the other.\n- **JUMP-01, the IT staff VLAN, and VENDOR-SUP.** Compare them when a rule allows administration or support. The IP addresses themselves are not needed, since the objects have names.\n\n**Firewall Rule Base.** This is what you are testing, and you use it for both tables.\n\n- Go across each row: source, destination, service, action, and log. Turn each port number into its protocol, because the standard gives the pairs.\n- Do not rely on a rule's name. It says what someone intended, not what the rule does.\n- **Hits.** Use them to support a conclusion about whether a rule works, not to decide whether it complies. The larger counts change no answer.\n- **The engineer's note.** Compare it with the requirement for the last rule.\n- For the two packets, start at rule 1 and stop at the first rule whose source, destination, and service all match.",
       "followups": [
-        "How does a firewall choose which rule applies?",
-        "What does the DMZ separate?",
-        "Why should every rule log its traffic?"
+        "What makes a site-to-site VPN safe for a vendor?",
+        "What is system hardening?",
+        "Is a firewall a preventive or a detective control?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-ISC-00055.tbs-concept": 2,
-    "TBS-ISC-00055.tbs-steps": 1,
-    "TBS-ISC-00055.tbs-exhibits": 1
+    "TBS-ISC-00055.tbs-concept": 3,
+    "TBS-ISC-00055.tbs-steps": 2,
+    "TBS-ISC-00055.tbs-exhibits": 2
   }
 }
