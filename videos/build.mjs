@@ -659,7 +659,9 @@ const BLOCKS = {
     });
     const [o] = options(args);
     const h = Number(o.h ?? 600);
-    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withArrows.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
+    // A marker says where to look, so it waits for its cue, where the rest of a drawing shows in gray until then.
+    const withMarkers = withArrows.replace(/<rect (?=[^>]*data-at)(?=[^>]*var\(--marker\))(?![^>]*data-hide)/g, '<rect data-hide="1" ');
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withMarkers.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
   },
   /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
   countdown: (args) => countdown(args),
