@@ -63,16 +63,16 @@ svg h=350
 <rect data-at="six+0.75" data-fx="fade" data-hide="1" x="748" y="200" width="178" height="132" rx="8" fill="var(--track)" />
 <g data-at="start+0.4" data-fx="fade">
 <path class="gr" d="M0 56H930M0 196H930M0 336H930M0 56V336M186 56V336M372 56V336M558 56V336M744 56V336M930 56V336" fill="none" />
-<text x="93" y="138" text-anchor="middle" font-weight="600">Dec 28</text>
-<text x="279" y="138" text-anchor="middle" font-weight="600">29</text>
-<text x="465" y="138" text-anchor="middle" font-weight="600">30</text>
-<text x="651" y="138" text-anchor="middle" font-weight="600">31</text>
-<text x="837" y="138" text-anchor="middle" font-weight="600">Jan 1</text>
-<text x="93" y="278" text-anchor="middle" font-weight="600">4</text>
-<text x="279" y="278" text-anchor="middle" font-weight="600">5</text>
-<text x="465" y="278" text-anchor="middle" font-weight="600">6</text>
-<text x="651" y="278" text-anchor="middle" font-weight="600">7</text>
-<text x="837" y="260" text-anchor="middle" font-weight="600">8</text>
+<text x="93" y="138" text-anchor="middle" font-weight="500">Dec 28</text>
+<text x="279" y="138" text-anchor="middle" font-weight="500">29</text>
+<text x="465" y="138" text-anchor="middle" font-weight="500">30</text>
+<text x="651" y="138" text-anchor="middle" font-weight="500">31</text>
+<text x="837" y="138" text-anchor="middle" font-weight="500">Jan 1</text>
+<text x="93" y="278" text-anchor="middle" font-weight="500">4</text>
+<text x="279" y="278" text-anchor="middle" font-weight="500">5</text>
+<text x="465" y="278" text-anchor="middle" font-weight="500">6</text>
+<text x="651" y="278" text-anchor="middle" font-weight="500">7</text>
+<text x="837" y="260" text-anchor="middle" font-weight="500">8</text>
 </g>
 <text data-at="pay" x="837" y="304" text-anchor="middle">Payday</text>
 <path data-at="line" data-fx="fade" d="M744 12V196" fill="none" stroke="var(--text)" stroke-width="8" stroke-linecap="round" />

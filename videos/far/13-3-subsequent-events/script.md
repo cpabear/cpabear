@@ -42,17 +42,17 @@ These are called subsequent events, and they only count if they happen inside a 
 ```screen
 # Did the cause exist at year-end?
 svg h=500
-<g data-at="start+0.5" data-fx="fade"><rect x="760" y="66" width="600" height="414" style="fill:var(--track);opacity:0.55" /><path d="M760 66V480M1360 66V480" fill="none" stroke-dasharray="14 12" style="stroke:var(--text);stroke-width:4" /><text x="760" y="36" text-anchor="middle" font-weight="600">December 31</text><text x="1360" y="36" text-anchor="middle" font-weight="600">Issued March 1</text></g>
-<g data-at="a"><text x="0" y="204" font-weight="600">Customer A</text></g>
+<g data-at="start+0.5" data-fx="fade"><rect x="760" y="66" width="600" height="414" style="fill:var(--track);opacity:0.55" /><path d="M760 66V480M1360 66V480" fill="none" stroke-dasharray="14 12" style="stroke:var(--text);stroke-width:4" /><text x="760" y="36" text-anchor="middle" font-weight="500">December 31</text><text x="1360" y="36" text-anchor="middle" font-weight="500">Issued March 1</text></g>
+<g data-at="a"><text x="0" y="204" font-weight="500">Customer A</text></g>
 <g data-at="abar" data-fx="grow" data-d="0.8" style="transform-box:fill-box;transform-origin:left center"><rect x="330" y="160" width="630" height="64" rx="10" style="fill:var(--tint)" /></g>
 <g data-at="abar" data-fx="fade"><text x="330" y="142">Losses since September</text></g>
 <g data-at="aend" data-fx="fade"><circle cx="960" cy="192" r="13" style="fill:var(--text)" /><text x="990" y="205">Bankrupt</text></g>
-<g data-at="ares" data-hide="1"><text x="1470" y="205" font-weight="600">Adjust</text></g>
-<g data-at="b"><text x="0" y="394" font-weight="600">Customer B</text></g>
+<g data-at="ares" data-hide="1"><text x="1470" y="205" font-weight="500">Adjust</text></g>
+<g data-at="b"><text x="0" y="394" font-weight="500">Customer B</text></g>
 <g data-at="bbar" data-fx="grow" data-d="0.8" style="transform-box:fill-box;transform-origin:left center"><rect x="870" y="350" width="90" height="64" rx="10" style="fill:var(--line)" /></g>
 <g data-at="bbar" data-fx="fade"><text x="870" y="332">Fire</text></g>
 <g data-at="bend" data-fx="fade"><circle cx="960" cy="382" r="13" style="fill:var(--text)" /><text x="990" y="395">Bankrupt</text></g>
-<g data-at="bres" data-hide="1"><text x="1470" y="395" font-weight="600">Disclose</text></g>
+<g data-at="bres" data-hide="1"><text x="1470" y="395" font-weight="500">Disclose</text></g>
 --- @names
 # Two types, and two things to do
 buckets

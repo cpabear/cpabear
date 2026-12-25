@@ -40,7 +40,7 @@ svg h=610
 <g data-at="start+0.4" data-fx="fade">
 <path d="M60 300H1660" stroke="var(--text)" stroke-width="4" />
 <path d="M200 287V313M640 287V313M1080 287V313M1520 287V313" stroke="var(--text)" stroke-width="4" />
-<text x="200" y="358" text-anchor="middle" font-weight="600">Today</text><text x="640" y="358" text-anchor="middle" font-weight="600">Year 1</text><text x="1080" y="358" text-anchor="middle" font-weight="600">Year 2</text><text x="1520" y="358" text-anchor="middle" font-weight="600">Year 3</text>
+<text x="200" y="358" text-anchor="middle" font-weight="500">Today</text><text x="640" y="358" text-anchor="middle" font-weight="500">Year 1</text><text x="1080" y="358" text-anchor="middle" font-weight="500">Year 2</text><text x="1520" y="358" text-anchor="middle" font-weight="500">Year 3</text>
 <text x="640" y="262" text-anchor="middle">$100,000</text><text x="1080" y="262" text-anchor="middle">$100,000</text><text x="1520" y="262" text-anchor="middle">$100,000</text>
 </g>
 <g data-at="y1"><path d="M640 212C640 105 250 105 250 258" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" /><path d="M236 240L250 262L264 240" fill="none" stroke="var(--green)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" /><text class="ax" x="640" y="408" text-anchor="middle">÷ 1.10 once</text></g>
@@ -49,7 +49,7 @@ svg h=610
 <text data-at="y1n" x="280" y="420" text-anchor="end">$90,909</text>
 <text data-at="y2n" x="280" y="468" text-anchor="end">$82,645</text>
 <text data-at="y3n" x="280" y="516" text-anchor="end">$75,131</text>
-<g data-at="sum"><path d="M112 534H288" stroke="var(--text)" stroke-width="3" /><text x="280" y="580" text-anchor="end" font-weight="600">$248,685</text></g>
+<g data-at="sum"><path d="M112 534H288" stroke="var(--text)" stroke-width="3" /><text x="280" y="580" text-anchor="end" font-weight="500">$248,685</text></g>
 <text data-at="vs" x="330" y="580">for the second offer, against $250,000 for the first</text>
 --- @f0
 # The exam gives you the factors

@@ -135,10 +135,10 @@ svg h=430
 <ellipse data-at="limit" cx="640" cy="215" rx="620" ry="205" style="fill:none;stroke:var(--text);stroke-width:4" />
 <text data-at="limit" x="640" y="100" text-anchor="middle">Bought with three months or less to go</text>
 <ellipse data-at="own" cx="455" cy="255" rx="350" ry="110" style="fill:var(--tint)" />
-<text data-at="own" x="455" y="250" text-anchor="middle" font-weight="600">What Bear's policy calls</text>
-<text data-at="own" x="455" y="294" text-anchor="middle" font-weight="600">a cash equivalent</text>
-<g data-at="narrow"><circle cx="880" cy="255" r="13" style="fill:var(--text)" /><text x="915" y="250" font-weight="600">Bill A</text><text x="915" y="294" style="fill:var(--quiet)">Can be left out</text></g>
-<g data-at="never"><circle cx="1360" cy="255" r="13" style="fill:var(--text)" /><text x="1395" y="250" font-weight="600">Bill B</text><text x="1395" y="294" style="fill:var(--quiet)">Always out</text></g>
+<text data-at="own" x="455" y="250" text-anchor="middle" font-weight="500">What Bear's policy calls</text>
+<text data-at="own" x="455" y="294" text-anchor="middle" font-weight="500">a cash equivalent</text>
+<g data-at="narrow"><circle cx="880" cy="255" r="13" style="fill:var(--text)" /><text x="915" y="250" font-weight="500">Bill A</text><text x="915" y="294" style="fill:var(--quiet)">Can be left out</text></g>
+<g data-at="never"><circle cx="1360" cy="255" r="13" style="fill:var(--text)" /><text x="1395" y="250" font-weight="500">Bill B</text><text x="1395" y="294" style="fill:var(--quiet)">Always out</text></g>
 note @change A new policy is a change in accounting principle ;; It has to be preferable, and the earlier years shown are restated.
 ```
 

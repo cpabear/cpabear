@@ -18,13 +18,13 @@ svg h=490
 <rect data-at="miss" data-fx="sweep" x="1035" y="333.4" width="293.7" height="14.8" fill="var(--marker)" />
 <rect data-at="miss" data-fx="sweep" x="1416.5" y="333.4" width="228.6" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
-<g data-at="rec" data-fx="fade"><text x="40" y="70" font-weight="600">Sales journal</text><path class="gr" d="M40 104H640" />
+<g data-at="rec" data-fx="fade"><text x="40" y="70" font-weight="500">Sales journal</text><path class="gr" d="M40 104H640" />
 <text x="40" y="178">Cub Entertainment</text><text x="640" y="178" text-anchor="end">$4,200</text>
 <text x="40" y="262">Grizzly Inc.</text><text x="640" y="262" text-anchor="end">1,900</text>
 <text x="40" y="346">Kodiak Partners</text><text x="640" y="346" text-anchor="end">9,600</text>
 <text x="40" y="430">Sloth Security</text><text x="640" y="430" text-anchor="end">2,700</text>
 </g>
-<g data-at="ship" data-fx="fade"><text x="1040" y="70" font-weight="600">Shipping documents</text><path class="gr" d="M1040 104H1640" />
+<g data-at="ship" data-fx="fade"><text x="1040" y="70" font-weight="500">Shipping documents</text><path class="gr" d="M1040 104H1640" />
 <text x="1040" y="178">Cub Entertainment</text><text x="1640" y="178" text-anchor="end">December 28</text>
 <text x="1040" y="262">Grizzly Inc.</text><text x="1640" y="262" text-anchor="end">December 29</text>
 <text x="1040" y="346">Panda Industries</text><text x="1640" y="346" text-anchor="end">December 30</text>
@@ -57,13 +57,13 @@ svg h=490
 <rect x="1000" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="from" data-fx="sweep" x="35" y="57.4" width="230.4" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
-<g><text x="40" y="70" font-weight="600">Sales journal</text><path class="gr" d="M40 104H640" />
+<g><text x="40" y="70" font-weight="500">Sales journal</text><path class="gr" d="M40 104H640" />
 <text x="40" y="178">Cub Entertainment</text><text x="640" y="178" text-anchor="end">$4,200</text>
 <text x="40" y="262">Grizzly Inc.</text><text x="640" y="262" text-anchor="end">1,900</text>
 <text x="40" y="346">Kodiak Partners</text><text x="640" y="346" text-anchor="end">9,600</text>
 <text x="40" y="430">Sloth Security</text><text x="640" y="430" text-anchor="end">2,700</text>
 </g>
-<g><text x="1040" y="70" font-weight="600">Shipping documents</text><path class="gr" d="M1040 104H1640" />
+<g><text x="1040" y="70" font-weight="500">Shipping documents</text><path class="gr" d="M1040 104H1640" />
 <text x="1040" y="178">Cub Entertainment</text><text x="1640" y="178" text-anchor="end" class="ax">December 28</text>
 <text x="1040" y="262">Grizzly Inc.</text><text x="1640" y="262" text-anchor="end" class="ax">December 29</text>
 <text x="1040" y="346">Panda Industries</text><text x="1640" y="346" text-anchor="end" class="ax">December 30</text>
@@ -91,13 +91,13 @@ svg h=490
 <rect x="1000" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="from" data-fx="sweep" x="1035" y="57.4" width="361.8" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
-<g><text x="40" y="70" font-weight="600">Sales journal</text><path class="gr" d="M40 104H640" />
+<g><text x="40" y="70" font-weight="500">Sales journal</text><path class="gr" d="M40 104H640" />
 <text x="40" y="178">Cub Entertainment</text><text x="640" y="178" text-anchor="end">$4,200</text>
 <text x="40" y="262">Grizzly Inc.</text><text x="640" y="262" text-anchor="end">1,900</text>
 <text x="40" y="346">Kodiak Partners</text><text x="640" y="346" text-anchor="end">9,600</text>
 <text x="40" y="430">Sloth Security</text><text x="640" y="430" text-anchor="end">2,700</text>
 </g>
-<g><text x="1040" y="70" font-weight="600">Shipping documents</text><path class="gr" d="M1040 104H1640" />
+<g><text x="1040" y="70" font-weight="500">Shipping documents</text><path class="gr" d="M1040 104H1640" />
 <text x="1040" y="178">Cub Entertainment</text><text x="1640" y="178" text-anchor="end" class="ax">December 28</text>
 <text x="1040" y="262">Grizzly Inc.</text><text x="1640" y="262" text-anchor="end" class="ax">December 29</text>
 <text x="1040" y="346">Panda Industries</text><text x="1640" y="346" text-anchor="end" class="ax">December 30</text>
@@ -135,11 +135,11 @@ So let's put names on this. [st] When you vouch, you pick from the records. When
 # One sale leaves a trail
 svg h=536
 <trail y="268" stops="c1 150, c2 495, c3 840, c4 1185, c5 1530" />
-<g data-at="c1"><icon name="shopping-cart" x="150" y="166" size="52" /><text x="150" y="340" text-anchor="middle">Customer's order</text></g>
-<g data-at="c2"><icon name="truck" x="495" y="166" size="52" /><text x="495" y="340" text-anchor="middle">Shipping document</text></g>
-<g data-at="c3"><icon name="receipt-text" x="840" y="166" size="52" /><text x="840" y="340" text-anchor="middle">Sales invoice</text></g>
-<g data-at="c4"><icon name="notebook-pen" x="1185" y="166" size="52" /><text x="1185" y="340" text-anchor="middle">Sales journal</text></g>
-<g data-at="c5"><icon name="book-text" x="1530" y="166" size="52" /><text x="1530" y="340" text-anchor="middle">General ledger</text></g>
+<g data-at="c1"><icon name="shopping-cart" x="150" y="184" size="46" /><text class="sm" x="150" y="332" text-anchor="middle">Customer's order</text></g>
+<g data-at="c2"><icon name="truck" x="495" y="184" size="46" /><text class="sm" x="495" y="332" text-anchor="middle">Shipping document</text></g>
+<g data-at="c3"><icon name="receipt-text" x="840" y="184" size="46" /><text class="sm" x="840" y="332" text-anchor="middle">Sales invoice</text></g>
+<g data-at="c4"><icon name="notebook-pen" x="1185" y="184" size="46" /><text class="sm" x="1185" y="332" text-anchor="middle">Sales journal</text></g>
+<g data-at="c5"><icon name="book-text" x="1530" y="184" size="46" /><text class="sm" x="1530" y="332" text-anchor="middle">General ledger</text></g>
 <arrow x="150" y="20" width="1418" class="green" data-at="fwd" text="Tracing goes forward: was it recorded?" />
 <arrow x="112" y="432" width="1418" class="gray" way="back" data-at="back" text="Vouching goes back: is it real?" />
 ```

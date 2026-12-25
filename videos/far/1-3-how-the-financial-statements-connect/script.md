@@ -29,15 +29,15 @@ Sloth Security has just printed its financial statements. [is] Then somebody spi
 ```screen
 # Each statement answers one question
 svg h=460
-<g data-at="is"><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g data-at="is"><text x="0" y="36" font-weight="500">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text class="ax" x="0" y="108">What did it earn?</text></g>
-<g data-at="ci"><text x="600" y="36" font-weight="600">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g data-at="ci"><text x="600" y="36" font-weight="500">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text class="ax" x="600" y="108">What bypassed net income?</text></g>
-<g data-at="se"><text x="1200" y="36" font-weight="600">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g data-at="se"><text x="1200" y="36" font-weight="500">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text class="ax" x="1200" y="108">How did equity change?</text></g>
-<g data-at="cf"><text x="0" y="366" font-weight="600">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g data-at="cf"><text x="0" y="366" font-weight="500">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text class="ax" x="0" y="438">Where did cash come from?</text></g>
-<g data-at="bs"><text x="1200" y="366" font-weight="600">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g data-at="bs"><text x="1200" y="366" font-weight="500">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text class="ax" x="1200" y="438">What does it own and owe?</text></g>
 note @notes And the notes ;; They explain what the numbers can't.
 ```
@@ -63,27 +63,27 @@ svg h=560
 <path data-at="c" data-fx="fade" data-hide="1" d="M1092 92H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="d" data-fx="fade" data-hide="1" d="M430 225V385" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="e" data-fx="fade" data-hide="1" d="M1650 238V385" style="fill:none;stroke:var(--green);stroke-width:4" />
-<g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="36" font-weight="500">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="104">Revenues</text><text x="480" y="104" text-anchor="end">120,000</text>
 <text x="0" y="158">Expenses</text><text x="480" y="158" text-anchor="end">(102,000)</text>
 <text x="0" y="212">Net income</text><text x="480" y="212" text-anchor="end">18,000</text>
 </g>
-<g><text x="600" y="36" font-weight="600">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="600" y="36" font-weight="500">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="600" y="104">Net income</text><text x="1080" y="104" text-anchor="end">18,000</text>
 <text x="600" y="158">OCI</text><text x="1080" y="158" text-anchor="end">1,000</text>
 <text x="600" y="212">Total</text><text x="1080" y="212" text-anchor="end">19,000</text>
 </g>
-<g><text x="1200" y="36" font-weight="600">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="36" font-weight="500">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="104">Net income</text><text x="1680" y="104" text-anchor="end">18,000</text>
 <text x="1200" y="158">OCI</text><text x="1680" y="158" text-anchor="end">1,000</text>
 <text x="1200" y="212">Dividends</text><text x="1680" y="212" text-anchor="end">(6,000)</text>
 </g>
-<g><text x="0" y="366" font-weight="600">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="366" font-weight="500">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="434">Net income</text><text x="480" y="434" text-anchor="end">18,000</text>
 <text x="0" y="488">Change in cash</text><text x="480" y="488" text-anchor="end">5,000</text>
 <text x="0" y="542">Ending cash</text><text x="480" y="542" text-anchor="end">25,000</text>
 </g>
-<g><text x="1200" y="366" font-weight="600">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="366" font-weight="500">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="434">Cash</text><text x="1680" y="434" text-anchor="end">25,000</text>
 <text x="1200" y="488">Retained earnings</text><text x="1680" y="488" text-anchor="end">40,000</text>
 <text x="1200" y="542">AOCI</text><text x="1680" y="542" text-anchor="end">3,000</text>
@@ -113,27 +113,27 @@ svg h=560
 <rect class="hl" data-at="h" data-fx="sweep" data-hide="1" x="1577.8" y="529.4" width="107.2" height="14.8" style="fill:var(--marker)" />
 <path data-at="g" data-fx="fade" data-hide="1" d="M1092 146H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
 <path data-at="h" data-fx="fade" data-hide="1" d="M1650 238V385" style="fill:none;stroke:var(--green);stroke-width:4" />
-<g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="36" font-weight="500">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="104">Revenues</text><text x="480" y="104" text-anchor="end">120,000</text>
 <text x="0" y="158">Expenses</text><text x="480" y="158" text-anchor="end">(102,000)</text>
 <text x="0" y="212">Net income</text><text x="480" y="212" text-anchor="end">18,000</text>
 </g>
-<g><text x="600" y="36" font-weight="600">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="600" y="36" font-weight="500">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="600" y="104">Net income</text><text x="1080" y="104" text-anchor="end">18,000</text>
 <text x="600" y="158">OCI</text><text x="1080" y="158" text-anchor="end">1,000</text>
 <text x="600" y="212">Total</text><text x="1080" y="212" text-anchor="end">19,000</text>
 </g>
-<g><text x="1200" y="36" font-weight="600">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="36" font-weight="500">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="104">Net income</text><text x="1680" y="104" text-anchor="end">18,000</text>
 <text x="1200" y="158">OCI</text><text x="1680" y="158" text-anchor="end">1,000</text>
 <text x="1200" y="212">Dividends</text><text x="1680" y="212" text-anchor="end">(6,000)</text>
 </g>
-<g><text x="0" y="366" font-weight="600">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="366" font-weight="500">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="434">Net income</text><text x="480" y="434" text-anchor="end">18,000</text>
 <text x="0" y="488">Change in cash</text><text x="480" y="488" text-anchor="end">5,000</text>
 <text x="0" y="542">Ending cash</text><text x="480" y="542" text-anchor="end">25,000</text>
 </g>
-<g><text x="1200" y="366" font-weight="600">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="366" font-weight="500">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="434">Cash</text><text x="1680" y="434" text-anchor="end">25,000</text>
 <text x="1200" y="488">Retained earnings</text><text x="1680" y="488" text-anchor="end">40,000</text>
 <text x="1200" y="542">AOCI</text><text x="1680" y="542" text-anchor="end">3,000</text>
@@ -160,27 +160,27 @@ svg h=560
 <rect class="hl" data-at="j" data-fx="sweep" data-hide="1" x="1195" y="421.4" width="95.4" height="14.8" style="fill:var(--marker)" />
 <rect class="hl" data-at="j" data-fx="sweep" data-hide="1" x="1557.3" y="421.4" width="127.8" height="14.8" style="fill:var(--marker)" />
 <path data-at="j" data-fx="fade" data-hide="1" d="M492 530H840V422H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
-<g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="36" font-weight="500">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="104">Revenues</text><text x="480" y="104" text-anchor="end">120,000</text>
 <text x="0" y="158">Expenses</text><text x="480" y="158" text-anchor="end">(102,000)</text>
 <text x="0" y="212">Net income</text><text x="480" y="212" text-anchor="end">18,000</text>
 </g>
-<g><text x="600" y="36" font-weight="600">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="600" y="36" font-weight="500">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="600" y="104">Net income</text><text x="1080" y="104" text-anchor="end">18,000</text>
 <text x="600" y="158">OCI</text><text x="1080" y="158" text-anchor="end">1,000</text>
 <text x="600" y="212">Total</text><text x="1080" y="212" text-anchor="end">19,000</text>
 </g>
-<g><text x="1200" y="36" font-weight="600">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="36" font-weight="500">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="104">Net income</text><text x="1680" y="104" text-anchor="end">18,000</text>
 <text x="1200" y="158">OCI</text><text x="1680" y="158" text-anchor="end">1,000</text>
 <text x="1200" y="212">Dividends</text><text x="1680" y="212" text-anchor="end">(6,000)</text>
 </g>
-<g><text x="0" y="366" font-weight="600">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="366" font-weight="500">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="434">Net income</text><text x="480" y="434" text-anchor="end">18,000</text>
 <text x="0" y="488">Change in cash</text><text x="480" y="488" text-anchor="end">5,000</text>
 <text x="0" y="542">Ending cash</text><text x="480" y="542" text-anchor="end">25,000</text>
 </g>
-<g><text x="1200" y="366" font-weight="600">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="366" font-weight="500">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="434">Cash</text><text x="1680" y="434" text-anchor="end">25,000</text>
 <text x="1200" y="488">Retained earnings</text><text x="1680" y="488" text-anchor="end">40,000</text>
 <text x="1200" y="542">AOCI</text><text x="1680" y="542" text-anchor="end">3,000</text>
@@ -264,27 +264,27 @@ svg h=560
 <rect class="hl" data-at="l3" data-fx="sweep" data-hide="1" x="1195" y="421.4" width="95.4" height="14.8" style="fill:var(--marker)" />
 <rect class="hl" data-at="l3" data-fx="sweep" data-hide="1" x="1557.3" y="421.4" width="127.8" height="14.8" style="fill:var(--marker)" />
 <path data-at="l3" data-fx="fade" data-hide="1" d="M492 530H840V422H1188" style="fill:none;stroke:var(--green);stroke-width:4" />
-<g><text x="0" y="36" font-weight="600">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="36" font-weight="500">Income statement</text><line x1="0" y1="56" x2="480" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="104">Revenues</text><text x="480" y="104" text-anchor="end">120,000</text>
 <text x="0" y="158">Expenses</text><text x="480" y="158" text-anchor="end">(102,000)</text>
 <text x="0" y="212">Net income</text><text x="480" y="212" text-anchor="end">18,000</text>
 </g>
-<g><text x="600" y="36" font-weight="600">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="600" y="36" font-weight="500">Comprehensive income</text><line x1="600" y1="56" x2="1080" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="600" y="104">Net income</text><text x="1080" y="104" text-anchor="end">18,000</text>
 <text x="600" y="158">OCI</text><text x="1080" y="158" text-anchor="end">1,000</text>
 <text x="600" y="212">Total</text><text x="1080" y="212" text-anchor="end">19,000</text>
 </g>
-<g><text x="1200" y="36" font-weight="600">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="36" font-weight="500">Changes in equity</text><line x1="1200" y1="56" x2="1680" y2="56" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="104">Net income</text><text x="1680" y="104" text-anchor="end">18,000</text>
 <text x="1200" y="158">OCI</text><text x="1680" y="158" text-anchor="end">1,000</text>
 <text x="1200" y="212">Dividends</text><text x="1680" y="212" text-anchor="end">(6,000)</text>
 </g>
-<g><text x="0" y="366" font-weight="600">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="0" y="366" font-weight="500">Cash flows</text><line x1="0" y1="386" x2="480" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="0" y="434">Net income</text><text x="480" y="434" text-anchor="end">18,000</text>
 <text x="0" y="488">Change in cash</text><text x="480" y="488" text-anchor="end">5,000</text>
 <text x="0" y="542">Ending cash</text><text x="480" y="542" text-anchor="end">25,000</text>
 </g>
-<g><text x="1200" y="366" font-weight="600">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
+<g><text x="1200" y="366" font-weight="500">Balance sheet</text><line x1="1200" y1="386" x2="1680" y2="386" style="stroke:var(--text);stroke-width:3" />
 <text x="1200" y="434">Cash</text><text x="1680" y="434" text-anchor="end">25,000</text>
 <text x="1200" y="488">Retained earnings</text><text x="1680" y="488" text-anchor="end">40,000</text>
 <text x="1200" y="542">AOCI</text><text x="1680" y="542" text-anchor="end">3,000</text>

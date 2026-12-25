@@ -41,17 +41,17 @@ Let's start a company. Grizzly Inc. is going to sell coffee from a truck, and it
 # Debit is the left side, and credit is the right
 svg h=330
 <rect data-at="a" data-hide="1" x="4" y="74" width="232" height="236" style="fill:var(--tint)" />
-<g><text x="240" y="46" text-anchor="middle" font-weight="600">Assets</text><line x1="0" y1="70" x2="480" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="70" x2="240" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
+<g><text x="240" y="46" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="70" x2="480" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="70" x2="240" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="dc"><text x="120" y="116" text-anchor="middle" class="ax">Debit</text><text x="360" y="116" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="a" data-hide="1"><text x="120" y="170" text-anchor="middle" font-weight="600">Up</text><text x="360" y="170" text-anchor="middle">Down</text></g>
+<g data-at="a" data-hide="1"><text x="120" y="170" text-anchor="middle" font-weight="500">Up</text><text x="360" y="170" text-anchor="middle">Down</text></g>
 <rect data-at="l" data-hide="1" x="844" y="74" width="232" height="236" style="fill:var(--tint)" />
-<g><text x="840" y="46" text-anchor="middle" font-weight="600">Liabilities</text><line x1="600" y1="70" x2="1080" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="70" x2="840" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
+<g><text x="840" y="46" text-anchor="middle" font-weight="500">Liabilities</text><line x1="600" y1="70" x2="1080" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="70" x2="840" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="dc"><text x="720" y="116" text-anchor="middle" class="ax">Debit</text><text x="960" y="116" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="l" data-hide="1"><text x="960" y="170" text-anchor="middle" font-weight="600">Up</text><text x="720" y="170" text-anchor="middle">Down</text></g>
+<g data-at="l" data-hide="1"><text x="960" y="170" text-anchor="middle" font-weight="500">Up</text><text x="720" y="170" text-anchor="middle">Down</text></g>
 <rect data-at="e" data-hide="1" x="1444" y="74" width="232" height="236" style="fill:var(--tint)" />
-<g><text x="1440" y="46" text-anchor="middle" font-weight="600">Equity</text><line x1="1200" y1="70" x2="1680" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="70" x2="1440" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
+<g><text x="1440" y="46" text-anchor="middle" font-weight="500">Equity</text><line x1="1200" y1="70" x2="1680" y2="70" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="70" x2="1440" y2="310" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="dc"><text x="1320" y="116" text-anchor="middle" class="ax">Debit</text><text x="1560" y="116" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="e" data-hide="1"><text x="1560" y="170" text-anchor="middle" font-weight="600">Up</text><text x="1320" y="170" text-anchor="middle">Down</text></g>
+<g data-at="e" data-hide="1"><text x="1560" y="170" text-anchor="middle" font-weight="500">Up</text><text x="1320" y="170" text-anchor="middle">Down</text></g>
 <text x="540" y="64" text-anchor="middle" style="font-size:60px">=</text>
 <text x="1140" y="64" text-anchor="middle" style="font-size:60px">+</text>
 text @rule Assets are on the left of the equation, so they go up on the left.
@@ -99,32 +99,32 @@ Now you can write down what happened. When the owners buy the stock, [s1] cash g
 # Revenue and expenses live inside equity
 svg h=600
 <rect data-at="open" data-hide="1" x="4" y="70" width="232" height="126" style="fill:var(--tint)" />
-<g><text x="240" y="42" text-anchor="middle" font-weight="600">Assets</text><line x1="0" y1="66" x2="480" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="66" x2="240" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
+<g><text x="240" y="42" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="66" x2="480" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="66" x2="240" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
 <g><text x="120" y="112" text-anchor="middle" class="ax">Debit</text><text x="360" y="112" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="open" data-hide="1"><text x="120" y="166" text-anchor="middle" font-weight="600">Up</text><text x="360" y="166" text-anchor="middle">Down</text></g>
+<g data-at="open" data-hide="1"><text x="120" y="166" text-anchor="middle" font-weight="500">Up</text><text x="360" y="166" text-anchor="middle">Down</text></g>
 <rect data-at="open" data-hide="1" x="844" y="70" width="232" height="126" style="fill:var(--tint)" />
-<g><text x="840" y="42" text-anchor="middle" font-weight="600">Liabilities</text><line x1="600" y1="66" x2="1080" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="66" x2="840" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
+<g><text x="840" y="42" text-anchor="middle" font-weight="500">Liabilities</text><line x1="600" y1="66" x2="1080" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="66" x2="840" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
 <g><text x="720" y="112" text-anchor="middle" class="ax">Debit</text><text x="960" y="112" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="open" data-hide="1"><text x="960" y="166" text-anchor="middle" font-weight="600">Up</text><text x="720" y="166" text-anchor="middle">Down</text></g>
+<g data-at="open" data-hide="1"><text x="960" y="166" text-anchor="middle" font-weight="500">Up</text><text x="720" y="166" text-anchor="middle">Down</text></g>
 <rect data-at="open" data-hide="1" x="1444" y="70" width="232" height="126" style="fill:var(--tint)" />
-<g><text x="1440" y="42" text-anchor="middle" font-weight="600">Equity</text><line x1="1200" y1="66" x2="1680" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="66" x2="1440" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
+<g><text x="1440" y="42" text-anchor="middle" font-weight="500">Equity</text><line x1="1200" y1="66" x2="1680" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="66" x2="1440" y2="196" style="stroke:var(--text);stroke-width:4" /></g>
 <g><text x="1320" y="112" text-anchor="middle" class="ax">Debit</text><text x="1560" y="112" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="open" data-hide="1"><text x="1560" y="166" text-anchor="middle" font-weight="600">Up</text><text x="1320" y="166" text-anchor="middle">Down</text></g>
+<g data-at="open" data-hide="1"><text x="1560" y="166" text-anchor="middle" font-weight="500">Up</text><text x="1320" y="166" text-anchor="middle">Down</text></g>
 <text x="540" y="60" text-anchor="middle" style="font-size:60px">=</text>
 <text x="1140" y="60" text-anchor="middle" style="font-size:60px">+</text>
 <g data-at="rev"><line x1="1560" y1="196" x2="1560" y2="262" style="stroke:var(--quiet);stroke-width:3" /></g><g data-at="exp"><line x1="1320" y1="196" x2="1320" y2="230" style="stroke:var(--quiet);stroke-width:3" /><line x1="1320" y1="230" x2="990" y2="230" style="stroke:var(--quiet);stroke-width:3" /><line x1="990" y1="230" x2="990" y2="262" style="stroke:var(--quiet);stroke-width:3" /></g>
 <rect data-at="revu" data-hide="1" x="1474" y="344" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="rev"><text x="1470" y="316" text-anchor="middle" font-weight="600">Revenues</text><line x1="1260" y1="340" x2="1680" y2="340" style="stroke:var(--text);stroke-width:4" /><line x1="1470" y1="340" x2="1470" y2="470" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="rev"><text x="1470" y="316" text-anchor="middle" font-weight="500">Revenues</text><line x1="1260" y1="340" x2="1680" y2="340" style="stroke:var(--text);stroke-width:4" /><line x1="1470" y1="340" x2="1470" y2="470" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="rev"><text x="1365" y="386" text-anchor="middle" class="ax">Debit</text><text x="1575" y="386" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="revu" data-hide="1"><text x="1575" y="440" text-anchor="middle" font-weight="600">Up</text><text x="1365" y="440" text-anchor="middle">Down</text></g>
+<g data-at="revu" data-hide="1"><text x="1575" y="440" text-anchor="middle" font-weight="500">Up</text><text x="1365" y="440" text-anchor="middle">Down</text></g>
 <rect data-at="expu" data-hide="1" x="784" y="344" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="exp"><text x="990" y="316" text-anchor="middle" font-weight="600">Expenses</text><line x1="780" y1="340" x2="1200" y2="340" style="stroke:var(--text);stroke-width:4" /><line x1="990" y1="340" x2="990" y2="470" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="exp"><text x="990" y="316" text-anchor="middle" font-weight="500">Expenses</text><line x1="780" y1="340" x2="1200" y2="340" style="stroke:var(--text);stroke-width:4" /><line x1="990" y1="340" x2="990" y2="470" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="exp"><text x="885" y="386" text-anchor="middle" class="ax">Debit</text><text x="1095" y="386" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="expu" data-hide="1"><text x="885" y="440" text-anchor="middle" font-weight="600">Up</text><text x="1095" y="440" text-anchor="middle">Down</text></g>
-<text data-at="sale" x="0" y="340" font-weight="600">$3,000 of coffee sold</text>
+<g data-at="expu" data-hide="1"><text x="885" y="440" text-anchor="middle" font-weight="500">Up</text><text x="1095" y="440" text-anchor="middle">Down</text></g>
+<text data-at="sale" x="0" y="340" font-weight="500">$3,000 of coffee sold</text>
 <text data-at="cup" x="0" y="386" class="ax">Cash up: debit</text>
 <text data-at="revu" x="0" y="432" class="ax">Revenue up: credit</text>
-<text data-at="paid" x="0" y="500" font-weight="600">$1,800 of costs paid</text>
+<text data-at="paid" x="0" y="500" font-weight="500">$1,800 of costs paid</text>
 <text data-at="expu" x="0" y="546" class="ax">Expenses up: debit</text>
 <text data-at="cdn" x="0" y="592" class="ax">Cash down: credit</text>
 <g data-at="gl"><text x="1470" y="526" text-anchor="middle" class="ax">Gains go here too</text><text x="990" y="526" text-anchor="middle" class="ax">Losses go here too</text></g>
@@ -193,31 +193,31 @@ Now let's use the picture to solve a problem. In its second year, [as] Grizzly's
 # Here is the whole picture
 svg h=565
 <rect data-at="a" data-hide="1" x="4" y="70" width="232" height="222" style="fill:var(--tint)" />
-<g data-at="a"><text x="240" y="42" text-anchor="middle" font-weight="600">Assets</text><line x1="0" y1="66" x2="480" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="66" x2="240" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="a"><text x="240" y="42" text-anchor="middle" font-weight="500">Assets</text><line x1="0" y1="66" x2="480" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="240" y1="66" x2="240" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="a"><text x="120" y="112" text-anchor="middle" class="ax">Debit</text><text x="360" y="112" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="a" data-hide="1"><text x="120" y="166" text-anchor="middle" font-weight="600">Up</text><text x="360" y="166" text-anchor="middle">Down</text></g>
+<g data-at="a" data-hide="1"><text x="120" y="166" text-anchor="middle" font-weight="500">Up</text><text x="360" y="166" text-anchor="middle">Down</text></g>
 <g data-at="c" data-hide="1"><text x="360" y="226" text-anchor="middle" class="ax">Accumulated</text><text x="360" y="268" text-anchor="middle" class="ax">depreciation</text></g>
 <rect data-at="l" data-hide="1" x="844" y="70" width="232" height="222" style="fill:var(--tint)" />
-<g data-at="l"><text x="840" y="42" text-anchor="middle" font-weight="600">Liabilities</text><line x1="600" y1="66" x2="1080" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="66" x2="840" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="l"><text x="840" y="42" text-anchor="middle" font-weight="500">Liabilities</text><line x1="600" y1="66" x2="1080" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="840" y1="66" x2="840" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="l"><text x="720" y="112" text-anchor="middle" class="ax">Debit</text><text x="960" y="112" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="l" data-hide="1"><text x="960" y="166" text-anchor="middle" font-weight="600">Up</text><text x="720" y="166" text-anchor="middle">Down</text></g>
+<g data-at="l" data-hide="1"><text x="960" y="166" text-anchor="middle" font-weight="500">Up</text><text x="720" y="166" text-anchor="middle">Down</text></g>
 <g data-at="c" data-hide="1"><text x="720" y="226" text-anchor="middle" class="ax">Discount</text><text x="720" y="268" text-anchor="middle" class="ax">on bonds</text></g>
 <rect data-at="l" data-hide="1" x="1444" y="70" width="232" height="222" style="fill:var(--tint)" />
-<g data-at="l"><text x="1440" y="42" text-anchor="middle" font-weight="600">Equity</text><line x1="1200" y1="66" x2="1680" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="66" x2="1440" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="l"><text x="1440" y="42" text-anchor="middle" font-weight="500">Equity</text><line x1="1200" y1="66" x2="1680" y2="66" style="stroke:var(--text);stroke-width:4" /><line x1="1440" y1="66" x2="1440" y2="292" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="l"><text x="1320" y="112" text-anchor="middle" class="ax">Debit</text><text x="1560" y="112" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="l" data-hide="1"><text x="1560" y="166" text-anchor="middle" font-weight="600">Up</text><text x="1320" y="166" text-anchor="middle">Down</text></g>
+<g data-at="l" data-hide="1"><text x="1560" y="166" text-anchor="middle" font-weight="500">Up</text><text x="1320" y="166" text-anchor="middle">Down</text></g>
 <g data-at="c" data-hide="1"><text x="1320" y="226" text-anchor="middle" class="ax">Treasury</text><text x="1320" y="268" text-anchor="middle" class="ax">stock</text></g>
 <text x="540" y="60" text-anchor="middle" style="font-size:60px" data-at="l">=</text>
 <text x="1140" y="60" text-anchor="middle" style="font-size:60px" data-at="l">+</text>
 <g data-at="r"><line x1="1560" y1="292" x2="1560" y2="350" style="stroke:var(--quiet);stroke-width:3" /></g><g data-at="x"><line x1="1320" y1="292" x2="1320" y2="322" style="stroke:var(--quiet);stroke-width:3" /><line x1="1320" y1="322" x2="990" y2="322" style="stroke:var(--quiet);stroke-width:3" /><line x1="990" y1="322" x2="990" y2="350" style="stroke:var(--quiet);stroke-width:3" /></g>
 <rect data-at="r" data-hide="1" x="1474" y="434" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="r"><text x="1470" y="406" text-anchor="middle" font-weight="600">Revenues, gains</text><line x1="1260" y1="430" x2="1680" y2="430" style="stroke:var(--text);stroke-width:4" /><line x1="1470" y1="430" x2="1470" y2="560" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="r"><text x="1470" y="406" text-anchor="middle" font-weight="500">Revenues, gains</text><line x1="1260" y1="430" x2="1680" y2="430" style="stroke:var(--text);stroke-width:4" /><line x1="1470" y1="430" x2="1470" y2="560" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="r"><text x="1365" y="476" text-anchor="middle" class="ax">Debit</text><text x="1575" y="476" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="r" data-hide="1"><text x="1575" y="530" text-anchor="middle" font-weight="600">Up</text><text x="1365" y="530" text-anchor="middle">Down</text></g>
+<g data-at="r" data-hide="1"><text x="1575" y="530" text-anchor="middle" font-weight="500">Up</text><text x="1365" y="530" text-anchor="middle">Down</text></g>
 <rect data-at="x" data-hide="1" x="784" y="434" width="202" height="126" style="fill:var(--tint)" />
-<g data-at="x"><text x="990" y="406" text-anchor="middle" font-weight="600">Expenses, losses</text><line x1="780" y1="430" x2="1200" y2="430" style="stroke:var(--text);stroke-width:4" /><line x1="990" y1="430" x2="990" y2="560" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="x"><text x="990" y="406" text-anchor="middle" font-weight="500">Expenses, losses</text><line x1="780" y1="430" x2="1200" y2="430" style="stroke:var(--text);stroke-width:4" /><line x1="990" y1="430" x2="990" y2="560" style="stroke:var(--text);stroke-width:4" /></g>
 <g data-at="x"><text x="885" y="476" text-anchor="middle" class="ax">Debit</text><text x="1095" y="476" text-anchor="middle" class="ax">Credit</text></g>
-<g data-at="x" data-hide="1"><text x="885" y="530" text-anchor="middle" font-weight="600">Up</text><text x="1095" y="530" text-anchor="middle">Down</text></g>
+<g data-at="x" data-hide="1"><text x="885" y="530" text-anchor="middle" font-weight="500">Up</text><text x="1095" y="530" text-anchor="middle">Down</text></g>
 ```
 
 And here's the picture, all in one place. [a] Assets are on the left, and they go up on the left, with a debit. [l] Liabilities and equity are on the right, and they go up on the right, with a credit. [r] Revenues and gains make equity bigger, so they're credits. [x] Expenses and losses make it smaller, so they're debits. [c] And contra accounts sit on the down side of the account that they reduce.

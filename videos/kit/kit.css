@@ -25,7 +25,8 @@ body { background: #ffffff; }
   position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #ffffff; color: var(--text);
   font-family: "Inter", sans-serif; font-size: 44px; line-height: 1.35; letter-spacing: -0.0085em;
 }
-b, h1, h2, h3, th { font-weight: 600; }
+/* 600 is for titles, column headings, and totals alone; black does the rest of the work */
+h1, h2, h3, th { font-weight: 600; } b { font-weight: 500; }
 em, i { font-style: normal; }
 .clip, .board { position: absolute; inset: 0; } .board { isolation: isolate; } /* so that highlights sit under the text and over the page */
 .head { position: absolute; left: 120px; right: 120px; top: 84px; font-size: 60px; font-weight: 600; letter-spacing: -0.02em; line-height: 1.15; }
@@ -49,7 +50,7 @@ em, i { font-style: normal; }
 .code { font-family: "Archivo", sans-serif; font-stretch: 125%; font-weight: 600; letter-spacing: 0; }
 .sub { color: var(--quiet); font-weight: 400; }
 .icon { width: 1.2em; height: 1.2em; vertical-align: -0.22em; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
-.g { color: var(--green-text); font-weight: 600; } .q { color: var(--quiet); font-weight: 400; }
+.g { color: var(--green-text); font-weight: 500; } .q { color: var(--quiet); font-weight: 400; }
 .c-green { background: var(--tint); } .c-gray { background: #e4e7eb; } .c-dark { background: #c3c8ce; }
 mark { position: relative; display: inline-block; background: none; color: inherit; }
 mark > i { position: absolute; inset: 0.04em -0.12em; border-radius: 0.14em; background: var(--tint); transform-origin: left center; }
@@ -119,7 +120,7 @@ mark > span { position: relative; }
 .buckets { display: grid; gap: 3em; }
 .bucket + .bucket::before { content: ""; position: absolute; left: -1.5em; top: 0; bottom: 0; width: 2px; background: var(--line); } /* a thin line between two columns */
 .bucket { position: relative; display: flex; flex-direction: column; gap: 0.8em; }
-.bucket b { font-weight: 600; } .bucket .sub { display: block; }
+.bucket .sub { display: block; }
 .blocks { display: flex; gap: 8px; }
 .blocks > div { position: relative; flex: 1; height: 1.8em; overflow: hidden; }
 .blocks > div i { position: absolute; inset: 0; transform-origin: left center; }
@@ -141,12 +142,12 @@ tbody tr { position: relative; }
 tbody td { border-bottom: 1px solid var(--line); } tbody tr:last-child td { border-bottom: 0; } /* none under the last row */
 tr.total td, tr.double td { font-weight: 600; border-top: 2px solid var(--text); } tr.double td, tbody tr.double.last td { border-bottom: 6px double var(--text); }
 tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
-tr.label td { font-weight: 600; } tr.quiet td { color: var(--quiet); }
+tr.label td { font-weight: 500; } tr.quiet td { color: var(--quiet); }
 /* A row that lights up: a marker under its words, clear of the table's lines. --low is how far the marker's foot sits above the bottom of the letters' box, which puts it 0.06em under the baseline in either typeface. */
 .lit { --low: 0.18em; margin: 0 -0.14em; padding: 0 0.14em; background: linear-gradient(0deg, transparent var(--low), var(--marker) var(--low) calc(var(--low) + 0.41em), transparent 0) no-repeat left; }
 .doc .lit { --low: 0.275em; } .query .lit { --low: 0.24em; }
 td .sub { display: block; }
-.cap { margin-bottom: 0.5em; font-weight: 600; }
+.cap { margin-bottom: 0.5em; font-weight: 500; }
 .cap .sub { display: inline; margin-left: 0.5em; }
 .jr tr.cr td:first-child { padding-left: 1.6em; } .jr th { width: 4.8em; } .jr th:first-child { width: auto; }
 .jr thead th { font-weight: 400; color: var(--quiet); } .jr thead th:first-child { font-weight: 600; color: var(--text); }
@@ -166,7 +167,7 @@ td .sub { display: block; }
 .query { font-family: "JetBrains Mono", monospace; font-variant-ligatures: none; letter-spacing: 0; } .query > div:not(.cap) { width: max-content; font-size: 0.82em; line-height: 1.6; white-space: pre; } .query .cap { font-family: Inter, sans-serif; }
 .doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }
 .doc h3 { font-size: 1em; } .doc h3 + .sub, .doc h3:last-of-type { margin-bottom: 0.5em; } .doc h3:has(+ .sub) { margin-bottom: 0; }
-.doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 600; }
+.doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 500; }
 
 /* Charts */
 .stk .bar { position: relative; height: 76px; margin-top: 0.45em; } .stk .bar:first-child { margin-top: 0; }
@@ -179,17 +180,17 @@ td .sub { display: block; }
 .plot > * { position: absolute; }
 .plot .base { left: 0; right: 0; height: 3px; background: var(--text); }
 .plot .colbar { transform-origin: center bottom; }
-.plot .val { text-align: center; line-height: 1.2; font-weight: 600; white-space: nowrap; }
+.plot .val { text-align: center; line-height: 1.2; font-weight: 500; white-space: nowrap; }
 .plot .lab { text-align: center; line-height: 1.2; }
 .legend { display: flex; gap: 1.6em; } .legend span { display: flex; align-items: center; gap: 0.4em; } .legend i { width: 0.8em; height: 0.8em; }
-svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; fill: var(--text); } svg.line .ax { fill: var(--quiet); } svg.line .gr { stroke: var(--line); stroke-width: 2; }
+svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; fill: var(--text); } svg.line .ax { fill: var(--quiet); } svg.line .sm { font-size: 0.9em; } svg.line .gr { stroke: var(--line); stroke-width: 2; }
 .tl { position: relative; }
 .tl > * { position: absolute; }
 .tl .axis { left: 0; right: 0; height: 4px; border-radius: 2px; background: var(--text); transform-origin: left center; }
 .tl .tick { width: 4px; border-radius: 2px; background: var(--text); }
 .tl .ahead { background: var(--ahead); } /* the stretch, and the ticks, that the voice has not reached */
 .tl .ev { line-height: 1.25; } .tl .ev b, .tl .ev .sub { display: block; }
-.tl .span { display: grid; place-items: center start; box-sizing: border-box; transform-origin: left center; font-weight: 600; white-space: nowrap; }
+.tl .span { display: grid; place-items: center start; box-sizing: border-box; transform-origin: left center; font-weight: 500; white-space: nowrap; }
 
 /* Decisions: text and lines, with no boxes */
 .flow { display: flex; flex-direction: column; }
@@ -238,4 +239,5 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }
 
 /* An arrow-shaped band: pale at its start, full at its tip (see flow in kit.js) */
+stop.arrow.ahead { stop-color: #e4e7eb; } .unlit { opacity: 0; }
 stop.arrow.green { stop-color: #b4f3c2; } stop.arrow.gray { stop-color: #d3d8dd; } stop.glow.green { stop-color: #74e096; } stop.glow.gray { stop-color: #a3abb0; }

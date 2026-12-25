@@ -61,15 +61,21 @@
     if (!board || t < start + 1.1 || "hide" in el.dataset || solid || el.matches(SECRET)) { enter[fx](el, t, d); continue; }
     let above = el.parentElement.closest("[data-t]");
     while (above && !faint.has(above)) above = above.parentElement.closest("[data-t]");
-    if (!above && (fx === "draw" || fx === "flow" || el.matches(".lines, .colbar, .brbar, .axis, .tl .span"))) {
+    if (fx === "flow") { // an arrow stands in light gray until its turn
+      const unlit = el.previousElementSibling;
+      tl.fromTo(unlit, { opacity: 0 }, { opacity: 1, duration: 0.5, ease: "none" }, start);
+      tl.to(unlit, { opacity: 0, duration: d, ease: "power1.in" }, t);
+      enter[fx](el, t, d);
+      continue;
+    }
+    if (!above && (fx === "draw" || el.matches(".lines, .colbar, .brbar, .axis, .tl .span"))) {
       const copy = el.cloneNode(true);
       for (const part of [copy, ...copy.querySelectorAll("*")]) for (const name of ["data-t", "data-fx", "data-d", "id"]) part.removeAttribute(name);
       if (fx === "draw") copy.style.strokeDasharray = "none";
       copy.setAttribute("aria-hidden", "true");
       el.before(copy);
-      tl.fromTo(copy, { opacity: 0 }, { opacity: fx === "flow" ? FAINT : SHAPE, duration: 0.5, ease: "none" }, start);
-      if (fx === "flow") tl.to(copy, { opacity: 0, duration: d, ease: "power1.in" }, t);
-      else tl.set(copy, { opacity: 0 }, t + (d || (fx === "draw" ? 1.6 : 0.6)) + 0.05);
+      tl.fromTo(copy, { opacity: 0 }, { opacity: SHAPE, duration: 0.5, ease: "none" }, start);
+      tl.set(copy, { opacity: 0 }, t + (d || (fx === "draw" ? 1.6 : 0.6)) + 0.05);
       el.dataset.solid = "";
       enter[fx](el, t, d);
       continue;

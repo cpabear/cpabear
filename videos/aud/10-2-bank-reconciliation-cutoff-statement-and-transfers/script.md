@@ -105,13 +105,13 @@ svg h=544
 <rect data-at="omitb" data-fx="sweep" x="1071" y="477.4" width="84.8" height="14.8" fill="var(--marker)" />
 <rect data-at="omitb" data-fx="sweep" x="1535.1" y="477.4" width="113.9" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
-<g data-at="own" data-fx="fade"><text x="36" y="66" font-weight="600">Outstanding checks, by the client</text><path class="gr" d="M36 96H604" />
+<g data-at="own" data-fx="fade"><text x="36" y="66" font-weight="500">Outstanding checks, by the client</text><path class="gr" d="M36 96H604" />
 <text x="36" y="160">4987</text><text x="604" y="160" text-anchor="end">$1,275</text>
 <text x="36" y="226">5098</text><text x="604" y="226" text-anchor="end">6,830</text>
 <text x="36" y="358">5105</text><text x="604" y="358" text-anchor="end">11,920</text>
 <text x="36" y="424">5110 to 5113</text><text x="604" y="424" text-anchor="end">38,700</text>
 </g>
-<g data-at="bank" data-fx="fade"><text x="1076" y="66" font-weight="600">December checks the bank paid</text><path class="gr" d="M1076 96H1644" />
+<g data-at="bank" data-fx="fade"><text x="1076" y="66" font-weight="500">December checks the bank paid</text><path class="gr" d="M1076 96H1644" />
 <text x="1076" y="226">5098</text><text x="1644" y="226" text-anchor="end">$6,830</text>
 <text x="1076" y="292">5102</text><text x="1644" y="292" text-anchor="end">9,640</text>
 <text x="1076" y="358">5105</text><text x="1644" y="358" text-anchor="end">11,920</text>
@@ -167,24 +167,24 @@ Now the big one. Check {5102|fifty-one oh two}, for $9,640, was recorded in Dece
 strip 2
 # Which side of year-end did the books put it on?
 svg h=440
-<g data-at="rule" data-fx="fade"><text x="880" y="36" text-anchor="middle" font-weight="600">December</text><text x="1230" y="36" text-anchor="middle" font-weight="600">January</text><path d="M1060 0V430" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" /></g>
-<text x="1680" y="36" text-anchor="end" font-weight="600">Total cash</text><path class="gr" d="M0 66H1680" />
+<g data-at="rule" data-fx="fade"><text x="880" y="36" text-anchor="middle" font-weight="500">December</text><text x="1230" y="36" text-anchor="middle" font-weight="500">January</text><path d="M1060 0V430" stroke="var(--text)" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round" /></g>
+<text x="1680" y="36" text-anchor="end" font-weight="500">Total cash</text><path class="gr" d="M0 66H1680" />
 <g data-at="t1" data-fx="fade"><text x="0" y="130" class="ax">1</text><text x="50" y="130">Operating to savings, $20,000</text></g>
 <g data-at="o1" data-fx="fade"><circle cx="770" cy="117" r="14" fill="var(--quiet)" /><text x="798" y="130">Out</text></g>
 <g data-at="i1" data-fx="fade"><circle cx="920" cy="117" r="14" fill="var(--green)" /><text x="948" y="130">In</text></g>
-<g data-at="r1" data-fx="fade"><text x="1680" y="130" text-anchor="end" font-weight="600">$0</text></g>
+<g data-at="r1" data-fx="fade"><text x="1680" y="130" text-anchor="end" font-weight="500">$0</text></g>
 <g data-at="t2" data-fx="fade"><text x="0" y="222" class="ax">2</text><text x="50" y="222">Savings to payroll, $8,000</text></g>
 <g data-at="o2" data-fx="fade"><circle cx="770" cy="209" r="14" fill="var(--quiet)" /><text x="798" y="222">Out</text></g>
 <g data-at="i2" data-fx="fade"><circle cx="1200" cy="209" r="14" fill="var(--green)" /><text x="1228" y="222">In</text></g>
-<g data-at="r2" data-fx="fade"><text x="1680" y="222" text-anchor="end" font-weight="600">-$8,000</text></g>
+<g data-at="r2" data-fx="fade"><text x="1680" y="222" text-anchor="end" font-weight="500">-$8,000</text></g>
 <g data-at="t3" data-fx="fade"><text x="0" y="314" class="ax">3</text><text x="50" y="314">Payroll to savings, $5,500</text></g>
 <g data-at="o3" data-fx="fade"><circle cx="770" cy="301" r="14" fill="var(--quiet)" /><text x="798" y="314">Out</text></g>
 <g data-at="i3" data-fx="fade"><circle cx="920" cy="301" r="14" fill="var(--green)" /><text x="948" y="314">In</text></g>
-<g data-at="r3" data-fx="fade"><text x="1680" y="314" text-anchor="end" font-weight="600">$0</text></g>
+<g data-at="r3" data-fx="fade"><text x="1680" y="314" text-anchor="end" font-weight="500">$0</text></g>
 <g data-at="t4" data-fx="fade"><text x="0" y="406" class="ax">4</text><text x="50" y="406">Operating to payroll, $15,000</text></g>
 <g data-at="o4" data-fx="fade"><circle cx="1200" cy="393" r="14" fill="var(--quiet)" /><text x="1228" y="406">Out</text></g>
 <g data-at="i4" data-fx="fade"><circle cx="920" cy="393" r="14" fill="var(--green)" /><text x="948" y="406">In</text></g>
-<g data-at="r4" data-fx="fade"><text x="1680" y="406" text-anchor="end" font-weight="600">$15,000</text></g>
+<g data-at="r4" data-fx="fade"><text x="1680" y="406" text-anchor="end" font-weight="500">$15,000</text></g>
 strip done 2 @r4 Transfer 4 is counted twice
 ```
 

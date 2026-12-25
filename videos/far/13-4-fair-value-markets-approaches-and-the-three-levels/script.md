@@ -103,9 +103,9 @@ Honey has a price that you can look up. A used bottling machine doesn't. So ther
 ```screen
 # How sure can you be?
 svg h=470
-<g data-at="one"><path d="M330 0L330 0L440 150L220 150Z" style="fill:var(--tint)" /><text x="330" y="116" text-anchor="middle" font-weight="600">1</text><text x="740" y="74" font-weight="600">Level 1: the price itself</text><text x="740" y="122">Quoted for the identical item, in an active market</text></g>
-<g data-at="two"><path d="M216 156L444 156L550 300L110 300Z" style="fill:var(--track)" /><text x="330" y="266" text-anchor="middle" font-weight="600">2</text><text x="740" y="224" font-weight="600">Level 2: something else you can look up</text><text x="740" y="272">A similar item, a quiet market, or a yield curve</text></g>
-<g data-at="three"><path d="M106 306L554 306L660 450L0 450Z" style="fill:var(--line)" /><text x="330" y="416" text-anchor="middle" font-weight="600">3</text><text x="740" y="374" font-weight="600">Level 3: the company's own assumptions</text><text x="740" y="422">Its forecasts, which nobody else can check</text></g>
+<g data-at="one"><path d="M330 0L330 0L440 150L220 150Z" style="fill:var(--tint)" /><text x="330" y="116" text-anchor="middle" font-weight="500">1</text><text x="740" y="74" font-weight="500">Level 1: the price itself</text><text x="740" y="122">Quoted for the identical item, in an active market</text></g>
+<g data-at="two"><path d="M216 156L444 156L550 300L110 300Z" style="fill:var(--track)" /><text x="330" y="266" text-anchor="middle" font-weight="500">2</text><text x="740" y="224" font-weight="500">Level 2: something else you can look up</text><text x="740" y="272">A similar item, a quiet market, or a yield curve</text></g>
+<g data-at="three"><path d="M106 306L554 306L660 450L0 450Z" style="fill:var(--line)" /><text x="330" y="416" text-anchor="middle" font-weight="500">3</text><text x="740" y="374" font-weight="500">Level 3: the company's own assumptions</text><text x="740" y="422">Its forecasts, which nobody else can check</text></g>
 --- @mix
 # The weakest input that matters sets the level
 table Bear discounts the cash flows from a license | Level

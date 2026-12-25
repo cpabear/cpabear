@@ -93,18 +93,18 @@ That flat number isn't always the rent. It spreads the whole fixed cost of the l
 ```screen
 # The rent can climb while the cost stays flat
 svg h=560
-<g data-at="u1"><path d="M58 476V354a8 8 0 0 1 8 -8H270a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="168" y="328" text-anchor="middle" font-weight="600">$10,000</text></g>
+<g data-at="u1"><path d="M58 476V354a8 8 0 0 1 8 -8H270a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="168" y="328" text-anchor="middle" font-weight="500">$10,000</text></g>
 <text data-at="start+0.3" data-fx="fade" x="168" y="528" text-anchor="middle">Year 1</text>
-<g data-at="u2"><path d="M394 476V289a8 8 0 0 1 8 -8H606a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="504" y="263" text-anchor="middle" font-weight="600">$15,000</text></g>
+<g data-at="u2"><path d="M394 476V289a8 8 0 0 1 8 -8H606a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="504" y="263" text-anchor="middle" font-weight="500">$15,000</text></g>
 <text data-at="start+0.3" data-fx="fade" x="504" y="528" text-anchor="middle">Year 2</text>
-<g data-at="u2+0.3"><path d="M730 476V224a8 8 0 0 1 8 -8H942a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="840" y="198" text-anchor="middle" font-weight="600">$20,000</text></g>
+<g data-at="u2+0.3"><path d="M730 476V224a8 8 0 0 1 8 -8H942a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="840" y="198" text-anchor="middle" font-weight="500">$20,000</text></g>
 <text data-at="start+0.3" data-fx="fade" x="840" y="528" text-anchor="middle">Year 3</text>
-<g data-at="u2+0.6"><path d="M1066 476V159a8 8 0 0 1 8 -8H1278a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="1176" y="133" text-anchor="middle" font-weight="600">$25,000</text></g>
+<g data-at="u2+0.6"><path d="M1066 476V159a8 8 0 0 1 8 -8H1278a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="1176" y="133" text-anchor="middle" font-weight="500">$25,000</text></g>
 <text data-at="start+0.3" data-fx="fade" x="1176" y="528" text-anchor="middle">Year 4</text>
-<g data-at="u2+0.9"><path d="M1402 476V94a8 8 0 0 1 8 -8H1614a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="1512" y="68" text-anchor="middle" font-weight="600">$30,000</text></g>
+<g data-at="u2+0.9"><path d="M1402 476V94a8 8 0 0 1 8 -8H1614a8 8 0 0 1 8 8V476Z" style="fill:var(--line)" /><text x="1512" y="68" text-anchor="middle" font-weight="500">$30,000</text></g>
 <text data-at="start+0.3" data-fx="fade" x="1512" y="528" text-anchor="middle">Year 5</text>
 <path data-at="start+0.2" data-fx="fade" d="M0 476H1680" fill="none" style="stroke:var(--text);stroke-width:3" />
-<g data-at="flat"><path d="M0 216H1680" fill="none" style="stroke:var(--green);stroke-width:8" /><text x="0" y="192" font-weight="600">Lease cost, $20,000 every year</text></g>
+<g data-at="flat"><path d="M0 216H1680" fill="none" style="stroke:var(--green);stroke-width:8" /><text x="0" y="192" font-weight="500">Lease cost, $20,000 every year</text></g>
 --- @tab
 # Now the two balances drift apart
 table tight Year 1 | Liability | Asset

@@ -113,11 +113,11 @@ Now Kodiak's letter. [p1] On the day of the promise, the museum records nothing.
 ```screen
 # Spending the gift moves it to the other class
 svg h=500
-<text x="640" y="38" text-anchor="middle" style="font-weight:600">With donor restrictions</text>
-<text x="1330" y="38" text-anchor="middle" style="font-weight:600">Without donor restrictions</text>
+<text x="640" y="38" text-anchor="middle" style="font-weight: 500">With donor restrictions</text>
+<text x="1330" y="38" text-anchor="middle" style="font-weight: 500">Without donor restrictions</text>
 <path class="gr" d="M0 68H1680" fill="none" />
-<g data-at="nod"><text x="0" y="158" style="font-weight:600">Year 1</text><rect x="440" y="100" width="400" height="92" rx="6" fill="var(--track)" /><text x="640" y="158" text-anchor="middle">$100,000 gift</text></g>
-<text data-at="y2" x="0" y="318" style="font-weight:600">Year 2</text><g data-at="g2"><rect x="440" y="260" width="400" height="92" rx="6" fill="none" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 9" /><text x="640" y="318" text-anchor="middle">($100,000) released</text></g>
+<g data-at="nod"><text x="0" y="158" style="font-weight: 500">Year 1</text><rect x="440" y="100" width="400" height="92" rx="6" fill="var(--track)" /><text x="640" y="158" text-anchor="middle">$100,000 gift</text></g>
+<text data-at="y2" x="0" y="318" style="font-weight: 500">Year 2</text><g data-at="g2"><rect x="440" y="260" width="400" height="92" rx="6" fill="none" style="stroke:var(--quiet);stroke-width:3;stroke-dasharray:10 9" /><text x="640" y="318" text-anchor="middle">($100,000) released</text></g>
 <g data-at="g3"><path d="M868 306H1096M1078 292L1096 306L1078 320" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /><rect x="1130" y="260" width="400" height="92" rx="6" fill="var(--tint)" /><text x="1330" y="318" text-anchor="middle">$100,000 released</text></g>
 <g data-at="g4"><rect x="1130" y="380" width="400" height="92" rx="6" fill="var(--track)" /><text x="1330" y="438" text-anchor="middle">($100,000) visits</text></g>
 text @trap The release is **not** new revenue. The money just changes class.

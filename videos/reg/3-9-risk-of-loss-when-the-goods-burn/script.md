@@ -47,17 +47,17 @@ svg h=610
 <path class="gr" d="M300 150H1640" fill="none" style="stroke:#ffffff;stroke-width:4;stroke-dasharray:22 20" />
 <g class="icon" transform="translate(338 32) scale(3.7)" style="stroke-width:1.4"><path d="M18 21V10a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1v11" /><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 1.132-1.803l7.95-3.974a2 2 0 0 1 1.837 0l7.948 3.974A2 2 0 0 1 22 8z" /><path d="M6 13h12" /><path d="M6 17h12" /></g>
 <g class="icon" transform="translate(1448 32) scale(3.7)" style="stroke-width:1.4"><path d="M10 22v-6.57" /><path d="M12 11h.01" /><path d="M12 7h.01" /><path d="M14 15.43V22" /><path d="M15 16a5 5 0 0 0-6 0" /><path d="M16 11h.01" /><path d="M16 7h.01" /><path d="M8 11h.01" /><path d="M8 7h.01" /><rect x="4" y="2" width="16" height="20" rx="2" /></g>
-<text x="382" y="218" text-anchor="middle" font-weight="600">Polar</text>
-<text x="1492" y="218" text-anchor="middle" font-weight="600">Grizzly</text>
+<text x="382" y="218" text-anchor="middle" font-weight="500">Polar</text>
+<text x="1492" y="218" text-anchor="middle" font-weight="500">Grizzly</text>
 </g>
 <g data-at="start+0.8" data-fx="fade"><g class="icon" transform="translate(892 44) scale(3.7)" style="stroke-width:1.4"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2" /><path d="M15 18H9" /><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14" /><circle cx="17" cy="18" r="2" /><circle cx="7" cy="18" r="2" /></g></g>
-<g data-at="ship"><text x="0" y="306" font-weight="600">Shipment</text><text x="0" y="350" font-weight="600">contract</text></g>
+<g data-at="ship"><text x="0" y="306" font-weight="500">Shipment</text><text x="0" y="350" font-weight="500">contract</text></g>
 <g data-at="ship" data-fx="fade"><bar x="300" y="270" width="82" height="76" class="gray" /></g>
 <g data-at="shipb" data-fx="fade"><bar x="400" y="270" width="1240" height="76" class="green" /><text x="400" y="394">Grizzly's risk</text></g>
-<g data-at="dest"><text x="0" y="500" font-weight="600">Destination</text><text x="0" y="544" font-weight="600">contract</text></g>
+<g data-at="dest"><text x="0" y="500" font-weight="500">Destination</text><text x="0" y="544" font-weight="500">contract</text></g>
 <g data-at="dest" data-fx="fade"><bar x="300" y="464" width="1180" height="76" class="gray" /><text x="400" y="588">Polar's risk</text></g>
 <g data-at="destb" data-fx="fade"><bar x="1498" y="464" width="142" height="76" class="green" /></g>
-<g data-at="fire" data-fx="fade"><path d="M936 176V560" fill="none" style="stroke:var(--text);stroke-width:4;stroke-dasharray:12 10" /><text x="954" y="224" font-weight="600">The fire</text></g>
+<g data-at="fire" data-fx="fade"><path d="M936 176V560" fill="none" style="stroke:var(--text);stroke-width:4;stroke-dasharray:12 10" /><text x="954" y="224" font-weight="500">The fire</text></g>
 ```
 
 Start with goods that travel by carrier, like these. There are two kinds of contract. [ship] In a shipment contract, Polar's job is to get the sofas to the carrier, and to arrange a reasonable trip. [shipb] Once the carrier has them, the risk passes, and Grizzly bears it the whole way. [dest] In a destination contract, Polar has to get the sofas to a certain place. So it keeps the risk for the whole trip. [destb] The risk passes when the sofas are tendered at the hotel, which means they're there, and ready for Grizzly to take. [fire] Now look at where the fire was. In a shipment contract, the loss is Grizzly's. In a destination contract, it's Polar's. It's the same fire, and the same sofas.

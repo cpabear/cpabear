@@ -23,12 +23,12 @@ Polar Co. made two investments in Year 1. [stock] It bought some stock for $50,0
 ```screen
 # A gain has two paths into equity
 svg h=500
-<g data-at="most-0.6"><text x="0" y="262" font-weight="600">A gain or</text><text x="0" y="318" font-weight="600">a loss</text></g>
-<g data-at="most"><path d="M250 250C360 250 340 110 480 110M464 96L482 110L464 124" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="510" y="125" font-weight="600">Net income</text><text x="510" y="178" style="fill:var(--quiet)">Most of them</text></g>
-<g data-at="re"><path d="M800 110H1130M1114 96L1132 110L1114 124" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1165" y="125" font-weight="600">Retained earnings</text><text x="1165" y="178" style="fill:var(--quiet)">In equity</text></g>
-<g data-at="oci"><path d="M250 290C360 290 340 410 480 410M464 396L482 410L464 424" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="510" y="425" font-weight="600">OCI</text></g>
+<g data-at="most-0.6"><text x="0" y="262" font-weight="500">A gain or</text><text x="0" y="318" font-weight="500">a loss</text></g>
+<g data-at="most"><path d="M250 250C360 250 340 110 480 110M464 96L482 110L464 124" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="510" y="125" font-weight="500">Net income</text><text x="510" y="178" style="fill:var(--quiet)">Most of them</text></g>
+<g data-at="re"><path d="M800 110H1130M1114 96L1132 110L1114 124" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1165" y="125" font-weight="500">Retained earnings</text><text x="1165" y="178" style="fill:var(--quiet)">In equity</text></g>
+<g data-at="oci"><path d="M250 290C360 290 340 410 480 410M464 396L482 410L464 424" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="510" y="425" font-weight="500">OCI</text></g>
 <g data-at="why"><text x="510" y="478" style="fill:var(--quiet)">Swings that may reverse</text></g>
-<g data-at="aoci"><path d="M800 410H1130M1114 396L1132 410L1114 424" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="1165" y="425" font-weight="600">AOCI</text><text x="1165" y="478" style="fill:var(--quiet)">In equity</text></g>
+<g data-at="aoci"><path d="M800 410H1130M1114 396L1132 410L1114 424" fill="none" style="stroke:var(--green);stroke-width:4" /><text x="1165" y="425" font-weight="500">AOCI</text><text x="1165" y="478" style="fill:var(--quiet)">In equity</text></g>
 </svg>
 eq @ci Net income + OCI | @ci2 = **comprehensive income**
 ```
@@ -83,9 +83,9 @@ Now let's record Polar's bond. [j1] Its value goes up by $8,000, so debit the fa
 ```screen
 # When it is realized, it moves to net income
 svg h=440
-<g data-at="start+0.3"><text x="60" y="95" font-weight="600">Net income</text><path d="M360 80H1080M1064 66L1082 80L1064 94" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="95" font-weight="600">Retained earnings</text><text x="60" y="365" font-weight="600">OCI</text><path d="M360 350H1080M1064 336L1082 350L1064 364" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="365" font-weight="600">AOCI</text></g>
+<g data-at="start+0.3"><text x="60" y="95" font-weight="500">Net income</text><path d="M360 80H1080M1064 66L1082 80L1064 94" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="95" font-weight="500">Retained earnings</text><text x="60" y="365" font-weight="500">OCI</text><path d="M360 350H1080M1064 336L1082 350L1064 364" fill="none" style="stroke:var(--text);stroke-width:3" /><text x="1115" y="365" font-weight="500">AOCI</text></g>
 <g data-at="up"><path d="M1140 312C1100 215 560 280 235 122M243 142L232 120L256 119" fill="none" style="stroke:var(--green);stroke-width:4" /></g>
-<g data-at="rec"><text x="850" y="205" text-anchor="middle" font-weight="600">Reclassification adjustment</text></g>
+<g data-at="rec"><text x="850" y="205" text-anchor="middle" font-weight="500">Reclassification adjustment</text></g>
 </svg>
 timeline 0..18
 - @b0 0 Bought ;; $50,000

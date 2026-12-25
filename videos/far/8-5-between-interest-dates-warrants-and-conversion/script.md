@@ -24,17 +24,17 @@ Kodiak Corp. issues a thousand bonds, and it sells every one of them at its face
 # Two of the six months came before the sale
 cap @terms $1,000,000 of 6% bonds, with interest paid on January 1 and July 1
 svg h=390
-<text x="14" y="60" data-at="six+0.00" data-fx="fade" font-weight="600">January</text>
+<text x="14" y="60" data-at="six+0.00" data-fx="fade" font-weight="500">January</text>
 <path data-at="acc" data-fx="fade" d="M24 110h0M56 110h0M88 110h0M120 110h0M152 110h0M184 110h0M216 110h0M24 144h0M56 144h0M88 144h0M120 144h0M152 144h0M184 144h0M216 144h0M24 178h0M56 178h0M88 178h0M120 178h0M152 178h0M184 178h0M216 178h0M24 212h0M56 212h0M88 212h0M120 212h0M152 212h0M184 212h0M216 212h0M24 246h0M56 246h0M88 246h0" stroke="var(--green)" stroke-width="22" stroke-linecap="round" fill="none" />
-<text x="296" y="60" data-at="six+0.25" data-fx="fade" font-weight="600">February</text>
+<text x="296" y="60" data-at="six+0.25" data-fx="fade" font-weight="500">February</text>
 <path data-at="acc+0.5" data-fx="fade" d="M306 110h0M338 110h0M370 110h0M402 110h0M434 110h0M466 110h0M498 110h0M306 144h0M338 144h0M370 144h0M402 144h0M434 144h0M466 144h0M498 144h0M306 178h0M338 178h0M370 178h0M402 178h0M434 178h0M466 178h0M498 178h0M306 212h0M338 212h0M370 212h0M402 212h0M434 212h0M466 212h0M498 212h0" stroke="var(--green)" stroke-width="22" stroke-linecap="round" fill="none" />
-<text x="578" y="60" data-at="six+0.50" data-fx="fade" font-weight="600">March</text>
+<text x="578" y="60" data-at="six+0.50" data-fx="fade" font-weight="500">March</text>
 <path data-at="own" data-fx="fade" d="M588 110h0M620 110h0M652 110h0M684 110h0M716 110h0M748 110h0M780 110h0M588 144h0M620 144h0M652 144h0M684 144h0M716 144h0M748 144h0M780 144h0M588 178h0M620 178h0M652 178h0M684 178h0M716 178h0M748 178h0M780 178h0M588 212h0M620 212h0M652 212h0M684 212h0M716 212h0M748 212h0M780 212h0M588 246h0M620 246h0M652 246h0" stroke="var(--quiet)" stroke-opacity="0.45" stroke-width="22" stroke-linecap="round" fill="none" />
-<text x="860" y="60" data-at="six+0.75" data-fx="fade" font-weight="600">April</text>
+<text x="860" y="60" data-at="six+0.75" data-fx="fade" font-weight="500">April</text>
 <path data-at="own+0.4" data-fx="fade" d="M870 110h0M902 110h0M934 110h0M966 110h0M998 110h0M1030 110h0M1062 110h0M870 144h0M902 144h0M934 144h0M966 144h0M998 144h0M1030 144h0M1062 144h0M870 178h0M902 178h0M934 178h0M966 178h0M998 178h0M1030 178h0M1062 178h0M870 212h0M902 212h0M934 212h0M966 212h0M998 212h0M1030 212h0M1062 212h0M870 246h0M902 246h0" stroke="var(--quiet)" stroke-opacity="0.45" stroke-width="22" stroke-linecap="round" fill="none" />
-<text x="1142" y="60" data-at="six+1.00" data-fx="fade" font-weight="600">May</text>
+<text x="1142" y="60" data-at="six+1.00" data-fx="fade" font-weight="500">May</text>
 <path data-at="own+0.8" data-fx="fade" d="M1152 110h0M1184 110h0M1216 110h0M1248 110h0M1280 110h0M1312 110h0M1344 110h0M1152 144h0M1184 144h0M1216 144h0M1248 144h0M1280 144h0M1312 144h0M1344 144h0M1152 178h0M1184 178h0M1216 178h0M1248 178h0M1280 178h0M1312 178h0M1344 178h0M1152 212h0M1184 212h0M1216 212h0M1248 212h0M1280 212h0M1312 212h0M1344 212h0M1152 246h0M1184 246h0M1216 246h0" stroke="var(--quiet)" stroke-opacity="0.45" stroke-width="22" stroke-linecap="round" fill="none" />
-<text x="1424" y="60" data-at="six+1.25" data-fx="fade" font-weight="600">June</text>
+<text x="1424" y="60" data-at="six+1.25" data-fx="fade" font-weight="500">June</text>
 <path data-at="own+1.2" data-fx="fade" d="M1434 110h0M1466 110h0M1498 110h0M1530 110h0M1562 110h0M1594 110h0M1626 110h0M1434 144h0M1466 144h0M1498 144h0M1530 144h0M1562 144h0M1594 144h0M1626 144h0M1434 178h0M1466 178h0M1498 178h0M1530 178h0M1562 178h0M1594 178h0M1626 178h0M1434 212h0M1466 212h0M1498 212h0M1530 212h0M1562 212h0M1594 212h0M1626 212h0M1434 246h0M1466 246h0" stroke="var(--quiet)" stroke-opacity="0.45" stroke-width="22" stroke-linecap="round" fill="none" />
 <g data-at="acc+0.8"><path d="M14 292V308H494V292" stroke="var(--text)" stroke-width="3" fill="none" /><text x="254" y="354" text-anchor="middle">Before the sale</text></g>
 <g data-at="own+1.4"><path d="M578 292V308H1624V292" stroke="var(--text)" stroke-width="3" fill="none" /><text x="1101" y="354" text-anchor="middle">The buyers hold the bonds</text></g>

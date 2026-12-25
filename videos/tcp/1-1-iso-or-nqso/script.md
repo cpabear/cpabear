@@ -47,7 +47,7 @@ svg h=372
 <g data-at="n3"><icon name="banknote" x="1450" y="0" size="52" /><text x="1450" y="104" text-anchor="middle" font-weight="600">Sale</text><text class="ax" x="1450" y="150" text-anchor="middle">December 2027</text></g>
 <text x="0" y="243" font-weight="600">NQSO</text>
 <trail y="230" stops="n1 400, n2 991, n3 1450" />
-<rect data-at="w" data-fx="sweep" x="832.1" y="291.4" width="317.8" height="14.8" fill="var(--marker)" />
+<rect data-at="w" data-fx="sweep" data-hide="1" x="832.1" y="291.4" width="317.8" height="14.8" fill="var(--marker)" />
 <g data-at="n1+0.6"><text x="400" y="304" text-anchor="middle">Nothing</text></g>
 <g data-at="w"><text x="991" y="304" text-anchor="middle">$40,000 of wages</text></g>
 <text data-at="cash" class="ax" x="991" y="356" text-anchor="middle">Before she sells anything</text>
@@ -74,7 +74,7 @@ svg h=600
 <circle cx="1450" cy="230" r="8" fill="var(--text)" /><text x="1450" y="304" text-anchor="middle">$30,000 long-term gain</text>
 <g data-at="i0"><text x="0" y="463" font-weight="600">ISO</text></g>
 <trail y="450" stops="i1 400, i2 991, i3 1450" />
-<rect data-at="mark" data-fx="sweep" x="1246.8" y="513.4" width="406.4" height="14.8" fill="var(--marker)" />
+<rect data-at="mark" data-fx="sweep" data-hide="1" x="1246.8" y="513.4" width="406.4" height="14.8" fill="var(--marker)" />
 <g data-at="i1"><text x="400" y="526" text-anchor="middle">Nothing</text></g>
 <g data-at="i2"><text x="991" y="526" text-anchor="middle">No regular tax</text></g>
 <text data-at="amt" class="ax" x="991" y="582" text-anchor="middle">But the AMT counts $40,000</text>
@@ -123,14 +123,14 @@ table | Sold in December | Sold in June
 - (total) @t Tax | @t1 $10,500 | @t2 $16,800
 --- @fall
 # And if the stock drops to $30 by June?
-text She paid $10, and it was worth $50 when she exercised
-stack max=40 The bargain element: $40,000
-- @real! green 20 $20,000 ;; What she really gained
-- @lost! (hatch) 20 $20,000 ;; Gone before she sold
-text @cap! Ordinary income stops at her gain: ==@cap+1 $20,000==
+stack max=40 The bargain element, when she exercised
+- @fall gray 40 $40,000 ;; $50 - $10, on 1,000 shares
+stack max=40 What she makes, if she sells at $30
+- @real! green 20 $20,000 ;; $30 - $10, on 1,000 shares
+text @cap! Ordinary income can't be more than **her gain**
 ```
 
-But say that she can't wait, and she sells on June 1, 2027, at the same $80. The grant was more than 2 years ago, so that clock is fine. [held] But look at the other one. [h1] In December, she'd had the shares for 14 months. [h2] In June, it's only eight. That's called a disqualifying disposition. It only means that she sold too soon. [r1] So what happens to the bargain element? [a1] It was long-term gain, [b1] and now it's ordinary income, for the year of the sale. [r2] The rest [a2] is still a capital gain, [b2] but a short-term one, since she held the shares for a year or less. [t] [t1] So all $70,000 is taxed at 24%, [t2] and that's $16,800. She'd have paid $10,500 if she'd waited a few more months. [fall] Now change one thing. She still sells in June, but the stock has dropped to $30. How much is ordinary income? Is it still $40,000? [pause 1.5] No. [real] She paid $10 and she got $30, so she really made only $20 a share. [lost] The rest was gone before she sold. [cap] Her ordinary income can't be more than her gain, so it's $20,000, and there's no capital gain at all.
+But say that she can't wait, and she sells on June 1, 2027, at the same $80. The grant was more than 2 years ago, so that clock is fine. [held] But look at the other one. [h1] In December, she'd had the shares for 14 months. [h2] In June, it's only eight. That's called a disqualifying disposition. It only means that she sold too soon. [r1] So what happens to the bargain element? [a1] It was long-term gain, [b1] and now it's ordinary income, for the year of the sale. [r2] The rest [a2] is still a capital gain, [b2] but a short-term one, since she held the shares for a year or less. [t] [t1] So all $70,000 is taxed at 24%, [t2] and that's $16,800. She'd have paid $10,500 if she'd waited a few more months. [fall] Now change one thing. She still sells in June, but the stock has dropped to $30. How much is ordinary income? Is it still $40,000? [pause 1.5] No. [real] She paid $10 and she got $30, so she really made only $20 a share. The rest was gone before she sold. [cap] Her ordinary income can't be more than her gain, so it's $20,000, and there's no capital gain at all.
 
 ## Don't trust the label (label)
 

@@ -43,11 +43,11 @@ buckets
 # Both records have to reach the true balance
 svg h=430
 <text x="0" y="50" style="fill:var(--quiet)">The bank says</text>
-<text x="0" y="115" style="font-size:44px;font-weight:600">$52,000</text>
+<text x="0" y="115" style="font-size:44px;font-weight: 500">$52,000</text>
 <text x="1680" y="50" text-anchor="end" style="fill:var(--quiet)">The books say</text>
-<text x="1680" y="115" text-anchor="end" style="font-size:44px;font-weight:600">$48,630</text>
+<text x="1680" y="115" text-anchor="end" style="font-size:44px;font-weight: 500">$48,630</text>
 <g data-at="true+0.6"><path d="M100 150 C 100 370, 300 370, 505 370" style="fill:none;stroke:var(--quiet);stroke-width:4" /><path d="M1580 150 C 1580 370, 1380 370, 1175 370" style="fill:none;stroke:var(--quiet);stroke-width:4" /></g>
-<g data-at="sheet"><rect x="510" y="315" width="660" height="110" rx="8" style="fill:var(--tint)" /><text x="840" y="385" text-anchor="middle" font-weight="600">Cash on the balance sheet</text></g>
+<g data-at="sheet"><rect x="510" y="315" width="660" height="110" rx="8" style="fill:var(--tint)" /><text x="840" y="385" text-anchor="middle" font-weight="500">Cash on the balance sheet</text></g>
 ```
 
 Here's Panda Industries on December 31. [books] Its general ledger says that it has $48,630. [bank] The bank says $52,000. Neither one is lying. Each side just knows something that the other hasn't heard about yet. [bk] Panda knows about [bk1] a deposit it made on the last day of the month, [bk2] and about checks it wrote that nobody has cashed. [pd] And the bank knows about [pd1] interest and fees, or money it collected for Panda, [pd2] and about customers' checks that bounced. So a reconciliation doesn't change one number into the other. [true] It takes both of them to a third number, the true cash balance. [sheet] And that's the one that goes on the balance sheet.

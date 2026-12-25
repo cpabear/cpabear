@@ -147,9 +147,9 @@ strip 2
 # The ledger's cost is right. Is its depreciation?
 svg h=150 w=1720
 <g font-size="42" fill="var(--text)">
-<g data-at="c1"><text x="0" y="44" font-weight="600">Cost, in the register</text><text x="0" y="104">$300,000</text></g>
-<g data-at="c2"><path d="M452 44H560M546 32L562 44L546 56" stroke="var(--text)" stroke-width="3" fill="none" /><text x="600" y="44" font-weight="600">Its depreciation</text><text x="600" y="104">$22,500</text></g>
-<path data-at="c4" d="M962 44H1070M1056 32L1072 44L1056 56" stroke="var(--text)" stroke-width="3" fill="none" /><g data-at="c3"><text x="1110" y="44" font-weight="600">The ledger's depreciation</text><text data-at="c3v" x="1110" y="104">$235,500 for all machines</text></g>
+<g data-at="c1"><text x="0" y="44" font-weight="500">Cost, in the register</text><text x="0" y="104">$300,000</text></g>
+<g data-at="c2"><path d="M452 44H560M546 32L562 44L546 56" stroke="var(--text)" stroke-width="3" fill="none" /><text x="600" y="44" font-weight="500">Its depreciation</text><text x="600" y="104">$22,500</text></g>
+<path data-at="c4" d="M962 44H1070M1056 32L1072 44L1056 56" stroke="var(--text)" stroke-width="3" fill="none" /><g data-at="c3"><text x="1110" y="44" font-weight="500">The ledger's depreciation</text><text data-at="c3v" x="1110" y="104">$235,500 for all machines</text></g>
 </g>
 table tight Press, over 10 years | A full year | 9 months
 - @d2 On the right cost, $336,000 | @d2 33,600 | @d2b 25,200

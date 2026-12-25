@@ -82,11 +82,11 @@ So what about the friend's advice? [w1] With the raise, Ivy's tax is $6,152. [w2
 # A long-term gain sits on top of the pile
 svg h=620
 <g data-at="ord" data-fx="fade"><column x="520" y="224" width="300" height="371" class="gray" /></g>
-<g data-at="ord"><text x="480" y="400" text-anchor="end" font-weight="600">$39,450</text><text class="ax" x="480" y="448" text-anchor="end">Ordinary income</text></g>
+<g data-at="ord"><text x="480" y="400" text-anchor="end" font-weight="500">$39,450</text><text class="ax" x="480" y="448" text-anchor="end">Ordinary income</text></g>
 <g data-at="gain" data-fx="fade"><column x="520" y="30" width="300" height="188" class="green" /></g>
-<g data-at="gain"><text x="480" y="116" text-anchor="end" font-weight="600">$20,000</text><text class="ax" x="480" y="164" text-anchor="end">Long-term gain</text></g>
+<g data-at="gain"><text x="480" y="116" text-anchor="end" font-weight="500">$20,000</text><text class="ax" x="480" y="164" text-anchor="end">Long-term gain</text></g>
 <text data-at="ordr" x="860" y="424">Taxed at 10%, then 12%</text>
-<g data-at="line" data-fx="fade"><path d="M500 124H1240" fill="none" style="stroke:var(--text);stroke-width:4;stroke-dasharray:14 10" /><text x="1262" y="139" font-weight="600">$49,450</text></g>
+<g data-at="line" data-fx="fade"><path d="M500 124H1240" fill="none" style="stroke:var(--text);stroke-width:4;stroke-dasharray:14 10" /><text x="1262" y="139" font-weight="500">$49,450</text></g>
 <text data-at="zero" x="860" y="190">Taxed at 0%</text>
 <text data-at="fif" x="860" y="88">Taxed at 15%</text>
 <text data-at="not2" class="ax" x="1262" y="187">Not $50,400</text>

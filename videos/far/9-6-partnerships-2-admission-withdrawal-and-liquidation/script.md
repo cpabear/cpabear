@@ -36,9 +36,9 @@ svg h=520 w=830
 <text x="390" y="182" text-anchor="middle" class="ax">$120,000</text>
 <text data-at="half+1" data-hide="" data-fx="fade" x="390" y="394" text-anchor="middle" class="ax" style="fill:var(--text)">$60,000</text>
 <text data-at="half+1.4" data-hide="" data-fx="fade" x="660" y="394" text-anchor="middle" class="ax" style="fill:var(--text)">$60,000</text>
-<text x="120" y="504" text-anchor="middle" font-weight="600">Grizzly</text>
-<text x="390" y="504" text-anchor="middle" font-weight="600">Panda</text>
-<text x="660" y="504" text-anchor="middle" font-weight="600">Cub</text>
+<text x="120" y="504" text-anchor="middle" font-weight="500">Grizzly</text>
+<text x="390" y="504" text-anchor="middle" font-weight="500">Panda</text>
+<text x="660" y="504" text-anchor="middle" font-weight="500">Cub</text>
 [right]
 journal The entry
 - @dr Dr Panda, capital | 60,000
@@ -204,14 +204,14 @@ svg h=560
 <path class="gr" data-at="neg" data-fx="draw" data-d="0.5" data-hide="" pathLength="1000" stroke-dasharray="1000" d="M1280 460V476" fill="none" style="stroke:var(--green);stroke-width:200" />
 <path d="M0 460H1560" fill="none" class="gr" style="stroke:var(--text);stroke-width:4" />
 <text data-at="loss" x="280" y="350" class="ax">Loss ($145,000)</text>
-<text data-at="loss+0.6" x="280" y="400" font-weight="600">Left $55,000</text>
+<text data-at="loss+0.6" x="280" y="400" font-weight="500">Left $55,000</text>
 <text data-at="loss" x="840" y="350" class="ax">Loss ($87,000)</text>
-<text data-at="loss+0.6" x="840" y="400" font-weight="600">Left $43,000</text>
+<text data-at="loss+0.6" x="840" y="400" font-weight="500">Left $43,000</text>
 <text data-at="neg-0.8" x="1400" y="350" class="ax">Loss ($58,000)</text>
-<text data-at="neg" x="1400" y="400" font-weight="600">Owes $8,000</text>
-<text x="160" y="530" text-anchor="middle" font-weight="600">Grizzly</text>
-<text x="720" y="530" text-anchor="middle" font-weight="600">Panda</text>
-<text x="1280" y="530" text-anchor="middle" font-weight="600">Cub</text>
+<text data-at="neg" x="1400" y="400" font-weight="500">Owes $8,000</text>
+<text x="160" y="530" text-anchor="middle" font-weight="500">Grizzly</text>
+<text x="720" y="530" text-anchor="middle" font-weight="500">Panda</text>
+<text x="1280" y="530" text-anchor="middle" font-weight="500">Cub</text>
 text @ask Can Cub pay the $8,000?
 --- @no
 # If Cub cannot pay, the others cover it, 5 to 3

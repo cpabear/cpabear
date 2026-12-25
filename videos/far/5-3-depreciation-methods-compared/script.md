@@ -59,12 +59,12 @@ Start with the easy one. Straight-line. [f1] Take the depreciable base, $90,000,
 ```screen
 # Sum-of-the-years'-digits: 15 blocks
 svg h=410
-<g data-at="b1" data-fx="fade"><g fill="var(--tint)"><rect x="60" y="0" width="200" height="62" rx="8" /><rect x="60" y="70" width="200" height="62" rx="8" /><rect x="60" y="140" width="200" height="62" rx="8" /><rect x="60" y="210" width="200" height="62" rx="8" /><rect x="60" y="280" width="200" height="62" rx="8" /></g><text x="160" y="394" text-anchor="middle" font-weight="600">Year 1</text></g>
-<g data-at="b2" data-fx="fade"><g fill="var(--track)"><rect x="400" y="70" width="200" height="62" rx="8" /><rect x="400" y="140" width="200" height="62" rx="8" /><rect x="400" y="210" width="200" height="62" rx="8" /><rect x="400" y="280" width="200" height="62" rx="8" /></g><text x="500" y="394" text-anchor="middle" font-weight="600">Year 2</text></g>
-<g data-at="b3" data-fx="fade"><g fill="var(--track)"><rect x="740" y="140" width="200" height="62" rx="8" /><rect x="740" y="210" width="200" height="62" rx="8" /><rect x="740" y="280" width="200" height="62" rx="8" /></g><text x="840" y="394" text-anchor="middle" font-weight="600">Year 3</text></g>
-<g data-at="b4" data-fx="fade"><g fill="var(--track)"><rect x="1080" y="210" width="200" height="62" rx="8" /><rect x="1080" y="280" width="200" height="62" rx="8" /></g><text x="1180" y="394" text-anchor="middle" font-weight="600">Year 4</text></g>
-<g data-at="b5" data-fx="fade"><g fill="var(--track)"><rect x="1420" y="280" width="200" height="62" rx="8" /></g><text x="1520" y="394" text-anchor="middle" font-weight="600">Year 5</text></g>
-<g data-at="sum" data-fx="fade"><text x="1010" y="44" font-weight="600">5 + 4 + 3 + 2 + 1 = 15</text></g>
+<g data-at="b1" data-fx="fade"><g fill="var(--tint)"><rect x="60" y="0" width="200" height="62" rx="8" /><rect x="60" y="70" width="200" height="62" rx="8" /><rect x="60" y="140" width="200" height="62" rx="8" /><rect x="60" y="210" width="200" height="62" rx="8" /><rect x="60" y="280" width="200" height="62" rx="8" /></g><text x="160" y="394" text-anchor="middle" font-weight="500">Year 1</text></g>
+<g data-at="b2" data-fx="fade"><g fill="var(--track)"><rect x="400" y="70" width="200" height="62" rx="8" /><rect x="400" y="140" width="200" height="62" rx="8" /><rect x="400" y="210" width="200" height="62" rx="8" /><rect x="400" y="280" width="200" height="62" rx="8" /></g><text x="500" y="394" text-anchor="middle" font-weight="500">Year 2</text></g>
+<g data-at="b3" data-fx="fade"><g fill="var(--track)"><rect x="740" y="140" width="200" height="62" rx="8" /><rect x="740" y="210" width="200" height="62" rx="8" /><rect x="740" y="280" width="200" height="62" rx="8" /></g><text x="840" y="394" text-anchor="middle" font-weight="500">Year 3</text></g>
+<g data-at="b4" data-fx="fade"><g fill="var(--track)"><rect x="1080" y="210" width="200" height="62" rx="8" /><rect x="1080" y="280" width="200" height="62" rx="8" /></g><text x="1180" y="394" text-anchor="middle" font-weight="500">Year 4</text></g>
+<g data-at="b5" data-fx="fade"><g fill="var(--track)"><rect x="1420" y="280" width="200" height="62" rx="8" /></g><text x="1520" y="394" text-anchor="middle" font-weight="500">Year 5</text></g>
+<g data-at="sum" data-fx="fade"><text x="1010" y="44" font-weight="500">5 + 4 + 3 + 2 + 1 = 15</text></g>
 <g data-at="short" data-fx="fade"><text class="ax" x="1010" y="104">The shortcut: 5 × 6 ÷ 2 = 15</text></g>
 eq @each $90,000 ÷ 15 blocks | **= $6,000 a block**
 --- @amts

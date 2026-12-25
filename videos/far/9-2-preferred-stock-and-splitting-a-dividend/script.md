@@ -61,45 +61,45 @@ A company doesn't owe anyone a dividend until its board declares one. And in Yea
 ```screen
 # Pour in the $150,000, from the top
 svg h=575
-<text data-at="top" x="230" y="30" text-anchor="middle" font-weight="600">$150,000</text>
+<text data-at="top" x="230" y="30" text-anchor="middle" font-weight="500">$150,000</text>
 <path data-at="top" data-fx="fade" class="gr" d="M230 46V96" fill="none" style="stroke:var(--line);stroke-width:18" />
 <path class="gr" data-at="one" data-fx="draw" data-d="1.2" pathLength="1000" stroke-dasharray="1000" d="M230 330V96" fill="none" style="stroke:var(--line);stroke-width:336" />
 <path d="M60 90V332H400V90" fill="none" style="stroke:var(--text);stroke-width:4" />
-<text class="ax" data-at="one+0.8" x="230" y="226" text-anchor="middle" font-weight="600" style="fill:var(--text)">$80,000</text>
-<text data-at="one" x="230" y="386" text-anchor="middle" font-weight="600">Arrears</text>
+<text class="ax" data-at="one+0.8" x="230" y="226" text-anchor="middle" font-weight="500" style="fill:var(--text)">$80,000</text>
+<text data-at="one" x="230" y="386" text-anchor="middle" font-weight="500">Arrears</text>
 <text class="ax" data-at="one" x="230" y="432" text-anchor="middle">Years 1 and 2</text>
 <path data-at="two" data-fx="fade" class="gr" d="M402 100C560 100 740 120 740 246" fill="none" style="stroke:var(--line);stroke-width:18" />
 <path class="gr" data-at="two+0.4" data-fx="draw" data-d="1" pathLength="1000" stroke-dasharray="1000" d="M790 366V246" fill="none" style="stroke:var(--line);stroke-width:336" />
 <path d="M620 240V368H960V240" fill="none" style="stroke:var(--text);stroke-width:4" />
-<text class="ax" data-at="two+0.8" x="790" y="320" text-anchor="middle" font-weight="600" style="fill:var(--text)">$40,000</text>
-<text data-at="two" x="790" y="422" text-anchor="middle" font-weight="600">Preferred</text>
+<text class="ax" data-at="two+0.8" x="790" y="320" text-anchor="middle" font-weight="500" style="fill:var(--text)">$40,000</text>
+<text data-at="two" x="790" y="422" text-anchor="middle" font-weight="500">Preferred</text>
 <text class="ax" data-at="two" x="790" y="468" text-anchor="middle">Year 3</text>
 <path data-at="three" data-fx="fade" class="gr" d="M962 250C1120 250 1300 270 1300 372" fill="none" style="stroke:var(--line);stroke-width:18" />
 <path class="gr" data-at="three+0.4" data-fx="draw" data-d="1" pathLength="1000" stroke-dasharray="1000" d="M1350 462V372" fill="none" style="stroke:var(--tint);stroke-width:336" />
 <path d="M1180 330V464H1520V330" fill="none" style="stroke:var(--text);stroke-width:4" />
-<text class="ax" data-at="three+0.8" x="1350" y="430" text-anchor="middle" font-weight="600" style="fill:var(--text)">$30,000</text>
-<text data-at="three" x="1350" y="518" text-anchor="middle" font-weight="600">Common</text>
+<text class="ax" data-at="three+0.8" x="1350" y="430" text-anchor="middle" font-weight="500" style="fill:var(--text)">$30,000</text>
+<text data-at="three" x="1350" y="518" text-anchor="middle" font-weight="500">Common</text>
 <text class="ax" data-at="three" x="1350" y="564" text-anchor="middle">Whatever is left</text>
 text @non If the stock were noncumulative: preferred **$40,000**, common **$110,000**
 --- @less
 # Pour in only $100,000
 svg h=575
-<text data-at="less" x="230" y="30" text-anchor="middle" font-weight="600">$100,000</text>
+<text data-at="less" x="230" y="30" text-anchor="middle" font-weight="500">$100,000</text>
 <path data-at="less" data-fx="fade" class="gr" d="M230 46V96" fill="none" style="stroke:var(--line);stroke-width:18" />
 <path class="gr" data-at="lone" data-fx="draw" data-d="1.2" pathLength="1000" stroke-dasharray="1000" d="M230 330V96" fill="none" style="stroke:var(--line);stroke-width:336" />
 <path d="M60 90V332H400V90" fill="none" style="stroke:var(--text);stroke-width:4" />
-<text class="ax" data-at="lone+0.8" x="230" y="226" text-anchor="middle" font-weight="600" style="fill:var(--text)">$80,000</text>
-<text x="230" y="386" text-anchor="middle" font-weight="600">Arrears</text>
+<text class="ax" data-at="lone+0.8" x="230" y="226" text-anchor="middle" font-weight="500" style="fill:var(--text)">$80,000</text>
+<text x="230" y="386" text-anchor="middle" font-weight="500">Arrears</text>
 <text class="ax" x="230" y="432" text-anchor="middle">Years 1 and 2</text>
 <path data-at="ltwo" data-fx="fade" class="gr" d="M402 100C560 100 740 120 740 306" fill="none" style="stroke:var(--line);stroke-width:18" />
 <path class="gr" data-at="ltwo+0.4" data-fx="draw" data-d="1" pathLength="1000" stroke-dasharray="1000" d="M790 366V306" fill="none" style="stroke:var(--line);stroke-width:336" />
 <path d="M620 240V368H960V240" fill="none" style="stroke:var(--text);stroke-width:4" />
-<text class="ax" data-at="ltwo+0.8" x="790" y="349" text-anchor="middle" font-weight="600" style="fill:var(--text)">$20,000</text>
-<text x="790" y="422" text-anchor="middle" font-weight="600">Preferred</text>
+<text class="ax" data-at="ltwo+0.8" x="790" y="349" text-anchor="middle" font-weight="500" style="fill:var(--text)">$20,000</text>
+<text x="790" y="422" text-anchor="middle" font-weight="500">Preferred</text>
 <text class="ax" x="790" y="468" text-anchor="middle">Year 3</text>
 <path d="M1180 330V464H1520V330" fill="none" style="stroke:var(--text);stroke-width:4" />
-<text class="ax" data-at="lthree" x="1350" y="430" text-anchor="middle" font-weight="600" style="fill:var(--text)">$0</text>
-<text x="1350" y="518" text-anchor="middle" font-weight="600">Common</text>
+<text class="ax" data-at="lthree" x="1350" y="430" text-anchor="middle" font-weight="500" style="fill:var(--text)">$0</text>
+<text x="1350" y="518" text-anchor="middle" font-weight="500">Common</text>
 <text class="ax" x="1350" y="564" text-anchor="middle">Whatever is left</text>
 text @carry The other **$20,000** goes into arrears, and comes first in Year 4
 ```

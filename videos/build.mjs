@@ -613,16 +613,24 @@ const BLOCKS = {
       return `<g class="lines ${color}"${cues}><path d="${Array.from({ length: n }, (_, i) => `M${at(i)} ${y}v${tall}`).join("")}" /></g>`;
     });
     // <icon name="truck" x="495" y="168" size="52" />, a lucide icon with its middle at x and its top at y.
-    // <trail y="268" stops="c1 150, c2 495, c3 840" />, a light gray line with a dot at each stop, along which black
-    // reaches each dot at its cue.
-    let arrows = 0;
+    // <trail y="268" stops="c1 150, c2 495, c3 840" />, a dot at each stop, joined by small chevrons that point the way.
+    // All of it is light gray until black runs along it to reach each dot at its cue.
+    let arrows = 0, trails = 0;
     const withArrows = drawn.replace(/<trail\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const stops = (a.stops ?? "").split(/\s*,\s*/).map((s) => /^(\w+)([+-][\d.]+)?\s+(-?[\d.]+)$/.exec(s)).map((m) => m && { cue: m[1], off: Number(m[2] ?? 0), x: Number(m[3]) });
       if (!Number.isFinite(+a.y) || stops.length < 2 || !stops.every(Boolean)) return fail(`${scene.id}: a trail needs y, and stops such as "c1 150, c2 495"`), "";
       const when = (s, later) => { const n = +(s.off + later).toFixed(2); return `data-at="${s.cue}${n < 0 ? "" : "+"}${n}"`; }, dot = (s) => `cx="${s.x}" cy="${a.y}" r="8"`;
-      return `<path d="M${stops[0].x} ${a.y}H${stops.at(-1).x}" stroke="var(--ahead)" stroke-width="4" />${stops.map((s) => `<circle ${dot(s)} fill="var(--ahead)" />`).join("")}`
-        + stops.slice(1).map((s, n) => `<path d="M${stops[n].x} ${a.y}H${s.x}" stroke="var(--text)" stroke-width="4" pathLength="1000" stroke-dasharray="1000" ${when(s, -0.25)} data-fx="draw" data-d="0.55" data-hide="1" />`).join("")
+      const y = +a.y, chevrons = (from, to) => { // evenly spaced, about 25 px apart
+        const way = Math.sign(to - from), n = Math.round(Math.abs(to - from) / 24.6), step = (to - from) / n;
+        return Array.from({ length: n - 1 }, (_, k) => { const x = from + step * (k + 1); return `M${+(x - way * 3.8).toFixed(1)} ${y - 7}L${+(x + way * 3.8).toFixed(1)} ${y}L${+(x - way * 3.8).toFixed(1)} ${y + 7}`; }).join("");
+      };
+      const row = (n, color) => `<path d="${chevrons(stops[n].x, stops[n + 1].x)}" fill="none" stroke="var(--${color})" stroke-width="2.5" />`;
+      return stops.slice(1).map((s, n) => row(n, "ahead")).join("") + stops.map((s) => `<circle ${dot(s)} fill="var(--ahead)" />`).join("")
+        + stops.slice(1).map((s, n) => { // the black chevrons show where a white line, drawn along them, has reached
+          const id = `${scene.id}-trail-${++trails}`, left = Math.min(stops[n].x, s.x);
+          return `<mask id="${id}" maskUnits="userSpaceOnUse" x="${left}" y="${y - 12}" width="${Math.abs(s.x - stops[n].x)}" height="24"><path d="M${stops[n].x} ${y}H${s.x}" stroke="#fff" stroke-width="24" pathLength="1000" stroke-dasharray="1000" ${when(s, -0.4)} data-fx="draw" data-d="0.7" data-hide="1" /></mask><g mask="url(#${id})">${row(n, "text")}</g>`;
+        }).join("")
         + stops.map((s, n) => `<circle ${dot(s)} fill="var(--text)" ${when(s, n ? 0.2 : 0)} data-fx="fade" data-d="0.25" data-hide="1" />`).join("");
     }).replace(/<icon\b([^>]*?)\/>/g, (_, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), size = +(a.size ?? 52);
@@ -638,13 +646,16 @@ const BLOCKS = {
       const X = (at) => +(back ? x + w - at : x + at).toFixed(1), points = (list) => `M${list.map(([at, down]) => `${X(at)} ${+(y + down).toFixed(1)}`).join("L")}Z`;
       const head = (at) => [[at - tip, 0], [at, tall / 2], [at - tip, tall]], hollow = (at) => head(at).reverse();
       const glow = tall * 3.4; // a chevron of deeper color, with a long tail, which passes along the arrow
-      return `<g data-at="${a["data-at"]}" data-fx="flow" data-d="1.1" data-run="${back ? -w : w}">
+      const words = (more) => (a.text ? `<text x="${X(28)}" y="${+(y + tall / 2 + 13).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="500"${more}>${a.text}</text>` : "");
+      const whole = points([[0, 0], ...head(w), [0, tall]]), edge = points([...head(w), ...hollow(w - line)]);
+      // Until its turn an arrow is light gray, like the line of a trail.
+      return `<g class="unlit"><linearGradient id="${id}-gray" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ahead" stop-opacity="0.35" /><stop offset="1" class="arrow ahead" /></linearGradient><path d="${whole}" fill="url(#${id}-gray)" /><path d="${edge}" fill="#c3c8ce" />${words(' class="ax"')}</g><g data-at="${a["data-at"]}" data-fx="flow" data-d="1.1" data-run="${back ? -w : w}">
         <defs><linearGradient id="${id}-fill" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ${color}" stop-opacity="0.3" /><stop offset="1" class="arrow ${color}" /></linearGradient>
         <linearGradient id="${id}-glow" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="glow ${color}" stop-opacity="0" /><stop offset="1" class="glow ${color}" stop-opacity="0.36" /></linearGradient>
-        <clipPath id="${id}-room"><rect x="${x}" y="${y}" width="${w}" height="${tall}" /></clipPath><clipPath id="${id}-shape"><path d="${points([[0, 0], ...head(w), [0, tall]])}" /></clipPath></defs>
-        <g clip-path="url(#${id}-room)"><g class="runs"><path d="${points([[0, 0], ...head(w), [0, tall]])}" fill="url(#${id}-fill)" /><path d="${points([...head(w), ...hollow(w - line)])}" fill="var(--${color === "green" ? "green" : "text"})" /></g></g>
+        <clipPath id="${id}-room"><rect x="${x}" y="${y}" width="${w}" height="${tall}" /></clipPath><clipPath id="${id}-shape"><path d="${whole}" /></clipPath></defs>
+        <g clip-path="url(#${id}-room)"><g class="runs"><path d="${whole}" fill="url(#${id}-fill)" /><path d="${edge}" fill="var(--${color === "green" ? "green" : "text"})" /></g></g>
         <g clip-path="url(#${id}-shape)"><path class="glows" opacity="0" d="${points([...head(0), ...hollow(-glow)])}" fill="url(#${id}-glow)" /></g>
-        ${a.text ? `<text x="${X(28)}" y="${+(y + tall / 2 + 13).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="600">${a.text}</text>` : ""}</g>`;
+        ${words("")}</g>`;
     });
     const [o] = options(args);
     const h = Number(o.h ?? 600);

@@ -27,12 +27,12 @@ svg h=736
 <g data-at="nine+0.96" data-fx="fade"><circle cx="48" cy="383.5" r="5" fill="var(--quiet)" /><rect x="70" y="380" width="580" height="7" rx="3.5" fill="var(--track)" /></g>
 <rect x="40" y="424" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="442" width="520" height="7" rx="3.5" fill="var(--track)" />
 <rect x="40" y="473" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="491" width="610" height="7" rx="3.5" fill="var(--track)" />
-<rect data-at="two" data-fx="sweep" x="40" y="473" width="700" height="7" rx="3.5" fill="var(--green)" /><rect data-at="two+0.2" data-fx="sweep" x="40" y="491" width="610" height="7" rx="3.5" fill="var(--green)" />
+<rect data-at="two" data-fx="sweep" data-hide="1" x="40" y="473" width="700" height="7" rx="3.5" fill="var(--green)" /><rect data-at="two+0.2" data-fx="sweep" data-hide="1" x="40" y="491" width="610" height="7" rx="3.5" fill="var(--green)" />
 <rect x="40" y="522" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="540" width="450" height="7" rx="3.5" fill="var(--track)" />
 <rect x="40" y="571" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="589" width="560" height="7" rx="3.5" fill="var(--track)" />
 <rect x="40" y="620" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="638" width="380" height="7" rx="3.5" fill="var(--track)" />
 <rect x="40" y="669" width="700" height="7" rx="3.5" fill="var(--track)" /><rect x="40" y="687" width="500" height="7" rx="3.5" fill="var(--track)" />
-<rect data-at="six" data-fx="sweep" x="40" y="669" width="700" height="7" rx="3.5" fill="var(--green)" /><rect data-at="six+0.2" data-fx="sweep" x="40" y="687" width="500" height="7" rx="3.5" fill="var(--green)" />
+<rect data-at="six" data-fx="sweep" data-hide="1" x="40" y="669" width="700" height="7" rx="3.5" fill="var(--green)" /><rect data-at="six+0.2" data-fx="sweep" data-hide="1" x="40" y="687" width="500" height="7" rx="3.5" fill="var(--green)" />
 </g>
 <g data-at="head" data-fx="fade"><text x="860" y="122" font-weight="600">The headline</text><text x="860" y="168" class="ax">Adjusted EBITDA, and no net loss</text></g>
 <g data-at="nine+0.6" data-fx="fade"><text x="860" y="272" font-weight="600">Nine highlights</text><text x="860" y="318" class="ax">No net loss here either</text></g>
@@ -83,7 +83,7 @@ Here's a draft from Polar Inc., a public company. The same words will go in its 
 svg h=736
 <g style="font-family:'Source Serif 4',serif;font-size:34px">
 <rect x="0" y="0" width="780" height="732" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="mark" data-fx="sweep" x="34.4" y="132.0" width="413.4" height="16.4" fill="var(--marker)" /><rect data-at="mark+0.3" data-fx="sweep" x="34.4" y="182.0" width="424.1" height="16.4" fill="var(--marker)" /><rect data-at="low" data-fx="sweep" x="35.2" y="688.1" width="190.9" height="13.9" fill="var(--marker)" />
+<rect data-at="mark" data-fx="sweep" data-hide="1" x="34.4" y="132.0" width="413.4" height="16.4" fill="var(--marker)" /><rect data-at="mark+0.3" data-fx="sweep" data-hide="1" x="34.4" y="182.0" width="424.1" height="16.4" fill="var(--marker)" /><rect data-at="low" data-fx="sweep" data-hide="1" x="35.2" y="688.1" width="190.9" height="13.9" fill="var(--marker)" />
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <text x="740" y="56" text-anchor="end" class="ax">Draft</text>
 <path class="gr" d="M40 80H740" />
@@ -132,8 +132,8 @@ Next, the name. In the last video, we built EBITDA from net income, so let's do 
 svg h=736
 <g style="font-family:'Source Serif 4',serif;font-size:34px">
 <rect x="0" y="0" width="780" height="732" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="ps" data-fx="sweep" x="35.2" y="320.1" width="393.0" height="13.9" fill="var(--marker)" />
-<rect data-at="fix" data-fx="sweep" x="263.4" y="319.8" width="156.3" height="4" rx="2" fill="var(--quiet)" /><rect data-at="fix+0.2" data-fx="sweep" x="656.0" y="319.8" width="88.0" height="4" rx="2" fill="var(--quiet)" />
+<rect data-at="ps" data-fx="sweep" data-hide="1" x="35.2" y="320.1" width="393.0" height="13.9" fill="var(--marker)" />
+<rect data-at="fix" data-fx="sweep" data-hide="1" x="263.4" y="319.8" width="156.3" height="4" rx="2" fill="var(--quiet)" /><rect data-at="fix+0.2" data-fx="sweep" data-hide="1" x="656.0" y="319.8" width="88.0" height="4" rx="2" fill="var(--quiet)" />
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <text x="740" y="56" text-anchor="end" class="ax">Draft</text>
 <path class="gr" d="M40 80H740" />
@@ -208,7 +208,7 @@ svg h=736
 <rect x="0" y="0" width="780" height="732" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="40" y="56" class="ax">Polar Inc.</text>
 <path class="gr" d="M40 80H740" />
-<rect data-at="a" data-fx="sweep" x="35.0" y="127.4" width="665.1" height="14.8" fill="var(--marker)" />
+<rect data-at="a" data-fx="sweep" data-hide="1" x="35.0" y="127.4" width="665.1" height="14.8" fill="var(--marker)" />
 <text x="40" y="140" font-weight="600" style="font-size:36px">Polar Reports Net Income of $9 Million</text>
 <text x="40" y="204">Cash flow from operations</text><text x="740" y="204" text-anchor="end">$19 million</text>
 <text x="40" y="254">Free cash flow</text><text x="740" y="254" text-anchor="end">$11 million</text>

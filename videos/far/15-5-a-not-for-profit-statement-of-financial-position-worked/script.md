@@ -12,8 +12,8 @@ question: MCQ-FAR-00765
 # Panda Nature Center's trial balance
 svg h=330
 <g class="icon" transform="translate(720 10) scale(10)" style="stroke-width:0.50"><path d="M12 3v18" /><path d="m19 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M3 7h1a17 17 0 0 0 8-2 17 17 0 0 0 8 2h1" /><path d="m5 8 3 8a5 5 0 0 1-6 0zV7" /><path d="M7 21h10" /></g>
-<g data-at="d"><text x="640" y="110" text-anchor="end" style="font-weight:600">Debits</text><text x="640" y="172" text-anchor="end" style="font-size:52px;font-weight:600">$1,490,000</text></g>
-<g data-at="c"><text x="1040" y="110" style="font-weight:600">Credits</text><text x="1040" y="172" style="font-size:52px;font-weight:600">$1,490,000</text></g>
+<g data-at="d"><text x="640" y="110" text-anchor="end" style="font-weight: 500">Debits</text><text x="640" y="172" text-anchor="end" style="font-size:52px;font-weight: 500">$1,490,000</text></g>
+<g data-at="c"><text x="1040" y="110" style="font-weight: 500">Credits</text><text x="1040" y="172" style="font-size:52px;font-weight: 500">$1,490,000</text></g>
 list plain
 - @ok (v@ok) It balances
 - @bad (x@bad) Eight things in it are wrong
@@ -115,14 +115,14 @@ Now two that the bookkeeper put in revenue. [g1] A foundation sent $40,000 in ad
 ```screen
 # Three amounts have to cross over
 svg h=560
-<text x="650" y="38" text-anchor="middle" style="font-weight:600">Without donor restrictions</text>
-<text x="1370" y="38" text-anchor="middle" style="font-weight:600">With donor restrictions</text>
+<text x="650" y="38" text-anchor="middle" style="font-weight: 500">Without donor restrictions</text>
+<text x="1370" y="38" text-anchor="middle" style="font-weight: 500">With donor restrictions</text>
 <path class="gr" d="M0 68H1680" fill="none" />
-<g data-at="e1"><text x="0" y="152" style="font-weight:600">Endowment</text><text x="0" y="198" class="ax">A gift to keep forever</text></g>
+<g data-at="e1"><text x="0" y="152" style="font-weight: 500">Endowment</text><text x="0" y="198" class="ax">A gift to keep forever</text></g>
 <g data-at="e2"><text x="1010" y="142" text-anchor="middle">$150,000</text><path d="M650 170H1370M1352 156L1370 170L1352 184" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /></g>
-<g data-at="t1"><text x="0" y="312" style="font-weight:600">Truck</text><text x="0" y="358" class="ax">In service since May</text></g>
+<g data-at="t1"><text x="0" y="312" style="font-weight: 500">Truck</text><text x="0" y="358" class="ax">In service since May</text></g>
 <g data-at="t2"><text x="1010" y="302" text-anchor="middle">$50,000</text><path d="M1370 330H650M668 316L650 330L668 344" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /></g>
-<g data-at="b1"><text x="0" y="472" style="font-weight:600">Land reserve</text><text x="0" y="518" class="ax">Set aside by the board</text></g>
+<g data-at="b1"><text x="0" y="472" style="font-weight: 500">Land reserve</text><text x="0" y="518" class="ax">Set aside by the board</text></g>
 <g data-at="b2"><text x="1010" y="462" text-anchor="middle">$75,000</text><path d="M1370 490H650M668 476L650 490L668 504" fill="none" style="stroke:var(--text);stroke-width:4;stroke-linecap:round;stroke-linejoin:round" /></g>
 ```
 

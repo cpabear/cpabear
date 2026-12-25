@@ -48,23 +48,23 @@ First, what counts as a contingency? Two things have to be true. [cond] Somethin
 svg h=590
 <rect data-at="c1" data-fx="fade" x="446" y="76" width="608" height="163" rx="8" fill="var(--tint)" />
 <g data-at="start+0.5" data-fx="fade">
-<text x="750" y="44" text-anchor="middle" font-weight="600">Can be estimated</text><text x="1370" y="44" text-anchor="middle" font-weight="600">Cannot be estimated</text>
+<text x="750" y="44" text-anchor="middle" font-weight="500">Can be estimated</text><text x="1370" y="44" text-anchor="middle" font-weight="500">Cannot be estimated</text>
 <path class="gr" d="M0 70H1680M0 245H1680M0 420H1680M440 0V560M1060 0V420" fill="none" /></g>
-<text data-at="prob" x="0" y="150" font-weight="600">Probable</text>
+<text data-at="prob" x="0" y="150" font-weight="500">Probable</text>
 <text data-at="prob" class="ax" x="0" y="198">Likely to occur</text>
-<text data-at="reas" x="0" y="325" font-weight="600">Reasonably possible</text>
+<text data-at="reas" x="0" y="325" font-weight="500">Reasonably possible</text>
 <text data-at="reas" class="ax" x="0" y="373">In between</text>
-<text data-at="remote" x="0" y="500" font-weight="600">Remote</text>
+<text data-at="remote" x="0" y="500" font-weight="500">Remote</text>
 <text data-at="remote" class="ax" x="0" y="548">Only a slight chance</text>
-<text data-at="c1" x="750" y="150" text-anchor="middle" font-weight="600">Accrue it</text>
+<text data-at="c1" x="750" y="150" text-anchor="middle" font-weight="500">Accrue it</text>
 <text data-at="c1" x="750" y="198" text-anchor="middle">Debit a loss, credit a liability</text>
-<text data-at="c2" x="1370" y="150" text-anchor="middle" font-weight="600">Disclose it</text>
+<text data-at="c2" x="1370" y="150" text-anchor="middle" font-weight="500">Disclose it</text>
 <text data-at="c2" x="1370" y="198" text-anchor="middle">Say there is no estimate</text>
-<text data-at="c3" x="750" y="325" text-anchor="middle" font-weight="600">Disclose it</text>
+<text data-at="c3" x="750" y="325" text-anchor="middle" font-weight="500">Disclose it</text>
 <text data-at="c3" x="750" y="373" text-anchor="middle">Give the amount or the range</text>
-<text data-at="c3" x="1370" y="325" text-anchor="middle" font-weight="600">Disclose it</text>
+<text data-at="c3" x="1370" y="325" text-anchor="middle" font-weight="500">Disclose it</text>
 <text data-at="c3" x="1370" y="373" text-anchor="middle">Say there is no estimate</text>
-<text data-at="c5" x="1060" y="500" text-anchor="middle" font-weight="600">Usually nothing</text>
+<text data-at="c5" x="1060" y="500" text-anchor="middle" font-weight="500">Usually nothing</text>
 <text data-at="c6" x="1060" y="548" text-anchor="middle">Except a guarantee of someone else's debt</text>
 ```
 

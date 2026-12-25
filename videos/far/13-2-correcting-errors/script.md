@@ -74,7 +74,7 @@ Our company is Panda Industries. Early in Year 3, it finds out that it left $40,
 ```screen
 # This one fixes itself by the end of Year 2
 svg h=510
-<g><text x="640" y="34" font-weight="600">Year 1</text><text x="1220" y="34" font-weight="600">Year 2</text><path d="M0 62H1620" style="stroke:var(--text);stroke-width:2" /></g>
+<g><text x="640" y="34" font-weight="500">Year 1</text><text x="1220" y="34" font-weight="500">Year 2</text><path d="M0 62H1620" style="stroke:var(--text);stroke-width:2" /></g>
 <text x="0" y="118">Beginning inventory</text>
 <g data-at="bi1"><text x="640" y="118" class="ax">Right</text></g>
 <g data-at="bi"><text x="1220" y="118">$20,000 too high</text></g>

@@ -32,12 +32,12 @@ table  | Owes $400 | Owes $40,000
 --- @row
 # Put every dollar in one long line
 svg h=400
-<g data-at="row" data-fx="fade"><bar x="0" y="150" width="54" class="gray" /><text x="0" y="276" text-anchor="start" font-weight="600">1</text><text class="ax" x="0" y="322" text-anchor="start">$4,000</text></g>
-<g data-at="c2" data-fx="fade"><bar x="84" y="150" width="159" class="gray" /><text x="188" y="276" text-anchor="middle" font-weight="600">2</text><text class="ax" x="188" y="322" text-anchor="middle">9,000</text></g>
-<g data-at="c3" data-fx="fade"><bar x="273" y="150" width="642" class="gray" /><text x="594" y="276" text-anchor="middle" font-weight="600">3</text><text class="ax" x="594" y="322" text-anchor="middle">32,000</text></g>
-<g data-at="c4" data-fx="fade"><bar x="945" y="150" width="180" class="gray" /><text x="1035" y="276" text-anchor="middle" font-weight="600">4</text><text class="ax" x="1035" y="322" text-anchor="middle">10,000</text></g>
-<g data-at="c4" data-fx="fade"><bar x="1155" y="150" width="138" class="gray" /><text x="1224" y="276" text-anchor="middle" font-weight="600">5</text><text class="ax" x="1224" y="322" text-anchor="middle">8,000</text></g>
-<g data-at="c4" data-fx="fade"><bar x="1323" y="150" width="327" class="gray" /><text x="1486" y="276" text-anchor="middle" font-weight="600">6</text><text class="ax" x="1486" y="322" text-anchor="middle">17,000</text></g>
+<g data-at="row" data-fx="fade"><bar x="0" y="150" width="54" class="gray" /><text x="0" y="276" text-anchor="start" font-weight="500">1</text><text class="ax" x="0" y="322" text-anchor="start">$4,000</text></g>
+<g data-at="c2" data-fx="fade"><bar x="84" y="150" width="159" class="gray" /><text x="188" y="276" text-anchor="middle" font-weight="500">2</text><text class="ax" x="188" y="322" text-anchor="middle">9,000</text></g>
+<g data-at="c3" data-fx="fade"><bar x="273" y="150" width="642" class="gray" /><text x="594" y="276" text-anchor="middle" font-weight="500">3</text><text class="ax" x="594" y="322" text-anchor="middle">32,000</text></g>
+<g data-at="c4" data-fx="fade"><bar x="945" y="150" width="180" class="gray" /><text x="1035" y="276" text-anchor="middle" font-weight="500">4</text><text class="ax" x="1035" y="322" text-anchor="middle">10,000</text></g>
+<g data-at="c4" data-fx="fade"><bar x="1155" y="150" width="138" class="gray" /><text x="1224" y="276" text-anchor="middle" font-weight="500">5</text><text class="ax" x="1224" y="322" text-anchor="middle">8,000</text></g>
+<g data-at="c4" data-fx="fade"><bar x="1323" y="150" width="327" class="gray" /><text x="1486" y="276" text-anchor="middle" font-weight="500">6</text><text class="ax" x="1486" y="322" text-anchor="middle">17,000</text></g>
 note @pps One idea, three names ;; Monetary unit sampling, dollar unit sampling, and probability-proportional-to-size (PPS) sampling
 ```
 
@@ -68,20 +68,20 @@ Next, how far apart should the dollars be? [tm] That starts with tolerable misst
 ```screen
 # A random start, and then every 20,000th dollar
 svg h=400
-<g><bar x="0" y="150" width="54" class="gray" /><text x="0" y="276" text-anchor="start" font-weight="600">1</text><text class="ax" x="0" y="322" text-anchor="start">$4,000</text></g>
-<g><bar x="84" y="150" width="159" class="gray" /><text x="188" y="276" text-anchor="middle" font-weight="600">2</text><text class="ax" x="188" y="322" text-anchor="middle">9,000</text></g>
+<g><bar x="0" y="150" width="54" class="gray" /><text x="0" y="276" text-anchor="start" font-weight="500">1</text><text class="ax" x="0" y="322" text-anchor="start">$4,000</text></g>
+<g><bar x="84" y="150" width="159" class="gray" /><text x="188" y="276" text-anchor="middle" font-weight="500">2</text><text class="ax" x="188" y="322" text-anchor="middle">9,000</text></g>
 <rect data-at="h1+0.4" data-fx="fade" x="78" y="146" width="171" height="84" fill="#ffffff" /><g data-at="h1+0.4" data-fx="fade"><bar x="84" y="150" width="159" class="green" /></g>
-<g><bar x="273" y="150" width="642" class="gray" /><text x="594" y="276" text-anchor="middle" font-weight="600">3</text><text class="ax" x="594" y="322" text-anchor="middle">32,000</text></g>
+<g><bar x="273" y="150" width="642" class="gray" /><text x="594" y="276" text-anchor="middle" font-weight="500">3</text><text class="ax" x="594" y="322" text-anchor="middle">32,000</text></g>
 <rect data-at="h2+0.4" data-fx="fade" x="267" y="146" width="654" height="84" fill="#ffffff" /><g data-at="h2+0.4" data-fx="fade"><bar x="273" y="150" width="642" class="green" /></g>
-<g><bar x="945" y="150" width="180" class="gray" /><text x="1035" y="276" text-anchor="middle" font-weight="600">4</text><text class="ax" x="1035" y="322" text-anchor="middle">10,000</text></g>
+<g><bar x="945" y="150" width="180" class="gray" /><text x="1035" y="276" text-anchor="middle" font-weight="500">4</text><text class="ax" x="1035" y="322" text-anchor="middle">10,000</text></g>
 <rect data-at="h3+0.4" data-fx="fade" x="939" y="146" width="192" height="84" fill="#ffffff" /><g data-at="h3+0.4" data-fx="fade"><bar x="945" y="150" width="180" class="green" /></g>
-<g><bar x="1155" y="150" width="138" class="gray" /><text x="1224" y="276" text-anchor="middle" font-weight="600">5</text><text class="ax" x="1224" y="322" text-anchor="middle">8,000</text></g>
-<g><bar x="1323" y="150" width="327" class="gray" /><text x="1486" y="276" text-anchor="middle" font-weight="600">6</text><text class="ax" x="1486" y="322" text-anchor="middle">17,000</text></g>
+<g><bar x="1155" y="150" width="138" class="gray" /><text x="1224" y="276" text-anchor="middle" font-weight="500">5</text><text class="ax" x="1224" y="322" text-anchor="middle">8,000</text></g>
+<g><bar x="1323" y="150" width="327" class="gray" /><text x="1486" y="276" text-anchor="middle" font-weight="500">6</text><text class="ax" x="1486" y="322" text-anchor="middle">17,000</text></g>
 <rect data-at="h4+0.4" data-fx="fade" x="1317" y="146" width="339" height="84" fill="#ffffff" /><g data-at="h4+0.4" data-fx="fade"><bar x="1323" y="150" width="327" class="green" /></g>
-<g data-at="h1" data-fx="fade"><path d="M147 62V234" stroke="var(--text)" stroke-width="6" /><text x="147" y="40" text-anchor="middle" font-weight="600">$7,000</text></g>
-<g data-at="h2" data-fx="fade"><path d="M567 62V234" stroke="var(--text)" stroke-width="6" /><text x="567" y="40" text-anchor="middle" font-weight="600">27,000</text></g>
-<g data-at="h3" data-fx="fade"><path d="M987 62V234" stroke="var(--text)" stroke-width="6" /><text x="987" y="40" text-anchor="middle" font-weight="600">47,000</text></g>
-<g data-at="h4" data-fx="fade"><path d="M1407 62V234" stroke="var(--text)" stroke-width="6" /><text x="1407" y="40" text-anchor="middle" font-weight="600">67,000</text></g>
+<g data-at="h1" data-fx="fade"><path d="M147 62V234" stroke="var(--text)" stroke-width="6" /><text x="147" y="40" text-anchor="middle" font-weight="500">$7,000</text></g>
+<g data-at="h2" data-fx="fade"><path d="M567 62V234" stroke="var(--text)" stroke-width="6" /><text x="567" y="40" text-anchor="middle" font-weight="500">27,000</text></g>
+<g data-at="h3" data-fx="fade"><path d="M987 62V234" stroke="var(--text)" stroke-width="6" /><text x="987" y="40" text-anchor="middle" font-weight="500">47,000</text></g>
+<g data-at="h4" data-fx="fade"><path d="M1407 62V234" stroke="var(--text)" stroke-width="6" /><text x="1407" y="40" text-anchor="middle" font-weight="500">67,000</text></g>
 <g data-at="every" data-fx="fade"><path d="M161 96H553" stroke="var(--quiet)" stroke-width="3" /><rect x="252" y="74" width="210" height="44" fill="#ffffff" /><text class="ax" x="357" y="109" text-anchor="middle">20,000</text><path d="M581 96H973" stroke="var(--quiet)" stroke-width="3" /><rect x="672" y="74" width="210" height="44" fill="#ffffff" /><text class="ax" x="777" y="109" text-anchor="middle">20,000</text><path d="M1001 96H1393" stroke="var(--quiet)" stroke-width="3" /><rect x="1092" y="74" width="210" height="44" fill="#ffffff" /><text class="ax" x="1197" y="109" text-anchor="middle">20,000</text></g>
 [left 50]
 note @big Customer 3 was certain to be picked ;; It is bigger than the interval
@@ -109,9 +109,9 @@ So we send out our 50 confirmations, we look at the invoices, and 47 of the bala
 ```screen
 # The same $1,000 error can count two ways
 svg h=330
-<g data-at="big"><text x="0" y="36" font-weight="600">Customer 3: $32,000, bigger than the interval</text><bar x="0" y="58" width="1130" class="gray" /></g>
+<g data-at="big"><text x="0" y="36" font-weight="500">Customer 3: $32,000, bigger than the interval</text><bar x="0" y="58" width="1130" class="gray" /></g>
 <g data-at="bigres" data-fx="fade"><text x="1180" y="110">As found: $1,000</text></g>
-<g data-at="small"><text x="0" y="214" font-weight="600">Customer 4: $10,000, smaller than the interval</text><bar x="0" y="236" width="353" class="gray" /></g>
+<g data-at="small"><text x="0" y="214" font-weight="500">Customer 4: $10,000, smaller than the interval</text><bar x="0" y="236" width="353" class="gray" /></g>
 <g data-at="stands" data-fx="fade"><bar x="371" y="236" width="335" class="hatch" /><text x="724" y="288" class="ax">Stands for $20,000</text></g>
 <text data-at="res" x="1180" y="288">10% of $20,000: $2,000</text>
 [left 50]

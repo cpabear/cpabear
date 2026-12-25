@@ -14,8 +14,8 @@ question: MCQ-FAR-01329
 svg h=470
 <ellipse data-at="ring" data-fx="fade" cx="560" cy="235" rx="555" ry="229" style="fill:var(--track)" />
 <text data-at="ring" x="560" y="70" text-anchor="middle" style="fill:var(--quiet)">The group</text>
-<text x="210" y="248" text-anchor="middle" font-weight="600">Grizzly</text>
-<text x="910" y="248" text-anchor="middle" font-weight="600">Cub</text>
+<text x="210" y="248" text-anchor="middle" font-weight="500">Grizzly</text>
+<text x="910" y="248" text-anchor="middle" font-weight="500">Cub</text>
 <path data-at="sale" data-fx="draw" d="M320 235H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="sale+0.7" data-fx="fade" d="M802 215L830 235L802 255" fill="none" style="stroke:var(--text);stroke-width:6" />
 <text data-at="sale" x="575" y="208" text-anchor="middle">Price $100,000</text>
 <text data-at="cost" x="575" y="290" text-anchor="middle">Cost $60,000</text>
@@ -31,12 +31,12 @@ Grizzly Inc. owns 80% of Cub Entertainment. [sale] This year, Grizzly sells some
 svg h=360
 <ellipse data-at="start+0.4" data-fx="fade" cx="560" cy="180" rx="555" ry="174" style="fill:var(--track)" />
 <text data-at="start+0.4" x="560" y="60" text-anchor="middle" style="fill:var(--quiet)">The group</text>
-<text x="210" y="193" text-anchor="middle" font-weight="600">Grizzly</text>
-<text x="910" y="193" text-anchor="middle" font-weight="600">Cub</text>
+<text x="210" y="193" text-anchor="middle" font-weight="500">Grizzly</text>
+<text x="910" y="193" text-anchor="middle" font-weight="500">Cub</text>
 <path data-at="start+0.6" data-fx="draw" d="M320 180H824" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--text);stroke-width:6;fill:none" /><path data-at="start+0.6+0.7" data-fx="fade" d="M802 160L830 180L802 200" fill="none" style="stroke:var(--text);stroke-width:6" />
 <text data-at="start+0.6" x="575" y="153" text-anchor="middle">Price $100,000</text>
 <text data-at="start+0.6" x="575" y="235" text-anchor="middle">Cost $60,000</text>
-<text data-at="out" x="1560" y="193" text-anchor="middle" font-weight="600">Customers</text>
+<text data-at="out" x="1560" y="193" text-anchor="middle" font-weight="500">Customers</text>
 <path data-at="out" data-fx="draw" d="M1000 180H1434" pathLength="1000" style="stroke-dasharray:1000 1000;stroke:var(--green);stroke-width:6;fill:none" /><path data-at="out+0.7" data-fx="fade" d="M1412 160L1440 180L1412 200" fill="none" style="stroke:var(--green);stroke-width:6" />
 <text data-at="out" x="1270" y="153" text-anchor="middle">75% sold</text>
 <text data-at="out" x="1270" y="235" text-anchor="middle">for $120,000</text>

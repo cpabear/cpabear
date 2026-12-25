@@ -31,7 +31,7 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text data-at="name" data-fx="fade" x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text data-at="name" data-fx="fade" x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 </g>
 [right]
 list
@@ -54,9 +54,9 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
 <rect data-at="op+0.3" data-fx="sweep" x="35.5" y="172.8" width="132.7" height="13.1" fill="var(--marker)" />
-<text data-at="op" data-fx="fade" x="40" y="184" font-weight="600">Opinion</text>
+<text data-at="op" data-fx="fade" x="40" y="184" font-weight="500">Opinion</text>
 <rect data-at="op" data-fx="fade" x="40" y="212" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="op" data-fx="fade" x="40" y="230" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
@@ -79,11 +79,11 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="600">Opinion</text>
+<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="500">Opinion</text>
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
 <rect data-at="bas+0.3" data-fx="sweep" x="35.5" y="282.8" width="270.0" height="13.1" fill="var(--marker)" />
-<text data-at="bas" data-fx="fade" x="40" y="294" font-weight="600">Basis for Opinion</text>
+<text data-at="bas" data-fx="fade" x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect data-at="bas" data-fx="fade" x="40" y="322" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="bas" data-fx="fade" x="40" y="340" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
@@ -105,10 +105,10 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="600">Opinion</text>
+<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="500">Opinion</text>
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
 <g data-at="gap" data-fx="fade"><path d="M23 380H663V468H23Z" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="16 12" /><text x="343" y="435" text-anchor="middle" class="ax">Only when it applies</text></g>
 </g>
@@ -132,15 +132,15 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="600">Opinion</text>
+<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="500">Opinion</text>
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
 <rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="392.8" width="493.3" height="13.1" fill="var(--marker)" />
 <rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="430.8" width="434.6" height="13.1" fill="var(--marker)" />
-<text data-at="mg" data-fx="fade" x="40" y="404" font-weight="600">Responsibilities of Management</text>
-<text data-at="mg" data-fx="fade" x="40" y="442" font-weight="600">for the Financial Statements</text>
+<text data-at="mg" data-fx="fade" x="40" y="404" font-weight="500">Responsibilities of Management</text>
+<text data-at="mg" data-fx="fade" x="40" y="442" font-weight="500">for the Financial Statements</text>
 <rect data-at="mg" data-fx="fade" x="40" y="470" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="mg" data-fx="fade" x="40" y="488" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
@@ -162,18 +162,18 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="600">Opinion</text>
+<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="500">Opinion</text>
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="404" font-weight="600">Responsibilities of Management</text>
-<text x="40" y="442" font-weight="600">for the Financial Statements</text>
+<text x="40" y="404" font-weight="500">Responsibilities of Management</text>
+<text x="40" y="442" font-weight="500">for the Financial Statements</text>
 <rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
 <rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="540.8" width="503.0" height="13.1" fill="var(--marker)" />
 <rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="578.8" width="510.1" height="13.1" fill="var(--marker)" />
-<text data-at="aud" data-fx="fade" x="40" y="552" font-weight="600">Auditor's Responsibilities for the</text>
-<text data-at="aud" data-fx="fade" x="40" y="590" font-weight="600">Audit of the Financial Statements</text>
+<text data-at="aud" data-fx="fade" x="40" y="552" font-weight="500">Auditor's Responsibilities for the</text>
+<text data-at="aud" data-fx="fade" x="40" y="590" font-weight="500">Audit of the Financial Statements</text>
 <rect data-at="aud" data-fx="fade" x="40" y="618" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="aud" data-fx="fade" x="40" y="636" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
@@ -186,10 +186,10 @@ list
 svg h=300
 <path class="gr" d="M0 0" />
 <g data-at="scale+0.4" data-fx="fade"><rect x="0" y="130" width="1680" height="4" rx="2" fill="var(--ahead)" /><rect x="0" y="116" width="4" height="32" rx="2" fill="var(--ahead)" /><rect x="1676" y="116" width="4" height="32" rx="2" fill="var(--ahead)" />
-<text x="0" y="200" font-weight="600">None</text></g>
-<circle data-at="high" data-fx="fade" data-hide="1" cx="1380" cy="132" r="10" fill="var(--green)" /><g data-at="high"><text x="1380" y="80" text-anchor="middle" font-weight="600">An audit</text><text x="1380" y="200" text-anchor="middle" font-weight="600">Reasonable</text></g>
-<circle data-at="rev" data-fx="fade" data-hide="1" cx="760" cy="132" r="10" fill="var(--quiet)" /><g data-at="rev"><text x="760" y="80" text-anchor="middle" font-weight="600">A review</text><text x="760" y="200" text-anchor="middle" font-weight="600">Limited</text></g>
-<text data-at="abs" x="1680" y="200" text-anchor="end" font-weight="600">Absolute</text>
+<text x="0" y="200" font-weight="500">None</text></g>
+<circle data-at="high" data-fx="fade" data-hide="1" cx="1380" cy="132" r="10" fill="var(--green)" /><g data-at="high"><text x="1380" y="80" text-anchor="middle" font-weight="500">An audit</text><text x="1380" y="200" text-anchor="middle" font-weight="500">Reasonable</text></g>
+<circle data-at="rev" data-fx="fade" data-hide="1" cx="760" cy="132" r="10" fill="var(--quiet)" /><g data-at="rev"><text x="760" y="80" text-anchor="middle" font-weight="500">A review</text><text x="760" y="200" text-anchor="middle" font-weight="500">Limited</text></g>
+<text data-at="abs" x="1680" y="200" text-anchor="end" font-weight="500">Absolute</text>
 note @fraud Fraud is harder to find than a mistake ;; Somebody is hiding it.
 ```
 
@@ -256,16 +256,16 @@ svg h=744
 <rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
 <path class="gr" d="M40 68H646" />
-<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="184" font-weight="600">Opinion</text>
+<text x="343" y="116" text-anchor="middle" font-weight="500">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="500">Opinion</text>
 <rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<text x="40" y="294" font-weight="500">Basis for Opinion</text>
 <rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="404" font-weight="600">Responsibilities of Management</text>
-<text x="40" y="442" font-weight="600">for the Financial Statements</text>
+<text x="40" y="404" font-weight="500">Responsibilities of Management</text>
+<text x="40" y="442" font-weight="500">for the Financial Statements</text>
 <rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
-<text x="40" y="552" font-weight="600">Auditor's Responsibilities for the</text>
-<text x="40" y="590" font-weight="600">Audit of the Financial Statements</text>
+<text x="40" y="552" font-weight="500">Auditor's Responsibilities for the</text>
+<text x="40" y="590" font-weight="500">Audit of the Financial Statements</text>
 <rect x="40" y="618" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="636" width="520" height="7" rx="3.5" fill="var(--line)" />
 <text x="40" y="700" class="ax">Signature, city and state, and date</text>
 </g>

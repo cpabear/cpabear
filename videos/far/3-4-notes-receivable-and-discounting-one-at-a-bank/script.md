@@ -94,8 +94,8 @@ svg h=490
 <g data-at="earned"><bar x="656" y="70" width="144" /><text x="656" y="192">$1,000</text></g>
 <g data-at="tocome"><bar x="846" y="70" width="794" class="hatch" /><text x="846" y="192" style="fill:var(--quiet)">$5,000 not earned yet</text></g>
 <g data-at="cash"><bar x="0" y="240" width="534" /><text x="0" y="362">Proceeds: $59,400</text></g>
-<g data-at="gap"><bar x="558" y="240" width="242" class="green" /><text x="558" y="362" font-weight="600">$1,600</text><line x1="820" y1="60" x2="820" y2="330" style="stroke:var(--text);stroke-width:4" /></g>
-<g data-at="book"><text x="846" y="292" font-weight="600">On the books: $61,000</text></g>
+<g data-at="gap"><bar x="558" y="240" width="242" class="green" /><text x="558" y="362" font-weight="500">$1,600</text><line x1="820" y1="60" x2="820" y2="330" style="stroke:var(--text);stroke-width:4" /></g>
+<g data-at="book"><text x="846" y="292" font-weight="500">On the books: $61,000</text></g>
 <g data-at="check"><text x="0" y="470">The bank charges $6,600. The $5,000 still to come covers part of that.</text></g>
 ```
 

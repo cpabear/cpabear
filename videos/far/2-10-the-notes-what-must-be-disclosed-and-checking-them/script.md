@@ -10,13 +10,13 @@ bear: books
 ```screen
 # Same company, same date, same inventory
 svg h=400
-<g><text x="0" y="40" style="font-size:44px" font-weight="600">Balance sheet</text><line x1="0" y1="66" x2="680" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
-<g><text x="860" y="40" style="font-size:44px" font-weight="600">Note 3: Inventories</text><line x1="860" y1="66" x2="1540" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
+<g><text x="0" y="40" style="font-size:44px" font-weight="500">Balance sheet</text><line x1="0" y1="66" x2="680" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
+<g><text x="860" y="40" style="font-size:44px" font-weight="500">Note 3: Inventories</text><line x1="860" y1="66" x2="1540" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
 <g data-at="bs"><text x="0" y="128" style="font-size:44px">Inventory</text><text x="680" y="128" style="font-size:44px" text-anchor="end">$400,000</text></g>
 <g data-at="n1"><text x="860" y="128" style="font-size:44px">Raw materials</text><text x="1540" y="128" style="font-size:44px" text-anchor="end">$90,000</text></g>
 <g data-at="n2"><text x="860" y="194" style="font-size:44px">Work in process</text><text x="1540" y="194" style="font-size:44px" text-anchor="end">110,000</text></g>
 <g data-at="n3"><text x="860" y="260" style="font-size:44px">Finished goods</text><text x="1540" y="260" style="font-size:44px" text-anchor="end">180,000</text></g>
-<g data-at="n4"><line x1="1310" y1="282" x2="1540" y2="282" style="stroke:var(--text);stroke-width:3" /><text x="860" y="348" style="font-size:44px" font-weight="600">Total</text><text x="1540" y="348" style="font-size:44px" text-anchor="end" font-weight="600">$380,000</text></g>
+<g data-at="n4"><line x1="1310" y1="282" x2="1540" y2="282" style="stroke:var(--text);stroke-width:3" /><text x="860" y="348" style="font-size:44px" font-weight="500">Total</text><text x="1540" y="348" style="font-size:44px" text-anchor="end" font-weight="500">$380,000</text></g>
 <g data-at="circ" data-hide="1"><ellipse cx="579" cy="114" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
 <g data-at="circ" data-hide="1"><ellipse cx="1435" cy="333" rx="140" ry="40" fill="none" style="stroke:var(--text);stroke-width:5" /></g>
 ```
@@ -115,8 +115,8 @@ Then there are the risks. [one] 40% of Bruin's sales go to one hotel chain. The 
 ```screen
 # First, tie every number
 svg h=470
-<g><text x="0" y="40" style="font-size:44px" font-weight="600">The statements</text><line x1="0" y1="66" x2="680" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
-<g><text x="860" y="40" style="font-size:44px" font-weight="600">The notes</text><line x1="860" y1="66" x2="1540" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
+<g><text x="0" y="40" style="font-size:44px" font-weight="500">The statements</text><line x1="0" y1="66" x2="680" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
+<g><text x="860" y="40" style="font-size:44px" font-weight="500">The notes</text><line x1="860" y1="66" x2="1540" y2="66" style="stroke:var(--text);stroke-width:3" /></g>
 <g data-at="a"><text x="0" y="134" style="font-size:44px">Property, net</text><text x="680" y="134" style="font-size:44px" text-anchor="end">$800,000</text><text x="860" y="134" style="font-size:44px">Total, by class</text><text x="1540" y="134" style="font-size:44px" text-anchor="end">$800,000</text></g>
 <g data-at="aok"><line x1="710" y1="119" x2="830" y2="119" style="stroke:var(--quiet);stroke-width:3" /></g>
 <g data-at="b"><text x="0" y="226" style="font-size:44px">Depreciation expense</text><text x="680" y="226" style="font-size:44px" text-anchor="end">60,000</text><text x="860" y="226" style="font-size:44px">Expense for the year</text><text x="1540" y="226" style="font-size:44px" text-anchor="end">60,000</text></g>

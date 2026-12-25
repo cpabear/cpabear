@@ -229,9 +229,9 @@ doc Note 9: Ashgrove Logistics
 svg h=304 w=760
 <path data-at="own" data-fx="draw" d="M350 62L190 124M410 62L570 124" stroke="var(--text)" stroke-width="3" fill="none" />
 <path data-at="same" data-fx="draw" d="M190 186L340 254M570 186L420 254" stroke="var(--text)" stroke-width="3" fill="none" />
-<text x="380" y="44" text-anchor="middle" font-size="40" font-weight="600" fill="var(--text)">The CEO</text>
-<text x="170" y="168" text-anchor="middle" font-size="40" font-weight="600" fill="var(--text)">Ashgrove</text>
-<text data-at="bro" x="580" y="168" text-anchor="middle" font-size="40" font-weight="600" fill="var(--text)">Brookfield</text>
+<text x="380" y="44" text-anchor="middle" font-size="40" font-weight="500" fill="var(--text)">The CEO</text>
+<text x="170" y="168" text-anchor="middle" font-size="40" font-weight="500" fill="var(--text)">Ashgrove</text>
+<text data-at="bro" x="580" y="168" text-anchor="middle" font-size="40" font-weight="500" fill="var(--text)">Brookfield</text>
 <text data-at="same" x="380" y="298" text-anchor="middle" font-size="40" fill="var(--text)">The same grocery chains</text>
 [right]
 list
