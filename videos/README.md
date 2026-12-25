@@ -1,10 +1,10 @@
 # Videos
 
-The video series that teaches the textbook, section by section, starting with FAR. [far/list.json](far/list.json) lists the series in order: each video's number, title, folder, type, length, chapter, the practice question it stops for, and what its pictures should show.
+The video series that teaches the textbook, section by section: FAR first, then AUD and REG. [far/list.json](far/list.json), [aud/list.json](aud/list.json), and [reg/list.json](reg/list.json) list each series in order: each video's number, title, folder, type, length, chapter, the practice question it stops for, and what its pictures should show.
 
 | File | What it is |
 |---|---|
-| `far/<video>/script.md` | The whole video: its narration, and what is on screen at each moment |
+| `far/<video>/script.md` (and `aud/`, `reg/`) | The whole video: its narration, and what is on screen at each moment |
 | `far/<video>/captions.srt` | Its captions, to upload beside it |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |

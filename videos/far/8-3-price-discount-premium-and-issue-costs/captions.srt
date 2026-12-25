@@ -446,118 +446,120 @@ rate for one period.
 And issue costs come off the debt.
 
 99
-00:06:02,670 --> 00:06:04,985
+00:06:02,670 --> 00:06:04,910
 Now you try one from the book.
 
 100
-00:06:04,985 --> 00:06:09,785
-Panda's bonds pay 10%, and
-the market rate is 8%.
+00:06:04,910 --> 00:06:07,847
+Grizzly Inc. issues some bonds at par,
 
 101
-00:06:09,785 --> 00:06:11,824
-Before you calculate anything,
+00:06:07,847 --> 00:06:10,830
+so there's no discount and no premium.
 
 102
-00:06:11,824 --> 00:06:15,825
-decide whether the price should
-be above or below the face.
+00:06:10,830 --> 00:06:14,590
+But it does pay $25,000 in fees.
 
 103
-00:06:15,825 --> 00:06:17,745
-Then pick your factors.
+00:06:14,590 --> 00:06:20,110
+You need two answers: where the fees
+go, and what they do to the rate.
 
 104
-00:06:17,745 --> 00:06:20,067
+00:06:20,110 --> 00:06:22,294
 Stop the video here, and work it out.
 
 105
-00:06:28,767 --> 00:06:31,707
-These bonds pay more than the market,
+00:06:30,994 --> 00:06:33,291
+Start with where the fees go.
 
 106
-00:06:31,707 --> 00:06:34,927
-so the price has to be above $200,000.
+00:06:33,291 --> 00:06:36,411
+The bonds are on the books at $1,000,000.
 
 107
-00:06:34,927 --> 00:06:38,047
-That rules out one
-answer before you start.
+00:06:36,411 --> 00:06:39,771
+Issue costs come off that,
+just like a discount,
 
 108
-00:06:38,047 --> 00:06:43,567
-Interest is paid twice a year,
-so use 4%, for ten periods.
+00:06:39,771 --> 00:06:44,411
+so the carrying amount is $975,000.
 
 109
-00:06:43,567 --> 00:06:46,527
-The face is $200,000.
+00:06:44,411 --> 00:06:45,771
+Now the rate.
 
 110
-00:06:46,527 --> 00:06:53,487
-Times the present value
-of $1, that's $135,113.
+00:06:45,771 --> 00:06:49,051
+After the fees, Grizzly keeps less cash.
 
 111
-00:06:53,487 --> 00:07:00,767
-Each coupon is $200,000, times
-10%, for half a year, or $10,000.
+00:06:49,051 --> 00:06:54,731
+But it still pays the same interest,
+and the same $1,000,000 at the end.
 
 112
-00:07:00,767 --> 00:07:06,687
-Times the ordinary annuity
-factor, that's $81,109.
+00:06:54,731 --> 00:06:58,491
+Paying the same for less
+money means a higher rate.
 
 113
-00:07:06,687 --> 00:07:12,927
-Together, Panda receives $216,222.
+00:06:58,491 --> 00:07:00,971
+So it's the first choice.
 
 114
-00:07:12,927 --> 00:07:14,687
-Now the wrong answers.
+00:07:00,971 --> 00:07:02,571
+Now the wrong ones.
 
 115
-00:07:14,687 --> 00:07:19,327
-$200,000 is the price only
-when the two rates match.
+00:07:02,571 --> 00:07:05,931
+The second choice has the
+fees in the right place.
 
 116
-00:07:19,327 --> 00:07:25,420
-$215,971 treats the bonds as
-if they paid once a year,
+00:07:05,931 --> 00:07:09,571
+But they turn into interest
+expense over the ten years,
 
 117
-00:07:25,420 --> 00:07:28,287
-at 8% for five periods.
+00:07:09,571 --> 00:07:11,771
+so the rate can't stay the same.
 
 118
-00:07:28,287 --> 00:07:34,607
-And $219,466 uses the annuity due factor.
+00:07:11,771 --> 00:07:16,411
+The third has the rate right,
+but issue costs aren't an asset.
 
 119
-00:07:34,607 --> 00:07:38,695
-Bond interest is paid at the end
-of each period, not at the start.
+00:07:16,411 --> 00:07:18,891
+And the last one is wrong twice.
 
 120
-00:07:39,395 --> 00:07:41,395
-That's the price of a bond.
+00:07:18,891 --> 00:07:23,737
+The fees aren't an expense when they're
+paid, and they do change the rate.
 
 121
-00:07:41,395 --> 00:07:46,595
+00:07:24,437 --> 00:07:26,437
+That's the price of a bond.
+
+122
+00:07:26,437 --> 00:07:31,637
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-122
-00:07:46,595 --> 00:07:49,969
+123
+00:07:31,637 --> 00:07:35,011
 In the next video, we'll
 take this same Grizzly bond,
 
-123
-00:07:49,969 --> 00:07:53,395
+124
+00:07:35,011 --> 00:07:38,437
 and follow its interest
 expense one line at a time.
 
-124
-00:07:53,395 --> 00:07:54,412
+125
+00:07:38,437 --> 00:07:39,455
 See you there.

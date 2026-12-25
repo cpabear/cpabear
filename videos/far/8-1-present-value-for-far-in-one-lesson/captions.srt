@@ -438,111 +438,123 @@ or the higher the rate,
 the smaller the present value.
 
 98
-00:05:55,813 --> 00:05:57,805
+00:05:55,813 --> 00:05:58,133
 Now you try one from the book.
 
 99
-00:05:58,045 --> 00:06:01,197
-Panda Industries sells some merchandise,
+00:05:58,133 --> 00:06:02,773
+Polar Co. borrows with a note
+that pays nothing until the end.
 
 100
-00:06:01,197 --> 00:06:06,045
-and takes a note that pays only
-2%, when the market wants 10%.
+00:06:02,773 --> 00:06:06,777
+The effective interest method means
+that interest builds on what the note
 
 101
-00:06:06,045 --> 00:06:08,765
-How much revenue is that sale worth?
+00:06:06,777 --> 00:06:09,493
+is worth, like the account
+that you just saw.
 
 102
-00:06:08,765 --> 00:06:11,232
-Stop the video here, and work it out.
+00:06:09,493 --> 00:06:14,293
+And they're asking about Year 2,
+so pick your factor with care.
 
 103
-00:06:19,932 --> 00:06:22,211
-The merchandise has no cash price,
+00:06:14,293 --> 00:06:16,818
+Stop the video here, and work it out.
 
 104
-00:06:22,211 --> 00:06:26,047
-so the sale is worth whatever
-the note is worth today.
+00:06:25,518 --> 00:06:32,423
+There's one payment, $200,000, so
+this is one amount and one factor.
 
 105
-00:06:26,047 --> 00:06:27,887
-Ask what Panda will get.
+00:06:32,583 --> 00:06:40,183
+On day one, it's three years
+away, and it's worth $158,766.
 
 106
-00:06:28,047 --> 00:06:32,927
-First, $100,000, once, in two years.
+00:06:40,183 --> 00:06:42,503
+That's the cash that Polar gets.
 
 107
-00:06:32,927 --> 00:06:40,207
-That takes the present value
-of $1, and it's worth $82,645.
+00:06:42,503 --> 00:06:46,103
+By the start of Year 2,
+it's only two years away.
 
 108
-00:06:40,207 --> 00:06:46,047
-Second, 2% interest, which
-is $2,000 every December 31.
+00:06:46,103 --> 00:06:53,543
+So use the factor for two
+periods, and it's worth $171,468.
 
 109
-00:06:46,047 --> 00:06:50,847
-Those are at the end of each year,
-so use the ordinary annuity factor.
+00:06:53,543 --> 00:06:56,823
+That's what Polar owes when Year 2 begins.
 
 110
-00:06:50,847 --> 00:06:55,087
-They're worth $3,471.
+00:06:56,823 --> 00:07:03,703
+It pays 8% on that, and
+the interest is $13,717.
 
 111
-00:06:55,087 --> 00:06:59,967
-Together, that's $86,116.
-
-112
-00:06:59,967 --> 00:07:01,807
+00:07:03,703 --> 00:07:05,543
 Now the wrong answers.
 
+112
+00:07:05,543 --> 00:07:13,223
+$13,745 takes all of the interest, and
+splits it evenly over three years.
+
 113
-00:07:01,807 --> 00:07:06,607
-$82,645 forgets the interest.
+00:07:13,223 --> 00:07:18,503
+But Polar owes a little more each
+year, so the interest grows, too.
 
 114
-00:07:06,607 --> 00:07:09,908
-$86,463 uses the annuity due factor,
+00:07:18,503 --> 00:07:23,863
+$14,815 folds the payment
+back only one year.
 
 115
-00:07:09,908 --> 00:07:14,607
-as if the interest came at
-the start of each year.
+00:07:23,863 --> 00:07:27,072
+That's what the note is
+worth at the end of Year 2,
 
 116
-00:07:14,607 --> 00:07:17,727
-And $100,000 is the face amount.
+00:07:27,072 --> 00:07:30,503
+and interest builds on what
+you owed during the year.
 
 117
-00:07:17,727 --> 00:07:22,777
-Panda won't see that for two years,
-and 2% doesn't make up for the wait.
+00:07:30,503 --> 00:07:35,703
+And $16,000 is 8% of $200,000.
 
 118
-00:07:23,477 --> 00:07:25,317
-That's present value.
+00:07:35,703 --> 00:07:38,651
+Polar won't owe that
+much until the last day.
 
 119
-00:07:25,317 --> 00:07:30,357
+00:07:39,351 --> 00:07:41,191
+That's present value.
+
+120
+00:07:41,191 --> 00:07:46,231
 The full chapter is free on cpabear.com,
 along with practice questions.
 
-120
-00:07:30,357 --> 00:07:34,188
+121
+00:07:46,231 --> 00:07:50,062
 In the next video, we'll put
 it to work on notes payable,
 
-121
-00:07:34,188 --> 00:07:37,637
+122
+00:07:50,062 --> 00:07:53,511
 starting with a truck that
 comes with 0% financing.
 
-122
-00:07:37,637 --> 00:07:38,663
+123
+00:07:53,511 --> 00:07:54,536
 See you there.
