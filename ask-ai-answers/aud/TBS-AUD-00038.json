@@ -3,45 +3,45 @@
   "hash": "c0aa43c9aeb6",
   "answers": [
     {
-      "id": "TBS-AUD-00038.tbs-concept.v1",
+      "id": "TBS-AUD-00038.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "A sample's misstatements must be projected to the whole sampled population and compared with tolerable misstatement.\n\n- **Sample size.** It rises as tolerable misstatement falls or the required assurance rises. The number of lines has little effect in a large population.\n- **Full testing.** Items tested in full are not projected. Their errors are added as found.\n- **Anomaly.** A misstatement can be left out of the projection only with a high degree of certainty that it is unrepresentative. It is still added as found.\n\nThistlewood's policy turns these ideas into a formula and a projection method. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
+      "text": "An auditor who tests part of a population has to draw a conclusion about all of it. The errors in the sample are a clue to the errors nobody looked at, so they are projected to the whole sampled population, and that estimate is compared with tolerable misstatement.\n\n- **Sample size.** In the firm's formula, three things decide it: the dollars in the sampled population, tolerable misstatement, and an assurance factor. The factor reflects the assessed risk of material misstatement and the risk that other procedures on the same assertion would miss one. When something in the plan changes, ask which of the three it touches, if any.\n- **Items tested in full.** They are not part of the sample. Nothing in them was left untested, so their errors are added as found.\n- **Projection.** The error rate is the misstatements in the sample divided by the dollars sampled. Apply it only to the population that the sample was drawn from.\n- **An error that looks isolated.** The firm's policy here allows an anomaly to be left out of the projection on a strict condition and says how to count it. Follow that policy in this task. AU-C 530 itself has no such exception: under it, every misstatement in a sample is projected. Use that rule when a question gives no policy.\n- **Conclusion.** Judge the total projected misstatement, not the errors found. It is an estimate, so it cannot serve as an exact correction.\n- **Classical methods.** Mean-per-unit, ratio, and difference estimation suit different patterns. Ask whether the errors grow with the size of the item or stay about the same in dollars.\n\nSee [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
       "followups": [
-        "What makes a misstatement an anomaly?",
-        "When would the projected total support the balance?",
-        "How does ratio estimation differ from difference estimation?"
+        "Why does AU-C 530 have no exception for anomalies?",
+        "What if projected misstatement is close to tolerable misstatement?",
+        "How does stratification reduce the sample size?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00038.tbs-steps.v1",
+      "id": "TBS-AUD-00038.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Sample size (B2).** Exclude the items tested in full, leaving $4,500,000. The factor for moderate risk and maximum other-procedure risk is 2.3: $4,500,000 ÷ $150,000 × 2.3 = 69.\n2. **Lower tolerable misstatement (B3).** A smaller tolerable misstatement leaves less room for error, so the sample size must increase.\n3. **Analytical procedure (B4).** Other evidence about pricing lowers the assurance factor, so the effect is Decrease.\n4. **More lines (B5).** The formula uses the dollar amount of the population, not the number of lines, so there is no effect.\n5. **Projection (B2 of the second table).** Leave out line 2950. The other errors total $2,520, which is 3.5% of the $72,000 sampled. Apply that to $4,500,000: $157,500.\n6. **Line 2950 (B3).** Exclude it from the projection and add $4,200 as found, because all 212 outage lines were checked.\n7. **Total (B4).** Add the $157,500 projection, the $4,200 anomaly, and the $6,500 from full testing: $168,200.\n8. **Conclusion (B5).** $168,200 exceeds tolerable misstatement of $150,000, so the sample does not support the recorded amount. Ask Thistlewood to investigate and correct the pricing, or perform further procedures, and then reevaluate.\n9. **Method (B6).** Errors proportional to line size suit ratio estimation.",
+      "text": "1. **Sample size (the first table, B2).** Take out the 14 lines tested in full: $6,300,000 - $1,800,000 = $4,500,000. The plan rates the risk of material misstatement moderate and the other-procedures risk maximum, and the policy's table gives 2.3. So $4,500,000 ÷ $150,000 × 2.3 = 30 × 2.3 = **69**. Using $6,300,000 gives 97, which counts lines that are not being sampled.\n2. **Tolerable misstatement of $100,000 (B3).** The auditor can accept less error, so more evidence is needed: $4,500,000 ÷ $100,000 × 2.3 = 103.5, or 104 lines. **Increase**.\n3. **Added analytical procedure (B4).** Another procedure now covers pricing, so less assurance has to come from the sample. The factor falls to 1.6, and 30 × 1.6 = 48. **Decrease**.\n4. **9,600 lines (B5).** The formula uses dollars, not lines, and the dollars are the same. **No effect**.\n5. **Projection without the anomaly (the second table, B2).** Add the five price-list errors: $700 + $600 + $480 + $440 + $300 = $2,520. The rate is $2,520 ÷ $72,000 = 3.5%, and 3.5% × $4,500,000 = **$157,500**. Applying 3.5% to $6,300,000 would project onto lines already tested in full.\n6. **Line 2950 (B3).** The firm's policy requires a high degree of certainty, from additional procedures, that the error is not representative. The team examined all 212 lines entered during the outage and found no other error, so the condition is met. Choose **Exclude it from the projection and add the $4,200 to the projected misstatement as found**. Management's confirmation is not the test, and the error is real, so it cannot be ignored.\n7. **Total (B4).** $157,500 + $4,200 anomaly + $6,500 found in the lines tested in full = **$168,200**.\n8. **Conclusion (B5).** $168,200 exceeds the $150,000 tolerable misstatement. Choose **The sample does not support the recorded amount**, then have Thistlewood investigate and correct the pricing, or perform further procedures, and reevaluate. The $13,220 found and the 3.5% rate say nothing about the untested lines. A projection is also too rough to book as an exact adjustment.\n9. **Method for next year (B6).** The errors are about one-sixth of each line, such as $700 ÷ $4,200, so they grow with the line's size. Choose **Ratio estimation**.\n\nSteps 6 and 7 follow the firm's policy. AU-C 530 has no anomaly exception, so without that policy the double entry would be projected too: ($2,520 + $4,200) ÷ $72,000 × $4,500,000 = $420,000, plus $6,500 = $426,500. The conclusion would be the same.",
       "followups": [
-        "Why aren't full-test errors projected?",
-        "Why isn't the amount actually found enough?",
-        "What if the outage lines had not been examined?"
+        "When would difference estimation suit the errors better?",
+        "What if the assessed risk of material misstatement were maximum?",
+        "Which amount goes on the summary of misstatements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00038.tbs-exhibits.v1",
+      "id": "TBS-AUD-00038.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Inventory Sampling Plan.** Use the split between items tested in full and the sampled population, the tolerable misstatement, and both risk assessments. These size the sample and help you judge the changes in Part 1. The line count bears on one of those changes.\n\n**Firm Sampling Policy Excerpt.** It gives the formula, the assurance factor table, and the evaluation method. Read the columns as the other-procedures risk. The anomaly condition is the test for line 2950.\n\n**Results of Price Testing.** Use the sample's recorded total, each sampled line's error and cause, and the errors found in the full-test items. Decide how line 2950 should be treated, using its note.",
+      "text": "**Inventory Sampling Plan.** This gives the inputs for the first table.\n\n- **Population and items tested in full.** Work out how many dollars are left to sample. The 14 lines above $75,000 matter again later, when you decide how to count their errors.\n- **Tolerable misstatement.** Use it in the formula and again for the conclusion.\n- **Risk assessments.** There are two, and you need both to find the assurance factor. Read the reason given for the second one before you judge the added analytical procedure.\n- **Number of lines.** Check whether the formula uses it anywhere before you judge the change to 9,600 lines.\n\n**Firm Sampling Policy Excerpt.** This holds the formula, the factors, and the rules for evaluating the results.\n\n- **The table.** Rows are the risk of material misstatement. Columns are the risk that other procedures fail. Mixing them up is an easy slip.\n- **Evaluation.** Note which dollars go in the rate, which dollars the rate is applied to, and which misstatements are never projected.\n- **Anomaly.** Find what has to be shown before an error can be left out of the projection, and what happens to it then.\n\n**Results of Price Testing.** This is for the second table.\n\n- **Items tested in full.** Their errors are given as one total, separate from the sample.\n- **The sample.** The recorded amount of the sampled lines is the base for the rate. Read the cause of each error as well as its amount, because not all six have the same one.\n- **The note on line 2950.** Compare what the team did with the condition in the policy.\n- **Size of each error.** Divide a few overstatements by their recorded amounts. The pattern is what the last question asks about. The audited total for the sample is only a check on your addition.",
       "followups": [
-        "How is the assurance factor chosen?",
-        "What is the sampled population?",
-        "How are sample errors projected?"
+        "What does the assurance factor represent?",
+        "How does expected misstatement affect a sample's size?",
+        "Why must a sample's misstatements be projected?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00038.tbs-concept": 1,
-    "TBS-AUD-00038.tbs-steps": 1,
-    "TBS-AUD-00038.tbs-exhibits": 1
+    "TBS-AUD-00038.tbs-concept": 2,
+    "TBS-AUD-00038.tbs-steps": 2,
+    "TBS-AUD-00038.tbs-exhibits": 2
   }
 }

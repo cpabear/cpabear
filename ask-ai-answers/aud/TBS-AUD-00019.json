@@ -3,45 +3,45 @@
   "hash": "d94719d77c8e",
   "answers": [
     {
-      "id": "TBS-AUD-00019.tbs-concept.v2",
+      "id": "TBS-AUD-00019.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "An auditor may use internal auditors and specialists, but keeps sole responsibility for the opinion and for significant judgments.\n\n- **Using internal audit's work.** The function needs objectivity, competence and a disciplined approach. The auditor reperforms some of the work.\n- **Direct assistance.** Internal auditors may work under the team's supervision once they and the client agree in writing. They may not if they face significant threats to objectivity, if internal audit has already reported on work they did in that area, or if the task needs significant judgment.\n- **Specialists.** A management's specialist's work is evaluated as evidence. An auditor's specialist's findings must be relevant, reasonable and consistent with other evidence.\n- **Reporting.** An unmodified report does not mention a specialist.\n\nAt Thornlea, first decide whose work each matter involves. See [Using the Internal Audit Function](/aud/audit-evidence-and-procedures/using-the-work-of-others#using-the-internal-audit-function).",
+      "text": "An auditor may lean on other people's work, but the opinion stays the auditor's own. So every time, the auditor asks whether the person can be trusted for this task, whether the work is good enough, and whether the task may be handed over at all.\n\n- **Work that internal audit has already done.** The function has to be objective, competent, and systematic. If so, the auditor may use its work after testing it, which includes reperforming some of it. The higher the risk and the more judgment involved, the more the auditor does directly.\n- **Direct assistance.** Here individual internal auditors work under the auditor's direction, supervision, and review. Written agreements come first. Some work is off limits: procedures that need significant judgment, and areas where the person was involved in work that internal audit has reported. Someone who faces a significant threat to objectivity cannot be used either. Supervision does not remove these limits.\n- **Specialists.** Management's specialist helps prepare the statements, so the auditor evaluates that work as evidence from the client's side. The auditor's own specialist helps gather evidence, so the two agree on the scope, and the auditor then tests the findings, assumptions, and source data against other evidence.\n- **IT auditors.** How the auditor treats them depends on whose staff they are.\n- **The report.** A reference to the auditor's specialist belongs only in a modified report, where it helps to explain the modification. Anywhere else, readers could take it as a hint of shared responsibility.\n\nFor each Thornlea matter, settle two facts first: who engaged the person, and how much judgment the task takes. For the internal auditors, look at each person's own history as well as the function's. See [The Auditor's Responsibility Cannot Be Delegated](/aud/audit-evidence-and-procedures/using-the-work-of-others#the-auditors-responsibility-cannot-be-delegated).",
       "followups": [
-        "What is direct assistance?",
-        "How does an auditor's specialist differ from management's specialist?",
-        "Why can't the auditor delegate significant judgments?"
+        "How does the PCAOB treat direct assistance?",
+        "How does this change in an integrated audit?",
+        "What should the auditor and its specialist agree on?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00019.tbs-steps.v1",
+      "id": "TBS-AUD-00019.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **Three-way match tests (B2).** Choose Appropriate as proposed. The function is objective, competent and systematic, the risk is moderate, and the team will reperform a sample.\n2. **Whitcomb and confirmations (B3).** Choose Not appropriate, because of the threats to her objectivity in receivables work. She supervised receivables until June and led the reported credit memo review.\n3. **Impairment assumptions (B4).** Choose Not appropriate, because the work requires significant judgments about a significant risk. The team must make those judgments itself.\n4. **Fuel expense vouching (B5).** Choose Appropriate, once Thornlea and the internal auditors give the written agreements that direct assistance requires. The work needs little judgment.\n5. **Management's actuary (B6).** Choose Evaluate the actuary's competence, capabilities and objectivity, understand the work, and evaluate it as audit evidence, since Ostley works for Thornlea.\n6. **Appraiser's projections (B7).** Choose Ask the appraiser to update the projections for current throughput, or perform additional procedures, before using the findings. Year 1 throughput ignores the 35% drop.\n7. **Report reference (B8).** Choose Remove the reference to the appraiser. It could suggest shared responsibility for an unmodified opinion.\n8. **IT auditors (B9).** Choose Direct, supervise and review their work as members of the engagement team, because they belong to our firm.",
+      "text": "1. **P-1, tests of the three-way match (B2).** The Internal Audit Profile supports all three conditions. The director reports to the audit committee, the staff are qualified, and the function follows a written methodology. The control is routine, the risk is moderate, and the team will reperform a sample: **Appropriate as proposed**. Skipping the reperformance would not be allowed, however good the function is.\n2. **P-2, Dana Whitcomb (B3).** She was Thornlea's accounts receivable supervisor until she moved in July, Year 2, so she would be checking balances and credit memos from her own time in charge. She also led the credit memo review that internal audit reported in October. **Not appropriate, because of the threats to her objectivity in receivables work**. Her CIA shows competence, not objectivity, and supervision does not cure the threat.\n3. **P-3, the impairment assumptions (B4).** Judging the assumptions takes significant judgment, and the team assessed the area as a significant risk: **Not appropriate, because the work requires significant judgments about a significant risk**. Reviewing the internal auditors' conclusions afterward is not enough, because the auditor has to make those judgments.\n4. **P-4, vouching fuel expense (B5).** The team selects the items, the work takes little judgment, and nothing in the profile threatens the objectivity of Omar Reyes or Lin Patel on fuel. But no written agreement has been requested yet: **Appropriate, once Thornlea and the internal auditors give the written agreements that direct assistance requires**.\n5. **S-1, the actuary (B6).** Thornlea engaged Ostley, so it is management's specialist: **Evaluate the actuary's competence, capabilities and objectivity, understand the work, and evaluate it as audit evidence**. Agreeing on the scope in writing is for the auditor's own specialist. Credentials alone never settle the matter.\n6. **S-2, the appraiser's projections (B7).** The draft uses Year 1 throughput, but the largest customer left in March, Year 2, and throughput has fallen 35%. The source data does not fit the other evidence: **Ask the appraiser to update the projections for current throughput, or perform additional procedures, before using the findings**. A scope limitation arises only if the problem cannot be resolved.\n7. **S-3, the sentence in the report (B8).** The opinion is unmodified, so **Remove the reference to the appraiser**. Responsibility is not shared with a specialist, even one the firm engaged.\n8. **S-4, the IT auditors (B9).** They come from the firm's own IT assurance group: **Direct, supervise and review their work as members of the engagement team**.",
       "followups": [
-        "What written agreements does direct assistance require?",
-        "What makes internal auditors objective?",
-        "When would the report mention a specialist?"
+        "What if the three-way match covered a significant risk?",
+        "What if internal audit reported to the CFO?",
+        "Could Whitcomb help with work outside receivables?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00019.tbs-exhibits.v1",
+      "id": "TBS-AUD-00019.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Internal Audit Profile.** Use the reporting line, duties, methodology and quality review for the three-way match matter. Use each person's background and past work for the direct assistance matters. The note on written agreements matters for direct assistance. The warehouse food safety review changes no conclusion.\n\n**Planning Memo Excerpt.** For each row, identify the person and who engaged them. Note how much judgment the task needs, the assessed risk, and any facts that conflict with the data. For the Riverside draft, check the appraiser's inputs against the other facts in that row. The pension amount changes no answer.",
+      "text": "**Internal Audit Profile.** This is for the four matters marked P. Read it once for the function as a whole and once for each person.\n\n- **Status.** Use it to judge objectivity: who the director reports to, who controls the budget and the director's pay, and whether the function runs any operations.\n- **Approach.** Use it to judge whether the function works in a systematic and disciplined way.\n- **Staff.** For each person proposed for direct assistance, compare what they did before with the area they would now test. Note the dates.\n- **Year 2 work.** Check who led each project and whether it was reported to the audit committee. The food safety review changes no answer.\n- **The last line, on written agreements.** Decide which kind of help needs them.\n\n**Planning Memo Excerpt.** Each row holds the facts that decide one answer.\n\n- **P-1.** Compare what the team plans to do before it uses the work with what the standard asks for. Note the assessed risk.\n- **P-2.** Read it together with the staff notes in the profile.\n- **P-3 and P-4.** Compare the two tasks: how much judgment each one takes, and how high the risk is.\n- **S-1 and S-2.** Find who engaged each specialist. That sets the auditor's duties. The amount of the pension obligation changes no answer.\n- **The draft in S-2.** Compare the data the appraiser used with what has happened at Riverside since.\n- **S-3.** Note the type of opinion in the draft report.\n- **S-4.** Note whose employees the IT auditors are.",
       "followups": [
-        "How do I judge an internal audit function?",
-        "Which tasks suit direct assistance?",
-        "What should an auditor do with a specialist's findings?"
+        "What makes an internal audit function objective?",
+        "When should IT auditors join an engagement?",
+        "What does the auditor document about internal audit's work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00019.tbs-concept": 2,
-    "TBS-AUD-00019.tbs-steps": 1,
-    "TBS-AUD-00019.tbs-exhibits": 1
+    "TBS-AUD-00019.tbs-concept": 3,
+    "TBS-AUD-00019.tbs-steps": 2,
+    "TBS-AUD-00019.tbs-exhibits": 2
   }
 }

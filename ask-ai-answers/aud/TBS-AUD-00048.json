@@ -3,45 +3,45 @@
   "hash": "372b8ff8201f",
   "answers": [
     {
-      "id": "TBS-AUD-00048.tbs-concept.v2",
+      "id": "TBS-AUD-00048.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "A special-purpose framework is a cash, tax, regulatory, contractual, or similar basis of accounting, rather than a general-purpose framework such as U.S. GAAP or IFRS. The report must warn readers about it, and the statements are judged against that framework.\n\n- **Basis of Accounting paragraph.** Required for special-purpose statements other than general-use regulatory ones. For restricted regulatory statements and contractual ones, the report also describes their purpose and carries an alert restricting its use.\n- **General-use regulatory basis.** Two opinions, one on GAAP and one on the regulatory basis.\n- **Misstatements and missing evidence.** They modify the opinion as in a GAAP audit, but a misstatement is measured against the chosen framework.\n\nSo first identify each client's framework and users. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
+      "text": "Financial statements can be prepared under a framework other than U.S. GAAP and still get a clean opinion, as long as readers are told which framework was used. A special-purpose framework is a cash, tax, regulatory, or contractual basis, or another basis with definite, logical criteria. Two questions follow: what must the report say, and what counts as a misstatement?\n\n- **Is it special-purpose at all?** A general-purpose framework is written for a wide range of users by a designated standard setter. Statements under one are reported on under AU-C 700. Not being U.S. GAAP is not the test.\n- **Warning about the basis.** The report includes a Basis of Accounting paragraph, which says that the framework is a basis other than GAAP. Without it, a reader could take the numbers for GAAP.\n- **Purpose and alert.** Rules written by a regulator or into a contract make sense mainly to those parties. For these bases, the report also describes the purpose of the statements and restricts its own use.\n- **Regulatory statements for general use.** When the public gets them, a restriction would make no sense. The report instead gives one opinion on GAAP and another on the regulatory basis.\n- **Misstatements.** Measure them against the framework the entity chose, not against GAAP. The note must describe how the basis differs from GAAP, and items similar to GAAP items need similar disclosures.\n- **Type of opinion.** This works as in any audit: decide whether there is a misstatement or missing evidence, and whether the effect is pervasive.\n\nFor each client, find who wrote the framework and who will use the statements. For Kittredge, ask what the tax return would show. See [What the Report Includes](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#what-the-report-includes).",
       "followups": [
-        "Which frameworks count as special-purpose?",
-        "Why restrict use of contractual-basis reports?",
-        "What must a special-purpose framework note disclose?"
+        "What titles should cash-basis statements use?",
+        "When does a modified cash basis stop being acceptable?",
+        "Is GASB reporting a special-purpose framework?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00048.tbs-steps.v2",
+      "id": "TBS-AUD-00048.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **Ashcombe and Foxley (B2, B7).** The cash basis and FRF for SMEs are special-purpose, but neither is a regulatory or contractual basis. Their reports get a Basis of Accounting paragraph only, with no alert and no purpose description.\n2. **Brindle and Corwin (B3, B4).** Brindle's loan agreement is contractual and Corwin's filing is regulatory. Each gets the paragraph, a purpose description, and an alert.\n3. **Delmont (B5).** Its regulatory statements go to the public, so give an adverse opinion on GAAP and a separate opinion on the regulatory basis. Because the statements are for general use, add no Basis of Accounting paragraph and no alert.\n4. **Eastgate (B6).** IFRS as issued by the IASB is general-purpose, so report under AU-C 700 with no paragraph or alert.\n5. **Depreciation and deferred taxes (second table, B2, B6).** Both follow the tax basis, which uses MACRS and has no deferred taxes. Opinion: unmodified.\n6. **Credit loss allowance (second table, B3).** The tax basis deducts bad debts when written off, so the $180,000 allowance is a misstatement. It is material but not pervasive: qualified.\n7. **GAAP differences (second table, B4).** They must be described, not quantified, so the opinion is unmodified.\n8. **Term loan (second table, B5).** The statements need disclosures similar to GAAP's for similar items. This material, not pervasive omission calls for a qualified opinion.\n9. **Destroyed records (second table, B7).** Evidence is missing and the possible effects are pervasive, so disclaim an opinion.",
+      "text": "1. **Ashcombe Farms (the first table, B2).** The cash basis is special-purpose, but it is neither regulatory nor contractual. Choose **Basis of Accounting paragraph only; no description of purpose and no alert**. Having only a few users does not bring in an alert.\n2. **Foxley Builders (B7).** FRF for SMEs comes from the AICPA, but it is not GAAP. It counts as an other basis, so the report is the same: **Basis of Accounting paragraph only**.\n3. **Brindle Lumber (B3).** The loan agreement sets the accounting, so this is a contractual basis: **Basis of Accounting paragraph, a description of the statements' purpose, and an alert restricting use**.\n4. **Corwin Mutual Insurance (B4).** This is a regulatory basis, used only for filing with the insurance department. It gets the same three elements as Brindle.\n5. **Delmont Water Company (B5).** Its basis is regulatory too, but the statements also go to the public. Choose the **Adverse opinion on GAAP and a separate opinion on the regulatory basis**, with no Basis of Accounting paragraph and no alert. The GAAP opinion is adverse because the differences are material and pervasive.\n6. **Eastgate Shipping (B6).** IFRS as issued by the IASB is a general-purpose framework: **No Basis of Accounting paragraph and no alert; reported on under AU-C 700**. Foreign lenders as the users do not change that.\n7. **Depreciation (the second table, B2).** The tax return uses MACRS and bonus depreciation, so $610,000 is right on this basis: **Unmodified**. The $400,000 would be right only under GAAP.\n8. **Credit loss allowance (B3).** The tax basis deducts a bad debt when the account is written off. The $180,000 allowance therefore departs from Kittredge's own framework. It exceeds materiality of $95,000 but is not pervasive: **Qualified**. The allowance would be proper under GAAP, which is the trap.\n9. **Differences not quantified (B4).** Note 1 has to describe how the basis differs from GAAP, not put amounts on it: **Unmodified**.\n10. **Term loan (B5).** Debt appears in GAAP statements too, so similar disclosures are needed: the rate, maturities, and covenants. The omission is a misstatement, material but not pervasive: **Qualified**.\n11. **No deferred taxes (B6).** The tax basis has none, so nothing is missing: **Unmodified**.\n12. **Destroyed records (B7).** The team cannot get evidence about 70% of inventory, and the possible effects are material and pervasive: **Disclaimer of opinion**. An adverse opinion needs a known misstatement.",
       "followups": [
-        "Why is MACRS depreciation acceptable here?",
-        "When would Kittredge get an adverse opinion?",
-        "Why does Delmont's report carry two opinions?"
+        "What does the Basis of Accounting paragraph say?",
+        "What if Delmont's statements went only to the commission?",
+        "What if Kittredge used straight-line depreciation in its statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00048.tbs-exhibits.v1",
+      "id": "TBS-AUD-00048.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Client Frameworks.** This drives the first table. For each client, identify the framework and who uses the statements. For the regulatory and contractual bases, note whether the statements are for a restricted group or also the public. Check too whether a framework is special-purpose at all.\n\n**Kittredge Hardware Findings.** Each numbered finding is a row in the second table, judged alone. Test it against the income tax basis, not GAAP, then decide whether there is a misstatement or a lack of evidence. Use the materiality figure and the statements about pervasiveness to size it. Total assets do not change any answer.",
+      "text": "**Client Frameworks.** This is for the first table. For each client, answer three questions in order: is the framework special-purpose, is it regulatory or contractual, and who gets the statements?\n\n- **Ashcombe Farms and Foxley Builders.** Decide which kind of basis each one uses, and whether that kind brings any extra elements into the report.\n- **Brindle Lumber and Corwin Mutual Insurance.** Note who wrote the accounting rules, and why the statements exist.\n- **Delmont Water Company.** Compare it with Corwin. The difference lies in who receives the statements. What the exhibit says about the size of the differences from GAAP matters as well.\n- **Eastgate Shipping.** Ask who issues the framework and whom it is meant to serve.\n\nThe line above the table says that every set of statements is fairly presented under its framework, so no misstatement affects this part.\n\n**Kittredge Hardware Findings.** This is for the second table. The opening lines name the basis, which is your yardstick for every finding. Take each finding as the only matter in the audit.\n\n- **Items 1, 2, and 5.** Ask how the federal tax return treats the item. Decide whether the GAAP figure for depreciation has any bearing. For item 2, use materiality and the note about how far the effect reaches.\n- **Item 3.** Recall what the note about the basis has to include.\n- **Item 4.** Ask whether debt on this basis needs the same kind of disclosure as under GAAP, and note how serious the omission is said to be.\n- **Item 6.** Decide whether this is a wrong number or a lack of evidence. Then look at how far the possible effects reach.\n\nTotal assets change no answer.",
       "followups": [
-        "How are tax-basis statements different from GAAP?",
-        "What disclosures do special-purpose statements need?",
-        "When does an auditor disclaim an opinion?"
+        "What must the auditor learn before accepting such an engagement?",
+        "What is the difference between a cash and a modified cash basis?",
+        "What does a restricted-use alert say?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00048.tbs-concept": 2,
-    "TBS-AUD-00048.tbs-steps": 2,
-    "TBS-AUD-00048.tbs-exhibits": 1
+    "TBS-AUD-00048.tbs-concept": 3,
+    "TBS-AUD-00048.tbs-steps": 3,
+    "TBS-AUD-00048.tbs-exhibits": 2
   }
 }

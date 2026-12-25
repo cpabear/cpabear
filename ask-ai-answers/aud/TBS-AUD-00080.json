@@ -3,45 +3,45 @@
   "hash": "9716e25f90ad",
   "answers": [
     {
-      "id": "TBS-AUD-00080.tbs-concept.v1",
+      "id": "TBS-AUD-00080.tbs-concept.v2",
       "preset": "tbs-concept",
-      "text": "In an integrated audit, the auditor gives an opinion on whether internal control over financial reporting was effective at year end. One material weakness means that it was not.\n\n- **Opinion.** With a material weakness, the opinion is adverse. A scope restriction leads to a disclaimer. There is no qualified opinion.\n- **Content.** An adverse report defines a material weakness and identifies the one found. Significant deficiencies go to the audit committee instead.\n- **Two opinions.** The opinion on the financial statements is separate and can still be unqualified. Both reports carry the same date.\n- **Later fixes.** The auditor disclaims an opinion on corrective action that management describes.\n\nFor Sedlescombe, ask what was true at December 31, and what happened only afterward. See [The Opinion on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control).",
+      "text": "An opinion on internal control over financial reporting (ICFR) says whether the controls were effective on one day, the last day of the fiscal year. That single date, and the fact that the answer is yes or no, settle most of the wording in the report.\n\n- **Material weakness.** A deficiency is this severe when there is a reasonable possibility that a material misstatement would not be prevented or detected on a timely basis. The test looks at what could happen. An error need not have occurred.\n- **Kind of opinion.** With no material weakness, the opinion is unqualified. With one or more, it is adverse. A restriction on the auditor's work leads to a disclaimer or withdrawal. There is no middle ground, because controls that leave a material weakness open cannot be called effective.\n- **What an adverse report describes.** It defines a material weakness and identifies each one as management's assessment describes it. If management left one out, the report says so. Less severe deficiencies are communicated in writing to the people responsible, not to the public.\n- **The other opinion.** The opinion on the financial statements depends on whether the statements are fairly presented. More substantive work can support that even when a control failed.\n- **Criteria and standards.** The criteria for judging controls come from the framework management used. The rules for doing the audit come from the body that sets standards for that kind of company.\n- **Dates.** The two audits are performed together, so both reports carry one date. The auditor gives no opinion on corrective action that management describes after year-end.\n\nFor each marked passage, ask whether the fact was true at December 31 or only later, and which of the two audits it belongs to. See [The Opinion on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control).",
       "followups": [
-        "Which companies need an integrated audit?",
-        "What if management's report leaves out the weakness?",
-        "What are the indicators of a material weakness?"
+        "What situations are indicators of a material weakness?",
+        "Which public companies need an auditor's opinion on ICFR?",
+        "How precise must a compensating control be?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00080.tbs-steps.v1",
+      "id": "TBS-AUD-00080.tbs-steps.v2",
       "preset": "tbs-steps",
-      "text": "1. **\"We have audited the Company's internal control\".** Keep it. The opinion is as of December 31, and the criteria are COSO's, which management used.\n2. **\"In our opinion, except for\".** Replace it with the version that says the Company has not maintained effective internal control. One material weakness calls for an adverse opinion.\n3. **\"A material weakness is a deficiency\".** Keep it. The test is a reasonable possibility that a material misstatement will not be prevented or detected on a timely basis.\n4. **\"We identified the following material weakness\".** Replace it with the version that says the weakness is included in management's assessment. Management's Report describes it.\n5. **\"We also identified significant deficiencies\".** Delete it. These go to the audit committee, not into the public report.\n6. **\"Because of the material weakness, our report\".** Replace it with the version that says the weakness does not affect that report. The team examined every nonstandard contract and the $1,150,000 error was corrected, so the opinion on the statements is unqualified.\n7. **\"Our responsibility is to express\".** Replace it with an opinion on the Company's internal control, because the auditor does not give an opinion on management's assessment.\n8. **\"We conducted our audit in accordance\".** Replace it with the standards of the PCAOB, because Sedlescombe is an issuer.\n9. **\"Because of its inherent limitations\".** Keep it. Every report warns that internal control may not prevent or detect misstatements, because it gives only reasonable assurance.\n10. **\"In our opinion, this review\".** Replace it with the version that gives no opinion or other assurance on this statement. The review began in January, after the date the audit covers.\n11. **\"February 17, Year 3\".** Replace it with February 24, Year 3. Both reports carry the same date, and the audit of the statements ended that day.",
+      "text": "1. **\"We have audited the Company's internal control...\"** Keep it: **[Original text]**. The opinion is as of year-end, not for the year. Management's Report names COSO's 2013 framework, and the auditor uses the same criteria. The PCAOB sets audit standards, not the criteria for controls.\n2. **\"In our opinion, except for...\"** The summary describes a reasonable possibility of a material misstatement of revenue, with no other control to make up for it. That is a material weakness. Choose the version ending **has not maintained effective internal control**, an adverse opinion. The CFO's \"effective except for\" wording is a qualified opinion, which does not exist for ICFR. A disclaimer needs a scope restriction, and there was none.\n3. **\"A material weakness is a deficiency...\"** Keep it: **[Original text]**. An adverse report must define the term. The second version requires a misstatement to have happened, and the third describes a significant deficiency.\n4. **\"We identified the following material weakness...\"** Management's Report describes the same weakness, so choose **has been identified and included in management's assessment**. It was not corrected until January.\n5. **\"We also identified significant deficiencies...\"** Choose **[Delete Text]**. These go to the audit committee in writing. The report also may not say that no lesser deficiencies were found.\n6. **\"Because of the material weakness, our report...\"** The team examined every nonstandard contract, and management corrected the $1,150,000 misstatement, so the statements are fairly presented. Choose the version that says the weakness was considered in planning the tests and **does not affect our report**, which is unqualified.\n7. **\"Our responsibility is to express...\"** Choose **an opinion on the Company's internal control over financial reporting**. The auditor judges the controls directly, not management's assessment of them. Limited assurance belongs to a review.\n8. **\"We conducted our audit in accordance...\"** The summary says Sedlescombe is an issuer, so choose **the standards of the PCAOB**. Generally accepted auditing standards are for nonissuers, and COSO sets no audit standards.\n9. **\"Because of its inherent limitations...\"** Keep it: **[Original text]**. Every ICFR report gives this warning, since people make mistakes and controls can be overridden.\n10. **\"In our opinion, this review has corrected...\"** The new review began in January, after the date the audit covers, so the firm has no basis for an opinion on it. Choose **We do not express an opinion or any other form of assurance on this statement**. The CFO's second request cannot be met.\n11. **\"February 17, Year 3.\"** That is only the day the control tests ended. The audit of the statements ended on **February 24, Year 3**, and its evidence bears on ICFR too. Both reports carry that date, so the CFO cannot have this one early.",
       "followups": [
-        "When would the auditor disclaim an opinion on internal control?",
-        "Could next year's opinion be unqualified?",
-        "Can the two opinions go in one report?"
+        "Could the ICFR opinion be unqualified if this were fixed in October?",
+        "When must the audit committee hear about a material weakness?",
+        "What if management's report had left out the weakness?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00080.tbs-exhibits.v1",
+      "id": "TBS-AUD-00080.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Integrated Audit Summary.** Check most of the draft against this exhibit. The Engagement item tells you whose standards apply. The Financial statements item gives the opinion on the statements and the dates when the work ended. For the contract review, compare the description with the definition of a material weakness, then decide which kind of opinion follows. The Added work item bears on how the weakness affects the other audit. For the other deficiencies, ask who should hear about them and how. The Scope item says whether anything limited the work.\n\n**Management's Report.** Check three passages against this: the criteria used, whether management's assessment includes the weakness, and what the report may say about the January hire.\n\n**Email from CFO.** The CFO makes three requests, on the opinion, on the corrective action, and on the date. Test each one against PCAOB standards for an integrated audit. The CFO's preferences do not settle any wording.",
+      "text": "**Integrated Audit Summary.** This is the firm's own record, and most of the draft should be checked against it.\n\n- **Engagement.** The type of company tells you whose auditing standards the report must name. Two separate reports means that each has to refer to the other correctly.\n- **Financial statements.** Use the opinion stated here for the sentence about the other report. Two dates are given, so decide what a report date stands for before you choose.\n- **Contract review.** Compare the description, phrase by phrase, with the definitions of a significant deficiency and a material weakness. The result decides the kind of opinion.\n- **Added work on revenue.** This bears on whether the weakness changed the opinion on the statements. The $1,150,000 matters for what happened to it, not for its size.\n- **Other deficiencies.** Ask who should be told about deficiencies of this severity, and whether a public report is the place.\n- **Scope.** Check it before you consider a disclaimer.\n\n**Management's Report.** This shows what management says, which the draft describes in several places.\n\n- **Framework.** Compare its name and year with the criteria in the draft's first sentence.\n- **Assessment.** See whether management reports the same weakness that the auditors found. The draft makes a claim about this.\n- **January hire.** Compare the month with the date of the assessment. Then decide what, if anything, the auditor can say about it.\n\n**Email from CFO.** This holds three requests, on the wording of the opinion, on the corrective action, and on the date. Each one matches a marked passage in the draft. Test the request against the PCAOB's rules, since a client's preference is not a reason for any wording. The CFO's view that everything else worked well changes no answer.",
       "followups": [
-        "What opinions can a report on internal control express?",
-        "What does a report on internal control contain?",
-        "What must management's own report include?"
+        "What must management's report on ICFR contain?",
+        "Can the two opinions share one report?",
+        "What is the top-down approach to testing controls?"
       ],
       "model": "claude-code",
       "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00080.tbs-concept": 1,
-    "TBS-AUD-00080.tbs-steps": 1,
-    "TBS-AUD-00080.tbs-exhibits": 1
+    "TBS-AUD-00080.tbs-concept": 2,
+    "TBS-AUD-00080.tbs-steps": 2,
+    "TBS-AUD-00080.tbs-exhibits": 2
   }
 }

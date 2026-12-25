@@ -3,45 +3,45 @@
   "hash": "2e25cd2253ad",
   "answers": [
     {
-      "id": "TBS-AUD-00070.tbs-concept.v2",
+      "id": "TBS-AUD-00070.tbs-concept.v3",
       "preset": "tbs-concept",
-      "text": "The auditor's report treats three kinds of extra information differently.\n\n- **Required supplementary information.** The auditor applies limited procedures and gives no opinion or assurance on it. If management omits some, the report says so, but the opinion on the basic statements does not change.\n- **Supplementary information.** When engaged, the auditor opines on it in relation to the statements as a whole, using the same materiality.\n- **Other information.** The auditor reads it for material inconsistencies and gives no assurance on it. The report describes any material misstatement that stays uncorrected.\n\nFor Kinnaird, sort each schedule and section first, then check the wording. See [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
+      "text": "A government's annual report surrounds the audited statements with other material. Readers may assume that the auditor checked all of it to the same depth. The report prevents that by saying, for each kind of information, what the auditor did and what readers may take from it.\n\n- **Required supplementary information (RSI).** A standard setter requires it, but it is not part of the basic financial statements. The auditor makes inquiries, compares the information with other evidence, and obtains written representations. These limited procedures cannot support an opinion or any assurance. If something is missing or departs from the guidelines, the report says so.\n- **Supplementary information.** No standard setter requires it. When the auditor is engaged to report on it, the auditor reconciles it to the records, uses the same materiality as in the audit, and reports on it in relation to the financial statements as a whole. The auditor must not have given an adverse opinion or a disclaimer on the statements themselves. This opinion is narrower than one on the schedule standing alone.\n- **Other information.** This is the rest of the annual report. The auditor reads it and considers whether it conflicts with the statements or with what the audit showed. If a material misstatement of it is not corrected, the report describes it.\n- **The opinion on the statements.** None of the three is part of the basic financial statements, so a problem in one of them does not change that opinion.\n\nFor Kinnaird, put each schedule and section in one of these groups first. Then check whether each sentence claims too much, too little, or the wrong kind of work for its group. See [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
       "followups": [
-        "What limited procedures apply to required supplementary information?",
-        "What is other information in an annual report?",
-        "When would the auditor withdraw over other information?"
+        "Where do combining statements for nonmajor funds fit?",
+        "What if management will not answer questions about RSI?",
+        "How do the PCAOB's rules on RSI differ?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00070.tbs-steps.v2",
+      "id": "TBS-AUD-00070.tbs-steps.v3",
       "preset": "tbs-steps",
-      "text": "1. **\"The management's discussion and analysis, the schedule\".** Name only the management's discussion and analysis and the pension liability schedule. The contributions schedule is omitted, and the expense schedule is not required.\n2. **\"We also tested\".** Delete the text. Limited procedures include no control testing.\n3. **\"In our opinion, the required\".** Say we express no opinion or assurance, because limited procedures do not provide sufficient evidence for either.\n4. **\"Because of this omission\".** Say the opinion on the basic statements is not affected, because the missing schedule is not part of them.\n5. **\"Is required supplementary information\".** Change to: is not a required part of the basic financial statements. GASB standards do not require this schedule.\n6. **\"In performing those procedures\".** Delete the text, because the auditor uses the same $600,000 materiality as for the basic financial statements.\n7. **\"In our opinion, the schedule\".** Keep the original text, the \"in relation to\" opinion, since the opinion on the basic statements is unmodified and the procedures on the schedule are complete.\n8. **\"Our opinion on the basic\".** Say the opinion does not cover the other information, and that we express no opinion or any form of assurance on it. The auditor only reads and considers this information.\n9. **\"Because the other information\".** Say that, as described below, an uncorrected material misstatement of the other information exists. AU-C 720 requires describing it.\n10. **\"The letter of transmittal states\".** Keep the original text. It states the inconsistency: 14% claimed against about 4% in the audited figures.",
+      "text": "1. **\"the management's discussion and analysis, the schedule of the Authority's proportionate share...\"** This sentence names the RSI that is presented. Item 4 of the memo says that the contributions schedule was omitted, so choose the version with only **the management's discussion and analysis and the schedule of the Authority's proportionate share of the net pension liability**. The operating expense schedule is not RSI.\n2. **\"We also tested the Authority's controls...\"** Choose **[Delete Text]**. Limited procedures are inquiry, comparison, and written representations. The firm did not test controls over the schedule or audit it.\n3. **\"In our opinion, the required supplementary information is fairly stated...\"** Choose **We do not express an opinion or provide any assurance on the information**. The \"in relation to\" opinion belongs to supplementary information, and \"not aware of any material modifications\" is review wording.\n4. **\"Because of this omission, our opinion... is qualified...\"** RSI is not part of the basic financial statements, so choose **Our opinion on the basic financial statements is not affected by this missing information**. The omission is only described here. The limited procedures on the other two items were completed.\n5. **\"is required supplementary information under the standards...\"** Item 5 says GASB standards do not require the expense schedule: **is not a required part of the basic financial statements**.\n6. **\"In performing those procedures, we used a materiality level lower...\"** Choose **[Delete Text]**. The materiality is the same as for the statements, $600,000 in item 2. The schedule is not audited to stand on its own, and representations do not replace reconciling it to the records.\n7. **\"In our opinion, the schedule of operating expenses by department...\"** Keep it: **[Original text]**. The firm was engaged to report on the schedule, the opinion on the statements is unmodified, and the procedures are complete. An opinion on each department's expenses would need a separate audit.\n8. **\"Our opinion on the basic financial statements also covers...\"** The firm only read and considered the other information. Choose the version that says the opinion **does not cover the other information, and we do not express an opinion or any form of assurance thereon**. Negative assurance is a form of assurance too.\n9. **\"Because the other information is not audited...\"** Item 6 says that management and the Board both declined to correct the letter, and the partner concluded that the misstatement is material. Choose **As described below, we have concluded that an uncorrected material misstatement of the other information exists**. The statements themselves are right, so nothing is qualified.\n10. **\"The letter of transmittal states...\"** Keep it: **[Original text]**. The increase is $38.4 million - $36.9 million = $1.5 million, and $1.5 million ÷ $36.9 million is about 4%, not 14%. The letter is wrong, not the audited revenue.",
       "followups": [
-        "Why doesn't the omission qualify the opinion?",
-        "Could the schedule get its own separate opinion?",
-        "What if the board had corrected the letter?"
+        "What if the opinion on the basic statements had been adverse?",
+        "What if the expense schedule itself were materially misstated?",
+        "Could the firm report on the expense schedule separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     },
     {
-      "id": "TBS-AUD-00070.tbs-exhibits.v1",
+      "id": "TBS-AUD-00070.tbs-exhibits.v2",
       "preset": "tbs-exhibits",
-      "text": "**Engagement Memo.** Check the required information sentence against item 4, which also covers omissions and limited procedures. Check the schedule passages against items 4 and 5, and the materiality sentence against item 2. Check the other information passages against items 3 and 6. Item 1 gives the framework: GAAS, not Government Auditing Standards. Item 2 gives the opinion on the basic financial statements, which affects the other wording.",
+      "text": "**Engagement Memo.** This is the only exhibit, and each numbered item supports particular passages.\n\n- **Item 1.** It names the kind of government and the standards that apply, GASB for the statements and GAAS for the audit. It changes no answer by itself.\n- **Item 2.** Use the materiality for the sentence about materiality in the expense schedule. The type of opinion planned decides whether the firm may report on the schedule at all.\n- **Item 3.** Sort the contents into groups: the basic statements, information that GASB requires, information that the firm was hired to report on, and everything else in the annual report.\n- **Item 4.** This is for the four passages on required supplementary information. Separate the information that is presented from the information that is missing. Compare the work described here with the work the draft claims. Then ask what an omission outside the basic statements can affect. Management's reason for the omission changes no answer.\n- **Item 5.** This is for the three passages on the expense schedule. Note who asked for the report, whether GASB requires the schedule, and whether the procedures are finished.\n- **Item 6.** This is for the last three passages. Recompute the increase from the two revenue figures and compare it with the letter. Then note who was asked to correct it, how they answered, and what the partner concluded.",
       "followups": [
         "What makes information required rather than supplementary?",
-        "How do I sort a government's annual report?",
-        "What does \"in relation to\" mean?"
+        "What procedures support an \"in relation to\" opinion?",
+        "When can the auditor not give an \"in relation to\" opinion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-24"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
-    "TBS-AUD-00070.tbs-concept": 2,
-    "TBS-AUD-00070.tbs-steps": 2,
-    "TBS-AUD-00070.tbs-exhibits": 1
+    "TBS-AUD-00070.tbs-concept": 3,
+    "TBS-AUD-00070.tbs-steps": 3,
+    "TBS-AUD-00070.tbs-exhibits": 2
   }
 }
