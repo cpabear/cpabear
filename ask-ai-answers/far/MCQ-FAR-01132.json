@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01132.mcq-steps.v1",
+      "id": "MCQ-FAR-01132.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the DDB rate.** 2 × 1/4 = 50%.\n2. **Compute Year 1.** $50,000 × 50% = $25,000, leaving a book value of $25,000.\n3. **Compute Year 2.** $25,000 × 50% = $12,500, leaving a book value of $12,500.\n4. **Compute Year 3 before the floor.** $12,500 × 50% = $6,250, which would leave $6,250.\n5. **Apply the floor.** Book value cannot fall below $8,000, so Year 3 depreciation is $12,500 - $8,000 = $4,500.\n\nYear 3 depreciation is $4,500. On the exam, compare each DDB year's ending book value with salvage value before you write down the charge.",
+      "text": "1. **Rate.** Double-declining-balance uses twice the straight-line rate: 2 × 1/4 = 50%.\n2. **Year 1.** The rate applies to the full book value, with no deduction for salvage value: $50,000 × 50% = $25,000. Book value falls to $25,000.\n3. **Year 2.** $25,000 × 50% = $12,500, which leaves a book value of $12,500.\n4. **Year 3 at the full rate.** $12,500 × 50% = $6,250. That would leave $6,250, less than Panda expects to get for the van.\n5. **Salvage value as the floor.** Depreciation stops when book value reaches $8,000, so Year 3 gets only $12,500 - $8,000 = **$4,500**.\n6. **Fair value.** The $15,000 stays out. Depreciation spreads cost over the years of use and does not follow the market.\n\nThe most common slip is to forget the floor and report $6,250. Another is to take salvage value off at the start and apply 50% to $42,000, which gives $5,250 for Year 3.",
       "followups": [
         "What if salvage value were $5,000 instead?",
         "What would Year 4 depreciation be?",
         "How would straight-line compare in Year 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01132.mcq-explain-choices": 3,
     "MCQ-FAR-01132.mcq-concept": 3,
-    "MCQ-FAR-01132.mcq-steps": 1
+    "MCQ-FAR-01132.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01254.mcq-steps.v1",
+      "id": "MCQ-FAR-01254.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Decide who gets the goodwill.** Sloth's 20% of ($200,000 + $100,000) = $60,000, less than the $100,000 paid, so the existing partners get it.\n2. **Find the implied value.** $100,000 ÷ 20% = $500,000.\n3. **Find recorded capital after the contribution.** $200,000 + $100,000 = $300,000.\n4. **Measure goodwill.** $500,000 - $300,000 = $200,000.\n5. **Allocate it 50:30:20.** Polar's share: 30% × $200,000 = $60,000.\n6. **Update Polar's capital.** $70,000 + $60,000 = $130,000.\n\nPolar's capital is $130,000. Exam habit: always include the new partner's contribution in recorded capital before subtracting it from the implied value.",
+      "text": "1. **Who gets the goodwill.** Recorded capital with Sloth's cash is $200,000 + $100,000 = $300,000, and 20% of it is $60,000. Sloth pays $100,000 for that, so the goodwill belongs to the existing partners.\n2. **Implied value.** If 20% costs $100,000, the whole partnership is worth $100,000 ÷ 20% = $500,000.\n3. **Goodwill.** The implied value covers the partnership after admission, so compare it with capital that includes Sloth's cash: $500,000 - $300,000 = $200,000.\n4. **Polar's share.** Goodwill is shared like any gain, in the profit-and-loss ratio: 30% × $200,000 = $60,000.\n5. **Polar's capital.** $70,000 + $60,000 = **$130,000**.\n\nThe most common slip is to leave Sloth's cash out of recorded capital. Goodwill then comes to $300,000, and Polar's balance to $160,000. Another is to share the goodwill by capital balances, which gives Polar 35% of it and $140,000 in all.",
       "followups": [
         "What are Bear's and Panda's balances after admission?",
         "How would the bonus method treat the same facts?",
         "What if Sloth had paid only $40,000 for 20%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01254.mcq-explain-choices": 3,
     "MCQ-FAR-01254.mcq-concept": 3,
-    "MCQ-FAR-01254.mcq-steps": 1
+    "MCQ-FAR-01254.mcq-steps": 2
   }
 }

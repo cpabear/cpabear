@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01252.mcq-steps.v1",
+      "id": "MCQ-FAR-01252.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Weight Polar's capital by months.** $120,000 × 2/12 = $20,000; $90,000 × 6/12 = $45,000; $150,000 × 4/12 = $50,000.\n2. **Add for the weighted average.** $20,000 + $45,000 + $50,000 = $115,000.\n3. **Compute interest.** Polar: 10% × $115,000 = $11,500. Bear: 10% × $180,000 = $18,000.\n4. **Find the remainder.** $100,000 - $18,000 - $11,500 = $70,500.\n5. **Split it equally.** $70,500 ÷ 2 = $35,250 each.\n6. **Total Bear's share.** $18,000 + $35,250 = $53,250.\n\nBear's share is $53,250. Exam habit: lay out the balances on a timeline with the months between changes before you multiply, so no period is skipped.",
+      "text": "1. **Polar's weighted-average capital.** Interest should reflect how much capital stayed in and for how long, so weight each balance by its months: two at $120,000, six at $90,000, and four at $150,000. $120,000 × 2/12 + $90,000 × 6/12 + $150,000 × 4/12 = $115,000.\n2. **Interest on capital.** Polar gets 10% × $115,000 = $11,500. Bear's capital never changed, so Bear gets 10% × $180,000 = $18,000.\n3. **Remainder.** Interest is allocated first, and only what is left is split: $100,000 - $18,000 - $11,500 = $70,500.\n4. **Bear's half.** $70,500 ÷ 2 = $35,250.\n5. **Bear's total.** $18,000 + $35,250 = **$53,250**.\n6. **Check.** Polar has $11,500 + $35,250 = $46,750, and the two shares add up to $100,000.\n\nThe mistakes here are in Polar's interest, but they change Bear's share through the remainder. Using Polar's ending capital of $150,000 gives $51,500. Using the simple average of beginning and ending capital, $135,000, gives $52,250.",
       "followups": [
         "What is Polar's interest if it never withdrew capital?",
-        "How is weighted-average capital different from average capital?",
+        "What if Kodiak's net income were only $20,000?",
         "What if the remainder were shared 60:40?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01252.mcq-explain-choices": 3,
     "MCQ-FAR-01252.mcq-concept": 3,
-    "MCQ-FAR-01252.mcq-steps": 1
+    "MCQ-FAR-01252.mcq-steps": 2
   }
 }

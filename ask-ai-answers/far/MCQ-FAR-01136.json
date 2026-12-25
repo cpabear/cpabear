@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01136.mcq-steps.v1",
+      "id": "MCQ-FAR-01136.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Depreciate to the classification date.** $40,000 × 3/12 = $10,000.\n2. **Find the carrying amount on April 1.** $400,000 - $240,000 - $10,000 = $150,000.\n3. **Measure at fair value less costs to sell.** $140,000 - $6,000 = $134,000, so the loss is $150,000 - $134,000 = $16,000. Depreciation stops.\n4. **Remeasure at year-end.** $136,000 - $7,000 = $129,000, a further loss of $134,000 - $129,000 = $5,000.\n5. **Total the loss.** $16,000 + $5,000 = $21,000.\n\nThe answer is $10,000; $21,000. On the exam, record depreciation up to the classification date before comparing anything with fair value.",
+      "text": "1. **Depreciation to April 1.** The machine was in use for three months before it was classified as held for sale: $40,000 × 3/12 = $10,000. After that, depreciation stops, because the cost will be recovered by selling the machine, not by using it.\n2. **Carrying amount on April 1.** $400,000 - $240,000 - $10,000 = $150,000.\n3. **First write-down.** An asset held for sale is measured at fair value less costs to sell if that is lower, because that is what the sale will bring in: $140,000 - $6,000 = $134,000. The loss is $150,000 - $134,000 = $16,000.\n4. **Second write-down.** The machine is measured again at year-end: $136,000 - $7,000 = $129,000. The further loss is $134,000 - $129,000 = $5,000.\n5. **Total loss.** $16,000 + $5,000 = $21,000.\n\nKodiak reports **$10,000; $21,000**.\n\nThe most common slip is to stop after the April 1 write-down, which gives a loss of $16,000. Another is to ignore the costs to sell, which gives $14,000.",
       "followups": [
         "What if year-end fair value less costs to sell were $145,000?",
         "What journal entry records the April 1 write-down?",
         "How would a recovery above $150,000 be treated?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01136.mcq-explain-choices": 3,
     "MCQ-FAR-01136.mcq-concept": 3,
-    "MCQ-FAR-01136.mcq-steps": 1
+    "MCQ-FAR-01136.mcq-steps": 2
   }
 }

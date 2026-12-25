@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01478.mcq-steps.v1",
+      "id": "MCQ-FAR-01478.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the selling price.** $90 a tent.\n2. **Deduct the cost to complete.** The $15 repair: $90 - $15 = $75.\n3. **Deduct the cost to sell.** The $6 commission: $75 - $6 = $69, the net realizable value.\n4. **Compare with cost.** $120 - $69 = $51 a tent, so a write-down is needed.\n5. **Multiply by the quantity.** $51 × 60 = $3,060.\n\nKodiak records a $3,060 loss on the write-down. On the exam, check the cost flow method first: FIFO means net realizable value, so cross out replacement cost and the normal profit margin before you compute.",
+      "text": "1. **The measure.** Kodiak uses FIFO, so inventory is carried at the lower of cost and net realizable value. That is the cash a tent will bring in, after everything Kodiak must still spend to sell it.\n2. **Net realizable value.** Start with the $90 price, then take off the repair that makes the tent salable and the commission for selling it: $90 - $15 - $6 = $69.\n3. **Write-down per tent.** Cost is higher than that, so the difference will not be recovered: $120 - $69 = $51.\n4. **Total loss.** 60 × $51 = **$3,060**.\n5. **Replacement cost and profit margin.** The $100 and the $20 stay out. They belong to lower of cost or market, which applies only to LIFO and the retail inventory method.\n\nThe most common slip is to forget the $15 repair, which gives $2,160. Another is to write the tents down to their $100 replacement cost, which gives $1,200.",
       "followups": [
         "What new cost do the tents carry into Year 3?",
         "What if net realizable value were above $120?",
         "Does the write-down change the shrinkage computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01478.mcq-explain-choices": 3,
     "MCQ-FAR-01478.mcq-concept": 3,
-    "MCQ-FAR-01478.mcq-steps": 1
+    "MCQ-FAR-01478.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01135.mcq-steps.v1",
+      "id": "MCQ-FAR-01135.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the carrying amount.** $1,000,000 - $350,000 = $650,000.\n2. **Run Step 1 with undiscounted cash flows.** $700,000 is more than $650,000.\n3. **Stop if the asset passes.** The carrying amount is recoverable, so there is no impairment loss.\n4. **Set aside the measurement data.** The $560,000 present value and $540,000 fair value matter only if Step 1 fails.\n\nThe impairment loss is $0. On the exam, always run Step 1 before looking at fair value, and use the undiscounted cash flows for it.",
+      "text": "1. **Carrying amount.** The test looks at what is still on the books, not the original cost: $1,000,000 - $350,000 = $650,000.\n2. **Recoverability test.** Bear plans to keep the store, so first ask whether using it will bring back its carrying amount. This step uses undiscounted cash flows: $700,000 is more than $650,000, so the store passes.\n3. **Stop.** A loss is measured only when an asset fails that test. The impairment loss is **$0**.\n4. **Present value and fair value.** The $560,000 and the $540,000 both stay out. They are lower than the carrying amount, but U.S. GAAP does not write down an asset held for use as long as its carrying amount is recoverable from use.\n\nThe most common slip is to compare the carrying amount with fair value at once, which gives $110,000. Another is to run the test with the present value of the cash flows, which gives $90,000.",
       "followups": [
         "What if the store were classified as held for sale?",
         "How is an impairment loss recorded in a journal entry?",
         "Is a drop in market price a triggering event?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01135.mcq-explain-choices": 3,
     "MCQ-FAR-01135.mcq-concept": 3,
-    "MCQ-FAR-01135.mcq-steps": 1
+    "MCQ-FAR-01135.mcq-steps": 2
   }
 }

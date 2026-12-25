@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01426.mcq-steps.v1",
+      "id": "MCQ-FAR-01426.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Basic EPS.** $1,000,000 ÷ 200,000 = $5.00.\n2. **Incremental EPS for each security.** Preferred stock: $90,000 ÷ 20,000 = $4.50. Bonds: $60,000 ÷ 40,000 = $1.50. Options: $0 ÷ 20,000 = $0.\n3. **Rank, lowest first.** Options, bonds, preferred stock.\n4. **Add the options.** $1,000,000 ÷ 220,000 = $4.55. Lower, so keep them.\n5. **Add the bonds.** $1,060,000 ÷ 260,000 = $4.08. Lower, so keep them.\n6. **Test the preferred stock.** $4.50 is above $4.08. Adding it gives $1,150,000 ÷ 280,000 = $4.11, higher, so leave it out.\n\nDiluted EPS is $4.08. On the exam, compare each security with the running EPS, not with basic EPS.",
+      "text": "1. **Basic EPS.** This is the starting point: $1,000,000 ÷ 200,000 = $5.00.\n2. **Incremental EPS of each security.** It shows how strongly each one pulls EPS down. Options: $0 ÷ 20,000 = $0. Bonds: $60,000 ÷ 40,000 = $1.50. Preferred stock: $90,000 ÷ 20,000 = $4.50.\n3. **Order.** Diluted EPS shows the lowest figure the securities could cause, so add them one at a time, lowest incremental EPS first.\n4. **Add the options.** $1,000,000 ÷ 220,000 = $4.55. EPS falls, so they stay in.\n5. **Add the bonds.** $1,060,000 ÷ 260,000 = **$4.08**. EPS falls again, so they stay in.\n6. **Test the preferred stock.** Its $4.50 is above $4.08, so it would raise EPS: $1,150,000 ÷ 280,000 = $4.11. It is antidilutive and stays out.\n\nThe most common slip is to test the preferred stock against basic EPS. Its $4.50 is below $5.00, so it looks dilutive, and including it gives $4.11. Another is to include only the bonds, which gives $4.42.",
       "followups": [
         "What if the preferred stock added only $70,000?",
         "How are the options' incremental shares computed?",
         "What if the bonds had been issued at midyear?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01426.mcq-explain-choices": 3,
     "MCQ-FAR-01426.mcq-concept": 1,
-    "MCQ-FAR-01426.mcq-steps": 1
+    "MCQ-FAR-01426.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00126.mcq-steps.v1",
+      "id": "MCQ-FAR-00126.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item.** Operating: cash from customers, crypto proceeds, dividends received, operating lease payments, finance lease interest, and income taxes. Financing: finance lease principal and dividends paid.\n2. **Split the finance lease payment.** Interest $8,000 is operating; principal $40,000 - $8,000 = $32,000 is financing.\n3. **Add the operating receipts.** $900,000 + $50,000 + $10,000 = $960,000.\n4. **Add the operating payments.** $60,000 + $8,000 + $70,000 = $138,000.\n5. **Net them.** $960,000 - $138,000 = $822,000.\n\nNet cash provided by operating activities is $822,000.\n\nOn the exam, \"dividends\" can point either way: dividends received are operating, and dividends paid are financing.",
+      "text": "1. **Receipts from customers.** Crypto taken as payment and sold almost at once is in substance a collection from customers, so it joins the $900,000: $900,000 + $50,000 = $950,000.\n2. **Dividends received.** A return on an investment is operating: $950,000 + $10,000 = $960,000.\n3. **Operating lease and income taxes.** Both payments are operating in full: $60,000 + $70,000 = $130,000.\n4. **Finance lease.** It works like a loan, so split the payment. The $8,000 of interest is operating, and the other $32,000 repays principal, which is financing.\n5. **Net operating cash.** $960,000 - $130,000 - $8,000 = **$822,000**.\n6. **Dividends paid.** The $30,000 stays out. It is a distribution to Polar's owners, which is financing.\n\nThe most common slip is to subtract the whole $40,000 finance lease payment, which gives $790,000. Another is to subtract the dividends paid, which gives $792,000. Treating the crypto proceeds as investing, as for crypto held as an investment, gives $772,000.",
       "followups": [
         "What would Polar's financing outflows be from these items?",
         "Are sales of trading securities operating too?",
         "Are income taxes ever classified as investing or financing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00126.mcq-explain-choices": 1,
     "MCQ-FAR-00126.mcq-concept": 3,
-    "MCQ-FAR-00126.mcq-steps": 1
+    "MCQ-FAR-00126.mcq-steps": 2
   }
 }

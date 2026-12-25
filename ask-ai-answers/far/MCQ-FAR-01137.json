@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01137.mcq-steps.v1",
+      "id": "MCQ-FAR-01137.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the depreciated carrying amount.** $300,000 - ($36,000 × 6/12) = $300,000 - $18,000 = $282,000.\n2. **Find fair value at the decision date.** $320,000. Costs to sell are not used.\n3. **Take the lower amount.** $282,000 is lower than $320,000.\n4. **Compare with the current carrying amount.** $282,000 - $270,000 = $12,000 increase.\n5. **Report the adjustment.** Include the $12,000 in income from continuing operations for Year 2.\n\nThe answer is $12,000. On the exam, compute both measures before comparing either with the held-for-sale carrying amount.",
+      "text": "1. **Depreciated carrying amount.** Go back to the amount before the held-for-sale classification and take the depreciation Grizzly skipped. Otherwise a company could avoid depreciation by labeling an asset for sale for a while. $300,000 - $36,000 × 6/12 = $282,000.\n2. **Fair value.** It is $320,000 on the date of the decision. The $15,000 of costs to sell stays out, because no sale will take place.\n3. **Lower of the two.** The building returns at $282,000, because it may not come back at more than either amount.\n4. **Increase.** It now stands at its written-down amount, so Grizzly adds $282,000 - $270,000 = **$12,000**. The adjustment goes in income from continuing operations for Year 2.\n\nThe most common slip is to restore the full $300,000 and forget the six months of depreciation, which gives $30,000. Another is to raise the building to its fair value of $320,000, which gives $50,000.",
       "followups": [
         "What if fair value had been below $270,000?",
         "What depreciation base does Grizzly use going forward?",
         "How was the $30,000 write-down recorded on July 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01137.mcq-explain-choices": 3,
     "MCQ-FAR-01137.mcq-concept": 3,
-    "MCQ-FAR-01137.mcq-steps": 1
+    "MCQ-FAR-01137.mcq-steps": 2
   }
 }

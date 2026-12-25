@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01273.mcq-steps.v1",
+      "id": "MCQ-FAR-01273.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the carrying amount.** $50,000 after Year 2 amortization.\n2. **Compute the net remaining consideration.** $200,000 expected - $170,000 of costs still to incur = $30,000.\n3. **Compare.** The $50,000 carrying amount exceeds $30,000, so the asset is impaired.\n4. **Measure the loss.** $50,000 - $30,000 = $20,000.\n5. **Write it down.** The asset becomes $30,000, and the loss is never reversed.\n6. **Set aside the distractor.** The original $600,000 price plays no part.\n\nThe impairment loss is $20,000. On the exam, always subtract the costs still to be incurred before comparing with the carrying amount.",
+      "text": "1. **What the asset can recover.** Bear capitalized these costs because the contract would pay them back. The test asks whether it still will.\n2. **Net amount still to come.** Bear expects $200,000 more, but it must spend $170,000 to earn it. Only what is left can recover the asset: $200,000 - $170,000 = $30,000.\n3. **Comparison.** The carrying amount after this year's amortization is $50,000, more than $30,000, so the asset is impaired.\n4. **Loss.** $50,000 - $30,000 = **$20,000**. The asset stays on the books at $30,000.\n5. **Original price.** The $600,000 stays out, because the test looks at what is still to be received.\n\nThe most common slip is to compare the $50,000 with the $200,000 still to be received and find no loss, $0. That forgets that the remaining services will use up most of the money. Another is to report $30,000, the amount still recoverable, as the loss.",
       "followups": [
         "What if the remaining costs were only $140,000?",
         "Could Bear reverse the loss if prospects improve?",
         "What entry records the impairment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01273.mcq-explain-choices": 1,
     "MCQ-FAR-01273.mcq-concept": 1,
-    "MCQ-FAR-01273.mcq-steps": 1
+    "MCQ-FAR-01273.mcq-steps": 2
   }
 }

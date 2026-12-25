@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01469.mcq-steps.v1",
+      "id": "MCQ-FAR-01469.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the aging as run.** The rates give $9,600.\n2. **Restore the January 5 payments.** They were 31-90 days past due at December 31: $12,000 × 10% = $1,200.\n3. **Add the December 31 sale.** It is a current balance: $20,000 × 1% = $200.\n4. **Compute the required allowance.** $9,600 + $1,200 + $200 = $11,000.\n5. **Subtract the existing credit balance.** $11,000 - $1,800 = $9,200.\n\nCredit loss expense is $9,200. On the exam, fix the population first, then apply the rates, then compare with the allowance's current balance.",
+      "text": "1. **Why correct the aging.** The allowance covers receivables that existed at December 31. The report was run on January 5, so undo what happened after year-end and add what was missed.\n2. **January 5 payments.** Customers still owed this $12,000 at December 31, and it was 31-90 days past due, so its loss rate is 10%: $12,000 × 10% = $1,200.\n3. **December 31 sale.** Under FOB shipping point, the sale took place at shipment, so the $20,000 is a Year 2 receivable, still current: $20,000 × 1% = $200.\n4. **Required allowance.** $9,600 + $1,200 + $200 = $11,000.\n5. **Expense.** The rates give the ending balance, and the account already holds a $1,800 credit, so Polar adds only the difference: $11,000 - $1,800 = **$9,200**.\n\nThe most common slip is to use the aging as it was run, which gives $7,800. Another is to report the whole required balance, $11,000, as the expense.",
       "followups": [
-        "What is Polar's net receivable after these corrections?",
         "What if the payments were against current invoices?",
-        "What entry records the $9,200 of expense?"
+        "What entry records the $9,200 of expense?",
+        "What if the allowance had a $1,800 debit balance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01469.mcq-explain-choices": 3,
     "MCQ-FAR-01469.mcq-concept": 3,
-    "MCQ-FAR-01469.mcq-steps": 1
+    "MCQ-FAR-01469.mcq-steps": 2
   }
 }

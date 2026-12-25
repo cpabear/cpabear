@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01482.mcq-steps.v1",
+      "id": "MCQ-FAR-01482.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with January 1.** $260,000.\n2. **Add the year's depreciation.** $58,000, which already includes the machine's months before the sale.\n3. **Add the impairment.** Grizzly records it in accumulated depreciation: +$22,000.\n4. **Find the machine's balance at the sale date.** $24,000 + $3,600 × 4/12 = $24,000 + $1,200 = $25,200.\n5. **Subtract the disposal.** $260,000 + $58,000 + $22,000 - $25,200 = $314,800.\n\nAccumulated depreciation is $314,800. On the exam, bring a sold asset's accumulated depreciation up to the sale date before removing it.",
+      "text": "1. **Additions.** The account grows by the year's depreciation, $58,000, and by the $22,000 impairment, because Grizzly records impairment losses there: $260,000 + $58,000 + $22,000 = $340,000.\n2. **Machine's balance at the sale.** A sold asset takes its own accumulated depreciation with it, brought up to the sale date. January through April adds $3,600 × 4/12 = $1,200, so the balance is $24,000 + $1,200 = $25,200.\n3. **Ending balance.** $340,000 - $25,200 = **$314,800**.\n4. **What stays out.** The machine's $36,000 cost leaves the equipment account, not this one. The $9,000 of cash affects only the gain or loss on the sale.\n\nThe most common slip is to remove the machine's January 1 balance, $24,000, which gives $316,000. The $58,000 already includes the $1,200 for January through April, so that amount must leave with the machine. Another is to remove its $36,000 cost, which gives $304,000. Forgetting the impairment gives $292,800.",
       "followups": [
         "What loss does Grizzly report on the machine?",
         "What if the machine had been sold on June 30?",
         "How does the impairment change next year's depreciation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01482.mcq-explain-choices": 3,
     "MCQ-FAR-01482.mcq-concept": 3,
-    "MCQ-FAR-01482.mcq-steps": 1
+    "MCQ-FAR-01482.mcq-steps": 2
   }
 }

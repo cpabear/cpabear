@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00246.mcq-steps.v1",
+      "id": "MCQ-FAR-00246.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the carrying amount.** $800,000 - $300,000 = $500,000.\n2. **Test recoverability.** Undiscounted cash flows of $430,000 are less than $500,000, so the machine is impaired.\n3. **Pick the measure.** Grizzly is keeping the machine, so it is held for use and written down to fair value, $360,000. Costs to sell do not apply.\n4. **Measure the loss.** $500,000 - $360,000 = $140,000.\n\nThe answer is $140,000.\n\nOn the exam, use undiscounted cash flows only for the yes-or-no test in the first step. The loss always comes from fair value, less costs to sell only when the asset is held for sale.",
+      "text": "1. **Carrying amount.** The test asks about what is still on the books, not the original cost: $800,000 - $300,000 = $500,000.\n2. **Recoverability.** For an asset held for use, first ask whether using it will bring back the carrying amount. The undiscounted cash flows of $430,000 are less than $500,000, so it will not, and a loss must be measured.\n3. **The measure.** The machine is written down to its fair value, $360,000. The $10,000 of costs to sell stays out, because Grizzly plans to keep the machine and will not pay them.\n4. **Loss.** $500,000 - $360,000 = **$140,000**.\n\nThe most common slip is to report the gap from the first test, $500,000 - $430,000 = $70,000. Undiscounted cash flows show whether there is an impairment, not how large it is. Another slip is to subtract the costs to sell, as for an asset held for sale, which gives $150,000.",
       "followups": [
-        "What would the loss be if Grizzly planned to sell it?",
-        "What is the machine's new cost basis?",
+        "What if the undiscounted cash flows were $520,000?",
+        "Can Grizzly reverse the loss if fair value recovers?",
         "How is impairment tested for a machine on a production line?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00246.mcq-explain-choices": 1,
     "MCQ-FAR-00246.mcq-concept": 3,
-    "MCQ-FAR-00246.mcq-steps": 1
+    "MCQ-FAR-00246.mcq-steps": 2
   }
 }

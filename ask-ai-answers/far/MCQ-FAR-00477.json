@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00477.mcq-steps.v1",
+      "id": "MCQ-FAR-00477.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the annual preferred dividend.** 10,000 × $50 × 6% = $30,000.\n2. **Find the Year 1 shortfall.** $30,000 owed - $10,000 paid = $20,000.\n3. **Add Year 2.** Nothing was declared, so the full $30,000 joins the arrears.\n4. **Total the arrears.** $20,000 + $30,000 = $50,000.\n5. **Classify them.** Undeclared, so disclosed in the notes, not recorded as a liability.\n\nPolar discloses $50,000 of dividends in arrears.\n\nOn the exam, a partial payment still leaves arrears. Track each year as owed minus declared, and ignore net income, which does not create or reduce arrears.",
+      "text": "1. **Annual dividend.** The rate applies to par: 10,000 × $50 × 6% = $30,000.\n2. **Year 1 shortfall.** Polar declared only part of it: $30,000 - $10,000 = $20,000. The stock is cumulative, so the unpaid part carries forward instead of being lost.\n3. **Year 2.** The board declared nothing, so the full $30,000 is added.\n4. **Total in arrears.** $20,000 + $30,000 = **$50,000**.\n5. **Where it goes.** The company owes a dividend only once the board declares it. Until then, arrears are disclosed in the notes and are not a liability.\n6. **Net income.** The $80,000 stays out. Arrears depend on what the board declared, not on whether Polar earned enough to pay.\n\nThe most common slip is to count only Year 2, which gives $30,000 and treats the partial payment as if it settled Year 1. Another is to count only the Year 1 shortfall, which gives $20,000.",
       "followups": [
         "What if Polar had declared $40,000 in Year 2?",
-        "Would the arrears appear on the balance sheet?",
+        "What must Polar pay before any Year 3 common dividend?",
         "What if the stock were 8% cumulative instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00477.mcq-explain-choices": 1,
     "MCQ-FAR-00477.mcq-concept": 3,
-    "MCQ-FAR-00477.mcq-steps": 1
+    "MCQ-FAR-00477.mcq-steps": 2
   }
 }

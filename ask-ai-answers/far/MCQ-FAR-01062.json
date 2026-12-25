@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01062.mcq-steps.v1",
+      "id": "MCQ-FAR-01062.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with interest expense.** $72,000.\n2. **Remove the noncash part.** Premium amortization lowered the expense without lowering the cash owed, so add it: $72,000 + $5,000 = $77,000.\n3. **Find the change in interest payable.** $9,000 - $12,000 = a $3,000 decrease.\n4. **Adjust for the payable.** A decrease means extra cash went out: $77,000 + $3,000 = $80,000.\n5. **Check capitalized interest.** None, so nothing more to remove.\n\nCash paid for interest is $80,000. Exam habit: write each adjustment with its sign before you compute (premium add, discount subtract; payable decrease add, payable increase subtract), since the signs are where points are lost.",
+      "text": "1. **The route.** Interest expense is an accrual amount. Remove the part that is not cash, then adjust for when the interest was paid.\n2. **Premium amortization.** Bonds sold at a premium pay more cash interest than the expense shows, because each payment also returns a little of the premium. The $5,000 lowered the expense but not the cash, so add it: $72,000 + $5,000 = $77,000.\n3. **Interest payable.** The balance fell by $12,000 - $9,000 = $3,000, so Polar paid all of this year's interest and some of last year's. Add the decrease: $77,000 + $3,000 = **$80,000**.\n4. **Income taxes.** The $40,000 stays out. It is a separate disclosure.\n\nThe most common slip is to subtract the premium amortization, which gives $70,000. That is the right sign for a discount, where the expense is larger than the cash. Another is to forget the change in interest payable, which gives $77,000.",
       "followups": [
         "What if interest payable had increased by $3,000?",
         "How would $4,000 of capitalized interest change the disclosure?",
         "Is interest paid operating or financing under U.S. GAAP?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01062.mcq-explain-choices": 3,
     "MCQ-FAR-01062.mcq-concept": 1,
-    "MCQ-FAR-01062.mcq-steps": 1
+    "MCQ-FAR-01062.mcq-steps": 2
   }
 }

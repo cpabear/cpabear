@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01423.mcq-steps.v1",
+      "id": "MCQ-FAR-01423.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the beginning shares.** 240,000 × 12/12 = 240,000.\n2. **Add the March 1 issue.** Outstanding March through December, 10 months: 60,000 × 10/12 = 50,000.\n3. **Subtract the June 1 treasury purchase.** Gone June through December, 7 months: 24,000 × 7/12 = 14,000.\n4. **Add back the November 1 reissue.** Outstanding November and December, 2 months: 12,000 × 2/12 = 2,000.\n5. **Total.** 240,000 + 50,000 - 14,000 + 2,000 = 278,000.\n\nThe denominator is 278,000 shares. On the exam, count months from each event to year-end, and skip facts about prices, which never change the share count.",
+      "text": "1. **Why weight the shares.** Income is earned all year, so a share counts only for the part of the year in which it was outstanding. Count the months from each event to December 31.\n2. **Opening shares.** They were outstanding all year: 240,000.\n3. **March 1 issue.** March through December is 10 months: 60,000 × 10/12 = 50,000.\n4. **June 1 treasury purchase.** Shares the company holds are not outstanding, so subtract them for the 7 months from June: 24,000 × 7/12 = 14,000.\n5. **November 1 reissue.** Those shares are outstanding again for 2 months: 12,000 × 2/12 = 2,000.\n6. **Weighted average.** 240,000 + 50,000 - 14,000 + 2,000 = **278,000**.\n7. **Reissue price.** The $35 and the $5 over cost stay out. They change equity, not the number of shares.\n\nThe most common slip is to leave out the reissued shares, which gives 276,000. Another is to weight each change by the months before it, which gives 250,000.",
       "followups": [
         "What would basic EPS be with net income of $834,000?",
         "How would an August stock dividend change the weighting?",
-        "Why don't treasury shares count while they are held?"
+        "What if all 24,000 treasury shares had been reissued?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01423.mcq-explain-choices": 3,
     "MCQ-FAR-01423.mcq-concept": 1,
-    "MCQ-FAR-01423.mcq-steps": 1
+    "MCQ-FAR-01423.mcq-steps": 2
   }
 }

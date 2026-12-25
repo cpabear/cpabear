@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01490.mcq-steps.v1",
+      "id": "MCQ-FAR-01490.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Note the issuance date.** March 10, Year 3.\n2. **Sort each invoice by arrival.** Freight: January 20, before issuance. Legal: March 30, after issuance.\n3. **Adjust the freight accrual.** Before issuance, the invoice sets the year-end amount: $40,000 becomes $37,500, a $2,500 reduction.\n4. **Keep the legal accrual.** After issuance, a reasonable estimate stands at $25,000. The $4,500 difference is a Year 3 expense.\n5. **Add them.** $37,500 + $25,000 = $62,500.\n\nThe answer is $62,500. Exam habit: put the invoice dates and the issuance date on one timeline before touching any amount.",
+      "text": "1. **The dividing line.** Bear issued its statements on March 10, Year 3. Until then, new evidence about what it owed at December 31 still goes into the Year 2 balance sheet.\n2. **Freight.** The invoice arrived on January 20, before issuance. It shows the amount owed at year-end, so it replaces the $40,000 estimate: $37,500.\n3. **Legal services.** The invoice arrived on March 30, after issuance. The $25,000 was a reasonable estimate at the time, so it stands. The $4,500 difference is a change in estimate, recognized in Year 3.\n4. **Total.** $37,500 + $25,000 = **$62,500**.\n\nThe most common slip is to adjust both accruals to their invoices because both cover December, which gives $67,000. What counts is when the invoice arrived, not only what it covers. The opposite slip keeps both estimates, which gives $65,000. An accrual moves down for new evidence as well as up.",
       "followups": [
         "What entry lowers the freight accrual at year-end?",
         "What if the statements were issued on April 5?",
         "Does the estimate's reasonableness matter before issuance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01490.mcq-explain-choices": 3,
     "MCQ-FAR-01490.mcq-concept": 3,
-    "MCQ-FAR-01490.mcq-steps": 1
+    "MCQ-FAR-01490.mcq-steps": 2
   }
 }

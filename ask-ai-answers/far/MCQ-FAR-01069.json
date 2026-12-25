@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01069.mcq-steps.v1",
+      "id": "MCQ-FAR-01069.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set the sign.** Treat the beginning accumulated loss as a negative: ($6,000).\n2. **Tax-effect the AFS items.** Holding loss: $20,000 × 75% = $15,000. Reclassification: $8,000 × 75% = $6,000.\n3. **Post the holding loss.** ($6,000) - $15,000 = ($21,000).\n4. **Post the reclassification.** A realized loss leaving AOCI is added back: ($21,000) + $6,000 = ($15,000).\n5. **Post the pension loss.** ($15,000) - $3,000 = ($18,000).\n6. **Post the translation gain.** ($18,000) + $5,000 = ($13,000).\n\nThe accumulated other comprehensive loss is $13,000. On the exam, put every item net of tax and remember that a reclassification has the opposite sign of the item it removes.",
+      "text": "1. **Direction.** The balance starts as a loss of $6,000. Track that loss: new losses make it larger, and gains make it smaller.\n2. **Holding loss.** AOCI holds every item net of tax, so convert it first: $20,000 × 75% = $15,000. It makes the loss larger.\n3. **Reclassification.** This $8,000 loss was already in AOCI. The securities were sold, so it is now in net income and must leave AOCI. That makes the loss smaller by $8,000 × 75% = $6,000.\n4. **Pension and translation items.** Both are already net of tax, so do not tax them again. The pension loss adds $3,000, and the translation gain takes off $5,000.\n5. **Ending loss.** $6,000 + $15,000 - $6,000 + $3,000 - $5,000 = **$13,000**.\n6. **Net income.** The $180,000 stays out, because it goes to retained earnings.\n\nThe most common slip is to add the reclassified loss instead of removing it, which gives $25,000. Leaving it out gives $19,000. Using the two AFS items before tax gives $16,000.",
       "followups": [
         "How would this change if the sold securities had a gain?",
-        "What is Grizzly's total OCI for Year 2?",
-        "Where does the $180,000 of net income go?"
+        "What is Grizzly's comprehensive income for Year 2?",
+        "How much income tax relates to the two AFS items?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01069.mcq-explain-choices": 3,
     "MCQ-FAR-01069.mcq-concept": 1,
-    "MCQ-FAR-01069.mcq-steps": 1
+    "MCQ-FAR-01069.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01233.mcq-steps.v1",
+      "id": "MCQ-FAR-01233.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the possible measures.** Grizzly's stock: no market price. Polar shares received: quoted at $52 on a national exchange.\n2. **Pick the more readily determinable fair value.** The quoted price of the Polar shares wins.\n3. **Measure the investment.** 1,000 × $52 = $52,000.\n4. **Split the credit.** Common stock at par: 3,000 × $10 = $30,000. APIC: $52,000 - $30,000 = $22,000.\n5. **Ignore the distractors.** Book value ($14 per share) and the seller's $45,000 cost are not fair values.\n\nThe investment is recorded at $52,000. On the exam, cross out par, book value, and historical cost first, then pick the quoted price.",
+      "text": "1. **The rule.** No cash shows what this exchange was worth. So stock issued for property is recorded at the fair value of what was received or of the stock given up, whichever is easier to determine.\n2. **Grizzly's stock.** It is closely held and has no market price, so its fair value would be hard to establish.\n3. **Polar shares received.** They trade on a national exchange, and a quoted price is the best evidence of fair value.\n4. **Investment.** 1,000 × $52 = **$52,000**.\n5. **Par value.** It decides only how the credit is split: 3,000 × $10 = $30,000 to common stock and the rest to additional paid-in capital.\n\nThe most common slip is to use the $14 book value of Grizzly's stock, which gives $42,000. Book value comes from past costs, not from what a buyer would pay. Another is to use the seller's $45,000 cost, which says nothing about value today.",
       "followups": [
         "What is the full journal entry for this exchange?",
         "How does the rule apply to stock issued for services?",
-        "Why does book value per share not count as fair value?"
+        "What if Grizzly's stock had been traded on an exchange too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01233.mcq-explain-choices": 3,
     "MCQ-FAR-01233.mcq-concept": 3,
-    "MCQ-FAR-01233.mcq-steps": 1
+    "MCQ-FAR-01233.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01253.mcq-steps.v1",
+      "id": "MCQ-FAR-01253.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the existing capital.** $150,000 + $120,000 = $270,000.\n2. **Add the contribution.** $270,000 + $130,000 = $400,000 of total capital under the bonus method.\n3. **Apply Grizzly's interest.** 25% × $400,000 = $100,000.\n4. **Measure the bonus.** $130,000 paid - $100,000 credited = $30,000, a bonus from Grizzly to the existing partners.\n5. **Split the bonus.** Equal ratio: $15,000 each to Bear and Polar.\n\nThe answer is $400,000; $100,000. Exam habit: under the bonus method, total capital always equals old capital plus the cash that comes in, so compute it first and take the new partner's percentage of that.",
+      "text": "1. **Existing capital.** $150,000 + $120,000 = $270,000.\n2. **Total capital after admission.** The bonus method records no goodwill, so capital rises only by the cash that comes in: $270,000 + $130,000 = $400,000.\n3. **Grizzly's capital.** The 25% interest is a share of the whole partnership after admission, which includes Grizzly's own cash: 25% × $400,000 = $100,000.\n4. **Bonus.** Grizzly paid $130,000 - $100,000 = $30,000 more than it is credited with. Bear and Polar share profits equally, so each gets $15,000. The bonus moves capital between partners and leaves the total at $400,000.\n\nThe answer is **$400,000; $100,000**.\n\nThe most common slip is to credit Grizzly with its full $130,000, which would be 32.5% of capital, not the agreed 25%. Another is to take 25% of the old $270,000, which gives $67,500. Dividing $130,000 by 25% to reach $520,000 belongs to the goodwill method.",
       "followups": [
         "What are Bear's and Polar's balances after admission?",
         "How would the entry look if Grizzly got the bonus?",
         "What if the partners shared profits 60:40?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01253.mcq-explain-choices": 3,
     "MCQ-FAR-01253.mcq-concept": 3,
-    "MCQ-FAR-01253.mcq-steps": 1
+    "MCQ-FAR-01253.mcq-steps": 2
   }
 }

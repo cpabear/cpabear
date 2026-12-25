@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01256.mcq-steps.v1",
+      "id": "MCQ-FAR-01256.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the bonus.** $76,000 paid - $60,000 capital = $16,000 bonus to Grizzly.\n2. **Find the remaining partners' relative ratio.** Bear 20 and Polar 60 out of 80: 1:3, or 25% and 75%.\n3. **Charge the bonus.** Polar: 75% × $16,000 = $12,000. Bear: 25% × $16,000 = $4,000.\n4. **Update Polar's capital.** $150,000 - $12,000 = $138,000.\n5. **Check the entry.** Debits of $60,000 + $4,000 + $12,000 = $76,000, the cash paid.\n\nPolar's capital is $138,000. Exam habit: when one partner leaves, rescale the others' ratios to add to 100% before you split anything.",
+      "text": "1. **Bonus to Grizzly.** The payment exceeds Grizzly's capital: $76,000 - $60,000 = $16,000. The bonus method records no goodwill, so the extra has to come out of the remaining partners' capital.\n2. **Ratio between the remaining partners.** Only Bear and Polar are left to bear it, so their 20 and 60 parts become shares of 80. Polar's share is 60 ÷ 80 = 75%, and Bear's is 25%.\n3. **Polar's charge.** 75% × $16,000 = $12,000. Bear's is the other $4,000.\n4. **Polar's capital.** $150,000 - $12,000 = **$138,000**.\n5. **Check.** The amounts removed from the three accounts equal the cash paid: $60,000 + $12,000 + $4,000 = $76,000.\n\nThe most common slip is to charge Polar its original 60%, which gives $140,400 and leaves 20% of the bonus, Grizzly's old share, charged to no one. Sharing the bonus by capital balances, 150:90, gives $140,000.",
       "followups": [
         "What is Bear's capital after the withdrawal?",
         "How would a $60,000 payout change the entry?",
         "What total capital remains after Grizzly leaves?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01256.mcq-explain-choices": 3,
     "MCQ-FAR-01256.mcq-concept": 1,
-    "MCQ-FAR-01256.mcq-steps": 1
+    "MCQ-FAR-01256.mcq-steps": 2
   }
 }

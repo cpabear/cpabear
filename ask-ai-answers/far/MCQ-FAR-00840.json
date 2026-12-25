@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00840.mcq-steps.v1",
+      "id": "MCQ-FAR-00840.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spread the property tax.** The $120,000 bill covers the calendar year, so each quarter bears $120,000 ÷ 4 = $30,000.\n2. **Compute first-quarter pretax income.** $530,000 - $30,000 = $500,000.\n3. **Pick the rate.** Use the estimated annual effective tax rate, 25%, not the 21% statutory rate.\n4. **Compute income tax expense.** $500,000 × 25% = $125,000.\n\nPolar reports $125,000 of income tax expense for the first quarter.\n\nOn the exam, an interim tax question often hides a step before the tax: adjust pretax income for costs that benefit the whole year, then apply the estimated annual effective rate.",
+      "text": "1. **Property tax for the quarter.** U.S. GAAP treats each quarter as part of the year, so a cost that benefits all four quarters is spread over them, whenever it is paid: $120,000 ÷ 4 = $30,000.\n2. **Pretax income.** The $530,000 is before property tax, so take the quarter's share off first: $530,000 - $30,000 = $500,000.\n3. **Rate.** Interim periods use the effective rate Polar expects for the whole year, 25%, so that the quarters add up to a sensible annual tax. The 21% statutory rate stays out, because it leaves out state taxes and permanent differences.\n4. **Income tax expense.** $500,000 × 25% = **$125,000**.\n\nThe most common slip is to charge the whole $120,000 to the first quarter because it was paid in January, which gives $102,500. The opposite slip leaves property tax out altogether and gives $132,500. Applying the statutory rate gives $105,000.",
       "followups": [
-        "What would second-quarter property tax expense be?",
+        "How is income tax expense computed in the second quarter?",
         "What if the annual rate estimate were 28%?",
         "What if the property tax bill were $200,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00840.mcq-explain-choices": 1,
     "MCQ-FAR-00840.mcq-concept": 3,
-    "MCQ-FAR-00840.mcq-steps": 1
+    "MCQ-FAR-00840.mcq-steps": 2
   }
 }

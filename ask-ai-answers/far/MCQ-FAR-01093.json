@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01093.mcq-steps.v1",
+      "id": "MCQ-FAR-01093.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income.** $2,400,000.\n2. **Add back noncash expenses.** Depreciation and amortization of $350,000 and share-based compensation of $280,000: $2,400,000 + $630,000 = $3,030,000.\n3. **Adjust for operating assets.** Subtract the increases in receivables and inventories: $3,030,000 - $190,000 - $120,000 = $2,720,000.\n4. **Adjust for operating liabilities.** Add the increase in accounts payable: $2,720,000 + $160,000 = $2,880,000.\n5. **Leave out financing items.** The $90,000 paid for withheld shares and the $500,000 repurchase are financing outflows.\n\nNet cash provided by operating activities is $2,880,000. On the exam, sort every payment to or for owners into financing before you build the operating section.",
+      "text": "1. **Noncash expenses.** Depreciation and share-based compensation both lowered net income without using cash. Employees were paid in shares, so that expense is added back too: $2,400,000 + $350,000 + $280,000 = $3,030,000.\n2. **Receivables and inventories.** Both grew. Grizzly has not collected some of its sales, and it spent cash on goods still on the shelf: $3,030,000 - $190,000 - $120,000 = $2,720,000.\n3. **Accounts payable.** Grizzly has not yet paid some of the year's costs, so cash is higher than income suggests: $2,720,000 + $160,000 = **$2,880,000**.\n4. **Share transactions.** The $500,000 repurchase and the $90,000 paid for withheld shares stay out. Withholding shares from employees is in substance buying them back, so both are financing outflows.\n\nThe most common slip is to treat the $90,000 as an ordinary tax payment and subtract it, which gives $2,790,000. Another is to forget to add back the share-based compensation, which gives $2,600,000.",
       "followups": [
         "What would net cash used in financing be?",
         "What if accounts payable had decreased by $160,000?",
         "Is share-based compensation ever a financing activity?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01093.mcq-explain-choices": 3,
     "MCQ-FAR-01093.mcq-concept": 3,
-    "MCQ-FAR-01093.mcq-steps": 1
+    "MCQ-FAR-01093.mcq-steps": 2
   }
 }

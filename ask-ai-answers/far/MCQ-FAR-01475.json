@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01475.mcq-steps.v1",
+      "id": "MCQ-FAR-01475.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the ledger's balance.** $222,000, which agrees with its activity: $180,000 + $1,200,000 - $8,000 - $1,150,000.\n2. **Correct purchases.** Remove the FOB destination invoice and add the goods received without an invoice: $1,200,000 - $6,000 + $4,000 = $1,198,000.\n3. **Correct returns.** Add the unrecorded debit memo: $8,000 + $3,000 = $11,000.\n4. **Rebuild the rollforward.** $180,000 + $1,198,000 - $11,000 - $1,150,000 = $217,000 of corrected records.\n5. **Subtract shrinkage.** $217,000 - $2,200 = $214,800.\n\nInventory is $214,800. On the exam, sort each finding by the line it changes before doing any arithmetic, and set aside facts like net sales that belong to no line.",
+      "text": "1. **Purchases.** Count the goods Kodiak owned by December 31. Under FOB destination, title passes on arrival, so the $6,000 of goods that came on January 4 comes out. The $4,000 of goods received on December 29 goes in, because a missing invoice does not change who owns them. $1,200,000 - $6,000 + $4,000 = $1,198,000.\n2. **Returns.** The defective goods left in December, so the unrecorded debit memo belongs in Year 2: $8,000 + $3,000 = $11,000.\n3. **Corrected records.** $180,000 + $1,198,000 - $11,000 - $1,150,000 = $217,000.\n4. **Shrinkage.** The records show what should be there, and $2,200 of it is missing: $217,000 - $2,200 = **$214,800**.\n5. **Net sales.** The $1,640,000 stays out. It is measured at selling prices, and the inventory account is kept at cost.\n\nThe most common slip is to stop at the corrected records, $217,000, and report goods that are gone. Another is to leave the FOB destination invoice in purchases, which gives $220,800.",
       "followups": [
         "What journal entry records the $2,200 of shrinkage?",
         "How would a periodic system change this rollforward?",
         "What if the $6,000 goods had shipped FOB shipping point?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01475.mcq-explain-choices": 3,
     "MCQ-FAR-01475.mcq-concept": 3,
-    "MCQ-FAR-01475.mcq-steps": 1
+    "MCQ-FAR-01475.mcq-steps": 2
   }
 }

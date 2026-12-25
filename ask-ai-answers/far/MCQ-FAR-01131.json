@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01131.mcq-steps.v1",
+      "id": "MCQ-FAR-01131.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the original annual depreciation.** ($150,000 - $10,000) ÷ 10 = $14,000.\n2. **Find book value before the overhaul.** Four years have passed: $150,000 - ($14,000 × 4) = $94,000.\n3. **Capitalize the overhaul.** It extends the life: $94,000 + $30,000 = $124,000.\n4. **Compute the new annual depreciation.** ($124,000 - $10,000) ÷ 8 remaining years = $14,250.\n5. **Find the year-end carrying amount.** $124,000 - $14,250 = $109,750.\n6. **Expense the routine servicing.** The $4,000 does not affect the machine's carrying amount.\n\nThe carrying amount is $109,750. On the exam, find book value at the date of the change first, then depreciate it over the remaining life.",
+      "text": "1. **Original depreciation.** ($150,000 - $10,000) ÷ 10 = $14,000 a year.\n2. **Book value before the overhaul.** Four full years have passed: $150,000 - 4 × $14,000 = $94,000.\n3. **Overhaul.** It makes the machine last longer, so it benefits future years and is capitalized: $94,000 + $30,000 = $124,000.\n4. **Year 5 depreciation.** A longer life is a change in estimate, so past depreciation stands and the new book value is spread over the years left: ($124,000 - $10,000) ÷ 8 = $14,250.\n5. **Carrying amount at year-end.** $124,000 - $14,250 = **$109,750**.\n6. **Servicing.** The $4,000 stays out. Routine servicing only keeps the machine running as expected, so it is expensed.\n\nThe most common slip is to drop the $10,000 salvage value in the new computation, which makes depreciation $15,500 and gives $108,500. Another is to keep the old six-year remaining life, which gives $105,000.",
       "followups": [
-        "What is Year 5 depreciation expense on the machine?",
         "What would Year 6 depreciation be?",
+        "What entry records the overhaul?",
         "What if the overhaul also lowered the salvage value?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01131.mcq-explain-choices": 1,
     "MCQ-FAR-01131.mcq-concept": 1,
-    "MCQ-FAR-01131.mcq-steps": 1
+    "MCQ-FAR-01131.mcq-steps": 2
   }
 }

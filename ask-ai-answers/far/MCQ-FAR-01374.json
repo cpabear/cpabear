@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01374.mcq-steps.v1",
+      "id": "MCQ-FAR-01374.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the construction labor.** It created a nonfinancial asset (the addition): recognize at fair value, $120,000.\n2. **Test the alumni callers.** No specialized skills and no asset created: not recognized.\n3. **Contribution revenue from services.** $120,000.\n4. **Decide where the labor's debit goes.** It created the addition, so it is capitalized, not expensed.\n5. **Cost of the addition.** Materials $200,000 + donated labor $120,000 = $320,000.\n\nThe answer is $120,000; $320,000. On the exam, run each service through the two tests separately, then ask whether the debit is an asset or an expense.",
+      "text": "1. **The two tests.** Donated services are recorded at fair value if they create or enhance a nonfinancial asset, or if they need specialized skills, come from people who have them, and would typically be purchased.\n2. **Construction labor.** It created part of a building, so it passes the first test. Contribution revenue is $120,000.\n3. **Alumni callers.** Phoning graduates creates no asset and needs no special skill, so it meets neither test. The 500 hours stay out, even though Polar put a value on them.\n4. **Where the debit goes.** The labor was used up in building the addition, just as the materials were, so it is capitalized rather than expensed.\n5. **Cost of the addition.** $200,000 + $120,000 = $320,000.\n\nPolar reports **$120,000; $320,000**.\n\nThe most common slip is to record the revenue but charge the labor to expense, which leaves the addition at $200,000. Another is to count the callers' $5,000, which gives revenue of $125,000.",
       "followups": [
         "What entry records the addition?",
         "What if a CPA had donated accounting services?",
         "How would the callers' time be described, if at all?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01374.mcq-explain-choices": 1,
     "MCQ-FAR-01374.mcq-concept": 1,
-    "MCQ-FAR-01374.mcq-steps": 1
+    "MCQ-FAR-01374.mcq-steps": 2
   }
 }

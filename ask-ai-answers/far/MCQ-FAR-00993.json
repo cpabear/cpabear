@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00993.mcq-steps.v1",
+      "id": "MCQ-FAR-00993.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with cost of goods sold.** $3,600,000.\n2. **Adjust for inventory to get purchases.** Inventory increased, so Bear bought more than it sold: $3,600,000 + $90,000 = $3,690,000.\n3. **Adjust for accounts payable to get payments.** Payables increased, so Bear paid less than it bought: $3,690,000 - $60,000 = $3,630,000.\n4. **Answer.** Bear paid its suppliers $3,630,000.\n\nOn the exam, work the two steps separately rather than netting the changes, so neither sign gets flipped. An increase in inventory adds (more was bought); an increase in payables subtracts (less was paid).",
+      "text": "1. **The route.** Cost of goods sold measures what was sold, but the question asks what was paid. Go from sold to bought using inventory, then from bought to paid using accounts payable.\n2. **Purchases.** Inventory grew, so Bear bought more than it sold. Add the increase: $3,600,000 + $90,000 = $3,690,000.\n3. **Payments.** Payables grew, so Bear did not pay for everything it bought. Subtract the increase: $3,690,000 - $60,000 = **$3,630,000**.\n4. **Why the payables count in full.** All of them are owed to suppliers of merchandise. If some were for rent or advertising, that part would stay out of this computation.\n\nThe most common slip is to reverse both signs, which gives $3,570,000. Asking \"bought more or less?\" and then \"paid more or less?\" keeps them straight. Another is to stop at purchases, $3,690,000, and ignore the bills still unpaid at year-end.",
       "followups": [
         "What if inventory had decreased by $90,000 instead?",
         "Why does the inventory increase reduce operating cash flow?",
-        "What would purchases be if inventory had not changed?"
+        "Where are payments to suppliers shown on the cash flow statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00993.mcq-explain-choices": 1,
     "MCQ-FAR-00993.mcq-concept": 1,
-    "MCQ-FAR-00993.mcq-steps": 1
+    "MCQ-FAR-00993.mcq-steps": 2
   }
 }

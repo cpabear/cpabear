@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01067.mcq-steps.v1",
+      "id": "MCQ-FAR-01067.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sum the bottom row.** $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000.\n2. **Find the total change.** $1,050,000 - $900,000 = $150,000.\n3. **Remove the known increases.** Stock issued and OCI: $150,000 - $90,000 - $10,000 = $50,000.\n4. **Add back the known decreases.** Dividends declared and treasury stock bought: $50,000 + $40,000 + $20,000 = $110,000.\n5. **Ignore the unpaid dividend.** The $10,000 still payable is part of the $40,000 declared and already counted.\n\nNet income is $110,000. On the exam, write the Total column out row by row and solve for the one missing amount.",
+      "text": "1. **Ending equity.** Add the year-end balances. Treasury stock is what Grizzly paid for its own shares, so it is deducted: $60,000 + $540,000 + $470,000 + $25,000 - $45,000 = $1,050,000.\n2. **Change to explain.** $1,050,000 - $900,000 = $150,000. Net income is the only cause of change not given, so remove the others.\n3. **Other increases.** Take out what raised equity without being net income: $150,000 - $90,000 of stock issued - $10,000 of OCI = $50,000.\n4. **Decreases.** Dividends and treasury stock pulled equity down, so net income had to be that much larger: $50,000 + $40,000 + $20,000 = **$110,000**.\n5. **Unpaid dividend.** The $10,000 changes nothing. Equity fell by all $40,000 when the dividends were declared.\n\nThe most common slip is to add back only the $30,000 of dividends paid, which gives $100,000. Another is to leave OCI in, which gives $120,000. Adding treasury stock to equity instead of deducting it gives $200,000.",
       "followups": [
-        "How would I check the retained earnings column here?",
+        "What was Grizzly's retained earnings balance at January 1?",
         "Does dividends payable appear anywhere in the statement?",
         "What if the dividends had been stock dividends?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01067.mcq-explain-choices": 3,
     "MCQ-FAR-01067.mcq-concept": 1,
-    "MCQ-FAR-01067.mcq-steps": 1
+    "MCQ-FAR-01067.mcq-steps": 2
   }
 }

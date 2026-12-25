@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00465.mcq-steps.v1",
+      "id": "MCQ-FAR-00465.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the shares outstanding.** 330,000 issued - 30,000 in treasury = 300,000.\n2. **Compute the dividend.** 300,000 × $1.20 = $360,000.\n3. **Charge retained earnings first.** Its whole $250,000 balance absorbs the first part.\n4. **Charge the excess to APIC.** $360,000 - $250,000 = $110,000, the liquidating dividend.\n5. **Record the liability.** Dividends Payable of $360,000 on December 20, Year 2.\n\nKodiak debits APIC for $110,000.\n\nOn the exam, compute the dividend on shares outstanding before comparing it with retained earnings. Using shares issued inflates both the dividend and the liquidating part.",
+      "text": "1. **Shares that receive the dividend.** Kodiak pays no dividend on shares it holds itself, so use the shares outstanding: 330,000 - 30,000 = 300,000.\n2. **Total dividend.** 300,000 × $1.20 = $360,000.\n3. **Retained earnings first.** A dividend is meant to distribute earnings, so it uses up all $250,000 of retained earnings before anything else.\n4. **The rest.** Once earnings run out, Kodiak is returning what stockholders paid in. That part is a liquidating dividend and is charged to additional paid-in capital: $360,000 - $250,000 = **$110,000**.\n5. **Payment date.** January 15 stays out. The entry is made on December 20, when the board declares the dividend and the liability arises.\n\nThe most common slip is to pay the dividend on all 330,000 issued shares, $396,000, which gives $146,000. Another is to charge the whole dividend to retained earnings and leave a deficit, which gives $0.",
       "followups": [
         "What if retained earnings had been $400,000?",
         "How much does total stockholders' equity fall here?",
         "What entry does Kodiak make on January 15, Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00465.mcq-explain-choices": 1,
     "MCQ-FAR-00465.mcq-concept": 3,
-    "MCQ-FAR-00465.mcq-steps": 1
+    "MCQ-FAR-00465.mcq-steps": 2
   }
 }

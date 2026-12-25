@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01070.mcq-steps.v1",
+      "id": "MCQ-FAR-01070.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Split consolidated net income.** NCI: 30% × $100,000 = $30,000. Bear: $260,000 - $30,000 = $230,000.\n2. **Split Cub's dividends.** To NCI: 30% × $40,000 = $12,000. To Bear: $28,000, eliminated in consolidation.\n3. **Roll forward Bear's equity.** $900,000 + $230,000 - $90,000 = $1,040,000.\n4. **Roll forward NCI.** $150,000 + $30,000 - $12,000 = $168,000.\n5. **Add the two.** $1,040,000 + $168,000 = $1,208,000.\n\nTotal equity is $1,208,000. On the exam, keep the parent and NCI columns separate, and send each dividend only to the column of the shareholders who received it.",
+      "text": "1. **Two groups of owners.** Total equity covers Bear's stockholders and Cub's outside owners, the noncontrolling interest (NCI). Bear owns 70% of Cub, so NCI is 30%.\n2. **Net income.** NCI gets 30% × $100,000 = $30,000. The rest belongs to Bear: $260,000 - $30,000 = $230,000.\n3. **Equity attributable to Bear.** Bear's own dividends reduce it: $900,000 + $230,000 - $90,000 = $1,040,000.\n4. **NCI.** Its owners received 30% of Cub's dividends: 30% × $40,000 = $12,000. The balance is $150,000 + $30,000 - $12,000 = $168,000.\n5. **Total equity.** $1,040,000 + $168,000 = **$1,208,000**.\n6. **Rest of Cub's dividends.** The $28,000 paid to Bear stays out, because the cash never left the group.\n\nThe most common slip is to report only Bear's part, $1,040,000, although NCI is part of consolidated equity. Another is to subtract all $40,000 of Cub's dividends, which gives $1,180,000. Forgetting the $12,000 paid to outside owners gives $1,220,000.",
       "followups": [
         "What would NCI be if Cub paid no dividends?",
         "Does Bear's own net income affect the NCI column?",
-        "How is NCI presented on the consolidated balance sheet?"
+        "What if Cub had reported a net loss?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01070.mcq-explain-choices": 3,
     "MCQ-FAR-01070.mcq-concept": 1,
-    "MCQ-FAR-01070.mcq-steps": 1
+    "MCQ-FAR-01070.mcq-steps": 2
   }
 }

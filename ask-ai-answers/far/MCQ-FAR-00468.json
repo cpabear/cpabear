@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00468.mcq-steps.v1",
+      "id": "MCQ-FAR-00468.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the dividend.** 30% is more than 20% to 25%, so it is large and recorded at par.\n2. **Count the new shares.** 300,000 × 30% = 90,000.\n3. **Measure at par.** 90,000 × $2 = $180,000, debited to retained earnings.\n4. **Find the credits.** The whole $180,000 goes to Common Stock Dividend Distributable. Nothing is left for APIC.\n\nCub credits APIC for $0.\n\nOn the exam, a question that asks for the APIC credit on a stock dividend is usually testing the size rule. A large dividend's answer is $0, however high the market price.",
+      "text": "1. **Size.** The size decides the measure. At 30%, this dividend is above the 20% to 25% line, so it is large. So many new shares will likely push down the market price, much like a split, so the dividend is recorded at par instead of market value.\n2. **New shares.** 300,000 × 30% = 90,000.\n3. **Amount recorded.** 90,000 × $2 par = $180,000, debited to retained earnings.\n4. **The credit.** All $180,000 is par value, so all of it goes to common stock dividend distributable. Nothing is left over for additional paid-in capital: **$0**.\n5. **Other prices.** The $40 market price would matter only for a small stock dividend. The $12 issue price is never used, because no new capital comes in.\n\nThe most common slip is to use the market price, as for a small stock dividend, which gives $3,420,000. Another is to compute $180,000 correctly but credit it to additional paid-in capital.",
       "followups": [
         "What if the dividend were 15% instead?",
         "What is the common stock balance after distribution?",
         "How many shares are outstanding after the dividend?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00468.mcq-explain-choices": 3,
     "MCQ-FAR-00468.mcq-concept": 3,
-    "MCQ-FAR-00468.mcq-steps": 1
+    "MCQ-FAR-00468.mcq-steps": 2
   }
 }

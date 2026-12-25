@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01071.mcq-steps.v1",
+      "id": "MCQ-FAR-01071.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out net income.** $240,000, the retained earnings column's row for the year's earnings.\n2. **Pick out the OCI rows.** Holding gain $18,000, translation loss ($7,000), reclassification ($5,000).\n3. **Total the OCI.** $18,000 - $7,000 - $5,000 = $6,000.\n4. **Add them.** $240,000 + $6,000 = $246,000.\n5. **Set aside the rest.** The prior period adjustment restates the opening balance; the stock issued and the dividends are transactions with owners.\n\nComprehensive income is $246,000. On the exam, label each row of an equity statement as net income, OCI, owner transaction, or restatement before adding anything.",
+      "text": "1. **What counts.** Comprehensive income is every change in equity during the year except those from owners. In this statement, that is the net income row plus the OCI rows.\n2. **OCI.** The holding gain adds, and the translation loss subtracts. The reclassified gain has moved into net income, so it comes out of OCI to avoid counting twice: $18,000 - $7,000 - $5,000 = $6,000.\n3. **Comprehensive income.** $240,000 + $6,000 = **$246,000**.\n4. **Prior period adjustment.** The $12,000 stays out. It corrects income of an earlier year, so it restates the opening balance of retained earnings.\n5. **Stock and dividends.** The $60,000 and the $50,000 stay out, because they are transactions with owners.\n\nThe most common slip is to subtract the prior period adjustment because it sits in the same statement, which gives $234,000. Another is to subtract the dividends, which gives $196,000. Stopping at net income gives $240,000 and leaves out OCI.",
       "followups": [
         "What if the reclassification were for a realized loss?",
         "How would unpaid dividends affect the cash flow statement?",
-        "Does a prior period adjustment ever appear in net income?"
+        "How much did Kodiak's total equity change during Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01071.mcq-explain-choices": 3,
     "MCQ-FAR-01071.mcq-concept": 1,
-    "MCQ-FAR-01071.mcq-steps": 1
+    "MCQ-FAR-01071.mcq-steps": 2
   }
 }

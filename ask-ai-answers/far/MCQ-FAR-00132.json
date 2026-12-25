@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00132.mcq-steps.v1",
+      "id": "MCQ-FAR-00132.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with shares outstanding.** 80,000 issued - 5,000 in treasury = 75,000.\n2. **March 1 issuance.** 75,000 + 15,000 = 90,000 outstanding.\n3. **June 30 stock dividend.** 10% of the shares outstanding: 10% × 90,000 = 9,000 new shares. 90,000 + 9,000 = 99,000.\n4. **September 1 treasury purchase.** 99,000 - 3,000 = 96,000.\n5. **November 1 reissuance.** 96,000 + 2,000 = 98,000.\n6. **Cross-check with issued less treasury.** Issued: 80,000 + 15,000 + 9,000 = 104,000. In treasury: 5,000 + 3,000 - 2,000 = 6,000. 104,000 - 6,000 = 98,000.\n\nKodiak reports 98,000 shares outstanding.\n\nOn the exam, work the transactions in date order, because a stock dividend is based on the shares outstanding on its date.",
+      "text": "1. **Opening shares.** Outstanding shares are those held by investors, so leave out the ones in treasury: 80,000 - 5,000 = 75,000.\n2. **March 1 issue.** 75,000 + 15,000 = 90,000.\n3. **June 30 stock dividend.** Work in date order, because the dividend goes to the shares outstanding that day. Treasury shares receive none: 10% × 90,000 = 9,000 new shares, for 99,000.\n4. **September 1 purchase.** Shares bought back are no longer outstanding: 99,000 - 3,000 = 96,000.\n5. **November 1 reissue.** These shares return to investors: 96,000 + 2,000 = **98,000 shares**.\n6. **Check.** Shares issued are 80,000 + 15,000 + 9,000 = 104,000, and 6,000 are in treasury. 104,000 - 6,000 = 98,000.\n7. **Prices.** The $12, $15, $14, and $16 stay out, because they affect dollars, not the number of shares.\n\nThe most common slip is to give the stock dividend to all 95,000 issued shares, which gives 98,500. Another is to leave the stock dividend out because it does not change total equity, which gives 89,000.",
       "followups": [
         "What if the stock dividend came before the March issuance?",
         "How would a two-for-one split in December change the count?",
         "What if Kodiak had retired the 3,000 shares instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00132.mcq-explain-choices": 1,
     "MCQ-FAR-00132.mcq-concept": 3,
-    "MCQ-FAR-00132.mcq-steps": 1
+    "MCQ-FAR-00132.mcq-steps": 2
   }
 }

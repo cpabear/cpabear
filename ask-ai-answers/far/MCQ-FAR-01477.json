@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01477.mcq-steps.v1",
+      "id": "MCQ-FAR-01477.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute net purchases.** $600,000 + $15,000 freight-in - $9,000 returns - $6,000 discounts = $600,000. Leave freight-out aside.\n2. **Compute goods available for sale.** $75,000 + $600,000 = $675,000.\n3. **Estimate cost of goods sold.** The cost ratio is 100% - 30% = 70%: $840,000 × 70% = $588,000.\n4. **Estimate ending inventory.** $675,000 - $588,000 = $87,000.\n5. **Compare with the count.** $87,000 - $80,000 = $7,000.\n\nThe gross profit method suggests $7,000 of shrinkage. On the exam, convert the gross profit rate to a cost ratio before multiplying, and list each purchase account with its sign before adding.",
+      "text": "1. **Net purchases.** Take what the goods really cost Panda. Freight-in adds to it, and returns and discounts reduce it: $600,000 + $15,000 - $9,000 - $6,000 = $600,000. The $11,000 of freight-out stays out, because delivering goods to customers is a selling expense.\n2. **Goods available for sale.** $75,000 + $600,000 = $675,000.\n3. **Estimated cost of goods sold.** If gross profit is 30% of sales, cost is the other 70%: $840,000 × 70% = $588,000.\n4. **Inventory that should be there.** $675,000 - $588,000 = $87,000. A periodic system keeps no running record, so this estimate takes its place.\n5. **Suggested shrinkage.** $87,000 - $80,000 counted = **$7,000**.\n\nThe most common slip is to count freight-out as a cost of the goods, which gives $18,000. Leaving out the returns gives $16,000, and leaving out the discounts gives $13,000. Each of these makes the goods available, and so the shortage, look larger than it is.",
       "followups": [
         "Is the $7,000 recorded in a separate entry?",
         "Should Panda adjust its statements to the estimate?",
         "How would an unrecorded purchase return change the estimate?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01477.mcq-explain-choices": 3,
     "MCQ-FAR-01477.mcq-concept": 3,
-    "MCQ-FAR-01477.mcq-steps": 1
+    "MCQ-FAR-01477.mcq-steps": 2
   }
 }

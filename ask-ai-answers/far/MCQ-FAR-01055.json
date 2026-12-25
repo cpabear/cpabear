@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01055.mcq-steps.v1",
+      "id": "MCQ-FAR-01055.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the distributions received.** $20,000 + $50,000 + $45,000 = $115,000.\n2. **Subtract earlier returns of investment.** $115,000 - $10,000 classified as investing in Year 2 = $105,000.\n3. **Total the equity in earnings.** $50,000 + $10,000 + $30,000 = $90,000.\n4. **Find the excess.** $105,000 - $90,000 = $15,000. This part of the Year 3 distribution is a return of investment, reported in investing.\n5. **The rest is operating.** $45,000 - $15,000 = $30,000.\n\nOperating $30,000; investing $15,000. Exam habit: under the cumulative earnings approach, always work from cumulative totals since the investment was acquired, and take out amounts already classified as investing.",
+      "text": "1. **The test.** A distribution is operating as long as it comes out of earnings Kodiak has recognized since it bought the investment. Anything beyond that gives Kodiak part of its own investment back, which is investing.\n2. **Cumulative distributions.** $20,000 + $50,000 + $45,000 = $115,000.\n3. **Earlier return of investment.** $10,000 of the Year 2 distribution was already reported as investing. Take it out, or it would count twice: $115,000 - $10,000 = $105,000.\n4. **Cumulative earnings.** $50,000 + $10,000 + $30,000 = $90,000.\n5. **Split.** The excess, $105,000 - $90,000 = $15,000, is investing. The rest, $45,000 - $15,000 = $30,000, is operating.\n6. **Cub's net income.** The $120,000 stays out, because Kodiak's 25% of it is the $30,000 already in the table.\n\nKodiak reports **$30,000; $15,000**.\n\nThe most common slip is to skip step 3, which gives $20,000; $25,000. Another is to call the whole distribution investing because it is larger than the Year 3 earnings, which gives $0; $45,000.",
       "followups": [
         "How would the answer change if Year 3 earnings were $40,000?",
-        "Does Cub's $120,000 of net income matter here?",
+        "How does the nature of the distribution approach differ?",
         "How does this distribution affect the indirect method adjustment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01055.mcq-explain-choices": 3,
     "MCQ-FAR-01055.mcq-concept": 3,
-    "MCQ-FAR-01055.mcq-steps": 1
+    "MCQ-FAR-01055.mcq-steps": 2
   }
 }

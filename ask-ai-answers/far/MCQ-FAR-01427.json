@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01427.mcq-steps.v1",
+      "id": "MCQ-FAR-01427.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Basic numerator.** $1,160,000 - $10,000 first-quarter dividend = $1,150,000.\n2. **Basic denominator.** 200,000 + 30,000 × 9/12 = 200,000 + 22,500 = 222,500. Basic EPS: $1,150,000 ÷ 222,500 = $5.17.\n3. **Diluted numerator.** Add back the $10,000 dividend, with no tax effect: $1,160,000.\n4. **Diluted denominator.** Add the conversion shares for the three months before April 1: 30,000 × 3/12 = 7,500. Total: 222,500 + 7,500 = 230,000.\n5. **Test for dilution.** $10,000 ÷ 7,500 = $1.33, below $5.17, so include it.\n6. **Diluted EPS.** $1,160,000 ÷ 230,000 = $5.04.\n\nDiluted EPS is $5.04. On the exam, check that the conversion shares add up to a full year across basic and diluted: 22,500 + 7,500 = 30,000.",
+      "text": "1. **Basic EPS.** The preferred dividend comes off income, and the new shares count from April 1. Income: $1,160,000 - $10,000 = $1,150,000. Shares: 200,000 + 30,000 × 9/12 = 222,500. Basic EPS is $1,150,000 ÷ 222,500 = $5.17.\n2. **The assumption behind diluted EPS.** It treats the preferred stock as converted on January 1, so only the three months before the real conversion are still to be adjusted.\n3. **Numerator.** With an earlier conversion, there would have been no first-quarter dividend, so add back the $10,000, for $1,160,000. The 25% tax rate stays out, because preferred dividends are not deductible.\n4. **Denominator.** Add the shares for the missing three months: 30,000 × 3/12 = 7,500, and 222,500 + 7,500 = 230,000.\n5. **Dilution test.** $10,000 ÷ 7,500 = $1.33, which is below $5.17, so the preferred stock is dilutive.\n6. **Diluted EPS.** $1,160,000 ÷ 230,000 = **$5.04**.\n\nThe most common slip is to add all 30,000 shares to the 222,500, which counts nine months twice and gives $4.59. Another is to leave the dividend subtracted, which gives $5.00.",
       "followups": [
         "What if Panda had paid no first-quarter dividend?",
         "How would bonds converted on April 1 change the numerator?",
         "How many shares would diluted EPS add for an October conversion?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01427.mcq-explain-choices": 3,
     "MCQ-FAR-01427.mcq-concept": 3,
-    "MCQ-FAR-01427.mcq-steps": 1
+    "MCQ-FAR-01427.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01130.mcq-steps.v1",
+      "id": "MCQ-FAR-01130.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the present value of the note.** $200,000 × 0.841680 = $168,336. This is the equipment's cost and the note's starting carrying amount.\n2. **Compute Year 1 interest.** $168,336 × 9% = $15,150.\n3. **Roll the carrying amount forward.** $168,336 + $15,150 = $183,486 at January 1, Year 2.\n4. **Compute Year 2 interest.** $183,486 × 9% = $16,514 (rounded).\n5. **Check the result.** $183,486 + $16,514 = $200,000, the face amount due December 31, Year 2.\n\nYear 2 interest expense is $16,514. On the exam, check that the final year's interest brings the note exactly to its face amount.",
+      "text": "1. **Starting amount of the note.** Polar waits two years for its money, so part of the $200,000 is interest even though none is stated. With no cash price to go by, measure the note at present value: $200,000 × 0.841680 = $168,336.\n2. **Year 1 interest.** The effective interest method applies the market rate to the carrying amount at the start of the year: $168,336 × 9% = $15,150.\n3. **Carrying amount at January 1, Year 2.** Bear paid nothing in Year 1, so the interest is added to what it owes: $168,336 + $15,150 = $183,486.\n4. **Year 2 interest.** $183,486 × 9% = **$16,514** (rounded).\n5. **Check.** $183,486 + $16,514 = $200,000, the amount due at the end of Year 2.\n6. **Useful life.** The 10 years stay out, because depreciation is a separate expense on the equipment.\n\nThe most common slip is to stop at Year 1 interest, $15,150. Another is to apply 9% to the $200,000 face amount, which gives $18,000.",
       "followups": [
         "How much of the discount remains at December 31, Year 1?",
         "What if the note were due in three years?",
-        "Why isn't interest computed on the face amount?"
+        "What is Year 1 depreciation on the equipment?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01130.mcq-explain-choices": 3,
     "MCQ-FAR-01130.mcq-concept": 3,
-    "MCQ-FAR-01130.mcq-steps": 1
+    "MCQ-FAR-01130.mcq-steps": 2
   }
 }

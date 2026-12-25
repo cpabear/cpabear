@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01466.mcq-steps.v1",
+      "id": "MCQ-FAR-01466.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the listed outstanding checks.** $14,600.\n2. **Remove the certified check.** The bank deducted it when it certified it: $14,600 - $2,500 = $12,100.\n3. **Remove the voided check.** It will never be paid: $12,100 - $700 = $11,400.\n4. **Compute the adjusted balance per bank.** $58,000 + $3,900 - $11,400 = $50,500.\n5. **Check the book side.** The void adds $700 back to the books (debit cash, credit wages payable), so they reach the same figure.\n\nCash is $50,500. On the exam, test every check on the list: has the bank already taken it, or will it never take it?",
+      "text": "1. **What outstanding means.** A check belongs on the list only if the books have deducted it, the bank has not, and the bank still will. Test the two unusual checks against that.\n2. **Certified check.** The bank deducted the $2,500 when it certified the check, so its balance already reflects it: $14,600 - $2,500 = $12,100.\n3. **Voided check.** The bank will never pay the $700, so it comes off too: $12,100 - $700 = $11,400.\n4. **Cash.** Adjust the bank's balance for what it has not yet recorded: $58,000 + $3,900 - $11,400 = **$50,500**.\n5. **Books.** Voiding the check adds $700 back to cash per books, but Panda still owes the wages, so it also records a $700 liability.\n\nThe most common slip is to leave the certified check on the list because the supplier has not cashed it, which gives $48,000. Leaving the voided check on the list gives $49,800.",
       "followups": [
         "How would the answer change without the void?",
         "What entry settles the reinstated wages payable?",
-        "How does the void affect the book side of the reconciliation?"
+        "When may a company void a stale check?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01466.mcq-explain-choices": 1,
     "MCQ-FAR-01466.mcq-concept": 3,
-    "MCQ-FAR-01466.mcq-steps": 1
+    "MCQ-FAR-01466.mcq-steps": 2
   }
 }

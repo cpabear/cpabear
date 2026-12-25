@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00457.mcq-steps.v1",
+      "id": "MCQ-FAR-00457.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the preferred stock's carrying amount.** Par: 2,000 × $100 = $200,000. APIC: 2,000 × ($110 - $100) = $20,000. Total: $220,000.\n2. **Count the common shares issued.** 2,000 × 5 = 10,000 shares.\n3. **Compute the common stock's par.** 10,000 × $10 = $100,000.\n4. **Credit the rest to APIC (Common).** $220,000 - $100,000 = $120,000.\n5. **Ignore the market price.** The book value method does not use the $30 price, and no gain or loss arises.\n\nThe answer is $120,000.\n\nOn the exam, a market price in a conversion question is almost always a distractor. Start from the preferred stock's original issue price, not today's stock price.",
+      "text": "1. **The method.** A conversion swaps one kind of equity for another, and no new money comes in. So the book value method moves the preferred stock's carrying amount to the common stock, with no gain or loss.\n2. **Carrying amount of the preferred.** Use everything recorded when it was issued, par and APIC together: 2,000 × $110 = $220,000.\n3. **Common shares issued.** 2,000 × 5 = 10,000 shares.\n4. **Common stock account.** It is credited for par only: 10,000 × $10 = $100,000.\n5. **APIC on common stock.** The rest goes here: $220,000 - $100,000 = **$120,000**.\n6. **Market price.** The $30 stays out, because the book value method does not measure the new shares at market.\n\nThe most common slip is to record the common shares at their $300,000 market value, which gives $200,000 of APIC. Another is to move only the preferred stock's $200,000 par and leave its $20,000 of APIC behind, which gives $100,000.",
       "followups": [
         "What journal entry records this conversion?",
         "What if the preferred had been issued at par?",
         "How does conversion affect the number of common shares outstanding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00457.mcq-explain-choices": 1,
     "MCQ-FAR-00457.mcq-concept": 4,
-    "MCQ-FAR-00457.mcq-steps": 1
+    "MCQ-FAR-00457.mcq-steps": 2
   }
 }

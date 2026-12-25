@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01231.mcq-steps.v1",
+      "id": "MCQ-FAR-01231.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick out capital stock.** Add the par value of every class issued: $200,000 preferred + $300,000 common = $500,000.\n2. **Add additional paid-in capital.** $500,000 + $1,100,000 = $1,600,000.\n3. **Set aside everything else.** Retained earnings ($750,000) is earned capital, AOCI ($60,000) is other comprehensive income, and treasury stock ($90,000) is deducted from total equity. None is contributed capital.\n4. **Check against total equity if asked.** $1,600,000 + $750,000 + $60,000 - $90,000 = $2,320,000.\n\nContributed capital is $1,600,000. On the exam, read which subtotal the question asks for, contributed capital or total equity, before adding anything.",
+      "text": "1. **What contributed capital means.** It is what owners have paid in to the company, as opposed to what the company has earned since.\n2. **Capital stock.** Include the par value of every class, because preferred stockholders are owners too: $200,000 + $300,000 = $500,000.\n3. **Additional paid-in capital.** This is what owners paid above par: $500,000 + $1,100,000 = **$1,600,000**.\n4. **Retained earnings and AOCI.** The $750,000 and the $60,000 stay out. They come from the company's own results, not from its owners.\n5. **Treasury stock.** The $90,000 stays out as well. At cost, it is one deduction at the end of the equity section, so it reduces total equity but not this subtotal.\n\nThe most common slip is to deduct the treasury stock here, which gives $1,510,000. Another is to leave out the preferred stock, which gives $1,400,000. Stopping at par value gives only $500,000.",
       "followups": [
-        "What would total equity be if AOCI had a debit balance?",
+        "What is Polar's total stockholders' equity?",
         "Does a stock dividend change total contributed capital?",
         "How is treasury stock shown on the balance sheet?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01231.mcq-explain-choices": 3,
     "MCQ-FAR-01231.mcq-concept": 1,
-    "MCQ-FAR-01231.mcq-steps": 1
+    "MCQ-FAR-01231.mcq-steps": 2
   }
 }

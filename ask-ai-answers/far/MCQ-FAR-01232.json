@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01232.mcq-steps.v1",
+      "id": "MCQ-FAR-01232.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Choose the method.** Only the common stock has a market price, so use the incremental method.\n2. **Value the class with the known price.** Common stock: 8,000 × $42 = $336,000.\n3. **Give the other class the remainder.** Preferred stock: $500,000 - $336,000 = $164,000.\n4. **Split the preferred amount into par and APIC.** Par: 2,000 × $50 = $100,000. APIC: $164,000 - $100,000 = $64,000.\n\nAPIC on preferred stock is $64,000. On the exam, check first which classes have a fair value: both means proportional, one means incremental.",
+      "text": "1. **The method.** One price has to be split between two classes. Only the common stock has a known fair value, so Polar cannot use proportions. Under the incremental method, the class with a known value gets that value, and the other class gets the remainder.\n2. **Common stock.** 8,000 × $42 = $336,000.\n3. **Preferred stock.** $500,000 - $336,000 = $164,000.\n4. **Par of the preferred.** The preferred stock account takes only par: 2,000 × $50 = $100,000.\n5. **APIC on the preferred.** The rest of the preferred stock's amount goes here: $164,000 - $100,000 = **$64,000**.\n6. **Dividend rate.** The 6% stays out, because it is not used to split the price.\n\nThe most common slip is to stop at the preferred stock's $164,000 and forget to take out par. Another is to assume that a class with no market price is worth its par. That gives the common stock the other $400,000 and leaves APIC on the preferred at $0.",
       "followups": [
         "What is the credit to APIC on the common stock?",
-        "Would the preferred dividend rate ever affect the allocation?",
-        "How would the entry change under the proportional method?"
+        "What if the preferred stock also had a market price?",
+        "What if the single price had been $450,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01232.mcq-explain-choices": 3,
     "MCQ-FAR-01232.mcq-concept": 1,
-    "MCQ-FAR-01232.mcq-steps": 1
+    "MCQ-FAR-01232.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01485.mcq-steps.v1",
+      "id": "MCQ-FAR-01485.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the additions line.** $620,000.\n2. **Remove noncash acquisitions.** The warehouse was paid for in stock: $620,000 - $150,000 = $470,000 bought on account.\n3. **Find the change in payables for PP&E.** $35,000 - $60,000 = a $25,000 decrease.\n4. **Adjust for it.** A decrease means Polar paid more than it bought, so add it: $470,000 + $25,000 = $495,000.\n5. **Leave out depreciation.** The $84,000 uses no cash.\n\nThe answer is $495,000. Exam habit: write the formula once, additions less noncash acquisitions plus beginning payables less ending payables, and check the sign of the payables change before you add or subtract.",
+      "text": "1. **Additions bought on account.** The statement of cash flows shows only cash, and the warehouse was paid for in stock, so take it out: $620,000 - $150,000 = $470,000.\n2. **Change in the amount owed.** The balance owed to the dealers fell by $60,000 - $35,000 = $25,000.\n3. **Cash paid.** When a payable falls, the company has paid for everything it bought and also for some of last year's purchases. Add the decrease: $470,000 + $25,000 = **$495,000**.\n4. **Check.** Polar owed $60,000 and bought $470,000 more, $530,000 in all. It still owes $35,000, so it paid $530,000 - $35,000 = $495,000.\n5. **Depreciation.** The $84,000 stays out, because it uses no cash.\n\nThe most common slip is to subtract the decrease in payables, which gives $445,000. Another is to leave the warehouse in, which gives $645,000 and reports a cash payment that never took place.",
       "followups": [
         "What if Polar owed the dealers $80,000 at year-end?",
         "Is depreciation added back in operating activities?",
         "How would a note to the seller change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01485.mcq-explain-choices": 3,
     "MCQ-FAR-01485.mcq-concept": 1,
-    "MCQ-FAR-01485.mcq-steps": 1
+    "MCQ-FAR-01485.mcq-steps": 2
   }
 }

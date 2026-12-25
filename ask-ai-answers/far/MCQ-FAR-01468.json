@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-01468.mcq-steps.v1",
+      "id": "MCQ-FAR-01468.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start from the agreed beginning balance.** $180,000.\n2. **Add the increases.** Credit sales: $180,000 + $700,000 = $880,000. Recovery reinstated: $880,000 + $1,500 = $881,500.\n3. **Subtract the decreases from their sources.** Collections on account only: $881,500 - $640,000 = $241,500. Credit memos: $241,500 - $12,000 = $229,500. Write-offs: $229,500 - $5,000 = $224,500.\n4. **Compare with the ledger.** $230,500 - $224,500 = $6,000.\n5. **Explain the staff's figure.** $640,000 - $632,500 = $7,500, which is the $6,000 unsupported plus the $1,500 recovery left out.\n\nThe ledger exceeds the supported balance by $6,000. On the exam, split the cash receipts journal before you subtract anything.",
+      "text": "1. **The approach.** Build the balance from the source documents, not from the staff's rollforward. Their $632,500 of collections was chosen to reach the ledger balance, so it hides any error.\n2. **Increases.** Credit sales add $700,000. The recovery adds $1,500, because reinstating the account debited receivables before the collection came off: $180,000 + $700,000 + $1,500 = $881,500.\n3. **Decreases.** Only collections on account reduce trade receivables. The $35,000 of cash sales and the $15,000 loan never passed through the account. $640,000 + $12,000 + $5,000 = $657,000.\n4. **Supported balance.** $881,500 - $657,000 = $224,500.\n5. **Difference.** $230,500 - $224,500 = **$6,000**.\n6. **Check.** The staff's collections are $640,000 - $632,500 = $7,500 too low. That is the $6,000 plus the $1,500 recovery they left out.\n\nThe most common slip is to leave out the recovery, which gives $7,500. Another is to subtract the whole $690,000 cash receipts journal, which gives $56,000.",
       "followups": [
         "What if the recovery had not been reinstated first?",
         "How would an unposted credit memo show up?",
         "Should Panda adjust the ledger by $6,000 right away?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01468.mcq-explain-choices": 3,
     "MCQ-FAR-01468.mcq-concept": 3,
-    "MCQ-FAR-01468.mcq-steps": 1
+    "MCQ-FAR-01468.mcq-steps": 2
   }
 }

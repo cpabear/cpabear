@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01068.mcq-steps.v1",
+      "id": "MCQ-FAR-01068.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the Year 1 misstatement before tax.** Expense recorded, $60,000, less the depreciation that belonged in Year 1, $12,000 = $48,000 understatement of income.\n2. **Take it net of tax.** $48,000 × (1 - 25%) = $36,000.\n3. **Restate beginning retained earnings.** $640,000 + $36,000 = $676,000.\n4. **Add net income.** $676,000 + $210,000 = $886,000.\n5. **Subtract all dividends declared.** $886,000 - $30,000 - $70,000 = $786,000. The $20,000 still unpaid does not matter.\n6. **Leave out OCI.** The $15,000 goes to AOCI.\n\nRetained earnings is $786,000. On the exam, set up the reconciliation (as previously reported, adjustment, as restated) before adding the year's activity.",
+      "text": "1. **Error before tax.** Polar expensed $60,000 in Year 1, when only $12,000 of depreciation belonged there. Year 1 income was too low by $60,000 - $12,000 = $48,000.\n2. **Error after tax.** Higher income would have brought more tax, so only the rest reaches retained earnings: $48,000 × (1 - 25%) = $36,000.\n3. **Restated beginning balance.** The error belongs to Year 1, so it corrects the opening balance instead of Year 2 income: $640,000 + $36,000 = $676,000.\n4. **Net income.** $676,000 + $210,000 = $886,000.\n5. **Dividends declared.** Declaring a dividend reduces retained earnings even before it is paid, so take off both in full: $886,000 - $30,000 - $70,000 = **$786,000**.\n6. **OCI.** The $15,000 stays out, because it goes to AOCI.\n\nThe most common slip is to leave the correction before tax, which gives $798,000. Another is to forget the $12,000 of depreciation, which gives $795,000. Subtracting only the common dividends already paid gives $806,000.",
       "followups": [
         "Would a large stock dividend change this answer?",
         "What if Polar presented Year 1 comparatively?",
-        "Where does the $15,000 of OCI appear in the statement?"
+        "What entry corrects the machine error in Year 2?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01068.mcq-explain-choices": 3,
     "MCQ-FAR-01068.mcq-concept": 1,
-    "MCQ-FAR-01068.mcq-steps": 1
+    "MCQ-FAR-01068.mcq-steps": 2
   }
 }

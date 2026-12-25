@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-FAR-00947.mcq-steps.v1",
+      "id": "MCQ-FAR-00947.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Solve the cost rollforward for the disposal.** $480,000 + $90,000 + $30,000 - disposal = $530,000, so the machine cost $600,000 - $530,000 = $70,000.\n2. **Solve the accumulated depreciation rollforward.** $210,000 + $48,000 - disposal = $236,000, so the machine carried $258,000 - $236,000 = $22,000.\n3. **Find book value.** $70,000 - $22,000 = $48,000.\n4. **Compare with the proceeds.** $41,000 - $48,000 = a $7,000 loss.\n\nThe entry that recorded the sale:\n\n```journal\nDr. Cash[a] 41,000\nDr. Accumulated depreciation[ca] 22,000\nDr. Loss on sale of equipment[lo] 7,000\nCr. Equipment[a] 70,000\n```\n\nOn the exam, list every increase in each account before solving. A transfer from construction in progress is easy to miss, and it changes the cost removed.",
+      "text": "1. **Cost of the machine.** List everything that raised the cost account, including the project moved in from construction in progress, and see what is missing at year-end: $480,000 + $90,000 + $30,000 - $530,000 = $70,000.\n2. **Its accumulated depreciation.** The same method shows what left with the machine: $210,000 + $48,000 - $236,000 = $22,000.\n3. **Book value.** $70,000 - $22,000 = $48,000.\n4. **Loss.** Grizzly gave up $48,000 of book value for $41,000 of cash: $48,000 - $41,000 = **$7,000**.\n5. **Entry.** The cost and the accumulated depreciation both leave the books:\n\n```journal\nDr. Cash[a] 41,000\nDr. Accumulated depreciation[ca] 22,000\nDr. Loss on sale of equipment[lo] 7,000\nCr. Equipment[a] 70,000\n```\n\nThe most common slip is to miss the $30,000 transfer. The machine's cost then comes out at $40,000, the sale seems to produce a gain, and the answer is $0. Another is to take the $26,000 increase in accumulated depreciation as the amount removed, which gives $3,000.",
       "followups": [
         "What if depreciation had been $40,000 instead?",
         "How would a gain change the entry?",
         "Where does the $41,000 go on the cash flow statement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00947.mcq-explain-choices": 1,
     "MCQ-FAR-00947.mcq-concept": 3,
-    "MCQ-FAR-00947.mcq-steps": 1
+    "MCQ-FAR-00947.mcq-steps": 2
   }
 }

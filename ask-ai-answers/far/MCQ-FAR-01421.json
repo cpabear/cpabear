@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01421.mcq-steps.v1",
+      "id": "MCQ-FAR-01421.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List the preferred dividends.** Cumulative: 10,000 × $100 × 5% = $50,000 a year. Noncumulative: 5,000 × $100 × 6% = $30,000 a year.\n2. **Cumulative stock.** Subtract the current year's $50,000. The other $50,000 paid in December is Year 1's arrearage, already counted in Year 1, so skip it.\n3. **Noncumulative stock.** Declared in Year 2, so subtract $30,000.\n4. **Income available to common shareholders.** $700,000 - $50,000 - $30,000 = $620,000.\n5. **Divide by the weighted average shares.** $620,000 ÷ 125,000 = $4.96.\n\nBasic EPS is $4.96. On the exam, ignore the amount actually paid and ask of each preferred issue what dividend belongs to this year.",
+      "text": "1. **The question to ask.** Basic EPS shows what common shareholders earned this year, so subtract the preferred dividends that belong to Year 2, not whatever was paid in Year 2.\n2. **Cumulative stock.** Its dividend builds up every year whether or not it is declared, so Year 2 bears one year's $50,000. The other $50,000 paid in December belongs to Year 1 and already reduced that year's EPS.\n3. **Noncumulative stock.** A missed dividend here is lost for good, so it counts only when declared. The board declared $30,000 in Year 2, so subtract it.\n4. **Income available to common shareholders.** $700,000 - $50,000 - $30,000 = $620,000.\n5. **Basic EPS.** $620,000 ÷ 125,000 = **$4.96**.\n\nThe most common slip is to subtract all $130,000 of dividends paid in Year 2, which gives $4.56 and counts the Year 1 dividend twice. Leaving out the noncumulative dividend gives $5.20.",
       "followups": [
         "What if no dividends had been declared in Year 2?",
         "How would a net loss change the preferred dividend adjustment?",
         "How would a stock split change this computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01421.mcq-explain-choices": 3,
     "MCQ-FAR-01421.mcq-concept": 1,
-    "MCQ-FAR-01421.mcq-steps": 1
+    "MCQ-FAR-01421.mcq-steps": 2
   }
 }

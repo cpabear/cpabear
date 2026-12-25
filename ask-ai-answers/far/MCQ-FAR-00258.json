@@ -27,21 +27,21 @@
       "written": "2026-12-10"
     },
     {
-      "id": "MCQ-FAR-00258.mcq-steps.v1",
+      "id": "MCQ-FAR-00258.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Split the cost into components.** Airframe $7,000,000; engines $3,000,000.\n2. **Depreciate the airframe.** ($7,000,000 - $1,000,000) / 20 = $300,000.\n3. **Depreciate the engines.** ($3,000,000 - $0) / 5 = $600,000.\n4. **Add.** $300,000 + $600,000 = $900,000.\n\nThe answer is $900,000. As a check, the engines are fully depreciated after five years ($600,000 × 5 = $3,000,000), and the airframe reaches its $1,000,000 salvage value after 20 years ($300,000 × 20 = $6,000,000). A single life for the whole aircraft would get one of those two wrong.\n\nKeep each component's salvage value with that component. The $1,000,000 belongs to the airframe alone, so it reduces only the airframe's base.",
+      "text": "1. **Why split the cost.** The engines wear out long before the airframe. Component depreciation gives each significant part its own cost, life, and salvage value, so that each is charged to the years it serves.\n2. **Airframe.** Grizzly expects to recover $1,000,000 at the end, so that part is not depreciated: ($7,000,000 - $1,000,000) ÷ 20 = $300,000.\n3. **Engines.** They have no salvage value, so their whole cost is spread over five years: $3,000,000 ÷ 5 = $600,000.\n4. **Total for Year 2.** Grizzly bought the aircraft on January 1, so Year 2 is a full year for both parts: $300,000 + $600,000 = **$900,000**.\n\nThe most common slip is to put the whole aircraft on the airframe's 20-year life, which gives $450,000 and spreads the engines' cost over years when they will be gone. Another is to forget the airframe's salvage value. That makes its depreciation $350,000 and the total $950,000.",
       "followups": [
         "What if the engines lasted four years instead?",
         "What is accumulated depreciation after Year 3?",
-        "Would SYD change the engines' Year 2 charge?"
+        "What happens when Grizzly replaces the engines after five years?"
       ],
       "model": "claude-code",
-      "written": "2026-12-10"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-00258.mcq-explain-choices": 1,
     "MCQ-FAR-00258.mcq-concept": 1,
-    "MCQ-FAR-00258.mcq-steps": 1
+    "MCQ-FAR-00258.mcq-steps": 2
   }
 }

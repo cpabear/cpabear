@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01095.mcq-steps.v1",
+      "id": "MCQ-FAR-01095.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set up the allowance roll-forward.** Beginning - write-offs + recoveries + provision = ending.\n2. **Start with the beginning balance.** $2,400,000.\n3. **Take out the write-offs.** $2,400,000 - $900,000 = $1,500,000.\n4. **Add back the recoveries.** $1,500,000 + $100,000 = $1,600,000.\n5. **Compare with the target.** The ending allowance must equal expected losses, $2,600,000.\n6. **Solve for the provision.** $2,600,000 - $1,600,000 = $1,000,000.\n\nThe provision for credit losses is $1,000,000. On the exam, the total loans of $160,000,000 do not enter the computation; work the allowance's T-account and let the provision be the plug.",
+      "text": "1. **How the provision works.** It is the expense that brings the allowance to the losses the bank expects. So find where the allowance stands before the provision, then see how far it is from the target.\n2. **Write-offs.** Removing bad loans uses up part of the allowance: $2,400,000 - $900,000 = $1,500,000.\n3. **Recoveries.** Loans collected after they were written off restore it: $1,500,000 + $100,000 = $1,600,000.\n4. **Provision.** The ending allowance must equal the expected losses of $2,600,000: $2,600,000 - $1,600,000 = **$1,000,000**.\n5. **Total loans.** The $160,000,000 stays out, because the expected losses are already given.\n\nThe most common slip is to take the change in the allowance, $2,600,000 - $2,400,000 = $200,000, which forgets that write-offs used it up during the year. Another is to expense the $900,000 of write-offs, as the direct write-off method would. The provision covers expected losses, not loans already removed.",
       "followups": [
         "What if Kodiak expected only $1,500,000 of losses?",
         "How would the allowance appear on the balance sheet?",
-        "Why doesn't the bank expense write-offs directly?"
+        "What entries record the write-offs and the recoveries?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01095.mcq-explain-choices": 1,
     "MCQ-FAR-01095.mcq-concept": 1,
-    "MCQ-FAR-01095.mcq-steps": 1
+    "MCQ-FAR-01095.mcq-steps": 2
   }
 }
