@@ -1,0 +1,121 @@
+/* The exam view's settings, over the whole window. The page behind is dimmed
+   only a little, so that a new layout shows as it is picked. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--ifm-z-index-fixed) + 20);
+  background: rgb(17 24 39 / 0.18);
+  transition: opacity 0.15s;
+}
+
+.dialog {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  z-index: calc(var(--ifm-z-index-fixed) + 21);
+  box-sizing: border-box;
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 1rem 1.5rem 1.5rem;
+  overflow-y: auto;
+  border-radius: 0.75rem;
+  background: var(--cpab-page-background);
+  box-shadow:
+    0 0 0 1px rgb(17 24 39 / 0.06),
+    0 12px 32px rgb(17 24 39 / 0.18);
+  color: var(--ifm-font-color-base);
+  font-family: var(--ifm-font-family-base);
+  outline: none;
+  transform: translate(-50%, -50%);
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+.backdrop[data-starting-style],
+.backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.dialog[data-starting-style],
+.dialog[data-ending-style] {
+  opacity: 0;
+  transform: translate(-50%, -50%) scale(0.98);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+.close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.125rem;
+  height: 2.125rem;
+  margin: 0 -0.5rem 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.close svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+
+@media (hover: hover) {
+  .close:hover {
+    background: var(--ifm-color-emphasis-200);
+  }
+}
+
+.close:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.setting {
+  /* What the pictures' captions take (Practice/pages.module.css). */
+  --pick-quiet: var(--ifm-color-emphasis-700);
+
+  padding-top: 0.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.label {
+  margin: 0 0 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: inherit;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.hint {
+  margin: 1.25rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .backdrop,
+  .dialog {
+    transition: none;
+  }
+}

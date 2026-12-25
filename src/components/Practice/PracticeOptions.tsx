@@ -2,7 +2,6 @@ import React, { useEffect, useId, useRef, type ReactNode } from "react";
 import {
   Blend,
   BookOpen,
-  Check,
   CircleAlert,
   ClipboardList,
   ListChecks,
@@ -15,6 +14,7 @@ import clsx from "clsx";
 import { number } from "@site/src/components/ChapterPicker/picks";
 import InfoTip from "@site/src/components/InfoTip";
 import Switch from "@site/src/components/Switch";
+import PictureChoice, { type Picture } from "./PictureChoice";
 import { BookThumbnail, ExamThumbnail, TestThumbnail } from "./thumbnails";
 import { checkCount, LENGTHS, type PracticeKind, type PracticeLength } from "./session";
 import {
@@ -36,9 +36,7 @@ import {
 } from "./settings";
 import styles from "./pages.module.css";
 
-type View = { id: PracticeView; name: string; about: string; Thumbnail: () => ReactNode };
-
-const STUDY_VIEW: View = {
+const STUDY_VIEW: Picture<PracticeView> = {
   id: "book",
   name: "Study view",
   about: "Every question on one page to scroll",
@@ -46,7 +44,7 @@ const STUDY_VIEW: View = {
 };
 
 /** The views to pick from. The exam view shows the look the reader has. */
-const VIEWS: Record<ExamLook, View[]> = {
+const VIEWS: Record<ExamLook, Picture<PracticeView>[]> = {
   book: [
     {
       id: "exam",
@@ -101,29 +99,14 @@ export default function PracticeOptions({
   const view = usePracticeView();
   const look = useExamLook();
   const kind = usePracticeKind();
-  const group = useId();
   return (
     <div className={styles.options}>
-      <div className={styles.views} role="radiogroup" aria-label="View">
-        {VIEWS[look].map(({ id, name, about, Thumbnail }) => (
-          <label key={id} className={styles.view}>
-            <input
-              type="radio"
-              name={`${group}-view`}
-              checked={view === id}
-              onChange={() => setPracticeView(id)}
-            />
-            <span className={styles.thumbnail}>
-              <Thumbnail />
-              <span className={styles.viewMark} aria-hidden>
-                <Check size={14} strokeWidth={3} />
-              </span>
-            </span>
-            <span className={styles.viewName}>{name}</span>
-            <span className={styles.viewAbout}>{about}</span>
-          </label>
-        ))}
-      </div>
+      <PictureChoice
+        aria-label="View"
+        options={VIEWS[look]}
+        value={view}
+        onChange={setPracticeView}
+      />
       <div className={styles.settings}>
         <Segments
           icon={Shapes}

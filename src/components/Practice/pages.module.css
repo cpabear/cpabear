@@ -101,6 +101,7 @@
 .viewAbout {
   color: var(--pick-quiet);
   font-size: 0.8125rem;
+  text-wrap: balance;
 }
 
 /* The study view's picture, in the book's colors. */
@@ -312,24 +313,6 @@
   color: var(--pick-quiet);
   font-size: 0.8125rem;
   line-height: 1.6;
-}
-
-.note button {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  background: none;
-  color: inherit;
-  font: inherit;
-  text-decoration: underline;
-  text-underline-offset: 0.15em;
-  cursor: pointer;
-}
-
-@media (hover: hover) {
-  .note button:hover {
-    color: var(--ifm-font-color-base);
-  }
 }
 
 /* A session in the study view: one column as wide as a chapter's text. */

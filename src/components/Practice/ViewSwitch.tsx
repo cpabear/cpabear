@@ -1,6 +1,5 @@
 import React from "react";
 import { AppWindow, BookOpen } from "lucide-react";
-import clsx from "clsx";
 import { useSwitchView } from "./examScreen";
 import type { PracticeView } from "./settings";
 import styles from "./styles.module.css";
@@ -14,14 +13,12 @@ const VIEWS = [
 export default function ViewSwitch({
   view,
   onSwitch,
-  className,
 }: {
   view: PracticeView;
   onSwitch: (view: PracticeView) => void;
-  className?: string;
 }): React.JSX.Element {
   return (
-    <span className={clsx(styles.views, className)} role="group" aria-label="View">
+    <span className={styles.views} role="group" aria-label="View">
       {VIEWS.map(({ id, name, Icon }) => (
         <button
           key={id}

@@ -1,6 +1,6 @@
 import { type ReactNode, useState } from "react";
 
-import { setExamLook, useExamLook } from "@site/src/components/Practice/settings";
+import { useExamLook } from "@site/src/components/Practice/settings";
 import { useSmallScreen } from "../screen";
 
 interface Topic {
@@ -526,30 +526,28 @@ const topicsFor = (book: boolean): Topic[] => [
     ),
   },
   {
-    title: "CPA Exam Layout",
-    bookTitle: "CPA exam layout",
-    body: book ? (
+    title: "Settings",
+    bookTitle: "Settings",
+    body: (
       <>
         <p>
-          You can also practice on a screen laid out like the CPA exam&apos;s own, to get used to it
-          before exam day. It has the exam&apos;s ribbon and toolbar, its type and colors, and a
-          clock that counts down a minute and a half for each question and 18 minutes for each
-          simulation.
+          The gear at the top right opens the settings, where you choose the layout of this screen.
         </p>
+        <ul>
+          <li>
+            <b>CPA Bear</b> is the simpler one: one bar at the top, no clock, and Ask AI on the
+            question.
+          </li>
+          <li>
+            <b>CPA exam</b> is laid out like the exam&apos;s own screen, so you can get used to it
+            before exam day. It has a clock that counts down a minute and a half for each question
+            and 18 minutes for each simulation.
+          </li>
+        </ul>
         <p>
-          The questions and the tools are the same, and your answers stay as they are. To come back
-          to this layout, open this page of the Help again.
+          The questions and the tools are the same in both. You can change the layout in the middle
+          of a question, and your answers stay as they are.
         </p>
-        <LookButton look="exam">Use the CPA exam layout</LookButton>
-      </>
-    ) : (
-      <>
-        <p>
-          This screen is laid out like the CPA exam&apos;s own. CPA Bear&apos;s layout is simpler: one
-          bar at the top, no clock, and Ask AI beside the question.
-        </p>
-        <p>The questions and the tools are the same, and your answers stay as they are.</p>
-        <LookButton look="book">Use the CPA Bear layout</LookButton>
       </>
     ),
   },
@@ -566,15 +564,6 @@ const topicsFor = (book: boolean): Topic[] => [
     ),
   },
 ];
-
-/** Changes the look of the test on the screen, with Help still open on it. */
-function LookButton({ look, children }: { look: "book" | "exam"; children: ReactNode }) {
-  return (
-    <button type="button" className="exam-button exam-help__look" onClick={() => setExamLook(look)}>
-      {children}
-    </button>
-  );
-}
 
 const TOPICS = {
   book: topicsFor(true).filter(({ title }) => title !== "Exam Time Remaining"),

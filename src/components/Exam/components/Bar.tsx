@@ -1,5 +1,5 @@
-import type { ReactNode } from "react";
-import { Calculator, CircleQuestionMark, ListChecks, Sheet, X } from "lucide-react";
+import type { ReactNode, RefObject } from "react";
+import { Calculator, CircleQuestionMark, ListChecks, Settings, Sheet, X } from "lucide-react";
 
 import ViewSwitch from "@site/src/components/Practice/ViewSwitch";
 import SectionCode, { withCodes } from "@site/src/components/SectionCode";
@@ -16,6 +16,7 @@ interface BarProps {
   title: string;
   /** Each tool, or null for one that a phone has no room for. */
   tools: { calculator: ToolState; spreadsheet: ToolState | null; overview: ToolState; help: ToolState };
+  settings: { open: boolean; onOpen: () => void; gear: RefObject<HTMLButtonElement | null> };
   /** Leaves for the same questions in the study view. */
   onSwitchView: () => void;
   onClose: () => void;
@@ -50,16 +51,17 @@ function Title({ children }: { children: string }) {
 
 /**
  * The one bar at the top of the exam view, in the book's look: the way out and
- * the test's title, the exam's tools, and the switch to the study view. It
- * spans the window, and the exam and the Ask AI panel share the room under it.
+ * the test's title, the exam's tools, the settings, and the switch to the study
+ * view. It spans the window, and the exam and the Ask AI panel share the room
+ * under it.
  */
-export function Bar({ title, tools, onSwitchView, onClose }: BarProps) {
+export function Bar({ title, tools, settings, onSwitchView, onClose }: BarProps) {
   return (
     <header className={styles.bar}>
       <div className={styles.lead}>
         <button
           type="button"
-          className={styles.close}
+          className={styles.round}
           aria-label="Close practice test"
           title="Close practice test"
           onClick={onClose}
@@ -76,7 +78,21 @@ export function Bar({ title, tools, onSwitchView, onClose }: BarProps) {
         <Tool label="Overview" icon={<ListChecks aria-hidden />} {...tools.overview} />
         <Tool label="Help" icon={<CircleQuestionMark aria-hidden />} {...tools.help} />
       </div>
-      <ViewSwitch className={styles.views} view="exam" onSwitch={onSwitchView} />
+      <div className={styles.end}>
+        <button
+          ref={settings.gear}
+          type="button"
+          className={styles.round}
+          aria-label="Settings"
+          title="Settings"
+          aria-haspopup="dialog"
+          aria-expanded={settings.open}
+          onClick={settings.onOpen}
+        >
+          <Settings aria-hidden />
+        </button>
+        <ViewSwitch view="exam" onSwitch={onSwitchView} />
+      </div>
     </header>
   );
 }

@@ -20,6 +20,7 @@ import { HelpWindow } from "./components/HelpWindow";
 import { ItemPager } from "./components/ItemPager";
 import { McqItem } from "./components/McqItem";
 import { Overview } from "./components/Overview";
+import { Settings } from "./components/Settings";
 import { Toolbar } from "./components/Toolbar";
 import { ArrowIcon, BookmarkIcon } from "./icons";
 import { examFrame, useSmallScreen } from "./screen";
@@ -147,6 +148,19 @@ export default function ExamShell(props: ExamShellProps) {
     [],
   );
   const [overviewOpen, setOverviewOpen] = useState(false);
+  const [settingsOpen, setSettingsOpen] = useState(false);
+  const gear = useRef<HTMLButtonElement>(null);
+  const settings = {
+    open: settingsOpen,
+    onOpen: () => {
+      setOverviewOpen(false);
+      setSettingsOpen(true);
+    },
+    gear,
+  };
+  // The settings are light in both looks, so that they stay as they are when the
+  // reader goes from one to the other.
+  useLightMode(visible && (bookLook || settingsOpen));
   const shell = useRef<HTMLDivElement>(null);
   const card = useRef<HTMLElement>(null);
 
@@ -179,7 +193,6 @@ export default function ExamShell(props: ExamShellProps) {
   }, [item.id, visible, onQuestionChange]);
 
   useAskAi({ exam, visible, session, question, questionOf, secondsLeft: remaining });
-  useLightMode(visible && bookLook);
 
   // A simulation the reader has been to stays mounted, with its exhibits as
   // they were left.
@@ -315,6 +328,7 @@ export default function ExamShell(props: ExamShellProps) {
         title={exam.title}
         // As in the exam, this leaves at once, without asking.
         onClose={onClose}
+        settings={settings}
         onSwitchView={props.onSwitchView}
       />
       <Toolbar
@@ -345,6 +359,7 @@ export default function ExamShell(props: ExamShellProps) {
             overview: { pressed: overviewOpen, onClick: () => setOverviewOpen((open) => !open) },
             help: { pressed: helpOpen, onClick: toggleHelp },
           }}
+          settings={settings}
           onSwitchView={() => {
             setOverviewOpen(false);
             props.onSwitchView();
@@ -495,6 +510,11 @@ export default function ExamShell(props: ExamShellProps) {
           )}
         </div>
       </div>
+      <Settings
+        open={visible && settingsOpen}
+        onClose={() => setSettingsOpen(false)}
+        gear={gear}
+      />
     </div>
   );
 }

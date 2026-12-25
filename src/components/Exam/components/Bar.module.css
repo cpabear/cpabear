@@ -34,7 +34,7 @@
   min-width: 0;
 }
 
-.close,
+.round,
 .tool {
   display: inline-flex;
   flex: none;
@@ -48,12 +48,12 @@
   color: inherit;
 }
 
-.close {
+.round {
   width: 34px;
   border-radius: 50%;
 }
 
-.close svg,
+.round svg,
 .tool svg {
   width: 18px;
   height: 18px;
@@ -93,13 +93,16 @@
 }
 
 @media (hover: hover) {
-  .close:hover,
+  .round:hover,
   .tool:not([aria-pressed="true"]):hover {
     background: #f3f5f6;
   }
 }
 
-.views {
+.end {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   justify-self: end;
 }
 
@@ -121,12 +124,12 @@
 }
 
 @media (pointer: coarse) {
-  .close,
+  .round,
   .tool {
     height: 40px;
   }
 
-  .close {
+  .round {
     width: 40px;
   }
 }
@@ -161,6 +164,15 @@
 
   .tool svg {
     display: block;
+  }
+
+  /* The switch by its words alone, which leaves the title room. */
+  .end {
+    gap: 4px;
+  }
+
+  .end [role="group"] svg {
+    display: none;
   }
 
   .tool[aria-pressed="true"] {

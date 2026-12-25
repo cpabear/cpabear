@@ -5,6 +5,8 @@ import React, {
   useRef,
   useState,
   type CSSProperties,
+  type ReactNode,
+  type RefObject,
 } from "react";
 import clsx from "clsx";
 import { useColorMode } from "@docusaurus/theme-common";
@@ -342,25 +344,33 @@ function SettingsList(): React.JSX.Element {
 }
 
 /** Phones: a bottom sheet with a drag handle, a title, and a close button.
- *  It swipes down to close, and a tap on the dimmed page closes it too. */
-function SettingsSheet({
+ *  It swipes down to close, and a tap on the dimmed page closes it too. The
+ *  exam view's settings (src/components/Exam) open in it as well. */
+export function SettingsSheet({
+  title,
   open,
   onOpenChange,
+  finalFocus,
+  children,
 }: {
+  title: string;
   open: boolean;
   onOpenChange: (open: boolean) => void;
+  /** What takes focus once it closes, if not what had it before. */
+  finalFocus?: RefObject<HTMLElement | null>;
+  children: ReactNode;
 }): React.JSX.Element {
   return (
     <Drawer.Root open={open} onOpenChange={onOpenChange}>
       <Drawer.Portal>
         <Drawer.Backdrop className={styles.backdrop} />
         <Drawer.Viewport className={styles.viewport}>
-          <Drawer.Popup className={styles.sheet}>
+          <Drawer.Popup className={styles.sheet} finalFocus={finalFocus}>
             <div className={styles.handle} aria-hidden="true" />
             <Drawer.Content className={styles.sheetContent}>
               <div className={styles.sheetHeader}>
                 <Drawer.Title className={styles.sheetTitle}>
-                  Reader settings
+                  {title}
                 </Drawer.Title>
                 <Drawer.Close
                   className={clsx("clean-btn", styles.sheetClose)}
@@ -369,7 +379,7 @@ function SettingsSheet({
                   <X size={20} strokeWidth={1.8} aria-hidden="true" />
                 </Drawer.Close>
               </div>
-              <SettingsList />
+              {children}
             </Drawer.Content>
           </Drawer.Popup>
         </Drawer.Viewport>
@@ -445,7 +455,9 @@ function ReaderSettingsButton(): React.JSX.Element {
       >
         <SettingsList />
       </div>
-      <SettingsSheet open={sheetOpen} onOpenChange={setSheetOpen} />
+      <SettingsSheet title="Reader settings" open={sheetOpen} onOpenChange={setSheetOpen}>
+        <SettingsList />
+      </SettingsSheet>
     </div>
   );
 }

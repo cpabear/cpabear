@@ -122,7 +122,7 @@
   flex: none;
   height: 38px;
   /* Room for the buttons at the right: a long title gives way to them. */
-  padding-right: 310px;
+  padding-right: 346px;
   background: var(--exam-teal);
   color: var(--exam-muted);
   font-family: var(--exam-condensed);
@@ -185,6 +185,28 @@
   right: 5px;
   display: flex;
   gap: 14px;
+}
+
+/* The settings, where the reader picks this look or the book's. */
+.exam .exam-ribbon__settings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 2px;
+  color: #fff;
+}
+
+.exam-ribbon__settings svg {
+  width: 18px;
+  height: 18px;
+  stroke-width: 1.75;
+}
+
+.exam .exam-ribbon__settings:hover {
+  background: #fff;
+  color: var(--exam-teal);
 }
 
 /* The way to the book's own design. Quieter than the button beside it, which the exam has too. */
@@ -1420,10 +1442,6 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 }
 
 /* The way back to the topics on a phone, where they are not in view. */
-.exam .exam-help__look {
-  margin-top: 4px;
-}
-
 .exam .exam-help__back {
   display: none;
   margin: 0 0 10px;
@@ -1832,6 +1850,11 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
     flex: none;
     gap: 8px;
     margin-right: 8px;
+  }
+
+  .exam .exam-ribbon__settings {
+    width: 28px;
+    height: 28px;
   }
 
   .exam .exam-ribbon__view,
