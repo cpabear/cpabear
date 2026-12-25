@@ -80,7 +80,7 @@ mark > span { position: relative; }
 .eq > span { display: inline-block; margin-right: 0.28em; }
 .eq .sub { display: block; }
 .headless .eq { text-align: center; }
-.note b { display: block; }
+.note > b { display: block; }
 
 /* Lists */
 .list { display: flex; flex-direction: column; gap: 0.8em; }

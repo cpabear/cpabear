@@ -77,7 +77,7 @@ const icons = join(REPO, "node_modules/lucide-react/dist/esm/icons");
 const icon = (id) => {
   const path = join(icons, `${id}.mjs`);
   if (!existsSync(path)) return fail(`there is no lucide icon "${id}"`), "";
-  const body = /node: (\[[\s\S]*?\n  \])\n\};/.exec(readFileSync(path, "utf8"));
+  const body = /node: (\[[\s\S]*?\n  \]),?\n/.exec(readFileSync(path, "utf8"));
   const node = Function(`return ${body ? body[1] : "[]"}`)();
   if (!node.length) fail(`could not read the icon "${id}"`);
   return `<svg class="icon" viewBox="0 0 24 24">${node.map(([tag, { key, ...a }]) => `<${tag} ${Object.entries(a).map(([k, v]) => `${k}="${v}"`).join(" ")} />`).join("")}</svg>`;
@@ -94,8 +94,8 @@ const inline = (text, time = null) => {
     .replace(/==(.+?)==/g, mark("mark"))
     .replace(/~~(.+?)~~/g, mark("strike"))
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
+    .replace(/(?<![a-z]):([a-z][a-z0-9-]+):(?!\w)/g, (_, id) => icon(id))
     .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
-    .replace(/:([a-z][a-z0-9-]+):/g, (_, id) => icon(id))
     .replace(/ \/\/ /g, "<br />");
 };
 /** "Text ;; smaller text", the first part bold unless it is told not to be. */
@@ -716,7 +716,7 @@ const html = `<!doctype html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
-    <title>${meta.number} ${escape(meta.title.replace(" // ", " "))}</title>
+    <title>${meta.number} ${escape(meta.title.replaceAll(" // ", " "))}</title>
     <script src="kit/gsap.min.js"></script>
     <link rel="stylesheet" href="kit.css" />
   </head>
@@ -724,7 +724,7 @@ const html = `<!doctype html>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
-      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replace(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replaceAll(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
 ${sectionsHTML.join("\n")}
     </div>
     <script src="kit.js"></script>
@@ -747,6 +747,7 @@ const ruler = await browser.newPage({ viewport: { width: 1920, height: 1080 } })
 await ruler.addInitScript(() => (window.MEASURING = true));
 await ruler.goto(`file://${page}`);
 await ruler.evaluate(() => document.fonts.ready);
+await ruler.addStyleTag({ content: ".hl, mark > i { display: none !important; }" }); // a highlight reaches past its text on purpose
 const sizes = await ruler.evaluate(() => {
   const result = {};
   const crowds = (el) => el.nextElementSibling && el.getBoundingClientRect().right > el.nextElementSibling.getBoundingClientRect().left - 20; // a bar's label runs into the next
