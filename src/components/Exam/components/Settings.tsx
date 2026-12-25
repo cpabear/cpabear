@@ -5,7 +5,12 @@ import { X } from "lucide-react";
 import PictureChoice, { type Picture } from "@site/src/components/Practice/PictureChoice";
 import { type ExamLook, setExamLook, useExamLook } from "@site/src/components/Practice/settings";
 import { ExamThumbnail, TestThumbnail } from "@site/src/components/Practice/thumbnails";
-import { SettingsSheet } from "@site/src/components/ReaderSettings";
+import {
+  ASK_AI_FLAG,
+  SettingsSheet,
+  SwitchSetting,
+  TextSizeSetting,
+} from "@site/src/components/ReaderSettings";
 import { useSmallScreen } from "../screen";
 import styles from "./Settings.module.css";
 
@@ -35,6 +40,21 @@ function LayoutSetting() {
   );
 }
 
+/** Text size and Ask AI are the reader settings' own, and the same choice in both places. */
+function SettingsList() {
+  return (
+    <div className={styles.list}>
+      <LayoutSetting />
+      <TextSizeSetting />
+      <SwitchSetting
+        flag={ASK_AI_FLAG}
+        label="Ask AI"
+        description="Turn off to hide the Ask AI buttons across the site."
+      />
+    </div>
+  );
+}
+
 interface SettingsProps {
   open: boolean;
   onClose: () => void;
@@ -55,7 +75,7 @@ export function Settings({ open, onClose, gear }: SettingsProps) {
   if (small) {
     return (
       <SettingsSheet title="Settings" open={open} onOpenChange={onOpenChange} finalFocus={gear}>
-        <LayoutSetting />
+        <SettingsList />
       </SettingsSheet>
     );
   }
@@ -70,7 +90,7 @@ export function Settings({ open, onClose, gear }: SettingsProps) {
               <X aria-hidden />
             </Dialog.Close>
           </div>
-          <LayoutSetting />
+          <SettingsList />
         </Dialog.Popup>
       </Dialog.Portal>
     </Dialog.Root>

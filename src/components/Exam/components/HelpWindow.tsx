@@ -548,6 +548,10 @@ const topicsFor = (book: boolean): Topic[] => [
           The questions and the tools are the same in both. You can change the layout in the middle
           of a question, and your answers stay as they are.
         </p>
+        <p>
+          The settings also change the size of the text in questions and exhibits, and hide or show
+          Ask AI. Both choices carry over to the rest of the site.
+        </p>
       </>
     ),
   },

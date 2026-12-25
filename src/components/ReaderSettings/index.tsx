@@ -23,7 +23,7 @@ import styles from "./styles.module.css";
 // Text size is a slider with thirteen stops, 5% apart, from 80% to 140%. The
 // choice is stored in localStorage and applied as the --cpab-text-scale
 // custom property on <html>, which src/css/custom.css uses to size chapter
-// text.
+// text, and the exam view its questions.
 //
 // Hiding questions sets data-questions="hidden" on <html>, which
 // src/css/custom.css uses to hide every question card, the Review Questions
@@ -184,7 +184,8 @@ function useFlag(flag: Flag): [boolean, (on: boolean) => void] {
 
 /* The panel */
 
-function TextSizeSetting(): React.JSX.Element {
+/** The text size, which the exam view's settings have too. */
+export function TextSizeSetting(): React.JSX.Element {
   const [index, setIndex] = useTextSizeIndex();
   const labelId = useId();
   const fill = `${(index / (STOPS.length - 1)) * 100}%`;
@@ -286,7 +287,7 @@ function ColorModeSetting(): React.JSX.Element {
 
 /** A label and a switch on one row, and under them a description of what
  *  turning the switch off does (the switch itself shows the state). */
-function SwitchSetting({
+export function SwitchSetting({
   flag,
   label,
   description,
@@ -326,7 +327,7 @@ function SwitchSetting({
 
 function SettingsList(): React.JSX.Element {
   return (
-    <>
+    <div className={styles.list}>
       <TextSizeSetting />
       <ColorModeSetting />
       <SwitchSetting
@@ -339,7 +340,7 @@ function SettingsList(): React.JSX.Element {
         label="Ask AI"
         description="Turn off to hide the Ask AI buttons in the navbar and on practice questions."
       />
-    </>
+    </div>
   );
 }
 

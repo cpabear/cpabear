@@ -627,10 +627,17 @@
 
 /* ---- Multiple choice -------------------------------------------------- */
 
+/*
+ * What a question says follows the reader's text size, here and in the
+ * simulations: its sizes are the exam's times --cpab-text-scale (custom.css),
+ * and a radio's margin keeps it on the first line of its choice. The bar, the
+ * tools, their windows, and the column the text runs in keep their sizes.
+ */
+
 .exam-mcq {
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
-  line-height: 18.67px;
+  font-size: calc(16px * var(--cpab-text-scale));
+  line-height: calc(18.67px * var(--cpab-text-scale));
   letter-spacing: -0.26px;
   word-spacing: 0.25px;
 }
@@ -696,7 +703,7 @@
 .exam-prose pre span {
   background: none !important;
   color: #000 !important;
-  font: 14px/19px "Courier New", Courier, monospace;
+  font: calc(14px * var(--cpab-text-scale)) / calc(19px * var(--cpab-text-scale)) "Courier New", Courier, monospace;
   font-style: normal !important;
   letter-spacing: 0;
 }
@@ -742,7 +749,7 @@
   flex: none;
   width: 13px;
   height: 13px;
-  margin: 3px 25.5px 0 0;
+  margin: calc(9.5px * var(--cpab-text-scale) - 6.5px) 25.5px 0 0;
 }
 
 .exam-mcq__radio input {
@@ -877,7 +884,7 @@
   max-width: 777px;
   margin-top: 6px;
   color: #374151;
-  font: 14.7px/1.6 var(--exam-book-font);
+  font: calc(14.7px * var(--cpab-text-scale)) / 1.6 var(--exam-book-font);
   letter-spacing: normal;
   word-spacing: normal;
 }
@@ -953,7 +960,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   margin: 8px 0 24px 102px;
   padding-right: 24px;
   color: #374151;
-  font: 15.2px/1.7 var(--exam-book-font);
+  font: calc(15.2px * var(--cpab-text-scale)) / 1.7 var(--exam-book-font);
   letter-spacing: normal;
   word-spacing: normal;
 }
@@ -962,7 +969,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   margin: 0 0 8px;
   color: #6b7280;
   font-weight: 500;
-  font-size: 14px;
+  font-size: calc(14px * var(--cpab-text-scale));
 }
 
 .exam-explanation .exam-prose > :not(:first-child) {
@@ -972,7 +979,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
 .exam-explanation__source {
   margin: 20px 0 0;
   color: #6b7280;
-  font-size: 13px;
+  font-size: calc(13px * var(--cpab-text-scale));
 }
 
 :is(.exam-note, .exam-explanation) :is(b, strong, th) {
@@ -1978,7 +1985,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   }
 
   .exam-mcq {
-    line-height: 21px;
+    line-height: calc(21px * var(--cpab-text-scale));
     letter-spacing: normal;
     word-spacing: normal;
   }
@@ -2008,7 +2015,7 @@ html:not([data-ask-ai="off"]) .exam-mcq__option[data-picked] .exam-note__text::b
   .exam-mcq__radio {
     width: 18px;
     height: 18px;
-    margin: 11px 10px 0 0;
+    margin: calc(10px * var(--cpab-text-scale) + 1px) 10px 0 0;
   }
 
   .exam-mcq__option label {

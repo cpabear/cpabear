@@ -16,7 +16,7 @@
   box-sizing: border-box;
   width: min(32rem, calc(100vw - 2rem));
   max-height: calc(100dvh - 2rem);
-  padding: 1rem 1.5rem 1.5rem;
+  padding: 1rem 1.5rem 0.75rem;
   overflow-y: auto;
   border-radius: 0.75rem;
   background: var(--cpab-page-background);
@@ -88,18 +88,25 @@
   outline-offset: 1px;
 }
 
+/* Space alone sets the options apart. */
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
 .setting {
   /* What the pictures' captions take (Practice/pages.module.css). */
   --pick-quiet: var(--ifm-color-emphasis-700);
 
-  padding-top: 0.75rem;
+  padding: 0.75rem 0;
   font-size: 0.9375rem;
   line-height: 1.5;
 }
 
 .label {
   margin: 0 0 0.75rem;
-  font-size: 0.875rem;
+  font-size: 0.85rem;
   font-weight: 500;
   line-height: 1.5;
   letter-spacing: inherit;
@@ -109,8 +116,13 @@
 .hint {
   margin: 1.25rem 0 0;
   color: var(--ifm-color-emphasis-700);
-  font-size: 0.8125rem;
-  line-height: 1.5;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+/* In the sheet, as the reader settings have them there. */
+:not(.dialog) > .list :is(.label, .hint) {
+  font-size: 0.9rem;
 }
 
 @media (prefers-reduced-motion: reduce) {

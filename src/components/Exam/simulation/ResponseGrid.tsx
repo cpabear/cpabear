@@ -11,7 +11,8 @@ import type { GridBlock } from "./types";
 export function ResponseGrid({ grid, label }: { grid: GridBlock; label: string }) {
   const total = grid.widths.reduce((sum, w) => sum + w, 0);
   // On a screen narrower than the task the columns share it in the same
-  // proportions. A wide table keeps enough room to read, and scrolls.
+  // proportions. A wide table keeps enough room to read, more of it for larger
+  // text, and scrolls.
   const narrow = useNarrowTask();
   const columnWidth = (w: number) => (narrow ? `${(w / total) * 100}%` : w);
   const table = (
@@ -19,7 +20,12 @@ export function ResponseGrid({ grid, label }: { grid: GridBlock; label: string }
       className="exam-grid"
       style={
         narrow
-          ? { minWidth: grid.widths.length > 2 ? 150 * grid.widths.length : undefined }
+          ? {
+              minWidth:
+                grid.widths.length > 2
+                  ? `calc(${150 * grid.widths.length}px * max(1, var(--cpab-text-scale)))`
+                  : undefined,
+            }
           : { width: 30 + total }
       }
     >
