@@ -95,7 +95,7 @@ svg h=400
 <path d="M600 192C720 192 720 308 840 308" fill="none" stroke="var(--green)" stroke-width="5" stroke-linecap="round" data-at="gen" data-fx="draw" data-hide="1" />
 <text x="870" y="78" font-weight="500" data-at="pw" data-fx="fade">Public works</text>
 <text class="ax" x="870" y="126" data-at="pw" data-fx="fade">The road department did not earn it</text>
-<rect x="860" y="262" width="340" height="60" fill="var(--marker)" data-at="gen" data-fx="sweep" />
+<rect x="860" y="262" width="316" height="60" fill="var(--marker)" data-at="gen" data-fx="sweep" />
 <text x="870" y="306" font-weight="500" data-at="gen" data-fx="fade">General revenues</text>
 <text class="ax" x="870" y="354" data-at="gen" data-fx="fade">At the foot of the page, with every other tax</text>
 note @why The net cost is what taxpayers cover ;; @why2 Take a tax off first, and you hide it

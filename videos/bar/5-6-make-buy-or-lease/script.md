@@ -45,7 +45,7 @@ svg h=570
 <g data-at="mk"><column x="330" y="122" width="300" height="264" class="green" /></g>
 <g data-at="by"><column x="1050" y="78" width="300" height="308" class="gray" /></g>
 <path d="M200 500H1480" stroke="var(--text)" stroke-width="3" />
-<g data-at="same" data-fx="fade"><text x="480" y="458" text-anchor="middle" class="gr">$5</text><text x="1200" y="458" text-anchor="middle" class="gr">$5</text><text x="840" y="458" text-anchor="middle" class="ax">The same in both</text><text x="480" y="552" text-anchor="middle">Make</text><text x="1200" y="552" text-anchor="middle">Buy</text></g>
+<g data-at="same" data-fx="fade"><text x="480" y="458" text-anchor="middle" class="ax">$5</text><text x="1200" y="458" text-anchor="middle" class="ax">$5</text><text x="840" y="458" text-anchor="middle" class="ax">The same in both</text><text x="480" y="552" text-anchor="middle">Make</text><text x="1200" y="552" text-anchor="middle">Buy</text></g>
 <g data-at="mk" data-fx="fade"><text x="480" y="103" text-anchor="middle">$12</text></g>
 <g data-at="by" data-fx="fade"><text x="1200" y="59" text-anchor="middle">$14</text></g>
 ```
