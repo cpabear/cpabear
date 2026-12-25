@@ -1,0 +1,631 @@
+1
+00:00:00,600 --> 00:00:06,578
+It's Thursday morning at Polar Inc.,
+and the accounting database is gone.
+
+2
+00:00:06,578 --> 00:00:09,938
+But Polar has a backup from
+every night this week.
+
+3
+00:00:09,938 --> 00:00:13,898
+There's one from Sunday, one
+from Monday, one from Tuesday,
+
+4
+00:00:13,898 --> 00:00:15,698
+and one from last night.
+
+5
+00:00:15,698 --> 00:00:17,698
+So which do you restore?
+
+6
+00:00:17,698 --> 00:00:19,338
+The newest one, right?
+
+7
+00:00:19,338 --> 00:00:22,538
+Well, last night's backup won't be enough.
+
+8
+00:00:22,538 --> 00:00:26,458
+Under one plan you'd need all
+four, in the right order.
+
+9
+00:00:26,458 --> 00:00:28,938
+Under another, you'd need only two.
+
+10
+00:00:28,938 --> 00:00:32,117
+In this video, you'll learn
+the three kinds of backup,
+
+11
+00:00:32,117 --> 00:00:36,159
+and how to work out what to restore
+on any morning of the week.
+
+12
+00:00:36,859 --> 00:00:38,183
+There are three kinds,
+
+13
+00:00:38,183 --> 00:00:41,979
+and the difference between them
+comes down to one question.
+
+14
+00:00:42,139 --> 00:00:44,939
+What changed, and since when?
+
+15
+00:00:45,259 --> 00:00:47,499
+A full backup doesn't ask.
+
+16
+00:00:47,499 --> 00:00:49,659
+It copies everything.
+
+17
+00:00:49,659 --> 00:00:54,299
+An incremental backup copies what
+changed since the last backup,
+
+18
+00:00:54,299 --> 00:00:56,779
+and any type of backup counts.
+
+19
+00:00:56,779 --> 00:01:01,819
+A differential backup copies what
+changed since the last full backup.
+
+20
+00:01:01,819 --> 00:01:03,979
+Only a full one counts.
+
+21
+00:01:03,979 --> 00:01:06,859
+If you mix up the names,
+think of it like this.
+
+22
+00:01:06,859 --> 00:01:10,859
+An incremental adds one
+small increment at a time.
+
+23
+00:01:10,859 --> 00:01:15,204
+A differential gives you the whole
+difference from the last full backup.
+
+24
+00:01:15,904 --> 00:01:18,508
+Let's see what that does to Polar's week.
+
+25
+00:01:18,508 --> 00:01:21,548
+The database holds 400 gigabytes.
+
+26
+00:01:21,548 --> 00:01:27,228
+On Sunday night, Polar takes a
+full backup, so it copies all 400.
+
+27
+00:01:27,228 --> 00:01:31,548
+That column should be a lot taller,
+but I've cut it short to fit.
+
+28
+00:01:31,548 --> 00:01:35,028
+On Monday, people change
+10 gigabytes of it.
+
+29
+00:01:35,028 --> 00:01:38,268
+So Monday night's incremental copies 10.
+
+30
+00:01:38,268 --> 00:01:43,628
+On Tuesday they change 6 more, in
+other records, and it copies 6.
+
+31
+00:01:43,628 --> 00:01:47,948
+It leaves Monday's changes alone,
+because Monday night already has them.
+
+32
+00:01:47,948 --> 00:01:50,668
+And on Wednesday, it copies 8.
+
+33
+00:01:50,668 --> 00:01:53,868
+So every night's backup
+is small and quick.
+
+34
+00:01:53,868 --> 00:01:57,381
+No other plan takes
+less time or less room.
+
+35
+00:01:58,081 --> 00:02:02,721
+Now it's Thursday, and you want the
+data as it was on Wednesday night.
+
+36
+00:02:02,721 --> 00:02:04,894
+You start with Sunday's full backup,
+
+37
+00:02:04,894 --> 00:02:07,441
+because everything else sits on top of it.
+
+38
+00:02:07,441 --> 00:02:12,241
+Then you add Monday's changes,
+then Tuesday's, then Wednesday's.
+
+39
+00:02:12,241 --> 00:02:16,161
+So you need all four, and
+you need them in order.
+
+40
+00:02:16,161 --> 00:02:20,301
+If the same record changed on
+Monday and again on Wednesday,
+
+41
+00:02:20,301 --> 00:02:23,081
+Wednesday's version has to go on last.
+
+42
+00:02:23,081 --> 00:02:25,761
+And what happens if one
+of them is damaged?
+
+43
+00:02:25,761 --> 00:02:28,081
+Say that Tuesday's won't open.
+
+44
+00:02:28,081 --> 00:02:32,121
+Then Polar gets as far as
+Monday night, and it's stuck.
+
+45
+00:02:32,121 --> 00:02:34,621
+Wednesday's backup is perfectly fine,
+
+46
+00:02:34,621 --> 00:02:37,201
+but it holds only Wednesday's changes.
+
+47
+00:02:37,201 --> 00:02:40,156
+You can't put it on top of
+a day that isn't there.
+
+48
+00:02:40,856 --> 00:02:44,616
+Now give Polar the same
+week, with differentials.
+
+49
+00:02:44,616 --> 00:02:48,300
+Sunday's still a full backup,
+and Monday night copies 10,
+
+50
+00:02:48,300 --> 00:02:49,896
+the same as before.
+
+51
+00:02:50,056 --> 00:02:51,896
+But look at Tuesday.
+
+52
+00:02:51,896 --> 00:02:55,176
+A differential goes all
+the way back to Sunday.
+
+53
+00:02:55,176 --> 00:03:00,856
+So it copies Monday's 10 again, along
+with Tuesday's 6, and that makes 16.
+
+54
+00:03:01,096 --> 00:03:03,865
+So how much does it copy on Wednesday?
+
+55
+00:03:04,965 --> 00:03:09,655
+It copies 10, and 6, and 8, so 24.
+
+56
+00:03:09,655 --> 00:03:13,575
+By now, Monday's changes have
+been copied three times.
+
+57
+00:03:13,575 --> 00:03:17,577
+And it'll keep growing every
+night, until the next full backup.
+
+58
+00:03:18,277 --> 00:03:21,637
+So what does Polar get
+for all that copying?
+
+59
+00:03:21,637 --> 00:03:23,717
+It gets an easy Thursday.
+
+60
+00:03:23,717 --> 00:03:26,237
+You restore Sunday's full backup.
+
+61
+00:03:26,237 --> 00:03:28,270
+Then you go straight to Wednesday's,
+
+62
+00:03:28,270 --> 00:03:31,277
+because it holds everything
+that changed since Sunday.
+
+63
+00:03:31,277 --> 00:03:33,877
+You don't need Monday's
+or Tuesday's at all.
+
+64
+00:03:33,877 --> 00:03:36,517
+If one of those won't
+open, it doesn't matter.
+
+65
+00:03:36,517 --> 00:03:39,048
+That's two backups in place of four.
+
+66
+00:03:39,747 --> 00:03:42,067
+So which plan is best?
+
+67
+00:03:42,067 --> 00:03:44,587
+That depends on when you'd rather pay.
+
+68
+00:03:44,587 --> 00:03:47,987
+Polar could take a full
+backup every single night.
+
+69
+00:03:47,987 --> 00:03:51,907
+From Monday to Wednesday,
+that's 1,200 gigabytes.
+
+70
+00:03:51,907 --> 00:03:57,347
+The incremental plan copies 24, and
+the differential plan copies 50.
+
+71
+00:03:57,347 --> 00:03:59,187
+Now look at Thursday morning.
+
+72
+00:03:59,187 --> 00:04:03,507
+With a full backup every night,
+you'd restore only last night's.
+
+73
+00:04:03,507 --> 00:04:07,427
+Incremental takes four, and
+differential takes two.
+
+74
+00:04:07,427 --> 00:04:10,547
+So a full backup takes
+the longest to make,
+
+75
+00:04:10,547 --> 00:04:12,987
+and it's the fastest to restore.
+
+76
+00:04:12,987 --> 00:04:15,387
+An incremental is the other way around.
+
+77
+00:04:15,387 --> 00:04:18,987
+It's the fastest to make,
+and the slowest to restore.
+
+78
+00:04:18,987 --> 00:04:22,141
+And a differential is in between on both.
+
+79
+00:04:22,841 --> 00:04:23,733
+Your turn.
+
+80
+00:04:23,733 --> 00:04:28,713
+It's the same Polar, with a full backup
+on Sunday night and a smaller one
+
+81
+00:04:28,713 --> 00:04:30,173
+every other night.
+
+82
+00:04:30,173 --> 00:04:34,093
+But this time, the database
+fails on Saturday morning.
+
+83
+00:04:34,093 --> 00:04:38,253
+How many backups do you restore if
+the small ones are incremental?
+
+84
+00:04:38,253 --> 00:04:40,733
+And how many if they're differential?
+
+85
+00:04:40,973 --> 00:04:43,355
+Stop the video here, and count them.
+
+86
+00:04:50,955 --> 00:04:55,480
+Both of them start in the same
+place, with Sunday's full backup.
+
+87
+00:04:55,480 --> 00:04:59,307
+With incrementals, you add
+Monday, Tuesday, Wednesday,
+
+88
+00:04:59,307 --> 00:05:01,240
+Thursday, and Friday.
+
+89
+00:05:01,240 --> 00:05:02,440
+That's six.
+
+90
+00:05:02,600 --> 00:05:06,920
+With differentials, you add
+only Friday's, so it's two.
+
+91
+00:05:06,920 --> 00:05:09,000
+It never takes more than two.
+
+92
+00:05:09,240 --> 00:05:12,120
+And what if it failed on Tuesday morning?
+
+93
+00:05:12,120 --> 00:05:16,680
+Then it's two either way, because
+only one small backup exists.
+
+94
+00:05:16,840 --> 00:05:20,609
+Every day after that, the
+incremental plan needs one more.
+
+95
+00:05:21,309 --> 00:05:25,059
+There's one problem that
+none of these plans can fix.
+
+96
+00:05:25,059 --> 00:05:28,459
+Polar's last backup ran
+on Wednesday night.
+
+97
+00:05:28,459 --> 00:05:32,459
+Suppose that the database failed
+at 10 o'clock on Thursday morning.
+
+98
+00:05:32,459 --> 00:05:35,656
+Everything that people
+entered in between is gone,
+
+99
+00:05:35,656 --> 00:05:38,619
+and it doesn't matter
+which plan Polar picked.
+
+100
+00:05:38,619 --> 00:05:41,183
+If that's more than Polar
+can afford to lose,
+
+101
+00:05:41,183 --> 00:05:43,659
+it doesn't need a
+different type of backup.
+
+102
+00:05:43,659 --> 00:05:46,419
+It needs to back up more often.
+
+103
+00:05:46,419 --> 00:05:50,219
+So if you're the one checking
+this, don't stop at the type.
+
+104
+00:05:50,219 --> 00:05:53,339
+Ask how much work the
+company can afford to lose.
+
+105
+00:05:53,339 --> 00:05:55,719
+That's its recovery point objective,
+
+106
+00:05:55,719 --> 00:05:58,912
+and the backups have to
+run at least that often.
+
+107
+00:05:58,912 --> 00:06:00,391
+Ask where the copies are,
+
+108
+00:06:00,391 --> 00:06:04,192
+since a backup in the same building
+burns down with the building.
+
+109
+00:06:04,192 --> 00:06:06,779
+And ask when somebody last restored one.
+
+110
+00:06:06,779 --> 00:06:09,339
+A log can tell you that the backup ran.
+
+111
+00:06:09,339 --> 00:06:12,283
+Only a test restore
+tells you that it works.
+
+112
+00:06:12,983 --> 00:06:17,863
+So whenever you get one of these,
+find the last full backup first.
+
+113
+00:06:17,863 --> 00:06:20,423
+If that's the newest one, you're done.
+
+114
+00:06:20,423 --> 00:06:25,543
+If the rest are incremental, you
+add every one since then, in order.
+
+115
+00:06:25,543 --> 00:06:29,223
+If they're differential, you
+add only the latest one.
+
+116
+00:06:29,223 --> 00:06:33,430
+And whatever happened after the last
+backup, you'll have to enter again.
+
+117
+00:06:34,130 --> 00:06:35,787
+Here's one from the chapter.
+
+118
+00:06:36,027 --> 00:06:37,745
+This time it's Bear Co.,
+
+119
+00:06:37,745 --> 00:06:41,787
+and the full backup is on
+Saturday night, not Sunday.
+
+120
+00:06:42,027 --> 00:06:44,073
+Read which type the other ones are,
+
+121
+00:06:44,073 --> 00:06:46,747
+and which night Bear has to get back to.
+
+122
+00:06:46,907 --> 00:06:49,368
+Stop the video here, and work it out.
+
+123
+00:06:58,068 --> 00:07:02,266
+The last full backup was on
+Saturday, so you start there.
+
+124
+00:07:02,266 --> 00:07:06,586
+The rest are incremental, so
+you need every one since then.
+
+125
+00:07:06,586 --> 00:07:09,306
+Sunday, Monday, and Tuesday.
+
+126
+00:07:09,306 --> 00:07:13,546
+That's the full backup and all
+three incrementals, in order.
+
+127
+00:07:13,866 --> 00:07:18,026
+If you picked only Tuesday's, you
+were thinking of a differential.
+
+128
+00:07:18,026 --> 00:07:22,826
+An incremental from Tuesday has
+Tuesday's changes, and that's all.
+
+129
+00:07:22,826 --> 00:07:27,306
+Without Saturday's, you'd have the
+changes, but nothing to put them on.
+
+130
+00:07:27,306 --> 00:07:30,949
+And Saturday's alone would
+lose three days of work.
+
+131
+00:07:31,649 --> 00:07:35,649
+So when you see a backup
+question, look for one word.
+
+132
+00:07:35,649 --> 00:07:38,769
+If it's incremental, you
+need the whole chain.
+
+133
+00:07:38,769 --> 00:07:43,009
+If it's differential, you need
+the full one and the latest one.
+
+134
+00:07:43,009 --> 00:07:45,603
+The full chapter is free on cpabear.com,
+
+135
+00:07:45,603 --> 00:07:48,689
+along with practice
+questions on all of this.
+
+136
+00:07:48,689 --> 00:07:53,286
+In the next video, we'll look at a
+copy that's up to date every second,
+
+137
+00:07:53,286 --> 00:07:55,409
+and why it still isn't a backup.
+
+138
+00:07:55,409 --> 00:07:56,422
+See you there.

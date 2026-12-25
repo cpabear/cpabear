@@ -140,11 +140,12 @@ This series follows the FAR textbook on cpabear.com, except that the basics come
 
 ```screen
 # One lesson, and what to do with it
-timeline 0..9 pad=190
-- @w 0 1. Watch ;; Stop for // the question
-- @r 3 2. Read ;; The same part // of the chapter
-- @p 6 3. Practice ;; Questions and // simulations
-- @f 9 4. Come back ;; Flashcards, a few // days later
+svg h=290
+<trail y="124" stops="w 190, r 623, p 1057, f 1490" />
+<g data-at="w"><icon name="play" x="190" y="40" size="46" /><text class="sm" x="190" y="188" text-anchor="middle"><tspan font-weight="500">1. Watch</tspan><tspan class="ax" x="190" dy="42">Stop for</tspan><tspan class="ax" x="190" dy="42">the question</tspan></text></g>
+<g data-at="r"><icon name="book-open" x="623" y="40" size="46" /><text class="sm" x="623" y="188" text-anchor="middle"><tspan font-weight="500">2. Read</tspan><tspan class="ax" x="623" dy="42">The same part</tspan><tspan class="ax" x="623" dy="42">of the chapter</tspan></text></g>
+<g data-at="p"><icon name="pencil" x="1057" y="40" size="46" /><text class="sm" x="1057" y="188" text-anchor="middle"><tspan font-weight="500">3. Practice</tspan><tspan class="ax" x="1057" dy="42">Questions and</tspan><tspan class="ax" x="1057" dy="42">simulations</tspan></text></g>
+<g data-at="f"><icon name="layers" x="1490" y="40" size="46" /><text class="sm" x="1490" y="188" text-anchor="middle"><tspan font-weight="500">4. Come back</tspan><tspan class="ax" x="1490" dy="42">Flashcards, a few</tspan><tspan class="ax" x="1490" dy="42">days later</tspan></text></g>
 note @alone Probably not enough by itself ;; Use it to get started, or beside the prep materials you already have.
 ```
 

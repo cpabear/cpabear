@@ -166,11 +166,12 @@ A few years later, there are three partners, who share profits {50:30:20|fifty, 
 
 ```screen
 # Closing takes four steps, always in this order
-timeline 0..12 pad=230
-- @s1 0 1. Sell ;; Turn the assets // into cash
-- @s2 4 2. Share ;; Split the gain or loss // 50:30:20
-- @s3 8 3. Creditors ;; Pay what the // partnership owes
-- @s4 12 4. Partners ;; Pay out // what is left
+svg h=188
+<trail y="16" stops="s1 230, s2 637, s3 1043, s4 1450" />
+<g data-at="s1"><text class="sm" x="230" y="80" text-anchor="middle"><tspan font-weight="500">1. Sell</tspan><tspan class="ax" x="230" dy="42">Turn the assets</tspan><tspan class="ax" x="230" dy="42">into cash</tspan></text></g>
+<g data-at="s2"><text class="sm" x="637" y="80" text-anchor="middle"><tspan font-weight="500">2. Share</tspan><tspan class="ax" x="637" dy="42">Split the gain</tspan><tspan class="ax" x="637" dy="42">or loss 50:30:20</tspan></text></g>
+<g data-at="s3"><text class="sm" x="1043" y="80" text-anchor="middle"><tspan font-weight="500">3. Creditors</tspan><tspan class="ax" x="1043" dy="42">Pay what the</tspan><tspan class="ax" x="1043" dy="42">partnership owes</tspan></text></g>
+<g data-at="s4"><text class="sm" x="1450" y="80" text-anchor="middle"><tspan font-weight="500">4. Partners</tspan><tspan class="ax" x="1450" dy="42">Pay out</tspan><tspan class="ax" x="1450" dy="42">what is left</tspan></text></g>
 table What Den Partners has | Amount
 - @a1 Cash | $20,000
 - @a2 Other assets | 460,000
