@@ -93,7 +93,7 @@ That rule leaves a gap, though. [c1] Kodiak also ships $500,000 of canoes to Sta
 ## Now do State A (try)
 
 ```screen
-# How much of the $1,000,000 is State A's?
+# How does State A get to $700,000?
 [left 66]
 table State A, with throwback |
 - @s1 Property | 75%
@@ -105,7 +105,7 @@ table State A, with throwback |
 countdown
 ```
 
-Your turn. Do the same thing for State A, under the old formula. It does have the throwback rule. [s1] Its property is 75%, [s2] and its payroll is 85%. [s3] For sales, Kodiak delivered $2,000,000 in State A, [s4] $2,500,000 in State B, [s5] and $500,000 in State C. How much of the $1,000,000 profit can State A tax? [stop] Stop the video here, and work it out. [pause 8]
+Your turn. Do the same thing for State A, under the old formula. You saw the answer at the start, $700,000. Now see if you can build it. State A does have the throwback rule. [s1] Its property is 75%, [s2] and its payroll is 85%. [s3] For sales, Kodiak delivered $2,000,000 in State A, [s4] $2,500,000 in State B, [s5] and $500,000 in State C. How do those get you to $700,000 of the profit? [stop] Stop the video here, and work it out. [pause 8]
 
 ## It all adds up (both)
 

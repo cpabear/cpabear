@@ -110,7 +110,7 @@ note @trap Ignore what Koala really pays ;; The IRS has a table, and it goes by 
 eq @box Box 1: | @tot $82,900 + $180 | @sum **= $83,080**
 ```
 
-And here's the one that the exam loves. [cov] Koala buys life insurance for the whole staff, and Maya's covered for $150,000. [f] The first $50,000 of coverage is free. [t] The other $100,000 isn't. But you don't put $100,000 in box 1. You put in what that coverage costs, [trap] and you don't ask Koala what it paid. You use a table from the IRS, which goes by age. Maya's 47, so for her, it's 15 cents a month, for each $1,000 of coverage. [u] $100,000 is 100 of those. [r] Times 15 cents, [m] times 12 months, [s] and that's $180. If she'd paid for some of it herself, after tax, you'd take that off. [box] [tot] Add it to box 1, [sum] and you've got $83,080.
+And here's the one that the exam loves. [cov] Koala buys life insurance for the whole staff, and Maya's covered for $150,000. [f] The first $50,000 of coverage is free. [t] The other $100,000 isn't. But you don't put $100,000 in box 1. You put in what that coverage costs, [trap] and you don't ask Koala what it paid. You use a table from the IRS, which goes by age. Maya's 47, so for her, it's 15 cents a month, for each $1,000 of coverage. [u] $100,000 is 100 of those. [r] Times 15 cents, [m] times 12 months, [s] and that's $180. If she'd paid for some of it herself, after tax, you'd take that off. [box] [tot] Add it to box 1, [sum] and you've got $83,080. It goes in boxes 3 and 5, too, because it counts for Social Security and Medicare tax.
 
 ## Now Ed's (try)
 

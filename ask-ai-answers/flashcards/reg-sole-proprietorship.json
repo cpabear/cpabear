@@ -534,9 +534,9 @@
       "hash": "e2905ff815cd",
       "answers": [
         {
-          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-detail.v1",
+          "id": "reg-sole-proprietorship.se-tax-vs-s-corporation.card-detail.v2",
           "preset": "card-detail",
-          "text": "Social Security and Medicare taxes fall on pay for work. The two forms of business define that pay differently.\n\n**Sole proprietorship.** The owner and the business are one person, so nobody pays the owner a wage. The law does not try to separate pay for work from profit on the business. All net profit counts. It is multiplied by 92.35%, which stands in for the deduction an employer would get for its half of the tax.\n\n**S corporation.** The corporation is a separate employer. It pays the owner a wage for the work, and only the wage bears payroll taxes. What is left passes through as a return on owning the company. It bears income tax, but no Social Security or Medicare tax.\n\n**What does not change**\n\n- All $90,000 is still taxed to the owner as income, part as wages and part as profit.\n- The total rate on what is covered is the same 15.3% either way. The corporation and the employee each pay half, and the sole proprietor pays both halves.\n\n**The condition.** The wage must be reasonable for the work done. If the $50,000 were too low, the IRS could treat distributions as wages and collect the payroll taxes.\n\nA common wrong choice says that an S corporation owner owes payroll tax on all $90,000, or on none of it. The answer is the wages alone.",
+          "text": "Social Security and Medicare taxes fall on pay for work. The two forms of business define that pay differently.\n\n**Sole proprietorship.** The owner and the business are one person, so nobody pays the owner a wage. The law does not try to separate pay for work from profit on the business. All net profit counts. It is multiplied by 92.35%, because an employee pays no such tax on the half the employer pays.\n\n**S corporation.** The corporation is a separate employer. It pays the owner a wage for the work, and only the wage bears payroll taxes. What is left passes through as a return on owning the company. It bears income tax, but no Social Security or Medicare tax.\n\n**What does not change**\n\n- All $90,000 is still taxed to the owner as income, part as wages and part as profit.\n- The total rate on what is covered is the same 15.3% either way. The corporation and the employee each pay half, and the sole proprietor pays both halves.\n\n**The condition.** The wage must be reasonable for the work done. If the $50,000 were too low, the IRS could treat distributions as wages and collect the payroll taxes.\n\nA common wrong choice says that an S corporation owner owes payroll tax on all $90,000, or on none of it. The answer is the wages alone.",
           "followups": [
             "What makes a shareholder's wage reasonable?",
             "How does the Social Security wage base affect this?",
@@ -574,7 +574,7 @@
         "reg-sole-proprietorship.se-tax-vs-s-corporation.card-plain": 1,
         "reg-sole-proprietorship.se-tax-vs-s-corporation.card-steps": 3,
         "reg-sole-proprietorship.se-tax-vs-s-corporation.card-matters": 3,
-        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-detail": 1
+        "reg-sole-proprietorship.se-tax-vs-s-corporation.card-detail": 2
       }
     },
     {

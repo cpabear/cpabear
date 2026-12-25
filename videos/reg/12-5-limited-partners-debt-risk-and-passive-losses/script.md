@@ -144,7 +144,7 @@ So here's a limited partner, on one screen. [r1] Recourse debt [r1b] usually bel
 
 ## Your turn (question)
 
-Now you try one from the book. It describes four limited partners, and each of them passes one of the seven tests. But only one of those tests is open to a limited partner. [stop] Stop the video here, and work it out. [pause 8]
+Now you try one from the book. It gives you four things that could be true of a limited partner named Riley, and each one would pass one of the seven tests. But only one of those tests is open to a limited partner. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
@@ -158,13 +158,13 @@ table tight Hours | The test | Open?
 - @d 90 | Nearly all of it | @d1 No
 [right]
 answers
-- @x1 One who worked 150 hours...
-- @ok One who worked 520 hours...
-- @x2 One who worked 400 hours...
-- @x3 One who worked 90 hours...
+- @x1 Riley worked 150 hours...
+- @ok Riley worked 520 hours...
+- @x2 Riley worked 400 hours...
+- @x3 Riley worked 90 hours...
 ```
 
-Go one at a time. [a] 150 hours, more than anybody else. That's a real test, [a1] [x1] but not for a limited partner. [b] 520 hours is more than 500. [b1] That one's open to everybody, [ok] so this is the answer. [c] 400 hours, on a regular basis, sounds like a lot of work. It is, [c1] [x2] but that test is closed, too. [d] And 90 hours, doing nearly all the work, [d1] [x3] is closed as well. What about the tests that look at earlier years? The question says that nobody took part before 2026, so those don't help anybody.
+Go one at a time. [a] 150 hours, more than anybody else. That's a real test, [a1] [x1] but not for a limited partner. [b] 520 hours is more than 500. [b1] That one's open to everybody, [ok] so this is the answer. [c] 400 hours, on a regular basis, sounds like a lot of work. It is, [c1] [x2] but that test is closed, too. [d] And 90 hours, doing nearly all the work, [d1] [x3] is closed as well. What about the tests that look at earlier years? The question says that Riley took no part before 2026, so those don't help.
 
 ## Where to go next (outro)
 

@@ -231,7 +231,7 @@ Who is liable on a contract the agent signs depends on what the third party knew
 | **Partially disclosed** | That there is a principal, but not who | Yes, if the agent had authority | Yes |
 | **Undisclosed** | Nothing; believes the agent acts for itself | Yes, if the agent had actual authority | Yes |
 
-With an undisclosed principal, the third party thought it was dealing with the agent personally, so the agent is always liable. Once the principal is discovered, the third party may choose to hold either the principal or the agent liable, but not both. An undisclosed principal cannot be bound by apparent authority, because the third party never knew there was a principal to rely on.
+With an undisclosed principal, the third party thought it was dealing with the agent personally, so the agent is always liable. Under the traditional rule, once the principal is discovered, the third party may choose to hold either the principal or the agent liable, but not both. (The Restatement (Third) of Agency drops the choice: each stays liable until the third party has been paid.) An undisclosed principal cannot be bound by apparent authority, because the third party never knew there was a principal to rely on.
 
 An agent who signs a contract without any authority, actual or apparent, is personally liable to the third party for breaching the implied promise that the agent had authority.
 
@@ -410,7 +410,7 @@ When an agency is ended by act of the parties, the agent's **apparent authority*
 - **Actual notice** to third parties who dealt with the agent
 - **Constructive notice**, such as a newspaper notice, to third parties who knew of the agency but had not dealt with the agent
 
-When an agency ends by operation of law, such as the principal's death, authority ends immediately and no notice is required.
+When an agency ends by operation of law, such as the principal's death, authority ends immediately and no notice is required. That is the traditional rule. Under the Restatement (Third) of Agency, a principal's death ends the agent's actual authority only once the agent has notice of it.
 
 :::tip[Exam Tip]
 

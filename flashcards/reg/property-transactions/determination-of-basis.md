@@ -192,10 +192,10 @@ Heir's basis, and the \$5,000 decline?
 The heir's holding period is always **long-term**, however briefly anyone held the property.
 
 ## alternative-valuation-date
-title: Alternative valuation date
+title: Alternate valuation date
 section: alternative-valuation-date
 
-Alternative valuation date: when allowed
+Alternate valuation date: when allowed
 
 ???
 

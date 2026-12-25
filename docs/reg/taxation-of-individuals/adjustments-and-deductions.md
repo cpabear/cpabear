@@ -33,7 +33,7 @@ Adjustments are available whether or not the taxpayer itemizes. Because they red
 Which of the following is deductible in arriving at adjusted gross income for 2026?
 
 - Unreimbursed travel costs of an employee on business trips
-  > Unreimbursed employee business expenses were miscellaneous itemized deductions, which OBBBA permanently eliminated. They are not adjustments either.
+  > Unreimbursed employee business expenses were miscellaneous itemized deductions, which OBBBA permanently eliminated. They are not adjustments either, except for a few groups, such as reservists and qualified performing artists.
 - Moving costs of a private-sector employee who relocates for a job
   > The moving expense deduction is repealed except for active-duty military moving under orders and certain intelligence-community employees, and a private-sector employee is in neither group.
 - Alimony paid under a divorce decree executed in 2021
@@ -41,7 +41,7 @@ Which of the following is deductible in arriving at adjusted gross income for 20
 - [o] Interest forfeited on an early withdrawal from a bank CD
   > The penalty on early withdrawal of savings is an adjustment to income, deductible whether or not the taxpayer itemizes.
 
-Adjustments are the deductions §62 allows in computing AGI, and the penalty on early withdrawal of savings, such as interest a bank keeps when a certificate of deposit is cashed early, is one of them. Unreimbursed employee expenses are permanently nondeductible, moving expenses are allowed only to members of the Armed Forces and certain intelligence-community employees, and alimony under an instrument executed after 2018 is not deductible at all.
+Adjustments are the deductions §62 allows in computing AGI, and the penalty on early withdrawal of savings, such as interest a bank keeps when a certificate of deposit is cashed early, is one of them. Most employees can never deduct unreimbursed business expenses, moving expenses are allowed only to members of the Armed Forces and certain intelligence-community employees, and alimony under an instrument executed after 2018 is not deductible at all.
 
 </MultipleChoice>
 
@@ -103,11 +103,11 @@ The deduction for interest on qualified education loans is limited to \$2,500 an
 
 ## Health Savings Accounts (HSAs) {/* #health-savings-accounts-hsas */}
 
-A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other health coverage that is not an HDHP, may contribute to a health savings account (HSA) and deduct the contribution as an adjustment. Contributions made by an employer are excluded from the employee's income instead, so they are not deducted a second time. The annual limits are indexed (\$4,400 for self-only coverage and \$8,750 for family coverage in 2026; \$4,500 and \$9,000 for 2027). A taxpayer age 55 or older may add a \$1,000 catch-up contribution, an amount fixed by statute.
+A taxpayer covered by a **high-deductible health plan (HDHP)**, and by no other health coverage that is not an HDHP (apart from dental, vision, and a few other permitted kinds), may contribute to a health savings account (HSA) and deduct the contribution as an adjustment. Contributions made by an employer are excluded from the employee's income instead, so they are not deducted a second time. The annual limits are indexed (\$4,400 for self-only coverage and \$8,750 for family coverage in 2026; \$4,500 and \$9,000 for 2027). A taxpayer age 55 or older may add a \$1,000 catch-up contribution, an amount fixed by statute.
 
 Distributions used for qualified medical expenses are tax free. A distribution used for anything else is included in gross income and, before age 65, also carries a 20% additional tax.
 
-OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer as long as its fees stay within a monthly cap (its fees are qualified medical expenses). The rule letting an HDHP cover telehealth before the deductible is now permanent.
+OBBBA widened HSA eligibility starting in 2026. Bronze and catastrophic plans bought through an exchange now count as HDHPs, and a direct primary care arrangement no longer disqualifies a taxpayer as long as its fees stay within a monthly cap (its fees are qualified medical expenses). OBBBA also made permanent the rule letting an HDHP cover telehealth before the deductible, for plan years beginning after 2024.
 
 > **Example:** Jamie (age 42, self-only HDHP coverage) contributes \$4,400 to an HSA in 2026 and deducts the full amount. A \$1,200 withdrawal to pay for a dental procedure is tax free. If Jamie instead withdrew \$800 for a vacation, the \$800 would be taxable income plus a \$160 additional tax (20%).
 
@@ -656,10 +656,12 @@ A contribution to a qualified charity is deductible as an itemized deduction. Ho
 
 When a taxpayer makes several kinds of gifts, the limits are applied in a set order, and total charitable deductions generally cannot exceed 60% of AGI. Any excess carries forward for **5 years**, subject to the same limits each year.
 
+The table has one exception. Long-term capital gain property that is **tangible personal property**, such as a painting, counts only at its basis when the charity puts it to a use unrelated to its exempt purpose.
+
 Three OBBBA changes apply starting in 2026:
 
 1. **The 60% limit for cash is permanent.** It had been scheduled to expire after 2025.
-2. **A 0.5% floor.** Itemized charitable deductions are allowed only to the extent the year's total exceeds 0.5% of AGI.
+2. **A 0.5% floor.** Itemized charitable deductions are allowed only to the extent the year's total exceeds 0.5% of AGI. The amount below the floor is lost, unless the year's gifts also exceed one of the percentage limits; then it joins the carryforward.
 3. **A deduction for non-itemizers.** A taxpayer who takes the standard deduction may deduct up to \$1,000 (\$2,000 MFJ) of cash gifts to public charities. Gifts to donor-advised funds and supporting organizations do not qualify.
 
 Every gift needs records. A gift of \$250 or more requires a written acknowledgment from the charity, noncash gifts over \$500 are reported on Form 8283, and noncash gifts over \$5,000 (other than publicly traded securities) generally require a qualified appraisal.

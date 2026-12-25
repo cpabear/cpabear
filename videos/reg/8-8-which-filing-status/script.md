@@ -122,7 +122,7 @@ table Whose home does Toby keep up? | Does it count?
 text @d It takes ==@d+0.4 both==: a relative, and a dependent
 ```
 
-The last one is Toby. He's never been married, and he lives alone. So he's single, right? [a] Well, his father has an apartment across town. He's 80, he's Toby's dependent, and Toby pays more than half of what that home costs. [a1] That's enough. A parent is the one person who doesn't have to live with you. So Toby is head of household. For anybody else, it's harder. [b] Say a friend lives with Toby all year, and Toby supports him. The friend could even be his dependent. [b1] But he isn't a relative, so it doesn't count. [c] And say his uncle lives with him, and earns $45,000. An uncle's a relative. [c1] But that's too much for him to be Toby's dependent, so that doesn't count, either. [d] It takes both.
+The last one is Toby. He's never been married, and he lives alone. So he's single, right? [a] Well, his father has an apartment across town. He's 80, he's Toby's dependent, and Toby pays more than half of what that home costs. [a1] That's enough. A parent is the one person who doesn't have to live with you. So Toby is head of household. For anybody else, it's harder. [b] Say a friend lives with Toby all year, and Toby supports him. The friend could even be his dependent. [b1] But he isn't a relative, so it doesn't count. [c] And say his uncle lives with him, and earns $45,000. An uncle's a relative. [c1] But that's too much for him to be Toby's dependent, so that doesn't count, either. [d] It takes both. Your own child is easier, as you'll see in the next video.
 
 ## Three more (try)
 

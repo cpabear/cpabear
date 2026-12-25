@@ -32,7 +32,7 @@ A corporation must meet **all** of these requirements, and keep meeting them, to
 
 :::info[One Class of Stock]
 
-An S corporation may have voting and nonvoting common stock, because the economic rights are the same. Stock with a preferred right to dividends or liquidation proceeds creates a second class and ends the election. So can shareholder "loans" that are really equity, such as advances with no fixed repayment terms made in proportion to stock ownership.
+An S corporation may have voting and nonvoting common stock, because the economic rights are the same. Stock with a preferred right to dividends or liquidation proceeds creates a second class and ends the election. So can shareholder "loans" that are really equity, if a main purpose of them is to change who shares in distributions or liquidation proceeds, or to get around the limits on who may own stock. Loans that the shareholders hold in the same proportions as their stock are not a second class.
 
 :::
 

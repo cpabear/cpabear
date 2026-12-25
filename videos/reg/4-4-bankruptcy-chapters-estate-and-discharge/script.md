@@ -35,7 +35,7 @@ table Creditors in all | Must join | Owed, together
 note @stay Then most collection stops ;; Child support and criminal cases go on
 ```
 
-[a] Hugo filed for himself, so it's a voluntary case, [a2] and he had his pick of chapters. He didn't have to prove that he owes more than he owns. [a3] He only had to get credit counseling first. [b] But his creditors could have done it to him. That's an involuntary case. [b2] It works only under Chapters 7 and 11, [b3] and only if he isn't paying his debts as they come due. They can't do it to a farmer, or to a nonprofit corporation. [n] How many of them does it take? [n1] If he has 12 or more creditors, 3 have to join. [n2] If he has fewer, one is enough. [m] Either way, they have to be owed $21,050 together, and only the unsecured part counts. [stay] As soon as anybody files, the calls and the lawsuits have to stop. It's called the automatic stay.
+[a] Hugo filed for himself, so it's a voluntary case, [a2] and he had his pick of chapters. He didn't have to prove that he owes more than he owns. [a3] He only had to get credit counseling first. [b] But his creditors could have done it to him. That's an involuntary case. [b2] It works only under Chapters 7 and 11, [b3] and generally only if he isn't paying his debts as they come due. They can't do it to a farmer, or to a nonprofit corporation. [n] How many of them does it take? [n1] If he has 12 or more creditors, 3 have to join. [n2] If he has fewer, one is enough. [m] Either way, they have to be owed $21,050 together, and only the unsecured part counts. [stay] As soon as anybody files, the calls and the lawsuits have to stop. It's called the automatic stay.
 
 ## Three chapters (chapters)
 

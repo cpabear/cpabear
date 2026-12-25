@@ -34,7 +34,7 @@ svg h=310
 text @due Due **March 15**, a month before the partners' own returns
 ```
 
-A partnership files Form 1065, but it usually pays no federal income tax. The partners do. So the return's whole job is to pass things on. [p1] Page 1 takes the everyday business, and nets it into one number, called ordinary business income. [k] Schedule K has that number, and everything that didn't go into it. [k1] Then each partner gets a Schedule K-1, with a share of every item, [own] and puts those on a return of their own. [due] That's why it's due early. A partnership with a calendar year files by March 15, so the partners get their K-1s in time.
+A partnership files Form 1065, but it usually pays no federal income tax. The partners do. So the return's whole job is to pass things on. [p1] Page 1 takes the everyday business, and nets it into one number, called ordinary business income. [k] Schedule K has that number, and everything that didn't go into it. [k1] Then each partner gets a Schedule K-1, with a share of every item, [own] and puts those on a return of their own. [due] That's why it's due early. A partnership with a calendar year files by March 15, so the partners get their K-1s in time. If it needs longer, it can ask for six more months.
 
 ## One gain, two partners (why)
 

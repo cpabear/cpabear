@@ -55,7 +55,7 @@ Every year, you go through the same four steps. [s1] First, everything that adds
 ## One year for Ruby (try)
 
 ```screen
-# What is Ruby's basis at the end of 2026?
+# How does Ruby get to $30,000?
 [left 62]
 table tight Ruby's share, 2026
 - @t0 Basis on January 1 | $40,000
@@ -69,7 +69,7 @@ table tight Ruby's share, 2026
 countdown
 ```
 
-Let's do it for 2026. All of these are Ruby's share. [t0] She starts at $40,000. [t1] Koala gave to charity, [t2] and it had a good year. [t3] It paid her $50,000 in cash, as an owner. [t4] It earned some interest on a city bond, [t5] and it paid some fines. [t6] And it paid her a salary. They aren't in order, and one of them doesn't belong. [stop] Stop the video here, and work it out. [pause 8]
+You saw at the start that Ruby goes into 2027 with a basis of $30,000. So let's do 2026, and see if you can get there. All of these are Ruby's share. [t0] She starts at $40,000. [t1] Koala gave to charity, [t2] and it had a good year. [t3] It paid her $50,000 in cash, as an owner. [t4] It earned some interest on a city bond, [t5] and it paid some fines. [t6] And it paid her a salary. They aren't in order, and one of them doesn't belong. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The year, step by step (bridge)
 

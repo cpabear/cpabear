@@ -84,7 +84,7 @@ tree
 text @who Three courts, and ==@only only one jury==
 ```
 
-So this letter is where the road splits. [n] [p] If you petition, you don't pay yet, [tc] and there's one place to go. That's the Tax Court. Its judges do nothing but tax, and there's no jury. [f] If you pay, you claim a refund, and when the IRS says no, you sue. [dc] You can sue in the District Court, the ordinary federal court near you. [cf] Or you can sue in the Court of Federal Claims, in Washington, D.C. [who] So how do you choose? Ask two questions. Can you pay first? If you can't, it's the Tax Court. And do you want a jury? [only] Only the District Court has one, and you can only get there by paying.
+So this letter is where the road splits. [n] [p] If you petition, you don't pay yet, [tc] and there's one place to go. That's the Tax Court. Its judges do nothing but tax, and there's no jury. [f] If you pay, you ask the IRS for a refund, and you sue if it says no, or if six months go by without an answer. After it says no, you have two years to sue. [dc] You can sue in the District Court, the ordinary federal court near you. [cf] Or you can sue in the Court of Federal Claims, in Washington, D.C. [who] So how do you choose? Ask two questions. Can you pay first? If you can't, it's the Tax Court. And do you want a jury? [only] Only the District Court has one, and you can only get there by paying.
 
 ## Which court? (pick)
 

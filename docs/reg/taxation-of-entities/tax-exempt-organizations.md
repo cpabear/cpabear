@@ -21,13 +21,13 @@ Exempt status does not mean exempt from **every** tax. An exempt organization ow
 
 ### Exempt purposes {/* #exempt-purposes */}
 
-A §501(c)(3) organization must be organized and operated **exclusively** for one or more of these purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals.
+A §501(c)(3) organization must be organized and operated **exclusively** for one or more of these purposes: religious, charitable, scientific, testing for public safety, literary, educational, fostering national or international amateur sports competition, or preventing cruelty to children or animals. Gifts to a group that tests for public safety are not deductible, because §170 leaves that purpose out of its own list.
 
 ### Key characteristics {/* #key-characteristics */}
 
 | Feature | Rule |
 |---------|------|
-| **Donor deductibility** | Contributions **are** deductible as charitable contributions |
+| **Donor deductibility** | Contributions **are** deductible as charitable contributions, except to groups that test for public safety |
 | **Political campaigns** | Participation in any political campaign for or against a candidate is **prohibited** |
 | **Lobbying** | Allowed only if it is not a **substantial part** of the organization's activities |
 | **Private benefit** | No part of net earnings may benefit any private individual (no private inurement) |

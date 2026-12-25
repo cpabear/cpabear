@@ -76,7 +76,7 @@ Key-person life insurance on M-1: premiums vs. proceeds
 ???
 
 - **Premiums:** not deductible, so **add back** the book expense.
-- **Proceeds:** not taxable, so **subtract** the book income.
+- **Proceeds:** not taxable if the officer was told and consented in writing before the policy was issued, so **subtract** the book income.
 
 Both are permanent differences.
 

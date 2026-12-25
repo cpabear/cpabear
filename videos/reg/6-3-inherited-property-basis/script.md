@@ -80,7 +80,7 @@ table  | Ruby's basis
 - @ea Election, with the shares given to Ruby in month 4 | @ea $84,000
 ```
 
-There's one thing that can change that number. [d0] The shares are worth $90,000 when Otis dies. But suppose that the market falls after that. The person who handles his estate, the executor, may be able to choose the alternative valuation date. It's only allowed if it lowers two things: the value of the whole estate, and the estate tax. And it covers everything in the estate. The executor can't pick just the assets that fell. [d6] It means that the property is valued 6 months after death. [no] So with no election, Ruby's basis is still $90,000. [el] With the election, it's $78,000. [d4] But what if she got the shares before that, in month 4? They're valued on the day that they leave the estate, [ea] so her basis is $84,000. It's whichever comes first.
+There's one thing that can change that number. [d0] The shares are worth $90,000 when Otis dies. But suppose that the market falls after that. The person who handles his estate, the executor, may be able to choose the alternate valuation date. It's only allowed if it lowers two things: the value of the whole estate, and the estate tax. And it covers everything in the estate. The executor can't pick just the assets that fell. [d6] It means that the property is valued 6 months after death. [no] So with no election, Ruby's basis is still $90,000. [el] With the election, it's $78,000. [d4] But what if she got the shares before that, in month 4? They're valued on the day that they leave the estate, [ea] so her basis is $84,000. It's whichever comes first.
 
 ## Income he never reported (ird)
 

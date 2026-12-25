@@ -15,9 +15,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00575.mcq-concept.v4",
+      "id": "MCQ-REG-00575.mcq-concept.v5",
       "preset": "mcq-concept",
-      "text": "This question tests how self-employment tax works for someone who also earns wages.\n\nSelf-employment tax is the self-employed person's version of FICA. With no employer to split it with, the self-employed person pays both halves, and the tax has two parts with different ceilings:\n\n| Component | Rate | Applies to | Ivy |\n|---|---|---|---:|\n| Social Security | 12.4% | Earnings up to the wage base ($184,500 for 2026), after wages use their share | $24,500 × 12.4% = $3,038 |\n| Medicare | 2.9% | All earnings, no cap | $46,175 × 2.9% = $1,339 |\n| **Total** | | | **$4,377** |\n\nTwo adjustments drive the numbers. First, the base is 92.35% of net earnings from self-employment, a factor that stands in for the deduction an employer would get for its half of FICA: $50,000 × 92.35% = $46,175. Second, wages count against the Social Security wage base first. Ivy's $160,000 of wages leave only $184,500 - $160,000 = $24,500 of room, so the rest of her self-employment earnings escapes the 12.4% part. The 2.9% part always applies in full.\n\nThat gives $3,038 + $1,339 = $4,377. The 0.9% additional Medicare tax on earnings above $200,000 is a different tax, reported separately, and half of the self-employment tax is deductible on Schedule 1. See [Self-Employment Tax](/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax).",
+      "text": "This question tests how self-employment tax works for someone who also earns wages.\n\nSelf-employment tax is the self-employed person's version of FICA. With no employer to split it with, the self-employed person pays both halves, and the tax has two parts with different ceilings:\n\n| Component | Rate | Applies to | Ivy |\n|---|---|---|---:|\n| Social Security | 12.4% | Earnings up to the wage base ($184,500 for 2026), after wages use their share | $24,500 × 12.4% = $3,038 |\n| Medicare | 2.9% | All earnings, no cap | $46,175 × 2.9% = $1,339 |\n| **Total** | | | **$4,377** |\n\nTwo adjustments drive the numbers. First, the base is 92.35% of net earnings from self-employment, because an employee pays no FICA tax on the half the employer pays: $50,000 × 92.35% = $46,175. Second, wages count against the Social Security wage base first. Ivy's $160,000 of wages leave only $184,500 - $160,000 = $24,500 of room, so the rest of her self-employment earnings escapes the 12.4% part. The 2.9% part always applies in full.\n\nThat gives $3,038 + $1,339 = $4,377. The 0.9% additional Medicare tax on earnings above $200,000 is a different tax, reported separately, and half of the self-employment tax is deductible on Schedule 1. See [Self-Employment Tax](/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax).",
       "followups": [
         "Why does self-employment tax use the 92.35% factor?",
         "Does the half-SE-tax deduction lower the SE tax itself?",
@@ -41,7 +41,7 @@
   ],
   "versions": {
     "MCQ-REG-00575.mcq-explain-choices": 4,
-    "MCQ-REG-00575.mcq-concept": 4,
+    "MCQ-REG-00575.mcq-concept": 5,
     "MCQ-REG-00575.mcq-steps": 4
   }
 }

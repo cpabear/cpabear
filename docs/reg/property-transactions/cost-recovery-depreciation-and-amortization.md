@@ -23,9 +23,9 @@ MACRS assigns each asset a **recovery period** based on its class. The **General
 |---|---|
 | **3-year** | Tractor units for over-the-road use, certain racehorses |
 | **5-year** | Automobiles, light trucks, computers, copiers and other office equipment, research equipment, new farm machinery |
-| **7-year** | Office furniture and fixtures, used farm machinery, and any property with no assigned class |
+| **7-year** | Office furniture and fixtures, used farm machinery, farm fences, and any property with no assigned class |
 | **10-year** | Vessels and barges, single-purpose agricultural structures |
-| **15-year** | Land improvements (sidewalks, fences, parking lots) and qualified improvement property (QIP), meaning interior improvements to nonresidential buildings |
+| **15-year** | Land improvements (sidewalks, parking lots, and fences other than farm fences) and qualified improvement property (QIP), meaning interior improvements to nonresidential buildings |
 | **20-year** | Farm buildings, municipal sewers |
 | **27.5-year** | Residential rental property |
 | **39-year** | Nonresidential real property, such as offices, warehouses, and stores |
@@ -205,7 +205,7 @@ The default for every asset except 27.5- and 39-year real property, which uses t
 
 ### Mid-Quarter Convention {/* #mid-quarter-convention */}
 
-The mid-quarter convention replaces the half-year convention for **all** property placed in service during the year, other than 27.5- and 39-year real property, if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Property expensed under Section 179 is left out of the 40% test.
+The mid-quarter convention replaces the half-year convention for **all** property placed in service during the year, other than 27.5- and 39-year real property, if **more than 40%** of the year's depreciable basis in that property was placed in service in the **last quarter**. Each asset is then treated as placed in service at the midpoint of its quarter, so an asset placed in service in the first quarter gets 10.5 months of depreciation, and one placed in service in the fourth quarter gets only 1.5 months. Cost expensed under Section 179 comes off before the 40% test, but cost deducted as bonus depreciation stays in it.
 
 > **Example:** Kodiak Inc. places \$30,000 of equipment in service in March and \$50,000 in November. Because \$50,000 ÷ \$80,000 = 62.5% of the year's basis was placed in service in the fourth quarter, more than 40%, the mid-quarter convention applies to **both** purchases.
 >
@@ -372,7 +372,7 @@ Section 179 property includes tangible personal property used more than 50% in a
 ### The Limits {/* #the-limits */}
 
 1. **Dollar limit with phase-out.** The deduction is capped at a maximum amount, and the cap is reduced **dollar for dollar** by the cost of Section 179 property placed in service during the year above an investment threshold. OBBBA set the cap at **\$2,500,000** and the threshold at **\$4,000,000** for 2025; both are indexed after 2025 (\$2,560,000 and \$4,090,000 for 2026; \$2,640,000 and \$4,230,000 for 2027).
-2. **Business income limit.** The deduction cannot exceed the taxpayer's taxable income from all active trades or businesses. Any amount disallowed by this limit carries forward indefinitely.
+2. **Business income limit.** The deduction cannot exceed the taxpayer's taxable income from all active trades or businesses, figured after bonus depreciation and regular MACRS but before the Section 179 deduction itself. Any amount disallowed by this limit carries forward indefinitely.
 
 > **Example:** In 2025, Grizzly Partners places \$4,050,000 of equipment in service. The cost exceeds the \$4,000,000 threshold by \$50,000, so the maximum Section 179 deduction is \$2,500,000 - \$50,000 = **\$2,450,000**. If the partnership's business income is only \$1,000,000, the deduction is limited to \$1,000,000, and \$1,450,000 carries forward.
 

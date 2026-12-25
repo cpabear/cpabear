@@ -301,7 +301,7 @@ When two or more creditors claim the same collateral, these rules decide who is 
 1. **Perfected beats unperfected.**
 2. **Between two perfected interests**, the first to **file or perfect** wins.
 3. **Between two unperfected interests**, the first to **attach** wins.
-4. **PMSI exceptions:** a PMSI in **inventory** beats an earlier perfected interest if it is perfected when the debtor receives the goods and the PMSI holder notifies the earlier secured party. A PMSI in other goods, such as **equipment**, beats an earlier interest if it is perfected within **20 days** after the debtor receives the goods.
+4. **PMSI exceptions:** a PMSI in **inventory** beats an earlier perfected interest if it is perfected when the debtor receives the goods and the earlier secured party has received notice of it before then. A PMSI in other goods, such as **equipment**, beats an earlier interest if it is perfected within **20 days** after the debtor receives the goods.
 5. **Buyers in the ordinary course of business** take goods free of a security interest created by the seller, even a perfected one.
 6. **Consumer-to-consumer buyers** take consumer goods free of a PMSI that was perfected automatically, if they buy for their own personal use without knowing of the security interest. The secured party can prevent this only by filing.
 
