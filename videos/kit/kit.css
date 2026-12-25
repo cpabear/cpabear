@@ -235,3 +235,6 @@ svg.line { display: block; overflow: visible; } svg.line text { font-size: 1em; 
 .art { align-self: center; display: block; }
 .eq .q { margin-left: 1.2em; }
 .plot, .legend, .tl, svg.line, .stk .under, .stk .at, .blocks + *, .wire span, .down span, .label { font-size: calc(36px * max(var(--k, 1), 0.89)); }
+
+/* An arrow-shaped band: pale at its start, full at its tip (see flow in kit.js) */
+stop.arrow.green { stop-color: #b4f3c2; } stop.arrow.gray { stop-color: #d3d8dd; } stop.glow.green { stop-color: #74e096; } stop.glow.gray { stop-color: #a3abb0; }

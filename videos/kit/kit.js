@@ -22,6 +22,20 @@
     // pathLength is 1000: GSAP rounds small offsets, so 1 would jump rather than draw.
     draw: (el, t, d) => tl.fromTo(el, { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: d || 1.6, ease: "power1.inOut" }, t),
     undraw: (el, t, d) => tl.fromTo(el, { strokeDashoffset: 0 }, { strokeDashoffset: 1000, duration: d, ease: "none" }, t),
+    // An arrow-shaped band: it grows from its start to its tip, and then a slightly deeper color drifts along it, again
+    // and again, for as long as the board is up.
+    flow: (el, t, d) => {
+      const run = Number(el.dataset.run), glow = el.querySelector(".glows"), words = el.querySelector("text"), board = el.closest(".board");
+      tl.fromTo(el.querySelector(".runs"), { x: -run }, { x: 0, duration: d, ease: "power2.inOut" }, t);
+      if (words) tl.fromTo(words, { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "none" }, t + d * 0.35);
+      const until = Number(board.dataset.endAt);
+      gsap.set(glow, { opacity: 0 });
+      for (let at = t + d + 0.1; at < until; at += 3.2) {
+        tl.fromTo(glow, { x: 0 }, { x: run + Math.sign(run) * 290, duration: 2.8, ease: "sine.inOut", immediateRender: false }, at);
+        tl.set(glow, { opacity: 1 }, at);
+        tl.set(glow, { opacity: 0 }, at + 2.8);
+      }
+    },
     ink: (el, t) => tl.to(el, { color: "#1c1e21", duration: 0.3 }, t),
     set: (el, t) => { gsap.set(el, { opacity: 0 }); tl.set(el, { opacity: 1 }, t); },
   };
@@ -43,14 +57,15 @@
     if (!board || t < start + 1.1 || "hide" in el.dataset || solid || el.matches(SECRET)) { enter[fx](el, t, d); continue; }
     let above = el.parentElement.closest("[data-t]");
     while (above && !faint.has(above)) above = above.parentElement.closest("[data-t]");
-    if (!above && (fx === "draw" || el.matches(".lines, .colbar, .brbar, .axis, .tl .span"))) {
+    if (!above && (fx === "draw" || fx === "flow" || el.matches(".lines, .colbar, .brbar, .axis, .tl .span"))) {
       const copy = el.cloneNode(true);
       for (const part of [copy, ...copy.querySelectorAll("*")]) for (const name of ["data-t", "data-fx", "data-d", "id"]) part.removeAttribute(name);
       if (fx === "draw") copy.style.strokeDasharray = "none";
       copy.setAttribute("aria-hidden", "true");
       el.before(copy);
       tl.fromTo(copy, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
-      tl.set(copy, { opacity: 0 }, t + (d || (fx === "draw" ? 1.6 : 0.6)) + 0.05);
+      if (fx === "flow") tl.to(copy, { opacity: 0, duration: d, ease: "power1.in" }, t);
+      else tl.set(copy, { opacity: 0 }, t + (d || (fx === "draw" ? 1.6 : 0.6)) + 0.05);
       el.dataset.solid = "";
       enter[fx](el, t, d);
       continue;

@@ -584,9 +584,11 @@ const BLOCKS = {
     }).join("")}</div>`;
   },
   svg: (args, items, t, width, raw) => {
-    // Any drawing, with data-at="cue+0.5" and data-fx on its parts. Two tags draw amounts as the other blocks do:
+    // Any drawing, with data-at="cue+0.5" and data-fx on its parts. Two tags draw amounts as the other blocks do, and one draws a direction:
     // <bar x="0" y="0" width="600" class="green" />, a bar of fine lines (lines="30" sets how many), and
     // <column x="0" y="0" width="230" height="300" class="gray" />, a bar that stands up.
+    // <arrow x="150" y="26" width="1418" class="green" data-at="fwd" text="Tracing goes forward" />, a band shaped like an
+    // arrow, which grows from its start to its tip at its cue. way="back" points it to the left, and x is its left end.
     const drawn = raw.replace(/<(bar|column)\b([^>]*?)\/>/g, (_, tag, attrs) => {
       const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
       const [x, y, w, tall, color] = [+a.x, +a.y, +a.width, +(a.height ?? TALL), a.class ?? "gray"];
@@ -598,9 +600,33 @@ const BLOCKS = {
       const at = (i) => +(x + THIN / 2 + (n > 1 ? (i * (w - THIN)) / (n - 1) : 0)).toFixed(1);
       return `<g class="lines ${color}"${cues}><path d="${Array.from({ length: n }, (_, i) => `M${at(i)} ${y}v${tall}`).join("")}" /></g>`;
     });
+    // <icon name="truck" x="495" y="168" size="52" />, a lucide icon with its middle at x and its top at y.
+    let arrows = 0;
+    const withArrows = drawn.replace(/<icon\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]])), size = +(a.size ?? 52);
+      if (![+a.x, +a.y, size].every(Number.isFinite) || !a.name) return fail(`${scene.id}: an icon needs name, x, and y`), "";
+      return icon(a.name).replace("<svg ", `<svg x="${+a.x - size / 2}" y="${a.y}" width="${size}" height="${size}"${a["data-at"] ? ` data-at="${a["data-at"]}"` : ""} `);
+    }).replace(/<arrow\b([^>]*?)\/>/g, (_, attrs) => {
+      const a = Object.fromEntries([...attrs.matchAll(/([\w-]+)="([^"]*)"/g)].map((m) => [m[1], m[2]]));
+      const [x, y, w, tall, color, back] = [+a.x, +a.y, +a.width, +(a.height ?? 82), a.class ?? "gray", a.way === "back"];
+      if (![x, y, w, tall].every(Number.isFinite) || !a["data-at"]) return fail(`${scene.id}: an arrow needs x, y, width, and data-at`), "";
+      if (!["green", "gray"].includes(color)) return fail(`${scene.id}: an arrow cannot be "${color}"`), "";
+      const id = `${scene.id}-arrow-${++arrows}`, tip = tall * 0.46, line = 5.5;
+      // From the start (0) to the tip (w), drawn to the right; for the other way, each x is measured from the right end.
+      const X = (at) => +(back ? x + w - at : x + at).toFixed(1), points = (list) => `M${list.map(([at, down]) => `${X(at)} ${+(y + down).toFixed(1)}`).join("L")}Z`;
+      const head = (at) => [[at - tip, 0], [at, tall / 2], [at - tip, tall]], hollow = (at) => head(at).reverse();
+      const glow = tall * 3.4; // a chevron of deeper color, with a long tail, which passes along the arrow
+      return `<g data-at="${a["data-at"]}" data-fx="flow" data-d="1.1" data-run="${back ? -w : w}">
+        <defs><linearGradient id="${id}-fill" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="arrow ${color}" stop-opacity="0.3" /><stop offset="1" class="arrow ${color}" /></linearGradient>
+        <linearGradient id="${id}-glow" x1="${back ? 1 : 0}" x2="${back ? 0 : 1}"><stop offset="0" class="glow ${color}" stop-opacity="0" /><stop offset="1" class="glow ${color}" stop-opacity="0.36" /></linearGradient>
+        <clipPath id="${id}-room"><rect x="${x}" y="${y}" width="${w}" height="${tall}" /></clipPath><clipPath id="${id}-shape"><path d="${points([[0, 0], ...head(w), [0, tall]])}" /></clipPath></defs>
+        <g clip-path="url(#${id}-room)"><g class="runs"><path d="${points([[0, 0], ...head(w), [0, tall]])}" fill="url(#${id}-fill)" /><path d="${points([...head(w), ...hollow(w - line)])}" fill="var(--${color === "green" ? "green" : "text"})" /></g></g>
+        <g clip-path="url(#${id}-shape)"><path class="glows" opacity="0" d="${points([...head(0), ...hollow(-glow)])}" fill="url(#${id}-glow)" /></g>
+        ${a.text ? `<text x="${X(28)}" y="${+(y + tall / 2 + 13).toFixed(1)}" text-anchor="${back ? "end" : "start"}" font-weight="600">${a.text}</text>` : ""}</g>`;
+    });
     const [o] = options(args);
     const h = Number(o.h ?? 600);
-    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${drawn.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
+    return `<svg class="line" viewBox="0 0 ${o.w ?? width} ${h}" width="${width}" height="${h * (width / (o.w ?? width))}">${withArrows.replace(/data-at="(\w+)([+-][\d.]+)?"/g, (_, cue, off) => `data-t="${seconds(cue, off).toFixed(3)}"`)}</svg>`;
   },
   /** The countdown, for a problem in the video's own words: the facts beside it, and [stop] and [pause 8] in the narration. */
   countdown: (args) => countdown(args),
@@ -867,7 +893,7 @@ const sizes = await ruler.evaluate((ROOMY) => {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
         return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
         if (el.matches(".under > div") && crowds(el)) return false;
@@ -895,7 +921,7 @@ const sizes = await ruler.evaluate((ROOMY) => {
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
-      for (const el of body.querySelectorAll("*:not(.hl, .bx b)")) {
+      for (const el of body.querySelectorAll("*:not(.hl, .bx b, [data-fx=flow], [data-fx=flow] g, .glows)")) {
         const r = el.getBoundingClientRect();
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".under > div") && crowds(el)) || (el.matches(".col, .card, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }

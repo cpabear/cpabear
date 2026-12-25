@@ -1,0 +1,1351 @@
+[
+  {
+    "number": "0.1",
+    "title": "How the TCP exam works and how to use this series",
+    "folder": "0-1-how-the-tcp-exam-works",
+    "type": "lesson",
+    "minutes": 6,
+    "visual": "One bar in four parts, one for each area and its weight",
+    "chapter": "Tax Compliance and Planning",
+    "sources": [
+      "/tcp#what-the-2027-blueprint-covers",
+      "/tcp#which-tax-law-is-tested",
+      "/tcp#how-to-study-tcp"
+    ]
+  },
+  {
+    "number": "1.1",
+    "title": "ISO or NQSO: two paths to the same shares",
+    "folder": "1-1-iso-or-nqso",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two timelines, one above the other, from grant to sale, with wages and capital gain marked on each",
+    "question": "MCQ-TCP-00001",
+    "simulation": "TBS-TCP-00003",
+    "chapter": "Equity Compensation, AMT, and Special Income Rules",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning#equity-compensation-awards",
+      "/tcp/individual-compliance-and-tax-planning#incentive-stock-options-isos",
+      "/tcp/individual-compliance-and-tax-planning#iso-qualification-requirements",
+      "/tcp/individual-compliance-and-tax-planning#nonqualified-stock-options-nqsos"
+    ]
+  },
+  {
+    "number": "1.2",
+    "title": "Restricted stock and the 83(b) bet",
+    "folder": "1-2-the-83b-election",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Chart of a share price over the years, with the part taxed as wages shaded under each choice",
+    "question": "MCQ-TCP-00008",
+    "simulation": "TBS-TCP-00072",
+    "chapter": "Equity Compensation, AMT, and Special Income Rules",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning#restricted-stock-and-restricted-stock-units-rsus",
+      "/tcp/individual-compliance-and-tax-planning#employee-stock-purchase-plans-espps"
+    ]
+  },
+  {
+    "number": "1.3",
+    "title": "AMT: what is added back, and the credit that comes back",
+    "folder": "1-3-amt-and-the-credit",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Regular tax and tentative minimum tax as two columns, this year and next, with the credit carried across",
+    "question": "MCQ-TCP-00016",
+    "chapter": "Equity Compensation, AMT, and Special Income Rules",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning#alternative-minimum-tax-amt",
+      "/tcp/individual-compliance-and-tax-planning#the-computation",
+      "/tcp/individual-compliance-and-tax-planning#common-adjustments-and-preferences",
+      "/tcp/individual-compliance-and-tax-planning#the-minimum-tax-credit"
+    ]
+  },
+  {
+    "number": "1.4",
+    "title": "The kiddie tax: whose rate applies",
+    "folder": "1-4-kiddie-tax",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "A child's interest as a stack of three layers, each with its own rate",
+    "question": "MCQ-TCP-00025",
+    "simulation": "TBS-TCP-00008",
+    "chapter": "Equity Compensation, AMT, and Special Income Rules",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning#tax-on-a-childs-unearned-income-kiddie-tax",
+      "/tcp/individual-compliance-and-tax-planning#the-parents-election"
+    ]
+  },
+  {
+    "number": "1.5",
+    "title": "Working abroad: what is excluded and what is still taxed",
+    "folder": "1-5-working-abroad",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "A salary as a bar with the bottom cut away, and the rest left at the top of the brackets",
+    "question": "MCQ-TCP-00022",
+    "chapter": "Equity Compensation, AMT, and Special Income Rules",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning#income-earned-outside-the-us",
+      "/tcp/individual-compliance-and-tax-planning#the-foreign-housing-exclusion"
+    ]
+  },
+  {
+    "number": "1.6",
+    "title": "What an FSA, an HSA, and a 401(k) really save",
+    "folder": "1-6-fsa-hsa-and-401k-savings",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table filled in: one dollar of pay sent to each account, and the income tax and payroll tax it avoids",
+    "question": "MCQ-TCP-00096",
+    "chapter": "Health Accounts, Deductions, and Estimated Tax",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts-fsas-and-health-savings-accounts-hsas",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#partial-year-eligibility-and-the-last-month-rule",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts"
+    ]
+  },
+  {
+    "number": "2.1",
+    "title": "Tips, overtime, seniors, and car loans: the 2025-2028 deductions",
+    "folder": "2-1-tips-overtime-and-seniors",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Chart of a deduction sliding down as income rises, with four taxpayers placed on it",
+    "question": "MCQ-TCP-00837",
+    "simulation": "TBS-TCP-00061",
+    "chapter": "Health Accounts, Deductions, and Estimated Tax",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#deductions-after-obbba",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028"
+    ]
+  },
+  {
+    "number": "2.2",
+    "title": "What the next dollar really costs",
+    "folder": "2-2-the-next-dollar",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One more dollar of income as a hand-drawn coin, with a slice cut out by each tax and each lost deduction",
+    "question": "MCQ-TCP-00059",
+    "chapter": "Year-End Tax Planning",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#the-marginal-rate-that-matters",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#social-security-benefits-and-the-marginal-rate"
+    ]
+  },
+  {
+    "number": "2.3",
+    "title": "This year or next: timing, and a change in the law",
+    "folder": "2-3-this-year-or-next",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A line at New Year's Day, with each item of income and each deduction moved to one side of it",
+    "question": "MCQ-TCP-00060",
+    "simulation": "TBS-TCP-00001",
+    "chapter": "Year-End Tax Planning",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#prepaid-interest-and-points",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#when-a-year-end-gift-is-made"
+    ]
+  },
+  {
+    "number": "2.4",
+    "title": "Bunching: two years of deductions in one",
+    "folder": "2-4-bunching-deductions",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Two years as columns beside a standard deduction line, then the same gifts stacked into one year",
+    "question": "MCQ-TCP-00068",
+    "simulation": "TBS-TCP-00062",
+    "chapter": "Health Accounts, Deductions, and Estimated Tax",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#standard-deduction-or-itemize-bunching",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#bunching-medical-expenses"
+    ]
+  },
+  {
+    "number": "2.5",
+    "title": "Which asset to give to charity",
+    "folder": "2-5-which-asset-to-give-to-charity",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two blocks of stock side by side, each with its value, its basis, and the tax that giving it saves",
+    "question": "MCQ-TCP-00054",
+    "chapter": "Health Accounts, Deductions, and Estimated Tax",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#bargain-sales-to-charity",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#gifts-to-private-foundations"
+    ]
+  },
+  {
+    "number": "2.6",
+    "title": "Simulation: which losing positions to sell",
+    "folder": "2-6-losing-positions-simulation",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-TCP-00071",
+    "chapter": "Year-End Planning for Investments and Retirement",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#gifts-of-appreciated-shares-to-family"
+    ]
+  },
+  {
+    "number": "2.7",
+    "title": "IRA money in December: required withdrawals, gifts, and conversions",
+    "folder": "2-7-ira-moves-in-december",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A December calendar with three moves on one IRA, numbered in the order they must happen",
+    "question": "MCQ-TCP-00869",
+    "simulation": "TBS-TCP-00036",
+    "chapter": "Year-End Planning for Investments and Retirement",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#converting-nondeductible-ira-contributions",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions"
+    ]
+  },
+  {
+    "number": "2.8",
+    "title": "Short on estimated tax in December",
+    "folder": "2-8-short-on-estimated-tax",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Four payment dates on a timeline, with the shortfall shaded and December withholding spread back over all four",
+    "question": "MCQ-TCP-00094",
+    "simulation": "TBS-TCP-00005",
+    "chapter": "Health Accounts, Deductions, and Estimated Tax",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments",
+      "/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#the-annualized-income-installment-method",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate"
+    ]
+  },
+  {
+    "number": "2.9",
+    "title": "A year-end plan for one couple: three options compared",
+    "folder": "2-9-a-year-end-plan",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A projection worksheet filled in for this year and next, then refilled under each option",
+    "question": "MCQ-TCP-00847",
+    "chapter": "Year-End Planning for Investments and Retirement",
+    "sources": [
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-facts",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-baseline-projection",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#comparing-the-options",
+      "/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan",
+      "/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection"
+    ]
+  },
+  {
+    "number": "3.1",
+    "title": "At risk: how much you could actually lose",
+    "folder": "3-1-at-risk-limit",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A bar built from cash, property, and the debt that counts, with the year's loss laid over it",
+    "question": "MCQ-TCP-00118",
+    "simulation": "TBS-TCP-00007",
+    "chapter": "Passive Activity and At-Risk Loss Limitations",
+    "sources": [
+      "/tcp/passive-activity-and-at-risk-loss-limitations#the-order-of-the-limits",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#at-risk-rules-irc-465",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#when-the-amount-at-risk-falls-below-zero"
+    ]
+  },
+  {
+    "number": "3.2",
+    "title": "Do you materially participate? Hours, grouping, and real estate",
+    "folder": "3-2-material-participation",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Owners' hours as columns against the lines at 100 and 500, before and after two businesses are grouped",
+    "question": "MCQ-TCP-00123",
+    "simulation": "TBS-TCP-00052",
+    "chapter": "Passive Activity and At-Risk Loss Limitations",
+    "sources": [
+      "/tcp/passive-activity-and-at-risk-loss-limitations#passive-activity-loss-rules-irc-469",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#material-participation-tests",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#grouping-activities",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#exception-2-real-estate-professionals"
+    ]
+  },
+  {
+    "number": "3.3",
+    "title": "Netting passive activities, and the rental that turns against you",
+    "folder": "3-3-netting-passive-activities",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three activities as bars above and below zero, with the leftover loss split back between two of them",
+    "question": "MCQ-TCP-00126",
+    "simulation": "TBS-TCP-00006",
+    "chapter": "Passive Activity and At-Risk Loss Limitations",
+    "sources": [
+      "/tcp/passive-activity-and-at-risk-loss-limitations#netting-passive-gains-and-losses",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#property-rented-to-the-owners-business",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#exception-1-the-25000-allowance-for-active-participation",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#limits-on-the-25000-allowance"
+    ]
+  },
+  {
+    "number": "3.4",
+    "title": "Review a loss through four limits, and the NOL that is left",
+    "folder": "3-4-review-a-loss-allocation",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A draft allocation as a document, with each limit traced to its source and corrected",
+    "question": "MCQ-TCP-00433",
+    "chapter": "Review Exercise: Basis Schedules",
+    "sources": [
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#exercise-3-rileys-loss-limitations",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#source-data-2",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#draft-loss-allocation",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-2",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#excess-business-loss-limitation-irc-461l",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#the-carryforward-as-a-net-operating-loss",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#reviewing-basis-schedules-and-supporting-documentation",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits"
+    ]
+  },
+  {
+    "number": "3.5",
+    "title": "What frees a suspended loss: a sale, a gift, or a death",
+    "folder": "3-5-freeing-suspended-losses",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A hand-drawn box of locked-up losses and three keys, with how much each one lets out",
+    "question": "MCQ-TCP-00148",
+    "chapter": "Passive Activity and At-Risk Loss Limitations",
+    "sources": [
+      "/tcp/passive-activity-and-at-risk-loss-limitations#disposition-of-a-passive-activity",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#the-donees-basis-after-a-gift",
+      "/tcp/passive-activity-and-at-risk-loss-limitations#when-an-activity-stops-being-passive",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#gifts-and-deaths"
+    ]
+  },
+  {
+    "number": "4.1",
+    "title": "Which gifts count: the exclusion, splitting, and tuition",
+    "folder": "4-1-which-gifts-count",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "One year's gifts as a row of bars, each cut down by an exclusion or deduction until the taxable part is left",
+    "question": "MCQ-TCP-00150",
+    "simulation": "TBS-TCP-00063",
+    "chapter": "Gift Taxation Compliance and Planning",
+    "sources": [
+      "/tcp/gift-taxation#what-is-a-gift",
+      "/tcp/gift-taxation#the-annual-exclusion",
+      "/tcp/gift-taxation#gifts-to-minors",
+      "/tcp/gift-taxation#gift-splitting",
+      "/tcp/gift-taxation#tuition-and-medical-payments",
+      "/tcp/gift-taxation#marital-deduction",
+      "/tcp/gift-taxation#charitable-deduction",
+      "/tcp/gift-taxation#taxable-gifts"
+    ]
+  },
+  {
+    "number": "4.2",
+    "title": "The gift tax: adding up a lifetime",
+    "folder": "4-2-gift-tax-over-a-lifetime",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Lifetime gifts as blocks stacked year after year toward the line where the credit runs out",
+    "question": "MCQ-TCP-00160",
+    "simulation": "TBS-TCP-00073",
+    "chapter": "Gift Taxation Compliance and Planning",
+    "sources": [
+      "/tcp/gift-taxation#one-rate-schedule-one-credit",
+      "/tcp/gift-taxation#gift-tax-owed",
+      "/tcp/gift-taxation#paying-gift-tax-instead-of-estate-tax"
+    ]
+  },
+  {
+    "number": "4.3",
+    "title": "Which property to give away",
+    "folder": "4-3-which-property-to-give",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two properties growing at different speeds on one chart, with the growth that leaves the estate shaded",
+    "question": "MCQ-TCP-00164",
+    "simulation": "TBS-TCP-00012",
+    "chapter": "Gift Taxation Compliance and Planning",
+    "sources": [
+      "/tcp/gift-taxation#giving-appreciated-property",
+      "/tcp/gift-taxation#giving-property-with-a-loss",
+      "/tcp/gift-taxation#choosing-property-to-reduce-a-future-estate",
+      "/tcp/gift-taxation#shifting-income-to-lower-bracket-family-members",
+      "/tcp/gift-taxation#gifts-of-minority-interests-in-a-family-business"
+    ]
+  },
+  {
+    "number": "4.4",
+    "title": "Traditional or Roth: two paths to retirement",
+    "folder": "4-4-traditional-or-roth",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Comparison schedule filled in for the same dollars of salary, taxed now or taxed later",
+    "question": "MCQ-TCP-00187",
+    "simulation": "TBS-TCP-00002",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/tcp/personal-financial-planning#traditional-ira",
+      "/tcp/personal-financial-planning#roth-ira",
+      "/tcp/personal-financial-planning#roth-conversions",
+      "/tcp/personal-financial-planning#401k-plans",
+      "/tcp/personal-financial-planning#preparing-a-retirement-plan-comparison-schedule"
+    ]
+  },
+  {
+    "number": "4.5",
+    "title": "What an investment pays after tax",
+    "folder": "4-5-return-after-tax",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "A corporate and a municipal bond as two columns of interest, with the tax sliced off the first",
+    "question": "MCQ-TCP-00190",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/tcp/personal-financial-planning#types-of-investment-risk",
+      "/tcp/personal-financial-planning#comparing-investments",
+      "/tcp/personal-financial-planning#return-on-investment-net-of-tax"
+    ]
+  },
+  {
+    "number": "4.6",
+    "title": "Paying for college: which dollar pays which bill",
+    "folder": "4-6-paying-for-college",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One year's college bill as blocks, each covered by a scholarship, a credit, or a 529 plan",
+    "question": "MCQ-TCP-00196",
+    "simulation": "TBS-TCP-00034",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/tcp/personal-financial-planning#qualified-tuition-programs-529-plans",
+      "/tcp/personal-financial-planning#coordinating-529-plans-with-education-credits",
+      "/tcp/personal-financial-planning#student-loans",
+      "/tcp/personal-financial-planning#grants-and-scholarships",
+      "/tcp/personal-financial-planning#us-savings-bonds-for-education"
+    ]
+  },
+  {
+    "number": "4.7",
+    "title": "Insurance, titles, and beneficiary forms",
+    "folder": "4-7-titles-and-beneficiary-forms",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "A will and a beneficiary form as two documents, both pointing at the same account",
+    "question": "MCQ-TCP-00203",
+    "simulation": "TBS-TCP-00014",
+    "chapter": "Personal Financial Planning",
+    "sources": [
+      "/tcp/personal-financial-planning#life-insurance",
+      "/tcp/personal-financial-planning#long-term-care-insurance",
+      "/tcp/personal-financial-planning#umbrella-liability-policies",
+      "/tcp/personal-financial-planning#disability-insurance",
+      "/tcp/personal-financial-planning#forms-of-ownership",
+      "/tcp/personal-financial-planning#beneficiary-designations",
+      "/tcp/personal-financial-planning#inherited-iras"
+    ]
+  },
+  {
+    "number": "5.1",
+    "title": "Property for stock: Section 351 with boot and debt",
+    "folder": "5-1-section-351-boot-and-debt",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Table filled in: realized gain, boot, recognized gain, and the basis on each side",
+    "question": "MCQ-TCP-00224",
+    "simulation": "TBS-TCP-00068",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351",
+      "/tcp/entity-tax-compliance/c-corporations#several-assets-and-boot",
+      "/tcp/entity-tax-planning/formation-and-liquidation#c-corporation-351"
+    ]
+  },
+  {
+    "number": "5.2",
+    "title": "The 80% test, and stock for services",
+    "folder": "5-2-eighty-percent-control",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "All the shares as one bar after the exchange, with the transferors' part measured against a line at 80%",
+    "question": "MCQ-TCP-00225",
+    "simulation": "TBS-TCP-00016",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351",
+      "/tcp/entity-tax-compliance/c-corporations#transfers-to-an-existing-corporation",
+      "/tcp/entity-tax-planning/formation-and-liquidation#transfers-to-an-existing-corporation",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#contributing-property",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#adding-capital-later"
+    ]
+  },
+  {
+    "number": "5.3",
+    "title": "Earnings and profits, starting from taxable income",
+    "folder": "5-3-current-earnings-and-profits",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Bridge from taxable income to current earnings and profits, one adjustment at a time",
+    "question": "MCQ-TCP-00229",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions",
+      "/tcp/entity-tax-compliance/c-corporations#rolling-accumulated-ep-forward"
+    ]
+  },
+  {
+    "number": "5.4",
+    "title": "Dividend, return of capital, or gain",
+    "folder": "5-4-dividend-or-return-of-capital",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Earnings on a timeline of the year, with each distribution cut into dividend, basis, and gain on its own date",
+    "question": "MCQ-TCP-00933",
+    "simulation": "TBS-TCP-00017",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions"
+    ]
+  },
+  {
+    "number": "5.5",
+    "title": "Property to a shareholder, and the dividend nobody declared",
+    "folder": "5-5-property-and-constructive-dividends",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One parcel of land changing hands, with the corporation's gain on one side and the dividend on the other",
+    "question": "MCQ-TCP-01100",
+    "simulation": "TBS-TCP-00074",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions",
+      "/tcp/entity-tax-compliance/c-corporations#constructive-dividends",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#distributing-property"
+    ]
+  },
+  {
+    "number": "5.6",
+    "title": "Loans between a company and its owner",
+    "folder": "5-6-shareholder-loans",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A note as a document, with the terms that make it debt or stock marked, then a year of interest nobody charged",
+    "question": "MCQ-TCP-00237",
+    "simulation": "TBS-TCP-00018",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders",
+      "/tcp/entity-tax-compliance/c-corporations#when-a-shareholder-loan-goes-bad"
+    ]
+  },
+  {
+    "number": "5.7",
+    "title": "Closing a C corporation: one gain, taxed twice",
+    "folder": "5-7-corporate-liquidation",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two bridges, one under the other: the corporation's gain and tax, then the shareholder's",
+    "question": "MCQ-TCP-00520",
+    "simulation": "TBS-TCP-00020",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#liquidating-distributions",
+      "/tcp/entity-tax-compliance/c-corporations#liabilities-in-a-liquidation",
+      "/tcp/entity-tax-planning/formation-and-liquidation#c-corporation",
+      "/tcp/entity-tax-planning/formation-and-liquidation#liabilities-in-a-liquidation"
+    ]
+  },
+  {
+    "number": "5.8",
+    "title": "A net operating loss after the company is sold",
+    "folder": "5-8-nol-after-an-ownership-change",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "An old loss as a tank behind a gate that lets the same amount through each year",
+    "question": "MCQ-TCP-00537",
+    "simulation": "TBS-TCP-00015",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#computing-the-nol",
+      "/tcp/entity-tax-compliance/c-corporations#carryforward-and-the-80-limit",
+      "/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning"
+    ]
+  },
+  {
+    "number": "6.1",
+    "title": "Who may file a consolidated return",
+    "folder": "6-1-consolidated-return-group",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "Ownership chart of six companies, with a dashed line drawn around the ones that belong to the group",
+    "question": "MCQ-TCP-00265",
+    "simulation": "TBS-TCP-00035",
+    "chapter": "Consolidated Returns",
+    "sources": [
+      "/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group",
+      "/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to",
+      "/tcp/entity-tax-compliance/consolidated-returns#every-member-is-included",
+      "/tcp/entity-tax-compliance/consolidated-returns#members-joining-and-leaving",
+      "/tcp/entity-tax-compliance/consolidated-returns#allocating-the-year-ratably",
+      "/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382"
+    ]
+  },
+  {
+    "number": "6.2",
+    "title": "Sales inside the group: the matching rule",
+    "folder": "6-2-intercompany-matching-rule",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A parcel of land passed from one member to another, then out, with the held-back gain released at the end",
+    "question": "MCQ-TCP-00965",
+    "chapter": "Intercompany Transactions in Consolidated Returns",
+    "sources": [
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule",
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory",
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#land-and-other-property-held-by-the-group",
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#depreciable-property",
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule"
+    ]
+  },
+  {
+    "number": "6.3",
+    "title": "Simulation: consolidated taxable income",
+    "folder": "6-3-consolidated-income-simulation",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-TCP-00029",
+    "chapter": "Intercompany Transactions in Consolidated Returns",
+    "sources": [
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-facts",
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2026-the-consolidation-worksheet",
+      "/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#what-consolidation-changed",
+      "/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation",
+      "/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole",
+      "/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit"
+    ]
+  },
+  {
+    "number": "6.4",
+    "title": "Where income comes from, and a foreign company at work here",
+    "folder": "6-4-sourcing-and-withholding",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Map of two countries, with each kind of income sent to one side of the border",
+    "question": "MCQ-TCP-00239",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#sourcing-of-income",
+      "/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations",
+      "/tcp/entity-tax-compliance/c-corporations#what-the-30-tax-does-not-reach"
+    ]
+  },
+  {
+    "number": "6.5",
+    "title": "Branch or subsidiary abroad",
+    "folder": "6-5-branch-or-foreign-subsidiary",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "A branch and a subsidiary in two columns, with the year each one's profit reaches the U.S. return",
+    "question": "MCQ-TCP-00246",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#a-us-corporation-with-foreign-operations-branch-or-subsidiary",
+      "/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations"
+    ]
+  },
+  {
+    "number": "6.6",
+    "title": "The foreign tax credit limit",
+    "folder": "6-6-foreign-tax-credit-limit",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two baskets of foreign tax, each with a lid set by the U.S. tax on the same income",
+    "question": "MCQ-TCP-00248",
+    "simulation": "TBS-TCP-00030",
+    "chapter": "C Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/c-corporations#the-foreign-tax-credit-limitation",
+      "/tcp/entity-tax-compliance/c-corporations#credit-or-deduction-for-foreign-taxes"
+    ]
+  },
+  {
+    "number": "7.1",
+    "title": "Property into and out of an S corporation",
+    "folder": "7-1-s-corporation-property",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Rollforward of one shareholder's stock basis as mortgaged land goes in and equipment comes out",
+    "question": "MCQ-TCP-00585",
+    "simulation": "TBS-TCP-00022",
+    "chapter": "S Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property",
+      "/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributing-property",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributing-property"
+    ]
+  },
+  {
+    "number": "7.2",
+    "title": "An owner sells midyear: who is taxed on the year",
+    "folder": "7-2-owner-sells-midyear",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A year's calendar cut on the day of the sale, with the income spread evenly or split by closing the books",
+    "question": "MCQ-TCP-00345",
+    "chapter": "S Corporations",
+    "sources": [
+      "/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells",
+      "/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis",
+      "/tcp/entity-tax-compliance/partnerships#allocating-the-years-income-when-an-interest-is-sold",
+      "/tcp/entity-tax-compliance/partnerships#a-new-partners-share-of-the-year"
+    ]
+  },
+  {
+    "number": "7.3",
+    "title": "Review a shareholder's Form 7203",
+    "folder": "7-3-review-form-7203",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "A draft basis schedule as a document, with each wrong line marked and refilled",
+    "question": "MCQ-TCP-00391",
+    "simulation": "TBS-TCP-00053",
+    "chapter": "Review Exercise: Basis Schedules",
+    "sources": [
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#exercise-1-sun-bear-outfitters-inc-stock-and-debt-basis",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#source-data",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#draft-schedule",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#solution",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#how-to-review-a-basis-schedule",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-stock-basis",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-debt-basis",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-lender-on-the-note",
+      "/tcp/entity-tax-compliance/s-corporations#who-must-attach-form-7203"
+    ]
+  },
+  {
+    "number": "7.4",
+    "title": "Cash and property out of a partnership",
+    "folder": "7-4-partnership-current-distributions",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Outside basis poured out in order: cash first, then whatever is left for the land",
+    "question": "MCQ-TCP-00613",
+    "simulation": "TBS-TCP-00075",
+    "chapter": "Partnerships",
+    "sources": [
+      "/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions",
+      "/tcp/entity-tax-compliance/partnerships#the-partnerships-basis-after-a-distribution-734b",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#allocating-basis-among-distributed-properties",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#nonliquidating-distributions"
+    ]
+  },
+  {
+    "number": "7.5",
+    "title": "Cashing a partner out: liquidating distributions",
+    "folder": "7-5-partnership-liquidating-distributions",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Three boxes, cash, inventory, and land, filled with basis from left to right",
+    "question": "MCQ-TCP-00371",
+    "simulation": "TBS-TCP-00024",
+    "chapter": "Partnerships",
+    "sources": [
+      "/tcp/entity-tax-compliance/partnerships#liquidating-distributions",
+      "/tcp/entity-tax-compliance/partnerships#allocating-basis-among-several-properties",
+      "/tcp/entity-tax-compliance/partnerships#character-of-distributed-property-735",
+      "/tcp/entity-tax-planning/formation-and-liquidation#partnership"
+    ]
+  },
+  {
+    "number": "7.6",
+    "title": "Selling a partnership interest: the gain and the hot assets",
+    "folder": "7-6-hot-assets",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "The whole gain as one bar, with the hot assets' share cut out first",
+    "question": "MCQ-TCP-00379",
+    "simulation": "TBS-TCP-00066",
+    "chapter": "Partnerships",
+    "sources": [
+      "/tcp/entity-tax-compliance/partnerships#the-sellers-gain-or-loss",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#the-sellers-tax",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#hot-assets-751",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#ordinary-income-on-a-sale-at-a-loss"
+    ]
+  },
+  {
+    "number": "7.7",
+    "title": "The buyer's side: the Section 754 election",
+    "folder": "7-7-section-754-election",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two columns for one buyer, price paid and share of inside basis, with the gap between them filled by the election",
+    "question": "MCQ-TCP-00361",
+    "simulation": "TBS-TCP-00025",
+    "chapter": "Partnerships",
+    "sources": [
+      "/tcp/entity-tax-compliance/partnerships#optional-basis-adjustment-754",
+      "/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#the-partnership-after-a-sale"
+    ]
+  },
+  {
+    "number": "7.8",
+    "title": "Review a partner's basis schedule",
+    "folder": "7-8-review-a-partners-basis",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Schedule K-1 and the draft schedule side by side, with lines between the numbers that should agree",
+    "question": "MCQ-TCP-00439",
+    "simulation": "TBS-TCP-00023",
+    "chapter": "Review Exercise: Basis Schedules",
+    "sources": [
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#exercise-2-grizzly-partners-lp-partner-basis",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#source-data-1",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#draft-schedule-1",
+      "/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#partner-outside-basis",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#cross-checking-a-partners-basis-with-the-k-1",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#partnership-liabilities-752",
+      "/tcp/entity-tax-compliance/how-to-review-basis-schedules#recourse-debt-when-loss-and-profit-shares-differ"
+    ]
+  },
+  {
+    "number": "8.1",
+    "title": "Who is who in a trust, and who pays the tax",
+    "folder": "8-1-trust-types-and-parties",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "A trust's property with the grantor, trustee, and beneficiaries around it, and the tax bill handed to one of them",
+    "question": "MCQ-TCP-00461",
+    "simulation": "TBS-TCP-00055",
+    "chapter": "Trusts",
+    "sources": [
+      "/tcp/entity-tax-compliance/trusts#the-parties-and-the-corpus",
+      "/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts",
+      "/tcp/entity-tax-compliance/trusts#grantor-trusts",
+      "/tcp/entity-tax-compliance/trusts#revocable-trusts",
+      "/tcp/entity-tax-compliance/trusts#the-trust-as-a-conduit"
+    ]
+  },
+  {
+    "number": "8.2",
+    "title": "From accounting income to DNI",
+    "folder": "8-2-trust-income-and-dni",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Three columns filled in from the same receipts: accounting income, DNI, and taxable income",
+    "question": "MCQ-TCP-00450",
+    "simulation": "TBS-TCP-00067",
+    "chapter": "Trusts",
+    "sources": [
+      "/tcp/entity-tax-compliance/trusts#trust-accounting-income",
+      "/tcp/entity-tax-compliance/trusts#distributable-net-income",
+      "/tcp/entity-tax-compliance/trusts#when-capital-gains-are-part-of-dni",
+      "/tcp/entity-tax-compliance/trusts#income-distribution-deduction"
+    ]
+  },
+  {
+    "number": "8.3",
+    "title": "Simulation: a complex trust's distribution deduction",
+    "folder": "8-3-complex-trust-simulation",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-TCP-00026",
+    "chapter": "Trusts",
+    "sources": [
+      "/tcp/entity-tax-compliance/trusts#income-distribution-deduction",
+      "/tcp/entity-tax-compliance/trusts#character-of-distributions",
+      "/tcp/entity-tax-compliance/trusts#other-deduction-rules"
+    ]
+  },
+  {
+    "number": "8.4",
+    "title": "Winning an exemption and keeping it",
+    "folder": "8-4-keeping-an-exemption",
+    "type": "lesson",
+    "minutes": 9,
+    "visual": "An IRS determination letter as a document, with the acts that void it and the acts that only cost a tax",
+    "question": "MCQ-TCP-00472",
+    "simulation": "TBS-TCP-00056",
+    "chapter": "Tax-Exempt Organizations",
+    "sources": [
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#organizational-and-operational-tests",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#exempt-purposes",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#applying-for-recognition",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#the-public-support-test",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#what-can-cost-an-organization-its-exemption",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#excess-benefit-transactions-4958"
+    ]
+  },
+  {
+    "number": "8.5",
+    "title": "When a charity runs a business",
+    "folder": "8-5-unrelated-business-income",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "A museum's receipts dropped into two buckets, its mission and its business, with the exceptions lifted back out",
+    "question": "MCQ-TCP-00484",
+    "simulation": "TBS-TCP-00027",
+    "chapter": "Tax-Exempt Organizations",
+    "sources": [
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#what-makes-income-unrelated",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#types-of-unrelated-business-income",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#income-excluded-from-ubti",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#sponsorship-or-advertising",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#computing-ubti",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property",
+      "/tcp/entity-tax-compliance/tax-exempt-organizations#each-business-computed-separately"
+    ]
+  },
+  {
+    "number": "9.1",
+    "title": "C corporation or pass-through: one year's tax",
+    "folder": "9-1-annual-tax-by-entity",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "The same profit as three bars, with each layer of tax taken off the top",
+    "question": "MCQ-TCP-00497",
+    "simulation": "TBS-TCP-00037",
+    "chapter": "Formation and Liquidation of Business Entities",
+    "sources": [
+      "/tcp/entity-tax-planning/formation-and-liquidation#legal-characteristics",
+      "/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison",
+      "/tcp/entity-tax-planning/formation-and-liquidation#payroll-taxes-in-the-comparison",
+      "/tcp/entity-tax-planning/formation-and-liquidation#how-obbba-changed-the-comparison",
+      "/tcp/entity-tax-planning/formation-and-liquidation#decision-factors",
+      "/tcp/entity-tax-planning/formation-and-liquidation#default-classification-and-the-check-the-box-election"
+    ]
+  },
+  {
+    "number": "9.2",
+    "title": "The same land, two entities",
+    "folder": "9-2-same-land-two-entities",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "One deed between two entities, with the owner's gain and basis filled in under each",
+    "question": "MCQ-TCP-00530",
+    "chapter": "Formation and Liquidation of Business Entities",
+    "sources": [
+      "/tcp/entity-tax-planning/formation-and-liquidation#s-corporation",
+      "/tcp/entity-tax-planning/formation-and-liquidation#partnership-721",
+      "/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations"
+    ]
+  },
+  {
+    "number": "9.3",
+    "title": "One liquidation, three entities",
+    "folder": "9-3-one-liquidation-three-entities",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "The same assets sent down three lanes, with the tax taken at each stop and what the owner keeps",
+    "question": "MCQ-TCP-00517",
+    "simulation": "TBS-TCP-00040",
+    "chapter": "Formation and Liquidation of Business Entities",
+    "sources": [
+      "/tcp/entity-tax-planning/formation-and-liquidation#c-corporation",
+      "/tcp/entity-tax-planning/formation-and-liquidation#s-corporation-1",
+      "/tcp/entity-tax-planning/formation-and-liquidation#partnership",
+      "/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations"
+    ]
+  },
+  {
+    "number": "9.4",
+    "title": "Simulation: sell the stock or the assets",
+    "folder": "9-4-stock-or-asset-sale-simulation",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-TCP-00042",
+    "chapter": "Formation and Liquidation of Business Entities",
+    "sources": [
+      "/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets"
+    ]
+  },
+  {
+    "number": "10.1",
+    "title": "What a loss carryover is worth, and when to use it",
+    "folder": "10-1-using-loss-carryovers",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Timeline of one capital loss, three years back and five forward, with the last year it can be used marked",
+    "question": "MCQ-TCP-00222",
+    "simulation": "TBS-TCP-00065",
+    "chapter": "Tax Planning for C Corporations",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#net-operating-losses",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#capital-loss-carryovers",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#harvesting-gains-without-giving-up-the-investment",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-basic-rule",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#timing-tools",
+      "/tcp/entity-tax-compliance/c-corporations#capital-losses"
+    ]
+  },
+  {
+    "number": "10.2",
+    "title": "Simulation: a service team in another state",
+    "folder": "10-2-multistate-planning-simulation",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-TCP-00028",
+    "chapter": "Tax Planning for C Corporations",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#apportionment",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor"
+    ]
+  },
+  {
+    "number": "10.3",
+    "title": "A corporation's estimated tax in an uneven year",
+    "folder": "10-3-corporate-installments",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Four payments as columns, level at first, then redrawn as the year's income arrives",
+    "question": "MCQ-TCP-00551",
+    "chapter": "Tax Planning for C Corporations",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#required-installments",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#annualized-income-installment-method",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#returning-to-the-regular-installment",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-underpayment-penalty"
+    ]
+  },
+  {
+    "number": "10.4",
+    "title": "Buying back shares: sale or dividend",
+    "folder": "10-4-stock-redemptions",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "The owner's share of the company before and after as two bars, with a daughter's shares counted in",
+    "question": "MCQ-TCP-00559",
+    "simulation": "TBS-TCP-00019",
+    "chapter": "Tax Planning for C Corporations",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions",
+      "/tcp/entity-tax-planning/tax-planning-for-c-corporations#partial-liquidations"
+    ]
+  },
+  {
+    "number": "10.5",
+    "title": "The built-in gains tax",
+    "folder": "10-5-built-in-gains-tax",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A gain drawn as a price climbing over time, cut at the first day of the S election, with five years shaded",
+    "question": "MCQ-TCP-00535",
+    "simulation": "TBS-TCP-00021",
+    "chapter": "Tax Planning for S Corporations",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#minimizing-the-tax",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#built-in-losses-and-cash-method-items",
+      "/tcp/entity-tax-planning/formation-and-liquidation#built-in-gains-tax-in-a-liquidation"
+    ]
+  },
+  {
+    "number": "10.6",
+    "title": "Old earnings in an S corporation: two orders for one distribution",
+    "folder": "10-6-old-c-corporation-earnings",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Two paths for the same cash, AAA first or old earnings first, with the tax on each",
+    "question": "MCQ-TCP-01113",
+    "simulation": "TBS-TCP-00069",
+    "chapter": "Tax Planning for S Corporations",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-in-a-loss-year",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#the-deemed-dividend-election",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-counts-in-the-passive-income-test",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-an-election-ends",
+      "/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-termination-means"
+    ]
+  },
+  {
+    "number": "10.7",
+    "title": "Contributed land: three ways its old gain comes back",
+    "folder": "10-7-contributed-land",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "One deed that starts two clocks, two years and seven years, on a timeline",
+    "question": "MCQ-TCP-00616",
+    "simulation": "TBS-TCP-00041",
+    "chapter": "Tax Planning for Partnerships",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#section-704c-methods",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#depreciated-property",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#receiving-other-property-within-7-years-737",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#disguised-sales-707a2b"
+    ]
+  },
+  {
+    "number": "10.8",
+    "title": "Four ways to pay a partner",
+    "folder": "10-8-four-ways-to-pay-a-partner",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Table filled in: the same payment made four ways, with what the partner reports and the firm deducts",
+    "question": "MCQ-TCP-00610",
+    "simulation": "TBS-TCP-00058",
+    "chapter": "Tax Planning for Partnerships",
+    "sources": [
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#minimum-guaranteed-amounts",
+      "/tcp/entity-tax-planning/tax-planning-for-partnerships#comparing-payment-types",
+      "/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner"
+    ]
+  },
+  {
+    "number": "11.1",
+    "title": "Boot and mortgages in a like-kind exchange",
+    "folder": "11-1-like-kind-boot-and-mortgages",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Two buildings swapped, with the cash and debt on each side netted in the middle",
+    "question": "MCQ-TCP-01137",
+    "simulation": "TBS-TCP-00045",
+    "chapter": "Nontaxable Disposition of Assets",
+    "sources": [
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#qualifying-property",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#boot",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-2-cash-boot-received",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-3-liability-relief-as-boot",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-4-liabilities-on-both-sides"
+    ]
+  },
+  {
+    "number": "11.2",
+    "title": "45 days and 180 days",
+    "folder": "11-2-exchange-deadlines",
+    "type": "worked problem",
+    "minutes": 8,
+    "visual": "Timeline from the day the old building is transferred, with two deadlines and the tax return's due date",
+    "question": "MCQ-TCP-00644",
+    "simulation": "TBS-TCP-00079",
+    "chapter": "Nontaxable Disposition of Assets",
+    "sources": [
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#reverse-exchanges",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#related-party-exchanges",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#related-parties-and-qualified-intermediaries"
+    ]
+  },
+  {
+    "number": "11.3",
+    "title": "After a fire or a condemnation",
+    "folder": "11-3-involuntary-conversions",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Insurance money as a bar in two parts, spent on the new machine and kept, beside the gain",
+    "question": "MCQ-TCP-00654",
+    "simulation": "TBS-TCP-00047",
+    "chapter": "Nontaxable Disposition of Assets",
+    "sources": [
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#the-rule",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-6-partial-reinvestment",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-7-unreinvested-proceeds-exceed-the-gain",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election"
+    ]
+  },
+  {
+    "number": "11.4",
+    "title": "Taxable or not: review four files",
+    "folder": "11-4-taxable-or-nontaxable",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Four folders on a desk, each opened, asked the same questions, and stamped",
+    "question": "MCQ-TCP-00665",
+    "simulation": "TBS-TCP-00070",
+    "chapter": "Nontaxable Disposition of Assets",
+    "sources": [
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#documentation-to-review",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-9-sale-under-threat-of-condemnation",
+      "/tcp/property-transactions/nontaxable-disposition-of-assets#example-10-a-transaction-that-does-not-qualify"
+    ]
+  },
+  {
+    "number": "12.1",
+    "title": "Section 1231 and the five-year lookback",
+    "folder": "12-1-section-1231-lookback",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "Six years of gains and losses as columns above and below zero, with this year's gain paying back the old losses",
+    "question": "MCQ-TCP-00715",
+    "simulation": "TBS-TCP-00043",
+    "chapter": "Gains and Losses on Asset Disposition",
+    "sources": [
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#three-kinds-of-property",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#what-qualifies",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-netting-process",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-1231-lookback-rule",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1231-items-from-partnerships-and-s-corporations"
+    ]
+  },
+  {
+    "number": "12.2",
+    "title": "Depreciation recapture: one asset, two prices",
+    "folder": "12-2-depreciation-recapture",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Price line with cost and adjusted basis marked, and the gain colored by the rule that claims it",
+    "question": "MCQ-TCP-00694",
+    "chapter": "Gains and Losses on Asset Disposition",
+    "sources": [
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1245-depreciation-recapture",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-1",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-2",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#putting-it-together-the-order-of-operations"
+    ]
+  },
+  {
+    "number": "12.3",
+    "title": "Simulation: review a draft Form 4797",
+    "folder": "12-3-form-4797-review-simulation",
+    "type": "simulation",
+    "minutes": 11,
+    "visual": "The exam view, exhibits first",
+    "simulation": "TBS-TCP-00044",
+    "chapter": "How to Review Asset Disposition Schedules",
+    "sources": [
+      "/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis",
+      "/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order",
+      "/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics",
+      "/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#reviewing-asset-disposition-schedules"
+    ]
+  },
+  {
+    "number": "12.4",
+    "title": "Installment sales: how much gain in each year",
+    "folder": "12-4-installment-sales",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "Payments as columns, one for each year, split into gain and return of basis, with recapture all in the first",
+    "question": "MCQ-TCP-00708",
+    "simulation": "TBS-TCP-00046",
+    "chapter": "Gains and Losses on Asset Disposition",
+    "sources": [
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#basic-installment-sale",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#installment-sale-with-a-mortgage",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#mortgage-exceeding-basis",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#when-the-installment-method-is-not-available",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#related-party-installment-sales",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#electing-out-of-the-installment-method"
+    ]
+  },
+  {
+    "number": "12.5",
+    "title": "Small business stock that fails, or soars",
+    "folder": "12-5-small-business-stock",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A stock certificate with two endings: a loss split at the yearly limit, and a gain mostly left out",
+    "question": "MCQ-TCP-00700",
+    "simulation": "TBS-TCP-00059",
+    "chapter": "Gains and Losses on Asset Disposition",
+    "sources": [
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#worthless-stock",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock",
+      "/tcp/property-transactions/gains-and-losses-on-asset-disposition#rolling-over-qsbs-gain-1045"
+    ]
+  },
+  {
+    "number": "12.6",
+    "title": "Review a year of sales: the trade-in nobody entered",
+    "folder": "12-6-review-a-disposition-schedule",
+    "type": "worked problem",
+    "minutes": 11,
+    "visual": "Invoices and closing statements checked one by one against a draft schedule, until one has no line",
+    "question": "MCQ-TCP-01178",
+    "simulation": "TBS-TCP-00080",
+    "chapter": "Review Exercise: Asset Disposition Schedules",
+    "sources": [
+      "/tcp/property-transactions/reviewing-asset-disposition-schedules#exercise-1-logan",
+      "/tcp/property-transactions/reviewing-asset-disposition-schedules#source-data",
+      "/tcp/property-transactions/reviewing-asset-disposition-schedules#draft-schedule",
+      "/tcp/property-transactions/reviewing-asset-disposition-schedules#messages-raised-by-the-software",
+      "/tcp/property-transactions/reviewing-asset-disposition-schedules#solution",
+      "/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition",
+      "/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale",
+      "/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics"
+    ]
+  },
+  {
+    "number": "12.7",
+    "title": "Related or not: the shares you own without owning them",
+    "folder": "12-7-indirect-ownership",
+    "type": "worked problem",
+    "minutes": 10,
+    "visual": "A family, a partnership, and a company joined by lines, with the percentages multiplied along each line",
+    "question": "MCQ-TCP-00784",
+    "simulation": "TBS-TCP-00048",
+    "chapter": "Related Party Transactions",
+    "sources": [
+      "/tcp/property-transactions/related-party-transactions#irc-267b",
+      "/tcp/property-transactions/related-party-transactions#irc-707b-partnerships",
+      "/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c",
+      "/tcp/property-transactions/related-party-transactions#family-attribution",
+      "/tcp/property-transactions/related-party-transactions#entity-attribution",
+      "/tcp/property-transactions/related-party-transactions#chains-of-ownership",
+      "/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale",
+      "/tcp/property-transactions/related-party-transactions#the-rule",
+      "/tcp/property-transactions/related-party-transactions#related-persons-under-1239"
+    ]
+  },
+  {
+    "number": "12.8",
+    "title": "Loans inside a family, and the interest nobody paid",
+    "folder": "12-8-family-loans",
+    "type": "worked problem",
+    "minutes": 9,
+    "visual": "A loop drawn as a dashed line, from lender to borrower as a gift and back again as interest",
+    "question": "MCQ-TCP-00818",
+    "simulation": "TBS-TCP-00060",
+    "chapter": "Related Party Transactions",
+    "sources": [
+      "/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872",
+      "/tcp/property-transactions/related-party-transactions#loans-to-employees",
+      "/tcp/property-transactions/related-party-transactions#de-minimis-exceptions",
+      "/tcp/property-transactions/related-party-transactions#applicable-federal-rates",
+      "/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274",
+      "/tcp/individual-compliance-and-tax-planning#imputed-interest-on-below-market-loans"
+    ]
+  }
+]
