@@ -200,7 +200,7 @@ export const simulations: TbsQuestion[] = [
           [
             [
               "W-1",
-              "**Time.** Since March, Year 2, aides have clocked in and out of each visit in a phone app, and paper timesheets are no longer used. The controller approved the change after testing. We traced the hours of three aides. Each visit carried the care supervisor's approval in the app, and the time system will not pass on a visit without it.",
+              "**Time.** Since March, Year 2, aides have clocked in and out of each visit in a phone app, and paper timesheets are no longer used. The controller approved the change after testing. We traced the hours of three aides. Each visit carried the client's signature and the care supervisor's approval in the app, and the time system will not pass on a visit without both.",
             ],
             [
               "W-2",
@@ -261,17 +261,23 @@ export const simulations: TbsQuestion[] = [
         "**Part 1.** For each walkthrough note in column A, select in column B how internal audit should classify what it found and in column C the risk that the finding leaves in payroll. " +
           ANY_TIMES,
       ),
+      ul(
+        "**Documentation update.** The process changed for a good reason and still covers the risk, so only the narrative is out of date.",
+        "**Inefficiency.** A step adds time or cost but controls nothing.",
+        "**Control gap.** No control covers a risk, or the control would fail even if people performed it as designed.",
+        "**Deviation.** The narrative describes a control that would work, but people did not perform it.",
+      ),
       grid("findings", [230, 190, 395], [
         [head("Walkthrough note"), head("Classification"), head("Risk")],
         [
           cell("W-1. Time"),
           finding(
             "Documentation update",
-            "The app replaced paper timesheets through a tested, approved change. A supervisor still approves every visit, and the time system enforces it. The process is sound, so the narrative is what needs to change.",
+            "The app replaced paper timesheets through a tested, approved change. The client still signs and a supervisor still approves every visit, and the time system enforces both. The process is sound, so the narrative is what needs to change.",
           ),
           payRisk(
             "None: no control is missing or weaker",
-            "The risk on paper timesheets was paying for hours no supervisor approved. The app still requires that approval before a visit can move on, so the risk is covered as well as it was before.",
+            "The risk on paper timesheets was paying for hours that no client signed for or no supervisor approved. The app still requires both before a visit can move on, so the risk is covered as well as it was before.",
           ),
         ],
         [
@@ -971,6 +977,19 @@ export const simulations: TbsQuestion[] = [
           "**Refund accounts (data center).** When a customer calls, a service representative changes the bank account that refunds go to. All 30 representatives use one shared ID, so the log cannot show which of them made a change. A representative who sent a refund to the wrong account could simply say it was someone else.",
           "**Administration page (cloud).** Contractors who test the portal have read-only accounts. The portal leaves the administration page off their menu but does not check their rights when the page opens. A contractor who typed its address could create accounts and change rates.",
         ),
+        p("**Types of threat.** The team sorts threats with STRIDE, a method named for the first letters of six types."),
+        table(
+          ["Type", "What it means"],
+          [
+            ["Spoofing", "Someone pretends to be another person or system."],
+            ["Tampering", "Someone changes data or code without permission."],
+            ["Repudiation", "Someone can deny an action, because nothing proves who did it."],
+            ["Information disclosure", "Someone sees data that they have no right to see."],
+            ["Denial of service", "Someone makes the system slow or unavailable to its users."],
+            ["Elevation of privilege", "Someone gains rights that were never granted to them."],
+          ],
+          { widths: [200, null] },
+        ),
       ),
       exhibit(
         "scale",
@@ -1035,7 +1054,7 @@ export const simulations: TbsQuestion[] = [
         "Selwick Power & Water Co., an investor-owned utility, is about to launch an online portal where customers can view bills, pay them, and see their usage. You are a senior associate at the firm Selwick engaged to help its project team complete a threat model and a risk register before launch.",
       ),
       p(
-        "**Part 1.** The team sorts threats with STRIDE. For the weakness that the Design Review Notes describe in each part of the portal, select in column B the type of threat it most directly creates. " +
+        "**Part 1.** The team sorts threats with STRIDE, which the Design Review Notes explain. For the weakness that the notes describe in each part of the portal, select in column B the type of threat it most directly creates. " +
           ANY_TIMES,
       ),
       grid("stride", [470, 345], [
@@ -1499,7 +1518,7 @@ export const simulations: TbsQuestion[] = [
           cell("R-104. Copy of data"),
           requestResult(
             "Followed the procedure",
-            "The copy took 78 days, but Kelloway asked for more time on day 36, with its reason. That was within the first 45 days, so the limit became 45 + 45 = 90 days.",
+            "The copy took 78 days, but on day 36 Kelloway told the person that it needed more time, and why. That was within the first 45 days, so the limit became 45 + 45 = 90 days.",
           ),
         ],
         [
@@ -1872,11 +1891,11 @@ export const simulations: TbsQuestion[] = [
             "exception",
             "The opinion is unmodified, so the two late removals of access do not need our attention.",
             [
-              "Copperfen was late to end access for two of its former employees. Neither account was used afterward, so no one opened our records with it.",
+              "Copperfen was late to end access for two of its former employees. Neither account was used afterward, so no one opened our records with either.",
               "Copperfen was late to end access for two of its former employees, so the opinion should have been modified and we cannot use the report.",
               "The two late removals concern our own former employees, and we have since ended their access to our records.",
             ],
-            "Copperfen was late to end access for two of its former employees. Neither account was used afterward, so no one opened our records with it.",
+            "Copperfen was late to end access for two of its former employees. Neither account was used afterward, so no one opened our records with either.",
             "An exception can matter to a customer even when the opinion is unmodified, so the standard has us assess each one. The logs answer the question here. The two people worked for Copperfen, not for us, and an exception does not by itself call for a modified opinion.",
           ),
           " ",

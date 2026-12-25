@@ -460,13 +460,13 @@ const auditCommitteeLetter: TbsQuestion = {
       rp(
         segment(
           "use",
-          "This letter is intended solely for the information and use of the audit committee, management, and others within the organization.",
+          "This letter is intended solely for the information and use of the board of directors, the audit committee, management, and others within the organization.",
           [
             "This letter is intended for the information and use of the audit committee, management, and the Company's lenders and other creditors.",
             "This letter is intended for the information and use of the Company's shareholders, and management may file it with the Form 10-K.",
           ],
           "original",
-          "The written communication about control deficiencies includes a statement that it is meant only for the audit committee, management, and others within the organization. Lenders and shareholders do not have the background to judge it, and they could read it as assurance on internal control.",
+          "The written communication about control deficiencies includes a statement that it is meant only for the board of directors, the audit committee, management, and others within the organization. Lenders and shareholders do not have the background to judge it, and they could read it as assurance on internal control.",
         ),
       ),
       rp("Ecklestone Wray LLP"),
@@ -909,13 +909,13 @@ const payrollWalkthrough: TbsQuestion = {
     exhibit(
       "walkthrough",
       "Walkthrough Notes",
-      p("**Jevington Upholstery Inc.**\n**Payroll walkthrough, October 14 to 16, Year 2**"),
+      p("**Jevington Upholstery Inc.**\n**Payroll walkthrough, October 18 to 20, Year 2**"),
       ol(
         "**New hires.** We picked an employee who was added on September 24. The HR director had signed the hire form on September 22. At our request, a payroll clerk tried to add a test employee, and the system refused.",
         "**Pay rates.** At our request, a payroll clerk opened an employee's pay rate, changed it, and saved the change. The clerk then changed it back. The access listing shows that payroll staff have had this access since a software update in June.",
-        "**Employees who leave.** We inspected the list of employees whom HR removed on September 30. It includes a salaried manager who left on August 8 and whose pay went on until the removal. HR followed the narrative.",
+        "**Employees who leave.** We inspected the list of employees whom HR removed on September 30. It includes a salaried manager who left on September 10 and whose pay went on until the removal. HR followed the narrative.",
         "**Hours.** We watched a supervisor approve a week's hours. We then asked for a payroll run with one unapproved time record, and the system left it out.",
-        "**Comparison with HR's list.** The HR analyst told us that the comparison is done every month and has never found a difference. The analyst said that nothing is kept. We inspected no comparison and did not see one performed.",
+        "**Comparison with HR's list.** The HR analyst told us that the comparison is done every month and that nothing is kept. We inspected no comparison and did not see one performed.",
         "**Department codes.** We inspected the third-quarter comparison. Total payroll was $1,912,000 against a budget of $1,900,000. An upholsterer who moved to the showroom's sales staff in July still had the production code.",
       ),
     ),
@@ -972,7 +972,7 @@ const payrollWalkthrough: TbsQuestion = {
         cell("3. Employees who leave"),
         payrollConclusion(
           "Not designed effectively",
-          "HR did just what the narrative says, so the control is in use. The fault is in the design, because removal waits until the end of the quarter. Someone who leaves early in a quarter can be paid for weeks, as the manager who left on August 8 was.",
+          "HR did just what the narrative says, so the control is in use. The fault is in the design, because removal waits until the end of the quarter. Someone who leaves early in a quarter can be paid for months. The manager who left on September 10 was paid for almost three more weeks.",
         ),
         payrollRisk(
           "Pay to someone who does not work for Jevington (occurrence)",

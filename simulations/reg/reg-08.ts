@@ -785,7 +785,7 @@ export const simulations: TbsQuestion[] = [
       exhibit(
         "distributions",
         "Dividends and Direct Holdings",
-        p("**Elspeth Rainsford: 2026 dividends in the Oldcastle account, from Form 1099-DIV**"),
+        p("**Elspeth Rainsford: 2026 dividends in the Oldcastle account, from Form 1099-DIV (other than the Hawksworth dividend)**"),
         table(
           ["Security", "Box 1a, total ordinary dividends ($)", "Box 3, nondividend distributions ($)"],
           [
@@ -1138,7 +1138,7 @@ export const simulations: TbsQuestion[] = [
         "Retirement Account Records",
         ul(
           "**Pension.** Ottmar worked for Westmere Mills, whose qualified plan started to pay $2,600 a month, for Ottmar's life only, on May 1, 2026. Ottmar was 66. Ottmar's own after-tax contributions to the plan came to $23,100, and none of them has been recovered.",
-          "**Annuity.** Dorothea bought the Summerlee annuity in 2023 with $90,000 of after-tax savings. It pays $7,500 a year for life, starting in 2023. Dorothea's life expectancy from the IRS table was 20 years when the payments began.",
+          "**Annuity.** Dorothea bought the Summerlee annuity in 2019 with $90,000 of after-tax savings. It pays $7,500 a year for life, starting in 2019. Dorothea's life expectancy from the IRS table was 20 years when the payments began.",
           "**Ottmar's IRAs.** Ottmar has made $24,000 of nondeductible contributions to traditional IRAs and has never taken a distribution before 2026. The Aylward traditional IRA was worth $120,000 on December 31, 2026. A second traditional IRA, at another bank, was worth $65,000. The Roth IRA, opened in 2012, was worth $48,000.",
           "**Dorothea's IRA.** All contributions were deducted. Of the $14,000 distributed in 2026, Dorothea had Bramcote Bank send $5,000 straight to the Gable Street Food Bank, a public charity, and took the other $9,000 in cash. Dorothea was 72 when both payments were made.",
         ),
@@ -1157,14 +1157,14 @@ export const simulations: TbsQuestion[] = [
       ),
       exhibit(
         "email",
-        "Email from Clients' Child",
+        "Email from Ottmar's Sibling",
         fields(
           ["From:", "Tobiah Pemberley"],
           ["Sent:", "January 12, 2027"],
           ["Subject:", "My own withdrawals in 2026"],
         ),
         p(
-          "My parents say you can help me too. I turned 56 in February 2026, and in March I was laid off by Coldstream Glass after 14 years. I had to live on savings, so I took three amounts out in 2026. All of the money in these accounts was pretax, and none of it went back in.",
+          "Ottmar says you can help me too. I turned 56 in February 2026, and in March I was laid off by Coldstream Glass after 14 years. I had to live on savings, so I took three amounts out in 2026. All of the money in these accounts was pretax, and none of it went back in.",
         ),
         ol(
           "$30,000 in May from the Coldstream Glass 401(k), for living expenses.",
@@ -1175,7 +1175,7 @@ export const simulations: TbsQuestion[] = [
     ],
     body: [
       p(
-        "You are preparing the 2026 joint return of Dorothea and Ottmar Pemberley, who are both retired. They have no income other than the items in the exhibits and no adjustments to income. Their child, Tobiah, files a separate return as a single taxpayer.",
+        "You are preparing the 2026 joint return of Dorothea and Ottmar Pemberley, who are both retired. They have no income other than the items in the exhibits and no adjustments to income. Ottmar's younger sibling, Tobiah, files a separate return as a single taxpayer.",
       ),
       p(
         "**Part 1.** Using the *2026 Information Returns* and the *Retirement Account Records*, enter in column B the taxable amount of each distribution in column A. Enter whole numbers. If an amount is zero, enter 0.",
@@ -1224,7 +1224,7 @@ export const simulations: TbsQuestion[] = [
       grid("benefits", [560, 260], [
         [head("Item"), head("Amount ($)")],
         [
-          cell("Income before any Social Security benefits"),
+          cell("Adjusted gross income before any Social Security benefits"),
           num(
             46800,
             "This is the sum of the taxable distributions and the taxable interest: $19,920 + $3,000 + $13,200 + $0 + $9,000 + $1,680 = $46,800. Tax-exempt interest is not part of it.",
@@ -1234,7 +1234,7 @@ export const simulations: TbsQuestion[] = [
           cell("Provisional income"),
           num(
             67200,
-            "Provisional income is income before the benefits, plus tax-exempt interest, plus half of the benefits. The benefits are $25,200 + $10,800 = $36,000. The total is $46,800 + $2,400 + $18,000 = $67,200.",
+            "Provisional income is AGI before the benefits, plus tax-exempt interest, plus half of the benefits. The benefits are $25,200 + $10,800 = $36,000. The total is $46,800 + $2,400 + $18,000 = $67,200.",
           ),
         ],
         [
@@ -1253,7 +1253,7 @@ export const simulations: TbsQuestion[] = [
         ],
       ]),
       p(
-        "**Part 3.** Using the *Email from Clients' Child*, select in column B how each of Tobiah's 2026 withdrawals in column A is taxed. " +
+        "**Part 3.** Using the *Email from Ottmar's Sibling*, select in column B how each of Tobiah's 2026 withdrawals in column A is taxed. " +
           ANY_TIMES,
       ),
       grid("tobiah", [380, 440], [
@@ -1739,7 +1739,7 @@ export const simulations: TbsQuestion[] = [
           { widths: [170, 130, 120, 150, 170], align: ["left", "left", "right", "right", "right"] },
         ),
         ul(
-          "Halewood pays all of the premiums, under plans that cover every full-time employee. The salaries do not include the premiums.",
+          "The corporation pays all of the premiums, under plans that cover every full-time employee. The salaries do not include the premiums.",
           "Matthias's health coverage is a family plan that covers Cosima too. No one listed can join a health plan of another employer.",
           "Each employee has $50,000 of group-term life insurance. The premiums equal the cost of that coverage under the IRS table.",
           "No one listed puts salary into a retirement plan.",
@@ -1966,7 +1966,7 @@ export const simulations: TbsQuestion[] = [
           ["Partner", "Facts"],
           [
             ["Bertram Ilkley", "Works full time as an engineer for an unrelated company. Modified AGI is $130,000, before any loss from Stonebarrow Court. Has no other passive activity."],
-            ["Ingram Sedgewick", "Has $45,000 of net income from another partnership, in which Sedgewick is a passive investor, and $62,000 of dividends and interest. Modified AGI is $390,000."],
+            ["Ingram Sedgewick", "Has $45,000 of net income from another partnership, in which Sedgewick is a passive investor, and $62,000 of dividends and interest. Has no other passive activity. Modified AGI is $390,000."],
             ["Hugo Lumsden", "Has a salary of $88,000 and $9,000 of dividends. Has no other passive activity. Modified AGI is $97,000."],
           ],
           { widths: [180, null] },

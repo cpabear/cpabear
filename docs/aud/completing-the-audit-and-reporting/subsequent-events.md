@@ -285,7 +285,7 @@ Honeycomb & Hollow LLP dated its report on the Year 1 financial statements of Ko
 - Modify the opinion, because the statements were misstated on March 4
   > A modified opinion is the response when management refuses a necessary revision. Kodiak has revised the statements, so they are no longer misstated.
 - Add an emphasis-of-matter paragraph that refers to the earlier report
-  > A paragraph referring to the revision and to the earlier report belongs in a new report issued after the original has been released. This report has not been released.
+  > Such a paragraph is for readers who may already have the original statements or report. Neither has been released, so there is no earlier report to explain.
 
 When a fact comes to light after the report date but before release, the auditor discusses it with management, determines whether the statements need revision, and asks how management intends to address it. Kodiak's customer was already in difficulty at year-end, so the allowance needed revision, and management made it. The auditor then performs procedures on the revision and either dual dates the report, limiting its added responsibility to the revised matter, or dates the entire report later and extends its subsequent events procedures to that date.
 
@@ -295,7 +295,7 @@ When a fact comes to light after the report date but before release, the auditor
 
 If the auditor learns of such a fact **after the report has been released**, the steps begin the same way: discuss the matter with management and those charged with governance, determine whether the financial statements need revision, and if so ask how management intends to address it.
 
-If management **revises** the financial statements, the auditor performs the necessary procedures on the revision and issues a new report on the revised statements. The new report includes an **emphasis-of-matter or other-matter paragraph** that refers to the note explaining the revision and to the auditor's earlier report. The auditor also assesses whether management's steps are timely and appropriate to inform anyone who received the original statements.
+If management **revises** the financial statements, the auditor performs the necessary procedures on the revision and issues a new report on the revised statements. When the revision corrects a material misstatement, the new report includes an **emphasis-of-matter paragraph** that says the statements have been restated to correct it and refers to the note that explains the correction. If the new opinion differs from the earlier one, an emphasis-of-matter or other-matter paragraph also gives the date of the earlier report, the type of opinion it expressed, the main reasons for the change, and the fact that the opinions differ. The auditor also assesses whether management's steps are timely and appropriate to inform anyone who received the original statements.
 
 If management **does not take the necessary steps** (it neither revises the statements nor informs the people relying on them), the auditor notifies management and those charged with governance that the auditor will seek to prevent future reliance on the report. If they still do not act, the auditor takes appropriate action to prevent reliance, which may include notifying regulators and other known users, usually after consulting legal counsel.
 
@@ -330,14 +330,14 @@ Honeycomb & Hollow LLP released its report on the Year 1 financial statements of
 
 - No new report, because the original report has already been released to users
   > Once management revises the statements, the auditor issues a new report on them. The original report covers statements that are no longer the ones Bear presents.
-- [o] A paragraph citing the note on the revision and the earlier report
-  > The new report includes an emphasis-of-matter or other-matter paragraph that refers to the note explaining the revision and to the auditor's earlier report.
+- [o] An emphasis-of-matter paragraph citing the note on the restatement
+  > Because the revision corrects a material misstatement, the new report includes an emphasis-of-matter paragraph that says the statements have been restated and refers to the note that explains the correction.
 - The original report's wording, redated to the date of the revision
-  > Redating alone would not tell readers that the statements were revised. The new report must refer to the note on the revision and to the earlier report.
+  > Redating alone would not tell readers that the statements were restated. The new report must say so and refer to the note that explains the correction.
 - A qualified opinion, because the original statements were misstated
   > The revised statements correct the misstatement, so a qualified opinion is not warranted. The earlier problem is explained, not held against the corrected statements.
 
-When a subsequently discovered fact leads management to revise statements that have already been released, the auditor performs the necessary procedures on the revision, issues a new report on the revised statements, and assesses whether management's steps to inform those who received the original statements are timely and appropriate. The new report includes an emphasis-of-matter or other-matter paragraph that refers to the note explaining the revision and to the earlier report.
+When a subsequently discovered fact leads management to revise statements that have already been released, the auditor performs the necessary procedures on the revision, issues a new report on the revised statements, and assesses whether management's steps to inform those who received the original statements are timely and appropriate. Bear's revision corrects a material misstatement, so the new report includes an emphasis-of-matter paragraph that says the statements have been restated and refers to the note that explains the correction. A paragraph describing the earlier report itself would be needed only if the new opinion differed from the earlier one.
 
 </MultipleChoice>
 
@@ -356,7 +356,7 @@ Six months after Honeycomb & Hollow LLP released its report on the Year 1 financ
 - [o] Assess whether the other tests still support the opinion
   > The first step for an omitted procedure is to assess its importance to the firm's present ability to support the opinion. Here the tests of cash received after year-end may make up for the missing confirmations.
 - Send the confirmations now and dual date the report
-  > Dual dating applies when statements are revised before the report is released. And the firm performs an omitted procedure only if the omission impairs its present ability to support the opinion.
+  > Dual dating applies when statements are revised, and nothing here calls for a revision. And the firm performs an omitted procedure only if the omission impairs its present ability to support the opinion.
 - Tell the bank not to rely on the report until confirmations are done
   > Acting to prevent reliance is a response to a subsequently discovered fact that management will not address. An omitted procedure, with no sign of misstatement, does not call for it.
 - Take no action, since an auditor need not review released work
@@ -387,7 +387,7 @@ AU-C 585 applies when the auditor learns after the report release date that a ne
 
 ## Dual Dating {/* #dual-dating */}
 
-Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*).
+Suppose a subsequent event comes to the auditor's attention after the report date but before the report is released, and management revises the financial statements to reflect it. The auditor has two choices for dating the report (AU-C 560; for issuers, AS 3110, *Dating of the Independent Auditor's Report*). The same two choices apply to the new report when statements are revised after the original report was released.
 
 **Dual dating.** The report keeps its original date for everything except the revised matter, which receives a later date. For example: "March 5, 20X5, except for Note 15, as to which the date is March 22, 20X5." The auditor's procedures after the original date are limited to the revised matter, and so is the auditor's responsibility.
 
@@ -508,7 +508,7 @@ Under the Securities Act of 1933, the auditor can be liable for misleading state
 | **Subsequent events procedures** | Inquiry of management, reading minutes and the latest interim statements, understanding management's procedures, plus legal letters and written representations dated near the report date |
 | **Search period** | Balance sheet date through the date of the auditor's report |
 | **After the report date** | No duty to search; respond to subsequently discovered facts that come to the auditor's attention |
-| **After release, management cooperates** | Audit the revision and issue a new report that refers to the revision and to the earlier report |
+| **After release, management cooperates** | Audit the revision and issue a new report, with an emphasis-of-matter paragraph if the revision corrects a material misstatement |
 | **After release, management refuses** | Notify management and governance, then act to prevent reliance on the report |
 | **Dual dating** | Extends responsibility only for the specific matter |
 | **Single later date** | Extends responsibility for all matters through the later date |
@@ -582,7 +582,7 @@ Honeycomb & Hollow LLP released its report on the Year 1 financial statements of
 - Notify the bank at once that it should stop relying on the report
   > Acting to prevent reliance comes only after management fails to revise the statements or inform users. The firm first discusses the matter with management.
 - Dual date the report for the lawsuit and send it to the bank again
-  > Dual dating applies to a report revised before it is released. After release, revised statements get a new report that refers to the revision and to the earlier report.
+  > How to date a new report is a question for later, once management has revised the statements and the firm has audited the revision. The firm has not yet discussed the lawsuit with management.
 
 When an omitted procedure is performed after the report release date and reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts. The lawsuit was filed before year-end, and the probable loss was neither accrued nor disclosed, so the firm discusses the matter with management and those charged with governance, determines whether the statements need revision, and asks how management intends to address it. If management revises the statements, the firm audits the revision and issues a new report; if management does nothing, the firm takes steps to prevent reliance on the report.
 

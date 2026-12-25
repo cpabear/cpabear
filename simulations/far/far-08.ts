@@ -897,7 +897,7 @@ const fixedAssetRegister: TbsQuestion = {
         "**Shrink wrapper, retirement form.** Scrapped on November 20, Year 2, with no proceeds. It was fully depreciated.",
       ),
       p(
-        "**Policy.** Farrowgate depreciates machinery by the straight-line method over 10 years with no residual value, from the month an asset is placed in service through the month it is sold.",
+        "**Policy.** Farrowgate depreciates machinery by the straight-line method over 10 years with no residual value, from the month an asset is placed in service through the month it is sold. Other machinery that cost $185,000 was fully depreciated before Year 2.",
       ),
     ),
     exhibit(
@@ -1224,7 +1224,7 @@ const equityYear: TbsQuestion = {
         "**February 10.** Issue 12,000 new common shares today to Thaxted Instruments LLC, an unrelated company, for a patent on an infusion pump. Our common stock closed today at $30 a share on the stock exchange. An appraiser valued the patent at between $340,000 and $390,000.",
         "**April 14.** Retire 4,000 of the treasury shares today.",
         "**May 20.** Declare cash dividends of $150,400 in all to the preferred and common stockholders, payable on June 30. The preferred stockholders' share is to cover every dividend in arrears and the full dividend for Year 3.",
-        "**August 15.** Declare a property dividend to the common stockholders of all our shares in Winterslow Labs, a privately held company, to be distributed on September 12.",
+        "**August 15.** Declare a property dividend to the common stockholders of all our shares in Winterslow Labs, a privately held company in which we own 3% of the stock, to be distributed on September 12.",
         "**December 1.** Declare a cash dividend of $0.60 on each outstanding common share, payable on January 15, Year 4. Of each $0.60, $0.35 comes from earnings and $0.25 is a return of the stockholders' capital. Stockholders are to be told so.",
       ),
     ),
@@ -1422,7 +1422,7 @@ const contractRevenue: TbsQuestion = {
       "Accounting Policies",
       ul(
         "Gillmoor measures progress on long-term contracts by the cost-to-cost method.",
-        "A loss expected on a contract is charged to contract costs. The part not yet incurred is credited to the liability for contract losses, which has its own line on the balance sheet.",
+        "The provision for an expected loss is charged to contract costs and credited to the liability for contract losses, which has its own line on the balance sheet. It covers only the part of the loss that is not yet in the accounts.",
         "Cost estimates are updated at each year-end with everything known at that date.",
       ),
     ),

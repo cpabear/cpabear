@@ -115,7 +115,7 @@ const workingCapitalTerms: TbsQuestion = {
         ],
         { widths: [200, 160], align: ["right", "right"] },
       ),
-      p("The warehouse can hold safety stock in blocks of 60 pumps: 0, 60, 120, or 180."),
+      p("Safety stock is held over and above normal demand for those 8 days. The warehouse can hold it in blocks of 60 pumps: 0, 60, 120, or 180."),
     ),
   ],
   body: [
@@ -1022,7 +1022,7 @@ const revenueContracts: TbsQuestion = {
         cell("Contract C: scanners"),
         scheduleError(
           "It treats the amendment as a separate contract",
-          "An amendment is a separate contract only if the added goods are distinct and are priced at their standalone selling price. The scanners are distinct, but $7,500 is below the $9,000 selling price. The remaining scanners differ from those delivered, so there is no catch-up either. The old contract is replaced from October 1 on.",
+          "An amendment is a separate contract only if the added goods are distinct and are priced at their standalone selling price. The scanners are distinct, but $7,500 is below the $9,000 selling price. The remaining scanners are also distinct from those delivered, so there is no catch-up. The old contract is replaced from October 1 on.",
         ),
       ],
     ]),
@@ -1097,7 +1097,7 @@ const revenueContracts: TbsQuestion = {
 
 const SET_RESULT = [
   "Asset acquisition, because the screen test is met",
-  "Asset acquisition, because there is no substantive process",
+  "Asset acquisition, because the screen test is not met",
   "Business combination, because the screen test is met",
   "Business combination, because there are inputs and a substantive process",
 ];
@@ -1510,7 +1510,7 @@ const foreignSubsidiary: TbsQuestion = {
         cell("Proposal D: Ormskirk sells its repair shop and pays a dividend"),
         release(
           "None; the balance stays in Stourton's equity",
-          "The balance is released only when Stourton sells its investment or when Ormskirk is substantially liquidated. Selling one small operation and paying a dividend do neither.",
+          "The balance is released only when Stourton sells its investment, loses control of Ormskirk, or substantially liquidates it. Selling one small operation and paying a dividend do none of these.",
         ),
       ],
     ]),
@@ -1826,7 +1826,7 @@ const operatingStatement: TbsQuestion = {
       "notes",
       "Notes from the Finance Office",
       ol(
-        "**Property taxes.** The Year 2 levy was $12,650,000, and $250,000 of it is expected to be uncollectible. The city collected $11,700,000 by June 30 and another $330,000 in July and August. It expects the last $370,000 in the spring of Year 3. No taxes from earlier years were unpaid at July 1, Year 1. The city uses a 60-day availability period.",
+        "**Property taxes.** The Year 2 levy was $12,650,000, and $250,000 of it is expected to be uncollectible. The city collected $11,700,000 by June 30 and another $330,000 by August 20. It expects the last $370,000 in the spring of Year 3. No taxes from earlier years were unpaid at July 1, Year 1. The city uses a 60-day availability period.",
         "**Tax anticipation notes.** The $1,500,000 of notes was issued on March 1 and will be repaid on August 31 from the first tax collections of Year 3. Interest of $25,000 through June 30 was paid that day.",
         "**Transfers in.** The $210,000 is a repayment from the Grants Fund. The General Fund had paid for police training that was the Grants Fund's cost, and it had charged the amount to public safety.",
         "**Patrol cars.** On June 30, the police department received patrol cars under a four-year lease. The present value of the payments is $520,000, and the first is due on June 30, Year 3. The staff recorded nothing.",
@@ -1923,7 +1923,7 @@ const operatingStatement: TbsQuestion = {
         ),
       ],
       [
-        cell("**Total other financing sources (uses)**"),
+        cell("**Total other financing sources (uses), including any transfers**"),
         num(
           -1840000,
           "The sale and the lease bring in $140,000 + $520,000 = $660,000. Transfers out use $1,600,000 + $900,000 = $2,500,000. The net amount is $660,000 - $2,500,000 = -$1,840,000.",
