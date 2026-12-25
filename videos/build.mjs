@@ -59,7 +59,7 @@ const takeCue = (text) => {
   if (m[3]) kept.add(time.toFixed(3));
   return [time, text.slice(m[0].length)];
 };
-const COLORS = "blue|lemon|green|red|orange|gray|dark|white";
+const COLORS = "green|gray|dark"; // green is for what the board is about, and the rest is neutral
 /** Takes a cue, flags such as (total) or (hl@cue), and a color off an item. */
 const take = (text) => {
   let [time, rest] = takeCue(text);
@@ -69,6 +69,7 @@ const take = (text) => {
   if (time === null) [time, rest] = takeCue(rest);
   const m = new RegExp(`^(${COLORS})(?: |$)`).exec(rest);
   if (m) rest = rest.slice(m[0].length);
+  if (/^(blue|lemon|yellow|red|orange) /.test(rest)) fail(`${scene.id}: "${rest.slice(0, 40)}": the colors are green, for what the board is about, and gray and dark for the rest`);
   return { time, flags, color: m?.[1], rest: rest.trim() };
 };
 const fx = (time, effect = "rise", duration) => ` data-t="${time.toFixed(3)}"${effect === "rise" ? "" : ` data-fx="${effect}"`}${duration ? ` data-d="${duration}"` : ""}${kept.has(time.toFixed(3)) ? " data-hide" : ""}`;
@@ -93,7 +94,7 @@ const inline = (text, time = null) => {
     .replace(/==(.+?)==/g, mark("mark"))
     .replace(/~~(.+?)~~/g, mark("strike"))
     .replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")
-    .replace(/\[(g|r|q|o|bl):(.+?)\]/g, '<span class="$1">$2</span>')
+    .replace(/\[(g|q):(.+?)\]/g, '<span class="$1">$2</span>')
     .replace(/:([a-z][a-z0-9-]+):/g, (_, id) => icon(id))
     .replace(/ \/\/ /g, "<br />");
 };
@@ -133,7 +134,13 @@ const table = (args, items, start, kind) => {
   let caption = "";
   let heads = args.includes("|") ? args : "";
   if (kind === "st") [caption, heads] = args.includes("|") ? [args.slice(0, args.indexOf("|")).trim(), args.slice(args.indexOf("|"))] : [args, ""];
-  const head = heads && `<thead><tr${fx(start, "fade")}>${cells(heads).map((c) => `<th${c.startsWith("<") ? ' class="l"' : ""}>${inline(c.replace(/^</, ""))}</th>`).join("")}</tr></thead>`;
+  // A column of amounts lines up on the right, and any other on the left.
+  const amount = (raw) => /^[-+(]?\$?[\d,.]+ ?[%x)]?$/.test(raw.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~|^\[\w+:|\]$/gi, "").split(";;")[0].trim());
+  const onRight = Array.from({ length: Math.max(...items.map((i) => cells(i.rest).length)) }, (_, c) => {
+    const own = items.map((i) => (cells(i.rest)[c] ?? "").trim()).filter(Boolean);
+    return c > 0 && (kind === "st" || (own.length > 0 && own.filter(amount).length * 2 >= own.length));
+  });
+  const head = heads && `<thead><tr${fx(start, "fade")}>${cells(heads).map((c, i) => `<th${c.startsWith("<") || !onRight[i] ? ' class="l"' : ""}>${inline(c.replace(/^</, ""))}</th>`).join("")}</tr></thead>`;
   const times = step(items, start + (heads ? 0.25 : 0));
   const columns = Math.max(...items.map((i) => cells(i.rest).length), heads ? cells(heads).length : 0);
   const rows = items.map((item, n) => {
@@ -141,9 +148,8 @@ const table = (args, items, start, kind) => {
     const f = item.flags;
     const names = Object.keys(f).filter((k) => ["total", "double", "label", "quiet"].includes(k));
     if (n === items.length - 1) names.push("last");
-    const hue = f.good ? "green" : f.bad ? "red" : "orange";
-    const lit = f.hl ?? f.good ?? f.bad ?? f.lemon;
-    const paint = lit === undefined ? "" : `<i class="hl c-${f.lemon ? "lemon" : hue}"${fx(lit === true ? times[n] + 0.45 : lit, "grow", 0.45)}></i>`;
+    const lit = f.hl;
+    const paint = lit === undefined ? "" : `<i class="hl"${fx(lit === true ? times[n] + 0.45 : lit, "grow", 0.45)}></i>`;
     const body = Array.from({ length: columns }, (_, c) => {
       let raw = own[c] ?? "";
       const indent = c === 0 ? /^>+/.exec(raw)?.[0].length ?? 0 : 0;
@@ -151,7 +157,7 @@ const table = (args, items, start, kind) => {
       const left = raw.startsWith("<");
       const [t, rest] = takeCue(left ? raw.slice(1).trim() : raw);
       const inner = `<span${t === null ? "" : `${fx(t)} style="display:inline-block"`}>${pair(rest, { bold: false, time: t ?? times[n] })}</span>`;
-      return `<td${left ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${c === 0 ? paint : ""}${rest || kind === "st" ? inner : ""}</td>`;
+      return `<td${left || !onRight[c] ? ' class="l"' : ""}${indent ? ` style="padding-left:${0.2 + indent * 1.1}em"` : ""}>${c === 0 ? paint : ""}${rest || kind === "st" ? inner : ""}</td>`;
     }).join("");
     return `<tr class="${names.join(" ")}"${fx(times[n], kind === "st" ? "fade" : "left")}>${body}</tr>`;
   });
@@ -164,9 +170,18 @@ const scaleOf = (text) => {
   const [low, high] = range.split("..").map(Number);
   return { low, high, by: Number(by) || (high - low) / 4 };
 };
+const EM = 44, LINE = 54; // the size of the text on a drawing, and its line height
+/** About how wide a text is, for the room that a drawing leaves it. */
+const wideOf = (text) => text.replace(/@[a-z]\w*([+-][\d.]+)?!?|\*\*|==|~~/g, "").length * EM * 0.54;
+/** How many lines a text takes in a width. */
+const linesIn = (text, width) => text.split(/ ;; | \/\/ /).reduce((lines, part) => {
+  let room = 0;
+  for (const word of part.split(" ")) { const w = wideOf(`${word} `); if (w > room) { lines++; room = width; } room -= w; }
+  return lines;
+}, 0);
 const money = (n, sign) => `${n < 0 ? "-" : ""}${sign ?? ""}${Math.abs(n).toLocaleString("en-US")}`;
-const HUES = { blue: "#009ff9", green: "#00ab4f", red: "#ff5e55", orange: "#e07a00", gray: "#8d949e", dark: "#1c1e21", lemon: "#e3d800" };
-const FILLS = { blue: "#c2e2ff", green: "#b4efbf", red: "#ffd2cc", orange: "#ffe3c4", gray: "#ebedf0", lemon: "#fef925", dark: "#1c1e21", white: "#ffffff" };
+const HUES = { green: "#00ab4f", gray: "#a7adb5", dark: "#1c1e21" }; // lines and dots
+const FILLS = { green: "#b4efbf", gray: "#e4e7eb", dark: "#c3c8ce" }; // bars and areas
 
 const BLOCKS = {
   big: (args, items, t) => `<div class="big"${fx(t)}>${pair(args, { bold: false, time: t })}</div>`,
@@ -178,8 +193,8 @@ const BLOCKS = {
     return `<div class="eq">${parts.map(([time, rest], n) => `<span${fx(time ?? t + n * 0.15)}>${pair(rest, { bold: false, time: time ?? t })}</span>`).join("")}</div>`;
   },
   note: (args, items, t) => {
-    const { color, rest } = take(args);
-    return `<div class="note ${color ?? ""}"${fx(t)}>${pair(rest, { time: t }).replaceAll('class="sub"', 'class="t2"')}</div>`;
+    const { rest } = take(args);
+    return `<div class="note"${fx(t)}>${pair(rest, { time: t }).replaceAll('class="sub"', 'class="t2"')}</div>`;
   },
   list: (args, items, t) => {
     const kind = /^(ticks|numbers|plain|x)?\s*(tight)?/.exec(args);
@@ -204,10 +219,10 @@ const BLOCKS = {
   cards: (args, items, t) => {
     const times = step(items, t, 0.2);
     const joint = options(args)[0].join; // what stands between the cards, such as + or =
-    return `<div class="cards">${items.map((item, n) => {
+    return `<div class="cards${joint ? " joined" : ""}">${items.map((item, n) => {
       const m = /^:([a-z0-9-]+):\s*/.exec(item.rest);
       const body = m ? item.rest.slice(m[0].length) : item.rest;
-      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card c-${item.color ?? "gray"}"${fx(times[n], "pop")}>${m ? icon(m[1]) : ""}${pair(body, { time: times[n] })}</div>`;
+      return `${n && joint ? `<span class="joint"${fx(times[n], "fade")}>${escape(cells(joint)[Math.min(n - 1, cells(joint).length - 1)])}</span>` : ""}<div class="card"${fx(times[n])}>${m ? `<div class="top${item.color === "green" ? " g" : ""}">${icon(m[1])}</div>` : ""}${pair(body, { time: times[n] })}</div>`;
     }).join("")}</div>`;
   },
   buckets: (args, items, t) => {
@@ -217,7 +232,7 @@ const BLOCKS = {
     return `<div class="buckets" style="grid-template-columns:${o.widths ? o.widths.split(":").map((w) => `${w}fr`).join(" ") : `repeat(${groups.length}, minmax(0, 1fr))`}">${groups.map((group, n) => {
       const start = group.time ?? t + n * 0.12;
       const times = step(group.inside, start + 0.4);
-      return `<div class="bucket"><div class="top c-${group.color ?? "gray"}"${fx(start)}>${pair(group.rest)}</div>${group.inside.map((item, i) => `<div class="in${item.color ? ` c-${item.color}` : ""}"${fx(times[i], "drop")}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
+      return `<div class="bucket"><div class="top"${fx(start)}>${pair(group.rest)}</div>${group.inside.map((item, i) => `<div class="in"${fx(times[i])}>${pair(item.rest, { bold: / ;; /.test(item.rest), time: times[i] })}</div>`).join("")}</div>`;
     }).join("")}</div>`;
   },
   blocks: (args, items, t) => {
@@ -225,7 +240,7 @@ const BLOCKS = {
     const [o, rest] = options(args);
     const [count, labels] = rest.split(/\s*;;\s*/);
     const fills = [];
-    for (const item of items) for (let i = 0; i < Number(item.rest); i++) fills.push([item.color ?? "lemon", (item.time ?? t + 0.6) + i * Number(o.pace ?? 0.12)]);
+    for (const item of items) for (let i = 0; i < Number(item.rest); i++) fills.push([item.color ?? "green", (item.time ?? t + 0.6) + i * Number(o.pace ?? 0.12)]);
     return `<div${fx(t)}><div class="blocks">${Array.from({ length: Number(count) }, (_, i) => `<div>${fills[i] ? `<i class="c-${fills[i][0]}"${fx(fills[i][1], "grow", 0.3)}></i>` : ""}</div>`).join("")}</div>${labels ? `<div class="blabels sub">${cells(labels).map((l) => `<span>${inline(l)}</span>`).join("")}</div>` : ""}</div>`;
   },
   table: (args, items, t) => table(args, items, t),
@@ -237,7 +252,7 @@ const BLOCKS = {
       if (!m) return fail(`${scene.id}: a journal line should read "Dr Account | amount": ${item.rest}`), "";
       const amount = `<td>${inline(m[3], times[n])}</td>`;
       const lit = item.flags.hl;
-      return `<tr class="${m[1] === "Cr" ? "cr" : ""}${n === items.length - 1 ? " last" : ""}"${fx(times[n], "left")}><td>${lit ? `<i class="hl c-orange"${fx(lit === true ? times[n] + 0.5 : lit, "grow", 0.45)}></i>` : ""}${inline(m[2])}</td>${m[1] === "Dr" ? `${amount}<td></td>` : `<td></td>${amount}`}</tr>`;
+      return `<tr class="${m[1] === "Cr" ? "cr" : ""}${n === items.length - 1 ? " last" : ""}"${fx(times[n], "left")}><td>${lit ? `<i class="hl"${fx(lit === true ? times[n] + 0.5 : lit, "grow", 0.45)}></i>` : ""}${inline(m[2])}</td>${m[1] === "Dr" ? `${amount}<td></td>` : `<td></td>${amount}`}</tr>`;
     }).join("")}</tbody></table></div>`;
   },
   tacct: (args, items, t) => {
@@ -251,7 +266,7 @@ const BLOCKS = {
       const f = { ...item.flags, ...flags };
       const [label, amount] = cells(rest);
       const [ta, value] = takeCue(amount ?? "");
-      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}>${f.hl ? `<i class="hl c-orange"${fx(f.hl === true ? times[n] + 0.4 : f.hl, "grow", 0.4)}></i>` : ""}<span>${inline(label)}</span><span${ta === null ? "" : fx(ta)}>${inline(value, times[n])}</span></div>`;
+      return `<div class="te${f.total ? " total" : ""}"${fx(times[n])}>${f.hl ? `<i class="hl"${fx(f.hl === true ? times[n] + 0.4 : f.hl, "grow", 0.4)}></i>` : ""}<span>${inline(label)}</span><span${ta === null ? "" : fx(ta)}>${inline(value, times[n])}</span></div>`;
     }).join("");
     return `<div class="ta"><div class="cap"${fx(t)}>${pair(args, { bold: false })}</div><div class="side">${side("left")}</div><div class="side">${side("right")}</div></div>`;
   },
@@ -260,9 +275,9 @@ const BLOCKS = {
     const [title, sub] = args.split(/\s*;;\s*/);
     return `<div class="doc"${fx(t)}>${title ? `<h3>${inline(title)}</h3>` : ""}${sub ? `<div class="sub">${inline(sub)}</div>` : ""}${items.map((item, n) => {
       const f = item.flags;
-      const lit = f.hl ?? f.good ?? f.bad;
+      const lit = f.hl;
       const own = cells(item.rest);
-      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${lit === undefined ? "" : `<i class="hl c-${f.good ? "green" : f.bad ? "red" : "lemon"}"${fx(lit === true ? times[n] + 0.4 : lit, "grow", 0.45)}></i>`}${own.map((c) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${inline(r, times[n])}</span>`; }).join("")}</div>`;
+      return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${lit === undefined ? "" : `<i class="hl"${fx(lit === true ? times[n] + 0.4 : lit, "grow", 0.45)}></i>`}${own.map((c) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${inline(r, times[n])}</span>`; }).join("")}</div>`;
     }).join("")}</div>`;
   },
   stack: (args, items, t, width) => {
@@ -273,7 +288,7 @@ const BLOCKS = {
     const max = Number(o.max ?? sum);
     if (sum > max * 1.001) fail(`${scene.id}: a stack's parts add up to ${sum}, over its max of ${max}`);
     const times = step(parts, t + 0.3, 0.3);
-    return `<div class="stk">${label ? `<div class="cap"${fx(t)}>${pair(label, { bold: false })}</div>` : ""}<div class="bar">${parts.map((p, n) => `<div class="seg ${p.flags.hatch ? "hatch" : `c-${p.color ?? "blue"}`}" style="width:${px((p.value / max) * width - 3)}"${fx(times[n], "grow")}>${p.body ? `<div${fx(times[n] + 0.35, "fade")}>${pair(p.body)}</div>` : ""}</div>`).join("")}</div></div>`;
+    return `<div class="stk">${label ? `<div class="cap"${fx(t)}>${pair(label, { bold: false })}</div>` : ""}<div class="bar">${parts.map((p, n) => `<div class="seg ${p.flags.hatch ? "hatch" : `c-${p.color ?? "gray"}`}" style="width:${px((p.value / max) * width - 3)}"${fx(times[n], "grow")}>${p.body ? `<div${fx(times[n] + 0.35, "fade")}>${pair(p.body)}</div>` : ""}</div>`).join("")}</div></div>`;
   },
   columns: (args, items, t, width) => {
     // columns h=460 $ stacked, then a legend line and: - @a Year 1 | 400 | 200
@@ -283,12 +298,12 @@ const BLOCKS = {
     const quiet = words.includes("bare"); // no amounts over the columns
     const legend = items.filter((i) => i.flags.legend);
     const data = items.filter((i) => !i.flags.legend).map((i) => ({ ...i, own: cells(i.rest) }));
-    const series = legend.map((l) => ({ color: l.color ?? "blue", label: l.rest }));
+    const series = legend.map((l, n) => ({ color: l.color ?? ["green", "gray", "dark"][n], label: l.rest }));
     const height = Number(o.h ?? 480);
     const values = data.map((d) => d.own.slice(1).map((v) => { const [tv, r] = takeCue(v); return { tv, value: Number(r.replace(/[$,%]/g, "")), text: r }; }));
     const high = Number(o.max ?? Math.max(...values.map((v) => (stacked ? v.reduce((s, x) => s + x.value, 0) : Math.max(...v.map((x) => x.value))))));
     const slot = width / data.length;
-    const room = height - 46;
+    const room = height - LINE - 8;
     const times = step(data, t + 0.35, 0.18);
     let html = "";
     data.forEach((d, n) => {
@@ -301,14 +316,14 @@ const BLOCKS = {
         const w = stacked ? wide : wide / list.length - 6;
         const x = stacked ? left : left + s * (wide / list.length) + 3;
         const when = v.tv ?? times[n] + s * 0.15;
-        const color = d.color && !series[s] ? d.color : series[s]?.color ?? "blue";
-        html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(46 + room - base - tall)};height:${px(tall)};background:${FILLS[color]}"${fx(when, "up")}></div>`;
-        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? 46 + room - base - tall / 2 - 20 : 46 + room - tall - 44)}"${fx(when + 0.35, "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
+        const color = d.color && !series[s] ? d.color : series[s]?.color ?? "gray";
+        html += `<div class="colbar" style="left:${px(x)};width:${px(w)};top:${px(LINE + 8 + room - base - tall)};height:${px(tall)};background:${FILLS[color]}"${fx(when, "up")}></div>`;
+        if (!quiet) html += `<div class="val" style="left:${px(x - 60)};width:${px(w + 120)};top:${px(stacked ? LINE + 8 + room - base - tall / 2 - LINE / 2 : room - tall)}"${fx(when + 0.35, "fade")}>${inline(/[^\d.,-]/.test(v.text) ? v.text : money(v.value, sign))}</div>`;
         if (stacked) base += tall;
       });
       html += `<div class="lab" style="left:${px(n * slot)};width:${px(slot)};top:${px(height + 12)}"${fx(times[n], "fade")}>${inline(d.own[0])}</div>`;
     });
-    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${FILLS[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + 50}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
+    return `${series.length ? `<div class="legend"${fx(t, "fade")}>${series.map((s) => `<span><i style="background:${FILLS[s.color]}"></i>${inline(s.label)}</span>`).join("")}</div>` : ""}<div class="plot" style="height:${height + 12 + LINE * Number(o.lines ?? Math.max(...data.map((d) => linesIn(d.own[0], slot))))}px;width:${px(width)}">${html}<div class="base" style="top:${height}px"${fx(t, "fade")}></div></div>`;
   },
   bridge: (args, items, t, width) => {
     // bridge h=520 $, then: - @a (start) Net income | 500, - Depreciation | +80, - (total) Cash | 640
@@ -327,7 +342,7 @@ const BLOCKS = {
     });
     const high = Number(o.max ?? Math.max(...bars.flatMap((b) => [b.from, b.to])));
     const low = Number(o.min ?? Math.min(0, ...bars.flatMap((b) => [b.from, b.to])));
-    const top = 48;
+    const top = LINE + 8;
     const y = (v) => top + ((high - Math.max(v, low)) / (high - low)) * (height - top);
     const slot = width / bars.length;
     const times = step(bars, t + 0.3, 0.3);
@@ -335,13 +350,13 @@ const BLOCKS = {
     bars.forEach((b, n) => {
       const upper = y(Math.max(b.from, b.to));
       const tall = Math.max(y(Math.min(b.from, b.to)) - upper, 4);
-      const color = b.color ?? (b.whole ? "blue" : b.value < 0 ? "red" : "green");
+      const color = b.color ?? (b.whole ? "gray" : b.value < 0 ? "dark" : "green");
       html += `<div class="brbar" style="left:${px(n * slot + slot * 0.13)};width:${px(slot * 0.74)};top:${px(upper)};height:${px(tall)};background:${FILLS[color]};transform-origin:center ${b.value < 0 && !b.whole ? "top" : "bottom"}"${fx(times[n], "up")}></div>`;
-      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - 44)}"${fx(times[n] + 0.3, "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
+      html += `<div class="val" style="left:${px(n * slot)};width:${px(slot)};top:${px(upper - LINE - 2)}"${fx(times[n] + 0.3, "fade")}>${b.whole ? money(b.value, sign) : `${b.value < 0 ? "-" : "+"}${money(Math.abs(b.value), sign)}`}</div>`;
       html += `<div class="lab" style="left:${px(n * slot + 6)};width:${px(slot - 12)};top:${px(height + 12)}"${fx(times[n], "fade")}>${inline(b.label)}</div>`;
       if (n < bars.length - 1) html += `<div class="link" style="left:${px(n * slot + slot * 0.87)};width:${px(slot * 0.26)};top:${px(y(b.to))}"${fx(times[n + 1], "fade")}></div>`;
     });
-    return `<div class="plot" style="height:${height + 12 + 36 * Number(o.lines ?? 2)}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
+    return `<div class="plot" style="height:${height + 12 + LINE * Number(o.lines ?? Math.max(...bars.map((b) => linesIn(b.label, slot - 12))))}px;width:${px(width)}">${html}<div class="base" style="top:${px(y(Math.max(low, 0)))}"${fx(t, "fade")}></div></div>`;
   },
   chart: (args, items, t, width) => {
     // chart h=560 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24"
@@ -349,13 +364,15 @@ const BLOCKS = {
     const sign = words.includes("$") ? "$" : "";
     const H = Number(o.h ?? 580);
     const X = scaleOf(o.x), Y = scaleOf(o.y);
-    const right = Number(o.right ?? 330), leftPad = Number(o.left ?? 150);
-    const x = (v) => leftPad + ((v - X.low) / (X.high - X.low)) * (width - leftPad - right);
-    const y = (v) => 16 + ((Y.high - v) / (Y.high - Y.low)) * (H - 80);
-    let html = "";
-    for (let v = Y.low; v <= Y.high + 1e-6; v += Y.by) html += `<path class="gr" d="M${x(X.low)} ${y(v)}H${x(X.high)}" /><text class="ax" x="${leftPad - 18}" y="${y(v) + 10}" text-anchor="end">${money(Math.round(v * 100) / 100, sign)}${words.includes("%") ? "%" : ""}</text>`;
     const ticks = o.xt ? o.xt.split(/,\s*/).map((s) => [Number(/^[\d.]+/.exec(s)[0]), s.replace(/^[\d.]+\s*/, "")]) : [];
-    ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 22}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
+    const ending = items.filter((i) => /^(\w+ )?(line|hline|dot)/.test(i.rest) && / ;; /.test(i.rest) && !/\bat=/.test(i.rest)).flatMap((i) => i.rest.split(" ;; ")[1].split(" // "));
+    const right = Number(o.right ?? (ending.length ? Math.max(...ending.map(wideOf)) + 40 : ticks.length ? wideOf(ticks.at(-1)[1]) / 2 + 10 : 20));
+    const leftPad = Number(o.left ?? Math.max(...[Y.low, Y.high].map((v) => wideOf(money(v, sign)))) + 40);
+    const x = (v) => leftPad + ((v - X.low) / (X.high - X.low)) * (width - leftPad - right);
+    const y = (v) => 16 + ((Y.high - v) / (Y.high - Y.low)) * (H - 100);
+    let html = "";
+    for (let v = Y.low; v <= Y.high + 1e-6; v += Y.by) html += `<path class="gr" d="M${x(X.low)} ${y(v)}H${x(X.high)}" /><text class="ax" x="${leftPad - 18}" y="${y(v) + 15}" text-anchor="end">${money(Math.round(v * 100) / 100, sign)}${words.includes("%") ? "%" : ""}</text>`;
+    ticks.forEach(([v, label], n) => (html += `<text class="ax" x="${x(v)}" y="${H - 18}" text-anchor="${n === 0 ? "start" : n === ticks.length - 1 && right < 60 ? "end" : "middle"}">${escape(label)}</text>`));
     html = `<g${fx(t, "fade")}>${html}</g>`;
     const times = step(items, t + 0.4, 0.5);
     items.forEach((item, n) => {
@@ -372,7 +389,7 @@ const BLOCKS = {
       const path = points.map(([a, b], i) => `${i ? "L" : "M"}${x(a).toFixed(1)} ${y(b).toFixed(1)}`).join("");
       const duration = Number(oo.dur ?? 1.6);
       let at = oo.at?.split(",").map(Number);
-      let anchor = "start", dx = 0, dy = 11, later = 0.3;
+      let anchor = "start", dx = 0, dy = 15, later = 0.3;
       if (kind[1] === "line") {
         html += `<path d="${path}" fill="none" stroke="${HUES[hue]}" stroke-width="8" stroke-linejoin="round" stroke-linecap="${oo.dash ? "butt" : "round"}" pathLength="1000" ${oo.dash ? `stroke-dasharray="${oo.dash === "1" ? "14 10" : oo.dash}"${fx(time, "fade")}` : `style="stroke-dasharray:1000 1000"${fx(time, "draw", duration)}`} />`;
         at ??= points.at(-1); if (!oo.at) dx = 20;
@@ -390,7 +407,7 @@ const BLOCKS = {
         html += `<path d="M${x(points[0][0])} ${y(Y.high)}V${y(Y.low)}" stroke="${HUES[hue]}" stroke-width="5" stroke-dasharray="16 12"${fx(time, "fade")} />`;
         at ??= [points[0][0], Y.high]; if (!oo.at) { dx = 16; dy = 30; }
       }
-      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * 38}" text-anchor="${anchor}" font-weight="600">${escape(line)}</text>`).join("")}</g>`;
+      if (text) html += `<g${fx(time + later, "fade")}>${kind[1] === "line" && oo.at ? `<rect x="${x(at[0]) - 40}" y="${y(at[1]) - 5}" width="30" height="8" rx="4" fill="${HUES[hue]}" />` : ""}${text.split(" // ").map((line, i) => `<text x="${x(at[0]) + dx}" y="${y(at[1]) + dy + i * LINE}" text-anchor="${anchor}" font-weight="600">${escape(line)}</text>`).join("")}</g>`;
     });
     return `<svg class="line" viewBox="0 0 ${width} ${H}" width="${width}" height="${H}">${html}</svg>`;
   },
@@ -400,13 +417,16 @@ const BLOCKS = {
     const { low, high } = scaleOf(words.split(/\s/)[0]);
     const pad = Number(o.pad ?? 130);
     const at = (v) => pad + ((v - low) / (high - low)) * (width - 2 * pad);
-    const lines = { up: Number(o.up ?? 130), down: Number(o.down ?? 170) };
+    const events = items.filter((i) => !/^span\b/.test(i.rest)).map((i) => /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(i.rest)).filter(Boolean);
+    const near = (which) => { const xs = events.filter((e) => Boolean(e[2]) === which).map((e) => at(+e[1])).sort((a, b) => a - b); return Math.min(460, ...xs.slice(1).map((x, n) => x - xs[n] - 24)); };
+    const own = { up: Number(o.w ?? Math.max(near(true), 200)), down: Number(o.w ?? Math.max(near(false), 200)) };
+    const tall = (which) => Math.max(0, ...events.filter((e) => Boolean(e[2]) === (which === "up")).map((e) => { const [oo, body] = options(e[3]); return linesIn(body, Number(oo.w ?? own[which])) * (LINE + 1); }));
+    const lines = { up: Number(o.up ?? tall("up")), down: Number(o.down ?? tall("down")) };
     const spans = items.filter((i) => /^span\b/.test(i.rest));
     const rows = Math.max(0, ...spans.map((s) => Number(options(s.rest)[0].row ?? 1)));
-    const bar = 64;
+    const bar = 76;
     const axis = lines.up + rows * (bar + 10) + 16;
     const times = step(items, t + 0.5, 0.25);
-    const own = Number(o.w ?? 300);
     let html = `<div class="axis" style="top:${axis}px"${fx(t, "grow", 0.8)}></div>`;
     items.forEach((item, n) => {
       if (spans.includes(item)) {
@@ -414,13 +434,13 @@ const BLOCKS = {
         const m = new RegExp(`^(?:(${COLORS})\\s+)?(-?[\\d.]+)\\.\\.(-?[\\d.]+)\\s*(.*)$`).exec(body);
         if (!m) return fail(`${scene.id}: a span should read "span lemon 3..9 Label": ${item.rest}`);
         const row = Number(oo.row ?? 1);
-        html += `<div class="span c-${m[1] ?? "lemon"}" style="left:${px(at(+m[2]))};width:${px(at(+m[3]) - at(+m[2]))};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
+        html += `<div class="span c-${m[1] ?? "gray"}" style="left:${px(at(+m[2]))};width:${px(at(+m[3]) - at(+m[2]))};top:${axis - 8 - row * (bar + 10)}px;height:${bar}px"${fx(times[n], "grow", 0.7)}><span${fx(times[n] + 0.4, "fade")}>${inline(m[4])}</span></div>`;
         return;
       }
       const m = /^(-?[\d.]+)\s*(\^)?\s*(.*)$/.exec(item.rest);
       if (!m) return fail(`${scene.id}: a timeline event should start with its position: ${item.rest}`);
       const [oo, body] = options(m[3]);
-      const w = Number(oo.w ?? own);
+      const w = Number(oo.w ?? own[m[2] ? "up" : "down"]);
       const x = at(+m[1]);
       const left = Math.min(Math.max(x - w / 2, 0), width - w);
       const align = left === 0 && x < w / 2 - 20 ? "left" : left === width - w && x > left + w / 2 + 20 ? "right" : "center";
@@ -434,14 +454,14 @@ const BLOCKS = {
     const times = step(items, t, 0.4);
     return `<div class="flow">${items.map((item, n) => {
       const last = n === items.length - 1;
-      if (item.flags.end) return `<div class="gend c-${item.color ?? "green"}"${fx(times[n])}>${pair(item.rest)}</div>`;
+      if (item.flags.end) return `<div class="gend"${fx(times[n])}>${pair(item.rest)}</div>`;
       const [question, side] = cells(item.rest);
       const [ts, answer] = takeCue(side ?? "");
       const m = /^(\w[\w ]*?)\s*>\s*(.*)$/.exec(answer);
       const result = m && take(m[2]);
       const when = ts ?? times[n] + 0.9;
       const down = item.flags.down === undefined ? times[n + 1] : item.flags.down;
-      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out c-${result.color ?? "gray"}"${fx(when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${m ? (/^no/i.test(m[1]) ? "Yes" : "No") : ""}</span></div>`}`;
+      return `<div class="gate"><div class="qbox"${fx(times[n])}>${pair(question, { bold: false })}</div>${m ? `<div class="wire"${fx(when, "fade")}><span>${escape(m[1])}</span></div><div class="out"${fx(when + 0.15, "left")}>${pair(result.rest, { bold: false })}</div>` : ""}</div>${last ? "" : `<div class="down"${fx(typeof down === "number" ? down - 0.1 : when, "fade")}><span>${m ? (/^no/i.test(m[1]) ? "Yes" : "No") : ""}</span></div>`}`;
     }).join("")}</div>`;
   },
   tree: (args, items, t) => {
@@ -454,7 +474,7 @@ const BLOCKS = {
       (node.depth ? trail[node.depth - 1].kids : roots).push(node);
       trail[node.depth] = node;
     }
-    const draw = (node, top) => `<div class="tn">${top ? "" : `<i class="wh"${fx(node.time, "fade")}></i><i class="wv"${fx(node.time, "fade")}></i>`}<div class="tb c-${node.color ?? (top ? "dark" : "gray")}"${fx(node.time)}>${pair(node.rest, { bold: false })}</div>${node.kids.length ? `<div class="tk"><i class="stem"${fx(node.kids[0].time, "fade")}></i>${node.kids.map((kid) => draw(kid, false)).join("")}</div>` : ""}</div>`;
+    const draw = (node, top) => `<div class="tn">${top ? "" : `<i class="wh"${fx(node.time, "fade")}></i><i class="wv"${fx(node.time, "fade")}></i>`}<div class="tb"${fx(node.time)}>${pair(node.rest, { bold: top || / ;; /.test(node.rest) })}</div>${node.kids.length ? `<div class="tk"><i class="stem"${fx(node.kids[0].time, "fade")}></i>${node.kids.map((kid) => draw(kid, false)).join("")}</div>` : ""}</div>`;
     return `<div class="tree">${roots.map((root) => draw(root, true)).join("")}</div>`;
   },
   icon: (args, items, t) => `<div style="text-align:center;font-size:4em"${fx(t, "pop")}>${inline(args)}</div>`,
@@ -491,7 +511,7 @@ const BLOCKS = {
       if (!f) return fail(`${scene.id}: no answer line for the choice "${c.plain}"`), "";
       if (f.time === null) fail(`${scene.id}: the answer line for "${c.plain}" needs a cue`);
       const time = f.time ?? t;
-      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}><i class="fill ${c.right ? "good" : "bad"}"${fx(time, "fade")}></i><i class="ring"></i>${symbol(c.right ? "v" : "x", fx(time + 0.05, "pop"))}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.2)}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
+      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}><i class="ring"></i>${symbol(c.right ? "v" : "x", fx(time + 0.05, "pop"))}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.2)}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
     }).join("")}</div>`;
   },
 };
@@ -578,7 +598,7 @@ const board = (lines, start, end, last) => {
   const flush = () => {
     if (!row) return;
     const leftShare = row.left.share ?? (row.right.share ? 100 - row.right.share : 50);
-    const wl = Math.round((1760 - 80) * (leftShare / 100)), wr = 1760 - 80 - wl;
+    const wl = Math.round((1680 - 120) * (leftShare / 100)), wr = 1680 - 120 - wl;
     html += `<div class="row"><div class="col" style="width:${wl}px">${drawn(row.left.list, wl)}</div><div class="col" style="width:${wr}px">${drawn(row.right.list, wr)}</div></div>`;
     row = null;
   };
@@ -591,7 +611,7 @@ const board = (lines, start, end, last) => {
         row ??= { left: { list: [] }, right: { list: [] } };
         if (b.share) row[b.area].share = b.share;
       }
-    } else if (b.area === "full" || !b.area) { flush(); html += drawn([b], 1760); } else row[b.area].list.push(b);
+    } else if (b.area === "full" || !b.area) { flush(); html += drawn([b], 1680); } else row[b.area].list.push(b);
   }
   flush();
   const [ht, title] = head ? takeCue(head.args) : [null, ""];
@@ -622,8 +642,8 @@ for (const own of scenes) {
     const digits = Array.from({ length: count }, (_, i) => `<div class="n" data-fx="set" data-t="${(i ? pause + i : stopAt + 0.4).toFixed(3)}" data-out="${(pause + i + 0.99).toFixed(3)}" data-outd="0.01">${count - i}</div>`).join("");
     boardCount++;
     html = `<div class="board" id="b${boardCount}" data-start-at="${c.start}" data-end-at="${c.end}" data-out="${(c.end - 0.28).toFixed(3)}"><div class="qlabel"${fx(c.start + 0.35, "fade")}><b>Practice question</b><span>${q.id}</span></div>
-      <div class="qgrid" style="grid-template-columns:${long ? "1fr 1fr" : "1180px 1fr"}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x) => `<div><i></i><span>${x.html}</span></div>`).join("")}</div>
-      <div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" stroke="#ebedf0" /><circle cx="125" cy="125" r="112" stroke="#00ab4f" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause ?? stopAt, "undraw", count)} /></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video here</b><span>and work it out</span></p></div></div></div></div>`;
+      <div class="qgrid" style="grid-template-columns:${long ? "1fr 1fr" : "1040px 1fr"}"><div class="stem"${fx(c.start + 0.45)}>${q.stem}</div><div class="qright"><div class="choices${long ? "" : " short"}"${fx(c.start + 0.7)}>${q.choices.map((x) => `<div><i></i><span>${x.html}</span></div>`).join("")}</div>
+      <div class="stop"><div class="dial"${fx(stopAt + 0.2, "fade")}><svg viewBox="0 0 250 250"><circle cx="125" cy="125" r="112" stroke="#ebedf0" /><circle cx="125" cy="125" r="112" stroke="#00ab4f" stroke-linecap="round" pathLength="1000" style="stroke-dasharray:1000 1000"${fx(pause ?? stopAt, "undraw", count)} /></svg>${digits}</div><p${fx(stopAt)}><b>Stop the video</b><span>Work it out</span></p></div></div></div></div>`;
   } else {
     const boards = [];
     let lines = [];
@@ -715,25 +735,26 @@ const sizes = await ruler.evaluate(() => {
         const stop = body.querySelector(".stop").getBoundingClientRect(), choices = body.querySelector(".choices").getBoundingClientRect(), stem = body.querySelector(".stem");
         return choices.bottom < stop.top - 24 && stem.scrollWidth < stem.clientWidth + 2 && stem.lastElementChild.getBoundingClientRect().bottom < edge.bottom + 2;
       }
-      for (const el of body.querySelectorAll("*")) {
+      for (const el of body.querySelectorAll("*:not(.hl)")) {
         const r = el.getBoundingClientRect();
         if (r.width && (r.right > edge.right + 3 || r.left < edge.left - 14 || r.bottom > edge.bottom + 2)) return false;
         if (el.matches(".col, .card, .seg, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2) return false;
       }
       return true;
     };
-    const top = asked ? 1.3 : 1.36, bottom = asked ? 0.88 : 0.76;
-    let k = top;
-    for (; k >= bottom; k -= 0.02) { body.style.setProperty("--k", k.toFixed(2)); if (fits()) break; }
+    // Two sizes of text for the boards, so that they match one another. A long question may go lower.
+    const allowed = asked ? [1, 0.91, 0.82, 0.77, 0.73, 0.68] : [1, 0.82];
+    const bottom = allowed.at(-1);
+    const k = allowed.find((size) => { body.style.setProperty("--k", size); return fits(); }) ?? 0;
     const head = box.querySelector(".head");
     const wraps = head && head.getBoundingClientRect().height > 90;
     let used = 0;
-    if (!asked) for (const el of body.children) used += el.getBoundingClientRect().height + 30;
+    if (!asked) for (const el of body.children) used += el.getBoundingClientRect().height + 60;
     const why = [];
     if (k < bottom) { // say what does not fit
       const edge = body.getBoundingClientRect();
       if (body.scrollHeight > body.clientHeight + 1) why.push(`${body.scrollHeight - body.clientHeight}px too tall`);
-      for (const el of body.querySelectorAll("*")) {
+      for (const el of body.querySelectorAll("*:not(.hl)")) {
         const r = el.getBoundingClientRect();
         if (why.length < 3 && ((r.width && (r.right > edge.right + 3 || r.left < edge.left - 14)) || (el.matches(".col, .card, .seg, .tb, .span, .bucket, .qbox, .out, .te, .ans, td, th, .doc") && el.scrollWidth > el.clientWidth + 2))) why.push(`too wide: "${el.textContent.trim().slice(0, 40)}"`);
       }
@@ -747,9 +768,9 @@ const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at=
 for (const [id, [k, ok, scene0, wraps, share, why]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;
   if (!ok) fail(`${where}: too much for one screen even at the smallest size; split it or cut it (${why})`);
-  if (ok && k < 0.86 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(40 * k)}px); fewer words or a second board would read better`);
+  if (ok && k < 1 && share < 1 && id !== `b${boardCount}`) console.log(`note: ${where}: small text (${Math.round(44 * k)}px); with fewer words, or a second board, it would match the others`);
   if (wraps) fail(`${where}: the heading runs onto a second line; shorten it`);
-  if (share < 0.42 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
+  if (share < 0.34 && startOf[id][1] - startOf[id][0] > 9) fail(`${where}: a mostly empty screen for ${(startOf[id][1] - startOf[id][0]).toFixed(0)} seconds; add to it, or put it on the board before or after`);
   final = final.replace(new RegExp(`(id="${id}"[\\s\\S]*?class="(?:body|qgrid)"(?: style=")?)`), (m) => (m.endsWith('style="') ? `${m}--k:${k};` : m.replace(/class="(body|qgrid)"$/, `class="$1" style="--k:${k}"`)));
 }
 writeFileSync(page, final);

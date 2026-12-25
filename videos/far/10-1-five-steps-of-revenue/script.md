@@ -12,7 +12,7 @@ links: Revenue Recognition: the chapter, practice questions, and simulations
 ```screen
 [left 46]
 cards
-- blue :smartphone: Free phone ;; @ad with 2 years of service, $75 a month
+- :smartphone: Free phone ;; @ad with 2 years of service, $75 a month
 [right]
 big @customer Revenue on day one?
 list plain
@@ -59,7 +59,7 @@ list tight
 - (v@t3) @t3 You can tell how and when the customer pays
 - (v@t4) @t4 It has commercial substance
 - (v@t5) @t5 ==@trap Collection is probable==
-note @trap orange Watch the last test on the exam ;; If collection is not probable, there is no contract yet.
+note @trap Watch the last test on the exam ;; If collection is not probable, there is no contract yet.
 ```
 
 Step one. Is there a contract? [doc] Not every agreement counts. It has to pass five tests. [t1] Both sides have approved it, and they're committed to it. A signature works, but so does a verbal yes. [t2] You can tell what each side has a right to. [t3] You can tell how and when the customer will pay. [t4] The deal has commercial substance, which means it changes the company's future cash flows. [t5] And it's probable that the company will collect substantially all of the money it's entitled to. [pass] Our customer signed, the terms are clear, and their credit is good. So we have a contract. [trap] Watch that last test on the exam. If collection isn't probable, there's no contract yet. [liab] Any cash that comes in is recorded as a liability, not revenue. It stays there until the deal passes the tests, or until the cash is nonrefundable and the company has nothing left to do.
@@ -70,9 +70,9 @@ Step one. Is there a contract? [doc] Not every agreement counts. It has to pass 
 strip 2
 strip done 2 @two Phone and service
 # What did Polar promise?
-table left Is it distinct? | :smartphone: Phone | :radio-tower: Service
-- @d1 Useful on its own? ;; Or with things that are easy to get | [g:Yes] ;; Works on any network | [g:Yes] ;; Works with a phone they have
-- @d2 Separate in this contract? ;; Not combined into one new thing | [g:Yes] | [g:Yes]
+table Is it distinct? | :smartphone: Phone | :radio-tower: Service
+- @d1 Useful on its own? ;; Or with things that are easy to get | **Yes** ;; Works on any network | **Yes** ;; Works with a phone they have
+- @d2 Separate in this contract? ;; Not combined into one new thing | **Yes** | **Yes**
 eq @two 2 | performance obligations
 note @warranty gray The one-year warranty in the box is not a promise of its own ;; It only says the phone works as described. Accrue its cost.
 ```
@@ -86,7 +86,7 @@ strip 3
 strip done 3 @total $1,800
 # What is the price?
 blocks 24 pace=0.08 ;; Month 1 | Month 12 | Month 24
-- @months lemon 24
+- @months dark 24
 eq @months $75 × 24 months | @total **= $1,800**
 list tight
 - (x@free) @free "Free phone" ;; The customer pays $1,800 for everything
@@ -104,18 +104,23 @@ strip 4
 strip done 4 @check $720 and $1,080
 # Which promise gets the discount?
 stack max=2000 Sold separately, $2,000
-- @ssp1 blue 800 $800 ;; Phone
-- @ssp2 lemon 1200 $1,200 ;; Service, $50 × 24
-stack @discount max=2000 This contract, $1,800
-- @a1 blue 720 $720 ;; Phone, 90% of $800
-- @a2 lemon 1080 $1,080 ;; Service, 90% of $1,200
-- @discount (hatch) 200 $200
-eq @share $1,800 ÷ $2,000 | **= 90%**
-small @check Check: $720 + $1,080 = $1,800
-note @exception gray The exception ;; Evidence that the discount belongs to only some of the promises? Give it to those.
+- @ssp1 gray 800 $800 ;; Phone
+- @ssp2 gray 1200 $1,200 ;; Service, $50 × 24
+stack @discount max=2000 This contract, $1,800 after a $200 discount
+- @a1 gray 720 $720 ;; Phone, 90% of $800
+- @a2 gray 1080 $1,080 ;; Service, 90% of $1,200
+- @discount green 200 $200
+eq @share $1,800 ÷ $2,000 | **= 90%** |   @check [q:$720 + $1,080 = $1,800]
+--- @exception
+# One exception
+buckets
+- @exception There is evidence ;; that the discount belongs to only some of the promises
+  - @exception+3 Give it to those alone
+- @without There is no such evidence ;; as with Polar's contract
+  - @without+1.5 Spread it across all of them
 ```
 
-Step four is where the free phone gets its number. Ask what each promise would sell for on its own. That's its standalone selling price. [ssp1] Polar sells the same phone by itself for $800. [ssp2] It sells the service by itself for $50 a month, or $1,200 for two years. Bought separately, that's $2,000. [discount] But this customer pays $1,800. So there's a $200 discount, and the question is, which promise gets it? [share] Both do, in proportion. $1,800 is 90% of $2,000, so each promise gets 90% of its own price. [a1] The phone gets $720. [a2] The service gets $1,080. [check] Add them up, and you're back to $1,800. Always check that. [exception] There's one exception. If you have evidence that the whole discount belongs to only some of the promises, give it to those. Without that evidence, spread it across all of them.
+Step four is where the free phone gets its number. Ask what each promise would sell for on its own. That's its standalone selling price. [ssp1] Polar sells the same phone by itself for $800. [ssp2] It sells the service by itself for $50 a month, or $1,200 for two years. Bought separately, that's $2,000. [discount] But this customer pays $1,800. So there's a $200 discount, and the question is, which promise gets it? [share] Both do, in proportion. $1,800 is 90% of $2,000, so each promise gets 90% of its own price. [a1] The phone gets $720. [a2] The service gets $1,080. [check] Add them up, and you're back to $1,800. Always check that. [exception] There's one exception. If you have evidence that the whole discount belongs to only some of the promises, give it to those. [without] Without that evidence, spread it across all of them.
 
 ## Step 5: Recognize revenue (step5)
 
@@ -124,16 +129,16 @@ strip 5
 strip done 5 @gap Day one, then monthly
 # When does the customer get control?
 buckets
-- @phone blue The phone: $720 ;; At a point in time
+- @phone The phone: $720 ;; At a point in time
   - @phone+1.5 All of it on day one
-- @service lemon The service: $1,080 ;; Over time
+- @service The service: $1,080 ;; Over time
   - @month $1,080 ÷ 24 months = **$45 a month**
 --- @chart
 # Revenue and cash end in the same place
 chart h=640 x=0..24 y=0..1800:600 $ xt="0 Day one, 12 Month 12, 24 Month 24" right=360
-- @gap area orange 0,720 24,1800 24,1800 0,0 at=0.7,640 ;; This gap goes on // the balance sheet
-- @chart line green 0,0 0,720 24,1800 dur=3 at=2.5,1480 ;; Revenue: $720, then $45 a month
-- @cash line blue 0,0 24,1800 dur=3 at=14.5,760 ;; Cash: $75 a month
+- @gap area gray 0,720 24,1800 24,1800 0,0 at=1,690 ;; The gap
+- @chart line green 0,0 0,720 24,1800 dur=3 at=1.5,1560 ;; Revenue: $720, // then $45 a month
+- @cash line dark 0,0 24,1800 dur=3 at=14.5,760 ;; Cash: $75 a month
 ```
 
 Step five. When does Polar record it? Revenue follows control, so ask when the customer gets control of each promise. [phone] They get control of the phone all at once, when they walk out of the store. That's a point in time, so all $720 is revenue on day one. [service] The service is different. The customer uses it up as Polar provides it, so Polar keeps that promise over time. [month] $1,080 over 24 months is $45 of revenue every month. [chart] Now put the two together. $720 on day one, then $45 a month, until all $1,800 is recorded. [cash] Compare that with the cash, which comes in evenly, at $75 a month. Revenue and cash end in the same place, but they take different paths. [gap] And that gap in the middle has to sit somewhere on the balance sheet.
@@ -153,10 +158,11 @@ journal Each month
 - @earned Cr Service revenue | 45
 - @paydown Cr Contract asset | 30
 small @cogs On day one, the phone's cost also moves to cost of goods sold
-[full]
-chart h=330 x=0..24 y=0..720:360 $ xt="0 Day one, 12 Month 12, 24 Month 24" right=330
-- @run line orange 0,720 24,0 dur=3.4 at=12.6,470 ;; Contract asset: down $30 a month
-- @zero dot orange 24,0 ;; Gone
+--- @run
+# The contract asset runs down to zero
+chart h=600 x=0..24 y=0..720:360 $ xt="0 Day one, 12 Month 12, 24 Month 24"
+- line green 0,720 24,0 dur=3.4 at=10,500 ;; Contract asset: down $30 a month
+- @zero dot green 24,0
 ```
 
 So let's post it. On day one, Polar has earned $720, but it can't bill for it yet. It gets paid only if it goes on to provide the service. [asset] So the debit isn't accounts receivable. It's a contract asset, for $720. [revenue] And the credit is revenue. [cogs] As with any sale, the phone also moves from inventory to cost of goods sold. [each] Then comes each month. The customer pays $75. [earned] $45 of that is this month's service revenue. [paydown] The other $30 brings down the contract asset. [run] Do that 24 times. $30 a month for 24 months is $720, [zero] and the contract asset is gone.
@@ -191,7 +197,7 @@ table | On its own | Share of $90,000 | Year 1
 - @given Maintenance | 10,000 | @alloc 9,000 | @maint 1,125
 - (double) Total | @s4 $100,000 | @alloc $90,000 | @sum $82,125
 blocks @maint 24 ;; October 1 | 3 of 24 months in Year 1 | 24 months
-- @maint+1 lemon 3
+- @maint+1 green 3
 [right]
 answers
 - @w1 $81,000 ;; Leaves out three months of maintenance

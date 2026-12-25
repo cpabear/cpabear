@@ -50,9 +50,10 @@ node videos/render.mjs 2-7-the-indirect-method
 - **Open with a question the viewer cannot answer yet,** in the first 20 seconds, and answer it by the end.
 - **Say it the way a good teacher would,** out loud, to one person. Short sentences, contractions, plain words before the technical ones. Never read a slide aloud: the screen shows the numbers and the names, and the voice says why.
 - **Show the numbers move.** Nearly every screen has a picture of the idea: a timeline, a bar that splits, a bridge, a T account, a schedule that fills in, a document with the clue marked. A list of sentences is the last choice.
-- **Never leave the screen mostly empty.** What is coming is shown faded from the start and wakes up as the voice reaches it. Highlights, marks, and answers the viewer should work out first stay hidden until then.
+- **Keep every screen plain.** Two sizes of text, one for the heading and one for all the rest, so what matters less is gray, not smaller. No filled or outlined boxes around text. Leave room around everything: when a screen is full, cut words or split it in two.
+- **Never leave the screen mostly blank while the voice talks.** What is coming is shown faded from the start and wakes up as the voice reaches it. Highlights, marks, and answers the viewer should work out first stay hidden until then.
 - **Something changes every 10 seconds or so,** at the word it belongs to.
-- **Give each idea one color and keep it** for the whole video.
+- **Black, gray, and one green.** Green marks the one thing the screen is about: a part of a bar, a line, a highlighted word, the right answer. Everything else is neutral, told apart by its label and its place. Most screens need green once, and some not at all.
 - **Stop for one of the book's own questions,** word for word. Then work it out, and say in a few words what each wrong answer missed.
 - **The rules must match the chapter,** and so do its names for things. Work out every number yourself, and check it adds up. When a chapter changes, check its video.
 - **Point out what the exam likes to do** with the topic: the trap, the fact that does not matter, the word that changes the answer.
@@ -106,36 +107,36 @@ Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit
 
 ### The screen
 
-A board is a heading and some blocks, sized to fill the screen. Most scenes have one or two.
+A board is a heading and some blocks. Most scenes have one or two boards, and most boards have two or three blocks. Text is 44px. A board that is too full for that is set at 36px, and the build says so: use that for schedules and long tables, and cut or split the others.
 
 - `# Heading` says the point of the board in a few words, on one line.
 - `--- @cue` clears the board and starts another at that cue.
 - `[left 55]` and `[right]` set columns (the number is the left one's share), and `[full]` ends them.
 - `@cue` at the start of a block, an item, or a table cell says when it wakes up. Until then it is faded. `@cue+1.2` is 1.2 seconds later. `@cue!` keeps it hidden until then: use it where a faded preview would give away an answer the viewer is working on. An item with no cue follows the one before it.
 - `;;` starts smaller text under the main text, `|` separates cells, and ` // ` breaks a line.
-- In any text: `**bold**`, `==highlight==`, `==@cue highlight==`, `~~struck out~~`, `[g:green]`, `[r:red]`, `[o:orange]`, `[bl:blue]`, `[q:gray]`, and `:icon-name:` for a [lucide](https://lucide.dev/icons/) icon.
-- Colors for a block or an item: `blue`, `lemon`, `green`, `red`, `orange`, `gray`, `dark`, `white`.
+- In any text: `**bold**`, `==highlight==`, `==@cue highlight==`, `~~struck out~~`, `[g:green]`, `[q:gray]`, and `:icon-name:` for a [lucide](https://lucide.dev/icons/) icon.
+- Colors for the part of a drawing: `gray` (which most parts take by themselves), `dark` (a deeper gray, or black for a line), and `green` for what matters.
 
 | Block | What it draws |
 |---|---|
-| `big`, `text`, `small`, `cap` | A line of text: very large, normal, small, or a caption over something |
+| `big`, `text`, `small`, `cap` | A line of text: large, normal, gray (for units and asides), or the bold name of the thing under it |
 | `eq $800 ÷ $2,000 \| @c **= 40%**` | A computation in large figures, a part at a time |
-| `note orange Heading ;; text` | A remark with a colored bar. `orange` for traps, `red` for mistakes, `gray` for the rest. One a board at most |
+| `note Heading ;; text` | A remark: a trap, a mistake to avoid, a rule of thumb. One a board at most |
 | `list` | `- item`. `list ticks`, `list numbers`, `list plain`, and `tight`. `(v)`, `(x)`, or `(!)` in front of an item gives it a mark, `(v@cue)` at a cue |
-| `cards` | Two to four boxes side by side: `- @a blue :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them |
-| `buckets` | Groups with items under them: `- @a green Operating`, then `  - @b Wages paid` indented two spaces |
-| `table left Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. `left` aligns text columns left; leave it out for amounts. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to light a row, `(good)`, `(bad)` |
+| `cards` | Two to four columns, each with an icon: `- @a :landmark: Bank ;; Lends $500,000`. `join=+` puts a sign between them. Keep each to a few words |
+| `buckets` | Two or three columns with a heading and items: `- @a Operating ;; Day to day`, then `  - @b Wages paid` indented two spaces |
+| `table Item \| Year 1 \| Year 2` | A table. The first cell heads the first column. Columns of amounts line up on the right by themselves. `tight` brings the rows closer. Rows: `- @a Cost \| $400 \| @b $300`. Flags: `(total)`, `(double)`, `(label)`, `(quiet)`, `(hl)` or `(hl@cue)` to light a row |
 | `statement Polar Co. ;; Balance sheet \| Year 2 \| Year 1` | A financial statement, with the same rows. `>` indents a line |
 | `journal June 30, Year 1` | A journal entry: `- @a Dr Cash \| 500`, `- @b Cr Notes payable \| 500` |
 | `tacct Allowance` | A T account: `- @a left Write-offs \| 300`, `- @b right (total) Ending balance \| 900` |
-| `doc Bank statement ;; December 31` | A document: `- @a Balance \| $9,400`, with `(hl@cue)` to mark the line that matters |
-| `stack max=2000 Label` | A bar in parts: `- @a blue 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. Two stacks with the same `max` compare |
-| `columns h=480 $ stacked` | Column chart: `- (legend) blue Cash`, then `- @a Year 1 \| 400 \| 200` |
+| `doc Bank statement ;; December 31` | A paper document, for when the lesson is what a document says: `- @a Balance \| $9,400`, with `(hl@cue)` to mark the line that matters |
+| `stack max=2000 Label` | A bar in parts: `- @a gray 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. Two stacks with the same `max` compare |
+| `columns h=480 $ stacked` | Column chart: `- (legend) green Cash`, then `- @a Year 1 \| 400 \| 200` |
 | `bridge h=460 $` | A running total: `- @a (start) Net income \| 500`, `- @b Depreciation \| +80`, `- @c (total) Cash \| 580`. It fails if it does not add up |
-| `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. `at` places the label, `right=40` gives up the margin for labels at the right |
-| `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span lemon 3..9 Service` is a bar over it. Set `w=` on an event for its width |
-| `blocks 24 ;; Month 1 \| Month 24` | Equal boxes that fill: `- @a lemon 3` |
-| `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and last `- @b (end) green Record it` |
+| `chart h=600 x=0..24 y=0..1800:600 $ xt="0 Day one, 24 Month 24"` | A line chart: `- @a line green 0,720 24,1800 at=4,1500 ;; Revenue`. Also `area`, `dot`, `hline`, and `vline`. Without `at`, a label goes at the end of its line; `at` puts it anywhere clear of the lines |
+| `timeline 0..12` | `- @a 3 March 31 ;; Paid $500` puts an event at 3, `3 ^` above the line. `- @b span green 3..9 Service` is a bar over it. Events take a few words each, and `w=300` sets how wide one is |
+| `blocks 24 ;; Month 1 \| Month 24` | Equal boxes that fill: `- @a green 3` |
+| `flow` | Questions in order: `- @a Is it probable? ;; note \| No > Disclose it`, and last `- @b (end) Record it` |
 | `tree` | `- @a Investments`, with branches indented two spaces a level |
 | `recap` | Numbered lines with results: `- @a Expense \| @a Carrying value × market rate` |
 | `answers` | The question's choices, one line each in any order: `- @a $82,125 ;; why it is right or what it missed`. A long choice can end in `...` |
@@ -147,7 +148,7 @@ A board is a heading and some blocks, sized to fill the screen. Most scenes have
 
 ### What the build checks
 
-Lines that start with `problem:` have to be fixed: a cue with no match in the narration or on screen, a line it cannot read, text that is too small, cut off, or overlapping, a heading on two lines, a board that has too much or stays mostly empty, a question's choice with no answer line, parts that do not add up. Lines that start with `note:` are advice, such as a stretch where nothing changes for 13 seconds. It cannot check what the video says, or whether a screen is clear. Read the contact sheets for that.
+Lines that start with `problem:` have to be fixed: a cue with no match in the narration or on screen, a line it cannot read, text that is cut off or overlapping, a heading on two lines, a board that has too much or stays mostly empty, a question's choice with no answer line, parts that do not add up. Lines that start with `note:` are advice, such as a stretch where nothing changes for 13 seconds. It cannot check what the video says, or whether a screen is clear. Read the contact sheets for that.
 
 ## A person's voice
 

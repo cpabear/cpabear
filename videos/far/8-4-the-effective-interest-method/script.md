@@ -10,9 +10,9 @@ bear: chart
 ```screen
 # Grizzly Inc. borrows with bonds
 cards
-- @borrow blue :hand-coins: It receives ;; $461,391
-- @pays orange :calendar-days: It pays each half-year ;; $20,000
-- @owes gray :landmark: It repays at the end ;; $500,000
+- @borrow :hand-coins: It receives ;; $461,391
+- @pays :calendar-days: It pays each half-year ;; $20,000
+- @owes :landmark: It repays at the end ;; $500,000
 eq @q How much is the interest expense in the first half-year?
 list @opts x tight
 - @no1 $20,000, the cash?
@@ -25,13 +25,13 @@ Grizzly Inc. issues some bonds. [borrow] It receives $461,391. [pays] Every six 
 ```screen
 # Two rates, and two different jobs
 buckets
-- @stated blue Stated rate: 8% ;; Printed on the bond
+- @stated Stated rate: 8% ;; Printed on the bond
   - @s1 Multiply by the **face value**
   - @s2 $500,000 × 8% ÷ 2 = **$20,000** ;; The cash paid each half-year
-- @market green Market rate: 10% ;; What investors demand
+- @market Market rate: 10% ;; What investors demand
   - @m1 Multiply by the **carrying value**
   - @m2 $461,391 × 10% ÷ 2 = **$23,070** ;; The expense for the first half-year
-note @half orange Semiannual interest ;; Cut both rates in half, and double the number of periods.
+note @half Semiannual interest ;; Cut both rates in half, and double the number of periods.
 ```
 
 A bond has two interest rates, and each one has its own job. [stated] The stated rate is printed on the bond. Here, it's 8%. [s1] It goes with the face value, [s2] and it gives you the cash. $500,000, times 8%, for half a year, is $20,000. [market] The market rate is what investors wanted on the day the bonds were issued. Here, it's 10%. [m1] It goes with the carrying value, [m2] and it gives you the expense. $461,391, times 10%, for half a year, is $23,070. [half] These bonds pay twice a year, so each rate gets cut in half: 4% for the cash, and 5% for the expense.
@@ -41,9 +41,9 @@ A bond has two interest rates, and each one has its own job. [stated] The stated
 ```screen
 # Investors wanted 10%, and the bond pays 8%
 stack max=500 What Grizzly owes at the end: $500,000
-- @got blue 461.391 $461,391 ;; Received when the bonds were issued
-- @disc (hatch) 38.609
-note @disc orange The $38,609 discount ;; Extra interest that Grizzly pays at the end instead of along the way
+- @got gray 461.391 $461,391 ;; Received when the bonds were issued
+- @disc green 38.609
+note @disc The $38,609 discount ;; Extra interest that Grizzly pays at the end instead of along the way
 eq @tot $200,000 of coupons | @tot2 + $38,609 discount | @tot3 **= $238,609 of interest over five years**
 ```
 
@@ -53,7 +53,7 @@ Why isn't the expense just the cash? Investors could earn 10% somewhere else, an
 
 ```screen
 # The first six months, in four steps
-table left Step | How | Amount
+table tight Step | How | Amount
 - @a1 1. Interest expense | Carrying value × market rate ;; $461,391 × 5% | @a1n $23,070
 - @a2 2. Cash paid | Face value × stated rate ;; $500,000 × 4% | @a2n $20,000
 - @a3 3. Discount amortized | Expense - cash ;; $23,070 - $20,000 | @a3n $3,070
@@ -70,6 +70,8 @@ journal June 30, Year 1
 - @dr Dr Interest expense | 23,070
 - @cr1 Cr Discount on bonds payable | 3,070
 - @cr2 Cr Cash | 20,000
+--- @look
+# The bonds stay at face value
 [left 50]
 tacct Bonds payable
 - @bp right Face value | 500,000
@@ -78,9 +80,11 @@ tacct Discount on bonds payable
 - @dp left Issued | 38,609
 - @dp2 right Amortized | 3,070
 - @dp3 left (total) Balance | 35,539
+[full]
+eq @net $500,000 - $35,539 | **= $464,461**
 ```
 
-Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit the discount for $3,070, [cr2] and credit cash for $20,000. Now look at the balance sheet accounts. [bp] Bonds payable stays at the $500,000 face value the whole time. [dp] The discount started with a debit balance of $38,609, [dp2] and the entry took $3,070 out of it, [dp3] which leaves $35,539. $500,000, minus $35,539, is the $464,461 we just found.
+Here's the entry. [dr] Debit interest expense for the full $23,070. [cr1] Credit the discount for $3,070, [cr2] and credit cash for $20,000. [look] Now look at the balance sheet accounts. [bp] Bonds payable stays at the $500,000 face value the whole time. [dp] The discount started with a debit balance of $38,609, [dp2] and the entry took $3,070 out of it, [dp3] which leaves $35,539. [net] $500,000, minus $35,539, is the $464,461 we just found.
 
 ## Down the schedule (schedule)
 
@@ -100,18 +104,18 @@ Now let it run. [p1] That's the first line. [p2] For period two, begin with $464
 
 ```screen
 # A premium runs the other way
-[left 57]
-chart h=600 x=0..10 y=460..540:20 $ right=40 left=130 xt="0 Issued, 5 Year 3, 10 Maturity"
-- @facel hline gray 500 at=0.2,503 ;; Face value: $500
-- @dline line green 0,461.4 1,464.5 2,467.7 3,471.1 4,474.6 5,478.4 6,482.3 7,486.4 8,490.7 9,495.2 10,500 at=3.6,466 ;; Discount: climbs to face
-- @pline line blue 0,540.6 1,537.2 2,533.7 3,530.0 4,526.2 5,522.3 6,518.1 7,513.9 8,509.4 9,504.8 10,500 at=3.8,533 ;; Premium: falls to face
-small @units Carrying value in thousands. The premium line is a $500,000 bond that pays 10% when the market wants 8%.
-[right]
-table left | Discount | Premium
-- @w1 Carrying value | @w1d Rises | @w1p Falls
+chart h=620 x=0..10 y=460..540:20 $ xt="0 Issued, 5 Year 3, 10 Maturity"
+- @facel hline gray 500 at=0.2,506 ;; Face value: $500
+- @dline line green 0,461.4 1,464.5 2,467.7 3,471.1 4,474.6 5,478.4 6,482.3 7,486.4 8,490.7 9,495.2 10,500 at=4.4,467 ;; Discount: climbs to face
+- @pline line dark 0,540.6 1,537.2 2,533.7 3,530.0 4,526.2 5,522.3 6,518.1 7,513.9 8,509.4 9,504.8 10,500 at=4.6,531 ;; Premium: falls to face
+small @units Carrying value in thousands. The premium bond pays 10% when the market wants 8%.
+--- @w1
+# Only one line moves the same way
+table | Discount | Premium
+- Carrying value | @w1d Rises | @w1p Falls
 - @w2 Interest expense | @w2d Rises | @w2p Falls
 - @w3 Expense or cash? | @w3d Expense is higher | @w3p Cash is higher
-- @w4 Amount amortized | @w4d Rises | @w4p Rises
+- @w4 Amount amortized | @w4d ==@w4p Rises== | @w4p ==@w4p Rises==
 ```
 
 [facel] Whichever way a bond is issued, its carrying value ends at the face value. [dline] A discount bond starts below face and climbs. [pline] A premium bond starts above face and comes down. [units] This one pays 10% in a market that only wants 8%, so investors pay extra for it. [w1] So for a discount, [w1d] the carrying value rises, and for a premium, [w1p] it falls. [w2] Interest expense follows the carrying value. [w2d] Up for a discount, [w2p] down for a premium. [w3] With a discount, [w3d] the expense is more than the cash. With a premium, [w3p] the cash is more than the expense. [w4] And here's the one that surprises people. The amount amortized [w4d] gets bigger every period [w4p] in both cases. The four steps are the same. For a premium, you subtract the amortization in step four instead of adding it.
@@ -121,7 +125,7 @@ table left | Discount | Premium
 ```screen
 # Straight-line is only a shortcut
 [left 50]
-table left Each half-year |
+table Each half-year |
 - @l1 Discount | $38,609
 - Divided by 10 periods | $3,861
 - @l2 Cash interest | $20,000
@@ -143,7 +147,7 @@ recap
 - @r1 Expense | @r1 Carrying value × market rate
 - @r2 Cash | @r2 Face value × stated rate
 - @r3 Amortization | @r3 The difference between the two
-- @r4 New carrying value | @r4b [g:Add it for a discount], [bl:subtract it for a premium]
+- @r4 New carrying value | @r4b Add it for a discount, subtract it for a premium
 ```
 
 Here it is on one screen. [r1] Expense is the carrying value times the market rate. [r2] Cash is the face value times the stated rate. [r3] Amortization is the difference. [r4] And the new carrying value takes that difference in: [r4b] add it for a discount, subtract it for a premium. If interest is paid twice a year, use half of each rate.
@@ -157,7 +161,7 @@ Now you try one from the book. Polar Co. issues $1,000,000 of 8% bonds at a pric
 ```screen
 # Year 2 starts where Year 1 ends
 [left 52]
-table left | Year 1 | Year 2
+table | Year 1 | Year 2
 - @y1 Beginning carrying value | $924,184 | @y2 $936,602
 - @e1 Interest expense, 10% | $92,418 | @e2 **$93,660**
 - @c1 Cash, 8% of face | $80,000 |
