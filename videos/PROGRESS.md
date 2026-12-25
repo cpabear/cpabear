@@ -9,7 +9,7 @@ As of December 25, 2026. Update this page when a unit is finished, and take it o
 | REG | 100 | All | Units 0 to 8 and 10 to 12 |
 | BAR | 94 | 1.7, 3.2, 11.4, 11.5, 13.7, with units 0 to 5 under way | Those five |
 | ISC | 78 | 2.2, 5.2, 9.3, 9.4, 11.8 | Those five |
-| TCP | 79 | All | All |
+| TCP | 79 | 1.1, 5.4, 9.3, 12.2, 12.3 | Those five |
 
 A script that is written has a `script.md` in its folder. The folders of the others do not exist yet: `list.json` names them.
 
@@ -26,7 +26,7 @@ Several sessions may work on this at once, so each keeps to its own folders:
 
 ## TCP: to voice
 
-74 of the 79 TCP videos have never been voiced: they have no `captions.srt` beside them. All are written and checked. The other five, 1.1, 5.4, 9.3, 12.2, and 12.3, are voiced, and their words have not changed since.
+All 79 TCP scripts are written and checked, more than the table at the top says. 74 of them have never been voiced: they have no `captions.srt` beside them. The other five, 1.1, 5.4, 9.3, 12.2, and 12.3, are voiced, and their words have not changed since.
 
 | Unit | Videos | Which | Credits, about |
 |---|---:|---|---:|
