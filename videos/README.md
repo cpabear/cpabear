@@ -1,10 +1,10 @@
 # Videos
 
-The video series that teaches the textbook, section by section: FAR first, then AUD and REG. [far/list.json](far/list.json), [aud/list.json](aud/list.json), and [reg/list.json](reg/list.json) list each series in order: each video's number, title, folder, type, length, chapter, the practice question it stops for, and what its pictures should show.
+The video series that teaches the textbook, section by section: FAR first, then AUD and REG, then the disciplines. A section's `list.json` ([FAR's](far/list.json), [AUD's](aud/list.json), and [REG's](reg/list.json), say) lists its series in order: each video's number, title, folder, type, length, chapter, the practice question it stops for, and what its pictures should show.
 
 | File | What it is |
 |---|---|
-| `far/<video>/script.md` (and `aud/`, `reg/`) | The whole video: its narration, and what is on screen at each moment |
+| `far/<video>/script.md` (and `aud/`, `reg/`, `bar/`, `isc/`, `tcp/`) | The whole video: its narration, and what is on screen at each moment |
 | `far/<video>/captions.srt` | Its captions, to upload beside it |
 | `narrate.py` | Voices a script, times it, and writes the captions |
 | `build.mjs` | Lays the screens out to the narration's times, checks them, and writes a [HyperFrames](https://hyperframes.heygen.com/) composition |
@@ -141,6 +141,7 @@ A board is a heading and some blocks. Most scenes have one or two boards, and mo
 | `journal June 30, Year 1` | A journal entry: `- @a Dr Cash \| 500`, `- @b Cr Notes payable \| 500` |
 | `tacct Allowance` | A T account: `- @a left Write-offs \| 300`, `- @b right (total) Ending balance \| 900` |
 | `doc Bank statement ;; December 31` | A paper document, for when the lesson is what a document says: `- @a Balance \| $9,400`, with `(hl@cue)` to mark the line that matters |
+| `code The query` | A query, a log, or a rule, line by line in one color and an even-width typeface: `- @a SELECT customer_id`, `- @b (hl@c) > , SUM(total)`. Each `> ` indents a line by two spaces. Keep lines to about 46 characters. The title may be left out |
 | `stack max=2000 Label` | A bar in parts, drawn as a row of fine lines with each part's label under it: `- @a gray 800 $800 ;; Phone`. The number sets its length. `(hatch)` for what is missing. `- (mark) @line 1800 90% line` stands a dashed line at a value. Two stacks with the same `max` compare |
 | `columns h=480 $ stacked` | Column chart: `- (legend) green Cash`, then `- @a Year 1 \| 400 \| 200` |
 | `bridge h=460 $` | A running total: `- @a (start) Net income \| 500`, `- @b Depreciation \| +80`, `- @c (total) Cash \| 580`. It fails if it does not add up |

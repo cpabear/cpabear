@@ -329,6 +329,16 @@ const BLOCKS = {
       return `<div class="dl${f.total ? " total" : ""}${f.label ? " label" : ""}"${fx(times[n], "fade")}>${own.map((c, place) => { const [tc, r] = takeCue(c); return `<span${tc === null ? "" : fx(tc)}>${under(inline(r, times[n]), lit, place)}</span>`; }).join("")}</div>`;
     }).join("")}</div>`;
   },
+  code: (args, items, t) => {
+    // code The query, then: - @a SELECT customer_id and - @b (hl@c) > , SUM(total), where each > is an indent of two spaces
+    const times = step(items, t + 0.2, 0.08);
+    return `<div class="code">${args ? `<div class="cap"${fx(t)}>${inline(args)}</div>` : ""}${items.map((item, n) => {
+      const [, indent, line] = /^((?:> )*)(.*)$/.exec(item.rest);
+      if (indent.length + line.replace(/==(?:@\w+(?:[+-][\d.]+)?!? )?/g, "").length > 56) fail(`${scene.id}: a line of code this long is hard to read (56 characters at most): ${line}`);
+      const lit = item.flags.hl === true ? times[n] + 0.4 : item.flags.hl;
+      return `<div${fx(times[n], "fade")}>${"  ".repeat(indent.length / 2)}${under(inline(line, times[n]), lit)}</div>`;
+    }).join("")}</div>`;
+  },
   stack: (args, items, t, width) => {
     // stack max=2000 Standalone prices: $2,000, then: - @a blue 800 $800 ;; Phone
     const [o, label] = options(args);

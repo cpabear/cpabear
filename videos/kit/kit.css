@@ -12,6 +12,7 @@
    screen is about: the part of a bar, the line, the right answer. */
 @font-face { font-family: "Inter"; src: url("kit/inter.woff2") format("woff2"); font-weight: 100 900; font-display: block; }
 @font-face { font-family: "Archivo"; src: url("kit/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: block; }
+@font-face { font-family: "JetBrains Mono"; src: url("kit/jetbrains-mono.woff2") format("woff2"); font-weight: 400; font-display: block; }
 @font-face { font-family: "Source Serif 4"; src: url("kit/source-serif-4.woff2") format("woff2"); font-weight: 200 900; font-display: block; }
 
 :root {
@@ -143,7 +144,7 @@ tr:has(+ tr.total) td, tr:has(+ tr.double) td { border-bottom: 0; }
 tr.label td { font-weight: 600; } tr.quiet td { color: var(--quiet); }
 /* A row that lights up: a marker under its words, clear of the table's lines. --low is how far the marker's foot sits above the bottom of the letters' box, which puts it 0.06em under the baseline in either typeface. */
 .lit { --low: 0.18em; margin: 0 -0.14em; padding: 0 0.14em; background: linear-gradient(0deg, transparent var(--low), var(--marker) var(--low) calc(var(--low) + 0.41em), transparent 0) no-repeat left; }
-.doc .lit { --low: 0.275em; }
+.doc .lit { --low: 0.275em; } .code .lit { --low: 0.24em; }
 td .sub { display: block; }
 .cap { margin-bottom: 0.5em; font-weight: 600; }
 .cap .sub { display: inline; margin-left: 0.5em; }
@@ -161,6 +162,8 @@ td .sub { display: block; }
 .recap b { font-weight: inherit; } /* the two columns are enough to tell a step from its result */
 
 /* A paper document, the one thing with an outline, for when the lesson is what a document says */
+/* A query, a log, or a rule: its lines alone, in one color, at the size of a label */
+.code { font-family: "JetBrains Mono", monospace; font-variant-ligatures: none; letter-spacing: 0; } .code > div:not(.cap) { width: max-content; font-size: 0.82em; line-height: 1.6; white-space: pre; } .code .cap { font-family: Inter, sans-serif; }
 .doc { position: relative; z-index: 0; padding: 1.1em 1.3em; border-radius: 8px; box-shadow: 0 6px 34px rgb(28 30 33 / 14%); font-family: "Source Serif 4", serif; background: #ffffff; }
 .doc h3 { font-size: 1em; } .doc h3 + .sub, .doc h3:last-of-type { margin-bottom: 0.5em; } .doc h3:has(+ .sub) { margin-bottom: 0; }
 .doc .dl { position: relative; display: flex; justify-content: space-between; gap: 1em; padding: 0.25em 0; } .doc .dl.total { border-top: 2px solid var(--text); font-weight: 600; } .doc .dl.label { font-weight: 600; }
