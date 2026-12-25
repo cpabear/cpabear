@@ -138,7 +138,7 @@ GAGAS lets an audit organization prorate CPE for an auditor hired or assigned to
 
 ### Quality Management and Peer Review {/* #quality-management-and-peer-review */}
 
-The 2024 revision replaced the Yellow Book's system of quality control with a **system of quality management**, built around a quality risk assessment like the one in the AICPA's quality management standards. Audit organizations had to design and implement the system by December 15, 2025, and must complete their first evaluation of it by December 15, 2026. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system: it complies with those standards plus a few GAGAS-specific requirements. Each audit organization must also obtain an **external peer review at least once every three years**.
+The 2024 revision replaced the Yellow Book's system of quality control with a **system of quality management**, built around a quality risk assessment like the one in the AICPA's quality management standards. Audit organizations had to design and implement the system by December 15, 2025, and to complete their first evaluation of it by December 15, 2026. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system: it complies with those standards plus a few GAGAS-specific requirements. Each audit organization must also obtain an **external peer review at least once every three years**.
 
 #### Peer Review Ratings and Reports {/* #peer-review-ratings-and-reports */}
 

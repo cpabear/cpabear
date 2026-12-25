@@ -56,7 +56,7 @@ table What it bought | Cost | What we find | Questioned
 - (total) (double) @i5 Questioned costs | | | $9,000
 ```
 
-So we take a sample of what it spent, and go one payment at a time. Here are four of them. Everything else that we looked at was fine. [i1] Snacks. There's a receipt, and the grant allows them. That's fine. [i2] A holiday party for the staff. The grant doesn't allow that. [i3] Art supplies. Those are allowed, but nobody can find a receipt. [i4] And our laptop. It has a receipt, and a computer is allowed, but the price isn't reasonable. So there are three ways to end up in the last column. It broke a rule, there's no support for it, or it doesn't look reasonable. We call those questioned costs. [i5] In our sample, they add up to $9,000.
+So we take a sample of what it spent, and go one payment at a time. Here are four of them. Everything else that we looked at was fine. [i1] Snacks. There's a receipt, and the grant allows them. That's fine. [i2] A holiday party for the staff. The grant doesn't allow that. [i3] Art supplies. Those are allowed, but nobody can find a receipt. [i4] And our laptop. It has a receipt, and a computer is allowed, but the price isn't reasonable. We question all of it, and the people who gave the grant decide how much has to come back. So there are three ways to end up in the last column. It broke a rule, there's no support for it, or it doesn't look reasonable. We call those questioned costs. [i5] In our sample, they add up to $9,000.
 
 ## Known and likely (likely)
 

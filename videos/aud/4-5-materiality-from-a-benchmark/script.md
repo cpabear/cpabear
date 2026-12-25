@@ -133,7 +133,7 @@ table A bad year at Grizzly | Reported | Correction | Corrected
 - @n1 Revenue | $40,000,000 | @n2 ($50,000) | @n2 $39,950,000
 - @n1 Expenses | (39,970,000) | | @n2 (39,970,000)
 - (total) @n1 Income before taxes | $30,000 | @n2 ($50,000) | @n3! [g:($20,000)]
-note @hf Materiality: 0.5% of revenue, or $200,000 ;; The mistake is only a quarter of it
+note @hf Materiality: 0.5% of revenue, or $200,000 ;; The misstatement is only a quarter of it
 --- @more
 # A small misstatement can be material when it...
 table What it does | Why you would want to know

@@ -51,7 +51,7 @@ Almost anything that happens in a company takes three jobs. [a] Somebody says th
 ## Find the person (find)
 
 ```screen
-# Fern has three of the four
+# Does anybody have too many of these?
 svg h=490
 <g data-at="a" data-fx="fade"><text x="450" y="36" text-anchor="middle" font-weight="500">Authorization</text></g>
 <g data-at="a" data-fx="fade"><text x="450" y="84" class="ax" text-anchor="middle">Write-offs</text></g>

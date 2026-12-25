@@ -144,7 +144,7 @@ The SSAEs recognize two kinds of examination. In an assertion-based examination 
 
 A **review** under AT-C 210 (as revised by SSAE 22) provides **limited assurance**. The practitioner performs mainly inquiry and analytical procedures and reports a conclusion in negative-assurance form. Reviews are useful when users want some comfort at a lower cost than an examination.
 
-The review report follows the examination report's structure, with two differences in wording. It states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
+The review report follows the examination report's structure, with two differences in wording. It states that the procedures in a review vary in nature and timing from an examination, and are substantially less in extent, and that no opinion is expressed, and it ends with a negative-form conclusion instead of an opinion: "Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria]." Like the examination report, it has a title with the word "independent" and states that the practitioner is required to be independent.
 
 :::caution
 
@@ -465,12 +465,12 @@ Polar Inc. engages a CPA who is independent of it to review its statement of gre
   > Reasonable assurance is the aim of an examination. A review aims for limited assurance, mainly through inquiry and analytical procedures.
 - We were not required to be independent of Polar for this review
   > Independence is required in every review, and the report states that the practitioner is required to be independent.
-- [o] A review is substantially less in scope than an examination
-  > The review report states that a review is substantially less in scope than an examination and that no opinion is expressed, and then gives a negative-form conclusion.
+- [o] A review is substantially less in extent than an examination
+  > The review report states that a review is substantially less in extent than an examination and that no opinion is expressed, and then gives a negative-form conclusion.
 - Our procedures and findings are listed below, with no conclusion
   > Procedures and findings with no conclusion make up an agreed-upon procedures report. A review report ends with a conclusion.
 
-A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is required to be independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
+A review under AT-C 210 gives limited assurance, mainly through inquiry and analytical procedures. Its report follows the examination report's structure, but it states that a review is substantially less in extent than an examination and that no opinion is expressed, and it ends with a negative-form conclusion: the practitioner is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria. Like an examination report, it has a title with the word "independent" and states that the practitioner is required to be independent. Emissions can be reviewed because they are not prospective information, internal control, or compliance.
 
 </MultipleChoice>
 

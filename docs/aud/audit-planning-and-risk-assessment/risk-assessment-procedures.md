@@ -326,7 +326,7 @@ A significant risk is an identified risk of material misstatement whose assessed
 
 ## The Stand-Back Requirement {/* #the-stand-back-requirement */}
 
-After identifying the significant classes of transactions, account balances, and disclosures, the auditor **stands back** and looks at the material items that were **not** identified as significant. For each one, the auditor evaluates whether that conclusion is still appropriate. This guards against an overlooked risk. Separately, the auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, whether or not it was assessed as significant.
+After identifying the significant classes of transactions, account balances, and disclosures, the auditor **stands back** and looks at the material items that were **not** identified as significant. For each one, the auditor evaluates whether that conclusion is still appropriate. This guards against an overlooked risk, and it matters for the work that follows: whatever the assessed risk, the auditor must perform substantive procedures for each relevant assertion of each **significant** class of transactions, account balance, and disclosure. A material item that is left off that list has no such requirement, so the auditor needs to be sure that it belongs off it.
 
 ---
 
@@ -437,20 +437,20 @@ The assessment of the risks of material misstatement may change as the audit pro
 
 These questions review the whole chapter. Some combine rules from more than one section.
 
-<MultipleChoice id="MCQ-AUD-00251">
+<MultipleChoice id="MCQ-AUD-01895">
 
-Bear Co.'s prepaid insurance is material to its balance sheet. The auditor's inquiries and preliminary analytical procedures showed nothing unusual, the auditor identified no risk of material misstatement for prepaid insurance, and the stand-back evaluation confirmed that it is not a significant account. The senior proposes no further procedures for prepaid insurance, citing the risk assessment work as the evidence. What should the auditor do?
+The auditor of Bear Co., a nonissuer, identified a risk of material misstatement for the existence of accounts receivable. After testing controls, the auditor assessed that risk as low. The auditor identified no risk of material misstatement for prepaid insurance, which is also material, and the stand-back evaluation confirmed that it is not a significant account. The senior proposes performing no substantive procedures on either account. How should the engagement partner respond?
 
-- Accept the proposal, since the risk assessment work supports the balance
-  > Risk assessment procedures tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion.
-- [o] Perform substantive procedures, because the balance is material
-  > Substantive procedures are required for every material class of transactions, account balance, and disclosure, whether or not it was assessed as significant.
-- Test the controls over prepaid insurance before deciding on any work
-  > Testing controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient evidence. It does not replace the required substantive work.
-- Reclassify prepaid insurance as a significant account and test it fully
-  > The stand-back evaluation confirmed that the account is not significant. The account still needs substantive procedures because it is material, not because it is significant.
+- Accept the proposal for both accounts, since neither risk is high
+  > A low assessed risk allows less extensive substantive procedures, not none. Receivables have a relevant assertion, so they are a significant account and need substantive procedures.
+- Reject the proposal for both accounts, since each one is material
+  > Size alone does not set the requirement. Substantive procedures are required for each relevant assertion of each significant account, and the stand-back confirmed that prepaid insurance is not one.
+- [o] Reject the proposal for receivables, since they are a significant account
+  > Existence is a relevant assertion, which makes receivables a significant account. Substantive procedures are required for it whatever the assessed risk.
+- Reject the proposal for prepaid insurance, since its controls were not tested
+  > Tests of controls are required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient evidence. Neither applies here.
 
-Two rules from different parts of the chapter combine here. Risk assessment procedures (inquiries, analytical procedures, and observation and inspection) identify risks but do not by themselves provide sufficient appropriate evidence for the opinion. And whatever the assessed risk, the auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, including those not assessed as significant. Prepaid insurance is material, so it needs substantive procedures, though the low assessed risk means they can be less extensive.
+Two rules from different parts of the chapter combine here. An assertion with an identified risk of material misstatement is a relevant assertion, and an account with at least one relevant assertion is significant. Whatever the assessed risk, the auditor must perform substantive procedures for each relevant assertion of each significant class of transactions, account balance, and disclosure. The existence of receivables is a relevant assertion, so the low assessed risk can make the procedures less extensive but cannot remove them. Prepaid insurance is material but has no relevant assertion. The auditor evaluated that conclusion again, as the stand-back requires, and it held, so the requirement does not reach it. The auditor may still choose to do some work on it.
 
 </MultipleChoice>
 
@@ -510,7 +510,7 @@ A risk of material misstatement is identified when there is a reasonable possibi
 Grizzly Inc. is an issuer. Its auditor has identified a fraud risk that sales recorded in the last two weeks of the year did not occur. The auditor tests Grizzly's controls over shipping and billing, finds them operating effectively, and plans to rely on them. Which substantive procedures must the auditor's response to the risk include?
 
 - No substantive procedures, since the controls were found effective
-  > Effective controls never remove the need for substantive procedures on a material class of transactions, and a significant risk calls for substantive procedures that respond specifically to it.
+  > Effective controls never remove the need for substantive procedures on a relevant assertion of a significant account, and a significant risk calls for substantive procedures that respond specifically to it.
 - [o] Tests of details, such as vouching late sales to shipping records
   > A fraud risk is always a significant risk, and in an issuer audit AS 2301 requires tests of details for every significant risk, even when the auditor relies on controls.
 - Substantive analytical procedures alone, since controls are relied on

@@ -37,6 +37,12 @@ This page lists the changes worth knowing about, newest first. Small corrections
 - **All of a chapter's questions in one place.** A practice set now includes the multiple-choice questions from its chapter, beside its own. To practice only questions that are not in the textbook, turn off "Include questions from the textbook" on a section's practice page.
 - **An About page.** The new [About page](/about) says what CPA Bear is and where it stands.
 - **Flashcards.** Every chapter now has flashcards: its key ideas as short cards, with a term or a short question on the front and the answer on the back. Open them from Flashcards in the top bar, then study a whole section, a few chapters, or just one, in order or shuffled. Click a card to turn it over, and drag it aside, or use the arrow keys, to go on to the next.
+- **Corrected: which accounts need substantive procedures, and other AUD rules.** Reviewing the scripts for our AUD videos turned up rules the chapters, questions, flashcards, or simulations had wrong or incomplete:
+  - Substantive procedures are required for each relevant assertion of each *significant* class of transactions, account balance, and disclosure. The book still had the older rule, which covered every *material* one. One practice question is replaced, and one response in a simulation now tests the stand-back requirement instead.
+  - A review report under the attestation standards says that a review is substantially less in *extent* than an examination, not less in scope.
+  - Under COSO, a component or principle is present when it is designed and in place, not only designed.
+  - An issuer's audit report may refer to a specialist to help explain a critical audit matter, even when the opinion is unqualified.
+  - Before the audit report is released, a new event can still call for a change to the statements. After release, only a fact that existed at the report date does.
 - **Filled in: rules the REG, TCP, and BAR chapters left out or stated too broadly.** Each was checked against the Code, the regulations, or FASB's text:
   - When a corporation takes over a shareholder's debt that exceeds the basis of the property transferred, the excess is gain, and stock received for services is ordinary income, even when the rest of the formation is tax-free.
   - A federal court held in 2014 that the IRS cannot enforce its ban on contingent fees for a refund claim filed before any examination. The AICPA Code still prohibits those fees for CPAs. One wrong choice in a practice question is replaced.

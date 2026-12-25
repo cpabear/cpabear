@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01895",
+  "hash": "aecb9ecccf01",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to reject the proposal for receivables, since they are a significant account. Substantive procedures are required for each relevant assertion of each significant account, whatever the assessed risk. Receivables meet that test, and prepaid insurance does not.\n\n**Accept the proposal for both accounts, since neither risk is high.** A low assessed risk changes how much substantive work is needed, not whether any is needed. The assessment is a judgment that could be wrong, and controls can be overridden. So the existence of receivables still needs some direct testing.\n\n**Reject the proposal for both accounts, since each one is material.** Size alone does not set the requirement. Prepaid insurance is material, but the auditor found no risk of material misstatement for it, so it has no relevant assertion. The stand-back confirmed that conclusion. The auditor may still choose to test the balance, but the standards do not require it.\n\n**Reject the proposal for receivables, since they are a significant account.** This is the answer. The auditor identified a risk for existence, which makes existence a relevant assertion and receivables a significant account. The effective controls can justify a smaller sample or earlier testing. They cannot justify no testing.\n\n**Reject the proposal for prepaid insurance, since its controls were not tested.** Tests of controls are required only when the auditor plans to rely on the controls, or when substantive procedures alone cannot provide sufficient evidence. Neither is true of prepaid insurance.",
+      "followups": [
+        "What makes an assertion relevant?",
+        "How could the auditor reduce the work on receivables?",
+        "What if the stand-back had found a risk for prepaid insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    },
+    {
+      "id": "MCQ-AUD-01895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which accounts must get substantive procedures. The answer turns on whether the account is **significant**, not on its size or on how high its risk is.\n\nThe chain has three links:\n\n1. **A risk is identified.** There is a reasonable possibility that a misstatement will occur and, if it does, a reasonable possibility that it will be material.\n2. **The assertion with that risk is relevant.** One relevant assertion is enough to make the class of transactions, account balance, or disclosure significant.\n3. **Substantive procedures are required** for each relevant assertion of each significant item, whatever the assessed risk.\n\nA material item with no identified risk is outside this chain. Before the auditor relies on that, the **stand-back** makes it evaluate whether leaving the item off the list is still appropriate.\n\n| Account | Relevant assertion? | Significant? | Substantive procedures |\n|---|---|---|---|\n| Receivables, low risk after testing controls | Yes, existence | Yes | Required, and may be less extensive |\n| Prepaid insurance, material | None | No, confirmed by the stand-back | Not required, though the auditor may choose to do some |\n\nSo the partner rejects the proposal for receivables only. An older rule required substantive procedures for every *material* item. SAS 145 changed it to every *significant* one. See [The Stand-Back Requirement](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-stand-back-requirement).",
+      "followups": [
+        "When did SAS 145 take effect?",
+        "Does the PCAOB have the same rule for issuers?",
+        "Can a small account be significant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-25"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01895.mcq-explain-choices": 1,
+    "MCQ-AUD-01895.mcq-concept": 1
+  }
+}

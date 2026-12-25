@@ -18,7 +18,7 @@ Tests of controls ask whether the client's safeguards work. Substantive procedur
 title: Substantive work when controls are strong
 section: why-substantive-procedures-are-always-required
 
-Material account, strong controls: skip substantive work?
+Significant account, strong controls: skip substantive work?
 
 ???
 

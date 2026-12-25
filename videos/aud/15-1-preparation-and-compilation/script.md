@@ -1,6 +1,6 @@
 ---
 number: 15.1
-title: Preparation and compilation: // no assurance, // two reports or none
+title: Preparation and compilation: // no assurance, // a report or none
 subtitle: How the reader finds out that nobody checked
 bear: journal
 question: MCQ-AUD-01152

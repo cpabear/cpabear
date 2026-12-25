@@ -774,9 +774,9 @@
       "hash": "0e57be503355",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.control-risk-definition.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.control-risk-definition.card-detail.v2",
           "preset": "card-detail",
-          "text": "Every phrase in the definition does some work.\n\n- **\"Material misstatement.\"** Controls that let a $12 error through have not failed in this sense.\n- **\"Not be prevented, or detected and corrected.\"** A control may stop an error before it happens, such as an approval, or find it afterward, such as a bank reconciliation. Either is good enough. Finding an error without fixing it is not.\n- **\"On a timely basis.\"** The correction has to come before the misstatement does its harm, that is, before the statements are issued. An error found a month too late was not controlled.\n- **\"By the entity's internal control.\"** The auditor's own tests do not count here. An error caught by the auditor is one that the company's controls missed.\n\n**Why it is never zero.** People make mistakes and misunderstand instructions. Two people can agree to get around a control. Management can override one. These limits exist even in a well-designed system.\n\n**How it is assessed.** The auditor assesses control risk separately from inherent risk. It can go below the maximum only if the auditor plans to **test** whether the controls operate effectively. Without such a plan, it is at the maximum.\n\nBecause some control risk always remains, the auditor never relies on controls alone. Every material item gets some substantive work.\n\nThe exam's near miss is detection risk. Both definitions speak of failing to detect a material misstatement. Ask whose failure it is. If it is the company's controls, the answer is control risk. If it is the auditor's procedures, it is detection risk.",
+          "text": "Every phrase in the definition does some work.\n\n- **\"Material misstatement.\"** Controls that let a $12 error through have not failed in this sense.\n- **\"Not be prevented, or detected and corrected.\"** A control may stop an error before it happens, such as an approval, or find it afterward, such as a bank reconciliation. Either is good enough. Finding an error without fixing it is not.\n- **\"On a timely basis.\"** The correction has to come before the misstatement does its harm, that is, before the statements are issued. An error found a month too late was not controlled.\n- **\"By the entity's internal control.\"** The auditor's own tests do not count here. An error caught by the auditor is one that the company's controls missed.\n\n**Why it is never zero.** People make mistakes and misunderstand instructions. Two people can agree to get around a control. Management can override one. These limits exist even in a well-designed system.\n\n**How it is assessed.** The auditor assesses control risk separately from inherent risk. It can go below the maximum only if the auditor plans to **test** whether the controls operate effectively. Without such a plan, it is at the maximum.\n\nBecause some control risk always remains, the auditor never relies on controls alone. Every relevant assertion of a significant account gets some substantive work.\n\nThe exam's near miss is detection risk. Both definitions speak of failing to detect a material misstatement. Ask whose failure it is. If it is the company's controls, the answer is control risk. If it is the auditor's procedures, it is detection risk.",
           "followups": [
             "When can control risk be assessed below the maximum?",
             "What are the inherent limitations of internal control?",
@@ -814,7 +814,7 @@
         "aud-risk-assessment-procedures.control-risk-definition.card-plain": 1,
         "aud-risk-assessment-procedures.control-risk-definition.card-example": 2,
         "aud-risk-assessment-procedures.control-risk-definition.card-matters": 2,
-        "aud-risk-assessment-procedures.control-risk-definition.card-detail": 1
+        "aud-risk-assessment-procedures.control-risk-definition.card-detail": 2
       }
     },
     {
@@ -1014,9 +1014,9 @@
       "hash": "b931856a0965",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.relevant-assertion.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.relevant-assertion.card-detail.v2",
           "preset": "card-detail",
-          "text": "These two terms decide where the detailed work goes. The auditor starts with assertions and ends with accounts.\n\n**Step 1: test the assertion.** Each number can be wrong in several ways: made up, incomplete, at the wrong amount, in the wrong period, or not owned. For each way, ask two questions.\n\n- Is there a **reasonable possibility** that a misstatement will occur? This means more than a remote chance. It does not have to be probable.\n- If it occurs, is there a **reasonable possibility** that it will be **material**?\n\nTwo yes answers mean that a risk of material misstatement has been identified, and the assertion is **relevant**.\n\n**Step 2: label the account.** One relevant assertion is enough to make a class of transactions, balance, or disclosure **significant**.\n\n**\"Significant\" is not a synonym for \"large\".** A small recorded balance may be significant, because it could be incomplete. A large balance may not be, if nothing about it is reasonably likely to be materially wrong. The auditor checks that last conclusion again in the **stand-back** step, and still performs substantive procedures on every material item.\n\n**It is not a synonym for \"significant risk\" either.** A significant risk is one near the upper end of the inherent risk spectrum, or one that a standard names. Many significant accounts have no significant risk.\n\nOn the exam, controls may be slipped into the first step. The assessment of whether an assertion is relevant is made **before** considering controls.",
+          "text": "These two terms decide where the detailed work goes. The auditor starts with assertions and ends with accounts.\n\n**Step 1: test the assertion.** Each number can be wrong in several ways: made up, incomplete, at the wrong amount, in the wrong period, or not owned. For each way, ask two questions.\n\n- Is there a **reasonable possibility** that a misstatement will occur? This means more than a remote chance. It does not have to be probable.\n- If it occurs, is there a **reasonable possibility** that it will be **material**?\n\nTwo yes answers mean that a risk of material misstatement has been identified, and the assertion is **relevant**.\n\n**Step 2: label the account.** One relevant assertion is enough to make a class of transactions, balance, or disclosure **significant**.\n\n**\"Significant\" is not a synonym for \"large\".** A small recorded balance may be significant, because it could be incomplete. A large balance may not be, if nothing about it is reasonably likely to be materially wrong. The auditor checks that last conclusion again in the **stand-back** step. It matters, because substantive procedures are required only for the relevant assertions of significant items.\n\n**It is not a synonym for \"significant risk\" either.** A significant risk is one near the upper end of the inherent risk spectrum, or one that a standard names. Many significant accounts have no significant risk.\n\nOn the exam, controls may be slipped into the first step. The assessment of whether an assertion is relevant is made **before** considering controls.",
           "followups": [
             "What is the stand-back requirement?",
             "How is a significant risk different from a significant account?",
@@ -1054,7 +1054,7 @@
         "aud-risk-assessment-procedures.relevant-assertion.card-plain": 1,
         "aud-risk-assessment-procedures.relevant-assertion.card-example": 2,
         "aud-risk-assessment-procedures.relevant-assertion.card-matters": 2,
-        "aud-risk-assessment-procedures.relevant-assertion.card-detail": 1
+        "aud-risk-assessment-procedures.relevant-assertion.card-detail": 2
       }
     },
     {
@@ -1347,40 +1347,40 @@
     },
     {
       "question": "aud-risk-assessment-procedures.stand-back",
-      "hash": "e279c836fed3",
+      "hash": "1ef6cf5d2f53",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.stand-back.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.stand-back.card-detail.v2",
           "preset": "card-detail",
-          "text": "The stand-back is a check for gaps. By this point the auditor has chosen the significant classes of transactions, balances, and disclosures, those with at least one relevant assertion. The question now is about the **material items that were left off** the list.\n\n**What it does.** For each one, the auditor asks again whether it is right that no assertion is relevant. Was there really no reasonable possibility of a material misstatement, or did nobody look? If the answer changes, the item becomes significant, and the auditor plans further procedures for it.\n\n**Why it is needed.** Risk assessment tends to produce last year's list. Large, quiet balances such as prepaid expenses or other assets are easy to pass over.\n\n**The separate rule about substantive procedures.** Even when the first conclusion stands, every **material** class, balance, and disclosure must get some substantive procedures. The two rules cover different things. The stand-back asks whether the *risk assessment* is complete. The substantive rule makes sure that no material item goes *untested*, whatever the assessment says.\n\n**Whom it applies to.** The requirement comes from SAS 145, so it concerns audits of nonissuers.\n\nAn exam question may offer two wrong ideas. One is that a material item with no identified risk needs no substantive work. The other is that the stand-back looks again at the items already found to be **significant**. It looks at the ones that were **not**.",
+          "text": "The stand-back is a check for gaps. By this point the auditor has chosen the significant classes of transactions, balances, and disclosures, those with at least one relevant assertion. The question now is about the **material items that were left off** the list.\n\n**What it does.** For each one, the auditor asks again whether it is right that no assertion is relevant. Was there really no reasonable possibility of a material misstatement, or did nobody look? If the answer changes, the item becomes significant, and the auditor plans further procedures for it.\n\n**Why it is needed.** Risk assessment tends to produce last year's list. Large, quiet balances such as prepaid expenses or other assets are easy to pass over.\n\n**What depends on it.** Whatever the assessed risk, the auditor must perform substantive procedures for each relevant assertion of each **significant** item. An item that is material but not significant has no such requirement. If it was left off the list by mistake, it could go *untested*, and the stand-back is the step that catches the mistake. When the first conclusion stands, the auditor may still choose to do some work on the item.\n\n**Whom it applies to.** The requirement comes from SAS 145, so it concerns audits of nonissuers.\n\nAn exam question may offer two wrong ideas. One is that every material item is significant because of its size. The other is that the stand-back looks again at the items already found to be **significant**. It looks at the ones that were **not**.",
           "followups": [
             "How does a relevant assertion make an account significant?",
-            "What substantive work might a low-risk item get?",
+            "What work might the auditor still choose to do?",
             "Can the risk assessment change after the stand-back?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.stand-back.card-example.v2",
+          "id": "aud-risk-assessment-procedures.stand-back.card-example.v3",
           "preset": "card-example",
-          "text": "Koala Co. is private, and materiality is $400,000. The auditor has marked sales, receivables, and inventory as significant. It now goes back to the material items that it left out.\n\n1. **Prepaid advertising, $1,800,000.** Why so large? Koala paid a new agency for a two-year campaign, and nobody is sure how much belongs to this year. A material misstatement is reasonably possible, so the balance becomes **significant**.\n2. **Land, $3,000,000.** Nothing was bought or sold, and nothing suggests a fall in value. The first conclusion **stands**.\n\nThe auditor still performs a substantive procedure on the land, such as inspecting the deed, because the balance is material.\n\n**Change one fact.** The prepaid balance is $90,000, not $1,800,000. It is below materiality and nothing about it seems unusual, so the stand-back does not require another look at it. The land would be handled as before. The step is aimed at **material** items that were set aside, not at everything on the balance sheet.",
+          "text": "Koala Co. is private, and materiality is $400,000. The auditor has marked sales, receivables, and inventory as significant. It now goes back to the material items that it left out.\n\n1. **Prepaid advertising, $1,800,000.** Why so large? Koala paid a new agency for a two-year campaign, and nobody is sure how much belongs to this year. A material misstatement is reasonably possible, so the balance becomes **significant**.\n2. **Land, $3,000,000.** Nothing was bought or sold, and nothing suggests a fall in value. The first conclusion **stands**.\n\nThe land has no relevant assertion, so no substantive procedure is required for it. The auditor may still choose a simple one, such as inspecting the deed.\n\n**Change one fact.** The prepaid balance is $90,000, not $1,800,000. It is below materiality and nothing about it seems unusual, so the stand-back does not require another look at it. The land would be handled as before. The step is aimed at **material** items that were set aside, not at everything on the balance sheet.",
           "followups": [
             "Which assertion is at risk for the prepaid advertising?",
             "What further procedures would the prepaid balance need?",
-            "Does the auditor test land even with no identified risk?"
+            "Why might the auditor inspect the deed anyway?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
         },
         {
-          "id": "aud-risk-assessment-procedures.stand-back.card-matters.v2",
+          "id": "aud-risk-assessment-procedures.stand-back.card-matters.v3",
           "preset": "card-matters",
           "text": "People stop looking once they have an answer. After a team agrees on its risky areas, few go back to ask what is missing, and the accounts left off are the comfortable ones.\n\nSuppose Panda Industries is private. The auditor's significant accounts are sales, receivables, and inventory, as in every year. \"Other assets\" stand at $2,200,000, up from $300,000, and are not on the list.\n\n- The increase of $2,200,000 - $300,000 = $1,900,000 is the cost of repairs and staff training, which should have been expensed.\n- Without another look, the balance gets one test: the total agrees with the ledger.\n- Assets and income before tax are overstated by $1,900,000.\n\nThe owners sell half of the company at a price based on that income, and the buyers discover that the \"asset\" is a pile of old repair bills.\n\nThe stand-back would have put one question to the team: this balance is material and not on the list, so why are we sure? No one could have answered without asking what was in it, and the first invoice would have settled the matter. A dull name is not a reason to leave an account alone.",
           "followups": [
             "Which inherent risk factor might explain the wrong capitalization?",
             "How would analytical procedures have flagged this account?",
-            "What work applies to every material balance?"
+            "What makes an account significant?"
           ],
           "model": "claude-code",
           "written": "2026-12-25"
@@ -1388,9 +1388,9 @@
       ],
       "versions": {
         "aud-risk-assessment-procedures.stand-back.card-plain": 1,
-        "aud-risk-assessment-procedures.stand-back.card-example": 2,
-        "aud-risk-assessment-procedures.stand-back.card-matters": 2,
-        "aud-risk-assessment-procedures.stand-back.card-detail": 1
+        "aud-risk-assessment-procedures.stand-back.card-example": 3,
+        "aud-risk-assessment-procedures.stand-back.card-matters": 3,
+        "aud-risk-assessment-procedures.stand-back.card-detail": 2
       }
     },
     {
@@ -1398,9 +1398,9 @@
       "hash": "4a6a79c5c689",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.detection-risk-inverse.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.detection-risk-inverse.card-detail.v2",
           "preset": "card-detail",
-          "text": "The two move in opposite directions because their product has to stay the same. If the auditor will accept audit risk of 4% and the company's risk doubles, the share of errors that the auditor may miss has to fall by half.\n\n**What \"more persuasive\" means in practice.**\n\n- **Nature: what kind of evidence.** Replies direct from customers beat documents that the company made. Tests of details beat comparisons of totals.\n- **Timing: when.** A test at October 31 leaves two months to be covered in some other way. A test at December 31 covers the date on the balance sheet.\n- **Extent: how much.** Larger samples leave fewer places for an error to hide.\n\nThe auditor does not have to change all three every time. Nature usually matters most. Ninety weak pieces of evidence do not add up to one strong one, so a bigger sample of the wrong test helps little.\n\n**The words are the trap.** *Lower detection risk* means *more* work. *Higher acceptable detection risk* means less. Candidates who read \"low\" as \"good\" pick the reverse of the right answer.\n\n**The limits.** Detection risk never reaches zero. In the other direction, a low risk of material misstatement never removes the work altogether, because every material item needs some substantive procedures.\n\nOn the exam, trace the chain step by step: control risk up, risk of material misstatement up, acceptable detection risk **down**, substantive work **up**. Most questions on this topic remove one link and ask you to supply it.",
+          "text": "The two move in opposite directions because their product has to stay the same. If the auditor will accept audit risk of 4% and the company's risk doubles, the share of errors that the auditor may miss has to fall by half.\n\n**What \"more persuasive\" means in practice.**\n\n- **Nature: what kind of evidence.** Replies direct from customers beat documents that the company made. Tests of details beat comparisons of totals.\n- **Timing: when.** A test at October 31 leaves two months to be covered in some other way. A test at December 31 covers the date on the balance sheet.\n- **Extent: how much.** Larger samples leave fewer places for an error to hide.\n\nThe auditor does not have to change all three every time. Nature usually matters most. Ninety weak pieces of evidence do not add up to one strong one, so a bigger sample of the wrong test helps little.\n\n**The words are the trap.** *Lower detection risk* means *more* work. *Higher acceptable detection risk* means less. Candidates who read \"low\" as \"good\" pick the reverse of the right answer.\n\n**The limits.** Detection risk never reaches zero. In the other direction, a low risk of material misstatement never removes the work altogether, because each relevant assertion of a significant account needs some substantive procedures.\n\nOn the exam, trace the chain step by step: control risk up, risk of material misstatement up, acceptable detection risk **down**, substantive work **up**. Most questions on this topic remove one link and ask you to supply it.",
           "followups": [
             "How is the exact detection risk calculated?",
             "Why does interim testing leave a gap?",
@@ -1438,7 +1438,7 @@
         "aud-risk-assessment-procedures.detection-risk-inverse.card-plain": 1,
         "aud-risk-assessment-procedures.detection-risk-inverse.card-example": 2,
         "aud-risk-assessment-procedures.detection-risk-inverse.card-matters": 2,
-        "aud-risk-assessment-procedures.detection-risk-inverse.card-detail": 1
+        "aud-risk-assessment-procedures.detection-risk-inverse.card-detail": 2
       }
     },
     {
@@ -1494,9 +1494,9 @@
       "hash": "655f51cb9e8b",
       "answers": [
         {
-          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-detail.v1",
+          "id": "aud-risk-assessment-procedures.compute-detection-risk.card-detail.v2",
           "preset": "card-detail",
-          "text": "In planning, the auditor uses the model backward. It knows where it wants to end, audit risk of 5%, and what the company looks like, a 50% risk of material misstatement. Detection risk is the piece that makes the two fit.\n\n**What 10% says.** The auditor's procedures may miss a material misstatement in no more than one case out of ten. With 100 companies in this position, 50 would have a material misstatement in the books. Missing 5 of those 50 gives wrong opinions in 5 cases out of 100, which is the 5% target.\n\n**What the inputs say.** Inherent risk of 100% means that the auditor assumes the item is certain to go wrong if nothing prevents it. That is a cautious assumption and is allowed. Control risk of 50% means that the auditor gives the company's controls some credit, so it must **test** them.\n\n**What the answer leads to.** 10% is fairly low, so the evidence needs to be strong: reliable kinds of evidence, much of it near year-end, and good-sized samples. The model does not give a sample size. That is a further step.\n\n**Two limits.** Detection risk can be low but **never zero**, because auditors sample and can misjudge. And if the formula gives more than 100%, treat the answer as 100% at most. Even then, some substantive work is needed for every material item.\n\nThe exam also asks the question in words. If the risk of material misstatement is high and audit risk must stay low, detection risk must be low.",
+          "text": "In planning, the auditor uses the model backward. It knows where it wants to end, audit risk of 5%, and what the company looks like, a 50% risk of material misstatement. Detection risk is the piece that makes the two fit.\n\n**What 10% says.** The auditor's procedures may miss a material misstatement in no more than one case out of ten. With 100 companies in this position, 50 would have a material misstatement in the books. Missing 5 of those 50 gives wrong opinions in 5 cases out of 100, which is the 5% target.\n\n**What the inputs say.** Inherent risk of 100% means that the auditor assumes the item is certain to go wrong if nothing prevents it. That is a cautious assumption and is allowed. Control risk of 50% means that the auditor gives the company's controls some credit, so it must **test** them.\n\n**What the answer leads to.** 10% is fairly low, so the evidence needs to be strong: reliable kinds of evidence, much of it near year-end, and good-sized samples. The model does not give a sample size. That is a further step.\n\n**Two limits.** Detection risk can be low but **never zero**, because auditors sample and can misjudge. And if the formula gives more than 100%, treat the answer as 100% at most. Even then, some substantive work is needed for each relevant assertion of a significant account.\n\nThe exam also asks the question in words. If the risk of material misstatement is high and audit risk must stay low, detection risk must be low.",
           "followups": [
             "How does control risk of 100% change the answer?",
             "What procedures suit a 10% detection risk?",
@@ -1534,7 +1534,7 @@
         "aud-risk-assessment-procedures.compute-detection-risk.card-plain": 1,
         "aud-risk-assessment-procedures.compute-detection-risk.card-steps": 3,
         "aud-risk-assessment-procedures.compute-detection-risk.card-matters": 2,
-        "aud-risk-assessment-procedures.compute-detection-risk.card-detail": 1
+        "aud-risk-assessment-procedures.compute-detection-risk.card-detail": 2
       }
     },
     {
