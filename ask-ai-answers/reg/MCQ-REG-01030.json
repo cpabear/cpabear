@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01030.mcq-steps.v1",
+      "id": "MCQ-REG-01030.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compare the gift-date value with the donor's basis.** $32,000 is below $50,000, so the dual basis rule applies.\n2. **Place the sale price.** $56,000 is above the donor's $50,000 basis, so use the donor's basis.\n3. **Compute the gain.** $56,000 - $50,000 = $6,000.\n4. **Set the holding period.** The donor's basis is used, so his holding period from 2019 tacks on: long-term.\n\nSarah has a $6,000 long-term gain. On the exam, place the sale price on a line with the gift-date value and the donor's basis before computing anything.",
+      "text": "1. **Which rule.** At the gift, the shares were worth $32,000, less than her uncle's $50,000 basis. The dual basis rule applies, so Sarah's basis depends on her selling price.\n2. **Place the price.** She sold for $56,000, which is above $50,000. A price above the donor's basis uses the donor's basis.\n3. **Gain.** $56,000 - $50,000 = $6,000.\n4. **Holding period.** It follows the basis. Because Sarah uses her uncle's basis, she adds his holding period, which began in 2019. The gain is long-term, although she held the shares herself for only five months.\n5. **Answer.** **$6,000; long-term**. The $32,000 stays out. It would be her basis only for a sale at a loss, below $32,000.\n\nThe most common slip is to get the amount right and then start the holding period at the gift, which gives $6,000; short-term. Using the $32,000 value as basis gives a $24,000 gain and taxes Sarah on $18,000 that is not a gain.",
       "followups": [
         "What if the sale price were $45,000?",
-        "How long would Sarah's holding period be for a loss?",
+        "When would Sarah's holding period start for a loss?",
         "What if the shares were worth $60,000 at the gift?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01030.mcq-explain-choices": 3,
     "MCQ-REG-01030.mcq-concept": 3,
-    "MCQ-REG-01030.mcq-steps": 1
+    "MCQ-REG-01030.mcq-steps": 2
   }
 }

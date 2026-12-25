@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01124.mcq-steps.v1",
+      "id": "MCQ-REG-01124.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the basic amount for her filing status.** Rita is unmarried and keeps a home for her dependent grandson, so she files as head of household: $24,150.\n2. **Count the conditions.** Age 68, which is 65 or older: one. Legally blind: two.\n3. **Pick the rate.** Rita is unmarried, so each condition adds $2,050, not the $1,650 married amount.\n4. **Compute the additional amount.** 2 × $2,050 = $4,100.\n5. **Add.** $24,150 + $4,100 = $28,250.\n\nThe answer is $28,250. On the exam, confirm the filing status and marital status first, then count each condition separately.",
+      "text": "1. **Basic amount.** Rita is unmarried and keeps a home for her dependent grandson, so she files as head of household. That status has its own basic amount, $24,150, which is larger than a single filer's $16,100.\n2. **Conditions.** Being 65 or older and being blind each add an amount, even for the same person. Rita is 68 and legally blind, so she has two.\n3. **Rate.** The rate depends on whether the taxpayer is married. A head of household is unmarried, so each condition adds $2,050, not $1,650.\n4. **Additional amount.** 2 × $2,050 = $4,100.\n5. **Standard deduction.** $24,150 + $4,100 = **$28,250**.\n\nThe most common slip is to add only one amount, for age, which gives $26,200. Another is to use the married rate, which gives $27,450. Starting from the single filer's basic amount gives $20,200.",
       "followups": [
         "What if only Rita's age qualified?",
         "How does the senior deduction fit with this amount?",
         "What if Rita were married filing separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01124.mcq-explain-choices": 1,
     "MCQ-REG-01124.mcq-concept": 1,
-    "MCQ-REG-01124.mcq-steps": 1
+    "MCQ-REG-01124.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00287.mcq-steps.v1",
+      "id": "MCQ-REG-00287.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the gain basis.** Adjusted basis at conversion minus later depreciation: $300,000 - $20,000 = $280,000.\n2. **Find the loss basis.** The lesser of adjusted basis ($300,000) or value at conversion ($260,000), minus later depreciation: $260,000 - $20,000 = $240,000.\n3. **Place the sale price.** $230,000 is below $240,000, so this is a loss.\n4. **Compute the loss.** $230,000 - $240,000 = ($10,000).\n\nOn the exam, compute both bases first, then see where the price falls: above the gain basis is a gain, below the loss basis is a loss, and in between is nothing.",
+      "text": "1. **Why there are two bases.** A drop in value while Alex lived in the home is personal and not deductible. The basis for a loss is set lower to keep that drop out.\n2. **Basis for a loss.** Take the lesser of the $300,000 adjusted basis or the $260,000 value at conversion, then subtract later depreciation: $260,000 - $20,000 = $240,000.\n3. **Basis for a gain.** Start from the adjusted basis instead: $300,000 - $20,000 = $280,000.\n4. **Place the price.** $230,000 is below both, so this is a loss, and the basis for a loss applies.\n5. **Loss.** $240,000 - $230,000 = $10,000 loss, or **($10,000)**.\n\nThe most common slip is to use the basis for a gain, which gives a loss of $50,000 and deducts the $40,000 drop from the years of personal use. Forgetting the depreciation gives a loss of $30,000. A result of $0 is right only for a price between $240,000 and $280,000.",
       "followups": [
         "What if Alex had sold the building for $290,000?",
         "What if Alex had claimed $30,000 of depreciation?",
-        "Why is the $40,000 drop never deductible?"
+        "What basis did Alex use to depreciate the building?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00287.mcq-explain-choices": 1,
     "MCQ-REG-00287.mcq-concept": 1,
-    "MCQ-REG-00287.mcq-steps": 1
+    "MCQ-REG-00287.mcq-steps": 2
   }
 }

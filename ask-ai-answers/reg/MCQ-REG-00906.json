@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-00906.mcq-steps.v2",
+      "id": "MCQ-REG-00906.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Sort the failures.** Failing to furnish copies falls under §6695(a), with a per-failure amount and an annual cap. Endorsing refund checks falls under §6695(f), per check, with no cap.\n2. **Compute the copy failures.** 620 × $65 = $40,300.\n3. **Apply the cap.** $40,300 is more than $33,000, so this penalty is $33,000.\n4. **Compute the checks.** 3 × $665 = $1,995.\n5. **Add.** $33,000 + $1,995 = $34,995.\n\nThe total is $34,995. On the exam, apply each cap to its own category before adding, never to the grand total.",
+      "text": "1. **Two penalties.** Section 6695 has a separate penalty for each kind of failure, whether or not any tax is understated. Not giving a client a copy of the return is charged per failure, up to an annual cap (§6695(a)). Endorsing a client's refund check is charged per check, with no cap (§6695(f)).\n2. **Copies, before the cap.** 620 × $65 = $40,300.\n3. **Copies, after the cap.** $40,300 is more than $33,000, so this penalty stops at $33,000.\n4. **Checks.** 3 × $665 = $1,995.\n5. **Total.** $33,000 + $1,995 = **$34,995**.\n\nThe most common slip is to apply the cap to everything, which gives $33,000. The cap belongs only to the penalty it is written for, so apply it before adding. Forgetting it gives $42,295. Charging the checks at the $65 rate gives $33,195.",
       "followups": [
         "What if Jamie had furnished copies to all but 100?",
         "Does the cap start over each calendar year?",
         "What if she also left off her PTIN on 10 returns?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00906.mcq-explain-choices": 4,
     "MCQ-REG-00906.mcq-concept": 2,
-    "MCQ-REG-00906.mcq-steps": 2
+    "MCQ-REG-00906.mcq-steps": 3
   }
 }

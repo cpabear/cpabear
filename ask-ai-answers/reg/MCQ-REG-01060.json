@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01060.mcq-steps.v1",
+      "id": "MCQ-REG-01060.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the business portion.** $45,000 × 80% = $36,000.\n2. **Compute MACRS on it.** $36,000 × 20% = $7,200.\n3. **Pick the cap.** Lena elected out of bonus depreciation, so the first-year cap is $12,300.\n4. **Reduce the cap for personal use.** $12,300 × 80% = $9,840.\n5. **Take the smaller.** $7,200 is less than $9,840, so the deduction is $7,200.\n\nThe answer is $7,200. On the exam, compute both figures every time and take the smaller; never assume the cap is the deduction.",
+      "text": "1. **Business portion.** Only business use earns depreciation: $45,000 × 80% = $36,000.\n2. **MACRS.** Business use is more than 50%, so the regular first-year rate is available: $36,000 × 20% = $7,200.\n3. **Which cap.** The law limits each year's depreciation on a passenger automobile. Lena elected out of bonus depreciation, so her first-year cap is $12,300, and the $20,300 stays out.\n4. **Reduced cap.** The cap assumes that the car is used only for business, so it shrinks with personal use: $12,300 × 80% = $9,840.\n5. **Deduction.** She deducts the smaller of the two figures. The $7,200 is below $9,840, so the cap does not matter, and she deducts **$7,200**.\n\nThe most common slip is to deduct the reduced cap, $9,840, as if it were an allowance. A cap can only cut a deduction down. Applying the 20% rate to the full cost of the car gives $9,000, which depreciates the personal use too.",
       "followups": [
         "What would the deduction be with bonus depreciation?",
         "How is the car's unrecovered cost deducted later?",
         "Would 50% business use change the method?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01060.mcq-explain-choices": 3,
     "MCQ-REG-01060.mcq-concept": 3,
-    "MCQ-REG-01060.mcq-steps": 1
+    "MCQ-REG-01060.mcq-steps": 2
   }
 }

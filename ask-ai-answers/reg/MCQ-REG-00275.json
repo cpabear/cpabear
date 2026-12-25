@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00275.mcq-steps.v1",
+      "id": "MCQ-REG-00275.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the ownership.** Spouses holding title as joint tenants with right of survivorship, not community property. Half is included in Pat's estate, whoever paid.\n2. **Chris's own half.** Half of the original cost: $300,000 ÷ 2 = $150,000.\n3. **Pat's half.** Half of the value at death: $500,000 ÷ 2 = $250,000. No alternative valuation date was elected, so the date-of-death value applies.\n4. **Add the halves.** $150,000 + $250,000 = $400,000.\n\nOn the exam, check where the couple lived and how they held title before you compute. Joint tenancy between spouses steps up half; community property steps up both halves.",
+      "text": "1. **What Pat's estate includes.** Chris and Pat held the land as joint tenants with right of survivorship. Between spouses, half of such property goes into the estate of the first to die, whoever paid for it. That Chris paid the whole price does not matter.\n2. **Chris's own half.** Nothing happened to it at Pat's death, so it keeps half of the cost: $300,000 ÷ 2 = $150,000.\n3. **Pat's half.** Chris inherits it, so it takes its value at death: $500,000 ÷ 2 = $250,000. The executor did not elect the alternative valuation date, so the date of death is the one to use.\n4. **Basis after Pat's death.** $150,000 + $250,000 = **$400,000**.\n\nThe most common slip is to step up the whole property, which gives $500,000. That is the rule for community property, and this couple did not live in a community property state. Assuming that nothing is in Pat's estate because Chris paid gives $300,000.",
       "followups": [
         "What if the land was worth $700,000 at Pat's death?",
-        "What if Chris and Pat had held it as community property?",
+        "What if Pat had owned the land alone?",
         "What would Chris's gain be if he sold for $500,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00275.mcq-explain-choices": 1,
     "MCQ-REG-00275.mcq-concept": 1,
-    "MCQ-REG-00275.mcq-steps": 1
+    "MCQ-REG-00275.mcq-steps": 2
   }
 }

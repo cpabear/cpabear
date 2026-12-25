@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01137.mcq-steps.v1",
+      "id": "MCQ-REG-01137.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the deductions back.** $660,000 + $45,000 = $705,000.\n2. **Find the excess over the bracket start.** $705,000 - $640,600 = $64,400.\n3. **Take the lesser.** The lesser of $45,000 (deductions) or $64,400 (excess) is $45,000.\n4. **Apply 2/37.** 2/37 × $45,000 = $90,000 ÷ 37 = $2,432.\n5. **Check the result.** Deductions after the limit: $45,000 - $2,432 = $42,568.\n\nThe reduction is $2,432. On the exam, always add the deductions back before comparing with the bracket start.",
+      "text": "1. **Income before the deductions.** The limit is aimed at deductions that offset income in the 37% bracket. Add the deductions back to see how much income would have been there: $660,000 + $45,000 = $705,000.\n2. **Amount in the 37% bracket.** $705,000 - $640,600 = $64,400.\n3. **Base for the reduction.** Take the lesser of the $45,000 of deductions or the $64,400. All of Iris's deductions offset income in the top bracket, so the base is the full $45,000.\n4. **Reduction.** 2/37 × $45,000 = **$2,432**.\n5. **What she keeps.** $45,000 - $2,432 = $42,568 of deductions. Each dollar of the original $45,000 now saves about 35 cents of tax instead of 37.\n\nThe most common slip is to apply 2/37 to the $64,400, which gives $3,481. Forgetting to add the deductions back leaves an excess of only $19,400 and gives $1,049. Taking 2% of the deductions instead of 2/37 gives $900.",
       "followups": [
         "What if her deductions were $80,000 instead?",
         "Where does the 37% bracket start on a joint return?",
-        "Is the reduction figured before the charitable floor?"
+        "What if her taxable income were $600,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01137.mcq-explain-choices": 3,
     "MCQ-REG-01137.mcq-concept": 1,
-    "MCQ-REG-01137.mcq-steps": 1
+    "MCQ-REG-01137.mcq-steps": 2
   }
 }

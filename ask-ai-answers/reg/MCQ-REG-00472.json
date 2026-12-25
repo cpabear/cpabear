@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00472.mcq-steps.v1",
+      "id": "MCQ-REG-00472.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each gift.** Cash to her church. Stock held 8 months, one year or less, so ordinary income property.\n2. **Value the stock.** The lesser of basis ($14,000) or FMV ($20,000): $14,000.\n3. **Total the contributions.** $8,000 + $14,000 = $22,000.\n4. **Check the AGI limits.** Cash: 60% × $120,000 = $72,000. Ordinary income property: 50% × $120,000 = $60,000. Neither binds.\n5. **Apply the 0.5% floor.** $120,000 × 0.5% = $600, and $22,000 - $600 = $21,400.\n\nThe answer is $21,400. On the exam, check the holding period of donated property first: holding it more than a year switches the measure from basis to fair market value.",
+      "text": "1. **Cash gift.** Cash counts in full: $8,000.\n2. **Stock.** Vera held it for 8 months, not more than a year, so it is ordinary income property. That counts at the lesser of its basis or its value, or she would deduct $6,000 of gain she never reported. The lesser is the $14,000 basis.\n3. **Total gifts.** $8,000 + $14,000 = $22,000.\n4. **AGI limits.** Cash to a public charity may reach 60% of AGI, $72,000, and ordinary income property 50%, $60,000. Neither limit matters here.\n5. **Floor.** Starting in 2026, only gifts above 0.5% of AGI are deductible: $120,000 × 0.5% = $600.\n6. **Deduction.** $22,000 - $600 = **$21,400**.\n\nThe most common slip is to value the stock at $20,000, which gives $27,400. That treatment needs a holding period of more than a year. Forgetting the new floor gives $22,000.",
       "followups": [
         "What if Vera gave the stock to a private foundation?",
         "What if Vera's AGI were $200,000?",
         "What if Vera gave inventory instead of stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00472.mcq-explain-choices": 1,
     "MCQ-REG-00472.mcq-concept": 1,
-    "MCQ-REG-00472.mcq-steps": 1
+    "MCQ-REG-00472.mcq-steps": 2
   }
 }

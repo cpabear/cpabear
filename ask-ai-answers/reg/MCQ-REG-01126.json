@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01126.mcq-steps.v1",
+      "id": "MCQ-REG-01126.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Measure the filtration system.** Cost of $9,000 less the $10,000 increase in value is below zero, so $0 counts.\n2. **Add its upkeep.** Operating and maintenance costs count in full: $700.\n3. **Measure the accessibility changes.** Cost of $6,000 less a $0 increase in value = $6,000.\n4. **Total.** $0 + $700 + $6,000 = $6,700.\n\nThe answer is $6,700. On the exam, net each improvement against its own increase in value, never below zero, then add the upkeep separately.",
+      "text": "1. **Filtration system.** An improvement for medical care counts only to the extent its cost exceeds the value it adds. The system cost $9,000 and added $10,000, so $0 counts. The result cannot go below zero, so the extra $1,000 of value does not reduce the other expenses.\n2. **Upkeep.** The cost of running the system is a separate medical expense and counts in full, even though none of the system's cost did: $700.\n3. **Ramp and doorways.** They pass the same test easily, because they add no value: $6,000 - $0 = $6,000.\n4. **Total.** $0 + $700 + $6,000 = **$6,700**.\n5. **AGI.** The $90,000 stays out, because the question asks for the total before the 7.5% floor.\n\nThe most common slip is to drop the upkeep along with the system, which gives $6,000. Counting the system's full cost gives $15,700. Assuming that home improvements never count leaves only the $700.",
       "followups": [
         "What if the ramp had added $1,000 of value?",
         "Is the 7.5% floor applied to this total alone?",
         "Do grab bars count the same way as ramps?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01126.mcq-explain-choices": 3,
     "MCQ-REG-01126.mcq-concept": 1,
-    "MCQ-REG-01126.mcq-steps": 1
+    "MCQ-REG-01126.mcq-steps": 2
   }
 }

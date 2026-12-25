@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01140.mcq-steps.v1",
+      "id": "MCQ-REG-01140.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the regular rate.** $30 an hour.\n2. **Find the FLSA premium per hour.** Half the regular rate: $30 × 50% = $15.\n3. **Multiply by the FLSA overtime hours.** 200 × $15 = $3,000.\n4. **Ignore the contract premium.** Double time adds another $15 an hour, but only the FLSA premium counts.\n5. **Check the cap.** $3,000 is under $12,500.\n6. **Check the phase-down.** MAGI of $90,000 is below $150,000, so there is no reduction.\n\nGabe deducts $3,000. On the exam, compute the premium as half the regular rate times the FLSA hours, whatever the employer actually pays.",
+      "text": "1. **What qualifies.** Only the premium the FLSA requires counts, the \"half\" in time and a half. Per hour, that is $30 × 50% = $15.\n2. **Regular pay.** The first $30 of each overtime hour is ordinary pay for the time worked, so it stays out.\n3. **Contract premium.** Double time adds another $15 an hour, but the union contract requires it, not the FLSA. It stays out too.\n4. **Qualified overtime.** 200 × $15 = **$3,000**.\n5. **Check.** The $12,000 splits into three parts: $6,000 of regular pay + $3,000 of FLSA premium + $3,000 of contract premium.\n6. **Limits.** $3,000 is under the $12,500 cap for a single filer. Gabe's MAGI of $90,000 is below $150,000, where the phase-down begins.\n\nThe most common slip is to count the whole premium he was paid, 200 × $30, which gives $6,000. Counting all of the time-and-a-half pay, 200 × $45, gives $9,000.",
       "followups": [
         "What if 50 hours were overtime only under state law?",
         "How would MAGI of $160,000 change the deduction?",
         "Is the $3,000 still subject to income tax withholding?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01140.mcq-explain-choices": 3,
     "MCQ-REG-01140.mcq-concept": 3,
-    "MCQ-REG-01140.mcq-steps": 1
+    "MCQ-REG-01140.mcq-steps": 2
   }
 }

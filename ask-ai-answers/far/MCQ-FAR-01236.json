@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01236.mcq-steps.v1",
+      "id": "MCQ-FAR-01236.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify each issue.** The 8% stock must be redeemed on a fixed date: liability. The 6% stock is callable at Panda's option: equity.\n2. **Compute the payment on the liability.** 5,000 × $100 × 8% = $40,000, reported as interest expense.\n3. **Compute the payment on the equity issue.** 8,000 × $50 × 6% = $24,000, a dividend charged to retained earnings.\n4. **Answer with the liability's payment only.** Interest expense is $40,000.\n\nPanda reports $40,000 of interest expense. On the exam, classify each preferred issue by who controls redemption before computing anything: a required redemption makes it debt.",
+      "text": "1. **The 8% stock.** Panda must pay this stock off in cash on June 30, Year 7, and cannot avoid it. That is an obligation, so the stock is a liability, even though it is called preferred stock.\n2. **The 6% stock.** Panda may call this stock but never has to. With no obligation to redeem it, it stays in equity.\n3. **Interest expense.** Payments on a liability are a cost of borrowing: 5,000 × $100 × 8% = **$40,000**.\n4. **Dividends on the 6% stock.** Payments on equity are distributions to owners: 8,000 × $50 × 6% = $24,000. They reduce retained earnings and never appear in the income statement.\n5. **Call price.** The $52 stays out. It matters only if Panda calls the stock, and dividends are figured on par.\n\nThe most common slip is to treat both issues alike. Calling both liabilities gives $64,000, and calling both equity gives $0. Ask whether Panda must redeem the stock, not whether it can.",
       "followups": [
-        "Would the callable stock's dividends ever reach net income?",
-        "How does a holder's redemption right change the answer?",
+        "Where does the redeemable stock appear on the balance sheet?",
+        "What if the 8% stock were convertible instead of redeemable?",
         "How is preferred stock issued above par recorded?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01236.mcq-explain-choices": 3,
     "MCQ-FAR-01236.mcq-concept": 1,
-    "MCQ-FAR-01236.mcq-steps": 1
+    "MCQ-FAR-01236.mcq-steps": 2
   }
 }

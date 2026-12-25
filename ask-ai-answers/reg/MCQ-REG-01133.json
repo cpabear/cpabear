@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01133.mcq-steps.v1",
+      "id": "MCQ-REG-01133.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the points.** They were paid to refinance, so they are spread over the loan's term.\n2. **Find the yearly share.** $3,600 ÷ 15 years = $240.\n3. **Total what was already deducted.** 2024 and 2025: $240 × 2 = $480.\n4. **Find what is left.** $3,600 - $480 = $3,120.\n5. **Apply the payoff rule.** The loan was paid off on June 30, 2026, so the whole remaining $3,120 is deducted for 2026, not just a half-year share.\n\nMax deducts $3,120. On the exam, when a loan ends early, ask how much of the points is still undeducted.",
+      "text": "1. **Kind of points.** Points are interest paid up front. Points on a loan to buy or improve a main home may be deducted at once, but Max paid these to refinance, so they are spread over the new loan's term.\n2. **Yearly share.** $3,600 ÷ 15 = $240.\n3. **Already deducted.** He took a share for 2024 and another for 2025: $240 × 2 = $480.\n4. **Not yet deducted.** $3,600 - $480 = $3,120.\n5. **Payoff.** The loan ended in 2026, so there are no later years to spread the points over. Everything left is deducted for 2026: **$3,120**. That already includes the 2026 share.\n6. **Sale price.** The $520,000 stays out, because it affects only the gain on the home.\n\nThe most common slip is to deduct only a share for 2026, $120 for half a year or $240 for a full one. Deducting all $3,600 counts the $480 a second time.",
       "followups": [
-        "What would Max deduct for 2026 if he kept the loan?",
-        "How would points on a new home purchase be treated?",
-        "Does the sale price affect the points deduction?"
+        "What if Max had sold the home in 2028 instead?",
+        "What if the points were for a second home's mortgage?",
+        "Could Max deduct the points without itemizing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01133.mcq-explain-choices": 1,
     "MCQ-REG-01133.mcq-concept": 3,
-    "MCQ-REG-01133.mcq-steps": 1
+    "MCQ-REG-01133.mcq-steps": 2
   }
 }

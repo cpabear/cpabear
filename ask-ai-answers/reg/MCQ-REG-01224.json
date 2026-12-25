@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01224.mcq-steps.v1",
+      "id": "MCQ-REG-01224.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with net income per books.** $250,000, after federal income tax.\n2. **Add back federal income tax.** $250,000 + $64,000 = $314,000.\n3. **Add back the net capital loss.** $19,000 - $12,000 = $7,000: $314,000 + $7,000 = $321,000.\n4. **Subtract the life insurance proceeds.** $321,000 - $100,000 = $221,000.\n5. **Subtract the municipal bond interest.** $221,000 - $15,000 = $206,000.\n6. **Subtract the warranty difference.** Paid $42,000 - accrued $30,000 = $12,000: $206,000 - $12,000 = $194,000.\n7. **Skip state income tax.** It is deductible for both.\n\nTaxable income is $194,000. On the exam, for warranties and bad debts, compare the book amount with the tax amount before deciding the direction.",
+      "text": "1. **Federal income tax.** The books deducted it, but the return never does: $250,000 + $64,000 = $314,000.\n2. **State income tax.** The books and the return both deduct the $18,000, so leave it alone.\n3. **Capital losses.** A corporation may use capital losses only against capital gains. The excess, $19,000 - $12,000 = $7,000, reduced book income but not taxable income: $314,000 + $7,000 = $321,000.\n4. **Life insurance proceeds.** Proceeds received because the insured died are not taxed: $321,000 - $100,000 = $221,000.\n5. **Municipal bond interest.** It is tax-exempt: $221,000 - $15,000 = $206,000.\n6. **Warranties.** The return deducts claims when they are paid, not when they are accrued. Bear paid $42,000 - $30,000 = $12,000 more than it accrued, so the return deducts more: $206,000 - $12,000 = **$194,000**.\n\nThe most common slip is to add the warranty difference out of habit, which gives $218,000. That is right only when the accrual is larger than the payments. Letting the $7,000 capital loss stand gives $187,000, and leaving the insurance proceeds in gives $294,000.",
       "followups": [
         "How would a net capital gain change step 3?",
         "What if warranty payments had been only $25,000?",
         "Would officer life insurance premiums be added back?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01224.mcq-explain-choices": 3,
     "MCQ-REG-01224.mcq-concept": 3,
-    "MCQ-REG-01224.mcq-steps": 1
+    "MCQ-REG-01224.mcq-steps": 2
   }
 }

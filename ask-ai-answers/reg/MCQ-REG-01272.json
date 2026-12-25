@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01272.mcq-steps.v1",
+      "id": "MCQ-REG-01272.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the costs.** Organizational: $4,800. Start-up: $53,000. Stock commissions: $14,000, which are neither and get no deduction.\n2. **Organizational expenditures.** $4,800 is under $5,000 and the category is under $50,000, so deduct all $4,800.\n3. **Start-up first-year deduction.** $53,000 - $50,000 = $3,000 over, so $5,000 - $3,000 = $2,000.\n4. **Start-up amortization.** $53,000 - $2,000 = $51,000 remaining. Business began October 1, so 3 months: $51,000 ÷ 180 × 3 = $850.\n5. **Total.** $4,800 + $2,000 + $850 = $7,650.\n\nThe 2026 deduction is $7,650. On the exam, count the months of amortization from the month business begins, not from January.",
+      "text": "1. **Stock commissions.** The $14,000 stays out. The cost of selling stock reduces paid-in capital, and it is never deducted or amortized.\n2. **Organizational expenditures.** This category has its own first-year deduction of up to $5,000, which covers all $4,800.\n3. **Start-up costs, first-year deduction.** This category also starts with $5,000, but it loses a dollar for each dollar of cost above $50,000: $53,000 - $50,000 = $3,000, and $5,000 - $3,000 = $2,000.\n4. **Start-up costs, amortization.** The other $53,000 - $2,000 = $51,000 is spread over 180 months from the month the business begins. October through December is 3 months: $51,000 ÷ 180 × 3 = $850.\n5. **Total.** $4,800 + $2,000 + $850 = **$7,650**.\n\nThe most common slip is to take the full $5,000 for start-up costs, which gives $10,600. Amortizing for a whole year gives $10,200. Treating the stock commissions as organizational expenditures gives $8,080.",
       "followups": [
         "What is Sun Bear's start-up amortization in 2027?",
         "What if business had begun in July instead?",
-        "Are the stock commissions ever deductible?"
+        "What if start-up costs had been $56,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01272.mcq-explain-choices": 3,
     "MCQ-REG-01272.mcq-concept": 3,
-    "MCQ-REG-01272.mcq-steps": 1
+    "MCQ-REG-01272.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01121.mcq-steps.v1",
+      "id": "MCQ-REG-01121.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Check the decree date.** Executed in 2016, before 2019, so alimony is taxable to Kara.\n2. **Separate the child support.** $1,000 of each payment is designated child support, which is never taxable.\n3. **Compute the alimony.** $2,500 - $1,000 = $1,500 a month, and $1,500 × 12 = $18,000.\n4. **Test the car.** It is property, not cash or a check, so it is not alimony: $0.\n5. **Total.** $18,000 + $0 = $18,000.\n\nThe answer is $18,000. On the exam, check the decree date first, then strip out child support and anything not paid in cash.",
+      "text": "1. **Date of the decree.** It was executed in 2016. Under a decree from before 2019, alimony is income to the one who receives it and deductible by the one who pays it.\n2. **Child support.** It is never taxable, whatever the date, so take it out of each payment: $2,500 - $1,000 = $1,500.\n3. **Alimony tests.** The $1,500 is paid by check under the decree, the former spouses live apart, and the payments end at Kara's death. It qualifies.\n4. **Alimony for the year.** $1,500 × 12 = **$18,000**.\n5. **Car.** Alimony must be paid in cash or by check. The $9,000 car is a transfer of property under a divorce, which is not income to Kara.\n\nThe most common slip is to add the car, which gives $27,000. Counting the child support gives $30,000. Applying the rule for decrees executed after 2018, under which alimony is not taxed, gives $0.",
       "followups": [
         "What if the decree designated no child support?",
         "Does the payor's deduction always equal the payee's income?",
         "What if they lived in the same house all year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01121.mcq-explain-choices": 1,
     "MCQ-REG-01121.mcq-concept": 1,
-    "MCQ-REG-01121.mcq-steps": 1
+    "MCQ-REG-01121.mcq-steps": 2
   }
 }

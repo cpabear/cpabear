@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01037.mcq-steps.v1",
+      "id": "MCQ-REG-01037.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the months.** April through December 2026: 9 months.\n2. **Organizational costs.** $3,600 is under $50,000, so the full $5,000 deduction is available, and it covers all $3,600. Nothing is left to amortize.\n3. **Start-up deduction.** $65,000 - $50,000 = $15,000 over the threshold, more than $5,000, so the immediate deduction is $0.\n4. **Start-up amortization.** $65,000 ÷ 180 × 9 = $3,250.\n5. **Total.** $3,600 + $3,250 = $6,850.\n\nKodiak deducts $6,850. On the exam, run each category through the three steps on its own, and count months from the month the business begins.",
+      "text": "1. **Two categories.** Organizational and start-up costs each get their own first-year deduction of up to $5,000 and their own $50,000 threshold, so work them separately.\n2. **Organizational costs.** The $3,600 is under $5,000, so all of it is deducted.\n3. **Start-up costs, first-year deduction.** The $5,000 shrinks by a dollar for each dollar of cost above $50,000. Kodiak is $65,000 - $50,000 = $15,000 over, so nothing is left of it.\n4. **Start-up costs, amortization.** The costs themselves are not lost. All $65,000 is spread over 180 months from the month the business begins. April through December is 9 months: $65,000 ÷ 180 × 9 = $3,250.\n5. **Total.** $3,600 + $3,250 = **$6,850**.\n6. **Expected profit.** The 2028 date stays out, because amortization starts with the business, not with profit.\n\nThe most common slip is to combine the categories, which gives $3,430. Taking the full $5,000 for start-up costs gives $11,600. Assuming that costs above $55,000 are never deductible gives $3,600.",
       "followups": [
         "What is Kodiak's start-up amortization for a full year?",
         "What if organizational costs were $53,000?",
         "What if Kodiak had begun business on January 1?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01037.mcq-explain-choices": 3,
     "MCQ-REG-01037.mcq-concept": 1,
-    "MCQ-REG-01037.mcq-steps": 1
+    "MCQ-REG-01037.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01131.mcq-steps.v1",
+      "id": "MCQ-REG-01131.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Auction.** The contribution is the excess over the benefit: $450 - $300 = $150.\n2. **Driving at the standard rate.** 1,500 × $0.14 = $210.\n3. **Driving at actual cost.** Gas and oil only: $240. Depreciation and insurance do not count.\n4. **Pick the larger.** $240 is more than $210, so use $240.\n5. **Add tolls.** Parking and tolls are added under either method: $30.\n6. **Total.** $150 + $240 + $30 = $420.\n\nNadia's contributions are $420 before any floor or limit. On the exam, strip out the value received and the costs of owning the car before adding.",
+      "text": "1. **Auction.** A contribution is what the donor gives up. Nadia got a stay worth $300, so only the amount above that is a gift: $450 - $300 = $150.\n2. **Driving at the standard rate.** She may use 14 cents a mile: 1,500 × $0.14 = $210.\n3. **Driving at actual cost.** Or she may use what she spent on gas and oil, $240. The $400 of depreciation and insurance stays out under either method, because it is a cost of owning the car.\n4. **Larger method.** The question says she uses whichever is larger, so take $240.\n5. **Tolls.** Parking and tolls are added under both methods: $30.\n6. **Total.** $150 + $240 + $30 = **$420**.\n\nThe most common slip is to go straight to the mileage rate without comparing, which gives $390. Another is to add the depreciation and insurance, as a business might, which gives $820. Deducting the full auction price gives $720.",
       "followups": [
         "What if her actual gas and oil were only $180?",
         "Would her volunteer hours change the total?",
         "What AGI limit applies to her cash gifts?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01131.mcq-explain-choices": 3,
     "MCQ-REG-01131.mcq-concept": 4,
-    "MCQ-REG-01131.mcq-steps": 1
+    "MCQ-REG-01131.mcq-steps": 2
   }
 }

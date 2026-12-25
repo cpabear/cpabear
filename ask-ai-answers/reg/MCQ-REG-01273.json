@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01273.mcq-steps.v1",
+      "id": "MCQ-REG-01273.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Rule out a carryback.** The NOL arose in 2025, after 2017, so it only carries forward. Ignore 2023 and 2024.\n2. **Apply the 2026 limit.** 80% × $250,000 = $200,000. The $300,000 NOL exceeds it, so deduct $200,000.\n3. **Find the NOL left.** $300,000 - $200,000 = $100,000.\n4. **Apply the 2027 limit.** 80% × $200,000 = $160,000.\n5. **Deduct the lesser.** The lesser of the $100,000 left and the $160,000 limit is $100,000.\n6. **Compute 2027 taxable income.** $200,000 - $100,000 = $100,000.\n\nThe answer is $100,000. On the exam, track the NOL balance year by year in a small table.",
+      "text": "1. **Direction.** An NOL that arose after 2017 only carries forward, so the 2023 and 2024 income stays out.\n2. **2026 limit.** The deduction may not exceed 80% of taxable income before the NOL: 80% × $250,000 = $200,000. The $300,000 loss is larger, so Polar uses $200,000 of it.\n3. **NOL left.** $300,000 - $200,000 = $100,000 carries forward to 2027.\n4. **2027 limit.** 80% × $200,000 = $160,000.\n5. **2027 deduction.** Polar may deduct only what it still has. The lesser of $100,000 or $160,000 is $100,000.\n6. **2027 taxable income.** $200,000 - $100,000 = **$100,000**.\n\nThe most common slip is to deduct the 2027 limit itself, $160,000, which gives $40,000 and uses more NOL than is left. Ignoring the limit in 2026 leaves only $50,000 for 2027 and gives $150,000. Applying 80% to the remaining NOL instead of to income gives $120,000.",
       "followups": [
         "What is Polar's 2026 taxable income?",
         "What if 2027 income were only $100,000?",
         "How would a pre-2018 NOL change the order?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01273.mcq-explain-choices": 3,
     "MCQ-REG-01273.mcq-concept": 3,
-    "MCQ-REG-01273.mcq-steps": 1
+    "MCQ-REG-01273.mcq-steps": 2
   }
 }

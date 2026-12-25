@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01222.mcq-steps.v1",
+      "id": "MCQ-REG-01222.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the book amortization.** Given: $120,000, already deducted in the $700,000.\n2. **Compute the tax amortization.** $1,200,000 ÷ 15 years = $80,000. The purchase was in January, so 2026 gets all 12 months.\n3. **Add back the book amortization.** $700,000 + $120,000 = $820,000.\n4. **Subtract the tax amortization.** $820,000 - $80,000 = $740,000.\n\nTaxable income is $740,000. On the exam, add back the book amount and subtract the tax amount as two separate steps, so the direction takes care of itself.",
+      "text": "1. **Starting point.** The $700,000 is before federal income tax, so no tax needs to be added back. It is after $120,000 of book amortization, which does have to be replaced.\n2. **Tax amortization.** Goodwill bought with a business's assets is a Section 197 intangible, amortized over 15 years whatever the books do: $1,200,000 ÷ 15 = $80,000. Polar bought it in January, so 2026 gets a full year.\n3. **Take out the book amount.** $700,000 + $120,000 = $820,000.\n4. **Put in the tax amount.** $820,000 - $80,000 = **$740,000**.\n5. **Check.** The books deduct $120,000 - $80,000 = $40,000 more than the return this year, so taxable income should be $40,000 higher than book income.\n\nThe most common slip is to subtract the $40,000 instead of adding it, which gives $660,000. Another is to subtract the tax amortization without first adding back the book amount, which gives $620,000 and deducts the same goodwill twice.",
       "followups": [
         "What would 2026 tax amortization be for an October purchase?",
         "What if the books also recorded an impairment loss?",
         "When does this goodwill difference start to reverse?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01222.mcq-explain-choices": 3,
     "MCQ-REG-01222.mcq-concept": 3,
-    "MCQ-REG-01222.mcq-steps": 1
+    "MCQ-REG-01222.mcq-steps": 2
   }
 }

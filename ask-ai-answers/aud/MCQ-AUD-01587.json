@@ -27,21 +27,21 @@
       "written": "2026-12-22"
     },
     {
-      "id": "MCQ-AUD-01587.mcq-steps.v2",
+      "id": "MCQ-AUD-01587.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Decide what to project.** Every misstatement in the sample, the $3,500 included. U.S. standards make no exception for one attributed to a one-time event.\n2. **Total the misstatements.** $1,500 + $3,500 = $5,000.\n3. **Compute the misstatement rate.** $5,000 ÷ $250,000 = 2%.\n4. **Apply it to the population.** No balances were tested in full, so 2% × $3,000,000 = $60,000.\n\nProjected misstatement is $60,000. On the exam, let an explanation for an error send you looking for more of them, not take the error out of the projection.",
+      "text": "1. **Misstatements to project.** AU-C 530 has no exception for an error that looks like a one-time event, so everything found in the sample counts: $1,500 + $3,500 = $5,000.\n2. **Controller's explanation.** A written representation does not take the $3,500 out. Knowing the cause gives the auditor a reason to look for other items the software upgrade touched.\n3. **Misstatement rate.** The question calls for the ratio to dollars sampled: $5,000 ÷ $250,000 = 2%.\n4. **Projection.** No balances were tested in full, so the rate applies to the whole account: 2% × $3,000,000 = **$60,000**.\n5. **Check.** The account is $3,000,000 ÷ $250,000 = 12 times the sample, and $5,000 × 12 = $60,000.\n\nThe most common slip is to accept the explanation and project only the pricing errors, which gives $18,000. Another is to add the $3,500 as found, which gives $21,500. That is how the international standard treats a proven anomaly, and U.S. standards left that option out.",
       "followups": [
         "What if 5 large balances had been tested in full?",
-        "What if the pricing errors were understatements?",
+        "Why did the U.S. standard leave out the anomaly exception?",
         "How does the auditor compare $60,000 with tolerable misstatement?"
       ],
       "model": "claude-code",
-      "written": "2026-12-22"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01587.mcq-explain-choices": 2,
     "MCQ-AUD-01587.mcq-concept": 2,
-    "MCQ-AUD-01587.mcq-steps": 2
+    "MCQ-AUD-01587.mcq-steps": 3
   }
 }

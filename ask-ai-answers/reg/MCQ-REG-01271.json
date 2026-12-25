@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01271.mcq-steps.v1",
+      "id": "MCQ-REG-01271.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Match each payer to its rate.** Bruin, 85% owned: 100%. Grizzly, 30%: 65%. Den, 5%: 50%.\n2. **Compute Bruin's DRD.** 100% × $100,000 = $100,000.\n3. **Compute Grizzly's DRD.** 65% × $60,000 = $39,000.\n4. **Compute Den's DRD.** 50% × $40,000 = $20,000.\n5. **Check the limit.** The question says taxable income is large enough that the limit does not apply.\n6. **Add.** $100,000 + $39,000 + $20,000 = $159,000.\n\nPanda's DRD is $159,000. On the exam, write the ownership percentage next to each dividend before applying any rate.",
+      "text": "1. **Why ownership matters.** The deduction keeps the same profit from being taxed again at each corporation it passes through. The more of the payer a corporation owns, the larger the percentage.\n2. **Bruin, 85% owned.** At 80% or more, the dividend is deducted in full, even without a consolidated return: 100% × $100,000 = $100,000.\n3. **Grizzly, 30% owned.** From 20% to less than 80%, the rate is 65%: 65% × $60,000 = $39,000.\n4. **Den, 5% owned.** Below 20%, the rate is 50%: 50% × $40,000 = $20,000.\n5. **Limits.** The question says that the taxable income limit does not apply, and Panda has held all three stocks for years, so it meets the holding period test.\n6. **Total.** $100,000 + $39,000 + $20,000 = **$159,000**.\n\nThe most common slip is to use 50% for Grizzly, which gives $150,000. Stopping at 65% for Bruin gives $124,000. Using 50% for every dividend gives $100,000.",
       "followups": [
         "What if Panda's taxable income before the DRD were low?",
         "How much of the dividends is actually taxed?",
         "What if Panda held the Den shares for only 30 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01271.mcq-explain-choices": 3,
     "MCQ-REG-01271.mcq-concept": 3,
-    "MCQ-REG-01271.mcq-steps": 1
+    "MCQ-REG-01271.mcq-steps": 2
   }
 }

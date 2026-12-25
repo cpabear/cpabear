@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01118.mcq-steps.v1",
+      "id": "MCQ-REG-01118.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the loans.** Federal loans used solely for tuition: qualified education loans. Bank loan for a used car: not qualified.\n2. **Total the qualifying interest.** $1,900.\n3. **Apply the $2,500 cap.** $1,900 is under $2,500, so all of it counts.\n4. **Check the barriers.** MAGI below the phase-out, single rather than MFS, and no one can claim her as a dependent: no reduction.\n5. **Deduct.** $1,900 as an adjustment to income.\n\nThe answer is $1,900. On the exam, test each loan's purpose before applying the cap, then check filing status, dependency, and MAGI.",
+      "text": "1. **Federal loans.** The deduction is for interest on a qualified education loan, one taken out solely to pay qualified higher education expenses. These loans paid only tuition, so their $1,900 of interest counts.\n2. **Car loan.** This loan paid for a car. Driving it to campus does not turn it into an education loan, so its $1,100 of interest is personal interest and stays out.\n3. **Cap.** The deduction stops at $2,500 a year, and $1,900 is below that.\n4. **Other conditions.** Tara's MAGI is below the phase-out range, she files single rather than MFS, and no one can claim her as a dependent. Nothing reduces the amount.\n5. **Deduction.** **$1,900**, taken as an adjustment to income, so she does not need to itemize.\n\nThe most common slip is to add the two loans, $1,900 + $1,100 = $3,000, and then apply the cap, which gives $2,500. The cap applies only to interest that already qualifies.",
       "followups": [
         "What if her qualifying interest had been $3,200?",
         "How does the MAGI phase-out reduce the deduction?",
         "Is the used-car loan interest deductible anywhere else?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01118.mcq-explain-choices": 1,
     "MCQ-REG-01118.mcq-concept": 1,
-    "MCQ-REG-01118.mcq-steps": 1
+    "MCQ-REG-01118.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01872.mcq-steps.v1",
+      "id": "MCQ-AUD-01872.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the Type A threshold.** $50 million is over $34 million and not over $100 million, so the threshold is 3% × $50,000,000 = $1,500,000.\n2. **Find the risk-assessment cutoff.** 25% × $1,500,000 = $375,000.\n3. **Compare each Type B program with the cutoff.** $1,100,000: yes. $600,000: yes. $400,000: yes. $300,000: no. $200,000: no. $150,000: no.\n4. **Count.** Three programs exceed $375,000.\n\nThe auditor risk-assesses 3 programs. On the exam, compute the Type A threshold before the 25% cutoff; a wrong tier in Step 1 carries through to every later step.",
+      "text": "1. **Type A threshold.** It depends on the auditee's total federal awards. Bear County's $50 million falls in the tier over $34 million to $100 million, where the threshold is 3% of the total: 3% × $50,000,000 = $1,500,000.\n2. **Risk assessment cutoff.** The auditor does not have to assess every small program. Only Type B programs above 25% of the Type A threshold need it: 25% × $1,500,000 = $375,000.\n3. **Compare each program.** Highway planning ($1,100,000), senior nutrition ($600,000), and emergency shelter ($400,000) are above the cutoff. Library services ($300,000), victim assistance ($200,000), and election security ($150,000) are not.\n4. **Count.** The auditor performs a risk assessment on **3** programs.\n\nMost wrong counts come from using the wrong tier in step 1. The $1,000,000 threshold for smaller auditees gives a cutoff of $250,000 and 4 programs. The flat $3 million threshold for larger ones gives a cutoff of $750,000 and only 1. Assessing all 6 skips the cutoff.",
       "followups": [
         "What if Bear County's total were $30 million?",
-        "Can a Type B program expend more than $1,000,000?",
+        "What happens to a Type B program found to be high-risk?",
         "How does the one-fourth limit on high-risk Type B programs work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01872.mcq-explain-choices": 3,
     "MCQ-AUD-01872.mcq-concept": 3,
-    "MCQ-AUD-01872.mcq-steps": 1
+    "MCQ-AUD-01872.mcq-steps": 2
   }
 }

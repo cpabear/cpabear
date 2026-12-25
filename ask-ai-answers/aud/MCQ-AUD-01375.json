@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01375.mcq-steps.v1",
+      "id": "MCQ-AUD-01375.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Write the model.** Audit risk = inherent risk × control risk × detection risk.\n2. **Rearrange for control risk.** Control risk = audit risk ÷ (inherent risk × detection risk).\n3. **Multiply the known risks.** 60% × 20% = 12%.\n4. **Divide.** 6% ÷ 12% = 50%.\n5. **Check by multiplying back.** 60% × 50% × 20% = 6%, the target audit risk.\n6. **Set aside the extra facts.** The $4,200,000 balance and the $90,000 performance materiality are not part of the model.\n\nThe highest assessed control risk is 50%. On the exam, write the model first, solve for whichever risk the question asks about, and multiply back to check.",
+      "text": "1. **Model.** The auditor ends up with a wrong opinion on the balance only if a misstatement occurs, controls miss it, and the audit procedures miss it too. So the three risks multiply: audit risk = inherent risk × control risk × detection risk.\n2. **Known risks.** Combine the two you have: 60% × 20% = 12%.\n3. **Control risk.** Divide the target by that product: 6% ÷ 12% = **50%**.\n4. **Check.** 60% × 50% × 20% = 6%.\n5. **What it means.** The 50% is a ceiling. With control risk any higher, the planned procedures would leave audit risk above 6%.\n6. **Dollar amounts.** The $4,200,000 balance and the $90,000 of performance materiality stay out, because the model combines only risks.\n\nThe most common slip is to leave out a risk. Dividing by inherent risk alone gives 10%. Dividing by detection risk alone gives 30%, the risk of material misstatement, which still has inherent risk in it.",
       "followups": [
         "What detection risk is needed if control risk is 100%?",
         "How do nature, timing, and extent change detection risk?",
-        "What is the RMM if control risk is 50%?"
+        "What if inherent risk were assessed at 100%?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01375.mcq-explain-choices": 3,
     "MCQ-AUD-01375.mcq-concept": 3,
-    "MCQ-AUD-01375.mcq-steps": 1
+    "MCQ-AUD-01375.mcq-steps": 2
   }
 }

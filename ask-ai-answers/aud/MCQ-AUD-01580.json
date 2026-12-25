@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01580.mcq-steps.v1",
+      "id": "MCQ-AUD-01580.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the factors.** A 10% risk of incorrect acceptance means 90% confidence: reliability factor 2.31, expansion factor 1.5.\n2. **Scale the expected misstatement.** $23,000 × 1.5 = $34,500.\n3. **Reduce tolerable misstatement.** $150,000 - $34,500 = $115,500.\n4. **Divide by the reliability factor.** $115,500 ÷ 2.31 = $50,000.\n5. **Check it with the sample size.** $3,000,000 × 2.31 ÷ $115,500 = 60 items, and $3,000,000 ÷ 60 = $50,000.\n\nThe interval is $50,000. On the exam, multiply expected misstatement by the expansion factor, never the reliability factor, and leave performance materiality out.",
+      "text": "1. **Factors.** A 10% risk of incorrect acceptance means 90% confidence, so the reliability factor is 2.31 and the expansion factor is 1.5.\n2. **Allowance for expected misstatement.** Part of tolerable misstatement has to be set aside for the misstatements the auditor expects. The expansion factor allows for the extra sampling risk they bring: $23,000 × 1.5 = $34,500.\n3. **What is left of tolerable misstatement.** $150,000 - $34,500 = $115,500.\n4. **Sampling interval.** $115,500 ÷ 2.31 = **$50,000**.\n5. **Check.** The sample size is $3,000,000 × 2.31 ÷ $115,500 = 60, and $3,000,000 ÷ 60 = $50,000.\n6. **Performance materiality.** The $200,000 stays out. The formula uses the tolerable misstatement set for this test.\n\nThe most common slip is to subtract the $23,000 without the expansion factor, which gives $54,978. Ignoring the expected misstatement gives $64,935. Both intervals are too wide, so the sample would be too small.",
       "followups": [
-        "What if the expected misstatement were zero?",
+        "What if the expected misstatement were $50,000?",
         "How would a 5% risk of incorrect acceptance change this?",
         "Which items are certain to be selected at this interval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01580.mcq-explain-choices": 1,
     "MCQ-AUD-01580.mcq-concept": 3,
-    "MCQ-AUD-01580.mcq-steps": 1
+    "MCQ-AUD-01580.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01836.mcq-steps.v1",
+      "id": "MCQ-AUD-01836.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the full-year interest under the assumption.** $2,400,000 × 5% = $120,000.\n2. **Find what the historical statement already has.** The loan was outstanding from October 1 to December 31, 3 months: $120,000 × 3/12 = $30,000.\n3. **Subtract to get the adjustment.** $120,000 - $30,000 = $90,000, the interest for January through September.\n4. **Check the line.** The question asks for interest expense, a pretax amount, so the 25% tax rate does not enter this adjustment.\n\nThe adjustment adds $90,000. On the exam, always ask what the historical column already contains before sizing a pro forma adjustment.",
+      "text": "1. **Interest under the assumption.** The pro forma statement treats the acquisition, and so the loan, as in place from January 1. That calls for a full year of interest: $2,400,000 × 5% = $120,000.\n2. **Interest already recorded.** The historical income statement includes the three months the loan was really outstanding: $120,000 × 3/12 = $30,000.\n3. **Adjustment.** An adjustment takes the historical amount to the pro forma amount, so it adds only what is missing: $120,000 - $30,000 = **$90,000**.\n4. **Check.** The missing months are January through September: $120,000 × 9/12 = $90,000.\n5. **Tax rate.** The 25% stays out. Interest expense is a pretax amount, and any tax effect belongs in income tax expense.\n\nThe most common slip is to add the full $120,000, which counts October through December twice. Netting the tax effect into the interest gives $67,500.",
       "followups": [
         "What if the loan carried 6% interest instead?",
         "What if Polar had acquired Cub Co. on April 1?",
         "How does the CPA judge whether the 5% assumption is reasonable?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01836.mcq-explain-choices": 3,
     "MCQ-AUD-01836.mcq-concept": 3,
-    "MCQ-AUD-01836.mcq-steps": 1
+    "MCQ-AUD-01836.mcq-steps": 2
   }
 }

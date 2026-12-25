@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01270.mcq-steps.v1",
+      "id": "MCQ-REG-01270.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Net the capital transactions.** $10,000 short-term gain - $40,000 long-term loss = $30,000 net capital loss.\n2. **Apply the corporate rule.** A net capital loss cannot offset ordinary income, and there is no $3,000 allowance.\n3. **Compute taxable income.** Only the operating income remains: $200,000.\n4. **Carry the loss back.** The full $30,000 goes back 3 years, to 2023 first.\n5. **Check absorption.** 2023 had $50,000 of capital gains, enough to absorb all $30,000, so nothing carries forward.\n\nThe answer is $200,000; $30,000. On the exam, net all capital items first, then keep any net loss out of ordinary income.",
+      "text": "1. **Net the capital items.** Short-term and long-term items offset each other before anything else happens: $40,000 long-term loss - $10,000 short-term gain = $30,000 net capital loss. The gain is absorbed, so none of it is taxed.\n2. **Taxable income.** A corporation may not use a net capital loss against ordinary income. The $3,000 allowance is for individuals. The $200,000 from operations stays as it is.\n3. **Carryback.** The loss goes back 3 years, to the earliest year first, and the corporation may not skip this step. The $50,000 of gains in 2023 can absorb the full $30,000, so nothing is left to carry forward.\n4. **Answer.** Honey Foods reports **$200,000; $30,000**.\n\nThe most common slip is to deduct the net loss from operating income, which gives $170,000; $0. Allowing the $3,000 that an individual gets gives $197,000; $27,000. Skipping the netting, so that the gain is taxed and the whole loss is carried back, gives $210,000; $40,000.",
       "followups": [
         "What if Honey Foods had a net capital gain instead?",
         "How much tax does Honey Foods owe on $200,000?",
         "What happens to any loss 2023 cannot absorb?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01270.mcq-explain-choices": 3,
     "MCQ-REG-01270.mcq-concept": 3,
-    "MCQ-REG-01270.mcq-steps": 1
+    "MCQ-REG-01270.mcq-steps": 2
   }
 }

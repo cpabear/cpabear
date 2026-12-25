@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00978.mcq-steps.v1",
+      "id": "MCQ-REG-00978.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify Ben's claim.** Earned 8 months before filing, outside the 180-day window: general unsecured.\n2. **Total the priority claims.** $20,000 + $6,000 + $14,000 = $40,000.\n3. **Find what is left for general claims.** $100,000 - $40,000 = $60,000.\n4. **Total the general unsecured claims.** $115,000 + $5,000 = $120,000.\n5. **Compute the payout rate.** $60,000 / $120,000 = 50%.\n6. **Apply it to Ben.** 50% × $5,000 = $2,500.\n\nThe answer is $2,500. On the exam, test each wage claim against both the 180-day window and the per-person cap before ranking it.",
+      "text": "1. **Ben's claim.** Wages have priority only if they were earned within 180 days before filing. Ben earned his 8 months before, so he has a general unsecured claim. He loses the priority, not the claim.\n2. **Priority claims.** Each class is paid in full before the next receives anything. Administrative expenses, Ava's wages, and the taxes all rank ahead of general claims: $20,000 + $6,000 + $14,000 = $40,000.\n3. **Left for general claims.** $100,000 - $40,000 = $60,000.\n4. **General claims.** Ben shares with the trade creditors: $115,000 + $5,000 = $120,000.\n5. **Payout rate.** $60,000 ÷ $120,000 = 50%.\n6. **Ben's share.** 50% × $5,000 = **$2,500**.\n7. **Wage cap.** The $17,150 changes nothing, because Ava's $6,000 is under it.\n\nThe most common slip is to give Ben the wage priority, which pays him the full $5,000. Treating his wages as lost gives $0. Sharing the $100,000 among all claims equally, with no priority order, gives $3,125.",
       "followups": [
         "What would the trade creditors receive in total?",
         "How would a $20,000 recent wage claim be split?",
         "What if the taxes were not entitled to priority?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00978.mcq-explain-choices": 3,
     "MCQ-REG-00978.mcq-concept": 1,
-    "MCQ-REG-00978.mcq-steps": 1
+    "MCQ-REG-00978.mcq-steps": 2
   }
 }

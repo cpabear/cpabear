@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01031.mcq-steps.v1",
+      "id": "MCQ-REG-01031.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the transfer.** Ben sells the shares to his wife, a transfer between spouses.\n2. **Ben's gain.** No gain or loss is recognized on a transfer to a spouse, even for cash: $0.\n3. **His wife's basis.** She takes Ben's adjusted basis, $18,000, not the $45,000 she paid.\n4. **His wife's gain.** $52,000 - $18,000 = $34,000.\n5. **Check the total.** The appreciation from $18,000 to $52,000 is $34,000, taxed once.\n\nThe answer is $0; $34,000. On the exam, when property moves between spouses, ignore what was paid and carry the transferor's basis forward.",
+      "text": "1. **Ben's sale to his wife.** A transfer between spouses produces no gain or loss, even when the spouse pays full value. Ben recognizes $0. The same sale to anyone else would be taxed on $45,000 - $18,000 = $27,000.\n2. **His wife's basis.** She takes Ben's $18,000, not the $45,000 she paid. That way, the gain Ben did not report is still taxed later.\n3. **His wife's gain.** Her buyer is unrelated, so this sale is taxable: $52,000 - $18,000 = $34,000.\n4. **Answer.** **$0; $34,000**.\n5. **Check.** The $27,000 that built up while Ben held the shares + the $7,000 rise after the transfer = $34,000, taxed once.\n\nThe most common slip is to give his wife a cost basis of $45,000, which gives $0; $7,000 and leaves $27,000 that no one ever reports. Taxing Ben as well gives $27,000; $34,000, which taxes the same $27,000 twice.",
       "followups": [
         "What if his wife sold the shares for $15,000?",
         "Is his wife's gain long-term or short-term?",
-        "Is the $45,000 Ben received taxable to him?"
+        "What if Ben had sold the shares to his son instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01031.mcq-explain-choices": 3,
     "MCQ-REG-01031.mcq-concept": 1,
-    "MCQ-REG-01031.mcq-steps": 1
+    "MCQ-REG-01031.mcq-steps": 2
   }
 }

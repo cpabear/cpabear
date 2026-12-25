@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01059.mcq-steps.v1",
+      "id": "MCQ-REG-01059.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Set the bonus rate.** The contract was signed December 5, 2024, so the equipment is a pre-2025 acquisition. Placed in service in 2026, it gets 20%.\n2. **Apply Section 179 first.** $100,000 expensed; $300,000 - $100,000 = $200,000 left.\n3. **Apply bonus depreciation.** $200,000 × 20% = $40,000; $200,000 - $40,000 = $160,000 left.\n4. **Apply MACRS.** $160,000 × 20% = $32,000.\n5. **Add the three.** $100,000 + $40,000 + $32,000 = $172,000.\n\nThe answer is $172,000. On the exam, write down the basis left after each step, so each later step starts from the right number.",
+      "text": "1. **Bonus rate.** Kodiak signed a binding contract in December 2024, so the equipment counts as acquired before January 20, 2025. It stays on the old phase-down schedule: 20% when placed in service in 2026, not 100%.\n2. **Section 179.** It always comes first, on the amount elected: $300,000 - $100,000 = $200,000 left. Business income is well above $100,000, so that limit does not cut it.\n3. **Bonus depreciation.** It applies to what remains: $200,000 × 20% = $40,000, which leaves $160,000.\n4. **MACRS.** It gets only the basis the first two leave: $160,000 × 20% = $32,000.\n5. **Total.** $100,000 + $40,000 + $32,000 = **$172,000**.\n\nThe most common slip is to figure MACRS on $200,000, without taking out the bonus depreciation, which gives $180,000. Taking bonus depreciation before Section 179 gives $188,000. Allowing no bonus depreciation gives $140,000.",
       "followups": [
         "What basis is left for 2027 and later?",
-        "What if Kodiak elected out of bonus depreciation?",
+        "What if the equipment were placed in service in 2027?",
         "How would 100% bonus change the total?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01059.mcq-explain-choices": 3,
     "MCQ-REG-01059.mcq-concept": 1,
-    "MCQ-REG-01059.mcq-steps": 1
+    "MCQ-REG-01059.mcq-steps": 2
   }
 }

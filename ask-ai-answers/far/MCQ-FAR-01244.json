@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01244.mcq-steps.v1",
+      "id": "MCQ-FAR-01244.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find shares outstanding.** 120,000 issued - 20,000 treasury = 100,000.\n2. **Compute the new shares.** 100,000 × 10% = 10,000.\n3. **Classify the dividend.** 10% is under 20% to 25%, so it is small and recorded at fair value.\n4. **Measure the dividend.** 10,000 × $40 = $400,000 debit to retained earnings.\n5. **Split the credit.** Par: 10,000 × $5 = $50,000 to common stock dividend distributable. APIC: $400,000 - $50,000 = $350,000.\n\nAPIC is credited $350,000. On the exam, size the dividend first, then count shares on the outstanding base before multiplying by any price.",
+      "text": "1. **Shares outstanding.** Treasury shares receive no dividends, so start with 120,000 - 20,000 = 100,000 shares.\n2. **New shares.** 100,000 × 10% = 10,000.\n3. **Size of the dividend.** At 10%, it is below the 20% to 25% range, so it is a small stock dividend. It is assumed too small to move the market price, so it is recorded at fair value.\n4. **Total recorded.** 10,000 × $40 = $400,000 comes out of retained earnings.\n5. **Par value.** Common stock dividend distributable takes only the par of the new shares: 10,000 × $5 = $50,000.\n6. **Additional paid-in capital.** The rest goes to APIC: $400,000 - $50,000 = **$350,000**.\n7. **Issue price.** The $15 stays out, because it belongs to shares sold earlier.\n\nThe most common slip is to use all 120,000 issued shares, which gives $420,000. Another is to credit the whole fair value to APIC, $400,000, and forget that par has its own account.",
       "followups": [
         "What would retained earnings be debited for a 30% dividend?",
         "How would the answer change with no treasury shares?",
         "When does the distributable account become common stock?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01244.mcq-explain-choices": 1,
     "MCQ-FAR-01244.mcq-concept": 1,
-    "MCQ-FAR-01244.mcq-steps": 1
+    "MCQ-FAR-01244.mcq-steps": 2
   }
 }

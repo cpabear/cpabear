@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01447.mcq-steps.v1",
+      "id": "MCQ-FAR-01447.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute beginning equity.** $400,000 - $150,000 = $250,000.\n2. **Compute ending equity.** $460,000 - $170,000 = $290,000.\n3. **Find the change.** $290,000 - $250,000 = $40,000 increase.\n4. **Add up what raised equity.** Contributions of $25,000 + net income of $70,000 = $95,000.\n5. **Solve for withdrawals.** $95,000 - $40,000 = $55,000.\n6. **Check with a roll-forward.** $250,000 + $25,000 + $70,000 - $55,000 = $290,000.\n\nThe answer is $55,000. On the exam, write the equity roll-forward with the unknown as the plug, and skip facts, such as the change in cash, that are already inside the totals.",
+      "text": "1. **Beginning equity.** Equity is what is left after liabilities: $400,000 - $150,000 = $250,000.\n2. **Ending equity.** $460,000 - $170,000 = $290,000.\n3. **Change in equity.** $290,000 - $250,000 = $40,000 increase.\n4. **What raised equity.** Only two things did, the partners' contributions and net income: $25,000 + $70,000 = $95,000.\n5. **Withdrawals.** Equity rose by less than that, so the partners took out the difference: $95,000 - $40,000 = **$55,000**.\n6. **Check.** $250,000 + $25,000 + $70,000 - $55,000 = $290,000.\n7. **Cash.** The $18,000 increase stays out, because it is already inside total assets.\n\nOne common slip is to use the $60,000 increase in assets as the increase in equity, which gives $35,000. Creditors supplied $20,000 of that growth. Another is to leave out the contributions, which gives $30,000.",
       "followups": [
-        "What if the partners had contributed nothing in Year 2?",
+        "What if Grizzly also had other comprehensive income?",
         "How would the answer change if liabilities had fallen?",
         "Can the same method find net income instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01447.mcq-explain-choices": 3,
     "MCQ-FAR-01447.mcq-concept": 1,
-    "MCQ-FAR-01447.mcq-steps": 1
+    "MCQ-FAR-01447.mcq-steps": 2
   }
 }

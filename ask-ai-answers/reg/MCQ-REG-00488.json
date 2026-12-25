@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00488.mcq-steps.v1",
+      "id": "MCQ-REG-00488.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the qualified tips.** The $17,000 of voluntary tips count. The $3,000 from the mandatory service charge does not.\n2. **Apply the cap.** $17,000 is under $25,000.\n3. **Find the MAGI excess.** $165,000 - $150,000 = $15,000.\n4. **Count the $1,000 steps.** $15,000 ÷ $1,000 = 15.\n5. **Compute the reduction.** 15 × $100 = $1,500.\n6. **Subtract.** $17,000 - $1,500 = $15,500.\n\nThe answer is $15,500. On the exam, keep the phase-outs straight: tips and overtime lose $100 per $1,000 of MAGI over $150,000 ($300,000 MFJ), and car loan interest loses $200 per $1,000 over $100,000 ($200,000 MFJ).",
+      "text": "1. **Qualified tips.** A tip must be voluntary. The $17,000 that customers chose to give counts. The $3,000 from the mandatory service charge does not, because the customers had to pay it. It is ordinary wages.\n2. **Cap.** The deduction stops at $25,000 a return, and $17,000 is below that.\n3. **MAGI over the threshold.** For a single filer, the phase-down starts at $150,000: $165,000 - $150,000 = $15,000.\n4. **Reduction.** The deduction falls by $100 for each $1,000 over: 15 × $100 = $1,500.\n5. **Deduction.** $17,000 - $1,500 = **$15,500**. It lowers only income tax. All $20,000 is still gross income and still subject to Social Security and Medicare taxes.\n\nThe most common slip is to count the service charge as tips, which gives $18,500. Another is to reduce the deduction by $200 for each $1,000, the rate for car loan interest, which gives $14,000.",
       "followups": [
         "What if Kai's MAGI were $160,000?",
         "What if Kai also had $4,000 of qualified overtime?",
         "What if Kai were married and filed separately?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00488.mcq-explain-choices": 1,
     "MCQ-REG-00488.mcq-concept": 3,
-    "MCQ-REG-00488.mcq-steps": 1
+    "MCQ-REG-00488.mcq-steps": 2
   }
 }

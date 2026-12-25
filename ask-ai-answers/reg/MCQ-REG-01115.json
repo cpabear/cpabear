@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01115.mcq-steps.v1",
+      "id": "MCQ-REG-01115.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the threshold for the filing status.** Head of household: $200,000 (only a joint return gets $400,000).\n2. **Compute the excess.** $214,400 - $200,000 = $14,400.\n3. **Count the thousands, rounding up.** $14,400 is 14 full thousands plus a $400 fraction, so 15.\n4. **Compute the reduction.** 15 × $50 = $750.\n5. **Compute the credit before the phase-out.** 2 children × $2,200 = $4,400.\n6. **Subtract the reduction once.** $4,400 - $750 = $3,650.\n\nOpal's child tax credit is $3,650. On the exam, pick the threshold from the filing status before doing any arithmetic, and round any fraction of $1,000 up.",
+      "text": "1. **Threshold.** The phase-out starts at $400,000 on a joint return and at $200,000 for everyone else. Opal files as head of household, so hers is $200,000.\n2. **Excess.** $214,400 - $200,000 = $14,400.\n3. **Thousands to count.** Any fraction of $1,000 counts as a full one, so 14 thousands and a $400 fraction make 15.\n4. **Reduction.** 15 × $50 = $750.\n5. **Credit before the phase-out.** Both children qualify: 2 × $2,200 = $4,400.\n6. **Credit.** The reduction comes off the total once, not once for each child: $4,400 - $750 = **$3,650**.\n\nThe most common slip is to drop the $400 fraction and count 14 thousands, which gives $3,700. Taking the $750 off for each child gives $2,900. Using the joint threshold leaves no reduction at all and gives $4,400.",
       "followups": [
         "What if Opal had three qualifying children?",
         "What would Opal's credit be with modified AGI of $230,000?",
         "Does a separate filer use the $200,000 threshold too?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01115.mcq-explain-choices": 1,
     "MCQ-REG-01115.mcq-concept": 3,
-    "MCQ-REG-01115.mcq-steps": 1
+    "MCQ-REG-01115.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01809.mcq-steps.v1",
+      "id": "MCQ-AUD-01809.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the prior-year rate.** Payroll per employee in the third quarter of Year 1: $1,200,000 / 100 = $12,000.\n2. **Apply the raise.** The 5% raise took effect July 1, the start of the quarter: $12,000 × 1.05 = $12,600.\n3. **Apply current headcount.** 110 × $12,600 = $1,386,000.\n4. **Compare with the recorded amount.** $1,520,000 - $1,386,000 = $134,000.\n5. **Set aside what does not drive payroll.** The 8% revenue growth plays no part in this expectation.\n\nRecorded payroll exceeds the expectation by $134,000. On the exam, build the expectation per unit first and then scale it, so that two changes compound instead of adding.",
+      "text": "1. **Prior-year payroll per employee.** The expectation rests on the ratio of payroll to headcount, so start with last year's third quarter: $1,200,000 / 100 = $12,000.\n2. **Raise.** It took effect on July 1, the first day of the quarter, so it covers all three months: $12,000 × 1.05 = $12,600.\n3. **Expected payroll.** Apply the new rate to the current headcount: 110 × $12,600 = $1,386,000.\n4. **Difference.** $1,520,000 - $1,386,000 = **$134,000** more than expected.\n5. **Revenue growth.** The 8% stays out, because this expectation is driven by the number of employees and their pay, not by sales.\n\nThe most common slip is to add the 10% growth in headcount to the 5% raise and use 15%, which gives $140,000. The added employees earn the higher rate too, so the changes multiply: 1.10 × 1.05 = 1.155. Leaving out the raise altogether gives $200,000.",
       "followups": [
         "What if the raise took effect August 1 instead?",
         "How would the auditor follow up on the $134,000?",
         "What if average headcount had fallen to 90?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01809.mcq-explain-choices": 3,
     "MCQ-AUD-01809.mcq-concept": 3,
-    "MCQ-AUD-01809.mcq-steps": 1
+    "MCQ-AUD-01809.mcq-steps": 2
   }
 }

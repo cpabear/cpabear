@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01028.mcq-steps.v1",
+      "id": "MCQ-REG-01028.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the shares after the split.** 400 × 3 ÷ 2 = 600 shares.\n2. **Spread the basis.** $30,000 ÷ 600 = $50 a share.\n3. **Find the basis of the shares sold.** 100 × $50 = $5,000.\n4. **Find the amount realized.** 100 × $70 = $7,000.\n5. **Compute the gain.** $7,000 - $5,000 = $2,000.\n6. **Classify it.** The new shares' holding period includes the old shares' holding period since 2021, so the gain is long-term.\n\nMorgan's gain is $2,000. On the exam, ignore the market price on the split date; a split only redistributes the basis the shareholder already has.",
+      "text": "1. **Shares after the split.** Every 2 shares become 3: 400 × 3 ÷ 2 = 600.\n2. **Basis per share.** A split gives Morgan more shares but no income and no new investment. The same $30,000 is spread over all 600 shares, old and new alike: $30,000 ÷ 600 = $50.\n3. **Basis of the shares sold.** 100 × $50 = $5,000.\n4. **Amount realized.** 100 × $70 = $7,000.\n5. **Gain.** $7,000 - $5,000 = **$2,000**. It is long-term, because the new shares take the holding period of the old ones, which began in 2021.\n6. **Market price after the split.** The $45 stays out. It would set the basis only if the new shares had been taxable when received.\n\nThe most common slip is to keep the old basis of $75 a share, which gives a $500 loss. Using the $45 market price gives $2,500. Giving the new shares no basis, because Morgan paid nothing for them, gives $7,000.",
       "followups": [
         "What if Morgan sold 100 of his original shares instead?",
         "How would a 20% stock dividend change the computation?",
         "What is the basis per share after a 2-for-1 split?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01028.mcq-explain-choices": 1,
     "MCQ-REG-01028.mcq-concept": 3,
-    "MCQ-REG-01028.mcq-steps": 1
+    "MCQ-REG-01028.mcq-steps": 2
   }
 }

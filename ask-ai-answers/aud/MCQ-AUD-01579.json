@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-AUD-01579.mcq-steps.v1",
+      "id": "MCQ-AUD-01579.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the confidence level.** Confidence is 1 minus the risk of incorrect acceptance: 100% - 5% = 95%.\n2. **Pick the reliability factor.** At 95% with zero expected misstatements, the factor is 3.00. Ignore the 10% risk of incorrect rejection.\n3. **Compute the interval.** $120,000 ÷ 3.00 = $40,000.\n4. **Check it with the sample size.** $4,800,000 × 3.00 ÷ $120,000 = 120 items, and $4,800,000 ÷ 120 = $40,000.\n\nThe interval is $40,000. On the exam, find the risk of incorrect acceptance before you look up any factor.",
+      "text": "1. **Confidence level.** The reliability factor depends on the risk of incorrect acceptance, the risk of accepting a balance that is materially misstated: 100% - 5% = 95%.\n2. **Reliability factor.** At 95% confidence with no misstatements expected, it is 3.00.\n3. **Sampling interval.** Each selected dollar stands for one interval. Dividing tolerable misstatement by the factor makes the interval narrow enough to give the planned confidence: $120,000 ÷ 3.00 = **$40,000**.\n4. **Check.** The sample size is $4,800,000 × 3.00 ÷ $120,000 = 120, and $4,800,000 ÷ 120 = $40,000.\n5. **Extra facts.** The 1,600 accounts stay out, because PPS samples dollars, not customers. The 10% risk of incorrect rejection is not in the formula.\n\nThe most common slip is to turn that 10% into 90% confidence and use 2.31, which gives $51,948. Another is to multiply by the factor instead of dividing, which gives $360,000 and a sample of only about 14 items.",
       "followups": [
         "What if Bear expected $10,000 of misstatement?",
         "How is the random start chosen?",
         "Would a higher tolerable misstatement widen the interval?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01579.mcq-explain-choices": 1,
     "MCQ-AUD-01579.mcq-concept": 3,
-    "MCQ-AUD-01579.mcq-steps": 1
+    "MCQ-AUD-01579.mcq-steps": 2
   }
 }

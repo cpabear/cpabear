@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01235.mcq-steps.v1",
+      "id": "MCQ-FAR-01235.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find shares outstanding at the start.** 300,000 issued - 20,000 treasury = 280,000.\n2. **Compute the stock dividend on outstanding shares.** 280,000 × 5% = 14,000 shares.\n3. **Add the dividend to both counts.** Issued: 300,000 + 14,000 = 314,000. Outstanding: 280,000 + 14,000 = 294,000.\n4. **Apply the retirement to issued shares only.** Issued: 314,000 - 10,000 = 304,000. Outstanding stays at 294,000.\n5. **Check with the treasury count.** 304,000 issued - 10,000 treasury = 294,000 outstanding.\n\nBear reports 304,000 shares issued and 294,000 outstanding. On the exam, keep a running table of issued, treasury, and outstanding shares and post each event to the columns it touches.",
+      "text": "1. **Shares outstanding before the dividend.** Treasury shares receive no dividends, so the 5% applies only to shares in stockholders' hands: 300,000 issued - 20,000 in treasury = 280,000.\n2. **New shares.** 280,000 × 5% = 14,000.\n3. **Counts after the dividend.** The new shares are both issued and outstanding, so they go into each count: 300,000 + 14,000 = 314,000 issued, and 280,000 + 14,000 = 294,000 outstanding.\n4. **Retirement.** Retired shares are no longer issued: 314,000 - 10,000 = 304,000. They left the outstanding count when Bear bought them back, so it stays at 294,000.\n5. **Check.** Treasury still holds 10,000 shares, and 304,000 - 10,000 = 294,000. Bear reports **304,000; 294,000**.\n6. **Extra facts.** The 500,000 authorized shares are only a ceiling, and the $40 price measures the dividend in dollars, not in shares.\n\nThe most common slip is to take the retired shares out of both counts, which gives 284,000 outstanding. Another is to figure the dividend on all 300,000 issued shares, which gives 305,000; 295,000.",
       "followups": [
         "What if Bear had reissued the treasury shares instead?",
         "How would a 10% stock dividend change the answer?",
         "Which count sets the balance in the Common Stock account?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01235.mcq-explain-choices": 3,
     "MCQ-FAR-01235.mcq-concept": 1,
-    "MCQ-FAR-01235.mcq-steps": 1
+    "MCQ-FAR-01235.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-FAR-01243.mcq-steps.v1",
+      "id": "MCQ-FAR-01243.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Remeasure the land on the declaration date.** Loss: $250,000 carrying amount - $190,000 fair value = $60,000, reported in Year 2 income.\n2. **Record the dividend at fair value.** Debit retained earnings and credit property dividends payable for $190,000.\n3. **Add the two effects on retained earnings.** The loss reaches retained earnings through net income: $60,000 + $190,000 = $250,000.\n4. **Check.** The total equals the land's carrying amount before remeasurement, $250,000.\n\nRetained earnings falls by $250,000 in Year 2. On the exam, remeasure first, then record the dividend at fair value, and ignore older appraisals.",
+      "text": "1. **Remeasurement loss.** Before recording the dividend, Polar brings the land to its fair value on the declaration date and takes the change to income: $250,000 - $190,000 = $60,000 loss.\n2. **Loss and retained earnings.** Net income closes to retained earnings, so the loss lowers it by $60,000.\n3. **Dividend.** Declaring the dividend commits Polar to hand over land now worth $190,000, so retained earnings falls by $190,000 on December 1. The January distribution only settles the liability.\n4. **Total.** $60,000 + $190,000 = **$250,000**.\n5. **Check.** The total equals the land's carrying amount before remeasurement, which is what leaves Polar's books in the end.\n6. **Old appraisal.** The $230,000 stays out, because fair value is measured on the declaration date.\n\nOne common slip is to hold the dividend until the land is distributed, which leaves only the $60,000 loss. Another is to record the loss and then the dividend at $250,000, which gives $310,000 and counts the decline twice.",
       "followups": [
         "What if the land's fair value had been $280,000?",
         "How is the property dividends payable reported at year-end?",
         "What entry records the distribution in Year 3?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-FAR-01243.mcq-explain-choices": 3,
     "MCQ-FAR-01243.mcq-concept": 1,
-    "MCQ-FAR-01243.mcq-steps": 1
+    "MCQ-FAR-01243.mcq-steps": 2
   }
 }

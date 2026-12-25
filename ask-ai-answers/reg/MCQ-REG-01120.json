@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01120.mcq-steps.v1",
+      "id": "MCQ-REG-01120.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the full-year limit.** Self-only $4,400 plus the $1,000 catch-up, since Walt is over 55: $5,400.\n2. **Count eligible months.** Eligible on the first day of January, February, March, April, May, and June. Medicare began July 1, so July through December do not count: 6 months.\n3. **Check the last-month rule.** Not eligible on December 1, so no full-year limit.\n4. **Prorate.** 6/12 × $5,400 = $2,700.\n5. **Subtract employer contributions.** $2,700 - $0 = $2,700.\n\nThe answer is $2,700. On the exam, count months by eligibility on the first day of each month, and prorate the catch-up too.",
+      "text": "1. **Full-year limit.** Walt has self-only coverage and is over 55, so he adds the catch-up: $4,400 + $1,000 = $5,400.\n2. **Eligible months.** Eligibility is tested on the first day of each month, and Medicare enrollment ends it, even though he kept his HDHP. His Medicare coverage began on July 1, so only January through June count: 6 months.\n3. **Last-month rule.** Someone eligible on December 1 may use the full-year limit. Walt was not eligible then, so he has to prorate.\n4. **Prorated limit.** 6/12 × $5,400 = **$2,700**. His employer contributed nothing, so all of it is his to contribute and deduct.\n5. **Account balance.** The $18,000 stays out, because the limit is on the year's contributions.\n\nThe most common slip is to prorate the $4,400 but add the whole catch-up, which gives $3,200. The catch-up is earned month by month too. Counting July as an eligible month gives $3,150.",
       "followups": [
         "What if Walt enrolled in Medicare in October instead?",
         "How would a $1,000 employer contribution change the answer?",
         "Does family coverage use the same proration?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01120.mcq-explain-choices": 1,
     "MCQ-REG-01120.mcq-concept": 1,
-    "MCQ-REG-01120.mcq-steps": 1
+    "MCQ-REG-01120.mcq-steps": 2
   }
 }

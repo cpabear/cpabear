@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01027.mcq-steps.v1",
+      "id": "MCQ-REG-01027.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List each unit and its basis.** January 2025: $40,000 + $400 = $40,400. March 2026 staking reward: $52,000, the value included in income. May 2026: $60,000.\n2. **Decide which unit was sold.** Priya specifically identified the staking reward, so FIFO does not apply.\n3. **Compute the gain.** $55,000 - $52,000 = $3,000.\n4. **Classify it.** She held the unit from March to November 2026, less than a year, so the gain is short-term.\n\nPriya's gain is $3,000. On the exam, check for specific identification first; use FIFO within the account only when the facts say the taxpayer did not identify the unit.",
+      "text": "1. **Unit sold.** A taxpayer may choose which units to sell by specific identification. Priya identified the staking reward, so its basis is the only one that matters.\n2. **Basis of the reward.** She paid nothing for it, but she included its $52,000 value in income. She has been taxed on that amount, so it becomes her basis, and she is not taxed on it again.\n3. **Gain.** $55,000 - $52,000 = **$3,000**. It is short-term, because she held the unit only from March to November 2026.\n4. **Other units.** The January 2025 unit keeps its basis of $40,000 + $400 = $40,400, and the May 2026 unit keeps its $60,000. Both wait for a later sale.\n\nThe most common slip is to treat the oldest unit as the one sold, which gives $14,600. That order (FIFO) applies only when the taxpayer does not identify the unit. Averaging the three units gives $4,200, and giving the reward no basis gives $55,000.",
       "followups": [
-        "What would the gain be under FIFO here?",
-        "Does the $400 fee matter for this sale?",
+        "What if Priya had identified the May 2026 unit instead?",
+        "How are units held in two different wallets treated?",
         "When does the reward's holding period start?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01027.mcq-explain-choices": 3,
     "MCQ-REG-01027.mcq-concept": 3,
-    "MCQ-REG-01027.mcq-steps": 1
+    "MCQ-REG-01027.mcq-steps": 2
   }
 }

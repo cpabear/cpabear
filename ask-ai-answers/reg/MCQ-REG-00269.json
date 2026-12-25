@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00269.mcq-steps.v1",
+      "id": "MCQ-REG-00269.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compare the value at the gift date with the donor's basis.** $160,000 is more than $60,000, so Taylor takes the father's basis, and the dual basis rule does not apply.\n2. **Find the appreciation.** $160,000 - $60,000 = $100,000.\n3. **Compute the gift tax added to basis.** $56,400 × $100,000 ÷ $141,000 = $40,000.\n4. **Compute Taylor's basis.** $60,000 + $40,000 = $100,000.\n5. **Compute the gain.** $150,000 - $100,000 = $50,000.\n\nOn the exam, the denominator is the taxable gift, after the annual exclusion, not the fair market value. Dividing by the $160,000 value instead would add only $35,250.",
+      "text": "1. **Which basis.** At the date of the gift, the land was worth more than her father's basis, $160,000 against $60,000. Taylor takes his $60,000, and the dual basis rule does not apply.\n2. **Appreciation.** $160,000 - $60,000 = $100,000 built up while he held the land.\n3. **Gift tax added to basis.** Only the tax on that appreciation is added. The tax was figured on the $141,000 taxable gift, so take the appreciation's share of it: $56,400 × $100,000 ÷ $141,000 = $40,000.\n4. **Taylor's basis.** $60,000 + $40,000 = $100,000.\n5. **Gain.** $150,000 - $100,000 = **$50,000**.\n\nThe most common slip is to add all $56,400 of gift tax, which gives $33,600. Leaving the tax out of basis gives $90,000. Using the $160,000 value as basis gives a $10,000 loss, but a new basis at fair market value is the rule for inherited property, not for gifts.",
       "followups": [
         "What if Taylor had sold the land for $90,000?",
         "What if the father's basis had been $160,000?",
         "How would $28,200 of gift tax change Taylor's basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00269.mcq-explain-choices": 3,
     "MCQ-REG-00269.mcq-concept": 3,
-    "MCQ-REG-00269.mcq-steps": 1
+    "MCQ-REG-00269.mcq-steps": 2
   }
 }

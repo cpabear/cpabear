@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01134.mcq-steps.v1",
+      "id": "MCQ-REG-01134.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **List investment income that counts automatically.** Taxable interest $2,000 + nonqualified dividends $1,000 = $3,000.\n2. **Leave out tax-exempt income.** The $800 of municipal bond interest is not investment income.\n3. **Set aside the election items.** Qualified dividends ($6,000) and net long-term capital gain ($10,000) count only if elected.\n4. **Find the shortfall.** Interest $9,000 - automatic income $3,000 = $6,000.\n5. **Elect the shortfall.** Electing $6,000 raises net investment income to $9,000, so all of the interest is deductible.\n\nThe smallest election is $6,000. On the exam, count what qualifies on its own first, then elect only the gap.",
+      "text": "1. **Limit.** Investment interest is deductible only up to net investment income. To deduct all $9,000, Nell needs $9,000 of that income.\n2. **Income that counts on its own.** Taxable interest and nonqualified dividends are taxed at ordinary rates, so they count without an election: $2,000 + $1,000 = $3,000.\n3. **Municipal bond interest.** The $800 is tax-exempt, so it is not investment income for this limit and stays out.\n4. **Shortfall.** $9,000 - $3,000 = $6,000.\n5. **Election.** Qualified dividends and net long-term capital gain get lower rates, so they count only if Nell gives those rates up. She may elect just what she needs, **$6,000**, and keep the lower rates on the other $10,000.\n\nThe most common slip is to elect the full $9,000 and overlook the $3,000 that already counts. Leaving out the nonqualified dividends gives $7,000. Electing all $16,000 would work, but it gives up lower rates for nothing.",
       "followups": [
         "What if Nell's interest were only $2,500?",
         "How much would carry forward with no election?",
         "What if she also had $1,000 of short-term capital gain?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01134.mcq-explain-choices": 3,
     "MCQ-REG-01134.mcq-concept": 3,
-    "MCQ-REG-01134.mcq-steps": 1
+    "MCQ-REG-01134.mcq-steps": 2
   }
 }

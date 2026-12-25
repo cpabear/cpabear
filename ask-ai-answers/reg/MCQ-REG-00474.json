@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00474.mcq-steps.v1",
+      "id": "MCQ-REG-00474.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Count the cash gift.** $4,000 to her church.\n2. **Net the benefit out of the gala tickets.** $600 paid - $200 of dinner and entertainment = $400.\n3. **Leave out the volunteer hours.** 40 hours at $100 would be $4,000, but the value of services is never deductible.\n4. **Total the contributions.** $4,000 + $400 = $4,400, well under the AGI limits.\n5. **Compute the floor.** $100,000 × 0.5% = $500.\n6. **Subtract.** $4,400 - $500 = $3,900.\n\nThe answer is $3,900. On the exam, a volunteer's hourly rate is there to tempt; the value of time never enters the computation.",
+      "text": "1. **Cash gift.** The $4,000 to her church counts in full.\n2. **Gala tickets.** A contribution is what the donor gives up. Lucia got $200 of dinner and entertainment for her money, so only the rest is a gift: $600 - $200 = $400.\n3. **Volunteer hours.** Forty hours at $100 would be $4,000, but the value of donated services is never deductible. Her billing rate stays out.\n4. **Total contributions.** $4,000 + $400 = $4,400, far below the limit for cash gifts, 60% of AGI.\n5. **Floor.** Starting in 2026, only contributions above 0.5% of AGI are deductible: $100,000 × 0.5% = $500.\n6. **Deduction.** $4,400 - $500 = **$3,900**.\n\nThe most common slip is to forget the floor, which gives $4,400. Deducting the full price of the tickets gives $4,100. Adding the value of her time gives $7,900.",
       "followups": [
         "What if Lucia's AGI were $300,000?",
         "What if the gala tickets had cost $1,000?",
         "What if Lucia took the standard deduction instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00474.mcq-explain-choices": 1,
     "MCQ-REG-00474.mcq-concept": 3,
-    "MCQ-REG-00474.mcq-steps": 1
+    "MCQ-REG-00474.mcq-steps": 2
   }
 }

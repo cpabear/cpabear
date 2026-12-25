@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-AUD-01820.mcq-steps.v1",
+      "id": "MCQ-AUD-01820.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the framework.** Contractual basis: GAAP, except that net earnings exclude unrealized gains and losses on equity securities.\n2. **Start from GAAP net income.** $1,200,000.\n3. **Remove the unrealized gain.** It increased GAAP net income, so subtract it: $1,200,000 - $150,000 = $1,050,000.\n4. **Remove the unrealized loss.** It decreased GAAP net income, so add it back: $1,050,000 + $40,000 = $1,090,000.\n5. **Check the leftover facts.** The $1,000,000 covenant is a threshold, not an adjustment.\n\nNet earnings are $1,090,000. On the exam, when you take an item out of income, reverse its sign: subtract gains and add back losses.",
+      "text": "1. **Framework.** The loan agreement sets the rules here. It follows GAAP with one exception, so start from GAAP net income of $1,200,000 and adjust only for the exception: unrealized gains and losses on equity securities.\n2. **Unrealized gain.** It raised GAAP net income, so taking it out lowers net earnings: $1,200,000 - $150,000 = $1,050,000.\n3. **Unrealized loss.** The provisions exclude losses as well as gains. This one lowered GAAP net income, so add it back: $1,050,000 + $40,000 = **$1,090,000**.\n4. **Check.** GAAP net income holds a net unrealized gain of $150,000 - $40,000 = $110,000, and $1,200,000 - $110,000 = $1,090,000.\n5. **Covenant.** The $1,000,000 stays out. The bank tests the result against it, but it does not change how net earnings are measured.\n\nThe most common slip is to adjust for only one of the two items. Adding back the loss and leaving the gain in gives $1,240,000. Adding the gain instead of subtracting it gives $1,390,000.",
       "followups": [
-        "Does Polar meet its $1,000,000 net earnings covenant?",
+        "What must the notes say about the contractual basis?",
         "What if the provisions also excluded realized gains?",
         "Who may use the auditor's report on these statements?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-AUD-01820.mcq-explain-choices": 3,
     "MCQ-AUD-01820.mcq-concept": 1,
-    "MCQ-AUD-01820.mcq-steps": 1
+    "MCQ-AUD-01820.mcq-steps": 2
   }
 }

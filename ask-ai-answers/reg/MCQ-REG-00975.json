@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00975.mcq-steps.v1",
+      "id": "MCQ-REG-00975.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the debt due.** Polar Bank accelerated the loan, so the whole balance is due: $40,000, not the $6,000 of missed payments.\n2. **Add the secured party's expenses.** Repossession $2,500 + advertising $1,000 = $3,500.\n3. **Total the redemption price.** $40,000 + $3,500 = $43,500.\n4. **Set aside the collateral's value.** The $55,000 value tells you redeeming is worthwhile for Grizzly, but it does not change what Grizzly must pay.\n\nThe answer is $43,500. On the exam, check first whether the debt was accelerated, then add every expense the secured party has incurred.",
+      "text": "1. **Debt that is due.** When a lender accelerates a loan, the whole balance is due at once. Grizzly can no longer catch up by paying the $6,000 it missed, so start with $40,000.\n2. **The bank's expenses.** Grizzly's default made Polar Bank spend money to take the equipment and prepare to sell it. A debtor who redeems has to cover those costs too: $2,500 + $1,000 = $3,500.\n3. **Redemption price.** $40,000 + $3,500 = **$43,500**.\n4. **Value of the equipment.** The $55,000 stays out, because the price depends on what is owed, not on what the collateral is worth. It does explain why Grizzly wants to redeem: it pays $43,500 to keep equipment worth $11,500 more.\n\nThe most common slip is to pay only the missed payments plus the expenses, $6,000 + $3,500 = $9,500, which ignores the acceleration. Another is to pay the debt and leave out the bank's expenses, which gives $40,000.",
       "followups": [
         "How much surplus would a $55,000 sale produce?",
-        "Can Grizzly still redeem after the auction ends?",
+        "What if the bank had not accelerated the loan?",
         "What if another creditor held a junior security interest?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00975.mcq-explain-choices": 1,
     "MCQ-REG-00975.mcq-concept": 1,
-    "MCQ-REG-00975.mcq-steps": 1
+    "MCQ-REG-00975.mcq-steps": 2
   }
 }

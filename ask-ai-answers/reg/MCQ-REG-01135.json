@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01135.mcq-steps.v1",
+      "id": "MCQ-REG-01135.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the losses qualify.** Both occurred in federally declared disaster areas.\n2. **Car: lesser of decline or basis.** Decline $14,000 - $4,000 = $10,000; basis $18,000. Use $10,000.\n3. **Car: subtract insurance and $100.** $10,000 - $3,000 - $100 = $6,900.\n4. **Painting: lesser of decline or basis.** Decline $7,000; basis $4,000. Use $4,000.\n5. **Painting: subtract $100.** No insurance: $4,000 - $100 = $3,900.\n6. **Total and apply 10% of AGI.** $6,900 + $3,900 = $10,800, and $10,800 - (10% × $70,000) = $10,800 - $7,000 = $3,800.\n\nJules deducts $3,800. On the exam, apply the $100 floor once per event and the 10% floor once per year.",
+      "text": "1. **Do the losses qualify?** Yes. Both come from federally declared disasters.\n2. **Car, before reductions.** The loss is the lesser of the drop in value or the adjusted basis. The value fell by $14,000 - $4,000 = $10,000, which is less than the $18,000 basis.\n3. **Car, after insurance and $100.** $10,000 - $3,000 - $100 = $6,900.\n4. **Painting, before reductions.** The value fell by $7,000, but the basis is only $4,000. The other $3,000 is gain Jules never paid tax on, so it is not a loss: use $4,000.\n5. **Painting, after $100.** The wildfire is a separate event, so it has its own $100 floor: $4,000 - $100 = $3,900.\n6. **Total for the year.** $6,900 + $3,900 = $10,800.\n7. **AGI floor.** This one applies once, to the total: $10,800 - (10% × $70,000) = $10,800 - $7,000 = **$3,800**.\n\nThe most common slip is to measure the painting by its $7,000 drop in value, which gives $6,800. Subtracting $100 only once gives $3,900, and skipping the AGI floor gives $10,800.",
       "followups": [
         "What if both items were damaged in the same flood?",
         "How would $2,000 of insurance on the painting change this?",
         "What AGI would make the deduction zero?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01135.mcq-explain-choices": 3,
     "MCQ-REG-01135.mcq-concept": 3,
-    "MCQ-REG-01135.mcq-steps": 1
+    "MCQ-REG-01135.mcq-steps": 2
   }
 }

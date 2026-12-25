@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00485.mcq-steps.v1",
+      "id": "MCQ-REG-00485.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify QBI.** Only the $50,000 from the landscaping partnership. Wages and bank interest are not QBI.\n2. **Compute the QBI part.** 20% × $50,000 = $10,000.\n3. **Compute the REIT part.** 20% × $10,000 = $2,000.\n4. **Add the parts.** $10,000 + $2,000 = $12,000.\n5. **Compute the ceiling.** Quinn has no net capital gain, so it is 20% × $80,000 = $16,000.\n6. **Take the lesser.** $12,000.\n\nThe answer is $12,000. On the exam, list every item of income and sort it into QBI, qualified REIT dividends, or neither before applying any percentage.",
+      "text": "1. **QBI.** Only the $50,000 from the landscaping partnership is business income. Quinn earns the wages as an employee, and the bank interest is investment income, so neither is QBI.\n2. **QBI part.** 20% × $50,000 = $10,000. His taxable income is below the threshold, so the SSTB and wage limits do not apply.\n3. **REIT part.** The law also gives investors a deduction of 20% of qualified REIT dividends, figured separately: 20% × $10,000 = $2,000.\n4. **Both parts.** $10,000 + $2,000 = $12,000.\n5. **Ceiling.** Together, the parts may not exceed 20% of taxable income less net capital gain, and he has no gain: 20% × $80,000 = $16,000. The $12,000 is below that, so his deduction is **$12,000**.\n\nThe most common slip is to leave out the REIT part, which gives $10,000. Another is to give the bank interest the same treatment, which gives $13,000. The $16,000 is only a ceiling, not the deduction.",
       "followups": [
         "Do REIT capital gain dividends get the 20% too?",
         "What if Quinn also had $5,000 of net capital gain?",
         "What if his REIT dividends were $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00485.mcq-explain-choices": 1,
     "MCQ-REG-00485.mcq-concept": 1,
-    "MCQ-REG-00485.mcq-steps": 1
+    "MCQ-REG-00485.mcq-steps": 2
   }
 }
