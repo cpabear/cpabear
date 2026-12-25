@@ -72,12 +72,12 @@ What is written, checked by somebody other than its writer, and looked at on its
 
 | No. | Video | Written | Checked | Sheets |
 |---|---|---|---|---|
-| 6.1 | Who may file a consolidated return |  |  |  |
-| 6.2 | Sales inside the group: the matching rule |  |  |  |
-| 6.3 | Simulation: consolidated taxable income |  |  |  |
-| 6.4 | Where income comes from, and a foreign company at work here |  |  |  |
-| 6.5 | Branch or subsidiary abroad |  |  |  |
-| 6.6 | The foreign tax credit limit |  |  |  |
+| 6.1 | Who may file a consolidated return | Yes | Yes | Yes |
+| 6.2 | Sales inside the group: the matching rule | Yes | Yes | Yes |
+| 6.3 | Simulation: consolidated taxable income | Yes | Yes | Yes |
+| 6.4 | Where income comes from, and a foreign company at work here | Yes | Yes | Yes |
+| 6.5 | Branch or subsidiary abroad | Yes | Yes | Yes |
+| 6.6 | The foreign tax credit limit | Yes | Yes | Yes |
 
 ## 7. Owners of S corporations and partnerships
 
@@ -158,3 +158,6 @@ Points in the chapters that look wrong, shorter questions that test the same poi
 - **3.2** calls Carmen's garden center passive on her 460 hours, and does not rule out the last test, facts and circumstances, aloud. The chapter does not say how a paid manager affects that test.
 - **3.4** has no picture placeholder, since the draft schedule opens it. **3.5** says "he should add basis before he sells", which follows from the rule but is not in the chapter.
 - **Kit:** a `stack` part cannot have a cue on its label, a narrow first part has no room for one, and a mark runs through the labels under the bar. Those bars are drawn as `svg` in 3.1, 3.4, and unit 5.
+- **6.6, chapter:** MCQ-TCP-00250 (`docs/tcp/entity-tax-compliance/c-corporations.md:913`) calls the income of a branch in Country Y "general category". Under Section 904(d), foreign branch income has a category of its own. The answer does not change. Line 849 lists the categories with "such as" and leaves that one out. The video avoids the point: its job in Japan has no office there.
+- **6.5 and 6.6** leave out Japan's real tax, or use made-up amounts for Japan and Peru, and say so. 6.5 takes the Moores' $508,000 share of profits from the Supreme Court's opinion.
+- **Kit:** a `<road>` cannot wait out of sight (`data-at="cue!"` does nothing on it).
