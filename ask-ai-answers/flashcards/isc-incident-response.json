@@ -1299,22 +1299,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-incident-response.chain-of-custody.card-matters.v1",
+          "id": "isc-incident-response.chain-of-custody.card-matters.v2",
           "preset": "card-matters",
           "text": "A company can know exactly who robbed it and still lose the case. If the evidence is kept out or doubted, the thief keeps what was taken, and the company may not recover its losses or satisfy its insurer.\n\nThe record has to begin with the first person who touches the item, who may be a junior technician working at night with no idea that a court case lies ahead. Nobody can honestly fill in that first page six months later. So the plan should have the form ready, and everyone who responds should know to use it.",
           "followups": [
-            "What details should the form ask for?",
+            "How does hashing a disk image support this record?",
             "How would an auditor check evidence handling?",
             "What other steps preserve evidence?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-incident-response.chain-of-custody.card-plain": 1,
         "isc-incident-response.chain-of-custody.card-example": 1,
-        "isc-incident-response.chain-of-custody.card-matters": 1
+        "isc-incident-response.chain-of-custody.card-matters": 2
       }
     },
     {
@@ -1487,22 +1487,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-incident-response.no-incidents-in-period.card-matters.v1",
+          "id": "isc-incident-response.no-incidents-in-period.card-matters.v2",
           "preset": "card-matters",
-          "text": "Write \"no exceptions noted,\" and customers believe that the notification control was tried and worked. They may count on a 24-hour warning that has never once been tested. Write it up as a deviation, and a company that had a quiet year looks as if it had failed, and may lose business over it.\n\nThe plain statement lets each reader decide. A customer who cares a great deal about fast notice can ask for the results of the last exercise, or look for an earlier report from a year in which the control did run.",
+          "text": "Say the control is a 24-hour warning to customers. Write \"no exceptions noted,\" and they count on a warning that has never once been tested. Write it up as a deviation, and a company that had a quiet year looks as if it had failed, and may lose business over it.\n\nThe plain statement lets each reader decide. A customer who cares a great deal about fast notice can ask for the results of the last exercise, or look for an earlier report from a year in which the control did run.",
           "followups": [
             "Where in the report does this statement appear?",
             "Which incident controls operate every day?",
             "What if management forgot to mention an incident?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-incident-response.no-incidents-in-period.card-plain": 1,
         "isc-incident-response.no-incidents-in-period.card-example": 1,
-        "isc-incident-response.no-incidents-in-period.card-matters": 1
+        "isc-incident-response.no-incidents-in-period.card-matters": 2
       }
     },
     {

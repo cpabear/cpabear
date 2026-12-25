@@ -688,22 +688,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.retest-after-fix.card-matters.v1",
+          "id": "isc-security-testing.retest-after-fix.card-matters.v2",
           "preset": "card-matters",
           "text": "Retesting the old exceptions nearly always gives good news. They were on a list, someone cleaned them up, and they pass. The report says \"remediated\", the board relaxes, and the next former employee keeps a working login.\n\nIt misleads honest people most of all, because a test really was done and the evidence is really in the file. It is only evidence about the wrong thing. If the same finding then returns next year, it comes back as a repeat, with the awkward question of how it could have been closed. The customers who read the report in between believed in a fix that nobody had tested.",
           "followups": [
-            "When can a quarterly control be retested?",
+            "How many later departures are enough for a retest?",
             "Who normally performs the retest?",
             "What is reported when a retest fails?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-security-testing.retest-after-fix.card-plain": 1,
         "isc-security-testing.retest-after-fix.card-example": 2,
-        "isc-security-testing.retest-after-fix.card-matters": 1
+        "isc-security-testing.retest-after-fix.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.practice-differs-from-policy.card-matters.v1",
+          "id": "isc-security-testing.practice-differs-from-policy.card-matters.v2",
           "preset": "card-matters",
-          "text": "Guess wrong, and the recommendation does harm. Force people back to an outdated procedure, and a company may give up a better control for a worse one. Discipline staff who were never trained, and they learn to hide what they do from the next auditor.\n\nMeanwhile the real problem goes on. The warehouse still doesn't know the rule, or the policy still describes a system that no longer exists, and the customer who was sent a copy believes in every line of it. One question, \"why do you do it this way?\", costs a minute and usually settles it.",
+          "text": "Guess wrong, and the recommendation does harm. Force people back to an outdated procedure, and a company may give up a better control for a worse one. Discipline staff who were never trained, and they learn to hide what they do from the next auditor.\n\nMeanwhile the real problem goes on. The staff still don't know the rule, or the policy still describes a system that no longer exists, and the customer who was sent a copy believes in every line of it. One question, \"why do you do it this way?\", costs a minute and usually settles it.",
           "followups": [
             "How do walkthroughs reveal these differences?",
             "What if staff give conflicting explanations?",
             "How often should security policies be reviewed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-security-testing.practice-differs-from-policy.card-plain": 1,
         "isc-security-testing.practice-differs-from-policy.card-example": 2,
-        "isc-security-testing.practice-differs-from-policy.card-matters": 1
+        "isc-security-testing.practice-differs-from-policy.card-matters": 2
       }
     },
     {
@@ -1440,22 +1440,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-security-testing.termination-notice-by-email.card-matters.v1",
+          "id": "isc-security-testing.termination-notice-by-email.card-matters.v2",
           "preset": "card-matters",
           "text": "The account that slips through belongs to someone who has just left, perhaps unwillingly, and who still knows the password. They can read the customer list, or delete things, and nobody will be alarmed by a familiar name in the log.\n\nLabeling it an operating problem would lead to a stern reminder: \"HR and IT must be more careful.\" They already are. Next month another email is overlooked, for the same reason. The label also warns the auditor off a tempting shortcut. Ten timely removals show that ten emails were read, not that the process will catch the eleventh.",
           "followups": [
             "What fix would address the cause?",
             "How would you write this as a finding?",
-            "How many former employees might still have access?"
+            "How would you find former employees who still have access?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-security-testing.termination-notice-by-email.card-plain": 1,
         "isc-security-testing.termination-notice-by-email.card-example": 2,
-        "isc-security-testing.termination-notice-by-email.card-matters": 1
+        "isc-security-testing.termination-notice-by-email.card-matters": 2
       }
     }
   ]

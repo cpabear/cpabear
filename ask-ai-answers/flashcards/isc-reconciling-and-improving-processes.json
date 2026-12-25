@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.walkthrough.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.walkthrough.card-matters.v2",
           "preset": "card-matters",
           "text": "The written process and the real one drift apart without anyone deciding it. Somebody finds a shortcut, a system is replaced, and the manual stays as it was. Until someone follows a real transaction, management believes in the version on paper.\n\nDecisions rest on that belief. An auditor plans to rely on a match that clerks gave up last spring. A buyer of the company is assured that two people approve each payment. The owner finds out otherwise when a vendor nobody has heard of has been paid for a year.",
           "followups": [
-            "Why do documented processes drift?",
+            "What if a step leaves no evidence to inspect?",
             "Who usually performs walkthroughs?",
             "What happens after the differences are listed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.walkthrough.card-plain": 1,
         "isc-reconciling-and-improving-processes.walkthrough.card-example": 1,
-        "isc-reconciling-and-improving-processes.walkthrough.card-matters": 1
+        "isc-reconciling-and-improving-processes.walkthrough.card-matters": 2
       }
     },
     {
@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two failures leave you in different places. With a deviation, the control probably worked for the rest of the year, and the question is how many times it didn't. With a gap, it never protected anyone, so *every* transaction in the period is exposed.\n\nAn auditor who writes \"deviation\" for a gap tests a few more items, finds that staff did as they were told, and closes the matter, while the check goes on passing bad refunds. The company believes that it has a people problem and keeps paying for a design problem.",
+          "text": "The two failures leave you in different places. With a deviation, the control probably worked for the rest of the year, and the question is how many times it didn't. With a gap, it never protected anyone, so *every* transaction in the period is exposed.\n\nAn auditor who writes \"deviation\" for a gap tests a few more items, finds that staff did as they were told, and closes the matter, while the faulty control goes on passing errors. The company believes that it has a people problem and keeps paying for a design problem.",
           "followups": [
             "How do deviations affect an auditor's testing?",
             "Who fixes a gap, and who fixes a deviation?",
             "Could another control make up for the gap?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-plain": 1,
         "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-example": 2,
-        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters": 1
+        "isc-reconciling-and-improving-processes.control-gap-vs-deviation.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters.v2",
           "preset": "card-matters",
-          "text": "Name only the deviation, and the report says, \"Remind managers to approve in the system.\" The clerk's ability to release a large invoice alone stays in place, waiting for the day when someone decides to use it. No email would have to be sent at all.\n\nName only the gap, and the override is removed while the manager still can't approve from the road. Invoices then get stuck, vendors go unpaid, and somebody asks IT to put the override back. The two halves have to be fixed together for either to last.",
+          "text": "Name only the deviation, and the report says, \"Remind managers to approve in the system.\" The clerk's ability to release a large invoice alone stays in place, waiting for the day when someone decides to use it. No email would have to be sent at all.\n\nName only the gap, and the clerk loses that power while a traveling manager still can't approve in the system. Invoices get stuck, vendors go unpaid, and somebody asks IT to give the power back. The two halves have to be fixed together for either to last.",
           "followups": [
-            "What practical fix helps a traveling manager?",
+            "How could a traveling manager approve in the system?",
             "Can approvals by email be tested by an auditor?",
             "How should these be shown in the reconciliation table?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-plain": 1,
         "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-example": 1,
-        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters": 1
+        "isc-reconciling-and-improving-processes.gap-and-deviation-together.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.event-log-fields.card-matters.v2",
           "preset": "card-matters",
           "text": "Missing or sloppy fields don't stop the software. It draws a map anyway, and the map is wrong. If the system records only the *date*, an approval and a payment on the same day can't be put in order, so a payment that went out first may look proper.\n\nA shared login does similar harm: the log names one user for the work of five people, and a clerk who approved their own entry can't be picked out. Companies often discover this when they need the log to investigate a loss, which is too late to start recording properly.",
           "followups": [
             "How can I tell whether a log is complete?",
-            "Why are shared logins a problem here?",
+            "What does process mining miss?",
             "What is conformance checking?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.event-log-fields.card-plain": 1,
         "isc-reconciling-and-improving-processes.event-log-fields.card-example": 2,
-        "isc-reconciling-and-improving-processes.event-log-fields.card-matters": 1
+        "isc-reconciling-and-improving-processes.event-log-fields.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each figure can mislead on its own. A quick payback makes a small project look brilliant: something that repays itself in two months may still save far less over three years than one that takes six. Choose on payback alone, and the company passes up the larger saving.\n\nLeaving out the yearly fee does the opposite, because it makes a poor project look good. Management approves it, the clerk's job goes, and the invoice for the fee arrives every January. The saving that was promised to the board was never there in full.",
+          "text": "Each figure can mislead on its own. A quick payback makes a small project look brilliant: something that repays itself in two months may still save far less over three years than one that takes six. Choose on payback alone, and the company passes up the larger saving.\n\nLeave out the yearly fee, and the annual saving looks like $32,000 ($40,000 - $8,000), not $25,000. Management approves the bot, the clerk's job goes, and the invoice for the fee arrives every January. The promised saving was never there in full.",
           "followups": [
             "Are saved hours always saved cash?",
             "What should be weighed besides the money?",
             "How do I compare two options with similar paybacks?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-plain": 1,
         "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-steps": 1,
-        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters": 1
+        "isc-reconciling-and-improving-processes.saving-payback-net-benefit.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters.v1",
+          "id": "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters.v2",
           "preset": "card-matters",
-          "text": "A warning that nobody follows up teaches staff that it means nothing. After a month they click \"Continue\" before the message has finished appearing, and the real duplicate gets the same half-second as the false ones.\n\nManagement, meanwhile, believes that the system is catching duplicates. It is only mentioning them. The invoices are paid twice, the evidence sits in a log that no one has opened, and when the auditor asks how the warnings are reviewed, the honest answer is that they never were. The company paid for the control and got a pop-up.",
+          "text": "A duplicate-invoice warning that nobody follows up teaches staff that it means nothing. After a month they click \"Continue\" before the message has finished appearing, and the real duplicate gets the same half-second as the false ones.\n\nManagement, meanwhile, believes the system is catching duplicates. It is only mentioning them. Some invoices are paid twice, the evidence sits in a log that no one has opened, and when the auditor asks how the warnings are reviewed, the honest answer is that they never were. The company paid for the control and got a pop-up.",
           "followups": [
             "What if the volume of overrides is too large to review?",
             "How long should the log be kept?",
-            "Would a block have been better here?"
+            "Would a block be better for duplicate invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-plain": 1,
         "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-example": 1,
-        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters": 1
+        "isc-reconciling-and-improving-processes.reviewing-warning-overrides.card-matters": 2
       }
     },
     {

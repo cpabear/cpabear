@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.suitably-designed.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.suitably-designed.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company can work hard at a control that could never have done the job. Every Friday meeting is held, the minutes are perfect, and customers still learn about a breach a week late.\n\nIf the service auditor goes straight to checking that the meetings took place, the report shows no exceptions, and customers read that as protection. Asking about the design first catches the flaw at the root. It also tells management what to change: more diligence will not help, because the staff already do exactly what the control says.",
+          "text": "A company can work hard at a control that could never have done the job. Say it promises notice of a breach within 24 hours but decides on notices at a Friday meeting. Every meeting is held, and customers still hear days late.\n\nAn auditor who checks only that the meetings took place reports no exceptions, and customers read that as protection. Asking about the design first catches the flaw. It also tells management what to change: more diligence will not help, because the staff already do exactly what the control says.",
           "followups": [
             "How does a design flaw affect a Type 2 opinion?",
             "Can another control make up for a weak design?",
             "What question separates design from operation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.suitably-designed.card-plain": 1,
         "isc-evaluating-soc-2-controls.suitably-designed.card-example": 1,
-        "isc-evaluating-soc-2-controls.suitably-designed.card-matters": 1
+        "isc-evaluating-soc-2-controls.suitably-designed.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.shared-cause-deviations.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.shared-cause-deviations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Contractors often have the same access as employees and leave more often. If each one who kept access is written up as a separate slip, the company disables those three accounts, promises to be more careful, and goes on missing every contractor who leaves next year.\n\nCustomers are misled as well. \"3 deviations noted\" sounds like human error in a process that works. The truth is that a whole group of people was never covered, and any of them could still log in. Asking why, before choosing the label, is what brings that out.",
+          "text": "Contractors often have the same access as employees and leave more often. If three who kept access are each written up as a separate slip, the company disables those accounts, promises to be more careful, and goes on missing every contractor who leaves next year.\n\nCustomers are misled as well. \"3 deviations noted\" sounds like human error in a process that works. The truth is that a whole group of people was never covered, and any of them could still log in. Asking why, before choosing the label, is what brings that out.",
           "followups": [
             "What does investigating the cause involve?",
             "Does a design deficiency also change the operating opinion?",
             "What other groups do such processes often miss?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.shared-cause-deviations.card-plain": 1,
         "isc-evaluating-soc-2-controls.shared-cause-deviations.card-example": 1,
-        "isc-evaluating-soc-2-controls.shared-cause-deviations.card-matters": 1
+        "isc-evaluating-soc-2-controls.shared-cause-deviations.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.fraud-deviation.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.fraud-deviation.card-matters.v2",
           "preset": "card-matters",
-          "text": "The plan for testing was built on certain beliefs about risk: that records are made by people telling the truth, for instance. Fraud shows that at least one of those beliefs was false. An auditor who records \"1 deviation in 25\" and moves on is still working from the old beliefs.\n\nWhat slips past then is usually larger than what was caught. The operator who forged one checklist may have hidden a month without backups, and customers would find that out on the day they needed a restore, holding a report that mentioned a single exception.",
+          "text": "The plan for testing was built on certain beliefs about risk: that records are made by people telling the truth, for instance. Fraud shows that at least one of those beliefs was false. An auditor who records \"1 deviation in 25\" and moves on is still working from the old beliefs.\n\nWhat slips past then is usually larger than what was caught. An operator caught forging one backup checklist may have hidden a month without backups, and customers would find out on the day they needed a restore, holding a report that mentioned a single exception.",
           "followups": [
             "How does fraud change the evidence the auditor seeks?",
             "Are all deviations investigated for cause?",
             "What if senior management took part in the fraud?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.fraud-deviation.card-plain": 1,
         "isc-evaluating-soc-2-controls.fraud-deviation.card-example": 1,
-        "isc-evaluating-soc-2-controls.fraud-deviation.card-matters": 1
+        "isc-evaluating-soc-2-controls.fraud-deviation.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-matters.v2",
           "preset": "card-matters",
-          "text": "Choosing the wrong next step hides the size of the damage. If a broken link let 60 people keep access, and the auditor treats the one it found as bad luck, 15 more random items may well miss all the others. The report shows one exception, and customers never learn that 60 outsiders could still sign in.\n\nThe reverse mistake costs money for nothing: hunting through a year of records for a pattern behind a single mistaken click. Knowing the cause first tells the auditor where looking is worthwhile.",
+          "text": "Choosing the wrong next step hides the size of the damage. Say a broken link with HR let 60 departed employees keep their access. If the auditor treats the one it found as bad luck, a few more random items may miss the others. The report shows one exception, and customers never learn that all 60 could still sign in.\n\nThe reverse mistake costs money for nothing: hunting through a year of records for a pattern behind a single mistaken click. Knowing the cause first tells the auditor where looking is worthwhile.",
           "followups": [
             "How does the auditor corroborate the stated cause?",
             "When does a shared cause become a design deficiency?",
             "What is the tolerable rate of deviation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-plain": 1,
         "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-example": 1,
-        "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-matters": 1
+        "isc-evaluating-soc-2-controls.isolated-vs-systematic.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.clustered-deviations.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.clustered-deviations.card-matters.v2",
           "preset": "card-matters",
-          "text": "Looked at only as a rate, 3 in 25 says \"this control is weak everywhere,\" which may be false. Looked at as a pattern, it says \"this control collapsed in one place for one month,\" which is more accurate and more alarming for the customers served there.\n\nMissing the pattern hurts in both directions. Customers of the sound locations are frightened for no reason, and the customers of the bad one are not told that nearly every reset that month went unchecked. Management, without the pattern, sends a general reminder and never finds the broken screen.",
+          "text": "Say help desks check each caller's identity before a password reset, and one location's screen for it broke in June. As a rate, 3 failures in 25 say \"weak everywhere,\" which is false. As a pattern, they say \"collapsed in one place for one month,\" which is more alarming for customers there.\n\nMissing the pattern hurts in both directions. Customers of the sound locations are frightened for no reason, and those of the bad one are not told that nearly every June reset went unchecked. Management sends a general reminder and never finds the broken screen.",
           "followups": [
             "When would more random sampling help?",
             "What other patterns should an auditor look for?",
             "How does the cause affect the conclusion on the criterion?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.clustered-deviations.card-plain": 1,
         "isc-evaluating-soc-2-controls.clustered-deviations.card-example": 1,
-        "isc-evaluating-soc-2-controls.clustered-deviations.card-matters": 1
+        "isc-evaluating-soc-2-controls.clustered-deviations.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.missed-quarterly-control.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.missed-quarterly-control.card-matters.v2",
           "preset": "card-matters",
-          "text": "Quarterly and annual controls tend to be the broad safety nets: access reviews, recovery tests, vendor reviews. When one is skipped, whatever it would have caught stays in place for three more months. A dismissed contractor's account that a June review would have removed is still open in September.\n\nSomeone used to daily controls may think \"one miss, probably fine, take a few more.\" There are no more to take. Treating the miss lightly would leave customers believing that a check happened all year when for a full quarter nobody looked.",
+          "text": "Quarterly and annual controls tend to be the broad safety nets: access reviews, recovery tests, vendor reviews. When one is skipped, whatever it would have caught stays in place for three more months. A dismissed contractor's account that a June review would have removed is still open in September.\n\nSomeone used to daily controls may think \"one miss, probably fine, take a few more.\" But the year has only four. Treating the miss lightly would leave customers believing that a check happened all year when for a full quarter nobody looked.",
           "followups": [
             "Why does a monthly control follow the same rule?",
             "Can a compensating control rescue the criterion?",
             "Is a late quarterly review a deviation too?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.missed-quarterly-control.card-plain": 1,
         "isc-evaluating-soc-2-controls.missed-quarterly-control.card-example": 1,
-        "isc-evaluating-soc-2-controls.missed-quarterly-control.card-matters": 1
+        "isc-evaluating-soc-2-controls.missed-quarterly-control.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-matters.v1",
+          "id": "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-matters.v2",
           "preset": "card-matters",
-          "text": "A single passing test feels convincing, especially when the control is a computer rule that \"can't make mistakes.\" If anyone could have edited the rule, the comfort is false. Clients would be told that oversized timesheets were blocked all year, when the block may have been lifted for the summer and false hours paid out.\n\nThe opposite reaction, writing off every automated control because change management failed, is wasteful and unfair. One look at the setting's change record may answer the question. The point is to get evidence about the other days, whichever way it comes out.",
+          "text": "A single passing test feels convincing, especially when the control is a computer rule that \"can't make mistakes.\" If anyone could have edited the rule, the comfort is false. A payroll service's clients would be told that timesheets over 60 hours were blocked all year, when the block may have been lifted for the summer.\n\nThe opposite reaction, writing off every automated control because change management failed, is wasteful and unfair. One look at the setting's change record may answer the question. The point is to get evidence about the other days, whichever way it comes out.",
           "followups": [
             "Which criteria cover changes and access?",
             "What if the change record shows a two-week change?",
             "When does a test of one speak for the period?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-plain": 1,
         "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-example": 1,
-        "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-matters": 1
+        "isc-evaluating-soc-2-controls.test-of-one-falls-short.card-matters": 2
       }
     },
     {

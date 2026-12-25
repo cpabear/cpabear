@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.full-vs-incremental-extraction.card-matters.v1",
+          "id": "isc-data-management.full-vs-incremental-extraction.card-matters.v2",
           "preset": "card-matters",
           "text": "A missed change leaves no blank and no error message. The warehouse simply keeps an old figure while the source system holds the new one, and the two drift apart a little more with every skipped record.\n\nManagement then sets prices or pays commissions on amounts that were corrected weeks ago. An auditor who draws a sample from the warehouse tests entries that no longer match the ledger.\n\nThe speed of incremental runs is usually worth having. It just has to be paired with a periodic full run or a comparison of totals, so that the drift is found in days and not at year-end.",
           "followups": [
-            "What is change data capture?",
+            "What are the four ways to extract data?",
             "Which totals should be compared with the source?",
             "Do small tables need incremental extraction?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-data-management.full-vs-incremental-extraction.card-plain": 1,
         "isc-data-management.full-vs-incremental-extraction.card-example": 1,
-        "isc-data-management.full-vs-incremental-extraction.card-matters": 1
+        "isc-data-management.full-vs-incremental-extraction.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.fact-vs-dimension-table.card-matters.v1",
+          "id": "isc-data-management.fact-vs-dimension-table.card-matters.v2",
           "preset": "card-matters",
           "text": "Keep the two apart, and a change is made once. If product 17 moves to a new category, one row in the product table changes, and every past and future report follows. If the category had been typed on each sale, thousands of rows would need editing, and the ones missed would split the category's sales between two names.\n\nThe links between them are also where reports go wrong. When a sale carries a store ID that is missing from the store table, a query that joins the two can drop the sale without a word, and total sales come out **too low**.",
           "followups": [
-            "What happens to a sale with no matching store?",
+            "How can a query keep sales with no matching store?",
             "How does this design speed up queries?",
             "What is a snowflake schema's dimension like?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-data-management.fact-vs-dimension-table.card-plain": 2,
         "isc-data-management.fact-vs-dimension-table.card-example": 1,
-        "isc-data-management.fact-vs-dimension-table.card-matters": 1
+        "isc-data-management.fact-vs-dimension-table.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.life-cycle-controls.card-matters.v1",
+          "id": "isc-data-management.life-cycle-controls.card-matters.v2",
           "preset": "card-matters",
           "text": "A control used at the wrong stage protects nothing. Encrypting a table does not help if the wrong amount was keyed into it: the error is now safely encrypted. Careful entry checks do not help if old records are thrown out on a disk that someone buys online and reads.\n\nFor a service company, the stage that failed also decides who gets hurt. A failure at creation means customers are billed wrongly. One at storage or disposition means their data is in a stranger's hands. One at archival means the company cannot produce a contract it needs in court.",
           "followups": [
-            "Which stage does backup belong to?",
+            "Which controls matter while data is in active use?",
             "Can one control cover several stages?",
             "How does an auditor test the disposition control?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-data-management.life-cycle-controls.card-plain": 2,
         "isc-data-management.life-cycle-controls.card-example": 1,
-        "isc-data-management.life-cycle-controls.card-matters": 1
+        "isc-data-management.life-cycle-controls.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-data-management.integration-control-total.card-matters.v1",
+          "id": "isc-data-management.integration-control-total.card-matters.v2",
           "preset": "card-matters",
-          "text": "Suppose nobody compares the totals. Management ranks customers by profit and cuts off service to the ones at the bottom. A customer whose online sales were dropped looks half as valuable as it is, and it loses its discount or its account manager because of a gap in a lookup table.\n\nThe whole company also appears to have sold $150,000 less than its ledger says, and someone will find that out later, in a meeting, with the wrong decision already made.\n\nThe check takes one addition and one subtraction. It works because the source totals were produced **separately** from the combined file.",
+          "text": "Suppose nobody compares the totals. Management ranks customers by profit and cuts off service to the ones at the bottom. A customer whose online sales were dropped looks less valuable than it is, and it loses its discount or its account manager because of a gap in a lookup table.\n\nThe whole company also appears to have sold $150,000 less than its ledger says, and someone will find that out later, in a meeting, with the wrong decision already made.\n\nThe check takes one addition and one subtraction. It works because the source totals were produced **separately** from the combined file.",
           "followups": [
             "What should the total also agree with?",
             "How can a mapping table be kept complete?",
             "Can totals agree when the data is still wrong?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-data-management.integration-control-total.card-plain": 2,
         "isc-data-management.integration-control-total.card-steps": 2,
-        "isc-data-management.integration-control-total.card-matters": 1
+        "isc-data-management.integration-control-total.card-matters": 2
       }
     },
     {

@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-matters.v1",
+          "id": "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-matters.v2",
           "preset": "card-matters",
-          "text": "The two words tell a customer to do very different things. \"Except for\" means: read on, but get your own answer about backups. \"Not in accordance\" means: do not use this document to understand the system.\n\nIf the auditor says \"except for\" when the errors run through everything, customers go on trusting pages that are wrong. If it says \"adverse\" over one confined paragraph, a company with a mostly sound description loses business it did not deserve to lose, and in SOC 2 the other two opinions are dragged down with it. Judging the spread correctly is what makes the warning fit.",
+          "text": "The two words tell a customer to do very different things. \"Except for\" means: read on, but get your own answer about the part named. \"Not in accordance\" means: do not rely on this document.\n\nIf the auditor says \"except for\" when the errors run through everything, customers go on trusting pages that are wrong. If it says \"adverse\" over one confined paragraph, a company with a mostly sound description loses business it did not deserve to lose, and in SOC 2 the other two opinions are dragged down with it. Judging the spread correctly is what makes the warning fit.",
           "followups": [
             "Why is an undisclosed vendor often pervasive?",
             "Can management still avoid a modified opinion?",
             "Is the wording different in a SOC 1 report?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-plain": 1,
         "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-example": 1,
-        "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-matters": 1
+        "isc-evaluating-the-system-description.qualified-vs-adverse-description.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-matters.v1",
+          "id": "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-matters.v2",
           "preset": "card-matters",
           "text": "Calling the gap a misstatement accuses management of being wrong when nobody knows that. Saying nothing is worse, because customers read \"no incidents occurred\" and assume that someone checked all twelve months.\n\nThe proper wording tells a customer exactly where the light does not reach: we could not confirm the first four months. The customer can then ask the company directly, look at its own tickets from that time, or treat the claim with caution. If a data leak from those months surfaces later, the report will not have promised that there was none.",
           "followups": [
             "When should the auditor consider withdrawing?",
             "What records can stand in for lost tickets?",
-            "How do qualified and disclaimer differ here?"
+            "What does \"except for the possible effects\" mean?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-plain": 1,
         "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-example": 1,
-        "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-matters": 1
+        "isc-evaluating-the-system-description.scope-limitation-vs-misstatement.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters.v1",
+          "id": "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters.v2",
           "preset": "card-matters",
           "text": "A shop that keeps its orders with a provider claiming hourly backups plans around that claim. When the server fails at 5 p.m. and the last copy is from the previous evening, it has lost a full day of orders instead of an hour, and it kept no paper trail because the report said that it would not need one.\n\nOverstated controls are more dangerous than missing ones in this respect. A gap that is openly stated leads customers to protect themselves. A false assurance persuades them to stop.",
           "followups": [
             "How would the auditor discover the real frequency?",
             "Is an understated control a misstatement too?",
-            "What makes this material rather than trivial?"
+            "What if management refuses to correct the statement?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-the-system-description.overstated-backup-frequency.card-plain": 2,
         "isc-evaluating-the-system-description.overstated-backup-frequency.card-example": 1,
-        "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters": 1
+        "isc-evaluating-the-system-description.overstated-backup-frequency.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-evaluating-the-system-description.control-only-in-policy.card-matters.v1",
+          "id": "isc-evaluating-the-system-description.control-only-in-policy.card-matters.v2",
           "preset": "card-matters",
           "text": "Label it a deviation, and the report tells customers something false in a new way: that the company has this control and it slipped. They picture a company with a sound routine and one bad year. In truth, the risk was never covered for a single day.\n\nThe label also decides the cure. Someone who missed a review needs a reminder. A control that never existed has to be built, staffed, and started. Customers who are told \"deviation\" will expect it to be fixed by next month, and their data stays exposed for as long as it really takes.",
           "followups": [
             "How do design deficiencies differ from operating deviations?",
-            "Which kind of description misstatement is this?",
+            "How would the auditor find out the control never ran?",
             "Can another control make up for the missing one?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-evaluating-the-system-description.control-only-in-policy.card-plain": 1,
         "isc-evaluating-the-system-description.control-only-in-policy.card-example": 1,
-        "isc-evaluating-the-system-description.control-only-in-policy.card-matters": 1
+        "isc-evaluating-the-system-description.control-only-in-policy.card-matters": 2
       }
     },
     {

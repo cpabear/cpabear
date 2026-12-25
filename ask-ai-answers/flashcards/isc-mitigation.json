@@ -30,22 +30,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.segmentation-techniques.card-matters.v1",
+          "id": "isc-mitigation.segmentation-techniques.card-matters.v2",
           "preset": "card-matters",
           "text": "Attackers rarely land where the money is. They get in through a receptionist's laptop or a forgotten test machine, then look around for the payroll server, the customer files, and the backups.\n\nOn one flat network, that walk takes minutes, and a single click on a bad link can end with every system encrypted and the business shut for weeks. With zones, the same click costs one department an afternoon. The choice of technique matters too: put the web server on the internal network \"to keep it simple\", and every stranger on the internet is one flaw away from the ledger.",
           "followups": [
-            "What is lateral movement?",
+            "What controls the traffic between two zones?",
             "How does segmentation limit ransomware?",
             "How does segmentation fit into zero trust?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-mitigation.segmentation-techniques.card-plain": 2,
         "isc-mitigation.segmentation-techniques.card-example": 2,
-        "isc-mitigation.segmentation-techniques.card-matters": 1
+        "isc-mitigation.segmentation-techniques.card-matters": 2
       }
     },
     {
@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.scan-vs-penetration-test.card-matters.v1",
+          "id": "isc-mitigation.scan-vs-penetration-test.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that confuses the two buys the wrong assurance. Hand a customer a scan report titled \"penetration test\", and they believe skilled people tried to break in and failed. Nobody tried.\n\nThe opposite mistake leaves long gaps. An annual penetration test describes one week in October. A flaw published in November sits unseen for eleven months if no scans run in between. The customer who trusted the certificate, and the CPA who relied on the report without asking what was actually done, both find that out after the breach.",
+          "text": "A company that confuses the two buys the wrong assurance. Hand a customer a scan report titled \"penetration test\", and they believe skilled people tried to break in and failed. Nobody tried.\n\nThe opposite mistake leaves long gaps. An annual penetration test describes one week in October. A flaw published in November sits unseen for eleven months if no scans run in between. The customer who trusted the report, and the CPA who relied on it without asking what was actually done, both find that out after the breach.",
           "followups": [
             "What should a CPA ask about a test report?",
             "What does \"intrusive\" mean in practice?",
             "How often should scans run?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-mitigation.scan-vs-penetration-test.card-plain": 2,
         "isc-mitigation.scan-vs-penetration-test.card-example": 2,
-        "isc-mitigation.scan-vs-penetration-test.card-matters": 1
+        "isc-mitigation.scan-vs-penetration-test.card-matters": 2
       }
     },
     {
@@ -1910,22 +1910,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.shared-accounts.card-matters.v1",
+          "id": "isc-mitigation.shared-accounts.card-matters.v2",
           "preset": "card-matters",
           "text": "Money goes missing from a till used by three people, and the honest two are under the same suspicion as the thief. That is the human cost of a shared login. The thief usually knows it, and may have waited for exactly that cover.\n\nFor the business, it takes away the evidence that other controls rely on. An auditor asks who approved a payment, and \"accounts\" is no answer, so an approval that may well have happened can't be shown. And when one of the sharers leaves on bad terms, they still know a working password, since nobody wanted to change it for everyone.",
           "followups": [
             "Can cashiers share a register without sharing a login?",
             "How do logs support accountability?",
-            "When is a shared account allowed at all?"
+            "How would an auditor find shared accounts?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-mitigation.shared-accounts.card-plain": 1,
         "isc-mitigation.shared-accounts.card-example": 2,
-        "isc-mitigation.shared-accounts.card-matters": 1
+        "isc-mitigation.shared-accounts.card-matters": 2
       }
     },
     {
@@ -1957,22 +1957,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-mitigation.phishing-resistant-mfa.card-matters.v1",
+          "id": "isc-mitigation.phishing-resistant-mfa.card-matters.v2",
           "preset": "card-matters",
           "text": "Many companies turned on MFA and considered phishing solved. Attackers adjusted: kits that pass codes along in real time are sold ready to use, and somebody woken at 3 a.m. by the thirtieth approval request may press \"yes\" to make it stop.\n\nWhat follows is often a payment. The attacker, signed in as the treasurer, reads the mail for a week and then sends one believable instruction to change a supplier's bank account. The company loses the money, the supplier isn't paid, and the log shows a proper two-factor sign-in, which makes the theft hard to spot and awkward to explain.",
           "followups": [
-            "What is MFA fatigue?",
+            "What is wrong with codes sent by text message?",
             "Does training still matter with security keys?",
             "What does CISA recommend for MFA?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-mitigation.phishing-resistant-mfa.card-plain": 1,
         "isc-mitigation.phishing-resistant-mfa.card-example": 1,
-        "isc-mitigation.phishing-resistant-mfa.card-matters": 1
+        "isc-mitigation.phishing-resistant-mfa.card-matters": 2
       }
     },
     {

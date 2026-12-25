@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.flowchart-other-symbols.card-matters.v1",
+          "id": "isc-business-process-models.flowchart-other-symbols.card-matters.v2",
           "preset": "card-matters",
-          "text": "Following a transaction back to its source is much of what auditors do, and these symbols are the map. The inverted triangle says that a signed original exists and how to reach it. If the reviewer takes it for something else, the paper evidence may never be pulled, and a system record that somebody altered goes unchallenged.\n\nThe shapes also show where to protect information. A cylinder needs passwords and backups. A paper file needs a lock and a rule on how long to keep it. Miss the triangle, and a cabinet full of customers' personal details may stay outside everyone's security plan.",
+          "text": "Following a transaction back to its source is much of what auditors do, and these symbols are the map. The inverted triangle says that paper is kept and how it is filed. If the reviewer takes it for something else, the paper evidence may never be pulled, and a system record that somebody altered goes unchallenged.\n\nThe shapes also show where to protect information. A cylinder needs passwords and backups. A paper file needs a lock and a rule on how long to keep it. Miss the triangle, and a cabinet full of customers' personal details may stay outside everyone's security plan.",
           "followups": [
             "Which symbol shows a report nobody uses?",
             "Where would I look for a missing control?",
             "Can the same data be on paper and in a database?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.flowchart-other-symbols.card-plain": 1,
         "isc-business-process-models.flowchart-other-symbols.card-example": 1,
-        "isc-business-process-models.flowchart-other-symbols.card-matters": 1
+        "isc-business-process-models.flowchart-other-symbols.card-matters": 2
       }
     },
     {
@@ -265,22 +265,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.dfd-limits.card-matters.v1",
+          "id": "isc-business-process-models.dfd-limits.card-matters.v2",
           "preset": "card-matters",
           "text": "If approval comes after payment, it isn't a control. It is a signature on money already gone. Whether a company is protected from paying false invoices depends on the order, and this diagram cannot show it.\n\nA reviewer who accepts it as proof reports a control that nobody has seen. The auditor may then do less testing of payments because of it, and the owner learns about the weakness when a fake invoice is paid and \"approved\" the following week. The right diagram would have raised the question in minutes.",
           "followups": [
-            "Which notation shows decisions?",
+            "How does a flowchart show a decision?",
             "What evidence proves that the approval happens?",
             "Which security questions can a DFD answer?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.dfd-limits.card-plain": 1,
         "isc-business-process-models.dfd-limits.card-example": 1,
-        "isc-business-process-models.dfd-limits.card-matters": 1
+        "isc-business-process-models.dfd-limits.card-matters": 2
       }
     },
     {
@@ -312,22 +312,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.context-diagram.card-matters.v1",
+          "id": "isc-business-process-models.context-diagram.card-matters.v2",
           "preset": "card-matters",
-          "text": "Many projects go wrong at the edges. A new payables system goes live, and only then does someone remember that it was supposed to send a file to the tax preparer. A context diagram makes everybody agree on what crosses the line before money is spent on what lies inside.\n\nIt matters for security too. Every arrow crossing the boundary is a place where data is handed to an outsider. One that is missing from the diagram is a transfer that nobody has agreed to protect, and the customers whose data is in that file are the ones who pay for it.",
+          "text": "Many projects go wrong at the edges. A new payables system goes live, and only then does someone remember that it was supposed to send a file to the tax preparer. A context diagram makes everybody agree on what crosses the line before money is spent on what lies inside.\n\nIt matters for security too. Every outgoing arrow is a place where data is handed to an outsider. One that is missing from the diagram is a transfer that nobody has agreed to protect, and the customers whose data is in that file are the ones who pay for it.",
           "followups": [
             "How does balancing use the context diagram?",
             "Which other model shows what crosses the boundary?",
             "When is a context diagram too coarse?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.context-diagram.card-plain": 1,
         "isc-business-process-models.context-diagram.card-example": 2,
-        "isc-business-process-models.context-diagram.card-matters": 1
+        "isc-business-process-models.context-diagram.card-matters": 2
       }
     },
     {
@@ -406,22 +406,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.invalid-data-flow.card-matters.v1",
+          "id": "isc-business-process-models.invalid-data-flow.card-matters.v2",
           "preset": "card-matters",
           "text": "The missing process is where the checking happens. Between an outsider and a company's records there should be a step that asks whether the data is real, complete, and allowed. An arrow that jumps over it hides the question.\n\nIf the drawing is simply careless, the designer who builds from it may leave out the validation step, and bad data goes straight in. If the drawing is accurate, it is worse: someone outside can write to the company's files unchecked. Either way, the first person to notice may be the vendor whose payment went to somebody else's account.",
           "followups": [
-            "How do I correct a direct arrow between two files?",
+            "How are data stores drawn and labeled?",
             "What other errors can a DFD contain?",
             "Can a data flow diagram show the check itself?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.invalid-data-flow.card-plain": 1,
         "isc-business-process-models.invalid-data-flow.card-example": 1,
-        "isc-business-process-models.invalid-data-flow.card-matters": 1
+        "isc-business-process-models.invalid-data-flow.card-matters": 2
       }
     },
     {
@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.logical-vs-physical-dfd.card-matters.v1",
+          "id": "isc-business-process-models.logical-vs-physical-dfd.card-matters.v2",
           "preset": "card-matters",
           "text": "Security weaknesses live in the *how*. \"Record invoice\" sounds harmless. \"Bank details typed from an unprotected email\" does not. A review that sees only the logical diagram can approve a process whose data sits on a shared drive that everyone can open.\n\nThe opposite mistake is expensive in another way. Hand the physical diagram to the team building a new system, and they may faithfully rebuild every workaround: the extra spreadsheet, the second typing, and the form that exists only because the old software couldn't print. The company pays for new technology and gets its old process back.",
           "followups": [
-            "Which diagram shows workarounds?",
+            "Which of the two suits a walkthrough?",
             "How do analysts move from one to the other?",
-            "What does a logical DFD leave out on purpose?"
+            "What are the four elements of a DFD?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.logical-vs-physical-dfd.card-plain": 1,
         "isc-business-process-models.logical-vs-physical-dfd.card-example": 1,
-        "isc-business-process-models.logical-vs-physical-dfd.card-matters": 1
+        "isc-business-process-models.logical-vs-physical-dfd.card-matters": 2
       }
     },
     {
@@ -735,22 +735,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.gateway-types.card-matters.v1",
+          "id": "isc-business-process-models.gateway-types.card-matters.v2",
           "preset": "card-matters",
           "text": "One small mark decides whether a payment needs two approvals or either of two. With +, the controller *and* the treasurer must sign. With X, one of them is enough, and a dishonest treasurer can act alone.\n\nA reviewer who reads X as + reports a dual-approval control that doesn't exist. The auditor relies on it, the board is told that large payments need two signatures, and the first test of that claim is a loss. The reverse error delays things instead: staff collect approvals that the design never asked for.",
           "followups": [
-            "Which gateway fits dual approval?",
+            "What does a parallel merge wait for?",
             "Can an inclusive gateway take every path?",
             "How do I confirm the control in practice?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.gateway-types.card-plain": 1,
         "isc-business-process-models.gateway-types.card-example": 2,
-        "isc-business-process-models.gateway-types.card-matters": 1
+        "isc-business-process-models.gateway-types.card-matters": 2
       }
     },
     {
@@ -782,22 +782,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-business-process-models.parallel-path-time.card-matters.v1",
+          "id": "isc-business-process-models.parallel-path-time.card-matters.v2",
           "preset": "card-matters",
-          "text": "Adding the two times makes the process look slower than it is, and money gets spent on the wrong thing. A manager who thinks that the total is 7 hours may pay to speed up the 2-hour task, see no change, and wonder why.\n\nThe merge also has a message for controls. The next step can't begin until *both* checks are finished, however long the slow one takes. If staff ship as soon as the quick check is done, they aren't being efficient. They are skipping the slow check, and the goods go to a customer who can't pay for them.",
+          "text": "Adding the two times makes the process look slower than it is, and money gets spent on the wrong thing. A manager who thinks that the total is 7 hours may pay to speed up the 2-hour task, see no change, and wonder why.\n\nThe merge also has a message for controls. Say the 5-hour activity is a credit check and the 2-hour one a stock check. The order must wait for *both*. Staff who ship right after the stock check aren't being efficient. They are skipping the credit check, and the goods may go to a customer who can't pay.",
           "followups": [
             "How does this affect cycle time?",
             "What marks a parallel gateway?",
             "How would a review spot a skipped check?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-business-process-models.parallel-path-time.card-plain": 1,
         "isc-business-process-models.parallel-path-time.card-example": 1,
-        "isc-business-process-models.parallel-path-time.card-matters": 1
+        "isc-business-process-models.parallel-path-time.card-matters": 2
       }
     },
     {

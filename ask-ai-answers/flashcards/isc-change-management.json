@@ -500,22 +500,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.four-levels-of-testing.card-matters.v1",
+          "id": "isc-change-management.four-levels-of-testing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Each level finds a kind of error that the others cannot, so skipping one leaves a hole of a particular shape. Skip integration, and parts that work alone produce nonsense together, on every invoice. Skip acceptance, and the company pays for a system that does exactly what was written down and not what people need, and the staff go back to their spreadsheets.\n\n\"It was tested\" is therefore a weak answer. A manager deciding whether to release a change should ask which levels were done, and by whom. A change that passed only unit tests has shown that its pieces work and nothing about the whole.",
+          "text": "Each level finds errors that the others easily miss, so skipping one leaves a hole of a particular shape. Skip integration, and parts that work alone can produce nonsense together, on every invoice. Skip acceptance, and the company pays for a system that does exactly what was written down and not what people need, and the staff go back to their spreadsheets.\n\n\"It was tested\" is therefore a weak answer. A manager deciding whether to release a change should ask which levels were done, and by whom. A change that passed only unit tests has shown that its pieces work and nothing about the whole.",
           "followups": [
             "What are acceptance criteria?",
             "Can automated tests replace acceptance testing?",
             "What happens when a change fails system testing?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-change-management.four-levels-of-testing.card-plain": 1,
         "isc-change-management.four-levels-of-testing.card-example": 1,
-        "isc-change-management.four-levels-of-testing.card-matters": 1
+        "isc-change-management.four-levels-of-testing.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.regression-testing.card-matters.v1",
+          "id": "isc-change-management.regression-testing.card-matters.v2",
           "preset": "card-matters",
-          "text": "People test what they changed, because that is what is on their minds. The break usually turns up somewhere else, and it lands on people who have no idea that anything was changed. The refunds clerk starts getting complaints, looks for a mistake in their own work, and loses days before anyone connects it to a new discount.\n\nKeeping the old tests and running them again costs very little, especially when a computer does it. A company that skips them saves an hour per release. Now and then it pays with a week of wrong refunds and a round of apologies.",
+          "text": "People test what they changed, because that is what is on their minds. The break usually turns up somewhere else, and it lands on people who have no idea anything was changed. Say IT adds a discount. The refunds clerk gets complaints, looks for a mistake in their own work, and loses days before anyone connects the two.\n\nKeeping the old tests and running them again costs very little, especially when a computer does it. A company that skips them saves an hour per release. Now and then it pays with a week of wrong refunds and a round of apologies.",
           "followups": [
             "How do test libraries support this?",
             "How does continuous integration automate regression tests?",
             "Can regression testing find an unauthorized change?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-change-management.regression-testing.card-plain": 1,
         "isc-change-management.regression-testing.card-example": 1,
-        "isc-change-management.regression-testing.card-matters": 1
+        "isc-change-management.regression-testing.card-matters": 2
       }
     },
     {
@@ -641,22 +641,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.acceptance-criteria-timing.card-matters.v1",
+          "id": "isc-change-management.acceptance-criteria-timing.card-matters.v2",
           "preset": "card-matters",
-          "text": "Without a target set in advance, \"finished\" means whatever the developer had time to build. The business discovers the gap after release, asks for a correction, and pays for the same work twice. Meanwhile customers slip past a credit check that everyone believes is in place.\n\nWriting the conditions first also brings out misunderstandings while they are cheap. The credit manager and the developer may have used the same words and meant different things, and three short sentences show it in a minute. And an auditor can compare the test results with something that could not have been bent to fit them.",
+          "text": "Without a target set in advance, \"finished\" means whatever the developer had time to build. The business discovers the gap after release, asks for a correction, and pays for the same work twice. If it was a credit check, customers meanwhile slip past it unnoticed.\n\nWriting the conditions first also brings out misunderstandings while they are cheap. The credit manager and the developer may have used the same words and meant different things, and three short sentences show it in a minute. And an auditor can compare the test results with something that could not have been bent to fit them.",
           "followups": [
             "How does an auditor test the acceptance criteria policy?",
             "What is user acceptance testing?",
             "Can automated tests be based on these criteria?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-change-management.acceptance-criteria-timing.card-plain": 1,
         "isc-change-management.acceptance-criteria-timing.card-example": 1,
-        "isc-change-management.acceptance-criteria-timing.card-matters": 1
+        "isc-change-management.acceptance-criteria-timing.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.emergency-access.card-matters.v1",
+          "id": "isc-change-management.emergency-access.card-matters.v2",
           "preset": "card-matters",
-          "text": "Permanent access is granted for emergencies and used on ordinary days. A developer who can always reach the live system can change a program or a balance at any time, and the split between writing changes and releasing them exists only on paper. If that developer's password is stolen, the thief can do the same.\n\nWith a temporary account the risk lasts three hours instead of all year, and every use leaves a record. An auditor can match the record to the tickets and see whether the account was opened for real emergencies. Without it, all anyone can offer is a promise that nobody misused their access.",
+          "text": "Permanent access is granted for emergencies and used on ordinary days. A developer who can always reach the live system can change a program or a balance at any time, and the split between writing changes and releasing them exists only on paper. If that developer's password is stolen, the thief can do the same.\n\nWith a temporary account the risk lasts hours instead of all year, and every use leaves a record. An auditor can match the record to the tickets and see whether the account was opened for real emergencies. Without it, all anyone can offer is a promise that nobody misused their access.",
           "followups": [
             "How are emergency changes tested by an auditor?",
             "What does a high number of emergency logins suggest?",
             "What does segregation of duties require in production?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-change-management.emergency-access.card-plain": 1,
         "isc-change-management.emergency-access.card-example": 1,
-        "isc-change-management.emergency-access.card-matters": 1
+        "isc-change-management.emergency-access.card-matters": 2
       }
     },
     {
@@ -1064,22 +1064,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.standard-normal-emergency.card-matters.v1",
+          "id": "isc-change-management.standard-normal-emergency.card-matters.v2",
           "preset": "card-matters",
-          "text": "If every change went through the full process, managers would be asked to approve hundreds of trivial ones, and people who approve hundreds of anything stop reading. The change that needed attention would get the same quick click as the rest. Sorting saves the attention for where it counts.\n\nThe labels can also be misused, because two of the three avoid an approval beforehand. An auditor therefore cannot stop at \"there is no approval on this ticket,\" since that may be fine, or at \"it is marked standard,\" since that may be false. The question is whether the label was earned.",
+          "text": "If every change went through the full process, managers would be asked to approve hundreds of trivial ones, and people who approve hundreds of anything stop reading. The change that needed attention would get the same quick click as the rest. Sorting saves the attention for where it counts.\n\nThe labels can also be misused, because two of the three skip full approval beforehand. An auditor therefore cannot stop at \"there is no approval on this ticket,\" since that may be fine, or at \"it is marked standard,\" since that may be false. The question is whether the label was earned.",
           "followups": [
             "What does an auditor check for a standard change?",
             "What is a warning sign in emergency changes?",
             "How is a change's risk assessed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-change-management.standard-normal-emergency.card-plain": 1,
         "isc-change-management.standard-normal-emergency.card-example": 1,
-        "isc-change-management.standard-normal-emergency.card-matters": 1
+        "isc-change-management.standard-normal-emergency.card-matters": 2
       }
     },
     {
@@ -1581,22 +1581,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-change-management.small-it-compensating-control.card-matters.v1",
+          "id": "isc-change-management.small-it-compensating-control.card-matters.v2",
           "preset": "card-matters",
           "text": "The weak version is dangerous because it feels like a control. There is a list, a meeting, and a signature every month, and the owner sleeps well. Yet the one change that the review exists to catch is the one that would never be on the list.\n\nSmall companies have the most to lose here. One person holds the keys to the ledger, the payments, and the user accounts, and there may be no one else who would understand what they saw. Having the system send its own log to someone outside IT costs about an hour a month and does not require hiring anyone.",
           "followups": [
             "Why can't duties simply be separated here?",
             "Is this control preventive or detective?",
-            "What makes the system's log trustworthy?"
+            "How would an auditor test this monthly review?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-change-management.small-it-compensating-control.card-plain": 1,
         "isc-change-management.small-it-compensating-control.card-example": 1,
-        "isc-change-management.small-it-compensating-control.card-matters": 1
+        "isc-change-management.small-it-compensating-control.card-matters": 2
       }
     }
   ]

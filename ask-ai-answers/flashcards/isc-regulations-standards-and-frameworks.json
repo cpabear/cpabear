@@ -171,22 +171,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters.v2",
           "preset": "card-matters",
-          "text": "Data tends to escape at the far end of the chain, where the smallest company with the fewest safeguards does the last bit of work. If the rule stopped at the first vendor, a billing company could shed its duties simply by passing the job along.\n\nThe mix-up about *who* signs does harm as well. The billing company assumes that the hospital has it covered, the hospital assumes the same of the billing company, and nobody has a signed promise from the firm that holds the records. After a leak, no one was clearly obliged to report it, and patients hear about it from the news.",
+          "text": "Data tends to escape at the far end of the chain, where the smallest company with the fewest safeguards does the last bit of work. If the rule stopped at the first vendor, a billing company could shed its duties simply by passing the job along.\n\nThe mix-up about *who* signs does harm as well. The billing company assumes that the hospital has it covered, the hospital assumes the same of the billing company, and nobody has a signed promise from the firm that holds the records. The law still binds that firm, but it may not know. Patients hear of a leak from the news.",
           "followups": [
             "Which HIPAA duties apply to a subcontractor directly?",
             "How can the hospital protect itself by contract?",
             "Does PCI DSS have a similar rule?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-example": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters": 1
+        "isc-regulations-standards-and-frameworks.hipaa-subcontractor.card-matters": 2
       }
     },
     {
@@ -218,22 +218,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters.v2",
           "preset": "card-matters",
           "text": "The storage arguments sound convincing, which is why they are costly. A clinic accepts a cloud host's line that \"we can't see your data, so HIPAA doesn't concern us\" and signs no agreement. Then ransomware locks the host's servers. The records are still secret, and the clinic can't treat its patients, with no contract saying that the host had to keep backups or call within a set time.\n\nGoing too far wastes effort instead. A practice that demands an agreement from every specialist delays referrals, and a patient waits for care over a form that the law doesn't require.",
           "followups": [
-            "Why doesn't encryption settle the question?",
+            "What is a mere conduit?",
             "What should a contract with a cloud host cover?",
             "How would I find every business associate a clinic has?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-plain": 2,
         "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-example": 1,
-        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters": 1
+        "isc-regulations-standards-and-frameworks.hipaa-who-is-business-associate.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters.v2",
           "preset": "card-matters",
           "text": "Oversharing seems harmless because each extra page goes to someone respectable. But every copy is one more that can leak. If the billing company is hacked and holds only dates and codes, patients are exposed a little. If it holds complete charts, they lose everything, for the sake of somebody's convenience.\n\nApplied in the wrong place, the same rule does physical harm. A clerk who trims a record for the surgeon and drops the line about a drug reaction has protected no one's privacy and put a patient at risk on the table.",
           "followups": [
             "How do access controls support this standard?",
-            "Which other exceptions are there?",
+            "What may a clinic send its billing company?",
             "Does the GDPR have a similar principle?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-plain": 1,
         "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-example": 2,
-        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters": 1
+        "isc-regulations-standards-and-frameworks.hipaa-minimum-necessary.card-matters": 2
       }
     },
     {
@@ -970,22 +970,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"We have no office in Europe\" is one of the most expensive sentences in this field. A company that believes it collects European customers' data with no lawful basis, no way to answer their requests, and no plan for a breach. When one happens, a 72-hour clock starts that nobody in the building has heard of.\n\nA mistake the other way is costly too, though quieter. A local U.S. shop that fears the GDPR because \"anyone can visit our website\" may block foreign visitors or pay for a compliance program that the law never asked of it.",
+          "text": "\"We have no office in Europe\" is one of the most expensive sentences in this field. Companies that believe this collect European customers' data with no lawful basis, no way to answer their requests, and no plan for a breach. When one happens, a 72-hour clock starts that nobody in the building has heard of.\n\nA mistake the other way is costly too, though quieter. A local U.S. shop that fears the GDPR because \"anyone can visit our website\" may block foreign visitors or pay for a compliance program that the law never asked of it.",
           "followups": [
             "What are the first things a covered U.S. company should do?",
             "Do citizens of EU countries carry the law with them?",
             "Who enforces the GDPR?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-scope.card-plain": 1,
         "isc-regulations-standards-and-frameworks.gdpr-scope.card-example": 2,
-        "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters": 1
+        "isc-regulations-standards-and-frameworks.gdpr-scope.card-matters": 2
       }
     },
     {
@@ -1111,22 +1111,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters.v2",
           "preset": "card-matters",
           "text": "Companies often hold this data without meaning to. A diet plan reveals a disease, and a list of cafeteria meals reveals a religion. If nobody notices that it belongs to the protected group, it sits in an ordinary file that half the office can open.\n\nWhen that file gets out, the harm can't be undone. A stolen card is replaced within days, while a published diagnosis stays published. That is also why a breach of such data is far more likely to count as high risk, so that the people themselves have to be told.",
           "followups": [
             "When must individuals be told of a breach?",
             "How do I find special category data I hold by accident?",
-            "Does it affect the need for an EU representative?"
+            "Can holding such data require an EU representative?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-plain": 1,
         "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-example": 2,
-        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters": 1
+        "isc-regulations-standards-and-frameworks.gdpr-special-categories.card-matters": 2
       }
     },
     {
@@ -1393,22 +1393,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters.v2",
           "preset": "card-matters",
-          "text": "\"It's coded, so it doesn't count\" is a tempting shortcut. A company that takes it sends the files to partners with no contract, keeps them for good, and tells people who ask for their data that it has none.\n\nThen someone combines the coded file with another list, matching a birth date and a postal code, and the names come back. The people in the study were promised privacy and got a code number. Had the company treated the data as personal all along, there would have been a contract, a deletion date, and a much smaller file to lose.",
+          "text": "\"It's coded, so it doesn't count\" is a tempting shortcut. A company that takes it sends the files to partners with no contract, keeps them for good, and tells people who ask for their data that it has none.\n\nThen someone combines the coded file with another list, matching a birth date and a postal code, and the names come back. The people in the file were promised privacy and got a code number. Had the company treated the data as personal all along, there would have been a contract, a deletion date, and a much smaller file to lose.",
           "followups": [
             "What kinds of extra information can reveal a person?",
             "Does coding affect breach notification?",
             "Which principle does separate key storage support?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-plain": 1,
         "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-example": 2,
-        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters": 1
+        "isc-regulations-standards-and-frameworks.gdpr-pseudonymized-data.card-matters": 2
       }
     },
     {
@@ -1675,22 +1675,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-matters.v2",
           "preset": "card-matters",
           "text": "\"It isn't a law\" is often heard as \"it's optional\". A merchant who acts on that finds out otherwise after a theft of card numbers, when the bank opens the contract and asks for evidence of compliance that was never gathered.\n\nThe confusion also spoils advice. A consultant who tells a client that a *regulator* will come has sent it looking in the wrong place, while the real question is what the agreement with the bank says. And a breach of card data can bring laws into play too, so meeting the contract doesn't end the matter.",
           "followups": [
             "How does an entity prove that it complies?",
-            "Which of the three sources are laws?",
+            "What data does PCI DSS protect?",
             "Who sets the levels for large and small merchants?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-plain": 1,
         "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-example": 1,
-        "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-matters": 1
+        "isc-regulations-standards-and-frameworks.pci-dss-enforcement.card-matters": 2
       }
     },
     {
@@ -1863,22 +1863,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters.v2",
           "preset": "card-matters",
-          "text": "A company that sees the standard as twelve boxes tends to check off the ones it can buy. It gets a firewall and antivirus software, and feels most of the way there. The goals show what is missing: nobody watches the logs, nobody has tested anything, and nobody is in charge.\n\nWeakness in one goal cancels strength in another. The best encryption doesn't help if every clerk has the key. Customers whose cards are used by strangers don't care which five goals were met. The thief came in through the sixth.",
+          "text": "A company that sees only the standard's twelve requirements tends to check off the ones it can buy. It gets a firewall and antivirus software, and feels most of the way there. The goals show what is missing: nobody watches the logs, nobody has tested anything, and nobody is in charge.\n\nWeakness in one goal cancels strength in another. The best encryption doesn't help if every clerk has the key. Customers whose cards are used by strangers don't care which five goals were met. The thief came in through the sixth.",
           "followups": [
             "How does an entity prove that it meets the goals?",
             "Which goals depend on people more than technology?",
             "Is there a goal about physical security?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-six-goals.card-plain": 1,
         "isc-regulations-standards-and-frameworks.pci-six-goals.card-example": 2,
-        "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters": 1
+        "isc-regulations-standards-and-frameworks.pci-six-goals.card-matters": 2
       }
     },
     {
@@ -2004,22 +2004,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters.v2",
           "preset": "card-matters",
-          "text": "The three failures are repaired by different people. A shared login is fixed by giving everybody an account. Showing too much is fixed by changing roles and screens. An open closet is fixed with a lock. Report \"poor access control\" without saying which, and the company buys a better login system while the forms stay in the closet.\n\nShared logins do extra damage afterward. When card data has been taken and the log says \"cashier\" 9,000 times, the honest cashiers can't be cleared, and the dishonest one can't be found.",
+          "text": "Each of the three needs its own repair. A shared login is fixed by giving everybody an account. Showing too much is fixed by changing roles and screens. An open closet full of paper card forms is fixed with a lock. Report \"poor access control\" without saying which, and the company buys a better login system while the closet stays open.\n\nShared logins do extra damage afterward. When card data has been taken and the log says \"cashier\" 9,000 times, the honest cashiers can't be cleared, and the dishonest one can't be found.",
           "followups": [
             "How do Requirements 8 and 10 depend on each other?",
             "Who should approve access to card data?",
             "How often should access be reviewed?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.pci-access-requirements.card-plain": 1,
         "isc-regulations-standards-and-frameworks.pci-access-requirements.card-example": 2,
-        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters": 1
+        "isc-regulations-standards-and-frameworks.pci-access-requirements.card-matters": 2
       }
     },
     {
@@ -2192,22 +2192,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters.v1",
+          "id": "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters.v2",
           "preset": "card-matters",
-          "text": "A hospital that signs one agreement and thinks that it is finished has left two sets of rules uncovered. The missing one is usually noticed after a breach. Under one source the vendor promised prompt notice. Under another nobody ever told it that the clock runs in hours, so the hospital misses the 72-hour deadline while waiting for its own vendor to call.\n\nIt also matters to an auditor reading a contract file. \"Vendor agreement: yes\" is no answer. The question is *which* agreements this vendor needs, and whether each one is there.",
+          "text": "A hospital that signs one agreement and thinks that it is finished has left two sets of rules uncovered. The missing one is usually noticed after a breach. Under one source the vendor promised prompt notice. Under another it promised nothing, so it calls days later with few facts. Only then does the hospital's 72-hour clock start, and patients have gone unwarned meanwhile.\n\nIt also matters to an auditor reading a contract file. \"Vendor agreement: yes\" is no answer. The question is *which* agreements this vendor needs, and whether each one is there.",
           "followups": [
             "What does each agreement have to include?",
             "How do the three breach deadlines compare?",
             "Who enforces each of the three?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-plain": 1,
         "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-example": 2,
-        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters": 1
+        "isc-regulations-standards-and-frameworks.one-vendor-three-labels.card-matters": 2
       }
     },
     {

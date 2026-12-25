@@ -124,22 +124,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-threats-and-attacks.hacker-hats.card-matters.v1",
+          "id": "isc-threats-and-attacks.hacker-hats.card-matters.v2",
           "preset": "card-matters",
           "text": "Permission in writing protects both sides. A tester who strays beyond the agreed systems, or starts before the contract is signed, is an uninvited intruder whatever the motive, and may crash something customers rely on.\n\nThe company also cannot tell a curious visitor from a thief while it is happening. It has to treat both as attacks, with staff called in at night to investigate. So before testing begins, whoever is paying for it should see the signed scope: which systems, which dates, and who gets the results.",
           "followups": [
-            "What separates a gray hat from a black hat?",
+            "What is a script kiddie?",
             "Why would a company pay someone to attack it?",
             "What happens to the flaws a tester finds?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-threats-and-attacks.hacker-hats.card-plain": 1,
         "isc-threats-and-attacks.hacker-hats.card-example": 1,
-        "isc-threats-and-attacks.hacker-hats.card-matters": 1
+        "isc-threats-and-attacks.hacker-hats.card-matters": 2
       }
     },
     {
@@ -359,22 +359,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-threats-and-attacks.ddos-target.card-matters.v1",
+          "id": "isc-threats-and-attacks.ddos-target.card-matters.v2",
           "preset": "card-matters",
-          "text": "An online store that cannot be reached earns nothing, and its competitor is one click away. When the target is a bank's payments or a hospital's scheduling, the lost hours hurt people directly.\n\nMistaking what is under attack leads to the wrong response. Changing passwords and encrypting files do nothing against a flood, which calls for ways to filter or absorb traffic. It also leads to false statements. \"Your data was stolen\" would be untrue here, and \"everything is fine\" might be too, until someone has checked what the flood was covering.",
+          "text": "An online store that cannot be reached earns nothing, and its competitor is one click away. When the target is a bank's payments or a hospital's scheduling, the lost hours hurt people directly.\n\nMistaking what is under attack leads to the wrong response. Changing passwords and encrypting files do nothing against a flood, which calls for ways to filter or absorb traffic. It also leads to false statements. \"Your data was stolen\" would be untrue of the flood itself, and \"nothing was stolen\" is only a guess until someone has checked.",
           "followups": [
             "What is rate limiting?",
             "How do IoT devices make DDoS attacks bigger?",
             "Which STRIDE category does this fall under?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-threats-and-attacks.ddos-target.card-plain": 1,
         "isc-threats-and-attacks.ddos-target.card-example": 1,
-        "isc-threats-and-attacks.ddos-target.card-matters": 1
+        "isc-threats-and-attacks.ddos-target.card-matters": 2
       }
     },
     {
@@ -1017,22 +1017,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-threats-and-attacks.sql-injection-vs-xss.card-matters.v1",
+          "id": "isc-threats-and-attacks.sql-injection-vs-xss.card-matters.v2",
           "preset": "card-matters",
           "text": "The cleanup depends on which one it was. After SQL injection, the company has to work out which records were read or altered, and any figures drawn from that database are in doubt until it does. After cross-site scripting, the records may be intact while customers' sessions were stolen through the company's own pages, so those customers have to be warned and signed out.\n\nBoth come from the same shortcut, a program that trusts whatever is typed. Checking input while the site is being built costs far less than explaining to customers that a review page took their logins.",
           "followups": [
             "How can a company test for these flaws?",
-            "Can SQL injection change accounting data?",
+            "Does a web application firewall stop both?",
             "Whose job is input validation?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-threats-and-attacks.sql-injection-vs-xss.card-plain": 1,
         "isc-threats-and-attacks.sql-injection-vs-xss.card-example": 1,
-        "isc-threats-and-attacks.sql-injection-vs-xss.card-matters": 1
+        "isc-threats-and-attacks.sql-injection-vs-xss.card-matters": 2
       }
     },
     {
@@ -2192,22 +2192,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-threats-and-attacks.vendor-connection-threat.card-matters.v1",
+          "id": "isc-threats-and-attacks.vendor-connection-threat.card-matters.v2",
           "preset": "card-matters",
-          "text": "Customers gave their data to the company, not to its freezer contractor, and the company is the one they will blame.\n\nVendor logins are easy to forget. They get set up in a hurry, with more access than the job needs, and stay on after the contract ends. They also pass as trusted traffic, so few alarms go off. Limiting that access takes hours. Investigating a breach that came through a vendor can take months, with both sides arguing over whose fault it was. The manager who signs the contract should ask one thing first: what will this vendor be able to reach?",
+          "text": "Customers gave their data to the company, not to its vendors, and the company is the one they will blame.\n\nVendor logins are easy to forget. They get set up in a hurry, with more access than the job needs, and stay on after the contract ends. They also pass as trusted traffic, so few alarms go off. Limiting that access takes hours. Investigating a breach that came through a vendor can take months, with both sides arguing over whose fault it was. The manager who signs the contract should ask one thing first: what will this vendor be able to reach?",
           "followups": [
             "Who should review vendor access, and how often?",
             "How do contracts protect a company from vendor breaches?",
             "How is this different from a supply chain attack?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-threats-and-attacks.vendor-connection-threat.card-plain": 1,
         "isc-threats-and-attacks.vendor-connection-threat.card-example": 1,
-        "isc-threats-and-attacks.vendor-connection-threat.card-matters": 1
+        "isc-threats-and-attacks.vendor-connection-threat.card-matters": 2
       }
     },
     {
@@ -2286,22 +2286,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-threats-and-attacks.supply-chain-attack.card-matters.v1",
+          "id": "isc-threats-and-attacks.supply-chain-attack.card-matters.v2",
           "preset": "card-matters",
-          "text": "One break-in at a vendor reaches every customer at once, including the careful ones. It also sets good advice against itself. The company that installs updates quickly is infected first, but one that stops updating out of fear leaves known flaws open to every other attacker.\n\nSo stopping updates is the wrong lesson. Choose vendors with care, and know what is inside the software you run. When the news breaks, a company with that list knows within minutes whether it is affected. One without it guesses for days while its customers call.",
+          "text": "One break-in at a vendor reaches every customer at once, including the careful ones. It also sets good advice against itself. The company that installs updates quickly is infected first, but one that stops updating out of fear leaves known flaws open to every other attacker.\n\nSo stopping updates is the wrong lesson. Choose vendors with care, and keep a list of the components inside your software. When the news breaks, a company with that list knows within minutes whether it is affected. One without it guesses for days while its customers call.",
           "followups": [
             "Why do attackers target small software vendors?",
             "How should a company track third-party components?",
             "Does a SOC report cover a vendor's software development?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-threats-and-attacks.supply-chain-attack.card-plain": 1,
         "isc-threats-and-attacks.supply-chain-attack.card-example": 1,
-        "isc-threats-and-attacks.supply-chain-attack.card-matters": 1
+        "isc-threats-and-attacks.supply-chain-attack.card-matters": 2
       }
     }
   ]

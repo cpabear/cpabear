@@ -594,22 +594,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-it-infrastructure.cloud-deployment-models.card-matters.v1",
+          "id": "isc-it-infrastructure.cloud-deployment-models.card-matters.v2",
           "preset": "card-matters",
           "text": "The choice trades cost against control, and either mistake hurts. Put records that must meet strict rules into a shared environment that does not satisfy them, and the company has a violation to explain to its regulator. Put everything on dedicated equipment, and it pays for idle capacity to protect data that needed no such care.\n\nThe names also mislead people. A manager who hears \"private\" may assume \"secure\" and skip the checks, but dedicated equipment that nobody patches is still easy to break into. The model says who shares the equipment. It does not say how well anyone looks after it.",
           "followups": [
-            "What moves between the clouds in a hybrid setup?",
+            "Which data would a hybrid setup keep in the private cloud?",
             "Who secures a private cloud on the company's own premises?",
             "What does the shared responsibility model add?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-it-infrastructure.cloud-deployment-models.card-plain": 1,
         "isc-it-infrastructure.cloud-deployment-models.card-example": 1,
-        "isc-it-infrastructure.cloud-deployment-models.card-matters": 1
+        "isc-it-infrastructure.cloud-deployment-models.card-matters": 2
       }
     },
     {
@@ -829,22 +829,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-it-infrastructure.always-the-customers.card-matters.v1",
+          "id": "isc-it-infrastructure.always-the-customers.card-matters.v2",
           "preset": "card-matters",
           "text": "SaaS feels like handing the whole system over, so these two jobs are the ones that get dropped. Nobody inside the company thinks of themselves as the administrator any more. Accounts of people who left stay open, new staff copy the rights of whoever sat there before, and confidential files land in folders that everyone can read.\n\nWhen money or data is then lost, the company cannot pass the bill to the provider, because the contract and the provider's report both say that access was the customer's to manage. An auditor will therefore test the company's own access reviews, even for a system the company never touches.",
           "followups": [
             "What are complementary user entity controls?",
-            "Who approves administrator access to a SaaS application?",
+            "Which layers does the provider look after under SaaS?",
             "How is this different under IaaS?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-it-infrastructure.always-the-customers.card-plain": 1,
         "isc-it-infrastructure.always-the-customers.card-example": 1,
-        "isc-it-infrastructure.always-the-customers.card-matters": 1
+        "isc-it-infrastructure.always-the-customers.card-matters": 2
       }
     },
     {

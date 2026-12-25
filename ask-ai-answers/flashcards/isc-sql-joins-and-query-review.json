@@ -77,22 +77,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters.v1",
+          "id": "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters.v2",
           "preset": "card-matters",
           "text": "A receivables listing that is $4,500 short looks like any other listing. If the credit manager works from it, nobody chases those invoices. If the auditor picks confirmations from it, those invoices can never be selected, and they are the suspicious ones: money owed by a customer the system has never heard of.\n\nComparing two totals takes a minute and exposes the gap. Skipping it means signing off on a population that was never whole, and the company may find out only when it tries to collect.",
           "followups": [
             "What is a control total?",
             "Why compare the record count as well as the amount?",
-            "Which source should the total be compared to?"
+            "Which join would keep the unmatched invoices?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-plain": 1,
         "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-steps": 2,
-        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters": 1
+        "isc-sql-joins-and-query-review.reconciling-a-joined-result.card-matters": 2
       }
     },
     {
@@ -453,22 +453,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.join-row-counts.card-matters.v1",
+          "id": "isc-sql-joins-and-query-review.join-row-counts.card-matters.v2",
           "preset": "card-matters",
           "text": "Knowing how many rows to expect gives you a check before you read a single result. If Payments holds 3 rows and your query, meant to cover every payment, returns 2, something was dropped. If it returns 4, something was repeated or added.\n\nPeople who cannot predict the count have nothing to compare it with, so they accept whatever comes back. That is how a payment to V9, a vendor who is not on file, leaves the data set without anyone asking why the number of payments went down.",
           "followups": [
-            "What does a higher count than expected mean?",
+            "What makes a join repeat rows?",
             "Which join guarantees that every payment appears?",
             "How do I confirm the count against the source?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-joins-and-query-review.join-row-counts.card-plain": 1,
         "isc-sql-joins-and-query-review.join-row-counts.card-example": 1,
-        "isc-sql-joins-and-query-review.join-row-counts.card-matters": 1
+        "isc-sql-joins-and-query-review.join-row-counts.card-matters": 2
       }
     },
     {
@@ -547,22 +547,22 @@
           "written": "2026-12-24"
         },
         {
-          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-matters.v1",
+          "id": "isc-sql-joins-and-query-review.subquery-benchmark.card-matters.v2",
           "preset": "card-matters",
           "text": "The outer query reads well, and the filter for open invoices is right there on the screen. A reviewer sees it and moves on. The error sits in the line that nobody thinks of as having a population of its own.\n\nThe result can miss in either direction. Too high a benchmark hides the balances a collector should call about first. Too low a one buries the team in ordinary items. Either way the list answers a question nobody asked, \"large compared with everything we ever billed\", and the credit manager acts on it as if it were the right one.",
           "followups": [
             "What should I check first in a subquery?",
             "When is an average over all invoices the right benchmark?",
-            "How would a paid invoice belong in this comparison?"
+            "What would the corrected query return?"
           ],
           "model": "claude-code",
-          "written": "2026-12-24"
+          "written": "2026-12-25"
         }
       ],
       "versions": {
         "isc-sql-joins-and-query-review.subquery-benchmark.card-plain": 1,
         "isc-sql-joins-and-query-review.subquery-benchmark.card-example": 2,
-        "isc-sql-joins-and-query-review.subquery-benchmark.card-matters": 1
+        "isc-sql-joins-and-query-review.subquery-benchmark.card-matters": 2
       }
     },
     {
