@@ -13,8 +13,10 @@ question: MCQ-AUD-01487
 svg h=490
 <rect data-at="rec" data-fx="fade" x="0" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect data-at="ship" data-fx="fade" x="1000" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="fake" data-fx="fade" x="20" y="296" width="640" height="72" rx="8" fill="var(--tint)" />
-<rect data-at="miss" data-fx="fade" x="1020" y="296" width="640" height="72" rx="8" fill="var(--tint)" />
+<rect data-at="fake" data-fx="sweep" x="35" y="333.4" width="280.6" height="14.8" fill="var(--marker)" />
+<rect data-at="fake" data-fx="sweep" x="549.8" y="333.4" width="95.3" height="14.8" fill="var(--marker)" />
+<rect data-at="miss" data-fx="sweep" x="1035" y="333.4" width="293.7" height="14.8" fill="var(--marker)" />
+<rect data-at="miss" data-fx="sweep" x="1416.5" y="333.4" width="228.6" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
 <g data-at="rec" data-fx="fade"><text x="40" y="70" font-weight="600">Sales journal</text><path class="gr" d="M40 104H640" />
 <text x="40" y="178">Cub Entertainment</text><text x="640" y="178" text-anchor="end">$4,200</text>
@@ -23,10 +25,10 @@ svg h=490
 <text x="40" y="430">Sloth Security</text><text x="640" y="430" text-anchor="end">2,700</text>
 </g>
 <g data-at="ship" data-fx="fade"><text x="1040" y="70" font-weight="600">Shipping documents</text><path class="gr" d="M1040 104H1640" />
-<text x="1040" y="178">Cub Entertainment</text><text x="1640" y="178" text-anchor="end" class="ax">December 28</text>
-<text x="1040" y="262">Grizzly Inc.</text><text x="1640" y="262" text-anchor="end" class="ax">December 29</text>
-<text x="1040" y="346">Panda Industries</text><text x="1640" y="346" text-anchor="end" class="ax">December 30</text>
-<text x="1040" y="430">Sloth Security</text><text x="1640" y="430" text-anchor="end" class="ax">December 31</text>
+<text x="1040" y="178">Cub Entertainment</text><text x="1640" y="178" text-anchor="end">December 28</text>
+<text x="1040" y="262">Grizzly Inc.</text><text x="1640" y="262" text-anchor="end">December 29</text>
+<text x="1040" y="346">Panda Industries</text><text x="1640" y="346" text-anchor="end">December 30</text>
+<text x="1040" y="430">Sloth Security</text><text x="1640" y="430" text-anchor="end">December 31</text>
 </g>
 </g>
 ```
@@ -53,7 +55,7 @@ An auditor can walk into this company through two doors. [vou] The first one is 
 svg h=490
 <rect x="0" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="1000" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="from" data-fx="fade" x="20" y="24" width="640" height="66" rx="8" fill="var(--tint)" />
+<rect data-at="from" data-fx="sweep" x="35" y="57.4" width="230.4" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
 <g><text x="40" y="70" font-weight="600">Sales journal</text><path class="gr" d="M40 104H640" />
 <text x="40" y="178">Cub Entertainment</text><text x="640" y="178" text-anchor="end">$4,200</text>
@@ -87,7 +89,7 @@ Let's do it. We'll vouch first, [from] so we pick from the sales journal. [v1] C
 svg h=490
 <rect x="0" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
 <rect x="1000" y="0" width="680" height="478" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="from" data-fx="fade" x="1020" y="24" width="640" height="66" rx="8" fill="var(--tint)" />
+<rect data-at="from" data-fx="sweep" x="1035" y="57.4" width="361.8" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
 <g><text x="40" y="70" font-weight="600">Sales journal</text><path class="gr" d="M40 104H640" />
 <text x="40" y="178">Cub Entertainment</text><text x="640" y="178" text-anchor="end">$4,200</text>

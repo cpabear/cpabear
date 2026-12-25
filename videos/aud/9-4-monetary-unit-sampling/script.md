@@ -3,7 +3,7 @@ number: 9.4
 title: Monetary unit sampling: // every dollar gets a number
 subtitle: Pick the dollars, project the errors, and decide
 bear: coins
-question: MCQ-AUD-00642
+question: MCQ-AUD-00645
 links: Sampling for Substantive Tests: the chapter, practice questions, and simulations
 ---
 
@@ -48,12 +48,12 @@ Here's the idea. [hat] If you draw customers, [hat1] a small balance gets one ch
 ```screen
 # Start with how much error you can tolerate
 [left 50]
-table tight  |
+table tight
 - @tm Tolerable misstatement | $60,000
 - @rf Reliability factor, 95% | ÷ 3.00
 - (total) @int Sampling interval | [g:$20,000]
 [right]
-table tight  |
+table tight
 - @rec Receivables | $1,000,000
 - @by Sampling interval | ÷ 20,000
 - (total) @size Sample size | 50
@@ -200,27 +200,25 @@ recap
 
 ## Your turn (question)
 
-Here's one from the book, about picking the dollars. This time you get a list with a running total, instead of a line. Each customer's dollars start right after the total before it, and end at its own. So write down the dollars first, and then find out whose they are. [stop] Stop the video here, and work it out. [pause 8]
+Here's one from the book. It has four tests, and it uses the longer name, probability-proportional-to-size sampling. It wants the test where this method fits the least. So for each one, ask what the auditor is worried about, and whether there's a dollar there to pick. [stop] Stop the video here, and work it out. [pause 8]
 
 ## The answer (answer)
 
 ```screen
-# Write the dollars down, then find the customers
-[left 48]
-table tight Selected dollar | Customer | Up to
-- @s1 $3,500 | @s1b **B** | 6,500
-- @s2 13,500 | @s2b **D** | 14,000
-- @s3 23,500 | @s3b **E** | 26,000
-- @s4 33,500 | @s4b **G** | 34,500
+# It can only pick a dollar that is on the books
+[left 38]
+table A dollar | Can be picked?
+- @a On the books | Yes
+- @b Left out | No
 [right]
 answers
-- @ok B, D, E, and G
-- @x1 A, C, D, and F ;; The one before each dollar
-- @x2 C, E, and G ;; Forgets the random start
-- @x3 E only ;; Certain, but not the only one
+- @ok Testing the completeness... ;; A missing bill has no dollars
+- @x1 Testing the existence... ;; Every recorded dollar has a chance
+- @x2 Testing a population... ;; The allowance stays small
+- @x3 Testing inventory pricing... ;; The large items are always tested
 ```
 
-The first dollar is the random start, $3,500. Then add 10,000 each time. [s1] 3,500, [s2] 13,500, [s3] 23,500, [s4] and 33,500. Now, whose are they? [s1b] A ends at 2,000, and B runs up to 6,500, so the first one is B's. [s2b] C ends at 12,500, and D goes to 14,000, so it's D. [s3b] E is the big one, and it has 23,500. [s4b] And G has 33,500. [ok] So it's B, D, E, and G. [x1] If you stopped one customer too early each time, you got A, C, D, and F. [x2] If you got C, E, and G, you counted from 10,000, and forgot about the random start. [x3] And E is the only one that was sure to be picked, but it isn't the only one that was.
+What does this method need? A dollar that it can pick. [a] If it's on the books, it can come up. [b] If somebody left it out, it can't. So look for the test that's worried about something missing. [ok] That's the completeness of accounts payable. A bill that was never recorded has no dollars, and one that was recorded for too little probably won't come up. [x1] The existence of receivables is just the opposite. There, you're worried that something on the books isn't real, and every one of those dollars has a chance. [x2] What if you expect only a few mistakes? That's when this method works best. Every mistake adds to the allowance, so with a lot of them, the limit goes up fast. [x3] And when a few large items make up most of the balance, they get picked without any extra work.
 
 ## Where to go next (outro)
 

@@ -26,12 +26,12 @@ Bear Co. wants a loan. The banker opens its financial statements, and goes strai
 ```screen
 # Start with the letterhead and the title
 [left 44]
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text data-at="name" data-fx="fade" x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text data-at="name" data-fx="fade" x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
 </g>
 [right]
 list
@@ -49,15 +49,15 @@ Here's the letterhead. [firm] Honeycomb and Hollow is Bear's auditor. [non] Bear
 ```screen
 # Opinion: what did you conclude?
 [left 44]
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<rect data-at="op+0.3" data-fx="fade" x="20" y="164" width="646" height="96" rx="8" fill="var(--tint)" />
-<text data-at="op" data-fx="fade" x="40" y="204" font-weight="600">Opinion</text>
-<rect data-at="op" data-fx="fade" x="40" y="222" width="606" height="9" rx="4" fill="var(--quiet)" opacity="0.35" /><rect data-at="op" data-fx="fade" x="40" y="242" width="520" height="9" rx="4" fill="var(--quiet)" opacity="0.35" />
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<rect data-at="op+0.3" data-fx="sweep" x="35.5" y="172.8" width="132.7" height="13.1" fill="var(--marker)" />
+<text data-at="op" data-fx="fade" x="40" y="184" font-weight="600">Opinion</text>
+<rect data-at="op" data-fx="fade" x="40" y="212" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="op" data-fx="fade" x="40" y="230" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
 list
@@ -74,17 +74,17 @@ Now the banker starts asking questions, and the first one is, what did you concl
 ```screen
 # Basis for Opinion: why should I believe you?
 [left 44]
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="204" font-weight="600">Opinion</text>
-<rect x="40" y="222" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="242" width="520" height="9" rx="4" fill="var(--line)" />
-<rect data-at="bas+0.3" data-fx="fade" x="20" y="256" width="646" height="96" rx="8" fill="var(--tint)" />
-<text data-at="bas" data-fx="fade" x="40" y="296" font-weight="600">Basis for Opinion</text>
-<rect data-at="bas" data-fx="fade" x="40" y="314" width="606" height="9" rx="4" fill="var(--quiet)" opacity="0.35" /><rect data-at="bas" data-fx="fade" x="40" y="334" width="520" height="9" rx="4" fill="var(--quiet)" opacity="0.35" />
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="600">Opinion</text>
+<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
+<rect data-at="bas+0.3" data-fx="sweep" x="35.5" y="282.8" width="270.0" height="13.1" fill="var(--marker)" />
+<text data-at="bas" data-fx="fade" x="40" y="294" font-weight="600">Basis for Opinion</text>
+<rect data-at="bas" data-fx="fade" x="40" y="322" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="bas" data-fx="fade" x="40" y="340" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
 list plain
@@ -100,17 +100,17 @@ Next question. Why should I believe you? [bas] That's the basis for opinion, and
 ```screen
 # Some sections appear only when they apply
 [left 44]
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="204" font-weight="600">Opinion</text>
-<rect x="40" y="222" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="242" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="296" font-weight="600">Basis for Opinion</text>
-<rect x="40" y="314" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="334" width="520" height="9" rx="4" fill="var(--line)" />
-<g data-at="gap" data-fx="fade"><path d="M23 362H663V452H23Z" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="16 12" /><text x="343" y="419" text-anchor="middle" class="ax">Only when it applies</text></g>
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="600">Opinion</text>
+<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
+<g data-at="gap" data-fx="fade"><path d="M23 380H663V468H23Z" fill="none" stroke="var(--green)" stroke-width="4" stroke-dasharray="16 12" /><text x="343" y="435" text-anchor="middle" class="ax">Only when it applies</text></g>
 </g>
 [right]
 table Section | When it appears
@@ -127,20 +127,21 @@ What comes next depends on the client. [gap] Right here, after the basis, there'
 ```screen
 # Whose numbers are these? Management's
 [left 44]
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="204" font-weight="600">Opinion</text>
-<rect x="40" y="222" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="242" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="296" font-weight="600">Basis for Opinion</text>
-<rect x="40" y="314" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="334" width="520" height="9" rx="4" fill="var(--line)" />
-<rect data-at="mg+0.3" data-fx="fade" x="20" y="348" width="646" height="138" rx="8" fill="var(--tint)" />
-<text data-at="mg" data-fx="fade" x="40" y="388" font-weight="600">Responsibilities of Management</text>
-<text data-at="mg" data-fx="fade" x="40" y="430" font-weight="600">for the Financial Statements</text>
-<rect data-at="mg" data-fx="fade" x="40" y="448" width="606" height="9" rx="4" fill="var(--quiet)" opacity="0.35" /><rect data-at="mg" data-fx="fade" x="40" y="468" width="520" height="9" rx="4" fill="var(--quiet)" opacity="0.35" />
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="600">Opinion</text>
+<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
+<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="392.8" width="493.3" height="13.1" fill="var(--marker)" />
+<rect data-at="mg+0.3" data-fx="sweep" x="35.5" y="430.8" width="434.6" height="13.1" fill="var(--marker)" />
+<text data-at="mg" data-fx="fade" x="40" y="404" font-weight="600">Responsibilities of Management</text>
+<text data-at="mg" data-fx="fade" x="40" y="442" font-weight="600">for the Financial Statements</text>
+<rect data-at="mg" data-fx="fade" x="40" y="470" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="mg" data-fx="fade" x="40" y="488" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
 list
@@ -156,23 +157,24 @@ The banker's third question is an easy one to get wrong. Whose numbers are these
 ```screen
 # What did you do, and what can you not promise?
 [left 44]
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="204" font-weight="600">Opinion</text>
-<rect x="40" y="222" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="242" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="296" font-weight="600">Basis for Opinion</text>
-<rect x="40" y="314" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="334" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="388" font-weight="600">Responsibilities of Management</text>
-<text x="40" y="430" font-weight="600">for the Financial Statements</text>
-<rect x="40" y="448" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="468" width="520" height="9" rx="4" fill="var(--line)" />
-<rect data-at="aud+0.3" data-fx="fade" x="20" y="482" width="646" height="138" rx="8" fill="var(--tint)" />
-<text data-at="aud" data-fx="fade" x="40" y="522" font-weight="600">Auditor's Responsibilities for the</text>
-<text data-at="aud" data-fx="fade" x="40" y="564" font-weight="600">Audit of the Financial Statements</text>
-<rect data-at="aud" data-fx="fade" x="40" y="582" width="606" height="9" rx="4" fill="var(--quiet)" opacity="0.35" /><rect data-at="aud" data-fx="fade" x="40" y="602" width="520" height="9" rx="4" fill="var(--quiet)" opacity="0.35" />
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="600">Opinion</text>
+<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="404" font-weight="600">Responsibilities of Management</text>
+<text x="40" y="442" font-weight="600">for the Financial Statements</text>
+<rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
+<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="540.8" width="503.0" height="13.1" fill="var(--marker)" />
+<rect data-at="aud+0.3" data-fx="sweep" x="35.5" y="578.8" width="510.1" height="13.1" fill="var(--marker)" />
+<text data-at="aud" data-fx="fade" x="40" y="552" font-weight="600">Auditor's Responsibilities for the</text>
+<text data-at="aud" data-fx="fade" x="40" y="590" font-weight="600">Audit of the Financial Statements</text>
+<rect data-at="aud" data-fx="fade" x="40" y="618" width="606" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" /><rect data-at="aud" data-fx="fade" x="40" y="636" width="520" height="7" rx="3.5" fill="var(--quiet)" opacity="0.35" />
 </g>
 [right]
 list
@@ -249,32 +251,31 @@ Let's see if you can find your way around it. Here are four lines from Bear's re
 
 ```screen
 # Every section answers a question
-svg h=730
-<g style="font-family:'Source Serif 4',serif">
-<rect x="0" y="0" width="686" height="726" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<text x="343" y="62" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
-<path class="gr" d="M40 84H646" />
-<text x="343" y="136" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
-<text x="40" y="204" font-weight="600">Opinion</text>
-<rect x="40" y="222" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="242" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="296" font-weight="600">Basis for Opinion</text>
-<rect x="40" y="314" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="334" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="388" font-weight="600">Responsibilities of Management</text>
-<text x="40" y="430" font-weight="600">for the Financial Statements</text>
-<rect x="40" y="448" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="468" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="522" font-weight="600">Auditor's Responsibilities for the</text>
-<text x="40" y="564" font-weight="600">Audit of the Financial Statements</text>
-<rect x="40" y="582" width="606" height="9" rx="4" fill="var(--line)" /><rect x="40" y="602" width="520" height="9" rx="4" fill="var(--line)" />
-<text x="40" y="652">Honeycomb &amp; Hollow LLP</text>
-<text x="40" y="698" class="ax">City and state, and the date</text>
+svg h=744
+<g style="font-family:'Source Serif 4',serif;font-size:32px">
+<rect x="0" y="0" width="686" height="740" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<text x="343" y="50" text-anchor="middle" class="ax">Honeycomb &amp; Hollow LLP</text>
+<path class="gr" d="M40 68H646" />
+<text x="343" y="116" text-anchor="middle" font-weight="600">Independent Auditor's Report</text>
+<text x="40" y="184" font-weight="600">Opinion</text>
+<rect x="40" y="212" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="230" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="294" font-weight="600">Basis for Opinion</text>
+<rect x="40" y="322" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="340" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="404" font-weight="600">Responsibilities of Management</text>
+<text x="40" y="442" font-weight="600">for the Financial Statements</text>
+<rect x="40" y="470" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="488" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="552" font-weight="600">Auditor's Responsibilities for the</text>
+<text x="40" y="590" font-weight="600">Audit of the Financial Statements</text>
+<rect x="40" y="618" width="606" height="7" rx="3.5" fill="var(--line)" /><rect x="40" y="636" width="520" height="7" rx="3.5" fill="var(--line)" />
+<text x="40" y="700" class="ax">Signature, city and state, and date</text>
 </g>
-<g data-at="r1"><path class="gr" d="M706 124H796" /><text x="820" y="136">Who is it from, and is it independent?</text></g>
-<g data-at="r2"><path class="gr" d="M706 198H796" /><text x="820" y="210">What did you conclude?</text></g>
-<g data-at="r3"><path class="gr" d="M706 290H796" /><text x="820" y="302">Why should I believe you?</text></g>
-<g data-at="r4"><path class="gr" d="M706 346H796" /><text x="820" y="358">Does anything else apply?</text></g>
-<g data-at="r5"><path class="gr" d="M706 404H796" /><text x="820" y="416">Whose numbers are these?</text></g>
-<g data-at="r6"><path class="gr" d="M706 538H796" /><text x="820" y="550">What did you do, and what are its limits?</text></g>
-<g data-at="r7"><path class="gr" d="M706 663H796" /><text x="820" y="675">When did you stop looking?</text></g>
+<g data-at="r1"><path class="gr" d="M706 104H796" /><text x="820" y="116">Who is it from, and is it independent?</text></g>
+<g data-at="r2"><path class="gr" d="M706 172H796" /><text x="820" y="184">What did you conclude?</text></g>
+<g data-at="r3"><path class="gr" d="M706 282H796" /><text x="820" y="294">Why should I believe you?</text></g>
+<g data-at="r4"><path class="gr" d="M706 347H796" /><text x="820" y="359">Does anything else apply?</text></g>
+<g data-at="r5"><path class="gr" d="M706 412H796" /><text x="820" y="424">Whose numbers are these?</text></g>
+<g data-at="r6"><path class="gr" d="M706 560H796" /><text x="820" y="572">What did you do, and what are its limits?</text></g>
+<g data-at="r7"><path class="gr" d="M706 688H796" /><text x="820" y="700">When did you stop looking?</text></g>
 ```
 
 Here's the whole report, from the top. [r1] The title, with the word "independent," and who it's for. [r2] The opinion. [r3] The basis for it. [r4] Then the sections that only appear when they apply. [r5] Management's responsibilities, [r6] then ours. [r7] And at the bottom, the firm's signature, the city and state, and the date. If you forget the order, think of the banker. She wants the answer first, then a reason to believe it, and then who did what.

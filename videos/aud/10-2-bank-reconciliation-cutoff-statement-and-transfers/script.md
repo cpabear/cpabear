@@ -97,11 +97,13 @@ Part 1 begins with two deposits. [rec] The bookkeeper recorded both on December 
 ```screen
 strip 1
 # Now match the checks, in both directions
-svg h=526
-<rect data-at="own" data-fx="fade" x="0" y="0" width="640" height="516" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="bank" data-fx="fade" x="1040" y="0" width="640" height="516" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
-<rect data-at="omit" data-fx="fade" x="1060" y="250" width="600" height="58" rx="8" fill="var(--tint)" />
-<rect data-at="omitb" data-fx="fade" x="1060" y="448" width="600" height="58" rx="8" fill="var(--tint)" />
+svg h=544
+<rect data-at="own" data-fx="fade" x="0" y="0" width="640" height="534" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect data-at="bank" data-fx="fade" x="1040" y="0" width="640" height="534" rx="8" fill="#ffffff" style="filter:drop-shadow(0 6px 17px rgb(28 30 33 / 14%))" />
+<rect data-at="omit" data-fx="sweep" x="1071" y="279.4" width="84.8" height="14.8" fill="var(--marker)" />
+<rect data-at="omit" data-fx="sweep" x="1553.8" y="279.4" width="95.3" height="14.8" fill="var(--marker)" />
+<rect data-at="omitb" data-fx="sweep" x="1071" y="477.4" width="84.8" height="14.8" fill="var(--marker)" />
+<rect data-at="omitb" data-fx="sweep" x="1535.1" y="477.4" width="113.9" height="14.8" fill="var(--marker)" />
 <g style="font-family:'Source Serif 4',serif">
 <g data-at="own" data-fx="fade"><text x="36" y="66" font-weight="600">Outstanding checks, by the client</text><path class="gr" d="M36 96H604" />
 <text x="36" y="160">4987</text><text x="604" y="160" text-anchor="end">$1,275</text>

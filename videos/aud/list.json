@@ -921,7 +921,7 @@
     "type": "worked problem",
     "minutes": 11,
     "visual": "Long bar of invoices with a marker at every interval, then the errors found and projected",
-    "question": "MCQ-AUD-00642",
+    "question": "MCQ-AUD-00645",
     "simulation": "TBS-AUD-00025",
     "chapter": "Sampling for Substantive Tests",
     "sources": [
@@ -965,7 +965,7 @@
   },
   {
     "number": "10.2",
-    "title": "Simulation: a bank reconciliation, a cutoff statement, and four transfers",
+    "title": "Simulation: a bank reconciliation and four transfers",
     "folder": "10-2-bank-reconciliation-cutoff-statement-and-transfers",
     "type": "simulation",
     "minutes": 12,
@@ -1274,7 +1274,7 @@
   },
   {
     "number": "13.1",
-    "title": "Build the auditor's report, one paragraph at a time",
+    "title": "Build the auditor's report",
     "folder": "13-1-build-the-auditors-report",
     "type": "worked problem",
     "minutes": 10,

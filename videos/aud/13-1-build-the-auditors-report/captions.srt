@@ -1,0 +1,790 @@
+1
+00:00:00,600 --> 00:00:02,840
+Bear Co. wants a loan.
+
+2
+00:00:02,840 --> 00:00:05,309
+The banker opens its financial statements,
+
+3
+00:00:05,309 --> 00:00:07,800
+and goes straight to the auditor's report.
+
+4
+00:00:07,800 --> 00:00:09,160
+It's a clean one.
+
+5
+00:00:09,160 --> 00:00:11,560
+So what does that promise her?
+
+6
+00:00:11,560 --> 00:00:13,440
+That every number is right?
+
+7
+00:00:13,440 --> 00:00:15,600
+That nobody committed fraud?
+
+8
+00:00:15,600 --> 00:00:17,960
+That Bear can pay the loan back?
+
+9
+00:00:17,960 --> 00:00:20,360
+No, no, and no.
+
+10
+00:00:20,360 --> 00:00:23,560
+The report never says any of those things.
+
+11
+00:00:23,560 --> 00:00:27,752
+In this video, we'll build that
+report on a blank letterhead,
+
+12
+00:00:27,752 --> 00:00:29,320
+one section at a time.
+
+13
+00:00:29,320 --> 00:00:33,977
+By the end, you'll know what every
+part says, and what comes after it.
+
+14
+00:00:34,677 --> 00:00:36,190
+Here's the letterhead.
+
+15
+00:00:36,190 --> 00:00:38,990
+Honeycomb and Hollow is Bear's auditor.
+
+16
+00:00:38,990 --> 00:00:41,660
+Bear is a nonissuer, which means that its
+
+17
+00:00:41,660 --> 00:00:44,430
+stock isn't registered with the SEC.
+
+18
+00:00:44,430 --> 00:00:48,190
+So this audit follows
+the AICPA's standards.
+
+19
+00:00:48,190 --> 00:00:53,150
+A public company's report follows other
+rules, and that's the next video.
+
+20
+00:00:53,150 --> 00:00:57,790
+The title comes first, and it has to
+have the word "independent" in it.
+
+21
+00:00:57,790 --> 00:00:58,750
+Why?
+
+22
+00:00:58,750 --> 00:01:02,670
+An opinion about the numbers is only
+worth something if it comes from
+
+23
+00:01:02,670 --> 00:01:05,310
+somebody who has nothing riding on them.
+
+24
+00:01:05,470 --> 00:01:08,729
+And it's addressed to Bear's
+board and its shareholders,
+
+25
+00:01:08,729 --> 00:01:11,702
+not to the managers who
+prepared the numbers.
+
+26
+00:01:12,402 --> 00:01:16,241
+Now the banker starts asking
+questions, and the first one is,
+
+27
+00:01:16,241 --> 00:01:18,002
+what did you conclude?
+
+28
+00:01:18,162 --> 00:01:20,402
+So the opinion goes first.
+
+29
+00:01:20,402 --> 00:01:25,042
+It names the company, every statement
+that we audited, and the dates.
+
+30
+00:01:25,042 --> 00:01:29,842
+Then there's one long sentence, and
+you should be able to take it apart.
+
+31
+00:01:29,842 --> 00:01:32,082
+The statements "present fairly."
+
+32
+00:01:32,082 --> 00:01:34,082
+It doesn't say that they're correct.
+
+33
+00:01:34,082 --> 00:01:36,562
+"In all material respects."
+
+34
+00:01:36,562 --> 00:01:39,314
+So there may still be
+small mistakes in there,
+
+35
+00:01:39,314 --> 00:01:41,842
+and the opinion can still be clean.
+
+36
+00:01:41,842 --> 00:01:46,642
+And "in accordance with," followed
+by the full name of U.S. GAAP.
+
+37
+00:01:46,802 --> 00:01:48,722
+Fair isn't just a feeling.
+
+38
+00:01:48,722 --> 00:01:53,122
+It's measured against a set of rules,
+and the report has to name them.
+
+39
+00:01:53,122 --> 00:01:56,482
+An opinion like this one
+is called unmodified.
+
+40
+00:01:56,482 --> 00:02:01,058
+The PCAOB says unqualified,
+and it means the same thing.
+
+41
+00:02:01,758 --> 00:02:03,087
+Next question.
+
+42
+00:02:03,247 --> 00:02:05,007
+Why should I believe you?
+
+43
+00:02:05,327 --> 00:02:10,607
+That's the basis for opinion, and it
+always comes right after the opinion.
+
+44
+00:02:10,767 --> 00:02:12,847
+It gives her three reasons.
+
+45
+00:02:12,847 --> 00:02:15,007
+We followed the auditing standards.
+
+46
+00:02:15,007 --> 00:02:17,169
+We have to be independent of Bear,
+
+47
+00:02:17,169 --> 00:02:20,367
+and meet our other
+ethical responsibilities.
+
+48
+00:02:20,367 --> 00:02:23,247
+And we believe that we have the evidence.
+
+49
+00:02:23,247 --> 00:02:25,407
+It's sufficient and appropriate.
+
+50
+00:02:25,567 --> 00:02:28,921
+In other words, there's enough
+of it, and it's good enough,
+
+51
+00:02:28,921 --> 00:02:31,167
+to support what we just told you.
+
+52
+00:02:31,327 --> 00:02:33,450
+If one of those three weren't true,
+
+53
+00:02:33,450 --> 00:02:36,445
+the opinion above it
+wouldn't be worth much.
+
+54
+00:02:37,145 --> 00:02:39,906
+What comes next depends on the client.
+
+55
+00:02:40,066 --> 00:02:41,813
+Right here, after the basis,
+
+56
+00:02:41,813 --> 00:02:45,826
+there's room for sections that
+you only see when they apply.
+
+57
+00:02:45,986 --> 00:02:49,767
+If there's substantial doubt that
+the company can stay in business,
+
+58
+00:02:49,767 --> 00:02:51,826
+there's a going concern section.
+
+59
+00:02:51,826 --> 00:02:56,306
+If the client engaged us to report
+key audit matters, they go here.
+
+60
+00:02:56,306 --> 00:02:58,946
+And that's a choice, for a nonissuer.
+
+61
+00:02:58,946 --> 00:03:01,706
+And there may be an
+emphasis-of-matter paragraph,
+
+62
+00:03:01,706 --> 00:03:04,300
+which points readers to
+something in the notes
+
+63
+00:03:04,300 --> 00:03:06,386
+that they really shouldn't miss.
+
+64
+00:03:06,386 --> 00:03:10,946
+A few others, like supplementary
+information, come later, near the end.
+
+65
+00:03:11,186 --> 00:03:13,266
+Does Bear need any of these?
+
+66
+00:03:13,266 --> 00:03:13,986
+No.
+
+67
+00:03:13,986 --> 00:03:16,885
+So we'll leave the gap empty, and go on.
+
+68
+00:03:17,585 --> 00:03:21,620
+The banker's third question
+is an easy one to get wrong.
+
+69
+00:03:21,620 --> 00:03:23,380
+Whose numbers are these?
+
+70
+00:03:23,380 --> 00:03:26,660
+A lot of people think that
+the auditor prepared them.
+
+71
+00:03:27,220 --> 00:03:32,100
+So the report has a section just
+for management's responsibilities.
+
+72
+00:03:32,100 --> 00:03:34,089
+Management prepares the statements,
+
+73
+00:03:34,089 --> 00:03:36,820
+and it's responsible for
+presenting them fairly.
+
+74
+00:03:36,820 --> 00:03:42,020
+It designs, implements, and maintains
+the internal control behind them.
+
+75
+00:03:42,020 --> 00:03:46,211
+And it has to evaluate whether there's
+substantial doubt that Bear can
+
+76
+00:03:46,211 --> 00:03:50,343
+stay in business, for one year after
+the date that the statements are
+
+77
+00:03:50,343 --> 00:03:51,860
+available to be issued.
+
+78
+00:03:51,860 --> 00:03:53,780
+None of that is our job.
+
+79
+00:03:53,780 --> 00:03:55,695
+We come in after it's done.
+
+80
+00:03:56,395 --> 00:03:58,387
+And now it's our turn.
+
+81
+00:03:58,387 --> 00:03:59,667
+What did you do?
+
+82
+00:04:00,067 --> 00:04:02,766
+This is the auditor's responsibilities,
+
+83
+00:04:02,766 --> 00:04:05,787
+and it's the longest
+section in the report.
+
+84
+00:04:05,787 --> 00:04:10,475
+Our goal is reasonable assurance that
+the statements as a whole have no
+
+85
+00:04:10,475 --> 00:04:14,787
+material misstatement, whether it
+comes from fraud or from error.
+
+86
+00:04:14,787 --> 00:04:19,558
+It describes the work: we use
+judgment, we stay skeptical,
+
+87
+00:04:19,558 --> 00:04:22,387
+we assess the risks, and we test.
+
+88
+00:04:22,387 --> 00:04:26,121
+And it says that we have to
+communicate with those charged with
+
+89
+00:04:26,121 --> 00:04:29,667
+governance, about things like
+our plan and our findings.
+
+90
+00:04:29,667 --> 00:04:33,987
+But the banker should read this
+section for what it doesn't promise.
+
+91
+00:04:33,987 --> 00:04:36,867
+So how sure is "reasonable"?
+
+92
+00:04:37,027 --> 00:04:39,747
+A review gives you limited assurance.
+
+93
+00:04:39,747 --> 00:04:42,787
+An audit gives you a lot more than that.
+
+94
+00:04:42,787 --> 00:04:46,147
+The report calls it a
+high level of assurance.
+
+95
+00:04:46,147 --> 00:04:49,987
+But it isn't absolute, and
+the report says that, too.
+
+96
+00:04:49,987 --> 00:04:51,907
+It's "not a guarantee."
+
+97
+00:04:51,907 --> 00:04:55,667
+And we're more likely to
+miss a fraud than a mistake.
+
+98
+00:04:55,667 --> 00:04:59,295
+When it's a mistake, nobody is
+trying to keep it from you.
+
+99
+00:04:59,995 --> 00:05:02,715
+There's a trap in those last two sections.
+
+100
+00:05:02,715 --> 00:05:05,595
+The same two topics show up in both.
+
+101
+00:05:05,755 --> 00:05:07,595
+Take internal control.
+
+102
+00:05:07,595 --> 00:05:09,056
+In management's section,
+
+103
+00:05:09,056 --> 00:05:12,555
+it's something that management
+designs and maintains.
+
+104
+00:05:12,555 --> 00:05:14,884
+In ours, it's something that we study,
+
+105
+00:05:14,884 --> 00:05:17,515
+so that we can plan the right tests.
+
+106
+00:05:17,515 --> 00:05:21,595
+And right after that, we say that
+we're not giving an opinion on it.
+
+107
+00:05:21,835 --> 00:05:26,955
+So if a question mentions internal
+control, look at who's doing what.
+
+108
+00:05:27,115 --> 00:05:29,275
+It's the same with going concern.
+
+109
+00:05:29,275 --> 00:05:32,635
+Management evaluates it when
+it prepares the statements.
+
+110
+00:05:32,635 --> 00:05:36,847
+And we reach our own conclusion about
+whether there's substantial doubt.
+
+111
+00:05:37,547 --> 00:05:39,847
+There are only a few lines left.
+
+112
+00:05:39,847 --> 00:05:43,287
+The firm signs it, and
+adds its city and state.
+
+113
+00:05:43,287 --> 00:05:48,007
+Then comes the date, and that one
+matters more than you'd think.
+
+114
+00:05:48,007 --> 00:05:50,327
+Here's how Bear's audit ended.
+
+115
+00:05:50,327 --> 00:05:53,767
+By March 2, the audit
+files have been reviewed.
+
+116
+00:05:53,767 --> 00:05:56,109
+On March 5, the statements are final,
+
+117
+00:05:56,109 --> 00:06:00,887
+and management tells us in writing
+that it takes responsibility for them.
+
+118
+00:06:00,887 --> 00:06:04,607
+And on March 15, the
+report goes to the board.
+
+119
+00:06:04,607 --> 00:06:07,022
+So which date goes on the report?
+
+120
+00:06:08,122 --> 00:06:09,082
+March 5.
+
+121
+00:06:09,082 --> 00:06:12,973
+It can't be earlier than the day
+we have all of our evidence,
+
+122
+00:06:12,973 --> 00:06:16,602
+and what management tells us
+is part of that evidence.
+
+123
+00:06:16,602 --> 00:06:19,082
+The day we hand it over doesn't matter.
+
+124
+00:06:19,322 --> 00:06:22,122
+And that date tells the banker something.
+
+125
+00:06:22,122 --> 00:06:27,082
+We searched for events after year-end
+up to March 5, and then we stopped.
+
+126
+00:06:27,082 --> 00:06:31,116
+If something happens on March 9,
+this report doesn't cover it.
+
+127
+00:06:31,816 --> 00:06:34,288
+Let's see if you can
+find your way around it.
+
+128
+00:06:34,288 --> 00:06:37,088
+Here are four lines from Bear's report.
+
+129
+00:06:37,248 --> 00:06:39,568
+Required to be independent.
+
+130
+00:06:39,568 --> 00:06:41,248
+Not a guarantee.
+
+131
+00:06:41,248 --> 00:06:43,568
+Maintenance of internal control.
+
+132
+00:06:43,568 --> 00:06:46,688
+And, no such opinion is expressed.
+
+133
+00:06:46,848 --> 00:06:49,488
+Which section does each one come from?
+
+134
+00:06:49,488 --> 00:06:51,945
+Stop the video here, and work it out.
+
+135
+00:06:59,545 --> 00:07:00,547
+Ready?
+
+136
+00:07:00,547 --> 00:07:03,616
+Being independent is a
+reason to believe us,
+
+137
+00:07:03,616 --> 00:07:06,227
+so it's in the basis for opinion.
+
+138
+00:07:06,227 --> 00:07:09,342
+"Not a guarantee" is about
+the limits of our work,
+
+139
+00:07:09,342 --> 00:07:12,307
+so it's in the auditor's responsibilities.
+
+140
+00:07:12,467 --> 00:07:17,027
+Maintaining internal control is
+a job, and it's management's.
+
+141
+00:07:17,187 --> 00:07:19,587
+And the last one is the trap.
+
+142
+00:07:19,587 --> 00:07:23,652
+The opinion that we don't express
+is the one on internal control,
+
+143
+00:07:23,652 --> 00:07:26,146
+so that's back in our own section.
+
+144
+00:07:26,846 --> 00:07:29,305
+Here's the whole report, from the top.
+
+145
+00:07:29,305 --> 00:07:33,705
+The title, with the word
+"independent," and who it's for.
+
+146
+00:07:33,705 --> 00:07:34,905
+The opinion.
+
+147
+00:07:34,905 --> 00:07:36,425
+The basis for it.
+
+148
+00:07:36,425 --> 00:07:39,865
+Then the sections that only
+appear when they apply.
+
+149
+00:07:39,865 --> 00:07:42,985
+Management's responsibilities, then ours.
+
+150
+00:07:42,985 --> 00:07:47,705
+And at the bottom, the firm's signature,
+the city and state, and the date.
+
+151
+00:07:47,705 --> 00:07:50,585
+If you forget the order,
+think of the banker.
+
+152
+00:07:50,585 --> 00:07:54,217
+She wants the answer first,
+then a reason to believe it,
+
+153
+00:07:54,217 --> 00:07:56,019
+and then who did what.
+
+154
+00:07:56,719 --> 00:07:58,879
+Now you try one from the book.
+
+155
+00:07:58,879 --> 00:08:02,282
+It's the report we just
+built, for the same client,
+
+156
+00:08:02,282 --> 00:08:05,679
+and it asks what comes
+right after the opinion.
+
+157
+00:08:05,679 --> 00:08:09,219
+Watch the facts about key audit
+matters and going concern,
+
+158
+00:08:09,219 --> 00:08:12,239
+since they tell you what
+isn't in the report.
+
+159
+00:08:12,239 --> 00:08:14,709
+Stop the video here, and work it out.
+
+160
+00:08:23,409 --> 00:08:25,387
+Put the sections in order.
+
+161
+00:08:25,387 --> 00:08:27,307
+The opinion is first.
+
+162
+00:08:27,307 --> 00:08:30,261
+And the basis for opinion
+comes right after it,
+
+163
+00:08:30,261 --> 00:08:32,587
+in every one of these reports.
+
+164
+00:08:32,587 --> 00:08:35,787
+It's the answer to, "Why
+should I believe you?"
+
+165
+00:08:36,027 --> 00:08:38,987
+Next would be the sections
+that might apply.
+
+166
+00:08:38,987 --> 00:08:43,193
+But the question says that Bear
+didn't engage the firm to report key
+
+167
+00:08:43,193 --> 00:08:46,347
+audit matters, so there
+isn't a section for them.
+
+168
+00:08:46,507 --> 00:08:50,235
+Then management's responsibilities,
+which follow the basis,
+
+169
+00:08:50,235 --> 00:08:51,707
+not the opinion.
+
+170
+00:08:51,707 --> 00:08:54,806
+And the auditor's
+responsibilities come after that.
+
+171
+00:08:55,506 --> 00:08:59,865
+So when you see a report, ask what
+each section is telling the reader,
+
+172
+00:08:59,865 --> 00:09:01,986
+and the order will make sense.
+
+173
+00:09:01,986 --> 00:09:04,704
+The full chapter is free on cpabear.com,
+
+174
+00:09:04,704 --> 00:09:09,186
+along with sample reports and
+practice questions on all of this.
+
+175
+00:09:09,186 --> 00:09:13,278
+In the next video, we'll build the
+same report for a public company,
+
+176
+00:09:13,278 --> 00:09:17,746
+and that one has to tell readers what
+the hardest parts of the audit were.
+
+177
+00:09:17,746 --> 00:09:18,760
+See you there.

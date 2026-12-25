@@ -8,7 +8,8 @@ narration and the composition go to videos/build/, which git ignores.
 
 With --draft, a scene that has not been voiced yet is timed by its length and
 left silent, so the screens can be worked out before the voice, which costs
-credits, is asked for it. A draft writes no captions.
+credits, is asked for it. A draft can be rendered too, as a video with no voice.
+Its times are guesses, so its captions go beside it in videos/build/ instead.
 
 The voice is ElevenLabs's, and needs an API key in ELEVENLABS_API_KEY. See videos/README.md for the script's format and for the setup.
 """
@@ -50,13 +51,13 @@ CAPTION_LENGTH = 74  # characters in one caption, over two lines
 # What the voice should say for names and short forms it would get wrong.
 SPOKEN = {
     "cpabear.com": "CPA bear dot com", "Co.'s": "Company's", "Co.": "Company", "Inc.'s": "Ink's", "Inc.": "Ink", "U.S.": "U S", "vs.": "versus",
-    "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "FAR": "far", "CECL": "Cecil", "OPEB": "oh-peb", "APIC": "A pick",
+    "GAAP": "gap", "FASB": "fazbee", "GASB": "gazbee", "GAGAS": "gay gas", "GAAS": "gas", "FAR": "far", "CECL": "Cecil", "OPEB": "oh-peb", "APIC": "A pick",
     "PP&E": "P P and E", "MD&A": "M D and A", "R&D": "R and D", "10-K": "ten K", "10-Q": "ten Q", "8-K": "eight K", "M-1": "M one", "M-3": "M three", "5a": "five A", "5c": "five C",
 }
 # Short forms it reads well by itself, as a word (FIFO) or a letter at a time (AOCI).
 KNOWN = set(
     "ABO ACFR AFS AICPA ALS AOCI ARO ASC ASU AVCO CEO CFO CIP COGS COSO CPA DTA DTL EBITDA EPS FICA FIFO FOB FV HTM IFRS IPO IRS LCM LCNRV LIFO LLC LLP MCQ NAV "
-    "NCI NFP NOL NRV OCI PBO PCAOB PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP".split()
+    "NCI NFP NOL NRV OCI PBO PCAOB PPS PV ROA ROE ROI ROU RSI SEC TBS TCJA US VIE WIP".split()
 )
 MONTHS = "January|February|March|April|May|June|July|August|September|October|November|December"
 # After a dollar amount and one of these, "a $500 gain" is "a five hundred dollar gain".
@@ -383,8 +384,7 @@ def main(folder: Path, draft: bool):
     silence(TAIL - SCENE_GAP)
 
     audio = np.concatenate(track)
-    if not voice.guessed:
-        save(audio, out / "narration.wav")
+    save(audio, out / "narration.wav")
 
     # Scenes change in the middle of the gap between them, on a whole frame.
     total = round(np.ceil(len(audio) / RATE / FRAME) * FRAME, 3)
@@ -402,8 +402,7 @@ def main(folder: Path, draft: bool):
         following = captions[i + 1][0] if i + 1 < len(captions) else end + 1
         captions[i] = (start, following if following - end < 0.5 else end + 0.4, text)
     srt = [f"{i}\n{stamp(a)} --> {stamp(b)}\n{two_lines(t)}\n" for i, (a, b, t) in enumerate(captions, 1)]
-    if not voice.guessed:  # a draft's times are guesses, so its captions are not kept
-        (folder / "captions.srt").write_text("\n".join(srt))
+    ((out if voice.guessed else folder) / "captions.srt").write_text("\n".join(srt))
 
     print(" ".join(f"{name} {start:.0f}s" for name, (start, _) in timing.items()))
     print(f"total {total / 60:.2f} min, {len(captions)} captions" + (f" (a draft: {voice.guessed} passages not voiced yet)" if voice.guessed else "") + (f", {voice.credits} credits" if voice.credits else ""))
