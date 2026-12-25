@@ -513,7 +513,7 @@ const BLOCKS = {
       if (!f) return fail(`${scene.id}: no answer line for the choice "${c.plain}"`), "";
       if (f.time === null) fail(`${scene.id}: the answer line for "${c.plain}" needs a cue`);
       const time = f.time ?? t;
-      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}><i class="ring"></i>${symbol(c.right ? "v" : "x", fx(time + 0.05, "pop"))}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.2)}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
+      return `<div class="ans${long ? " long" : ""}"${fx(t + n * 0.06, "fade")}><i class="ring"></i>${symbol(c.right ? "v" : "x", fx(time + 0.05, "pop"))}<b>${c.html}</b>${f.parts[1] ? `<span class="sub"${fx(time + 0.35, "fade")}>${inline(f.parts[1], time)}</span>` : ""}</div>`;
     }).join("")}</div>`;
   },
 };
@@ -693,7 +693,7 @@ const html = `<!doctype html>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=1920, height=1080" />
-    <title>${meta.number} ${escape(meta.title)}</title>
+    <title>${meta.number} ${escape(meta.title.replace(" // ", " "))}</title>
     <script src="kit/gsap.min.js"></script>
     <link rel="stylesheet" href="kit.css" />
   </head>
@@ -701,7 +701,7 @@ const html = `<!doctype html>
     <div id="root" data-composition-id="main" data-start="0" data-duration="${total}" data-width="1920" data-height="1080" data-fps="30">
       <audio id="voice" src="narration.wav" data-start="0" data-duration="${total}" data-track-index="0"></audio>
       ${strip}
-      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title)}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
+      <div class="footer"${fx(footerFrom + 0.3, "fade")} data-out="${(footerTo - 0.28).toFixed(3)}"><span><b class="code">${section}</b> ${meta.number} ${inline(meta.title.replace(" // ", " "))}</span><img src="kit/cpa-bear-wordmark.webp" alt="" /></div>
 ${sectionsHTML.join("\n")}
     </div>
     <script src="kit.js"></script>
@@ -765,7 +765,10 @@ const sizes = await ruler.evaluate(() => {
   }
   return result;
 });
-let final = html;
+// How much room each choice's explanation takes, which kit.js opens as it comes.
+const room = await ruler.$$eval(".ans", (all) => all.map((a) => (a.querySelector(".sub")?.getBoundingClientRect().height ?? 0).toFixed(1)));
+let choice = 0;
+let final = html.replace(/<div class="ans\b(?!wers)/g, (m) => `${m.replace("<div", `<div data-room="${room[choice++]}"`)}`);
 const startOf = Object.fromEntries([...html.matchAll(/id="(b\d+)" data-start-at="([\d.]+)" data-end-at="([\d.]+)"/g)].map((m) => [m[1], [Number(m[2]), Number(m[3])]]));
 for (const [id, [k, ok, scene0, wraps, share, why]] of Object.entries(sizes)) {
   const where = `${scene0} (${startOf[id].map((t) => t.toFixed(0)).join("-")} s)`;

@@ -60,6 +60,20 @@
     } else tl.fromTo(el, { opacity: 0 }, { opacity: FAINT, duration: 0.5, ease: "none" }, start);
     tl.fromTo(el, { opacity: FAINT }, { opacity: 1, duration: 0.45, ease: wake, immediateRender: false }, Math.max(t, above ? faint.get(above) + 0.45 : t));
   }
+  // The answer choices sit together until an explanation comes, and those below move down to let it in.
+  for (const list of document.querySelectorAll(".answers")) {
+    const choices = [...list.children];
+    const openings = choices.map((el, n) => ({ n, room: Number(el.dataset.room), t: Number(el.querySelector(".sub")?.dataset.t) })).filter((o) => o.room).sort((a, b) => a.t - b.t);
+    choices.forEach((el, n) => {
+      const above = openings.filter((o) => o.n < n);
+      let y = -above.reduce((sum, o) => sum + o.room, 0);
+      gsap.set(el, { y });
+      above.forEach((o, i) => {
+        const at = o.t - 0.35, next = above[i + 1] ? above[i + 1].t - 0.35 : Infinity;
+        tl.fromTo(el, { y }, { y: (y += o.room), duration: Math.min(0.5, next - at), ease: "power2.inOut", immediateRender: false }, at);
+      });
+    });
+  }
   // Gray text on a highlight is hard to read, so it darkens as the highlight comes.
   for (const el of document.querySelectorAll(".hl[data-t], mark > i[data-t]")) {
     const lit = el.matches("mark > i") ? [el.nextElementSibling] : [...el.closest("tr, .te, .dl").querySelectorAll("td, th, span, .sub, .q")];
