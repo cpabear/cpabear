@@ -86,18 +86,16 @@ Next, there are three columns for what the service brings in. That's called prog
 
 ```screen
 # A tax is never program revenue, even a tax for roads
-svg h=400
-<icon name="fuel" x="270" y="110" size="84" data-at="g" />
-<text x="270" y="256" text-anchor="middle" font-weight="500" data-at="g" data-fx="fade">Gasoline tax</text>
-<text class="ax" x="270" y="304" text-anchor="middle" data-at="g" data-fx="fade">$800,000, only for roads</text>
-<path d="M600 192C720 192 720 80 840 80" fill="none" stroke="var(--ahead)" stroke-width="4" stroke-dasharray="1 14" stroke-linecap="round" />
-<path d="M600 192C720 192 720 308 840 308" fill="none" stroke="var(--ahead)" stroke-width="4" stroke-dasharray="1 14" stroke-linecap="round" />
-<path d="M600 192C720 192 720 308 840 308" fill="none" stroke="var(--green)" stroke-width="5" stroke-linecap="round" data-at="gen" data-fx="draw" data-hide="1" />
-<text x="870" y="78" font-weight="500" data-at="pw" data-fx="fade">Public works</text>
-<text class="ax" x="870" y="126" data-at="pw" data-fx="fade">The road department did not earn it</text>
-<rect x="860" y="262" width="316" height="60" fill="var(--marker)" data-at="gen" data-fx="sweep" />
-<text x="870" y="306" font-weight="500" data-at="gen" data-fx="fade">General revenues</text>
-<text class="ax" x="870" y="354" data-at="gen" data-fx="fade">At the foot of the page, with every other tax</text>
+svg h=440
+<text x="900" y="60" font-weight="500" data-at="pw" data-fx="fade">Public works</text>
+<text class="ax" x="900" y="108" data-at="pw" data-fx="fade">The road department did not earn it</text>
+<icon name="fuel" x="230" y="200" size="100" data-at="g" />
+<text x="230" y="362" text-anchor="middle" font-weight="500" data-at="g" data-fx="fade">Gasoline tax</text>
+<text class="ax" x="230" y="410" text-anchor="middle" data-at="g" data-fx="fade">$800,000, only for roads</text>
+<road y="250" from="380" to="840" class="green" data-at="gen" />
+<rect x="888" y="218" width="318" height="60" fill="var(--tint)" data-at="gen" data-fx="sweep" />
+<text x="900" y="262" font-weight="500" data-at="gen" data-fx="fade">General revenues</text>
+<text class="ax" x="900" y="314" data-at="gen" data-fx="fade">At the foot of the page, with every other tax</text>
 note @why The net cost is what taxpayers cover ;; @why2 Take a tax off first, and you hide it
 ```
 

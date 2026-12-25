@@ -101,8 +101,8 @@ svg h=520
 <text data-at="done" x="0" y="285" font-weight="500">Investments</text><text data-at="done" x="760" y="285" font-weight="500">Loans</text>
 <road y="215" from="290" to="710" data-at="a1" /><text data-at="a1" x="500" y="170" text-anchor="middle">$100,000 lent</text>
 <road y="335" from="710" to="290" data-at="a2" /><text data-at="a2" x="500" y="405" text-anchor="middle">$60,000 repaid</text>
-<road y="335" from="1300" to="980" class="green" data-at="a3" /><text data-at="a3" x="1340" y="348">$5,000 of interest</text>
-<road y="215" from="980" to="1300" class="green" data-at="a4" /><text data-at="a4" x="1340" y="228">$10,000 default</text>
+<road y="335" from="1310" to="1172" class="green" data-at="a3" /><road y="335" from="1108" to="970" class="green" data-at="a3+0.4" /><text data-at="a3" x="1340" y="348">$5,000 of interest</text>
+<road y="215" from="970" to="1108" class="green" data-at="a4" /><road y="215" from="1172" to="1310" class="green" data-at="a4+0.4" /><text data-at="a4" x="1340" y="228">$10,000 default</text>
 ```
 
 Now the loans, and this part's yours. During the year, [q1] people borrowed $100,000 from their accounts. [q2] They paid back $60,000 of principal, [q3] and $5,000 of interest. [q4] And one loan of $10,000 went into default. Which of those change the plan's net assets? [stop] Stop the video here, and work it out. [pause 8] [done] [a1] When somebody borrows, the plan has fewer investments, and a bigger note receivable. It's the same total. [a2] When they pay back principal, it goes the other way. Same total. [a3] The interest is new money, so it's an addition, on a line of its own. [a4] And the default? Before, somebody owed the plan $10,000. Now nobody does. The plan treats it as if it had paid that person a benefit. So it's a deduction.

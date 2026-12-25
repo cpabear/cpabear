@@ -34,8 +34,8 @@ table Den's owners | Put in | Votes
 --- @fine
 # Then you read the two contracts
 svg h=520
-<building x="0" y="20" width="440" height="340" green="gives" /><icon name="briefcase-business" x="220" y="226" size="120" />
-<building x="1240" y="20" width="440" height="340" /><icon name="truck" x="1334" y="176" size="76" /><icon name="truck" x="1460" y="176" size="76" /><icon name="truck" x="1586" y="176" size="76" /><icon name="truck" x="1334" y="280" size="76" /><icon name="truck" x="1460" y="280" size="76" /><icon name="truck" x="1586" y="280" size="76" />
+<building x="0" y="20" width="440" height="340" green="gives" /><icon name="briefcase-business" x="220" y="184" size="120" />
+<building x="1240" y="20" width="440" height="340" /><icon name="truck" x="1334" y="138" size="76" /><icon name="truck" x="1460" y="138" size="76" /><icon name="truck" x="1586" y="138" size="76" /><icon name="truck" x="1334" y="238" size="76" /><icon name="truck" x="1460" y="238" size="76" /><icon name="truck" x="1586" y="238" size="76" />
 <text x="220" y="436" text-anchor="middle" font-weight="500">Polar Inc.</text><text x="1460" y="436" text-anchor="middle" font-weight="500">Den Trucks LLC</text>
 <g data-at="gives"><text x="840" y="82" text-anchor="middle" font-weight="500">Power</text></g><road y="126" from="500" to="1180" data-at="gives" />
 <g data-at="gives+0.4"><text x="840" y="186" text-anchor="middle" class="ax">Trucks, customers, and prices</text></g>

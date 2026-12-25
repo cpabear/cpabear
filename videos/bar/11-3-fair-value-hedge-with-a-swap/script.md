@@ -44,8 +44,8 @@ svg h=480
 <g><icon name="building-2" x="840" y="150" size="96" /><text x="840" y="312" text-anchor="middle" font-weight="500">Bear Co.</text></g>
 <g data-at="s"><icon name="landmark" x="1570" y="150" size="96" /><text x="1570" y="312" text-anchor="middle" font-weight="500">Swap bank</text></g>
 <g data-at="n+0.4" data-fx="fade"><text x="475" y="152" text-anchor="middle">Pays 5%</text></g><road y="198" from="700" to="250" data-at="n+0.4" />
-<g data-at="r" data-fx="fade"><text x="1205" y="82" text-anchor="middle">Receives 5%</text></g><road y="128" from="1430" to="980" data-at="r" />
-<g data-at="p" data-fx="fade"><text x="1205" y="312" text-anchor="middle" font-weight="500">Pays SOFR</text></g><road y="258" from="980" to="1430" class="green" data-at="p" />
+<g data-at="r" data-fx="fade"><text x="1205" y="72" text-anchor="middle">Receives 5%</text></g><road y="118" from="1430" to="980" data-at="r" />
+<g data-at="p" data-fx="fade"><text x="1205" y="312" text-anchor="middle" font-weight="500">Pays SOFR</text></g><road y="244" from="980" to="1430" class="green" data-at="p" />
 text @net 5% out and 5% in, so what is left is **SOFR**
 ```
 

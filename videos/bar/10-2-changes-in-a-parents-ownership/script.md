@@ -80,7 +80,7 @@ Deal two goes the other way. Grizzly sells 20% of Koala for $100,000. [j1] Cash 
 # Now Grizzly has 20%, and Koala has to come out
 svg h=600
 <building x="0" y="0" width="1040" height="400" green="hold" /><text x="520" y="476" text-anchor="middle" font-weight="500">Grizzly's consolidated balance sheet</text>
-<g data-at="out" data-fx="fade" data-hide="1"><icon name="arrow-right" x="1130" y="190" size="100" /></g>
+<road y="282" from="1076" to="1256" data-at="out" />
 <g data-at="hold"><icon name="factory" x="180" y="200" size="120" /><text x="180" y="378" text-anchor="middle">Assets</text><icon name="landmark" x="520" y="200" size="120" /><text x="520" y="378" text-anchor="middle">Debts</text><icon name="gem" x="860" y="200" size="120" /><text x="860" y="378" text-anchor="middle">Goodwill</text></g>
 <g data-at="out"><text x="1290" y="200" font-weight="500">Koala's assets</text><text x="1290" y="262" font-weight="500">Koala's debts</text><text x="1290" y="324" font-weight="500">Koala's goodwill</text></g>
 <g data-at="out2"><text x="1290" y="386" font-weight="500">Outside owners' share</text></g>
@@ -103,8 +103,8 @@ table tight
 [right]
 columns h=430 $ stacked
 - @s1 Gain | 60,000 | 30,000
-- (legend) green On the 40% it sold
-- (legend) gray On the 20% it kept
+- (legend) green 40% it sold
+- (legend) gray 20% it kept
 ```
 
 Here's how you measure it. Add up three things. [c] The cash for the 40%, $220,000. [f] The 20% that Grizzly kept, and it goes in at fair value. Say that's $110,000. [n] And the noncontrolling interest, $160,000, because the outside owners' share comes off the books, too. [t] That's 490. [b] Take away Koala's net assets, $400,000, [g] and the gain is $90,000. [s1] Where did it come from? The 40% that it sold was on the books for 160, so there's $60,000. The 20% that it kept was on the books for 80, and it's worth 110. That's the other $30,000. Grizzly still holds those shares. But it's a different investment now, so it starts over at today's value.
