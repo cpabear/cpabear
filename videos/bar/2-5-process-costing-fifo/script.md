@@ -63,14 +63,15 @@ So let's count only what April did. [c0] Take the conversion first. [c1] The dar
 
 ```screen
 # If you have one, you can get the other
-table Equivalent units | Materials | Conversion
-- @s1 Weighted average | 1,000 | 900
-- @s2 Already done in March | (400) | (300)
-- (total) @s3 FIFO | 600 | 600
-text @s4 Already done: 400 × 100%, and 400 × 75%
+stack @s1 max=1000 Materials: 1,000 for the weighted average
+- @s2 dark 400 400 ;; Done in March
+- @s3 green 600 600 ;; FIFO
+stack @s1 max=1000 Conversion: 900 for the weighted average
+- @s4 dark 300 300 ;; 400 × 75%
+- @s3 green 600 600 ;; FIFO
 ```
 
-And there's a quick way to check it. [s1] The weighted average counted all of the work that's in the tanks. That was 1,000 for materials, and 900 for conversion. [s2] Take away what was already done when the month began. [s4] All of the materials, for 400 gallons, and 75% of the conversion, which is 300. [s3] What's left is FIFO. 600, and 600. So if a question gives you one of the two answers, you can get to the other in one step.
+And there's a quick way to check it. [s1] The weighted average counted all of the work that's in the tanks. That was 1,000 for materials, and 900 for conversion. Take away what was already done when the month began. [s2] That's all of the materials, for 400 gallons, [s4] and 75% of the conversion, which is 300. [s3] What's left is FIFO. 600, and 600. So if a question gives you one of the two answers, you can get to the other in one step.
 
 ## Divide April by April (rate)
 
@@ -89,29 +90,31 @@ Now the cost has to match. If the bottom has only April's work, the top has only
 
 ```screen
 # FIFO sends the old gallons out first
-table Where the $12,200 goes | How | Cost
-- @o1 400 old gallons | $3,800 + 100 × $9 | $4,700
-- @o2 400 start to finish | 400 × $14 | 5,600
-- (total) @o3 Transferred out |  | $10,300
-- @o4 200 half done | 200 × $5 + 100 × $9 | 1,900
-- (total) @o5 Accounted for |  | $12,200
+stack max=12.2 FIFO
+- @o1 dark 4.7 $4,700 ;; 400 old: $3,800 + 100 × $9
+- @o2 gray 5.6 $5,600 ;; 400 start to finish, at $14
+- @o4 green 1.9 $1,900 ;; 200 half done
+stack max=12.2 Weighted average
+- @v1 gray 10.4 $10,400 ;; 800 finished, at $13
+- @v2 green 1.8 $1,800 ;; 200 half done
+text @o5 Both add up to **$12,200**
 ```
 
-When we assign the cost, there are three groups. [o1] The old gallons go first. They bring their $3,800, and April adds 100 equivalent units of conversion, at $9. That's $4,700, for 400 gallons. So they cost $11.75 each. [o2] The next 400 did the whole trip in April, so they cost the full $14. [o3] Together, $10,300 moves on to Canning. [o4] And the 200 that are still in the tanks have their materials, at $5, and half of their conversion, at $9. [o5] Add it up, and it's $12,200 again. The weighted average sent out $10,400, and FIFO sends out $10,300. The total didn't change. FIFO just leaves $100 more in the tanks.
+When we assign the cost, there are three groups. [o1] The old gallons go first. They bring their $3,800, and April adds 100 equivalent units of conversion, at $9. That's $4,700, for 400 gallons. So they cost $11.75 each. [o2] The next 400 did the whole trip in April, so they cost the full $14. Together, $10,300 moves on to Canning. [o4] And the 200 that are still in the tanks have their materials, at $5, and half of their conversion, at $9. That's $1,900. [v1] The weighted average sent out $10,400, [v2] and kept $1,800. [o5] Either way, it all adds up to $12,200. FIFO just leaves $100 more in the tanks.
 
 ## Where the dollar comes from (why)
 
 ```screen
 # Conversion got more expensive in April
-[left 58]
+[left 62]
 columns h=470 $
 - @w1 gray March | 6
 - @w2 gray Blended | 8
 - @w3 green April | 9
 [right]
-note @y1 Costs changed ;; No change, no difference
-note @y2 A lot was in process ;; 400 old gallons out of 1,000
-note @y3 To judge April, use $9 ;; The blend hides what happened
+note @y1 Costs changed ;; From $6 to $9
+note @y2 A lot was in process ;; 400 of 1,000 gallons
+note @y3 To judge April ;; Use $9, not $8
 ```
 
 So why are they different? Look at what conversion cost in each month. [w1] In March, it was $1,800 for 300 equivalent units. That's $6. [w3] In April, it was $9. [w2] And the weighted average landed in between, at $8. [y1] If April had cost $6, too, both methods would've said $6, and there'd be nothing to talk about. That's the first thing you need. Costs have to change. [y2] The second is a big beginning inventory. If only 10 gallons had come over from March, their old costs would've been a drop in the bucket. [y3] And this is what FIFO is good for. If you're Kodiak's plant manager, and you want to know how April went, $8 makes it look better than it was. April cost $9.
@@ -156,7 +159,7 @@ Here's one from the book. It asks when the two methods would really give you dif
 [left 50]
 table Beginning inventory | Small | Large
 - @g1 Costs stable | @g1a Close | @g1b Close
-- @g2 Costs rising | @g2a Close | (hl@ok) @g2b Apart
+- @g2 Costs rising | @g2a Close | @g2b ==@ok Apart==
 [right]
 answers
 - @x1 Input costs change little and beginning work in process is large ;; Old costs match the new

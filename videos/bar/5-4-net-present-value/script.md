@@ -142,7 +142,7 @@ We can't just add those up. A dollar in Year 4 isn't worth a dollar today, becau
 
 ```screen
 # The same deduction is worth more early
-columns h=440 $
+columns h=370 $
 - (legend) gray Straight-line
 - (legend) green Accelerated
 - @y Year 1 | 12500 | 20000

@@ -20,7 +20,7 @@ table In 2026 | Worth
 - (total) @e What she deducts | $26,600
 ```
 
-Ada owns a toy shop, and she likes to give things away. In 2026, she gave [a] $5,000 to a food bank, [b] toys that sell for $5,000 to a shelter, [c] and stock worth $20,000 to a museum. [d] That's $30,000, all to public charities, and she has a thank-you letter for each one. [e] On her tax return, she deducts $26,600. So what happened to the other $3,400? Part of it's in the toys, and part of it's a rule that's brand new. [title] In this video, you'll see what each kind of gift is worth, how much of it fits in one year, and what comes off the bottom. Then a storm hits, and we'll finish Schedule A.
+Ada owns a toy shop, and she likes to give things away. In 2026, she gave [a] $5,000 to a food bank, [b] toys that sell for $5,000 to a shelter, [c] and stock worth $20,000 to a museum. [d] That's $30,000, all to public charities, and she has a thank-you letter for each one. [e] On her tax return, she deducts $26,600. So what happened to the other $3,400? Part of it's in the toys, and part of it's a rule that's brand new. [title] In this video, you'll see what each kind of gift is worth, how much of it fits in one year, and what comes off the bottom. Then a storm hits, and we'll see how much of the damage comes off, too.
 
 ## What is the gift worth? (kinds)
 
