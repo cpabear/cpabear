@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01074.mcq-steps.v1",
+      "id": "MCQ-REG-01074.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the software.** Off-the-shelf, nonexclusive, and unmodified: depreciated over 36 months and eligible for bonus depreciation. Not 5-year property, not Section 197.\n2. **Check the elections.** Polar elected out for 5-year property only. Software is a class of its own, so no election out covers it.\n3. **Apply bonus depreciation.** Acquired in May 2026, after January 19, 2025: 100%. $30,000 × 100% = $30,000.\n4. **Compute anything left.** Basis after bonus: $30,000 - $30,000 = $0, so no 36-month depreciation remains.\n\nPolar deducts $30,000. On the exam, match each asset to its own class before applying an election out.",
+      "text": "1. **Class of the software.** Off-the-shelf software, sold to the public and not modified, is neither 5-year property nor a Section 197 intangible. It is depreciated over 36 months, and it qualifies for bonus depreciation.\n2. **Reach of the election out.** The election is made class by class. Polar's covers 5-year property, which means the laptops. Computer software is a class of its own, so the election does not touch it.\n3. **Bonus depreciation.** It applies automatically to any class not elected out, at 100% for property acquired after January 19, 2025: $30,000 × 100% = **$30,000**.\n4. **What is left.** $30,000 - $30,000 = $0, so no 36-month depreciation follows.\n5. **Laptops.** Their $40,000 stays out, because the question asks only about the software.\n\nThe most common slip is to extend the election out to the software. Spreading the cost over 36 months from May then gives $6,667. Keeping the draft's 5-year class gives $6,000, and Section 197 treatment gives $1,333.",
       "followups": [
         "What is Polar's 2026 deduction for the laptops?",
-        "How much would Polar deduct after electing out for software?",
+        "What if the software had come with a purchased business?",
         "Would Section 179 give the same result here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01074.mcq-explain-choices": 1,
     "MCQ-REG-01074.mcq-concept": 1,
-    "MCQ-REG-01074.mcq-steps": 1
+    "MCQ-REG-01074.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01203.mcq-steps.v1",
+      "id": "MCQ-REG-01203.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the basis.** Original investment $25,000 + reinvested distributions $11,000 = $36,000.\n2. **Split off the short-term shares.** Their basis is the $1,500 reinvested in the past 12 months, and their proceeds are $1,600.\n3. **Compute the short-term gain.** $1,600 - $1,500 = $100.\n4. **Find the long-term proceeds.** $50,000 - $1,600 = $48,400.\n5. **Find the long-term basis.** $36,000 - $1,500 = $34,500.\n6. **Compute the long-term gain.** $48,400 - $34,500 = $13,900.\n7. **Check the total.** $13,900 + $100 = $14,000, which equals $50,000 - $36,000.\n\nThe long-term gain is $13,900. On the exam, find the total gain first, then carve out the recent reinvestments.",
+      "text": "1. **Total basis.** Each reinvested distribution was taxed when it was paid and then used to buy shares, so it counts as cost: $25,000 + $11,000 = $36,000.\n2. **Short-term shares.** Each reinvestment starts its own holding period. The $1,500 reinvested in the past 12 months bought shares that are short-term, so set aside their gain: $1,600 - $1,500 = $100.\n3. **Long-term proceeds.** $50,000 - $1,600 = $48,400.\n4. **Long-term basis.** The same shares leave the basis too: $36,000 - $1,500 = $34,500.\n5. **Long-term gain.** $48,400 - $34,500 = **$13,900**.\n6. **Check.** The two gains add to the total: $13,900 + $100 = $14,000, the same as $50,000 - $36,000.\n\nThe most common slip is the draft's: using the first $25,000 as the only basis gives $25,000 and taxes the reinvested amounts twice. Splitting the proceeds but not the basis gives $12,400, and calling the whole sale long-term gives $14,000.",
       "followups": [
         "What if no distributions were reinvested in the last year?",
         "Would distributions taken in cash add to basis?",
         "What if Fern sold only half of her shares?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01203.mcq-explain-choices": 3,
     "MCQ-REG-01203.mcq-concept": 3,
-    "MCQ-REG-01203.mcq-steps": 1
+    "MCQ-REG-01203.mcq-steps": 2
   }
 }

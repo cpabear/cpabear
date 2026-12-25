@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00578.mcq-steps.v1",
+      "id": "MCQ-REG-00578.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Combine the spouses' wages.** $220,000 + $90,000 = $310,000.\n2. **Use the joint threshold.** $310,000 - $250,000 = $60,000.\n3. **Apply the rate.** $60,000 × 0.9% = $540.\n4. **Treat withholding as a payment.** Grizzly withheld $180 (0.9% of Owen's $20,000 above $200,000). That pays part of the tax; it is not the tax.\n5. **Answer.** The tax is $540, and $540 - $180 = $360 is due with the return.\n\nWhen a question gives the amount withheld, it is usually there to tempt you. The tax comes from the threshold for the filing status, not from what the employer withheld.",
+      "text": "1. **Threshold.** On a joint return it is $250,000, and it is measured against the couple's wages together, not against each spouse's.\n2. **Combined wages.** $220,000 + $90,000 = $310,000.\n3. **Excess.** $310,000 - $250,000 = $60,000.\n4. **Tax.** $60,000 × 0.9% = **$540**.\n5. **Withholding.** Grizzly does not know how Owen files or what Mae earns, so the law has it withhold on his wages above $200,000: $20,000 × 0.9% = $180. That is a payment toward the tax, not the tax itself.\n6. **Balance due.** $540 - $180 = $360 is paid with the return.\n\nThe most common slip is to take the $180 withheld as the answer, because the question supplies it. The $360 is only the balance due. Comparing each spouse's wages with $250,000 separately gives $0, although together they are well above it.",
       "followups": [
         "What if Owen had earned $300,000 instead?",
         "Where do they report the tax and the withholding?",
         "What if their combined wages were $240,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00578.mcq-explain-choices": 1,
     "MCQ-REG-00578.mcq-concept": 1,
-    "MCQ-REG-00578.mcq-steps": 1
+    "MCQ-REG-00578.mcq-steps": 2
   }
 }

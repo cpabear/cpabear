@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01205.mcq-steps.v1",
+      "id": "MCQ-REG-01205.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the fees.** Regular weekend design work is a trade or business, so the fees go on Schedule C.\n2. **Compute net profit.** $24,000 - $4,000 = $20,000.\n3. **Compute net earnings from self-employment.** $20,000 × 92.35% = $18,470.\n4. **Compute self-employment tax.** $18,470 × 15.3% = $2,826.\n5. **Compute the adjustment.** $2,826 ÷ 2 = $1,413.\n6. **Compute AGI.** $45,000 + $20,000 - $1,413 = $63,587.\n\nAGI is $63,587. On the exam, whenever fees move to Schedule C, carry them through Schedule SE and back to Schedule 1 for the half-tax adjustment.",
+      "text": "1. **Where the fees belong.** Dot does design work regularly and for profit, so it is a business. Its income goes on Schedule C, where its expenses can be deducted, not with other income on Schedule 1.\n2. **Net profit.** $24,000 - $4,000 = $20,000.\n3. **Net earnings.** The 92.35% factor stands in for the deduction an employer gets for its half of payroll taxes: $20,000 × 92.35% = $18,470.\n4. **Self-employment tax.** Her wages leave room under the wage base, so the full rate applies: $18,470 × 15.3% = $2,826.\n5. **Adjustment.** Half of the tax is deducted in reaching AGI: $2,826 ÷ 2 = $1,413.\n6. **AGI.** $45,000 + $20,000 - $1,413 = **$63,587**.\n\nThe most common slip is to move the fees to Schedule C and forget the adjustment, which gives $65,000. Deducting all of the self-employment tax gives $62,174. The draft skips the expenses as well and shows $69,000.",
       "followups": [
-        "By how much did the draft overstate Dot's AGI?",
+        "What if the design work were only a hobby?",
         "What if Dot's wages exceeded the Social Security wage base?",
         "Does the half-tax adjustment require itemizing?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01205.mcq-explain-choices": 3,
     "MCQ-REG-01205.mcq-concept": 3,
-    "MCQ-REG-01205.mcq-steps": 1
+    "MCQ-REG-01205.mcq-steps": 2
   }
 }

@@ -27,9 +27,9 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01197.mcq-steps.v2",
+      "id": "MCQ-REG-01197.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Reconcile the deposits to box 3.** $19,800 deposited + $2,400 Medicare premiums + $1,800 tax withheld = $24,000 of benefits paid.\n2. **Subtract repayments.** Box 4 shows $1,000 repaid: $24,000 - $1,000 = $23,000, the net benefits in box 5.\n3. **Collect the withholding.** Pension Form 1099-R: $2,500. Form SSA-1099, box 6: $1,800. Total: $2,500 + $1,800 = $4,300.\n4. **Note the premiums.** The $2,400 is a medical expense if Abe itemizes.\n\nThe answer is $23,000; $4,300. On the exam, never take benefits from a bank statement: start from box 3 and work down to box 5.",
+      "text": "1. **Total benefits paid.** The bank deposits are only what was left after premiums and tax were taken out. Those amounts were still paid for Abe: $19,800 + $2,400 + $1,800 = $24,000, the figure in box 3.\n2. **Net benefits.** He gave back $1,000 during the year, so box 4 comes off: $24,000 - $1,000 = $23,000, the figure in box 5.\n3. **Tax withheld.** Tax taken from benefits is an advance payment of his 2026 tax, just like tax taken from the pension: $2,500 + $1,800 = $4,300. The answer is **$23,000; $4,300**.\n4. **Premiums.** The $2,400 does not reduce his benefits. It is a medical expense if he itemizes.\n\nThe most common slip is to correct the benefits but overlook box 6. That leaves withholding at $2,500, and Abe pays the $1,800 a second time. Stopping at box 3 gives $24,000 of benefits.",
       "followups": [
         "How does tax-exempt interest affect taxable benefits?",
         "What if the repayment had been withheld from benefits?",
@@ -42,6 +42,6 @@
   "versions": {
     "MCQ-REG-01197.mcq-explain-choices": 3,
     "MCQ-REG-01197.mcq-concept": 3,
-    "MCQ-REG-01197.mcq-steps": 2
+    "MCQ-REG-01197.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01187.mcq-steps.v1",
+      "id": "MCQ-REG-01187.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test for farmer status.** Farming was 60% of gross income for 2026 and 64% for 2025. Neither reaches two-thirds, so the general rules apply.\n2. **Compute the current-year safe harbor.** 90% × $42,000 = $37,800.\n3. **Choose the prior-year percentage.** 2025 AGI of $190,000 exceeded $150,000, so use 110%.\n4. **Compute the prior-year safe harbor.** 110% × $30,000 = $33,000.\n5. **Take the lesser.** $33,000 is less than $37,800.\n6. **Split into installments.** $33,000 ÷ 4 = $8,250 by each due date.\n\nThe answer is $33,000. On the exam, settle farmer status first, because it changes every percentage that follows.",
+      "text": "1. **Farmer status.** The easier rules for farmers need at least two-thirds of gross income, about 66.7%, from farming in the current or the prior year. Rhea's 60% and 64% both fall short, so the general rules apply.\n2. **Current-year safe harbor.** $42,000 × 90% = $37,800.\n3. **Prior-year safe harbor.** Last year's tax is usually enough, but the figure rises to 110% when last year's AGI was above $150,000. Hers was $190,000: $30,000 × 110% = $33,000.\n4. **Required payment.** She needs to meet only the lower one: **$33,000**.\n5. **Installments.** $33,000 ÷ 4 = $8,250 by each due date. The other $42,000 - $33,000 = $9,000 is due with the return, with no penalty.\n\nThe most common slip is to see soybeans and use the farmer's two-thirds of current tax, which gives $28,000. Missing the 110% rule gives $30,000, and taking 90% of last year's tax gives $27,000.",
       "followups": [
-        "What would Rhea pay as a qualifying farmer?",
+        "When are the four installments due?",
         "What if her 2026 tax were only $35,000?",
         "What if Rhea paid it all on January 15?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01187.mcq-explain-choices": 3,
     "MCQ-REG-01187.mcq-concept": 3,
-    "MCQ-REG-01187.mcq-steps": 1
+    "MCQ-REG-01187.mcq-steps": 2
   }
 }

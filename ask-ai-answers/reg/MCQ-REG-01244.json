@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01244.mcq-steps.v1",
+      "id": "MCQ-REG-01244.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Report the guaranteed payment.** It is ordinary income to Morgan: $36,000.\n2. **Find his share of ordinary business income.** The $160,000 is already after the guaranteed payment, so do not add it back: 25% × $160,000 = $40,000.\n3. **Leave the distribution out of income.** The $20,000 draw is a withdrawal of profits already counted in step 2; it reduces basis only.\n4. **Add the income items.** $36,000 + $40,000 = $76,000.\n\nAnswer: $76,000. Exam habit: check whether the stated income is before or after guaranteed payments before taking a partner's share.",
+      "text": "1. **Guaranteed payment.** Polar pays it for managing the business, whatever the profits are, so to Morgan it is ordinary income, much like a salary: $36,000.\n2. **Which income to share.** The $160,000 is already after the guaranteed payment. Take his share from that amount, and do not add the payment back.\n3. **Share of ordinary business income.** A partner is taxed on his share whether or not the cash is paid out: 25% × $160,000 = $40,000.\n4. **Total.** $36,000 + $40,000 = **$76,000**.\n5. **Distribution.** The $20,000 stays out. It is a withdrawal of profits already taxed in step 3, and it only lowers his basis. His basis covers it, so it brings no gain.\n\nThe most common slip is to add the distribution as well, which gives $96,000. Counting only the cash he received gives $56,000. Taking 25% of the $196,000 of income before the payment gives $85,000.",
       "followups": [
         "What if the $160,000 were before the guaranteed payment?",
         "How much of the $76,000 is self-employment income?",
         "What if Morgan's distribution exceeded his basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01244.mcq-explain-choices": 3,
     "MCQ-REG-01244.mcq-concept": 3,
-    "MCQ-REG-01244.mcq-steps": 1
+    "MCQ-REG-01244.mcq-steps": 2
   }
 }

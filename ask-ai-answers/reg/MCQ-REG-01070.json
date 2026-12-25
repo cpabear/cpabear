@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01070.mcq-steps.v1",
+      "id": "MCQ-REG-01070.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Classify the vehicle.** An SUV rated 6,800 pounds is over 6,000 pounds: no passenger automobile caps, but the $32,000 Section 179 limit applies.\n2. **Take Section 179 first.** The largest amount allowed: $32,000.\n3. **Apply bonus depreciation to the rest.** Panda elected out for 5-year property: $0.\n4. **Compute MACRS on the remaining basis.** $70,000 - $32,000 = $38,000. Half-year convention, first-year rate 20%: $38,000 × 20% = $7,600.\n5. **Add.** $32,000 + $7,600 = $39,600.\n\nPanda's 2026 deduction is $39,600. On the exam, check a vehicle's weight first, because it decides which limit applies.",
+      "text": "1. **Kind of vehicle.** An SUV rated over 6,000 pounds is not a passenger automobile, so the $20,300 and $12,300 caps drop out. In their place, Section 179 is limited to $32,000.\n2. **Section 179.** It comes first, because it reduces the basis for everything after it. Business income is ample, so Panda takes the full $32,000.\n3. **Bonus depreciation.** It would come next, but Panda elected out for 5-year property: $0.\n4. **Basis left.** $70,000 - $32,000 = $38,000.\n5. **MACRS.** The SUV is the year's only addition and was bought in April, so the half-year convention and its 20% rate apply: $38,000 × 20% = $7,600.\n6. **Total deduction.** $32,000 + $7,600 = **$39,600**.\n\nThe most common slip is to stop at the Section 179 deduction, $32,000, as if the limit covered every kind of depreciation. Applying the automobile cap gives $12,300, and expensing the whole cost gives $70,000.",
       "followups": [
         "What would the deduction be without the election out?",
         "What is the SUV's 2027 MACRS deduction?",
         "What if Panda's business income were only $20,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01070.mcq-explain-choices": 1,
     "MCQ-REG-01070.mcq-concept": 3,
-    "MCQ-REG-01070.mcq-steps": 1
+    "MCQ-REG-01070.mcq-steps": 2
   }
 }

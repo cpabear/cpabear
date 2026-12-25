@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01307.mcq-steps.v1",
+      "id": "MCQ-REG-01307.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Sarah's share.** 50% × $120,000 = $60,000.\n2. **Sort the limits.** Basis, at risk, and passive activity all depend on Sarah's own facts, so they are owner-level limits.\n3. **Apply no owner-level limit on the K-1.** Polar reports the full $60,000 loss in box 1.\n4. **Leave the limits to Sarah.** On her return, basis allows $40,000, the at-risk limit then allows $30,000, and the passive rules allow none of it without passive income.\n\nPolar reports $60,000. On the exam, ask whose facts a limit depends on: the business's or the owner's.",
+      "text": "1. **What the K-1 reports.** It shows each partner's share of what the partnership earned or lost, before any limit that belongs to the partner.\n2. **Sarah's share.** $120,000 × 50% = **$60,000**.\n3. **Why no limit applies yet.** Her basis, her amount at risk, and her passive income from other sources are facts about Sarah, not about Polar's business. Two partners with the same share could deduct different amounts, so the partnership cannot do this step for them.\n4. **What Sarah does next.** On her own return the limits apply in order. Basis allows $40,000 of the loss, the at-risk limit then allows $30,000, and the passive activity rules allow none of it this year, because she has no passive income.\n\nThe most common slip is to report on the K-1 what Sarah can use. That gives $40,000, $30,000, or $0, depending on how many of the limits are applied. Those steps are right, but they are taken on the wrong return.",
       "followups": [
         "Is the 50% meals limit applied on Sarah's return?",
         "Would the answer change if Sarah materially participated?",
         "Who applies the business interest expense limit?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01307.mcq-explain-choices": 3,
     "MCQ-REG-01307.mcq-concept": 3,
-    "MCQ-REG-01307.mcq-steps": 1
+    "MCQ-REG-01307.mcq-steps": 2
   }
 }

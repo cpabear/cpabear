@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01159.mcq-steps.v1",
+      "id": "MCQ-REG-01159.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total the rental losses.** $14,000 + $16,000 = $30,000.\n2. **Use one allowance for the joint return.** The maximum is $25,000, not $25,000 per spouse.\n3. **Use combined modified AGI.** $60,000 + $50,000 = $110,000.\n4. **Compute the phase-out.** ($110,000 - $100,000) × 50% = $5,000.\n5. **Compute the allowance.** $25,000 - $5,000 = $20,000.\n6. **Compare with the losses.** The $30,000 of losses exceeds $20,000, so $20,000 is deductible and $30,000 - $20,000 = $10,000 is suspended.\n\nThe answer is $20,000. On a joint return, think of the couple as one taxpayer: one allowance and one combined modified AGI.",
+      "text": "1. **Losses.** $14,000 + $16,000 = $30,000. Rentals are passive, and the couple has no passive income, so only a special allowance can let them deduct anything.\n2. **Allowance.** Owners who actively participate in rental real estate may deduct up to $25,000 against other income. A joint return gets one allowance, not one for each spouse.\n3. **Modified AGI.** The return is tested as a whole: $60,000 + $50,000 = $110,000.\n4. **Phase-out.** The allowance shrinks by 50 cents for each dollar over $100,000: ($110,000 - $100,000) × 50% = $5,000.\n5. **Deduction.** $25,000 - $5,000 = **$20,000**. The losses are larger, so the couple uses all of it.\n6. **Suspended loss.** $30,000 - $20,000 = $10,000 waits for passive income or a sale of the properties.\n\nThe most common slip is to give each spouse an allowance, which lets the whole $30,000 through. Reducing it dollar for dollar gives $15,000, and testing each salary alone gives $25,000.",
       "followups": [
         "What if their combined MAGI were $150,000?",
         "What if Mark and Lia had $6,000 of passive income?",
         "How would separate returns change the allowance?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01159.mcq-explain-choices": 1,
     "MCQ-REG-01159.mcq-concept": 1,
-    "MCQ-REG-01159.mcq-steps": 1
+    "MCQ-REG-01159.mcq-steps": 2
   }
 }

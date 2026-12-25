@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01245.mcq-steps.v1",
+      "id": "MCQ-REG-01245.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort the costs.** Organizational: $4,500. Start-up: $56,700. Syndication (broker commissions): $9,500, never deductible.\n2. **Organizational deduction.** $4,500 is under $5,000 and far under $50,000, so deduct all $4,500. Nothing is left to amortize.\n3. **Start-up deduction.** Excess over $50,000: $56,700 - $50,000 = $6,700. Deduction: $5,000 - $6,700, limited to $0.\n4. **Start-up amortization.** Amount to amortize: $56,700 - $0 = $56,700. Months in 2026 from September: 4. $56,700 ÷ 180 × 4 = $1,260.\n5. **Add.** $4,500 + $1,260 + $0 = $5,760.\n\nAnswer: $5,760. Exam habit: run the $5,000 and $50,000 tests separately for each category, and strike syndication costs first.",
+      "text": "1. **Sort the costs.** Setting up the partnership ($4,500) and getting ready for business ($56,700) are separate categories, each with its own $5,000 first-year deduction. The $9,500 of commissions is a syndication cost, the cost of selling interests, which is never deducted or amortized.\n2. **Organizational costs.** They are under $5,000, so all $4,500 is deducted at once.\n3. **Start-up deduction.** The $5,000 shrinks dollar for dollar once the category passes $50,000. Here the excess is $56,700 - $50,000 = $6,700, more than $5,000, so nothing is deducted at once.\n4. **Start-up amortization.** All $56,700 is spread over 180 months, beginning in September, the month business began. That gives 2026 four months: $56,700 ÷ 180 × 4 = $1,260.\n5. **Total.** $4,500 + $1,260 = **$5,760**.\n\nThe most common slip is to pool the two categories. The $61,200 total then wipes out the organizational deduction and gives $1,360. Taking twelve months of amortization gives $8,280.",
       "followups": [
         "What if Bruin had begun business on July 1?",
         "What if organizational costs were $7,700?",
         "What if start-up costs were $53,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01245.mcq-explain-choices": 3,
     "MCQ-REG-01245.mcq-concept": 1,
-    "MCQ-REG-01245.mcq-steps": 1
+    "MCQ-REG-01245.mcq-steps": 2
   }
 }

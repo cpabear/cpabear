@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01246.mcq-steps.v1",
+      "id": "MCQ-REG-01246.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify QBI.** Share of ordinary business income: $80,000. Leave out the $20,000 guaranteed payment and the $6,000 capital gain.\n2. **Take 20% of QBI.** 20% × $80,000 = $16,000.\n3. **Compute the overall limit.** Taxable income before the QBI deduction less net capital gain: $70,000 - $6,000 = $64,000. Then 20% × $64,000 = $12,800.\n4. **Check the threshold.** Taxable income is below it, so the W-2 wage and property limits do not apply.\n5. **Take the lesser.** $12,800 is less than $16,000.\n\nAnswer: $12,800. Exam habit: always compute the taxable income limit, even when 20% of QBI looks like the finish line.",
+      "text": "1. **Qualified business income.** Only Jamie's $80,000 share of ordinary business income counts. The guaranteed payment is pay for services, and the capital gain is investment income, so neither is QBI.\n2. **20% of QBI.** $80,000 × 20% = $16,000.\n3. **Wage and property limits.** Her taxable income is below the threshold, so these limits do not apply. Only the overall limit is left.\n4. **Overall limit.** The deduction cannot exceed 20% of taxable income less net capital gain. The gain comes out because it already gets lower rates: $70,000 - $6,000 = $64,000, and $64,000 × 20% = $12,800.\n5. **Deduction.** The lesser of $16,000 and $12,800 is **$12,800**. Her itemized deductions pulled taxable income below her QBI, which is why the overall limit decides the answer.\n\nThe most common slip is to stop at 20% of QBI, $16,000. Forgetting to subtract the capital gain gives $14,000, and counting the guaranteed payment as QBI gives $20,000.",
       "followups": [
         "What if Jamie's taxable income were $90,000?",
-        "What if the guaranteed payment were $40,000 instead?",
+        "What changes once taxable income passes the threshold?",
         "Would being a specified service business matter here?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01246.mcq-explain-choices": 1,
     "MCQ-REG-01246.mcq-concept": 3,
-    "MCQ-REG-01246.mcq-steps": 1
+    "MCQ-REG-01246.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00985.mcq-steps.v1",
+      "id": "MCQ-REG-00985.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Separate employees from contractors.** The office assistant is an employee, so her $30,000 goes on Form W-2. Set it aside.\n2. **Find the threshold.** For payments made after 2025, it is $2,000, and a payment that reaches $2,000 is reported.\n3. **Test each contractor.**\n   - Plumber, $1,200: below $2,000, not reported.\n   - Copywriter, $2,000: reaches $2,000, reported.\n   - Web developer, $6,500: above $2,000, reported.\n4. **Add the reported amounts.** $2,000 + $6,500 = $8,500.\n\nPolar reports $8,500 on Forms 1099-NEC. On the exam, check the year of payment first: the old $600 threshold applies only to payments made before 2026.",
+      "text": "1. **Employees and contractors.** Form 1099-NEC is for people who are not employees. The office assistant is an employee, so the $30,000 goes on Form W-2 instead, along with the tax withheld from it.\n2. **Threshold.** The form is required once payments to a contractor reach $2,000. That is the figure for payments made after 2025, up from $600.\n3. **Test each contractor.** The threshold applies to each payee, not to the total. The plumber's $1,200 falls short. The copywriter's $2,000 just reaches it, which is enough. The web developer's $6,500 is well above it.\n4. **Total reported.** $2,000 + $6,500 = **$8,500**.\n\nThe most common slip is to use the old $600 threshold, which brings in the plumber and gives $9,700. Reading the rule as \"more than $2,000\" drops the copywriter and gives $6,500. Adding the assistant's wages gives $38,500.",
       "followups": [
         "What would change if the plumber were paid $2,100?",
-        "Does Polar file anything for the plumber?",
-        "What must Polar file for the office assistant?"
+        "What is the reporting threshold for payments in 2027?",
+        "How do I tell an employee from a contractor?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00985.mcq-explain-choices": 3,
     "MCQ-REG-00985.mcq-concept": 1,
-    "MCQ-REG-00985.mcq-steps": 1
+    "MCQ-REG-00985.mcq-steps": 2
   }
 }

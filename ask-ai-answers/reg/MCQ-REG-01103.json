@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01103.mcq-steps.v1",
+      "id": "MCQ-REG-01103.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Final paycheck.** Earned in April, received after death: IRD, $7,000.\n2. **Split the interest.** The $400 that accrued before death is IRD; the other $1,200 - $400 = $800 is the estate's own income.\n3. **Dividends.** Declared and paid in June, after death: estate income, not IRD.\n4. **Stock.** Basis steps up to $50,000; the $2,000 gain on the sale is the estate's capital gain, not IRD.\n5. **Add the IRD.** $7,000 + $400 = $7,400.\n\nThe answer is $7,400. On the exam, ask of each item whether Gus had earned it by the date of death but not yet received it.",
+      "text": "1. **Test.** Income in respect of a decedent is income Gus had earned but not received when he died. It never reached his final return, so whoever receives it is taxed on it.\n2. **Paycheck.** He did the work in April, and the pay came after his death: $7,000.\n3. **Interest.** Split it at the date of death. The $400 that had accrued by then was earned by Gus. The other $1,200 - $400 = $800 was earned by the estate.\n4. **Dividends.** They were declared in June, when the estate owned the stock, so the $900 is the estate's own income.\n5. **Stock.** Inherited property takes a basis equal to its value at death. The $52,000 - $50,000 = $2,000 gain belongs to the estate, and the rise in value before death is never taxed.\n6. **Total.** $7,000 + $400 = **$7,400**.\n\nThe most common slip is to count all of the interest, which gives $8,200. Adding the stock's $30,000 of earlier appreciation gives $37,400.",
       "followups": [
         "What is the estate's total gross income?",
         "What if Gus had used the accrual method?",
         "How is an inherited IRA withdrawal taxed?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01103.mcq-explain-choices": 3,
     "MCQ-REG-01103.mcq-concept": 3,
-    "MCQ-REG-01103.mcq-steps": 1
+    "MCQ-REG-01103.mcq-steps": 2
   }
 }

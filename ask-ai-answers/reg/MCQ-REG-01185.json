@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01185.mcq-steps.v1",
+      "id": "MCQ-REG-01185.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Confirm the kiddie tax applies.** Lily is under 18, and her unearned income exceeds $2,700.\n2. **Leave out the gift.** The $5,000 from her grandparents is not income.\n3. **Find taxable income.** $8,000 - $1,350 standard deduction = $6,650.\n4. **Find net unearned income.** $8,000 - (2 × $1,350) = $5,300.\n5. **Tax it at the parents' rate.** $5,300 × 24% = $1,272.\n6. **Tax the rest at Lily's rate.** $6,650 - $5,300 = $1,350, and $1,350 × 10% = $135.\n7. **Add.** $1,272 + $135 = $1,407.\n\nLily's tax is $1,407. On the exam, subtract $2,700 from unearned income, not from taxable income.",
+      "text": "1. **Does the kiddie tax apply?** It keeps parents from shifting investment income to a child in a lower bracket. Lily is under 18 with more than $2,700 of unearned income, so it does. The $5,000 gift is not income.\n2. **Taxable income.** $8,000 - $1,350 = $6,650.\n3. **Net unearned income.** The first $1,350 is covered by the standard deduction, and the second is taxed at her own rate. Only the rest is shifted back: $8,000 - $2,700 = $5,300.\n4. **Tax at the parents' rate.** $5,300 × 24% = $1,272.\n5. **Tax at Lily's rate.** $6,650 - $5,300 = $1,350, and $1,350 × 10% = $135.\n6. **Total.** $1,272 + $135 = **$1,407**.\n\nThe most common slip is to subtract the $2,700 from taxable income. That counts the standard deduction twice and gives $1,218. Forgetting the layer taxed at her own rate gives $1,272, and ignoring the kiddie tax gives $665.",
       "followups": [
         "How would $3,000 of wages change Lily's tax?",
         "What if Lily's parents were in the 32% bracket?",
         "What if Lily turned 18 during the year?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01185.mcq-explain-choices": 3,
     "MCQ-REG-01185.mcq-concept": 3,
-    "MCQ-REG-01185.mcq-steps": 1
+    "MCQ-REG-01185.mcq-steps": 2
   }
 }

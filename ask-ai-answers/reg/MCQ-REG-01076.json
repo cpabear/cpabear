@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01076.mcq-steps.v1",
+      "id": "MCQ-REG-01076.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Spot the same-year disposal.** Placed in service in March 2026 and sold in September 2026.\n2. **Set depreciation.** No MACRS and no bonus depreciation: $0.\n3. **Find basis.** Cost with no depreciation: $80,000.\n4. **Compute the gain or loss.** Proceeds of $70,000 minus basis of $80,000: a loss of $80,000 - $70,000 = $10,000.\n5. **Fix the rest of the schedule.** Remove the bonus depreciation and take the equipment out of the 40% test.\n\nGrizzly reports $0 of depreciation and a $10,000 loss. On the exam, check the disposal date of every addition before computing any first-year depreciation.",
+      "text": "1. **Same-year disposal.** The equipment was placed in service in March 2026 and sold in September 2026. Check for this before computing anything.\n2. **Depreciation.** An asset that comes and goes in one year gets none at all, neither MACRS nor bonus depreciation. The sale settles its whole cost within the year: $0.\n3. **Basis.** With nothing deducted, basis is still the $80,000 cost.\n4. **Result of the sale.** $80,000 - $70,000 = $10,000 loss. The answer is **$0; $10,000 loss**.\n5. **Check.** The equipment cost Grizzly $10,000 in the end, and that is what the return now deducts.\n\nThe most common slip is to correct the sale but keep the bonus depreciation, which gives $80,000; $10,000 loss and deducts the same cost twice. Denying the bonus but claiming regular MACRS gives $80,000 × 14.29% = $11,432 of depreciation and turns the loss into a $1,432 gain.",
       "followups": [
         "What if the equipment had sold for $90,000?",
         "Would the mid-quarter convention change the answer?",
         "Where is the loss reported?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01076.mcq-explain-choices": 3,
     "MCQ-REG-01076.mcq-concept": 3,
-    "MCQ-REG-01076.mcq-steps": 1
+    "MCQ-REG-01076.mcq-steps": 2
   }
 }

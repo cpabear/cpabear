@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01148.mcq-steps.v1",
+      "id": "MCQ-REG-01148.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sole proprietorship.** All Schedule C profit counts: $45,000.\n2. **Grizzly, as a general partner.** Share of ordinary business income plus guaranteed payments: $30,000 + $12,000 = $42,000.\n3. **Kodiak, as a limited partner.** Only guaranteed payments for services count, and there are none: $0.\n4. **Bear Inc., an S corporation.** The salary is wages subject to payroll taxes, and the K-1 income is not self-employment income: $0.\n5. **Add.** $45,000 + $42,000 + $0 + $0 = $87,000.\n\nHugo's net earnings from self-employment, before the 92.35% factor, are $87,000. On the exam, label each source by the owner's role before adding anything.",
+      "text": "1. **What decides.** Self-employment tax is meant for income from an owner's own work in a business, so look at Hugo's role in each one.\n2. **Sole proprietorship.** The whole net profit counts: $45,000.\n3. **Grizzly Partners.** A general partner counts both the share of business income and the guaranteed payments: $30,000 + $12,000 = $42,000.\n4. **Kodiak Partners.** A limited partner who takes no part is more like an investor. Only guaranteed payments for services would count, and there are none: $0.\n5. **Bear Inc.** The salary already bears payroll taxes through Form W-2, and income passed through from an S corporation is not self-employment income: $0.\n6. **Total.** $45,000 + $42,000 = **$87,000**.\n\nThe most common slip is to add the S corporation's K-1 income as if it came from a partnership, which gives $112,000. Adding Kodiak's income gives $107,000, and leaving out the guaranteed payments gives $75,000.",
       "followups": [
         "What is $87,000 after the 92.35% factor?",
         "What if Hugo were a limited partner in Grizzly?",
         "Does Hugo's salary use up his Social Security wage base?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01148.mcq-explain-choices": 3,
     "MCQ-REG-01148.mcq-concept": 2,
-    "MCQ-REG-01148.mcq-steps": 1
+    "MCQ-REG-01148.mcq-steps": 2
   }
 }

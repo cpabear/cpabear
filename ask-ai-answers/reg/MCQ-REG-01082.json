@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01082.mcq-steps.v1",
+      "id": "MCQ-REG-01082.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Split out the land.** $2,340,000 - $468,000 = $1,872,000 of building basis.\n2. **Find a full year's depreciation.** 39-year straight-line: $1,872,000 ÷ 39 = $48,000.\n3. **Count the months under mid-month.** Placed in service in July: half of July plus August through December, 0.5 + 5 = 5.5 months.\n4. **Prorate.** $48,000 × 5.5/12 = $22,000.\n5. **Compare with the draft.** $2,340,000 ÷ 39 × 6/12 = $30,000, so the correction lowers depreciation by $8,000.\n\nThe answer is $22,000. Exam habit: for any building, split out the land before you divide by 39, then count half a month for the month placed in service.",
+      "text": "1. **Building basis.** Land does not wear out, so it is never depreciated. Take it out first: $2,340,000 - $468,000 = $1,872,000.\n2. **Full year.** A warehouse is nonresidential real property, 39 years straight-line: $1,872,000 ÷ 39 = $48,000. The 1998 construction date does not matter, because the 39 years start fresh with Grizzly.\n3. **Months in 2026.** Buildings use the mid-month convention, so July counts as half a month, plus August through December: 0.5 + 5 = 5.5 months.\n4. **2026 deduction.** $48,000 × 5.5/12 = **$22,000**.\n5. **Compare the draft.** $2,340,000 ÷ 39 × 6/12 = $30,000, so the draft claims $8,000 too much.\n\nThe most common slip is to fix only one of the draft's two errors. Removing the land but keeping the half-year convention gives $24,000. Correcting the convention but leaving the land in gives $27,500.",
       "followups": [
         "What would the deduction be for a December building?",
         "What is the 2027 deduction for this warehouse?",
         "How would I use the table rate instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01082.mcq-explain-choices": 3,
     "MCQ-REG-01082.mcq-concept": 3,
-    "MCQ-REG-01082.mcq-steps": 1
+    "MCQ-REG-01082.mcq-steps": 2
   }
 }

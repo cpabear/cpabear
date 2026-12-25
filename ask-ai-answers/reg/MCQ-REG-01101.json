@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01101.mcq-steps.v1",
+      "id": "MCQ-REG-01101.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the watch.** Tangible property, for length of service after five years, at a banquet, with no award in the prior four years: an achievement award.\n2. **Apply the limit.** A qualified plan award, so $1,600: $1,800 - $1,600 = $200 included.\n3. **Test the tickets.** Occasional sports tickets are de minimis: $0.\n4. **Test the gift card.** A cash equivalent, never de minimis: $25.\n5. **Add.** $200 + $0 + $25 = $225.\n\nThe answer is $225. On the exam, check first whether an award is tangible personal property, then which limit applies.",
+      "text": "1. **Starting point.** What an employer gives an employee is pay unless a provision excludes it, so test each item.\n2. **Watch.** It is tangible personal property, given at a banquet for more than five years of service, with no other award in the past four years. That makes it an employee achievement award.\n3. **Limit for the watch.** An award from a written, nondiscriminatory qualified plan gets the $1,600 limit rather than $400: $1,800 - $1,600 = $200 is income.\n4. **Tickets.** Occasional tickets to a game are a de minimis fringe, too small and too rare to be worth tracking: $0.\n5. **Gift card.** It works like cash, so it is never de minimis, however small: $25.\n6. **Total.** $200 + $25 = **$225**.\n\nThe most common slip is to use the $400 limit for awards outside a qualified plan, which gives $1,425. Taxing the tickets gives $345, and taxing the whole watch gives $1,825.",
       "followups": [
         "What if the watch had cost $1,500?",
         "What if the award were an $1,800 cash bonus?",
         "Would weekly game tickets still be de minimis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01101.mcq-explain-choices": 3,
     "MCQ-REG-01101.mcq-concept": 3,
-    "MCQ-REG-01101.mcq-steps": 1
+    "MCQ-REG-01101.mcq-steps": 2
   }
 }

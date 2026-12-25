@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01301.mcq-steps.v1",
+      "id": "MCQ-REG-01301.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning tax capital.** $40,000.\n2. **Add the contribution at basis, net of the liability.** $100,000 - $30,000 = $70,000. Running total: $40,000 + $70,000 = $110,000.\n3. **Add Sarah's share of income.** $110,000 + $20,000 = $130,000.\n4. **Subtract the distribution at the partnership's basis.** $130,000 - $15,000 = $115,000.\n5. **Ignore fair market values.** The building's $150,000 and the land's $25,000 do not enter tax capital.\n6. **Answer.** Item L reports ending capital of $115,000.\n\nExam habit: in a tax capital roll-forward, cross out every fair market value before you start adding.",
+      "text": "1. **What the account measures.** Item L reports capital on the tax basis, so property goes in and comes out at adjusted basis. The $150,000 and $25,000 fair market values stay out.\n2. **Contribution.** Grizzly took over the mortgage along with the building, so Sarah put in only the difference: $100,000 - $30,000 = $70,000.\n3. **Capital after the contribution.** $40,000 + $70,000 = $110,000.\n4. **Share of income.** $110,000 + $20,000 = $130,000.\n5. **Land distributed.** It leaves at Grizzly's basis: $130,000 - $15,000 = **$115,000**.\n6. **Share of liabilities.** Her share of the mortgage as a partner belongs in her outside basis, not in this account.\n\nThe most common slip is to credit the building's full $100,000 and forget the mortgage, which gives $145,000. Using fair market values throughout gives $155,000, and leaving out the land gives $130,000.",
       "followups": [
         "What would a book capital account show instead?",
         "What if Grizzly had also distributed $10,000 of cash?",
         "How do nondeductible expenses affect tax capital?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01301.mcq-explain-choices": 3,
     "MCQ-REG-01301.mcq-concept": 1,
-    "MCQ-REG-01301.mcq-steps": 1
+    "MCQ-REG-01301.mcq-steps": 2
   }
 }

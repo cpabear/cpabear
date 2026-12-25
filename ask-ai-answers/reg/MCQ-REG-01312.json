@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01312.mcq-steps.v1",
+      "id": "MCQ-REG-01312.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the draft.** Ordinary business income is $150,000.\n2. **Add back the draws.** Distributions are not deductible: $150,000 + $80,000 = $230,000.\n3. **Remove the land gain.** It is §1231 gain for Schedule K, line 10: $230,000 - $25,000 = $205,000.\n4. **Leave the bonus depreciation.** It stays on page 1, so nothing changes.\n5. **Leave the guaranteed payment deduction.** Add the payment to Schedule K, lines 4a and 4c, and Sarah's K-1; page 1 does not change.\n\nCorrected ordinary business income is $205,000. On the exam, list each flagged item with its effect (increase, decrease, or none) before you add.",
+      "text": "1. **Partners' draws.** A draw is a partner taking out profits, not a cost of running the business, so it is never deductible. Add it back: $150,000 + $80,000 = $230,000.\n2. **Gain on the land.** Land held for business use for more than a year is §1231 property, and with no depreciation there is nothing to recapture. Each partner nets §1231 items on his or her own return, so the gain moves to Schedule K: $230,000 - $25,000 = **$205,000**.\n3. **Bonus depreciation.** It has no partner-level limit, so the $30,000 stays on page 1.\n4. **Guaranteed payment.** Deducting the $40,000 on line 10 was right. The error is that it was left off Schedule K and Sarah's K-1, and adding it there does not change page 1.\n\nThe most common slip is to treat the guaranteed payment like a draw and add it back, which gives $245,000. Moving the bonus depreciation gives $235,000, and stopping after the draws gives $230,000.",
       "followups": [
         "What if the land had been held less than a year?",
         "Which of these corrections changes the Analysis of Net Income?",
-        "Why are draws not treated as guaranteed payments?"
+        "Where do the partners' draws belong on Schedule K?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01312.mcq-explain-choices": 3,
     "MCQ-REG-01312.mcq-concept": 3,
-    "MCQ-REG-01312.mcq-steps": 1
+    "MCQ-REG-01312.mcq-steps": 2
   }
 }

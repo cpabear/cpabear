@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00192.mcq-steps.v1",
+      "id": "MCQ-REG-00192.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Cap each employee's wages at $7,000.** $5,000 stays $5,000. $7,000 stays $7,000. $40,000 becomes $7,000.\n2. **Add the FUTA wages.** $5,000 + $7,000 + $7,000 = $19,000.\n3. **Find the net rate.** 6.0% gross, less the full 5.4% credit for state unemployment tax: 6.0% - 5.4% = 0.6%.\n4. **Compute.** 0.6% × $19,000 = $114.\n\nThe answer is $114.\n\nOn the exam, a quick check: the most FUTA can be at the net rate is $42 per employee, so three employees cap out at $126. Any employee paid under $7,000 pulls the total below that, here by 0.6% × $2,000 = $12, to $114.",
+      "text": "1. **Who pays.** FUTA falls on the employer alone. Bear figures it employee by employee and withholds nothing.\n2. **Taxable wages.** Only the first $7,000 paid to each employee counts. The first earned less than the cap, so use $5,000. The second is at the cap, and the third is held to it: $5,000 + $7,000 + $7,000 = $19,000.\n3. **Net rate.** Paying state unemployment tax on time earns a credit of up to 5.4% against the 6.0% gross rate. Bear gets all of it: 6.0% - 5.4% = 0.6%.\n4. **FUTA tax.** $19,000 × 0.6% = **$114**.\n5. **Check.** At the net rate, one employee costs at most $7,000 × 0.6% = $42, so three cost at most $126. The first employee is $2,000 under the cap, which saves $12.\n\nThe most common slip is to use the gross rate, which gives $1,140. Forgetting the cap taxes all $52,000 of wages and gives $312, and using $7,000 for every employee gives $126.",
       "followups": [
         "What if the first employee earned $6,000?",
-        "What would Bear's FUTA be with no state credit?",
+        "Which employers have to pay FUTA tax at all?",
         "How much FICA does Bear owe on the $40,000 employee?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00192.mcq-explain-choices": 1,
     "MCQ-REG-00192.mcq-concept": 1,
-    "MCQ-REG-00192.mcq-steps": 1
+    "MCQ-REG-00192.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01049.mcq-steps.v1",
+      "id": "MCQ-REG-01049.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Test the relationship.** Owen owns 80% of Kodiak, more than 50%, so they are related parties.\n2. **Compute and disallow Owen's loss.** $70,000 - $90,000 = ($20,000), which is disallowed, so Owen deducts $0.\n3. **Set Kodiak's basis.** Its cost, $70,000.\n4. **Compute Kodiak's realized gain.** $105,000 - $70,000 = $35,000.\n5. **Apply the disallowed loss.** $35,000 - $20,000 = $15,000 recognized gain.\n\nThe answer is $0; $15,000. On the exam, track the disallowed loss as a separate number until the related buyer sells to an outsider.",
+      "text": "1. **Relationship.** An individual and a corporation are related parties under §267 when the individual owns more than 50% of the stock. Owen owns 80% of Kodiak.\n2. **Owen's loss.** $90,000 - $70,000 = $20,000 loss. The land is still under Owen's control after the sale, so the law disallows the loss, and he deducts $0.\n3. **Kodiak's basis.** A related buyer takes a cost basis, as any buyer does: $70,000, not Owen's $90,000.\n4. **Kodiak's realized gain.** $105,000 - $70,000 = $35,000.\n5. **Kodiak's recognized gain.** When the related buyer later sells to an outsider at a gain, the seller's disallowed loss reduces that gain: $35,000 - $20,000 = $15,000. The gain is larger than the loss, so none of the loss is wasted. The answer is **$0; $15,000**.\n\nThe most common slip is to disallow the loss and then forget it, which taxes Kodiak on the full $35,000. Letting Owen deduct the $20,000 as well would use the same loss twice.",
       "followups": [
         "What if Kodiak had sold the land for $75,000?",
         "What if Owen had sold the land to his daughter?",
         "What if Kodiak later sold the land for $60,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01049.mcq-explain-choices": 3,
     "MCQ-REG-01049.mcq-concept": 3,
-    "MCQ-REG-01049.mcq-steps": 1
+    "MCQ-REG-01049.mcq-steps": 2
   }
 }

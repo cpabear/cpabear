@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01299.mcq-steps.v1",
+      "id": "MCQ-REG-01299.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find daily income.** $365,000 ÷ 365 = $1,000 a day.\n2. **Split the year at the issuance.** 365 - 73 = 292 days before; 73 days after.\n3. **Before the issuance.** 600 shares outstanding, all Alex's: $1,000 × 292 × 100% = $292,000.\n4. **After the issuance.** 1,000 shares outstanding, Alex holds 600: $1,000 × 73 × 60% = $43,800.\n5. **Add.** $292,000 + $43,800 = $335,800.\n6. **Check.** Ben: $1,000 × 73 × 40% = $29,200, and $335,800 + $29,200 = $365,000.\n7. **Answer.** $335,800.\n\nExam habit: with no election, ignore when the income was actually earned and divide by days and shares outstanding.",
+      "text": "1. **Method.** With no election to close the books, income is spread evenly over the days of the year, then over the shares outstanding each day. When it was really earned does not matter, so the $80,000 stays out.\n2. **Income per day.** $365,000 ÷ 365 = $1,000.\n3. **Before the new shares.** For 365 - 73 = 292 days, Alex held every share: $1,000 × 292 = $292,000.\n4. **After the new shares.** Now 600 + 400 = 1,000 shares are outstanding, and Alex holds 600 of them, or 60%: $1,000 × 73 × 60% = $43,800.\n5. **Alex's share.** $292,000 + $43,800 = **$335,800**.\n6. **Check.** Ben gets $1,000 × 73 × 40% = $29,200, and $335,800 + $29,200 = $365,000.\n\nThe most common slip is to give Alex the year-end 60% for the whole year, which gives $219,000. Stopping at the first 292 days gives $292,000. Using the income actually earned in each period gives $333,000.",
       "followups": [
-        "What would Alex's share be if Panda closed its books?",
+        "When may an S corporation elect to close its books?",
         "How is a shareholder who sells counted on the sale day?",
         "What if Ben's shares had been outstanding for 146 days?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01299.mcq-explain-choices": 3,
     "MCQ-REG-01299.mcq-concept": 3,
-    "MCQ-REG-01299.mcq-steps": 1
+    "MCQ-REG-01299.mcq-steps": 2
   }
 }

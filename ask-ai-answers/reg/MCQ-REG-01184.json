@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01184.mcq-steps.v1",
+      "id": "MCQ-REG-01184.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Apply the home exclusion.** The $420,000 gain is within the $500,000 joint exclusion, so $0 is taxable.\n2. **Treat the cabin gain as taxable.** A vacation home gets no exclusion: $60,000 is taxable gain.\n3. **Compute MAGI.** $270,000 + $8,000 + $60,000 = $338,000.\n4. **Find the excess over the threshold.** $338,000 - $250,000 = $88,000.\n5. **Compute net investment income.** $8,000 + $60,000 = $68,000.\n6. **Take the lesser and apply the rate.** $68,000 × 3.8% = $2,584.\n\nThe tax is $2,584. On the exam, strip out excluded gain before building either MAGI or net investment income.",
+      "text": "1. **Principal residence.** The $420,000 gain is within the $500,000 joint exclusion, so none of it is taxable. It stays out of both amounts below.\n2. **Cabin.** The exclusion protects only a principal residence. The cabin was a vacation home, so its whole $60,000 gain is taxable, and it is investment income.\n3. **Net investment income.** $8,000 + $60,000 = $68,000. The wages are pay for work and do not count.\n4. **Modified AGI.** $270,000 + $8,000 + $60,000 = $338,000.\n5. **Excess over the threshold.** $338,000 - $250,000 = $88,000.\n6. **Tax.** It applies to the lesser amount: $68,000 × 3.8% = **$2,584**.\n\nThe most common slip is to let the unused $80,000 of the exclusion cover the cabin, which leaves only the dividends and gives $304. Taxing the $88,000 excess gives $3,344, and counting the excluded gain gives $18,544.",
       "followups": [
         "What would change if the home gain were $530,000?",
         "How much additional Medicare tax do they owe?",
         "Where do they report the NIIT?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01184.mcq-explain-choices": 3,
     "MCQ-REG-01184.mcq-concept": 3,
-    "MCQ-REG-01184.mcq-steps": 1
+    "MCQ-REG-01184.mcq-steps": 2
   }
 }

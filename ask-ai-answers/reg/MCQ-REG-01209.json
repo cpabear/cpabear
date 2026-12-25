@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01209.mcq-steps.v1",
+      "id": "MCQ-REG-01209.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Total all winnings.** Jackpot $5,000 + blackjack $3,000 = $8,000, all on Schedule 1.\n2. **Apply the 90% rule to losses.** 90% × $6,000 = $5,400.\n3. **Apply the winnings limit.** $5,400 is less than $8,000, so it is not reduced.\n4. **Check that itemizing pays.** $20,000 + $5,400 = $25,400, more than the $16,100 standard deduction.\n5. **State the answer.** Winnings of $8,000 and a gambling loss deduction of $5,400.\n\nOn the exam, take the 90% first, then apply the winnings limit, and count winnings that came with no form.",
+      "text": "1. **Winnings.** All winnings are income, whether or not a casino issued a form: $5,000 + $3,000 = $8,000 on Schedule 1.\n2. **Where the losses go.** They never reduce the income line. They are a separate itemized deduction on Schedule A.\n3. **The 90% rule.** Starting in 2026, only 90% of losses count: $6,000 × 90% = $5,400.\n4. **Winnings limit.** The deduction cannot exceed the year's winnings. Compare it with all $8,000, not only the $5,000 on the form: $5,400 is allowed in full. The answer is **$8,000; $5,400**.\n5. **Itemizing.** The deduction is worth something only to a taxpayer who itemizes. Kip's other $20,000 of deductions already beats the $16,100 standard deduction.\n\nThe most common slip is to trust the Form W-2G alone, as the draft does, which gives $5,000; $5,000. Deducting every dollar of losses, the rule before 2026, gives $8,000; $6,000. Netting on Schedule 1 gives $2,000; $0.",
       "followups": [
         "What if the losses had been $12,000?",
         "How does the correction change Kip's taxable income?",
         "Would netting the losses change Kip's AGI?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01209.mcq-explain-choices": 3,
     "MCQ-REG-01209.mcq-concept": 3,
-    "MCQ-REG-01209.mcq-steps": 1
+    "MCQ-REG-01209.mcq-steps": 2
   }
 }

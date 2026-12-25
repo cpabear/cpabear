@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01075.mcq-steps.v1",
+      "id": "MCQ-REG-01075.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the full year's depreciation.** Fourth recovery year: $100,000 × 12.49% = $12,490, as the draft shows.\n2. **Apply the convention.** Half-year convention: 50% in the year of sale. $12,490 × 50% = $6,245.\n3. **Overstated deduction.** $12,490 - $6,245 = $6,245.\n4. **Correct basis and gain.** $100,000 - $56,270 - $6,245 = $37,485. Gain: $40,000 - $37,485 = $2,515.\n5. **Draft basis and gain.** $100,000 - $56,270 - $12,490 = $31,240. Gain: $40,000 - $31,240 = $8,760.\n6. **Overstated gain.** $8,760 - $2,515 = $6,245.\n\nThe draft overstates both by $6,245. On the exam, remember that any error in depreciation flows straight into basis and gain.",
+      "text": "1. **Correct depreciation.** The half-year convention treats the machine as sold in the middle of 2026, whatever the actual date, so it gets half of the year's amount: $12,490 × 50% = $6,245.\n2. **Overstated deduction.** $12,490 - $6,245 = $6,245.\n3. **Correct gain.** Basis is $100,000 - $56,270 - $6,245 = $37,485, so the gain is $40,000 - $37,485 = $2,515.\n4. **Draft's gain.** The extra depreciation lowers basis to $100,000 - $56,270 - $12,490 = $31,240, so the gain is $40,000 - $31,240 = $8,760.\n5. **Overstated gain.** $8,760 - $2,515 = $6,245. The answer is **$6,245; $6,245**.\n6. **Why they match.** Each extra dollar of depreciation takes a dollar off basis and adds a dollar of gain.\n\nThe most common slip is to fix the deduction and stop, which gives $6,245; $0. Allowing no depreciation in the year of sale gives $12,490, but that rule is only for an asset bought and sold in the same year.",
       "followups": [
         "What if the machine used the mid-quarter convention?",
         "What if Bear had sold the machine for $30,000?",
         "How would the draft's error affect a loss on the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01075.mcq-explain-choices": 3,
     "MCQ-REG-01075.mcq-concept": 3,
-    "MCQ-REG-01075.mcq-steps": 1
+    "MCQ-REG-01075.mcq-steps": 2
   }
 }

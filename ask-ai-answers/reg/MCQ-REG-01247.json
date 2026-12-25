@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01247.mcq-steps.v2",
+      "id": "MCQ-REG-01247.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Beginning basis.** $30,000, which already includes her $10,000 liability share.\n2. **Add income items.** $30,000 + $20,000 = $50,000.\n3. **Find the change in liabilities.** $6,000 - $10,000 = a $4,000 decrease, a deemed cash distribution.\n4. **Subtract distributions.** $50,000 - $15,000 - $4,000 = $31,000. Basis stays positive, so no gain.\n5. **Subtract deductions and nondeductible expenses.** $31,000 - $6,000 §179 expense - $2,000 charitable contributions - $1,000 nondeductible expenses = $22,000.\n\nAnswer: $22,000. Exam habit: when beginning basis already includes liabilities, use only the change in the share, never the year-end balance.",
+      "text": "1. **Income first.** BASE sets the order: beginning basis, add, subtract, ending basis. Adding income first gives Sarah the most basis to cover distributions: $30,000 + $20,000 = $50,000. The $30,000 already includes her $10,000 liability share, so do not add it again.\n2. **Change in liabilities.** Her share fell by $10,000 - $6,000 = $4,000. Being relieved of debt is treated like receiving cash.\n3. **Distributions.** $50,000 - $15,000 - $4,000 = $31,000. Basis stays above zero, so there is no gain.\n4. **Deductions and expenses.** Each one uses up part of her investment, including the expense no one can deduct: $31,000 - $6,000 - $2,000 - $1,000 = **$22,000**.\n\nThe most common slip is to miss the $4,000 drop in liabilities, which gives $26,000. Leaving out the nondeductible expenses gives $23,000. Leaving out the §179 expense and the contributions, because they are stated separately, gives $30,000.",
       "followups": [
         "What if the cash distribution had been $50,000?",
         "How would $3,000 of tax-exempt interest change the answer?",
         "What if her liability share rose to $12,000 instead?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01247.mcq-explain-choices": 4,
     "MCQ-REG-01247.mcq-concept": 2,
-    "MCQ-REG-01247.mcq-steps": 2
+    "MCQ-REG-01247.mcq-steps": 3
   }
 }

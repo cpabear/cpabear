@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01038.mcq-steps.v1",
+      "id": "MCQ-REG-01038.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add up what Grizzly receives.** Cash, the mortgage Polar assumed, and the services at fair market value: $110,000 + $45,000 + $12,000 = $167,000.\n2. **Subtract selling expenses.** $167,000 - $9,000 = $158,000 amount realized.\n3. **Compute adjusted basis.** Cost plus the improvement: $120,000 + $18,000 = $138,000.\n4. **Subtract basis from the amount realized.** $158,000 - $138,000 = $20,000.\n5. **Ignore the buyer's cost.** The $7,000 Polar spends to provide the services does not enter Grizzly's computation.\n\nThe realized gain is $20,000. On the exam, list every item the seller receives before you compute, so that assumed debt and noncash items are not missed.",
+      "text": "1. **What Grizzly receives.** The amount realized counts everything of value, not only cash. Being freed of a $45,000 debt is as good as being paid $45,000, and services count at their fair market value: $110,000 + $45,000 + $12,000 = $167,000.\n2. **Amount realized.** Commissions and transfer taxes reduce what the seller gets out of the sale: $167,000 - $9,000 = $158,000.\n3. **Adjusted basis.** Clearing and grading the land was a capital improvement, so its cost joins the purchase price: $120,000 + $18,000 = $138,000.\n4. **Realized gain.** $158,000 - $138,000 = **$20,000**.\n5. **Polar's cost.** The $7,000 Polar spends to do the landscaping stays out, because it matters only to Polar.\n\nThe most costly slip is to leave out the mortgage, which turns the gain into a $25,000 loss. Leaving out the services gives $8,000, and counting them at Polar's cost gives $15,000.",
       "followups": [
         "What if Polar had paid with equipment instead of services?",
         "How would depreciation on a building change the basis?",
         "Is Grizzly's gain short-term or long-term?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01038.mcq-explain-choices": 3,
     "MCQ-REG-01038.mcq-concept": 1,
-    "MCQ-REG-01038.mcq-steps": 1
+    "MCQ-REG-01038.mcq-steps": 2
   }
 }

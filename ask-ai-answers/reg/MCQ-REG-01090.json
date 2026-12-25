@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01090.mcq-steps.v1",
+      "id": "MCQ-REG-01090.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the television's limit.** 25% × $1,500 = $375.\n2. **Compute the television discount.** $1,500 - $1,000 = $500.\n3. **Find the taxable excess.** $500 - $375 = $125.\n4. **Classify the coins.** Gold bullion coins are investment property, so no exclusion applies.\n5. **Compute the coin discount.** $2,000 - $1,800 = $200, all taxable.\n6. **Add.** $125 + $200 = $325.\n\nThe answer is $325. On the exam, first ask whether the item can qualify at all, then apply the gross profit or 20% ceiling.",
+      "text": "1. **Television limit.** A merchandise discount is excluded up to the gross profit percentage of the customer price, so Panda may sell at its cost tax free, but not below it: $1,500 × 25% = $375.\n2. **Television discount.** $1,500 - $1,000 = $500.\n3. **Television income.** $500 - $375 = $125. The same figure comes from the cost: Omar paid $1,125 - $1,000 = $125 less than Panda did.\n4. **Coins.** Gold bullion coins are investment property, and a discount on them is close to a gift of cash. The exclusion never covers them, even though Panda sells them to customers: $2,000 - $1,800 = $200.\n5. **Total.** $125 + $200 = **$325**.\n\nThe most common slip is to treat the coins as ordinary merchandise. Their $200 discount would fit within the 25% limit, which leaves only $125. Excluding the whole television discount leaves $200.",
       "followups": [
         "What if Omar paid $1,200 for the television?",
-        "Does Panda's $1,125 cost ever matter directly?",
+        "Would a discount on Panda stock qualify?",
         "How would a 30% discount on a repair service work?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01090.mcq-explain-choices": 1,
     "MCQ-REG-01090.mcq-concept": 1,
-    "MCQ-REG-01090.mcq-steps": 1
+    "MCQ-REG-01090.mcq-steps": 2
   }
 }

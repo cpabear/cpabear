@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01191.mcq-steps.v1",
+      "id": "MCQ-REG-01191.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Add the included income.** Wages $70,000 + taxable interest $1,500 + capital gain distribution $900 = $72,400 of total income.\n2. **Leave out excluded items.** The $3,000 of state bond interest goes on line 2a only, and the $25,000 inheritance is not reported.\n3. **Subtract the Schedule 1 adjustments.** Nina's own HSA contribution: $72,400 - $2,000 = $70,400.\n4. **Stop at AGI.** The $5,000 tips deduction is on Schedule 1-A and comes off after AGI, so it does not change this figure.\n\nAGI is $70,400. On the exam, sort each item into included, excluded, adjustment, or deduction after AGI before you add anything.",
+      "text": "1. **Income that counts.** Wages, taxable interest, and the capital gain distribution: $70,000 + $1,500 + $900 = $72,400. The $5,000 of tips is already in the wages, so do not add it again.\n2. **Income that does not.** Interest on state bonds is shown on line 2a but excluded, and an inheritance is not income, so neither the $3,000 nor the $25,000 enters the total.\n3. **Adjustment.** Nina made the HSA contributions herself, so she deducts them on Schedule 1 in reaching AGI: $72,400 - $2,000 = **$70,400**.\n4. **Tips deduction.** AGI is settled before this deduction. It is claimed on Schedule 1-A and lowers taxable income only.\n\nThe most common slip is to subtract the $5,000 tips deduction as well, which gives $65,400. Leaving out the HSA deduction gives $72,400, and adding the state bond interest gives $73,400.",
       "followups": [
         "What if Nina's employer had made the HSA contribution?",
-        "Why is the tips deduction taken after AGI?",
+        "Would itemizing deductions change Nina's AGI?",
         "Where does the capital gain distribution go without Schedule D?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01191.mcq-explain-choices": 3,
     "MCQ-REG-01191.mcq-concept": 3,
-    "MCQ-REG-01191.mcq-steps": 1
+    "MCQ-REG-01191.mcq-steps": 2
   }
 }

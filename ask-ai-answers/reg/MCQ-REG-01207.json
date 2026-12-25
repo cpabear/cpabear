@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01207.mcq-steps.v1",
+      "id": "MCQ-REG-01207.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Take box 1 in full.** Unemployment compensation is fully taxable: $3,000.\n2. **Find the 2025 tax benefit.** Itemized deductions $24,000 - standard deduction $15,750 = $8,250.\n3. **Find the taxable refund.** The lesser of the $1,100 refund or the $8,250 benefit: $1,100.\n4. **Leave box 4 out of income.** The $300 withheld is part of box 1 and is a payment on the return.\n5. **Add.** $3,000 + $1,100 = $4,100.\n\nGross income from the form is $4,100. On the exam, pull the prior year's itemized and standard deductions before you decide how much of a state refund is taxable.",
+      "text": "1. **Unemployment compensation.** It replaces wages, and it is fully taxable: $3,000.\n2. **Why the refund may count.** Jade deducted state tax in 2025, and part of it has now come back. Under the tax benefit rule, that part is income to the extent the deduction lowered her 2025 tax.\n3. **Benefit in 2025.** Only the excess over the standard deduction helped her: $24,000 - $15,750 = $8,250.\n4. **Taxable refund.** The lesser of the $1,100 refund and the $8,250 benefit: $1,100.\n5. **Tax withheld.** The $300 is part of the $3,000 already counted. It is a payment toward her tax, so it neither adds to income nor reduces it.\n6. **Total.** $3,000 + $1,100 = **$4,100**.\n\nThe most common slip is to leave out the refund, as if Jade had not itemized, which gives $3,000. Reporting the unemployment net of the tax withheld gives $3,800, and adding the $300 gives $4,400.",
       "followups": [
         "What if the refund had been $9,000?",
         "What if Jade's 2025 itemized deductions were $16,500?",
-        "How is the $300 withheld reported?"
+        "What if her state taxes had exceeded the SALT cap?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01207.mcq-explain-choices": 3,
     "MCQ-REG-01207.mcq-concept": 3,
-    "MCQ-REG-01207.mcq-steps": 1
+    "MCQ-REG-01207.mcq-steps": 2
   }
 }

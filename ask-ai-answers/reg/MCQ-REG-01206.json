@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01206.mcq-steps.v1",
+      "id": "MCQ-REG-01206.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Sort each item by the activity behind it.** Ask who created the work behind each royalty and what each rent pays for.\n2. **Patent royalties, $30,000.** Omar developed the patents in his business as an inventor: Schedule C.\n3. **Copyright royalties, $4,000.** A copyright bought as an investment: Schedule E.\n4. **Duplex rent, $18,000.** An ordinary rental with no substantial services: Schedule E, net of the $6,000 of expenses, or $12,000.\n5. **Total Schedule C.** $30,000.\n\nSchedule C shows $30,000. On the exam, ignore the box number and classify each payment by the activity behind it.",
+      "text": "1. **What decides the schedule.** The box on Form 1099-MISC shows the kind of payment, not where it goes. Ask what activity earned it.\n2. **Patent royalties.** Developing and licensing patents is Omar's business, so these royalties are its revenue: $30,000 on Schedule C, where it also bears self-employment tax.\n3. **Copyright royalties.** He bought the song as an investment and does no work to earn the income, so the $4,000 goes on Schedule E.\n4. **Duplex.** Tenants sign one-year leases, and Omar provides nothing beyond the space, so this is a rental: $18,000 - $6,000 = $12,000 on Schedule E.\n5. **Schedule C total.** Only the patent royalties: **$30,000**.\n\nThe most common slip is to keep the two royalties together because both are in box 2, which gives $34,000. Adding the net rent instead gives $42,000, and moving all three items gives $46,000. Each would charge self-employment tax on investment income.",
       "followups": [
         "What is Omar's self-employment tax on the $30,000?",
-        "What does Schedule E show for these items?",
+        "What if Omar wrote and licensed songs for a living?",
         "Would daily cleaning for the tenants change the answer?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01206.mcq-explain-choices": 3,
     "MCQ-REG-01206.mcq-concept": 3,
-    "MCQ-REG-01206.mcq-steps": 1
+    "MCQ-REG-01206.mcq-steps": 2
   }
 }

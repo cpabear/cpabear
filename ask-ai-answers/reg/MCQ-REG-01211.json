@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01211.mcq-steps.v1",
+      "id": "MCQ-REG-01211.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the self-employment amount.** Box 14, code A: $180,000 + $120,000 = $300,000. The draft used only $180,000.\n2. **Apply the 92.35% factor.** $300,000 × 92.35% = $277,050.\n3. **Social Security part.** Net earnings exceed the $184,500 wage base, so $184,500 × 12.4% = $22,878.\n4. **Medicare part.** No cap: $277,050 × 2.9% = $8,034.\n5. **Self-employment tax.** $22,878 + $8,034 = $30,912.\n6. **Deduction.** Half: $30,912 ÷ 2 = $15,456, up from the draft's $12,717.\n\nThe deduction is $15,456. On the exam, compare net earnings with the wage base before applying 15.3%, because above the base only 2.9% applies.",
+      "text": "1. **Self-employment amount.** Guaranteed payments for services count along with Vic's share of the income: $180,000 + $120,000 = $300,000, which agrees with box 14, code A. The $50,000 of distributions is not income.\n2. **Net earnings.** $300,000 × 92.35% = $277,050.\n3. **Social Security part.** Net earnings pass the wage base, and Vic has no wages using it up, so tax the whole base: $184,500 × 12.4% = $22,878.\n4. **Medicare part.** It has no cap: $277,050 × 2.9% = $8,034.\n5. **Self-employment tax.** $22,878 + $8,034 = $30,912.\n6. **Deduction.** Half of the tax is an adjustment, much as an employer deducts its half of payroll taxes: $30,912 ÷ 2 = **$15,456**.\n\nThe most common slip is to start from box 1 alone, as the draft does, which gives $12,717. Skipping the 92.35% factor gives $15,789, and deducting the whole tax gives $30,912.",
       "followups": [
         "What would the deduction be if Vic had $100,000 of wages?",
         "Why is the 0.9% additional Medicare tax left out?",
         "How does the draft's tax compare with the corrected tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01211.mcq-explain-choices": 3,
     "MCQ-REG-01211.mcq-concept": 3,
-    "MCQ-REG-01211.mcq-steps": 1
+    "MCQ-REG-01211.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01064.mcq-steps.v1",
+      "id": "MCQ-REG-01064.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the tentative deduction.** Polar elected $150,000, within the dollar limit, so line 9 is $150,000.\n2. **Enter the carryover.** Line 10 must equal line 13 of the 2025 Form 4562: $40,000.\n3. **Add them.** $150,000 + $40,000 = $190,000.\n4. **Apply the business income limit.** Line 11 is $170,000. Line 12 is the smaller of $190,000 and $170,000: $170,000.\n5. **Figure the new carryover.** Line 13 is $190,000 - $170,000 = $20,000.\n\nPolar reports $170,000 on line 12 and $20,000 on line 13. On the exam, always bring last year's carryover into the computation before applying the business income limit.",
+      "text": "1. **This year's amount.** The $150,000 elected is within the dollar limit, so all of it is the tentative deduction.\n2. **Carryover from 2025.** Last year's income limit held back $40,000. That amount was postponed, not lost, so it moves from line 13 of the 2025 form to line 10 of this one.\n3. **Total available.** $150,000 + $40,000 = $190,000.\n4. **Business income limit.** Section 179 cannot create a loss, so the deduction stops at business income of $170,000. Line 12 shows the smaller amount, $170,000.\n5. **New carryover.** $190,000 - $170,000 = $20,000 goes on line 13. The answer is **$170,000; $20,000**.\n6. **Book depreciation.** The $95,000 plays no part in a tax limit.\n\nThe most common slip is the draft's: leaving line 10 blank gives $150,000; $0. Carrying the whole $40,000 forward again misses the $20,000 of room under the limit. Ignoring the limit gives a $190,000 deduction.",
       "followups": [
         "What if the dollar limit were below $150,000?",
-        "Is the business income limit figured before Section 179?",
+        "What if Polar's business income were $200,000?",
         "Where does the deduction go on Form 1120?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01064.mcq-explain-choices": 3,
     "MCQ-REG-01064.mcq-concept": 3,
-    "MCQ-REG-01064.mcq-steps": 1
+    "MCQ-REG-01064.mcq-steps": 2
   }
 }

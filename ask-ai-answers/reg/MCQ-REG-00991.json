@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00991.mcq-steps.v1",
+      "id": "MCQ-REG-00991.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the base.** Only the premiums Bear pays: $45,000.\n2. **Apply the rate.** Bear is taxable, so 50% × $45,000 = $22,500.\n3. **Size reduction.** FTEs above 10: 14 - 10 = 4. Reduction: 4/15 × $22,500 = $6,000.\n4. **Wage reduction.** Average wages exceed the indexed amount by one-third, so the reduction is 1/3 × $22,500 = $7,500.\n5. **Add the reductions.** Both are figured on $22,500: $6,000 + $7,500 = $13,500.\n6. **Subtract.** $22,500 - $13,500 = $9,000.\n\nThe credit is $9,000. On the exam, compute both reductions from the starting credit and add them; never reduce in sequence.",
+      "text": "1. **Premiums that count.** The credit is for what the employer pays, so use Bear's $45,000. The $15,000 the employees pay stays out.\n2. **Starting credit.** The rate is 50% for a taxable employer: $45,000 × 50% = $22,500.\n3. **Size reduction.** The full credit is meant for the smallest employers. It shrinks by 1/15 for each full-time equivalent above 10, and Bear has 14 - 10 = 4 of them: $22,500 × 4/15 = $6,000.\n4. **Wage reduction.** It also shrinks by the share by which average wages exceed the indexed amount, here one-third: $22,500 × 1/3 = $7,500.\n5. **Credit.** Both reductions are figured on the starting credit and added: $6,000 + $7,500 = $13,500. The credit is $22,500 - $13,500 = **$9,000**.\n\nThe most common slip is to apply the second reduction to what the first one leaves ($22,500 × 11/15 × 2/3), which gives $11,000. Applying only the wage reduction gives $15,000, and only the size reduction, $16,500.",
       "followups": [
-        "What would the credit be with 10 FTEs?",
+        "For how many years can Bear claim this credit?",
         "What if average wages were twice the indexed amount?",
         "Would a tax-exempt Bear start at $15,750?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00991.mcq-explain-choices": 3,
     "MCQ-REG-00991.mcq-concept": 3,
-    "MCQ-REG-00991.mcq-steps": 1
+    "MCQ-REG-00991.mcq-steps": 2
   }
 }

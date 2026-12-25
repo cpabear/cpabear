@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01100.mcq-steps.v1",
+      "id": "MCQ-REG-01100.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Inheritance.** Excluded under §102: $0.\n2. **Interest on the inherited cash.** Income earned after receipt is taxable: $1,500.\n3. **Scholarship.** Paid for her work as a laboratory assistant, so it is payment for services: $6,000.\n4. **HSA distributions.** Used for medical expenses, so excluded under §223: $0.\n5. **Add.** $0 + $1,500 + $6,000 + $0 = $7,500.\n\nThe answer is $7,500. On the exam, ask of each scholarship what it pays for and whether the student must work for it.",
+      "text": "1. **Inheritance.** Property received by inheritance is excluded under §102: $0 of the $50,000.\n2. **Interest on it.** The exclusion covers the property itself, not what it earns once Quin owns it. The interest is ordinary investment income: $1,500.\n3. **Scholarship.** A degree candidate can exclude a scholarship that pays tuition, but not one that is payment for services. Quin earned this one by working in the laboratory, so it is taxed like wages, whatever she spent it on: $6,000.\n4. **HSA distributions.** They paid medical expenses, the purpose of the account, so all $2,000 is excluded.\n5. **Gross income.** $1,500 + $6,000 = **$7,500**.\n\nThe most common slip is to look only at what the scholarship paid for, see tuition, and exclude it, which gives $1,500. Excluding the interest along with the inheritance gives $6,000. Including the inheritance gives $57,500.",
       "followups": [
-        "What if $2,000 of the scholarship paid for housing?",
+        "What if the scholarship required no work?",
         "Would a later gain on inherited property be taxable?",
-        "What if the $50,000 had been a gift instead?"
+        "What if she had spent the HSA money on rent?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01100.mcq-explain-choices": 1,
     "MCQ-REG-01100.mcq-concept": 1,
-    "MCQ-REG-01100.mcq-steps": 1
+    "MCQ-REG-01100.mcq-steps": 2
   }
 }

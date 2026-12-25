@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00672.mcq-steps.v1",
+      "id": "MCQ-REG-00672.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Fees reported on Forms 1099-NEC.** $60,000.\n2. **Fees with no Form 1099.** Income whether or not reported: $60,000 + $30,000 = $90,000.\n3. **Furniture received for services.** Barter income at fair market value: $90,000 + $4,000 = $94,000.\n4. **Refund of deducted premiums.** A recovery of an amount that reduced Sarah's 2025 tax: $94,000 + $1,000 = $95,000.\n5. **Loan proceeds.** Not income, because they must be repaid: add $0.\n6. **Total.** $95,000.\n\nOn the exam, build gross income from the owner's records, item by item. Information returns are a cross-check, not the definition of income.",
+      "text": "1. **Fees.** A Form 1099 only reports income. It does not create it, so the fees from small clients count just as much as the others: $60,000 + $30,000 = $90,000.\n2. **Furniture.** Being paid in goods is still being paid. Barter income is measured at fair market value: $90,000 + $4,000 = $94,000.\n3. **Insurance refund.** Sarah deducted the premiums in 2025, and the deduction saved her tax. Now that the money has come back, that benefit has to be reversed, so the refund is income: $94,000 + $1,000 = **$95,000**.\n4. **Bank loan.** The $10,000 stays out. She must repay it, so she is no better off for having received it.\n\nThe most common slip is to report only what appears on the forms and leave out the $30,000 from small clients, which gives $65,000. Leaving out the furniture because no cash changed hands gives $91,000. Treating the refund as her own money coming back gives $94,000.",
       "followups": [
         "Would a refund of premiums she never deducted be income?",
         "What if the furniture had been worth $6,000?",
         "Does the $95,000 all go on Schedule C?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00672.mcq-explain-choices": 1,
     "MCQ-REG-00672.mcq-concept": 3,
-    "MCQ-REG-00672.mcq-steps": 1
+    "MCQ-REG-00672.mcq-steps": 2
   }
 }

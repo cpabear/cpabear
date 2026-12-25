@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01160.mcq-steps.v1",
+      "id": "MCQ-REG-01160.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Pick the right threshold.** The year is 2027 and the return is joint: $528,000.\n2. **Combine both spouses' business results.** Ivo's $700,000 loss less Ava's $60,000 of partnership income = a $640,000 net business loss.\n3. **Leave out nonbusiness income.** The $600,000 of wages and $20,000 of dividends do not count.\n4. **Compute the excess.** $640,000 - $528,000 = $112,000.\n5. **Carry it forward.** The $112,000 becomes part of the couple's NOL carryforward to 2028.\n\nThe answer is $112,000. On the exam, circle the year and filing status before choosing the threshold, since questions often give more than one.",
+      "text": "1. **What the limit does.** It caps how much business loss can shelter a couple's other income in one year. So first find the net loss from all of their businesses.\n2. **Net business loss.** A joint return combines both spouses' businesses: $700,000 - $60,000 = $640,000.\n3. **What stays out.** The $600,000 of wages and $20,000 of dividends are not business income. They are what the loss would shelter.\n4. **Threshold.** It is indexed and depends on filing status. The loss arises in 2027 on a joint return, so use $528,000.\n5. **Excess business loss.** $640,000 - $528,000 = **$112,000**. It is not lost: it carries forward as part of the couple's net operating loss.\n\nThe most common slip is to use the 2026 joint threshold, which gives $128,000. Leaving out Ava's partnership income gives $172,000, and using the single filer's $264,000 gives $376,000.",
       "followups": [
         "What if Ava's partnership had a $60,000 loss instead?",
         "How much of the NOL could they deduct in 2028?",
         "Would a limited partnership loss enter this computation?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01160.mcq-explain-choices": 3,
     "MCQ-REG-01160.mcq-concept": 3,
-    "MCQ-REG-01160.mcq-steps": 1
+    "MCQ-REG-01160.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00409.mcq-steps.v1",
+      "id": "MCQ-REG-00409.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Salary.** Paid during 2026: $80,000.\n2. **Bonus check available December 30.** Constructively received in 2026, although collected January 3: $5,000.\n3. **Interest credited December 31.** Credited to her account, so available: $300.\n4. **Client's check received December 31.** Actually received; the deposit date does not matter: $2,000.\n5. **Bonus payable in March 2027.** Not available in any form in 2026: $0.\n6. **Add.** $80,000 + $5,000 + $300 + $2,000 = $87,300.\n\nOn the exam, ask of each item whether the taxpayer could have had the money that year without restriction. If so, it is income that year.",
+      "text": "1. **Test.** A cash-method taxpayer has income when it is actually or constructively received. Constructive receipt means the money was available without restriction, even if no one collected it.\n2. **Salary.** Paid during 2026: $80,000.\n3. **First bonus.** The check was ready on December 30, and waiting until January was Dana's choice: $5,000.\n4. **Interest.** It was credited on December 31, when Dana could have withdrawn it: $300.\n5. **Client's check.** Dana had it in hand on December 31. A check is income when it is received, not when the bank is open to take it: $2,000.\n6. **Second bonus.** The approval in December gave Dana nothing to collect until March 2027, so it is 2027 income.\n7. **Total.** $80,000 + $5,000 + $300 + $2,000 = **$87,300**.\n\nThe most common slip is to date the client's check by its deposit, which gives $85,300. Leaving out the uncollected bonus gives $82,300, and adding the March bonus gives $89,300.",
       "followups": [
         "What if the first bonus became available only on January 2?",
         "What if the interest were credited on January 1, 2027?",
         "How is a final paycheck handled when a taxpayer dies?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00409.mcq-explain-choices": 1,
     "MCQ-REG-00409.mcq-concept": 3,
-    "MCQ-REG-00409.mcq-steps": 1
+    "MCQ-REG-00409.mcq-steps": 2
   }
 }

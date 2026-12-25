@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01300.mcq-steps.v1",
+      "id": "MCQ-REG-01300.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning AAA.** $20,000.\n2. **Net the year's items, leaving out tax-exempt income.** $45,000 + $3,000 - $6,000 - $2,000 = $40,000 net increase.\n3. **Pick the order.** A net increase means the year's items come before distributions.\n4. **Apply the year's items.** $20,000 + $40,000 = $60,000.\n5. **Apply distributions, stopping at zero.** $63,000 exceeds $60,000, so AAA falls to $0, not ($3,000).\n6. **Answer.** Ending AAA is $0.\n\nExam habit: decide first whether the year is a net increase or a net decrease, because that sets when distributions come in.",
+      "text": "1. **What stays out.** AAA tracks income the shareholders have already been taxed on. The $4,000 of tax-exempt interest was never taxed, so it goes to the other adjustments account.\n2. **The year's net change.** Income adds, and deductions subtract, including penalties no one can deduct: $45,000 + $3,000 - $6,000 - $2,000 = $40,000.\n3. **Order.** Income exceeds deductions, so the year's items come before the distributions.\n4. **AAA before distributions.** $20,000 + $40,000 = $60,000.\n5. **Distributions.** They can use up AAA but cannot take it below zero, and $63,000 is more than $60,000. Ending AAA is **$0**.\n\nThe most common slip is to subtract all of the distributions, which gives ($3,000). Losses can make AAA negative, but distributions cannot. Adding the tax-exempt interest gives $1,000. Taking distributions first, the order for a year in which deductions exceed income, gives $40,000.",
       "followups": [
         "What would ending AAA be with $50,000 of distributions?",
         "How does the tax-exempt interest affect stock basis?",
         "What if the year's deductions had exceeded its income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01300.mcq-explain-choices": 3,
     "MCQ-REG-01300.mcq-concept": 3,
-    "MCQ-REG-01300.mcq-steps": 1
+    "MCQ-REG-01300.mcq-steps": 2
   }
 }

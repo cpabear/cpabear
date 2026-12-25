@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01163.mcq-steps.v1",
+      "id": "MCQ-REG-01163.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Compute the total loss.** $24,000 - $16,000 = $8,000.\n2. **Compute the loss per share.** $8,000 ÷ 400 = $20.\n3. **Count the replacement shares.** Purchases by Vic's wife (100 shares, 15 days later) and by his controlled corporation Kodiak (50 shares, 21 days later) both count: 150 shares.\n4. **Compute the disallowed part.** 150 × $20 = $3,000.\n5. **Compute the allowed part.** $8,000 - $3,000 = $5,000, the loss on the 250 shares not replaced.\n\nThe answer is $5,000. On the exam, work wash sales per share, and count every purchase within 30 days by the taxpayer, his spouse, or his controlled corporation.",
+      "text": "1. **Total loss.** $24,000 - $16,000 = $8,000 loss.\n2. **Loss per share.** The wash sale rule reaches only shares that are replaced, so work by the share: $8,000 ÷ 400 = $20.\n3. **Whose purchases count.** Vic bought nothing himself, but purchases by his spouse and by a corporation he controls count as his. Otherwise the rule would be easy to avoid.\n4. **Replacement shares.** The window is 30 days before or after the sale. November 18 and November 24 are 15 and 21 days after it: 100 + 50 = 150 shares.\n5. **Disallowed loss.** 150 × $20 = $3,000.\n6. **Allowed loss.** $8,000 - $3,000 = **$5,000**. Vic's $15,000 gain absorbs it, so the limit on net capital losses does not matter.\n\nThe most common slip is to count his wife's shares but not Kodiak's, which gives $6,000. Counting neither gives $8,000. The $3,000 is the part disallowed, not the part allowed.",
       "followups": [
         "What if Vic had sold only 200 shares?",
         "What if his wife had bought 400 shares?",
         "What if Kodiak bought its shares 35 days after the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01163.mcq-explain-choices": 3,
     "MCQ-REG-01163.mcq-concept": 3,
-    "MCQ-REG-01163.mcq-steps": 1
+    "MCQ-REG-01163.mcq-steps": 2
   }
 }

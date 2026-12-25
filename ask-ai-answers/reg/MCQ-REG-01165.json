@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01165.mcq-steps.v1",
+      "id": "MCQ-REG-01165.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the carryforward.** The $40,000 excess business loss from 2025 is an NOL carryforward to 2026.\n2. **Check which limit applies.** It arose in a tax year beginning after 2017, so the 80% limit applies.\n3. **Compute the limit.** 80% × $45,000 = $36,000.\n4. **Take the lesser.** The lesser of $40,000 and $36,000 is $36,000.\n5. **Carry forward the rest.** $40,000 - $36,000 = $4,000 to 2027; 2026 taxable income is $45,000 - $36,000 = $9,000.\n\nThe answer is $36,000. On the exam, apply the 80% to taxable income before the NOL deduction, never to the NOL itself.",
+      "text": "1. **What the $40,000 is.** A disallowed excess business loss is postponed, not lost. It carries forward as a net operating loss, even though Lu has closed the business.\n2. **Which rule applies.** The loss arose in a tax year beginning after 2017, so the 80% limit applies. It keeps an NOL from wiping out a whole year's taxable income.\n3. **Limit.** Take 80% of taxable income before the NOL deduction: $45,000 × 80% = $36,000.\n4. **Deduction.** The lesser of the $40,000 carryforward and the $36,000 limit is **$36,000**.\n5. **What is left.** $40,000 - $36,000 = $4,000 carries to 2027, with no expiration. For 2026, Lu is taxed on $45,000 - $36,000 = $9,000.\n\nThe most common slip is to take 80% of the NOL instead of taxable income, which gives $32,000. Skipping the limit gives $40,000, and treating the disallowed loss as gone for good gives $0.",
       "followups": [
         "What if Lu's taxable income were $60,000?",
         "What if the loss had arisen in 2016?",
         "Is the excess business loss limit still temporary?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01165.mcq-explain-choices": 1,
     "MCQ-REG-01165.mcq-concept": 3,
-    "MCQ-REG-01165.mcq-steps": 1
+    "MCQ-REG-01165.mcq-steps": 2
   }
 }

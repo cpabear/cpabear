@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01180.mcq-steps.v1",
+      "id": "MCQ-REG-01180.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the self-employment income.** The general partner's share of $72,000 and the Schedule C loss of $18,000 count; the $4,000 of dividends does not.\n2. **Combine the businesses.** $72,000 - $18,000 = $54,000.\n3. **Apply the 92.35% factor.** $54,000 × 92.35% = $49,869.\n4. **Check the wage base.** Cole has no wages, and $49,869 is below $184,500, so the full 15.3% applies.\n5. **Compute SE tax.** $49,869 × 15.3% = $7,629.96, or $7,630.\n\nCole's SE tax is $7,630. On the exam, net all of one person's business results first, then apply 92.35%, then the rates.",
+      "text": "1. **What counts.** A general partner's share of business income is self-employment income, and so is the result of a sole proprietorship. The $4,000 of dividends is investment income, so it stays out.\n2. **Combine the businesses.** Self-employment tax is figured per person, not per business, so the repair shop's loss offsets the partnership income: $72,000 - $18,000 = $54,000.\n3. **Net earnings.** The factor stands in for the deduction an employer gets for its half of payroll taxes: $54,000 × 92.35% = $49,869.\n4. **Rate.** Cole has no wages, and $49,869 is below the $184,500 wage base, so the full 15.3% applies.\n5. **Self-employment tax.** $49,869 × 15.3% = **$7,630**.\n\nThe most common slip is to tax the partnership income alone and ignore the shop's loss, which gives $10,173. Skipping the 92.35% factor gives $8,262, and adding the dividends gives $8,195.",
       "followups": [
         "What is Cole's deduction for half of SE tax?",
         "What if Cole had $160,000 of wages too?",
         "What if the shop's loss were $72,000?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01180.mcq-explain-choices": 1,
     "MCQ-REG-01180.mcq-concept": 3,
-    "MCQ-REG-01180.mcq-steps": 1
+    "MCQ-REG-01180.mcq-steps": 2
   }
 }

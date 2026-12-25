@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-00360.mcq-steps.v1",
+      "id": "MCQ-REG-00360.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Identify the convention.** A nonresidential building uses the mid-month convention in the year of sale.\n2. **Compute a full year.** $936,000 ÷ 39 = $24,000.\n3. **Count the months.** January through August is 8 full months. September, the month of sale, counts as half: 8 + 0.5 = 8.5 months.\n4. **Compute 2026 depreciation.** $24,000 × 8.5/12 = $17,000.\n\nThe answer is $17,000. On the exam, \"computing depreciation directly rather than from the IRS tables\" is the cue to work it as the full-year amount × months ÷ 12, as here.",
+      "text": "1. **Convention.** A building uses the mid-month convention, in the year it is sold as well as the year it is placed in service. The sale is treated as happening in the middle of the month, whatever the day.\n2. **Full year.** The land is already out of the $936,000, and a nonresidential building is depreciated straight-line over 39 years: $936,000 ÷ 39 = $24,000.\n3. **Months.** January through August are 8 full months, and September counts as half: 8 + 0.5 = 8.5 months.\n4. **2026 deduction.** $24,000 × 8.5/12 = **$17,000**.\n5. **Earlier years.** Depreciation from 2015 through 2025 stays out. It affects the gain on the sale, not this year's deduction.\n\nThe most common slip is to count all of September, which gives $18,000. Using the half-year convention, which is for equipment, gives $12,000. Taking a full year, as if Polar had kept the building, gives $24,000.",
       "followups": [
         "What would a sale on March 30 give?",
         "How would a 27.5-year building's deduction compare?",
-        "How does an asset on the half-year convention differ?"
+        "How does this deduction affect the gain on the sale?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00360.mcq-explain-choices": 1,
     "MCQ-REG-00360.mcq-concept": 1,
-    "MCQ-REG-00360.mcq-steps": 1
+    "MCQ-REG-00360.mcq-steps": 2
   }
 }

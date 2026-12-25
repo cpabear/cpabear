@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01250.mcq-steps.v1",
+      "id": "MCQ-REG-01250.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with outside basis.** $50,000.\n2. **Subtract the cash.** $50,000 - $10,000 = $40,000. The cash does not exceed basis, so no gain.\n3. **Give the inventory its partnership basis.** $15,000, not its $18,000 value: $40,000 - $15,000 = $25,000 left.\n4. **Check for other property.** Dana also received land, so no loss is possible.\n5. **Give the land the remaining basis.** $25,000, even though Kodiak's basis was $12,000.\n6. **Loss.** $0.\n\nAnswer: $25,000; $0. Exam habit: in a liquidation, first ask whether any property other than cash, receivables, and inventory was received; if so, there is no loss.",
+      "text": "1. **Cash.** Cash comes off first, because it can only be worth its face amount: $50,000 - $10,000 = $40,000. It does not exceed her basis, so Dana has no gain.\n2. **Inventory.** It takes the partnership's basis, never more, so that the ordinary income built into it is taxed when she sells it: $40,000 - $15,000 = $25,000 left. The $18,000 value stays out.\n3. **Land.** Dana's interest has ended, so all of her remaining basis must go to what she received. The land absorbs the whole $25,000.\n4. **Loss.** A loss is allowed only when the partner receives nothing but cash, unrealized receivables, and inventory. The land took up the rest of her basis, so there is none. The answer is **$25,000; $0**.\n\nThe most common slip is to give the land Kodiak's $12,000 basis, the rule for a current distribution, and then report the unused $13,000 as a loss. Using the inventory's fair market value gives the land $22,000.",
       "followups": [
         "What if the land's partnership basis were $40,000?",
         "What if Dana received $55,000 of cash instead?",
         "What if Dana's interest had ended with only cash?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01250.mcq-explain-choices": 3,
     "MCQ-REG-01250.mcq-concept": 1,
-    "MCQ-REG-01250.mcq-steps": 1
+    "MCQ-REG-01250.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-01085.mcq-steps.v1",
+      "id": "MCQ-REG-01085.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find the MACRS basis.** $250,000 - $200,000 bonus depreciation = $50,000.\n2. **Count the recovery years.** 2023 is year 1, 2024 year 2, and 2025 year 3, so 2026 is year 4.\n3. **Find a full year's depreciation.** $50,000 × 11.52% = $5,760.\n4. **Apply the half-year convention for the sale.** $5,760 × ½ = $2,880.\n5. **Compare with the draft.** The draft's $5,760 is $2,880 too high.\n\nThe 2026 deduction is $2,880. Exam habit: for every disposal, compute the full year first, then take the share the convention allows.",
+      "text": "1. **MACRS basis.** Bonus depreciation already recovered most of the cost, so the table applies only to the rest: $250,000 - $200,000 = $50,000.\n2. **Recovery year.** 2023 is year 1, so 2026 is year 4, with a rate of 11.52%.\n3. **Full year.** $50,000 × 11.52% = $5,760. The table assumes the servers are kept all year.\n4. **Year of sale.** Assets keep the convention they started with. The half-year convention treats a sale in any month as made at midyear, so half is allowed: $5,760 × 1/2 = **$2,880**.\n5. **Sale price.** The $30,000 stays out. It matters for the gain on Form 4797, not for depreciation.\n\nThe most common slip is the draft's, which claims the full $5,760. Counting 2026 as the third year uses 19.20% and gives $4,800. Allowing nothing gives $0, but that rule is only for an asset bought and sold in the same year.",
       "followups": [
         "What if the servers had been sold in 2027?",
-        "Does the sale month change the half-year share?",
+        "How does the correction change the gain on Form 4797?",
         "How does this correction affect the cost roll-forward?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01085.mcq-explain-choices": 3,
     "MCQ-REG-01085.mcq-concept": 3,
-    "MCQ-REG-01085.mcq-steps": 1
+    "MCQ-REG-01085.mcq-steps": 2
   }
 }

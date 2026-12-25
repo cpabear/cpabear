@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00627.mcq-steps.v1",
+      "id": "MCQ-REG-00627.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Start with the Form 1099-SA total.** $6,000.\n2. **Match the receipts.** $2,500 paid Ted's wife's dental bills, a spouse's qualified medical expenses: excluded.\n3. **Find the nonqualified part.** $6,000 - $2,500 = $3,500 for the roof: included in gross income.\n4. **Test the additional tax.** Ted is 67, so the 20% additional tax does not apply.\n5. **Answer in the order asked.** $3,500; $0.\n\nForm 8889 shows the split, and the $3,500 goes on Schedule 1.\n\nOn the exam, treat age 65 as a half-exception for HSAs: it removes the 20% additional tax, not the income tax.",
+      "text": "1. **Why sort the total.** Form 1099-SA shows the $6,000 withdrawn but not what it paid for. Only money spent on qualified medical expenses of Ted, his spouse, or his dependents is tax free.\n2. **Dental bills.** They are his wife's medical expenses, so $2,500 is excluded.\n3. **Roof.** The rest had no medical purpose: $6,000 - $2,500 = $3,500 goes into gross income.\n4. **Additional tax.** A nonmedical withdrawal normally bears a 20% additional tax, but not once the account holder is 65. Ted is 67, so it is $0. The answer is **$3,500; $0**.\n5. **On the return.** Form 8889 shows the split and sends the $3,500 to Schedule 1.\n\nThe most common slip is to charge the 20% anyway, which adds $3,500 × 20% = $700. The opposite slip, the draft's, is to think every withdrawal after 65 is tax free. Treating the wife's bills as nonqualified gives $6,000 of income.",
       "followups": [
         "What if only $1,000 had paid the dental bills?",
-        "What if Ted were 63?",
+        "What if Ted were 63 but disabled?",
         "Is the $3,500 subject to the 10% IRA additional tax?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00627.mcq-explain-choices": 1,
     "MCQ-REG-00627.mcq-concept": 2,
-    "MCQ-REG-00627.mcq-steps": 1
+    "MCQ-REG-00627.mcq-steps": 2
   }
 }

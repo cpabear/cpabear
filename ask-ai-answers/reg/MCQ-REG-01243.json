@@ -27,21 +27,21 @@
       "written": "2026-12-18"
     },
     {
-      "id": "MCQ-REG-01243.mcq-steps.v2",
+      "id": "MCQ-REG-01243.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Compute adjusted basis.** $60,000 cost - $35,000 depreciation = $25,000.\n2. **Compute the gain.** $50,000 price - $25,000 basis = $25,000.\n3. **Find the §1245 recapture.** The lesser of the gain ($25,000) and the depreciation taken ($35,000): $25,000.\n4. **Find the §1231 gain.** Gain left after recapture: $25,000 - $25,000 = $0. The price did not exceed the $60,000 cost, which confirms it.\n5. **Add the recapture to ordinary business income.** $80,000 + $25,000 = $105,000.\n\nAnswer: $105,000; $0. Exam habit: recapture can never exceed the gain, so compute the gain before splitting it.",
+      "text": "1. **Adjusted basis.** Each year's depreciation lowered the forklift's basis: $60,000 - $35,000 = $25,000.\n2. **Gain.** $50,000 - $25,000 = $25,000. The forklift lost value, but less than the depreciation Polar deducted, so the sale produces a gain.\n3. **Section 1245 recapture.** The depreciation reduced ordinary income in earlier years, so gain up to that amount is ordinary income now. Take the lesser of the $25,000 gain and the $35,000 of depreciation: $25,000.\n4. **Ordinary business income.** Recapture is ordinary income of the business, so it stays there: $80,000 + $25,000 = $105,000.\n5. **Section 1231 gain.** Only gain above the original cost would qualify. The $50,000 price is below the $60,000 cost, so nothing is left: $25,000 - $25,000 = $0. The answer is **$105,000; $0**.\n\nThe most common slip is to state the whole $25,000 separately as §1231 gain, which leaves ordinary business income at $80,000. Comparing the price with the original cost gives a $10,000 loss instead of a gain.",
       "followups": [
         "What if the forklift had cost $45,000 instead?",
         "How would $20,000 of depreciation change the answer?",
         "Where does Polar compute the recapture?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01243.mcq-explain-choices": 4,
     "MCQ-REG-01243.mcq-concept": 2,
-    "MCQ-REG-01243.mcq-steps": 2
+    "MCQ-REG-01243.mcq-steps": 3
   }
 }

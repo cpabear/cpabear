@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00841.mcq-steps.v2",
+      "id": "MCQ-REG-00841.mcq-steps.v3",
       "preset": "mcq-steps",
-      "text": "1. **Start with beginning capital.** $60,000.\n2. **Add his share of income.** $60,000 + $20,000 = $80,000.\n3. **Subtract his share of deductions, separately stated included.** $80,000 - $4,000 = $76,000.\n4. **Subtract the cash distributed.** $76,000 - $10,000 = $66,000.\n5. **Subtract the land at Polar's adjusted basis.** $66,000 - $15,000 = $51,000. The $25,000 fair market value does not enter.\n\nThe answer is $51,000. On the exam, whenever property moves into or out of a partnership, ask which number the tax capital account uses: adjusted basis, never fair market value.",
+      "text": "1. **What the account measures.** Item L tracks Ben's capital on the tax basis, so property enters and leaves at Polar's adjusted basis, never at market value.\n2. **Share of income.** It adds to capital whether or not it is paid out: $60,000 + $20,000 = $80,000.\n3. **Section 179 deduction.** It is stated separately so that Ben can apply his own limits, but Polar still spent the money, so it reduces capital: $80,000 - $4,000 = $76,000.\n4. **Cash distributed.** $76,000 - $10,000 = $66,000.\n5. **Land distributed.** What left the partnership's tax books was its $15,000 basis: $66,000 - $15,000 = **$51,000**.\n\nThe most common slip is to subtract the land's $25,000 fair market value, which gives $41,000. Leaving out the Section 179 deduction, because it is not part of ordinary income, gives $55,000. Leaving out the land, because no cash was paid, gives $66,000.",
       "followups": [
         "What if the land's basis to Polar were $30,000?",
         "What if Ben's share of income included $3,000 tax-exempt?",
-        "What if Polar had distributed only the cash?"
+        "How does the land distribution affect Ben's outside basis?"
       ],
       "model": "claude-code",
-      "written": "2026-12-18"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00841.mcq-explain-choices": 2,
     "MCQ-REG-00841.mcq-concept": 4,
-    "MCQ-REG-00841.mcq-steps": 2
+    "MCQ-REG-00841.mcq-steps": 3
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-11"
     },
     {
-      "id": "MCQ-REG-01181.mcq-steps.v1",
+      "id": "MCQ-REG-01181.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Find Dana's threshold.** Married filing separately: $125,000.\n2. **Measure her own wages against it.** $180,000 - $125,000 = $55,000. Eli's wages do not count on a separate return.\n3. **Compute the tax.** $55,000 × 0.9% = $495.\n4. **Find the required withholding.** An employer withholds only on wages above $200,000. Dana's $180,000 is below that, so Bear withheld $0.\n5. **Settle on the return.** Dana reports $495 on Form 8959 and pays it with her return.\n\nThe answer is $495; $0. On the exam, keep the two lines apart: the filing-status threshold sets the tax, and the $200,000 line sets the withholding.",
+      "text": "1. **Threshold.** For a married person filing separately it is $125,000, half of the $250,000 on a joint return.\n2. **Wages to test.** On a separate return only Dana's own wages count: $180,000 - $125,000 = $55,000. Eli's $90,000 is tested on his return.\n3. **Tax.** $55,000 × 0.9% = $495.\n4. **Withholding.** An employer cannot be expected to know how each employee files, so one rule covers everyone: withhold on wages above $200,000. Dana's $180,000 is below that, so Bear withholds $0. The answer is **$495; $0**.\n5. **Payment.** Because nothing was withheld for this tax, Dana reports it on Form 8959 and pays it with her return.\n\nThe most common slip is to assume that Bear withholds whatever Dana owes, which gives $495; $495. Using the $200,000 threshold for single filers gives $0; $0. Combining the spouses' wages against the joint threshold gives $180; $0.",
       "followups": [
         "How much would Bear withhold on $260,000 of wages?",
         "Would Eli owe any additional Medicare tax?",
         "What if Dana also had self-employment income?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-01181.mcq-explain-choices": 1,
     "MCQ-REG-01181.mcq-concept": 1,
-    "MCQ-REG-01181.mcq-steps": 1
+    "MCQ-REG-01181.mcq-steps": 2
   }
 }

@@ -27,21 +27,21 @@
       "written": "2026-12-25"
     },
     {
-      "id": "MCQ-REG-00370.mcq-steps.v1",
+      "id": "MCQ-REG-00370.mcq-steps.v2",
       "preset": "mcq-steps",
-      "text": "1. **Depreciation for 2024.** $200,000 × 3.57% = $7,140.\n2. **Depreciation for 2025.** $200,000 × 27.55% = $55,100.\n3. **Full-year amount for 2026.** $200,000 × 19.68% = $39,360.\n4. **Apply the mid-quarter convention for the sale.** March 5 is in the first quarter, whose midpoint is 1.5 months into the year: $39,360 × 1.5/12 = $4,920.\n5. **Adjusted basis.** $200,000 - $7,140 - $55,100 - $4,920 = $132,840.\n6. **Gain.** $150,000 - $132,840 = $17,160.\n\nThe answer is $17,160. On the exam, the year-of-sale fraction is the step most often skipped, so work it out before you touch the sales price.",
+      "text": "1. **2024 depreciation.** The table's first-year rate already reflects the mid-quarter convention: $200,000 × 3.57% = $7,140.\n2. **2025 depreciation.** $200,000 × 27.55% = $55,100.\n3. **2026 for a full year.** $200,000 × 19.68% = $39,360. The table assumes the equipment is kept all year, so the sale needs one more step.\n4. **2026 up to the sale.** Equipment keeps the convention it started with. A March sale is treated as made at the midpoint of the first quarter, 1.5 months into the year: $39,360 × 1.5/12 = $4,920.\n5. **Adjusted basis.** Cost less every year's depreciation: $200,000 - $7,140 - $55,100 - $4,920 = $132,840.\n6. **Gain.** $150,000 - $132,840 = **$17,160**.\n\nThe most common slip is to take half of the 2026 amount, as under the half-year convention, which gives $31,920. Taking the full year gives $51,600, and taking none for the year of sale gives $12,240.",
       "followups": [
         "What if the sale had been on June 30?",
-        "What would 2026 depreciation be under the half-year convention?",
+        "How much of the gain is depreciation recapture?",
         "How would a sale for $120,000 change the result?"
       ],
       "model": "claude-code",
-      "written": "2026-12-11"
+      "written": "2026-12-25"
     }
   ],
   "versions": {
     "MCQ-REG-00370.mcq-explain-choices": 3,
     "MCQ-REG-00370.mcq-concept": 3,
-    "MCQ-REG-00370.mcq-steps": 1
+    "MCQ-REG-00370.mcq-steps": 2
   }
 }
